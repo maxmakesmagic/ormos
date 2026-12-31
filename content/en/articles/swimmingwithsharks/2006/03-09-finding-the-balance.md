@@ -2,7 +2,6 @@
 id: h3dyw3cb
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/03-09-finding-the-balance
 title: Finding the Balance
 published: '2006-03-09'
 column_slug: swimmingwithsharks

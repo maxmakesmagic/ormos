@@ -2,7 +2,6 @@
 id: 5cv21jcj
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2019-09-23/pauper-challenge
 title: Pauper Challenge
 published: '2019-09-23'
 column_slug: null

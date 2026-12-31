@@ -2,7 +2,6 @@
 id: vtpf76mn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-05-free-association-67
 title: "Free Association: Elements"
 published: '2004-02-05'
 column_slug: makingmagic

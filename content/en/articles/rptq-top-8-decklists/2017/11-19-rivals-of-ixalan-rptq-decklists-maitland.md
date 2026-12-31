@@ -2,7 +2,6 @@
 id: a4gq15kk
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/11-19-rivals-of-ixalan-rptq-decklists-maitland
 title: Rivals of Ixalan RPTQ Decklists Maitland
 published: '2017-11-19'
 column_slug: rptq-top-8-decklists

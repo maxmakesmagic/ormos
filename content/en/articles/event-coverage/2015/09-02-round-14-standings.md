@@ -2,7 +2,6 @@
 id: s7mgrq2y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-14-standings
 title: Round 14 Standings
 published: '2015-09-02'
 column_slug: event-coverage

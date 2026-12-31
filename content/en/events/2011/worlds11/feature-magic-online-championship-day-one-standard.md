@@ -2,7 +2,6 @@
 id: gne431x5
 kind: event
 lang: en
-path: /en/events/2011/worlds11/feature-magic-online-championship-day-one-standard
 title: 'Feature: Magic Online Championship Day One – Standard'
 published: '2011-11-17'
 column_slug: null

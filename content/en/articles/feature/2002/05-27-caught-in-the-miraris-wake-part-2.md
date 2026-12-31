@@ -2,7 +2,6 @@
 id: 3t2dndtt
 kind: article
 lang: en
-path: /en/articles/feature/2002/05-27-caught-in-the-miraris-wake-part-2
 title: Caught in the Mirari's Wake, Part 2
 published: '2002-05-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: g9w1r267
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

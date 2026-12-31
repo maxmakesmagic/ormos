@@ -2,7 +2,6 @@
 id: mm1f8tw2
 kind: event
 lang: swe
-path: /swe/events/2003/worlds03/judge-list
 title: Judge List
 published: null
 column_slug: null

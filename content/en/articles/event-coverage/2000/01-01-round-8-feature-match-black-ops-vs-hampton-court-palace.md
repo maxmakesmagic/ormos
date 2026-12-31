@@ -2,7 +2,6 @@
 id: 28cvedya
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-black-ops-vs-hampton-court-palace
 title: 'Round 8 Feature Match: Black Ops vs. Hampton Court Palace'
 published: '2000-01-01'
 column_slug: event-coverage

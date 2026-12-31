@@ -2,7 +2,6 @@
 id: 3qaq2s6r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-draft-1-ben-rubin
 title: 'Draft 1: Ben Rubin'
 published: '2002-05-03'
 column_slug: event-coverage

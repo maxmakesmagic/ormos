@@ -2,7 +2,6 @@
 id: we25sqqy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-30-day-1-metagame-breakdown
 title: Day 1 Metagame Breakdown
 published: '2003-08-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0qc4yxx8
 kind: event
 lang: en
-path: /en/events/2011/gppro11/grand-prix-providence-final-standings
 title: Grand Prix Providence Final Standings
 published: '2011-05-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fzbr7pnf
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-04-2011-norway-national-championship
 title: 2011 Norway National Championship
 published: '2009-05-04'
 column_slug: feature

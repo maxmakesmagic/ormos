@@ -2,7 +2,6 @@
 id: sjj3818y
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/top-8-profile-mark-ziegner
 title: 'Top 8 Profile: Mark Ziegner'
 published: null
 column_slug: null

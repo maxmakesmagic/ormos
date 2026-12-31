@@ -2,7 +2,6 @@
 id: r1r5vqax
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-03-12-0/standard-daily
 title: Standard Daily
 published: '2015-03-12'
 column_slug: null

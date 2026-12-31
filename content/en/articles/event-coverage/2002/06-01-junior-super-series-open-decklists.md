@@ -2,7 +2,6 @@
 id: 7rxwze80
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-junior-super-series-open-decklists
 title: Junior Super Series Open Decklists
 published: '2002-06-01'
 column_slug: event-coverage

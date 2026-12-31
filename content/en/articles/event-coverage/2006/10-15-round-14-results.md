@@ -2,7 +2,6 @@
 id: my72xzzq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-15-round-14-results
 title: Round 14 Results
 published: '2006-10-15'
 column_slug: event-coverage

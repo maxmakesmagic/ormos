@@ -2,7 +2,6 @@
 id: dhhktzpy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-round-9-results
 title: Round 9 Results
 published: '2005-10-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 380ghnvx
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-15-results
 title: 'Round 15: Results'
 published: null
 column_slug: null

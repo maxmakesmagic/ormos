@@ -2,7 +2,6 @@
 id: rjz1jya6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/03-21-2009-grand-prix-singapore-round-11-standings
 title: '2009 Grand Prix Singapore: Round 11 Standings'
 published: '2009-03-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7xbbrssh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-pairing-9
 title: Finals Pairing
 published: null
 column_slug: event-coverage

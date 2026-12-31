@@ -2,7 +2,6 @@
 id: 7nkjepcv
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/11-12-rivals-of-ixalan-rptq-decklists-edinburgh
 title: Rivals of Ixalan RPTQ Decklists Edinburgh
 published: '2017-11-12'
 column_slug: rptq-top-8-decklists

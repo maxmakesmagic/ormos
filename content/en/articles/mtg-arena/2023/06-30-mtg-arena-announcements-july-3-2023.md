@@ -2,7 +2,6 @@
 id: j8jmar5c
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/06-30-mtg-arena-announcements-july-3-2023
 title: MTG Arena Announcements – July 3, 2023
 published: '2023-06-30'
 column_slug: mtg-arena

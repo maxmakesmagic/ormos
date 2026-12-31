@@ -2,7 +2,6 @@
 id: myp9yxqa
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/limited-resources-4
 title: Limited Resources - オンスロートリミテッド・アーキタイプ総括
 published: null
 column_slug: event-coverage

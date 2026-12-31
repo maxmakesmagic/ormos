@@ -2,7 +2,6 @@
 id: qndhynn1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/11-24-top-8-and-a-half-tales
 title: Top 8 and a Half Tales
 published: '2014-11-24'
 column_slug: makingmagic

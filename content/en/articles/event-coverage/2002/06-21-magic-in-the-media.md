@@ -2,7 +2,6 @@
 id: wk2k6fpv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-21-magic-in-the-media
 title: Magic in the Media
 published: '2002-06-21'
 column_slug: event-coverage

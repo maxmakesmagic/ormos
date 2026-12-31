@@ -2,7 +2,6 @@
 id: 5fk2mwg8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-14-2008-australia-national-championship
 title: 2008 Australia National Championship
 published: '2008-07-14'
 column_slug: event-coverage

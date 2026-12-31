@@ -2,7 +2,6 @@
 id: gd8a38z4
 kind: article
 lang: en
-path: /en/articles/feature/2019/01-18-animating-ravnica
 title: Animating Ravnica
 published: '2019-01-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: c0z0tcv0
 kind: event
 lang: it
-path: /it/events/2007/gpkra07/round-4-standings-blue
 title: Round 4 Standings (Blue)
 published: null
 column_slug: null

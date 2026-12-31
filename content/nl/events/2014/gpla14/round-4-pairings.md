@@ -2,7 +2,6 @@
 id: mdf445qt
 kind: event
 lang: nl
-path: /nl/events/2014/gpla14/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2014-10-18'
 column_slug: null

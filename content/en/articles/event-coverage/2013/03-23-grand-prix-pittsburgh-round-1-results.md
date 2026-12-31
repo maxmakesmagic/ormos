@@ -2,7 +2,6 @@
 id: p8scns1v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-23-grand-prix-pittsburgh-round-1-results
 title: Grand Prix Pittsburgh Round 1 Results
 published: '2013-03-23'
 column_slug: event-coverage

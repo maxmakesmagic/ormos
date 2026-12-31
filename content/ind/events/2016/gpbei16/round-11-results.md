@@ -2,7 +2,6 @@
 id: kh4h2w3m
 kind: event
 lang: ind
-path: /ind/events/2016/gpbei16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-04-17'
 column_slug: null

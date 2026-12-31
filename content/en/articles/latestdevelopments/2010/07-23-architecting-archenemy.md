@@ -2,7 +2,6 @@
 id: k18d2mqy
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/07-23-architecting-archenemy
 title: Architecting Archenemy
 published: '2010-07-23'
 column_slug: latestdevelopments

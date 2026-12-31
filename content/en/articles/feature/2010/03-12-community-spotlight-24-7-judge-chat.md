@@ -2,7 +2,6 @@
 id: bt9wa3he
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-12-community-spotlight-24-7-judge-chat
 title: 'Community Spotlight: 24/7 Judge Chat'
 published: '2010-03-12'
 column_slug: feature

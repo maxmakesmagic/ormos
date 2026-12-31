@@ -2,7 +2,6 @@
 id: khjsz893
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-5-black-standings
 title: ROUND 5 BLACK STANDINGS
 published: '2014-08-23'
 column_slug: null

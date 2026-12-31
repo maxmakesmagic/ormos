@@ -2,7 +2,6 @@
 id: 757tyfpx
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/05-11-grand-prix-beijing-round-7-results
 title: Grand Prix Beijing Round 7 Results
 published: '2013-05-11'
 column_slug: event-coverage

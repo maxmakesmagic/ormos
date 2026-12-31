@@ -2,7 +2,6 @@
 id: pzp0tbqd
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-1-phyrexian-pairings
 title: Grand Prix Denver Round 1 Phyrexian Pairings
 published: '2011-02-19'
 column_slug: null

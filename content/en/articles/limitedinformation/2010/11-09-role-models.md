@@ -2,7 +2,6 @@
 id: jz9sqhh2
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/11-09-role-models
 title: Role Models
 published: '2010-11-09'
 column_slug: limitedinformation

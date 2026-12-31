@@ -2,7 +2,6 @@
 id: znn9h0c8
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/quick-questions-2
 title: 'Quick Questions #2'
 published: '2015-04-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8g3shm9j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-21-grand-prix-rotterdam-round-10-results
 title: 'Grand-Prix Rotterdam: Round 10 Results'
 published: '2009-02-21'
 column_slug: event-coverage

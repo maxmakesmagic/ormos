@@ -2,7 +2,6 @@
 id: m83sqaq0
 kind: event
 lang: en
-path: /en/events/2003/gppit03/semifinals-illuminati-vs-phoque-foundation
 title: 'Semifinals: Illuminati vs. Phoque Foundation'
 published: null
 column_slug: null

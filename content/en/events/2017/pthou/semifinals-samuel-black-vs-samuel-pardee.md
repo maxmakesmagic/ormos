@@ -2,7 +2,6 @@
 id: 03qnby21
 kind: event
 lang: en
-path: /en/events/2017/pthou/semifinals-samuel-black-vs-samuel-pardee
 title: 'Semifinals: Samuel Black vs. Samuel Pardee'
 published: '2017-07-30'
 column_slug: null

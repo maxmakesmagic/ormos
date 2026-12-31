@@ -2,7 +2,6 @@
 id: m5dekr8n
 kind: article
 lang: en
-path: /en/articles/announcements/2023/11-01-the-lost-caverns-of-ixalan-commander-decklists
 title: The Lost Caverns of Ixalan Commander Decklists
 published: '2023-11-01'
 column_slug: announcements

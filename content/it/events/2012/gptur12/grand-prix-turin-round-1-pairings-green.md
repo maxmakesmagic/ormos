@@ -2,7 +2,6 @@
 id: 9jhz9zbg
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-1-pairings-green
 title: Grand Prix Turin Round 1 Pairings (Green)
 published: '2012-03-31'
 column_slug: null

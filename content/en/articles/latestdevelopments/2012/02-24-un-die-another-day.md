@@ -2,7 +2,6 @@
 id: 5qb6wypf
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/02-24-un-die-another-day
 title: (Un)Die Another Day
 published: '2012-02-24'
 column_slug: latestdevelopments

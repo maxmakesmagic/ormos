@@ -2,7 +2,6 @@
 id: 9mynnyd1
 kind: event
 lang: de
-path: /de/events/2012/gpmin12/grand-prix-minneapolis-round-14-standings
 title: Grand Prix Minneapolis Round 14 Standings
 published: '2012-05-19'
 column_slug: null

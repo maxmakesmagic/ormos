@@ -2,7 +2,6 @@
 id: nactfrmx
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/video-feature-game-time-with-zac-hill
 title: 'Video Feature: Game Time with Zac Hill'
 published: '2013-02-15'
 column_slug: null

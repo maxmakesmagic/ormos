@@ -2,7 +2,6 @@
 id: 02h3s9c5
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/09-09-round-2-results
 title: Round 2 Results
 published: '2006-09-09'
 column_slug: event-coverage

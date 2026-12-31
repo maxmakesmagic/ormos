@@ -2,7 +2,6 @@
 id: ajzer13g
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-3-noah-boeken-vs-patrick-mello
 title: 'Round 3: Noah Boeken vs. Patrick Mello'
 published: null
 column_slug: null

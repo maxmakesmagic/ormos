@@ -2,7 +2,6 @@
 id: kh1d26w1
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/07-31-pro-tour-magic-origins
 title: Pro Tour Magic Origins
 published: '2015-07-31'
 column_slug: organized-play

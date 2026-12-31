@@ -2,7 +2,6 @@
 id: 0c5a5e1e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-grand-prix-kaohsiung
 title: 2001 Grand Prix Kaohsiung
 published: '2000-01-01'
 column_slug: event-coverage

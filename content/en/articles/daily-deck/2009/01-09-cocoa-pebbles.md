@@ -2,7 +2,6 @@
 id: nkcd933e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/01-09-cocoa-pebbles
 title: Cocoa Pebbles
 published: '2009-01-09'
 column_slug: daily-deck

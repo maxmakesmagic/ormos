@@ -2,7 +2,6 @@
 id: pxx8cd92
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-22-grand-prix-columbusround-13-results
 title: Grand Prix ColumbusRound 13 Results
 published: '2012-07-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b848svep
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/10-24-magic-online-announcements-october-24-2017
 title: Magic Online Announcements October 24, 2017
 published: '2017-10-24'
 column_slug: magiconline

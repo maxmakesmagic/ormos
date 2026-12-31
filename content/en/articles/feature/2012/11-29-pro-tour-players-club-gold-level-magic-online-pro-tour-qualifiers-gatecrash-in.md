@@ -2,7 +2,6 @@
 id: 6hzf3m2q
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-29-pro-tour-players-club-gold-level-magic-online-pro-tour-qualifiers-gatecrash-in
 title: 'Pro Tour Players Club – Gold Level Magic Online Pro Tour Qualifiers: Gatecrash
   in Montreal'
 published: '2012-11-29'

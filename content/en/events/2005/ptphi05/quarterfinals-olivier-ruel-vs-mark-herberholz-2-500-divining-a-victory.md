@@ -2,7 +2,6 @@
 id: xgyyx0zc
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/quarterfinals-olivier-ruel-vs-mark-herberholz-2-500-divining-a-victory
 title: 'Quarterfinals: Olivier Ruel vs. Mark Herberholz ($2,500): Divining a Victory'
 published: null
 column_slug: null

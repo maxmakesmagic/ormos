@@ -2,7 +2,6 @@
 id: btr36q8a
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-03-26/standard-daily
 title: Standard Daily
 published: '2015-03-26'
 column_slug: null

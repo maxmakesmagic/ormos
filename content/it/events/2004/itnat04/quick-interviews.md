@@ -2,7 +2,6 @@
 id: k6zxaxww
 kind: event
 lang: it
-path: /it/events/2004/itnat04/quick-interviews
 title: Quick Interviews
 published: null
 column_slug: null

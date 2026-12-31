@@ -2,7 +2,6 @@
 id: 5trpdn09
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2009/07-18-round-13-pairings
 title: Round 13 Pairings
 published: '2009-07-18'
 column_slug: event-coverage

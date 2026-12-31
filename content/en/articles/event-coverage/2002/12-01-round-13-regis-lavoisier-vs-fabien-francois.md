@@ -2,7 +2,6 @@
 id: krk6qj95
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-round-13-regis-lavoisier-vs-fabien-francois
 title: 'Round 13: Regis Lavoisier vs. Fabien Francois'
 published: '2002-12-01'
 column_slug: event-coverage

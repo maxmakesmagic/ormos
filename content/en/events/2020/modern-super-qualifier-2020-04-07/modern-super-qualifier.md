@@ -2,7 +2,6 @@
 id: 0cstnj49
 kind: event
 lang: en
-path: /en/events/2020/modern-super-qualifier-2020-04-07/modern-super-qualifier
 title: Modern Super Qualifier
 published: '2020-04-07'
 column_slug: null

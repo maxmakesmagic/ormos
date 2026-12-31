@@ -2,7 +2,6 @@
 id: mm1vak02
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

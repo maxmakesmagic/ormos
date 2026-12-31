@@ -2,7 +2,6 @@
 id: xg5gny2z
 kind: event
 lang: en
-path: /en/events/2013/gpver13/grand-prix-verona-2013-day-2-coverage-2
 title: Grand Prix Verona 2013 Day 2 Coverage
 published: '2013-03-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z7a62c41
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-06-guess-the-tempest-playtest-card
 title: Guess the Tempest Playtest Card!
 published: '2008-11-06'
 column_slug: feature

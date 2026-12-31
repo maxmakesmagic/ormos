@@ -2,7 +2,6 @@
 id: wj9a4pcn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-profile-potato-nation
 title: Team Profile - Potato Nation
 published: '2000-01-01'
 column_slug: event-coverage

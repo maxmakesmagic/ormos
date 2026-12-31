@@ -2,7 +2,6 @@
 id: 8wg5fn88
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-22-a-bit-of-abstraction
 title: A Bit of Abstraction
 published: '2011-08-22'
 column_slug: arcana

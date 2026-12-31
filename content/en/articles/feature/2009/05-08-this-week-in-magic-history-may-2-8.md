@@ -2,7 +2,6 @@
 id: tck30vg0
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-08-this-week-in-magic-history-may-2-8
 title: 'This Week in Magic History: May 2-8'
 published: '2009-05-08'
 column_slug: feature

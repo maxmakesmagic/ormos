@@ -2,7 +2,6 @@
 id: 2qz4d4mw
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-09-announcement-week-is-coming
 title: Announcement Week is Coming
 published: '2017-06-09'
 column_slug: feature

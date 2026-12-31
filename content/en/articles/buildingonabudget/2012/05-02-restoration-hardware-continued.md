@@ -2,7 +2,6 @@
 id: hvk0kc8h
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/05-02-restoration-hardware-continued
 title: Restoration Hardware Continued
 published: '2012-05-02'
 column_slug: buildingonabudget

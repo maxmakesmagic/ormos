@@ -2,7 +2,6 @@
 id: nxvzdvz4
 kind: event
 lang: de
-path: /de/events/2015/gpoma15/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-01-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k4en9qag
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-07-fujitas-genius-shines-through
 title: Fujita's Genius Shines Through
 published: '2005-03-07'
 column_slug: event-coverage

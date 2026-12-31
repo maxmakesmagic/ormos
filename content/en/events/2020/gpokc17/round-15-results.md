@@ -2,7 +2,6 @@
 id: h0q6zn8s
 kind: event
 lang: en
-path: /en/events/2020/gpokc17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-12-10'
 column_slug: null

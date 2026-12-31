@@ -2,7 +2,6 @@
 id: 7537mvx4
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2005/12-21-snack-time-with-vorthos
 title: Snack Time with Vorthos
 published: '2005-12-21'
 column_slug: savortheflavor

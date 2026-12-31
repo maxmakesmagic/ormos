@@ -2,7 +2,6 @@
 id: vvqf1w0h
 kind: event
 lang: it
-path: /it/events/2015/2010wc/draft-1-pods
 title: Draft 1 Pods
 published: '2010-12-10'
 column_slug: null

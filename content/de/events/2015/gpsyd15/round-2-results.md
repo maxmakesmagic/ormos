@@ -2,7 +2,6 @@
 id: gw80sjr6
 kind: event
 lang: de
-path: /de/events/2015/gpsyd15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-10-10'
 column_slug: null

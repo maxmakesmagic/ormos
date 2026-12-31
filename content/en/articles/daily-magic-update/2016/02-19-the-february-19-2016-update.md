@@ -2,7 +2,6 @@
 id: 5mnnmdp7
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/02-19-the-february-19-2016-update
 title: The February 19, 2016 Update
 published: '2016-02-19'
 column_slug: daily-magic-update

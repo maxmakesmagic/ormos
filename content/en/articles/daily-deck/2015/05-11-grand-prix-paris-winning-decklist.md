@@ -2,7 +2,6 @@
 id: t4yqc9ax
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/05-11-grand-prix-paris-winning-decklist
 title: Grand Prix Paris Winning Decklist
 published: '2015-05-11'
 column_slug: daily-deck

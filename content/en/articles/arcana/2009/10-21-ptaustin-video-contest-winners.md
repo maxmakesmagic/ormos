@@ -2,7 +2,6 @@
 id: enm4q2dw
 kind: article
 lang: en
-path: /en/articles/arcana/2009/10-21-ptaustin-video-contest-winners
 title: PT–Austin Video Contest Winners!
 published: '2009-10-21'
 column_slug: arcana

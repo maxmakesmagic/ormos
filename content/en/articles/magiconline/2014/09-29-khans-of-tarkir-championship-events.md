@@ -2,7 +2,6 @@
 id: abkgkczx
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/09-29-khans-of-tarkir-championship-events
 title: Khans of Tarkir Championship Events
 published: '2014-09-29'
 column_slug: magiconline

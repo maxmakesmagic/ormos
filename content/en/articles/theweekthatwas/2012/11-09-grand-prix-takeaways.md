@@ -2,7 +2,6 @@
 id: wbzen25x
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/11-09-grand-prix-takeaways
 title: Grand Prix Takeaways
 published: '2012-11-09'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: kk6kffr5
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/feature-dreams-of-digital-drafts
 title: 'Feature: Dreams of Digital Drafts'
 published: '2012-10-19'
 column_slug: null

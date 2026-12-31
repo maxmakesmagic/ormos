@@ -2,7 +2,6 @@
 id: m7e38rc5
 kind: article
 lang: en
-path: /en/articles/arcana/2004/03-18-odyssey-style-guide-nantuko-2
 title: 'Odyssey style guide: Nantuko'
 published: '2004-03-18'
 column_slug: arcana

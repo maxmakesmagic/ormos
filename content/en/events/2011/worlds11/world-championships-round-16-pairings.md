@@ -2,7 +2,6 @@
 id: p1e0ce4b
 kind: event
 lang: en
-path: /en/events/2011/worlds11/world-championships-round-16-pairings
 title: World Championships Round 16 Pairings
 published: '2011-11-19'
 column_slug: null

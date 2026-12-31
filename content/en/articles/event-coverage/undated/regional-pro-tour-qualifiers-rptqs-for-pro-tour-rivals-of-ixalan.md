@@ -2,7 +2,6 @@
 id: mtgds9f1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/regional-pro-tour-qualifiers-rptqs-for-pro-tour-rivals-of-ixalan
 title: Regional Pro Tour Qualifiers (RPTQs) for Pro Tour Rivals of Ixalan
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ey5b3epx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/stats7-magic-pro-tour-hall-of-fame
 title: 'Stats7 : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sv38dx8s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-29-2006-champs-limited
 title: '2006 Champs: Limited'
 published: '2006-06-29'
 column_slug: event-coverage

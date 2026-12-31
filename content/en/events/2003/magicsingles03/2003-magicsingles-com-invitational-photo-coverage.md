@@ -2,7 +2,6 @@
 id: ra39z2aw
 kind: event
 lang: en
-path: /en/events/2003/magicsingles03/2003-magicsingles-com-invitational-photo-coverage
 title: 2003 MagicSingles.com Invitational Photo Coverage
 published: null
 column_slug: null

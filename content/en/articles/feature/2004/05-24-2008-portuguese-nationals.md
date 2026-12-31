@@ -2,7 +2,6 @@
 id: y754f6vj
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-24-2008-portuguese-nationals
 title: 2008 Portuguese Nationals
 published: '2004-05-24'
 column_slug: feature

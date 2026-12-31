@@ -2,7 +2,6 @@
 id: 03px4z1a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-round-12-a-turkey-rubin
 title: 'Round 12: A Turkey, Rubin'
 published: '2007-02-10'
 column_slug: event-coverage

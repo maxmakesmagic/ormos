@@ -2,7 +2,6 @@
 id: 417cvc4a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-07-magic-pro-tour-hall-of-fame-event-by-event-results
 title: Magic Pro Tour Hall of Fame Event by Event Results
 published: '2008-12-07'
 column_slug: event-coverage

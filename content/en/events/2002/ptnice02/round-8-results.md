@@ -2,7 +2,6 @@
 id: 0a8vfv45
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

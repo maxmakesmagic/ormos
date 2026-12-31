@@ -2,7 +2,6 @@
 id: 4rwe8nt9
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/01-04-wish-you-were-here
 title: Wish You Were Here...
 published: '2007-01-04'
 column_slug: swimmingwithsharks

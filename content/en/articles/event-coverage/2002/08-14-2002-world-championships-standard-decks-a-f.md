@@ -2,7 +2,6 @@
 id: 0vg6sex0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-2002-world-championships-standard-decks-a-f
 title: 2002 World Championships Standard Decks (A-F)
 published: '2002-08-14'
 column_slug: event-coverage

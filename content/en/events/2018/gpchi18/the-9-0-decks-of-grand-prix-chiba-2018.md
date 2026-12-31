@@ -2,7 +2,6 @@
 id: fynj3p0m
 kind: event
 lang: en
-path: /en/events/2018/gpchi18/the-9-0-decks-of-grand-prix-chiba-2018
 title: The 9-0 Decks of Grand Prix Chiba 2018
 published: '2018-07-22'
 column_slug: null

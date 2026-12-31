@@ -2,7 +2,6 @@
 id: f2jhzjjz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-23-day-2-coverage-of-grand-prix-bangkok
 title: Day 2 Coverage of Grand Prix Bangkok
 published: '2013-06-23'
 column_slug: event-coverage

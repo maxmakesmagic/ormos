@@ -2,7 +2,6 @@
 id: 1heyg6wm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-11-7-land-belcher
 title: 7-Land Belcher
 published: '2013-12-11'
 column_slug: daily-deck

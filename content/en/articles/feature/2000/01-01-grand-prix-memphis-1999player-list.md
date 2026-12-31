@@ -2,7 +2,6 @@
 id: djj7v8df
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-memphis-1999player-list
 title: Grand Prix-Memphis 1999Player List
 published: '2000-01-01'
 column_slug: feature

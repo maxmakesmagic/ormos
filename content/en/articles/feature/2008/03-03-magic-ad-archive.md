@@ -2,7 +2,6 @@
 id: mp34a5ng
 kind: article
 lang: en
-path: /en/articles/feature/2008/03-03-magic-ad-archive
 title: Magic Ad Archive
 published: '2008-03-03'
 column_slug: feature

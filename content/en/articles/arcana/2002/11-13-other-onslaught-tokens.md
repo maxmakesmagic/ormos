@@ -2,7 +2,6 @@
 id: r7hnwxv6
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-13-other-onslaught-tokens
 title: Other Onslaught tokens
 published: '2002-11-13'
 column_slug: arcana

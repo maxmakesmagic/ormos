@@ -2,7 +2,6 @@
 id: 22ve8qmp
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-23-grand-prix-cleveland
 title: Grand Prix - Cleveland
 published: '2002-04-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: vebqdzfd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-blue-bracket-results
 title: Blue Bracket - Results
 published: '2010-11-20'
 column_slug: event-coverage

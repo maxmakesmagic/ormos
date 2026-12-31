@@ -2,7 +2,6 @@
 id: v4b86svf
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-8-pairings-green-bracket
 title: Round 8 Pairings (Green Bracket)
 published: null
 column_slug: null

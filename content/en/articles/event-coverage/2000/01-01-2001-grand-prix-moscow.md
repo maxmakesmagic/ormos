@@ -2,7 +2,6 @@
 id: 3c9tnpnq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-grand-prix-moscow
 title: 2001 Grand Prix Moscow
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6qt09j7q
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/06-30-ravnica-block-sealed-deck-tournament-vi
 title: Ravnica Block Sealed Deck Tournament VI
 published: '2010-06-30'
 column_slug: magiconline

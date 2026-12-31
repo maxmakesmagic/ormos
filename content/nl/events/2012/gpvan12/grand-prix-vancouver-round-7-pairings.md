@@ -2,7 +2,6 @@
 id: w70sm1dx
 kind: event
 lang: nl
-path: /nl/events/2012/gpvan12/grand-prix-vancouver-round-7-pairings
 title: Grand Prix Vancouver Round 7 Pairings
 published: '2012-06-23'
 column_slug: null

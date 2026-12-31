@@ -2,7 +2,6 @@
 id: hzbgg9qy
 kind: article
 lang: en
-path: /en/articles/polls/2013/10-27-how-cool-is-world-server
 title: How cool is World Server?
 published: '2013-10-27'
 column_slug: polls

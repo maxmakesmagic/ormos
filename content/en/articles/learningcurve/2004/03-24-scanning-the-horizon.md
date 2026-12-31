@@ -2,7 +2,6 @@
 id: g1gfygke
 kind: article
 lang: en
-path: /en/articles/learningcurve/2004/03-24-scanning-the-horizon
 title: Scanning the Horizon
 published: '2004-03-24'
 column_slug: learningcurve

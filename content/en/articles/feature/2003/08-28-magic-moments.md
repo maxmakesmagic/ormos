@@ -2,7 +2,6 @@
 id: kz83f4w6
 kind: article
 lang: en
-path: /en/articles/feature/2003/08-28-magic-moments
 title: Magic Moments
 published: '2003-08-28'
 column_slug: feature

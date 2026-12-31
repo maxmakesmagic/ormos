@@ -2,7 +2,6 @@
 id: g35j7err
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-14-standings
 title: Round 14 Standings
 published: '2002-08-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dyvy7x8e
 kind: event
 lang: nob
-path: /nob/events/2019/gppra19/round-1-pairings
 title: Round 1 Pairings
 published: '2019-01-09'
 column_slug: null

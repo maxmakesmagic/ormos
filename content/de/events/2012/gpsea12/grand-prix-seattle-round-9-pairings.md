@@ -2,7 +2,6 @@
 id: 9085hd94
 kind: event
 lang: de
-path: /de/events/2012/gpsea12/grand-prix-seattle-round-9-pairings
 title: Grand Prix Seattle Round 9 Pairings
 published: '2012-03-03'
 column_slug: null

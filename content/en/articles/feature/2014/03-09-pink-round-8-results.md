@@ -2,7 +2,6 @@
 id: tasbxhfd
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-pink-round-8-results
 title: PINK ROUND 8 RESULTS
 published: '2014-03-09'
 column_slug: feature

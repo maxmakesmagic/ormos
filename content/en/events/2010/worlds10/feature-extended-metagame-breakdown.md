@@ -2,7 +2,6 @@
 id: j8m886th
 kind: event
 lang: en
-path: /en/events/2010/worlds10/feature-extended-metagame-breakdown
 title: 'Feature: Extended Metagame Breakdown'
 published: '2010-12-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 403t179f
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-8-vs-robert-jurkovic
 title: 'Round 8 : 津村 健志（広島） vs. Robert Jurkovic（スロバキア）'
 published: null
 column_slug: null

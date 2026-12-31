@@ -2,7 +2,6 @@
 id: py9xpm55
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-30-decks-of-the-week-11-30-2012
 title: 'Decks of the Week: 11/30/2012'
 published: '2012-11-30'
 column_slug: feature

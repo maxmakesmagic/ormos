@@ -2,7 +2,6 @@
 id: 0vcwqdkh
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-13-vs-albertus-law
 title: 'Round 13: 大礒 正嗣(広島) vs. Albertus Law(マレーシア)'
 published: null
 column_slug: null

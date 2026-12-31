@@ -2,7 +2,6 @@
 id: 9sbs9ag3
 kind: article
 lang: ja
-path: /ja/articles/feature/2000/01-01-draft-1-susiyan-vs-scrambled-steak
 title: 'Draft 1: SUSIYAN VS Scrambled Steak'
 published: '2000-01-01'
 column_slug: feature

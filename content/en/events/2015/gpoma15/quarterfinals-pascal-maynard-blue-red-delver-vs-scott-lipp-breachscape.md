@@ -2,7 +2,6 @@
 id: 23w7admd
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/quarterfinals-pascal-maynard-blue-red-delver-vs-scott-lipp-breachscape
 title: 'Quarterfinals: Pascal Maynard (Blue-Red Delver) vs Scott Lipp (BreachScape)'
 published: '2015-01-11'
 column_slug: null

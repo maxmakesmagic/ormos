@@ -2,7 +2,6 @@
 id: 90rnc4m4
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/round-9-results
 title: ROUND 9 RESULTS
 published: '2014-08-23'
 column_slug: null

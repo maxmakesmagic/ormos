@@ -2,7 +2,6 @@
 id: n8q9at74
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-5-pairings-6
 title: Round 5 Pairings
 published: null
 column_slug: null

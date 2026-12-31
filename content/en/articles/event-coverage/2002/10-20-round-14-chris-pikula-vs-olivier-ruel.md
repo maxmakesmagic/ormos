@@ -2,7 +2,6 @@
 id: f45nejnw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-20-round-14-chris-pikula-vs-olivier-ruel
 title: 'Round 14: Chris Pikula vs. Olivier Ruel'
 published: '2002-10-20'
 column_slug: event-coverage

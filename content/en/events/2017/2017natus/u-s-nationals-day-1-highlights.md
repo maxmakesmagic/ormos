@@ -2,7 +2,6 @@
 id: pwvs5p9e
 kind: event
 lang: en
-path: /en/events/2017/2017natus/u-s-nationals-day-1-highlights
 title: U.S. Nationals Day 1 Highlights
 published: '2017-10-14'
 column_slug: null

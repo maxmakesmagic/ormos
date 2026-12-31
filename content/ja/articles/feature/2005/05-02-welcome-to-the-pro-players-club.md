@@ -2,7 +2,6 @@
 id: rs9vv44n
 kind: article
 lang: ja
-path: /ja/articles/feature/2005/05-02-welcome-to-the-pro-players-club
 title: プロプレイヤーズ・クラブへようこそ！
 published: '2005-05-02'
 column_slug: feature

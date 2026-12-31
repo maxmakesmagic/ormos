@@ -2,7 +2,6 @@
 id: andvkwn7
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-02-14'
 column_slug: null

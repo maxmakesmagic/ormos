@@ -2,7 +2,6 @@
 id: t0cnbn64
 kind: event
 lang: nl
-path: /nl/events/2010/aunat10/round-11-results
 title: Round 11 Results
 published: '2010-07-23'
 column_slug: null

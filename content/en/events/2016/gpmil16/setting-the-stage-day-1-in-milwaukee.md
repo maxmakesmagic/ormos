@@ -2,7 +2,6 @@
 id: jtf06ng3
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/setting-the-stage-day-1-in-milwaukee
 title: Setting the Stage – Day 1 in Milwaukee
 published: '2016-12-10'
 column_slug: null

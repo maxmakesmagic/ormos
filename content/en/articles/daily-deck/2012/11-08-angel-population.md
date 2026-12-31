@@ -2,7 +2,6 @@
 id: 6txmzh52
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/11-08-angel-population
 title: Angel Population
 published: '2012-11-08'
 column_slug: daily-deck

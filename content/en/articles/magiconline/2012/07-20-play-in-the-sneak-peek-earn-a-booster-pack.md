@@ -2,7 +2,6 @@
 id: f3nt59q5
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/07-20-play-in-the-sneak-peek-earn-a-booster-pack
 title: Play in the Sneak Peek, Earn a Booster Pack
 published: '2012-07-20'
 column_slug: magiconline

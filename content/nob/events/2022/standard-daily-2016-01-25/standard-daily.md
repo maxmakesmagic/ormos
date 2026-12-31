@@ -2,7 +2,6 @@
 id: 40j3n67j
 kind: event
 lang: nob
-path: /nob/events/2022/standard-daily-2016-01-25/standard-daily
 title: Standard Daily
 published: '2016-01-25'
 column_slug: null

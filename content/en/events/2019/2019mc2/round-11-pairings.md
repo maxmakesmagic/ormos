@@ -2,7 +2,6 @@
 id: pwgfbva5
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/round-11-pairings
 title: Round 11 Pairings
 published: '2019-04-24'
 column_slug: null

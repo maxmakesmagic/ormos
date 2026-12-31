@@ -2,7 +2,6 @@
 id: fs7tw1ar
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/04-05-magic-online-announcements-april-5-2022
 title: Magic Online Announcements, April 5, 2022
 published: '2022-04-05'
 column_slug: magiconline

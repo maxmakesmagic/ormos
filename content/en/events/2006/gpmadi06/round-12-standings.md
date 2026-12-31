@@ -2,7 +2,6 @@
 id: 0wnhrwe3
 kind: event
 lang: en
-path: /en/events/2006/gpmadi06/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

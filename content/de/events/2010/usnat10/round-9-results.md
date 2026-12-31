@@ -2,7 +2,6 @@
 id: pjf394jy
 kind: event
 lang: de
-path: /de/events/2010/usnat10/round-9-results
 title: Round 9 Results
 published: '2010-08-20'
 column_slug: null

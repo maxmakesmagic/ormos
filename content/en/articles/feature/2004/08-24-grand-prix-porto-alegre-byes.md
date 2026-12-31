@@ -2,7 +2,6 @@
 id: ye2wxbsa
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-24-grand-prix-porto-alegre-byes
 title: Grand Prix Porto Alegre Byes
 published: '2004-08-24'
 column_slug: feature

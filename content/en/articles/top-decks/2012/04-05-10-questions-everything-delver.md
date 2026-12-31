@@ -2,7 +2,6 @@
 id: jge3bdfd
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/04-05-10-questions-everything-delver
 title: '10 Questions: Everything Delver'
 published: '2012-04-05'
 column_slug: top-decks

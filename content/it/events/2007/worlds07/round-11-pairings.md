@@ -2,7 +2,6 @@
 id: t3a6zy2g
 kind: event
 lang: it
-path: /it/events/2007/worlds07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

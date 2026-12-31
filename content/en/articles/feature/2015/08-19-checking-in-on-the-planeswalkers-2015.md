@@ -2,7 +2,6 @@
 id: tfewn8em
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-19-checking-in-on-the-planeswalkers-2015
 title: Checking in on the Planeswalkers (2015)
 published: '2015-08-19'
 column_slug: feature

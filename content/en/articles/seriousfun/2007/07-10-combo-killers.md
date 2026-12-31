@@ -2,7 +2,6 @@
 id: gaj7arzy
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/07-10-combo-killers
 title: Combo Killers
 published: '2007-07-10'
 column_slug: seriousfun

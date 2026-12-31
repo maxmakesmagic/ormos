@@ -2,7 +2,6 @@
 id: 171k2ask
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-26-grand-prixauckland
 title: Grand Prix–Auckland
 published: '2008-08-26'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: f5kc0zj5
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/stage-two-round-3-pairings
 title: STAGE TWO ROUND 3 PAIRINGS
 published: '2015-12-13'
 column_slug: null

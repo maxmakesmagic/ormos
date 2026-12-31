@@ -2,7 +2,6 @@
 id: n4bwrntv
 kind: article
 lang: en
-path: /en/articles/feature/2015/05-26-playing-in-a-grand-prix-part-ii
 title: 'Playing in a Grand Prix: Part II'
 published: '2015-05-26'
 column_slug: feature

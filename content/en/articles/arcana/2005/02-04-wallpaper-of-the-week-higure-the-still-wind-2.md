@@ -2,7 +2,6 @@
 id: qg6fyjg5
 kind: article
 lang: en
-path: /en/articles/arcana/2005/02-04-wallpaper-of-the-week-higure-the-still-wind-2
 title: 'Wallpaper of the Week: Higure, the Still Wind'
 published: '2005-02-04'
 column_slug: arcana

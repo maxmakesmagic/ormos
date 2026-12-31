@@ -2,7 +2,6 @@
 id: 6zb43mn5
 kind: event
 lang: ind
-path: /ind/events/2011/gpsha11/grand-prix-shanghai-2011-round-6-standings
 title: Grand Prix Shanghai 2011 - Round 6 Standings
 published: '2011-08-20'
 column_slug: null

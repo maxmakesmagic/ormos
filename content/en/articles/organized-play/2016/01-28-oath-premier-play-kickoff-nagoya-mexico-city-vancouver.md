@@ -2,7 +2,6 @@
 id: dgfg9arj
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/01-28-oath-premier-play-kickoff-nagoya-mexico-city-vancouver
 title: 'Oath Premier Play Kickoff: Nagoya, Mexico City, Vancouver'
 published: '2016-01-28'
 column_slug: organized-play

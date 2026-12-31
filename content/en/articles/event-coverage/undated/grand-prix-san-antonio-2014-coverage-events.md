@@ -2,7 +2,6 @@
 id: 6z6hzc6a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-san-antonio-2014-coverage-events
 title: GRAND PRIX SAN ANTONIO 2014 - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

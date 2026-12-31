@@ -2,7 +2,6 @@
 id: evhjr577
 kind: event
 lang: nl
-path: /nl/events/2015/gpwis15/final-standings
 title: FINAL STANDINGS
 published: '2015-10-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dcrtzds6
 kind: article
 lang: en
-path: /en/articles/card-preview/2023/07-21-the-tokens-of-commander-masters
 title: The Tokens of Commander Masters
 published: '2023-07-21'
 column_slug: card-preview

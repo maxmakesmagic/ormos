@@ -2,7 +2,6 @@
 id: ph33kt80
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/feature-match-7
 title: FEATURE MATCH 7
 published: '2014-10-04'
 column_slug: null

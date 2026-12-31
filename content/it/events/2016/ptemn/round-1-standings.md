@@ -2,7 +2,6 @@
 id: tptvjy4b
 kind: event
 lang: it
-path: /it/events/2016/ptemn/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-08-05'
 column_slug: null

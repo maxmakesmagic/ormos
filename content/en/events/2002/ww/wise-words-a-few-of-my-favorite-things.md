@@ -2,7 +2,6 @@
 id: d1w4yb1t
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-a-few-of-my-favorite-things
 title: 'Wise Words: A Few of My Favorite Things'
 published: '2001-12-20'
 column_slug: null

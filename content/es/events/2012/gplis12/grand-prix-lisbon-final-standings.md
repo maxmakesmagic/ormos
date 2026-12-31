@@ -2,7 +2,6 @@
 id: gwerd4t9
 kind: event
 lang: es
-path: /es/events/2012/gplis12/grand-prix-lisbon-final-standings
 title: Grand Prix Lisbon Final Standings
 published: '2012-12-02'
 column_slug: null

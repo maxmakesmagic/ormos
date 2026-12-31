@@ -2,7 +2,6 @@
 id: 0b68y5yh
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-1-standings-blue-bracket
 title: Round 1 Standings (Blue Bracket)
 published: null
 column_slug: null

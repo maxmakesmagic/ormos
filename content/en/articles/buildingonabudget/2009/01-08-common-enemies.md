@@ -2,7 +2,6 @@
 id: 84bq8rgq
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/01-08-common-enemies
 title: Common Enemies
 published: '2009-01-08'
 column_slug: buildingonabudget

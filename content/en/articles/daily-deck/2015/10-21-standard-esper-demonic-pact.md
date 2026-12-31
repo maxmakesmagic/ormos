@@ -2,7 +2,6 @@
 id: r46mm0kx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/10-21-standard-esper-demonic-pact
 title: Standard Esper Demonic Pact
 published: '2015-10-21'
 column_slug: daily-deck

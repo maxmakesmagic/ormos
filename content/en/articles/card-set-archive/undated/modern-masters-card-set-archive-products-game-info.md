@@ -2,7 +2,6 @@
 id: sr78rhfn
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/modern-masters-card-set-archive-products-game-info
 title: MODERN MASTERS - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

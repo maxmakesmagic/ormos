@@ -2,7 +2,6 @@
 id: nmj1fbkv
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-02-06'
 column_slug: null

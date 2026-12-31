@@ -2,7 +2,6 @@
 id: tehqfsjv
 kind: article
 lang: en
-path: /en/articles/arcana/2006/07-03-coldsnap-prerelease-card-revealed-2
 title: Coldsnap Prerelease Card Revealed
 published: '2006-07-03'
 column_slug: arcana

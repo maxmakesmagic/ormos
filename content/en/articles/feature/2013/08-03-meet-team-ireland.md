@@ -2,7 +2,6 @@
 id: eh2ae5ev
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-03-meet-team-ireland
 title: Meet Team Ireland
 published: '2013-08-03'
 column_slug: feature

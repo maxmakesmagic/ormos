@@ -2,7 +2,6 @@
 id: paw88nnz
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/07-26-magic-online-announcements-july-26-2022
 title: Magic Online Announcements, July 26, 2022
 published: '2022-07-26'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: qe55ngy0
 kind: event
 lang: en
-path: /en/events/2017/standard-mocs-2017-05-07/standard-mocs
 title: Standard MOCS
 published: '2017-05-07'
 column_slug: null

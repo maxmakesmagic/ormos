@@ -2,7 +2,6 @@
 id: r6ps6xhx
 kind: event
 lang: it
-path: /it/events/2011/itnat11/2011-italy-national-championship-round-14-pairings
 title: 2011 Italy National Championship - Round 14 Pairings
 published: '2011-07-31'
 column_slug: null

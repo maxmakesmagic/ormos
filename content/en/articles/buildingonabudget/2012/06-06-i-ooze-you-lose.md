@@ -2,7 +2,6 @@
 id: byyad96h
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/06-06-i-ooze-you-lose
 title: I Ooze, You Lose
 published: '2012-06-06'
 column_slug: buildingonabudget

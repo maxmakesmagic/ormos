@@ -2,7 +2,6 @@
 id: 2qncgpd0
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-21-introducing-vintage-masters
 title: Introducing Vintage Masters!
 published: '2013-10-21'
 column_slug: feature

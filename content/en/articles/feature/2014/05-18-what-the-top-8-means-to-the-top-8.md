@@ -2,7 +2,6 @@
 id: ecxvaaex
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-18-what-the-top-8-means-to-the-top-8
 title: WHAT THE TOP 8 MEANS TO THE TOP 8
 published: '2014-05-18'
 column_slug: feature

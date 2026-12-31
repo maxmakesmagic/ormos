@@ -2,7 +2,6 @@
 id: vb5z25fr
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-02-round-8-results
 title: Round 8 Results
 published: '2008-08-02'
 column_slug: event-coverage

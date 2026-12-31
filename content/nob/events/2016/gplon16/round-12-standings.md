@@ -2,7 +2,6 @@
 id: 2qbkf40m
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-10-09'
 column_slug: null

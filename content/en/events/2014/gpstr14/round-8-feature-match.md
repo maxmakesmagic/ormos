@@ -2,7 +2,6 @@
 id: 4q8evxee
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/round-8-feature-match
 title: ROUND 8 FEATURE MATCH
 published: '2014-11-29'
 column_slug: null

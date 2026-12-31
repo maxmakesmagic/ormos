@@ -2,7 +2,6 @@
 id: 0xj2cx1c
 kind: event
 lang: es
-path: /es/events/2006/gpbarc06/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

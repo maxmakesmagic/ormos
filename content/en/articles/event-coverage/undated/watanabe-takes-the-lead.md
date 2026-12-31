@@ -2,7 +2,6 @@
 id: jf5zzx1w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/watanabe-takes-the-lead
 title: Watanabe Takes the Lead!
 published: null
 column_slug: event-coverage

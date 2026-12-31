@@ -2,7 +2,6 @@
 id: 3ej0rksh
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-1-standings-green
 title: Grand Prix Turin Round 1 Standings (Green)
 published: '2012-03-31'
 column_slug: null

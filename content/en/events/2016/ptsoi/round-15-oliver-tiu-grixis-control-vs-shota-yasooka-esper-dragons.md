@@ -2,7 +2,6 @@
 id: 862c4tfj
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-15-oliver-tiu-grixis-control-vs-shota-yasooka-esper-dragons
 title: 'Round 15: Oliver Tiu (Grixis Control) vs. Shota Yasooka (Esper Dragons)'
 published: '2016-04-23'
 column_slug: null

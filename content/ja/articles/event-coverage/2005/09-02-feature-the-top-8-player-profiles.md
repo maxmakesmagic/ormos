@@ -2,7 +2,6 @@
 id: kewzf86c
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/09-02-feature-the-top-8-player-profiles
 title: 'Feature: The Top 8 Player Profiles'
 published: '2005-09-02'
 column_slug: event-coverage

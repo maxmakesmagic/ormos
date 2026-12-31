@@ -2,7 +2,6 @@
 id: nv8fjg8f
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/09-18-kamigawa-kontinued-2
 title: Kamigawa Kontinued
 published: '2004-09-18'
 column_slug: saturdayschool

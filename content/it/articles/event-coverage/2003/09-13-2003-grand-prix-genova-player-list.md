@@ -2,7 +2,6 @@
 id: 7n2c4hzt
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/09-13-2003-grand-prix-genova-player-list
 title: 2003 Grand Prix Genova Player List
 published: '2003-09-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ax8z57m0
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/deck-tech-day-1-deck-breakdown
 title: 'Deck Tech: Day 1 Deck Breakdown'
 published: null
 column_slug: null

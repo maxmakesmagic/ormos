@@ -2,7 +2,6 @@
 id: p11ejfcx
 kind: story
 lang: en
-path: /story/planeswalkers/liliana-vess
 title: LILIANA VESS
 published: null
 authors: []

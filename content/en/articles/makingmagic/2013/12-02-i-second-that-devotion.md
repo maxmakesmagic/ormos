@@ -2,7 +2,6 @@
 id: wfg8tamg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-02-i-second-that-devotion
 title: I Second That Devotion
 published: '2013-12-02'
 column_slug: makingmagic

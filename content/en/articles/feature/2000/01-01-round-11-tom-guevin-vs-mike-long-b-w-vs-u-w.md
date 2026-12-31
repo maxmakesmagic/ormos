@@ -2,7 +2,6 @@
 id: 0cdvc07k
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-11-tom-guevin-vs-mike-long-b-w-vs-u-w
 title: 'Round 11: Tom Guevin vs. Mike Long B/W vs. U/W'
 published: '2000-01-01'
 column_slug: feature

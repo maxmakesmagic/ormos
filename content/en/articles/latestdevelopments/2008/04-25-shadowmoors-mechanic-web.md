@@ -2,7 +2,6 @@
 id: y1annd90
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/04-25-shadowmoors-mechanic-web
 title: Shadowmoor's Mechanic Web
 published: '2008-04-25'
 column_slug: latestdevelopments

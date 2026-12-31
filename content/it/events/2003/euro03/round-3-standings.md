@@ -2,7 +2,6 @@
 id: hjq9nfe0
 kind: event
 lang: it
-path: /it/events/2003/euro03/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

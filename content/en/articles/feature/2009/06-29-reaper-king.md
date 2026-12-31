@@ -2,7 +2,6 @@
 id: wfr9j3av
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-29-reaper-king
 title: Reaper King
 published: '2009-06-29'
 column_slug: feature

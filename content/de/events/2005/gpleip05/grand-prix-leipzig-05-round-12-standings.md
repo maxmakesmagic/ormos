@@ -2,7 +2,6 @@
 id: z2fwbkrj
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-12-standings
 title: Grand Prix Leipzig 05 - Round 12 Standings
 published: null
 column_slug: null

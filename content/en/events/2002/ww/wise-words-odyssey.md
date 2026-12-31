@@ -2,7 +2,6 @@
 id: bfda49g6
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-odyssey
 title: 'Wise Words: Odyssey'
 published: '2001-09-27'
 column_slug: null

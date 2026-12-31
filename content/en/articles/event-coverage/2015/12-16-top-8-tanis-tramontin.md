@@ -2,7 +2,6 @@
 id: w3sx27vn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-tanis-tramontin
 title: 'Top 8: Tanis Tramontin'
 published: '2015-12-16'
 column_slug: event-coverage

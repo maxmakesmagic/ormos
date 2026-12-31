@@ -2,7 +2,6 @@
 id: 7ab2d34c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-round-11-pairings
 title: Round 11 Pairings
 published: '2007-02-10'
 column_slug: event-coverage

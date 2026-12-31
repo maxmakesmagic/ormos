@@ -2,7 +2,6 @@
 id: 1mp5vh14
 kind: event
 lang: de
-path: /de/events/2020/gpliv18/round-5-results
 title: Round 5 Results
 published: '2018-12-06'
 column_slug: null

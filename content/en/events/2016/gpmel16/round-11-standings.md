@@ -2,7 +2,6 @@
 id: xkvw8kda
 kind: event
 lang: en
-path: /en/events/2016/gpmel16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-03-06'
 column_slug: null

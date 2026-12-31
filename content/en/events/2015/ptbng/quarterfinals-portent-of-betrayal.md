@@ -2,7 +2,6 @@
 id: wdd2n6ba
 kind: event
 lang: en
-path: /en/events/2015/ptbng/quarterfinals-portent-of-betrayal
 title: 'Quarterfinals: Portent of Betrayal'
 published: '2014-02-23'
 column_slug: null

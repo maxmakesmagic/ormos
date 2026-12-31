@@ -2,7 +2,6 @@
 id: 14rgra84
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-13-semifinal-draft-report-les-baltringues-de-ludipia-vs-we-add
 title: 'Semifinal Draft Report: Les baltringues de Ludipia vs. We Add'
 published: '2005-03-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: t6pt42g7
 kind: event
 lang: it
-path: /it/events/2002/gprei02/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

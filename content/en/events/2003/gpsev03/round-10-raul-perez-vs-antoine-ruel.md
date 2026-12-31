@@ -2,7 +2,6 @@
 id: 31rv7krh
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/round-10-raul-perez-vs-antoine-ruel
 title: 'Round 10: Raul Perez vs. Antoine Ruel'
 published: null
 column_slug: null

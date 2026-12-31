@@ -2,7 +2,6 @@
 id: s2encx2g
 kind: article
 lang: en
-path: /en/articles/feature/2004/01-16-tournament-center
 title: Tournament Center
 published: '2004-01-16'
 column_slug: feature

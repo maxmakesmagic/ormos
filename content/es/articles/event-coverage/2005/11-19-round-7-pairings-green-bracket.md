@@ -2,7 +2,6 @@
 id: 8j0gexxb
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-19-round-7-pairings-green-bracket
 title: Round 7 Pairings (Green Bracket)
 published: '2005-11-19'
 column_slug: event-coverage

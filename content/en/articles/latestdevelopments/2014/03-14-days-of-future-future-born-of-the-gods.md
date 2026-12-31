@@ -2,7 +2,6 @@
 id: 1j8f14wa
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/03-14-days-of-future-future-born-of-the-gods
 title: 'Days of Future Future: Born of the Gods'
 published: '2014-03-14'
 column_slug: latestdevelopments

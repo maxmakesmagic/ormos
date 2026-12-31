@@ -2,7 +2,6 @@
 id: 1p6cpkab
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/01-15-faeries
 title: Faeries
 published: '2009-01-15'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 23bwp5zs
 kind: event
 lang: es
-path: /es/events/2013/gpsnt13/grand-prix-santiago-2013-round-10-results
 title: Grand Prix Santiago 2013 Round 10 Results
 published: '2013-11-03'
 column_slug: null

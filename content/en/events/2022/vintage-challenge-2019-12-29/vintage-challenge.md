@@ -2,7 +2,6 @@
 id: f5k8gc5p
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2019-12-29/vintage-challenge
 title: Vintage Challenge
 published: '2019-12-29'
 column_slug: null

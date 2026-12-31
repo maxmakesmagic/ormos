@@ -2,7 +2,6 @@
 id: dpeeysv9
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

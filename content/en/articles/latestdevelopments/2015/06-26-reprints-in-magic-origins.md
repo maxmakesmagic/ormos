@@ -2,7 +2,6 @@
 id: 40cf5n34
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/06-26-reprints-in-magic-origins
 title: Reprints in Magic Origins
 published: '2015-06-26'
 column_slug: latestdevelopments

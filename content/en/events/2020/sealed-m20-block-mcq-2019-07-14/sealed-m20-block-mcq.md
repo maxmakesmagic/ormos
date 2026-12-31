@@ -2,7 +2,6 @@
 id: napg2tns
 kind: event
 lang: en
-path: /en/events/2020/sealed-m20-block-mcq-2019-07-14/sealed-m20-block-mcq
 title: Sealed M20 Block MCQ
 published: '2019-07-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ywc1pdyd
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/10-31-lorwyn-survival-guide
 title: Lorwyn Survival Guide
 published: '2007-10-31'
 column_slug: savortheflavor

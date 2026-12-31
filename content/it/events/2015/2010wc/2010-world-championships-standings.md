@@ -2,7 +2,6 @@
 id: vtazhbjn
 kind: event
 lang: it
-path: /it/events/2015/2010wc/2010-world-championships-standings
 title: '2010 WORLD CHAMPIONSHIPS: STANDINGS'
 published: '2010-12-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8waase20
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-round-3-standings-by-score
 title: Round 3 Standings (by Score)
 published: '2015-09-02'
 column_slug: event-coverage

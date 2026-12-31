@@ -2,7 +2,6 @@
 id: 2r7qw3yp
 kind: article
 lang: en
-path: /en/articles/arcana/2015/03-05-dragon-clan-symbols-vs-khans-clan-symbols
 title: Dragon Clan Symbols vs. Khans Clan Symbols
 published: '2015-03-05'
 column_slug: arcana

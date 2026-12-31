@@ -2,7 +2,6 @@
 id: kh9v507r
 kind: event
 lang: en
-path: /en/events/2009/release-us-gl/conflux-launch-party-schedule
 title: Conflux Launch Party Schedule
 published: null
 column_slug: null

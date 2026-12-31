@@ -2,7 +2,6 @@
 id: ry3gy4zq
 kind: event
 lang: en
-path: /en/events/2015/standard-mocs-2015-01-11/standard-mocs
 title: Standard MOCS
 published: '2015-01-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: npck7wmn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-pairings-9
 title: Round 12 Pairings
 published: null
 column_slug: event-coverage

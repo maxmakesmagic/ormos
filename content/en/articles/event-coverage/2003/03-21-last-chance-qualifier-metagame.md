@@ -2,7 +2,6 @@
 id: 5f6dea6h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-last-chance-qualifier-metagame
 title: Last Chance Qualifier Metagame
 published: '2003-03-21'
 column_slug: event-coverage

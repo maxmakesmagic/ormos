@@ -2,7 +2,6 @@
 id: gp2f5hn9
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decks-gp2f5hn9
 title: Day 1 Undefeated Decks
 published: 2014-07-26
 event_code: null

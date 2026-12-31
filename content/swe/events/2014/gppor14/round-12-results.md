@@ -2,7 +2,6 @@
 id: 0zryg45r
 kind: event
 lang: swe
-path: /swe/events/2014/gppor14/round-12-results
 title: ROUND 12 RESULTS
 published: '2014-08-10'
 column_slug: null

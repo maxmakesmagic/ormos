@@ -2,7 +2,6 @@
 id: 1ekrbvkh
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/02-21-round-6-results
 title: Round 6 Results
 published: '2004-02-21'
 column_slug: event-coverage

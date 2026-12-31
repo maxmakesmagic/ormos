@@ -2,7 +2,6 @@
 id: wre3mn70
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-kaissa-kalamarias-kalamaria-greece
 title: 'Scars of Mirrodin Game Day: Kaissa Kalamarias, Kalamaria, Greece'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 067ve8df
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-belgium-national-championship
 title: 2011 Belgium National Championship
 published: null
 column_slug: event-coverage

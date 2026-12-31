@@ -2,7 +2,6 @@
 id: vbww7z3k
 kind: event
 lang: en
-path: /en/events/2015/ptbng/top-5-cards-of-pro-tour-born-of-the-gods
 title: Top 5 Cards of Pro Tour Born of the Gods
 published: '2014-02-23'
 column_slug: null

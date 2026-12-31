@@ -2,7 +2,6 @@
 id: yfnhn0tp
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/10-31-pro-tourberlin-decktech-der-konig-ist-tot-es-lebe-der-konig
 title: 'Pro Tour–Berlin Decktech: Der König ist tot, es lebe der König!'
 published: '2008-10-31'
 column_slug: event-coverage

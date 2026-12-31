@@ -2,7 +2,6 @@
 id: b8j306nr
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-7-feature-match-tomohiro-maruyama-v-shuuhei-nakamura
 title: 'Round 7 Feature Match: Tomohiro Maruyama v. Shuuhei Nakamura'
 published: null
 column_slug: null

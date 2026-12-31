@@ -2,7 +2,6 @@
 id: m4ezdz0v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-beijing-2017
 title: GRAND PRIX BEIJING 2017
 published: null
 column_slug: event-coverage

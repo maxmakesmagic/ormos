@@ -2,7 +2,6 @@
 id: m8d1yj5b
 kind: event
 lang: ja
-path: /ja/events/2003/gphir03/top-8
 title: Top 8 プロフィール
 published: null
 column_slug: null

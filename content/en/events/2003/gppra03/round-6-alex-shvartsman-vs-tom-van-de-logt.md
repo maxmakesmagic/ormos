@@ -2,7 +2,6 @@
 id: me0rj1xg
 kind: event
 lang: en
-path: /en/events/2003/gppra03/round-6-alex-shvartsman-vs-tom-van-de-logt
 title: 'Round 6: Alex Shvartsman vs. Tom Van de Logt'
 published: null
 column_slug: null

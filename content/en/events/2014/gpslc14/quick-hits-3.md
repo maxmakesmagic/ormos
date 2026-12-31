@@ -2,7 +2,6 @@
 id: xcer07g9
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/quick-hits-3
 title: 'QUICK HITS #3'
 published: '2014-09-07'
 column_slug: null

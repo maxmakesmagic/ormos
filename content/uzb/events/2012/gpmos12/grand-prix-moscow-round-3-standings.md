@@ -2,7 +2,6 @@
 id: 4q8k36dm
 kind: event
 lang: uzb
-path: /uzb/events/2012/gpmos12/grand-prix-moscow-round-3-standings
 title: Grand Prix Moscow Round 3 Standings
 published: '2012-09-15'
 column_slug: null

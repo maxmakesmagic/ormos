@@ -2,7 +2,6 @@
 id: f8j0he9s
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/sealed-deck-analysis-rickard-osterberg
 title: 'Sealed Deck Analysis: Rickard Österberg'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: j4tt2bk5
 kind: article
 lang: en
-path: /en/articles/askthepro/2007/10-02-ask-the-pro-october
 title: 'Ask the Pro: October'
 published: '2007-10-02'
 column_slug: askthepro

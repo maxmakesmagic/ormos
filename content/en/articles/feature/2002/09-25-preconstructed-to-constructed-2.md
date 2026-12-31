@@ -2,7 +2,6 @@
 id: vyvx41zb
 kind: article
 lang: en
-path: /en/articles/feature/2002/09-25-preconstructed-to-constructed-2
 title: Preconstructed to Constructed
 published: '2002-09-25'
 column_slug: feature

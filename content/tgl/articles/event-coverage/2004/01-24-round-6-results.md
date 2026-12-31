@@ -2,7 +2,6 @@
 id: q6e8psqh
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/01-24-round-6-results
 title: Round 6 Results
 published: '2004-01-24'
 column_slug: event-coverage

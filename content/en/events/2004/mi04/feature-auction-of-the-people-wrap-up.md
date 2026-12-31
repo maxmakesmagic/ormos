@@ -2,7 +2,6 @@
 id: 17mptr2e
 kind: event
 lang: en
-path: /en/events/2004/mi04/feature-auction-of-the-people-wrap-up
 title: 'Feature: Auction of the People Wrap-Up'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: j2hyczsj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-11-everybody-loves-dimir
 title: 'Round 11: Everybody Loves Dimir'
 published: '2005-12-01'
 column_slug: event-coverage

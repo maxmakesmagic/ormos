@@ -2,7 +2,6 @@
 id: 53npzz12
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-16-round-4-results
 title: Round 4 Results
 published: '2004-01-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2h3rv9re
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/05-12-mark-rosewater-is-willard
 title: Mark Rosewater is Willard
 published: '2004-05-12'
 column_slug: singlecardstrategies

@@ -2,7 +2,6 @@
 id: vc8w3zet
 kind: event
 lang: sna
-path: /sna/events/2007/gpkyo07/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

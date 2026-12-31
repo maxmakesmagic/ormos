@@ -2,7 +2,6 @@
 id: nm3fvrm1
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2020-12-20/vintage-league
 title: Vintage League
 published: '2020-12-20'
 column_slug: null

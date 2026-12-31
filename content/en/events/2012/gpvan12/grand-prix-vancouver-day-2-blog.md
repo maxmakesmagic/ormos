@@ -2,7 +2,6 @@
 id: e3pc047j
 kind: event
 lang: en
-path: /en/events/2012/gpvan12/grand-prix-vancouver-day-2-blog
 title: Grand Prix Vancouver Day 2 Blog
 published: '2012-06-24'
 column_slug: null

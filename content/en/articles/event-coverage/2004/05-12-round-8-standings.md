@@ -2,7 +2,6 @@
 id: j9vx94t5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-12-round-8-standings
 title: Round 8 Standings
 published: '2004-05-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cvd2yzhq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-2002-grand-prix-copenhagen-finals-jens-krause-vs-bob-maher-jr
 title: '2002 Grand Prix Copenhagen Finals: Jens Krause vs. Bob Maher, Jr.'
 published: '2002-10-13'
 column_slug: event-coverage

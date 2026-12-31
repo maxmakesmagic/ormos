@@ -2,7 +2,6 @@
 id: nyq0ay1y
 kind: event
 lang: en
-path: /en/events/2022/standard-preliminary-2020-02-28/standard-preliminary
 title: Standard Preliminary
 published: '2020-02-28'
 column_slug: null

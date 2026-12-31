@@ -2,7 +2,6 @@
 id: z1jq23hz
 kind: article
 lang: en
-path: /en/articles/feature/2012/07-23-grand-prix-columbus-winning-deck
 title: Grand Prix Columbus Winning Deck
 published: '2012-07-23'
 column_slug: feature

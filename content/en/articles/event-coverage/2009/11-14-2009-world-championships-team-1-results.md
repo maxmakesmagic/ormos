@@ -2,7 +2,6 @@
 id: 5tnyadnf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-14-2009-world-championships-team-1-results
 title: '2009 World Championships: Team 1 Results'
 published: '2009-11-14'
 column_slug: event-coverage

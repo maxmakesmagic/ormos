@@ -2,7 +2,6 @@
 id: n14gsaq0
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/03-21-two-decks-from-two-grand-prix
 title: Two Decks from Two Grand Prix
 published: '2008-03-21'
 column_slug: theweekthatwas

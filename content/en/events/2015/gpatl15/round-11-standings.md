@@ -2,7 +2,6 @@
 id: 3dn54v93
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-11-16'
 column_slug: null

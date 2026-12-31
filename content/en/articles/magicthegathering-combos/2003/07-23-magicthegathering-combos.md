@@ -2,7 +2,6 @@
 id: 9krm7ah0
 kind: article
 lang: en
-path: /en/articles/magicthegathering-combos/2003/07-23-magicthegathering-combos
 title: MagicTheGathering.Combos
 published: '2003-07-23'
 column_slug: magicthegathering-combos

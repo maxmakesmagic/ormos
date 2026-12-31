@@ -2,7 +2,6 @@
 id: f0f28md8
 kind: article
 lang: en
-path: /en/articles/feature/undated/pro-tour-los-angeles-1999-first-draft-pod-featuring-dave-price-and-mike-long
 title: 'Pro Tour-Los Angeles 1999 First Draft Pod: Featuring Dave Price and Mike Long'
 published: null
 column_slug: feature

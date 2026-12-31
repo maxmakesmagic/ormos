@@ -2,7 +2,6 @@
 id: twjttkx2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-carlos-romao-vs-rafael-le-saux
 title: 'Quarterfinal Feature Match: Carlos Romao vs. Rafael Le Saux'
 published: '2000-01-01'
 column_slug: event-coverage

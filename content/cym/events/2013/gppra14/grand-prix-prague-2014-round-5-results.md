@@ -2,7 +2,6 @@
 id: t3zymk1g
 kind: event
 lang: cym
-path: /cym/events/2013/gppra14/grand-prix-prague-2014-round-5-results
 title: Grand Prix Prague 2014 Round 5 Results
 published: '2014-01-11'
 column_slug: null

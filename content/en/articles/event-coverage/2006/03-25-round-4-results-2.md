@@ -2,7 +2,6 @@
 id: k2dvfrqm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-25-round-4-results-2
 title: Round 4 Results
 published: '2006-03-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: np204f33
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/06-08-evergreen-eggs-ham
 title: Evergreen Eggs & Ham
 published: '2015-06-08'
 column_slug: makingmagic

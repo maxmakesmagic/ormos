@@ -2,7 +2,6 @@
 id: e77hgx3z
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-13-july-13-2015-banned-and-restricted-announcement
 title: July 13, 2015, Banned and Restricted Announcement
 published: '2015-07-13'
 column_slug: feature

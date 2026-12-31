@@ -2,7 +2,6 @@
 id: xaxtb3m4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/02-26-red-green-beatdown-at-grand-prix-seville
 title: Red-Green Beatdown at Grand Prix Seville
 published: '2015-02-26'
 column_slug: daily-deck

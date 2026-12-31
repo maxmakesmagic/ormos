@@ -2,7 +2,6 @@
 id: x5jvjrx1
 kind: event
 lang: ja
-path: /ja/events/2002/gpnagoya02/9-p-s-2-vs-www-shop-fireball-com
 title: 'ラウンド 9: P.S.2 vs www.shop-fireball.com'
 published: null
 column_slug: null

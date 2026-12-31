@@ -2,7 +2,6 @@
 id: 1661xfj5
 kind: event
 lang: swe
-path: /swe/events/2009/gpbri09/round-13-standings-2009-grand-prixbrighton
 title: 'Round 13 Standings: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: null

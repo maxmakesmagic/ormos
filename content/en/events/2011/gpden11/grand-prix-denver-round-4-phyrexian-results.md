@@ -2,7 +2,6 @@
 id: 3wt32613
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-4-phyrexian-results
 title: Grand Prix Denver Round 4 Phyrexian Results
 published: '2011-02-19'
 column_slug: null

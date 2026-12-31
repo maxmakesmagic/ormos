@@ -2,7 +2,6 @@
 id: q4jxyrvb
 kind: event
 lang: es
-path: /es/events/2010/gpmad10/grand-prixmadrid-round-1-green-standings
 title: 'Grand Prix–Madrid: Round 1 Green Standings'
 published: '2010-02-27'
 column_slug: null

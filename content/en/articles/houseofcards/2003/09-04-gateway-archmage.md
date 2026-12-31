@@ -2,7 +2,6 @@
 id: d71qt2fd
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/09-04-gateway-archmage
 title: Gateway Archmage
 published: '2003-09-04'
 column_slug: houseofcards

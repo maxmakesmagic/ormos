@@ -2,7 +2,6 @@
 id: z7xrk4ns
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-13-sabado-9-00-galeria-de-fotos-draft-de-magic-2012
 title: 'Sábado, 9:00: Galería de fotos - Draft de Magic 2012'
 published: '2011-08-13'
 column_slug: event-coverage

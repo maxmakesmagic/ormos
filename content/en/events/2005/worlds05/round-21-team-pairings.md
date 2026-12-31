@@ -2,7 +2,6 @@
 id: vp46gnpv
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-21-team-pairings
 title: Round 21 (Team) Pairings
 published: null
 column_slug: null

@@ -16,8 +16,8 @@ def test_build_standalone_sites(tmp_path: Path) -> None:
     data = tmp_path / "data"
     data.mkdir()
     write_new(
-        source / "content" / "sample.md",
-        "---\nid: sample\npath: /en/articles/sample\nkind: article\ntitle: Sample\n---\n",
+        source / "content/en/articles/sample.md",
+        "---\nid: sample\nkind: article\ntitle: Sample\n---\n",
     )
     for slug, title in (("first", "First & Second"), ("another", "Another page")):
         write_new(source / "sites" / f"{slug}.md", f"# {title}\n\n**Page body**\n")
@@ -95,8 +95,8 @@ def test_nested_minisite(tmp_path: Path) -> None:
     data = tmp_path / "data"
     data.mkdir()
     write_new(
-        source / "content/sample.md",
-        "---\nid: sample\npath: /en/articles/sample\nkind: article\ntitle: Sample\n---\n",
+        source / "content/en/articles/sample.md",
+        "---\nid: sample\nkind: article\ntitle: Sample\n---\n",
     )
     sites = source / "sites"
     write_new(sites / "journal.md", "# Journal\n")

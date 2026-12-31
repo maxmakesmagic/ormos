@@ -2,7 +2,6 @@
 id: dzg0v21p
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2018-world-magic-cup
 title: 2018 World Magic Cup
 published: null
 column_slug: event-coverage

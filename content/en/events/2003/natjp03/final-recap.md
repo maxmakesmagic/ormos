@@ -2,7 +2,6 @@
 id: wndne8f7
 kind: event
 lang: en
-path: /en/events/2003/natjp03/final-recap
 title: Final Recap
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4egxnhf6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/11-09-grand-prix-valencia-2013-round-12-pairings
 title: Grand Prix Valencia 2013 Round 12 Pairings
 published: '2013-11-09'
 column_slug: event-coverage

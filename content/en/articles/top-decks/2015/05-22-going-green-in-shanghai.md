@@ -2,7 +2,6 @@
 id: 96a7v8xm
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/05-22-going-green-in-shanghai
 title: Going Green in Shanghai
 published: '2015-05-22'
 column_slug: top-decks

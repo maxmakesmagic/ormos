@@ -2,7 +2,6 @@
 id: 7tj2z0rv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/attendance-breakdown
 title: Attendance Breakdown
 published: null
 column_slug: event-coverage

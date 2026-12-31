@@ -2,7 +2,6 @@
 id: w3pd6qdp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-feature-match-your-move-games-vs-outland
 title: 'Round 3 Feature Match: Your Move Games vs. Outland'
 published: '2000-01-01'
 column_slug: event-coverage

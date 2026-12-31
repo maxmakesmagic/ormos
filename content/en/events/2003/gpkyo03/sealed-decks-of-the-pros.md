@@ -2,7 +2,6 @@
 id: pcxrv3dd
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/sealed-decks-of-the-pros
 title: Sealed Decks of the Pros
 published: null
 column_slug: null

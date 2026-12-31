@@ -2,7 +2,6 @@
 id: tx5gcv2f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-top-8-lists
 title: Pro Tour Top 8 Lists
 published: null
 column_slug: event-coverage

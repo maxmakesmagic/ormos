@@ -2,7 +2,6 @@
 id: fqjrzkdc
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

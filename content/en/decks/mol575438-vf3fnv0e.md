@@ -2,7 +2,6 @@
 id: vf3fnv0e
 kind: deck
 lang: en
-path: /en/decks/mol575438-vf3fnv0e
 title: Magic Online Premier Event Top 8 Decklists (mol575438)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: yzs4prxv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-round-14-stan-van-der-velden-vs-rudiger-klings
 title: 'Round 14: Stan van der Velden vs. Rüdiger Klings'
 published: '2002-03-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4bnyw4k6
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-11-andrew-grain-vs-anatoli-lightfoot
 title: 'Round 11: Andrew Grain vs Anatoli Lightfoot'
 published: null
 column_slug: null

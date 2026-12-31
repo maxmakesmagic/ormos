@@ -2,7 +2,6 @@
 id: 7ms90rhk
 kind: event
 lang: nl
-path: /nl/events/2005/ptla05/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

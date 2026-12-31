@@ -2,7 +2,6 @@
 id: 0zcdp8eh
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-03-ral-zarek
 title: Ral Zarek
 published: '2008-10-03'
 column_slug: feature

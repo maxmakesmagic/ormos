@@ -2,7 +2,6 @@
 id: 9tb9a0sy
 kind: event
 lang: it
-path: /it/events/2002/euro02/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

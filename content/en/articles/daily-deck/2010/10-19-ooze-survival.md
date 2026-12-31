@@ -2,7 +2,6 @@
 id: f34d5br8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/10-19-ooze-survival
 title: Ooze Survival
 published: '2010-10-19'
 column_slug: daily-deck

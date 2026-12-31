@@ -2,7 +2,6 @@
 id: ep34kqs9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-20-venezuelan-wmcq-winning-deck
 title: Venezuelan WMCQ Winning Deck
 published: '2014-08-20'
 column_slug: daily-deck

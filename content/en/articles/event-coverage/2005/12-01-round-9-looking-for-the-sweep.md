@@ -2,7 +2,6 @@
 id: ckb7k1xk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-9-looking-for-the-sweep
 title: 'Round 9: Looking for the Sweep'
 published: '2005-12-01'
 column_slug: event-coverage

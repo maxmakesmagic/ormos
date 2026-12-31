@@ -2,7 +2,6 @@
 id: sceyrd0e
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2009/01-09-this-week-in-magic-history-january-5-9
 title: 'This Week in Magic History: January 5-9'
 published: '2009-01-09'
 column_slug: this-week-in-magic-history

@@ -2,7 +2,6 @@
 id: agq32g02
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/12-10-faeries
 title: Faeries
 published: '2010-12-10'
 column_slug: daily-deck

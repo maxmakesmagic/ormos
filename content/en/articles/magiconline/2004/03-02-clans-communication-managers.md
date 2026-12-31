@@ -2,7 +2,6 @@
 id: eyrzpe6d
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/03-02-clans-communication-managers
 title: Clans & Communication Managers
 published: '2004-03-02'
 column_slug: magiconline

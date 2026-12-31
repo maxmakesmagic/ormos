@@ -2,7 +2,6 @@
 id: ndrh2kd1
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/05-27-the-new-standard-has-been-set
 title: The New Standard Has Been Set
 published: '2006-05-27'
 column_slug: saturdayschool

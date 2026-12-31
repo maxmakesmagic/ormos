@@ -2,7 +2,6 @@
 id: gzzvb9kc
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-03-duels-of-the-planeswalkers-expansion-3
 title: Duels of the Planeswalkers Expansion 3
 published: '2009-06-03'
 column_slug: feature

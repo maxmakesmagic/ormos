@@ -2,7 +2,6 @@
 id: ntam1ygt
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/12-01-do-these-imprints-make-me-look-vat
 title: Do These Imprints Make Me Look Vat
 published: '2010-12-01'
 column_slug: buildingonabudget

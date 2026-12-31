@@ -2,7 +2,6 @@
 id: s6gq5tg2
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/round-8
 title: Round 8
 published: '2009-02-28'
 column_slug: null

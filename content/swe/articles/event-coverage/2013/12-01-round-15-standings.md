@@ -2,7 +2,6 @@
 id: yz2atdxb
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/12-01-round-15-standings
 title: Round 15 Standings
 published: '2013-12-01'
 column_slug: event-coverage

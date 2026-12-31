@@ -2,7 +2,6 @@
 id: avr76475
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: x0w05zgs
 kind: event
 lang: en
-path: /en/events/2008/usnat08/sealed-public-decks
 title: Sealed Public Decks
 published: null
 column_slug: null

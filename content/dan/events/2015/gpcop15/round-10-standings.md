@@ -2,7 +2,6 @@
 id: rr3xc6q0
 kind: event
 lang: dan
-path: /dan/events/2015/gpcop15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-06-21'
 column_slug: null

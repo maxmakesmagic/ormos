@@ -2,7 +2,6 @@
 id: aqmggec1
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-15-walking-the-planes-episode-26-the-spotlight
 title: 'Walking the Planes Episode #26: "The Spotlight"'
 published: '2014-08-15'
 column_slug: feature

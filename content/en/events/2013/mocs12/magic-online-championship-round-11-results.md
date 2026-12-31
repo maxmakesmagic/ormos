@@ -2,7 +2,6 @@
 id: mwkfzcb7
 kind: event
 lang: en
-path: /en/events/2013/mocs12/magic-online-championship-round-11-results
 title: Magic Online Championship Round 11 Results
 published: '2013-02-23'
 column_slug: null

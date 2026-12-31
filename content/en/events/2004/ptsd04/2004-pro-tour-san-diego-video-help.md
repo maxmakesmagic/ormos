@@ -2,7 +2,6 @@
 id: 8z3psx8y
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/2004-pro-tour-san-diego-video-help
 title: 2004 Pro Tour San Diego Video Help
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: yj09jp3z
 kind: event
 lang: en
-path: /en/events/2010/gppor10/round-11-pairings
 title: Round 11 Pairings
 published: '2010-09-12'
 column_slug: null

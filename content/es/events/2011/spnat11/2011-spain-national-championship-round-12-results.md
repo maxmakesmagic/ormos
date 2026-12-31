@@ -2,7 +2,6 @@
 id: r8tph1bz
 kind: event
 lang: es
-path: /es/events/2011/spnat11/2011-spain-national-championship-round-12-results
 title: 2011 Spain National Championship - Round 12 Results
 published: '2011-08-13'
 column_slug: null

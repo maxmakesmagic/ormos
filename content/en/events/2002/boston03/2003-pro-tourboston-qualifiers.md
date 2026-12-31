@@ -2,7 +2,6 @@
 id: 8ff3yhp8
 kind: event
 lang: en
-path: /en/events/2002/boston03/2003-pro-tourboston-qualifiers
 title: 2003 Pro Tour–Boston Qualifiers
 published: null
 column_slug: null

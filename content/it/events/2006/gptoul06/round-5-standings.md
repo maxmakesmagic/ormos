@@ -2,7 +2,6 @@
 id: zq3kdpga
 kind: event
 lang: it
-path: /it/events/2006/gptoul06/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

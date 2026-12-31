@@ -2,7 +2,6 @@
 id: 8b6n9jhh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/09-03-2004-world-championships-decklists
 title: 2004 World Championships Decklists
 published: '2004-09-03'
 column_slug: event-coverage

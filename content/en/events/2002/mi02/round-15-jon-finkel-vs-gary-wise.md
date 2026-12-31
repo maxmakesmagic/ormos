@@ -2,7 +2,6 @@
 id: w23wqb81
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-15-jon-finkel-vs-gary-wise
 title: 'Round 15: Jon Finkel vs. Gary Wise'
 published: null
 column_slug: null

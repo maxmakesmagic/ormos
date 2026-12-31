@@ -2,7 +2,6 @@
 id: pjdjj9rf
 kind: event
 lang: nl
-path: /nl/events/2003/gplon03/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

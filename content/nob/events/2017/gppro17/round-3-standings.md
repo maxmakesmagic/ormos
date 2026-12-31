@@ -2,7 +2,6 @@
 id: x2cvxyac
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-09-30'
 column_slug: null

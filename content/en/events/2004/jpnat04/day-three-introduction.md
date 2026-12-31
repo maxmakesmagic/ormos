@@ -2,7 +2,6 @@
 id: jn7pbb1b
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/day-three-introduction
 title: Day Three Introduction
 published: null
 column_slug: null

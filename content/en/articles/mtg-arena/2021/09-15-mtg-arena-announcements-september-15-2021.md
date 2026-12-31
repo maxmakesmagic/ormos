@@ -2,7 +2,6 @@
 id: vdf3whzb
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/09-15-mtg-arena-announcements-september-15-2021
 title: MTG Arena Announcements, September 15, 2021
 published: '2021-09-15'
 column_slug: mtg-arena

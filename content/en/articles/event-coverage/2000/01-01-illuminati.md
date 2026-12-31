@@ -2,7 +2,6 @@
 id: 0bp5r9d0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-illuminati
 title: Illuminati
 published: '2000-01-01'
 column_slug: event-coverage

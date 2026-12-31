@@ -2,7 +2,6 @@
 id: d6mjyf04
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-feature-match-olle-rade-vs-kenichi-fujita
 title: 'Round 1 Feature Match: Olle Råde vs. Kenichi Fujita'
 published: '2000-01-01'
 column_slug: event-coverage

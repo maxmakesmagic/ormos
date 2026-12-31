@@ -2,7 +2,6 @@
 id: pqpp2wwn
 kind: article
 lang: en
-path: /en/articles/feature/2005/07-04-countdown-to-ninth-edition-2
 title: Countdown to Ninth Edition 2
 published: '2005-07-04'
 column_slug: feature

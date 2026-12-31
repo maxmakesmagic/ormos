@@ -2,7 +2,6 @@
 id: 4yc9m0g5
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-14-mirror-rematch-of-a-rematch
 title: 'Round 14: Mirror Rematch of a Rematch'
 published: null
 column_slug: null

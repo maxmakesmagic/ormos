@@ -2,7 +2,6 @@
 id: 42t0f4xf
 kind: event
 lang: ja
-path: /ja/events/2002/gpnagoya02/s-s-d-vs-p-s-2
 title: '決勝: 窪内直樹 ( S.S.D ) vs. 黒田正城 ( P.S.2 )'
 published: null
 column_slug: null

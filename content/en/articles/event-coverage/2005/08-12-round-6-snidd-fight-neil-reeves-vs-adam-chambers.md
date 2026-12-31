@@ -2,7 +2,6 @@
 id: ps0223jv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-12-round-6-snidd-fight-neil-reeves-vs-adam-chambers
 title: 'Round 6: Snidd Fight: Neil Reeves vs. Adam Chambers'
 published: '2005-08-12'
 column_slug: event-coverage

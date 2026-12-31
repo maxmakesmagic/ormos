@@ -2,7 +2,6 @@
 id: 09xnchwt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-denver-2015-welcome
 title: GRAND PRIX DENVER 2015 - WELCOME
 published: null
 column_slug: event-coverage

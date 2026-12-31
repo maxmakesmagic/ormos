@@ -2,7 +2,6 @@
 id: ahkecb0s
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/round-14-blitzed
 title: 'Round 14: Blitzed'
 published: '2013-05-18'
 column_slug: null

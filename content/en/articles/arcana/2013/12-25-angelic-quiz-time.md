@@ -2,7 +2,6 @@
 id: 87mrn58n
 kind: article
 lang: en
-path: /en/articles/arcana/2013/12-25-angelic-quiz-time
 title: Angelic Quiz Time
 published: '2013-12-25'
 column_slug: arcana

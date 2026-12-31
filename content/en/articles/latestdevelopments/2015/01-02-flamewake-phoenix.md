@@ -2,7 +2,6 @@
 id: b18fe2fy
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/01-02-flamewake-phoenix
 title: Flamewake Phoenix
 published: '2015-01-02'
 column_slug: latestdevelopments

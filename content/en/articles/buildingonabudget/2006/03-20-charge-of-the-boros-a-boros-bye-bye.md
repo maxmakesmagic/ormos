@@ -2,7 +2,6 @@
 id: fmyt45ar
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/03-20-charge-of-the-boros-a-boros-bye-bye
 title: 'Charge Of The Boros: A Boros Bye-Bye'
 published: '2006-03-20'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: xnchp647
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-12-feature-match-raphael-levy-vs-albert-alshamn
 title: 'Round 12 Feature Match: Raphaël Lévy vs. Albert Alshamn'
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2p064t7w
 kind: event
 lang: en
-path: /en/events/2003/natcan03/qualifier-decks
 title: Qualifier Decks
 published: null
 column_slug: null

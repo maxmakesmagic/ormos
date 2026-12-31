@@ -2,7 +2,6 @@
 id: qd6ptqgx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-05-round-11-dario-parazzoli-vs-wolfgang-eder
 title: 'Round 11: Dario Parazzoli vs. Wolfgang Eder'
 published: '2003-07-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d3vwns9c
 kind: event
 lang: en
-path: /en/events/2022/modern-super-qualifier-2020-03-31/modern-super-qualifier
 title: Modern Super Qualifier
 published: '2020-03-31'
 column_slug: null

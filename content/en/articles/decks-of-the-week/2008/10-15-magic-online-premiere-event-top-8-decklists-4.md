@@ -2,7 +2,6 @@
 id: cw0w09xp
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2008/10-15-magic-online-premiere-event-top-8-decklists-4
 title: Magic Online Premiere Event Top 8 Decklists
 published: '2008-10-15'
 column_slug: decks-of-the-week

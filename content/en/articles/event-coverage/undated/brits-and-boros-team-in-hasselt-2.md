@@ -2,7 +2,6 @@
 id: 23bg1vsf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/brits-and-boros-team-in-hasselt-2
 title: Brits and Boros Team in Hasselt!
 published: null
 column_slug: event-coverage

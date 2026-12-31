@@ -2,7 +2,6 @@
 id: 05dxr92g
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/07-29-author-changes-at-magicthegathering-com
 title: Author Changes at Magicthegathering.com
 published: '2004-07-29'
 column_slug: weekinreview

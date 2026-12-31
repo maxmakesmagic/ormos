@@ -2,7 +2,6 @@
 id: q4vdyjdm
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2016/02-09-how-to-draft-ogw-from-the-best-of-the-best
 title: How to Draft OGW from the Best of the Best
 published: '2016-02-09'
 column_slug: how-to-play-limited

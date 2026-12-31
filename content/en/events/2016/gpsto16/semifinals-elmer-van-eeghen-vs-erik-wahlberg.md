@@ -2,7 +2,6 @@
 id: q8nt9s3r
 kind: event
 lang: en
-path: /en/events/2016/gpsto16/semifinals-elmer-van-eeghen-vs-erik-wahlberg
 title: 'Semifinals: Elmer van Eeghen vs. Erik Wahlberg'
 published: '2016-07-31'
 column_slug: null

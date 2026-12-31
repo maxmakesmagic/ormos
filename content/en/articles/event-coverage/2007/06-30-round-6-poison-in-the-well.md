@@ -2,7 +2,6 @@
 id: 8az5x3hq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-30-round-6-poison-in-the-well
 title: 'Round 6: Poison in the Well'
 published: '2007-06-30'
 column_slug: event-coverage

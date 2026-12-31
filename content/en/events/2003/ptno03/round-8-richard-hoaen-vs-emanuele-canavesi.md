@@ -2,7 +2,6 @@
 id: 8htgs8yn
 kind: event
 lang: en
-path: /en/events/2003/ptno03/round-8-richard-hoaen-vs-emanuele-canavesi
 title: 'Round 8: Richard Hoaen vs. Emanuele Canavesi'
 published: null
 column_slug: null

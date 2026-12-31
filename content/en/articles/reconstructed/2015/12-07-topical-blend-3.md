@@ -2,7 +2,6 @@
 id: 52kxcdje
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/12-07-topical-blend-3
 title: 'Topical Blend #3'
 published: '2015-12-07'
 column_slug: reconstructed

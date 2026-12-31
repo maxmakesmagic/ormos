@@ -2,7 +2,6 @@
 id: 5qvm0ar1
 kind: article
 lang: en
-path: /en/articles/friday-night-magic/2014/02-05-friday-nights-the-barrier
 title: 'Friday Nights: The Barrier'
 published: '2014-02-05'
 column_slug: friday-night-magic

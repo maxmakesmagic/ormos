@@ -2,7 +2,6 @@
 id: stqfrjxf
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2019-11-28/standard-league
 title: Standard League
 published: '2019-11-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yegh30b3
 kind: event
 lang: en
-path: /en/events/2020/standard-ptq-2018-08-05/standard-ptq
 title: Standard PTQ
 published: '2018-08-05'
 column_slug: null

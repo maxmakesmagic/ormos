@@ -2,7 +2,6 @@
 id: xng7313g
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/05-24-throwback-standard-gauntlet-3-early-2000s
 title: 'Throwback Standard Gauntlet 3: Early 2000s'
 published: '2017-05-24'
 column_slug: magiconline

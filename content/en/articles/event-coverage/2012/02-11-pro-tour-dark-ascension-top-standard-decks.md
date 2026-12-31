@@ -2,7 +2,6 @@
 id: hw4yk2p8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-11-pro-tour-dark-ascension-top-standard-decks
 title: Pro Tour Dark Ascension Top Standard Decks
 published: '2012-02-11'
 column_slug: event-coverage

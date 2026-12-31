@@ -2,7 +2,6 @@
 id: hy4bbcv1
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-feature-friday-at-worlds
 title: 'Video Feature: Friday at Worlds'
 published: '2009-11-21'
 column_slug: null

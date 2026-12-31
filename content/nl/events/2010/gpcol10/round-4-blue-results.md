@@ -2,7 +2,6 @@
 id: 2v3jjee0
 kind: event
 lang: nl
-path: /nl/events/2010/gpcol10/round-4-blue-results
 title: Round 4 Blue Results
 published: '2010-07-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m6abqmk9
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-02-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wkarpefb
 kind: event
 lang: en
-path: /en/events/2016/vintage-premier-2016-01-31/vintage-premier
 title: Vintage Premier
 published: '2016-01-31'
 column_slug: null

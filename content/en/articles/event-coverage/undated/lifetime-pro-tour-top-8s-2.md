@@ -2,7 +2,6 @@
 id: gm6r7nag
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/lifetime-pro-tour-top-8s-2
 title: Lifetime Pro Tour Top 8s
 published: null
 column_slug: event-coverage

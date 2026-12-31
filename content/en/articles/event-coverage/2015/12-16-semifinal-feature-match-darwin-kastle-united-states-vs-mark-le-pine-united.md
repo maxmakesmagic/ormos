@@ -2,7 +2,6 @@
 id: tcwhjgtv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-semifinal-feature-match-darwin-kastle-united-states-vs-mark-le-pine-united
 title: 'Semifinal Feature Match: Darwin Kastle (United States) vs. Mark Le Pine (United
   States)'
 published: '2015-12-16'

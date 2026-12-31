@@ -2,7 +2,6 @@
 id: za20r32s
 kind: event
 lang: en
-path: /en/events/2011/dallas11/grand-prix-dallas-fort-worth-2011-trials
 title: Grand Prix Dallas/Fort Worth 2011 Trials
 published: null
 column_slug: null

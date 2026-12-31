@@ -2,7 +2,6 @@
 id: 3t65mert
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-13-quick-questions-1
 title: 'QUICK QUESTIONS #1'
 published: '2014-04-13'
 column_slug: feature

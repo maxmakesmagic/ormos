@@ -2,7 +2,6 @@
 id: dfyrn749
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-3-pairings-blue
 title: Round 3 Pairings (Blue)
 published: null
 column_slug: null

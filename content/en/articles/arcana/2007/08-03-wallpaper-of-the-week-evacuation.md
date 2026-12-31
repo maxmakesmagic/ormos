@@ -2,7 +2,6 @@
 id: wp4271c8
 kind: article
 lang: en
-path: /en/articles/arcana/2007/08-03-wallpaper-of-the-week-evacuation
 title: 'Wallpaper of the Week: Evacuation'
 published: '2007-08-03'
 column_slug: arcana

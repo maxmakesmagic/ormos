@@ -2,7 +2,6 @@
 id: 490624bt
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-09-the-world-of-dark-ascension
 title: The World of Dark Ascension
 published: '2012-01-09'
 column_slug: feature

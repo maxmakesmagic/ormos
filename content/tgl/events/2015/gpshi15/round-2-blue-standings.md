@@ -2,7 +2,6 @@
 id: cbwn0j12
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-2-blue-standings
 title: ROUND 2 BLUE STANDINGS
 published: '2015-01-10'
 column_slug: null

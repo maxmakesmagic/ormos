@@ -2,7 +2,6 @@
 id: 0bcm2me7
 kind: event
 lang: en
-path: /en/events/2002/worlds02/deck-tech-blue-black-braids
 title: 'Deck Tech: Blue-Black Braids'
 published: null
 column_slug: null

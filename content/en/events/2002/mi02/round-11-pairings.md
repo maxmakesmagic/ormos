@@ -2,7 +2,6 @@
 id: wnzbcskw
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

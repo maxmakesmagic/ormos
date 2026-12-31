@@ -2,7 +2,6 @@
 id: 6y89cap0
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2020-01-14/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-01-14'
 column_slug: null

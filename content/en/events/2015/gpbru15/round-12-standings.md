@@ -2,7 +2,6 @@
 id: kv1mx7m6
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-11-15'
 column_slug: null

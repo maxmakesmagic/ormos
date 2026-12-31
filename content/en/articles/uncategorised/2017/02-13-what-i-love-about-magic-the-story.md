@@ -2,7 +2,6 @@
 id: qp17rpbe
 kind: article
 lang: en
-path: /en/articles/uncategorised/2017/02-13-what-i-love-about-magic-the-story
 title: 'What I Love About Magic: The Story'
 published: '2017-02-13'
 column_slug: uncategorised

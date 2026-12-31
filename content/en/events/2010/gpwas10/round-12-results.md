@@ -2,7 +2,6 @@
 id: 6s5p9qdn
 kind: event
 lang: en
-path: /en/events/2010/gpwas10/round-12-results
 title: Round 12 Results
 published: '2010-05-22'
 column_slug: null

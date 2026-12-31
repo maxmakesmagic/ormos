@@ -2,7 +2,6 @@
 id: cbba3d61
 kind: article
 lang: en
-path: /en/articles/duelist-barcelona-diary/1999/35-barcelona-diary-part-5
 title: 'Barcelona Diary, Part 5: We figured it would get controversial eventually...'
 published: '1999'
 column_slug: duelist-barcelona-diary

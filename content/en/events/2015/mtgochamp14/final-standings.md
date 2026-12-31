@@ -2,7 +2,6 @@
 id: fgebv22n
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/final-standings
 title: FINAL STANDINGS
 published: '2015-05-17'
 column_slug: null

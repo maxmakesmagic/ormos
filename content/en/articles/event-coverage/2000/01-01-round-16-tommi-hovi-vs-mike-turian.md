@@ -2,7 +2,6 @@
 id: 8asa8f3s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-16-tommi-hovi-vs-mike-turian
 title: 'Round 16: Tommi Hovi vs. Mike Turian'
 published: '2000-01-01'
 column_slug: event-coverage

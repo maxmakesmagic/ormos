@@ -2,7 +2,6 @@
 id: 00xcvnae
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-24-i-fight-dragons
 title: I Fight Dragons
 published: '2013-06-24'
 column_slug: feature

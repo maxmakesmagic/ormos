@@ -2,7 +2,6 @@
 id: 9eq49d2d
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-13-standings-by-score
 title: Round 13 Standings by Score
 published: '2015-12-16'
 column_slug: event-coverage

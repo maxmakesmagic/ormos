@@ -2,7 +2,6 @@
 id: tx16p0zs
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-3-results-blue-bracket
 title: Round 3 Results (Blue Bracket)
 published: null
 column_slug: null

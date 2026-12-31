@@ -2,7 +2,6 @@
 id: qg3wh8x6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-top-8-draft-matt-vienneau
 title: 'Top 8 Draft: Matt Vienneau'
 published: '2015-09-02'
 column_slug: event-coverage

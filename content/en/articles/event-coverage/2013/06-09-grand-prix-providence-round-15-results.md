@@ -2,7 +2,6 @@
 id: jq2qz4y6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-09-grand-prix-providence-round-15-results
 title: Grand Prix Providence Round 15 Results
 published: '2013-06-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rwg9y6rq
 kind: article
 lang: en
-path: /en/articles/uncategorised/2005/11-16-judging-duel-masters
 title: Judging Duel Masters
 published: '2005-11-16'
 column_slug: uncategorised

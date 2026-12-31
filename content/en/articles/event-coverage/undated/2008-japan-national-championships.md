@@ -2,7 +2,6 @@
 id: bqs8e31w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2008-japan-national-championships
 title: 2008 Japan National Championships
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sjp3t6ps
 kind: event
 lang: en
-path: /en/events/2015/standard-mocs-2015-05-10/standard-mocs
 title: Standard MOCS
 published: '2015-05-10'
 column_slug: null

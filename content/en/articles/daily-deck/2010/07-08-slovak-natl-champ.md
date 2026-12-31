@@ -2,7 +2,6 @@
 id: q16yjejm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/07-08-slovak-natl-champ
 title: Slovak Nat’l Champ
 published: '2010-07-08'
 column_slug: daily-deck

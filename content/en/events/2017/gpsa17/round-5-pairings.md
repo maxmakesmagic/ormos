@@ -2,7 +2,6 @@
 id: z06y1183
 kind: event
 lang: en
-path: /en/events/2017/gpsa17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-04-01'
 column_slug: null

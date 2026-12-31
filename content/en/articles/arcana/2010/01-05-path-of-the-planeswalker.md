@@ -2,7 +2,6 @@
 id: nmzznytb
 kind: article
 lang: en
-path: /en/articles/arcana/2010/01-05-path-of-the-planeswalker
 title: Path of the Planeswalker
 published: '2010-01-05'
 column_slug: arcana

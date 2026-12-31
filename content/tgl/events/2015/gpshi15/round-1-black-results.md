@@ -2,7 +2,6 @@
 id: f69k948x
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-1-black-results
 title: ROUND 1 BLACK RESULTS
 published: '2015-01-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m7311scd
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/03-04-please-read-emergency-changes-to-magic-online
 title: 'Please Read: Emergency Changes To Magic Online'
 published: '2004-03-04'
 column_slug: magiconline

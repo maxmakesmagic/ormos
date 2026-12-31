@@ -2,7 +2,6 @@
 id: 14m760ha
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/12-18-timmy-johnny-and-spike-revisited
 title: Timmy, Johnny, and Spike Revisited
 published: '2006-12-18'
 column_slug: makingmagic

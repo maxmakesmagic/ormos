@@ -2,7 +2,6 @@
 id: xbk75at2
 kind: event
 lang: en
-path: /en/events/2015/cc15/ironroot-chef-just-desserts
 title: Ironroot Chef – Just Desserts
 published: '2015-09-21'
 column_slug: null

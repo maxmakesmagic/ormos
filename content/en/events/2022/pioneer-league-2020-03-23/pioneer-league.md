@@ -2,7 +2,6 @@
 id: jjnnxtcb
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2020-03-23/pioneer-league
 title: Pioneer League
 published: '2020-03-23'
 column_slug: null

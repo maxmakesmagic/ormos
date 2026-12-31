@@ -2,7 +2,6 @@
 id: y86rwfen
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/the-finals-2009
 title: The Finals 2009 地区予選通過者
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s0g4npyy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-round-7-feature-match-eric-taylor-vs-mike-pustilnik
 title: Round 7 Feature Match - Eric Taylor vs. Mike Pustilnik
 published: '2002-05-11'
 column_slug: event-coverage

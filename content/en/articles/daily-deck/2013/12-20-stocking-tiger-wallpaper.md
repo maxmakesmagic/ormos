@@ -2,7 +2,6 @@
 id: 4pj5tyr3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-20-stocking-tiger-wallpaper
 title: Stocking Tiger Wallpaper
 published: '2013-12-20'
 column_slug: daily-deck

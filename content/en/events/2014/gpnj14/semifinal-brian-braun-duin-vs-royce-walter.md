@@ -2,7 +2,6 @@
 id: y0k8z33q
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/semifinal-brian-braun-duin-vs-royce-walter
 title: 'Semifinal: Brian Braun-Duin vs. Royce Walter'
 published: '2014-11-16'
 column_slug: null

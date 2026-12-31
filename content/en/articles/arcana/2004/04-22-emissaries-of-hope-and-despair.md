@@ -2,7 +2,6 @@
 id: jhckk7ny
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-22-emissaries-of-hope-and-despair
 title: Emissaries of Hope and Despair
 published: '2004-04-22'
 column_slug: arcana

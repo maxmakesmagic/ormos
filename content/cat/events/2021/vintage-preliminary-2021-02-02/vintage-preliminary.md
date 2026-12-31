@@ -2,7 +2,6 @@
 id: 6t1nm052
 kind: event
 lang: cat
-path: /cat/events/2021/vintage-preliminary-2021-02-02/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-02-02'
 column_slug: null

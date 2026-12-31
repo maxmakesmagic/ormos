@@ -2,7 +2,6 @@
 id: nwxpfg10
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-naples-coverage
 title: Grand Prix Naples Coverage
 published: null
 column_slug: event-coverage

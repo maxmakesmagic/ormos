@@ -2,7 +2,6 @@
 id: 3g09f95n
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/04-22-enchantress-to-meet-you
 title: Enchantress to Meet You
 published: '2014-04-22'
 column_slug: reconstructed

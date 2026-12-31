@@ -2,7 +2,6 @@
 id: 02qkph82
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/10-08-all-your-lands-are-belong-to-us
 title: All Your Lands Are Belong to Us
 published: '2009-10-08'
 column_slug: top-decks

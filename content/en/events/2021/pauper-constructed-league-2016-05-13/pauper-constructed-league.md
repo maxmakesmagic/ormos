@@ -2,7 +2,6 @@
 id: grg4gr2z
 kind: event
 lang: en
-path: /en/events/2021/pauper-constructed-league-2016-05-13/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-05-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jden2aes
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-round-16-standings
 title: 'Round 16: Standings'
 published: '2006-03-04'
 column_slug: event-coverage

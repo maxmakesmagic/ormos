@@ -2,7 +2,6 @@
 id: xqsvc81s
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-01-30'
 column_slug: null

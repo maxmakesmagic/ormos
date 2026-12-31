@@ -2,7 +2,6 @@
 id: t0kd8yqj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/12-20-storm-scale-khans-of-tarkir-block
 title: 'Storm Scale: Khans of Tarkir Block'
 published: '2016-12-20'
 column_slug: makingmagic

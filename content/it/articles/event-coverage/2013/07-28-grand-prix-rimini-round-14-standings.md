@@ -2,7 +2,6 @@
 id: dcwjavp5
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-28-grand-prix-rimini-round-14-standings
 title: Grand Prix Rimini Round 14 Standings
 published: '2013-07-28'
 column_slug: event-coverage

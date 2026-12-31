@@ -2,7 +2,6 @@
 id: fm7ch89j
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/10-18-round-1-results
 title: Round 1 Results
 published: '2003-10-18'
 column_slug: event-coverage

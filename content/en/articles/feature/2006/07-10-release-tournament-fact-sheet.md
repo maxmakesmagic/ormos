@@ -2,7 +2,6 @@
 id: wf1h497r
 kind: article
 lang: en
-path: /en/articles/feature/2006/07-10-release-tournament-fact-sheet
 title: Release Tournament Fact Sheet
 published: '2006-07-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rvs0v1hk
 kind: event
 lang: en
-path: /en/events/2016/ptjin14/video-deck-tech-jason-ellis-with-mono-black-aggro
 title: 'Video Deck Tech: Jason Ellis with Mono-Black Aggro'
 published: '2014-05-17'
 column_slug: null

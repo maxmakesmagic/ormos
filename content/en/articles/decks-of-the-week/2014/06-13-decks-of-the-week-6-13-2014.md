@@ -2,7 +2,6 @@
 id: nfv72gdw
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2014/06-13-decks-of-the-week-6-13-2014
 title: 'Decks of the Week: 6/13/2014'
 published: '2014-06-13'
 column_slug: decks-of-the-week

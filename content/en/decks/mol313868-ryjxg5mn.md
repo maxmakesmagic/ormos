@@ -2,7 +2,6 @@
 id: ryjxg5mn
 kind: deck
 lang: en
-path: /en/decks/mol313868-ryjxg5mn
 title: Magic Online Premier Event Top 8 Decklists (mol313868)
 published: null
 event_code: null

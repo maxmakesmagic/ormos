@@ -2,7 +2,6 @@
 id: 29j9r5g8
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-1-blue-results
 title: Grand Prix Lyon Round 1 Blue Results
 published: '2012-11-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nw8v6tkc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-31-round-8-pairings
 title: Round 8 Pairings
 published: '2002-08-31'
 column_slug: event-coverage

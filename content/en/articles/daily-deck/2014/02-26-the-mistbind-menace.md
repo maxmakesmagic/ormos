@@ -2,7 +2,6 @@
 id: 69dhhwjc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-26-the-mistbind-menace
 title: The Mistbind Menace
 published: '2014-02-26'
 column_slug: daily-deck

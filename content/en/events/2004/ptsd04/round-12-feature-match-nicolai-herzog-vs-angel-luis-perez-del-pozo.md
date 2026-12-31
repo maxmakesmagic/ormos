@@ -2,7 +2,6 @@
 id: sj56k3c5
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-12-feature-match-nicolai-herzog-vs-angel-luis-perez-del-pozo
 title: 'Round 12 Feature Match: Nicolai Herzog vs. Angel Luis Perez Del Pozo'
 published: null
 column_slug: null

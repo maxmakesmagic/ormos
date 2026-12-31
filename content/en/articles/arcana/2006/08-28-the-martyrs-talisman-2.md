@@ -2,7 +2,6 @@
 id: 9247e9sp
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-28-the-martyrs-talisman-2
 title: The Martyr’s Talisman
 published: '2006-08-28'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: c8ng0rhj
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-25-test-column
 title: Test Column
 published: '2008-07-25'
 column_slug: feature

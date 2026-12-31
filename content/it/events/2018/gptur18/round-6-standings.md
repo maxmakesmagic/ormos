@@ -2,7 +2,6 @@
 id: yzs61hnd
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-6-standings
 title: Round 6 Standings
 published: '2018-07-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g5mwqd1g
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/07-20-july-2015-event-changes
 title: July 2015 Event Changes
 published: '2015-07-20'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: z9hn2par
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-28-round-8-standings-blue-bracket
 title: 'Round 8: Standings (Blue Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

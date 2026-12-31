@@ -2,7 +2,6 @@
 id: 7ft0kq24
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-6-results-blue-bracket
 title: 'Round 6: Results (Blue Bracket)'
 published: null
 column_slug: null

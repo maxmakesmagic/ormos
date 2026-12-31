@@ -2,7 +2,6 @@
 id: jfhgmnwy
 kind: article
 lang: en
-path: /en/articles/arcana/2008/03-31-whose-desk
 title: Whose Desk?
 published: '2008-03-31'
 column_slug: arcana

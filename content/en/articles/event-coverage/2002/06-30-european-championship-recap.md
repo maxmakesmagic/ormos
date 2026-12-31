@@ -2,7 +2,6 @@
 id: dyrjqpgw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-european-championship-recap
 title: European Championship Recap
 published: '2002-06-30'
 column_slug: event-coverage

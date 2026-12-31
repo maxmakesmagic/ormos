@@ -2,7 +2,6 @@
 id: cfy4wxnx
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/video-feature-day-one-wrap-up
 title: 'Video Feature: Day One Wrap-up'
 published: '2011-09-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xp67w0sk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-21-grand-prix-hanover-round-12-pairings
 title: 'Grand-Prix Hanover: Round 12 Pairings'
 published: '2009-02-21'
 column_slug: event-coverage

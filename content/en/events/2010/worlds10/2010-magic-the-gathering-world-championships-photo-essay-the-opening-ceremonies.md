@@ -2,7 +2,6 @@
 id: z4a9yadn
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-photo-essay-the-opening-ceremonies
 title: '2010 Magic: The Gathering World Championships Photo Essay: The Opening Ceremonies'
 published: '2010-12-09'
 column_slug: null

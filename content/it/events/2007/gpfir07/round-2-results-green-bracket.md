@@ -2,7 +2,6 @@
 id: vavyyf0f
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-2-results-green-bracket
 title: Round 2 Results (Green Bracket)
 published: null
 column_slug: null

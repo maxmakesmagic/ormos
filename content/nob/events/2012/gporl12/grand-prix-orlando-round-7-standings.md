@@ -2,7 +2,6 @@
 id: 1kb9me43
 kind: event
 lang: nob
-path: /nob/events/2012/gporl12/grand-prix-orlando-round-7-standings
 title: Grand Prix Orlando Round 7 Standings
 published: '2012-01-14'
 column_slug: null

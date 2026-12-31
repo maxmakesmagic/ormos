@@ -2,7 +2,6 @@
 id: fy2jpcb4
 kind: event
 lang: en
-path: /en/events/2014/standard-daily-2014-10-29/standard-daily
 title: Standard Daily
 published: '2014-10-29'
 column_slug: null

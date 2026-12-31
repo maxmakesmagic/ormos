@@ -2,7 +2,6 @@
 id: hsanw8yc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-03-round-10-standings
 title: Round 10 Standings
 published: '2008-08-03'
 column_slug: event-coverage

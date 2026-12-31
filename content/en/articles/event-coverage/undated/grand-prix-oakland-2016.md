@@ -2,7 +2,6 @@
 id: ydxazxpq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-oakland-2016
 title: GRAND PRIX OAKLAND 2016
 published: null
 column_slug: event-coverage

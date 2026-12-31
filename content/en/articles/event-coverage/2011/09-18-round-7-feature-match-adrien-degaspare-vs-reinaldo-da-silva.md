@@ -2,7 +2,6 @@
 id: trbfzt96
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-round-7-feature-match-adrien-degaspare-vs-reinaldo-da-silva
 title: 'Round 7: Feature Match - Adrien Degaspare vs. Reinaldo da Silva'
 published: '2011-09-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 954cbj5t
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-05-16'
 column_slug: null

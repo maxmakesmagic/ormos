@@ -2,7 +2,6 @@
 id: h8g6823m
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-black
 title: 'Wise Words: Black'
 published: '2003-03-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3vy975by
 kind: article
 lang: en
-path: /en/articles/feature/2015/01-08-shizuoka-main-event-sold-out
 title: Shizuoka Main Event Sold Out
 published: '2015-01-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4hy95t5a
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/03-26-the-one-that-got-away
 title: The One That Got Away
 published: '2004-03-26'
 column_slug: latestdevelopments

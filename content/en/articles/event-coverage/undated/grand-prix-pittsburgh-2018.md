@@ -2,7 +2,6 @@
 id: 0b2g7ah2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-pittsburgh-2018
 title: Grand Prix Pittsburgh 2018
 published: null
 column_slug: event-coverage

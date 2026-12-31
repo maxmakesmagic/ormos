@@ -2,7 +2,6 @@
 id: r0dybvvj
 kind: event
 lang: cat
-path: /cat/events/2022/vintage-preliminary-2020-03-16/vintage-preliminary
 title: Vintage Preliminary
 published: '2020-03-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qq7ffdb1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-13-live-coverage-of-2003-pro-tour-boston
 title: Live Coverage of 2003 Pro Tour Boston
 published: '2003-09-13'
 column_slug: event-coverage

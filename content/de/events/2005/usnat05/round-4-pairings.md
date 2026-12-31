@@ -2,7 +2,6 @@
 id: 2zmrv8p6
 kind: event
 lang: de
-path: /de/events/2005/usnat05/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

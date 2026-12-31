@@ -2,7 +2,6 @@
 id: shxbz2nz
 kind: event
 lang: en
-path: /en/events/2018/gpwar18/statement-regarding-christian-seibold-disqualification
 title: Statement Regarding Christian Seibold Disqualification
 published: '2018-11-25'
 column_slug: null

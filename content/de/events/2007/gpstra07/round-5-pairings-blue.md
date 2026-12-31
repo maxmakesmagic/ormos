@@ -2,7 +2,6 @@
 id: m9c0nsvv
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-5-pairings-blue
 title: Round 5 Pairings (Blue)
 published: null
 column_slug: null

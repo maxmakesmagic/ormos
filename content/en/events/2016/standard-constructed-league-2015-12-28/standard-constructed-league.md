@@ -2,7 +2,6 @@
 id: f7tagpkb
 kind: event
 lang: en
-path: /en/events/2016/standard-constructed-league-2015-12-28/standard-constructed-league
 title: Standard Constructed League
 published: '2015-12-28'
 column_slug: null

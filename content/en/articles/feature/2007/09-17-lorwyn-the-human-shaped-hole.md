@@ -2,7 +2,6 @@
 id: nhsy0yx9
 kind: article
 lang: en
-path: /en/articles/feature/2007/09-17-lorwyn-the-human-shaped-hole
 title: 'Lorwyn: The Human-Shaped Hole'
 published: '2007-09-17'
 column_slug: feature

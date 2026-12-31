@@ -2,7 +2,6 @@
 id: sd7q2s0t
 kind: event
 lang: en
-path: /en/events/2003/jss03/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

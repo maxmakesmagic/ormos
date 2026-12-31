@@ -2,7 +2,6 @@
 id: swd51xhv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-02-round-20-team-standings
 title: Round 20 Team Standings
 published: '2006-12-02'
 column_slug: event-coverage

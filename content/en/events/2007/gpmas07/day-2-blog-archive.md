@@ -2,7 +2,6 @@
 id: 7f81fk4t
 kind: event
 lang: en
-path: /en/events/2007/gpmas07/day-2-blog-archive
 title: Day 2 Blog Archive
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5evt3yq5
 kind: article
 lang: en
-path: /en/articles/feature/2001/11-05-judge-points-professionalism
 title: 'JUDGE POINTS: Professionalism'
 published: '2001-11-05'
 column_slug: feature

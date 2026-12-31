@@ -2,7 +2,6 @@
 id: d5f3f9az
 kind: event
 lang: it
-path: /it/events/2005/rusinv05/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

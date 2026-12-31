@@ -2,7 +2,6 @@
 id: y3jdbc94
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2018-06-03/modern-challenge
 title: Modern Challenge
 published: '2018-06-03'
 column_slug: null

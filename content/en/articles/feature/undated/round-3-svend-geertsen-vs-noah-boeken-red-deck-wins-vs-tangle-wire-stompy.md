@@ -2,7 +2,6 @@
 id: b7mm9f68
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-3-svend-geertsen-vs-noah-boeken-red-deck-wins-vs-tangle-wire-stompy
 title: 'Round 3: Svend Geertsen vs. Noah Boeken Red Deck Wins vs. Tangle Wire Stompy'
 published: null
 column_slug: feature

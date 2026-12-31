@@ -2,7 +2,6 @@
 id: xnegk4j0
 kind: article
 lang: en
-path: /en/articles/feature/2004/07-23-grand-prix-austin-trials
 title: Grand Prix - Austin Trials
 published: '2004-07-23'
 column_slug: feature

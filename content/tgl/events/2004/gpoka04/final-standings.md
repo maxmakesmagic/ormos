@@ -2,7 +2,6 @@
 id: c9t7f32y
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpoka04/final-standings
 title: Final Standings
 published: null
 column_slug: null

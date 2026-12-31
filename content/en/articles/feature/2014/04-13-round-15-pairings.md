@@ -2,7 +2,6 @@
 id: ht7xbbme
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-13-round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2014-04-13'
 column_slug: feature

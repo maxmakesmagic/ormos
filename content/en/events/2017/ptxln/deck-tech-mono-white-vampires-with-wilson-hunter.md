@@ -2,7 +2,6 @@
 id: htdnyrse
 kind: event
 lang: en
-path: /en/events/2017/ptxln/deck-tech-mono-white-vampires-with-wilson-hunter
 title: 'Deck Tech: Mono-White Vampires with Wilson Hunter'
 published: '2017-11-04'
 column_slug: null

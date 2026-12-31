@@ -2,7 +2,6 @@
 id: 6e9fm31q
 kind: event
 lang: fr
-path: /fr/events/2007/ptgen07fr/live-coverage-of-pro-tour-geneva
 title: Live Coverage of Pro Tour-Geneva!
 published: null
 column_slug: null

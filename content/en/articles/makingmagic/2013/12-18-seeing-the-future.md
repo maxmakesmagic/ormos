@@ -2,7 +2,6 @@
 id: q6nne01h
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-18-seeing-the-future
 title: Seeing the Future
 published: '2013-12-18'
 column_slug: makingmagic

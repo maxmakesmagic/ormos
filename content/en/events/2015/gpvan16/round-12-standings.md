@@ -2,7 +2,6 @@
 id: vadexq2b
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-01-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d4kq200r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-14-magic-pro-tour-hall-of-fame-ballot
 title: Magic Pro Tour Hall of Fame Ballot
 published: '2011-07-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vmfgy68g
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/top-8-profiles
 title: Top 8 Profiles
 published: null
 column_slug: null

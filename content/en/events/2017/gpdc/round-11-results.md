@@ -2,7 +2,6 @@
 id: 3373ep22
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-09-03'
 column_slug: null

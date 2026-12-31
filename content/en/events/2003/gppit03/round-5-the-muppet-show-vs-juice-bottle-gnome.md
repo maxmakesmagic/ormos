@@ -2,7 +2,6 @@
 id: gh0cbxms
 kind: event
 lang: en
-path: /en/events/2003/gppit03/round-5-the-muppet-show-vs-juice-bottle-gnome
 title: 'Round 5: The Muppet Show vs. Juice Bottle Gnome'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: kcmqf3f2
 kind: event
 lang: en
-path: /en/events/2020/standard-finals-2019-02-03/standard-finals
 title: Standard Finals
 published: '2019-02-03'
 column_slug: null

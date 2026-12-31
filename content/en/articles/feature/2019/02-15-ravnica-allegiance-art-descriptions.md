@@ -2,7 +2,6 @@
 id: 7k546jt7
 kind: article
 lang: en
-path: /en/articles/feature/2019/02-15-ravnica-allegiance-art-descriptions
 title: Ravnica Allegiance Art Descriptions
 published: '2019-02-15'
 column_slug: feature

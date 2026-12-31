@@ -2,7 +2,6 @@
 id: exp50bwh
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/03-30-massive-magic-at-grand-prix-vegas
 title: Massive Magic at Grand Prix Vegas!
 published: '2017-03-30'
 column_slug: organized-play

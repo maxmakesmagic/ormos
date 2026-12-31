@@ -2,7 +2,6 @@
 id: 6xwbzc5d
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-18-new-phyrexia-mechanics
 title: New Phyrexia Mechanics
 published: '2011-04-18'
 column_slug: feature

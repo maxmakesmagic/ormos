@@ -2,7 +2,6 @@
 id: ged6tdys
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-29-video-deck-tech-beastmaster-monument-green-with-zvi-mowshowitz
 title: 'Video Deck Tech: Beastmaster/Monument Green with Zvi Mowshowitz'
 published: '2010-05-29'
 column_slug: event-coverage

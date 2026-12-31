@@ -2,7 +2,6 @@
 id: bj1x48wa
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-03-ruric-thar
 title: Ruric Thar
 published: '2013-04-03'
 column_slug: feature

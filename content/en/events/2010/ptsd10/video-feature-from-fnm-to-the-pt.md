@@ -2,7 +2,6 @@
 id: 1f1vhwba
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/video-feature-from-fnm-to-the-pt
 title: 'Video Feature: From FNM to the PT'
 published: '2010-02-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: r7r8nfhy
 kind: event
 lang: es
-path: /es/events/2015/gpmex2015/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-02-01'
 column_slug: null

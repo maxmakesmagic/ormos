@@ -2,7 +2,6 @@
 id: 3162j632
 kind: article
 lang: en
-path: /en/articles/feature/2020/09-01-zendikar-debut-and-announcement-day-recap
 title: Zendikar Debut and Announcement Day Recap
 published: '2020-09-01'
 column_slug: feature

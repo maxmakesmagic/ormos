@@ -2,7 +2,6 @@
 id: a1hw5yp1
 kind: event
 lang: en
-path: /en/events/2011/gplon11/grand-prix-london-round-1-green-results
 title: Grand Prix London Round 1 Green Results
 published: '2011-04-29'
 column_slug: null

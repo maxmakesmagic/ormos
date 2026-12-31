@@ -2,7 +2,6 @@
 id: fer02mm6
 kind: article
 lang: en
-path: /en/articles/announcements/2021/08-24-pioneer-challenger-decks-2021
 title: Pioneer Challenger Decks 2021
 published: '2021-08-24'
 column_slug: announcements

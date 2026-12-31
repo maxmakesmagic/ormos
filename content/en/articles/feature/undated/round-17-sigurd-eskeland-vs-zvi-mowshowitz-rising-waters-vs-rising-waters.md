@@ -2,7 +2,6 @@
 id: 61w1c618
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-17-sigurd-eskeland-vs-zvi-mowshowitz-rising-waters-vs-rising-waters
 title: 'Round 17: Sigurd Eskeland vs. Zvi Mowshowitz Rising Waters vs. Rising Waters'
 published: null
 column_slug: feature

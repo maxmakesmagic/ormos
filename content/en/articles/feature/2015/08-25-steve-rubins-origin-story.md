@@ -2,7 +2,6 @@
 id: ze71wzbj
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-25-steve-rubins-origin-story
 title: Steve Rubin's Origin Story
 published: '2015-08-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7t499qdj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-25-finals-gindy-puts-name-in-lights
 title: 'Finals: Gindy Puts Name in Lights'
 published: '2008-05-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ep0tnrw6
 kind: event
 lang: de
-path: /de/events/2012/gpchi12/grand-prix-chicago-round-4-results
 title: Grand Prix Chicago Round 4 Results
 published: '2012-11-10'
 column_slug: null

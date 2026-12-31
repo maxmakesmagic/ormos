@@ -2,7 +2,6 @@
 id: zyv6qjna
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-20-round-10-standings
 title: Round 10 Standings
 published: '2004-03-20'
 column_slug: event-coverage

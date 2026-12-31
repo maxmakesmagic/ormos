@@ -2,7 +2,6 @@
 id: 2nxjg46c
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/03-17-round-6-pairings
 title: Round 6 Pairings
 published: '2007-03-17'
 column_slug: event-coverage

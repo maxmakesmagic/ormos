@@ -2,7 +2,6 @@
 id: a7r5njgw
 kind: event
 lang: en
-path: /en/events/2015/gpkob15/top-5-cards
 title: Top 5 Cards
 published: '2015-11-22'
 column_slug: null

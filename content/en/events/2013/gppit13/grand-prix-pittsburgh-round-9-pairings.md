@@ -2,7 +2,6 @@
 id: tv1pk810
 kind: event
 lang: en
-path: /en/events/2013/gppit13/grand-prix-pittsburgh-round-9-pairings
 title: Grand Prix Pittsburgh Round 9 Pairings
 published: '2013-03-23'
 column_slug: null

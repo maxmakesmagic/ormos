@@ -2,7 +2,6 @@
 id: wy288add
 kind: event
 lang: en
-path: /en/events/2010/ptams10/video-feature-an-extended-roundtable
 title: 'Video Feature: An Extended Roundtable'
 published: '2010-09-03'
 column_slug: null

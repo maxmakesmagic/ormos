@@ -2,7 +2,6 @@
 id: j60sqf91
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-05-17'
 column_slug: null

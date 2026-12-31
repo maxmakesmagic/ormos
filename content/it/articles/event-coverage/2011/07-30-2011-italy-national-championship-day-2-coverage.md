@@ -2,7 +2,6 @@
 id: gnfbe6fs
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/07-30-2011-italy-national-championship-day-2-coverage
 title: 2011 Italy National Championship - Day 2 Coverage
 published: '2011-07-30'
 column_slug: event-coverage

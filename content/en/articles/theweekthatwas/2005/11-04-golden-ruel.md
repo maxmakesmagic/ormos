@@ -2,7 +2,6 @@
 id: j0exvdt2
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/11-04-golden-ruel
 title: Golden Ruel
 published: '2005-11-04'
 column_slug: theweekthatwas

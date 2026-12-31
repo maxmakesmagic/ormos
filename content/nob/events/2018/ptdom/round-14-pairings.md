@@ -2,7 +2,6 @@
 id: c5vvbfmn
 kind: event
 lang: nob
-path: /nob/events/2018/ptdom/round-14-pairings
 title: Round 14 Pairings
 published: '2018-05-30'
 column_slug: null

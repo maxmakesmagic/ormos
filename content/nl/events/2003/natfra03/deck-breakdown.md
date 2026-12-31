@@ -2,7 +2,6 @@
 id: v2gcr3ex
 kind: event
 lang: nl
-path: /nl/events/2003/natfra03/deck-breakdown
 title: Deck Breakdown
 published: null
 column_slug: null

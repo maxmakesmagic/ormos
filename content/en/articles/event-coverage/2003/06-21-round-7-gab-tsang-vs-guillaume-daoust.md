@@ -2,7 +2,6 @@
 id: acp1800d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-round-7-gab-tsang-vs-guillaume-daoust
 title: 'Round 7: Gab Tsang vs. Guillaume Daoust'
 published: '2003-06-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: a5p8075p
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2024/04-09-card-list
 title: 'Magic Online Treasure Chests: April 9, 2024'
 column_slug: treasure-chests
 column: Treasure Chests

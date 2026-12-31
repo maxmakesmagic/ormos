@@ -2,7 +2,6 @@
 id: f7d3s416
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/03-09-designing-for-timmy
 title: Designing For Timmy
 published: '2009-03-09'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 9jjweemw
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/05-25-masters-edition-sealed-deck-tournament-i
 title: Masters Edition Sealed Deck Tournament I
 published: '2010-05-25'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: b70q3038
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/06-21-round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-06-21'
 column_slug: event-coverage

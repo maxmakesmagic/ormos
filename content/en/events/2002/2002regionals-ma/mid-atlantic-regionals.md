@@ -2,7 +2,6 @@
 id: 7jc6vfft
 kind: event
 lang: en
-path: /en/events/2002/2002regionals-ma/mid-atlantic-regionals
 title: Mid-Atlantic Regionals
 published: null
 column_slug: null

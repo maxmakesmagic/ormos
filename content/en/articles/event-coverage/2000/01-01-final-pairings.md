@@ -2,7 +2,6 @@
 id: 7gzx12qa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-final-pairings
 title: Final Pairings
 published: '2000-01-01'
 column_slug: event-coverage

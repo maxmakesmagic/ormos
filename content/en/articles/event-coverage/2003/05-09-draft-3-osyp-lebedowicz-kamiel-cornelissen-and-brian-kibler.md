@@ -2,7 +2,6 @@
 id: pjrfqkqz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-draft-3-osyp-lebedowicz-kamiel-cornelissen-and-brian-kibler
 title: 'Draft 3: Osyp Lebedowicz, Kamiel Cornelissen, and Brian Kibler'
 published: '2003-05-09'
 column_slug: event-coverage

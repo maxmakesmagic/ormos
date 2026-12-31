@@ -2,7 +2,6 @@
 id: dyr03x32
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/10-02-timeshifting-into-gear
 title: Timeshifting Into Gear
 published: '2006-10-02'
 column_slug: makingmagic

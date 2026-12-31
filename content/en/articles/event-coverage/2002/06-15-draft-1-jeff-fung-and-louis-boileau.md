@@ -2,7 +2,6 @@
 id: 0amagh7y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-15-draft-1-jeff-fung-and-louis-boileau
 title: 'Draft 1: Jeff Fung and Louis Boileau'
 published: '2002-06-15'
 column_slug: event-coverage

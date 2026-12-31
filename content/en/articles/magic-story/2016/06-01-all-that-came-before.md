@@ -2,7 +2,6 @@
 id: hrjmwkxw
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/06-01-all-that-came-before
 title: All That Came Before
 published: '2016-06-01'
 column_slug: magic-story

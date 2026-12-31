@@ -2,7 +2,6 @@
 id: 94wbr8qp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-first-sealed-deck-decklists
 title: 'First Sealed Deck: Decklists'
 published: '2000-01-01'
 column_slug: event-coverage

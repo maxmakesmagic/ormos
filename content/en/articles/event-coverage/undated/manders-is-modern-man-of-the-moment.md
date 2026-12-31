@@ -2,7 +2,6 @@
 id: x6m6p6rv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/manders-is-modern-man-of-the-moment
 title: Manders is Modern Man of the Moment
 published: null
 column_slug: event-coverage

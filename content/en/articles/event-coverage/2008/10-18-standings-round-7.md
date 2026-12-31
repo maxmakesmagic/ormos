@@ -2,7 +2,6 @@
 id: ggpdx66g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-standings-round-7
 title: Standings Round 7
 published: '2008-10-18'
 column_slug: event-coverage

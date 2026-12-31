@@ -2,7 +2,6 @@
 id: fwaccm4t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-standings-by-country
 title: Round 10 Standings (by Country)
 published: '2000-01-01'
 column_slug: event-coverage

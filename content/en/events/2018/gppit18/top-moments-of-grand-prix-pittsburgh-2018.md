@@ -2,7 +2,6 @@
 id: nwkf8xrg
 kind: event
 lang: en
-path: /en/events/2018/gppit18/top-moments-of-grand-prix-pittsburgh-2018
 title: Top Moments of Grand Prix Pittsburgh 2018
 published: '2018-06-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n6av5b20
 kind: article
 lang: en
-path: /en/articles/feature/2016/10-24-commander-2016-mechanics
 title: Commander 2016 Mechanics
 published: '2016-10-24'
 column_slug: feature

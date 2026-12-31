@@ -2,7 +2,6 @@
 id: chjm8rba
 kind: event
 lang: en
-path: /en/events/2011/worlds11/round-10-theyre-having-flashbacks
 title: 'Round 10: They''re Having Flashbacks'
 published: '2011-11-18'
 column_slug: null

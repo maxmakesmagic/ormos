@@ -2,7 +2,6 @@
 id: nwj2kkqv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-03-top-8-decklists-2
 title: Top 8 Decklists
 published: '2008-08-03'
 column_slug: event-coverage

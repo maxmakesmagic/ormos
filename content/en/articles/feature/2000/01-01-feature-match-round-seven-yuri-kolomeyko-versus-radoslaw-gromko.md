@@ -2,7 +2,6 @@
 id: 3kpnw41t
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-feature-match-round-seven-yuri-kolomeyko-versus-radoslaw-gromko
 title: Feature Match Round Seven - Yuri Kolomeyko versus Radoslaw Gromko
 published: '2000-01-01'
 column_slug: feature

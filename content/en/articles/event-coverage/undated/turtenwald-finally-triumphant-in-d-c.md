@@ -2,7 +2,6 @@
 id: xmty63em
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/turtenwald-finally-triumphant-in-d-c
 title: Turtenwald Finally Triumphant in D.C.
 published: null
 column_slug: event-coverage

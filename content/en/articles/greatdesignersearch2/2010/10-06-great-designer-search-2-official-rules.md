@@ -2,7 +2,6 @@
 id: z765p7vk
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/10-06-great-designer-search-2-official-rules
 title: Great Designer Search 2 Official Rules
 published: '2010-10-06'
 column_slug: greatdesignersearch2

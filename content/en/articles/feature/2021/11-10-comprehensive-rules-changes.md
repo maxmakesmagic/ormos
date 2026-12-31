@@ -2,7 +2,6 @@
 id: ha9mhy3n
 kind: article
 lang: en
-path: /en/articles/feature/2021/11-10-comprehensive-rules-changes
 title: Comprehensive Rules Changes
 published: '2021-11-10'
 column_slug: feature

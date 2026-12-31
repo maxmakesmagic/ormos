@@ -2,7 +2,6 @@
 id: w9nsjxqj
 kind: event
 lang: es
-path: /es/events/2016/gpcos16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-06-04'
 column_slug: null

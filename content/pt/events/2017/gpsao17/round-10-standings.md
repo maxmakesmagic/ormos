@@ -2,7 +2,6 @@
 id: 9m4saakh
 kind: event
 lang: pt
-path: /pt/events/2017/gpsao17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-08-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2tazrmyv
 kind: event
 lang: en
-path: /en/events/2020/standard-constructed-league-2016-03-27/standard-constructed-league
 title: Standard Constructed League
 published: '2016-03-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6agr4j1x
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-08-round-5-results
 title: Round 5 Results
 published: '2008-03-08'
 column_slug: event-coverage

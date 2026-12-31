@@ -2,7 +2,6 @@
 id: kbxqp5sv
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/07-20-exile-into-darkness
 title: Exile Into Darkness
 published: '2005-07-20'
 column_slug: singlecardstrategies

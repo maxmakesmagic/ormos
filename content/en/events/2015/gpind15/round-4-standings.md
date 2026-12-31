@@ -2,7 +2,6 @@
 id: wch7df0b
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-4-standings
 title: Round 4 Standings
 published: '2015-10-31'
 column_slug: null

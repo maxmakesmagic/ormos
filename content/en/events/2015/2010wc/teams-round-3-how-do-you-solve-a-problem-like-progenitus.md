@@ -2,7 +2,6 @@
 id: 33zet5jr
 kind: event
 lang: en
-path: /en/events/2015/2010wc/teams-round-3-how-do-you-solve-a-problem-like-progenitus
 title: 'Teams Round 3: How Do You Solve a Problem Like Progenitus?'
 published: '2010-12-12'
 column_slug: null

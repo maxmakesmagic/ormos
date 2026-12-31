@@ -2,7 +2,6 @@
 id: kr8q00mf
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qjen3z3z
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-02-card-of-the-day-february-2009
 title: Card of the Day - February, 2009
 published: '2009-02-02'
 column_slug: feature

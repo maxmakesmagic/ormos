@@ -2,7 +2,6 @@
 id: 2sjreqkg
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-11-06'
 column_slug: null

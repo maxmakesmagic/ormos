@@ -2,7 +2,6 @@
 id: 265xfaj5
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-07-future-sight
 title: Future Sight
 published: '2008-08-07'
 column_slug: feature

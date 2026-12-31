@@ -2,7 +2,6 @@
 id: mjy6jgg2
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-18-semifinals-nam-sung-wook-vs-yuuyi-ichikawa
 title: 'SEMIFINALS: NAM SUNG WOOK VS. YUUYI ICHIKAWA'
 published: '2014-05-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 983cj7ep
 kind: event
 lang: en
-path: /en/events/2020/gpmon18/round-8-results
 title: Round 8 Results
 published: '2018-10-04'
 column_slug: null

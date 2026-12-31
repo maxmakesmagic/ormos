@@ -2,7 +2,6 @@
 id: m1ddjc7x
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/alpha-beta-and-unlimited-card-set-archive-products-game-info
 title: ALPHA, BETA AND UNLIMITED - CARD SET ARCHIVE – PRODUCTS – GAME INFO
 published: null
 column_slug: card-set-archive

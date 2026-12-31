@@ -2,7 +2,6 @@
 id: mpv398rp
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-17-white-blue-control
 title: White-Blue Control
 published: '2009-12-17'
 column_slug: feature

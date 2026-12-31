@@ -2,7 +2,6 @@
 id: se037m0a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-dynasty-vs-a-little-too-sick
 title: 'Round 6: Dynasty vs. A Little Too Sick'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8ewjxkh1
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/08-17-world-magic-cup-2012round-6-team-standings
 title: World Magic Cup 2012Round 6 Team Standings
 published: '2012-08-17'
 column_slug: event-coverage

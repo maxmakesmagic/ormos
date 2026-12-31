@@ -2,7 +2,6 @@
 id: tm6r6msg
 kind: event
 lang: sna
-path: /sna/events/2016/gpchi16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-11-27'
 column_slug: null

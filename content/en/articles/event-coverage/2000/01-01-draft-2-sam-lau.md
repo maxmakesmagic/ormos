@@ -2,7 +2,6 @@
 id: z64m2pqr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-2-sam-lau
 title: 'Draft 2: Sam Lau'
 published: '2000-01-01'
 column_slug: event-coverage

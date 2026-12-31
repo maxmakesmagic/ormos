@@ -2,7 +2,6 @@
 id: 2egapg3a
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-6-standings
 title: Round 6 Standings
 published: '2010-12-09'
 column_slug: null

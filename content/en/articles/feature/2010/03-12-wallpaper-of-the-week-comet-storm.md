@@ -2,7 +2,6 @@
 id: 9rhsy8mr
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-12-wallpaper-of-the-week-comet-storm
 title: 'Wallpaper of the Week: Comet Storm'
 published: '2010-03-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: pfvf9p3v
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/08-30-the-august-30-2017-update
 title: The August 30, 2017 Update
 published: '2017-08-30'
 column_slug: daily-magic-update

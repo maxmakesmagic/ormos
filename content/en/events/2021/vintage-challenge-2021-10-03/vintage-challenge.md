@@ -2,7 +2,6 @@
 id: hkcm0fb6
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2021-10-03/vintage-challenge
 title: Vintage Challenge
 published: '2021-10-03'
 column_slug: null

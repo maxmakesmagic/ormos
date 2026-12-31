@@ -2,7 +2,6 @@
 id: 3fyjaqxk
 kind: event
 lang: jav
-path: /jav/events/2017/gpbei17/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-05-06'
 column_slug: null

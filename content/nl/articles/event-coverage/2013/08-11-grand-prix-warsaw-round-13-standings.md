@@ -2,7 +2,6 @@
 id: k3jjzkd1
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/08-11-grand-prix-warsaw-round-13-standings
 title: Grand Prix Warsaw Round 13 Standings
 published: '2013-08-11'
 column_slug: event-coverage

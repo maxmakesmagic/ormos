@@ -2,7 +2,6 @@
 id: 3m3amk2p
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-16-round-14-standings-by-score
 title: Round 14 Standings (by Score)
 published: '2015-12-16'
 column_slug: event-coverage

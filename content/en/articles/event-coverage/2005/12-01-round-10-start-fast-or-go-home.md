@@ -2,7 +2,6 @@
 id: bs9az57m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-10-start-fast-or-go-home
 title: 'Round 10: Start Fast or Go Home'
 published: '2005-12-01'
 column_slug: event-coverage

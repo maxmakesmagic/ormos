@@ -2,7 +2,6 @@
 id: qtr386qm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-pairings-round-3
 title: Pairings Round 3
 published: '2012-02-10'
 column_slug: event-coverage

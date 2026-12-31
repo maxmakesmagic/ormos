@@ -2,7 +2,6 @@
 id: rz2qsepx
 kind: event
 lang: nl
-path: /nl/events/2002/gpmel02/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

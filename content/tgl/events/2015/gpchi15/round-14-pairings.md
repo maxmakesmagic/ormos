@@ -2,7 +2,6 @@
 id: 25y1yed2
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-05-31'
 column_slug: null

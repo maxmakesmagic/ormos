@@ -2,7 +2,6 @@
 id: 1vfnqra9
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-3-time-to-kill
 title: 'Round 3: Time to Kill'
 published: null
 column_slug: null

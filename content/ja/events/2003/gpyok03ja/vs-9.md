@@ -2,7 +2,6 @@
 id: savzk1fg
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03ja/vs-9
 title: '準決勝: 加藤 一貴 vs 山岸 裕一'
 published: null
 column_slug: null

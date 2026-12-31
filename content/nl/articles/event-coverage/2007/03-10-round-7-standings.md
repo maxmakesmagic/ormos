@@ -2,7 +2,6 @@
 id: y1vq6ygx
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/03-10-round-7-standings
 title: Round 7 Standings
 published: '2007-03-10'
 column_slug: event-coverage

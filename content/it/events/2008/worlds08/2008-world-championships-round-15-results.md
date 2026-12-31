@@ -2,7 +2,6 @@
 id: 6ncaxyzx
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-15-results
 title: '2008 World Championships: Round 15 Results'
 published: null
 column_slug: null

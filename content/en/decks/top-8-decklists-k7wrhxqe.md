@@ -2,7 +2,6 @@
 id: k7wrhxqe
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-k7wrhxqe
 title: TOP 8 DECKLISTS
 published: 2015-02-08
 event_code: null

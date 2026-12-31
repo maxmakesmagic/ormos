@@ -2,7 +2,6 @@
 id: ttagcx2h
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2019/08-09-commander-2019-edition
 title: Commander (2019 Edition)
 published: '2019-08-09'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: xzxrgtx3
 kind: event
 lang: es
-path: /es/events/2010/gpman10/grand-prix-manila-round-5-pairings
 title: Grand Prix-Manila Round 5 Pairings
 published: '2010-06-12'
 column_slug: null

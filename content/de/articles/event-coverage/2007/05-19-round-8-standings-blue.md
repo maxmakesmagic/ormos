@@ -2,7 +2,6 @@
 id: v093nv5n
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/05-19-round-8-standings-blue
 title: Round 8 Standings (Blue)
 published: '2007-05-19'
 column_slug: event-coverage

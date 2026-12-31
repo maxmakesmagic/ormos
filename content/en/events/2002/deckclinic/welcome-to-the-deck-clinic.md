@@ -2,7 +2,6 @@
 id: gf4da292
 kind: event
 lang: en
-path: /en/events/2002/deckclinic/welcome-to-the-deck-clinic
 title: Welcome to the Deck Clinic
 published: null
 column_slug: null

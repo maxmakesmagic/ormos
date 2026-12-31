@@ -2,7 +2,6 @@
 id: 8bcqnze9
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-of-grand-prix-memphis-2018-8bcqnze9
 title: Trial Winning Decklists of Grand Prix Memphis 2018
 published: 2018-02-24
 event_code: null

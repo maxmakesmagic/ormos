@@ -2,7 +2,6 @@
 id: asgxsesx
 kind: event
 lang: en
-path: /en/events/2022/pioneer-showcase-challenge-2022-02-21/pioneer-showcase-challenge
 title: Pioneer Showcase Challenge
 published: '2022-02-21'
 column_slug: null

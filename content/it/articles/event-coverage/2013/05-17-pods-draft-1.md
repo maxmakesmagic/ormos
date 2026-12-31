@@ -2,7 +2,6 @@
 id: 0kcjh89r
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/05-17-pods-draft-1
 title: 'Pods: Draft 1'
 published: '2013-05-17'
 column_slug: event-coverage

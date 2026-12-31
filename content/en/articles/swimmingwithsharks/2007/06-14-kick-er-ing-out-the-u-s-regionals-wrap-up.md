@@ -2,7 +2,6 @@
 id: 7jhycer2
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/06-14-kick-er-ing-out-the-u-s-regionals-wrap-up
 title: Kick(er)-ing Out the U.S. Regionals Wrap-up
 published: '2007-06-14'
 column_slug: swimmingwithsharks

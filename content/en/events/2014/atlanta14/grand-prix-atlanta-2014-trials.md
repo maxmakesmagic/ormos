@@ -2,7 +2,6 @@
 id: 6a3w9xjd
 kind: event
 lang: en
-path: /en/events/2014/atlanta14/grand-prix-atlanta-2014-trials
 title: Grand Prix Atlanta 2014 Trials
 published: null
 column_slug: null

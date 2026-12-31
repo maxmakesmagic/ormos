@@ -2,7 +2,6 @@
 id: jfssr6x6
 kind: event
 lang: nob
-path: /nob/events/2020/gpsc18/round-9-standings
 title: Round 9 Standings
 published: '2018-01-04'
 column_slug: null

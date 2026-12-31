@@ -2,7 +2,6 @@
 id: j7275ee5
 kind: event
 lang: es
-path: /es/events/2013/gpgua13/grand-prix-guadalajara-round-7-results
 title: Grand Prix Guadalajara Round 7 Results
 published: '2013-05-25'
 column_slug: null

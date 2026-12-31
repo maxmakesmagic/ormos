@@ -2,7 +2,6 @@
 id: smm47r60
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-27-pairings-round-12
 title: Pairings Round 12
 published: '2008-11-27'
 column_slug: event-coverage

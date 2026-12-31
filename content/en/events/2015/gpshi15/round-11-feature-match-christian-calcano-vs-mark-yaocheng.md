@@ -2,7 +2,6 @@
 id: d2qjhabt
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/round-11-feature-match-christian-calcano-vs-mark-yaocheng
 title: 'ROUND 11 FEATURE MATCH: CHRISTIAN CALCANO VS. MARK YAOCHENG'
 published: '2015-01-11'
 column_slug: null

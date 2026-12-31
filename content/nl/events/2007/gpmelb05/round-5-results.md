@@ -2,7 +2,6 @@
 id: x5vbehr0
 kind: event
 lang: nl
-path: /nl/events/2007/gpmelb05/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

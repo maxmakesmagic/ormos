@@ -2,7 +2,6 @@
 id: 8zjf14c8
 kind: event
 lang: en
-path: /en/events/2015/pauper-constructed-league-2015-11-30/pauper-constructed-league
 title: Pauper Constructed League
 published: '2015-11-30'
 column_slug: null

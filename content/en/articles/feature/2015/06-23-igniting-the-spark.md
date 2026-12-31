@@ -2,7 +2,6 @@
 id: c7rhb46y
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-23-igniting-the-spark
 title: Igniting the Spark
 published: '2015-06-23'
 column_slug: feature

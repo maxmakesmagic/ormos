@@ -2,7 +2,6 @@
 id: eagt5b73
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-pairings
 title: Top 8 Pairings
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y0ts62cj
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2022-03-31/vintage-preliminary
 title: Vintage Preliminary
 published: '2022-03-31'
 column_slug: null

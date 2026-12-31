@@ -2,7 +2,6 @@
 id: 7f2p71ek
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/08-09-2008-grand-prixdenver-round-3-results
 title: 2008 Grand Prix–Denver Round 3 Results
 published: '2008-08-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 61p5fdj5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-round-9-standings
 title: Round 9 Standings
 published: '2005-03-12'
 column_slug: event-coverage

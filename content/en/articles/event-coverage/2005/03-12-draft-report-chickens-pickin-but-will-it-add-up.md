@@ -2,7 +2,6 @@
 id: 8fsjc12r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-draft-report-chickens-pickin-but-will-it-add-up
 title: 'Draft Report: Chickens Pickin'', but Will It Add Up?'
 published: '2005-03-12'
 column_slug: event-coverage

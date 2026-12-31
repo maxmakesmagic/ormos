@@ -2,7 +2,6 @@
 id: 8ba9tj4r
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-04-19'
 column_slug: null

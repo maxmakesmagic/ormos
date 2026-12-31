@@ -2,7 +2,6 @@
 id: 64dmnvm8
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/05-12-the-journey-of-1000-nyxes
 title: The Journey of 1000 Nyxes
 published: '2014-05-12'
 column_slug: magiconline

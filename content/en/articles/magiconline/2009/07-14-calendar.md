@@ -2,7 +2,6 @@
 id: r55t1ycv
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/07-14-calendar
 title: Calendar
 published: '2009-07-14'
 column_slug: magiconline

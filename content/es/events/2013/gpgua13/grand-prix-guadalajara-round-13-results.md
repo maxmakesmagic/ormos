@@ -2,7 +2,6 @@
 id: 70w1nm0n
 kind: event
 lang: es
-path: /es/events/2013/gpgua13/grand-prix-guadalajara-round-13-results
 title: Grand Prix Guadalajara Round 13 Results
 published: '2013-05-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qgza3nef
 kind: event
 lang: de
-path: /de/events/2004/ptams04/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

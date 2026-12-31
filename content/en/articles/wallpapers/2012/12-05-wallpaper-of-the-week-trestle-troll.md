@@ -2,7 +2,6 @@
 id: d2nqn1w1
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/12-05-wallpaper-of-the-week-trestle-troll
 title: 'Wallpaper of the Week: Trestle Troll'
 published: '2012-12-05'
 column_slug: wallpapers

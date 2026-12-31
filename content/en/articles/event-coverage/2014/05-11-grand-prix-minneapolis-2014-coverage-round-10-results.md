@@ -2,7 +2,6 @@
 id: 3eb7q91z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-11-grand-prix-minneapolis-2014-coverage-round-10-results
 title: Grand Prix Minneapolis 2014 Coverage Round 10 Results
 published: '2014-05-11'
 column_slug: event-coverage

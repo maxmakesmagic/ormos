@@ -2,7 +2,6 @@
 id: e5syhm2w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-kai-budde-vs-patrick-mello
 title: 'Round 12 Feature Match: Kai Budde vs. Patrick Mello'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5px4q75b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-25-2004-grand-prix-okayama-top-8-decks
 title: 2004 Grand Prix Okayama Top 8 Decks
 published: '2004-01-25'
 column_slug: event-coverage

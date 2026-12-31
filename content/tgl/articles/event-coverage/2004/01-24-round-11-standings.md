@@ -2,7 +2,6 @@
 id: ehxpkhmr
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/01-24-round-11-standings
 title: Round 11 Standings
 published: '2004-01-24'
 column_slug: event-coverage

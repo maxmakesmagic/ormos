@@ -2,7 +2,6 @@
 id: f80hea0e
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-10-14-raffaele-lo-moro-vs-victor-van-den-broek
 title: 'ラウンド 14: Raffaele Lo Moro vs. Victor van den Broek'
 published: '2003-05-10'
 column_slug: event-coverage

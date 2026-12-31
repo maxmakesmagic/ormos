@@ -2,7 +2,6 @@
 id: wbp5eet6
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/12-29-the-stack-and-back
 title: The Stack and Back
 published: '2009-12-29'
 column_slug: seriousfun

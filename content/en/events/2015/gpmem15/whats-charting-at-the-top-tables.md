@@ -2,7 +2,6 @@
 id: q3tt7h74
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/whats-charting-at-the-top-tables
 title: What's Charting At The Top Tables
 published: '2015-02-21'
 column_slug: null

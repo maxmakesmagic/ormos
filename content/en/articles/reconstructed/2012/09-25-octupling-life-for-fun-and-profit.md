@@ -2,7 +2,6 @@
 id: 97t30tm4
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/09-25-octupling-life-for-fun-and-profit
 title: Octupling Life for Fun and Profit
 published: '2012-09-25'
 column_slug: reconstructed

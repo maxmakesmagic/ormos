@@ -2,7 +2,6 @@
 id: dwxzr14b
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2002/03-03-draft-1-pods
 title: Draft 1 Pods
 published: '2002-03-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z33cf55b
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-22-defending-your-turf
 title: 'Round 22: Defending Your Turf'
 published: null
 column_slug: null

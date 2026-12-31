@@ -2,7 +2,6 @@
 id: 84259gaz
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/03-15-round-2-pairings-blue
 title: Round 2 Pairings (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

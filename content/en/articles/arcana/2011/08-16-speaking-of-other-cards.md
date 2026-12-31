@@ -2,7 +2,6 @@
 id: m145fthm
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-16-speaking-of-other-cards
 title: Speaking of Other Cards
 published: '2011-08-16'
 column_slug: arcana

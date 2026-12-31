@@ -2,7 +2,6 @@
 id: y1eypmkn
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-21-tgif-tomorrow
 title: TGIF (Tomorrow)
 published: '2013-11-21'
 column_slug: feature

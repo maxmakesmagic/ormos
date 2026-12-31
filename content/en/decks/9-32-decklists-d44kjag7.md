@@ -2,7 +2,6 @@
 id: d44kjag7
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-d44kjag7
 title: 9-32 Decklists
 published: 2015-11-15
 event_code: null

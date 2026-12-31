@@ -2,7 +2,6 @@
 id: 8ht6qt9t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-clarification-of-pro-tour-dark-ascension-invitation-policy
 title: Clarification of Pro Tour Dark Ascension Invitation Policy
 published: '2011-11-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6b4j5293
 kind: event
 lang: en
-path: /en/events/2012/indianapolis12/grand-prix-indianapolis-event-information
 title: Grand Prix Indianapolis Event Information
 published: '2012-03-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6evrby0w
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-02-red-white-aggro
 title: Red-White Aggro
 published: '2011-05-02'
 column_slug: feature

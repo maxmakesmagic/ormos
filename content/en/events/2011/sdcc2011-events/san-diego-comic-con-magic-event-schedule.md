@@ -2,7 +2,6 @@
 id: bndxmh79
 kind: event
 lang: en
-path: /en/events/2011/sdcc2011-events/san-diego-comic-con-magic-event-schedule
 title: San Diego Comic Con Magic Event Schedule
 published: '2011-06-29'
 column_slug: null

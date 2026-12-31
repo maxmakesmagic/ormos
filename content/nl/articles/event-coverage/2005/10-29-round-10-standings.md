@@ -2,7 +2,6 @@
 id: kj465ytk
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/10-29-round-10-standings
 title: Round 10 Standings
 published: '2005-10-29'
 column_slug: event-coverage

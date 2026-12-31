@@ -2,7 +2,6 @@
 id: 6jtg147p
 kind: event
 lang: en
-path: /en/events/2010/manila10/grand-prixmanila-event-information
 title: Grand Prix–Manila Event Information
 published: '2010-03-29'
 column_slug: null

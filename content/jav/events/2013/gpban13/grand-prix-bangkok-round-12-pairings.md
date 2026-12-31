@@ -2,7 +2,6 @@
 id: a9zrw7va
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-12-pairings
 title: Grand Prix Bangkok Round 12 Pairings
 published: '2013-06-23'
 column_slug: null

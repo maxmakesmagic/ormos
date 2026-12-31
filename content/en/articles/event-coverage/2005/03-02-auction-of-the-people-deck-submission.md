@@ -2,7 +2,6 @@
 id: cy54pjkf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-02-auction-of-the-people-deck-submission
 title: Auction of the People Deck Submission
 published: '2005-03-02'
 column_slug: event-coverage

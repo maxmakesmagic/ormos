@@ -2,7 +2,6 @@
 id: 3f8fk650
 kind: event
 lang: en
-path: /en/events/2017/2017wc/5-players-5-countries-1-goal
 title: 5 Players, 5 Countries, 1 Goal
 published: '2017-10-07'
 column_slug: null

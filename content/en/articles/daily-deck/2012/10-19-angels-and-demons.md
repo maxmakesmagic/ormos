@@ -2,7 +2,6 @@
 id: gnckvjbs
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/10-19-angels-and-demons
 title: Angels and Demons
 published: '2012-10-19'
 column_slug: daily-deck

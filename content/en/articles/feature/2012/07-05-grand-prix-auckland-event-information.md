@@ -2,7 +2,6 @@
 id: r73v3wbj
 kind: article
 lang: en
-path: /en/articles/feature/2012/07-05-grand-prix-auckland-event-information
 title: Grand Prix Auckland Event Information
 published: '2012-07-05'
 column_slug: feature

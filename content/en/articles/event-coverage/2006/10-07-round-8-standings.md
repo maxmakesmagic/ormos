@@ -2,7 +2,6 @@
 id: p982fst4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-07-round-8-standings
 title: Round 8 Standings
 published: '2006-10-07'
 column_slug: event-coverage

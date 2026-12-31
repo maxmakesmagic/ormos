@@ -2,7 +2,6 @@
 id: pdd95pdh
 kind: event
 lang: it
-path: /it/events/2019/gpnj19/round-5-pairings
 title: Round 5 Pairings
 published: '2019-01-24'
 column_slug: null

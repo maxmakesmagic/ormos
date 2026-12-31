@@ -2,7 +2,6 @@
 id: je2c8v3c
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/berkowitz-destroys-detroit
 title: Berkowitz Destroys Detroit!
 published: null
 column_slug: event-coverage

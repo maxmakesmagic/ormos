@@ -2,7 +2,6 @@
 id: hc6te0m9
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/my-accounts
 title: MY ACCOUNTS
 published: null
 column_slug: uncategorised

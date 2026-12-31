@@ -2,7 +2,6 @@
 id: jb7jddrq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-standings
 title: Round 11 Standings
 published: '2000-01-01'
 column_slug: event-coverage

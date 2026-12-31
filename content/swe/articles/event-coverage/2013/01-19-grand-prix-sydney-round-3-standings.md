@@ -2,7 +2,6 @@
 id: hr8gr9xb
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/01-19-grand-prix-sydney-round-3-standings
 title: Grand Prix Sydney Round 3 Standings
 published: '2013-01-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wk6262d3
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-13-results
 title: Round 13 Results
 published: '2018-07-26'
 column_slug: null

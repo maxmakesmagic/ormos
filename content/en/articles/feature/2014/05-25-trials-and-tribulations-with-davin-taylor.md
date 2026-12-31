@@ -2,7 +2,6 @@
 id: 4xdz8q5p
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-25-trials-and-tribulations-with-davin-taylor
 title: TRIALS AND TRIBULATIONS WITH DAVIN TAYLOR
 published: '2014-05-25'
 column_slug: feature

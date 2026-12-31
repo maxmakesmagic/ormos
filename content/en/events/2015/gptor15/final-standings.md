@@ -2,7 +2,6 @@
 id: 4n18m410
 kind: event
 lang: en
-path: /en/events/2015/gptor15/final-standings
 title: FINAL STANDINGS
 published: '2015-05-04'
 column_slug: null

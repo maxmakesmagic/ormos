@@ -2,7 +2,6 @@
 id: wxfpp9d6
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-18-round-1-pairings-green-bracket
 title: 'Round 1: Pairings (Green Bracket)'
 published: '2006-02-18'
 column_slug: event-coverage

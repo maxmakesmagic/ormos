@@ -2,7 +2,6 @@
 id: ck4fr7jj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/10-29-all-star-trek
 title: All-Star Trek
 published: '2007-10-29'
 column_slug: makingmagic

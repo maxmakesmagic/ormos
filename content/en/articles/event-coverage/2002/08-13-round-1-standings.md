@@ -2,7 +2,6 @@
 id: x4tfgc58
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-round-1-standings
 title: Round 1 Standings
 published: '2002-08-13'
 column_slug: event-coverage

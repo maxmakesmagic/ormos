@@ -2,7 +2,6 @@
 id: 4frnjrqb
 kind: event
 lang: de
-path: /de/events/2012/gpsj12/grand-prix-san-jose-round-13-pairings
 title: Grand Prix San Jose Round 13 Pairings
 published: '2012-10-14'
 column_slug: null

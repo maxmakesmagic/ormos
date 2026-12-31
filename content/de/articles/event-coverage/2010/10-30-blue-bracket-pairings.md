@@ -2,7 +2,6 @@
 id: 6sr6zp7n
 kind: event
 lang: de
-path: /de/articles/event-coverage/2010/10-30-blue-bracket-pairings
 title: Blue Bracket - Pairings
 published: '2010-10-30'
 column_slug: event-coverage

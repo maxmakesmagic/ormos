@@ -2,7 +2,6 @@
 id: 68ba3yww
 kind: article
 lang: ja
-path: /ja/articles/makingmagic/2004/08-30-now-with-added-flavor
 title: さらに一味のイメージを
 published: '2004-08-30'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: dgvh2r3q
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/05-03-round-5-pairings
 title: Round 5 Pairings
 published: '2002-05-03'
 column_slug: event-coverage

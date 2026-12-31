@@ -2,7 +2,6 @@
 id: n96kf51x
 kind: event
 lang: en
-path: /en/events/2014/cincinnati14/grand-prix-cincinnati-2014-trials
 title: Grand Prix Cincinnati 2014 Trials
 published: null
 column_slug: null

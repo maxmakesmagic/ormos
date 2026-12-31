@@ -2,7 +2,6 @@
 id: fj0xd524
 kind: event
 lang: en
-path: /en/events/2021/gptor19/round-14-pairings
 title: Round 14 Pairings
 published: '2019-02-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5nrtc8em
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/round-10-eighteen-minutes-of-fury
 title: 'Round 10: Eighteen Minutes of Fury'
 published: null
 column_slug: null

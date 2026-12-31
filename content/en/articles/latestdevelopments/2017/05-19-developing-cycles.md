@@ -2,7 +2,6 @@
 id: tbr424fh
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/05-19-developing-cycles
 title: Developing Cycles
 published: '2017-05-19'
 column_slug: latestdevelopments

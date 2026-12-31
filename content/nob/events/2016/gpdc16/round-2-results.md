@@ -2,7 +2,6 @@
 id: 1sbqrbvs
 kind: event
 lang: nob
-path: /nob/events/2016/gpdc16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-03-13'
 column_slug: null

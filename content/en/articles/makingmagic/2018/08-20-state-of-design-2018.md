@@ -2,7 +2,6 @@
 id: 5xjr8nh6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/08-20-state-of-design-2018
 title: State of Design 2018
 published: '2018-08-20'
 column_slug: makingmagic

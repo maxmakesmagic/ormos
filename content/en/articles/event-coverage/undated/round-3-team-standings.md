@@ -2,7 +2,6 @@
 id: m52ps3by
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-team-standings
 title: Round 3 Team Standings
 published: null
 column_slug: event-coverage

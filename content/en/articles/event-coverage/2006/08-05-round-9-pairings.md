@@ -2,7 +2,6 @@
 id: 7gpkf4j5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-05-round-9-pairings
 title: Round 9 Pairings
 published: '2006-08-05'
 column_slug: event-coverage

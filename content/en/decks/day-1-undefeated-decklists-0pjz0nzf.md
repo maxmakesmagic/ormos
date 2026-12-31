@@ -2,7 +2,6 @@
 id: 0pjz0nzf
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-0pjz0nzf
 title: Day 1 Undefeated Decklists
 published: 2015-06-14
 event_code: null

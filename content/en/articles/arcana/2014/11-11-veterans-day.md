@@ -2,7 +2,6 @@
 id: 4xkhra6k
 kind: article
 lang: en
-path: /en/articles/arcana/2014/11-11-veterans-day
 title: Veteran's Day
 published: '2014-11-11'
 column_slug: arcana

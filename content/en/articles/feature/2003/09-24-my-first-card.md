@@ -2,7 +2,6 @@
 id: 816205vf
 kind: article
 lang: en
-path: /en/articles/feature/2003/09-24-my-first-card
 title: My First Card
 published: '2003-09-24'
 column_slug: feature

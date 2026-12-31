@@ -2,7 +2,6 @@
 id: m44abqb9
 kind: article
 lang: en
-path: /en/articles/feature/2005/04-08-grand-prix-detroit-trial-winners
 title: Grand Prix - Detroit Trial Winners
 published: '2005-04-08'
 column_slug: feature

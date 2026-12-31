@@ -2,7 +2,6 @@
 id: ga3hctj7
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/mattias-jorstedt-vs-richard-hoaen
 title: '準々決勝: Mattias Jorstedt vs. Richard Hoaen'
 published: null
 column_slug: null

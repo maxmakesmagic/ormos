@@ -2,7 +2,6 @@
 id: ydr3zv8p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-attendance-by-country
 title: Attendance by Country
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tm0400tk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/12-01-round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-12-01'
 column_slug: event-coverage

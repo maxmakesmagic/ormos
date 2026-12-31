@@ -2,7 +2,6 @@
 id: krpc954h
 kind: event
 lang: nl
-path: /nl/events/2007/mi07/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

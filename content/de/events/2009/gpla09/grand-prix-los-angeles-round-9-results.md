@@ -2,7 +2,6 @@
 id: 0h1gw6kd
 kind: event
 lang: de
-path: /de/events/2009/gpla09/grand-prix-los-angeles-round-9-results
 title: 'Grand-Prix Los Angeles: Round 9 Results'
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xgxjz8zj
 kind: article
 lang: en
-path: /en/articles/feature/2022/09-19-designing-the-warhammer-40-000-commander-decks
 title: Designing the Warhammer 40,000 Commander Decks
 published: '2022-09-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6vn0gb8a
 kind: event
 lang: de
-path: /de/events/2003/worlds03/round-17-results
 title: Round 17 Results
 published: null
 column_slug: null

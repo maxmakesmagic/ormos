@@ -2,7 +2,6 @@
 id: v04rckwy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/05-12-1-1-singular-sensation
 title: -1/-1 Singular Sensation
 published: '2008-05-12'
 column_slug: makingmagic

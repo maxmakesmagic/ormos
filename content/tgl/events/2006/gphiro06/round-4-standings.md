@@ -2,7 +2,6 @@
 id: 2kmsqmm5
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphiro06/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

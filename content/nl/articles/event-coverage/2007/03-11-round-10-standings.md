@@ -2,7 +2,6 @@
 id: 1pj9sd7r
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/03-11-round-10-standings
 title: Round 10 Standings
 published: '2007-03-11'
 column_slug: event-coverage

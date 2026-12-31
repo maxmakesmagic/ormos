@@ -2,7 +2,6 @@
 id: 16g1c89x
 kind: event
 lang: en
-path: /en/events/2020/pauper-constructed-league-2019-05-08/pauper-constructed-league
 title: Pauper Constructed League
 published: '2019-05-08'
 column_slug: null

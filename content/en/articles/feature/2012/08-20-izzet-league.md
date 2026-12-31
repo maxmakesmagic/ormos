@@ -2,7 +2,6 @@
 id: 9s42beqj
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-20-izzet-league
 title: Izzet League
 published: '2012-08-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1x1ngva7
 kind: event
 lang: nob
-path: /nob/events/2020/standard-ptq-2015-10-19/standard-ptq
 title: Standard PTQ
 published: '2015-10-19'
 column_slug: null

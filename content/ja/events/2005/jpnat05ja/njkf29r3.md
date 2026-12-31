@@ -2,7 +2,6 @@
 id: njkf29r3
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/njkf29r3
 title: 神河のドラフティング・ソリューション
 published: '2005-09-02'
 column_slug: null

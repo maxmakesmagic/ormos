@@ -2,7 +2,6 @@
 id: 0edsk8en
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/10-18-grand-prix-kobe-round-2-pairings
 title: 'Grand-Prix Kobe: Round 2 Pairings'
 published: '2008-10-18'
 column_slug: event-coverage

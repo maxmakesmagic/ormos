@@ -2,7 +2,6 @@
 id: 2296qax7
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/05-17-the-definitive-guide-to-busting-booster-packs
 title: The Definitive Guide to Busting Booster Packs
 published: '2011-05-17'
 column_slug: seriousfun

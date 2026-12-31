@@ -2,7 +2,6 @@
 id: q7pyaf28
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/the-world-magic-cup
 title: The World Magic Cup
 published: '2012-02-10'
 column_slug: null

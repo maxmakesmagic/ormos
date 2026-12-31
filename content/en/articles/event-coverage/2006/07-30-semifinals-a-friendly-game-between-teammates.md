@@ -2,7 +2,6 @@
 id: 1z73qvkt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-30-semifinals-a-friendly-game-between-teammates
 title: 'Semifinals: A Friendly Game Between Teammates'
 published: '2006-07-30'
 column_slug: event-coverage

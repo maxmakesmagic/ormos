@@ -2,7 +2,6 @@
 id: gwrws9v8
 kind: event
 lang: nob
-path: /nob/events/2010/canat10/round-12-results
 title: Round 12 Results
 published: '2010-07-24'
 column_slug: null

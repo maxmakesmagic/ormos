@@ -2,7 +2,6 @@
 id: epanaspj
 kind: article
 lang: en
-path: /en/articles/arcana/2011/05-12-who-filled-the-dogs-up
 title: Who Filled the Dogs Up?
 published: '2011-05-12'
 column_slug: arcana

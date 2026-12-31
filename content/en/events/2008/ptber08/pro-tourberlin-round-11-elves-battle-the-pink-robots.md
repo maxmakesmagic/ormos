@@ -2,7 +2,6 @@
 id: rj6j1em0
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-round-11-elves-battle-the-pink-robots
 title: 'Pro Tour–Berlin Round 11: Elves Battle the Pink Robots'
 published: null
 column_slug: null

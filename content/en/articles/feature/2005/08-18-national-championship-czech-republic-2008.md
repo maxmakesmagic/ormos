@@ -2,7 +2,6 @@
 id: zsrtxtp3
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-18-national-championship-czech-republic-2008
 title: National Championship Czech Republic 2008
 published: '2005-08-18'
 column_slug: feature

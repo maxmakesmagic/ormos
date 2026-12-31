@@ -2,7 +2,6 @@
 id: yp7cn13j
 kind: event
 lang: pt
-path: /pt/events/2017/gppoa17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-03-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0fy6k53p
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-15-shard-candy
 title: Shard Candy
 published: '2008-09-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2fv4rwd8
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpshi03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: e0b2v66a
 kind: event
 lang: en
-path: /en/events/2017/gpwar17/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2017-11-12'
 column_slug: null

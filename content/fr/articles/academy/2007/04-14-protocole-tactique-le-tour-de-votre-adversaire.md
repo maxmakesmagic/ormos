@@ -2,7 +2,6 @@
 id: s1pgmmjv
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/04-14-protocole-tactique-le-tour-de-votre-adversaire
 title: 'Protocole tactique : Le tour de votre adversaire'
 published: '2007-04-14'
 column_slug: academy

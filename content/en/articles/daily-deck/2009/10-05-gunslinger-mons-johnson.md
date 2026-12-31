@@ -2,7 +2,6 @@
 id: w40grrf8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/10-05-gunslinger-mons-johnson
 title: 'Gunslinger: Mons Johnson'
 published: '2009-10-05'
 column_slug: daily-deck

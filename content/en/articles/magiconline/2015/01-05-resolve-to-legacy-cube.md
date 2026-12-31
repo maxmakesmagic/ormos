@@ -2,7 +2,6 @@
 id: 38ybdd1v
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/01-05-resolve-to-legacy-cube
 title: Resolve To Legacy Cube
 published: '2015-01-05'
 column_slug: magiconline

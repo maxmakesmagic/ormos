@@ -2,7 +2,6 @@
 id: fqxrmbdn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-round-15-feature-match
 title: 'Round 15 Feature Match:'
 published: '2003-12-07'
 column_slug: event-coverage

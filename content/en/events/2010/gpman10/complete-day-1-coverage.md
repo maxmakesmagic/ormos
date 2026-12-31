@@ -2,7 +2,6 @@
 id: yngzxmz4
 kind: event
 lang: en
-path: /en/events/2010/gpman10/complete-day-1-coverage
 title: Complete Day 1 Coverage
 published: '2010-06-12'
 column_slug: null

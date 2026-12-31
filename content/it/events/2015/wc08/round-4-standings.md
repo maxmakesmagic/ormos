@@ -2,7 +2,6 @@
 id: bdj51mbs
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2008-12-13'
 column_slug: null

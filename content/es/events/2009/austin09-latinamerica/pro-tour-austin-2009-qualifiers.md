@@ -2,7 +2,6 @@
 id: p1ybqyqa
 kind: event
 lang: es
-path: /es/events/2009/austin09-latinamerica/pro-tour-austin-2009-qualifiers
 title: Pro Tour Austin 2009 - Qualifiers
 published: null
 column_slug: null

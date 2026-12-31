@@ -2,7 +2,6 @@
 id: 2bzmcy9t
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-16-magic-online-101
 title: Magic Online 101
 published: '2013-12-16'
 column_slug: makingmagic

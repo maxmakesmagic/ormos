@@ -2,7 +2,6 @@
 id: 9bqsk5ak
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-12-standings
 title: Round 12 Standings
 published: '2018-06-29'
 column_slug: null

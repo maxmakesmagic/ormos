@@ -2,7 +2,6 @@
 id: k81phwyf
 kind: event
 lang: en
-path: /en/events/2017/gpbei17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-05-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ed5xpddv
 kind: event
 lang: en
-path: /en/events/2003/gppra03/round-11-radoslaw-gromko-vs-stan-van-der-velden
 title: 'Round 11: Radoslaw Gromko vs. Stan van der Velden'
 published: null
 column_slug: null

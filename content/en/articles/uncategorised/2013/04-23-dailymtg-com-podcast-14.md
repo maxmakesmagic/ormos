@@ -2,7 +2,6 @@
 id: d6zkws53
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/04-23-dailymtg-com-podcast-14
 title: 'DailyMTG.com Podcast #14'
 published: '2013-04-23'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: eqr7qqfp
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-03-25'
 column_slug: null

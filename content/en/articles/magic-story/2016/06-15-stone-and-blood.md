@@ -2,7 +2,6 @@
 id: 73g9jhaq
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/06-15-stone-and-blood
 title: Stone and Blood
 published: '2016-06-15'
 column_slug: magic-story

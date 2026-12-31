@@ -2,7 +2,6 @@
 id: sr24xs4d
 kind: event
 lang: en
-path: /en/events/2011/worlds11/world-championships-round-13-results
 title: World Championships Round 13 Results
 published: '2011-11-19'
 column_slug: null

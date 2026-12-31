@@ -2,7 +2,6 @@
 id: fbhbyqfk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/09-12-round-7-results
 title: ROUND 7 RESULTS
 published: '2015-09-12'
 column_slug: event-coverage

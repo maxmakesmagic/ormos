@@ -2,7 +2,6 @@
 id: kyb28dds
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/07-16-monstrous-naya
 title: Monstrous Naya
 published: '2014-07-16'
 column_slug: daily-deck

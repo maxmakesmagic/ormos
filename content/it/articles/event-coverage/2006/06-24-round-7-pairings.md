@@ -2,7 +2,6 @@
 id: 78dwkewv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/06-24-round-7-pairings
 title: Round 7 Pairings
 published: '2006-06-24'
 column_slug: event-coverage

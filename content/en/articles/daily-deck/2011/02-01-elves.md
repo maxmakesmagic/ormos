@@ -2,7 +2,6 @@
 id: 20hrpjrm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/02-01-elves
 title: Elves
 published: '2011-02-01'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 568t91xk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-donnie-gallitz-vs-farid-meraghni
 title: 'Round 14: Donnie Gallitz vs. Farid Meraghni'
 published: '2000-01-01'
 column_slug: event-coverage

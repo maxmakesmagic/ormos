@@ -2,7 +2,6 @@
 id: y70j6me0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-madrid-2018
 title: Grand Prix Madrid 2018
 published: null
 column_slug: event-coverage

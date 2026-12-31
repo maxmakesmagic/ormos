@@ -2,7 +2,6 @@
 id: j52bxbh1
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-j52bxbh1
 title: Day 1 Undefeated Decklists
 published: 2016-10-09
 event_code: null

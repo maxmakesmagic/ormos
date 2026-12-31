@@ -2,7 +2,6 @@
 id: qn97c49x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-16-finals-auction-of-the-people
 title: 'Finals: Auction of the People'
 published: '2004-05-16'
 column_slug: event-coverage

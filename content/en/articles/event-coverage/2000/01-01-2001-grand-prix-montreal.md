@@ -2,7 +2,6 @@
 id: sx58jcng
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-grand-prix-montreal
 title: 2001 Grand Prix Montreal
 published: '2000-01-01'
 column_slug: event-coverage

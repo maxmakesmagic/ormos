@@ -2,7 +2,6 @@
 id: xm5r6nnj
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/02-12-grand-prix-paris-round-3-green-standings
 title: Grand Prix Paris Round 3 Green Standings
 published: '2011-02-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4g7ked3e
 kind: event
 lang: ind
-path: /ind/events/2011/gplon11/grand-prix-london-round-14-pairings
 title: Grand Prix London Round 14 Pairings
 published: '2011-05-01'
 column_slug: null

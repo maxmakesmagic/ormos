@@ -2,7 +2,6 @@
 id: 7wsag8xr
 kind: event
 lang: en
-path: /en/events/2007/gpbri07/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

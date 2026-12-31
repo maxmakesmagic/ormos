@@ -2,7 +2,6 @@
 id: 0tv8d0ft
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-round-11-osyp-lebedowicz-vs-ben-rubin
 title: 'Round 11: Osyp Lebedowicz vs. Ben Rubin'
 published: '2002-09-08'
 column_slug: event-coverage

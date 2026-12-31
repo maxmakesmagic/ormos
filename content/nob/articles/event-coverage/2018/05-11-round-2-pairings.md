@@ -2,7 +2,6 @@
 id: tx0m3v43
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2018/05-11-round-2-pairings
 title: Round 2 Pairings
 published: '2018-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4p3gzp9n
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/new-standard-5
 title: New Standard - 帰ってきた貿易風ライダー
 published: null
 column_slug: event-coverage

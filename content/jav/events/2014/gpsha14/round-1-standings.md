@@ -2,7 +2,6 @@
 id: x3g5ab14
 kind: event
 lang: jav
-path: /jav/events/2014/gpsha14/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2014-10-04'
 column_slug: null

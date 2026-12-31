@@ -2,7 +2,6 @@
 id: 13v88b3c
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

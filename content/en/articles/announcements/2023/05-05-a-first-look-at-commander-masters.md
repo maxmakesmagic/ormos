@@ -2,7 +2,6 @@
 id: g3fwbj1c
 kind: article
 lang: en
-path: /en/articles/announcements/2023/05-05-a-first-look-at-commander-masters
 title: A First Look at Commander Masters
 published: '2023-05-05'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: phpsbv44
 kind: article
 lang: en
-path: /en/articles/feature/2019/11-14-unraveling-the-mystery-booster
 title: Unraveling the Mystery Booster
 published: '2019-11-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: b4dxwycn
 kind: deck
 lang: en
-path: /en/decks/mol168806-b4dxwycn
 title: Magic Online Premier Event Top 8 Decklists (mol168806)
 published: null
 event_code: null

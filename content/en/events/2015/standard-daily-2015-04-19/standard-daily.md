@@ -2,7 +2,6 @@
 id: g532qd2c
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-04-19/standard-daily
 title: Standard Daily
 published: '2015-04-19'
 column_slug: null

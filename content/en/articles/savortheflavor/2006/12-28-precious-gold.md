@@ -2,7 +2,6 @@
 id: r3ncshyc
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/12-28-precious-gold
 title: Precious Gold
 published: '2006-12-28'
 column_slug: savortheflavor

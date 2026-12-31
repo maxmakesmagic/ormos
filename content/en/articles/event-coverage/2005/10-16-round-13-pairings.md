@@ -2,7 +2,6 @@
 id: dksk32e2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-16-round-13-pairings
 title: Round 13 Pairings
 published: '2005-10-16'
 column_slug: event-coverage

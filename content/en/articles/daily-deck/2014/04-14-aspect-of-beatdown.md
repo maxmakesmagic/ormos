@@ -2,7 +2,6 @@
 id: 050wk2wt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/04-14-aspect-of-beatdown
 title: Aspect of Beatdown
 published: '2014-04-14'
 column_slug: daily-deck

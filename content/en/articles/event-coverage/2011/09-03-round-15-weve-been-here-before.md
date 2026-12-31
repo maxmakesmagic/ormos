@@ -2,7 +2,6 @@
 id: 1xbphq6k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-round-15-weve-been-here-before
 title: 'Round 15: We''ve Been Here Before'
 published: '2011-09-03'
 column_slug: event-coverage

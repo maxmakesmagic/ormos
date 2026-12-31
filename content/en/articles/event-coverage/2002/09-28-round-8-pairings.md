@@ -2,7 +2,6 @@
 id: j27x2fgx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-round-8-pairings
 title: Round 8 Pairings
 published: '2002-09-28'
 column_slug: event-coverage

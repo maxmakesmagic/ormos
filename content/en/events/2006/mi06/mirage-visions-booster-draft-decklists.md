@@ -2,7 +2,6 @@
 id: bkv645q5
 kind: event
 lang: en
-path: /en/events/2006/mi06/mirage-visions-booster-draft-decklists
 title: Mirage-Visions Booster Draft Decklists
 published: null
 column_slug: null

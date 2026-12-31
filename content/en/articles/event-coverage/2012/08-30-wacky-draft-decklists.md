@@ -2,7 +2,6 @@
 id: 3dfxvxwn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-30-wacky-draft-decklists
 title: Wacky Draft Decklists
 published: '2012-08-30'
 column_slug: event-coverage

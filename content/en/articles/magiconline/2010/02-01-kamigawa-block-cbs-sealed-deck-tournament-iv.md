@@ -2,7 +2,6 @@
 id: 4d90eve3
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/02-01-kamigawa-block-cbs-sealed-deck-tournament-iv
 title: Kamigawa Block (CBS) Sealed Deck Tournament IV
 published: '2010-02-01'
 column_slug: magiconline

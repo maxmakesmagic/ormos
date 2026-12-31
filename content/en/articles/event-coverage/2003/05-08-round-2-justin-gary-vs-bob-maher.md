@@ -2,7 +2,6 @@
 id: ba61wvwr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-round-2-justin-gary-vs-bob-maher
 title: 'Round 2: Justin Gary vs. Bob Maher'
 published: '2003-05-08'
 column_slug: event-coverage

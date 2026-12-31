@@ -2,7 +2,6 @@
 id: qaf16pg3
 kind: event
 lang: en
-path: /en/events/2014/ptm15/quarterfinals-patrick-cox-vs-owen-turtenwald
 title: 'QUARTERFINALS: PATRICK COX VS. OWEN TURTENWALD'
 published: '2014-08-03'
 column_slug: null

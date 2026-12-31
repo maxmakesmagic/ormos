@@ -2,7 +2,6 @@
 id: vnwtenvr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-30-2007-pro-tour-san-diego-blog
 title: 2007 Pro Tour San Diego Blog
 published: '2007-06-30'
 column_slug: event-coverage

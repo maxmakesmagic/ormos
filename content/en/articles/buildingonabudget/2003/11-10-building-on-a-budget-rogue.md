@@ -2,7 +2,6 @@
 id: k1s7gfps
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/11-10-building-on-a-budget-rogue
 title: Building On A Budget - Rogue
 published: '2003-11-10'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: rzq22wrq
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/09-06-kaladesh-rptq-decklists-edmonton
 title: Kaladesh RPTQ Decklists - Edmonton
 published: '2016-09-06'
 column_slug: rptq-top-8-decklists

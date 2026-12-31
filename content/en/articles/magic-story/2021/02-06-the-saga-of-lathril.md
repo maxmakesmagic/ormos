@@ -2,7 +2,6 @@
 id: zae6p5ty
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/02-06-the-saga-of-lathril
 title: The Saga of Lathril
 published: '2021-02-06'
 column_slug: magic-story

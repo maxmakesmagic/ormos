@@ -2,7 +2,6 @@
 id: he2ye2tk
 kind: event
 lang: it
-path: /it/events/2012/gplis12/grand-prix-lisbon-round-4-blue-standings
 title: Grand Prix Lisbon Round 4 Blue Standings
 published: '2012-12-01'
 column_slug: null

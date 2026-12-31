@@ -2,7 +2,6 @@
 id: p3a2f9kb
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/video-feature-cards-to-watch
 title: 'Video Feature: Cards to Watch'
 published: '2011-02-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 970jarve
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-feature-match-ryan-fuller-vs-iwan-tan
 title: 'Finals Feature Match: Ryan Fuller vs. Iwan Tan'
 published: '2000-01-01'
 column_slug: event-coverage

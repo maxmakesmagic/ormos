@@ -2,7 +2,6 @@
 id: wenwd7h3
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

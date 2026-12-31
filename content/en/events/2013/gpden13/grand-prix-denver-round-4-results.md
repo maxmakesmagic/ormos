@@ -2,7 +2,6 @@
 id: xtwv1ksh
 kind: event
 lang: en
-path: /en/events/2013/gpden13/grand-prix-denver-round-4-results
 title: Grand Prix Denver Round 4 Results
 published: '2013-01-05'
 column_slug: null

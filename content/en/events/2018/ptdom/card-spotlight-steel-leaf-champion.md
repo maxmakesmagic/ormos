@@ -2,7 +2,6 @@
 id: dy680py7
 kind: event
 lang: en
-path: /en/events/2018/ptdom/card-spotlight-steel-leaf-champion
 title: 'Card Spotlight: Steel Leaf Champion'
 published: '2018-06-02'
 column_slug: null

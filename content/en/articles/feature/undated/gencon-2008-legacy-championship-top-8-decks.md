@@ -2,7 +2,6 @@
 id: ckdtg7tn
 kind: article
 lang: en
-path: /en/articles/feature/undated/gencon-2008-legacy-championship-top-8-decks
 title: GenCon 2008 Legacy Championship Top 8 Decks
 published: null
 column_slug: feature

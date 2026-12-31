@@ -2,7 +2,6 @@
 id: w4vdny8g
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/deck-tech-big-red-with-raphael-levy
 title: 'Deck Tech: Big Red with Raphaël Lévy'
 published: '2015-04-18'
 column_slug: null

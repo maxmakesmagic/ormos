@@ -2,7 +2,6 @@
 id: wbzrw0np
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/09-22-youre-invited
 title: You’re Invited
 published: '2006-09-22'
 column_slug: theweekthatwas

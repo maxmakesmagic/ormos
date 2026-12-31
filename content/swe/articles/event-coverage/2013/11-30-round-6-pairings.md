@@ -2,7 +2,6 @@
 id: 2cr8t5t6
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/11-30-round-6-pairings
 title: Round 6 Pairings
 published: '2013-11-30'
 column_slug: event-coverage

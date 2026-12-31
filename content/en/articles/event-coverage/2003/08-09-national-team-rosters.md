@@ -2,7 +2,6 @@
 id: hqdgwp5d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-09-national-team-rosters
 title: National Team Rosters
 published: '2003-08-09'
 column_slug: event-coverage

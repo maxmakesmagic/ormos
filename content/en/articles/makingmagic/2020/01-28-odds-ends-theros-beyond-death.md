@@ -2,7 +2,6 @@
 id: svpxdmb7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/01-28-odds-ends-theros-beyond-death
 title: 'Odds & Ends: Theros Beyond Death'
 published: '2020-01-28'
 column_slug: makingmagic

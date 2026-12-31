@@ -2,7 +2,6 @@
 id: xyw4qj0a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mythic-championship-iii-event-information
 title: Mythic Championship III Event Information
 published: null
 column_slug: event-coverage

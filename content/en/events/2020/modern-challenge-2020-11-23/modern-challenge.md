@@ -2,7 +2,6 @@
 id: d49nygmp
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2020-11-23/modern-challenge
 title: Modern Challenge
 published: '2020-11-23'
 column_slug: null

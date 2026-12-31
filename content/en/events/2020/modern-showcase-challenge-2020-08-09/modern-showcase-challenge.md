@@ -2,7 +2,6 @@
 id: 1k7a14yh
 kind: event
 lang: en
-path: /en/events/2020/modern-showcase-challenge-2020-08-09/modern-showcase-challenge
 title: Modern Showcase Challenge
 published: '2020-08-09'
 column_slug: null

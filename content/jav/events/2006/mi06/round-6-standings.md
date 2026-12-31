@@ -2,7 +2,6 @@
 id: avjtkx20
 kind: event
 lang: jav
-path: /jav/events/2006/mi06/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: s8tebtn8
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/06-19-round-2-standings
 title: Round 2 Standings
 published: '2003-06-19'
 column_slug: event-coverage

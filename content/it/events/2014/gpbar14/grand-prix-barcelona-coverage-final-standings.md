@@ -2,7 +2,6 @@
 id: ttm5hfz8
 kind: event
 lang: it
-path: /it/events/2014/gpbar14/grand-prix-barcelona-coverage-final-standings
 title: Grand Prix Barcelona Coverage Final Standings
 published: '2014-03-02'
 column_slug: null

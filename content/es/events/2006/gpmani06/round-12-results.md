@@ -2,7 +2,6 @@
 id: y1atyq0t
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

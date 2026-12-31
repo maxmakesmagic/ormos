@@ -2,7 +2,6 @@
 id: y1rdvxfy
 kind: event
 lang: de
-path: /de/events/2017/gpams17/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-06-03'
 column_slug: null

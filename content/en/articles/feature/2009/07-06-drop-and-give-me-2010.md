@@ -2,7 +2,6 @@
 id: dxaspyjq
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-06-drop-and-give-me-2010
 title: Drop and Give Me 2010
 published: '2009-07-06'
 column_slug: feature

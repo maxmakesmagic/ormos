@@ -2,7 +2,6 @@
 id: vnz2119h
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/05-13-round-2-standings
 title: Round 2 Standings
 published: '2005-05-13'
 column_slug: event-coverage

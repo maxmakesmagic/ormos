@@ -2,7 +2,6 @@
 id: rk2ses1m
 kind: article
 lang: en
-path: /en/articles/feature/2007/01-13-the-riddles-of-planar-chaos-2
 title: The Riddles of Planar Chaos
 published: '2007-01-13'
 column_slug: feature

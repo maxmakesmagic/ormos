@@ -2,7 +2,6 @@
 id: 8k7pwc9w
 kind: article
 lang: en
-path: /en/articles/arcana/2002/09-17-sketches-grinning-demon
 title: 'Sketches: Grinning Demon'
 published: '2002-09-17'
 column_slug: arcana

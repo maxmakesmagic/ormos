@@ -2,7 +2,6 @@
 id: 1chbas1r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-27-round-8-pairings
 title: Round 8 Pairings
 published: '2004-03-27'
 column_slug: event-coverage

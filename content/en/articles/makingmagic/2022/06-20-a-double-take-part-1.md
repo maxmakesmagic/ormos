@@ -2,7 +2,6 @@
 id: kdmct1ez
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/06-20-a-double-take-part-1
 title: A Double Take, Part 1
 published: '2022-06-20'
 column_slug: makingmagic

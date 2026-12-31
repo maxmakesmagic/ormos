@@ -2,7 +2,6 @@
 id: v4d2kttt
 kind: event
 lang: en
-path: /en/events/2016/gptai16/fact-sheet-grand-prix-taipei-2016
 title: FACT SHEET GRAND PRIX TAIPEI 2016
 published: null
 column_slug: null

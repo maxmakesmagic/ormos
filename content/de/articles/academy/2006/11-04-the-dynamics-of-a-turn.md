@@ -2,7 +2,6 @@
 id: 1frhcptx
 kind: article
 lang: de
-path: /de/articles/academy/2006/11-04-the-dynamics-of-a-turn
 title: Die Dynamik eines Spielzugs
 published: '2006-11-04'
 column_slug: academy

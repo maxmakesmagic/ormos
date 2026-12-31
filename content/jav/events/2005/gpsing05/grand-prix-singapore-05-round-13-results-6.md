@@ -2,7 +2,6 @@
 id: ywsv666x
 kind: event
 lang: jav
-path: /jav/events/2005/gpsing05/grand-prix-singapore-05-round-13-results-6
 title: Grand Prix Singapore 05 - Round 13 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cdbnw33d
 kind: event
 lang: en
-path: /en/events/2007/gpban07/morita-bounces-to-victory-in-bangkok
 title: Morita Bounces to Victory in Bangkok!
 published: null
 column_slug: null

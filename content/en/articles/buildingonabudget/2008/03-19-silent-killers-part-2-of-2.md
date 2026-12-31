@@ -2,7 +2,6 @@
 id: 6kkwthcq
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/03-19-silent-killers-part-2-of-2
 title: Silent Killers (Part 2 of 2)
 published: '2008-03-19'
 column_slug: buildingonabudget

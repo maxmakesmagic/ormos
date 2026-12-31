@@ -2,7 +2,6 @@
 id: vam0f1z2
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/quarterfinals-thales-santos-navarro-vs-renzo-chiappa
 title: 'Quarterfinals: Thales Santos Navarro vs. Renzo Chiappa'
 published: '2015-06-28'
 column_slug: null

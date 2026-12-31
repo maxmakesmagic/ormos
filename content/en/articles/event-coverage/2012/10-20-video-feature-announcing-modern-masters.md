@@ -2,7 +2,6 @@
 id: hmgvjcka
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-20-video-feature-announcing-modern-masters
 title: 'Video Feature: Announcing Modern Masters'
 published: '2012-10-20'
 column_slug: event-coverage

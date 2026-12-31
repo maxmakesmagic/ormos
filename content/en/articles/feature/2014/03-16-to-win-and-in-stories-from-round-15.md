@@ -2,7 +2,6 @@
 id: b7zj3zdy
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-to-win-and-in-stories-from-round-15
 title: TO WIN AND IN - STORIES FROM ROUND 15
 published: '2014-03-16'
 column_slug: feature

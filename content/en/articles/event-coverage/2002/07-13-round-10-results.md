@@ -2,7 +2,6 @@
 id: mnscj9ce
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-13-round-10-results
 title: Round 10 Results
 published: '2002-07-13'
 column_slug: event-coverage

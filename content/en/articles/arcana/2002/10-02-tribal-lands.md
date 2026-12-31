@@ -2,7 +2,6 @@
 id: 1k0ccnm5
 kind: article
 lang: en
-path: /en/articles/arcana/2002/10-02-tribal-lands
 title: Tribal lands
 published: '2002-10-02'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: bnb2kwjq
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-1st-rochester-draft
 title: 1st Rochester Draft:森田雅彦
 published: '2000-01-01'
 column_slug: event-coverage

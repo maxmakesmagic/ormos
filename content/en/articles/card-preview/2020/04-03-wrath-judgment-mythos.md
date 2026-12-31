@@ -2,7 +2,6 @@
 id: 524mmaxz
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/04-03-wrath-judgment-mythos
 title: Wrath. Judgment. Mythos.
 published: '2020-04-03'
 column_slug: card-preview

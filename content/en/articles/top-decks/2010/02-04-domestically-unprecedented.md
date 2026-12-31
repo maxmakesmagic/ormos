@@ -2,7 +2,6 @@
 id: 1sht3a0q
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/02-04-domestically-unprecedented
 title: Domestically Unprecedented
 published: '2010-02-04'
 column_slug: top-decks

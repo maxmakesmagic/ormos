@@ -2,7 +2,6 @@
 id: pm543wx9
 kind: article
 lang: en
-path: /en/articles/arcana/2010/09-03-wallpaper-of-the-week-mishras-factory
 title: 'Wallpaper of the Week: Mishra''s Factory'
 published: '2010-09-03'
 column_slug: arcana

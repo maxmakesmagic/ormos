@@ -2,7 +2,6 @@
 id: jjx4p2gf
 kind: event
 lang: dan
-path: /dan/events/2016/gptor16/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-04-30'
 column_slug: null

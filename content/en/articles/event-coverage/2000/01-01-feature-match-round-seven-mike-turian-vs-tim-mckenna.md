@@ -2,7 +2,6 @@
 id: ecyeqndv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-seven-mike-turian-vs-tim-mckenna
 title: Feature Match Round Seven - Mike Turian vs. Tim McKenna
 published: '2000-01-01'
 column_slug: event-coverage

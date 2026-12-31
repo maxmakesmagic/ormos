@@ -2,7 +2,6 @@
 id: vydjtd54
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/03-23-round-1-results
 title: Round 1 Results
 published: '2002-03-23'
 column_slug: event-coverage

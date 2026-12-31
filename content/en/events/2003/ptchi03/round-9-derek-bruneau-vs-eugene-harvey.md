@@ -2,7 +2,6 @@
 id: 9rdydk84
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-9-derek-bruneau-vs-eugene-harvey
 title: 'Round 9: Derek Bruneau vs. Eugene Harvey'
 published: null
 column_slug: null

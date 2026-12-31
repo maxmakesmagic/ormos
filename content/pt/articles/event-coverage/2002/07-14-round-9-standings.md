@@ -2,7 +2,6 @@
 id: 3f0y7abj
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2002/07-14-round-9-standings
 title: Round 9 Standings
 published: '2002-07-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zt90x24t
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-australian-nationals-round-12-pairings
 title: Australian Nationals Round 12 Pairings
 published: '2000-01-01'
 column_slug: feature

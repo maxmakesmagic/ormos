@@ -2,7 +2,6 @@
 id: jqjdsa50
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-08-round-14-feature-match-tetsuya-kitano-vs-satoshi-harada
 title: 'Round 14 Feature Match: Tetsuya Kitano vs. Satoshi Harada'
 published: '2003-11-08'
 column_slug: event-coverage

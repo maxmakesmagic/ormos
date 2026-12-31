@@ -2,7 +2,6 @@
 id: ntcdsrz8
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/02-02-draft-3x-cube-boosters-mocs-668659214
 title: 'Draft 3x Cube Boosters MOCS #668659214'
 published: '2014-02-02'
 column_slug: magic-online-results

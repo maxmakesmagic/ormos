@@ -2,7 +2,6 @@
 id: pnyr84rm
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-australian-nationals-round-10-results
 title: Australian Nationals Round 10 Results
 published: '2000-01-01'
 column_slug: feature

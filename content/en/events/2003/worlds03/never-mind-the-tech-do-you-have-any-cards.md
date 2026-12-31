@@ -2,7 +2,6 @@
 id: 4ydkfaj8
 kind: event
 lang: en
-path: /en/events/2003/worlds03/never-mind-the-tech-do-you-have-any-cards
 title: Never mind the tech, do you have any cards?
 published: null
 column_slug: null

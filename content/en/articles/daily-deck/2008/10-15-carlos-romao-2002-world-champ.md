@@ -2,7 +2,6 @@
 id: 8ped5p69
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/10-15-carlos-romao-2002-world-champ
 title: Carlos Romao, 2002 World Champ
 published: '2008-10-15'
 column_slug: daily-deck

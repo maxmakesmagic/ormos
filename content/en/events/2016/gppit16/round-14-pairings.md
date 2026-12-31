@@ -2,7 +2,6 @@
 id: cae34ezp
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-06-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jbsgrs4w
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-10-pairings-by-player-3
 title: Round 10 Pairings (by Player)
 published: null
 column_slug: event-coverage

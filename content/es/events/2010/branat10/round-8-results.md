@@ -2,7 +2,6 @@
 id: 1pjdvnb6
 kind: event
 lang: es
-path: /es/events/2010/branat10/round-8-results
 title: Round 8 Results
 published: '2010-09-19'
 column_slug: null

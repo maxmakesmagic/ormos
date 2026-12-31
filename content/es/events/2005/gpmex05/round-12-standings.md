@@ -2,7 +2,6 @@
 id: e3jqd3ds
 kind: event
 lang: es
-path: /es/events/2005/gpmex05/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: n3chfk5f
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-11-mono-red-aggro
 title: Mono-red Aggro
 published: '2009-11-11'
 column_slug: feature

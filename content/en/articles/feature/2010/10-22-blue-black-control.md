@@ -2,7 +2,6 @@
 id: 6fjg8dce
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-22-blue-black-control
 title: Blue-Black Control
 published: '2010-10-22'
 column_slug: feature

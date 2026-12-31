@@ -2,7 +2,6 @@
 id: 12hwtwtr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-27-player-profile-eric-froehlich
 title: 'Player Profile: Eric Froehlich'
 published: '2013-07-27'
 column_slug: event-coverage

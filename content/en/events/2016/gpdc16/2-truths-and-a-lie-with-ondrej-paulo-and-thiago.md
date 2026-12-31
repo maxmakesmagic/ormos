@@ -2,7 +2,6 @@
 id: 4hh0b7xv
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/2-truths-and-a-lie-with-ondrej-paulo-and-thiago
 title: 2 Truths and a Lie with Ondřej, Paulo, and Thiago
 published: '2016-03-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 047e44d2
 kind: story
 lang: en
-path: /story/planeswalkers/saheeli
 title: Saheeli
 published: null
 authors: []

@@ -2,7 +2,6 @@
 id: jxbpjjgv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/09-09-06classstats-magic-pro-tour-hall-of-fame
 title: '06classstats : Magic Pro Tour Hall of Fame'
 published: '2005-09-09'
 column_slug: event-coverage

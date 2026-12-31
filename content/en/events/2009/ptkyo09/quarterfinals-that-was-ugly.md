@@ -2,7 +2,6 @@
 id: e84ny8dj
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/quarterfinals-that-was-ugly
 title: 'Quarterfinals: “That Was Ugly”'
 published: '2009-02-28'
 column_slug: null

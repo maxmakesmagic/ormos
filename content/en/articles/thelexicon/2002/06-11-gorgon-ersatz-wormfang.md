@@ -2,7 +2,6 @@
 id: 7cqy24sk
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/06-11-gorgon-ersatz-wormfang
 title: gor·gon, er·satz, Worm·fang
 published: '2002-06-11'
 column_slug: thelexicon

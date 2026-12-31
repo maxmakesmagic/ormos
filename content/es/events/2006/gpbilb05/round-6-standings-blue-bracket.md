@@ -2,7 +2,6 @@
 id: sk4gfx51
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-6-standings-blue-bracket
 title: Round 6 Standings (Blue Bracket)
 published: null
 column_slug: null

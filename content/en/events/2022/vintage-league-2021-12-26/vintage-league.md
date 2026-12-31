@@ -2,7 +2,6 @@
 id: z0gqcqms
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2021-12-26/vintage-league
 title: Vintage League
 published: '2021-12-26'
 column_slug: null

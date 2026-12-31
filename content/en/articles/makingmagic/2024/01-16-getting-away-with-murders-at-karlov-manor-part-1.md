@@ -2,7 +2,6 @@
 id: 9epcx66v
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/01-16-getting-away-with-murders-at-karlov-manor-part-1
 title: Getting Away with Murders at Karlov Manor, Part 1
 published: '2024-01-16'
 column_slug: makingmagic

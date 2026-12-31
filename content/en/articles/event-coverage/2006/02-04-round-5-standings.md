@@ -2,7 +2,6 @@
 id: jkhmkbe9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-04-round-5-standings
 title: 'Round 5: Standings'
 published: '2006-02-04'
 column_slug: event-coverage

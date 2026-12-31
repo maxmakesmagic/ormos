@@ -2,7 +2,6 @@
 id: b73h5d1v
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2005/03-20-grand-prix-singapore-05-round-14-standings
 title: Grand Prix Singapore 05 - Round 14 Standings
 published: '2005-03-20'
 column_slug: event-coverage

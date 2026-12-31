@@ -2,7 +2,6 @@
 id: a39vskcz
 kind: article
 lang: en
-path: /en/articles/arcana/2011/11-21-sketches-smite-the-monstrous
 title: 'Sketches: Smite the Monstrous'
 published: '2011-11-21'
 column_slug: arcana

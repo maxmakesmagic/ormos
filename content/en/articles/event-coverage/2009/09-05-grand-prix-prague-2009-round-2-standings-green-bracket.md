@@ -2,7 +2,6 @@
 id: g9a1vq7m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/09-05-grand-prix-prague-2009-round-2-standings-green-bracket
 title: 'Grand Prix Prague 2009: Round 2 Standings, Green Bracket'
 published: '2009-09-05'
 column_slug: event-coverage

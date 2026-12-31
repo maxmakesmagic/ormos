@@ -2,7 +2,6 @@
 id: ms59jctc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-20-decklists-top-25-teams
 title: 'Decklists: Top 25 Teams'
 published: '2006-06-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 268cgydt
 kind: event
 lang: ja
-path: /ja/events/2002/gputs02/2-vs
 title: 'ラウンド 2: 有田隆一 vs. 八朔人平'
 published: null
 column_slug: null

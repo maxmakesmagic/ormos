@@ -2,7 +2,6 @@
 id: 1bm2tdj3
 kind: article
 lang: en
-path: /en/articles/arcana/2010/10-05-magic-at-the-nycc
 title: Magic at the NYCC
 published: '2010-10-05'
 column_slug: arcana

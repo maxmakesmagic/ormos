@@ -2,7 +2,6 @@
 id: g0scmx7s
 kind: event
 lang: nl
-path: /nl/events/2007/firenze07-trials/grand-prixfirenze
 title: Grand Prix–Firenze
 published: null
 column_slug: null

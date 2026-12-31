@@ -2,7 +2,6 @@
 id: 4wyykxa1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/01-29-round-12-pairings
 title: 'Round 12: Pairings'
 published: '2006-01-29'
 column_slug: event-coverage

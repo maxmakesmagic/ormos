@@ -2,7 +2,6 @@
 id: qz8xw23s
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/05-16-watching-and-qualifying-for-the-first-ever-mythic-championship-on-mtg-arena
 title: Watching and Qualifying for the First-Ever Mythic Championship on MTG Arena
 published: '2019-05-16'
 column_slug: competitive-gaming

@@ -2,7 +2,6 @@
 id: 2hs565rp
 kind: event
 lang: en
-path: /en/events/2004/gporl04/osyp-overwhelms-grand-prix-orlando
 title: Osyp overwhelms Grand Prix Orlando
 published: null
 column_slug: null

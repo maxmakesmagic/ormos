@@ -2,7 +2,6 @@
 id: eb6pvpaf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/06-04-izzet-smash
 title: Izzet Smash
 published: '2013-06-04'
 column_slug: daily-deck

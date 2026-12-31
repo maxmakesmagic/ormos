@@ -2,7 +2,6 @@
 id: b2yf6nb6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/02-02-blue-white-tron
 title: Blue-White Tron
 published: '2009-02-02'
 column_slug: daily-deck

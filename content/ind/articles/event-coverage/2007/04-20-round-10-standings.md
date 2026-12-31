@@ -2,7 +2,6 @@
 id: wpp5ttmc
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2007/04-20-round-10-standings
 title: Round 10 Standings
 published: '2007-04-20'
 column_slug: event-coverage

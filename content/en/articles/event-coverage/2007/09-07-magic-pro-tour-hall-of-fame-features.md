@@ -2,7 +2,6 @@
 id: vh8z9n6f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/09-07-magic-pro-tour-hall-of-fame-features
 title: Magic Pro Tour Hall of Fame Features
 published: '2007-09-07'
 column_slug: event-coverage

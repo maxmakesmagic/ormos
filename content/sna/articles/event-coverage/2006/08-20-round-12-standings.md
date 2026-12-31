@@ -2,7 +2,6 @@
 id: fsnzw1pg
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-20-round-12-standings
 title: Round 12 Standings
 published: '2006-08-20'
 column_slug: event-coverage

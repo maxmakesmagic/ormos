@@ -2,7 +2,6 @@
 id: snwm213q
 kind: event
 lang: swe
-path: /swe/events/2016/gpsto16/final-standings
 title: FINAL STANDINGS
 published: '2016-07-31'
 column_slug: null

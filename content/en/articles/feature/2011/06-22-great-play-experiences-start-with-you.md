@@ -2,7 +2,6 @@
 id: 2arzrzeq
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-22-great-play-experiences-start-with-you
 title: Great Play Experiences Start With You!
 published: '2011-06-22'
 column_slug: feature

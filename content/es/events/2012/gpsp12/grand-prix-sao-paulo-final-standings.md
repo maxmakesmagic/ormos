@@ -2,7 +2,6 @@
 id: 70910cr9
 kind: event
 lang: es
-path: /es/events/2012/gpsp12/grand-prix-sao-paulo-final-standings
 title: Grand Prix São Paulo Final Standings
 published: '2012-07-22'
 column_slug: null

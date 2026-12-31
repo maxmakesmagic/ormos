@@ -2,7 +2,6 @@
 id: sdk8vf4r
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/04-01-round-11-standings
 title: Round 11 Standings
 published: '2007-04-01'
 column_slug: event-coverage

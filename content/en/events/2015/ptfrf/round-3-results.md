@@ -2,7 +2,6 @@
 id: d68kwv77
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-02-06'
 column_slug: null

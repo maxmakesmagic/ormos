@@ -2,7 +2,6 @@
 id: m0gy7kar
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/03-04-final-standings
 title: Final Standings
 published: '2007-03-04'
 column_slug: event-coverage

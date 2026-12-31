@@ -2,7 +2,6 @@
 id: s6pm2zb3
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/04-20-day-2-player-list
 title: Day 2 Player List
 published: '2007-04-20'
 column_slug: event-coverage

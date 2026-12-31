@@ -2,7 +2,6 @@
 id: 1bya3pvp
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/12-09-standard-premier-470370412
 title: 'Standard Premier #470370412'
 published: '2012-12-09'
 column_slug: magic-online-results

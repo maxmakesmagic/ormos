@@ -2,7 +2,6 @@
 id: 0azyc89y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-24-grand-prix-vancouverround-15-standings
 title: Grand Prix VancouverRound 15 Standings
 published: '2012-06-24'
 column_slug: event-coverage

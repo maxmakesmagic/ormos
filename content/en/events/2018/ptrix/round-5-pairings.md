@@ -2,7 +2,6 @@
 id: jmdjn893
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-5-pairings
 title: Round 5 Pairings
 published: '2018-02-02'
 column_slug: null

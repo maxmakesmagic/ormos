@@ -2,7 +2,6 @@
 id: e4q2rhv9
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-16-2hg-guide-for-judges
 title: 2HG Guide for Judges
 published: '2009-12-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gz8jwrr3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-20-finals-marcel-kachapow-vs-vjeran-horvat
 title: Finals - Marcel Kachapow vs. Vjeran Horvat
 published: '2014-01-20'
 column_slug: event-coverage

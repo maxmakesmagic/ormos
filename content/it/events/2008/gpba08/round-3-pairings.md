@@ -2,7 +2,6 @@
 id: 9fhbnng7
 kind: event
 lang: it
-path: /it/events/2008/gpba08/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

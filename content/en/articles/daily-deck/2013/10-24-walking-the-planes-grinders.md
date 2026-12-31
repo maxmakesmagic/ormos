@@ -2,7 +2,6 @@
 id: d89xa7ey
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/10-24-walking-the-planes-grinders
 title: 'Walking the Planes: Grinders'
 published: '2013-10-24'
 column_slug: daily-deck

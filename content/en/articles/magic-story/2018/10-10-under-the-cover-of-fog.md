@@ -2,7 +2,6 @@
 id: 41p4bxhz
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/10-10-under-the-cover-of-fog
 title: Under the Cover of Fog
 published: '2018-10-10'
 column_slug: magic-story

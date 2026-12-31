@@ -2,7 +2,6 @@
 id: gmw4x0qy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-17-round-4-pairings
 title: Round 4 Pairings
 published: '2009-07-17'
 column_slug: event-coverage

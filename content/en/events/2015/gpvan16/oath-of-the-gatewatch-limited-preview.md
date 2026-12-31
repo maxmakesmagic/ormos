@@ -2,7 +2,6 @@
 id: bhdhpj9z
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/oath-of-the-gatewatch-limited-preview
 title: Oath of the Gatewatch Limited Preview
 published: '2016-01-30'
 column_slug: null

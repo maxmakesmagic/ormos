@@ -2,7 +2,6 @@
 id: ehvvt0zx
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/04-30-the-coming-storm
 title: The Coming Storm
 published: '2003-04-30'
 column_slug: learningcurve

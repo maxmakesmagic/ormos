@@ -2,7 +2,6 @@
 id: ec3avhqn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-26-grand-prix-boston-round-16-results
 title: Grand Prix Boston Round 16 Results
 published: '2012-08-26'
 column_slug: event-coverage

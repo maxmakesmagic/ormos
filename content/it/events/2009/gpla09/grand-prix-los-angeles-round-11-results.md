@@ -2,7 +2,6 @@
 id: 7xb2mbm9
 kind: event
 lang: it
-path: /it/events/2009/gpla09/grand-prix-los-angeles-round-11-results
 title: 'Grand-Prix Los Angeles: Round 11 Results'
 published: '2008-10-18'
 column_slug: null

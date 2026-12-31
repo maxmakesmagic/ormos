@@ -2,7 +2,6 @@
 id: gt74nppb
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/02-15-round-14-no-return-on-investment
 title: 'Round 14: No Return on Investment'
 published: '2013-02-15'
 column_slug: uncategorised

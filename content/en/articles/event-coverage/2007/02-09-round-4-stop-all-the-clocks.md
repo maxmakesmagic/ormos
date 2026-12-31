@@ -2,7 +2,6 @@
 id: 9gpka45w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-09-round-4-stop-all-the-clocks
 title: 'Round 4: Stop All the Clocks'
 published: '2007-02-09'
 column_slug: event-coverage

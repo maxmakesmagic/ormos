@@ -2,7 +2,6 @@
 id: 71m1f0ab
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-9-pairings
 title: Round 9 Pairings
 published: '2018-06-29'
 column_slug: null

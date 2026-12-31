@@ -2,7 +2,6 @@
 id: 57n9p4ry
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-18-dark-ascension-tokens
 title: Dark Ascension Tokens
 published: '2012-01-18'
 column_slug: arcana

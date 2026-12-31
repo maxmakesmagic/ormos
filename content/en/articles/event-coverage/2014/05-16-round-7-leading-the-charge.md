@@ -2,7 +2,6 @@
 id: w54cxk1a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-16-round-7-leading-the-charge
 title: 'Round 7: Leading the Charge'
 published: '2014-05-16'
 column_slug: event-coverage

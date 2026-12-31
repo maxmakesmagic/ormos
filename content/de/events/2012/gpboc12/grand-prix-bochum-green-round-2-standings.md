@@ -2,7 +2,6 @@
 id: tmrxrte1
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-green-round-2-standings
 title: Grand Prix Bochum Green Round 2 Standings
 published: '2012-11-17'
 column_slug: null

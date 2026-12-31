@@ -2,7 +2,6 @@
 id: 93treqhy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-08-2003-grand-prix-amsterdam-final-standings
 title: 2003 Grand Prix Amsterdam Final Standings
 published: '2003-06-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: smy4grs5
 kind: event
 lang: it
-path: /it/events/2005/itnat05/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

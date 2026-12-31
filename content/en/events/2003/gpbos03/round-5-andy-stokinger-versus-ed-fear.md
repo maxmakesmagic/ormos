@@ -2,7 +2,6 @@
 id: yatwfc2y
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-5-andy-stokinger-versus-ed-fear
 title: 'Round 5: Andy Stokinger Versus Ed Fear'
 published: null
 column_slug: null

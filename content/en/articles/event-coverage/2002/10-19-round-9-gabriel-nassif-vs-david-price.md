@@ -2,7 +2,6 @@
 id: yeag222y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-19-round-9-gabriel-nassif-vs-david-price
 title: 'Round 9: Gabriel Nassif vs. David Price'
 published: '2002-10-19'
 column_slug: event-coverage

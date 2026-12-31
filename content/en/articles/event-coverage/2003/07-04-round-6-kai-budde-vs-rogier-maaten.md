@@ -2,7 +2,6 @@
 id: 5xpgy2jb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-04-round-6-kai-budde-vs-rogier-maaten
 title: 'Round 6: Kai Budde vs. Rogier Maaten'
 published: '2003-07-04'
 column_slug: event-coverage

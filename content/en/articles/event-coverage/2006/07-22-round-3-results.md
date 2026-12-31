@@ -2,7 +2,6 @@
 id: x9xm4046
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-22-round-3-results
 title: Round 3 Results
 published: '2006-07-22'
 column_slug: event-coverage

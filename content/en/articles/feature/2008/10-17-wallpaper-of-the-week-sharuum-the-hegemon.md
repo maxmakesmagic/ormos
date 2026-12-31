@@ -2,7 +2,6 @@
 id: hrz76fbz
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-17-wallpaper-of-the-week-sharuum-the-hegemon
 title: 'Wallpaper of the Week: Sharuum the Hegemon'
 published: '2008-10-17'
 column_slug: feature

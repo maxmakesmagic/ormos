@@ -2,7 +2,6 @@
 id: ch6arkv0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-round-2-standings
 title: Round 2 Standings
 published: '2002-03-14'
 column_slug: event-coverage

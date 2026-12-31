@@ -2,7 +2,6 @@
 id: 4fwkz4j2
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/07-15-arena-open-modern-horizons-3-july-2021
 title: 'Arena Open: Modern Horizons 3, July 20–21'
 published: '2024-07-15'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: 06z49htf
 kind: event
 lang: en
-path: /en/events/2014/sss14/owen-smashes-first-ever-super-sunday-series
 title: Owen Smashes First-ever Super Sunday Series!
 published: '2014-02-09'
 column_slug: null

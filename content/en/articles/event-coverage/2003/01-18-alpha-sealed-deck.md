@@ -2,7 +2,6 @@
 id: j3ab9fs8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-alpha-sealed-deck
 title: Alpha Sealed Deck
 published: '2003-01-18'
 column_slug: event-coverage

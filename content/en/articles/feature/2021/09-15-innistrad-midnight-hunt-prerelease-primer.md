@@ -2,7 +2,6 @@
 id: zwxpfse5
 kind: article
 lang: en
-path: /en/articles/feature/2021/09-15-innistrad-midnight-hunt-prerelease-primer
 title: 'Innistrad: Midnight Hunt Prerelease Primer'
 published: '2021-09-15'
 column_slug: feature

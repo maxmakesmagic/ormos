@@ -2,7 +2,6 @@
 id: 26f9bmdh
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

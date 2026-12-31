@@ -2,7 +2,6 @@
 id: ekq9tpes
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-25-the-assassins-victim
 title: The Assassin's Victim
 published: '2007-07-25'
 column_slug: arcana

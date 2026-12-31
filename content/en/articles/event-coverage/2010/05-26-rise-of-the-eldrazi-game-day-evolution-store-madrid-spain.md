@@ -2,7 +2,6 @@
 id: 9gdwx71m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-evolution-store-madrid-spain
 title: 'Rise of the Eldrazi Game Day: Evolution Store, Madrid, Spain'
 published: '2010-05-26'
 column_slug: event-coverage

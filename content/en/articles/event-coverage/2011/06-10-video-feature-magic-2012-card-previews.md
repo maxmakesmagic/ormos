@@ -2,7 +2,6 @@
 id: wj16w527
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-video-feature-magic-2012-card-previews
 title: 'Video Feature: Magic 2012 Card Previews'
 published: '2011-06-10'
 column_slug: event-coverage

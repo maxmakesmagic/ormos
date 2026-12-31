@@ -2,7 +2,6 @@
 id: vr0mffgz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/03-01-bands-with-other-gamers
 title: Bands With Other Gamers
 published: '2011-03-01'
 column_slug: seriousfun

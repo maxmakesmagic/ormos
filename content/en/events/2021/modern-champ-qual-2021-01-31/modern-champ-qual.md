@@ -2,7 +2,6 @@
 id: skepjdcr
 kind: event
 lang: en
-path: /en/events/2021/modern-champ-qual-2021-01-31/modern-champ-qual
 title: Modern Champ Qual
 published: '2021-01-31'
 column_slug: null

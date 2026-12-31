@@ -2,7 +2,6 @@
 id: hjym4fzd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-19-round-13-feature-match-martin-van-der-vaart-vs-bernhard-wurmitzer
 title: Round 13 Feature Match - Martin van der Vaart vs. Bernhard Wurmitzer
 published: '2014-01-19'
 column_slug: event-coverage

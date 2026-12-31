@@ -2,7 +2,6 @@
 id: 7dnnfh21
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0zrxr4tm
 kind: article
 lang: en
-path: /en/articles/feature/2001/11-03-dci-reporter-beyond-the-basics-ii
 title: 'DCI Reporter: Beyond the Basics II'
 published: '2001-11-03'
 column_slug: feature

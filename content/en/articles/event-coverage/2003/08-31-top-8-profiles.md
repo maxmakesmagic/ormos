@@ -2,7 +2,6 @@
 id: g7tf4wx8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-top-8-profiles
 title: Top 8 Profiles
 published: '2003-08-31'
 column_slug: event-coverage

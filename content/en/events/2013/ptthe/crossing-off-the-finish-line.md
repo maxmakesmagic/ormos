@@ -2,7 +2,6 @@
 id: zzmzeqmd
 kind: event
 lang: en
-path: /en/events/2013/ptthe/crossing-off-the-finish-line
 title: Crossing (Off) the Finish Line
 published: '2013-10-11'
 column_slug: null

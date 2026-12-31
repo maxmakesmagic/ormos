@@ -2,7 +2,6 @@
 id: 3t0m49g3
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpsap02/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

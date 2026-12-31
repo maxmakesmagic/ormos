@@ -2,7 +2,6 @@
 id: yez6x51g
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/11-17-grand-prix-charleston-round-9-pairings
 title: Grand Prix Charleston Round 9 Pairings
 published: '2012-11-17'
 column_slug: event-coverage

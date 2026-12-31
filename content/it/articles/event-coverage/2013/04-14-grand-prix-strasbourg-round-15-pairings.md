@@ -2,7 +2,6 @@
 id: 71vcxabr
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/04-14-grand-prix-strasbourg-round-15-pairings
 title: Grand Prix Strasbourg Round 15 Pairings
 published: '2013-04-14'
 column_slug: event-coverage

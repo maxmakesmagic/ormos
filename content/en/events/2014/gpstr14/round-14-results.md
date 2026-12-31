@@ -2,7 +2,6 @@
 id: w8q3t92d
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/round-14-results
 title: ROUND 14 RESULTS
 published: '2014-11-30'
 column_slug: null

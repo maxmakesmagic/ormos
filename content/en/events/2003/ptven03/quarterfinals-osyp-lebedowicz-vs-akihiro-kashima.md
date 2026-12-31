@@ -2,7 +2,6 @@
 id: x9nky2q6
 kind: event
 lang: en
-path: /en/events/2003/ptven03/quarterfinals-osyp-lebedowicz-vs-akihiro-kashima
 title: 'Quarterfinals: Osyp Lebedowicz vs. Akihiro Kashima'
 published: null
 column_slug: null

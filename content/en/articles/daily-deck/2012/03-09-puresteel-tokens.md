@@ -2,7 +2,6 @@
 id: 1p0a7rt7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/03-09-puresteel-tokens
 title: Puresteel Tokens
 published: '2012-03-09'
 column_slug: daily-deck

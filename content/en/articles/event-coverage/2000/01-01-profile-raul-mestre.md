@@ -2,7 +2,6 @@
 id: bs7q0xpz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-profile-raul-mestre
 title: 'Profile: Raul Mestre'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8ksedefn
 kind: deck
 lang: en
-path: /en/decks/mol532495-8ksedefn
 title: Magic Online Premier Event Top 8 Decklists (mol532495)
 published: null
 event_code: null

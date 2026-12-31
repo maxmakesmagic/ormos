@@ -2,7 +2,6 @@
 id: 348jx0x9
 kind: event
 lang: nl
-path: /nl/events/2010/usnat10/round-3-pairings
 title: Round 3 Pairings
 published: '2010-08-20'
 column_slug: null

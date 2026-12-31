@@ -2,7 +2,6 @@
 id: gpw97rm5
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/08-09-2008-grand-prixdenver-round-5-standings
 title: 2008 Grand Prix–Denver Round 5 Standings
 published: '2008-08-09'
 column_slug: event-coverage

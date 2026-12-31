@@ -2,7 +2,6 @@
 id: 7wjpdgh0
 kind: event
 lang: ind
-path: /ind/events/2007/ptyok07/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

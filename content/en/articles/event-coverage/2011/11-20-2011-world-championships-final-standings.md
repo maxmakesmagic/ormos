@@ -2,7 +2,6 @@
 id: qetnybat
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-20-2011-world-championships-final-standings
 title: '2011 World Championships: Final Standings'
 published: '2011-11-20'
 column_slug: event-coverage

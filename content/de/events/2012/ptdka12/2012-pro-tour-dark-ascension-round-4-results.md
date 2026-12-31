@@ -2,7 +2,6 @@
 id: g3e1wf12
 kind: event
 lang: de
-path: /de/events/2012/ptdka12/2012-pro-tour-dark-ascension-round-4-results
 title: 2012 Pro Tour Dark Ascension Round 4 Results
 published: '2012-02-10'
 column_slug: null

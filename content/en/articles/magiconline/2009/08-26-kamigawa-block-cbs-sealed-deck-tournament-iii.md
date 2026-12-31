@@ -2,7 +2,6 @@
 id: c6q67sc1
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/08-26-kamigawa-block-cbs-sealed-deck-tournament-iii
 title: Kamigawa Block (CBS) Sealed Deck Tournament III
 published: '2009-08-26'
 column_slug: magiconline

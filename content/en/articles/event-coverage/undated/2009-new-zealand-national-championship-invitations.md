@@ -2,7 +2,6 @@
 id: h3vfddt0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-new-zealand-national-championship-invitations
 title: 2009 New Zealand National Championship Invitations
 published: null
 column_slug: event-coverage

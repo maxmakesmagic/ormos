@@ -2,7 +2,6 @@
 id: 1nad3vds
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/05-23-round-3-pairings
 title: Round 3 Pairings
 published: '2008-05-23'
 column_slug: event-coverage

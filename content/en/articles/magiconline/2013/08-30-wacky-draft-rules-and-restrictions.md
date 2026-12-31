@@ -2,7 +2,6 @@
 id: a3yyf4zk
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/08-30-wacky-draft-rules-and-restrictions
 title: Wacky Draft Rules and Restrictions
 published: '2013-08-30'
 column_slug: magiconline

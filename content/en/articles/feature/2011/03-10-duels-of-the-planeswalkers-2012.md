@@ -2,7 +2,6 @@
 id: vy8pn7j3
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-10-duels-of-the-planeswalkers-2012
 title: Duels of the Planeswalkers 2012
 published: '2011-03-10'
 column_slug: feature

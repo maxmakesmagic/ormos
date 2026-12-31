@@ -2,7 +2,6 @@
 id: vh0sv5bm
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

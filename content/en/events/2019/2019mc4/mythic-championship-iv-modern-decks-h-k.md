@@ -2,7 +2,6 @@
 id: 70yfdmpa
 kind: event
 lang: en
-path: /en/events/2019/2019mc4/mythic-championship-iv-modern-decks-h-k
 title: 'Mythic Championship IV Modern Decks: H-K'
 published: '2019-07-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: r30x7jsw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-26-round-10-pairings
 title: Round 10 Pairings
 published: '2003-10-26'
 column_slug: event-coverage

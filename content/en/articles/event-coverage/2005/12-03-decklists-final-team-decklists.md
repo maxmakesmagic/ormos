@@ -2,7 +2,6 @@
 id: 4qzm3r47
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-03-decklists-final-team-decklists
 title: 'Decklists: Final Team Decklists'
 published: '2005-12-03'
 column_slug: event-coverage

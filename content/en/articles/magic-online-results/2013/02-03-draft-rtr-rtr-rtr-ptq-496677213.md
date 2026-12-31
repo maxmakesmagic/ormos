@@ -2,7 +2,6 @@
 id: pnp6q5ms
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/02-03-draft-rtr-rtr-rtr-ptq-496677213
 title: 'Draft RTR RTR RTR PTQ #496677213'
 published: '2013-02-03'
 column_slug: magic-online-results

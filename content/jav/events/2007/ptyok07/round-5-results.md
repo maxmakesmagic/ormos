@@ -2,7 +2,6 @@
 id: 5mgx7vwz
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

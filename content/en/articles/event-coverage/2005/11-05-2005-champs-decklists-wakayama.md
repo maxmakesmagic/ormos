@@ -2,7 +2,6 @@
 id: h8h42y7d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-05-2005-champs-decklists-wakayama
 title: '2005 Champs Decklists: Wakayama'
 published: '2005-11-05'
 column_slug: event-coverage

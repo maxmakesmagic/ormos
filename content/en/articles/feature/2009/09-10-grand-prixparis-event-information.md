@@ -2,7 +2,6 @@
 id: m5kvwb4s
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-10-grand-prixparis-event-information
 title: Grand Prix–Paris Event Information
 published: '2009-09-10'
 column_slug: feature

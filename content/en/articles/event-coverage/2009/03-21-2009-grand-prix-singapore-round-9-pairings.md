@@ -2,7 +2,6 @@
 id: zqc9txbb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/03-21-2009-grand-prix-singapore-round-9-pairings
 title: '2009 Grand Prix Singapore: Round 9 Pairings'
 published: '2009-03-21'
 column_slug: event-coverage

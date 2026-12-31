@@ -2,7 +2,6 @@
 id: 6fkgbgar
 kind: event
 lang: ind
-path: /ind/events/2007/gpban07/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

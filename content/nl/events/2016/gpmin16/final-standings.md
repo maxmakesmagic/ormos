@@ -2,7 +2,6 @@
 id: ykytf997
 kind: event
 lang: nl
-path: /nl/events/2016/gpmin16/final-standings
 title: FINAL STANDINGS
 published: '2016-05-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 29pd5f2y
 kind: article
 lang: en
-path: /en/articles/arcana/2008/10-13-the-winds-of-esper
 title: The Winds of Esper
 published: '2008-10-13'
 column_slug: arcana

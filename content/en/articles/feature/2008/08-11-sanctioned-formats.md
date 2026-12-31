@@ -2,7 +2,6 @@
 id: h1em7961
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-11-sanctioned-formats
 title: Sanctioned Formats
 published: '2008-08-11'
 column_slug: feature

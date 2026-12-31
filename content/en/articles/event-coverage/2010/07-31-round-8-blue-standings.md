@@ -2,7 +2,6 @@
 id: 48rjh9gp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-31-round-8-blue-standings
 title: Round 8 Blue Standings
 published: '2010-07-31'
 column_slug: event-coverage

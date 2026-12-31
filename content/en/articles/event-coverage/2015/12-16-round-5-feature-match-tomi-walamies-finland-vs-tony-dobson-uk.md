@@ -2,7 +2,6 @@
 id: pkxmk2re
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-5-feature-match-tomi-walamies-finland-vs-tony-dobson-uk
 title: 'Round 5 Feature Match: Tomi Walamies (Finland) vs. Tony Dobson (UK)'
 published: '2015-12-16'
 column_slug: event-coverage

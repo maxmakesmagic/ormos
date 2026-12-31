@@ -2,7 +2,6 @@
 id: 94e9xw6c
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-07-born-of-the-gods
 title: Born of the Gods
 published: '2014-01-07'
 column_slug: feature

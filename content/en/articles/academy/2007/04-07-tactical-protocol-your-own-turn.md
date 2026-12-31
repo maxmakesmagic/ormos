@@ -2,7 +2,6 @@
 id: pw97f6re
 kind: article
 lang: en
-path: /en/articles/academy/2007/04-07-tactical-protocol-your-own-turn
 title: 'Tactical Protocol: Your Own Turn'
 published: '2007-04-07'
 column_slug: academy

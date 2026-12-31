@@ -2,7 +2,6 @@
 id: 93ex4dbr
 kind: event
 lang: jav
-path: /jav/events/2017/gpbei17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-05-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9m992y3s
 kind: article
 lang: en
-path: /en/articles/feature/2001/07-16-getting-the-most-from-deck-checks
 title: Getting the Most from Deck Checks
 published: '2001-07-16'
 column_slug: feature

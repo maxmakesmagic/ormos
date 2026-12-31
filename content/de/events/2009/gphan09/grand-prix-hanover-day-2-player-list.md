@@ -2,7 +2,6 @@
 id: szt0eyr0
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hanover-day-2-player-list
 title: 'Grand-Prix Hanover: Day 2 Player List'
 published: '2009-02-21'
 column_slug: null

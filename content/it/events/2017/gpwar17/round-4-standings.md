@@ -2,7 +2,6 @@
 id: 59s8xn80
 kind: event
 lang: it
-path: /it/events/2017/gpwar17/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-11-12'
 column_slug: null

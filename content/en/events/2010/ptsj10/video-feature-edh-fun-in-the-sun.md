@@ -2,7 +2,6 @@
 id: hxnetrr6
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/video-feature-edh-fun-in-the-sun
 title: 'Video Feature: EDH Fun in the Sun'
 published: '2010-05-28'
 column_slug: null

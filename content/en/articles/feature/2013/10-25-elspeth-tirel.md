@@ -2,7 +2,6 @@
 id: wzpv4s8f
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-25-elspeth-tirel
 title: ELSPETH TIREL
 published: '2013-10-25'
 column_slug: feature

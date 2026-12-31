@@ -2,7 +2,6 @@
 id: sv8gmzsm
 kind: event
 lang: fr
-path: /fr/events/2007/frnat07/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

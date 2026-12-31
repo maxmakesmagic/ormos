@@ -2,7 +2,6 @@
 id: zf21zh78
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-round-18-results
 title: Round 18 Results
 published: '2002-08-16'
 column_slug: event-coverage

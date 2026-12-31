@@ -2,7 +2,6 @@
 id: s2734zff
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/round-11-bottom-set-vs-original-slackers
 title: 'Round 11: Bottom Set vs. Original Slackers'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xkejj81h
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/09-26-exploring-the-academy
 title: Exploring the Academy
 published: '2013-09-26'
 column_slug: daily-deck

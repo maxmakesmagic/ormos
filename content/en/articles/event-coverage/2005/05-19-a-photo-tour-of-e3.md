@@ -2,7 +2,6 @@
 id: watzv0nw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-19-a-photo-tour-of-e3
 title: A Photo Tour of E3
 published: '2005-05-19'
 column_slug: event-coverage

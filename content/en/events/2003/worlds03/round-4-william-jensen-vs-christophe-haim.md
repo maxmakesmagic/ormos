@@ -2,7 +2,6 @@
 id: pxnqq9wg
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-4-william-jensen-vs-christophe-haim
 title: 'Round 4: William Jensen vs. Christophe Haim'
 published: null
 column_slug: null

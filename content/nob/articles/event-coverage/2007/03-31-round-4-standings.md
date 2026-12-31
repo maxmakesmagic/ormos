@@ -2,7 +2,6 @@
 id: z3j5b50h
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/03-31-round-4-standings
 title: Round 4 Standings
 published: '2007-03-31'
 column_slug: event-coverage

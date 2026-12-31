@@ -2,7 +2,6 @@
 id: mh7a1mq1
 kind: article
 lang: en
-path: /en/articles/arcana/2005/02-14-ninth-edition-product-shots
 title: Ninth Edition Product Shots
 published: '2005-02-14'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: pj5kqmnh
 kind: event
 lang: en
-path: /en/events/2013/mocs12/magic-online-championship-final-standings
 title: Magic Online Championship Final Standings
 published: '2013-02-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 59yfejdh
 kind: article
 lang: en
-path: /en/articles/inside-magic-online/2004/04-06-one-team-two-team
 title: One Team, Two Team…
 published: '2004-04-06'
 column_slug: inside-magic-online

@@ -2,7 +2,6 @@
 id: xbnfjct7
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/01-20-kaldheim-card-image-gallery
 title: Kaldheim Card Image Gallery
 published: '2021-01-20'
 column_slug: card-image-gallery

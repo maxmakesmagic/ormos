@@ -2,7 +2,6 @@
 id: krf4xejc
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/10-27-darts-innistrad
 title: 'Darts: Innistrad'
 published: '2011-10-27'
 column_slug: from-the-lab

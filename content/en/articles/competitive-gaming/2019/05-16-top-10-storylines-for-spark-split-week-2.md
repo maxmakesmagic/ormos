@@ -2,7 +2,6 @@
 id: gn1a6jzk
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/05-16-top-10-storylines-for-spark-split-week-2
 title: Top 10 Storylines for Spark Split Week 2
 published: '2019-05-16'
 column_slug: competitive-gaming

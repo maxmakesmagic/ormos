@@ -2,7 +2,6 @@
 id: dgt3vcv4
 kind: event
 lang: fr
-path: /fr/events/2002/gpant02/draft-2-table-1-franck-canu-et-florent-jeudon
 title: 'Draft 2, table 1: Franck Canu et Florent Jeudon'
 published: null
 column_slug: null

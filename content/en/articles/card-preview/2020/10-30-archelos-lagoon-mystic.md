@@ -2,7 +2,6 @@
 id: 2qbwqzgr
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/10-30-archelos-lagoon-mystic
 title: Archelos, Lagoon Mystic
 published: '2020-10-30'
 column_slug: card-preview

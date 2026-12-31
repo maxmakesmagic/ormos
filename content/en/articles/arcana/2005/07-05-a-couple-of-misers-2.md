@@ -2,7 +2,6 @@
 id: amcbr0zy
 kind: article
 lang: en
-path: /en/articles/arcana/2005/07-05-a-couple-of-misers-2
 title: A Couple of Misers
 published: '2005-07-05'
 column_slug: arcana

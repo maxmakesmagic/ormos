@@ -2,7 +2,6 @@
 id: v51v6vca
 kind: article
 lang: en
-path: /en/articles/announcements/2023/06-16-what-is-a-magic-the-gathering-ambassador
 title: 'What Is a Magic: The Gathering Ambassador?'
 published: '2023-06-16'
 column_slug: announcements

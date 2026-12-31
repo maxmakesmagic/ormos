@@ -2,7 +2,6 @@
 id: k9k7kgyb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gb-national-qualifiers-2009
 title: GB National Qualifiers 2009
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0r01x99v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-07-decklists-a-d
 title: 'Decklists: A-D'
 published: '2005-05-07'
 column_slug: event-coverage

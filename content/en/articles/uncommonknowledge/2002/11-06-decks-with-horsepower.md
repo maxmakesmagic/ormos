@@ -2,7 +2,6 @@
 id: r9xk1rt5
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/11-06-decks-with-horsepower
 title: Decks with Horsepower
 published: '2002-11-06'
 column_slug: uncommonknowledge

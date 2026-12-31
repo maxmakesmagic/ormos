@@ -2,7 +2,6 @@
 id: vcbdq75m
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-29-grand-prix-miami-round-7-pairings
 title: Grand Prix Miami Round 7 Pairings
 published: '2013-06-29'
 column_slug: event-coverage

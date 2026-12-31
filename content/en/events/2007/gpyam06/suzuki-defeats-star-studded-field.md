@@ -2,7 +2,6 @@
 id: rjksc2jh
 kind: event
 lang: en
-path: /en/events/2007/gpyam06/suzuki-defeats-star-studded-field
 title: Suzuki Defeats Star-Studded Field
 published: null
 column_slug: null

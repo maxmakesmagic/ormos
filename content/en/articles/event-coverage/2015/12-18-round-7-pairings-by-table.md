@@ -2,7 +2,6 @@
 id: kk0adt9q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-7-pairings-by-table
 title: Round 7 Pairings by Table
 published: '2015-12-18'
 column_slug: event-coverage

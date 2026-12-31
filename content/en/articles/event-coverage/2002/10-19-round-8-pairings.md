@@ -2,7 +2,6 @@
 id: nw4akem3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-19-round-8-pairings
 title: Round 8 Pairings
 published: '2002-10-19'
 column_slug: event-coverage

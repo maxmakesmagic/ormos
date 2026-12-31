@@ -2,7 +2,6 @@
 id: s1554w08
 kind: event
 lang: dan
-path: /dan/events/2022/standard-daily-2015-04-15-11/standard-daily
 title: Standard Daily
 published: '2015-04-15'
 column_slug: null

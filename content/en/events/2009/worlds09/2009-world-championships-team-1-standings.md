@@ -2,7 +2,6 @@
 id: 6vpfh0rs
 kind: event
 lang: en
-path: /en/events/2009/worlds09/2009-world-championships-team-1-standings
 title: '2009 World Championships: Team 1 Standings'
 published: '2009-11-14'
 column_slug: null

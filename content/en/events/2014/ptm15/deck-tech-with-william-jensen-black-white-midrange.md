@@ -2,7 +2,6 @@
 id: 98enjwy7
 kind: event
 lang: en
-path: /en/events/2014/ptm15/deck-tech-with-william-jensen-black-white-midrange
 title: DECK TECH WITH WILLIAM JENSEN - "BLACK/WHITE MIDRANGE"
 published: '2014-08-03'
 column_slug: null

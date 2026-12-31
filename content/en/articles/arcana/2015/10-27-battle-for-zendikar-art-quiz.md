@@ -2,7 +2,6 @@
 id: 68pz4dxr
 kind: article
 lang: en
-path: /en/articles/arcana/2015/10-27-battle-for-zendikar-art-quiz
 title: Battle for Zendikar Art Quiz
 published: '2015-10-27'
 column_slug: arcana

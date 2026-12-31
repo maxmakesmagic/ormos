@@ -2,7 +2,6 @@
 id: 1tddrvsp
 kind: event
 lang: en
-path: /en/events/2022/standard-preliminary-2020-03-05/standard-preliminary
 title: Standard Preliminary
 published: '2020-03-05'
 column_slug: null

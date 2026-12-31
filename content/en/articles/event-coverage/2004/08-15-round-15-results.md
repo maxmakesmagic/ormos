@@ -2,7 +2,6 @@
 id: 7twhrxav
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-round-15-results
 title: Round 15 Results
 published: '2004-08-15'
 column_slug: event-coverage

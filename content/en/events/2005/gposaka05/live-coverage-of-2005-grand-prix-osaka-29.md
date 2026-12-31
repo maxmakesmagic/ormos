@@ -2,7 +2,6 @@
 id: pe4e1ejj
 kind: event
 lang: en
-path: /en/events/2005/gposaka05/live-coverage-of-2005-grand-prix-osaka-29
 title: Live Coverage of 2005 Grand Prix Osaka
 published: null
 column_slug: null

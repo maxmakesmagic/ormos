@@ -2,7 +2,6 @@
 id: z2abd1r3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-where-in-the-world-is-zvi-mowshowitz
 title: Where in the World is Zvi Mowshowitz?
 published: '2003-12-13'
 column_slug: event-coverage

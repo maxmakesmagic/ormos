@@ -2,7 +2,6 @@
 id: 43d5njj5
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/09-10-guilds-of-ravnica-split-cards
 title: Guilds of Ravnica Split Cards
 published: '2018-09-10'
 column_slug: card-preview

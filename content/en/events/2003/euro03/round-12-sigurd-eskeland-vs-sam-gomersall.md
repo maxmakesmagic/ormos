@@ -2,7 +2,6 @@
 id: 3bkkxjn5
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-12-sigurd-eskeland-vs-sam-gomersall
 title: 'Round 12: Sigurd Eskeland vs. Sam Gomersall'
 published: null
 column_slug: null

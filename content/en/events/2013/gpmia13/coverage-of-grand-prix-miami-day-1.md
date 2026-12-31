@@ -2,7 +2,6 @@
 id: 9jekt6aj
 kind: event
 lang: en
-path: /en/events/2013/gpmia13/coverage-of-grand-prix-miami-day-1
 title: Coverage of Grand Prix Miami Day 1
 published: '2013-06-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4bj6fx0g
 kind: event
 lang: en
-path: /en/events/2004/nj04/grand-prix-new-jersey
 title: Grand Prix - New Jersey
 published: null
 column_slug: null

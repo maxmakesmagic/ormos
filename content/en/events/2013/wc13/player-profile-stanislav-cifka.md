@@ -2,7 +2,6 @@
 id: 3cthwdqg
 kind: event
 lang: en
-path: /en/events/2013/wc13/player-profile-stanislav-cifka
 title: 'Player Profile: Stanislav Cifka'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rej36wkf
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-22-bursting-the-bubble
 title: BURSTING THE BUBBLE
 published: '2014-03-22'
 column_slug: feature

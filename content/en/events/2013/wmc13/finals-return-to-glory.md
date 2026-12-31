@@ -2,7 +2,6 @@
 id: zvnzqpgz
 kind: event
 lang: en
-path: /en/events/2013/wmc13/finals-return-to-glory
 title: 'Finals: Return to Glory'
 published: '2013-08-04'
 column_slug: null

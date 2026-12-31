@@ -2,7 +2,6 @@
 id: ethwz91r
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-01-arena-of-the-planeswalkersthe-battle-begins-now
 title: Arena of the Planeswalkers—The Battle Begins Now
 published: '2015-07-01'
 column_slug: feature

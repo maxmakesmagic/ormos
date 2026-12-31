@@ -2,7 +2,6 @@
 id: 3x2x5a12
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-1-pairings
 title: 'Round 1: Pairings'
 published: null
 column_slug: null

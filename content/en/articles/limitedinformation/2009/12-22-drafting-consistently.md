@@ -2,7 +2,6 @@
 id: v44m2wz2
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/12-22-drafting-consistently
 title: Drafting Consistently
 published: '2009-12-22'
 column_slug: limitedinformation

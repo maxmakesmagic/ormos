@@ -2,7 +2,6 @@
 id: 89g84bsf
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-06-25'
 column_slug: null

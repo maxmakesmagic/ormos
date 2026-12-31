@@ -2,7 +2,6 @@
 id: e9z4q9sv
 kind: event
 lang: nob
-path: /nob/events/2016/gprot16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-11-13'
 column_slug: null

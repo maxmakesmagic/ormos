@@ -2,7 +2,6 @@
 id: wsn7z851
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/top-5-cards
 title: TOP 5 CARDS
 published: '2014-11-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h08dfnbn
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2003/06-02-card-of-the-day-june-2003
 title: Card of the Day - June, 2003
 published: '2003-06-02'
 column_slug: cardoftheday

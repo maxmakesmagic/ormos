@@ -2,7 +2,6 @@
 id: 1ptahvhc
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/nemesis-card-set-archive-products-game-info
 title: NEMESIS - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

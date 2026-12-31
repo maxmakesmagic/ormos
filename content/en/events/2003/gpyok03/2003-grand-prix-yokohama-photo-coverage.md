@@ -2,7 +2,6 @@
 id: z5hrmah8
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/2003-grand-prix-yokohama-photo-coverage
 title: 2003 Grand Prix Yokohama Photo Coverage
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nfvpdjtb
 kind: deck
 lang: en
-path: /en/decks/mol126875-nfvpdjtb
 title: Magic Online Premier Event Top 8 Decklists (mol126875)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: 3w8sab9j
 kind: article
 lang: fr
-path: /fr/articles/makingmagic/2008/01-14-attendez-ce-nest-pas-fini
 title: Attendez, ce n'est pas fini !
 published: '2008-01-14'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 93s1sfrm
 kind: event
 lang: en
-path: /en/events/2015/sealed-ktk-block-ptq-2015-01-19/sealed-ktk-block-ptq
 title: Sealed KTK Block PTQ
 published: '2015-01-19'
 column_slug: null

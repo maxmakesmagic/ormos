@@ -2,7 +2,6 @@
 id: yy967abz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-results-by-team-2
 title: Round 6 Results (by Team)
 published: null
 column_slug: event-coverage

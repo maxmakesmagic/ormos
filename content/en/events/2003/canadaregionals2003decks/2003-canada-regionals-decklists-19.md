@@ -2,7 +2,6 @@
 id: x1ef28bw
 kind: event
 lang: en
-path: /en/events/2003/canadaregionals2003decks/2003-canada-regionals-decklists-19
 title: 2003 Canada Regionals Decklists
 published: null
 column_slug: null

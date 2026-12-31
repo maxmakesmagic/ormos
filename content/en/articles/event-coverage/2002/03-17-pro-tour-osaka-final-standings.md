@@ -2,7 +2,6 @@
 id: a9jgr54a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-17-pro-tour-osaka-final-standings
 title: Pro Tour Osaka Final Standings
 published: '2002-03-17'
 column_slug: event-coverage

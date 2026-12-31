@@ -2,7 +2,6 @@
 id: 68z3kwyc
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/round-2-playerlist
 title: Round 2 Playerlist
 published: null
 column_slug: null

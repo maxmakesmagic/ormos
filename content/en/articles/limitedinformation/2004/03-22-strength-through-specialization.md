@@ -2,7 +2,6 @@
 id: drgrm0yh
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/03-22-strength-through-specialization
 title: Strength Through Specialization
 published: '2004-03-22'
 column_slug: limitedinformation

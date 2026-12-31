@@ -2,7 +2,6 @@
 id: mbf8k8jb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-results-12
 title: Round 9 Results
 published: null
 column_slug: event-coverage

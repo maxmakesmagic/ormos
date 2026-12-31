@@ -2,7 +2,6 @@
 id: 1vgdbehm
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2014/06-14-grand-prix-moscow-2014-coverage-round-7-results
 title: Grand Prix Moscow 2014 Coverage Round 7 Results
 published: '2014-06-14'
 column_slug: event-coverage

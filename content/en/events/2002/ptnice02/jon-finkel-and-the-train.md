@@ -2,7 +2,6 @@
 id: 0787hxca
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/jon-finkel-and-the-train
 title: Jon Finkel and the Train
 published: null
 column_slug: null

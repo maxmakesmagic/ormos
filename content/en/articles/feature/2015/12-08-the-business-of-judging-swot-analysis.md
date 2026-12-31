@@ -2,7 +2,6 @@
 id: 4qzfxyf9
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-08-the-business-of-judging-swot-analysis
 title: 'The Business of Judging: SWOT Analysis'
 published: '2015-12-08'
 column_slug: feature

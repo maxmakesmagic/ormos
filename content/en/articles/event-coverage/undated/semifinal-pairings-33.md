@@ -2,7 +2,6 @@
 id: xf3dsbqr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-pairings-33
 title: Semifinal Pairings
 published: null
 column_slug: event-coverage

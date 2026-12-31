@@ -2,7 +2,6 @@
 id: bv80cehh
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-9-results
 title: Round 9 Results
 published: '2010-09-11'
 column_slug: null

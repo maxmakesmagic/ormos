@@ -2,7 +2,6 @@
 id: tyr0nyq4
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-deck-lists
 title: Scars of Mirrodin Game Day Deck Lists
 published: null
 column_slug: null

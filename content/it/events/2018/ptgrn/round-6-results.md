@@ -2,7 +2,6 @@
 id: z8c5z8gw
 kind: event
 lang: it
-path: /it/events/2018/ptgrn/round-6-results
 title: Round 6 Results
 published: '2018-11-07'
 column_slug: null

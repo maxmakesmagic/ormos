@@ -2,7 +2,6 @@
 id: yzczwycc
 kind: event
 lang: en
-path: /en/events/2021/gpric14/day-2-coverage-of-grand-prix-richmond
 title: Day 2 Coverage of Grand Prix Richmond
 published: '2014-03-09'
 column_slug: null

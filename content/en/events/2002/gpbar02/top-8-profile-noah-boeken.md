@@ -2,7 +2,6 @@
 id: 79e2r4vh
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/top-8-profile-noah-boeken
 title: 'Top 8 Profile: Noah Boeken'
 published: null
 column_slug: null

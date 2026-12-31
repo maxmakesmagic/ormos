@@ -2,7 +2,6 @@
 id: 63s4b901
 kind: event
 lang: de
-path: /de/articles/event-coverage/2018/06-14-round-3-pairings
 title: Round 3 Pairings
 published: '2018-06-14'
 column_slug: event-coverage

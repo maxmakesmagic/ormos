@@ -2,7 +2,6 @@
 id: hykgq455
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-5-feature-match-raphael-levy-france-vs-sigurd-eskeland-norway
 title: 'Round 5 Feature Match: Raphaël Lévy (France) vs. Sigurd Eskeland (Norway)'
 published: '2015-09-02'
 column_slug: event-coverage

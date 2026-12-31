@@ -2,7 +2,6 @@
 id: t11md734
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-16-judging-from-a-black-hole-of-magic
 title: Judging from a Black Hole of Magic
 published: '2009-11-16'
 column_slug: feature

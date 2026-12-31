@@ -2,7 +2,6 @@
 id: 0xk5cpdp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-results
 title: Round 1 Results
 published: null
 column_slug: event-coverage

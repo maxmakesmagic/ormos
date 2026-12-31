@@ -2,7 +2,6 @@
 id: ynnew092
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/05-08-the-clock-and-the-race
 title: The Clock and the Race
 published: '2008-05-08'
 column_slug: swimmingwithsharks

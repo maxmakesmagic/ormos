@@ -2,7 +2,6 @@
 id: spwennzn
 kind: article
 lang: en
-path: /en/articles/arcana/2006/12-26-alternate-mox-pearl-art
 title: Alternate Mox Pearl Art
 published: '2006-12-26'
 column_slug: arcana

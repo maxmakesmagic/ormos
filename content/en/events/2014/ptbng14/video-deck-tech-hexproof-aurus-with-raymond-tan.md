@@ -2,7 +2,6 @@
 id: 62wsdcfs
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/video-deck-tech-hexproof-aurus-with-raymond-tan
 title: 'Video Deck Tech: Hexproof Aurus with Raymond Tan'
 published: '2014-02-22'
 column_slug: null

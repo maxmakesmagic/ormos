@@ -2,7 +2,6 @@
 id: 493m20q4
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-10-28'
 column_slug: null

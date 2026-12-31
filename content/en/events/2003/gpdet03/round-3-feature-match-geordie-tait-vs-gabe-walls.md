@@ -2,7 +2,6 @@
 id: 7bntnqa1
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/round-3-feature-match-geordie-tait-vs-gabe-walls
 title: 'Round 3 Feature Match: Geordie Tait vs. Gabe Walls'
 published: null
 column_slug: null

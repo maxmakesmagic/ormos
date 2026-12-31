@@ -2,7 +2,6 @@
 id: 5bf8d4e6
 kind: article
 lang: en
-path: /en/articles/duelist-features/1996/10-magic-takes-manhattan
 title: Magic Takes Manhattan
 published: '1996'
 column_slug: duelist-features

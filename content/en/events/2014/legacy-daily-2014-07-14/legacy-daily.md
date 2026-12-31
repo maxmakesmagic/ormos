@@ -2,7 +2,6 @@
 id: mxvw439q
 kind: event
 lang: en
-path: /en/events/2014/legacy-daily-2014-07-14/legacy-daily
 title: Legacy Daily
 published: '2014-07-14'
 column_slug: null

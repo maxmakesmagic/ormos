@@ -2,7 +2,6 @@
 id: ydrkwctw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-05-quarterfinals-svend-geertsen-vs-benjamin-niedrig
 title: 'Quarterfinals: Svend Geertsen vs. Benjamin Niedrig'
 published: '2002-05-05'
 column_slug: event-coverage

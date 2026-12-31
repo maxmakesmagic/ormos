@@ -2,7 +2,6 @@
 id: apy8w7te
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/07-22-flavor-of-the-constellari
 title: Flavor of the Constellari
 published: '2009-07-22'
 column_slug: savortheflavor

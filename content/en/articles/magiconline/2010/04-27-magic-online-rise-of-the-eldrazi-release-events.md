@@ -2,7 +2,6 @@
 id: h35dsw1z
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/04-27-magic-online-rise-of-the-eldrazi-release-events
 title: Magic Online Rise of the Eldrazi Release Events
 published: '2010-04-27'
 column_slug: magiconline

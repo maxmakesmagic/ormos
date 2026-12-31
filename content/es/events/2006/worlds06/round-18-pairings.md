@@ -2,7 +2,6 @@
 id: cm4qamg7
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-18-pairings
 title: Round 18 Pairings
 published: null
 column_slug: null

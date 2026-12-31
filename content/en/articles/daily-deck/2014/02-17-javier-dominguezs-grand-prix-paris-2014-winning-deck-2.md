@@ -2,7 +2,6 @@
 id: 41hvv33h
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-17-javier-dominguezs-grand-prix-paris-2014-winning-deck-2
 title: Javier Dominguez's Grand Prix Paris 2014 Winning Deck
 published: '2014-02-17'
 column_slug: daily-deck

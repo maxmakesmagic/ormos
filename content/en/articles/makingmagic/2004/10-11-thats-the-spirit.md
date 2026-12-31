@@ -2,7 +2,6 @@
 id: jj5v16q6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/10-11-thats-the-spirit
 title: That’s the Spirit
 published: '2004-10-11'
 column_slug: makingmagic

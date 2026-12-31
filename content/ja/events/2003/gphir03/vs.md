@@ -2,7 +2,6 @@
 id: b8gyf0sx
 kind: event
 lang: ja
-path: /ja/events/2003/gphir03/vs
 title: '準々決勝: 藤田修 vs. 木下淳一'
 published: null
 column_slug: null

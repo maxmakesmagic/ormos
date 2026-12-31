@@ -2,7 +2,6 @@
 id: bqas8pwb
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2021-06-29/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-06-29'
 column_slug: null

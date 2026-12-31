@@ -2,7 +2,6 @@
 id: pa0p7fvs
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-03-25'
 column_slug: null

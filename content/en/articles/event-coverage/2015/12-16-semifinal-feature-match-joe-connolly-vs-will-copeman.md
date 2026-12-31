@@ -2,7 +2,6 @@
 id: gwscg0d5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-semifinal-feature-match-joe-connolly-vs-will-copeman
 title: 'Semifinal Feature Match: Joe Connolly vs. Will Copeman'
 published: '2015-12-16'
 column_slug: event-coverage

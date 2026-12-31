@@ -2,7 +2,6 @@
 id: 1ss0w50j
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/06-10-game-of-dethrone
 title: Game of Dethrone
 published: '2014-06-10'
 column_slug: seriousfun

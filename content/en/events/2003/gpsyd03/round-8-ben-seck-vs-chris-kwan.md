@@ -2,7 +2,6 @@
 id: frswekcp
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-8-ben-seck-vs-chris-kwan
 title: 'Round 8: Ben Seck vs. Chris Kwan'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: f86aqfp9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-07-round-eight-feature-match
 title: 'Round Eight Feature Match:'
 published: '2004-02-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 32e8ecyn
 kind: event
 lang: en
-path: /en/events/2011/worlds11/feature-stomping-grounds-lsv-on-hosting-in-san-francisco
 title: 'Feature: Stomping Grounds – LSV on Hosting in San Francisco'
 published: '2011-11-17'
 column_slug: null

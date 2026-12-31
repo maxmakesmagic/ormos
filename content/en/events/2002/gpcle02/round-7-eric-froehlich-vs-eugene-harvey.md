@@ -2,7 +2,6 @@
 id: 4ymrqwtw
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-7-eric-froehlich-vs-eugene-harvey
 title: 'Round 7: Eric Froehlich vs. Eugene Harvey'
 published: null
 column_slug: null

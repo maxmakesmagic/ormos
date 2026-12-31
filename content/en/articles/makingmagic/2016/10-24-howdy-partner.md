@@ -2,7 +2,6 @@
 id: 4nzyz0st
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/10-24-howdy-partner
 title: Howdy Partner
 published: '2016-10-24'
 column_slug: makingmagic

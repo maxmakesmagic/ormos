@@ -2,7 +2,6 @@
 id: apjvj2f9
 kind: event
 lang: nob
-path: /nob/events/2020/gphou18/round-7-standings
 title: Round 7 Standings
 published: '2018-01-25'
 column_slug: null

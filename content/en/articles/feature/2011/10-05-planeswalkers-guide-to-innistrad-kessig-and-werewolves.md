@@ -2,7 +2,6 @@
 id: w6r1cxe7
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-05-planeswalkers-guide-to-innistrad-kessig-and-werewolves
 title: 'Planeswalker''s Guide to Innistrad: Kessig and Werewolves'
 published: '2011-10-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gcpav6t6
 kind: event
 lang: it
-path: /it/events/2011/ptpar11/pro-tour-paris-standings-by-format
 title: Pro Tour Paris Standings by Format
 published: '2011-02-13'
 column_slug: null

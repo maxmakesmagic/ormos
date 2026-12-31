@@ -2,7 +2,6 @@
 id: 3dv58mk4
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/09-20-magic-online-announcements-september-20-2022
 title: Magic Online Announcements, September 20, 2022
 published: '2022-09-20'
 column_slug: magiconline

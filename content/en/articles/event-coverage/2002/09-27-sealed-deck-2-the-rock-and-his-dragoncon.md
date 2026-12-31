@@ -2,7 +2,6 @@
 id: rsxzz739
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-sealed-deck-2-the-rock-and-his-dragoncon
 title: 'Sealed Deck 2: The Rock and his DragonCon'
 published: '2002-09-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d478a90t
 kind: event
 lang: en
-path: /en/events/2016/modern-daily-2016-01-19/modern-daily
 title: Modern Daily
 published: '2016-01-19'
 column_slug: null

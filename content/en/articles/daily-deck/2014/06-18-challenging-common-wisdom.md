@@ -2,7 +2,6 @@
 id: 3f25f293
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/06-18-challenging-common-wisdom
 title: Challenging Common Wisdom
 published: '2014-06-18'
 column_slug: daily-deck

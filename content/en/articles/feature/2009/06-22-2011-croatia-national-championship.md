@@ -2,7 +2,6 @@
 id: zz4h9beg
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-22-2011-croatia-national-championship
 title: 2011 Croatia National Championship
 published: '2009-06-22'
 column_slug: feature

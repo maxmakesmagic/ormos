@@ -2,7 +2,6 @@
 id: 1t1xs48x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-16-pro-tour-gatecrash-round-12-pairings
 title: Pro Tour Gatecrash Round 12 Pairings
 published: '2013-02-16'
 column_slug: event-coverage

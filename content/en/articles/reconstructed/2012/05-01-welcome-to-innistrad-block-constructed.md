@@ -2,7 +2,6 @@
 id: nh7nqnyn
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/05-01-welcome-to-innistrad-block-constructed
 title: Welcome to Innistrad Block Constructed
 published: '2012-05-01'
 column_slug: reconstructed

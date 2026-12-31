@@ -2,7 +2,6 @@
 id: zhrfqw40
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-round-10-the-punisher
 title: '2008 Worlds Round 10: The Punisher'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: eczhchbj
 kind: article
 lang: en
-path: /en/articles/arcana/2005/02-28-betrayers-sketch-choices
 title: Betrayers Sketch Choices
 published: '2005-02-28'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 95d8q864
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/decktech
 title: 'Decktech : 新デッキブランド？'
 published: '2009-02-27'
 column_slug: null

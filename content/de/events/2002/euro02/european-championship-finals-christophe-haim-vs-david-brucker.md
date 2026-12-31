@@ -2,7 +2,6 @@
 id: 9azkh863
 kind: event
 lang: de
-path: /de/events/2002/euro02/european-championship-finals-christophe-haim-vs-david-brucker
 title: 'Finale: David Brucker (Deutschland) gegen Christophe Haim (Frankreich)'
 published: null
 column_slug: null

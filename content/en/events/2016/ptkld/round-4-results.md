@@ -2,7 +2,6 @@
 id: 947rt6e0
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-10-04'
 column_slug: null

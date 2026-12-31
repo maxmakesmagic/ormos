@@ -2,7 +2,6 @@
 id: bqhzs002
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/03-19-myth-understandings
 title: Myth-Understandings
 published: '2007-03-19'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: c3kt2s8p
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-7-standings
 title: Round 7 Standings
 published: '2018-09-19'
 column_slug: null

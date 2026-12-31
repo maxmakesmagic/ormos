@@ -2,7 +2,6 @@
 id: bk3syprd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-18-gp-trial-top-8-decklists
 title: GP Trial Top 8 decklists
 published: '2003-10-18'
 column_slug: event-coverage

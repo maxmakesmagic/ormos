@@ -2,7 +2,6 @@
 id: jzw9n78p
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/sharfman-masters-magic-weekend-nagoya
 title: Sharfman Masters Magic Weekend Nagoya
 published: '2011-06-11'
 column_slug: null

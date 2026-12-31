@@ -2,7 +2,6 @@
 id: xgkyna46
 kind: deck
 lang: en
-path: /en/decks/finals-decklists-of-grand-prix-bologna-2018-xgkyna46
 title: Finals Decklists of Grand Prix Bologna 2018
 published: 2018-04-29
 event_code: null

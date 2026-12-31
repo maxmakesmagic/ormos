@@ -2,7 +2,6 @@
 id: k5mavf2a
 kind: event
 lang: en
-path: /en/events/2004/seattle04/2004-pro-tour-seattle-artist-pete-venters
 title: '2004 Pro Tour Seattle Artist: Pete Venters'
 published: null
 column_slug: null

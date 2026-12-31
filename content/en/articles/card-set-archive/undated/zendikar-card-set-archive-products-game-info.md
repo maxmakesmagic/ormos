@@ -2,7 +2,6 @@
 id: rj07be0t
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/zendikar-card-set-archive-products-game-info
 title: ZENDIKAR - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

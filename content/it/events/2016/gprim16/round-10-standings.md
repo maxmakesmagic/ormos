@@ -2,7 +2,6 @@
 id: 5y15b2w4
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-08-14'
 column_slug: null

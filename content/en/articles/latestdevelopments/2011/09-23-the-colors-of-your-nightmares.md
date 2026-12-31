@@ -2,7 +2,6 @@
 id: 2haxntwc
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/09-23-the-colors-of-your-nightmares
 title: The Colors of your Nightmares
 published: '2011-09-23'
 column_slug: latestdevelopments

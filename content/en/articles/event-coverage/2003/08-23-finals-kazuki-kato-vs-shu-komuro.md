@@ -2,7 +2,6 @@
 id: 47v1d0gn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-finals-kazuki-kato-vs-shu-komuro
 title: 'Finals: Kazuki Kato vs. Shu Komuro'
 published: '2003-08-23'
 column_slug: event-coverage

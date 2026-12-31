@@ -2,7 +2,6 @@
 id: tz3z5rda
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/05-02-the-undead-dragon
 title: The Undead Dragon
 published: '2003-05-02'
 column_slug: latestdevelopments

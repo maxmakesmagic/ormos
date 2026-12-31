@@ -2,7 +2,6 @@
 id: nvxph1nz
 kind: event
 lang: en
-path: /en/events/2006/mi06/2006-magic-invitational-voting
 title: 2006 Magic Invitational Voting
 published: '2006-02-10'
 column_slug: null

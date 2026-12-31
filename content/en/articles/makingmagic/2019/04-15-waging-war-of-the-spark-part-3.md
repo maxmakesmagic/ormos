@@ -2,7 +2,6 @@
 id: xpx23dvp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/04-15-waging-war-of-the-spark-part-3
 title: Waging War of the Spark, Part 3
 published: '2019-04-15'
 column_slug: makingmagic

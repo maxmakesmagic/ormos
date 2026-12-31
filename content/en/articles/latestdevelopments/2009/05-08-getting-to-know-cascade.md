@@ -2,7 +2,6 @@
 id: wdachdvv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/05-08-getting-to-know-cascade
 title: Getting to Know Cascade
 published: '2009-05-08'
 column_slug: latestdevelopments

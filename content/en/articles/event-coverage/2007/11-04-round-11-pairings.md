@@ -2,7 +2,6 @@
 id: c5t0prcg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-04-round-11-pairings
 title: Round 11 Pairings
 published: '2007-11-04'
 column_slug: event-coverage

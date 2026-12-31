@@ -2,7 +2,6 @@
 id: arfnfp60
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

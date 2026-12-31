@@ -2,7 +2,6 @@
 id: se3yh19c
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/09-08-magic-online-bug-blog-september-8-2016
 title: Magic Online Bug Blog September 8, 2016
 published: '2016-09-08'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: zwcy96n6
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-15-product-delays-in-north-america
 title: Product Delays in North America
 published: '2020-06-15'
 column_slug: feature

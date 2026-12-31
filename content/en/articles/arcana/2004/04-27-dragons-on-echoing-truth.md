@@ -2,7 +2,6 @@
 id: gjf01nk4
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-27-dragons-on-echoing-truth
 title: Dragons on Echoing Truth
 published: '2004-04-27'
 column_slug: arcana

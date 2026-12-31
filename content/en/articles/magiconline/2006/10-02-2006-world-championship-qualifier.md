@@ -2,7 +2,6 @@
 id: ztkw34mx
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/10-02-2006-world-championship-qualifier
 title: 2006 World Championship Qualifier
 published: '2006-10-02'
 column_slug: magiconline

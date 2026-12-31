@@ -2,7 +2,6 @@
 id: shpcd5hq
 kind: article
 lang: en
-path: /en/articles/feature/2004/01-15-grand-prix-oakland-trial-byes
 title: Grand Prix - Oakland Trial Byes
 published: '2004-01-15'
 column_slug: feature

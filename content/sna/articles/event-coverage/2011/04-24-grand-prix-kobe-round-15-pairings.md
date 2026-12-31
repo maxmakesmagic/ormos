@@ -2,7 +2,6 @@
 id: 79t2vhd9
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2011/04-24-grand-prix-kobe-round-15-pairings
 title: Grand Prix Kobe Round 15 Pairings
 published: '2011-04-24'
 column_slug: event-coverage

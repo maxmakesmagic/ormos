@@ -2,7 +2,6 @@
 id: yyjskj46
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2003/08-15-the-top-50-blue-cards
 title: The Top 50 Blue Cards
 published: '2003-08-15'
 column_slug: uncommonknowledge

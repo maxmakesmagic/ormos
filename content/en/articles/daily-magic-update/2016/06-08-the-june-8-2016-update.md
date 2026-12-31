@@ -2,7 +2,6 @@
 id: ryyxnqx5
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/06-08-the-june-8-2016-update
 title: The June 8, 2016 update
 published: '2016-06-08'
 column_slug: daily-magic-update

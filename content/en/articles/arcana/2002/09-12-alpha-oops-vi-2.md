@@ -2,7 +2,6 @@
 id: pkgf21vz
 kind: article
 lang: en
-path: /en/articles/arcana/2002/09-12-alpha-oops-vi-2
 title: Alpha "Oops…" VI
 published: '2002-09-12'
 column_slug: arcana

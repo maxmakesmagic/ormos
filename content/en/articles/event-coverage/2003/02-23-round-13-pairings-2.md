@@ -2,7 +2,6 @@
 id: ww8wh400
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-13-pairings-2
 title: Round 13 Pairings
 published: '2003-02-23'
 column_slug: event-coverage

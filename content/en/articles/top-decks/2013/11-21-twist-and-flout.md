@@ -2,7 +2,6 @@
 id: mysk7mm6
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/11-21-twist-and-flout
 title: Twist and Flout
 published: '2013-11-21'
 column_slug: top-decks

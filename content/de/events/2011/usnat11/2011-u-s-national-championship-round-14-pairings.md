@@ -2,7 +2,6 @@
 id: 2sdabp68
 kind: event
 lang: de
-path: /de/events/2011/usnat11/2011-u-s-national-championship-round-14-pairings
 title: 2011 U.S. National Championship - Round 14 Pairings
 published: '2011-08-06'
 column_slug: null

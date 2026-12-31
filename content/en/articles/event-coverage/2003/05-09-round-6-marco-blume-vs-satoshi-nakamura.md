@@ -2,7 +2,6 @@
 id: hzz2waqx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-round-6-marco-blume-vs-satoshi-nakamura
 title: 'Round 6: Marco Blume vs. Satoshi Nakamura'
 published: '2003-05-09'
 column_slug: event-coverage

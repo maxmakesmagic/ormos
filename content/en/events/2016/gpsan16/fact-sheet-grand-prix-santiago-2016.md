@@ -2,7 +2,6 @@
 id: yeb4stqx
 kind: event
 lang: en
-path: /en/events/2016/gpsan16/fact-sheet-grand-prix-santiago-2016
 title: FACT SHEET GRAND PRIX SANTIAGO 2016
 published: null
 column_slug: null

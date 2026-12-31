@@ -2,7 +2,6 @@
 id: 5rwb3m07
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/12-17-quadrant-theory
 title: Quadrant Theory
 published: '2014-12-17'
 column_slug: limitedinformation

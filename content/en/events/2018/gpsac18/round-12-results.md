@@ -2,7 +2,6 @@
 id: c5bc6csy
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-12-results
 title: Round 12 Results
 published: '2018-07-18'
 column_slug: null

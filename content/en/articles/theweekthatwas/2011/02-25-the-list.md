@@ -2,7 +2,6 @@
 id: 9w1nfnnf
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/02-25-the-list
 title: The List
 published: '2011-02-25'
 column_slug: theweekthatwas

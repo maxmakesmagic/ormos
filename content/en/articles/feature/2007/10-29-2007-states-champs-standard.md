@@ -2,7 +2,6 @@
 id: 5n4cac0h
 kind: article
 lang: en
-path: /en/articles/feature/2007/10-29-2007-states-champs-standard
 title: '2007 States / Champs: Standard'
 published: '2007-10-29'
 column_slug: feature

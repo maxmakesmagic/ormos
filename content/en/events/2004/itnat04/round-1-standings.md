@@ -2,7 +2,6 @@
 id: 8y30n8bg
 kind: event
 lang: en
-path: /en/events/2004/itnat04/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

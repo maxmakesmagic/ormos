@@ -2,7 +2,6 @@
 id: 5pw04pqs
 kind: event
 lang: es
-path: /es/events/2010/gpmad10/grand-prixmadrid-round-6-green-results
 title: 'Grand Prix–Madrid: Round 6 Green Results'
 published: '2010-02-27'
 column_slug: null

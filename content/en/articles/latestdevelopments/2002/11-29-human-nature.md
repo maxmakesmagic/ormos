@@ -2,7 +2,6 @@
 id: m1hgqsdq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/11-29-human-nature
 title: Human Nature
 published: '2002-11-29'
 column_slug: latestdevelopments

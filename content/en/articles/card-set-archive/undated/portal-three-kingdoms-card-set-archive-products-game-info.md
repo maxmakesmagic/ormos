@@ -2,7 +2,6 @@
 id: 839xqa53
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/portal-three-kingdoms-card-set-archive-products-game-info
 title: PORTAL THREE KINGDOMS - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

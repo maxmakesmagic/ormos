@@ -2,7 +2,6 @@
 id: vttc9gj5
 kind: event
 lang: en
-path: /en/events/2022/pauper-daily-2014-12-11/pauper-daily
 title: Pauper Daily
 published: '2014-12-11'
 column_slug: null

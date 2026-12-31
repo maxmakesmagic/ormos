@@ -2,7 +2,6 @@
 id: tgqt67qe
 kind: article
 lang: en
-path: /en/articles/feature/2020/04-02-ikoria-lair-of-behemoths-mechanics
 title: 'Ikoria: Lair of Behemoths Mechanics'
 published: '2020-04-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6r8qznkk
 kind: event
 lang: it
-path: /it/events/2015/gppoa15/round-5-standings
 title: Round 5 Standings
 published: '2015-11-01'
 column_slug: null

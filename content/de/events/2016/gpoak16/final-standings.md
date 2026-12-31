@@ -2,7 +2,6 @@
 id: zh65hnpv
 kind: event
 lang: de
-path: /de/events/2016/gpoak16/final-standings
 title: FINAL STANDINGS
 published: '2016-01-11'
 column_slug: null

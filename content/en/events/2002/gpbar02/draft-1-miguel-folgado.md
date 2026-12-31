@@ -2,7 +2,6 @@
 id: ybz9nxh9
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/draft-1-miguel-folgado
 title: 'Draft 1: Miguel Folgado'
 published: null
 column_slug: null

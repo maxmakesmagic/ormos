@@ -2,7 +2,6 @@
 id: yfddpdmv
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-trollune-lyon-france
 title: 'Worldwake Game Day: Trollune, Lyon, France'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: da31zafq
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-2-results
 title: 'France Nationals: Round 2 Results'
 published: '2011-07-22'
 column_slug: null

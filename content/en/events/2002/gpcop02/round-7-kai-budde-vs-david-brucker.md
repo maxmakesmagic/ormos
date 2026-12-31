@@ -2,7 +2,6 @@
 id: 22dj4h54
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/round-7-kai-budde-vs-david-brucker
 title: 'Round 7: Kai Budde vs. David Brucker'
 published: null
 column_slug: null

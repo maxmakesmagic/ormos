@@ -2,7 +2,6 @@
 id: 5xvk3y79
 kind: event
 lang: it
-path: /it/events/2020/gppra18/round-15-pairings
 title: Round 15 Pairings
 published: '2018-08-24'
 column_slug: null

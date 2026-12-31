@@ -2,7 +2,6 @@
 id: 28a1a5pt
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/the-other-side-of-the-maze
 title: The Other Side of the Maze
 published: '2013-05-17'
 column_slug: null

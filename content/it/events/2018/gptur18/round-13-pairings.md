@@ -2,7 +2,6 @@
 id: wmvkyb6k
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-07-26'
 column_slug: null

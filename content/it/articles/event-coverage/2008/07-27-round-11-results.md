@@ -2,7 +2,6 @@
 id: 1b8m1z4f
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-27-round-11-results
 title: Round 11 Results
 published: '2008-07-27'
 column_slug: event-coverage

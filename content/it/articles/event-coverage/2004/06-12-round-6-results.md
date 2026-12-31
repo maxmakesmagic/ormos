@@ -2,7 +2,6 @@
 id: 2ye9sc4d
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/06-12-round-6-results
 title: Round 6 Results
 published: '2004-06-12'
 column_slug: event-coverage

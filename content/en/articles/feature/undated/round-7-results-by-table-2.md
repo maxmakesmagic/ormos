@@ -2,7 +2,6 @@
 id: 50t2r95j
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-7-results-by-table-2
 title: Round 7 Results (by Table)
 published: null
 column_slug: feature

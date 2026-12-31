@@ -2,7 +2,6 @@
 id: qec60hwg
 kind: article
 lang: en
-path: /en/articles/askwizards/2003/06-02-ask-wizards-june-2003
 title: Ask Wizards - June, 2003
 published: '2003-06-02'
 column_slug: askwizards

@@ -2,7 +2,6 @@
 id: pn8qpmm8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-11-round-3-pairings
 title: Round 3 Pairings
 published: '2006-11-11'
 column_slug: event-coverage

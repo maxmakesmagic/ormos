@@ -2,7 +2,6 @@
 id: 587gdtjg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/10-12-pauper-post
 title: Pauper Post
 published: '2011-10-12'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 1ahbfw93
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/11-06-fall-modern-mania-and-more
 title: Fall Modern Mania and More
 published: '2015-11-06'
 column_slug: organized-play

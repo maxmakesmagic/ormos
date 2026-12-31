@@ -2,7 +2,6 @@
 id: 35f5wdae
 kind: event
 lang: jav
-path: /jav/events/2002/gpkl02/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

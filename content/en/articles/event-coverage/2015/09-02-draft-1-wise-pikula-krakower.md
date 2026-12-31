@@ -2,7 +2,6 @@
 id: 8asggh3e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-draft-1-wise-pikula-krakower
 title: 'Draft 1: Wise, Pikula, Krakower'
 published: '2015-09-02'
 column_slug: event-coverage

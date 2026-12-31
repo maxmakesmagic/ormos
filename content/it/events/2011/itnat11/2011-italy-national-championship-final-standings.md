@@ -2,7 +2,6 @@
 id: z2c728en
 kind: event
 lang: it
-path: /it/events/2011/itnat11/2011-italy-national-championship-final-standings
 title: 2011 Italy National Championship - Final Standings
 published: '2011-07-31'
 column_slug: null

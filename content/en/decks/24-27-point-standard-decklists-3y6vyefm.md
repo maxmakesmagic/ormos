@@ -2,7 +2,6 @@
 id: 3y6vyefm
 kind: deck
 lang: en
-path: /en/decks/24-27-point-standard-decklists-3y6vyefm
 title: 24-27 Point Standard Decklists
 published: 2017-11-05
 event_code: null

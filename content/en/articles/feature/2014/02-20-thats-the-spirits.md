@@ -2,7 +2,6 @@
 id: 8ybkbypg
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-20-thats-the-spirits
 title: That's the Spirits!
 published: '2014-02-20'
 column_slug: feature

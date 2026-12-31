@@ -2,7 +2,6 @@
 id: e9c8f98d
 kind: event
 lang: pt
-path: /pt/events/2002/jpnat02/photo-coverage
 title: Photo Coverage
 published: '2002-05-30'
 column_slug: null

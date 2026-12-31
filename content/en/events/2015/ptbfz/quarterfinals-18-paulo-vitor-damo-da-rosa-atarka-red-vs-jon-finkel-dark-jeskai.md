@@ -2,7 +2,6 @@
 id: 2wr5gtmh
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/quarterfinals-18-paulo-vitor-damo-da-rosa-atarka-red-vs-jon-finkel-dark-jeskai
 title: 'Quarterfinals: (18) Paulo Vitor Damo da Rosa (Atarka Red) vs. Jon Finkel (Dark
   Jeskai)'
 published: '2015-10-18'

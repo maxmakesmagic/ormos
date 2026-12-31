@@ -2,7 +2,6 @@
 id: ybs5h8ze
 kind: event
 lang: en
-path: /en/events/2005/ptla05/feature-draw-engines-in-the-city-of-guilds
 title: 'Feature: Draw Engines in the City of Guilds'
 published: null
 column_slug: null

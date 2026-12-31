@@ -2,7 +2,6 @@
 id: 8w0ewkvy
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/07-27-use-his-illusion
 title: Use His Illusion
 published: '2005-07-27'
 column_slug: theplaysthething

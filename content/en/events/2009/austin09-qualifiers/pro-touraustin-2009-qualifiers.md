@@ -2,7 +2,6 @@
 id: wkx336hn
 kind: event
 lang: en
-path: /en/events/2009/austin09-qualifiers/pro-touraustin-2009-qualifiers
 title: Pro Tour–Austin 2009 Qualifiers
 published: '2009-04-13'
 column_slug: null

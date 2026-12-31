@@ -2,7 +2,6 @@
 id: bes5bmmh
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-03-round-13-pairings
 title: Round 13 Pairings
 published: '2008-08-03'
 column_slug: event-coverage

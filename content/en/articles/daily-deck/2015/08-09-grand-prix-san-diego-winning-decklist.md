@@ -2,7 +2,6 @@
 id: fqjhjhkq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/08-09-grand-prix-san-diego-winning-decklist
 title: Grand Prix San Diego Winning Decklist
 published: '2015-08-09'
 column_slug: daily-deck

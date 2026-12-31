@@ -2,7 +2,6 @@
 id: 9br0j2h5
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-21-worlds-press-release
 title: Worlds Press Release
 published: '2003-05-21'
 column_slug: arcana

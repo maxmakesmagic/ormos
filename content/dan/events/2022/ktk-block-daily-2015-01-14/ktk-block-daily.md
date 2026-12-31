@@ -2,7 +2,6 @@
 id: f30kgkeg
 kind: event
 lang: dan
-path: /dan/events/2022/ktk-block-daily-2015-01-14/ktk-block-daily
 title: KTK Block Daily
 published: '2015-01-14'
 column_slug: null

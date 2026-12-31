@@ -2,7 +2,6 @@
 id: 666czd1q
 kind: deck
 lang: en
-path: /en/decks/top-9-16-decklists-666czd1q
 title: TOP 9-16 DECKLISTS
 published: 2015-12-12
 event_code: null

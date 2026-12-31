@@ -2,7 +2,6 @@
 id: mets8e9c
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/round-7-scott-wills-vs-dirk-baberowski
 title: 'Round 7: Scott Wills vs. Dirk Baberowski'
 published: null
 column_slug: null

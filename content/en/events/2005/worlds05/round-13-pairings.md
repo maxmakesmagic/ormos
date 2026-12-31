@@ -2,7 +2,6 @@
 id: 032zxwjx
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

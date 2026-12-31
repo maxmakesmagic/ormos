@@ -2,7 +2,6 @@
 id: radj7p6a
 kind: event
 lang: de
-path: /de/events/2016/gpsyd16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-07-31'
 column_slug: null

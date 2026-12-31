@@ -2,7 +2,6 @@
 id: mw711ayj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-16-grand-prix-montreal-coverage-round-11-pairings
 title: Grand Prix Montreal Coverage Round 11 Pairings
 published: '2014-03-16'
 column_slug: event-coverage

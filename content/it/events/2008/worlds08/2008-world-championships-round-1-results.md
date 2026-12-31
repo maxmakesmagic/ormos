@@ -2,7 +2,6 @@
 id: aj78702z
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-1-results
 title: '2008 World Championships: Round 1 Results'
 published: '2008-10-18'
 column_slug: null

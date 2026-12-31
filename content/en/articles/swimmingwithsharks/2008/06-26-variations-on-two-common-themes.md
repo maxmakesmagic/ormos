@@ -2,7 +2,6 @@
 id: wwf5heey
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/06-26-variations-on-two-common-themes
 title: Variations on Two Common Themes
 published: '2008-06-26'
 column_slug: swimmingwithsharks

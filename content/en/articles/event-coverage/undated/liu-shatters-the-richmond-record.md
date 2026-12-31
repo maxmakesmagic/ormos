@@ -2,7 +2,6 @@
 id: j0g3hqdg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/liu-shatters-the-richmond-record
 title: Liu Shatters the Richmond Record
 published: null
 column_slug: event-coverage

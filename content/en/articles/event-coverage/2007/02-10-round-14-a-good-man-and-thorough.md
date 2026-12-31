@@ -2,7 +2,6 @@
 id: neayw7hw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-round-14-a-good-man-and-thorough
 title: 'Round 14: A Good Man, and Thorough'
 published: '2007-02-10'
 column_slug: event-coverage

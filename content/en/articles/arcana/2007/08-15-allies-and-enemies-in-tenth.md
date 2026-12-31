@@ -2,7 +2,6 @@
 id: 7mcygdcr
 kind: article
 lang: en
-path: /en/articles/arcana/2007/08-15-allies-and-enemies-in-tenth
 title: Allies and Enemies in Tenth
 published: '2007-08-15'
 column_slug: arcana

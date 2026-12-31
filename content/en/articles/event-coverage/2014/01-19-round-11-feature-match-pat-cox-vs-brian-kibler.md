@@ -2,7 +2,6 @@
 id: 1wtp7wz1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-19-round-11-feature-match-pat-cox-vs-brian-kibler
 title: Round 11 Feature Match - Pat Cox vs. Brian Kibler
 published: '2014-01-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3v6ggx9q
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/stage-one-round-2-results
 title: Stage One Round 2 Results
 published: '2018-12-12'
 column_slug: null

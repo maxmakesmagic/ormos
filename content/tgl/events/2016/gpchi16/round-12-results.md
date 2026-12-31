@@ -2,7 +2,6 @@
 id: vy8n70q3
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpchi16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-11-27'
 column_slug: null

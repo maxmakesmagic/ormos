@@ -2,7 +2,6 @@
 id: eypjs473
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-27-round-7-feature-match-2
 title: 'Round 7 Feature Match:'
 published: '2004-03-27'
 column_slug: event-coverage

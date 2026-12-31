@@ -2,7 +2,6 @@
 id: sg3m0hkt
 kind: article
 lang: en
-path: /en/articles/feature/undated/july-2008-update-bulletin
 title: July 2008 Update Bulletin
 published: null
 column_slug: feature

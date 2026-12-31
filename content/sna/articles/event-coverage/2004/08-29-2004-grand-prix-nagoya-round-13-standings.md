@@ -2,7 +2,6 @@
 id: 2d74v2ch
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/08-29-2004-grand-prix-nagoya-round-13-standings
 title: 2004 Grand Prix Nagoya Round 13 Standings
 published: '2004-08-29'
 column_slug: event-coverage

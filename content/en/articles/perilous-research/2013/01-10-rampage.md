@@ -2,7 +2,6 @@
 id: 2jwragme
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/01-10-rampage
 title: Rampage!
 published: '2013-01-10'
 column_slug: perilous-research

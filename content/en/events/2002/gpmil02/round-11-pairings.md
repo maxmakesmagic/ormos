@@ -2,7 +2,6 @@
 id: 3z0h205s
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

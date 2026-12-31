@@ -2,7 +2,6 @@
 id: x6736jvh
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/undated/round-6-results-by-table
 title: Round 6 Results (by Table)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: p890en5c
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-24-september-2008-update-bulletin-4
 title: September 2008 Update Bulletin
 published: '2008-09-24'
 column_slug: feature

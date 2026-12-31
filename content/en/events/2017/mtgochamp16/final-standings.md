@@ -2,7 +2,6 @@
 id: jnk6qp44
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/final-standings
 title: Final Standings
 published: '2017-03-06'
 column_slug: null

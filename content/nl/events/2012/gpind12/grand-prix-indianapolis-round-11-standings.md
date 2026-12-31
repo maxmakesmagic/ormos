@@ -2,7 +2,6 @@
 id: dfjd3s5f
 kind: event
 lang: nl
-path: /nl/events/2012/gpind12/grand-prix-indianapolis-round-11-standings
 title: Grand Prix Indianapolis Round 11 Standings
 published: '2012-03-11'
 column_slug: null

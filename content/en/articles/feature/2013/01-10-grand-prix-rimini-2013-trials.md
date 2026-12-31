@@ -2,7 +2,6 @@
 id: nn26zbn8
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-10-grand-prix-rimini-2013-trials
 title: Grand Prix Rimini 2013 Trials
 published: '2013-01-10'
 column_slug: feature

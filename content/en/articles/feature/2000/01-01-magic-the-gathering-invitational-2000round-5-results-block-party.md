@@ -2,7 +2,6 @@
 id: d85qpq9k
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-magic-the-gathering-invitational-2000round-5-results-block-party
 title: 'Magic: The Gathering Invitational 2000Round 5 Results (Block Party)'
 published: '2000-01-01'
 column_slug: feature

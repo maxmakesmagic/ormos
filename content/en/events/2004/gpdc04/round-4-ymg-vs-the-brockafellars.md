@@ -2,7 +2,6 @@
 id: vqbcddbt
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/round-4-ymg-vs-the-brockafellars
 title: 'Round 4: YMG vs. The Brockafellars'
 published: null
 column_slug: null

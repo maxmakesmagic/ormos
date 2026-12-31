@@ -2,7 +2,6 @@
 id: 14bxszvg
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/round-10-under-the-radar
 title: 'Round 10: Under the Radar'
 published: null
 column_slug: null

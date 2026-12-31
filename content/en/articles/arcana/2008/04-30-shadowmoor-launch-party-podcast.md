@@ -2,7 +2,6 @@
 id: 9csnz6ky
 kind: article
 lang: en
-path: /en/articles/arcana/2008/04-30-shadowmoor-launch-party-podcast
 title: Shadowmoor Launch Party Podcast
 published: '2008-04-30'
 column_slug: arcana

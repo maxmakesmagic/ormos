@@ -2,7 +2,6 @@
 id: asnj8p45
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/03-01-the-top-8-ways-to-play-with-your-rotating-cards
 title: The Top 8 Ways to Play with Your Rotating Cards
 published: '2016-03-01'
 column_slug: how-to-build

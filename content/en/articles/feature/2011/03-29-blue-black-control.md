@@ -2,7 +2,6 @@
 id: 4h2ry7r3
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-29-blue-black-control
 title: Blue-Black Control
 published: '2011-03-29'
 column_slug: feature

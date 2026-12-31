@@ -2,7 +2,6 @@
 id: 4qczy1kt
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/limited-resources
 title: Limited Resources - システムのもたらすアドバンテージ：ウィザード＆ゴブリン
 published: null
 column_slug: event-coverage

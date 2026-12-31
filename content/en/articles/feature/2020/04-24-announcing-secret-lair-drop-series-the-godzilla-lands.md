@@ -2,7 +2,6 @@
 id: j632j3d0
 kind: article
 lang: en
-path: /en/articles/feature/2020/04-24-announcing-secret-lair-drop-series-the-godzilla-lands
 title: 'Announcing Secret Lair Drop Series: The Godzilla Lands'
 published: '2020-04-24'
 column_slug: feature

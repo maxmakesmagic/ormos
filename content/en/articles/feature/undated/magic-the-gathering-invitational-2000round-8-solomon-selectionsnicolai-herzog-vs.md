@@ -2,7 +2,6 @@
 id: jand262m
 kind: article
 lang: en
-path: /en/articles/feature/undated/magic-the-gathering-invitational-2000round-8-solomon-selectionsnicolai-herzog-vs
 title: 'Magic: The Gathering Invitational 2000Round 8 Solomon SelectionsNicolai Herzog
   vs. Zvi Mowshowitz'
 published: null

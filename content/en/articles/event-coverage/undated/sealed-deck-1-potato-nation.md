@@ -2,7 +2,6 @@
 id: qqkpk536
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/sealed-deck-1-potato-nation
 title: 'Sealed Deck #1: Potato Nation'
 published: null
 column_slug: event-coverage

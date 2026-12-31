@@ -2,7 +2,6 @@
 id: 7fcbz8sp
 kind: article
 lang: en
-path: /en/articles/feature/2015/10-12-pro-tour-battle-for-zendikar-preview
 title: Pro Tour Battle for Zendikar Preview
 published: '2015-10-12'
 column_slug: feature

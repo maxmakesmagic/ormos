@@ -2,7 +2,6 @@
 id: cf2nydvg
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-21-player-profile-cedric-phillips
 title: 'Player Profile: Cedric Phillips'
 published: '2012-12-21'
 column_slug: feature

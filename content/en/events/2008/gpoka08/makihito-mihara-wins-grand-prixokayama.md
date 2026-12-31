@@ -2,7 +2,6 @@
 id: ar9wh7xn
 kind: event
 lang: en
-path: /en/events/2008/gpoka08/makihito-mihara-wins-grand-prixokayama
 title: Makihito Mihara Wins Grand Prix–Okayama
 published: '2008-11-21'
 column_slug: null

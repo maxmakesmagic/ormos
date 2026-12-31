@@ -2,7 +2,6 @@
 id: qfnweadg
 kind: article
 lang: en
-path: /en/articles/feature/2022/03-03-a-first-look-at-streets-of-new-capenna-where-family-means-business
 title: 'A First Look at Streets of New Capenna: Where Family Means Business'
 published: '2022-03-03'
 column_slug: feature

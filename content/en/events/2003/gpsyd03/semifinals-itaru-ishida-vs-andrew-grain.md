@@ -2,7 +2,6 @@
 id: tha4j67w
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/semifinals-itaru-ishida-vs-andrew-grain
 title: 'Semifinals: Itaru Ishida vs. Andrew Grain'
 published: null
 column_slug: null

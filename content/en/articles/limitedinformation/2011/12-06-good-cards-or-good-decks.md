@@ -2,7 +2,6 @@
 id: p29ms17h
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/12-06-good-cards-or-good-decks
 title: Good Cards, or Good Decks?
 published: '2011-12-06'
 column_slug: limitedinformation

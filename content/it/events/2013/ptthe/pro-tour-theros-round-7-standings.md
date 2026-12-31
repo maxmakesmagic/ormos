@@ -2,7 +2,6 @@
 id: ebsqckn8
 kind: event
 lang: it
-path: /it/events/2013/ptthe/pro-tour-theros-round-7-standings
 title: Pro Tour Theros Round 7 Standings
 published: '2013-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 54hrhwcx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/04-22-pauper-combo
 title: Pauper Combo
 published: '2011-04-22'
 column_slug: daily-deck

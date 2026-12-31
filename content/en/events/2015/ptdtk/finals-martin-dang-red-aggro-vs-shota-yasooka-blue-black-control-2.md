@@ -2,7 +2,6 @@
 id: va8e3q7e
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/finals-martin-dang-red-aggro-vs-shota-yasooka-blue-black-control-2
 title: 'Finals: Martin Dang (Red Aggro) vs. Shota Yasooka (Blue-Black Control)'
 published: '2015-04-12'
 column_slug: null

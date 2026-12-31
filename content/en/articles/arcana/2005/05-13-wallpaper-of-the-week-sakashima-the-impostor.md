@@ -2,7 +2,6 @@
 id: h2f9nz79
 kind: article
 lang: en
-path: /en/articles/arcana/2005/05-13-wallpaper-of-the-week-sakashima-the-impostor
 title: 'Wallpaper of the Week: Sakashima the Impostor'
 published: '2005-05-13'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: m53hzsd2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-hammer-time
 title: Hammer Time!
 published: '2000-01-01'
 column_slug: event-coverage

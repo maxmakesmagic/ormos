@@ -2,7 +2,6 @@
 id: gbvjr23s
 kind: event
 lang: es
-path: /es/events/2017/gpman17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-06-03'
 column_slug: null

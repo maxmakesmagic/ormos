@@ -2,7 +2,6 @@
 id: 4q9gcnms
 kind: event
 lang: en
-path: /en/events/2009/pthon09/semifinals-keep-digging
 title: 'Semifinals: Keep Digging'
 published: '2009-06-07'
 column_slug: null

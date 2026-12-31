@@ -2,7 +2,6 @@
 id: 1tr3cbea
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-18-pro-tour-theros-qualifier-season-top-8-standard-decklists
 title: 'Pro Tour Theros Qualifier Season: Top 8 Standard Decklists'
 published: '2013-07-18'
 column_slug: event-coverage

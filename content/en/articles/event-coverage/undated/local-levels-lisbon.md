@@ -2,7 +2,6 @@
 id: cesxzcty
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/local-levels-lisbon
 title: Local Levels Lisbon!
 published: null
 column_slug: event-coverage

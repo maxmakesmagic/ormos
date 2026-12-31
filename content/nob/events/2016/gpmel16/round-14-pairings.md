@@ -2,7 +2,6 @@
 id: 40c1xbqn
 kind: event
 lang: nob
-path: /nob/events/2016/gpmel16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-03-06'
 column_slug: null

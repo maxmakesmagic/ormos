@@ -2,7 +2,6 @@
 id: 57c3cagz
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-14-grand-prixrotterdam-planeswalkers-challenges
 title: Grand Prix–Rotterdam Planeswalkers Challenges
 published: '2009-01-14'
 column_slug: feature

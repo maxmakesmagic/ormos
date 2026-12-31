@@ -2,7 +2,6 @@
 id: 14p7cc7z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2014-world-championship-coverage
 title: 2014 WORLD CHAMPIONSHIP - COVERAGE
 published: null
 column_slug: event-coverage

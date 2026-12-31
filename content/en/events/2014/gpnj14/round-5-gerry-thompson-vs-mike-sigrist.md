@@ -2,7 +2,6 @@
 id: wytm1ns8
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-5-gerry-thompson-vs-mike-sigrist
 title: 'ROUND 5: GERRY THOMPSON VS. MIKE SIGRIST'
 published: '2014-11-16'
 column_slug: null

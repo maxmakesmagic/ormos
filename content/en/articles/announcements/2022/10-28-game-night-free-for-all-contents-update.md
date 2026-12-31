@@ -2,7 +2,6 @@
 id: d6v2ry3j
 kind: article
 lang: en
-path: /en/articles/announcements/2022/10-28-game-night-free-for-all-contents-update
 title: 'Game Night: Free-for-All Contents Update'
 published: '2022-10-28'
 column_slug: announcements

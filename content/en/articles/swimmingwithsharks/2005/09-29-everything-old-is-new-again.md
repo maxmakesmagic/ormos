@@ -2,7 +2,6 @@
 id: qxz24gna
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/09-29-everything-old-is-new-again
 title: Everything Old is New Again
 published: '2005-09-29'
 column_slug: swimmingwithsharks

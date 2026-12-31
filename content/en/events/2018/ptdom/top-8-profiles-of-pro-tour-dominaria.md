@@ -2,7 +2,6 @@
 id: t3aecsyh
 kind: event
 lang: en
-path: /en/events/2018/ptdom/top-8-profiles-of-pro-tour-dominaria
 title: Top 8 Profiles of Pro Tour Dominaria
 published: '2018-06-03'
 column_slug: null

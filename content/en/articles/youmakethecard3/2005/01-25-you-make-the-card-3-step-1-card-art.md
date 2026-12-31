@@ -2,7 +2,6 @@
 id: 1eqn727d
 kind: article
 lang: en
-path: /en/articles/youmakethecard3/2005/01-25-you-make-the-card-3-step-1-card-art
 title: You Make the Card 3 Step 1 - Card Art
 published: '2005-01-25'
 column_slug: youmakethecard3

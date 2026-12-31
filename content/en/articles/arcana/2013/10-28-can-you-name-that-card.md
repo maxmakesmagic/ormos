@@ -2,7 +2,6 @@
 id: x0fsszq9
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-28-can-you-name-that-card
 title: Can You Name That Card?
 published: '2013-10-28'
 column_slug: arcana

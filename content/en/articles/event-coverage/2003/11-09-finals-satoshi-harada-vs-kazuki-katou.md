@@ -2,7 +2,6 @@
 id: fs9brxah
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-09-finals-satoshi-harada-vs-kazuki-katou
 title: 'Finals: Satoshi Harada vs. Kazuki Katou'
 published: '2003-11-09'
 column_slug: event-coverage

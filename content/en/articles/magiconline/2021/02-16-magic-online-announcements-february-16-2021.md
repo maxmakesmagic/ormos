@@ -2,7 +2,6 @@
 id: hgdp779r
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/02-16-magic-online-announcements-february-16-2021
 title: Magic Online Announcements, February 16, 2021
 published: '2021-02-16'
 column_slug: magiconline

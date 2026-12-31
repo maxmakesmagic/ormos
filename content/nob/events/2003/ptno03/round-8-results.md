@@ -2,7 +2,6 @@
 id: m0a57k7c
 kind: event
 lang: nob
-path: /nob/events/2003/ptno03/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

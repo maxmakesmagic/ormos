@@ -2,7 +2,6 @@
 id: a5d06scz
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/12-03-magic-online-bug-blog-december-3-2015
 title: Magic Online Bug Blog December 3, 2015
 published: '2015-12-03'
 column_slug: magiconline

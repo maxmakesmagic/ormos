@@ -2,7 +2,6 @@
 id: 182wzy5e
 kind: event
 lang: en
-path: /en/events/2013/ptthe/pro-tour-first-timers
 title: Pro Tour First-Timers
 published: '2013-10-12'
 column_slug: null

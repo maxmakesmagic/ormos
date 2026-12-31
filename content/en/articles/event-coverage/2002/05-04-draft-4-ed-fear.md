@@ -2,7 +2,6 @@
 id: rj3vctmd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-draft-4-ed-fear
 title: 'Draft 4: Ed Fear'
 published: '2002-05-04'
 column_slug: event-coverage

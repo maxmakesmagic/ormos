@@ -2,7 +2,6 @@
 id: djsd299e
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-01-31'
 column_slug: null

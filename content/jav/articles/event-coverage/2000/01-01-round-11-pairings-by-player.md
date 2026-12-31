@@ -2,7 +2,6 @@
 id: s78305zy
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2000/01-01-round-11-pairings-by-player
 title: Round 11 Pairings (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

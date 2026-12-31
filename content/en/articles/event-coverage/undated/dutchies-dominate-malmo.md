@@ -2,7 +2,6 @@
 id: 6abx806d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dutchies-dominate-malmo
 title: Dutchies Dominate Malmo!
 published: null
 column_slug: event-coverage

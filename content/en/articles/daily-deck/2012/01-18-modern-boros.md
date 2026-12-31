@@ -2,7 +2,6 @@
 id: 59tadv9m
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-18-modern-boros
 title: Modern Boros
 published: '2012-01-18'
 column_slug: daily-deck

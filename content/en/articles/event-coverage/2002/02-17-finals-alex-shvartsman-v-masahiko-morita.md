@@ -2,7 +2,6 @@
 id: pmmwydg7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-17-finals-alex-shvartsman-v-masahiko-morita
 title: 'Finals: Alex Shvartsman v. Masahiko Morita'
 published: '2002-02-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b5c4asd3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-31-sealed-deck-1-slay-pillage-gerard
 title: 'Sealed Deck 1: Slay-Pillage-Gerard'
 published: '2003-05-31'
 column_slug: event-coverage

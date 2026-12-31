@@ -2,7 +2,6 @@
 id: 1cw84hkq
 kind: event
 lang: en
-path: /en/events/2011/gppro11/grand-prix-providence-blue-round-1-pairings
 title: Grand Prix Providence Blue Round 1 Pairings
 published: '2011-05-28'
 column_slug: null

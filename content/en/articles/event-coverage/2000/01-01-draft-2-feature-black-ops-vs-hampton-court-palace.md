@@ -2,7 +2,6 @@
 id: 2x6h8s1g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-2-feature-black-ops-vs-hampton-court-palace
 title: 'Draft 2 Feature: Black Ops vs. Hampton Court Palace'
 published: '2000-01-01'
 column_slug: event-coverage

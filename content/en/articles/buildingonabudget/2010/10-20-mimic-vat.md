@@ -2,7 +2,6 @@
 id: 4y224m14
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/10-20-mimic-vat
 title: Mimic Vat
 published: '2010-10-20'
 column_slug: buildingonabudget

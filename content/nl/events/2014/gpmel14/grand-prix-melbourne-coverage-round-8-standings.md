@@ -2,7 +2,6 @@
 id: xkf7b72z
 kind: event
 lang: nl
-path: /nl/events/2014/gpmel14/grand-prix-melbourne-coverage-round-8-standings
 title: Grand Prix Melbourne Coverage Round 8 Standings
 published: '2014-03-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3yxpdeb6
 kind: event
 lang: it
-path: /it/events/2007/itnat06/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

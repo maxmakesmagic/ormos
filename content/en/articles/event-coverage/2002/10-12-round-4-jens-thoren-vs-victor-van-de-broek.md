@@ -2,7 +2,6 @@
 id: 7p8twgfp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-4-jens-thoren-vs-victor-van-de-broek
 title: 'Round 4: Jens Thoren vs. Victor van de Broek'
 published: '2002-10-12'
 column_slug: event-coverage

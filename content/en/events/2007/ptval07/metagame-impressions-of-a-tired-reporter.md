@@ -2,7 +2,6 @@
 id: pf089c00
 kind: event
 lang: en
-path: /en/events/2007/ptval07/metagame-impressions-of-a-tired-reporter
 title: Metagame Impressions of a Tired Reporter
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qrt1jta4
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/03-17-open-events-march-2006
 title: Open Events – March 2006
 published: '2006-03-17'
 column_slug: magiconline

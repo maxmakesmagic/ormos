@@ -2,7 +2,6 @@
 id: xdm3gh1c
 kind: event
 lang: de
-path: /de/events/2010/gpboch10/grand-prix-bochum-round-9-green-results
 title: 'Grand-Prix Bochum: Round 9 Green Results'
 published: '2010-10-30'
 column_slug: null

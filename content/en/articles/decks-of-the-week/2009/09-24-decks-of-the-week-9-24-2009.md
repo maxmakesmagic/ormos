@@ -2,7 +2,6 @@
 id: jzzw7q12
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/09-24-decks-of-the-week-9-24-2009
 title: 'Decks of the Week: 9/24/2009'
 published: '2009-09-24'
 column_slug: decks-of-the-week

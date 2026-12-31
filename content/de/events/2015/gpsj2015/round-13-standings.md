@@ -2,7 +2,6 @@
 id: kbyheyey
 kind: event
 lang: de
-path: /de/events/2015/gpsj2015/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-02-01'
 column_slug: null

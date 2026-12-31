@@ -2,7 +2,6 @@
 id: c139hw0d
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/03-07-topical-blend-1-to-err-is-human-2
 title: 'Topical Blend #1 – To Err Is Human'
 published: '2005-03-07'
 column_slug: makingmagic

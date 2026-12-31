@@ -2,7 +2,6 @@
 id: 21nvvpnr
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/sealed-deck-patrick-mello
 title: 'Sealed Deck: Patrick Mello'
 published: null
 column_slug: null

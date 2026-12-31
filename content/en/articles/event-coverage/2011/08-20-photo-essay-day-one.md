@@ -2,7 +2,6 @@
 id: rt07jf7r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-photo-essay-day-one
 title: Photo Essay - Day One
 published: '2011-08-20'
 column_slug: event-coverage

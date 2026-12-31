@@ -2,7 +2,6 @@
 id: 154f6pj9
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/01-15-utter-chaos
 title: Utter Chaos
 published: '2007-01-15'
 column_slug: makingmagic

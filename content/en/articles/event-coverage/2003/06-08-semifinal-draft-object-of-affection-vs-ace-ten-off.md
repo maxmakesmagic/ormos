@@ -2,7 +2,6 @@
 id: xz22h6yc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-08-semifinal-draft-object-of-affection-vs-ace-ten-off
 title: 'Semifinal Draft: Object of Affection vs. Ace Ten Off'
 published: '2003-06-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7jvwkn8g
 kind: article
 lang: en
-path: /en/articles/arcana/2005/02-23-ninth-edition-core-game
 title: Ninth Edition Core Game
 published: '2005-02-23'
 column_slug: arcana

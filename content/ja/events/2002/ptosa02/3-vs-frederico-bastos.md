@@ -2,7 +2,6 @@
 id: mp1by059
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/3-vs-frederico-bastos
 title: 'ラウンド 3: 藤田剛史 vs Frederico Bastos'
 published: null
 column_slug: null

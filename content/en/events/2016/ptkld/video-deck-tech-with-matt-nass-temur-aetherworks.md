@@ -2,7 +2,6 @@
 id: a972a6kx
 kind: event
 lang: en
-path: /en/events/2016/ptkld/video-deck-tech-with-matt-nass-temur-aetherworks
 title: 'Video Deck Tech with Matt Nass: Temur Aetherworks'
 published: '2016-10-15'
 column_slug: null

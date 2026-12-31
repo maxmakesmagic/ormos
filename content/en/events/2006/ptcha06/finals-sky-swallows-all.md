@@ -2,7 +2,6 @@
 id: q26s286p
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/finals-sky-swallows-all
 title: 'Finals: Sky Swallows All'
 published: null
 column_slug: null

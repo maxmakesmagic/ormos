@@ -2,7 +2,6 @@
 id: btwpjtwm
 kind: event
 lang: it
-path: /it/events/2015/ptfrf/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-02-06'
 column_slug: null

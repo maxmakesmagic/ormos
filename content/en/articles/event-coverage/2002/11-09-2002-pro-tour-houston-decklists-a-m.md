@@ -2,7 +2,6 @@
 id: tn5f00fk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-2002-pro-tour-houston-decklists-a-m
 title: 2002 Pro Tour Houston Decklists A-M
 published: '2002-11-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s43zs3e4
 kind: deck
 lang: en
-path: /en/decks/top-modern-decklists-f-l-s43zs3e4
 title: 'Top Modern Decklists: F-L'
 published: 2015-02-08
 event_code: null

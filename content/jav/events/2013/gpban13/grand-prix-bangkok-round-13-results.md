@@ -2,7 +2,6 @@
 id: xy4qb129
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-13-results
 title: Grand Prix Bangkok Round 13 Results
 published: '2013-06-23'
 column_slug: null

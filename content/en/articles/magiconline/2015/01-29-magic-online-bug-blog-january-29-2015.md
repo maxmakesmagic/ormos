@@ -2,7 +2,6 @@
 id: z6axyrps
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/01-29-magic-online-bug-blog-january-29-2015
 title: Magic Online Bug Blog January 29, 2015
 published: '2015-01-29'
 column_slug: magiconline

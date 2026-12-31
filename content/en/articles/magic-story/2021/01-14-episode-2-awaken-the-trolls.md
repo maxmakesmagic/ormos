@@ -2,7 +2,6 @@
 id: 5kfnypgg
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/01-14-episode-2-awaken-the-trolls
 title: 'Episode 2: Awaken the Trolls'
 published: '2021-01-14'
 column_slug: magic-story

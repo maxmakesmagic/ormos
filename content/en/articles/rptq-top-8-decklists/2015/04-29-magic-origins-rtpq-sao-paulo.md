@@ -2,7 +2,6 @@
 id: snrb4yph
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/04-29-magic-origins-rtpq-sao-paulo
 title: Magic Origins RTPQ São Paulo
 published: '2015-04-29'
 column_slug: rptq-top-8-decklists

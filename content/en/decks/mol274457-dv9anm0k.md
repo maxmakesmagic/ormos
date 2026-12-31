@@ -2,7 +2,6 @@
 id: dv9anm0k
 kind: deck
 lang: en
-path: /en/decks/mol274457-dv9anm0k
 title: Magic Online Premier Event Top 8 Decklists (mol274457)
 published: null
 event_code: null

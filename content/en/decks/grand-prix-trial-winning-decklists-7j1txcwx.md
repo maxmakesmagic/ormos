@@ -2,7 +2,6 @@
 id: 7j1txcwx
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-7j1txcwx
 title: Grand Prix Trial Winning Decklists
 published: 2016-03-05
 event_code: null

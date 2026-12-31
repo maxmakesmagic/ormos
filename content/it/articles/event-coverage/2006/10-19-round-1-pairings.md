@@ -2,7 +2,6 @@
 id: 2nffaecx
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/10-19-round-1-pairings
 title: Round 1 Pairings
 published: '2006-10-19'
 column_slug: event-coverage

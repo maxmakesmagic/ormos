@@ -2,7 +2,6 @@
 id: 3kaeyyzr
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/10-13-the-key-is-time
 title: The Key Is Time
 published: '2010-10-13'
 column_slug: savortheflavor

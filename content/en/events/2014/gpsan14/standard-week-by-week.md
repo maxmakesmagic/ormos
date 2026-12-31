@@ -2,7 +2,6 @@
 id: n4wnc458
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/standard-week-by-week
 title: STANDARD, WEEK BY WEEK
 published: '2014-11-02'
 column_slug: null

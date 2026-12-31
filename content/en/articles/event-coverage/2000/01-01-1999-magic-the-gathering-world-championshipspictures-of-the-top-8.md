@@ -2,7 +2,6 @@
 id: vv89nm4p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-1999-magic-the-gathering-world-championshipspictures-of-the-top-8
 title: '1999 Magic: The Gathering World ChampionshipsPictures of the Top 8'
 published: '2000-01-01'
 column_slug: event-coverage

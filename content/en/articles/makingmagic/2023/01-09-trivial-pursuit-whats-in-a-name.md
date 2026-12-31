@@ -2,7 +2,6 @@
 id: tptby0p3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/01-09-trivial-pursuit-whats-in-a-name
 title: 'Trivial Pursuit: What''s in a Name?'
 published: '2023-01-09'
 column_slug: makingmagic

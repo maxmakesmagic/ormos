@@ -2,7 +2,6 @@
 id: wrzaa9bp
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-8-green-pairings
 title: Round 8 Green Pairings
 published: '2010-08-28'
 column_slug: null

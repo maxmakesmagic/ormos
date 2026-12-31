@@ -2,7 +2,6 @@
 id: 292gfg9k
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/08-25-commanders-and-khans
 title: Commanders and Khans
 published: '2014-08-25'
 column_slug: from-the-lab

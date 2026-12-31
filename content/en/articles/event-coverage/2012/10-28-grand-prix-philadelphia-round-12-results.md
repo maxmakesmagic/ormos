@@ -2,7 +2,6 @@
 id: 13jj8yy2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-12-results
 title: Grand Prix Philadelphia Round 12 Results
 published: '2012-10-28'
 column_slug: event-coverage

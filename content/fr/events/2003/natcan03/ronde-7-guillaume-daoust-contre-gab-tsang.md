@@ -2,7 +2,6 @@
 id: yf5rqrhz
 kind: event
 lang: fr
-path: /fr/events/2003/natcan03/ronde-7-guillaume-daoust-contre-gab-tsang
 title: 'Ronde 7 : Guillaume Daoust contre Gab Tsang'
 published: null
 column_slug: null

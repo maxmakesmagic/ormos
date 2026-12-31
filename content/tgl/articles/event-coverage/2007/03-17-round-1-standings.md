@@ -2,7 +2,6 @@
 id: 4nnxmp7e
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2007/03-17-round-1-standings
 title: Round 1 Standings
 published: '2007-03-17'
 column_slug: event-coverage

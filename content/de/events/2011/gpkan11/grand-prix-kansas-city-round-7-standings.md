@@ -2,7 +2,6 @@
 id: bawjjjkf
 kind: event
 lang: de
-path: /de/events/2011/gpkan11/grand-prix-kansas-city-round-7-standings
 title: Grand Prix Kansas City Round 7 Standings
 published: '2011-06-18'
 column_slug: null

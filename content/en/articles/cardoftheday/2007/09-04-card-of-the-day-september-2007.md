@@ -2,7 +2,6 @@
 id: 13jfd067
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2007/09-04-card-of-the-day-september-2007
 title: Card of the Day - September, 2007
 published: '2007-09-04'
 column_slug: cardoftheday

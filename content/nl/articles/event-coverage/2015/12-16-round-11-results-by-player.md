@@ -2,7 +2,6 @@
 id: y1zefcxe
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2015/12-16-round-11-results-by-player
 title: Round 11 Results (by Player)
 published: '2015-12-16'
 column_slug: event-coverage

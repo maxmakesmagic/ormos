@@ -2,7 +2,6 @@
 id: 504hewaj
 kind: event
 lang: en
-path: /en/events/2013/oakland13/grand-prix-oakland-event-information
 title: Grand Prix Oakland Event Information
 published: null
 column_slug: null

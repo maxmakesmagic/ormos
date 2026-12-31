@@ -2,7 +2,6 @@
 id: d0apdb0s
 kind: event
 lang: en
-path: /en/events/2021/ktk-block-daily-2015-01-30/ktk-block-daily
 title: KTK Block Daily
 published: '2015-01-30'
 column_slug: null

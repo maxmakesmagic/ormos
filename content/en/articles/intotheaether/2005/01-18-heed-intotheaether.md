@@ -2,7 +2,6 @@
 id: w13s5m53
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/01-18-heed-intotheaether
 title: Heed IntoTheAether
 published: '2005-01-18'
 column_slug: intotheaether

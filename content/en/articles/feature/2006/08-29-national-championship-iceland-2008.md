@@ -2,7 +2,6 @@
 id: hytrx0zj
 kind: article
 lang: en
-path: /en/articles/feature/2006/08-29-national-championship-iceland-2008
 title: National Championship Iceland 2008
 published: '2006-08-29'
 column_slug: feature

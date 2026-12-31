@@ -2,7 +2,6 @@
 id: q4ysns18
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/komuro-comes-through
 title: Komuro Comes Through
 published: null
 column_slug: event-coverage

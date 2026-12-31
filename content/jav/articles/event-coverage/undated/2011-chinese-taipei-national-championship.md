@@ -2,7 +2,6 @@
 id: nj0h8psv
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/2011-chinese-taipei-national-championship
 title: 2011 Chinese Taipei National Championship
 published: null
 column_slug: event-coverage

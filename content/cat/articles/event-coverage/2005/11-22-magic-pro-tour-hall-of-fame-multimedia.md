@@ -2,7 +2,6 @@
 id: 3f4qr3zy
 kind: event
 lang: cat
-path: /cat/articles/event-coverage/2005/11-22-magic-pro-tour-hall-of-fame-multimedia
 title: Magic Pro Tour Hall of Fame Multimedia
 published: '2005-11-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6fysf64z
 kind: event
 lang: en
-path: /en/events/2008/gpkc08/pairings-round-2
 title: Pairings Round 2
 published: '2008-10-18'
 column_slug: null

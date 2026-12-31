@@ -2,7 +2,6 @@
 id: cdhk42ay
 kind: article
 lang: en
-path: /en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions
 title: Mirrodin Frequently Asked Questions
 published: '2003-09-23'
 column_slug: faq

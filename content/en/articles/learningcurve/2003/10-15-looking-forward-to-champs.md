@@ -2,7 +2,6 @@
 id: 4nerh1qc
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/10-15-looking-forward-to-champs
 title: Looking Forward to Champs
 published: '2003-10-15'
 column_slug: learningcurve

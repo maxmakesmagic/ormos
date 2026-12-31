@@ -2,7 +2,6 @@
 id: 9qg42kff
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-16-wallpaper-of-the-week-radha-heir-to-keld
 title: 'Wallpaper of the Week: Radha, Heir To Keld'
 published: '2007-03-16'
 column_slug: arcana

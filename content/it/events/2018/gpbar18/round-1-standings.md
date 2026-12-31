@@ -2,7 +2,6 @@
 id: f5ahk37f
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-1-standings
 title: Round 1 Standings
 published: '2018-06-29'
 column_slug: null

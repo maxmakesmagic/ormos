@@ -2,7 +2,6 @@
 id: 84x9ygdw
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-us-nationals-2000-round-6-results
 title: US Nationals 2000 Round 6 Results
 published: '2000-01-01'
 column_slug: feature

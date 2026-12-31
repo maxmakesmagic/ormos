@@ -2,7 +2,6 @@
 id: fgsac772
 kind: event
 lang: en
-path: /en/events/2022/sealed-bfz-block-mocs-2015-12-20/sealed-bfz-block-mocs
 title: Sealed BFZ Block MOCS
 published: '2015-12-20'
 column_slug: null

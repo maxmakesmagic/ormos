@@ -2,7 +2,6 @@
 id: 1frfk149
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-01-03'
 column_slug: null

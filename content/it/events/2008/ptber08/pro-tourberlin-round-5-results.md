@@ -2,7 +2,6 @@
 id: d9t0tydx
 kind: event
 lang: it
-path: /it/events/2008/ptber08/pro-tourberlin-round-5-results
 title: Pro Tour–Berlin Round 5 Results
 published: null
 column_slug: null

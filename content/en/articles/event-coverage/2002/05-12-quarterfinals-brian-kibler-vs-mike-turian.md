@@ -2,7 +2,6 @@
 id: vbcg6shf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-quarterfinals-brian-kibler-vs-mike-turian
 title: Quarterfinals - Brian Kibler vs. Mike Turian
 published: '2002-05-12'
 column_slug: event-coverage

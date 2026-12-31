@@ -2,7 +2,6 @@
 id: ezkx40xt
 kind: event
 lang: en
-path: /en/events/2010/lyon10/grand-prixlyon-event-information
 title: Grand Prix–Lyon Event Information
 published: '2010-02-15'
 column_slug: null

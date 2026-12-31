@@ -2,7 +2,6 @@
 id: 1n5ys7c1
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-14-you-make-the-comic-11-14-2008
 title: 'You Make the Comic: 11/14/2008'
 published: '2008-11-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: mk8369at
 kind: event
 lang: en
-path: /en/events/2010/ptams10/pro-touramsterdam-top-extended-decks
 title: Pro Tour–Amsterdam Top Extended Decks
 published: '2010-09-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y2bzysze
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/03-03-grand-prix-seattleround-3-standings
 title: Grand Prix SeattleRound 3 Standings
 published: '2012-03-03'
 column_slug: event-coverage

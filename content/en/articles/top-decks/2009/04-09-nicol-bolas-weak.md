@@ -2,7 +2,6 @@
 id: 6kbaz9gs
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/04-09-nicol-bolas-weak
 title: Nicol Bolas ... Weak?
 published: '2009-04-09'
 column_slug: top-decks

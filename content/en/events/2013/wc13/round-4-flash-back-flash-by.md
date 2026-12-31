@@ -2,7 +2,6 @@
 id: 6k1m0m65
 kind: event
 lang: en
-path: /en/events/2013/wc13/round-4-flash-back-flash-by
 title: 'Round 4: Flash Back, Flash By'
 published: '2013-07-31'
 column_slug: null

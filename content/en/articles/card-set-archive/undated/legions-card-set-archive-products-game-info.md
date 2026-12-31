@@ -2,7 +2,6 @@
 id: g80tgehz
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/legions-card-set-archive-products-game-info
 title: LEGIONS - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

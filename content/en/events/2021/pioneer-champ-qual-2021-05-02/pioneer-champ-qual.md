@@ -2,7 +2,6 @@
 id: hkdfp8dm
 kind: event
 lang: en
-path: /en/events/2021/pioneer-champ-qual-2021-05-02/pioneer-champ-qual
 title: Pioneer Champ Qual
 published: '2021-05-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w69zb3c8
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-05-02'
 column_slug: null

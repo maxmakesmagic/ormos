@@ -2,7 +2,6 @@
 id: 80m15t0v
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2022-07-31/standard-challenge
 title: Standard Challenge
 published: '2022-07-31'
 column_slug: null

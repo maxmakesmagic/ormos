@@ -2,7 +2,6 @@
 id: d1w245sk
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-25-the-basics-of-card-advantage
 title: The Basics of Card Advantage
 published: '2014-08-25'
 column_slug: feature

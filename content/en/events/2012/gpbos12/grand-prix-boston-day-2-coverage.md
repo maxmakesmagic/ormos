@@ -2,7 +2,6 @@
 id: d88cqe40
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/grand-prix-boston-day-2-coverage
 title: Grand Prix Boston Day 2 Coverage
 published: '2012-08-26'
 column_slug: null

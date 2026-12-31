@@ -2,7 +2,6 @@
 id: e2szw8vt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-28-round-13-results
 title: Round 13 Results
 published: '2005-08-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ga3jbxdw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-05-masters-finals-justin-gary-vs-alexander-witt
 title: 'Masters Finals: Justin Gary vs. Alexander Witt'
 published: '2002-05-05'
 column_slug: event-coverage

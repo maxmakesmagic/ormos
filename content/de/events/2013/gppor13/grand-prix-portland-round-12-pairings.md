@@ -2,7 +2,6 @@
 id: mzjknpwb
 kind: event
 lang: de
-path: /de/events/2013/gppor13/grand-prix-portland-round-12-pairings
 title: Grand Prix Portland Round 12 Pairings
 published: '2013-05-12'
 column_slug: null

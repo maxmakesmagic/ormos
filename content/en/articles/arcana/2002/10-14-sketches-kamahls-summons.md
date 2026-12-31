@@ -2,7 +2,6 @@
 id: b03a3f9k
 kind: article
 lang: en
-path: /en/articles/arcana/2002/10-14-sketches-kamahls-summons
 title: 'Sketches: Kamahl''s Summons'
 published: '2002-10-14'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: tx8vb1y7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-profile-darwin-kastle
 title: Top 8 Profile - Darwin Kastle
 published: '2015-12-16'
 column_slug: event-coverage

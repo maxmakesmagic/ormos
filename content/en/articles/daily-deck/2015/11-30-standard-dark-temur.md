@@ -2,7 +2,6 @@
 id: j9889mt8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/11-30-standard-dark-temur
 title: Standard Dark Temur
 published: '2015-11-30'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: jj6z1p30
 kind: event
 lang: de
-path: /de/events/2003/gpgot03/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

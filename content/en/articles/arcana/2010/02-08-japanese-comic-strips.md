@@ -2,7 +2,6 @@
 id: 7bfqbhh5
 kind: article
 lang: en
-path: /en/articles/arcana/2010/02-08-japanese-comic-strips
 title: Japanese Comic Strips
 published: '2010-02-08'
 column_slug: arcana

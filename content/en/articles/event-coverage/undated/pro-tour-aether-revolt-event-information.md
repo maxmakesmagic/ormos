@@ -2,7 +2,6 @@
 id: mat7jjgp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-aether-revolt-event-information
 title: Pro Tour Aether Revolt Event Information
 published: null
 column_slug: event-coverage

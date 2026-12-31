@@ -2,7 +2,6 @@
 id: 84g4m85g
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2019/10-01-adventuring-into-eldraine-limited-for-the-first-time
 title: Adventuring into Eldraine Limited for the First Time
 published: '2019-10-01'
 column_slug: how-to-play-limited

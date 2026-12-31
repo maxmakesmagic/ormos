@@ -2,7 +2,6 @@
 id: d2ahbdnb
 kind: event
 lang: en
-path: /en/events/2016/ptemn/the-deck-came-from-a-man-down-under
 title: The Deck Came from a Man Down Under
 published: '2016-08-06'
 column_slug: null

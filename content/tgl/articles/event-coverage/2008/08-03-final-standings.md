@@ -2,7 +2,6 @@
 id: pykaz3b8
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/08-03-final-standings
 title: Final Standings
 published: '2008-08-03'
 column_slug: event-coverage

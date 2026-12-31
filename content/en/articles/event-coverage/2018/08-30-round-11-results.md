@@ -2,7 +2,6 @@
 id: 1jte224n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/08-30-round-11-results
 title: Round 11 Results
 published: '2018-08-30'
 column_slug: event-coverage

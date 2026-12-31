@@ -2,7 +2,6 @@
 id: tmfzjw5a
 kind: event
 lang: it
-path: /it/events/2018/ptgrn/round-5-pairings
 title: Round 5 Pairings
 published: '2018-11-07'
 column_slug: null

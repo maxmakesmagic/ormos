@@ -2,7 +2,6 @@
 id: jpcwe1mh
 kind: event
 lang: en
-path: /en/events/2022/vintage-champs-2020-08-12/vintage-champs
 title: Vintage Champs
 published: '2020-08-12'
 column_slug: null

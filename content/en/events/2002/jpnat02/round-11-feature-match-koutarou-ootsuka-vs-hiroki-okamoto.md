@@ -2,7 +2,6 @@
 id: xhmrxj29
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/round-11-feature-match-koutarou-ootsuka-vs-hiroki-okamoto
 title: 'Round 11 Feature Match: Koutarou Ootsuka vs. Hiroki Okamoto'
 published: '2002-06-01'
 column_slug: null

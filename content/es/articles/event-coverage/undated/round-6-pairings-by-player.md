@@ -2,7 +2,6 @@
 id: s3b4q0bh
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-6-pairings-by-player
 title: Round 6 Pairings (by Player)
 published: null
 column_slug: event-coverage

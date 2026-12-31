@@ -2,7 +2,6 @@
 id: pm6nzqz2
 kind: event
 lang: en
-path: /en/events/2003/jss03/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

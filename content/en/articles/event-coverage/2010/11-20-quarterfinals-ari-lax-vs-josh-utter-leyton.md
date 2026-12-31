@@ -2,7 +2,6 @@
 id: 16exqfes
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-quarterfinals-ari-lax-vs-josh-utter-leyton
 title: Quarterfinals – Ari Lax vs. Josh Utter-Leyton
 published: '2010-11-20'
 column_slug: event-coverage

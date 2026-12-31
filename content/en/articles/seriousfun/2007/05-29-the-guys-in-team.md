@@ -2,7 +2,6 @@
 id: 5q62az4h
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/05-29-the-guys-in-team
 title: The Guys in "Team"
 published: '2007-05-29'
 column_slug: seriousfun

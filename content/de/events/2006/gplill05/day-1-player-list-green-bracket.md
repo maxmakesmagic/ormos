@@ -2,7 +2,6 @@
 id: 0n1p7d0r
 kind: event
 lang: de
-path: /de/events/2006/gplill05/day-1-player-list-green-bracket
 title: Day 1 Player List (Green Bracket)
 published: null
 column_slug: null

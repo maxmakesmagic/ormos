@@ -2,7 +2,6 @@
 id: edw98wms
 kind: event
 lang: en
-path: /en/events/2004/ptams04/round-1-feature-match-2
 title: 'Round 1 Feature Match:'
 published: null
 column_slug: null

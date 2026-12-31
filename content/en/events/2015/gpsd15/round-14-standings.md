@@ -2,7 +2,6 @@
 id: dx3qrbrn
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-08-09'
 column_slug: null

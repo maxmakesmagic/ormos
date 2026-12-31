@@ -2,7 +2,6 @@
 id: r898pyy0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-13-pro-tour-atlanta-semifinals-nova-vs-one-spin
 title: 'Pro Tour Atlanta Semifinals: Nova vs. One Spin'
 published: '2005-03-13'
 column_slug: event-coverage

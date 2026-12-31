@@ -2,7 +2,6 @@
 id: fcbzthed
 kind: event
 lang: uzb
-path: /uzb/events/2004/ptkob04/the-judges
 title: The Judges
 published: null
 column_slug: null

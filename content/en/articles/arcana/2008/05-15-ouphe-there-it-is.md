@@ -2,7 +2,6 @@
 id: ka9nga0d
 kind: article
 lang: en
-path: /en/articles/arcana/2008/05-15-ouphe-there-it-is
 title: Ouphe! There It Is!
 published: '2008-05-15'
 column_slug: arcana

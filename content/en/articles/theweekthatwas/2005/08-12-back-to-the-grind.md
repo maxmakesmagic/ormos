@@ -2,7 +2,6 @@
 id: 0ctk0gx2
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/08-12-back-to-the-grind
 title: Back to the Grind
 published: '2005-08-12'
 column_slug: theweekthatwas

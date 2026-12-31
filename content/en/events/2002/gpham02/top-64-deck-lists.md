@@ -2,7 +2,6 @@
 id: 7fsxf40g
 kind: event
 lang: en
-path: /en/events/2002/gpham02/top-64-deck-lists
 title: Top 64 Deck Lists
 published: null
 column_slug: null

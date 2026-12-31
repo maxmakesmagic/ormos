@@ -2,7 +2,6 @@
 id: tfkdckg8
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/06-13-the-june-13-2016-update
 title: The June 13, 2016 update
 published: '2016-06-13'
 column_slug: daily-magic-update

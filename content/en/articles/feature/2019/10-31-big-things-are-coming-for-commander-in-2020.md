@@ -2,7 +2,6 @@
 id: s3t1ggzj
 kind: article
 lang: en
-path: /en/articles/feature/2019/10-31-big-things-are-coming-for-commander-in-2020
 title: Big Things Are Coming for Commander in 2020
 published: '2019-10-31'
 column_slug: feature

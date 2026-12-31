@@ -2,7 +2,6 @@
 id: b6qedeed
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-4-pairings-5
 title: Round 4 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4dyg6aht
 kind: event
 lang: es
-path: /es/events/2002/gpbar02/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

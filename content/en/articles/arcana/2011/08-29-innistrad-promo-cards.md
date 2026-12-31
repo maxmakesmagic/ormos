@@ -2,7 +2,6 @@
 id: 1bcp2k4e
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-29-innistrad-promo-cards
 title: Innistrad Promo Cards
 published: '2011-08-29'
 column_slug: arcana

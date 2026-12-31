@@ -2,7 +2,6 @@
 id: 7yy5p87x
 kind: event
 lang: en
-path: /en/events/2015/ptbng/a-new-cannon-for-modern
 title: A New Cannon for Modern
 published: '2014-02-20'
 column_slug: null

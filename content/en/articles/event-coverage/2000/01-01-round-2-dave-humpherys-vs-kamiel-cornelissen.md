@@ -2,7 +2,6 @@
 id: m5tdeh5q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-dave-humpherys-vs-kamiel-cornelissen
 title: 'Round 2: Dave Humpherys vs. Kamiel Cornelissen'
 published: '2000-01-01'
 column_slug: event-coverage

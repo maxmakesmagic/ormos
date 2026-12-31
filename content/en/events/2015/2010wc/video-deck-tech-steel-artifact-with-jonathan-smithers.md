@@ -2,7 +2,6 @@
 id: ym1x139x
 kind: event
 lang: en
-path: /en/events/2015/2010wc/video-deck-tech-steel-artifact-with-jonathan-smithers
 title: 'Video Deck Tech: Steel Artifact with Jonathan Smithers'
 published: '2010-12-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9tqn73an
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/2002-grand-prix-philadelphia-top-8-draft
 title: 2002 Grand Prix Philadelphia Top 8 Draft
 published: null
 column_slug: null

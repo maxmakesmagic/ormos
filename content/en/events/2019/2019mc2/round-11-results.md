@@ -2,7 +2,6 @@
 id: y4t3mcfc
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/round-11-results
 title: Round 11 Results
 published: '2019-04-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cj75x10r
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-05-31'
 column_slug: null

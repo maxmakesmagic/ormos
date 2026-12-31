@@ -2,7 +2,6 @@
 id: 3kh692bc
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-7-black-standings
 title: ROUND 7 BLACK STANDINGS
 published: '2015-01-10'
 column_slug: null

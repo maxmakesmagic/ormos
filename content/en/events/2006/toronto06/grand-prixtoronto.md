@@ -2,7 +2,6 @@
 id: 6c3ef4j3
 kind: event
 lang: en
-path: /en/events/2006/toronto06/grand-prixtoronto
 title: Grand Prix–Toronto
 published: null
 column_slug: null

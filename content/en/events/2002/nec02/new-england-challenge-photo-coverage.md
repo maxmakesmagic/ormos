@@ -2,7 +2,6 @@
 id: tvgcnhgv
 kind: event
 lang: en
-path: /en/events/2002/nec02/new-england-challenge-photo-coverage
 title: New England Challenge Photo Coverage
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rs52s4nj
 kind: article
 lang: en
-path: /en/articles/arcana/2009/06-24-alpha-cards-that-didnt-make-it
 title: Alpha Cards That Didn't Make It
 published: '2009-06-24'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 7yenng95
 kind: event
 lang: nl
-path: /nl/events/2015/gplon15/round-5-red-standings
 title: ROUND 5 RED STANDINGS
 published: '2015-08-15'
 column_slug: null

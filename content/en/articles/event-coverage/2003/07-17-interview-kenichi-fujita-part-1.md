@@ -2,7 +2,6 @@
 id: svmha4jp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-17-interview-kenichi-fujita-part-1
 title: 'Interview: Ken’ichi Fujita, Part 1'
 published: '2003-07-17'
 column_slug: event-coverage

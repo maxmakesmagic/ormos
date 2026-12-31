@@ -2,7 +2,6 @@
 id: w09fahce
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/01-08-getting-colorless-to-work
 title: Getting Colorless to Work
 published: '2016-01-08'
 column_slug: latestdevelopments

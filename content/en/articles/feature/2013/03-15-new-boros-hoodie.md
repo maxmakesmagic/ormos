@@ -2,7 +2,6 @@
 id: r8vkbsn6
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-15-new-boros-hoodie
 title: New Boros Hoodie
 published: '2013-03-15'
 column_slug: feature

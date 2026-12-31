@@ -2,7 +2,6 @@
 id: j7pgs1b7
 kind: event
 lang: nl
-path: /nl/events/2012/gpmal12/grand-prix-malmo-round-8-results-blue-bracket
 title: Grand Prix Malmo Round 8 Results Blue Bracket
 published: '2012-05-19'
 column_slug: null

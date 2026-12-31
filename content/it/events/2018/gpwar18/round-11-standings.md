@@ -2,7 +2,6 @@
 id: 9z0qhs8y
 kind: event
 lang: it
-path: /it/events/2018/gpwar18/round-11-standings
 title: Round 11 Standings
 published: '2018-11-21'
 column_slug: null

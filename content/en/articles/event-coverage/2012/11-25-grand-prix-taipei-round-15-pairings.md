@@ -2,7 +2,6 @@
 id: rghww4dn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-25-grand-prix-taipei-round-15-pairings
 title: Grand Prix Taipei Round 15 Pairings
 published: '2012-11-25'
 column_slug: event-coverage

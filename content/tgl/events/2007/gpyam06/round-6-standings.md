@@ -2,7 +2,6 @@
 id: 6m3vahb7
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: a12hj6at
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-14-results
 title: ROUND 14 RESULTS
 published: '2014-09-07'
 column_slug: null

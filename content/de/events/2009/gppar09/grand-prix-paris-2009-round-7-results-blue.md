@@ -2,7 +2,6 @@
 id: 6w8dm2p4
 kind: event
 lang: de
-path: /de/events/2009/gppar09/grand-prix-paris-2009-round-7-results-blue
 title: 'Grand Prix Paris 2009: Round 7 Results Blue'
 published: '2009-11-07'
 column_slug: null

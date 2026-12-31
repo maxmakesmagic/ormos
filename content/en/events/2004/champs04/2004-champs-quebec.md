@@ -2,7 +2,6 @@
 id: rxnbe0wj
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-quebec
 title: '2004 Champs: Quebec'
 published: null
 column_slug: null

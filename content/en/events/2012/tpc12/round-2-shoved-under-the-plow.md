@@ -2,7 +2,6 @@
 id: qe9z3baz
 kind: event
 lang: en
-path: /en/events/2012/tpc12/round-2-shoved-under-the-plow
 title: 'Round 2: Shoved Under the Plow'
 published: '2012-08-29'
 column_slug: null

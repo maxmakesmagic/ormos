@@ -2,7 +2,6 @@
 id: ejj7mfdy
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-3-black-standings
 title: ROUND 3 BLACK STANDINGS
 published: '2014-08-23'
 column_slug: null

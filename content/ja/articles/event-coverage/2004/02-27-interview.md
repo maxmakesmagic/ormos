@@ -2,7 +2,6 @@
 id: hta91efq
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/02-27-interview
 title: 'Interview:'
 published: '2004-02-27'
 column_slug: event-coverage

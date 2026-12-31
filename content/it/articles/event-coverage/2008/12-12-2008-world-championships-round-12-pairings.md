@@ -2,7 +2,6 @@
 id: kmgj3ve6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/12-12-2008-world-championships-round-12-pairings
 title: '2008 World Championships: Round 12 Pairings'
 published: '2008-12-12'
 column_slug: event-coverage

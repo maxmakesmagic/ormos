@@ -2,7 +2,6 @@
 id: j729zhk2
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/04-22-junds-trump-card
 title: Jund's Trump Card
 published: '2009-04-22'
 column_slug: savortheflavor

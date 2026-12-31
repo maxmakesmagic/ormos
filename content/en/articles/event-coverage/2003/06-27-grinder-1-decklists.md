@@ -2,7 +2,6 @@
 id: 13h4x9dj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-grinder-1-decklists
 title: Grinder 1 Decklists
 published: '2003-06-27'
 column_slug: event-coverage

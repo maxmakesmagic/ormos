@@ -2,7 +2,6 @@
 id: es8vk002
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/08-11-nissas-aurora
 title: Nissa's Aurora
 published: '2015-08-11'
 column_slug: reconstructed

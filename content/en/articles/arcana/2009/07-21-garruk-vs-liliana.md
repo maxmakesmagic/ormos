@@ -2,7 +2,6 @@
 id: 7c0131dt
 kind: article
 lang: en
-path: /en/articles/arcana/2009/07-21-garruk-vs-liliana
 title: Garruk vs. Liliana
 published: '2009-07-21'
 column_slug: arcana

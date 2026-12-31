@@ -2,7 +2,6 @@
 id: djb9t3gv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-22-semifinals-josh-rider-vs-richard-hoaen
 title: 'Semifinals: Josh Rider vs. Richard Hoaen'
 published: '2003-06-22'
 column_slug: event-coverage

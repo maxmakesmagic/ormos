@@ -2,7 +2,6 @@
 id: gv9g1ghb
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/quarterfinal-on-the-hunt
 title: Quarterfinal On the Hunt
 published: '2012-02-11'
 column_slug: null

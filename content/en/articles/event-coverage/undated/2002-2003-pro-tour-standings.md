@@ -2,7 +2,6 @@
 id: j07s4c8z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2002-2003-pro-tour-standings
 title: 2002-2003 Pro Tour Standings
 published: null
 column_slug: event-coverage

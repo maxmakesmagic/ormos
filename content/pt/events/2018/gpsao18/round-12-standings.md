@@ -2,7 +2,6 @@
 id: 3fvtct3e
 kind: event
 lang: pt
-path: /pt/events/2018/gpsao18/round-12-standings
 title: Round 12 Standings
 published: '2018-07-05'
 column_slug: null

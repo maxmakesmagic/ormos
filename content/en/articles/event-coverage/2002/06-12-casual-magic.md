@@ -2,7 +2,6 @@
 id: 5gc0ayk7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-12-casual-magic
 title: Casual Magic
 published: '2002-06-12'
 column_slug: event-coverage

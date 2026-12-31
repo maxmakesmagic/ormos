@@ -2,7 +2,6 @@
 id: 8byzczd3
 kind: article
 lang: en
-path: /en/articles/feature/2018/01-11-rivals-of-ixalan-oracle-changes
 title: Rivals of Ixalan Oracle Changes
 published: '2018-01-11'
 column_slug: feature

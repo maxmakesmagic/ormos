@@ -2,7 +2,6 @@
 id: wprvg7zm
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-07-magic-community-labs
 title: Magic Community Labs
 published: '2010-06-07'
 column_slug: arcana

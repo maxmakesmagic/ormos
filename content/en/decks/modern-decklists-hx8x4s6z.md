@@ -2,7 +2,6 @@
 id: hx8x4s6z
 kind: deck
 lang: en
-path: /en/decks/modern-decklists-hx8x4s6z
 title: Modern Decklists
 published: 2015-08-27
 event_code: null

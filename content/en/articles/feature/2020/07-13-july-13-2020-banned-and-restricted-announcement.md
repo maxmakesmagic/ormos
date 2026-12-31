@@ -2,7 +2,6 @@
 id: kdb64dn1
 kind: article
 lang: en
-path: /en/articles/feature/2020/07-13-july-13-2020-banned-and-restricted-announcement
 title: July 13, 2020 Banned and Restricted Announcement
 published: '2020-07-13'
 column_slug: feature

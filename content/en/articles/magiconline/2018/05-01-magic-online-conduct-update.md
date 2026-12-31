@@ -2,7 +2,6 @@
 id: 6qjwbd3t
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/05-01-magic-online-conduct-update
 title: Magic Online Conduct Update
 published: '2018-05-01'
 column_slug: magiconline

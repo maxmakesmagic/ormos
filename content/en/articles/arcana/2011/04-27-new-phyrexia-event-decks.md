@@ -2,7 +2,6 @@
 id: 3njmap7a
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-27-new-phyrexia-event-decks
 title: New Phyrexia Event Decks
 published: '2011-04-27'
 column_slug: arcana

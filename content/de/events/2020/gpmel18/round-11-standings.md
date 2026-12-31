@@ -2,7 +2,6 @@
 id: 754k64x9
 kind: event
 lang: de
-path: /de/events/2020/gpmel18/round-11-standings
 title: Round 11 Standings
 published: '2018-11-15'
 column_slug: null

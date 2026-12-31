@@ -2,7 +2,6 @@
 id: nnwqjk83
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/12-31-oath-of-jace
 title: Oath of Jace
 published: '2015-12-31'
 column_slug: perilous-research

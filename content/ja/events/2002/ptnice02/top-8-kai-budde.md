@@ -2,7 +2,6 @@
 id: p59bwey0
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/top-8-kai-budde
 title: Top 8:Kai Budde
 published: null
 column_slug: null

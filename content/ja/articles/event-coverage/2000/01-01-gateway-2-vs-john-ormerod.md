@@ -2,7 +2,6 @@
 id: mynzjejb
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-gateway-2-vs-john-ormerod
 title: 'Gateway ラウンド 2: 石田格 vs. John Ormerod'
 published: '2000-01-01'
 column_slug: event-coverage

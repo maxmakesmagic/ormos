@@ -2,7 +2,6 @@
 id: 36krpvfn
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/like-father-like-son
 title: Like Father, Like Son
 published: '2015-06-27'
 column_slug: null

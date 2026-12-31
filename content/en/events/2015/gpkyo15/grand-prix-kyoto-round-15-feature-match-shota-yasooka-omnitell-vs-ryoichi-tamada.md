@@ -2,7 +2,6 @@
 id: xvt4tbyv
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/grand-prix-kyoto-round-15-feature-match-shota-yasooka-omnitell-vs-ryoichi-tamada
 title: 'Grand Prix Kyoto Round 15 Feature Match: Shota Yasooka (OmniTell) vs Ryoichi
   Tamada (Temur Delver)'
 published: '2015-04-19'

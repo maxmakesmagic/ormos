@@ -2,7 +2,6 @@
 id: 2436pzn8
 kind: article
 lang: en
-path: /en/articles/arcana/2009/12-10-friendly-goblin
 title: Friendly Goblin
 published: '2009-12-10'
 column_slug: arcana

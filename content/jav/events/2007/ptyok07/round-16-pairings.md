@@ -2,7 +2,6 @@
 id: qr9yc6t2
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-16-pairings
 title: Round 16 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7s3kxpax
 kind: event
 lang: nob
-path: /nob/events/2016/gpdc16/final-standings
 title: FINAL STANDINGS
 published: '2016-03-14'
 column_slug: null

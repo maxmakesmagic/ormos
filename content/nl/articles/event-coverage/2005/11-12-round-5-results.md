@@ -2,7 +2,6 @@
 id: 0wtqc5ph
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/11-12-round-5-results
 title: Round 5 Results
 published: '2005-11-12'
 column_slug: event-coverage

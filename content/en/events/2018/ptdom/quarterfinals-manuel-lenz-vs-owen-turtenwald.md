@@ -2,7 +2,6 @@
 id: xdkywm2q
 kind: event
 lang: en
-path: /en/events/2018/ptdom/quarterfinals-manuel-lenz-vs-owen-turtenwald
 title: 'Quarterfinals: Manuel Lenz vs. Owen Turtenwald'
 published: '2018-06-03'
 column_slug: null

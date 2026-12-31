@@ -2,7 +2,6 @@
 id: tvzdjka3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/12-01-round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-12-01'
 column_slug: event-coverage

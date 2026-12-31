@@ -2,7 +2,6 @@
 id: s6gw0cr6
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/09-24-tight-sight-07
 title: Tight Sight '07
 published: '2007-09-24'
 column_slug: buildingonabudget

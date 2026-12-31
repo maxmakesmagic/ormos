@@ -2,7 +2,6 @@
 id: 3kg24m34
 kind: event
 lang: en
-path: /en/events/2012/gpsan12/grand-prix-san-antonio-day-2-blog
 title: Grand Prix San Antonio Day 2 Blog
 published: '2012-11-25'
 column_slug: null

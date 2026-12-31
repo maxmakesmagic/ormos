@@ -2,7 +2,6 @@
 id: qg1db3g3
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-05-top-4-player-profiles
 title: Top 4 Player Profiles
 published: '2013-08-05'
 column_slug: feature

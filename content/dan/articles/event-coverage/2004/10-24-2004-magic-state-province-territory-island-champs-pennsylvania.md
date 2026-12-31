@@ -2,7 +2,6 @@
 id: d8hfrhgt
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2004/10-24-2004-magic-state-province-territory-island-champs-pennsylvania
 title: '2004 Magic State/Province/ Territory/Island Champs: Pennsylvania'
 published: '2004-10-24'
 column_slug: event-coverage

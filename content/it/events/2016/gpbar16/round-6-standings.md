@@ -2,7 +2,6 @@
 id: ze89ma2g
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-04-17'
 column_slug: null

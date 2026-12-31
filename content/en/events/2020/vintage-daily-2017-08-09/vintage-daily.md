@@ -2,7 +2,6 @@
 id: fgttxrna
 kind: event
 lang: en
-path: /en/events/2020/vintage-daily-2017-08-09/vintage-daily
 title: Vintage Daily
 published: '2017-08-09'
 column_slug: null

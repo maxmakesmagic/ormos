@@ -2,7 +2,6 @@
 id: b0zsbr5f
 kind: event
 lang: en
-path: /en/events/2013/detroit13/grand-prix-detroit-2013-trials
 title: Grand Prix Detroit 2013 Trials
 published: null
 column_slug: null

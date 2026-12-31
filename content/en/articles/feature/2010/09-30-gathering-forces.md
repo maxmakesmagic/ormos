@@ -2,7 +2,6 @@
 id: jnerb1d5
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-30-gathering-forces
 title: Gathering Forces
 published: '2010-09-30'
 column_slug: feature

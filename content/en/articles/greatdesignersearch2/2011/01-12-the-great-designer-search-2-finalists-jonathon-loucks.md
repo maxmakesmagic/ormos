@@ -2,7 +2,6 @@
 id: n59n6jzm
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2011/01-12-the-great-designer-search-2-finalists-jonathon-loucks
 title: 'The Great Designer Search 2 Finalists: Jonathon Loucks'
 published: '2011-01-12'
 column_slug: greatdesignersearch2

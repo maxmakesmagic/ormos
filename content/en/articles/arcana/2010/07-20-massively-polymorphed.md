@@ -2,7 +2,6 @@
 id: 3g72x2xw
 kind: article
 lang: en
-path: /en/articles/arcana/2010/07-20-massively-polymorphed
 title: Massively Polymorphed
 published: '2010-07-20'
 column_slug: arcana

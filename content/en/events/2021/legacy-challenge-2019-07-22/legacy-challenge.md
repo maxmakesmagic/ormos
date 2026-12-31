@@ -2,7 +2,6 @@
 id: h2nnnqty
 kind: event
 lang: en
-path: /en/events/2021/legacy-challenge-2019-07-22/legacy-challenge
 title: Legacy Challenge
 published: '2019-07-22'
 column_slug: null

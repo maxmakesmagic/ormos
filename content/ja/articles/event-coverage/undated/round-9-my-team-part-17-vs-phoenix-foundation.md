@@ -2,7 +2,6 @@
 id: 2tn9xddw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-9-my-team-part-17-vs-phoenix-foundation
 title: 'Round 9: My Team Part 17 vs. Phoenix Foundation'
 published: null
 column_slug: event-coverage

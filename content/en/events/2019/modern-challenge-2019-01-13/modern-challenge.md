@@ -2,7 +2,6 @@
 id: s22gnmbc
 kind: event
 lang: en
-path: /en/events/2019/modern-challenge-2019-01-13/modern-challenge
 title: Modern Challenge
 published: '2019-01-13'
 column_slug: null

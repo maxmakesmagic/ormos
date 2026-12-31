@@ -2,7 +2,6 @@
 id: embv8a8s
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-09-dark-ascension-promo-cards
 title: Dark Ascension Promo Cards
 published: '2012-01-09'
 column_slug: arcana

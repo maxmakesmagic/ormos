@@ -2,7 +2,6 @@
 id: w06g0pbb
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/06-02-first-weeks-flavor
 title: First Week's Flavor
 published: '2010-06-02'
 column_slug: savortheflavor

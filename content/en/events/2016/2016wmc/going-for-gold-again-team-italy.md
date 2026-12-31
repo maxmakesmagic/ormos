@@ -2,7 +2,6 @@
 id: de73vg30
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/going-for-gold-again-team-italy
 title: 'Going for Gold Again: Team Italy'
 published: '2016-11-18'
 column_slug: null

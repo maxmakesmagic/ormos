@@ -2,7 +2,6 @@
 id: jba7h1jd
 kind: event
 lang: de
-path: /de/articles/event-coverage/2018/06-17-modern-final-standings
 title: Modern Final Standings
 published: '2018-06-17'
 column_slug: event-coverage

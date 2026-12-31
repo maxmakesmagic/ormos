@@ -2,7 +2,6 @@
 id: 17wwms75
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/06-22-hits-and-misses
 title: Hits and Misses
 published: '2007-06-22'
 column_slug: latestdevelopments

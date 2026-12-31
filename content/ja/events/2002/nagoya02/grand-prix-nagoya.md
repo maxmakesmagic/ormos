@@ -2,7 +2,6 @@
 id: vcrq8e7w
 kind: event
 lang: ja
-path: /ja/events/2002/nagoya02/grand-prix-nagoya
 title: グランプリ名古屋
 published: null
 column_slug: null

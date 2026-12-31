@@ -2,7 +2,6 @@
 id: vcmgtrya
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/11-03-core-set-constructed
 title: Core Set Constructed
 published: '2009-11-03'
 column_slug: daily-deck

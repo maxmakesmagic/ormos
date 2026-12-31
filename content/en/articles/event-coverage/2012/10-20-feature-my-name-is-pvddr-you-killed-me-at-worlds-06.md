@@ -2,7 +2,6 @@
 id: p11hebcs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-20-feature-my-name-is-pvddr-you-killed-me-at-worlds-06
 title: 'Feature: "My name is PVDDR. You killed me at Worlds ''06..."'
 published: '2012-10-20'
 column_slug: event-coverage

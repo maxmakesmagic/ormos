@@ -2,7 +2,6 @@
 id: m67808va
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-22-deck-tech-mass-polymorph
 title: 'Deck Tech: Mass Polymorph'
 published: '2011-07-22'
 column_slug: event-coverage

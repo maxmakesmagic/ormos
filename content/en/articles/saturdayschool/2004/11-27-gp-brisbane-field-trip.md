@@ -2,7 +2,6 @@
 id: 33nr8rak
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/11-27-gp-brisbane-field-trip
 title: GP Brisbane Field Trip
 published: '2004-11-27'
 column_slug: saturdayschool

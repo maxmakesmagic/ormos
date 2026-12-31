@@ -2,7 +2,6 @@
 id: gba0vwf6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-1-nicolai-herzog-and-gabor-papp
 title: 'Draft 1: Nicolaï Herzog and Gabor Papp'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 90g9ykyy
 kind: event
 lang: cat
-path: /cat/events/2002/gpbar02/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

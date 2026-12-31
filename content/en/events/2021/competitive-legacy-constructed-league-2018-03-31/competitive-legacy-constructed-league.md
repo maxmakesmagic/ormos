@@ -2,7 +2,6 @@
 id: zn4d0x15
 kind: event
 lang: en
-path: /en/events/2021/competitive-legacy-constructed-league-2018-03-31/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2018-03-31'
 column_slug: null

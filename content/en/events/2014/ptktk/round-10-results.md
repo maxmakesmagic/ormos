@@ -2,7 +2,6 @@
 id: t5mp8rt2
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-10-results
 title: ROUND 10 RESULTS
 published: '2014-10-11'
 column_slug: null

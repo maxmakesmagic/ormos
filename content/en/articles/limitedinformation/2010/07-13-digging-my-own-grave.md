@@ -2,7 +2,6 @@
 id: 13dae6w8
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/07-13-digging-my-own-grave
 title: Digging My Own Grave
 published: '2010-07-13'
 column_slug: limitedinformation

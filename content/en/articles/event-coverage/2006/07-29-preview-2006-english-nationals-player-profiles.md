@@ -2,7 +2,6 @@
 id: a13qrrek
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-preview-2006-english-nationals-player-profiles
 title: 'Preview: 2006 English Nationals Player Profiles'
 published: '2006-07-29'
 column_slug: event-coverage

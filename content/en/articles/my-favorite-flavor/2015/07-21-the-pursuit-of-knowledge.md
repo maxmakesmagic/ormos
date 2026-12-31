@@ -2,7 +2,6 @@
 id: fwp7ag9p
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/07-21-the-pursuit-of-knowledge
 title: The Pursuit of Knowledge
 published: '2015-07-21'
 column_slug: my-favorite-flavor

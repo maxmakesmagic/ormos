@@ -2,7 +2,6 @@
 id: z5dtxyqr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/03-03-team-america
 title: Team America
 published: '2011-03-03'
 column_slug: daily-deck

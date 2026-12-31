@@ -2,7 +2,6 @@
 id: yymp0bth
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-01-03'
 column_slug: null

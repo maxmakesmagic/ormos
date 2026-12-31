@@ -2,7 +2,6 @@
 id: 0xdwj6mp
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2008-12-13'
 column_slug: null

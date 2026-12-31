@@ -2,7 +2,6 @@
 id: zczkyw1g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-29-grand-prix-london-round-6-blue-results
 title: Grand Prix London Round 6 Blue Results
 published: '2011-04-29'
 column_slug: event-coverage

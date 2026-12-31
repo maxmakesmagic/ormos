@@ -2,7 +2,6 @@
 id: x1f29wbm
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-good-games-melbourne-melbourne-australia
 title: 'Rise of the Eldrazi Game Day: Good Games Melbourne, Melbourne, Australia'
 published: null
 column_slug: null

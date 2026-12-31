@@ -2,7 +2,6 @@
 id: 5y7vdpdm
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/10-22-enlightened
 title: Enlightened
 published: '2014-10-22'
 column_slug: magic-story

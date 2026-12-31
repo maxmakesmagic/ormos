@@ -2,7 +2,6 @@
 id: vjtdgp1x
 kind: event
 lang: en
-path: /en/events/2006/prague06/2006-pro-tourprague
 title: 2006 Pro Tour–Prague
 published: null
 column_slug: null

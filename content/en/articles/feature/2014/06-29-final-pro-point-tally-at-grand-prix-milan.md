@@ -2,7 +2,6 @@
 id: z8a40bnq
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-final-pro-point-tally-at-grand-prix-milan
 title: Final Pro Point Tally at Grand Prix Milan
 published: '2014-06-29'
 column_slug: feature

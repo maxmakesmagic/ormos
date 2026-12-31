@@ -2,7 +2,6 @@
 id: 8t0y8zkk
 kind: event
 lang: fr
-path: /fr/events/2007/valencia07/pro-tourvalencia-2007
 title: Pro Tour Valence 2007
 published: null
 column_slug: null

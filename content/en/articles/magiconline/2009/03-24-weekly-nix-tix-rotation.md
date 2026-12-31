@@ -2,7 +2,6 @@
 id: ggct1ffg
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/03-24-weekly-nix-tix-rotation
 title: Weekly Nix Tix Rotation
 published: '2009-03-24'
 column_slug: magiconline

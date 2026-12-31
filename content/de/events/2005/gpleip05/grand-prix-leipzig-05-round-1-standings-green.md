@@ -2,7 +2,6 @@
 id: 8m734t2w
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-1-standings-green
 title: Grand Prix Leipzig 05 - Round 1 Standings (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: q126nbcd
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/02-17-ten-years-ago-yesterday
 title: Ten Years Ago Yesterday…
 published: '2006-02-17'
 column_slug: theweekthatwas

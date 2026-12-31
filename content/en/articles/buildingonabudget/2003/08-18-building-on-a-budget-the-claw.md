@@ -2,7 +2,6 @@
 id: qej3bbpm
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/08-18-building-on-a-budget-the-claw
 title: Building On A Budget - The Claw
 published: '2003-08-18'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: tbj8hkgk
 kind: event
 lang: nl
-path: /nl/events/2015/gpveg15-2/chandra-round-4-pairings
 title: CHANDRA ROUND 4 PAIRINGS
 published: '2015-05-30'
 column_slug: null

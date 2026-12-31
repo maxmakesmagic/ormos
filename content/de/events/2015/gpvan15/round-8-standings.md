@@ -2,7 +2,6 @@
 id: c66zbjv4
 kind: event
 lang: de
-path: /de/events/2015/gpvan15/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-02-22'
 column_slug: null

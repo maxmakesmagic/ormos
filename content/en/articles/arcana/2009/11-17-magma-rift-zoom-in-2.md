@@ -2,7 +2,6 @@
 id: kwe5v993
 kind: article
 lang: en
-path: /en/articles/arcana/2009/11-17-magma-rift-zoom-in-2
 title: Magma Rift Zoom-In
 published: '2009-11-17'
 column_slug: arcana

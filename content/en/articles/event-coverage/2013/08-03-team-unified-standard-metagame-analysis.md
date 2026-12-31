@@ -2,7 +2,6 @@
 id: 5spsrdhh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-03-team-unified-standard-metagame-analysis
 title: Team Unified Standard Metagame Analysis
 published: '2013-08-03'
 column_slug: event-coverage

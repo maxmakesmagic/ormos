@@ -2,7 +2,6 @@
 id: ghe07g3w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-grand-prix-tampa-top-8-decks
 title: Grand Prix Tampa Top 8 Decks
 published: '2002-02-24'
 column_slug: event-coverage

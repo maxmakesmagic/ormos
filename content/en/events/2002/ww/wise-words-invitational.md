@@ -2,7 +2,6 @@
 id: vdhcaf6k
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-invitational
 title: Wise Words - Invitational
 published: null
 column_slug: null

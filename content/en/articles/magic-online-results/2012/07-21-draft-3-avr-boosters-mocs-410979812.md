@@ -2,7 +2,6 @@
 id: 3vq8pm01
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/07-21-draft-3-avr-boosters-mocs-410979812
 title: 'Draft 3 AVR boosters MOCS #410979812'
 published: '2012-07-21'
 column_slug: magic-online-results

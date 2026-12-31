@@ -2,7 +2,6 @@
 id: afy4jgcn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-23-day-1-undefeated-decklists
 title: DAY 1 UNDEFEATED DECKLISTS
 published: '2014-11-23'
 column_slug: event-coverage

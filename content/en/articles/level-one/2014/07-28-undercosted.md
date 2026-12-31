@@ -2,7 +2,6 @@
 id: apkykw81
 kind: article
 lang: en
-path: /en/articles/level-one/2014/07-28-undercosted
 title: Undercosted
 published: '2014-07-28'
 column_slug: level-one

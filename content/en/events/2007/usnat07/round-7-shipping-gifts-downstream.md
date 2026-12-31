@@ -2,7 +2,6 @@
 id: 5e7v8yzn
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-7-shipping-gifts-downstream
 title: 'Round 7: Shipping Gifts Downstream'
 published: null
 column_slug: null

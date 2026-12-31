@@ -2,7 +2,6 @@
 id: gx4mzpss
 kind: event
 lang: nl
-path: /nl/events/2010/gpnas10/green-bracket-round-1-pairings
 title: GREEN BRACKET ROUND 1 PAIRINGS
 published: '2010-11-20'
 column_slug: null

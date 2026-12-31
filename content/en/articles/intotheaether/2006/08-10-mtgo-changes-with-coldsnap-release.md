@@ -2,7 +2,6 @@
 id: bbmgn1ay
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/08-10-mtgo-changes-with-coldsnap-release
 title: MTGO Changes with Coldsnap Release!
 published: '2006-08-10'
 column_slug: intotheaether

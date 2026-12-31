@@ -2,7 +2,6 @@
 id: xpf18s7q
 kind: event
 lang: sna
-path: /sna/events/2017/gpshi17-2/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-09-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 636avbvc
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/03-05-amonkhet-rptq-decklists-sao-paulo
 title: Amonkhet RPTQ Decklists Sao Paulo
 published: '2017-03-05'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: 245awe5n
 kind: event
 lang: en
-path: /en/events/2020/gpsin17/top-8-profiles
 title: Top 8 Profiles
 published: '2017-12-17'
 column_slug: null

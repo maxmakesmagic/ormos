@@ -2,7 +2,6 @@
 id: jc9e9047
 kind: article
 lang: en
-path: /en/articles/arcana/2003/01-30-new-token-cards
 title: New token cards
 published: '2003-01-30'
 column_slug: arcana

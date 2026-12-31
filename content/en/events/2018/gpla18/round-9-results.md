@@ -2,7 +2,6 @@
 id: afeh26ah
 kind: event
 lang: en
-path: /en/events/2018/gpla18/round-9-results
 title: Round 9 Results
 published: '2018-08-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wb6sm0s9
 kind: event
 lang: en
-path: /en/events/2013/mocs12/rounds-8-11-standard-constructed-overview
 title: Rounds 8-11 Standard Constructed Overview
 published: '2013-03-23'
 column_slug: null

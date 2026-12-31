@@ -2,7 +2,6 @@
 id: yrgr9ykh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-09-video-feature-magic-online-world-championship-day-one-feature-match
 title: 'Video Feature: Magic Online World Championship Day One Feature Match'
 published: '2010-12-09'
 column_slug: event-coverage

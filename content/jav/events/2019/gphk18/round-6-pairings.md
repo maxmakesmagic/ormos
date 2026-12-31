@@ -2,7 +2,6 @@
 id: 8znd9h8t
 kind: event
 lang: jav
-path: /jav/events/2019/gphk18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-09-11'
 column_slug: null

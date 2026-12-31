@@ -2,7 +2,6 @@
 id: tqazjt94
 kind: event
 lang: es
-path: /es/events/2013/gpgua13/grand-prix-guadalajara-round-12-standings
 title: Grand Prix Guadalajara Round 12 Standings
 published: '2013-05-26'
 column_slug: null

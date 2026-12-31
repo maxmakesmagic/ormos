@@ -2,7 +2,6 @@
 id: vwswftz0
 kind: event
 lang: en
-path: /en/events/2020/standard-showcase-challenge-2020-12-06/standard-showcase-challenge
 title: Standard Showcase Challenge
 published: '2020-12-06'
 column_slug: null

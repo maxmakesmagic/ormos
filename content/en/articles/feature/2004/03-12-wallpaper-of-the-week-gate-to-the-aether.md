@@ -2,7 +2,6 @@
 id: r08m3bxw
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-12-wallpaper-of-the-week-gate-to-the-aether
 title: 'Wallpaper of the Week: Gate to the Aether'
 published: '2004-03-12'
 column_slug: feature

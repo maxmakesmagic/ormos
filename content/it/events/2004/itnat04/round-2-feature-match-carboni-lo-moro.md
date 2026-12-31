@@ -2,7 +2,6 @@
 id: b3dgb07c
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-2-feature-match-carboni-lo-moro
 title: 'Round 2: Feature Match Carboni - Lo Moro'
 published: null
 column_slug: null

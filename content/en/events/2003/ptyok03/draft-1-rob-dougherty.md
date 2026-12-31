@@ -2,7 +2,6 @@
 id: s3qfx0gg
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/draft-1-rob-dougherty
 title: 'Draft 1: Rob Dougherty'
 published: null
 column_slug: null

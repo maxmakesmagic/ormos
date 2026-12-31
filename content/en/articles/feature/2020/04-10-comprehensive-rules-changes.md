@@ -2,7 +2,6 @@
 id: 490h3x8w
 kind: article
 lang: en
-path: /en/articles/feature/2020/04-10-comprehensive-rules-changes
 title: Comprehensive Rules Changes
 published: '2020-04-10'
 column_slug: feature

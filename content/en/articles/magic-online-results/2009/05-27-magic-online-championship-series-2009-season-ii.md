@@ -2,7 +2,6 @@
 id: nzm4bxm7
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/05-27-magic-online-championship-series-2009-season-ii
 title: Magic Online Championship Series - 2009 Season II
 published: '2009-05-27'
 column_slug: magic-online-results

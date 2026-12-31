@@ -17,7 +17,7 @@ def story_urls(content: Path) -> dict[str, str]:
     """Index restored pages, including Drupal nodes and legacy Wizards selectors."""
     links: dict[str, str] = {}
     for source in sorted((content / "story").rglob("*.md")):
-        document = ArticleSource.read(source).document
+        document = ArticleSource.read(source, content).document
         paths = set()
         parent = document.path.rpartition("/")[0]
         if document.path in _PROFILE_DIRECTORIES or parent in _PROFILE_DIRECTORIES:

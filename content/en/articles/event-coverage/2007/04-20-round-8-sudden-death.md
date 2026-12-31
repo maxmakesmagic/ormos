@@ -2,7 +2,6 @@
 id: 5en3r505
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-20-round-8-sudden-death
 title: 'Round 8: Sudden Death'
 published: '2007-04-20'
 column_slug: event-coverage

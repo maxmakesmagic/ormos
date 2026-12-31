@@ -2,7 +2,6 @@
 id: 7ymttje3
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/7ymttje3
 title: インタビュー 岡本尋・池田剛
 published: null
 column_slug: null

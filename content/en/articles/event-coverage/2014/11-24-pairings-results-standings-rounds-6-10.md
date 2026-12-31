@@ -2,7 +2,6 @@
 id: fyg0a89d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-24-pairings-results-standings-rounds-6-10
 title: Pairings, Results & Standings (Rounds 6-10)
 published: '2014-11-24'
 column_slug: event-coverage

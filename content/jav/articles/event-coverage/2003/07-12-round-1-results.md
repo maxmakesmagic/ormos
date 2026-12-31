@@ -2,7 +2,6 @@
 id: jf2qdgm7
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2003/07-12-round-1-results
 title: Round 1 Results
 published: '2003-07-12'
 column_slug: event-coverage

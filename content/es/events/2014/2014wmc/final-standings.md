@@ -2,7 +2,6 @@
 id: vre8zqyr
 kind: event
 lang: es
-path: /es/events/2014/2014wmc/final-standings
 title: FINAL STANDINGS
 published: '2014-12-07'
 column_slug: null

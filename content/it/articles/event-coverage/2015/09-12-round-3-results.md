@@ -2,7 +2,6 @@
 id: 0d5vc1c1
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/09-12-round-3-results
 title: ROUND 3 RESULTS
 published: '2015-09-12'
 column_slug: event-coverage

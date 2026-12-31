@@ -2,7 +2,6 @@
 id: 26f2hvsj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-19-grand-prix-minneapolis-round-8-pairings
 title: Grand Prix Minneapolis Round 8 Pairings
 published: '2012-05-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r9ban2hk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-draft-1-pod-2-overview
 title: Draft 1 Pod 2 Overview
 published: '2003-11-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: k7f9ms55
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/03-21-an-avalanche-of-card-advantage
 title: An Avalanche of Card Advantage
 published: '2003-03-21'
 column_slug: latestdevelopments

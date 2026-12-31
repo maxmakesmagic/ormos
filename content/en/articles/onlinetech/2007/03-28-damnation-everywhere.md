@@ -2,7 +2,6 @@
 id: jydgn3yt
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/03-28-damnation-everywhere
 title: Damnation Everywhere
 published: '2007-03-28'
 column_slug: onlinetech

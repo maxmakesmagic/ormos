@@ -2,7 +2,6 @@
 id: 908t5f2m
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-11-pairings-4
 title: Round 11 Pairings
 published: null
 column_slug: null

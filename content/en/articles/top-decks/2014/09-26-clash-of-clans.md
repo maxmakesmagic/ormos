@@ -2,7 +2,6 @@
 id: c55ejy7v
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/09-26-clash-of-clans
 title: Clash of Clans
 published: '2014-09-26'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: 09kwfm4x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-1999-canadian-national-opendecklists-of-winners
 title: 1999 Canadian National OpenDecklists of Winners
 published: '2015-09-02'
 column_slug: event-coverage

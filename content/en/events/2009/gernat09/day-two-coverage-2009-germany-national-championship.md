@@ -2,7 +2,6 @@
 id: vwapb454
 kind: event
 lang: en
-path: /en/events/2009/gernat09/day-two-coverage-2009-germany-national-championship
 title: Day Two Coverage -- 2009 Germany National Championship
 published: '2009-08-14'
 column_slug: null

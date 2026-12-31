@@ -2,7 +2,6 @@
 id: fb4nd42b
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/02-19-arena-open-murders-at-karlov-manor-march-23
 title: 'Arena Open: Murders at Karlov Manor, March 2–3'
 published: '2024-02-19'
 column_slug: mtg-arena

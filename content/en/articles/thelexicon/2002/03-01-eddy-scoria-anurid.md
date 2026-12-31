@@ -2,7 +2,6 @@
 id: 5r12k7wm
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/03-01-eddy-scoria-anurid
 title: ed·dy, sco·ri·a, an·u·rid
 published: '2002-03-01'
 column_slug: thelexicon

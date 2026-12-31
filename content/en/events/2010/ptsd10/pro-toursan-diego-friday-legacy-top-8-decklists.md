@@ -2,7 +2,6 @@
 id: z0zr2a2k
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-friday-legacy-top-8-decklists
 title: Pro Tour–San Diego Friday Legacy Top 8 Decklists
 published: '2010-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 51yryq3f
 kind: event
 lang: en
-path: /en/events/2018/ptdom/pro-tour-dominaria-metagame-breakdown-day-one
 title: Pro Tour Dominaria Metagame Breakdown – Day One
 published: '2018-06-01'
 column_slug: null

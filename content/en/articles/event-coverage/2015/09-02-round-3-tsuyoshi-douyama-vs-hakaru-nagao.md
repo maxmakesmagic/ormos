@@ -2,7 +2,6 @@
 id: 0zfpy86g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-3-tsuyoshi-douyama-vs-hakaru-nagao
 title: 'Round 3: Tsuyoshi Douyama vs. Hakaru Nagao'
 published: '2015-09-02'
 column_slug: event-coverage

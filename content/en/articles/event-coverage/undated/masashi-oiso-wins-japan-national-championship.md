@@ -2,7 +2,6 @@
 id: a8wnyxg0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/masashi-oiso-wins-japan-national-championship
 title: Masashi Oiso wins Japan National Championship!
 published: null
 column_slug: event-coverage

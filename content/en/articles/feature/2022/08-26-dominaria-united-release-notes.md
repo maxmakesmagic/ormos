@@ -2,7 +2,6 @@
 id: rx09h214
 kind: article
 lang: en
-path: /en/articles/feature/2022/08-26-dominaria-united-release-notes
 title: Dominaria United Release Notes
 published: '2022-08-26'
 column_slug: feature

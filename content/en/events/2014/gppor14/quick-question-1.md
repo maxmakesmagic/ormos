@@ -2,7 +2,6 @@
 id: b85rnaj8
 kind: event
 lang: en
-path: /en/events/2014/gppor14/quick-question-1
 title: 'QUICK QUESTION #1'
 published: '2014-08-09'
 column_slug: null

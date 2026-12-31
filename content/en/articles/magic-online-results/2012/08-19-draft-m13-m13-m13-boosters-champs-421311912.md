@@ -2,7 +2,6 @@
 id: 8xktc7kv
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/08-19-draft-m13-m13-m13-boosters-champs-421311912
 title: 'Draft M13 M13 M13 Boosters Champs #421311912'
 published: '2012-08-19'
 column_slug: magic-online-results

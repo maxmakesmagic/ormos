@@ -2,7 +2,6 @@
 id: fq8vmqc7
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2020/07-27-card-list
 title: 'Magic Online Treasure Chests: July 27, 2020'
 column_slug: treasure-chests
 column: Treasure Chests

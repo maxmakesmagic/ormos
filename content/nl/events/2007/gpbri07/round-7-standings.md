@@ -2,7 +2,6 @@
 id: s5vxcmfs
 kind: event
 lang: nl
-path: /nl/events/2007/gpbri07/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

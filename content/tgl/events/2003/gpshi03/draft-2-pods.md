@@ -2,7 +2,6 @@
 id: nmnwna3n
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpshi03/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: szbx6qrg
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-10-slider-zen
 title: Slider ZEN
 published: '2009-09-10'
 column_slug: feature

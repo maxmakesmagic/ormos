@@ -2,7 +2,6 @@
 id: 54xxzvrf
 kind: event
 lang: ja
-path: /ja/events/2002/gpsap02/vs-6
 title: '準々決勝: 石田格 vs 木下淳一'
 published: null
 column_slug: null

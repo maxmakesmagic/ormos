@@ -2,7 +2,6 @@
 id: qe5hjj3j
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/2003-grand-prix-atlanta-day-2-decks
 title: 2003 Grand Prix Atlanta Day 2 Decks
 published: null
 column_slug: null

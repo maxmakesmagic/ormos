@@ -2,7 +2,6 @@
 id: r8qt80ex
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

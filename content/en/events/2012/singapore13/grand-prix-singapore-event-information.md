@@ -2,7 +2,6 @@
 id: k8ehrzpn
 kind: event
 lang: en
-path: /en/events/2012/singapore13/grand-prix-singapore-event-information
 title: Grand Prix Singapore Event Information
 published: null
 column_slug: null

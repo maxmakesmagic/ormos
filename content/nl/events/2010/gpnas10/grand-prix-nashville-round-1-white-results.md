@@ -2,7 +2,6 @@
 id: hr0trn3m
 kind: event
 lang: nl
-path: /nl/events/2010/gpnas10/grand-prix-nashville-round-1-white-results
 title: Grand Prix-Nashville Round 1 White Results
 published: '2010-11-20'
 column_slug: null

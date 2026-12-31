@@ -2,7 +2,6 @@
 id: kbsdc5t3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-slaughter-packed
 title: 'Round 3: Slaughter-Packed'
 published: null
 column_slug: event-coverage

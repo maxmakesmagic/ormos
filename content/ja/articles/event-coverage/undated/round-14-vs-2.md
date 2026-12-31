@@ -2,7 +2,6 @@
 id: 7cfk4w8k
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-14-vs-2
 title: 'Round 14: 安藤玲二 vs 羽田大介'
 published: null
 column_slug: event-coverage

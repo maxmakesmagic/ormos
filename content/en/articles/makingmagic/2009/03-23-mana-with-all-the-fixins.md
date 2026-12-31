@@ -2,7 +2,6 @@
 id: va87kmb4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/03-23-mana-with-all-the-fixins
 title: Mana with All the Fixin's
 published: '2009-03-23'
 column_slug: makingmagic

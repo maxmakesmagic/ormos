@@ -2,7 +2,6 @@
 id: p26rjvsj
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-22-ruhan-commander
 title: Ruhan Commander
 published: '2012-03-22'
 column_slug: feature

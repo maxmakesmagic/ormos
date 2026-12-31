@@ -2,7 +2,6 @@
 id: fh39nvez
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-7-results
 title: Round 7 Results
 published: '2019-02-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sdrbxbgx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-02-grand-prix-melbourne-coverage-round-13-pairings
 title: Grand Prix Melbourne Coverage Round 13 Pairings
 published: '2014-03-02'
 column_slug: event-coverage

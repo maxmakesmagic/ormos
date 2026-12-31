@@ -2,7 +2,6 @@
 id: qsxf64rd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/02-18-san-diego-tog
 title: San Diego 'Tog
 published: '2010-02-18'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: eke4w9x4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-31-round-7-feature-match-jonny-chapman-vs-olivier-ruel
 title: 'Round 7 Feature Match: Jonny Chapman vs Olivier Ruel'
 published: '2002-08-31'
 column_slug: event-coverage

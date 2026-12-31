@@ -2,7 +2,6 @@
 id: 97c4zdv2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/09-16-grand-prix-moscow-round-13-results
 title: Grand Prix Moscow Round 13 Results
 published: '2012-09-16'
 column_slug: event-coverage

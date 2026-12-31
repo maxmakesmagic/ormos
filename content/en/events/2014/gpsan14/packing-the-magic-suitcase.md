@@ -2,7 +2,6 @@
 id: mj2nctym
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/packing-the-magic-suitcase
 title: PACKING THE MAGIC SUITCASE
 published: '2014-11-01'
 column_slug: null

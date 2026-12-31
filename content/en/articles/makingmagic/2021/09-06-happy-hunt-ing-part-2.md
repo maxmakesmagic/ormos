@@ -2,7 +2,6 @@
 id: 363wddrd
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/09-06-happy-hunt-ing-part-2
 title: Happy Hunt-ing, Part 2
 published: '2021-09-06'
 column_slug: makingmagic

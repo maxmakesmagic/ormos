@@ -2,7 +2,6 @@
 id: h4krggxg
 kind: event
 lang: en
-path: /en/events/2013/wc13/round-2-thunderclouds-over-the-battlefield
 title: 'Round 2: Thunderclouds Over the Battlefield'
 published: '2013-07-31'
 column_slug: null

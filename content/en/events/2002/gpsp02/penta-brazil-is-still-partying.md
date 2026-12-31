@@ -2,7 +2,6 @@
 id: gp91wpe4
 kind: event
 lang: en
-path: /en/events/2002/gpsp02/penta-brazil-is-still-partying
 title: 'Penta: Brazil is Still Partying'
 published: null
 column_slug: null

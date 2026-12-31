@@ -2,7 +2,6 @@
 id: ttksx6p1
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2020/01-30-unsanctioned
 title: Unsanctioned
 published: '2020-01-30'
 column_slug: card-image-gallery

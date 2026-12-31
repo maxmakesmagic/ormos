@@ -2,7 +2,6 @@
 id: gmkfdyh7
 kind: event
 lang: en
-path: /en/events/2016/gpind16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-08-28'
 column_slug: null

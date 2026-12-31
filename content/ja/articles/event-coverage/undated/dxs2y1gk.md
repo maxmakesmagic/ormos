@@ -2,7 +2,6 @@
 id: dxs2y1gk
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/dxs2y1gk
 title: スタンダードデック解説：エンドレスリアニメイト
 published: null
 column_slug: event-coverage

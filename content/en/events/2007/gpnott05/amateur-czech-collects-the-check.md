@@ -2,7 +2,6 @@
 id: dtm5bg28
 kind: event
 lang: en
-path: /en/events/2007/gpnott05/amateur-czech-collects-the-check
 title: Amateur Czech Collects the Check!
 published: null
 column_slug: null

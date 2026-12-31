@@ -2,7 +2,6 @@
 id: k263ftxr
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-11-roma-italy
 title: Roma, Italy
 published: '2015-09-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ssfbcbxm
 kind: event
 lang: fr
-path: /fr/events/2007/gpbri07/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

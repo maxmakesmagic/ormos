@@ -2,7 +2,6 @@
 id: jnacdq4q
 kind: event
 lang: pt
-path: /pt/events/2018/gpsao18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-07-05'
 column_slug: null

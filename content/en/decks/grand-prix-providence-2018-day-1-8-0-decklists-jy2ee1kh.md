@@ -2,7 +2,6 @@
 id: jy2ee1kh
 kind: deck
 lang: en
-path: /en/decks/grand-prix-providence-2018-day-1-8-0-decklists-jy2ee1kh
 title: Grand Prix Providence 2018 Day 1 8-0 Decklists
 published: 2018-08-19
 event_code: null

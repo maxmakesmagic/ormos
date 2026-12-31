@@ -2,7 +2,6 @@
 id: wgf6abhr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-06-obviously-the-best-deck-2
 title: Obviously the Best Deck
 published: '2014-02-06'
 column_slug: daily-deck

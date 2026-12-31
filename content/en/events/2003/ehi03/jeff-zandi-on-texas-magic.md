@@ -2,7 +2,6 @@
 id: bgf5m7ff
 kind: event
 lang: en
-path: /en/events/2003/ehi03/jeff-zandi-on-texas-magic
 title: Jeff Zandi on Texas Magic
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: na55bq8n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-washington-d-c-2016
 title: GRAND PRIX WASHINGTON D.C. 2016
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0bv987cx
 kind: article
 lang: en
-path: /en/articles/feature/2007/02-12-the-art-of-bluffing
 title: The Art of Bluffing
 published: '2007-02-12'
 column_slug: feature

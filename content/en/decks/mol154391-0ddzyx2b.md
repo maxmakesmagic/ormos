@@ -2,7 +2,6 @@
 id: 0ddzyx2b
 kind: deck
 lang: en
-path: /en/decks/mol154391-0ddzyx2b
 title: Magic Online Premier Event Top 8 Decklists (mol154391)
 published: null
 event_code: null

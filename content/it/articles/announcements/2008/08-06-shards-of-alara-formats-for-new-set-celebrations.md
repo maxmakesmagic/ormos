@@ -2,7 +2,6 @@
 id: knhq88rm
 kind: article
 lang: it
-path: /it/articles/announcements/2008/08-06-shards-of-alara-formats-for-new-set-celebrations
 title: Formati di Frammenti di Alara per i Festeggiamenti per la Nuova Espansione
 published: '2008-08-06'
 column_slug: announcements

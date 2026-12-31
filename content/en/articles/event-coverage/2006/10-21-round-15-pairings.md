@@ -2,7 +2,6 @@
 id: zt19rkjm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-21-round-15-pairings
 title: Round 15 Pairings
 published: '2006-10-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 72645tye
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/07-17-magic-2014-core-set-spotlights
 title: Magic 2014 Core Set Spotlights
 published: '2013-07-17'
 column_slug: limitedinformation

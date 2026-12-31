@@ -2,7 +2,6 @@
 id: rep0b6cc
 kind: event
 lang: es
-path: /es/events/2005/spnat05/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: gbhyw2b9
 kind: event
 lang: ja
-path: /ja/events/2005/gpnii05ja/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

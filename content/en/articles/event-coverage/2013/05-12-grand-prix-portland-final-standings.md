@@ -2,7 +2,6 @@
 id: hcxy0v7d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-12-grand-prix-portland-final-standings
 title: Grand Prix Portland Final Standings
 published: '2013-05-12'
 column_slug: event-coverage

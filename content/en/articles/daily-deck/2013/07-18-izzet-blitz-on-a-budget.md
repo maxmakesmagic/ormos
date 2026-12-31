@@ -2,7 +2,6 @@
 id: jv2hw3kn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-18-izzet-blitz-on-a-budget
 title: Izzet Blitz on a Budget
 published: '2013-07-18'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: b45qdf6d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/genesis-2017-18-team-series
 title: Genesis | 2017-18 Team Series
 published: null
 column_slug: event-coverage

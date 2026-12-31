@@ -2,7 +2,6 @@
 id: fr9agjh1
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-12-the-essence-of-basic-land
 title: The Essence of Basic Land
 published: '2005-09-12'
 column_slug: feature

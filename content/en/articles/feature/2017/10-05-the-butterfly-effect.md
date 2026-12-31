@@ -2,7 +2,6 @@
 id: rgh7mdh5
 kind: article
 lang: en
-path: /en/articles/feature/2017/10-05-the-butterfly-effect
 title: The Butterfly Effect
 published: '2017-10-05'
 column_slug: feature

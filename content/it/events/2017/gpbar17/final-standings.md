@@ -2,7 +2,6 @@
 id: swjk4kgg
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/final-standings
 title: Final Standings
 published: '2017-03-12'
 column_slug: null

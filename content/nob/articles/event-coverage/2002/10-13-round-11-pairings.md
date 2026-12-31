@@ -2,7 +2,6 @@
 id: q57pw5dw
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/10-13-round-11-pairings
 title: Round 11 Pairings
 published: '2002-10-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gzpkkyz1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-10-overcoming-all-obstacles-2
 title: Overcoming All Obstacles
 published: '2004-06-10'
 column_slug: event-coverage

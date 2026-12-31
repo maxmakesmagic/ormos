@@ -2,7 +2,6 @@
 id: yxwm234v
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-yxwm234v
 title: Grand Prix Trial Winning Decklists
 published: 2016-08-13
 event_code: null

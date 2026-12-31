@@ -2,7 +2,6 @@
 id: 48vmrn0a
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/10-24-planeswalkers-unmasked
 title: Planeswalkers Unmasked
 published: '2007-10-24'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: s7qd7059
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2008/09-13-photo-essay
 title: 'Photo Essay : 日本選手権初日の風景'
 published: '2008-09-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fh0xq50x
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/feature-the-magic-players-championship-final-stretch
 title: 'Feature: The Magic Players Championship Final Stretch'
 published: '2012-05-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z0wfnfsq
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-latest-developments
 title: LATEST DEVELOPMENTS
 published: '2013-09-18'
 column_slug: feature

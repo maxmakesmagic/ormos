@@ -2,7 +2,6 @@
 id: 247s4r7z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/ikeda-sacks-niigata
 title: Ikeda Sacks Niigata!
 published: null
 column_slug: event-coverage

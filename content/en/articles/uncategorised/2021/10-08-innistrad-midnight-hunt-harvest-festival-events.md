@@ -2,7 +2,6 @@
 id: qvn04e86
 kind: article
 lang: en
-path: /en/articles/uncategorised/2021/10-08-innistrad-midnight-hunt-harvest-festival-events
 title: 'Innistrad: Midnight Hunt Harvest Festival Events'
 published: '2021-10-08'
 column_slug: uncategorised

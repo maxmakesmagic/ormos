@@ -2,7 +2,6 @@
 id: 45fxashr
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-7-feature-match-rod-ho-vs-stu-gillard
 title: Round 7 Feature Match - Rod Ho vs. Stu Gillard
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: kq164dnw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/11-25-round-2-standings
 title: Round 2 Standings
 published: '2005-11-25'
 column_slug: event-coverage

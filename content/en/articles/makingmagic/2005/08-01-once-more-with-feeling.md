@@ -2,7 +2,6 @@
 id: 8he09qek
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/08-01-once-more-with-feeling
 title: Once More With Feeling
 published: '2005-08-01'
 column_slug: makingmagic

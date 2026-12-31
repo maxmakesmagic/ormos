@@ -2,7 +2,6 @@
 id: 52r4tn3e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/08-23-irish-vampires
 title: Irish Vampires
 published: '2010-08-23'
 column_slug: daily-deck

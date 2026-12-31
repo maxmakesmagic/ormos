@@ -2,7 +2,6 @@
 id: 6cqeydp2
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-30-concepting-eventide-part-2
 title: Concepting Eventide, Part 2
 published: '2008-07-30'
 column_slug: feature

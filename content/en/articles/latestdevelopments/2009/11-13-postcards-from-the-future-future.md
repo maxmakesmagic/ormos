@@ -2,7 +2,6 @@
 id: 1vr3kgmv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/11-13-postcards-from-the-future-future
 title: Postcards from the Future Future
 published: '2009-11-13'
 column_slug: latestdevelopments

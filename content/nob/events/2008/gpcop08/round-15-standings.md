@@ -2,7 +2,6 @@
 id: 1fm2wm3s
 kind: event
 lang: nob
-path: /nob/events/2008/gpcop08/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

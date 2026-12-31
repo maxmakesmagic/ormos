@@ -2,7 +2,6 @@
 id: g3xrfjs4
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-quick-interviews-archive
 title: Quick Interviews Archive
 published: '2000-01-01'
 column_slug: feature

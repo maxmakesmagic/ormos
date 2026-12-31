@@ -2,7 +2,6 @@
 id: 5ge1rmcr
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/01-14-two-for-one-sale-on-now
 title: Two for One Sale on Now!
 published: '2014-01-14'
 column_slug: seriousfun

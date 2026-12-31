@@ -2,7 +2,6 @@
 id: 8r6n44c4
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-01-semifinals-sebastian-knorr-vs-fabrizio-anteri
 title: 'SEMIFINALS: SEBASTIAN KNORR VS. FABRIZIO ANTERI'
 published: '2014-06-01'
 column_slug: feature

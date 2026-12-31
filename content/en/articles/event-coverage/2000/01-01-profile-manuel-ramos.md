@@ -2,7 +2,6 @@
 id: 0cv8y5ex
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-profile-manuel-ramos
 title: 'Profile: Manuel Ramos'
 published: '2000-01-01'
 column_slug: event-coverage

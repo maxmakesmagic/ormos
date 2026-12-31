@@ -2,7 +2,6 @@
 id: 1k52m1vc
 kind: event
 lang: en
-path: /en/events/2006/gpcard06/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

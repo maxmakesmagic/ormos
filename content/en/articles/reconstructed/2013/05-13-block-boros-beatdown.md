@@ -2,7 +2,6 @@
 id: qfs1peym
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/05-13-block-boros-beatdown
 title: Block Boros Beatdown
 published: '2013-05-13'
 column_slug: reconstructed

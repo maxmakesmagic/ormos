@@ -2,7 +2,6 @@
 id: k61hfm5b
 kind: event
 lang: jav
-path: /jav/events/2020/gpbei18/round-3-results
 title: Round 3 Results
 published: '2018-05-04'
 column_slug: null

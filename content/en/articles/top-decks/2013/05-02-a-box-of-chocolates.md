@@ -2,7 +2,6 @@
 id: 9nwrm4m7
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/05-02-a-box-of-chocolates
 title: A Box of Chocolates
 published: '2013-05-02'
 column_slug: top-decks

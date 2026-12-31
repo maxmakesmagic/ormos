@@ -2,7 +2,6 @@
 id: ah5j8xjv
 kind: event
 lang: en
-path: /en/events/2007/jpnat07ja/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

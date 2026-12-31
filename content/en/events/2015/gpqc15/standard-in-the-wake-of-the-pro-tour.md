@@ -2,7 +2,6 @@
 id: r0vtn3cb
 kind: event
 lang: en
-path: /en/events/2015/gpqc15/standard-in-the-wake-of-the-pro-tour
 title: Standard in the Wake of the Pro Tour
 published: '2015-10-24'
 column_slug: null

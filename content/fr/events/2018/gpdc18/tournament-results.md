@@ -2,7 +2,6 @@
 id: vv8gthb3
 kind: event
 lang: fr
-path: /fr/events/2018/gpdc18/tournament-results
 title: Tournament Results
 published: null
 column_slug: null

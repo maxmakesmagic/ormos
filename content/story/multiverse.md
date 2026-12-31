@@ -2,7 +2,6 @@
 id: aaaecfe9
 kind: story
 lang: en
-path: /story/multiverse
 title: The Magic Multiverse
 published: null
 authors: []

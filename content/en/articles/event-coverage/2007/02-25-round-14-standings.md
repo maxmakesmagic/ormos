@@ -2,7 +2,6 @@
 id: 225d7qq9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-25-round-14-standings
 title: Round 14 Standings
 published: '2007-02-25'
 column_slug: event-coverage

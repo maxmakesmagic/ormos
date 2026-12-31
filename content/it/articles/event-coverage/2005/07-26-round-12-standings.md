@@ -2,7 +2,6 @@
 id: s7d5vyma
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/07-26-round-12-standings
 title: Round 12 Standings
 published: '2005-07-26'
 column_slug: event-coverage

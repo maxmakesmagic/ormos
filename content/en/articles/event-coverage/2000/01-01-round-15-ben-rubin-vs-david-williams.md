@@ -2,7 +2,6 @@
 id: qzkrv9bh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-15-ben-rubin-vs-david-williams
 title: 'Round 15: Ben Rubin vs. David Williams'
 published: '2000-01-01'
 column_slug: event-coverage

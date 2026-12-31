@@ -2,7 +2,6 @@
 id: ggf207ct
 kind: event
 lang: nl
-path: /nl/events/2005/frnat05/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

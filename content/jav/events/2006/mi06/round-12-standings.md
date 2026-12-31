@@ -2,7 +2,6 @@
 id: t79s604f
 kind: event
 lang: jav
-path: /jav/events/2006/mi06/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

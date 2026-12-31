@@ -2,7 +2,6 @@
 id: vc09cs6c
 kind: event
 lang: it
-path: /it/events/2008/gpvie08/round-5-standings-green
 title: Round 5 Standings (Green)
 published: null
 column_slug: null

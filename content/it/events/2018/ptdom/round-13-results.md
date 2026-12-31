@@ -2,7 +2,6 @@
 id: qc2t34k8
 kind: event
 lang: it
-path: /it/events/2018/ptdom/round-13-results
 title: Round 13 Results
 published: '2018-05-30'
 column_slug: null

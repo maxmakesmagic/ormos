@@ -2,7 +2,6 @@
 id: px3wk9vr
 kind: deck
 lang: en
-path: /en/decks/mol114349-px3wk9vr
 title: Magic Online Premier Event Top 8 Decklists (mol114349)
 published: null
 event_code: null

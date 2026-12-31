@@ -2,7 +2,6 @@
 id: mcds1zvc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/12-29-a-day-in-the-life
 title: A Day in the Life
 published: '2003-12-29'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: dyggsfnd
 kind: event
 lang: en
-path: /en/events/2008/gpden08/gerry-t-rocks-denver
 title: Gerry T Rocks Denver!
 published: null
 column_slug: null

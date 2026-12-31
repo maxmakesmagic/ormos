@@ -2,7 +2,6 @@
 id: d496hw9d
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/01-05-magic-online-announcements-january-5-2016
 title: Magic Online Announcements January 5, 2016
 published: '2016-01-05'
 column_slug: magiconline

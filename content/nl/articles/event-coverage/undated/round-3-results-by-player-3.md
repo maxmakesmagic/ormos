@@ -2,7 +2,6 @@
 id: k67ctq1b
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-3-results-by-player-3
 title: Round 3 Results (by Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h68g6g5j
 kind: event
 lang: nob
-path: /nob/events/2018/gpdc18/round-4-standings
 title: Round 4 Standings
 published: '2018-05-24'
 column_slug: null

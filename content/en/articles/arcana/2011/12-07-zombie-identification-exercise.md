@@ -2,7 +2,6 @@
 id: 37vb1zf7
 kind: article
 lang: en
-path: /en/articles/arcana/2011/12-07-zombie-identification-exercise
 title: Zombie Identification Exercise
 published: '2011-12-07'
 column_slug: arcana

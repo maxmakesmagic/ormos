@@ -2,7 +2,6 @@
 id: fsp74bw5
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

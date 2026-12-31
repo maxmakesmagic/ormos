@@ -2,7 +2,6 @@
 id: 3kr1yn5s
 kind: event
 lang: en
-path: /en/events/2009/worlds09/semifinals-bushwhacked
 title: 'Semifinals: Bushwhacked'
 published: '2009-11-22'
 column_slug: null

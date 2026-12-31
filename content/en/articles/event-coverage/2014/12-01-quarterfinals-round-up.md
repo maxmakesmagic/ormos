@@ -2,7 +2,6 @@
 id: ymmd367t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/12-01-quarterfinals-round-up
 title: Quarterfinals Round-Up
 published: '2014-12-01'
 column_slug: event-coverage

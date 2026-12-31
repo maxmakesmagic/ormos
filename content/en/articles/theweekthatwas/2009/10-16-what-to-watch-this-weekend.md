@@ -2,7 +2,6 @@
 id: pfem57qe
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/10-16-what-to-watch-this-weekend
 title: What to Watch this Weekend
 published: '2009-10-16'
 column_slug: theweekthatwas

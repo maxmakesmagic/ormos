@@ -2,7 +2,6 @@
 id: 30hrgkw3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/01-31-aether-way-part-3
 title: Aether Way, Part 3
 published: '2017-01-31'
 column_slug: makingmagic

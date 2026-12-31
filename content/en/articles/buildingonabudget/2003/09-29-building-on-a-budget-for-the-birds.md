@@ -2,7 +2,6 @@
 id: 8jq10f56
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/09-29-building-on-a-budget-for-the-birds
 title: Building on a Budget - For The Birds
 published: '2003-09-29'
 column_slug: buildingonabudget

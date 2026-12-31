@@ -2,7 +2,6 @@
 id: rh61kkxa
 kind: event
 lang: it
-path: /it/events/2007/itnat06/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

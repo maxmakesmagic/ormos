@@ -2,7 +2,6 @@
 id: s0ed64ak
 kind: event
 lang: en
-path: /en/events/2016/gpny16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-05-08'
 column_slug: null

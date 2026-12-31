@@ -2,7 +2,6 @@
 id: mk7jhghd
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/07-22-round-7-results
 title: Round 7 Results
 published: '2006-07-22'
 column_slug: event-coverage

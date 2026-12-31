@@ -2,7 +2,6 @@
 id: gw5g7961
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/05-16-version-2-0-preview
 title: Version 2.0 Preview
 published: '2003-05-16'
 column_slug: magiconline

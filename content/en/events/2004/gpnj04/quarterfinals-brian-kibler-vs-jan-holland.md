@@ -2,7 +2,6 @@
 id: 3gmans6b
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/quarterfinals-brian-kibler-vs-jan-holland
 title: 'Quarterfinals: Brian Kibler vs. Jan Holland'
 published: null
 column_slug: null

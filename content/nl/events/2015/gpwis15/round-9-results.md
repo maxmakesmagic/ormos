@@ -2,7 +2,6 @@
 id: hdcqb0s0
 kind: event
 lang: nl
-path: /nl/events/2015/gpwis15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-10-11'
 column_slug: null

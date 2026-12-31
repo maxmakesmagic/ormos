@@ -2,7 +2,6 @@
 id: 6mw8m1mp
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2020-03-08/vintage-league
 title: Vintage League
 published: '2020-03-08'
 column_slug: null

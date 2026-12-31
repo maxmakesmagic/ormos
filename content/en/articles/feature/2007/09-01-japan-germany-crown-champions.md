@@ -2,7 +2,6 @@
 id: qj2sg6df
 kind: article
 lang: en
-path: /en/articles/feature/2007/09-01-japan-germany-crown-champions
 title: Japan, Germany Crown Champions
 published: '2007-09-01'
 column_slug: feature

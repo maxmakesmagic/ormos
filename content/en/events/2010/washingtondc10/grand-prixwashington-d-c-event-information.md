@@ -2,7 +2,6 @@
 id: gn857sj4
 kind: event
 lang: en
-path: /en/events/2010/washingtondc10/grand-prixwashington-d-c-event-information
 title: Grand Prix–Washington D.C. Event Information
 published: '2010-03-09'
 column_slug: null

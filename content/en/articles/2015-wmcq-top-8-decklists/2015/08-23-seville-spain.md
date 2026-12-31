@@ -2,7 +2,6 @@
 id: 7j0ngd6z
 kind: article
 lang: en
-path: /en/articles/2015-wmcq-top-8-decklists/2015/08-23-seville-spain
 title: Seville, Spain
 published: '2015-08-23'
 column_slug: 2015-wmcq-top-8-decklists

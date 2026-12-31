@@ -2,7 +2,6 @@
 id: 0kd9s83x
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/09-01-round-11-pairings
 title: Round 11 Pairings
 published: '2007-09-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: testbsrh
 kind: event
 lang: en
-path: /en/events/2012/nashville12/grand-prix-nashville-2012-trials
 title: Grand Prix Nashville 2012 Trials
 published: null
 column_slug: null

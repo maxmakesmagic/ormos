@@ -2,7 +2,6 @@
 id: en1z7ssx
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/feature-match-round-two-tom-haddy-vs-justin-west
 title: 'Feature Match Round Two: Tom Haddy vs Justin West'
 published: null
 column_slug: null

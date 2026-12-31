@@ -2,7 +2,6 @@
 id: egnjc5t1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-brett-shears-vs-bob-maher
 title: Quarterfinals - Brett Shears vs. Bob Maher
 published: '2000-01-01'
 column_slug: event-coverage

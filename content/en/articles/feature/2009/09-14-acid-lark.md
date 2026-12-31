@@ -2,7 +2,6 @@
 id: 43z89sx2
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-14-acid-lark
 title: Acid Lark
 published: '2009-09-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: js8mejhy
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-16-video-deck-tech-craig-wescoe-with-deal-or-no-ordeal
 title: 'VIDEO DECK TECH: CRAIG WESCOE WITH DEAL OR NO ORDEAL'
 published: '2014-05-16'
 column_slug: feature

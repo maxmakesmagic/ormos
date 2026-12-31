@@ -2,7 +2,6 @@
 id: ewy8b7cj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-neil-reeves-vs-farid-meraghni
 title: 'Quarterfinal: Neil Reeves vs. Farid Meraghni'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mbh1tma8
 kind: article
 lang: en
-path: /en/articles/feature/2021/04-22-now-entering-dr-lairs-secretorium-superdrop
 title: Now Entering Dr. Lair's Secretorium Superdrop
 published: '2021-04-22'
 column_slug: feature

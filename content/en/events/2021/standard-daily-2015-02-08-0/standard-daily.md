@@ -2,7 +2,6 @@
 id: 5yg5wdv5
 kind: event
 lang: en
-path: /en/events/2021/standard-daily-2015-02-08-0/standard-daily
 title: Standard Daily
 published: '2015-02-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8jfmnxqz
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2005/08-27-round-2-standings
 title: Round 2 Standings
 published: '2005-08-27'
 column_slug: event-coverage

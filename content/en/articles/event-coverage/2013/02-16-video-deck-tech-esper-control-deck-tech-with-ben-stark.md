@@ -2,7 +2,6 @@
 id: a2yt9dv9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-16-video-deck-tech-esper-control-deck-tech-with-ben-stark
 title: 'Video Deck Tech: ''Esper Control'' Deck Tech with Ben Stark'
 published: '2013-02-16'
 column_slug: event-coverage

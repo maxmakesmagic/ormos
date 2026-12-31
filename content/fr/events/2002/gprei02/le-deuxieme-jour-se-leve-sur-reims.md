@@ -2,7 +2,6 @@
 id: gqsr6m23
 kind: event
 lang: fr
-path: /fr/events/2002/gprei02/le-deuxieme-jour-se-leve-sur-reims
 title: Le deuxième jour se lève sur Reims
 published: null
 column_slug: null

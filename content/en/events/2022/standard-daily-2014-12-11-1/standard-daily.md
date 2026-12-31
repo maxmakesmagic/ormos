@@ -2,7 +2,6 @@
 id: 4zyte1nd
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2014-12-11-1/standard-daily
 title: Standard Daily
 published: '2014-12-11'
 column_slug: null

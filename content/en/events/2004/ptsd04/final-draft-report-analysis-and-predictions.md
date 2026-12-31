@@ -2,7 +2,6 @@
 id: bs36zv1w
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/final-draft-report-analysis-and-predictions
 title: 'Final Draft Report: Analysis and Predictions'
 published: null
 column_slug: null

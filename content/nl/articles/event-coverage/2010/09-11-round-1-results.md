@@ -2,7 +2,6 @@
 id: 33v0570w
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/09-11-round-1-results
 title: Round 1 Results
 published: '2010-09-11'
 column_slug: event-coverage

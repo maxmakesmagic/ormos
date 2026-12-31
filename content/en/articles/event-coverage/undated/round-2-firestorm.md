@@ -2,7 +2,6 @@
 id: 18ysfgev
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-firestorm
 title: 'Round 2: Firestorm'
 published: null
 column_slug: event-coverage

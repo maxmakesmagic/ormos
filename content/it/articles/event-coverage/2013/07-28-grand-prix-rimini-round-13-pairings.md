@@ -2,7 +2,6 @@
 id: xk9q2vhs
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-28-grand-prix-rimini-round-13-pairings
 title: Grand Prix Rimini Round 13 Pairings
 published: '2013-07-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fjzcmmt4
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-6-standings
 title: Round 6 Standings
 published: '2010-09-11'
 column_slug: null

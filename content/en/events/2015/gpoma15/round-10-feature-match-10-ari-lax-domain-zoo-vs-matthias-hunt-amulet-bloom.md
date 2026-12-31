@@ -2,7 +2,6 @@
 id: 6cp77z1x
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/round-10-feature-match-10-ari-lax-domain-zoo-vs-matthias-hunt-amulet-bloom
 title: Round 10 Feature Match (10) Ari Lax (Domain Zoo) vs. Matthias Hunt (Amulet
   Bloom)
 published: '2015-01-11'

@@ -2,7 +2,6 @@
 id: 5ckrp8h9
 kind: event
 lang: en
-path: /en/events/2010/gbnat10/round-5-results
 title: Round 5 Results
 published: '2010-08-20'
 column_slug: null

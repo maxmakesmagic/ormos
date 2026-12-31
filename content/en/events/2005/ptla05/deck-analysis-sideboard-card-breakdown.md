@@ -2,7 +2,6 @@
 id: a8facx15
 kind: event
 lang: en
-path: /en/events/2005/ptla05/deck-analysis-sideboard-card-breakdown
 title: 'Deck Analysis: Sideboard Card Breakdown'
 published: null
 column_slug: null

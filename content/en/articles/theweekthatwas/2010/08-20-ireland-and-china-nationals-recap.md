@@ -2,7 +2,6 @@
 id: cpfk061t
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/08-20-ireland-and-china-nationals-recap
 title: Ireland and China Nationals Recap
 published: '2010-08-20'
 column_slug: theweekthatwas

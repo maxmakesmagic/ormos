@@ -2,7 +2,6 @@
 id: h49b6645
 kind: event
 lang: en
-path: /en/events/2021/standard-preliminary-2021-05-12/standard-preliminary
 title: Standard Preliminary
 published: '2021-05-12'
 column_slug: null

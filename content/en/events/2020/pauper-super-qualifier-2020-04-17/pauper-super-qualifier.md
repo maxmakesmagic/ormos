@@ -2,7 +2,6 @@
 id: agzfqtec
 kind: event
 lang: en
-path: /en/events/2020/pauper-super-qualifier-2020-04-17/pauper-super-qualifier
 title: Pauper Super Qualifier
 published: '2020-04-17'
 column_slug: null

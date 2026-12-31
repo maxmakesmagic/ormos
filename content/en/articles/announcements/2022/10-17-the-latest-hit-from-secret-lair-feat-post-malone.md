@@ -2,7 +2,6 @@
 id: nvcpj0pr
 kind: article
 lang: en
-path: /en/articles/announcements/2022/10-17-the-latest-hit-from-secret-lair-feat-post-malone
 title: The Latest Hit from Secret Lair (feat. Post Malone)
 published: '2022-10-17'
 column_slug: announcements

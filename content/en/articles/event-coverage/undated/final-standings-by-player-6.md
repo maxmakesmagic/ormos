@@ -2,7 +2,6 @@
 id: pnsp8g70
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/final-standings-by-player-6
 title: Final Standings (By Player)
 published: null
 column_slug: event-coverage

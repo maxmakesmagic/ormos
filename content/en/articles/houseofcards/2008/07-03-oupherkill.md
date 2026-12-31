@@ -2,7 +2,6 @@
 id: b6ghzvqj
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/07-03-oupherkill
 title: Oupherkill
 published: '2008-07-03'
 column_slug: houseofcards

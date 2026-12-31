@@ -2,7 +2,6 @@
 id: nj4k056c
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-31-blue-black-infect
 title: Blue-Black Infect
 published: '2011-03-31'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 37ygej1c
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-03-12'
 column_slug: null

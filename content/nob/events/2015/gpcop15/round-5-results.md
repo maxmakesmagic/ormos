@@ -2,7 +2,6 @@
 id: avdq0xgq
 kind: event
 lang: nob
-path: /nob/events/2015/gpcop15/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-06-20'
 column_slug: null

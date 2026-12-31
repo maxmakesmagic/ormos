@@ -2,7 +2,6 @@
 id: r9p4txat
 kind: article
 lang: en
-path: /en/articles/feature/2001/08-22-mentoring-new-judges
 title: Mentoring New Judges
 published: '2001-08-22'
 column_slug: feature

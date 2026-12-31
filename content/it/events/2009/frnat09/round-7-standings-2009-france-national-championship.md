@@ -2,7 +2,6 @@
 id: 0pbz0k9a
 kind: event
 lang: it
-path: /it/events/2009/frnat09/round-7-standings-2009-france-national-championship
 title: Round 7 Standings 2009 France National Championship
 published: '2009-07-25'
 column_slug: null

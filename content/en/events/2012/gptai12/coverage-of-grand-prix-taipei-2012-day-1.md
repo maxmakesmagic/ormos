@@ -2,7 +2,6 @@
 id: zzbnqh9c
 kind: event
 lang: en
-path: /en/events/2012/gptai12/coverage-of-grand-prix-taipei-2012-day-1
 title: Coverage of Grand Prix Taipei 2012 Day 1
 published: '2012-11-24'
 column_slug: null

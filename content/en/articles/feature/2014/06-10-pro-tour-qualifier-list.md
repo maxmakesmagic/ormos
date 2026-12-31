@@ -2,7 +2,6 @@
 id: 4a6dk1pr
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-10-pro-tour-qualifier-list
 title: Pro Tour Qualifier List
 published: '2014-06-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qrfbqkrm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-22-cube-draft-card-list
 title: Cube Draft Card List
 published: '2013-03-22'
 column_slug: event-coverage

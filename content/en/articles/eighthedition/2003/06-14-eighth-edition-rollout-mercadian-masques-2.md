@@ -2,7 +2,6 @@
 id: xak4t95c
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-14-eighth-edition-rollout-mercadian-masques-2
 title: Eighth Edition Rollout - Mercadian Masques
 published: '2003-06-14'
 column_slug: eighthedition

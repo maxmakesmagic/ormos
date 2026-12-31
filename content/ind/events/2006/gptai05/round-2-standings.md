@@ -2,7 +2,6 @@
 id: 2acj2d8p
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

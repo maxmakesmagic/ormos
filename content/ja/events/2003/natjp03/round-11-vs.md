@@ -2,7 +2,6 @@
 id: 6tn409h5
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/round-11-vs
 title: 'Round 11: 黒田 正城 vs. 浅原 晃'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: t0ha5c29
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-round-11-standings
 title: 'Round 11: Standings'
 published: '2006-03-04'
 column_slug: event-coverage

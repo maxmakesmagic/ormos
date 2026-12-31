@@ -2,7 +2,6 @@
 id: kcyfe7wn
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2026/08-10-card-list
 title: 'Magic Online Treasure Chests: August 10, 2026'
 column_slug: treasure-chests
 column: Treasure Chests

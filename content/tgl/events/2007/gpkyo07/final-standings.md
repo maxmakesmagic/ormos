@@ -2,7 +2,6 @@
 id: g970dpkh
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkyo07/final-standings
 title: Final Standings
 published: null
 column_slug: null

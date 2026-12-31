@@ -2,7 +2,6 @@
 id: ztscfg5t
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/06-06-how-to-build-your-sealed-deck-in-10-lessons
 title: How to build your sealed deck in 10 lessons
 published: '2006-06-06'
 column_slug: olivierscorner

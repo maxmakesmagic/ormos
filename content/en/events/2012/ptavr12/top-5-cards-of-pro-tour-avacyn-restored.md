@@ -2,7 +2,6 @@
 id: njadfyen
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/top-5-cards-of-pro-tour-avacyn-restored
 title: Top 5 Cards of Pro Tour Avacyn Restored
 published: '2012-05-13'
 column_slug: null

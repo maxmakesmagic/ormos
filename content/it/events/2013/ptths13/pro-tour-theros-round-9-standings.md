@@ -2,7 +2,6 @@
 id: 35b9p1nk
 kind: event
 lang: it
-path: /it/events/2013/ptths13/pro-tour-theros-round-9-standings
 title: Pro Tour Theros Round 9 Standings
 published: '2013-10-12'
 column_slug: null

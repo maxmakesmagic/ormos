@@ -2,7 +2,6 @@
 id: gnk9jkc3
 kind: article
 lang: en
-path: /en/articles/arcana/2007/08-14-lorwyn-booster-packaging
 title: Lorwyn Booster Packaging
 published: '2007-08-14'
 column_slug: arcana

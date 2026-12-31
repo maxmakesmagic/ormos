@@ -2,7 +2,6 @@
 id: dvwb9a8x
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-19-commitment
 title: Commitment
 published: '2013-09-19'
 column_slug: feature

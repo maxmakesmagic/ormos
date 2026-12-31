@@ -2,7 +2,6 @@
 id: mwcwv59d
 kind: article
 lang: en
-path: /en/articles/feature/2022/02-16-february-arena-open-kamigawa-neon-dynasty-limited
 title: 'February Arena Open – Kamigawa: Neon Dynasty Limited'
 published: '2022-02-16'
 column_slug: feature

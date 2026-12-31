@@ -2,7 +2,6 @@
 id: kzr16ckk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-round-2-standings
 title: Round 2 Standings
 published: '2003-08-23'
 column_slug: event-coverage

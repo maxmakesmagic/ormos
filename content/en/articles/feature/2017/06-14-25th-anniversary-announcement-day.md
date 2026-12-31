@@ -2,7 +2,6 @@
 id: v24y1eaq
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-14-25th-anniversary-announcement-day
 title: 25th Anniversary Announcement Day
 published: '2017-06-14'
 column_slug: feature

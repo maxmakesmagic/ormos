@@ -2,7 +2,6 @@
 id: e8nnm2a6
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-16-results
 title: ROUND 16 RESULTS
 published: '2015-04-03'
 column_slug: null

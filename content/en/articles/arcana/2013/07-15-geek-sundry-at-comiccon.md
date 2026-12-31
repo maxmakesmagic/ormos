@@ -2,7 +2,6 @@
 id: yh67ftkg
 kind: article
 lang: en
-path: /en/articles/arcana/2013/07-15-geek-sundry-at-comiccon
 title: Geek & Sundry at ComicCon
 published: '2013-07-15'
 column_slug: arcana

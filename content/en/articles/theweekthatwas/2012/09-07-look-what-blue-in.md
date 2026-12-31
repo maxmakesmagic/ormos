@@ -2,7 +2,6 @@
 id: xc4vzatg
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/09-07-look-what-blue-in
 title: Look What Blue In
 published: '2012-09-07'
 column_slug: theweekthatwas

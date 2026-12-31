@@ -2,7 +2,6 @@
 id: favns3bm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-22-round-fifteen-feature-match
 title: 'Round Fifteen Feature Match:'
 published: '2004-02-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fn9mb72d
 kind: event
 lang: dan
-path: /dan/events/2020/gppra18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-08-24'
 column_slug: null

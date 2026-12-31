@@ -2,7 +2,6 @@
 id: e3p40wyk
 kind: event
 lang: it
-path: /it/events/2008/pthol08/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

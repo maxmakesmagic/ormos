@@ -2,7 +2,6 @@
 id: 0pc0j8wq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-21-round-15-pairings
 title: Round 15 Pairings
 published: '2007-04-21'
 column_slug: event-coverage

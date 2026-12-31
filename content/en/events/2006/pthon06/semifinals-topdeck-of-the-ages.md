@@ -2,7 +2,6 @@
 id: p8k5yq9r
 kind: event
 lang: en
-path: /en/events/2006/pthon06/semifinals-topdeck-of-the-ages
 title: 'Semifinals: Topdeck of the Ages'
 published: null
 column_slug: null

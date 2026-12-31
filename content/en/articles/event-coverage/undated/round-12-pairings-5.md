@@ -2,7 +2,6 @@
 id: gkyn6v4w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-pairings-5
 title: Round 12 Pairings
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kmzp6t2k
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/12-07-standard-showdown-check-in
 title: Standard Showdown Check-In
 published: '2016-12-07'
 column_slug: top-decks

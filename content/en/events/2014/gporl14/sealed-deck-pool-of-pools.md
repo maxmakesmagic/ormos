@@ -2,7 +2,6 @@
 id: jvfh25qt
 kind: event
 lang: en
-path: /en/events/2014/gporl14/sealed-deck-pool-of-pools
 title: SEALED DECK POOL OF POOLS
 published: '2014-10-04'
 column_slug: null

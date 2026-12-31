@@ -2,7 +2,6 @@
 id: 6y5q0yce
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/10-07-magic-online-announcements-october-7-2014
 title: Magic Online Announcements October 7, 2014
 published: '2014-10-07'
 column_slug: magiconline

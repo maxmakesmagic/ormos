@@ -2,7 +2,6 @@
 id: tf2eymba
 kind: event
 lang: en
-path: /en/events/2016/2016wc/lessons-from-the-draft-master
 title: Lessons from the Draft Master
 published: '2016-09-03'
 column_slug: null

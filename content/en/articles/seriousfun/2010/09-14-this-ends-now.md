@@ -2,7 +2,6 @@
 id: 415pjrdp
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/09-14-this-ends-now
 title: This Ends Now
 published: '2010-09-14'
 column_slug: seriousfun

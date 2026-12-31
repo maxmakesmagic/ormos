@@ -2,7 +2,6 @@
 id: 6fxtnz7c
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/08-18-the-value-of-pie
 title: The Value of Pie
 published: '2003-08-18'
 column_slug: makingmagic

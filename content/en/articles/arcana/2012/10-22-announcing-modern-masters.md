@@ -2,7 +2,6 @@
 id: rv3rec5w
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-22-announcing-modern-masters
 title: Announcing Modern Masters
 published: '2012-10-22'
 column_slug: arcana

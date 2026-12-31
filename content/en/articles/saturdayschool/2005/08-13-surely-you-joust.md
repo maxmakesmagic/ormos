@@ -2,7 +2,6 @@
 id: q8syq689
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/08-13-surely-you-joust
 title: Surely You Joust
 published: '2005-08-13'
 column_slug: saturdayschool

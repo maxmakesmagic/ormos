@@ -2,7 +2,6 @@
 id: 35r3a0tq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-14-legions-card-preview-bane-of-the-living
 title: 'Legions Card Preview: Bane of the Living'
 published: '2003-01-14'
 column_slug: event-coverage

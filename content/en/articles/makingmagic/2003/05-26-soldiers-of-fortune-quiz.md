@@ -2,7 +2,6 @@
 id: h7m94d87
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/05-26-soldiers-of-fortune-quiz
 title: Soldiers of Fortune Quiz
 published: '2003-05-26'
 column_slug: makingmagic

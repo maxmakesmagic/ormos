@@ -2,7 +2,6 @@
 id: 4kftn2pn
 kind: article
 lang: en
-path: /en/articles/feature/2017/05-24-magic-story-podcast-alison-luhrs-and-kelly-digges
 title: 'Magic Story Podcast: Alison Luhrs and Kelly Digges'
 published: '2017-05-24'
 column_slug: feature

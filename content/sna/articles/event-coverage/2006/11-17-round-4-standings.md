@@ -2,7 +2,6 @@
 id: qd1kyjnm
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/11-17-round-4-standings
 title: Round 4 Standings
 published: '2006-11-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d4dgjbzc
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/day-1-overview
 title: Day 1 Overview
 published: '2002-06-01'
 column_slug: null

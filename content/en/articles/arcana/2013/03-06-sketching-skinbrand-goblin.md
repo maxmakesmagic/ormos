@@ -2,7 +2,6 @@
 id: ydp0r1c4
 kind: article
 lang: en
-path: /en/articles/arcana/2013/03-06-sketching-skinbrand-goblin
 title: Sketching Skinbrand Goblin
 published: '2013-03-06'
 column_slug: arcana

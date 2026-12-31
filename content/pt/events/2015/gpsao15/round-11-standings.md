@@ -2,7 +2,6 @@
 id: mefpb3g5
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-05-03'
 column_slug: null

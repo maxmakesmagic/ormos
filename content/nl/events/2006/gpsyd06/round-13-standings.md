@@ -2,7 +2,6 @@
 id: vyxebamy
 kind: event
 lang: nl
-path: /nl/events/2006/gpsyd06/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

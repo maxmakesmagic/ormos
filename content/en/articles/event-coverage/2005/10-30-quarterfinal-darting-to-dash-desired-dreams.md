@@ -2,7 +2,6 @@
 id: 9yfwnzt7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-30-quarterfinal-darting-to-dash-desired-dreams
 title: 'Quarterfinal: Darting to Dash Desired Dreams'
 published: '2005-10-30'
 column_slug: event-coverage

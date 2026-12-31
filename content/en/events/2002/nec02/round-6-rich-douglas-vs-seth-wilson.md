@@ -2,7 +2,6 @@
 id: yra44sa1
 kind: event
 lang: en
-path: /en/events/2002/nec02/round-6-rich-douglas-vs-seth-wilson
 title: 'Round 6: Rich Douglas vs. Seth Wilson'
 published: null
 column_slug: null

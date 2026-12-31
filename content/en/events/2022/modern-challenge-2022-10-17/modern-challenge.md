@@ -2,7 +2,6 @@
 id: zsk98p7p
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2022-10-17/modern-challenge
 title: Modern Challenge
 published: '2022-10-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7dfxnk2v
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/09-08-tribal-wars-natural-selection
 title: 'Tribal Wars: Natural Selection'
 published: '2005-09-08'
 column_slug: intotheaether

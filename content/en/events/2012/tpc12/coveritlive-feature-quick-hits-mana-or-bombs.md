@@ -2,7 +2,6 @@
 id: w8gqsdqq
 kind: event
 lang: en
-path: /en/events/2012/tpc12/coveritlive-feature-quick-hits-mana-or-bombs
 title: 'CoverItLive Feature Quick Hits: Mana or Bombs?'
 published: '2012-08-29'
 column_slug: null

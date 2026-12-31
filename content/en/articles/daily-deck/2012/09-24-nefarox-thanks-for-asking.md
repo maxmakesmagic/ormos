@@ -2,7 +2,6 @@
 id: c71yvaf4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/09-24-nefarox-thanks-for-asking
 title: Nefarox, Thanks for Asking
 published: '2012-09-24'
 column_slug: daily-deck

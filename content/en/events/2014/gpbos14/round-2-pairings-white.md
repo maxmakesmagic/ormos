@@ -2,7 +2,6 @@
 id: pya3dhny
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-2-pairings-white
 title: ROUND 2 PAIRINGS - WHITE
 published: '2014-07-26'
 column_slug: null

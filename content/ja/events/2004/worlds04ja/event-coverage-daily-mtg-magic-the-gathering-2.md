@@ -2,7 +2,6 @@
 id: pksz5adf
 kind: event
 lang: ja
-path: /ja/events/2004/worlds04ja/event-coverage-daily-mtg-magic-the-gathering-2
 title: 'Event Coverage : Daily MTG : Magic: The Gathering'
 published: null
 column_slug: null

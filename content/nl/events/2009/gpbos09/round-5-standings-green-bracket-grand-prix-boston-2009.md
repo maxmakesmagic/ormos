@@ -2,7 +2,6 @@
 id: gwpafcne
 kind: event
 lang: nl
-path: /nl/events/2009/gpbos09/round-5-standings-green-bracket-grand-prix-boston-2009
 title: Round 5 Standings - Green Bracket - Grand Prix Boston 2009
 published: '2009-08-01'
 column_slug: null

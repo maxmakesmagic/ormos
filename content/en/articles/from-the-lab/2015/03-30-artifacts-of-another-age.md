@@ -2,7 +2,6 @@
 id: 1srv7g0e
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2015/03-30-artifacts-of-another-age
 title: Artifacts of Another Age
 published: '2015-03-30'
 column_slug: from-the-lab

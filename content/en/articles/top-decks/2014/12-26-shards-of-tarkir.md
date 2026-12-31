@@ -2,7 +2,6 @@
 id: na8czsr8
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/12-26-shards-of-tarkir
 title: Shards of Tarkir
 published: '2014-12-26'
 column_slug: top-decks

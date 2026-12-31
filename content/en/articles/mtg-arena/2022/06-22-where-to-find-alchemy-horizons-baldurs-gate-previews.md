@@ -2,7 +2,6 @@
 id: ecj70p15
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/06-22-where-to-find-alchemy-horizons-baldurs-gate-previews
 title: 'Where to Find Alchemy Horizons: Baldur''s Gate Previews'
 published: '2022-06-22'
 column_slug: mtg-arena

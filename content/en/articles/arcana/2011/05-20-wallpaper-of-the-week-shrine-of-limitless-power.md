@@ -2,7 +2,6 @@
 id: nr0t6edg
 kind: article
 lang: en
-path: /en/articles/arcana/2011/05-20-wallpaper-of-the-week-shrine-of-limitless-power
 title: 'Wallpaper of the Week: Shrine of Limitless Power'
 published: '2011-05-20'
 column_slug: arcana

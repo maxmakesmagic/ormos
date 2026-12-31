@@ -2,7 +2,6 @@
 id: q9htd86x
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-05-28'
 column_slug: null

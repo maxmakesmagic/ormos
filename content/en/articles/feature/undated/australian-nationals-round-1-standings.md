@@ -2,7 +2,6 @@
 id: mz5bqgmg
 kind: article
 lang: en
-path: /en/articles/feature/undated/australian-nationals-round-1-standings
 title: Australian Nationals Round 1 Standings
 published: null
 column_slug: feature

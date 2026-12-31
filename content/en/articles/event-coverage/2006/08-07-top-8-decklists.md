@@ -2,7 +2,6 @@
 id: 30y9vn29
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-07-top-8-decklists
 title: Top 8 Decklists
 published: '2006-08-07'
 column_slug: event-coverage

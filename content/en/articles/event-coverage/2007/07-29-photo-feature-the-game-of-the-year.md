@@ -2,7 +2,6 @@
 id: sjs4hhry
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-29-photo-feature-the-game-of-the-year
 title: 'Photo Feature: The Game of the Year'
 published: '2007-07-29'
 column_slug: event-coverage

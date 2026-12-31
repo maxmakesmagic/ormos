@@ -2,7 +2,6 @@
 id: 54n6660j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/08-12-grand-prix-portland
 title: Grand Prix Portland
 published: '2016-08-12'
 column_slug: event-coverage

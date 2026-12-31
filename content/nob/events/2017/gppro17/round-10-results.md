@@ -2,7 +2,6 @@
 id: rfzj4y42
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-10-01'
 column_slug: null

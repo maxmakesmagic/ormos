@@ -2,7 +2,6 @@
 id: na5yvr2r
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/09-13-results-round-5
 title: Results Round 5
 published: '2008-09-13'
 column_slug: event-coverage

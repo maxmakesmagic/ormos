@@ -2,7 +2,6 @@
 id: gggzbbbc
 kind: deck
 lang: en
-path: /en/decks/9-16-decklists-of-grand-prix-hartford-2018-gggzbbbc
 title: 9-16 Decklists of Grand Prix Hartford 2018
 published: 2018-04-15
 event_code: null

@@ -2,7 +2,6 @@
 id: y9572cjr
 kind: deck
 lang: en
-path: /en/decks/9th-32nd-decklists-y9572cjr
 title: 9th - 32nd Decklists
 published: 2017-05-28
 event_code: null

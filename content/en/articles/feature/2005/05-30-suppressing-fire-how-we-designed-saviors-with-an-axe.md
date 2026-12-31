@@ -2,7 +2,6 @@
 id: xagsvr6g
 kind: article
 lang: en
-path: /en/articles/feature/2005/05-30-suppressing-fire-how-we-designed-saviors-with-an-axe
 title: 'Suppressing Fire: How We Designed Saviors with an Axe'
 published: '2005-05-30'
 column_slug: feature

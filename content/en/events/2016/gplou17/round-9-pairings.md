@@ -2,7 +2,6 @@
 id: kbbrxcx8
 kind: event
 lang: en
-path: /en/events/2016/gplou17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-01-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g7v25rwb
 kind: event
 lang: it
-path: /it/events/2002/ptnice02/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

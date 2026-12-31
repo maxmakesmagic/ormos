@@ -2,7 +2,6 @@
 id: 35qj4hmc
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat06/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

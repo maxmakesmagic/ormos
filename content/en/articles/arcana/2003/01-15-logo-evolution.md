@@ -2,7 +2,6 @@
 id: gxwf1469
 kind: article
 lang: en
-path: /en/articles/arcana/2003/01-15-logo-evolution
 title: Logo evolution
 published: '2003-01-15'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: nsgqf92y
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/01-16-assault-on-new-phyrexia-episode-4-impossible-odds
 title: 'Assault on New Phyrexia | Episode 4: Impossible Odds'
 published: '2023-01-16'
 column_slug: magic-story

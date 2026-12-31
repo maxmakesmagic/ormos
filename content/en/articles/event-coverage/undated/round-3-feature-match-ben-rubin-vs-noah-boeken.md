@@ -2,7 +2,6 @@
 id: f2kykr4e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-feature-match-ben-rubin-vs-noah-boeken
 title: 'Round 3 Feature Match: Ben Rubin vs. Noah Boeken'
 published: null
 column_slug: event-coverage

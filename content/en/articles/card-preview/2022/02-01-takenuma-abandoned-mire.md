@@ -2,7 +2,6 @@
 id: y2889rra
 kind: article
 lang: en
-path: /en/articles/card-preview/2022/02-01-takenuma-abandoned-mire
 title: Takenuma, Abandoned Mire
 published: '2022-02-01'
 column_slug: card-preview

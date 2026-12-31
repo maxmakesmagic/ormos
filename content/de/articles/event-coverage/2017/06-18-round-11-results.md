@@ -2,7 +2,6 @@
 id: 756zvhrg
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/06-18-round-11-results
 title: ROUND 11 RESULTS
 published: '2017-06-18'
 column_slug: event-coverage

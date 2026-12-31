@@ -2,7 +2,6 @@
 id: fym4aqk7
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/03-23-how-i-got-here-part-2
 title: How I Got Here, Part 2
 published: '2007-03-23'
 column_slug: latestdevelopments

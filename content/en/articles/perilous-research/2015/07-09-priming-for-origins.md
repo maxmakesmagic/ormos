@@ -2,7 +2,6 @@
 id: 2zh32a3e
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/07-09-priming-for-origins
 title: Priming for Origins
 published: '2015-07-09'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: tvzsxnrx
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-11-results-2
 title: Round 11 Results
 published: null
 column_slug: null

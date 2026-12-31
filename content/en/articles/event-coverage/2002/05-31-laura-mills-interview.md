@@ -2,7 +2,6 @@
 id: dy9a7kwc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-laura-mills-interview
 title: Laura Mills Interview
 published: '2002-05-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 33f8sjna
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-8-standings
 title: Grand Prix Prague Round 8 Standings
 published: '2013-08-31'
 column_slug: null

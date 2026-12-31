@@ -2,7 +2,6 @@
 id: 6ggvvf8n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-tony-dobson-vs-roc-herms-pont
 title: 'Round 8 Feature Match: Tony Dobson vs. Roc Herms Pont'
 published: '2000-01-01'
 column_slug: event-coverage

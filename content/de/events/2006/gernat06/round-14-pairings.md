@@ -2,7 +2,6 @@
 id: yjncr75s
 kind: event
 lang: de
-path: /de/events/2006/gernat06/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

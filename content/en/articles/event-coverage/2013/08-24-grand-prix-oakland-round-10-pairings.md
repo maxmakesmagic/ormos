@@ -2,7 +2,6 @@
 id: qgdw7q3p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-10-pairings
 title: Grand Prix Oakland Round 10 Pairings
 published: '2013-08-24'
 column_slug: event-coverage

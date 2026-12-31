@@ -2,7 +2,6 @@
 id: 55ynky7z
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/quarterfinals-austria-vs-japan
 title: 'Quarterfinals: Austria vs. Japan'
 published: '2017-12-03'
 column_slug: null

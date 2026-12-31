@@ -2,7 +2,6 @@
 id: c737jrt4
 kind: event
 lang: en
-path: /en/events/2021/standard-champ-qual-2015-11-11-2/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-11-11'
 column_slug: null

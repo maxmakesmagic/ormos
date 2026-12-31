@@ -2,7 +2,6 @@
 id: hntp8n2q
 kind: event
 lang: en
-path: /en/events/2013/beijing13/grand-prix-beijing-event-information
 title: Grand Prix Beijing Event Information
 published: null
 column_slug: null

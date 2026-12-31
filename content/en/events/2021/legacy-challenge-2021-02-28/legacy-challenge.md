@@ -2,7 +2,6 @@
 id: wb43fecs
 kind: event
 lang: en
-path: /en/events/2021/legacy-challenge-2021-02-28/legacy-challenge
 title: Legacy Challenge
 published: '2021-02-28'
 column_slug: null

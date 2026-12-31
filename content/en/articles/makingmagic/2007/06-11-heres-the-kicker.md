@@ -2,7 +2,6 @@
 id: ssfj4dx1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/06-11-heres-the-kicker
 title: Here’s the Kicker
 published: '2007-06-11'
 column_slug: makingmagic

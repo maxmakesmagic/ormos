@@ -2,7 +2,6 @@
 id: 23hec1h2
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/day-two-stage-1-pools
 title: DAY TWO STAGE 1 POOLS
 published: '2014-12-06'
 column_slug: null

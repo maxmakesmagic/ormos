@@ -2,7 +2,6 @@
 id: nvhjyjj5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-30-quarterfinal-dredging-toward-victory
 title: 'Quarterfinal: Dredging Toward Victory'
 published: '2005-10-30'
 column_slug: event-coverage

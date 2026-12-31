@@ -2,7 +2,6 @@
 id: 3ms3r2vg
 kind: event
 lang: en
-path: /en/events/2020/brawl-league-2018-07-08/brawl-league
 title: Brawl League
 published: '2018-07-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ze9xc8q5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-23-final-draft-packs
 title: Final Draft Packs
 published: '2003-03-23'
 column_slug: event-coverage

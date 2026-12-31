@@ -2,7 +2,6 @@
 id: 27c489h4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/extended-tech-finkula
 title: 'Extended Tech: Finkula'
 published: null
 column_slug: event-coverage

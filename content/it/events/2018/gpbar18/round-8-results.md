@@ -2,7 +2,6 @@
 id: z6wpm7f8
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-8-results
 title: Round 8 Results
 published: '2018-06-29'
 column_slug: null

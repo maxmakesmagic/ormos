@@ -2,7 +2,6 @@
 id: 8qwst1af
 kind: event
 lang: en
-path: /en/events/2012/sanjose12/grand-prix-san-jose-event-information
 title: Grand Prix San Jose Event Information
 published: '2012-09-24'
 column_slug: null

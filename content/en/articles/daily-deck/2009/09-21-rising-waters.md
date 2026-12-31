@@ -2,7 +2,6 @@
 id: d1xnt64r
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/09-21-rising-waters
 title: Rising Waters
 published: '2009-09-21'
 column_slug: daily-deck

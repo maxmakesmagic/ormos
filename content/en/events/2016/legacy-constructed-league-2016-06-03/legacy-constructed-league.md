@@ -2,7 +2,6 @@
 id: 81hngd08
 kind: event
 lang: en
-path: /en/events/2016/legacy-constructed-league-2016-06-03/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-06-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0ab9dcr8
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/04-22-two-techniques
 title: Two Techniques
 published: '2010-04-22'
 column_slug: top-decks

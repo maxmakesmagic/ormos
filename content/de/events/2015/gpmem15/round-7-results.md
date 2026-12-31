@@ -2,7 +2,6 @@
 id: jser5kcs
 kind: event
 lang: de
-path: /de/events/2015/gpmem15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-02-21'
 column_slug: null

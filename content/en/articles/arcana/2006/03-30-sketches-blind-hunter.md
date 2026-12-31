@@ -2,7 +2,6 @@
 id: a6gsspv3
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-30-sketches-blind-hunter
 title: 'Sketches: Blind Hunter'
 published: '2006-03-30'
 column_slug: arcana

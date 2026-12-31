@@ -2,7 +2,6 @@
 id: qys188d1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-portland-2016
 title: GRAND PRIX PORTLAND 2016
 published: null
 column_slug: event-coverage

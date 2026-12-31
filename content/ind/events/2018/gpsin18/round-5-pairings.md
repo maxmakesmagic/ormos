@@ -2,7 +2,6 @@
 id: 3pkwpsp6
 kind: event
 lang: ind
-path: /ind/events/2018/gpsin18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-06-21'
 column_slug: null

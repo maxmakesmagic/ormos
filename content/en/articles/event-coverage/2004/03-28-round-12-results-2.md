@@ -2,7 +2,6 @@
 id: b0p5ccj7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-round-12-results-2
 title: Round 12 Results
 published: '2004-03-28'
 column_slug: event-coverage

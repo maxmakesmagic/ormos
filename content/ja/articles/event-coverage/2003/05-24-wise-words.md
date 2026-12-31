@@ -2,7 +2,6 @@
 id: gcmj64b7
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-24-wise-words
 title: 'Wise Words: ミルトン'
 published: '2003-05-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fe5h1tpp
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-02-21'
 column_slug: null

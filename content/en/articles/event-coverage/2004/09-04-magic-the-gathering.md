@@ -2,7 +2,6 @@
 id: 2sh14dkd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/09-04-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2004-09-04'
 column_slug: event-coverage

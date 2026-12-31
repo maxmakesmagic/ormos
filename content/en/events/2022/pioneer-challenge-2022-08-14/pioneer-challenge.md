@@ -2,7 +2,6 @@
 id: 5th16zkp
 kind: event
 lang: en
-path: /en/events/2022/pioneer-challenge-2022-08-14/pioneer-challenge
 title: Pioneer Challenge
 published: '2022-08-14'
 column_slug: null

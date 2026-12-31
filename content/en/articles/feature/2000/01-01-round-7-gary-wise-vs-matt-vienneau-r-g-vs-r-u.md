@@ -2,7 +2,6 @@
 id: 499c2cy2
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-7-gary-wise-vs-matt-vienneau-r-g-vs-r-u
 title: 'Round 7: Gary Wise vs. Matt Vienneau R/G vs. R/U'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xtxdagrh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/netherlands-champion-crowned
 title: Netherlands Champion Crowned!
 published: null
 column_slug: event-coverage

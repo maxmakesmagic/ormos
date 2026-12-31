@@ -2,7 +2,6 @@
 id: 7k4vb6ew
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-mexico-city-2018
 title: Grand Prix Mexico City 2018
 published: null
 column_slug: event-coverage

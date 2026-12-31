@@ -2,7 +2,6 @@
 id: frkb7es9
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-15-pairings
 title: Round 15 Pairings
 published: '2015-11-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ee9rhf7k
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/09-18-round-10-results
 title: Round 10 Results
 published: '2005-09-18'
 column_slug: event-coverage

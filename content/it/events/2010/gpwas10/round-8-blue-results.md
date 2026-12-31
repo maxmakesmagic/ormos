@@ -2,7 +2,6 @@
 id: g2f5qpmt
 kind: event
 lang: it
-path: /it/events/2010/gpwas10/round-8-blue-results
 title: Round 8 Blue Results
 published: '2010-05-22'
 column_slug: null

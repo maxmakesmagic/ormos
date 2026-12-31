@@ -2,7 +2,6 @@
 id: fyepz06w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-01-round-10-simon-marshall-unitt-vs-chris-clapton
 title: 'Round 10: Simon Marshall-Unitt vs Chris Clapton'
 published: '2003-05-01'
 column_slug: event-coverage

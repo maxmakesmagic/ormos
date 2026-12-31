@@ -2,7 +2,6 @@
 id: 2gg8s5f1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-itaru-ishida-vs-kouji-nose
 title: 'Round 3: Itaru Ishida vs. Kouji Nose'
 published: null
 column_slug: event-coverage

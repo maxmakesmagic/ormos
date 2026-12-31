@@ -2,7 +2,6 @@
 id: ycj34gkn
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-24-grand-prix-melbourne-2012-trials
 title: Grand Prix Melbourne 2012 Trials
 published: '2012-01-24'
 column_slug: feature

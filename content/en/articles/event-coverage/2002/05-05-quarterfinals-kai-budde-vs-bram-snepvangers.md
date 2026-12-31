@@ -2,7 +2,6 @@
 id: 45xdtnya
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-05-quarterfinals-kai-budde-vs-bram-snepvangers
 title: 'Quarterfinals: Kai Budde vs. Bram Snepvangers'
 published: '2002-05-05'
 column_slug: event-coverage

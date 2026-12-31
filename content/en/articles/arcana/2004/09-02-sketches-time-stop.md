@@ -2,7 +2,6 @@
 id: 6vxhc5me
 kind: article
 lang: en
-path: /en/articles/arcana/2004/09-02-sketches-time-stop
 title: 'Sketches: Time Stop'
 published: '2004-09-02'
 column_slug: arcana

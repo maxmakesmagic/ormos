@@ -2,7 +2,6 @@
 id: 8m1ajtny
 kind: event
 lang: en
-path: /en/events/2013/mtgoccup13/wacky-draft-results
 title: Wacky Draft Results
 published: '2013-08-30'
 column_slug: null

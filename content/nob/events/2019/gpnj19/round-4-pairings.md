@@ -2,7 +2,6 @@
 id: nsbvjk5d
 kind: event
 lang: nob
-path: /nob/events/2019/gpnj19/round-4-pairings
 title: Round 4 Pairings
 published: '2019-01-24'
 column_slug: null

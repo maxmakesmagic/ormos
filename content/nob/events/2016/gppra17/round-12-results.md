@@ -2,7 +2,6 @@
 id: f1ka53wt
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-01-29'
 column_slug: null

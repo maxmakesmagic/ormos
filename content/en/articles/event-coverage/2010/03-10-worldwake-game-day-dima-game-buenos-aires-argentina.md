@@ -2,7 +2,6 @@
 id: 2x807gx3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-10-worldwake-game-day-dima-game-buenos-aires-argentina
 title: 'Worldwake Game Day: Dima Game, Buenos Aires, Argentina'
 published: '2010-03-10'
 column_slug: event-coverage

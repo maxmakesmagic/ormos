@@ -2,7 +2,6 @@
 id: yyker8de
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-draft-2-jon-finkel
 title: 'Draft 2: Jon Finkel'
 published: '2002-05-03'
 column_slug: event-coverage

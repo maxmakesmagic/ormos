@@ -2,7 +2,6 @@
 id: gm9cyvde
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/07-29-eldritch-moon-first-picks
 title: Eldritch Moon First Picks
 published: '2016-07-29'
 column_slug: top-decks

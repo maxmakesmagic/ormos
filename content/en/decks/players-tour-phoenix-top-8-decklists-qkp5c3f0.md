@@ -2,7 +2,6 @@
 id: qkp5c3f0
 kind: deck
 lang: en
-path: /en/decks/players-tour-phoenix-top-8-decklists-qkp5c3f0
 title: Players Tour Phoenix Top 8 Decklists
 published: 2020-02-09
 event_code: null

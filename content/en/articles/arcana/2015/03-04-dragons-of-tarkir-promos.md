@@ -2,7 +2,6 @@
 id: 6pjxp75k
 kind: article
 lang: en
-path: /en/articles/arcana/2015/03-04-dragons-of-tarkir-promos
 title: Dragons of Tarkir Promos
 published: '2015-03-04'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 633t9a3a
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-24-mastering-the-pro-tour-with-jeskai
 title: Mastering the Pro Tour with Jeskai
 published: '2014-09-24'
 column_slug: daily-deck

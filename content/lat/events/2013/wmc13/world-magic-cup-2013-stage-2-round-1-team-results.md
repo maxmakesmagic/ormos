@@ -2,7 +2,6 @@
 id: dwx19x66
 kind: event
 lang: lat
-path: /lat/events/2013/wmc13/world-magic-cup-2013-stage-2-round-1-team-results
 title: World Magic Cup 2013 Stage 2 Round 1 Team Results
 published: '2013-08-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: aekstpch
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-when-are-players-cheating
 title: When are players cheating?
 published: '2015-12-07'
 column_slug: feature

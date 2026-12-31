@@ -2,7 +2,6 @@
 id: ndbk67zm
 kind: event
 lang: ja
-path: /ja/events/2003/ptven03/6-vs-mark-ziegner
 title: 'ラウンド 6: 森田雅彦 vs. Mark Ziegner'
 published: null
 column_slug: null

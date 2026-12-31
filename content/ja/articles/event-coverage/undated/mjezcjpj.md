@@ -2,7 +2,6 @@
 id: mjezcjpj
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/mjezcjpj
 title: レギオン・リミテッドレビュー：白
 published: null
 column_slug: event-coverage

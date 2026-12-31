@@ -2,7 +2,6 @@
 id: zq9z7n1v
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-09-sketches-insidious-dreams-2
 title: 'Sketches: Insidious Dreams'
 published: '2002-04-09'
 column_slug: arcana

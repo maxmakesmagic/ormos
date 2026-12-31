@@ -2,7 +2,6 @@
 id: r5c95nxq
 kind: event
 lang: nl
-path: /nl/events/2013/gppra14/grand-prix-prague-2014-round-1-pairings
 title: Grand Prix Prague 2014 Round 1 Pairings
 published: '2014-01-11'
 column_slug: null

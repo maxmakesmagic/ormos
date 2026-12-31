@@ -2,7 +2,6 @@
 id: gmdpqkjp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/01-11-masters-series-san-diego-coverage
 title: Masters Series San Diego Coverage
 published: '2002-01-11'
 column_slug: event-coverage

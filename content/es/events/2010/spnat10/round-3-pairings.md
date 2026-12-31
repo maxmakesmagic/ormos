@@ -2,7 +2,6 @@
 id: pew1a4e0
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-3-pairings
 title: Round 3 Pairings
 published: '2010-08-07'
 column_slug: null

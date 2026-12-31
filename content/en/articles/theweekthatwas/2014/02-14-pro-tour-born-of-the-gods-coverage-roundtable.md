@@ -2,7 +2,6 @@
 id: 1t6gbdbs
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/02-14-pro-tour-born-of-the-gods-coverage-roundtable
 title: Pro Tour Born of the Gods Coverage Roundtable
 published: '2014-02-14'
 column_slug: theweekthatwas

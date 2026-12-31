@@ -2,7 +2,6 @@
 id: m1h7tn6t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/04-27-red-white-aggro
 title: Red-White Aggro
 published: '2010-04-27'
 column_slug: daily-deck

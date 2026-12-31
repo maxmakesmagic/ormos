@@ -2,7 +2,6 @@
 id: vk6hsca5
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-08-extended-refresher
 title: Extended Refresher
 published: '2015-12-08'
 column_slug: feature

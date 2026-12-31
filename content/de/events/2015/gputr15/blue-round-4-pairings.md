@@ -2,7 +2,6 @@
 id: zf9hv5xj
 kind: event
 lang: de
-path: /de/events/2015/gputr15/blue-round-4-pairings
 title: BLUE ROUND 4 PAIRINGS
 published: '2015-05-30'
 column_slug: null

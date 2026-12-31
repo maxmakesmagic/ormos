@@ -2,7 +2,6 @@
 id: 8c059yvz
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/12-09-kaladesh-mailbag
 title: Kaladesh Mailbag
 published: '2016-12-09'
 column_slug: latestdevelopments

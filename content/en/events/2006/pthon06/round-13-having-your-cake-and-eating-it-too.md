@@ -2,7 +2,6 @@
 id: vzn3dfpx
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-13-having-your-cake-and-eating-it-too
 title: 'Round 13: Having Your Cake and Eating It Too'
 published: null
 column_slug: null

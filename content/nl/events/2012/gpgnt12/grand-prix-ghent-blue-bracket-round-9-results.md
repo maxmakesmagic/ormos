@@ -2,7 +2,6 @@
 id: hzf5v9pj
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-blue-bracket-round-9-results
 title: Grand Prix Ghent Blue Bracket Round 9 Results
 published: '2012-07-21'
 column_slug: null

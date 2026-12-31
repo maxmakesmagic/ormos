@@ -2,7 +2,6 @@
 id: jxs442s2
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2008/03-08-day-1-blog-2
 title: Day 1 Blog
 published: '2008-03-08'
 column_slug: event-coverage

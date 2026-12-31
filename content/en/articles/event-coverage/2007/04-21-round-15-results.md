@@ -2,7 +2,6 @@
 id: j4w9291v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-21-round-15-results
 title: Round 15 Results
 published: '2007-04-21'
 column_slug: event-coverage

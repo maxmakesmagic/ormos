@@ -2,7 +2,6 @@
 id: 5tzz81yy
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-28-vintage-championship-decklists
 title: Vintage Championship Decklists
 published: '2008-08-28'
 column_slug: feature

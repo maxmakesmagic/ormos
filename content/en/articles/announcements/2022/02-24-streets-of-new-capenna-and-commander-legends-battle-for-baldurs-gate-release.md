@@ -2,7 +2,6 @@
 id: 5rn87jxr
 kind: article
 lang: en
-path: /en/articles/announcements/2022/02-24-streets-of-new-capenna-and-commander-legends-battle-for-baldurs-gate-release
 title: 'Streets of New Capenna and Commander Legends: Battle for Baldur''s Gate Release
   Dates'
 published: '2022-02-24'

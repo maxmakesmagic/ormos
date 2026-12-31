@@ -2,7 +2,6 @@
 id: ccmf71vh
 kind: event
 lang: en
-path: /en/events/2011/montreal11/grand-prix-montreal-event-information
 title: Grand Prix Montréal Event Information
 published: '2011-07-11'
 column_slug: null

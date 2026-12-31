@@ -2,7 +2,6 @@
 id: ty6a6scr
 kind: event
 lang: de
-path: /de/events/2005/gpdetr05/grand-prix-detroit-05-round-12-results
 title: Grand Prix Detroit 05 - Round 12 Results
 published: null
 column_slug: null

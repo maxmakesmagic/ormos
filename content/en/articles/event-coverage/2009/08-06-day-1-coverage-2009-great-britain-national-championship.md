@@ -2,7 +2,6 @@
 id: 6hdhyywg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/08-06-day-1-coverage-2009-great-britain-national-championship
 title: 'Day 1 Coverage: 2009 Great Britain National Championship'
 published: '2009-08-06'
 column_slug: event-coverage

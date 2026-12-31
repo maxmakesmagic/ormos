@@ -2,7 +2,6 @@
 id: m2pkzj3q
 kind: article
 lang: en
-path: /en/articles/arcana/2015/08-24-pax-prime-behind-the-scenes
 title: PAX Prime Behind the Scenes!
 published: '2015-08-24'
 column_slug: arcana

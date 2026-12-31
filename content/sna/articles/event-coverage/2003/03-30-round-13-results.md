@@ -2,7 +2,6 @@
 id: 5gxnj5en
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/03-30-round-13-results
 title: Round 13 Results
 published: '2003-03-30'
 column_slug: event-coverage

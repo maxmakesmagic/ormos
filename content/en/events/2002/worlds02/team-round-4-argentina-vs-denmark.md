@@ -2,7 +2,6 @@
 id: 3vrykm58
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-round-4-argentina-vs-denmark
 title: 'Team Round 4: Argentina vs. Denmark'
 published: null
 column_slug: null

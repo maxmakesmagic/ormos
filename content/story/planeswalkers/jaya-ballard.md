@@ -2,7 +2,6 @@
 id: a2ac9869
 kind: story
 lang: en
-path: /story/planeswalkers/jaya-ballard
 title: Jaya Ballard
 published: null
 authors: []

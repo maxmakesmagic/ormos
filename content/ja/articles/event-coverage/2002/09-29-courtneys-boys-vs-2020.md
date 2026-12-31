@@ -2,7 +2,6 @@
 id: jep8z89n
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/09-29-courtneys-boys-vs-2020
 title: '準決勝: Courtney''s Boys vs. 2020'
 published: '2002-09-29'
 column_slug: event-coverage

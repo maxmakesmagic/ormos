@@ -2,7 +2,6 @@
 id: 30matby3
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/12-28-jumping-for-jori
 title: Jumping for Jori
 published: '2015-12-28'
 column_slug: reconstructed

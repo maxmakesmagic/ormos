@@ -2,7 +2,6 @@
 id: 0yx3bxaz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mythic-championship-team-series
 title: Mythic Championship Team Series
 published: null
 column_slug: event-coverage

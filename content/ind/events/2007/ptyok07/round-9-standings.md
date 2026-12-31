@@ -2,7 +2,6 @@
 id: nhy7mz2t
 kind: event
 lang: ind
-path: /ind/events/2007/ptyok07/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

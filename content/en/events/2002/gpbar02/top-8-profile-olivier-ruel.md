@@ -2,7 +2,6 @@
 id: 7ss1hwhc
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/top-8-profile-olivier-ruel
 title: 'Top 8 Profile: Olivier Ruel'
 published: null
 column_slug: null

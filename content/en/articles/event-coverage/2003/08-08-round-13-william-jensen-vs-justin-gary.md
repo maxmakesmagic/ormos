@@ -2,7 +2,6 @@
 id: zhm077p4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-08-round-13-william-jensen-vs-justin-gary
 title: 'Round 13: William Jensen vs. Justin Gary'
 published: '2003-08-08'
 column_slug: event-coverage

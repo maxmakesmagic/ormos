@@ -2,7 +2,6 @@
 id: e2k2m5he
 kind: event
 lang: de
-path: /de/events/2009/gpla09/grand-prix-los-angeles-round-8-pairings
 title: 'Grand-Prix Los Angeles: Round 8 Pairings'
 published: '2008-10-18'
 column_slug: null

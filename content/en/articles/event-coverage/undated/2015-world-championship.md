@@ -2,7 +2,6 @@
 id: pzq6ycde
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2015-world-championship
 title: 2015 WORLD CHAMPIONSHIP
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4x07745c
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/round-9-pairings
 title: Round 9 Pairings
 published: '2015-10-24'
 column_slug: null

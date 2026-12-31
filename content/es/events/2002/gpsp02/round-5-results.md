@@ -2,7 +2,6 @@
 id: 16gdcejf
 kind: event
 lang: es
-path: /es/events/2002/gpsp02/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

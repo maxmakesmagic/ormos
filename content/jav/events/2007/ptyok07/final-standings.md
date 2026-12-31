@@ -2,7 +2,6 @@
 id: c34yv877
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/final-standings
 title: Final Standings
 published: null
 column_slug: null

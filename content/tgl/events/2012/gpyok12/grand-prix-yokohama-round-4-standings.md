@@ -2,7 +2,6 @@
 id: rdecyv91
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpyok12/grand-prix-yokohama-round-4-standings
 title: Grand Prix Yokohama Round 4 Standings
 published: '2012-06-23'
 column_slug: null

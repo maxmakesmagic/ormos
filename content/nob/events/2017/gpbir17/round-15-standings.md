@@ -2,7 +2,6 @@
 id: qjy9d20e
 kind: event
 lang: nob
-path: /nob/events/2017/gpbir17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-08-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kdg8p4t2
 kind: event
 lang: en
-path: /en/events/2012/gpatl12/grand-prix-atlanta-round-11-results
 title: Grand Prix Atlanta Round 11 Results
 published: '2012-07-01'
 column_slug: null

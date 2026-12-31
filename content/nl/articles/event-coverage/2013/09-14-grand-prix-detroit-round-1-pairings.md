@@ -2,7 +2,6 @@
 id: bb03ywfq
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/09-14-grand-prix-detroit-round-1-pairings
 title: Grand Prix Detroit Round 1 Pairings
 published: '2013-09-14'
 column_slug: event-coverage

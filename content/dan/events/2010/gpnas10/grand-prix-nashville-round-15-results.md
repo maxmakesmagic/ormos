@@ -2,7 +2,6 @@
 id: p72gkdze
 kind: event
 lang: dan
-path: /dan/events/2010/gpnas10/grand-prix-nashville-round-15-results
 title: Grand Prix-Nashville Round 15 Results
 published: '2010-11-20'
 column_slug: null

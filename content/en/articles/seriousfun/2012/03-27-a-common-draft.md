@@ -2,7 +2,6 @@
 id: 2qm62xsp
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/03-27-a-common-draft
 title: A Common Draft
 published: '2012-03-27'
 column_slug: seriousfun

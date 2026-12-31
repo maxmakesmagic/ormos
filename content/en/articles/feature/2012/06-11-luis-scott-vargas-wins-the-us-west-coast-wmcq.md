@@ -2,7 +2,6 @@
 id: 4k09kajm
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-11-luis-scott-vargas-wins-the-us-west-coast-wmcq
 title: Luis Scott-Vargas Wins the US West Coast WMCQ
 published: '2012-06-11'
 column_slug: feature

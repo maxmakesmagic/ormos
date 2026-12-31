@@ -2,7 +2,6 @@
 id: rxed14py
 kind: event
 lang: en
-path: /en/events/2022/ktk-block-daily-2014-11-08/ktk-block-daily
 title: KTK Block Daily
 published: '2014-11-08'
 column_slug: null

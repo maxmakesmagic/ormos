@@ -2,7 +2,6 @@
 id: mmekdfb6
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/11-29-standard-daily-72364909
 title: 'Standard Daily #72364909'
 published: '2009-11-29'
 column_slug: magic-online-results

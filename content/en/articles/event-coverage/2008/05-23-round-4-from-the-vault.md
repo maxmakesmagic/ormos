@@ -2,7 +2,6 @@
 id: fk1w642x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-23-round-4-from-the-vault
 title: 'Round 4: From the Vault'
 published: '2008-05-23'
 column_slug: event-coverage

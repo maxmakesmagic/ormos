@@ -2,7 +2,6 @@
 id: bxsazvgq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/10-21-grand-prix-providence
 title: Grand Prix Providence
 published: '2016-10-21'
 column_slug: event-coverage

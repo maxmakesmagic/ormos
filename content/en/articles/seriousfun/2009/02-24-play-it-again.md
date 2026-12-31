@@ -2,7 +2,6 @@
 id: dc64favv
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/02-24-play-it-again
 title: Play it Again
 published: '2009-02-24'
 column_slug: seriousfun

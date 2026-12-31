@@ -2,7 +2,6 @@
 id: bh81benp
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-8-the-dragon-slayer
 title: 'Round 8: The Dragon ... Slayer?'
 published: '2010-12-10'
 column_slug: null

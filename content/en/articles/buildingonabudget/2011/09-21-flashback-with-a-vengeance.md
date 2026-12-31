@@ -2,7 +2,6 @@
 id: ekna78tw
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/09-21-flashback-with-a-vengeance
 title: Flashback with a Vengeance
 published: '2011-09-21'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: 5ndea63c
 kind: event
 lang: en
-path: /en/events/2011/worlds11/2011-world-championships-round-1-pairings
 title: 2011 World Championships Round 1 Pairings
 published: '2011-11-17'
 column_slug: null

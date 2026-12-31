@@ -2,7 +2,6 @@
 id: acg526sd
 kind: event
 lang: en
-path: /en/events/2010/gpcol10/round-10-results
 title: Round 10 Results
 published: '2010-08-01'
 column_slug: null

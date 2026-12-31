@@ -2,7 +2,6 @@
 id: b6vbq8wa
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/08-13-pristine-green
 title: Pristine Green
 published: '2004-08-13'
 column_slug: buildingonabudget

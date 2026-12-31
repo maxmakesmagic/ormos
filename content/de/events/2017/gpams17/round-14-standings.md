@@ -2,7 +2,6 @@
 id: 93jks1qw
 kind: event
 lang: de
-path: /de/events/2017/gpams17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-06-04'
 column_slug: null

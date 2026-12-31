@@ -2,7 +2,6 @@
 id: 98mxedev
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-1999-magic-the-gathering-world-championshipsfinals-recap
 title: '1999 Magic: The Gathering World ChampionshipsFinals Recap'
 published: '2000-01-01'
 column_slug: event-coverage

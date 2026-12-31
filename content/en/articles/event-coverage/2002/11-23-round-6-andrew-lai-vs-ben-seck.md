@@ -2,7 +2,6 @@
 id: qw88ht92
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-23-round-6-andrew-lai-vs-ben-seck
 title: 'Round 6: Andrew Lai vs. Ben Seck'
 published: '2002-11-23'
 column_slug: event-coverage

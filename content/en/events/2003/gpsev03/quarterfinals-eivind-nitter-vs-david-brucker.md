@@ -2,7 +2,6 @@
 id: 8km1xwxx
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/quarterfinals-eivind-nitter-vs-david-brucker
 title: 'Quarterfinals: Eivind Nitter vs. David Brucker'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: daqy45pt
 kind: deck
 lang: en
-path: /en/decks/mol287807-daqy45pt
 title: Magic Online Premier Event Top 8 Decklists (mol287807)
 published: null
 event_code: null

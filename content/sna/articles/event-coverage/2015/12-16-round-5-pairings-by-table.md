@@ -2,7 +2,6 @@
 id: p9pfw85t
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-5-pairings-by-table
 title: Round 5 Pairings By Table
 published: '2015-12-16'
 column_slug: event-coverage

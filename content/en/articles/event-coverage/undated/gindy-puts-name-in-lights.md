@@ -2,7 +2,6 @@
 id: 2j5g1rmd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gindy-puts-name-in-lights
 title: Gindy Puts Name in Lights
 published: null
 column_slug: event-coverage

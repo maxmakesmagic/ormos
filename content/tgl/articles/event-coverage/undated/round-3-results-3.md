@@ -2,7 +2,6 @@
 id: jfgkzw6e
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-3-results-3
 title: Round 3 Results
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wp1sf8c0
 kind: event
 lang: de
-path: /de/events/2007/gpsto07/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

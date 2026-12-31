@@ -2,7 +2,6 @@
 id: 1spq0f5r
 kind: article
 lang: en
-path: /en/articles/faq/1995/06-01-ice-age-frequently-asked-questions
 title: Ice Age Frequently Asked Questions
 published: '1995-06-01'
 column_slug: faq

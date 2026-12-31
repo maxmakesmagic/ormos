@@ -2,7 +2,6 @@
 id: gkyrzqyw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-31-round-8-standings
 title: Round 8 Standings
 published: '2002-08-31'
 column_slug: event-coverage

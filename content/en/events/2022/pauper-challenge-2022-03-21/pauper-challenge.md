@@ -2,7 +2,6 @@
 id: adyxm2tw
 kind: event
 lang: en
-path: /en/events/2022/pauper-challenge-2022-03-21/pauper-challenge
 title: Pauper Challenge
 published: '2022-03-21'
 column_slug: null

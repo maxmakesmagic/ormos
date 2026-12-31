@@ -2,7 +2,6 @@
 id: 4jfd2cat
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-drafting-with-ari-lax
 title: DRAFTING WITH ARI LAX
 published: '2014-06-29'
 column_slug: feature

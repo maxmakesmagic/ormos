@@ -2,7 +2,6 @@
 id: d4t8tsw9
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-4-itaru-ishida-vs-gary-wise
 title: 'Round 4: Itaru Ishida vs. Gary Wise'
 published: null
 column_slug: null

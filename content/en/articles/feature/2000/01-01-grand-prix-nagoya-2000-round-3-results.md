@@ -2,7 +2,6 @@
 id: 22avh7tf
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-nagoya-2000-round-3-results
 title: Grand Prix-Nagoya 2000 Round 3 Results
 published: '2000-01-01'
 column_slug: feature

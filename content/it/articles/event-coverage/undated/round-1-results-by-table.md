@@ -2,7 +2,6 @@
 id: 65fjcjtw
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-1-results-by-table
 title: Round 1 Results (by Table)
 published: null
 column_slug: event-coverage

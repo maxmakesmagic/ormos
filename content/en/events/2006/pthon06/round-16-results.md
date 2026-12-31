@@ -2,7 +2,6 @@
 id: ggak2bcw
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-16-results
 title: 'Round 16: Results'
 published: null
 column_slug: null

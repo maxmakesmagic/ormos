@@ -2,7 +2,6 @@
 id: 93jmwf9y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-09-2005-champs-decklists-aichi
 title: '2005 Champs Decklists: Aichi'
 published: '2005-11-09'
 column_slug: event-coverage

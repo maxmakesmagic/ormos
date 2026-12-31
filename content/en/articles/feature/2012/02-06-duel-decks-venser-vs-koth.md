@@ -2,7 +2,6 @@
 id: av8z3rb2
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-06-duel-decks-venser-vs-koth
 title: 'Duel Decks: Venser vs. Koth'
 published: '2012-02-06'
 column_slug: feature

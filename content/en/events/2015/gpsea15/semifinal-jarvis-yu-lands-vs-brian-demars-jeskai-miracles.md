@@ -2,7 +2,6 @@
 id: w1n7zwwa
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/semifinal-jarvis-yu-lands-vs-brian-demars-jeskai-miracles
 title: 'Semifinal: Jarvis Yu (Lands) vs Brian Demars (Jeskai Miracles)'
 published: '2015-11-09'
 column_slug: null

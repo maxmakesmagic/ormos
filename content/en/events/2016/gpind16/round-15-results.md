@@ -2,7 +2,6 @@
 id: y7hpv2mr
 kind: event
 lang: en
-path: /en/events/2016/gpind16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-08-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2p4txkpr
 kind: article
 lang: en
-path: /en/articles/arcana/2015/09-29-eldrazi-humans-and-kor-oh-my
 title: Eldrazi, Humans, and Kor, Oh My!
 published: '2015-09-29'
 column_slug: arcana

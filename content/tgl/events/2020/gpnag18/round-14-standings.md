@@ -2,7 +2,6 @@
 id: qa1zgemj
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpnag18/round-14-standings
 title: Round 14 Standings
 published: '2018-10-11'
 column_slug: null

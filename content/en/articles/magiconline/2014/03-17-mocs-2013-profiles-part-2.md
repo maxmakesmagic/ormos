@@ -2,7 +2,6 @@
 id: awgbcb9g
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/03-17-mocs-2013-profiles-part-2
 title: MOCS 2013 Profiles, Part 2
 published: '2014-03-17'
 column_slug: magiconline

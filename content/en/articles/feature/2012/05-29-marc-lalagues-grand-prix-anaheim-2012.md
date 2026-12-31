@@ -2,7 +2,6 @@
 id: tnq3a00g
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-29-marc-lalagues-grand-prix-anaheim-2012
 title: Marc Lalague's Grand Prix Anaheim 2012
 published: '2012-05-29'
 column_slug: feature

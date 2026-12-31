@@ -2,7 +2,6 @@
 id: y46aj7gk
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/semifinals-fabian-dickmann-vs-maitland-cameron
 title: 'Semifinals: Fabian Dickmann vs. Maitland Cameron'
 published: '2015-03-15'
 column_slug: null

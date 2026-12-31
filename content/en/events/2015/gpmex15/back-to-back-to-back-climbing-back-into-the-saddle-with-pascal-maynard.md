@@ -2,7 +2,6 @@
 id: fgn76g94
 kind: event
 lang: en
-path: /en/events/2015/gpmex15/back-to-back-to-back-climbing-back-into-the-saddle-with-pascal-maynard
 title: Back To Back To Back? Climbing Back Into The Saddle with Pascal Maynard
 published: '2015-02-01'
 column_slug: null

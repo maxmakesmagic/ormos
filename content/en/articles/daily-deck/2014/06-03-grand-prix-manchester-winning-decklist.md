@@ -2,7 +2,6 @@
 id: fb1fb0sj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/06-03-grand-prix-manchester-winning-decklist
 title: Grand Prix Manchester Winning Decklist
 published: '2014-06-03'
 column_slug: daily-deck

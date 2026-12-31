@@ -2,7 +2,6 @@
 id: nst1h0a3
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-15-future-shifted
 title: Future Shifted
 published: '2009-07-15'
 column_slug: feature

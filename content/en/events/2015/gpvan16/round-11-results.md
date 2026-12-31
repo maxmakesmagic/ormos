@@ -2,7 +2,6 @@
 id: kn0dj3v3
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-01-31'
 column_slug: null

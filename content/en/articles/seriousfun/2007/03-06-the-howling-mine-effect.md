@@ -2,7 +2,6 @@
 id: c6jqp5g6
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/03-06-the-howling-mine-effect
 title: The Howling Mine Effect
 published: '2007-03-06'
 column_slug: seriousfun

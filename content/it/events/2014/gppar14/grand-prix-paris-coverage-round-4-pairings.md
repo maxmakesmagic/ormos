@@ -2,7 +2,6 @@
 id: pqhrcp6x
 kind: event
 lang: it
-path: /it/events/2014/gppar14/grand-prix-paris-coverage-round-4-pairings
 title: Grand Prix Paris Coverage Round 4 Pairings
 published: '2014-02-15'
 column_slug: null

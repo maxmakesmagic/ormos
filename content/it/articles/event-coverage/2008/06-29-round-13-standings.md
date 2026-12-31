@@ -2,7 +2,6 @@
 id: zedhmha7
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/06-29-round-13-standings
 title: Round 13 Standings
 published: '2008-06-29'
 column_slug: event-coverage

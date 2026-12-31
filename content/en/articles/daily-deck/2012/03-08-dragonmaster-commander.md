@@ -2,7 +2,6 @@
 id: xsstyavy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/03-08-dragonmaster-commander
 title: Dragonmaster Commander
 published: '2012-03-08'
 column_slug: daily-deck

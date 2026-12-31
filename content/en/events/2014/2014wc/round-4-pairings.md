@@ -2,7 +2,6 @@
 id: e627qcya
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2014-12-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fxkra3p6
 kind: event
 lang: it
-path: /it/events/2012/gpmos12/grand-prix-moscow-round-1-results
 title: Grand Prix Moscow Round 1 Results
 published: '2012-09-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q3vyvm43
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/01-18-magic-the-gathering-arena-starter-guide
 title: 'Magic: The Gathering Arena – Starter Guide'
 published: '2020-01-18'
 column_slug: mtg-arena

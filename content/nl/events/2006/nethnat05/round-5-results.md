@@ -2,7 +2,6 @@
 id: 4gp1vx8w
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat05/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0q06rkxt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-23-decks
 title: 'Decks:'
 published: '2004-01-23'
 column_slug: event-coverage

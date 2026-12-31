@@ -2,7 +2,6 @@
 id: qk6kyaw0
 kind: event
 lang: sna
-path: /sna/events/2015/gpchi15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-05-31'
 column_slug: null

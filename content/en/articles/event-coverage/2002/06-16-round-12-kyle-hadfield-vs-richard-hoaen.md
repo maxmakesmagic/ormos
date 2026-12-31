@@ -2,7 +2,6 @@
 id: 6xbe9epj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-16-round-12-kyle-hadfield-vs-richard-hoaen
 title: 'Round 12: Kyle Hadfield vs. Richard Hoaen'
 published: '2002-06-16'
 column_slug: event-coverage

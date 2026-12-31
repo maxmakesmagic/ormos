@@ -2,7 +2,6 @@
 id: 3gmksc6h
 kind: article
 lang: en
-path: /en/articles/feature/2000/06-20-determination-perseverance-and-the-ability-to-hear-constructive-criticism
 title: Determination, Perseverance and the Ability to Hear Constructive Criticism
 published: '2000-06-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: dkvj2360
 kind: event
 lang: nl
-path: /nl/events/2012/gpbal12/grand-prix-baltimore-final-standings
 title: Grand Prix Baltimore Final Standings
 published: '2012-02-26'
 column_slug: null

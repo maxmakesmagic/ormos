@@ -2,7 +2,6 @@
 id: dycksb88
 kind: event
 lang: ja
-path: /ja/events/2002/gpnagoya02/10-nagoyan-vs-frenetic-efreet
 title: 'ラウンド 10: Nagoyan vs. Frenetic Efreet'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vcfhk54c
 kind: event
 lang: it
-path: /it/events/2010/worlds10/2010-magic-the-gathering-world-championships-round-10-standings
 title: '2010 Magic: The Gathering World Championships Round 10 Standings'
 published: '2010-12-10'
 column_slug: null

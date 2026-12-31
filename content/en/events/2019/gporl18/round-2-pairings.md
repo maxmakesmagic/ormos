@@ -2,7 +2,6 @@
 id: 2qzhb92y
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-08-10'
 column_slug: null

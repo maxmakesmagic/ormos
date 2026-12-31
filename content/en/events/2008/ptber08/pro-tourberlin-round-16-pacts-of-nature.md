@@ -2,7 +2,6 @@
 id: de4j0291
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-round-16-pacts-of-nature
 title: 'Pro Tour–Berlin Round 16: Pacts of Nature'
 published: null
 column_slug: null

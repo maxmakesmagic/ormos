@@ -2,7 +2,6 @@
 id: ynmm51zc
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2014-11-23'
 column_slug: null

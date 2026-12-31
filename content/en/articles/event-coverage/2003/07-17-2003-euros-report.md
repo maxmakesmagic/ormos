@@ -2,7 +2,6 @@
 id: c77xerz8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-17-2003-euros-report
 title: 2003 Euros Report
 published: '2003-07-17'
 column_slug: event-coverage

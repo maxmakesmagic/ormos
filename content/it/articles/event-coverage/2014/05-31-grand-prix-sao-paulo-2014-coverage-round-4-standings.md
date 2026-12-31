@@ -2,7 +2,6 @@
 id: 03sh5m9b
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/05-31-grand-prix-sao-paulo-2014-coverage-round-4-standings
 title: Grand Prix São Paulo 2014 Coverage Round 4 Standings
 published: '2014-05-31'
 column_slug: event-coverage

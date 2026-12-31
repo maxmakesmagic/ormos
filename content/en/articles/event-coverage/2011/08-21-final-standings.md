@@ -2,7 +2,6 @@
 id: jd8p785w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-21-final-standings
 title: Final Standings
 published: '2011-08-21'
 column_slug: event-coverage

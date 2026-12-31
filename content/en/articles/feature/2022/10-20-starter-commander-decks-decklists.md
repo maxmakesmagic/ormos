@@ -2,7 +2,6 @@
 id: gyn0h320
 kind: article
 lang: en
-path: /en/articles/feature/2022/10-20-starter-commander-decks-decklists
 title: Starter Commander Decks Decklists
 published: '2022-10-20'
 column_slug: feature

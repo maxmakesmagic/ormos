@@ -2,7 +2,6 @@
 id: jg6drs22
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-04-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w5sng8f5
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/04-19-cards-you-can-count-on
 title: Cards You Can Count On
 published: '2011-04-19'
 column_slug: limitedinformation

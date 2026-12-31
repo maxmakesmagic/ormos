@@ -2,7 +2,6 @@
 id: g9769ndq
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/2006-player-of-the-year
 title: 2006 PLAYER OF THE YEAR
 published: null
 column_slug: uncategorised

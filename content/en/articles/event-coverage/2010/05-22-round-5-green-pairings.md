@@ -2,7 +2,6 @@
 id: n6y6mkny
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-round-5-green-pairings
 title: Round 5 Green Pairings
 published: '2010-05-22'
 column_slug: event-coverage

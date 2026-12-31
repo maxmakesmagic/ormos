@@ -2,7 +2,6 @@
 id: x9sqdbtk
 kind: event
 lang: en
-path: /en/events/2021/gpric14/grand-prix-richmond-coverage-final-standings
 title: Grand Prix Richmond Coverage Final Standings
 published: '2014-03-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: atavfqhh
 kind: event
 lang: en
-path: /en/events/2017/ptxln/disqualification-in-round-6
 title: Disqualification in Round 6
 published: '2017-11-03'
 column_slug: null

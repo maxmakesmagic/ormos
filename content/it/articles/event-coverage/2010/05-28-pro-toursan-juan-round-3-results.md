@@ -2,7 +2,6 @@
 id: yq6xj5rk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/05-28-pro-toursan-juan-round-3-results
 title: Pro Tour–San Juan Round 3 Results
 published: '2010-05-28'
 column_slug: event-coverage

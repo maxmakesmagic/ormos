@@ -2,7 +2,6 @@
 id: yyy5jm66
 kind: event
 lang: de
-path: /de/events/2003/ptno03/round-6-results-2
 title: Round 6 Results
 published: null
 column_slug: null

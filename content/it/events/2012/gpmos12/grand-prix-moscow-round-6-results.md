@@ -2,7 +2,6 @@
 id: 47dnsbm7
 kind: event
 lang: it
-path: /it/events/2012/gpmos12/grand-prix-moscow-round-6-results
 title: Grand Prix Moscow Round 6 Results
 published: '2012-09-15'
 column_slug: null

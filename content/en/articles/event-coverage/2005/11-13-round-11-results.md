@@ -2,7 +2,6 @@
 id: cd7dj4ya
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-13-round-11-results
 title: Round 11 Results
 published: '2005-11-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 64t7gkvw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/02-14-round-2-standings
 title: Round 2 Standings
 published: '2008-02-14'
 column_slug: event-coverage

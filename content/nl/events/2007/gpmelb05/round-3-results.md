@@ -2,7 +2,6 @@
 id: p1m55w8x
 kind: event
 lang: nl
-path: /nl/events/2007/gpmelb05/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

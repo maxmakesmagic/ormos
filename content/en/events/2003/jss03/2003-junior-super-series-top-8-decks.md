@@ -2,7 +2,6 @@
 id: aas205ss
 kind: event
 lang: en
-path: /en/events/2003/jss03/2003-junior-super-series-top-8-decks
 title: 2003 Junior Super Series Top 8 Decks
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: tjbwh3zk
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/quarterfinals-belgium-vs-panama
 title: 'Quarterfinals: Belgium vs. Panama'
 published: '2016-11-20'
 column_slug: null

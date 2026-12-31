@@ -2,7 +2,6 @@
 id: gtg7rzwb
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/12-08-design-challenge-3-trading-places
 title: 'Design Challenge #3: "Trading Places"'
 published: '2010-12-08'
 column_slug: greatdesignersearch2

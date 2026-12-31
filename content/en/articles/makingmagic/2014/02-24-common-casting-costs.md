@@ -2,7 +2,6 @@
 id: f0phe7yb
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/02-24-common-casting-costs
 title: '[Common] Casting Costs'
 published: '2014-02-24'
 column_slug: makingmagic

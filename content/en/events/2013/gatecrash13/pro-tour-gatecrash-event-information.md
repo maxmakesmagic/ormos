@@ -2,7 +2,6 @@
 id: www7bx69
 kind: event
 lang: en
-path: /en/events/2013/gatecrash13/pro-tour-gatecrash-event-information
 title: Pro Tour Gatecrash Event Information
 published: null
 column_slug: null

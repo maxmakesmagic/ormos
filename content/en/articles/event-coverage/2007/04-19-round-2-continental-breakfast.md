@@ -2,7 +2,6 @@
 id: 7z40fn26
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-19-round-2-continental-breakfast
 title: 'Round 2: Continental Breakfast'
 published: '2007-04-19'
 column_slug: event-coverage

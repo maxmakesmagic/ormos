@@ -2,7 +2,6 @@
 id: szkmjx40
 kind: event
 lang: nl
-path: /nl/events/2012/gpphi12/grand-prix-philadelphia-round-2-blue-results
 title: Grand Prix Philadelphia Round 2 Blue Results
 published: '2012-10-27'
 column_slug: null

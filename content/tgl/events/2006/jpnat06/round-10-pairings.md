@@ -2,7 +2,6 @@
 id: dpf7kd0m
 kind: event
 lang: tgl
-path: /tgl/events/2006/jpnat06/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

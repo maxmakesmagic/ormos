@@ -2,7 +2,6 @@
 id: a1z69eq4
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/feature-the-german-national-magic-league
 title: 'Feature: The German National Magic-League'
 published: null
 column_slug: null

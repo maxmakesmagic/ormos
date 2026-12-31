@@ -2,7 +2,6 @@
 id: v0r55zfr
 kind: event
 lang: nl
-path: /nl/events/2016/gprot16/grand-prix-rotterdam-team-list
 title: Grand Prix Rotterdam Team List
 published: '2016-11-13'
 column_slug: null

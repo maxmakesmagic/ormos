@@ -2,7 +2,6 @@
 id: 37fkv4gz
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-17-knowledge-arcana-spring-2006-issue
 title: Knowledge Arcana Spring 2006 Issue
 published: '2006-04-17'
 column_slug: arcana

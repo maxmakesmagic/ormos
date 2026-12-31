@@ -2,7 +2,6 @@
 id: brpaj620
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/09-01-miracle-grow
 title: Miracle Grow
 published: '2008-09-01'
 column_slug: daily-deck

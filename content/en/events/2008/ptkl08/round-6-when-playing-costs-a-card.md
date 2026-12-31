@@ -2,7 +2,6 @@
 id: hmb25q8f
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/round-6-when-playing-costs-a-card
 title: 'Round 6: When Playing Costs a Card'
 published: null
 column_slug: null

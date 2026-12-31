@@ -2,7 +2,6 @@
 id: s44jxam9
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-memorable-moments
 title: 'Wise Words: Memorable Moments'
 published: null
 column_slug: null

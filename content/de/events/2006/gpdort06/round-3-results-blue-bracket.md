@@ -2,7 +2,6 @@
 id: pcjwat66
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-3-results-blue-bracket
 title: 'Round 3: Results (Blue Bracket)'
 published: null
 column_slug: null

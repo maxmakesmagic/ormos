@@ -2,7 +2,6 @@
 id: tr7ke7w2
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/01-08-anyone-need-a-vigilante
 title: Anyone Need a Vigilante?
 published: '2003-01-08'
 column_slug: learningcurve

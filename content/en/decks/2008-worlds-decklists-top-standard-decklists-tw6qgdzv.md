@@ -2,7 +2,6 @@
 id: tw6qgdzv
 kind: deck
 lang: en
-path: /en/decks/2008-worlds-decklists-top-standard-decklists-tw6qgdzv
 title: '2008 WORLDS DECKLISTS: TOP STANDARD DECKLISTS'
 published: 2008-12-14
 event_code: null

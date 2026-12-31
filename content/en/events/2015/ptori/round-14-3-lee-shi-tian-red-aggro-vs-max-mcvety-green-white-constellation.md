@@ -2,7 +2,6 @@
 id: zptzxg1y
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-14-3-lee-shi-tian-red-aggro-vs-max-mcvety-green-white-constellation
 title: 'Round 14: (3) Lee Shi Tian (Red Aggro) vs. Max McVety (Green-White Constellation)'
 published: '2015-08-01'
 column_slug: null

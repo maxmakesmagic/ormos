@@ -2,7 +2,6 @@
 id: 6y5s0gsa
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-8-7-shota-yasooka-grixis-control-vs-valentin-mackl-black-red-madness
 title: 'Round 8: [7] Shota Yasooka (Grixis Control) vs. Valentin Mackl (Black-Red
   Madness)'
 published: '2016-10-14'

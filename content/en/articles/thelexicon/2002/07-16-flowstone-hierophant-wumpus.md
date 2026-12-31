@@ -2,7 +2,6 @@
 id: fvcgtfm1
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/07-16-flowstone-hierophant-wumpus
 title: flow·stone, hi·ero·phant, wum·pus
 published: '2002-07-16'
 column_slug: thelexicon

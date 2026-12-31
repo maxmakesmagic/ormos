@@ -2,7 +2,6 @@
 id: n7244xpd
 kind: event
 lang: en
-path: /en/events/2016/gpsto16/top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-07-31'
 column_slug: null

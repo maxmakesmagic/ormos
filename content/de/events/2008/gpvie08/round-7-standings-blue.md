@@ -2,7 +2,6 @@
 id: h26ah59y
 kind: event
 lang: de
-path: /de/events/2008/gpvie08/round-7-standings-blue
 title: Round 7 Standings (Blue)
 published: null
 column_slug: null

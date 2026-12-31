@@ -2,7 +2,6 @@
 id: qtb858b2
 kind: article
 lang: en
-path: /en/articles/feature/2024/01-16-murders-at-karlov-manor-mechanics
 title: Murders at Karlov Manor Mechanics
 published: '2024-01-16'
 column_slug: feature

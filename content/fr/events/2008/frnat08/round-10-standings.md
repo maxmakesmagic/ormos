@@ -2,7 +2,6 @@
 id: 6t0ttapc
 kind: event
 lang: fr
-path: /fr/events/2008/frnat08/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

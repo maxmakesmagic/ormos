@@ -2,7 +2,6 @@
 id: 1h8qvw5a
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/02-15-round-10-pairings
 title: Round 10 Pairings
 published: '2014-02-15'
 column_slug: event-coverage

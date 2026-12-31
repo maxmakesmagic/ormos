@@ -2,7 +2,6 @@
 id: t12fm8vy
 kind: article
 lang: en
-path: /en/articles/feature/2004/06-11-wallpaper-of-the-week-mirari
 title: 'Wallpaper of the Week: Mirari'
 published: '2004-06-11'
 column_slug: feature

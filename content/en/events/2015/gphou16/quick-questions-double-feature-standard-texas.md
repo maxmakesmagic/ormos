@@ -2,7 +2,6 @@
 id: vmend38x
 kind: event
 lang: en
-path: /en/events/2015/gphou16/quick-questions-double-feature-standard-texas
 title: Quick Questions Double Feature – Standard & Texas
 published: '2016-02-27'
 column_slug: null

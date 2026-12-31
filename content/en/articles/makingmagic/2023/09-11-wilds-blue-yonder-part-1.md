@@ -2,7 +2,6 @@
 id: hzpkr407
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/09-11-wilds-blue-yonder-part-1
 title: Wilds Blue Yonder, Part 1
 published: '2023-09-11'
 column_slug: makingmagic

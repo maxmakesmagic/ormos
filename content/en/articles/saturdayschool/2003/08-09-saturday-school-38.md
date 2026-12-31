@@ -2,7 +2,6 @@
 id: t65xwavw
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/08-09-saturday-school-38
 title: 'Saturday School #38'
 published: '2003-08-09'
 column_slug: saturdayschool

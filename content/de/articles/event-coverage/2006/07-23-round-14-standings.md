@@ -2,7 +2,6 @@
 id: f4qnyqh9
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/07-23-round-14-standings
 title: Round 14 Standings
 published: '2006-07-23'
 column_slug: event-coverage

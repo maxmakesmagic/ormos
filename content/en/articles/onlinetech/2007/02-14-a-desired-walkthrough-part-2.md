@@ -2,7 +2,6 @@
 id: 9henw0fb
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/02-14-a-desired-walkthrough-part-2
 title: A Desired Walkthrough, Part 2
 published: '2007-02-14'
 column_slug: onlinetech

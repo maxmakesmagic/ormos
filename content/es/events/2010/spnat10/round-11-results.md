@@ -2,7 +2,6 @@
 id: za46qz2c
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-11-results
 title: Round 11 Results
 published: '2010-08-08'
 column_slug: null

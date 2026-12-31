@@ -2,7 +2,6 @@
 id: t4rb4zgh
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/09-04-wide-beta-for-new-magic-online-client-has-started
 title: Wide Beta for New Magic Online Client has Started!
 published: '2012-09-04'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 6ap04x5z
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2014-11-16'
 column_slug: null

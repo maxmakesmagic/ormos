@@ -2,7 +2,6 @@
 id: 5310tp5r
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2011/04-23-grand-prix-kobe-round-6-results
 title: Grand Prix Kobe Round 6 Results
 published: '2011-04-23'
 column_slug: event-coverage

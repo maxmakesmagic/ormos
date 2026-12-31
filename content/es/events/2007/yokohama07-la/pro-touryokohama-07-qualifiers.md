@@ -2,7 +2,6 @@
 id: 4cwmgvwt
 kind: event
 lang: es
-path: /es/events/2007/yokohama07-la/pro-touryokohama-07-qualifiers
 title: Pro Tour–Yokohama 07 Qualifiers
 published: null
 column_slug: null

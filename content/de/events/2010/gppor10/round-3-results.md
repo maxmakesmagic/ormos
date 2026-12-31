@@ -2,7 +2,6 @@
 id: t2372mx3
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-3-results
 title: Round 3 Results
 published: '2010-09-11'
 column_slug: null

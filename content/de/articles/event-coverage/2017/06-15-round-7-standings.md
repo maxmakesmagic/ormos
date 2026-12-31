@@ -2,7 +2,6 @@
 id: pkxya8jb
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/06-15-round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-06-15'
 column_slug: event-coverage

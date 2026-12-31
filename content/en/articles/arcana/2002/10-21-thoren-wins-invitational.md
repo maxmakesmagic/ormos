@@ -2,7 +2,6 @@
 id: 5bb4j3v7
 kind: article
 lang: en
-path: /en/articles/arcana/2002/10-21-thoren-wins-invitational
 title: Thoren wins Invitational
 published: '2002-10-21'
 column_slug: arcana

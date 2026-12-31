@@ -2,7 +2,6 @@
 id: bpnvfh3z
 kind: event
 lang: es
-path: /es/events/2012/gpsp12/grand-prix-sao-paulo-round-4-standings
 title: Grand Prix São Paulo Round 4 Standings
 published: '2012-07-21'
 column_slug: null

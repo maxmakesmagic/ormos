@@ -2,7 +2,6 @@
 id: rf7s2dpc
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/06-05-hour-of-devastation-rptq-decklists-manchester
 title: Hour of Devastation RPTQ Decklists Manchester
 published: '2017-06-05'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: 1brx4qcy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-24-grand-prix-yokohamaday-2-coverage
 title: Grand Prix YokohamaDay 2 Coverage
 published: '2012-06-24'
 column_slug: event-coverage

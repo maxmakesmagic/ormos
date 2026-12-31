@@ -2,7 +2,6 @@
 id: nyj7n7t8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-31-pro-tourberlin-country-breakdown
 title: Pro Tour–Berlin Country Breakdown
 published: '2008-10-31'
 column_slug: event-coverage

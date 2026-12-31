@@ -2,7 +2,6 @@
 id: g4qdezak
 kind: event
 lang: en
-path: /en/events/2007/07gamedayeu/magic-gameday-10th-edition-release-events
 title: Magic Gameday 10th Edition Release events
 published: '2007-06-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y2x1m43q
 kind: event
 lang: en
-path: /en/events/2019/gpatl18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-10-31'
 column_slug: null

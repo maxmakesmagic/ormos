@@ -2,7 +2,6 @@
 id: w5wbrqz4
 kind: event
 lang: en
-path: /en/events/2002/chicago02/2003-pro-tourchicago-2
 title: 2003 Pro Tour–Chicago
 published: '2002-11-05'
 column_slug: null

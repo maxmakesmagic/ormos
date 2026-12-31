@@ -2,7 +2,6 @@
 id: wrh3kgq8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-gabor-papp-vs-stephan-meyer
 title: 'Semifinals: Gabor Papp vs. Stephan Meyer'
 published: '2000-01-01'
 column_slug: event-coverage

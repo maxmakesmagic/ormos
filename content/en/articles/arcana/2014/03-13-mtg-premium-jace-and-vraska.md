@@ -2,7 +2,6 @@
 id: fq0rhje5
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-13-mtg-premium-jace-and-vraska
 title: MTG_Premium Jace and Vraska
 published: '2014-03-13'
 column_slug: arcana

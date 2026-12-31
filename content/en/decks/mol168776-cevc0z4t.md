@@ -2,7 +2,6 @@
 id: cevc0z4t
 kind: deck
 lang: en
-path: /en/decks/mol168776-cevc0z4t
 title: Magic Online Premier Event Top 8 Decklists (mol168776)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: wz3yxkks
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-20-modern-deck-lists-4-2-record-or-better-2
 title: Modern Deck Lists, 4-2 Record or Better
 published: '2011-11-20'
 column_slug: event-coverage

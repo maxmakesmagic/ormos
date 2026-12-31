@@ -2,7 +2,6 @@
 id: aqd01mew
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-6-pairings
 title: '2008 World Championships: Round 6 Pairings'
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3nxc4xtj
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-25-wallpaper-of-the-week-feed-the-machine
 title: 'Wallpaper of the Week: Feed the Machine'
 published: '2010-06-25'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: tnjq7y35
 kind: event
 lang: en
-path: /en/events/2017/ptxln/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-11-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: v1jhdd70
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-walter-witt-vs-juan-reuter
 title: 'Round 3: Walter Witt vs. Juan Reuter'
 published: '2000-01-01'
 column_slug: event-coverage

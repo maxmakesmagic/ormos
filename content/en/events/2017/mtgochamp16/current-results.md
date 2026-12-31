@@ -2,7 +2,6 @@
 id: szr10hkb
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/current-results
 title: Current Results
 published: '2017-03-03'
 column_slug: null

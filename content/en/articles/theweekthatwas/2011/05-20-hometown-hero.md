@@ -2,7 +2,6 @@
 id: 7s7jftwp
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/05-20-hometown-hero
 title: Hometown Hero
 published: '2011-05-20'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: g3p3rpaw
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-1-feature-match-carlos-romao-vs-brian-hacker
 title: 'Round 1 Feature Match: Carlos Romao vs. Brian Hacker'
 published: null
 column_slug: null

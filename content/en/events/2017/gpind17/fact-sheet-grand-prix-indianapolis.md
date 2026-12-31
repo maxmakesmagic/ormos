@@ -2,7 +2,6 @@
 id: 44favetm
 kind: event
 lang: en
-path: /en/events/2017/gpind17/fact-sheet-grand-prix-indianapolis
 title: FACT SHEET GRAND PRIX INDIANAPOLIS
 published: null
 column_slug: null

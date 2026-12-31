@@ -2,7 +2,6 @@
 id: eb55xe28
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/07-19-magic-online-announcements-july-19-2016
 title: Magic Online Announcements July 19, 2016
 published: '2016-07-19'
 column_slug: magiconline

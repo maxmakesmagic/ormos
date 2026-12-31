@@ -2,7 +2,6 @@
 id: rn4j8188
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-round-9-the-last-command
 title: 'Round 9: The Last Command'
 published: '2008-05-24'
 column_slug: event-coverage

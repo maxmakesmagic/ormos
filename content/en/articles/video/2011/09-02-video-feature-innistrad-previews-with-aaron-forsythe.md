@@ -2,7 +2,6 @@
 id: pex3b8hk
 kind: article
 lang: en
-path: /en/articles/video/2011/09-02-video-feature-innistrad-previews-with-aaron-forsythe
 title: 'Video Feature: Innistrad Previews with Aaron Forsythe'
 published: '2011-09-02'
 column_slug: video

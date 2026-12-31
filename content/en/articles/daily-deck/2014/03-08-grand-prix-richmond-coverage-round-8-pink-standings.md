@@ -2,7 +2,6 @@
 id: 2j967z64
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-08-grand-prix-richmond-coverage-round-8-pink-standings
 title: Grand Prix Richmond Coverage Round 8 Pink Standings
 published: '2014-03-08'
 column_slug: daily-deck

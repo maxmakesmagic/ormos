@@ -2,7 +2,6 @@
 id: q2nf2k2q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinal-feature-match-sondre-ellingvag-norway-vs-raphael-levy-france
 title: 'Quarterfinal Feature Match: Sondre Ellingvåg (Norway) vs. Raphaël Lévy (France)'
 published: '2015-09-02'
 column_slug: event-coverage

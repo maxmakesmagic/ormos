@@ -2,7 +2,6 @@
 id: dkzzv0yc
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/01-25-bone-to-ash
 title: Bone to Ash
 published: '2012-01-25'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: 45gzxwhe
 kind: event
 lang: en
-path: /en/events/2002/gpfuku02/about-fukuoka
 title: About Fukuoka
 published: null
 column_slug: null

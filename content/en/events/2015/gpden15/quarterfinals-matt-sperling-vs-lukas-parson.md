@@ -2,7 +2,6 @@
 id: cgfn6aes
 kind: event
 lang: en
-path: /en/events/2015/gpden15/quarterfinals-matt-sperling-vs-lukas-parson
 title: 'QUARTERFINALS: MATT SPERLING VS. LUKAS PARSON'
 published: '2015-01-04'
 column_slug: null

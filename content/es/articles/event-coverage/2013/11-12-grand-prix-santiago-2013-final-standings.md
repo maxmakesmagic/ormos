@@ -2,7 +2,6 @@
 id: y5a7nm3h
 kind: event
 lang: es
-path: /es/articles/event-coverage/2013/11-12-grand-prix-santiago-2013-final-standings
 title: Grand Prix Santiago 2013 Final Standings
 published: '2013-11-12'
 column_slug: event-coverage

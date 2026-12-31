@@ -2,7 +2,6 @@
 id: 9hzfns4s
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/09-27-mono-black-control
 title: Mono-Black Control
 published: '2011-09-27'
 column_slug: daily-deck

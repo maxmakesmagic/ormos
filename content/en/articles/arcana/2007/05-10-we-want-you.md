@@ -2,7 +2,6 @@
 id: 0j2zz2vn
 kind: article
 lang: en
-path: /en/articles/arcana/2007/05-10-we-want-you
 title: We Want You!
 published: '2007-05-10'
 column_slug: arcana

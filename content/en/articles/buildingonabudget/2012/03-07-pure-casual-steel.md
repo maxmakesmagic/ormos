@@ -2,7 +2,6 @@
 id: apywm1pe
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/03-07-pure-casual-steel
 title: Pure Casual Steel
 published: '2012-03-07'
 column_slug: buildingonabudget

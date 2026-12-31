@@ -2,7 +2,6 @@
 id: j70rw3t8
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-5-standings-by-score
 title: Round 5 Standings (by Score)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6g9jx4yj
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-12-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kfmnzdsc
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-15-mtgrelaunch-planeswalker-home
 title: mtgrelaunch_planeswalker_home
 published: '2008-07-15'
 column_slug: feature

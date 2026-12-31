@@ -2,7 +2,6 @@
 id: 2g6e5j72
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2015/03-16-dragons-of-tarkir-card-image-gallery
 title: Dragons of Tarkir Card Image Gallery
 published: '2015-03-16'
 column_slug: card-image-gallery

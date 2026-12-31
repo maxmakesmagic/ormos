@@ -2,7 +2,6 @@
 id: 88a9vmt6
 kind: event
 lang: es
-path: /es/events/2005/gpmex05/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

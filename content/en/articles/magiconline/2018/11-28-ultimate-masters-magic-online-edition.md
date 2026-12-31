@@ -2,7 +2,6 @@
 id: dy28w647
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/11-28-ultimate-masters-magic-online-edition
 title: 'Ultimate Masters: Magic Online Edition'
 published: '2018-11-28'
 column_slug: magiconline

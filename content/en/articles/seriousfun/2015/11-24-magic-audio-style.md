@@ -2,7 +2,6 @@
 id: 5p30an81
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/11-24-magic-audio-style
 title: 'Magic: Audio Style'
 published: '2015-11-24'
 column_slug: seriousfun

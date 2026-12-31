@@ -2,7 +2,6 @@
 id: dmvdks3r
 kind: event
 lang: en
-path: /en/events/2011/philadelphia11-qualifiers/qualifiers-for-pro-tour-philadelphia-2011
 title: Qualifiers for Pro Tour Philadelphia 2011
 published: null
 column_slug: null

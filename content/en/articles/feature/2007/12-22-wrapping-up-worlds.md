@@ -2,7 +2,6 @@
 id: 8cq7j0h4
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-22-wrapping-up-worlds
 title: Wrapping up Worlds
 published: '2007-12-22'
 column_slug: feature

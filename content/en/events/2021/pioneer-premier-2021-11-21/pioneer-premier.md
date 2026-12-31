@@ -2,7 +2,6 @@
 id: mvgps6j1
 kind: event
 lang: en
-path: /en/events/2021/pioneer-premier-2021-11-21/pioneer-premier
 title: Pioneer Premier
 published: '2021-11-21'
 column_slug: null

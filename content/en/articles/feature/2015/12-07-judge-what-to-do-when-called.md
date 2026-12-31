@@ -2,7 +2,6 @@
 id: psk4jvq8
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-judge-what-to-do-when-called
 title: '"Judge!" What to do when called.'
 published: '2015-12-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 16xzmemp
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-17-grand-prix-oklahoma-city
 title: GRAND PRIX OKLAHOMA CITY
 published: '2013-09-17'
 column_slug: feature

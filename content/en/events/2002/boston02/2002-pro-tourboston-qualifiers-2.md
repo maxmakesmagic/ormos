@@ -2,7 +2,6 @@
 id: 5ccseett
 kind: event
 lang: en
-path: /en/events/2002/boston02/2002-pro-tourboston-qualifiers-2
 title: 2002 Pro Tour–Boston Qualifiers
 published: null
 column_slug: null

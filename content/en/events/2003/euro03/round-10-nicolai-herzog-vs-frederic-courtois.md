@@ -2,7 +2,6 @@
 id: 7yxqh29t
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-10-nicolai-herzog-vs-frederic-courtois
 title: 'Round 10: Nicolai Herzog vs. Frederic Courtois'
 published: null
 column_slug: null

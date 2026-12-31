@@ -2,7 +2,6 @@
 id: fqedmjdx
 kind: article
 lang: en
-path: /en/articles/feature/2017/04-14-amonkhet-release-notes
 title: Amonkhet Release Notes
 published: '2017-04-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: pd6npm1p
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

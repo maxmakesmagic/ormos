@@ -2,7 +2,6 @@
 id: kmjynb9a
 kind: article
 lang: en
-path: /en/articles/arcana/2005/10-17-the-wotc-dragon-moves
 title: The WotC Dragon Moves
 published: '2005-10-17'
 column_slug: arcana

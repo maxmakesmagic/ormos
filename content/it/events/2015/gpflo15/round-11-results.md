@@ -2,7 +2,6 @@
 id: j5bdg709
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-05-17'
 column_slug: null

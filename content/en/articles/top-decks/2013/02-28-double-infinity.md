@@ -2,7 +2,6 @@
 id: wnp9wph1
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/02-28-double-infinity
 title: Double Infinity
 published: '2013-02-28'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: j5vpsd82
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-olivier-ruel-vs-kai-budde
 title: 'Round 8: Olivier Ruel vs. Kai Budde'
 published: '2000-01-01'
 column_slug: event-coverage

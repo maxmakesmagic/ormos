@@ -2,7 +2,6 @@
 id: zzp1kdrh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-feature-iplaysevencreaturesindraft-dec
 title: 'Feature: Iplaysevencreaturesindraft.dec'
 published: '2007-02-10'
 column_slug: event-coverage

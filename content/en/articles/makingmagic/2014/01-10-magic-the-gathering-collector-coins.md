@@ -2,7 +2,6 @@
 id: 4e6n29m6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/01-10-magic-the-gathering-collector-coins
 title: 'Magic: The Gathering Collector Coins'
 published: '2014-01-10'
 column_slug: makingmagic

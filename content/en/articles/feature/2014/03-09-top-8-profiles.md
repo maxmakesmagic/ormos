@@ -2,7 +2,6 @@
 id: fx631g4m
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-03-09'
 column_slug: feature

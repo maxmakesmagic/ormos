@@ -2,7 +2,6 @@
 id: n7ssh1a8
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-1-pairings-green
 title: Round 1 Pairings (Green)
 published: null
 column_slug: null

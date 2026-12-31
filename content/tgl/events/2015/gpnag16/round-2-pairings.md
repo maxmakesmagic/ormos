@@ -2,7 +2,6 @@
 id: 8zv59005
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-01-30'
 column_slug: null

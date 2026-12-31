@@ -2,7 +2,6 @@
 id: 3n9205wh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-28-final-standings
 title: Final Standings
 published: '2005-08-28'
 column_slug: event-coverage

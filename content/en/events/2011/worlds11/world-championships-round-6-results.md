@@ -2,7 +2,6 @@
 id: h64b4q8f
 kind: event
 lang: en
-path: /en/events/2011/worlds11/world-championships-round-6-results
 title: World Championships Round 6 Results
 published: '2011-11-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d7pnyd1e
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-30-walking-the-planes-tilt
 title: 'Walking the Planes: Tilt'
 published: '2014-05-30'
 column_slug: feature

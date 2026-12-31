@@ -2,7 +2,6 @@
 id: gdwnet0b
 kind: article
 lang: fr
-path: /fr/articles/feature/2002/12-23-product-information
 title: Les produits
 published: '2002-12-23'
 column_slug: feature

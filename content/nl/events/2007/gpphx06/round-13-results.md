@@ -2,7 +2,6 @@
 id: k8sa1ty6
 kind: event
 lang: nl
-path: /nl/events/2007/gpphx06/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

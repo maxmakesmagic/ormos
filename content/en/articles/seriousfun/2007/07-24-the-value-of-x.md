@@ -2,7 +2,6 @@
 id: wbcexpaa
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/07-24-the-value-of-x
 title: The Value of X
 published: '2007-07-24'
 column_slug: seriousfun

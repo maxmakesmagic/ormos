@@ -2,7 +2,6 @@
 id: 65j3c8jp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-round-7-results
 title: Round 7 Results
 published: '2003-01-04'
 column_slug: event-coverage

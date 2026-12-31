@@ -2,7 +2,6 @@
 id: 9chf0p03
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-03-giant-sized-week-in-review-june-18-july-1
 title: 'Giant-Sized Week in Review: June 18-July 1'
 published: '2003-07-03'
 column_slug: event-coverage

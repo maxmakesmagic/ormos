@@ -2,7 +2,6 @@
 id: ew49vg16
 kind: article
 lang: en
-path: /en/articles/arcana/2010/09-10-wallpaper-of-the-week-knight-exemplar
 title: 'Wallpaper of the Week: Knight Exemplar'
 published: '2010-09-10'
 column_slug: arcana

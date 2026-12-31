@@ -2,7 +2,6 @@
 id: 7xqygj4w
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/04-18-we-are-the-city-champions
 title: We Are the (City) Champions
 published: '2008-04-18'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 0wg9b8wt
 kind: event
 lang: en
-path: /en/events/2010/oakland10/grand-prixoakland-event-information
 title: Grand Prix–Oakland Event Information
 published: '2010-01-06'
 column_slug: null

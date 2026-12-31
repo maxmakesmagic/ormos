@@ -2,7 +2,6 @@
 id: 66rzw21q
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-11-magic-online-deck-series-legacy
 title: 'Magic Online Deck Series: Legacy'
 published: '2010-11-11'
 column_slug: arcana

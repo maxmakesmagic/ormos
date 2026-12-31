@@ -2,7 +2,6 @@
 id: 6r8md2d5
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-teams-round-6-andre-konstanczer-vs-ryan-fuller-germany-vs-canada
 title: 'Teams Round 6: Andre Konstanczer vs. Ryan Fuller Germany vs. Canada'
 published: '2000-01-01'
 column_slug: feature

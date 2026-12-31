@@ -2,7 +2,6 @@
 id: nnjs9hrj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-18-day-2-country-breakdown
 title: Day 2 Country Breakdown
 published: '2005-12-18'
 column_slug: event-coverage

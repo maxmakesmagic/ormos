@@ -2,7 +2,6 @@
 id: 9vfx5nzv
 kind: event
 lang: it
-path: /it/events/2007/worlds07/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

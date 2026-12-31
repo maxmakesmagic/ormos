@@ -2,7 +2,6 @@
 id: 1rtfsgqb
 kind: article
 lang: en
-path: /en/articles/mtgo-standings/2014/03-31-magic-online-championship-2013-final-standings
 title: MAGIC ONLINE CHAMPIONSHIP 2013 FINAL STANDINGS
 published: '2014-03-31'
 column_slug: mtgo-standings

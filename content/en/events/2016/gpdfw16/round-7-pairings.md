@@ -2,7 +2,6 @@
 id: qnhk14r7
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-11-05'
 column_slug: null

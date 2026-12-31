@@ -2,7 +2,6 @@
 id: dt25df41
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2013/12-21-grand-prix-shizuoka-2013-green-round-3-pairings
 title: Grand Prix Shizuoka 2013 Green Round 3 Pairings
 published: '2013-12-21'
 column_slug: event-coverage

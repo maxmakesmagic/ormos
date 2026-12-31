@@ -2,7 +2,6 @@
 id: kfm0maep
 kind: article
 lang: en
-path: /en/articles/feature/2005/03-18-wallpaper-of-the-week-questing-phelddagrif
 title: 'Wallpaper of the Week: Questing Phelddagrif'
 published: '2005-03-18'
 column_slug: feature

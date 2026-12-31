@@ -2,7 +2,6 @@
 id: jfxtrm1d
 kind: event
 lang: en
-path: /en/events/2021/pauper-constructed-league-2016-04-21/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-04-21'
 column_slug: null

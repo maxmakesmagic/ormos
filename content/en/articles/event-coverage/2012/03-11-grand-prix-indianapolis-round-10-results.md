@@ -2,7 +2,6 @@
 id: z6gk92jc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-11-grand-prix-indianapolis-round-10-results
 title: Grand Prix Indianapolis Round 10 Results
 published: '2012-03-11'
 column_slug: event-coverage

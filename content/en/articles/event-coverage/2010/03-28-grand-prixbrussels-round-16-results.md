@@ -2,7 +2,6 @@
 id: 4kdf26ht
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-28-grand-prixbrussels-round-16-results
 title: 'Grand Prix–Brussels: Round 16 Results'
 published: '2010-03-28'
 column_slug: event-coverage

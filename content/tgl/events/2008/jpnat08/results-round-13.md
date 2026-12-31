@@ -2,7 +2,6 @@
 id: nzcc0sre
 kind: event
 lang: tgl
-path: /tgl/events/2008/jpnat08/results-round-13
 title: Results Round 13
 published: '2008-09-13'
 column_slug: null

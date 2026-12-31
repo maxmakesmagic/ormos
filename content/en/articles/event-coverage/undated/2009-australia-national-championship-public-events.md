@@ -2,7 +2,6 @@
 id: 8yzh4xh3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-australia-national-championship-public-events
 title: 2009 Australia National Championship Public Events
 published: null
 column_slug: event-coverage

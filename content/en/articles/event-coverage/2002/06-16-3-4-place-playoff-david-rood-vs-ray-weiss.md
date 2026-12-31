@@ -2,7 +2,6 @@
 id: ke9d506g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-16-3-4-place-playoff-david-rood-vs-ray-weiss
 title: '3/4-Place Playoff: David Rood vs. Ray Weiss'
 published: '2002-06-16'
 column_slug: event-coverage

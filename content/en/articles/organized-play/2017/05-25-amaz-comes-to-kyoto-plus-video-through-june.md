@@ -2,7 +2,6 @@
 id: 2mwq46nd
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/05-25-amaz-comes-to-kyoto-plus-video-through-june
 title: Amaz Comes to Kyoto, Plus Video Through June
 published: '2017-05-25'
 column_slug: organized-play

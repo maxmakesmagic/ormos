@@ -2,7 +2,6 @@
 id: m7jcsfkp
 kind: article
 lang: en
-path: /en/articles/arcana/2009/07-07-magic-2010-videos
 title: Magic 2010 Videos
 published: '2009-07-07'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: vwz6h5mk
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/12-08-2014-magic-online-holiday-cube
 title: 2014 Magic Online Holiday Cube
 published: '2014-12-08'
 column_slug: magiconline

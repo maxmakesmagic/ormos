@@ -2,7 +2,6 @@
 id: f1jh20p5
 kind: article
 lang: en
-path: /en/articles/arcana/2015/02-12-pro-tour-milestones
 title: Pro Tour Milestones
 published: '2015-02-12'
 column_slug: arcana

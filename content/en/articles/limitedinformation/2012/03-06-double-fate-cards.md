@@ -2,7 +2,6 @@
 id: x4hbewym
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/03-06-double-fate-cards
 title: Double-Fate Cards
 published: '2012-03-06'
 column_slug: limitedinformation

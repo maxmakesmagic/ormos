@@ -2,7 +2,6 @@
 id: xvgh6g3s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-plenty-of-luck
 title: Plenty of Luck
 published: '2000-01-01'
 column_slug: event-coverage

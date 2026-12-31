@@ -2,7 +2,6 @@
 id: svg6rj5x
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/04-07-pro-tour-soi-prep-and-more
 title: Pro Tour SOI Prep and More
 published: '2016-04-07'
 column_slug: organized-play

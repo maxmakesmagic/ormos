@@ -2,7 +2,6 @@
 id: 34c8baww
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-22-round-14-results
 title: Round 14 Results
 published: '2003-03-22'
 column_slug: event-coverage

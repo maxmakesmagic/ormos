@@ -2,7 +2,6 @@
 id: gp40msb8
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/07-08-pumped-for-the-prerelease
 title: Pumped for the Prerelease
 published: '2008-07-08'
 column_slug: limitedinformation

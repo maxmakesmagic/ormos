@@ -2,7 +2,6 @@
 id: 6nrtaj8f
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/black-round-4-pairings
 title: BLACK ROUND 4 PAIRINGS
 published: '2015-05-30'
 column_slug: null

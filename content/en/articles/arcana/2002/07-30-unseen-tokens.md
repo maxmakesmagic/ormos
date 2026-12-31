@@ -2,7 +2,6 @@
 id: 5gy0nvz7
 kind: article
 lang: en
-path: /en/articles/arcana/2002/07-30-unseen-tokens
 title: Unseen tokens
 published: '2002-07-30'
 column_slug: arcana

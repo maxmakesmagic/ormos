@@ -2,7 +2,6 @@
 id: 2rnyd76e
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-nebraska
 title: '2004 Champs: Nebraska'
 published: null
 column_slug: null

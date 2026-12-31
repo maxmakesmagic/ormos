@@ -2,7 +2,6 @@
 id: 8cvcf74a
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-05-16'
 column_slug: null

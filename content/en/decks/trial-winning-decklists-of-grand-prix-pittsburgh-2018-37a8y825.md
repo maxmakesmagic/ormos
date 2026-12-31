@@ -2,7 +2,6 @@
 id: 37a8y825
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-of-grand-prix-pittsburgh-2018-37a8y825
 title: Trial Winning Decklists of Grand Prix Pittsburgh 2018
 published: 2018-06-23
 event_code: null

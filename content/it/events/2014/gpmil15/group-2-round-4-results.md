@@ -2,7 +2,6 @@
 id: 13zzsmq3
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/group-2-round-4-results
 title: GROUP 2, ROUND 4 RESULTS
 published: '2014-12-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6pxkwjr0
 kind: deck
 lang: en
-path: /en/decks/mol176871-6pxkwjr0
 title: Magic Online Premier Event Top 8 Decklists (mol176871)
 published: null
 event_code: null

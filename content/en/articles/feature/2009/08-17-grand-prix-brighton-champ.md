@@ -2,7 +2,6 @@
 id: 95hwy0e8
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-17-grand-prix-brighton-champ
 title: Grand Prix-Brighton Champ
 published: '2009-08-17'
 column_slug: feature

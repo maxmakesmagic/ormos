@@ -2,7 +2,6 @@
 id: sx20ttkj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-pro-tour-nagoya-round-11-results
 title: Pro Tour Nagoya Round 11 Results
 published: '2011-06-11'
 column_slug: event-coverage

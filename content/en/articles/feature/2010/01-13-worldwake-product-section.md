@@ -2,7 +2,6 @@
 id: y1rpnjgb
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-13-worldwake-product-section
 title: Worldwake Product Section
 published: '2010-01-13'
 column_slug: feature

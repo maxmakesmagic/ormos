@@ -2,7 +2,6 @@
 id: 2ry1ds3j
 kind: event
 lang: en
-path: /en/events/2015/gplil15/legacy-for-the-uninitiated-part-1-core-decks
 title: 'Legacy for the Uninitiated, Part 1: Core Decks'
 published: '2015-07-04'
 column_slug: null

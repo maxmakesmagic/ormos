@@ -2,7 +2,6 @@
 id: 0paced95
 kind: event
 lang: en
-path: /en/events/2012/saopaulo12/grand-prix-sao-paulo-event-information
 title: Grand Prix São Paulo Event Information
 published: null
 column_slug: null

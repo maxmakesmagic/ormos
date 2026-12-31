@@ -2,7 +2,6 @@
 id: g6zswfd9
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-14-corey-burkhart-red-green-landfall-vs-peter-vieren-esper-dragons
 title: 'Round 14: Corey Burkhart (Red-Green Landfall) vs. Peter Vieren (Esper Dragons)'
 published: '2015-10-17'
 column_slug: null

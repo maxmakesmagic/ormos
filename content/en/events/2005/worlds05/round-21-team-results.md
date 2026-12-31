@@ -2,7 +2,6 @@
 id: 6bfxf806
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-21-team-results
 title: Round 21 (Team) Results
 published: null
 column_slug: null

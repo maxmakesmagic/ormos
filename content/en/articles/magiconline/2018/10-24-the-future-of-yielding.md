@@ -2,7 +2,6 @@
 id: gb5y297g
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/10-24-the-future-of-yielding
 title: The Future of Yielding
 published: '2018-10-24'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: tftqpmer
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-video-deck-tech-luis-scott-vargas
 title: '2008 Worlds Video Deck Tech: Luis Scott-Vargas'
 published: null
 column_slug: null

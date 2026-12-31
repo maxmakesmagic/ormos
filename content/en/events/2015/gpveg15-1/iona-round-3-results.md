@@ -2,7 +2,6 @@
 id: agrzsjpg
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/iona-round-3-results
 title: IONA ROUND 3 RESULTS
 published: '2015-05-30'
 column_slug: null

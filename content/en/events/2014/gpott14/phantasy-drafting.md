@@ -2,7 +2,6 @@
 id: a1fybv94
 kind: event
 lang: en
-path: /en/events/2014/gpott14/phantasy-drafting
 title: Phantasy Drafting
 published: '2011-09-02'
 column_slug: null

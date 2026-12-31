@@ -2,7 +2,6 @@
 id: n7h3j9t3
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-14-unglued
 title: Unglued
 published: '2008-08-14'
 column_slug: feature

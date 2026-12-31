@@ -2,7 +2,6 @@
 id: zzqmjws6
 kind: event
 lang: en
-path: /en/events/2008/aunat08/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

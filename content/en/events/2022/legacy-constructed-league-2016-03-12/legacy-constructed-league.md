@@ -2,7 +2,6 @@
 id: 1hvdrext
 kind: event
 lang: en
-path: /en/events/2022/legacy-constructed-league-2016-03-12/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-03-12'
 column_slug: null

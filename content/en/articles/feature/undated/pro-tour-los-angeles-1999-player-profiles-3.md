@@ -2,7 +2,6 @@
 id: 9g5bt95w
 kind: article
 lang: en
-path: /en/articles/feature/undated/pro-tour-los-angeles-1999-player-profiles-3
 title: Pro Tour-Los Angeles 1999 - Player Profiles
 published: null
 column_slug: feature

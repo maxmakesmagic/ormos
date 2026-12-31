@@ -2,7 +2,6 @@
 id: q7fjmrc5
 kind: event
 lang: sna
-path: /sna/events/2007/gpkyo07/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

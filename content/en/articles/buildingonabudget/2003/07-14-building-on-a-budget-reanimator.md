@@ -2,7 +2,6 @@
 id: 4hxzm479
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/07-14-building-on-a-budget-reanimator
 title: Building On A Budget - Reanimator
 published: '2003-07-14'
 column_slug: buildingonabudget

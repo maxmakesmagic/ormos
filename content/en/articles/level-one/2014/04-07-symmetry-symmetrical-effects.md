@@ -2,7 +2,6 @@
 id: z2w0fn78
 kind: article
 lang: en
-path: /en/articles/level-one/2014/04-07-symmetry-symmetrical-effects
 title: Symmetry | Symmetrical Effects
 published: '2014-04-07'
 column_slug: level-one

@@ -2,7 +2,6 @@
 id: 1crjdm8b
 kind: event
 lang: en
-path: /en/events/2016/modern-mocs-2016-03-20/modern-mocs
 title: Modern MOCS
 published: '2016-03-20'
 column_slug: null

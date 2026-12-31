@@ -2,7 +2,6 @@
 id: ccpvqc5v
 kind: event
 lang: en
-path: /en/events/2018/gpind18/round-10-results
 title: Round 10 Results
 published: '2018-01-17'
 column_slug: null

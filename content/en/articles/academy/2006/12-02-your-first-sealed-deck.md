@@ -2,7 +2,6 @@
 id: x05137qk
 kind: article
 lang: en
-path: /en/articles/academy/2006/12-02-your-first-sealed-deck
 title: Your First Sealed Deck
 published: '2006-12-02'
 column_slug: academy

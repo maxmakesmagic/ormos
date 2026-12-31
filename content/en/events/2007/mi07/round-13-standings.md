@@ -2,7 +2,6 @@
 id: 0m6r1my9
 kind: event
 lang: en
-path: /en/events/2007/mi07/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

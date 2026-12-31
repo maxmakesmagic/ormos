@@ -2,7 +2,6 @@
 id: epp4v66s
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/04-11-player-profile-meet-the-dutch-powerhouse
 title: 'Player Profile: Meet the Dutch Powerhouse'
 published: '2006-04-11'
 column_slug: olivierscorner

@@ -2,7 +2,6 @@
 id: 62c6xqmj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/05-30-kibler-jund
 title: Kibler Jund
 published: '2012-05-30'
 column_slug: daily-deck

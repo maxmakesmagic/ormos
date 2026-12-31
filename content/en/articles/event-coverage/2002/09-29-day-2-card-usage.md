@@ -2,7 +2,6 @@
 id: vbtk1j7h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-day-2-card-usage
 title: Day 2 Card Usage
 published: '2002-09-29'
 column_slug: event-coverage

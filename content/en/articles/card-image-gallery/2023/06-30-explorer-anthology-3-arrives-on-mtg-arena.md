@@ -2,7 +2,6 @@
 id: 5vjrx6qz
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2023/06-30-explorer-anthology-3-arrives-on-mtg-arena
 title: Explorer Anthology 3 Arrives on MTG Arena
 published: '2023-06-30'
 column_slug: card-image-gallery

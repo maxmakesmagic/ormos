@@ -2,7 +2,6 @@
 id: 0892n3me
 kind: event
 lang: de
-path: /de/events/2002/gpham02/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

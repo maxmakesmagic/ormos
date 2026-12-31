@@ -2,7 +2,6 @@
 id: 7jqh9g2f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-round-6-feature-match-walking-all-over
 title: 'Round 6 Feature Match: Walking All Over'
 published: '2013-08-02'
 column_slug: event-coverage

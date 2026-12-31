@@ -2,7 +2,6 @@
 id: 0m5rf0bx
 kind: event
 lang: it
-path: /it/events/2006/gpbeij05/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

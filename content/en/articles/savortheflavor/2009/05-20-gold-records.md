@@ -2,7 +2,6 @@
 id: 8z1wggm0
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/05-20-gold-records
 title: Gold Records
 published: '2009-05-20'
 column_slug: savortheflavor

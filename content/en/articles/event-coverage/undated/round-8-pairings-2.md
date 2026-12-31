@@ -2,7 +2,6 @@
 id: 18g1ry9x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-pairings-2
 title: Round 8 Pairings
 published: null
 column_slug: event-coverage

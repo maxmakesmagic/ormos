@@ -2,7 +2,6 @@
 id: x77stdj7
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-30-splashing-and-crashing
 title: Splashing and Crashing
 published: '2014-06-30'
 column_slug: feature

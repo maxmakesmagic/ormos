@@ -2,7 +2,6 @@
 id: tqpbffhy
 kind: event
 lang: en
-path: /en/events/2016/sealed-soi-block-ptq-2016-08-15/sealed-soi-block-ptq
 title: Sealed SOI Block PTQ
 published: '2016-08-15'
 column_slug: null

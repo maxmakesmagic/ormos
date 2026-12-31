@@ -2,7 +2,6 @@
 id: 38kaa8ft
 kind: event
 lang: sna
-path: /sna/events/2005/gpsing05/grand-prix-singapore-05-round-12-results
 title: Grand Prix Singapore 05 - Round 12 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xvgmp9nk
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-xvgmp9nk
 title: TOP 8 DECKLISTS
 published: 2014-08-03
 event_code: null

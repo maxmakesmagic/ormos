@@ -2,7 +2,6 @@
 id: 33me5q9a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-round-2-standings
 title: Round 2 Standings
 published: '2013-08-02'
 column_slug: event-coverage

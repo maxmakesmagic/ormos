@@ -2,7 +2,6 @@
 id: xvp0a0ad
 kind: event
 lang: en
-path: /en/events/2009/gameday-facts/magic-the-gathering-game-day-4
 title: 'Magic: The Gathering Game Day'
 published: null
 column_slug: null

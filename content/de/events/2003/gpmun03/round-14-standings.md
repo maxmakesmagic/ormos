@@ -2,7 +2,6 @@
 id: qc2dfzs9
 kind: event
 lang: de
-path: /de/events/2003/gpmun03/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1py217wc
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/02-24-extended-besieged
 title: Extended Besieged!
 published: '2011-02-24'
 column_slug: top-decks

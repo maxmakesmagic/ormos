@@ -2,7 +2,6 @@
 id: ydcn8m8d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-14-grand-prixoakland-round-11-pairings
 title: 'Grand Prix–Oakland: Round 11 Pairings'
 published: '2010-02-14'
 column_slug: event-coverage

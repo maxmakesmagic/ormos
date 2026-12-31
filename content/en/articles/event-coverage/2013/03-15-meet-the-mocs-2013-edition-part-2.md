@@ -2,7 +2,6 @@
 id: e3gfk4p9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-15-meet-the-mocs-2013-edition-part-2
 title: 'Meet the MOCS: 2013 Edition, Part 2'
 published: '2013-03-15'
 column_slug: event-coverage

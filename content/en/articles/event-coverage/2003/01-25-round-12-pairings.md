@@ -2,7 +2,6 @@
 id: rs1w93zg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-25-round-12-pairings
 title: Round 12 Pairings
 published: '2003-01-25'
 column_slug: event-coverage

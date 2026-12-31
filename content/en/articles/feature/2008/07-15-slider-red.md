@@ -2,7 +2,6 @@
 id: 8efjqc1m
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-15-slider-red
 title: Slider Red
 published: '2008-07-15'
 column_slug: feature

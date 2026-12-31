@@ -2,7 +2,6 @@
 id: gfz81kxr
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/07-28-standard-premier-573865013
 title: 'Standard Premier #573865013'
 published: '2013-07-28'
 column_slug: magic-online-results

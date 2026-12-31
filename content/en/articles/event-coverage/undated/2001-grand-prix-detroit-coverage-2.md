@@ -2,7 +2,6 @@
 id: 7seq8vaf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-grand-prix-detroit-coverage-2
 title: 2001 Grand Prix Detroit Coverage
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 10bfs23y
 kind: event
 lang: sna
-path: /sna/events/2017/gpshi17-2/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-10-01'
 column_slug: null

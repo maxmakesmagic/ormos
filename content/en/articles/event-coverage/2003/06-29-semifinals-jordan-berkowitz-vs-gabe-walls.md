@@ -2,7 +2,6 @@
 id: v2ekk3w3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-29-semifinals-jordan-berkowitz-vs-gabe-walls
 title: 'Semifinals: Jordan Berkowitz vs. Gabe Walls'
 published: '2003-06-29'
 column_slug: event-coverage

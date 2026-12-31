@@ -2,7 +2,6 @@
 id: ns3ckc6h
 kind: event
 lang: en
-path: /en/events/2002/pthou02/quarterfinals-peter-myrvig-vs-john-larkin
 title: 'Quarterfinals: Peter Myrvig vs. John Larkin'
 published: null
 column_slug: null

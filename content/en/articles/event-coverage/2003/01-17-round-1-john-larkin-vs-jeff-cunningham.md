@@ -2,7 +2,6 @@
 id: g2dtap2s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-1-john-larkin-vs-jeff-cunningham
 title: 'Round 1: John Larkin vs. Jeff Cunningham'
 published: '2003-01-17'
 column_slug: event-coverage

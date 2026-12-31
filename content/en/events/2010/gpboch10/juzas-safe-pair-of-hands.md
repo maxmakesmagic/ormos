@@ -2,7 +2,6 @@
 id: tz98phpa
 kind: event
 lang: en
-path: /en/events/2010/gpboch10/juzas-safe-pair-of-hands
 title: Juza's Safe Pair Of Hands
 published: '2010-10-30'
 column_slug: null

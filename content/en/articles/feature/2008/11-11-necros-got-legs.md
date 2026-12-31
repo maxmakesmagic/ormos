@@ -2,7 +2,6 @@
 id: 7dkee1bn
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-11-necros-got-legs
 title: Necro's Got Legs!
 published: '2008-11-11'
 column_slug: feature

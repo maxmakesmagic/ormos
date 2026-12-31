@@ -148,7 +148,7 @@ def test_academy_links(tmp_path: Path) -> None:
     for key, path in [("14", lesson), ("home", welcome)]:
         write_new(
             source / f"content{path}.md",
-            f"---\nid: page{key}\nkind: article\npath: {path}\n"
+            f"---\nid: page{key}\nkind: article\n"
             f"column_slug: academy\ncolumn: Magic Academy\nsource:\n  url: {classic}{key}\n"
             + (
                 f"source_aliases:\n- {node}\n- {replay}{reused}\n"
@@ -159,7 +159,7 @@ def test_academy_links(tmp_path: Path) -> None:
         )
     write_new(
         source / f"content{primer}.md",
-        f"---\nid: primer\nkind: article\npath: {primer}\n---\n"
+        f"---\nid: primer\nkind: article\n---\n"
         f"[Part One]({replay}{old}academy/14) [Magic Academy]({replay}{index}) "
         f"[Welcome]({old}academy/home) [Drupal]({replay}{node}) "
         f"[Dated]({replay}{reused}) [Other use]({reused}) "
@@ -192,7 +192,7 @@ def test_conflicting_column_sources(tmp_path: Path) -> None:
         path = f"/en/articles/academy/2006/{name}"
         write_new(
             tmp_path / f"{path[1:]}.md",
-            f"---\nid: {name}\nkind: article\npath: {path}\ncolumn_slug: academy\n"
+            f"---\nid: {name}\nkind: article\ncolumn_slug: academy\n"
             "source:\n  url: http://www.wizards.com/default.asp?x=mtgcom/academy/4\n---\n",
         )
     with pytest.raises(ValueError, match="Conflicting column selector"):
@@ -207,7 +207,7 @@ def test_column_map_controls_which_links_resolve(tmp_path: Path) -> None:
         path = f"/en/articles/{slug}/2006/article"
         write_new(
             content / f"{path[1:]}.md",
-            f"---\nid: {slug}\nkind: article\npath: {path}\ncolumn_slug: {slug}\n"
+            f"---\nid: {slug}\nkind: article\ncolumn_slug: {slug}\n"
             f"source:\n  url: {old}{prefix}/1\n---\n",
         )
     assert column_urls(content, tmp_path) == {}

@@ -2,7 +2,6 @@
 id: 1gz47aqz
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/vs
 title: '準決勝: 大礒正嗣 vs. 池田剛'
 published: null
 column_slug: null

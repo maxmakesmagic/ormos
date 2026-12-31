@@ -2,7 +2,6 @@
 id: 8ytsrgd9
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-27-squall-slip-up
 title: Squall slip-up
 published: '2002-08-27'
 column_slug: arcana

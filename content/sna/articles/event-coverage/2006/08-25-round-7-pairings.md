@@ -2,7 +2,6 @@
 id: apm0dsf8
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-25-round-7-pairings
 title: Round 7 Pairings
 published: '2006-08-25'
 column_slug: event-coverage

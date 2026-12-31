@@ -2,7 +2,6 @@
 id: 31c79gfk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-30-2003-grand-prix-kyoto-top-8-decks
 title: 2003 Grand Prix Kyoto Top 8 Decks
 published: '2003-03-30'
 column_slug: event-coverage

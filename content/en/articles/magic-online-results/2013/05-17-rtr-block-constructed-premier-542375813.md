@@ -2,7 +2,6 @@
 id: x14etacn
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/05-17-rtr-block-constructed-premier-542375813
 title: 'RTR Block Constructed Premier #542375813'
 published: '2013-05-17'
 column_slug: magic-online-results

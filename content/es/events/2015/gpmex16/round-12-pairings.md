@@ -2,7 +2,6 @@
 id: mbw69nv8
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-02-01'
 column_slug: null

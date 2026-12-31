@@ -2,7 +2,6 @@
 id: 4s2b8sar
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-07-18'
 column_slug: null

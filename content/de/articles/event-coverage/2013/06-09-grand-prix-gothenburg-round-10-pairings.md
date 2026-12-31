@@ -2,7 +2,6 @@
 id: ywa0vmzd
 kind: event
 lang: de
-path: /de/articles/event-coverage/2013/06-09-grand-prix-gothenburg-round-10-pairings
 title: Grand Prix Gothenburg Round 10 Pairings
 published: '2013-06-09'
 column_slug: event-coverage

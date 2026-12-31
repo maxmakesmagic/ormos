@@ -2,7 +2,6 @@
 id: eptgf7j3
 kind: event
 lang: en
-path: /en/events/2017/gpdc17/videos
 title: Videos
 published: null
 column_slug: null

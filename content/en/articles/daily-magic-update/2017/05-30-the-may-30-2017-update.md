@@ -2,7 +2,6 @@
 id: 378jtm6b
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/05-30-the-may-30-2017-update
 title: The May 30, 2017 Update
 published: '2017-05-30'
 column_slug: daily-magic-update

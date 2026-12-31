@@ -2,7 +2,6 @@
 id: f59b3673
 kind: event
 lang: en
-path: /en/events/2003/kobe04/2004-pro-tourkobe
 title: 2004 Pro Tour–Kobe
 published: null
 column_slug: null

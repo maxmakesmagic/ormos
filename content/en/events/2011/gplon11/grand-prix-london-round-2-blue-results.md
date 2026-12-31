@@ -2,7 +2,6 @@
 id: ayx011e3
 kind: event
 lang: en
-path: /en/events/2011/gplon11/grand-prix-london-round-2-blue-results
 title: Grand Prix London Round 2 Blue Results
 published: '2011-04-29'
 column_slug: null

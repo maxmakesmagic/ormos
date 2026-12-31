@@ -2,7 +2,6 @@
 id: dkw95q6j
 kind: article
 lang: en
-path: /en/articles/feature/2007/08-06-time-for-a-new-class
 title: Time for a New Class
 published: '2007-08-06'
 column_slug: feature

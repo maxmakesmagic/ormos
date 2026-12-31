@@ -2,7 +2,6 @@
 id: yc60spfa
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2009/06-13-grand-prix-sao-paulo-final-standings
 title: 'Grand-Prix Sao Paulo: Final Standings'
 published: '2009-06-13'
 column_slug: event-coverage

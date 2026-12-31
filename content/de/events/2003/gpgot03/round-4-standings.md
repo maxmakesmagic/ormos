@@ -2,7 +2,6 @@
 id: npbt1jcv
 kind: event
 lang: de
-path: /de/events/2003/gpgot03/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: scv6j2te
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/from-the-vault-relics-card-set-archive-products-game-info
 title: 'FROM THE VAULT: RELICS - CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
 column_slug: card-set-archive

@@ -2,7 +2,6 @@
 id: ej9p91fs
 kind: event
 lang: fr
-path: /fr/events/2022/standard-challenge-2022-03-20/standard-challenge-2
 title: Standard Challenge
 published: '2022-03-20'
 column_slug: null

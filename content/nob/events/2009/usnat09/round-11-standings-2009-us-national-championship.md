@@ -2,7 +2,6 @@
 id: yamg8cjx
 kind: event
 lang: nob
-path: /nob/events/2009/usnat09/round-11-standings-2009-us-national-championship
 title: 'Round 11 Standings: 2009 US National Championship'
 published: '2009-07-17'
 column_slug: null

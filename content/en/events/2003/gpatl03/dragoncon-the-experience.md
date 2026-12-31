@@ -2,7 +2,6 @@
 id: svf7qmes
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/dragoncon-the-experience
 title: 'DragonCon: The Experience'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: z4cp44pp
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/01-15-betrayal-just-around-the-corner
 title: Betrayal Just Around the Corner
 published: '2005-01-15'
 column_slug: saturdayschool

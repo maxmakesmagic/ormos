@@ -2,7 +2,6 @@
 id: 2kkfjqhn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-round-14-feature-match-craig-stevenson-eng-versus-peter-gysemans-bel
 title: 'Round 14 Feature Match: Craig Stevenson (ENG) versus Peter Gysemans (BEL)'
 published: '2002-09-01'
 column_slug: event-coverage

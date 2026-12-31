@@ -2,7 +2,6 @@
 id: qt0n3sfj
 kind: article
 lang: en
-path: /en/articles/decks/2013/10-14-aerodoom-decklist
 title: AERODOOM DECKLIST
 published: '2013-10-14'
 column_slug: decks

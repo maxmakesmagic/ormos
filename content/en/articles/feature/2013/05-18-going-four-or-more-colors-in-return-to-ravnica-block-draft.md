@@ -2,7 +2,6 @@
 id: bqydvfzy
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-18-going-four-or-more-colors-in-return-to-ravnica-block-draft
 title: Going Four-or-More Colors in Return to Ravnica Block Draft
 published: '2013-05-18'
 column_slug: feature

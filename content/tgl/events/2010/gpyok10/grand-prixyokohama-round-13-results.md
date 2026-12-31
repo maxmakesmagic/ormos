@@ -2,7 +2,6 @@
 id: kqh53p7w
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpyok10/grand-prixyokohama-round-13-results
 title: 'Grand Prix–Yokohama: Round 13 Results'
 published: '2010-03-21'
 column_slug: null

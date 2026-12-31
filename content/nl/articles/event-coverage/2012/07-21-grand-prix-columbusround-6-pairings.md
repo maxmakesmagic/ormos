@@ -2,7 +2,6 @@
 id: erpwas8w
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-columbusround-6-pairings
 title: Grand Prix ColumbusRound 6 Pairings
 published: '2012-07-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y4wf4qg4
 kind: event
 lang: en
-path: /en/events/2002/mi02/two-headed-giant-wrap-up
 title: Two-Headed Giant Wrap-Up
 published: null
 column_slug: null

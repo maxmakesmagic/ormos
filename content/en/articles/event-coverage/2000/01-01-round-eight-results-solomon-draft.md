@@ -2,7 +2,6 @@
 id: 76bb2z2r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-eight-results-solomon-draft
 title: Round Eight Results (Solomon Draft)
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: p5jpjsgf
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2015/01-08-dragons-of-tarkir-ptq-roanoke
 title: Dragons of Tarkir PTQ Roanoke
 published: '2015-01-08'
 column_slug: ptq-top-8-decklists

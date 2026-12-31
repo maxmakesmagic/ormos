@@ -2,7 +2,6 @@
 id: jpzesef9
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/day-two-team-unified-standard-metagame-breakdown
 title: Day Two Team Unified Standard Metagame Breakdown
 published: '2015-12-12'
 column_slug: null

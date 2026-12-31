@@ -2,7 +2,6 @@
 id: dmfg1e4x
 kind: event
 lang: en
-path: /en/events/2011/worlds11/finals-atlas-and-his-brothers
 title: 'Finals: Atlas and His Brothers'
 published: '2011-11-19'
 column_slug: null

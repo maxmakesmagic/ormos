@@ -2,7 +2,6 @@
 id: mxq3cfn8
 kind: event
 lang: en
-path: /en/events/2003/nec03/profile-jdz-gaming-supplies
 title: 'Profile: JD’z Gaming Supplies'
 published: null
 column_slug: null

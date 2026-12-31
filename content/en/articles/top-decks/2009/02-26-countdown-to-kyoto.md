@@ -2,7 +2,6 @@
 id: gv1mzz9e
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/02-26-countdown-to-kyoto
 title: Countdown to Kyoto
 published: '2009-02-26'
 column_slug: top-decks

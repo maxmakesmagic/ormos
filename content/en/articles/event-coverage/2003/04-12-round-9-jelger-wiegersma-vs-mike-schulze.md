@@ -2,7 +2,6 @@
 id: z3jk449n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-12-round-9-jelger-wiegersma-vs-mike-schulze
 title: 'Round 9: Jelger Wiegersma vs. Mike Schulze'
 published: '2003-04-12'
 column_slug: event-coverage

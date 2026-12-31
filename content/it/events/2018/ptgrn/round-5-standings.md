@@ -2,7 +2,6 @@
 id: hhxv2hxs
 kind: event
 lang: it
-path: /it/events/2018/ptgrn/round-5-standings
 title: Round 5 Standings
 published: '2018-11-07'
 column_slug: null

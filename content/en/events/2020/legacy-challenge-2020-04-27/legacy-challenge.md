@@ -2,7 +2,6 @@
 id: 78pwy93s
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2020-04-27/legacy-challenge
 title: Legacy Challenge
 published: '2020-04-27'
 column_slug: null

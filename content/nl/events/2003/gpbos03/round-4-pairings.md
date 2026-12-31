@@ -2,7 +2,6 @@
 id: 733xe5z0
 kind: event
 lang: nl
-path: /nl/events/2003/gpbos03/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

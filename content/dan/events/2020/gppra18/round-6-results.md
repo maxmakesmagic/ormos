@@ -2,7 +2,6 @@
 id: p6dj9v9j
 kind: event
 lang: dan
-path: /dan/events/2020/gppra18/round-6-results
 title: Round 6 Results
 published: '2018-08-24'
 column_slug: null

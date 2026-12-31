@@ -2,7 +2,6 @@
 id: 3p5w1tap
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkob15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-11-22'
 column_slug: null

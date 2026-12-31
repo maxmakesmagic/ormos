@@ -2,7 +2,6 @@
 id: kgj23dtv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-brisbane-2017
 title: GRAND PRIX BRISBANE 2017
 published: null
 column_slug: event-coverage

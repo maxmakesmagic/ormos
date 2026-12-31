@@ -2,7 +2,6 @@
 id: w0f9tkza
 kind: event
 lang: en
-path: /en/events/2003/natfra03/round-8-benjamin-caumes-vs-antoine-ruel
 title: 'Round 8: Benjamin Caumes vs. Antoine Ruel'
 published: null
 column_slug: null

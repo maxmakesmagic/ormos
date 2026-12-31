@@ -2,7 +2,6 @@
 id: vcgy69qz
 kind: event
 lang: en
-path: /en/events/2021/pauper-constructed-league-2018-01-17/pauper-constructed-league
 title: Pauper Constructed League
 published: '2018-01-17'
 column_slug: null

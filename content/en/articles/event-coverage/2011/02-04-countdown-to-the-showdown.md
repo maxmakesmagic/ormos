@@ -2,7 +2,6 @@
 id: j8hy6as9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-04-countdown-to-the-showdown
 title: Countdown to the Showdown
 published: '2011-02-04'
 column_slug: event-coverage

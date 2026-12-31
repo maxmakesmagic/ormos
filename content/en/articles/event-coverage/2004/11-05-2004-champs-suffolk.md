@@ -2,7 +2,6 @@
 id: vfvars8g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-05-2004-champs-suffolk
 title: '2004 Champs: Suffolk'
 published: '2004-11-05'
 column_slug: event-coverage

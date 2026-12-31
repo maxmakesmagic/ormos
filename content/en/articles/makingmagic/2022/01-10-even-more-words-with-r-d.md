@@ -2,7 +2,6 @@
 id: c78atekg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/01-10-even-more-words-with-r-d
 title: Even More Words with R&D
 published: '2022-01-10'
 column_slug: makingmagic

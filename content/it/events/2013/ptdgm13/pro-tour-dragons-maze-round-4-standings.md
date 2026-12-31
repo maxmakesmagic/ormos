@@ -2,7 +2,6 @@
 id: mg7s4898
 kind: event
 lang: it
-path: /it/events/2013/ptdgm13/pro-tour-dragons-maze-round-4-standings
 title: Pro Tour Dragon's Maze Round 4 Standings
 published: '2013-05-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 98jqfrbj
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpmats05/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

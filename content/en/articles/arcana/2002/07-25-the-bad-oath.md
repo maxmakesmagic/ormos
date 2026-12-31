@@ -2,7 +2,6 @@
 id: 5nzh06t5
 kind: article
 lang: en
-path: /en/articles/arcana/2002/07-25-the-bad-oath
 title: The bad Oath
 published: '2002-07-25'
 column_slug: arcana

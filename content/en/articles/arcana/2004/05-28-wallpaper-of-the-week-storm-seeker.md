@@ -2,7 +2,6 @@
 id: xt1pq876
 kind: article
 lang: en
-path: /en/articles/arcana/2004/05-28-wallpaper-of-the-week-storm-seeker
 title: 'Wallpaper of the Week: Storm Seeker'
 published: '2004-05-28'
 column_slug: arcana

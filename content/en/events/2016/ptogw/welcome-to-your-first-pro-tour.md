@@ -2,7 +2,6 @@
 id: c06wzjzy
 kind: event
 lang: en
-path: /en/events/2016/ptogw/welcome-to-your-first-pro-tour
 title: Welcome to your First Pro Tour
 published: '2016-02-05'
 column_slug: null

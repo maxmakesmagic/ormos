@@ -2,7 +2,6 @@
 id: qe7w3y4t
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/day-2-playerlist
 title: Day 2 Playerlist
 published: '2010-08-29'
 column_slug: null

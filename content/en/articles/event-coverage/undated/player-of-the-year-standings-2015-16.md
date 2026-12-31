@@ -2,7 +2,6 @@
 id: 99gpppn1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/player-of-the-year-standings-2015-16
 title: 'PLAYER OF THE YEAR STANDINGS: 2015-16'
 published: null
 column_slug: event-coverage

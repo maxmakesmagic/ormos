@@ -2,7 +2,6 @@
 id: ftr8ppmd
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-09-shards-of-alara-art-quiz
 title: Shards of Alara Art Quiz
 published: '2008-10-09'
 column_slug: feature

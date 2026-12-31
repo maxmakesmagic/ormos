@@ -2,7 +2,6 @@
 id: xq32h14a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-round-11-standings
 title: Round 11 Standings
 published: '2003-08-31'
 column_slug: event-coverage

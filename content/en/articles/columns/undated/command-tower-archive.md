@@ -2,7 +2,6 @@
 id: b772mxbm
 kind: article
 lang: en
-path: /en/articles/columns/undated/command-tower-archive
 title: Command Tower Archive
 published: null
 column_slug: columns

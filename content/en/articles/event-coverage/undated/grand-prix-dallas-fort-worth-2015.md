@@ -2,7 +2,6 @@
 id: 25zs5h4k
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-dallas-fort-worth-2015
 title: GRAND PRIX DALLAS/FORT WORTH 2015
 published: null
 column_slug: event-coverage

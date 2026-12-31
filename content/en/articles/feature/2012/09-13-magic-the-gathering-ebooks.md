@@ -2,7 +2,6 @@
 id: nnrkde6e
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-13-magic-the-gathering-ebooks
 title: 'Magic: The Gathering eBooks'
 published: '2012-09-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: mxzhe9s1
 kind: event
 lang: es
-path: /es/events/2007/ptval07/una-inundacion-retrasa-el-inicio-del-pro-tour
 title: Una inundación retrasa el inicio del Pro Tour
 published: null
 column_slug: null

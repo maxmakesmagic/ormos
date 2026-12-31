@@ -2,7 +2,6 @@
 id: z92t3gbv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-welcome-to-gp-london
 title: Welcome to GP London
 published: '2000-01-01'
 column_slug: event-coverage

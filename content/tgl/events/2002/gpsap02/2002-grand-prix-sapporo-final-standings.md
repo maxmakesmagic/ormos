@@ -2,7 +2,6 @@
 id: azkatpza
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpsap02/2002-grand-prix-sapporo-final-standings
 title: 2002 Grand Prix Sapporo Final Standings
 published: null
 column_slug: null

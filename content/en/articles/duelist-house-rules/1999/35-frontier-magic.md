@@ -2,7 +2,6 @@
 id: 2845ab8b
 kind: article
 lang: en
-path: /en/articles/duelist-house-rules/1999/35-frontier-magic
 title: Frontier Magic
 published: '1999'
 column_slug: duelist-house-rules

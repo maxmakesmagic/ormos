@@ -2,7 +2,6 @@
 id: 8bm9dp15
 kind: event
 lang: de
-path: /de/events/2011/gpams11/grand-prix-amsterdam-2011-green-bracket-round-8-standings
 title: Grand Prix Amsterdam 2011 Green Bracket Round 8 Standings
 published: '2011-10-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: eqxekhet
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/06-06-into-the-light
 title: Into the Light...
 published: '2002-06-06'
 column_slug: houseofcards

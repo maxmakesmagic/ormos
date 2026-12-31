@@ -2,7 +2,6 @@
 id: bqked4pp
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/10-05-multiplayer-hall-part-three-of-three
 title: Multiplayer Hall, Part Three of Three
 published: '2004-10-05'
 column_slug: seriousfun

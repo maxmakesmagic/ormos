@@ -2,7 +2,6 @@
 id: k3zqxxmm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-feature-match-wei-ren-khoo-vs-shun-jiang
 title: 'Round 10 Feature Match: Wei Ren Khoo vs Shun Jiang'
 published: '2000-01-01'
 column_slug: event-coverage

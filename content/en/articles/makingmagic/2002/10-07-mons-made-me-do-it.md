@@ -2,7 +2,6 @@
 id: m229pf2k
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/10-07-mons-made-me-do-it
 title: Mons Made Me Do It
 published: '2002-10-07'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 8f067mmk
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-6-results-by-table
 title: Round 6 Results (by Table)
 published: '2015-12-30'
 column_slug: feature

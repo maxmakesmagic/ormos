@@ -2,7 +2,6 @@
 id: bdvx027v
 kind: event
 lang: nl
-path: /nl/events/2010/gpgot10/round-7-blue-pairings
 title: Round 7 Blue Pairings
 published: '2010-08-28'
 column_slug: null

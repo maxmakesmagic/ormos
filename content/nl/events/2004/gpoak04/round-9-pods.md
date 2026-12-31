@@ -2,7 +2,6 @@
 id: 22y88wb4
 kind: event
 lang: nl
-path: /nl/events/2004/gpoak04/round-9-pods
 title: Round 9 Pods
 published: null
 column_slug: null

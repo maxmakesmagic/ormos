@@ -2,7 +2,6 @@
 id: 27tz6bv6
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/green-round-1-standings
 title: Green Round 1 Standings
 published: '2010-05-22'
 column_slug: null

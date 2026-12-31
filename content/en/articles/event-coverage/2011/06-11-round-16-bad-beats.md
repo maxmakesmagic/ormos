@@ -2,7 +2,6 @@
 id: 6acp702a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-round-16-bad-beats
 title: 'Round 16: Bad Beats'
 published: '2011-06-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4vnqt8y3
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/10-20-senseis-divining-top
 title: Sensei’s Divining Top
 published: '2004-10-20'
 column_slug: singlecardstrategies

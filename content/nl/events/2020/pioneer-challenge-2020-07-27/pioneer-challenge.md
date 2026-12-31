@@ -2,7 +2,6 @@
 id: 7g4bfw5e
 kind: event
 lang: nl
-path: /nl/events/2020/pioneer-challenge-2020-07-27/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-07-27'
 column_slug: null

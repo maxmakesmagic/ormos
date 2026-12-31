@@ -2,7 +2,6 @@
 id: etqhet62
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-1999-canadian-nationalsscenes-from-friday
 title: 1999 Canadian NationalsScenes From Friday
 published: '2015-09-02'
 column_slug: event-coverage

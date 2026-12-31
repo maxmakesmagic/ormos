@@ -2,7 +2,6 @@
 id: 0v40ea69
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-16-1995-world-championships
 title: 1995 World Championships
 published: '2009-02-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7614h1nr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-05-quarterfinals-jeff-cunningham-vs-zvi-mowshowitz
 title: 'Quarterfinals: Jeff Cunningham vs. Zvi Mowshowitz'
 published: '2003-01-05'
 column_slug: event-coverage

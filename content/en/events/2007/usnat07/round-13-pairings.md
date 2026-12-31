@@ -2,7 +2,6 @@
 id: ya8zf2h6
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nymbzf3k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-25-2005-champs-decklists-kansas
 title: '2005 Champs Decklists: Kansas'
 published: '2005-10-25'
 column_slug: event-coverage

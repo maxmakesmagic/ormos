@@ -2,7 +2,6 @@
 id: h553hezz
 kind: event
 lang: en
-path: /en/events/2014/gpbar14/day-2-coverage-of-grand-prix-barcelona
 title: Day 2 Coverage of Grand Prix Barcelona
 published: '2014-03-02'
 column_slug: null

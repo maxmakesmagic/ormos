@@ -2,7 +2,6 @@
 id: 8f3bwf9w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-16-tournament-structure-change
 title: Tournament Structure Change
 published: '2004-01-16'
 column_slug: event-coverage

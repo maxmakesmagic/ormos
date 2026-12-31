@@ -2,7 +2,6 @@
 id: jt110z86
 kind: event
 lang: en
-path: /en/events/2013/ptthe/pro-tour-theros-round-15-pairings
 title: Pro Tour Theros Round 15 Pairings
 published: '2013-10-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cey97d41
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: event-coverage

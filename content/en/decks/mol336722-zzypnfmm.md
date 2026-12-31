@@ -2,7 +2,6 @@
 id: zzypnfmm
 kind: deck
 lang: en
-path: /en/decks/mol336722-zzypnfmm
 title: Magic Online Premier Event Top 8 Decklists (mol336722)
 published: null
 event_code: null

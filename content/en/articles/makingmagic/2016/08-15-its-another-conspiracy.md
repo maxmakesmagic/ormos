@@ -2,7 +2,6 @@
 id: vbd2syg4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/08-15-its-another-conspiracy
 title: It's Another Conspiracy
 published: '2016-08-15'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: nt96mcdf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-28-european-championship-quick-interviews
 title: European Championship Quick Interviews
 published: '2002-06-28'
 column_slug: event-coverage

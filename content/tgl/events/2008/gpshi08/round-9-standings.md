@@ -2,7 +2,6 @@
 id: 2gt8st9q
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpshi08/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

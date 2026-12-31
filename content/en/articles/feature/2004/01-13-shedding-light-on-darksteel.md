@@ -2,7 +2,6 @@
 id: j38mcgak
 kind: article
 lang: en
-path: /en/articles/feature/2004/01-13-shedding-light-on-darksteel
 title: Shedding Light on Darksteel
 published: '2004-01-13'
 column_slug: feature

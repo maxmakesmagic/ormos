@@ -2,7 +2,6 @@
 id: sr00zmdg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-08-liu-shatters-the-richmond-record
 title: Liu Shatters the Richmond Record
 published: '2014-03-08'
 column_slug: daily-deck

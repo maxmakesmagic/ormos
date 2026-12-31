@@ -2,7 +2,6 @@
 id: wkypfe7w
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-04-10'
 column_slug: null

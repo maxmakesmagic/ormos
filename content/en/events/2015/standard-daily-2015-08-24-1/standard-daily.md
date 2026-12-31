@@ -2,7 +2,6 @@
 id: khe57bjr
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-08-24-1/standard-daily
 title: Standard Daily
 published: '2015-08-24'
 column_slug: null

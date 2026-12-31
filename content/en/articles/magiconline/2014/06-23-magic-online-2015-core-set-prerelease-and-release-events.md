@@ -2,7 +2,6 @@
 id: 9912v0xm
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/06-23-magic-online-2015-core-set-prerelease-and-release-events
 title: Magic Online 2015 Core Set Prerelease and Release Events!
 published: '2014-06-23'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: fnqm0f88
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2011/07-16-japan-national-championship-round-11-results
 title: Japan National Championship Round 11 Results
 published: '2011-07-16'
 column_slug: event-coverage

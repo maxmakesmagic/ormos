@@ -2,7 +2,6 @@
 id: fr6jf85k
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-27-round-13-standings
 title: Round 13 Standings
 published: '2008-07-27'
 column_slug: event-coverage

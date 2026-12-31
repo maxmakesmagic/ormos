@@ -2,7 +2,6 @@
 id: x0yqg01x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-masayuki-higashino-vs-masaya-mori
 title: 'Finals: Masayuki Higashino vs. Masaya Mori'
 published: '2000-01-01'
 column_slug: event-coverage

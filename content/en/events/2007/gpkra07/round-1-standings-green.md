@@ -2,7 +2,6 @@
 id: 0jjdfsed
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/round-1-standings-green
 title: Round 1 Standings (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 47cd7nad
 kind: article
 lang: en
-path: /en/articles/feature/2003/01-14-for-they-are-legions
 title: For They Are Legions
 published: '2003-01-14'
 column_slug: feature

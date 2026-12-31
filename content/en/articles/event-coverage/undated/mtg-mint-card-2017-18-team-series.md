@@ -2,7 +2,6 @@
 id: gwvzgart
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mtg-mint-card-2017-18-team-series
 title: MTG Mint Card | 2017-18 Team Series
 published: null
 column_slug: event-coverage

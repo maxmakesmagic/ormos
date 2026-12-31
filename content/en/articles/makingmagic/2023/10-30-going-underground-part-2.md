@@ -2,7 +2,6 @@
 id: ff4j8evn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/10-30-going-underground-part-2
 title: Going Underground, Part 2
 published: '2023-10-30'
 column_slug: makingmagic

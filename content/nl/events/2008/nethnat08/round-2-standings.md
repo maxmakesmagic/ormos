@@ -2,7 +2,6 @@
 id: p9e4v4xq
 kind: event
 lang: nl
-path: /nl/events/2008/nethnat08/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

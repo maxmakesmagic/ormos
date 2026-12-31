@@ -2,7 +2,6 @@
 id: mbskccnq
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2014-11-24'
 column_slug: null

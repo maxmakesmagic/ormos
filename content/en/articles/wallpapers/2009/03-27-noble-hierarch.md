@@ -2,7 +2,6 @@
 id: rbfmn5fk
 kind: article
 lang: en
-path: /en/articles/wallpapers/2009/03-27-noble-hierarch
 title: Noble Hierarch
 published: '2009-03-27'
 column_slug: wallpapers

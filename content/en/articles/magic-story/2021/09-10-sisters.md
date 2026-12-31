@@ -2,7 +2,6 @@
 id: hgfqnq16
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/09-10-sisters
 title: Sisters
 published: '2021-09-10'
 column_slug: magic-story

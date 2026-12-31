@@ -2,7 +2,6 @@
 id: mek5baht
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-02-2013-holiday-cube-and-commander-2013
 title: 2013 Holiday Cube and Commander 2013
 published: '2013-12-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6t7cm8xx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/04-01-a-new-flavor-of-devotion
 title: A New Flavor of Devotion
 published: '2014-04-01'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: yqcg3n99
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-brad-swan
 title: 'Top 8: Brad Swan'
 published: '2000-01-01'
 column_slug: event-coverage

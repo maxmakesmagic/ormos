@@ -2,7 +2,6 @@
 id: 1qcdxsdq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/05-19-2009-regionals
 title: 2009 Regionals
 published: '2009-05-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 81bkft31
 kind: event
 lang: en
-path: /en/events/2019/pauper-format-playoff-2019-12-02/pauper-format-playoff
 title: Pauper Format Playoff
 published: '2019-12-02'
 column_slug: null

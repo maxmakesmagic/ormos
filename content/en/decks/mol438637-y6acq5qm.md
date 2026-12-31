@@ -2,7 +2,6 @@
 id: y6acq5qm
 kind: deck
 lang: en
-path: /en/decks/mol438637-y6acq5qm
 title: Magic Online Premier Event Top 8 Decklists (mol438637)
 published: null
 event_code: null

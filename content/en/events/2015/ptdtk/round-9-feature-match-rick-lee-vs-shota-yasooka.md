@@ -2,7 +2,6 @@
 id: xpxf8g8v
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-9-feature-match-rick-lee-vs-shota-yasooka
 title: 'Round 9 Feature Match: Rick Lee vs. Shota Yasooka'
 published: '2015-04-11'
 column_slug: null

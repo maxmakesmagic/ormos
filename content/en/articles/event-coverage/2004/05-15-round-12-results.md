@@ -2,7 +2,6 @@
 id: evf8txy9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-15-round-12-results
 title: Round 12 Results
 published: '2004-05-15'
 column_slug: event-coverage

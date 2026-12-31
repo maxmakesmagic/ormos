@@ -2,7 +2,6 @@
 id: d5as0pz5
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-grand-prix-montreal-2014-round-10-pairings
 title: GRAND PRIX MONTREAL 2014 ROUND 10 PAIRINGS
 published: '2014-03-16'
 column_slug: feature

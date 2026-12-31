@@ -2,7 +2,6 @@
 id: azyg3kpc
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-05-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: c38w0p87
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/round-1-breakfast-of-champions
 title: 'Round 1: Breakfast of Champions'
 published: null
 column_slug: null

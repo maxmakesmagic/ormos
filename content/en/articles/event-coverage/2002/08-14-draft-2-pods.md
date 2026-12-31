@@ -2,7 +2,6 @@
 id: 5dgvees4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-draft-2-pods
 title: Draft 2 Pods
 published: '2002-08-14'
 column_slug: event-coverage

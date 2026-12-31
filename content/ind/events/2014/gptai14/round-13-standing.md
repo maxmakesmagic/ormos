@@ -2,7 +2,6 @@
 id: jscs4abb
 kind: event
 lang: ind
-path: /ind/events/2014/gptai14/round-13-standing
 title: ROUND 13 STANDING
 published: '2014-07-27'
 column_slug: null

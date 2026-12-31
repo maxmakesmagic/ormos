@@ -2,7 +2,6 @@
 id: ahexm4vn
 kind: event
 lang: en
-path: /en/events/2003/atlanta03/grand-prix-atlanta-byes
 title: Grand Prix Atlanta Byes
 published: null
 column_slug: null

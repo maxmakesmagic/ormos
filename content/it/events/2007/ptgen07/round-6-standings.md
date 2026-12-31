@@ -2,7 +2,6 @@
 id: e4r5nr9x
 kind: event
 lang: it
-path: /it/events/2007/ptgen07/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

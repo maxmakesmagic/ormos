@@ -2,7 +2,6 @@
 id: 7g1ybgcd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-close-up-lauren-passmore
 title: 'Close-up: Lauren Passmore'
 published: '2015-12-16'
 column_slug: event-coverage

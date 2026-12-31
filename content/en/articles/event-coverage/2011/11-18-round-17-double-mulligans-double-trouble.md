@@ -2,7 +2,6 @@
 id: 9avjnggk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-round-17-double-mulligans-double-trouble
 title: 'Round 17: Double Mulligans, Double Trouble'
 published: '2011-11-18'
 column_slug: event-coverage

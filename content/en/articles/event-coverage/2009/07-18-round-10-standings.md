@@ -2,7 +2,6 @@
 id: 5cvxhtw8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-18-round-10-standings
 title: Round 10 Standings
 published: '2009-07-18'
 column_slug: event-coverage

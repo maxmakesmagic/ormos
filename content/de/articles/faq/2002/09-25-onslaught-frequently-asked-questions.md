@@ -2,7 +2,6 @@
 id: 7p0v2c43
 kind: article
 lang: de
-path: /de/articles/faq/2002/09-25-onslaught-frequently-asked-questions
 title: Onslaught Häufig Gestellten Fragen
 published: '2002-09-25'
 column_slug: faq

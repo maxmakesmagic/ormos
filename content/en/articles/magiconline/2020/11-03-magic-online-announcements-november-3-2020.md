@@ -2,7 +2,6 @@
 id: xtddwg5n
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/11-03-magic-online-announcements-november-3-2020
 title: Magic Online Announcements, November 3, 2020
 published: '2020-11-03'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: hqfn2anh
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/05-27-the-tokens-of-eternal-masters
 title: The Tokens of Eternal Masters
 published: '2016-05-27'
 column_slug: card-preview

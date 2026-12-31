@@ -2,7 +2,6 @@
 id: 6wykb6qb
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-15-jin-okamoto-vs-jeroen-remie
 title: 'Round 15: Jin Okamoto vs. Jeroen Remie'
 published: null
 column_slug: null

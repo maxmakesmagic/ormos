@@ -2,7 +2,6 @@
 id: 0zm2wfc5
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

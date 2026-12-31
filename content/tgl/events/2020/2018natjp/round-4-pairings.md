@@ -2,7 +2,6 @@
 id: p1jk1t8y
 kind: event
 lang: tgl
-path: /tgl/events/2020/2018natjp/round-4-pairings
 title: Round 4 Pairings
 published: '2018-09-07'
 column_slug: null

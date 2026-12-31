@@ -2,7 +2,6 @@
 id: ge1z2bep
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/11-06-draft-3x-isd-boosters-premier-299364111
 title: 'Draft 3x ISD Boosters Premier #299364111'
 published: '2011-11-06'
 column_slug: magic-online-results

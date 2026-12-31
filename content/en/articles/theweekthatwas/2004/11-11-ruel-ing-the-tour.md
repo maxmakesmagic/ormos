@@ -2,7 +2,6 @@
 id: 6j9s9tfg
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2004/11-11-ruel-ing-the-tour
 title: Ruel-ing the Tour
 published: '2004-11-11'
 column_slug: theweekthatwas

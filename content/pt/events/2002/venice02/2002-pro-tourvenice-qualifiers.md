@@ -2,7 +2,6 @@
 id: 0c62qe3e
 kind: event
 lang: pt
-path: /pt/events/2002/venice02/2002-pro-tourvenice-qualifiers
 title: 2002 Pro Tour–Venice Qualifiers
 published: null
 column_slug: null

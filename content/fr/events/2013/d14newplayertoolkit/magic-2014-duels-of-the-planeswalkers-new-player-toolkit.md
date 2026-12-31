@@ -2,7 +2,6 @@
 id: r0k3q10m
 kind: event
 lang: fr
-path: /fr/events/2013/d14newplayertoolkit/magic-2014-duels-of-the-planeswalkers-new-player-toolkit
 title: Magic 2014 - Duels of the Planeswalkers New Player Toolkit
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rvbp3g26
 kind: event
 lang: dan
-path: /dan/events/2019/2019mc2/mythic-championship-ii-modern-decks-h-k
 title: 'Mythic Championship II Modern Decks: H-K'
 published: '2019-04-26'
 column_slug: null

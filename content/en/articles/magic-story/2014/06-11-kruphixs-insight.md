@@ -2,7 +2,6 @@
 id: hzsqqpgv
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/06-11-kruphixs-insight
 title: Kruphix's Insight
 published: '2014-06-11'
 column_slug: magic-story

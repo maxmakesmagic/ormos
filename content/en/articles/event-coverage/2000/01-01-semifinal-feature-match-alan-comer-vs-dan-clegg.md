@@ -2,7 +2,6 @@
 id: pd5wznze
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-feature-match-alan-comer-vs-dan-clegg
 title: 'Semifinal Feature Match: Alan Comer vs. Dan Clegg'
 published: '2000-01-01'
 column_slug: event-coverage

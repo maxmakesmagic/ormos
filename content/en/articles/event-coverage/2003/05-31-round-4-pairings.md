@@ -2,7 +2,6 @@
 id: zybx9qan
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-31-round-4-pairings
 title: Round 4 Pairings
 published: '2003-05-31'
 column_slug: event-coverage

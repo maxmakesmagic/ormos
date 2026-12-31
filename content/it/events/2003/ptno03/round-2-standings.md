@@ -2,7 +2,6 @@
 id: bq28jyzn
 kind: event
 lang: it
-path: /it/events/2003/ptno03/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

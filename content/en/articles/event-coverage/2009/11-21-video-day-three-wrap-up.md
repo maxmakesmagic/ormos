@@ -2,7 +2,6 @@
 id: e56btg9a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-video-day-three-wrap-up
 title: 'Video: Day Three Wrap-up'
 published: '2009-11-21'
 column_slug: event-coverage

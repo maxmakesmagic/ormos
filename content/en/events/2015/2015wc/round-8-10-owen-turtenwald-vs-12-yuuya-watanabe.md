@@ -2,7 +2,6 @@
 id: 4a4yk566
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-8-10-owen-turtenwald-vs-12-yuuya-watanabe
 title: 'Round 8: (10) Owen Turtenwald vs. (12) Yuuya Watanabe'
 published: '2015-08-28'
 column_slug: null

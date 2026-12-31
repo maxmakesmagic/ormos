@@ -2,7 +2,6 @@
 id: erwnhknk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-05-round-5-battle-of-the-bad-decks
 title: 'Round 5: Battle of the Bad Decks'
 published: '2006-05-05'
 column_slug: event-coverage

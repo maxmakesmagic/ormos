@@ -2,7 +2,6 @@
 id: 40ymzrfs
 kind: event
 lang: it
-path: /it/events/2006/frnat06/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

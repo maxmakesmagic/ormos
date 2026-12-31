@@ -2,7 +2,6 @@
 id: hfyg8v9b
 kind: event
 lang: en
-path: /en/events/2013/gpbei13/zhou-brings-back-beijing
 title: Zhou Brings Back Beijing!
 published: '2013-05-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: x141y9sq
 kind: article
 lang: en
-path: /en/articles/friday-night-magic/2013/07-05-friday-nights-prereleasing
 title: Friday Nights—"Prereleasing"
 published: '2013-07-05'
 column_slug: friday-night-magic

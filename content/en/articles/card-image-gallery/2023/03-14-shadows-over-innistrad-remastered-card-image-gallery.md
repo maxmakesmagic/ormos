@@ -2,7 +2,6 @@
 id: p170swv9
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2023/03-14-shadows-over-innistrad-remastered-card-image-gallery
 title: Shadows over Innistrad Remastered Card Image Gallery
 published: '2023-03-14'
 column_slug: card-image-gallery

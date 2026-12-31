@@ -2,7 +2,6 @@
 id: 4s8x1nyc
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-10-26'
 column_slug: null

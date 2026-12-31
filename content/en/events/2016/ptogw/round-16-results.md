@@ -2,7 +2,6 @@
 id: 7sj388n5
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-16-results
 title: ROUND 16 RESULTS
 published: '2016-02-07'
 column_slug: null

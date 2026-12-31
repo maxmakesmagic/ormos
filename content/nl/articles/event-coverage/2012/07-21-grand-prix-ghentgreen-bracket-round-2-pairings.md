@@ -2,7 +2,6 @@
 id: vdne5zyk
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-ghentgreen-bracket-round-2-pairings
 title: Grand Prix GhentGreen Bracket Round 2 Pairings
 published: '2012-07-21'
 column_slug: event-coverage

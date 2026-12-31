@@ -2,7 +2,6 @@
 id: 2fjgc14v
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-01-04'
 column_slug: null

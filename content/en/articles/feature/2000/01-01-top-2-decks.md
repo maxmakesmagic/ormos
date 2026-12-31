@@ -2,7 +2,6 @@
 id: 22r8d3dx
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-top-2-decks
 title: Top 2 Decks
 published: '2000-01-01'
 column_slug: feature

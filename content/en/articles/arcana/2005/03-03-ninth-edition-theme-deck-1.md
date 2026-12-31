@@ -2,7 +2,6 @@
 id: a1vk3sst
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-03-ninth-edition-theme-deck-1
 title: 'Ninth Edition Theme Deck #1'
 published: '2005-03-03'
 column_slug: arcana

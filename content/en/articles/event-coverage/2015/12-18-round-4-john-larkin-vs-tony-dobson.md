@@ -2,7 +2,6 @@
 id: 3xxr8xnb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-4-john-larkin-vs-tony-dobson
 title: 'Round 4: John Larkin vs. Tony Dobson'
 published: '2015-12-18'
 column_slug: event-coverage

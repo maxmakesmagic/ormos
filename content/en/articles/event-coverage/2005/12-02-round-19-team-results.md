@@ -2,7 +2,6 @@
 id: 620xa2gf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-round-19-team-results
 title: Round 19 (Team) Results
 published: '2005-12-02'
 column_slug: event-coverage

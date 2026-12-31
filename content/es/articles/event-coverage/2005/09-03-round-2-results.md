@@ -2,7 +2,6 @@
 id: 925hd0sy
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/09-03-round-2-results
 title: Round 2 Results
 published: '2005-09-03'
 column_slug: event-coverage

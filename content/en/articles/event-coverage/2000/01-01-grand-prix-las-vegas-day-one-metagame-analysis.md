@@ -2,7 +2,6 @@
 id: f1m69drk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-grand-prix-las-vegas-day-one-metagame-analysis
 title: Grand Prix Las Vegas Day One Metagame Analysis
 published: '2000-01-01'
 column_slug: event-coverage

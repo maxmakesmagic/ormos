@@ -2,7 +2,6 @@
 id: zx3nbg58
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/01-25-final-standings
 title: Final Standings
 published: '2004-01-25'
 column_slug: event-coverage

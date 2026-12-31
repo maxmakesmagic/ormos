@@ -2,7 +2,6 @@
 id: g0x9ge52
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2014/03-15-grand-prix-montreal-coverage-round-6-pairings
 title: Grand Prix Montreal Coverage Round 6 Pairings
 published: '2014-03-15'
 column_slug: event-coverage

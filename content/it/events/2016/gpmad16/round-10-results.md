@@ -2,7 +2,6 @@
 id: wb11f7kn
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-12-04'
 column_slug: null

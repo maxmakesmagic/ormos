@@ -2,7 +2,6 @@
 id: sz5g5y0d
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/feature-wizards-of-the-cats
 title: 'Feature: Wizards of the Cats'
 published: '2011-09-03'
 column_slug: null

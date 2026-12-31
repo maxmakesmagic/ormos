@@ -2,7 +2,6 @@
 id: mjw5pv33
 kind: event
 lang: en
-path: /en/events/2002/hiroshima02/grand-prix-hiroshima
 title: Grand Prix - Hiroshima
 published: null
 column_slug: null

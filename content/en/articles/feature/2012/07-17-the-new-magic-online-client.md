@@ -2,7 +2,6 @@
 id: 4txmzcaj
 kind: article
 lang: en
-path: /en/articles/feature/2012/07-17-the-new-magic-online-client
 title: The New Magic Online Client
 published: '2012-07-17'
 column_slug: feature

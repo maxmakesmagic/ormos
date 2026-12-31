@@ -2,7 +2,6 @@
 id: 15hhv8hb
 kind: deck
 lang: en
-path: /en/decks/finals-decklists-15hhv8hb
 title: FINALS DECKLISTS
 published: 2016-09-12
 event_code: null

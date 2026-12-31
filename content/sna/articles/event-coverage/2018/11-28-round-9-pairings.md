@@ -2,7 +2,6 @@
 id: gk2y6b6j
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2018/11-28-round-9-pairings
 title: Round 9 Pairings
 published: '2018-11-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pyx0g0z7
 kind: article
 lang: en
-path: /en/articles/arcana/2013/06-27-artifact-quiz-time
 title: Artifact Quiz Time!
 published: '2013-06-27'
 column_slug: arcana

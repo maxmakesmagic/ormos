@@ -2,7 +2,6 @@
 id: 0x4g17wf
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/07-05-being-in-control
 title: Being in Control
 published: '2005-07-05'
 column_slug: limitedinformation

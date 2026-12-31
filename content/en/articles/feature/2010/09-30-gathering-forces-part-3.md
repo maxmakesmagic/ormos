@@ -2,7 +2,6 @@
 id: cmye4ack
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-30-gathering-forces-part-3
 title: Gathering Forces, Part 3
 published: '2010-09-30'
 column_slug: feature

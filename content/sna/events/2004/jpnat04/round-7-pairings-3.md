@@ -2,7 +2,6 @@
 id: wtfvz5t3
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-7-pairings-3
 title: Round 7 Pairings
 published: null
 column_slug: null

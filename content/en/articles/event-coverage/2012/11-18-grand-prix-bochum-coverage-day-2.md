@@ -2,7 +2,6 @@
 id: 4a430ma6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-18-grand-prix-bochum-coverage-day-2
 title: Grand Prix Bochum Coverage Day 2
 published: '2012-11-18'
 column_slug: event-coverage

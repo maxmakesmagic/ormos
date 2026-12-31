@@ -2,7 +2,6 @@
 id: 622pfc15
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/10-18-grand-prix-kobe-round-6-pairings
 title: 'Grand-Prix Kobe: Round 6 Pairings'
 published: '2008-10-18'
 column_slug: event-coverage

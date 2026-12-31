@@ -2,7 +2,6 @@
 id: xk1z8sxn
 kind: event
 lang: de
-path: /de/events/2008/gpvie08/round-2-pairings-blue
 title: Round 2 Pairings (Blue)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rhb8fbhs
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-29-grand-prix-vancouver-2014-big-name-metagame
 title: GRAND PRIX VANCOUVER 2014 - BIG NAME METAGAME
 published: '2014-01-29'
 column_slug: feature

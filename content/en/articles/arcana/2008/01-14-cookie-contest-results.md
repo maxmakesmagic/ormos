@@ -2,7 +2,6 @@
 id: atk8pejg
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-14-cookie-contest-results
 title: Cookie Contest Results
 published: '2008-01-14'
 column_slug: arcana

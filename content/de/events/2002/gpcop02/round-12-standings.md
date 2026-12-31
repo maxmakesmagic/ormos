@@ -2,7 +2,6 @@
 id: 40r4w5gh
 kind: event
 lang: de
-path: /de/events/2002/gpcop02/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

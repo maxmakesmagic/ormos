@@ -2,7 +2,6 @@
 id: 7nn5bcnr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/06-27-weve-got-the-beatdown
 title: We’ve Got The Beatdown
 published: '2005-06-27'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: vrgbe2xe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-24-round-2-pairings
 title: Round 2 Pairings
 published: '2010-07-24'
 column_slug: event-coverage

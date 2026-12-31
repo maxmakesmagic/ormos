@@ -2,7 +2,6 @@
 id: nw859zgg
 kind: event
 lang: de
-path: /de/events/2013/gpwas13/grand-prix-washington-d-c-2013-round-2-standings
 title: Grand Prix Washington D.C. 2013 Round 2 Standings
 published: '2013-11-16'
 column_slug: null

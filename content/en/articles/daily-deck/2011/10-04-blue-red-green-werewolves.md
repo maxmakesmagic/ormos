@@ -2,7 +2,6 @@
 id: prx3w73h
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/10-04-blue-red-green-werewolves
 title: Blue-Red-Green Werewolves
 published: '2011-10-04'
 column_slug: daily-deck

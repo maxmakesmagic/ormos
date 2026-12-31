@@ -2,7 +2,6 @@
 id: 4exqb320
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-03-06'
 column_slug: null

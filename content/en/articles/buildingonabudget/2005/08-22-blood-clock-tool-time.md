@@ -2,7 +2,6 @@
 id: kr3qyejj
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/08-22-blood-clock-tool-time
 title: 'Blood Clock: Tool Time'
 published: '2005-08-22'
 column_slug: buildingonabudget

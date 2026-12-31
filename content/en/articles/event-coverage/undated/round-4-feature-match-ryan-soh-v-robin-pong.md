@@ -2,7 +2,6 @@
 id: yxcvjt5g
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-feature-match-ryan-soh-v-robin-pong
 title: 'Round 4 Feature Match: Ryan Soh v. Robin Pong'
 published: null
 column_slug: event-coverage

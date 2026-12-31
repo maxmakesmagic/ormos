@@ -2,7 +2,6 @@
 id: 1jm4bsk6
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-5-kenichi-fujita-vs-katsuhiro-mori
 title: 'Round 5: Kenichi Fujita vs. Katsuhiro Mori'
 published: null
 column_slug: null

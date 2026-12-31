@@ -2,7 +2,6 @@
 id: 1qbgp9mf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-round-9-forty-what
 title: 'Round 9: Forty What?'
 published: '2007-07-28'
 column_slug: event-coverage

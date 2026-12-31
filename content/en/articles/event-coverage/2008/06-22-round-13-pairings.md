@@ -2,7 +2,6 @@
 id: pjbdkkt8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/06-22-round-13-pairings
 title: Round 13 Pairings
 published: '2008-06-22'
 column_slug: event-coverage

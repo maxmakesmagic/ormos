@@ -2,7 +2,6 @@
 id: gvawssbc
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-white-round-1-standings
 title: WHITE ROUND 1 STANDINGS
 published: '2014-03-09'
 column_slug: feature

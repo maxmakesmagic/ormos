@@ -2,7 +2,6 @@
 id: vjt0bxth
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-01-31'
 column_slug: null

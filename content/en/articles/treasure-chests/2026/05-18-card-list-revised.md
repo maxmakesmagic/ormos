@@ -2,7 +2,6 @@
 id: 7vbjerxm
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2026/05-18-card-list-revised
 title: 'Magic Online Treasure Chests: May 18, 2026 (2)'
 column_slug: treasure-chests
 column: Treasure Chests

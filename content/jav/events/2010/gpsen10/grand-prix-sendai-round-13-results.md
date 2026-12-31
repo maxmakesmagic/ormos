@@ -2,7 +2,6 @@
 id: naaqzp86
 kind: event
 lang: jav
-path: /jav/events/2010/gpsen10/grand-prix-sendai-round-13-results
 title: Grand Prix-Sendai Round 13 Results
 published: '2010-06-04'
 column_slug: null

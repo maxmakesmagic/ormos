@@ -2,7 +2,6 @@
 id: vsvzr0p1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/10-16-grand-prix-brisbane-2011-top-32-deck-lists
 title: Grand Prix Brisbane 2011 Top 32 Deck Lists
 published: '2011-10-16'
 column_slug: event-coverage

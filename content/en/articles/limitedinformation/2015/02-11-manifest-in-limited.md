@@ -2,7 +2,6 @@
 id: 7k36e4d4
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/02-11-manifest-in-limited
 title: Manifest in Limited
 published: '2015-02-11'
 column_slug: limitedinformation

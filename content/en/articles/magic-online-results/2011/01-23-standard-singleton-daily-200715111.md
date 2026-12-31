@@ -2,7 +2,6 @@
 id: 410my9hp
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/01-23-standard-singleton-daily-200715111
 title: 'Standard Singleton Daily #200715111'
 published: '2011-01-23'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: 6eab6z3c
 kind: article
 lang: en
-path: /en/articles/2015-wmcq-top-8-decklists/2015/08-23-napoli-italy
 title: Napoli, Italy
 published: '2015-08-23'
 column_slug: 2015-wmcq-top-8-decklists

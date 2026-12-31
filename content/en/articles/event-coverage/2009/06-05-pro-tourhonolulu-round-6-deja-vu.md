@@ -2,7 +2,6 @@
 id: enhxhh2z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-05-pro-tourhonolulu-round-6-deja-vu
 title: 'Pro Tour–Honolulu Round 6: Déjà vu'
 published: '2009-06-05'
 column_slug: event-coverage

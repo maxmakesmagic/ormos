@@ -2,7 +2,6 @@
 id: w8w092kp
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

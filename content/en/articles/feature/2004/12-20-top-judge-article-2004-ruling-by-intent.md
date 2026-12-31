@@ -2,7 +2,6 @@
 id: jrpc9kj8
 kind: article
 lang: en
-path: /en/articles/feature/2004/12-20-top-judge-article-2004-ruling-by-intent
 title: Top Judge Article 2004 - Ruling by intent
 published: '2004-12-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: my3h3zrk
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/round-3-standings-green
 title: Round 3 Standings (Green)
 published: null
 column_slug: null

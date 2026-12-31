@@ -2,7 +2,6 @@
 id: tqn9q2w0
 kind: event
 lang: jav
-path: /jav/events/2006/pthon06/round-16-pairings
 title: 'Round 16: Pairings'
 published: null
 column_slug: null

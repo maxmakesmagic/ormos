@@ -2,7 +2,6 @@
 id: cza9jt70
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/08-07-origins-of-a-new-standard
 title: Origins of a New Standard
 published: '2015-08-07'
 column_slug: top-decks

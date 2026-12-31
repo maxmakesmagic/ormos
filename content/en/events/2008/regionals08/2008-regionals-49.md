@@ -2,7 +2,6 @@
 id: sb4k0yna
 kind: event
 lang: en
-path: /en/events/2008/regionals08/2008-regionals-49
 title: 2008 Regionals
 published: null
 column_slug: null

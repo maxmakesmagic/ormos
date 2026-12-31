@@ -2,7 +2,6 @@
 id: wdj52r5j
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/wdj52r5j
 title: プロツアー京都 スタンダード分析
 published: '2009-02-28'
 column_slug: null

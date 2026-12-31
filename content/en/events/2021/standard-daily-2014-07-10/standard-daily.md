@@ -2,7 +2,6 @@
 id: j77e6594
 kind: event
 lang: en
-path: /en/events/2021/standard-daily-2014-07-10/standard-daily
 title: Standard Daily
 published: '2014-07-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jkqt9ae5
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-06-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fcrh6zab
 kind: event
 lang: en
-path: /en/events/2014/gpmel14/grand-prix-melbourne-coverage-round-11-results
 title: Grand Prix Melbourne Coverage Round 11 Results
 published: '2014-03-02'
 column_slug: null

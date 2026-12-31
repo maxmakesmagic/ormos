@@ -2,7 +2,6 @@
 id: d54195yk
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-03-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 50w15znb
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2021-05-21/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-05-21'
 column_slug: null

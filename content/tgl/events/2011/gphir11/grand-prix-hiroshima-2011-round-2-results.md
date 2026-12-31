@@ -2,7 +2,6 @@
 id: mrkne029
 kind: event
 lang: tgl
-path: /tgl/events/2011/gphir11/grand-prix-hiroshima-2011-round-2-results
 title: Grand Prix Hiroshima 2011 Round 2 Results
 published: '2011-10-29'
 column_slug: null

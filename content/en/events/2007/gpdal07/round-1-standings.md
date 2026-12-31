@@ -2,7 +2,6 @@
 id: a20b30b0
 kind: event
 lang: en
-path: /en/events/2007/gpdal07/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hc9w3yh5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-2002-world-championships-quick-interviews
 title: 2002 World Championships Quick Interviews
 published: '2002-08-14'
 column_slug: event-coverage

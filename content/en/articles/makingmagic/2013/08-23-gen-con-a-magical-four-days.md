@@ -2,7 +2,6 @@
 id: jpy37yv4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/08-23-gen-con-a-magical-four-days
 title: 'Gen Con: A Magical Four Days'
 published: '2013-08-23'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: g77pa9nt
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2020-10-25/vintage-challenge
 title: Vintage Challenge
 published: '2020-10-25'
 column_slug: null

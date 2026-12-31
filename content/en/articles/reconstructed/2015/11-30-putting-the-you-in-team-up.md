@@ -2,7 +2,6 @@
 id: 46rwkey8
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/11-30-putting-the-you-in-team-up
 title: Putting the You in Team-Up
 published: '2015-11-30'
 column_slug: reconstructed

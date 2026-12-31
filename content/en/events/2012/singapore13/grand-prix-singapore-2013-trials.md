@@ -2,7 +2,6 @@
 id: m6qwpzkf
 kind: event
 lang: en
-path: /en/events/2012/singapore13/grand-prix-singapore-2013-trials
 title: Grand Prix Singapore 2013 Trials
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mfp7w5je
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/mfp7w5je
 title: チームシールドとチームメートの選択
 published: null
 column_slug: event-coverage

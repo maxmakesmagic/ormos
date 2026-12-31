@@ -2,7 +2,6 @@
 id: zt56qsv3
 kind: article
 lang: en
-path: /en/articles/level-one/2014/02-14-card-advantage
 title: Card Advantage
 published: '2014-02-14'
 column_slug: level-one

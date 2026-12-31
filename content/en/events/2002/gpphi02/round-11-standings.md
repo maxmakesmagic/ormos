@@ -2,7 +2,6 @@
 id: m5taxn8z
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

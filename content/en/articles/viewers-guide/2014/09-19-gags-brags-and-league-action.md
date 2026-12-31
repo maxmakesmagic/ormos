@@ -2,7 +2,6 @@
 id: yj3gjpxe
 kind: article
 lang: en
-path: /en/articles/viewers-guide/2014/09-19-gags-brags-and-league-action
 title: Gags, Brags, and League Action
 published: '2014-09-19'
 column_slug: viewers-guide

@@ -2,7 +2,6 @@
 id: dqb8w64d
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1z9tbx37
 kind: event
 lang: de
-path: /de/events/2017/gpoma17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-06-04'
 column_slug: null

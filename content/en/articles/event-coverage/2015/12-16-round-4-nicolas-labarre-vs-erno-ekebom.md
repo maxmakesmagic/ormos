@@ -2,7 +2,6 @@
 id: 6xygkcj5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-4-nicolas-labarre-vs-erno-ekebom
 title: 'Round 4: Nicolas Labarre vs. Erno Ekebom'
 published: '2015-12-16'
 column_slug: event-coverage

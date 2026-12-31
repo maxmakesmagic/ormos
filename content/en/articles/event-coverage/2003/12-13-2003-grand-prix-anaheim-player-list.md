@@ -2,7 +2,6 @@
 id: k918sg0s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-2003-grand-prix-anaheim-player-list
 title: 2003 Grand Prix Anaheim Player List
 published: '2003-12-13'
 column_slug: event-coverage

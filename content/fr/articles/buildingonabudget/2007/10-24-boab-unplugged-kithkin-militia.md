@@ -2,7 +2,6 @@
 id: qv3de22k
 kind: article
 lang: fr
-path: /fr/articles/buildingonabudget/2007/10-24-boab-unplugged-kithkin-militia
 title: 'Construire avec un budget : Déconnecté – Milice des sangamis !'
 published: '2007-10-24'
 column_slug: buildingonabudget

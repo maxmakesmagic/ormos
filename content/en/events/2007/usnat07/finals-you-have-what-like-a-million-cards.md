@@ -2,7 +2,6 @@
 id: s4mr5xnt
 kind: event
 lang: en
-path: /en/events/2007/usnat07/finals-you-have-what-like-a-million-cards
 title: 'Finals: "You Have What, Like, a Million Cards?"'
 published: null
 column_slug: null

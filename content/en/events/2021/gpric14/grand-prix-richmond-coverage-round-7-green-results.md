@@ -2,7 +2,6 @@
 id: 89rx66gk
 kind: event
 lang: en
-path: /en/events/2021/gpric14/grand-prix-richmond-coverage-round-7-green-results
 title: Grand Prix Richmond Coverage Round 7 Green Results
 published: '2014-03-08'
 column_slug: null

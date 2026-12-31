@@ -2,7 +2,6 @@
 id: wqjeqzjb
 kind: event
 lang: en
-path: /en/events/2008/gpshi08/day-1-blog
 title: Day 1 Blog
 published: null
 column_slug: null

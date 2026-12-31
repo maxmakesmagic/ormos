@@ -2,7 +2,6 @@
 id: zz0c71sx
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/final-standings
 title: FINAL STANDINGS
 published: '2015-04-21'
 column_slug: null

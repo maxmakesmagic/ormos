@@ -2,7 +2,6 @@
 id: h13rjnr5
 kind: event
 lang: de
-path: /de/events/2012/ptdka12/2012-pro-tour-dark-ascension-round-2-pairings
 title: 2012 Pro Tour Dark Ascension Round 2 Pairings
 published: '2012-02-10'
 column_slug: null

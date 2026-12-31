@@ -2,7 +2,6 @@
 id: mbdg4ae0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-thailand-national-championship
 title: 2009 Thailand National Championship
 published: null
 column_slug: event-coverage

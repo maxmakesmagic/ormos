@@ -2,7 +2,6 @@
 id: 0e2db08a
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2016/03-25-shadows-over-innistrad-card-image-gallery
 title: Shadows over Innistrad Card Image Gallery
 published: '2016-03-25'
 column_slug: card-image-gallery

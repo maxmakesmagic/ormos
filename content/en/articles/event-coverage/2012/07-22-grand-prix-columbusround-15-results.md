@@ -2,7 +2,6 @@
 id: ys9nkvda
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-22-grand-prix-columbusround-15-results
 title: Grand Prix ColumbusRound 15 Results
 published: '2012-07-22'
 column_slug: event-coverage

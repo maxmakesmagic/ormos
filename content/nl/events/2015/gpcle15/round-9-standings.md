@@ -2,7 +2,6 @@
 id: 3ajm8qbq
 kind: event
 lang: nl
-path: /nl/events/2015/gpcle15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-03-14'
 column_slug: null

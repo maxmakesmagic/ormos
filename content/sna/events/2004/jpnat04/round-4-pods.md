@@ -2,7 +2,6 @@
 id: 3hr5m53s
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-4-pods
 title: Round 4 Pods
 published: null
 column_slug: null

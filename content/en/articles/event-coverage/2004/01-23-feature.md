@@ -2,7 +2,6 @@
 id: 68yck5e4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-23-feature
 title: 'Feature:'
 published: '2004-01-23'
 column_slug: event-coverage

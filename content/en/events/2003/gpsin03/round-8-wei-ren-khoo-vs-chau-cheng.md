@@ -2,7 +2,6 @@
 id: tq185rdx
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/round-8-wei-ren-khoo-vs-chau-cheng
 title: 'Round 8: Wei Ren Khoo vs. Chau Cheng'
 published: null
 column_slug: null

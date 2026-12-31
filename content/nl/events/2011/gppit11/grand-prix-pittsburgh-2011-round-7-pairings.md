@@ -2,7 +2,6 @@
 id: 7999g90x
 kind: event
 lang: nl
-path: /nl/events/2011/gppit11/grand-prix-pittsburgh-2011-round-7-pairings
 title: Grand Prix Pittsburgh 2011 - Round 7 Pairings
 published: '2011-08-27'
 column_slug: null

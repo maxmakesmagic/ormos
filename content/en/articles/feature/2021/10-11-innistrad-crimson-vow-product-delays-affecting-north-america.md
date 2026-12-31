@@ -2,7 +2,6 @@
 id: tcscf101
 kind: article
 lang: en
-path: /en/articles/feature/2021/10-11-innistrad-crimson-vow-product-delays-affecting-north-america
 title: 'Innistrad: Crimson Vow Product Delays Affecting North America'
 published: '2021-10-11'
 column_slug: feature

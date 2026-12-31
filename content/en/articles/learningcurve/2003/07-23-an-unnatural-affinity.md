@@ -2,7 +2,6 @@
 id: 1vj03cte
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/07-23-an-unnatural-affinity
 title: An Unnatural Affinity
 published: '2003-07-23'
 column_slug: learningcurve

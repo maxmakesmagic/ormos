@@ -2,7 +2,6 @@
 id: pa6yb9xn
 kind: article
 lang: en
-path: /en/articles/feature/2007/05-14-preconstructing-future-sight-theme-decks-of-the-future
 title: 'Preconstructing Future Sight: Theme Decks... Of the Future!'
 published: '2007-05-14'
 column_slug: feature

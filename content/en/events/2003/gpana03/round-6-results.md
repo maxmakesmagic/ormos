@@ -2,7 +2,6 @@
 id: 974mc9qe
 kind: event
 lang: en
-path: /en/events/2003/gpana03/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

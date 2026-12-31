@@ -2,7 +2,6 @@
 id: b20848e0
 kind: event
 lang: en
-path: /en/events/2007/massachusetts07/grand-prixmassachusetts-2
 title: Grand Prix–Massachusetts
 published: null
 column_slug: null

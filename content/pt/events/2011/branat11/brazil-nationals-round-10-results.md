@@ -2,7 +2,6 @@
 id: ergbb7j4
 kind: event
 lang: pt
-path: /pt/events/2011/branat11/brazil-nationals-round-10-results
 title: Brazil Nationals Round 10 Results
 published: '2011-09-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gtrfk5t4
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/10-27-making-your-own-way
 title: Making Your Own Way
 published: '2009-10-27'
 column_slug: limitedinformation

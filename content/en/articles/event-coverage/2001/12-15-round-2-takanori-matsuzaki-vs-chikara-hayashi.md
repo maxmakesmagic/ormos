@@ -2,7 +2,6 @@
 id: 5jqqmdbe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/12-15-round-2-takanori-matsuzaki-vs-chikara-hayashi
 title: 'Round 2: Takanori Matsuzaki vs. Chikara Hayashi'
 published: '2001-12-15'
 column_slug: event-coverage

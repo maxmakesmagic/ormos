@@ -2,7 +2,6 @@
 id: 3bagjvhq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/02-07-born-of-the-mail-bag
 title: Born of the Mail Bag
 published: '2014-02-07'
 column_slug: latestdevelopments

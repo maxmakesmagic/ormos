@@ -2,7 +2,6 @@
 id: 3z4sv58g
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-13-round-7-feature-match-joel-calafell-ur-vs-alexis-martinez-wr
 title: 'Round 7: Feature Match - Joel Calafell (UR) vs. Alexis Martínez (WR)'
 published: '2011-08-13'
 column_slug: event-coverage

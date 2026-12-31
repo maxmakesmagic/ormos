@@ -2,7 +2,6 @@
 id: r04g26np
 kind: event
 lang: nob
-path: /nob/events/2014/gpbal15/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2014-12-14'
 column_slug: null

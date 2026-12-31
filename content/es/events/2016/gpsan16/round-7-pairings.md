@@ -2,7 +2,6 @@
 id: fpcwzz7n
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-10-26'
 column_slug: null

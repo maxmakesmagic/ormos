@@ -2,7 +2,6 @@
 id: d67mm65a
 kind: event
 lang: ja
-path: /ja/events/2007/ptsdg07/2007-pro-tour-san-diego
 title: 2007 Pro Tour San Diego
 published: null
 column_slug: null

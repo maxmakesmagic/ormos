@@ -2,7 +2,6 @@
 id: 0kqzmqgr
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-day-one-player-list-green-bracket
 title: 'Grand-Prix Rotterdam: Day One Player List (Green Bracket)'
 published: '2009-02-21'
 column_slug: null

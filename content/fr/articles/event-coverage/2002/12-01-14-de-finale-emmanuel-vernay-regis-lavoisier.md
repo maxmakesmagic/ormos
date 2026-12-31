@@ -2,7 +2,6 @@
 id: 6nrgm15t
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2002/12-01-14-de-finale-emmanuel-vernay-regis-lavoisier
 title: '¼ de finale : Emmanuel Vernay-Régis Lavoisier'
 published: '2002-12-01'
 column_slug: event-coverage

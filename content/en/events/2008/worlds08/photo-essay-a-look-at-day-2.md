@@ -2,7 +2,6 @@
 id: ey8d64fx
 kind: event
 lang: en
-path: /en/events/2008/worlds08/photo-essay-a-look-at-day-2
 title: 'Photo Essay: A Look at Day 2'
 published: null
 column_slug: null

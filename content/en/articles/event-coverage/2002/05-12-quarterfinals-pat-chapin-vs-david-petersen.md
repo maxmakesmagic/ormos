@@ -2,7 +2,6 @@
 id: ms05xhyk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-quarterfinals-pat-chapin-vs-david-petersen
 title: Quarterfinals - Pat Chapin vs. David Petersen
 published: '2002-05-12'
 column_slug: event-coverage

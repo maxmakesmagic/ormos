@@ -2,7 +2,6 @@
 id: ayw6z18q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-04-feature-finding-the-red-deck
 title: 'Feature: Finding the Red Deck'
 published: '2010-09-04'
 column_slug: event-coverage

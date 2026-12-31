@@ -2,7 +2,6 @@
 id: r2tpx015
 kind: event
 lang: en
-path: /en/events/2020/gpnj18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-10-25'
 column_slug: null

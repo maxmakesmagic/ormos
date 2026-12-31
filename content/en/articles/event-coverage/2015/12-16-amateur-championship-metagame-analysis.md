@@ -2,7 +2,6 @@
 id: x2h1bxr7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-amateur-championship-metagame-analysis
 title: Amateur Championship Metagame Analysis
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: saqphar3
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/the-fight-for-first-king-of-the-hill-recap
 title: The Fight for First – King of the Hill recap
 published: '2016-03-12'
 column_slug: null

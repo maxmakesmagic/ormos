@@ -2,7 +2,6 @@
 id: 9vbvvvxj
 kind: event
 lang: en
-path: /en/events/2017/ptaer/pt-aether-revolt-top-5-moments
 title: PT Aether Revolt Top 5 Moments
 published: '2017-02-05'
 column_slug: null

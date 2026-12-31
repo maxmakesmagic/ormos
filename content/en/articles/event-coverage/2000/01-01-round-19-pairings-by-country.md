@@ -2,7 +2,6 @@
 id: 3g5997tb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-19-pairings-by-country
 title: Round 19 Pairings (by Country)
 published: '2000-01-01'
 column_slug: event-coverage

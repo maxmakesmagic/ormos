@@ -2,7 +2,6 @@
 id: zprx9egx
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/11-23-grand-prix-kyoto-2013-opening-doors-by-opening-packs
 title: Grand Prix Kyoto 2013 - Opening Doors by Opening Packs
 published: '2013-11-23'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: gyenyx5d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/paulo-vitor-damo-da-rosa-magic-pro-tour-hall-of-fame
 title: 'Paulo Vitor Damo da Rosa : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

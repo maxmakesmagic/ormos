@@ -2,7 +2,6 @@
 id: rhn4spgq
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/03-08-amonkhet-rptq-decklists-lyon
 title: Amonkhet RPTQ Decklists Lyon
 published: '2017-03-08'
 column_slug: rptq-top-8-decklists

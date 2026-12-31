@@ -2,7 +2,6 @@
 id: 6mkk2the
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/09-15-mtg-arena-state-of-the-game-september-2020
 title: 'MTG Arena: State of the Game – September 2020'
 published: '2020-09-15'
 column_slug: mtg-arena

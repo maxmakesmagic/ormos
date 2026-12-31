@@ -2,7 +2,6 @@
 id: 8xjtp95h
 kind: article
 lang: en
-path: /en/articles/arcana/2005/10-24-announcement-coldsnap
 title: 'Announcement: Coldsnap'
 published: '2005-10-24'
 column_slug: arcana

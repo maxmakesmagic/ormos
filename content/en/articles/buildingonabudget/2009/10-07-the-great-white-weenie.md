@@ -2,7 +2,6 @@
 id: 5v997nxj
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/10-07-the-great-white-weenie
 title: The Great White Weenie
 published: '2009-10-07'
 column_slug: buildingonabudget

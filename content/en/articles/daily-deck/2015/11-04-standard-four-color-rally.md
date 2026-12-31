@@ -2,7 +2,6 @@
 id: 6rx646ar
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/11-04-standard-four-color-rally
 title: Standard Four-Color Rally
 published: '2015-11-04'
 column_slug: daily-deck

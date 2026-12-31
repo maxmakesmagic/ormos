@@ -2,7 +2,6 @@
 id: 5fmnvs1x
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-15-grand-prix-montreal-2014-round-2-standings
 title: GRAND PRIX MONTREAL 2014 ROUND 2 STANDINGS
 published: '2014-03-15'
 column_slug: feature

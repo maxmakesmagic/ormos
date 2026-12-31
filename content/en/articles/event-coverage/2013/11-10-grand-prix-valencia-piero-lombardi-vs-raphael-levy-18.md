@@ -2,7 +2,6 @@
 id: vfarr4nz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-10-grand-prix-valencia-piero-lombardi-vs-raphael-levy-18
 title: Grand Prix Valencia - Piero Lombardi vs. Raphael Levy (18)
 published: '2013-11-10'
 column_slug: event-coverage

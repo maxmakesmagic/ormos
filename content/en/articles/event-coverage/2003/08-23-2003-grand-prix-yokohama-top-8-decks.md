@@ -2,7 +2,6 @@
 id: 0q17jzzc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-2003-grand-prix-yokohama-top-8-decks
 title: 2003 Grand Prix Yokohama Top 8 Decks
 published: '2003-08-23'
 column_slug: event-coverage

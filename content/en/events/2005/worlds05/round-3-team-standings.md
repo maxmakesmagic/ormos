@@ -2,7 +2,6 @@
 id: 3n0j3pr6
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-3-team-standings
 title: Round 3 Team Standings
 published: null
 column_slug: null

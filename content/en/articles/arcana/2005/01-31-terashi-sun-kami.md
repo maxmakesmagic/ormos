@@ -2,7 +2,6 @@
 id: bzc3nksg
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-31-terashi-sun-kami
 title: 'Terashi: Sun Kami'
 published: '2005-01-31'
 column_slug: arcana

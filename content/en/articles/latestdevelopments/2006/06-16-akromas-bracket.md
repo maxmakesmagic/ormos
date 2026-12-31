@@ -2,7 +2,6 @@
 id: sbh07pbn
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/06-16-akromas-bracket
 title: Akroma’s Bracket
 published: '2006-06-16'
 column_slug: latestdevelopments

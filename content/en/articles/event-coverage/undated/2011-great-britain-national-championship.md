@@ -2,7 +2,6 @@
 id: xepar24w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-great-britain-national-championship
 title: 2011 Great Britain National Championship
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b5md56z6
 kind: event
 lang: tgl
-path: /tgl/events/2006/gpkita05/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

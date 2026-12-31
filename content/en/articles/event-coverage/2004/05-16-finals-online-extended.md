@@ -2,7 +2,6 @@
 id: e3pv10c9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-16-finals-online-extended
 title: 'Finals: Online Extended'
 published: '2004-05-16'
 column_slug: event-coverage

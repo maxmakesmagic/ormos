@@ -2,7 +2,6 @@
 id: 3pcpv8a1
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-27-soldier-tokens
 title: Soldier Tokens
 published: '2003-05-27'
 column_slug: arcana

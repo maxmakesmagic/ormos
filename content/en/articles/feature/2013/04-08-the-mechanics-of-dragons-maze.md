@@ -2,7 +2,6 @@
 id: 3vj3yjc9
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-08-the-mechanics-of-dragons-maze
 title: The Mechanics of Dragon's Maze
 published: '2013-04-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6r7typ9g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-phoenix-foundation
 title: Phoenix Foundation
 published: '2000-01-01'
 column_slug: event-coverage

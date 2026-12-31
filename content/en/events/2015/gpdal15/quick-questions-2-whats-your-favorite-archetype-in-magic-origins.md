@@ -2,7 +2,6 @@
 id: jnw4n4hy
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/quick-questions-2-whats-your-favorite-archetype-in-magic-origins
 title: 'Quick Questions #2: What''s your favorite archetype in Magic Origins?'
 published: '2015-07-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q491bfhq
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-how-to-organize-a-tournament-part-1-the-venue
 title: 'How to organize a tournament - Part 1: The Venue'
 published: '2015-12-07'
 column_slug: feature

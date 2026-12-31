@@ -2,7 +2,6 @@
 id: 14fv5y7a
 kind: article
 lang: en
-path: /en/articles/feature/2023/03-29-collecting-march-of-the-machine
 title: Collecting March of the Machine
 published: '2023-03-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: bcph8hn0
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2009/08-01-round-5-standings-blue-bracket-grand-prixboston
 title: Round 5 Standings - Blue Bracket - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: event-coverage

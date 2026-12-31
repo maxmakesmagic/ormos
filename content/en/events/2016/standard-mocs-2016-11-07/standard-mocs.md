@@ -2,7 +2,6 @@
 id: tkk83z6e
 kind: event
 lang: en
-path: /en/events/2016/standard-mocs-2016-11-07/standard-mocs
 title: Standard MOCS
 published: '2016-11-07'
 column_slug: null

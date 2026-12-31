@@ -2,7 +2,6 @@
 id: ns83t13r
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-22-draft-simulator-6-22-2009
 title: 'Draft Simulator: 6/22/2009'
 published: '2009-06-22'
 column_slug: feature

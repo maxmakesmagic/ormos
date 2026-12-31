@@ -2,7 +2,6 @@
 id: 1nd512hq
 kind: event
 lang: en
-path: /en/events/2008/usnat08/feature-greeting-the-wizards-play-network
 title: 'Feature: Greeting the Wizards Play Network'
 published: null
 column_slug: null

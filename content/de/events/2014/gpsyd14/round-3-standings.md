@@ -2,7 +2,6 @@
 id: f0j3qg64
 kind: event
 lang: de
-path: /de/events/2014/gpsyd14/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2014-08-23'
 column_slug: null

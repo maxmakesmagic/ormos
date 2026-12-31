@@ -2,7 +2,6 @@
 id: wvchxzk8
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/02-10-magic-online-oath-of-the-gatewatch-championship-event-details
 title: Magic Online Oath of the Gatewatch Championship Event Details
 published: '2016-02-10'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: m7vnk11d
 kind: event
 lang: ja
-path: /ja/events/2004/ptkob04ja/day-2-wrap-up
 title: Day 2 Wrap-Up
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dqnpttmx
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/final-standings
 title: Final Standings
 published: '2015-11-02'
 column_slug: null

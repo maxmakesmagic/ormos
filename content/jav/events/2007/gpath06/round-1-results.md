@@ -2,7 +2,6 @@
 id: sx30sndy
 kind: event
 lang: jav
-path: /jav/events/2007/gpath06/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cqrp17mg
 kind: article
 lang: en
-path: /en/articles/magic-online-results/undated/magic-online-leaderboard-points
 title: Magic Online Leaderboard Points
 published: null
 column_slug: magic-online-results

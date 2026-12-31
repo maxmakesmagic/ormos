@@ -2,7 +2,6 @@
 id: 92kwawhe
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/09-21-october-2022-arena-open-dominaria-united-limited
 title: 'October 2022 Arena Open: Dominaria United Limited'
 published: '2022-09-21'
 column_slug: mtg-arena

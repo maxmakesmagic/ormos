@@ -2,7 +2,6 @@
 id: 90zfjz2r
 kind: event
 lang: en
-path: /en/events/2003/natjp03/round-9-masashiro-kuroda-vs-kotarou-ootsuka
 title: 'Round 9: Masashiro Kuroda vs. Kotarou Ootsuka'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5031fdqx
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-player-profiles
 title: Player Profiles
 published: '2000-01-01'
 column_slug: feature

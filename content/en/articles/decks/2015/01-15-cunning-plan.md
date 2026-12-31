@@ -2,7 +2,6 @@
 id: 30j3gd5m
 kind: article
 lang: en
-path: /en/articles/decks/2015/01-15-cunning-plan
 title: CUNNING PLAN
 published: '2015-01-15'
 column_slug: decks

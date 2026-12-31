@@ -2,7 +2,6 @@
 id: 9j6h1w6e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-31-round-9-blue-pairings
 title: Round 9 Blue Pairings
 published: '2010-07-31'
 column_slug: event-coverage

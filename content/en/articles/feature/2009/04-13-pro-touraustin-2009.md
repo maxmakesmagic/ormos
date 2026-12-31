@@ -2,7 +2,6 @@
 id: 7dr8fprc
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-13-pro-touraustin-2009
 title: Pro Tour–Austin 2009
 published: '2009-04-13'
 column_slug: feature

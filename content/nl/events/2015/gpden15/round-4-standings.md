@@ -2,7 +2,6 @@
 id: jpc93beh
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-01-03'
 column_slug: null

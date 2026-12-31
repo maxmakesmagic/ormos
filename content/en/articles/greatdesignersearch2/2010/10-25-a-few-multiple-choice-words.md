@@ -2,7 +2,6 @@
 id: 3jch5vvj
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/10-25-a-few-multiple-choice-words
 title: A Few Multiple-Choice Words
 published: '2010-10-25'
 column_slug: greatdesignersearch2

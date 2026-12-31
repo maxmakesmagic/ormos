@@ -2,7 +2,6 @@
 id: aj3t3h36
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/04-27-round-1-pairings
 title: Round 1 Pairings
 published: '2003-04-27'
 column_slug: event-coverage

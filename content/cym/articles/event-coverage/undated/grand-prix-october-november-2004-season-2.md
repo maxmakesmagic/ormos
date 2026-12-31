@@ -2,7 +2,6 @@
 id: ypt0a043
 kind: event
 lang: cym
-path: /cym/articles/event-coverage/undated/grand-prix-october-november-2004-season-2
 title: Grand Prix October-November 2004 Season
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ezax591g
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-2-feature-match-calvos-destiny-vs-last-minute
 title: 'Round 2 Feature Match: Calvo''s Destiny vs. Last Minute'
 published: '2000-01-01'
 column_slug: feature

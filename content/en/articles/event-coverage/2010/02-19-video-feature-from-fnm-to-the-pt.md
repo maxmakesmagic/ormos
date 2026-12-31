@@ -2,7 +2,6 @@
 id: jchcgd0k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-19-video-feature-from-fnm-to-the-pt
 title: 'Video Feature: From FNM to the PT'
 published: '2010-02-19'
 column_slug: event-coverage

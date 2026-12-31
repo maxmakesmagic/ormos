@@ -2,7 +2,6 @@
 id: pn3jbqze
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2000/01-01-round-10-pairings-by-player
 title: Round 10 Pairings (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

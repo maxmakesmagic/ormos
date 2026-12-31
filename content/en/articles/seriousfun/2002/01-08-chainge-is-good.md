@@ -2,7 +2,6 @@
 id: m9bcmwce
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/01-08-chainge-is-good
 title: “Chainge” Is Good
 published: '2002-01-08'
 column_slug: seriousfun

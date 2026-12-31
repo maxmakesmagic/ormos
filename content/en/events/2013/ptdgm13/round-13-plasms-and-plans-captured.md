@@ -2,7 +2,6 @@
 id: 3c9gkqkj
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/round-13-plasms-and-plans-captured
 title: 'Round 13: Plasms and Plans Captured'
 published: '2013-05-18'
 column_slug: null

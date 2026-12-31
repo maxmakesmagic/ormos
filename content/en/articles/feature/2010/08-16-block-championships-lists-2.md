@@ -2,7 +2,6 @@
 id: y4eanh8v
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-16-block-championships-lists-2
 title: Block Championships Lists
 published: '2010-08-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: hq7ntjyk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/10-01-more-stories-from-the-city
 title: More Stories from the City
 published: '2018-10-01'
 column_slug: makingmagic

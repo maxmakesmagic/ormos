@@ -2,7 +2,6 @@
 id: g12h21s4
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-03-day-2-blog-archive
 title: Day 2 Blog Archive
 published: '2008-08-03'
 column_slug: event-coverage

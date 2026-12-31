@@ -2,7 +2,6 @@
 id: whbjg46e
 kind: article
 lang: en
-path: /en/articles/arcana/2011/05-11-mistform-ultimus-watch-new-phyrexia
 title: 'Mistform Ultimus Watch: New Phyrexia'
 published: '2011-05-11'
 column_slug: arcana

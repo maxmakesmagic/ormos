@@ -2,7 +2,6 @@
 id: 5ekcpnbc
 kind: event
 lang: en
-path: /en/events/2005/webcastarchive/webcast-video-archive
 title: Webcast Video Archive
 published: null
 column_slug: null

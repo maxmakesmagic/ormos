@@ -2,7 +2,6 @@
 id: 7k2b17sx
 kind: event
 lang: sna
-path: /sna/events/2002/gptai02/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

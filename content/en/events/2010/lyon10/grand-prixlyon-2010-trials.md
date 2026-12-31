@@ -2,7 +2,6 @@
 id: hmgm1jqc
 kind: event
 lang: en
-path: /en/events/2010/lyon10/grand-prixlyon-2010-trials
 title: Grand Prix–Lyon 2010 Trials
 published: null
 column_slug: null

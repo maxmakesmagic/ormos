@@ -2,7 +2,6 @@
 id: f3hbnf64
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/semifinals-neil-reeves-vs-pat-chapin
 title: Semifinals - Neil Reeves vs. Pat Chapin
 published: null
 column_slug: null

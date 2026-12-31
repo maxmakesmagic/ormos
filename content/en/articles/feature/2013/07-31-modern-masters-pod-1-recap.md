@@ -2,7 +2,6 @@
 id: mxxmaq8x
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-modern-masters-pod-1-recap
 title: Modern Masters Pod 1 Recap
 published: '2013-07-31'
 column_slug: feature

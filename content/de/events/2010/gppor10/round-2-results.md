@@ -2,7 +2,6 @@
 id: 91nd3m5v
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-2-results
 title: Round 2 Results
 published: '2010-09-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cx6qqv7a
 kind: event
 lang: en
-path: /en/events/2009/gpbos09/round-10-results-grand-prixboston
 title: Round 10 Results - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

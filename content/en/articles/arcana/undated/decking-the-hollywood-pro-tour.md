@@ -2,7 +2,6 @@
 id: dffpe9hd
 kind: article
 lang: en
-path: /en/articles/arcana/undated/decking-the-hollywood-pro-tour
 title: Decking the Hollywood Pro Tour
 published: null
 column_slug: arcana

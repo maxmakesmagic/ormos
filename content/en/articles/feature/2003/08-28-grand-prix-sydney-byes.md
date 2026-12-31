@@ -2,7 +2,6 @@
 id: sxfe2tcv
 kind: article
 lang: en
-path: /en/articles/feature/2003/08-28-grand-prix-sydney-byes
 title: Grand Prix Sydney Byes
 published: '2003-08-28'
 column_slug: feature

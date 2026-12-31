@@ -2,7 +2,6 @@
 id: jnzwk9qb
 kind: event
 lang: swe
-path: /swe/events/2010/ptsd10/pro-tour-san-diego-results
 title: Pro Tour San Diego Results
 published: '2010-02-21'
 column_slug: null

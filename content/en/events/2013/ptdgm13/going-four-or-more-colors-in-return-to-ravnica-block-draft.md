@@ -2,7 +2,6 @@
 id: cxnpt6zh
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/going-four-or-more-colors-in-return-to-ravnica-block-draft
 title: Going Four-or-More Colors in Return to Ravnica Block Draft
 published: '2013-05-18'
 column_slug: null

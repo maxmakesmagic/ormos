@@ -2,7 +2,6 @@
 id: k097p9ys
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/round-6-you-wouldnt
 title: 'Round 6: "You Wouldn''t!"'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 47vx72rf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-20-round-7-pairings
 title: Round 7 Pairings
 published: '2010-08-20'
 column_slug: event-coverage

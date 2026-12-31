@@ -2,7 +2,6 @@
 id: d56ab0gj
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/06-22-fears-fetters
 title: Fear's Fetters
 published: '2010-06-22'
 column_slug: limitedinformation

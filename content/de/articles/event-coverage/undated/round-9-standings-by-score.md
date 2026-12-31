@@ -2,7 +2,6 @@
 id: qye5cq1f
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-9-standings-by-score
 title: Round 9 Standings (by Score)
 published: null
 column_slug: event-coverage

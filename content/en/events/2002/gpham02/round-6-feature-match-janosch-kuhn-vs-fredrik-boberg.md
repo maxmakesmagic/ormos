@@ -2,7 +2,6 @@
 id: ssdfjdrt
 kind: event
 lang: en
-path: /en/events/2002/gpham02/round-6-feature-match-janosch-kuhn-vs-fredrik-boberg
 title: 'Round 6 Feature Match: Janosch Kühn vs Fredrik Boberg'
 published: null
 column_slug: null

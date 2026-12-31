@@ -2,7 +2,6 @@
 id: 44em5c46
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-17-pairings
 title: Round 17 Pairings
 published: '2002-08-15'
 column_slug: event-coverage

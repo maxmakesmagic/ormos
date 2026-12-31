@@ -2,7 +2,6 @@
 id: q4ymyw3n
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/deck-tech-four-color-energy-with-ben-weitz
 title: 'Deck Tech: Four-Color Energy with Ben Weitz'
 published: '2016-10-09'
 column_slug: null

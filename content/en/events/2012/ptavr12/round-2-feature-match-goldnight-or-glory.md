@@ -2,7 +2,6 @@
 id: q2axqrt4
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/round-2-feature-match-goldnight-or-glory
 title: 'Round 2 Feature Match: Goldnight or Glory?'
 published: '2012-05-11'
 column_slug: null

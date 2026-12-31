@@ -2,7 +2,6 @@
 id: xzdkh6r7
 kind: article
 lang: en
-path: /en/articles/feature/2011/11-30-unburial-gifts
 title: Unburial Gifts
 published: '2011-11-30'
 column_slug: feature

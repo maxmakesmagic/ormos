@@ -2,7 +2,6 @@
 id: 6rbr482a
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/02-06-pro-tour-fate-reforged
 title: Pro Tour Fate Reforged
 published: '2015-02-06'
 column_slug: viewing-guide

@@ -2,7 +2,6 @@
 id: k8fnyqqr
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-19-laura-resnick
 title: Laura Resnick
 published: '2009-05-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: waqmpgeq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-15-even-the-pros-make-mistakes
 title: 'Round 15: Even the Pros Make Mistakes'
 published: '2005-12-01'
 column_slug: event-coverage

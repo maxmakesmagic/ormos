@@ -2,7 +2,6 @@
 id: wxbwscc8
 kind: event
 lang: en
-path: /en/events/2004/archives/archives
 title: Archives
 published: null
 column_slug: null

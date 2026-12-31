@@ -133,10 +133,10 @@ def test_random_skips_event_lists_in_article_columns(tmp_path: Path) -> None:
 
 def test_random_uses_opening_headings_for_generic_event_titles(tmp_path: Path) -> None:
     """Tell a table from a match report when both have the same page title."""
-    source = tmp_path / "article.md"
+    source = tmp_path / "en/articles/sample.md"
+    source.parent.mkdir(parents=True)
     header = (
-        "---\nid: sample\nkind: article\npath: /en/articles/sample\n"
-        "title: Sideboard Online Event Coverage\n---\n"
+        "---\nid: sample\nkind: article\ntitle: Sideboard Online Event Coverage\n---\n"
     )
     table = "<table><tr><td>Rank</td></tr></table>"
     deck = '<section class="archive-deck" data-deck>Deck</section>'
@@ -156,7 +156,7 @@ def test_random_uses_opening_headings_for_generic_event_titles(tmp_path: Path) -
         (deck + "\n\nHow the decks differ.\n\n" + deck, True),
     ):
         source.write_text(header + body)
-        assert ArticleSource.read(source).document.in_random is eligible
+        assert ArticleSource.read(source, tmp_path).document.in_random is eligible
 
 
 def test_random_minisites_without_articles(tmp_path: Path) -> None:

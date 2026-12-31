@@ -2,7 +2,6 @@
 id: wyrj7g9y
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/06-24-double-masters-2022-variant-card-image-gallery
 title: Double Masters 2022 Variant Card Image Gallery
 published: '2022-06-24'
 column_slug: card-image-gallery

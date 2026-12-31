@@ -2,7 +2,6 @@
 id: 84m3gp9k
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-30-gathering-forces-part-iii
 title: Gathering Forces, Part III
 published: '2010-09-30'
 column_slug: feature

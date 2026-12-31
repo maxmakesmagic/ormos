@@ -2,7 +2,6 @@
 id: rpyaycgv
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2013/12-21-grand-prix-shizuoka-2013-green-round-6-results
 title: Grand Prix Shizuoka 2013 Green Round 6 Results
 published: '2013-12-21'
 column_slug: event-coverage

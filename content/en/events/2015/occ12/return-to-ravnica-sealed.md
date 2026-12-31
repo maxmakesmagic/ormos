@@ -2,7 +2,6 @@
 id: 7m8d4hgc
 kind: event
 lang: en
-path: /en/events/2015/occ12/return-to-ravnica-sealed
 title: Return to Ravnica Sealed
 published: '2012-10-26'
 column_slug: null

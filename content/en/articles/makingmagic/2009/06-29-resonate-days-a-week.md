@@ -2,7 +2,6 @@
 id: a3m2mvge
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/06-29-resonate-days-a-week
 title: Resonate Days a Week
 published: '2009-06-29'
 column_slug: makingmagic

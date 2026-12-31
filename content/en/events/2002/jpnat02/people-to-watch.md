@@ -2,7 +2,6 @@
 id: t4kvyssz
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/people-to-watch
 title: People to Watch
 published: '2002-05-30'
 column_slug: null

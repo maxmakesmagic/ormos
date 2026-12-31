@@ -2,7 +2,6 @@
 id: 043vg5n5
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/draft-1-coverage-joe-crosby-and-mike-turian
 title: 'Draft #1 Coverage- Joe Crosby and Mike Turian'
 published: null
 column_slug: null

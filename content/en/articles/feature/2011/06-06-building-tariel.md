@@ -2,7 +2,6 @@
 id: tghg8e7d
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-06-building-tariel
 title: Building Tariel
 published: '2011-06-06'
 column_slug: feature

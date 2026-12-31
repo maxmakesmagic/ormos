@@ -2,7 +2,6 @@
 id: 4xy5n3wc
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day
 title: Worldwake Game Day
 published: null
 column_slug: null

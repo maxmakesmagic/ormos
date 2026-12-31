@@ -2,7 +2,6 @@
 id: sa04c8rv
 kind: event
 lang: ind
-path: /ind/events/2009/worlds09/2009-world-championships-round-17-results
 title: '2009 World Championships: Round 17 Results'
 published: '2009-11-21'
 column_slug: null

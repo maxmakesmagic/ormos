@@ -2,7 +2,6 @@
 id: 31zcstg7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-11-week-in-review-june-4-10
 title: 'Week in Review: June 4-10'
 published: '2003-06-11'
 column_slug: event-coverage

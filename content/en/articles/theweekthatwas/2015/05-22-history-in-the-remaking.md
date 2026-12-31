@@ -2,7 +2,6 @@
 id: 3kg3w0j9
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/05-22-history-in-the-remaking
 title: History in the Remaking?
 published: '2015-05-22'
 column_slug: theweekthatwas

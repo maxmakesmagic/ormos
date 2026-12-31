@@ -2,7 +2,6 @@
 id: wba56cxc
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/06-14-shadows-over-innistrad-cube-all-stars
 title: Shadows over Innistrad Cube All-Stars
 published: '2016-06-14'
 column_slug: uncategorised

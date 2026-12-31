@@ -2,7 +2,6 @@
 id: y1733z6z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-05-quarterfinal-eugene-harvey-vs-carl-lobato
 title: 'Quarterfinal: Eugene Harvey vs. Carl Lobato'
 published: '2003-01-05'
 column_slug: event-coverage

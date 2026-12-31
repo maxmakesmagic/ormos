@@ -2,7 +2,6 @@
 id: pptwk2bb
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-14-vs-brian-hegstad
 title: 'Round 14: 鈴木 貴大(東京) vs. Brian Hegstad'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dg9fxbe5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-6-vs-2
 title: 'Round 6: 佐々木祐介 vs. 塩津龍馬'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6ddwg7mn
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/03-13-bear-hug
 title: Bear Hug
 published: '2012-03-13'
 column_slug: seriousfun

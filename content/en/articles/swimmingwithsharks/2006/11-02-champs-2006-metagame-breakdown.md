@@ -2,7 +2,6 @@
 id: fv73f87d
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/11-02-champs-2006-metagame-breakdown
 title: Champs 2006 Metagame Breakdown
 published: '2006-11-02'
 column_slug: swimmingwithsharks

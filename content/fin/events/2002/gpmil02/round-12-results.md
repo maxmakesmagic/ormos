@@ -2,7 +2,6 @@
 id: cqp0a9s7
 kind: event
 lang: fin
-path: /fin/events/2002/gpmil02/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

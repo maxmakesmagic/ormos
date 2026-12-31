@@ -2,7 +2,6 @@
 id: mhw1gbba
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-results-round-8
 title: Results Round 8
 published: '2013-11-03'
 column_slug: feature

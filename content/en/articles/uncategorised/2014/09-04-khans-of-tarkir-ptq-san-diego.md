@@ -2,7 +2,6 @@
 id: nk2yfebw
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/09-04-khans-of-tarkir-ptq-san-diego
 title: Khans of Tarkir PTQ San Diego
 published: '2014-09-04'
 column_slug: uncategorised

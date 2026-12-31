@@ -2,7 +2,6 @@
 id: ct6rmmqp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-draft-one-pods-by-pod
 title: Draft One Pods (By Pod)
 published: '2015-12-16'
 column_slug: event-coverage

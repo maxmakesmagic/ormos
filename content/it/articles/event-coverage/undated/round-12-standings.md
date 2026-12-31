@@ -2,7 +2,6 @@
 id: 2dhvz76q
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: event-coverage

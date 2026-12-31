@@ -2,7 +2,6 @@
 id: kxkh9ap7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/06-25-abyssal-black-red
 title: Abyssal Black-Red
 published: '2010-06-25'
 column_slug: daily-deck

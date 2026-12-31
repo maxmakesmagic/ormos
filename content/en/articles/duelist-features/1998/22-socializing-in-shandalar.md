@@ -2,7 +2,6 @@
 id: 18bc6740
 kind: article
 lang: en
-path: /en/articles/duelist-features/1998/22-socializing-in-shandalar
 title: 'Socializing in Shandalar: ManaLink, TEN Bring PC Duelists Together'
 published: '1998'
 column_slug: duelist-features

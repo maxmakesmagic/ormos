@@ -2,7 +2,6 @@
 id: wx679yya
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-the-gathering-launch-parties-5
 title: 'Magic: The Gathering Launch Parties'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3q216q44
 kind: event
 lang: cym
-path: /cym/events/2008/gpvie08/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

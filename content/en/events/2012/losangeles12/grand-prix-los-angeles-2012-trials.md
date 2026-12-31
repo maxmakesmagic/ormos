@@ -2,7 +2,6 @@
 id: 1kz4cnqe
 kind: event
 lang: en
-path: /en/events/2012/losangeles12/grand-prix-los-angeles-2012-trials
 title: Grand Prix Los Angeles 2012 Trials
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zxbknbn2
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/round-3-feature-match-takao-higaki-vs-yuuki-murakami
 title: 'Round 3 Feature Match: Takao Higaki vs. Yuuki Murakami'
 published: null
 column_slug: null

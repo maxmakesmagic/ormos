@@ -2,7 +2,6 @@
 id: kf005xs7
 kind: article
 lang: en
-path: /en/articles/arcana/2011/12-15-announcing-avacyn-restored
 title: Announcing Avacyn Restored
 published: '2011-12-15'
 column_slug: arcana

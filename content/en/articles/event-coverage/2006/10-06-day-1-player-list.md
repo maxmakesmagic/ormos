@@ -2,7 +2,6 @@
 id: rfgs3bh6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-06-day-1-player-list
 title: Day 1 Player List
 published: '2006-10-06'
 column_slug: event-coverage

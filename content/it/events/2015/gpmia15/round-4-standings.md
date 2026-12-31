@@ -2,7 +2,6 @@
 id: 3m0xkzgy
 kind: event
 lang: it
-path: /it/events/2015/gpmia15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-03-07'
 column_slug: null

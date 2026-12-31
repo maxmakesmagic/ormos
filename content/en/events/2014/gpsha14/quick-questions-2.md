@@ -2,7 +2,6 @@
 id: yv027m96
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/quick-questions-2
 title: 'QUICK QUESTIONS #2'
 published: '2014-10-04'
 column_slug: null

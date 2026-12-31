@@ -2,7 +2,6 @@
 id: eqyrx2rm
 kind: event
 lang: nl
-path: /nl/events/2014/gputr14/round-2-results
 title: ROUND 2 RESULTS
 published: '2014-08-09'
 column_slug: null

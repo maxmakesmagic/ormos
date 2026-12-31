@@ -2,7 +2,6 @@
 id: kg3b8jg3
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/player-and-painter
 title: Player and Painter
 published: null
 column_slug: null

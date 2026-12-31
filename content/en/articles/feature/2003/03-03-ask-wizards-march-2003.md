@@ -2,7 +2,6 @@
 id: 9x3r0x15
 kind: article
 lang: en
-path: /en/articles/feature/2003/03-03-ask-wizards-march-2003
 title: Ask Wizards - March, 2003
 published: '2003-03-03'
 column_slug: feature

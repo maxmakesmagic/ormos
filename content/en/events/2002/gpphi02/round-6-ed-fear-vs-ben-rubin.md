@@ -2,7 +2,6 @@
 id: 4rff6p92
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-6-ed-fear-vs-ben-rubin
 title: 'Round 6: Ed Fear vs. Ben Rubin'
 published: null
 column_slug: null

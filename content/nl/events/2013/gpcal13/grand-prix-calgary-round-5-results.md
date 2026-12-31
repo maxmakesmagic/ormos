@@ -2,7 +2,6 @@
 id: c5pd9veh
 kind: event
 lang: nl
-path: /nl/events/2013/gpcal13/grand-prix-calgary-round-5-results
 title: Grand Prix Calgary Round 5 Results
 published: '2013-07-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0x2tx7mj
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/04-12-spike-grafter
 title: Spike Grafter
 published: '2006-04-12'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: ykpkva1a
 kind: event
 lang: cat
-path: /cat/events/2007/kualalumpur08-europe/pro-tour-kuala-lumpur-08-qualifiers
 title: Pro Tour Kuala Lumpur '08 - Qualifiers
 published: null
 column_slug: null

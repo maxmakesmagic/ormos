@@ -2,7 +2,6 @@
 id: 7and0daw
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-11-07'
 column_slug: null

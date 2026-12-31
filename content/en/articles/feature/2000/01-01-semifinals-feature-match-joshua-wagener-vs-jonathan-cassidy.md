@@ -2,7 +2,6 @@
 id: p2pn6ava
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-semifinals-feature-match-joshua-wagener-vs-jonathan-cassidy
 title: Semifinals Feature Match - Joshua Wagener vs. Jonathan Cassidy
 published: '2000-01-01'
 column_slug: feature

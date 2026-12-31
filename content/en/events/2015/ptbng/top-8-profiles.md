@@ -2,7 +2,6 @@
 id: j23b5keq
 kind: event
 lang: en
-path: /en/events/2015/ptbng/top-8-profiles
 title: Top 8 Profiles
 published: '2014-02-22'
 column_slug: null

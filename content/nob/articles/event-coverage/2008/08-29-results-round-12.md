@@ -2,7 +2,6 @@
 id: vfemw9wj
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/08-29-results-round-12
 title: Results Round 12
 published: '2008-08-29'
 column_slug: event-coverage

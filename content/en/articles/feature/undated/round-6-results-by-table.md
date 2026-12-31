@@ -2,7 +2,6 @@
 id: mzm6ms63
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-6-results-by-table
 title: Round 6 Results (by Table)
 published: null
 column_slug: feature

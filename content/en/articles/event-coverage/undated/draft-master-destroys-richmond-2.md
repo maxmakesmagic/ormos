@@ -2,7 +2,6 @@
 id: d3b4np4x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-master-destroys-richmond-2
 title: Draft Master Destroys Richmond!
 published: null
 column_slug: event-coverage

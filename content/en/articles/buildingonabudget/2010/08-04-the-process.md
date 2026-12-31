@@ -2,7 +2,6 @@
 id: 2mkz66ab
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/08-04-the-process
 title: The Process
 published: '2010-08-04'
 column_slug: buildingonabudget

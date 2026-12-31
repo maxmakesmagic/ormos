@@ -2,7 +2,6 @@
 id: 7cwjsg0y
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/quick-questions-1-which-is-the-best-deck-without-dragonlord-ojutai-or-deathmist
 title: 'Quick Questions 1: Which is the best deck without Dragonlord Ojutai or Deathmist
   Raptor?'
 published: '2015-05-16'

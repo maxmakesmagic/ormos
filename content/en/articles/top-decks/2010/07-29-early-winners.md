@@ -2,7 +2,6 @@
 id: n8ectnwc
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/07-29-early-winners
 title: Early Winners
 published: '2010-07-29'
 column_slug: top-decks

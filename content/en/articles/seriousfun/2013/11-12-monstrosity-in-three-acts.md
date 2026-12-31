@@ -2,7 +2,6 @@
 id: qaavm3vz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/11-12-monstrosity-in-three-acts
 title: Monstrosity in Three Acts
 published: '2013-11-12'
 column_slug: seriousfun

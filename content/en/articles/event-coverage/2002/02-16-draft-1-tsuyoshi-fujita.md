@@ -2,7 +2,6 @@
 id: xqmbak98
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-16-draft-1-tsuyoshi-fujita
 title: 'Draft 1: Tsuyoshi Fujita'
 published: '2002-02-16'
 column_slug: event-coverage

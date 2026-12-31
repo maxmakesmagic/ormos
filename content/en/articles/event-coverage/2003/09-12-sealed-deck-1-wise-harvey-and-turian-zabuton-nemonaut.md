@@ -2,7 +2,6 @@
 id: ygtf4yxt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-12-sealed-deck-1-wise-harvey-and-turian-zabuton-nemonaut
 title: 'Sealed Deck 1: Wise, Harvey, and Turian (Zabuton Nemonaut)'
 published: '2003-09-12'
 column_slug: event-coverage

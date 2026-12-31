@@ -2,7 +2,6 @@
 id: 4rprbgsw
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/09-22-battle-for-zendikar-multiplayer-edition
 title: 'Battle for Zendikar: Multiplayer Edition'
 published: '2015-09-22'
 column_slug: seriousfun

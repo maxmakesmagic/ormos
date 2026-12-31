@@ -2,7 +2,6 @@
 id: 6pgpjv13
 kind: article
 lang: en
-path: /en/articles/feature/2019/01-01-how-to-direct-challenge
 title: 'How to: Direct Challenge'
 published: '2019-01-01'
 column_slug: feature

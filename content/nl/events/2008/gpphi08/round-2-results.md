@@ -2,7 +2,6 @@
 id: cv6s0d6t
 kind: event
 lang: nl
-path: /nl/events/2008/gpphi08/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

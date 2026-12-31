@@ -2,7 +2,6 @@
 id: n3dw2s9s
 kind: event
 lang: en
-path: /en/events/2002/pthou02/oath-is-not-dead
 title: Oath is Not Dead
 published: null
 column_slug: null

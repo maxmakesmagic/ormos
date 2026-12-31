@@ -2,7 +2,6 @@
 id: 402kgew2
 kind: event
 lang: nl
-path: /nl/events/2011/ptphi11/pro-tour-philadelphia-round-12-results
 title: Pro Tour Philadelphia Round 12 Results
 published: '2011-09-03'
 column_slug: null

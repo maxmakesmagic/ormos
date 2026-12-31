@@ -2,7 +2,6 @@
 id: 52y038j5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-04-round-8-results
 title: Round 8 Results
 published: '2018-04-04'
 column_slug: event-coverage

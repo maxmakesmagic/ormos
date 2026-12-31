@@ -2,7 +2,6 @@
 id: 3cha4rx5
 kind: event
 lang: en
-path: /en/events/2002/deckclinic/the-deck-clinic-zombie-madness
 title: 'The Deck Clinic: Zombie Madness'
 published: '2002-05-20'
 column_slug: null

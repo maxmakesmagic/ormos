@@ -2,7 +2,6 @@
 id: vs253s81
 kind: event
 lang: en
-path: /en/events/2017/gpric17/round-7-pairings-2
 title: ROUND 7 PAIRINGS
 published: '2017-05-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2b57fzkt
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-23-alternate-chinese-art-in-guildpact-part-1
 title: Alternate Chinese Art in Guildpact, Part 1
 published: '2006-02-23'
 column_slug: arcana

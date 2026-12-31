@@ -2,7 +2,6 @@
 id: 44vjkdq6
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/10-03-tight-sight-wrap-up-wily-arcanis
 title: Tight Sight Wrap-Up / Wily Arcanis
 published: '2007-10-03'
 column_slug: buildingonabudget

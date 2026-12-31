@@ -2,7 +2,6 @@
 id: nzb2rx19
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/02-10-grand-prix-london-final-standings
 title: Grand Prix London Final Standings
 published: '2013-02-10'
 column_slug: event-coverage

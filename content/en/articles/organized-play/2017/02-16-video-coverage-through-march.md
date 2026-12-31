@@ -2,7 +2,6 @@
 id: 46cwyhmv
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/02-16-video-coverage-through-march
 title: Video Coverage Through March
 published: '2017-02-16'
 column_slug: organized-play

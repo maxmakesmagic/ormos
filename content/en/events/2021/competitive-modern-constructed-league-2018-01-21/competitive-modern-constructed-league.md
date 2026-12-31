@@ -2,7 +2,6 @@
 id: bcg7w81a
 kind: event
 lang: en
-path: /en/events/2021/competitive-modern-constructed-league-2018-01-21/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2018-01-21'
 column_slug: null

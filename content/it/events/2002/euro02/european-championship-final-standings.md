@@ -2,7 +2,6 @@
 id: 3ndxtcnk
 kind: event
 lang: it
-path: /it/events/2002/euro02/european-championship-final-standings
 title: European Championship Final Standings
 published: null
 column_slug: null

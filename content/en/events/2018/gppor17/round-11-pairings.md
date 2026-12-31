@@ -2,7 +2,6 @@
 id: q0ps13b6
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-11-19'
 column_slug: null

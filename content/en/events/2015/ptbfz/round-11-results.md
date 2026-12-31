@@ -2,7 +2,6 @@
 id: 4qmnt6zh
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-10-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3qtcs74a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-01-magic-world-championship-round-7-standings
 title: Magic World Championship Round 7 Standings
 published: '2013-08-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gjtptvzb
 kind: article
 lang: en
-path: /en/articles/arcana/2012/12-03-looking-at-jarad
 title: Looking at Jarad
 published: '2012-12-03'
 column_slug: arcana

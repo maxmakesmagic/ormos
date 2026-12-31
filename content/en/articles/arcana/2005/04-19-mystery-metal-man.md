@@ -2,7 +2,6 @@
 id: cwsp66sr
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-19-mystery-metal-man
 title: '"Mystery Metal Man"'
 published: '2005-04-19'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ckzccdy0
 kind: event
 lang: en
-path: /en/events/2007/releases-eu/shadowmoor-launch-party-locations-europe
 title: Shadowmoor Launch Party Locations - Europe
 published: null
 column_slug: null

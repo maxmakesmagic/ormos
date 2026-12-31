@@ -2,7 +2,6 @@
 id: 9nvswr3d
 kind: event
 lang: de
-path: /de/events/2016/ptsoi/current-standings
 title: Current Standings
 published: '2016-04-19'
 column_slug: null

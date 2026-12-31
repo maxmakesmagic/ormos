@@ -2,7 +2,6 @@
 id: 268az6ge
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-brett-shears-vs-bob-maher
 title: Quarterfinals - Brett Shears vs. Bob Maher
 published: null
 column_slug: event-coverage

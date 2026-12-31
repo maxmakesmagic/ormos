@@ -2,7 +2,6 @@
 id: 2jmpyeqf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-08-magic-at-origins-june-23-27
 title: Magic at Origins June 23-27
 published: '2010-06-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: f630czh1
 kind: event
 lang: nob
-path: /nob/events/2008/gpphi08/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

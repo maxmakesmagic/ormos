@@ -2,7 +2,6 @@
 id: j6vgmg4v
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-14-standings
 title: 'Grand-Prix Kobe: Round 14 Standings'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: awdyxf4s
 kind: event
 lang: it
-path: /it/events/2015/ptfrf/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-02-06'
 column_slug: null

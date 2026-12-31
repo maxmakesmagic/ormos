@@ -2,7 +2,6 @@
 id: tc89sr91
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/02-10-what-the-pro-tour-giveth
 title: What the Pro Tour Giveth
 published: '2012-02-10'
 column_slug: latestdevelopments

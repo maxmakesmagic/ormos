@@ -2,7 +2,6 @@
 id: xgfb7mdf
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-10-15'
 column_slug: null

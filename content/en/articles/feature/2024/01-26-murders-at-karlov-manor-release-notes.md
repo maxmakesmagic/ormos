@@ -2,7 +2,6 @@
 id: 7dvpqr1e
 kind: article
 lang: en
-path: /en/articles/feature/2024/01-26-murders-at-karlov-manor-release-notes
 title: Murders at Karlov Manor Release Notes
 published: '2024-01-26'
 column_slug: feature

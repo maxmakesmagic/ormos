@@ -2,7 +2,6 @@
 id: 1gqar1gk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-4-feature-match-wolfgang-eder-vs-kai-budde
 title: 'Round 4 Feature Match: Wolfgang Eder vs. Kai Budde'
 published: '2015-09-02'
 column_slug: event-coverage

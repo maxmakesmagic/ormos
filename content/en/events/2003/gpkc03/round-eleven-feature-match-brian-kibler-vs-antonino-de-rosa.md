@@ -2,7 +2,6 @@
 id: 9rkjm6d2
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-eleven-feature-match-brian-kibler-vs-antonino-de-rosa
 title: 'Round Eleven Feature Match: Brian Kibler vs. Antonino De Rosa'
 published: null
 column_slug: null

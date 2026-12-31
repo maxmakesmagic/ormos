@@ -2,7 +2,6 @@
 id: r8q1rmjd
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-29-death-to-planeswalkers
 title: Death to Planeswalkers
 published: '2017-06-29'
 column_slug: feature

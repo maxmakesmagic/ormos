@@ -2,7 +2,6 @@
 id: 2nvfrmkn
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/03-02-restricted-options
 title: Restricted Options
 published: '2007-03-02'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 9yh4zwqh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-02-2006-champs-decklists-3
 title: 2006 Champs Decklists
 published: '2006-11-02'
 column_slug: event-coverage

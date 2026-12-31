@@ -2,7 +2,6 @@
 id: 31gw13nw
 kind: article
 lang: en
-path: /en/articles/feature/2004/12-27-perspectives-of-a-writing-grunt
 title: Perspectives of a Writing Grunt
 published: '2004-12-27'
 column_slug: feature

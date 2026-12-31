@@ -2,7 +2,6 @@
 id: 9jk9x29v
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/09-20-the-talented-captain-vraska
 title: The Talented Captain Vraska
 published: '2017-09-20'
 column_slug: magic-story

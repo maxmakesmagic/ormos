@@ -2,7 +2,6 @@
 id: nzkbh7n4
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-2-standings-temur
 title: ROUND 2 STANDINGS - TEMUR
 published: '2014-11-15'
 column_slug: null

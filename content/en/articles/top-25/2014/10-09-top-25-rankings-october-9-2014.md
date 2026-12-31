@@ -2,7 +2,6 @@
 id: 02ankyk3
 kind: article
 lang: en
-path: /en/articles/top-25/2014/10-09-top-25-rankings-october-9-2014
 title: Top 25 Rankings, October 9, 2014
 published: '2014-10-09'
 column_slug: top-25

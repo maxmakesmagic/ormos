@@ -2,7 +2,6 @@
 id: 1x2pzfvt
 kind: deck
 lang: en
-path: /en/decks/mol590001-1x2pzfvt
 title: Magic Online Premier Event Top 8 Decklists (mol590001)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: appgvc0r
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/jan-moritz-merkel-vs-bastien-perez
 title: '準決勝 : Jan-Moritz Merkel(ドイツ) vs. Bastien Perez(フランス)'
 published: null
 column_slug: null

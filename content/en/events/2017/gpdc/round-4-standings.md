@@ -2,7 +2,6 @@
 id: pn903ep3
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-08-01'
 column_slug: null

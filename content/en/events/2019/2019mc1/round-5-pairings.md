@@ -2,7 +2,6 @@
 id: fnte4px8
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-5-pairings
 title: Round 5 Pairings
 published: '2019-02-19'
 column_slug: null

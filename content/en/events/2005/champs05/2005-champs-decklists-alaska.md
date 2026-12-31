@@ -2,7 +2,6 @@
 id: 3r49k6ze
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-alaska
 title: '2005 Champs Decklists: Alaska'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vm643zh4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-round-3-feature-match-trevor-blackwell-vs-anthony-justice
 title: 'Round 3 Feature Match: Trevor Blackwell vs. Anthony Justice'
 published: '2002-05-11'
 column_slug: event-coverage

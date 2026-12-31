@@ -2,7 +2,6 @@
 id: m20cn6ps
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/12-06-peddler-on-the-roof
 title: Peddler on the Roof
 published: '2012-12-06'
 column_slug: daily-deck

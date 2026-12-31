@@ -2,7 +2,6 @@
 id: mzxf2hmm
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/01-14-kaldheim-limited-preview
 title: Kaldheim Limited Preview
 published: '2021-01-14'
 column_slug: card-preview

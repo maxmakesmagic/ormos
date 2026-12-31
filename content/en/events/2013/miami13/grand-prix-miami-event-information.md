@@ -2,7 +2,6 @@
 id: eb9dngdz
 kind: event
 lang: en
-path: /en/events/2013/miami13/grand-prix-miami-event-information
 title: Grand Prix Miami Event Information
 published: '2013-06-17'
 column_slug: null

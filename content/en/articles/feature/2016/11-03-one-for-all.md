@@ -2,7 +2,6 @@
 id: 6wbrk0f6
 kind: article
 lang: en
-path: /en/articles/feature/2016/11-03-one-for-all
 title: One for All
 published: '2016-11-03'
 column_slug: feature

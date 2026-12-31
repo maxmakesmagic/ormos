@@ -2,7 +2,6 @@
 id: pe8twd7r
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/12-22-the-great-designer-search-2-finalists-jonathan-woodward
 title: 'The Great Designer Search 2 Finalists: Jonathan Woodward'
 published: '2010-12-22'
 column_slug: greatdesignersearch2

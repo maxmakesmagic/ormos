@@ -2,7 +2,6 @@
 id: mcnvk504
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-30-round-12-the-secret-code-of-two-headed-sliver
 title: 'Round 12: The Secret Code of Two-Headed Sliver'
 published: '2007-06-30'
 column_slug: event-coverage

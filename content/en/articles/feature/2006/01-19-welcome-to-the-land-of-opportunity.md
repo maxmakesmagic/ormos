@@ -2,7 +2,6 @@
 id: 09js1rjm
 kind: article
 lang: en
-path: /en/articles/feature/2006/01-19-welcome-to-the-land-of-opportunity
 title: Welcome to the Land of Opportunity
 published: '2006-01-19'
 column_slug: feature

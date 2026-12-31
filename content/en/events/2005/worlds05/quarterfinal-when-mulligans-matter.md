@@ -2,7 +2,6 @@
 id: btypkzdp
 kind: event
 lang: en
-path: /en/events/2005/worlds05/quarterfinal-when-mulligans-matter
 title: 'Quarterfinal: When Mulligans Matter'
 published: null
 column_slug: null

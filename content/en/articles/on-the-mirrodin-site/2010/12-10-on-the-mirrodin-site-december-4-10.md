@@ -2,7 +2,6 @@
 id: kr4pyn2m
 kind: article
 lang: en
-path: /en/articles/on-the-mirrodin-site/2010/12-10-on-the-mirrodin-site-december-4-10
 title: 'On the Mirrodin Site: December 4-10'
 published: '2010-12-10'
 column_slug: on-the-mirrodin-site

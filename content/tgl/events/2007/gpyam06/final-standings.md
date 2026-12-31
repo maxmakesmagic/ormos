@@ -2,7 +2,6 @@
 id: qdn35jms
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/final-standings
 title: Final Standings
 published: null
 column_slug: null

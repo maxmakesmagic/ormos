@@ -2,7 +2,6 @@
 id: pbg164gh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/03-22-nuts-bolts-13-design-skeleton-revisited
 title: 'Nuts & Bolts #13: Design Skeleton Revisited'
 published: '2021-03-22'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 530qnnr8
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/09-28-fourth-quarter-forecast
 title: Fourth Quarter Forecast
 published: '2007-09-28'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: a794pyxq
 kind: article
 lang: en
-path: /en/articles/decks/2014/11-04-andrew-robdrup-sunburst-artifacts
 title: Andrew Robdrup Sunburst Artifacts
 published: '2014-11-04'
 column_slug: decks

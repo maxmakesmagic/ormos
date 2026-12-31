@@ -2,7 +2,6 @@
 id: y16s8yvx
 kind: article
 lang: de
-path: /de/articles/academy/2006/11-11-the-art-of-the-block
 title: Die Kunst zu blocken
 published: '2006-11-11'
 column_slug: academy

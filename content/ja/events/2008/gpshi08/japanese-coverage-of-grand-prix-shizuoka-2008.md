@@ -2,7 +2,6 @@
 id: jh4jp6n9
 kind: event
 lang: ja
-path: /ja/events/2008/gpshi08/japanese-coverage-of-grand-prix-shizuoka-2008
 title: Japanese Coverage of Grand Prix-Shizuoka 2008
 published: null
 column_slug: null

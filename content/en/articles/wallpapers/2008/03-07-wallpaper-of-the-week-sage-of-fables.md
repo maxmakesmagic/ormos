@@ -2,7 +2,6 @@
 id: t0jdxfy6
 kind: article
 lang: en
-path: /en/articles/wallpapers/2008/03-07-wallpaper-of-the-week-sage-of-fables
 title: 'Wallpaper of the Week: Sage of Fables'
 published: '2008-03-07'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: 1zjys0xg
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-03-grand-prix-sydney-2014-trials
 title: Grand Prix Sydney 2014 Trials
 published: '2014-04-03'
 column_slug: feature

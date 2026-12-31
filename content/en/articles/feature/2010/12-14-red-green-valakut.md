@@ -2,7 +2,6 @@
 id: 21dch9s6
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-14-red-green-valakut
 title: Red-Green Valakut
 published: '2010-12-14'
 column_slug: feature

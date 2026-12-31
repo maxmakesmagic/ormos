@@ -2,7 +2,6 @@
 id: xq35xg1m
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

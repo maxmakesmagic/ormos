@@ -2,7 +2,6 @@
 id: mq80mvw8
 kind: article
 lang: en
-path: /en/articles/arcana/2012/11-14-whos-the-best-guild
 title: Who's the Best Guild?
 published: '2012-11-14'
 column_slug: arcana

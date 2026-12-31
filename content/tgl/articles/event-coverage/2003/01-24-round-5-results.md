@@ -2,7 +2,6 @@
 id: jte73s6v
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/01-24-round-5-results
 title: Round 5 Results
 published: '2003-01-24'
 column_slug: event-coverage

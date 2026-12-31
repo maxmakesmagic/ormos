@@ -2,7 +2,6 @@
 id: 0yzcdmp7
 kind: article
 lang: en
-path: /en/articles/arcana/2007/06-01-wallpaper-of-the-week-pyromancers-swath
 title: 'Wallpaper of the Week: Pyromancer''s Swath'
 published: '2007-06-01'
 column_slug: arcana

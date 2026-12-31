@@ -2,7 +2,6 @@
 id: 01s473tw
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-28-talk-the-talk-walk-the-walk
 title: Talk the Talk, 'Walk the 'Walk
 published: '2009-12-28'
 column_slug: feature

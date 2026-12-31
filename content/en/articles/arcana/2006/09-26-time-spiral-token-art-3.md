@@ -2,7 +2,6 @@
 id: rfr94nxh
 kind: article
 lang: en
-path: /en/articles/arcana/2006/09-26-time-spiral-token-art-3
 title: 'Time Spiral Token Art #3'
 published: '2006-09-26'
 column_slug: arcana

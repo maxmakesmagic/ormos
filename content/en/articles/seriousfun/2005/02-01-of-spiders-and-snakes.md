@@ -2,7 +2,6 @@
 id: et6vsf7w
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/02-01-of-spiders-and-snakes
 title: Of Spiders And Snakes
 published: '2005-02-01'
 column_slug: seriousfun

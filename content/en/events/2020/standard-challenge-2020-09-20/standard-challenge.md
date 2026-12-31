@@ -2,7 +2,6 @@
 id: j1grpdkt
 kind: event
 lang: en
-path: /en/events/2020/standard-challenge-2020-09-20/standard-challenge
 title: Standard Challenge
 published: '2020-09-20'
 column_slug: null

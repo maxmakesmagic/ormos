@@ -2,7 +2,6 @@
 id: sktgmmqg
 kind: event
 lang: en
-path: /en/events/2009/pthon09/deck-lists-top-block-constructed-lists
 title: 'Deck Lists: Top Block Constructed Lists'
 published: '2009-06-07'
 column_slug: null

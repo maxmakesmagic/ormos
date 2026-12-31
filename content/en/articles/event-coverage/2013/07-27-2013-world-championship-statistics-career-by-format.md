@@ -2,7 +2,6 @@
 id: j05eqmga
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-27-2013-world-championship-statistics-career-by-format
 title: '2013 World Championship Statistics: Career by Format'
 published: '2013-07-27'
 column_slug: event-coverage

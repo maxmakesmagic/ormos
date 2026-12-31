@@ -2,7 +2,6 @@
 id: seb1tzzx
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/05-26-magic-online-announcements-may-26-2015
 title: Magic Online Announcements May 26, 2015
 published: '2015-05-26'
 column_slug: magiconline

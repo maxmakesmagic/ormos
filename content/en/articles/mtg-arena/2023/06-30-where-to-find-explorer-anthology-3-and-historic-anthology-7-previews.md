@@ -2,7 +2,6 @@
 id: b9n2cfsh
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/06-30-where-to-find-explorer-anthology-3-and-historic-anthology-7-previews
 title: Where to Find Explorer Anthology 3 and Historic Anthology 7 Previews
 published: '2023-06-30'
 column_slug: mtg-arena

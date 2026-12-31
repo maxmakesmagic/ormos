@@ -2,7 +2,6 @@
 id: ghtg3hgg
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/05-23-bramble-sovereign
 title: Bramble Sovereign
 published: '2018-05-23'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: a0s1jevh
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-1-black-standings
 title: ROUND 1 BLACK STANDINGS
 published: '2015-01-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 712bd5sq
 kind: event
 lang: de
-path: /de/events/2016/gpoak16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-01-09'
 column_slug: null

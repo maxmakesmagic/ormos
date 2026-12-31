@@ -2,7 +2,6 @@
 id: xqj2y276
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-round-15-droppin-a-deus
 title: 'Round 15: “Droppin’ a Deus”'
 published: '2008-05-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jm0x63gb
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/9-vs-david-price
 title: 'ラウンド 9: 長岡 崇之 vs. David Price'
 published: null
 column_slug: null

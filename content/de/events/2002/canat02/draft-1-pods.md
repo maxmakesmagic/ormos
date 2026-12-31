@@ -2,7 +2,6 @@
 id: n6cg3xc3
 kind: event
 lang: de
-path: /de/events/2002/canat02/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

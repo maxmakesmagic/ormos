@@ -2,7 +2,6 @@
 id: xqherh01
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-20-sharuumbc
 title: SharuumBC
 published: '2009-02-20'
 column_slug: feature

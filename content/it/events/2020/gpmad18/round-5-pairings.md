@@ -2,7 +2,6 @@
 id: npxa5xk9
 kind: event
 lang: it
-path: /it/events/2020/gpmad18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-03-08'
 column_slug: null

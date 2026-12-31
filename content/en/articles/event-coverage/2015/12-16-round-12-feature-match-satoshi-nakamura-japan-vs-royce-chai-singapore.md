@@ -2,7 +2,6 @@
 id: 42gmcwrj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-12-feature-match-satoshi-nakamura-japan-vs-royce-chai-singapore
 title: 'Round 12 Feature Match: Satoshi Nakamura (Japan) vs. Royce Chai (Singapore)'
 published: '2015-12-16'
 column_slug: event-coverage

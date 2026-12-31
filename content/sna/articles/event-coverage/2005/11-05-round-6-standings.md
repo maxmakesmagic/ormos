@@ -2,7 +2,6 @@
 id: wzdsafnw
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/11-05-round-6-standings
 title: Round 6 Standings
 published: '2005-11-05'
 column_slug: event-coverage

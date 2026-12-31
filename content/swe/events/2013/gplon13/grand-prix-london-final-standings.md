@@ -2,7 +2,6 @@
 id: 41bj7e7t
 kind: event
 lang: swe
-path: /swe/events/2013/gplon13/grand-prix-london-final-standings
 title: Grand Prix London Final Standings
 published: '2013-02-10'
 column_slug: null

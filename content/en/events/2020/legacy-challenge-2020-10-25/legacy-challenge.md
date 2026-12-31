@@ -2,7 +2,6 @@
 id: rpbg6knn
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2020-10-25/legacy-challenge
 title: Legacy Challenge
 published: '2020-10-25'
 column_slug: null

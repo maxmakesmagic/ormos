@@ -2,7 +2,6 @@
 id: nkybtbvp
 kind: event
 lang: de
-path: /de/events/2007/usnat07/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

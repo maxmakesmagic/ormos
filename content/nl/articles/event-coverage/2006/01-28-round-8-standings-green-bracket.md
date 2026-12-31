@@ -2,7 +2,6 @@
 id: 2679j9dg
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-28-round-8-standings-green-bracket
 title: 'Round 8: Standings (Green Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

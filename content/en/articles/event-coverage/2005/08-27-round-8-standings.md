@@ -2,7 +2,6 @@
 id: r3cemhck
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-27-round-8-standings
 title: Round 8 Standings
 published: '2005-08-27'
 column_slug: event-coverage

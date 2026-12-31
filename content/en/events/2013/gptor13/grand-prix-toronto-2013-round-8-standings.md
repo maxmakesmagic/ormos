@@ -2,7 +2,6 @@
 id: gqvg7z40
 kind: event
 lang: en
-path: /en/events/2013/gptor13/grand-prix-toronto-2013-round-8-standings
 title: Grand Prix Toronto 2013 Round 8 Standings
 published: '2013-11-30'
 column_slug: null

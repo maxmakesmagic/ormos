@@ -2,7 +2,6 @@
 id: 3qevtpbg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-05-day-2-player-list
 title: Day 2 Player List
 published: '2006-05-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ej3a3681
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/09-14-keep-it-simple-stoneforge
 title: Keep It Simple, Stoneforge
 published: '2012-09-14'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 1c5998em
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-round-7-green-monsters-ii-vs-attack-time
 title: 'Round 7: Green Monsters II vs. Attack Time'
 published: '2002-09-28'
 column_slug: event-coverage

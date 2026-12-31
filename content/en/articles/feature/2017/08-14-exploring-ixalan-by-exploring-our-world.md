@@ -2,7 +2,6 @@
 id: ntwaxev1
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-14-exploring-ixalan-by-exploring-our-world
 title: Exploring Ixalan by Exploring Our World
 published: '2017-08-14'
 column_slug: feature

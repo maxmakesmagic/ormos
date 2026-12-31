@@ -2,7 +2,6 @@
 id: 7x8kv41h
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/05-18-extremes-in-metagaming-for-regionals-2006
 title: Extremes in Metagaming for Regionals 2006
 published: '2006-05-18'
 column_slug: swimmingwithsharks

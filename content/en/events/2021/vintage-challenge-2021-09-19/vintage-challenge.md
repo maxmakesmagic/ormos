@@ -2,7 +2,6 @@
 id: bjqhc5rf
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2021-09-19/vintage-challenge
 title: Vintage Challenge
 published: '2021-09-19'
 column_slug: null

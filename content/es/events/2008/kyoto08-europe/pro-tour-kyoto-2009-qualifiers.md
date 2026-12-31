@@ -2,7 +2,6 @@
 id: wc6c2he2
 kind: event
 lang: es
-path: /es/events/2008/kyoto08-europe/pro-tour-kyoto-2009-qualifiers
 title: Pro Tour Kyoto 2009 - Qualifiers
 published: null
 column_slug: null

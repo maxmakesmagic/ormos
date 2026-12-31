@@ -2,7 +2,6 @@
 id: 8cms5amj
 kind: event
 lang: en
-path: /en/events/2003/magicsingles03/round-6-britt-fitch-vs-tony-patronick
 title: 'Round 6: Britt Fitch vs Tony Patronick'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7s91787g
 kind: event
 lang: en
-path: /en/events/2021/ktk-block-daily-2015-01-28/ktk-block-daily
 title: KTK Block Daily
 published: '2015-01-28'
 column_slug: null

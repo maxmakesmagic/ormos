@@ -2,7 +2,6 @@
 id: 1rp0020e
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2022-06-05/vintage-challenge
 title: Vintage Challenge
 published: '2022-06-05'
 column_slug: null

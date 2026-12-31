@@ -2,7 +2,6 @@
 id: kmm16xyz
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/round-4-feature-match-neuschwander-chien-henry-vs-sperling-21-rietzl-williams
 title: 'Round 4 Feature Match: Neuschwander, Chien, Henry vs. Sperling, (21) Rietzl,
   Williams'
 published: '2015-01-31'

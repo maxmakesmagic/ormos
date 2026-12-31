@@ -2,7 +2,6 @@
 id: g6wpep0n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-3-omar-sagol-vs-florent-jeudon
 title: 'Round 3: Omar Sagol vs. Florent Jeudon'
 published: '2003-02-22'
 column_slug: event-coverage

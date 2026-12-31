@@ -2,7 +2,6 @@
 id: 4eb1c2x7
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/04-01-weekend-doubleheader
 title: Weekend Doubleheader
 published: '2004-04-01'
 column_slug: weekinreview

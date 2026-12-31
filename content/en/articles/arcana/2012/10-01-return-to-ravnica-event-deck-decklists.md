@@ -2,7 +2,6 @@
 id: zy4az502
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-01-return-to-ravnica-event-deck-decklists
 title: Return to Ravnica Event Deck Decklists
 published: '2012-10-01'
 column_slug: arcana

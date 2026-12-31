@@ -2,7 +2,6 @@
 id: vpap3x2r
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/round-2-antoine-ruel-vs-olivier-ruel
 title: 'Round 2: Antoine Ruel vs. Olivier Ruel'
 published: null
 column_slug: null

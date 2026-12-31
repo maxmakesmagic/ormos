@@ -2,7 +2,6 @@
 id: 2vgamwnk
 kind: event
 lang: en
-path: /en/events/2009/yokohama07-hotelfood/pro-touryokohama-2007-accommodations-and-food
 title: Pro Tour–Yokohama 2007 Accommodations and Food
 published: null
 column_slug: null

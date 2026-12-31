@@ -2,7 +2,6 @@
 id: q0n4fb5c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-28-video-feature-day-one-wrap
 title: 'Video Feature: Day One Wrap'
 published: '2010-05-28'
 column_slug: event-coverage

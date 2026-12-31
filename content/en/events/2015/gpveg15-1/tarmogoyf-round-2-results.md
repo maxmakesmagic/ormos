@@ -2,7 +2,6 @@
 id: b270hsmw
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/tarmogoyf-round-2-results
 title: TARMOGOYF ROUND 2 RESULTS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gcr2kwna
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2023/03-29-march-of-the-machine-planechase-card-image-gallery
 title: March of the Machine Planechase Card Image Gallery
 published: '2023-03-29'
 column_slug: card-image-gallery

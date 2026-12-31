@@ -2,7 +2,6 @@
 id: tbs97qyy
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/grand-prix-naples-top-8-profiles
 title: Grand Prix Naples Top 8 Profiles
 published: null
 column_slug: null

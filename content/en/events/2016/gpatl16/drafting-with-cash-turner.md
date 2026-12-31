@@ -2,7 +2,6 @@
 id: 9gqfshb7
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/drafting-with-cash-turner
 title: Drafting with Cash Turner
 published: '2016-10-09'
 column_slug: null

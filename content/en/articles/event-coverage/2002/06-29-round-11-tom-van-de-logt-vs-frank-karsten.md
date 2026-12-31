@@ -2,7 +2,6 @@
 id: aby5j318
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-11-tom-van-de-logt-vs-frank-karsten
 title: 'Round 11: Tom van de Logt vs. Frank Karsten'
 published: '2002-06-29'
 column_slug: event-coverage

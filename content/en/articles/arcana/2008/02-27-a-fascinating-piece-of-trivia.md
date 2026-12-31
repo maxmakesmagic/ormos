@@ -2,7 +2,6 @@
 id: 4fcae3a3
 kind: article
 lang: en
-path: /en/articles/arcana/2008/02-27-a-fascinating-piece-of-trivia
 title: A Fascinating Piece of Trivia
 published: '2008-02-27'
 column_slug: arcana

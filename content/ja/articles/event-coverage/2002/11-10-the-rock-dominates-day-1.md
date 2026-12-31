@@ -2,7 +2,6 @@
 id: gae3r8re
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-10-the-rock-dominates-day-1
 title: ■The Rock dominates Day 1
 published: '2002-11-10'
 column_slug: event-coverage

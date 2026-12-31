@@ -2,7 +2,6 @@
 id: 1phkgyv3
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-26-wallpaper-of-the-week-wakestone-gargoyle
 title: 'Wallpaper of the Week: Wakestone Gargoyle'
 published: '2006-05-26'
 column_slug: arcana

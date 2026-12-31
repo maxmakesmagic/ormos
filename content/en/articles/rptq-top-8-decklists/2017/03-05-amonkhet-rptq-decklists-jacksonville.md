@@ -2,7 +2,6 @@
 id: rs1zsjc2
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/03-05-amonkhet-rptq-decklists-jacksonville
 title: Amonkhet RPTQ Decklists Jacksonville
 published: '2017-03-05'
 column_slug: rptq-top-8-decklists

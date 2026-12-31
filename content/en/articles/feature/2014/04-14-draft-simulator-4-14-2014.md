@@ -2,7 +2,6 @@
 id: 4dpthykr
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-14-draft-simulator-4-14-2014
 title: 'Draft Simulator: 4/14/2014'
 published: '2014-04-14'
 column_slug: feature

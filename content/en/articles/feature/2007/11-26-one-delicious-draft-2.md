@@ -2,7 +2,6 @@
 id: d15x07h8
 kind: article
 lang: en
-path: /en/articles/feature/2007/11-26-one-delicious-draft-2
 title: One Delicious Draft
 published: '2007-11-26'
 column_slug: feature

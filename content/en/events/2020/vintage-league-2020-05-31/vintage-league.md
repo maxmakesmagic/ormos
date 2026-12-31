@@ -2,7 +2,6 @@
 id: zqfy5rdr
 kind: event
 lang: en
-path: /en/events/2020/vintage-league-2020-05-31/vintage-league
 title: Vintage League
 published: '2020-05-31'
 column_slug: null

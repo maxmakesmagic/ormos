@@ -2,7 +2,6 @@
 id: r47sgex8
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-world-championships-team-3-results
 title: '2008 World Championships: Team 3 Results'
 published: '2008-10-18'
 column_slug: null

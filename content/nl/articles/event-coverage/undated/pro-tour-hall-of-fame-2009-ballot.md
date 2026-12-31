@@ -2,7 +2,6 @@
 id: 21s5m62g
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/pro-tour-hall-of-fame-2009-ballot
 title: PRO TOUR HALL OF FAME 2009 BALLOT
 published: null
 column_slug: event-coverage

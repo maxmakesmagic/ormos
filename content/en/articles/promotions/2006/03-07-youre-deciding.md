@@ -2,7 +2,6 @@
 id: mt4k79pd
 kind: article
 lang: en
-path: /en/articles/promotions/2006/03-07-youre-deciding
 title: You're Deciding!
 published: '2006-03-07'
 column_slug: promotions

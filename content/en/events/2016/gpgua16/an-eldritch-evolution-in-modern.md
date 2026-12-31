@@ -2,7 +2,6 @@
 id: n0x6499h
 kind: event
 lang: en
-path: /en/events/2016/gpgua16/an-eldritch-evolution-in-modern
 title: An (Eldritch) Evolution in Modern
 published: '2016-08-27'
 column_slug: null

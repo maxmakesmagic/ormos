@@ -2,7 +2,6 @@
 id: 0hmznhww
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/07-07-the-rules-changes-and-you
 title: The Rules Changes and You
 published: '2009-07-07'
 column_slug: limitedinformation

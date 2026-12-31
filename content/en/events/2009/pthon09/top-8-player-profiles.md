@@ -2,7 +2,6 @@
 id: hnac0gcp
 kind: event
 lang: en
-path: /en/events/2009/pthon09/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2009-06-06'
 column_slug: null

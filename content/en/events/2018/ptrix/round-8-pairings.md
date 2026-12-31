@@ -2,7 +2,6 @@
 id: n55vj76d
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-8-pairings
 title: Round 8 Pairings
 published: '2018-02-02'
 column_slug: null

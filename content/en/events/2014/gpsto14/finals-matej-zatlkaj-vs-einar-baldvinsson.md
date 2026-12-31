@@ -2,7 +2,6 @@
 id: q75zwrk0
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/finals-matej-zatlkaj-vs-einar-baldvinsson
 title: 'FINALS: MATEJ ZATLKAJ VS. EINAR BALDVINSSON'
 published: '2014-10-26'
 column_slug: null

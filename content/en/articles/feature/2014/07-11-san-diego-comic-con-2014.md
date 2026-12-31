@@ -2,7 +2,6 @@
 id: q4rqzrse
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-11-san-diego-comic-con-2014
 title: San Diego Comic-Con 2014
 published: '2014-07-11'
 column_slug: feature

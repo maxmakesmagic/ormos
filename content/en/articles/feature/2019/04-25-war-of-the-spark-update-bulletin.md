@@ -2,7 +2,6 @@
 id: whwkrs77
 kind: article
 lang: en
-path: /en/articles/feature/2019/04-25-war-of-the-spark-update-bulletin
 title: War of the Spark Update Bulletin
 published: '2019-04-25'
 column_slug: feature

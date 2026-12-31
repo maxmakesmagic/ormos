@@ -2,7 +2,6 @@
 id: 1d1g75n4
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/12-31-the-age-old-debate
 title: The Age-Old Debate
 published: '2009-12-31'
 column_slug: top-decks

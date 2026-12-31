@@ -2,7 +2,6 @@
 id: kfzw5mcs
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/11-20-gp-brisbane-field-trip
 title: GP Brisbane Field Trip
 published: '2004-11-20'
 column_slug: saturdayschool

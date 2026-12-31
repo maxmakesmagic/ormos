@@ -2,7 +2,6 @@
 id: a13gg19w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-2-pairings
 title: Round 2 Pairings
 published: '2003-06-28'
 column_slug: event-coverage

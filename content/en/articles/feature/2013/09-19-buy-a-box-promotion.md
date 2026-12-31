@@ -2,7 +2,6 @@
 id: 0qbj4nj9
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-19-buy-a-box-promotion
 title: Buy a Box Promotion
 published: '2013-09-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4j519rpa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-semifinal-results
 title: Semifinal Results
 published: '2015-12-18'
 column_slug: event-coverage

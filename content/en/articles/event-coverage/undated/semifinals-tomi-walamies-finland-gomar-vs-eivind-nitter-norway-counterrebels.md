@@ -2,7 +2,6 @@
 id: 30jk55x4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinals-tomi-walamies-finland-gomar-vs-eivind-nitter-norway-counterrebels
 title: 'Semifinals: Tomi Walamies (Finland - GoMar) vs. Eivind Nitter (Norway - CounterRebels)'
 published: null
 column_slug: event-coverage

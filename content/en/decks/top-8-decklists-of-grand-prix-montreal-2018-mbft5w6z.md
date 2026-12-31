@@ -2,7 +2,6 @@
 id: mbft5w6z
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-montreal-2018-mbft5w6z
 title: Top 8 Decklists of Grand Prix Montreal 2018
 published: 2018-10-08
 event_code: null

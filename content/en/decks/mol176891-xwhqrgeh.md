@@ -2,7 +2,6 @@
 id: xwhqrgeh
 kind: deck
 lang: en
-path: /en/decks/mol176891-xwhqrgeh
 title: Magic Online Premier Event Top 8 Decklists (mol176891)
 published: null
 event_code: null

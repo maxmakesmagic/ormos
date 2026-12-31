@@ -2,7 +2,6 @@
 id: sxfzzrmk
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-4-vs-2
 title: 'Feature Match Round 4: 林眞右 vs. 岡本尋'
 published: null
 column_slug: null

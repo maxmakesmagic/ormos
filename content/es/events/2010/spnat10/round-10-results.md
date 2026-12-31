@@ -2,7 +2,6 @@
 id: r2mnx3dj
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-10-results
 title: Round 10 Results
 published: '2010-08-08'
 column_slug: null

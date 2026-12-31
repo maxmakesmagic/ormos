@@ -2,7 +2,6 @@
 id: 44ehyc9f
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/05-02-interview-with-a-vanguard
 title: Interview with a Vanguard
 published: '2005-05-02'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: wb27e1sh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-3-pairings-by-player
 title: Round 3 Pairings by Player
 published: '2015-12-18'
 column_slug: event-coverage

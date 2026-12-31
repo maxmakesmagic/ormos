@@ -2,7 +2,6 @@
 id: bff556vx
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/5-turn-kill
 title: 5 Turn Kill!!
 published: null
 column_slug: null

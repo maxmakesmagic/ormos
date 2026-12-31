@@ -2,7 +2,6 @@
 id: t08qd44z
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/02-26-team-trials-and-triumphs
 title: Team Trials and Triumphs
 published: '2002-02-26'
 column_slug: seriousfun

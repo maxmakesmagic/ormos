@@ -2,7 +2,6 @@
 id: c6fz3evv
 kind: article
 lang: en
-path: /en/articles/card-preview/2022/09-21-a-sticky-unfinity-design
 title: A Sticky Unfinity Design
 published: '2022-09-21'
 column_slug: card-preview

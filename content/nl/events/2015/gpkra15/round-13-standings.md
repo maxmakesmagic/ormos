@@ -2,7 +2,6 @@
 id: 6t3qnc3z
 kind: event
 lang: nl
-path: /nl/events/2015/gpkra15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-04-19'
 column_slug: null

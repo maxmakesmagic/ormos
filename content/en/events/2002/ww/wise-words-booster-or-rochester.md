@@ -2,7 +2,6 @@
 id: arrq9f5t
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-booster-or-rochester
 title: 'Wise Words: Booster or Rochester?'
 published: '2003-07-04'
 column_slug: null

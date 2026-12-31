@@ -2,7 +2,6 @@
 id: n0mwprev
 kind: event
 lang: en
-path: /en/events/2016/gpind16/grand-prix-indianapolis-2016-fact-sheet
 title: GRAND PRIX INDIANAPOLIS 2016 FACT SHEET
 published: null
 column_slug: null

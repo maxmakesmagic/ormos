@@ -2,7 +2,6 @@
 id: 1b857bny
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-02-07'
 column_slug: null

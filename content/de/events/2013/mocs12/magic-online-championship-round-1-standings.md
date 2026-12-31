@@ -2,7 +2,6 @@
 id: kyqv51fy
 kind: event
 lang: de
-path: /de/events/2013/mocs12/magic-online-championship-round-1-standings
 title: Magic Online Championship Round 1 Standings
 published: '2013-02-22'
 column_slug: null

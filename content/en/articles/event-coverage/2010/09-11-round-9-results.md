@@ -2,7 +2,6 @@
 id: j2zbnbax
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-11-round-9-results
 title: Round 9 Results
 published: '2010-09-11'
 column_slug: event-coverage

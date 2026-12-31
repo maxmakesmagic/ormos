@@ -2,7 +2,6 @@
 id: 1x9hcz9a
 kind: deck
 lang: en
-path: /en/decks/top-8-team-decklists-1x9hcz9a
 title: Top 8 Team Decklists
 published: 2018-12-15
 event_code: null

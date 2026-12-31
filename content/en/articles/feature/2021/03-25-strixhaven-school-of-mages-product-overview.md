@@ -2,7 +2,6 @@
 id: vbkmfdvh
 kind: article
 lang: en
-path: /en/articles/feature/2021/03-25-strixhaven-school-of-mages-product-overview
 title: 'Strixhaven: School of Mages Product Overview'
 published: '2021-03-25'
 column_slug: feature

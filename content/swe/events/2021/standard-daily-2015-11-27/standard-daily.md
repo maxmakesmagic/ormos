@@ -2,7 +2,6 @@
 id: gba6ctyj
 kind: event
 lang: swe
-path: /swe/events/2021/standard-daily-2015-11-27/standard-daily
 title: Standard Daily
 published: '2015-11-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ybr0e1rs
 kind: event
 lang: en
-path: /en/events/2020/gpokc17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-12-10'
 column_slug: null

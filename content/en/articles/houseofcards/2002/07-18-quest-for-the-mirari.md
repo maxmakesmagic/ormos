@@ -2,7 +2,6 @@
 id: 70jpngv3
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/07-18-quest-for-the-mirari
 title: Quest for the Mirari
 published: '2002-07-18'
 column_slug: houseofcards

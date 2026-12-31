@@ -2,7 +2,6 @@
 id: xps2tkc5
 kind: deck
 lang: en
-path: /en/decks/players-tour-online-1-decklists-4-xps2tkc5
 title: Players Tour Online 1 Decklists 4
 published: null
 event_code: null

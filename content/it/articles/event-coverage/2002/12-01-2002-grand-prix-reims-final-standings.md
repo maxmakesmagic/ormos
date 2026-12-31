@@ -2,7 +2,6 @@
 id: dqm3tg1c
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/12-01-2002-grand-prix-reims-final-standings
 title: 2002 Grand Prix Reims Final Standings
 published: '2002-12-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ch5a5xnr
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-round-12-no-pressure
 title: 'Round 12: No Pressure'
 published: '2013-08-01'
 column_slug: feature

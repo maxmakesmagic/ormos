@@ -2,7 +2,6 @@
 id: 99pemwvy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-results-12
 title: Round 8 Results
 published: null
 column_slug: event-coverage

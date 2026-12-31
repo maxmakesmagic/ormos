@@ -2,7 +2,6 @@
 id: zvxfa05d
 kind: event
 lang: en
-path: /en/events/2011/gpbri11/grand-prix-brisbane-2011-round-14-pairings
 title: Grand Prix Brisbane 2011 Round 14 Pairings
 published: '2011-10-16'
 column_slug: null

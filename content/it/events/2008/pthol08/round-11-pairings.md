@@ -2,7 +2,6 @@
 id: 9p9m3xkf
 kind: event
 lang: it
-path: /it/events/2008/pthol08/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

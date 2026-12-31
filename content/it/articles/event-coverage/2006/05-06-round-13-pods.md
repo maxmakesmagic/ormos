@@ -2,7 +2,6 @@
 id: 7g7s1seg
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/05-06-round-13-pods
 title: Round 13 Pods
 published: '2006-05-06'
 column_slug: event-coverage

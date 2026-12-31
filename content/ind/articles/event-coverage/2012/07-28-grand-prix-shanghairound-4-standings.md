@@ -2,7 +2,6 @@
 id: s2m20d7b
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2012/07-28-grand-prix-shanghairound-4-standings
 title: Grand Prix ShanghaiRound 4 Standings
 published: '2012-07-28'
 column_slug: event-coverage

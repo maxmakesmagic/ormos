@@ -2,7 +2,6 @@
 id: 2qjff9wd
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-im-back
 title: 'Wise Words: I’m Back!'
 published: null
 column_slug: null

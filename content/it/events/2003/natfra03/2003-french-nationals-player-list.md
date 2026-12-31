@@ -2,7 +2,6 @@
 id: 77qcx2wg
 kind: event
 lang: it
-path: /it/events/2003/natfra03/2003-french-nationals-player-list
 title: 2003 French Nationals Player List
 published: null
 column_slug: null

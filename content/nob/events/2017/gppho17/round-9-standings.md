@@ -2,7 +2,6 @@
 id: nkt6av0w
 kind: event
 lang: nob
-path: /nob/events/2017/gppho17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-10-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s6ahks0t
 kind: event
 lang: nl
-path: /nl/events/2007/gprich06/round-4-standings
 title: 'Round 4: Standings'
 published: null
 column_slug: null

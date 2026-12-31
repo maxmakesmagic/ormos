@@ -2,7 +2,6 @@
 id: 93wnrcbm
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/10-24-the-brothers-war-episode-4-the-ink-of-empires
 title: 'The Brothers'' War | Episode 4: The Ink of Empires'
 published: '2022-10-24'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: jv43mj9g
 kind: event
 lang: ind
-path: /ind/events/2018/gpsin18/round-5-results
 title: Round 5 Results
 published: '2018-06-21'
 column_slug: null

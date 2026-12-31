@@ -2,7 +2,6 @@
 id: z9y5d7mh
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/finals-yu-yin-vs-xu-su
 title: 'FINALS: YU YIN VS XU SU'
 published: '2014-10-05'
 column_slug: null

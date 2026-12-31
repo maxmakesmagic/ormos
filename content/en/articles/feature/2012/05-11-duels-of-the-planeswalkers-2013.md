@@ -2,7 +2,6 @@
 id: xh47xhpa
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-11-duels-of-the-planeswalkers-2013
 title: Duels of the Planeswalkers 2013
 published: '2012-05-11'
 column_slug: feature

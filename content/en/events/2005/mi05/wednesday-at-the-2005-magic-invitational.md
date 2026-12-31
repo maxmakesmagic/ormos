@@ -2,7 +2,6 @@
 id: x6d0354f
 kind: event
 lang: en
-path: /en/events/2005/mi05/wednesday-at-the-2005-magic-invitational
 title: Wednesday at the 2005 Magic Invitational
 published: null
 column_slug: null

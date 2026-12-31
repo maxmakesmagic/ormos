@@ -2,7 +2,6 @@
 id: wd7qxr5j
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-mid-south-game-center-cordova-tennessee
 title: 'Zendikar Game Day: Mid-South Game Center, Cordova, Tennessee'
 published: null
 column_slug: null

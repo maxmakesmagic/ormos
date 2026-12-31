@@ -2,7 +2,6 @@
 id: 9jas11sx
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2003/09-13-les-suisses-a-genes
 title: Les Suisses à Genes ...
 published: '2003-09-13'
 column_slug: event-coverage

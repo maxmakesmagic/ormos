@@ -2,7 +2,6 @@
 id: v8z7f23c
 kind: event
 lang: sna
-path: /sna/events/2010/jpnat10/round-14-pairings
 title: Round 14 Pairings
 published: '2010-07-03'
 column_slug: null

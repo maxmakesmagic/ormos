@@ -2,7 +2,6 @@
 id: 8b3fm9h8
 kind: event
 lang: en
-path: /en/events/2022/ths-block-daily-2014-06-22/ths-block-daily
 title: THS Block Daily
 published: '2014-06-22'
 column_slug: null

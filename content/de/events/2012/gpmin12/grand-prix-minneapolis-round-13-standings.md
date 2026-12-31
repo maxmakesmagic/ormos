@@ -2,7 +2,6 @@
 id: d0xcs07g
 kind: event
 lang: de
-path: /de/events/2012/gpmin12/grand-prix-minneapolis-round-13-standings
 title: Grand Prix Minneapolis Round 13 Standings
 published: '2012-05-19'
 column_slug: null

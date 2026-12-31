@@ -2,7 +2,6 @@
 id: sa16c99s
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/10-27-ajani-faces-of-a-planeswalker
 title: 'Ajani: Faces of a Planeswalker'
 published: '2008-10-27'
 column_slug: savortheflavor

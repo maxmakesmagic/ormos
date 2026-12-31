@@ -2,7 +2,6 @@
 id: 0zy38wq1
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2022-07-09/legacy-league
 title: Legacy League
 published: '2022-07-09'
 column_slug: null

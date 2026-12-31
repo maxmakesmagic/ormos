@@ -2,7 +2,6 @@
 id: 31q12kak
 kind: event
 lang: es
-path: /es/events/2017/gppoa17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-03-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4xs4p67p
 kind: event
 lang: en
-path: /en/events/2007/ennat06/round-2-feature-match-a-world-of-1-1s
 title: 'Round 2 Feature Match: A World of 1/1''s'
 published: null
 column_slug: null

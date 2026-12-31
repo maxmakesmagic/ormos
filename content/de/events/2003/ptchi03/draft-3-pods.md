@@ -2,7 +2,6 @@
 id: jrg9bjtd
 kind: event
 lang: de
-path: /de/events/2003/ptchi03/draft-3-pods
 title: Draft 3 Pods
 published: null
 column_slug: null

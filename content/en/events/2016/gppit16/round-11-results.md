@@ -2,7 +2,6 @@
 id: 6z8zgkka
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-06-26'
 column_slug: null

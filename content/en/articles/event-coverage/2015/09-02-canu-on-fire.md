@@ -2,7 +2,6 @@
 id: wwp16s3n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-canu-on-fire
 title: Canu On Fire
 published: '2015-09-02'
 column_slug: event-coverage

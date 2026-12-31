@@ -2,7 +2,6 @@
 id: gaqnn0vh
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/11-12-rivals-of-ixalan-rptq-decklists-sao-paulo
 title: Rivals of Ixalan RPTQ Decklists Sao Paulo
 published: '2017-11-12'
 column_slug: rptq-top-8-decklists

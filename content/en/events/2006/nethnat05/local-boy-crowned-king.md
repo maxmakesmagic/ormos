@@ -2,7 +2,6 @@
 id: pq14h95b
 kind: event
 lang: en
-path: /en/events/2006/nethnat05/local-boy-crowned-king
 title: Local Boy Crowned King!
 published: null
 column_slug: null

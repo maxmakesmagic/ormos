@@ -2,7 +2,6 @@
 id: 9gp94w6w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-02-round-5-uuuuuuuugh-2
 title: 'Round 5: "Uuuuuuuugh"'
 published: '2011-09-02'
 column_slug: event-coverage

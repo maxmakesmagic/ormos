@@ -2,7 +2,6 @@
 id: pj9h3s0e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-02-semifinals-alex-borteh-vs-eric-franz
 title: 'Semifinals: Alex Borteh vs. Eric Franz'
 published: '2002-06-02'
 column_slug: event-coverage

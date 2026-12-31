@@ -2,7 +2,6 @@
 id: m8kjzrbv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-round-10-tsuyoshi-ikeda-vs-itaru-ishida
 title: 'Round 10: Tsuyoshi Ikeda vs. Itaru Ishida'
 published: '2003-03-29'
 column_slug: event-coverage

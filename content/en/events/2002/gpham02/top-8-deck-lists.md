@@ -2,7 +2,6 @@
 id: 4rgttss4
 kind: event
 lang: en
-path: /en/events/2002/gpham02/top-8-deck-lists
 title: Top 8 Deck Lists
 published: null
 column_slug: null

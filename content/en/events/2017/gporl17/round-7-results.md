@@ -2,7 +2,6 @@
 id: r6pesxk9
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-03-25'
 column_slug: null

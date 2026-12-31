@@ -2,7 +2,6 @@
 id: qxefjhm0
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-20-round-14-standings
 title: Round 14 Standings
 published: '2005-11-20'
 column_slug: event-coverage

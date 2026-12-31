@@ -2,7 +2,6 @@
 id: 5pxa2xww
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-10-black-green-elves
 title: Black-Green Elves
 published: '2009-04-10'
 column_slug: feature

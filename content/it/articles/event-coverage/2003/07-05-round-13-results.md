@@ -2,7 +2,6 @@
 id: hgqzzks9
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/07-05-round-13-results
 title: Round 13 Results
 published: '2003-07-05'
 column_slug: event-coverage

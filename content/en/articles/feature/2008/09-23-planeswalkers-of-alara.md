@@ -2,7 +2,6 @@
 id: 1edjz7pz
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-23-planeswalkers-of-alara
 title: Planeswalkers of Alara
 published: '2008-09-23'
 column_slug: feature

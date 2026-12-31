@@ -2,7 +2,6 @@
 id: 6smr9heq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-5-feature-match-eric-taylor-vs-ken-ho
 title: 'Round 5 Feature Match: Eric Taylor vs. Ken Ho'
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5gsdwf2e
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/08-31-round-7-pairings
 title: Round 7 Pairings
 published: '2007-08-31'
 column_slug: event-coverage

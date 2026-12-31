@@ -2,7 +2,6 @@
 id: t3habx53
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-6-pairings
 title: Round 6 Pairings
 published: '2010-12-09'
 column_slug: null

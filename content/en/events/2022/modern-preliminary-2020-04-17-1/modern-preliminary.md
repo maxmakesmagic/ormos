@@ -2,7 +2,6 @@
 id: vrcds6f9
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2020-04-17-1/modern-preliminary
 title: Modern Preliminary
 published: '2020-04-17'
 column_slug: null

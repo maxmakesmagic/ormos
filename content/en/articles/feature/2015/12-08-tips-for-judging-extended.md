@@ -2,7 +2,6 @@
 id: j0qpdmk1
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-08-tips-for-judging-extended
 title: Tips for Judging Extended
 published: '2015-12-08'
 column_slug: feature

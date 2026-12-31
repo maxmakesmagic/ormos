@@ -2,7 +2,6 @@
 id: 0jqhrx64
 kind: event
 lang: en
-path: /en/events/2021/modern-super-qualifier-2021-01-24/modern-super-qualifier
 title: Modern Super Qualifier
 published: '2021-01-24'
 column_slug: null

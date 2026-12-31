@@ -2,7 +2,6 @@
 id: x7c2pjmh
 kind: article
 lang: en
-path: /en/articles/play-design/2020/01-31-m-files-theros-beyond-death-red-green-and-the-rest
 title: 'M-Files: Theros Beyond Death – Red, Green, and the Rest'
 published: '2020-01-31'
 column_slug: play-design

@@ -2,7 +2,6 @@
 id: sbgqqe26
 kind: event
 lang: it
-path: /it/events/2017/pthou/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-07-28'
 column_slug: null

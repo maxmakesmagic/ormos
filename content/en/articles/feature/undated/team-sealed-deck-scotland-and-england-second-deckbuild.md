@@ -2,7 +2,6 @@
 id: 0hx9em5q
 kind: article
 lang: en
-path: /en/articles/feature/undated/team-sealed-deck-scotland-and-england-second-deckbuild
 title: 'Team Sealed Deck: Scotland and England Second Deckbuild'
 published: null
 column_slug: feature

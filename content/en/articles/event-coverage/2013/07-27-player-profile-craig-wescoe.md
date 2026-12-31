@@ -2,7 +2,6 @@
 id: 7v1rr6hg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-27-player-profile-craig-wescoe
 title: 'Player Profile: Craig Wescoe'
 published: '2013-07-27'
 column_slug: event-coverage

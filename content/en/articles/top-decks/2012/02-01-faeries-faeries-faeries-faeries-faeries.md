@@ -2,7 +2,6 @@
 id: y4k2dk0h
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/02-01-faeries-faeries-faeries-faeries-faeries
 title: Faeries Faeries Faeries Faeries Faeries
 published: '2012-02-01'
 column_slug: top-decks

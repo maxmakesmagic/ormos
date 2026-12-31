@@ -2,7 +2,6 @@
 id: atwms42y
 kind: event
 lang: en
-path: /en/events/2015/gpqc15/canadas-newest-top-8ers
 title: Canada’s Newest Top 8’ers
 published: '2015-10-25'
 column_slug: null

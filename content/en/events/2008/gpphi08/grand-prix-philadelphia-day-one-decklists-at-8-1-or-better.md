@@ -2,7 +2,6 @@
 id: t144gm4q
 kind: event
 lang: en
-path: /en/events/2008/gpphi08/grand-prix-philadelphia-day-one-decklists-at-8-1-or-better
 title: Grand Prix Philadelphia Day One Decklists at 8-1 or Better
 published: null
 column_slug: null

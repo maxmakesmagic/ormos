@@ -2,7 +2,6 @@
 id: 3s4jgmfg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-feature-interesting-rulings-and-scenarios
 title: 'Feature: Interesting Rulings and Scenarios'
 published: '2007-07-27'
 column_slug: event-coverage

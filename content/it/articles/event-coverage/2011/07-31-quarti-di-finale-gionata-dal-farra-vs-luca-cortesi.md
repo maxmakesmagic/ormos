@@ -2,7 +2,6 @@
 id: xsftq97k
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/07-31-quarti-di-finale-gionata-dal-farra-vs-luca-cortesi
 title: Quarti di Finale - Gionata Dal Farra vs. Luca Cortesi
 published: '2011-07-31'
 column_slug: event-coverage

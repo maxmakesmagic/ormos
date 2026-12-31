@@ -2,7 +2,6 @@
 id: jz2r3rk9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-odyssey-rotisserie-draft-pod-2
 title: 'Odyssey Rotisserie Draft: Pod 2'
 published: '2015-09-02'
 column_slug: event-coverage

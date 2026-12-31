@@ -2,7 +2,6 @@
 id: 2wzqws7f
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-making-magic
 title: MAKING MAGIC
 published: '2013-09-18'
 column_slug: feature

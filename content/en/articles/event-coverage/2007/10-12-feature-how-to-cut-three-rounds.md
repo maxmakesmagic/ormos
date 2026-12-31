@@ -2,7 +2,6 @@
 id: qt8cgenz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-12-feature-how-to-cut-three-rounds
 title: 'Feature: How to Cut Three Rounds'
 published: '2007-10-12'
 column_slug: event-coverage

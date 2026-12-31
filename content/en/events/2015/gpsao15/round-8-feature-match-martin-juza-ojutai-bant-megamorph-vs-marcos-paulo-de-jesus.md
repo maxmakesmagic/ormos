@@ -2,7 +2,6 @@
 id: zpxm6ef6
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/round-8-feature-match-martin-juza-ojutai-bant-megamorph-vs-marcos-paulo-de-jesus
 title: 'ROUND 8 FEATURE MATCH: Martin Jůza (Ojutai Bant Megamorph) vs. Marcos Paulo
   de Jesus (Red Green Devotion)'
 published: '2015-05-03'

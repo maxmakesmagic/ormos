@@ -2,7 +2,6 @@
 id: 06gykkzz
 kind: article
 lang: en
-path: /en/articles/feature/2002/03-06-absurd-or-ridiculous-you-decide
 title: Absurd or Ridiculous? You Decide
 published: '2002-03-06'
 column_slug: feature

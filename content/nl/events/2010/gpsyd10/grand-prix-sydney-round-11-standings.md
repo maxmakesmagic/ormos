@@ -2,7 +2,6 @@
 id: kmsgjbva
 kind: event
 lang: nl
-path: /nl/events/2010/gpsyd10/grand-prix-sydney-round-11-standings
 title: 'Grand-Prix Sydney: Round 11 Standings'
 published: '2010-10-10'
 column_slug: null

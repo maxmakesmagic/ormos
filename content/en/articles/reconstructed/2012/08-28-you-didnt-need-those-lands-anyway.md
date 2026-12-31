@@ -2,7 +2,6 @@
 id: ezysxbqt
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/08-28-you-didnt-need-those-lands-anyway
 title: You Didn't Need Those Lands Anyway
 published: '2012-08-28'
 column_slug: reconstructed

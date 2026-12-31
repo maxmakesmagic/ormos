@@ -2,7 +2,6 @@
 id: xv5vc66x
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-31-round-5-standings
 title: Round 5 Standings
 published: '2003-10-31'
 column_slug: event-coverage

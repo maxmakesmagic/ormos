@@ -2,7 +2,6 @@
 id: cxhv6w5x
 kind: article
 lang: en
-path: /en/articles/arcana/2004/06-03-shattered-dreams
 title: Shattered Dreams
 published: '2004-06-03'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: s4wvkx4q
 kind: event
 lang: en
-path: /en/events/2018/gpind18/round-9-standings
 title: Round 9 Standings
 published: '2018-01-17'
 column_slug: null

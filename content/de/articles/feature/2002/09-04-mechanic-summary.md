@@ -2,7 +2,6 @@
 id: 976320gc
 kind: article
 lang: de
-path: /de/articles/feature/2002/09-04-mechanic-summary
 title: Mechanic Summary
 published: '2002-09-04'
 column_slug: feature

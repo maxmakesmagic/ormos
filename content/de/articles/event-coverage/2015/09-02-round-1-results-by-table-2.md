@@ -2,7 +2,6 @@
 id: s34efggt
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-round-1-results-by-table-2
 title: Round 1 Results (by Table)
 published: '2015-09-02'
 column_slug: event-coverage

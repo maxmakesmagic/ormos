@@ -2,7 +2,6 @@
 id: bxnb75ay
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/05-29-staple-effects
 title: Staple Effects
 published: '2015-05-29'
 column_slug: latestdevelopments

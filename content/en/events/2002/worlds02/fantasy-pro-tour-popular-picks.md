@@ -2,7 +2,6 @@
 id: 6ddcz6ss
 kind: event
 lang: en
-path: /en/events/2002/worlds02/fantasy-pro-tour-popular-picks
 title: 'Fantasy Pro Tour: Popular Picks'
 published: null
 column_slug: null

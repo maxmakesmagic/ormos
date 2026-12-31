@@ -2,7 +2,6 @@
 id: pfczzka7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-13-grand-prix-san-jose-round-11-pairings
 title: Grand Prix San Jose Round 11 Pairings
 published: '2012-10-13'
 column_slug: event-coverage

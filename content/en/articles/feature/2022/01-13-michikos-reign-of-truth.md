@@ -2,7 +2,6 @@
 id: c9gfet4k
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-13-michikos-reign-of-truth
 title: Michiko's Reign of Truth
 published: '2022-01-13'
 column_slug: feature

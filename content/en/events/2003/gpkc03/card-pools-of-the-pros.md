@@ -2,7 +2,6 @@
 id: 7rz6k7xg
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/card-pools-of-the-pros
 title: Card Pools of the Pros...
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: v3ffjgvq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-29-decklists-the-8-0-decklists
 title: 'Decklists: The 8-0 Decklists'
 published: '2004-05-29'
 column_slug: event-coverage

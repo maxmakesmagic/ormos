@@ -2,7 +2,6 @@
 id: k30mesya
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-8-results-by-table-2
 title: Round 8 Results by Table
 published: '2015-09-02'
 column_slug: event-coverage

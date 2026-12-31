@@ -2,7 +2,6 @@
 id: crs2b7g4
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-4-standings
 title: Round 4 Standings
 published: '2010-08-07'
 column_slug: null

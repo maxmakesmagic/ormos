@@ -2,7 +2,6 @@
 id: 6pyx5w2a
 kind: article
 lang: en
-path: /en/articles/feature/2002/07-26-scurrying-to-the-top
 title: Scurrying to the Top
 published: '2002-07-26'
 column_slug: feature

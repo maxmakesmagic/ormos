@@ -2,7 +2,6 @@
 id: 4wh24xpy
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2020/01-11-theros-beyond-death-variants
 title: Theros Beyond Death Variants
 published: '2020-01-11'
 column_slug: card-image-gallery

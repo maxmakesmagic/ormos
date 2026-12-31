@@ -2,7 +2,6 @@
 id: rw1c4xpa
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-29-conspiracies-abound-2
 title: Conspiracies Abound
 published: '2014-04-29'
 column_slug: arcana

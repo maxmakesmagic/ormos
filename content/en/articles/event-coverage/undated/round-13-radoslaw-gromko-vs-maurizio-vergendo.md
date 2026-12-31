@@ -2,7 +2,6 @@
 id: 12pd8wby
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-radoslaw-gromko-vs-maurizio-vergendo
 title: 'Round 13: Radoslaw Gromko vs. Maurizio Vergendo'
 published: null
 column_slug: event-coverage

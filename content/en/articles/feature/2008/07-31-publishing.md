@@ -2,7 +2,6 @@
 id: hx6gd5q1
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-31-publishing
 title: Publishing
 published: '2008-07-31'
 column_slug: feature

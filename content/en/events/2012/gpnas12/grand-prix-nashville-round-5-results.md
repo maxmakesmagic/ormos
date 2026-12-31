@@ -2,7 +2,6 @@
 id: kdemecbc
 kind: event
 lang: en
-path: /en/events/2012/gpnas12/grand-prix-nashville-round-5-results
 title: Grand Prix Nashville Round 5 Results
 published: '2012-03-17'
 column_slug: null

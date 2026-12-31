@@ -2,7 +2,6 @@
 id: 7yjnqcwx
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-28-round-2-results-green-bracket
 title: 'Round 2: Results (Green Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

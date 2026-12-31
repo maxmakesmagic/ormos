@@ -2,7 +2,6 @@
 id: 4vc2xwyg
 kind: event
 lang: nl
-path: /nl/events/2011/frnat11/france-nationals-round-4-results
 title: 'France Nationals: Round 4 Results'
 published: '2011-07-22'
 column_slug: null

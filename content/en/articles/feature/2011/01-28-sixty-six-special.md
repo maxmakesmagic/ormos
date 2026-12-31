@@ -2,7 +2,6 @@
 id: r65b99q4
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-28-sixty-six-special
 title: Sixty-Six Special
 published: '2011-01-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gwf2z9s7
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/directors-cut
 title: Director's Cut
 published: null
 column_slug: podcasts

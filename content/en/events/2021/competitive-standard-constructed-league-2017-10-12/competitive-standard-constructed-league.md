@@ -2,7 +2,6 @@
 id: 3r48crxz
 kind: event
 lang: en
-path: /en/events/2021/competitive-standard-constructed-league-2017-10-12/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2017-10-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8rhgn5t5
 kind: event
 lang: en
-path: /en/events/2003/amsterdam04/2004-pro-touramsterdam-invitation-list
 title: 2004 Pro Tour–Amsterdam Invitation List
 published: null
 column_slug: null

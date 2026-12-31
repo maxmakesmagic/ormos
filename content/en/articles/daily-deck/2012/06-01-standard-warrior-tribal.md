@@ -2,7 +2,6 @@
 id: 7dpkegnn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/06-01-standard-warrior-tribal
 title: Standard Warrior Tribal
 published: '2012-06-01'
 column_slug: daily-deck

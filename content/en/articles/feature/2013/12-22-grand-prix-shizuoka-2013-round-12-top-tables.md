@@ -2,7 +2,6 @@
 id: areycc2s
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-22-grand-prix-shizuoka-2013-round-12-top-tables
 title: GRAND PRIX SHIZUOKA 2013 - Round 12 Top Tables
 published: '2013-12-22'
 column_slug: feature

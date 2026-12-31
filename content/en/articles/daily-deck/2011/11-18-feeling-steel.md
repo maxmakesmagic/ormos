@@ -2,7 +2,6 @@
 id: 2pbgznn9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/11-18-feeling-steel
 title: Feeling Steel
 published: '2011-11-18'
 column_slug: daily-deck

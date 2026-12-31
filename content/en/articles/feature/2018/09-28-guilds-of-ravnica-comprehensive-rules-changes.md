@@ -2,7 +2,6 @@
 id: zy97pg0j
 kind: article
 lang: en
-path: /en/articles/feature/2018/09-28-guilds-of-ravnica-comprehensive-rules-changes
 title: Guilds of Ravnica Comprehensive Rules Changes
 published: '2018-09-28'
 column_slug: feature

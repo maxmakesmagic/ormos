@@ -2,7 +2,6 @@
 id: r24d1t4r
 kind: event
 lang: en
-path: /en/events/2021/legacy-challenge-2021-12-13/legacy-challenge
 title: Legacy Challenge
 published: '2021-12-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sbxzxj6y
 kind: event
 lang: de
-path: /de/events/2015/gpsyd15/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-10-10'
 column_slug: null

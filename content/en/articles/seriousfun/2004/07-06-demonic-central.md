@@ -2,7 +2,6 @@
 id: 1xbbgcd0
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/07-06-demonic-central
 title: Demonic Central
 published: '2004-07-06'
 column_slug: seriousfun

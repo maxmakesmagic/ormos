@@ -2,7 +2,6 @@
 id: 98tt12gk
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-4-standings-2
 title: Round 4 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: yw35jfdm
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2014-11-01'
 column_slug: null

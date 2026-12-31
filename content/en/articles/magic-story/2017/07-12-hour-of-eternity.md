@@ -2,7 +2,6 @@
 id: j7z2tzwx
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/07-12-hour-of-eternity
 title: Hour of Eternity
 published: '2017-07-12'
 column_slug: magic-story

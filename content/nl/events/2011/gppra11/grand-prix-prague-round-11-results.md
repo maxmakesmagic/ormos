@@ -2,7 +2,6 @@
 id: 5by5ha6w
 kind: event
 lang: nl
-path: /nl/events/2011/gppra11/grand-prix-prague-round-11-results
 title: Grand Prix Prague Round 11 Results
 published: '2011-05-22'
 column_slug: null

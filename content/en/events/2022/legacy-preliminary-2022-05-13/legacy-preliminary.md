@@ -2,7 +2,6 @@
 id: esys3ymp
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-05-13/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-05-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 31ck3sk2
 kind: event
 lang: de
-path: /de/events/2015/gpsj2015/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-01-31'
 column_slug: null

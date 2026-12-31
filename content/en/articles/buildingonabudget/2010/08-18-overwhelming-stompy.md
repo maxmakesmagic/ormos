@@ -2,7 +2,6 @@
 id: skb6m1fx
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/08-18-overwhelming-stompy
 title: Overwhelming Stompy
 published: '2010-08-18'
 column_slug: buildingonabudget

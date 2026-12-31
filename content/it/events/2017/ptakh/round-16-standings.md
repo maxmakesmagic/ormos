@@ -2,7 +2,6 @@
 id: ee6f8dqv
 kind: event
 lang: it
-path: /it/events/2017/ptakh/round-16-standings
 title: ROUND 16 STANDINGS
 published: '2017-05-13'
 column_slug: null

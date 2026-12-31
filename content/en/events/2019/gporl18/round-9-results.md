@@ -2,7 +2,6 @@
 id: rn6ej5nf
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-9-results
 title: Round 9 Results
 published: '2018-08-10'
 column_slug: null

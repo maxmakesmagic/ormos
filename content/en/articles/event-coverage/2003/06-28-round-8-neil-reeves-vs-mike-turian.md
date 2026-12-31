@@ -2,7 +2,6 @@
 id: c5z6a986
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-8-neil-reeves-vs-mike-turian
 title: 'Round 8: Neil Reeves vs. Mike Turian'
 published: '2003-06-28'
 column_slug: event-coverage

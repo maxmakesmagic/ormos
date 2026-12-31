@@ -2,7 +2,6 @@
 id: skscyb1v
 kind: deck
 lang: en
-path: /en/decks/mol449903-skscyb1v
 title: Magic Online Premier Event Top 8 Decklists (mol449903)
 published: null
 event_code: null

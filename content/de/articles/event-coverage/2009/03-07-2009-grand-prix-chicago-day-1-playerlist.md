@@ -2,7 +2,6 @@
 id: 75r3zy76
 kind: event
 lang: de
-path: /de/articles/event-coverage/2009/03-07-2009-grand-prix-chicago-day-1-playerlist
 title: '2009 Grand Prix Chicago: Day 1 Playerlist'
 published: '2009-03-07'
 column_slug: event-coverage

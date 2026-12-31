@@ -2,7 +2,6 @@
 id: kds4bhdy
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-22-round-5-patrick-dickmann-vs-lukas-blohon
 title: 'ROUND 5: PATRICK DICKMANN VS. LUKAS BLOHON'
 published: '2014-03-22'
 column_slug: feature

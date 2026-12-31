@@ -2,7 +2,6 @@
 id: cgfcsaz3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-17-gu-for-flash-and-prophet
 title: GU for Flash and Prophet
 published: '2013-12-17'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: q6g25qew
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-10-magic-online-pro-tour-magic-2015-qualifiers
 title: Magic Online Pro Tour Magic 2015 Qualifiers
 published: '2014-02-10'
 column_slug: feature

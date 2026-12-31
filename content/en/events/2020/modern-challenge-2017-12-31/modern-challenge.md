@@ -2,7 +2,6 @@
 id: 5zdpxj0n
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2017-12-31/modern-challenge
 title: Modern Challenge
 published: '2017-12-31'
 column_slug: null

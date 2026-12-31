@@ -2,7 +2,6 @@
 id: 73cc4wk5
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/3-vs
 title: 'ラウンド 3: 黒田 正城 vs. 塚本 俊樹'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qw0zxfsv
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/06-01-sights-of-summer
 title: Sights of Summer
 published: '2007-06-01'
 column_slug: theweekthatwas

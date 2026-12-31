@@ -2,7 +2,6 @@
 id: qyabfhfc
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/09-08-kambal-consul-of-allocation
 title: Kambal, Consul of Allocation
 published: '2016-09-08'
 column_slug: card-preview

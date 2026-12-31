@@ -2,7 +2,6 @@
 id: g4kbmee8
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-feature-tales-from-the-gunslinging-tables
 title: 'Pro Tour–Berlin Feature: Tales from the Gunslinging Tables'
 published: null
 column_slug: null

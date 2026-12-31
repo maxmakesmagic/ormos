@@ -2,7 +2,6 @@
 id: 2zsyazs4
 kind: event
 lang: en
-path: /en/events/2020/gpmon18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-10-04'
 column_slug: null

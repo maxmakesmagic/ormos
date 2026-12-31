@@ -2,7 +2,6 @@
 id: jh0h0t4g
 kind: event
 lang: en
-path: /en/events/2015/gpchi15/draft-report-with-shota-yasooka-sushi-time
 title: 'Draft Report with Shota Yasooka: Sushi Time'
 published: '2015-05-31'
 column_slug: null

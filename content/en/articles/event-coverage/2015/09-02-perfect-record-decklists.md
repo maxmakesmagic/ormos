@@ -2,7 +2,6 @@
 id: 1t6yz4vq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-perfect-record-decklists
 title: Perfect Record Decklists
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: srdghgwt
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/03-24-round-12-standings
 title: Round 12 Standings
 published: '2002-03-24'
 column_slug: event-coverage

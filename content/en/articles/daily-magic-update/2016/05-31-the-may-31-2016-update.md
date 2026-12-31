@@ -2,7 +2,6 @@
 id: vmcx5xcy
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/05-31-the-may-31-2016-update
 title: The May 31, 2016 Update
 published: '2016-05-31'
 column_slug: daily-magic-update

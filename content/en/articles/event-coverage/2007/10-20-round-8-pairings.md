@@ -2,7 +2,6 @@
 id: x360s8ep
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-20-round-8-pairings
 title: Round 8 Pairings
 published: '2007-10-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1c3yv4qt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/02-17-kings-things
 title: Kings & Things
 published: '2015-02-17'
 column_slug: makingmagic

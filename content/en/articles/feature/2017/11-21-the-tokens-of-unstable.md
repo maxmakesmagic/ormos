@@ -2,7 +2,6 @@
 id: ywa8nkxq
 kind: article
 lang: en
-path: /en/articles/feature/2017/11-21-the-tokens-of-unstable
 title: The Tokens of Unstable
 published: '2017-11-21'
 column_slug: feature

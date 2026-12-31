@@ -2,7 +2,6 @@
 id: q01awbyx
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2014-11-02'
 column_slug: null

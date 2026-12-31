@@ -2,7 +2,6 @@
 id: zmn12gnz
 kind: event
 lang: en
-path: /en/events/2013/gppra13/day-2-coverage-of-grand-prix-prague
 title: Day 2 Coverage of Grand Prix Prague
 published: '2013-09-01'
 column_slug: null

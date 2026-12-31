@@ -2,7 +2,6 @@
 id: gpysvb88
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4praw240
 kind: event
 lang: en
-path: /en/events/2003/ehi03/round-nine-trent-boneau-vs-don-the-governor-paul
 title: 'Round nine: Trent Boneau vs. Don “The Governor” Paul'
 published: null
 column_slug: null

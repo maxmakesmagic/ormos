@@ -2,7 +2,6 @@
 id: 3agnrw0d
 kind: event
 lang: es
-path: /es/events/2011/spnat11/2011-spain-national-championship-round-8-pairings
 title: 2011 Spain National Championship - Round 8 Pairings
 published: '2011-08-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5wknj89c
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03ja/vs-4
 title: '高校生選手権決勝: 小林弘樹(開成) vs. 後藤清明（鶴崎工業）'
 published: null
 column_slug: null

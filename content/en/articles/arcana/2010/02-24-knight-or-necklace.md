@@ -2,7 +2,6 @@
 id: 0waa74ef
 kind: article
 lang: en
-path: /en/articles/arcana/2010/02-24-knight-or-necklace
 title: Knight or Necklace?
 published: '2010-02-24'
 column_slug: arcana

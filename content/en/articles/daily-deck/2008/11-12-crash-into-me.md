@@ -2,7 +2,6 @@
 id: qey9b9vc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/11-12-crash-into-me
 title: Crash Into Me
 published: '2008-11-12'
 column_slug: daily-deck

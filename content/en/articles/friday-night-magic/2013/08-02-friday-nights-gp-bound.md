@@ -2,7 +2,6 @@
 id: 7nsp40wm
 kind: article
 lang: en
-path: /en/articles/friday-night-magic/2013/08-02-friday-nights-gp-bound
 title: Friday Nights—"GP Bound"
 published: '2013-08-02'
 column_slug: friday-night-magic

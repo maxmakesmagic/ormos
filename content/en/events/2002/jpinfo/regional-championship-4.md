@@ -2,7 +2,6 @@
 id: b0s5nx8c
 kind: event
 lang: en
-path: /en/events/2002/jpinfo/regional-championship-4
 title: Regional Championship:北海道
 published: null
 column_slug: null

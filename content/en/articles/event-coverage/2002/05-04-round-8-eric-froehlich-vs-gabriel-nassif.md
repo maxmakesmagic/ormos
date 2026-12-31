@@ -2,7 +2,6 @@
 id: 0tcstr0g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-8-eric-froehlich-vs-gabriel-nassif
 title: 'Round 8: Eric Froehlich vs. Gabriel Nassif'
 published: '2002-05-04'
 column_slug: event-coverage

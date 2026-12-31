@@ -2,7 +2,6 @@
 id: 8s749zx5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-round-11-pairings
 title: Round 11 Pairings
 published: '2002-09-29'
 column_slug: event-coverage

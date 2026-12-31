@@ -2,7 +2,6 @@
 id: x37e5hjm
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/semifinals-playing-champions-for-a-shot-at-the-championship
 title: 'Semifinals: Playing Champions for a shot at the Championship'
 published: null
 column_slug: null

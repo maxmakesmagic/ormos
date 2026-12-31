@@ -2,7 +2,6 @@
 id: 20kxq7vc
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-15-standings
 title: Round 15 Standings
 published: '2018-07-18'
 column_slug: null

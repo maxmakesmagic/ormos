@@ -2,7 +2,6 @@
 id: fw1rj9t1
 kind: article
 lang: en
-path: /en/articles/feature/2018/11-01-building-the-guild-kits
 title: Building the Guild Kits
 published: '2018-11-01'
 column_slug: feature

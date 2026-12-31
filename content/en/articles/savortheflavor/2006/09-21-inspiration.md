@@ -2,7 +2,6 @@
 id: yx7h1eq2
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/09-21-inspiration
 title: Inspiration
 published: '2006-09-21'
 column_slug: savortheflavor

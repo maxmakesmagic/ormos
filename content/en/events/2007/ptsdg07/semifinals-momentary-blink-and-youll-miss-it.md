@@ -2,7 +2,6 @@
 id: 7ta0hp8y
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/semifinals-momentary-blink-and-youll-miss-it
 title: 'Semifinals: Momentary Blink and You''ll Miss It'
 published: null
 column_slug: null

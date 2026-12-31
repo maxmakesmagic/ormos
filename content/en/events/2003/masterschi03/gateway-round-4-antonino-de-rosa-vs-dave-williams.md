@@ -2,7 +2,6 @@
 id: y651rqbc
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/gateway-round-4-antonino-de-rosa-vs-dave-williams
 title: 'Gateway Round 4: Antonino De Rosa vs. Dave Williams'
 published: null
 column_slug: null

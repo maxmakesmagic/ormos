@@ -2,7 +2,6 @@
 id: ffv0w82h
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-round-10-wenzel-krautmann-vs-patrick-dickmann
 title: 'Round 10: Wenzel Krautmann vs. Patrick Dickmann'
 published: '2014-06-29'
 column_slug: feature

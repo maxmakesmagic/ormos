@@ -2,7 +2,6 @@
 id: s7z14jf9
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/round-8-www-star-maker-nl-lap-vs-2020
 title: 'Round 8: www.star-maker.nl/lap vs. 2020'
 published: null
 column_slug: null

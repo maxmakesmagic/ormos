@@ -2,7 +2,6 @@
 id: 7104k78j
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-13-from-the-vault-legends
 title: 'From the Vault: Legends'
 published: '2011-07-13'
 column_slug: feature

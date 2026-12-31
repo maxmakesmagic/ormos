@@ -2,7 +2,6 @@
 id: w823w3c5
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-st-louis-round-6-feature-match
 title: Grand Prix St. Louis Round 6 Feature Match
 published: '2000-01-01'
 column_slug: feature

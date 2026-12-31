@@ -2,7 +2,6 @@
 id: brssmwjr
 kind: article
 lang: en
-path: /en/articles/arcana/2014/08-07-announcing-duel-decks-anthology
 title: 'Announcing Duel Decks: Anthology'
 published: '2014-08-07'
 column_slug: arcana

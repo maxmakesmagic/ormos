@@ -2,7 +2,6 @@
 id: spvzdqa0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-magic-the-gathering-invitational-2000round-7-solomon-selectionsdirk-baberowski
 title: 'Magic: The Gathering Invitational 2000Round 7 Solomon SelectionsDirk Baberowski
   vs. Dave Humpherys'
 published: '2015-12-18'

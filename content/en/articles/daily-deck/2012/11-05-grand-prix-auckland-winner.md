@@ -2,7 +2,6 @@
 id: pb3t7gqr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/11-05-grand-prix-auckland-winner
 title: Grand Prix Auckland Winner
 published: '2012-11-05'
 column_slug: daily-deck

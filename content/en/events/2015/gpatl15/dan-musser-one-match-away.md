@@ -2,7 +2,6 @@
 id: 0rq8bpvg
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/dan-musser-one-match-away
 title: 'Dan Musser: One Match Away'
 published: '2015-11-15'
 column_slug: null

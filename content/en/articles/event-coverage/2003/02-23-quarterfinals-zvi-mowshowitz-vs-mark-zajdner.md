@@ -2,7 +2,6 @@
 id: t1yr9ane
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-quarterfinals-zvi-mowshowitz-vs-mark-zajdner
 title: 'Quarterfinals: Zvi Mowshowitz vs. Mark Zajdner'
 published: '2003-02-23'
 column_slug: event-coverage

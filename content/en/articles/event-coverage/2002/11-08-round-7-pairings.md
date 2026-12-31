@@ -2,7 +2,6 @@
 id: qh7djggp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-round-7-pairings
 title: Round 7 Pairings
 published: '2002-11-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3bgn466w
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-21-seal-of-primordium
 title: Seal of Primordium
 published: '2007-03-21'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: wxjrjfvv
 kind: event
 lang: it
-path: /it/events/2009/ptaus09/2009-pro-touraustin-round-2-results
 title: '2009 Pro Tour–Austin: Round 2 Results'
 published: '2009-10-16'
 column_slug: null

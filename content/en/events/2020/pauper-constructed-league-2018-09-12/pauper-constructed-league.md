@@ -2,7 +2,6 @@
 id: 68j75cts
 kind: event
 lang: en
-path: /en/events/2020/pauper-constructed-league-2018-09-12/pauper-constructed-league
 title: Pauper Constructed League
 published: '2018-09-12'
 column_slug: null

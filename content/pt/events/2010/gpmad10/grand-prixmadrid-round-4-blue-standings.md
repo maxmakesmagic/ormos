@@ -2,7 +2,6 @@
 id: hg1r10m5
 kind: event
 lang: pt
-path: /pt/events/2010/gpmad10/grand-prixmadrid-round-4-blue-standings
 title: 'Grand Prix–Madrid: Round 4 Blue Standings'
 published: '2010-02-27'
 column_slug: null

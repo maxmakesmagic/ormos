@@ -2,7 +2,6 @@
 id: 1abab068
 kind: article
 lang: en
-path: /en/articles/duelist-deck-deconstruction/1998/24-crafting-a-horde
 title: 'Crafting a Horde: Mesacraft and Goblincraft'
 published: '1998'
 column_slug: duelist-deck-deconstruction

@@ -2,7 +2,6 @@
 id: r9eqdgfq
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/round-9-pairings
 title: Round 9 Pairings
 published: '2019-04-24'
 column_slug: null

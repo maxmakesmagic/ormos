@@ -2,7 +2,6 @@
 id: kq0qb9f5
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpkob08/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

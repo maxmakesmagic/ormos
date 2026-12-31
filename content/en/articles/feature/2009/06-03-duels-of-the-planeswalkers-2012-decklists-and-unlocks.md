@@ -2,7 +2,6 @@
 id: nxc5v5zq
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-03-duels-of-the-planeswalkers-2012-decklists-and-unlocks
 title: Duels of the Planeswalkers 2012 Decklists and Unlocks
 published: '2009-06-03'
 column_slug: feature

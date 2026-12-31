@@ -2,7 +2,6 @@
 id: be2f3y45
 kind: event
 lang: en
-path: /en/events/2010/gptor10/round-3-blue-pairings
 title: Round 3 Blue Pairings
 published: '2010-10-23'
 column_slug: null

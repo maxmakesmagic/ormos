@@ -2,7 +2,6 @@
 id: 5gbt7gnq
 kind: event
 lang: nl
-path: /nl/events/2003/ptno03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

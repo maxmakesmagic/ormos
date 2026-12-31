@@ -2,7 +2,6 @@
 id: spxc3ad5
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/hexproof-with-cedric-phillips
 title: Hexproof with Cedric Phillips
 published: '2016-05-21'
 column_slug: null

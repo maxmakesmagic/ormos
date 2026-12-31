@@ -2,7 +2,6 @@
 id: dbmdq957
 kind: event
 lang: ja
-path: /ja/events/2002/pthou02/fujitas-deck-on-sunday
 title: Fujita's Deck on Sunday
 published: null
 column_slug: null

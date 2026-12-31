@@ -2,7 +2,6 @@
 id: tes08h7z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/01-14-grand-prix-orlando-round-4-results
 title: Grand Prix Orlando Round 4 Results
 published: '2012-01-14'
 column_slug: event-coverage

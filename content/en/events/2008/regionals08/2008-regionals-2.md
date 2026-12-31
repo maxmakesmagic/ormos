@@ -2,7 +2,6 @@
 id: 0k0ag7g3
 kind: event
 lang: en
-path: /en/events/2008/regionals08/2008-regionals-2
 title: 2008 Regionals
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: k2xk3a7q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-16-pro-touraustin-round-5-the-real-feature
 title: 'Pro Tour–Austin Round 5: The Real Feature'
 published: '2009-10-16'
 column_slug: event-coverage

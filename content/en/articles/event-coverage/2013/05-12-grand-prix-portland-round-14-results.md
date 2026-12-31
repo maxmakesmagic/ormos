@@ -2,7 +2,6 @@
 id: ge2s3q6f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-12-grand-prix-portland-round-14-results
 title: Grand Prix Portland Round 14 Results
 published: '2013-05-12'
 column_slug: event-coverage

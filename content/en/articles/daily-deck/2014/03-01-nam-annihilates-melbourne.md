@@ -2,7 +2,6 @@
 id: 761r2nrf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-01-nam-annihilates-melbourne
 title: Nam Annihilates Melbourne!
 published: '2014-03-01'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 3bnhmn7j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-25-grand-prix-kobe-2014-winning-decklist
 title: GRAND PRIX KŌBE 2014 WINNING DECKLIST
 published: '2014-08-25'
 column_slug: daily-deck

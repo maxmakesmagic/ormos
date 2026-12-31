@@ -2,7 +2,6 @@
 id: pm2qntsm
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/blue-round-7-standings
 title: BLUE ROUND 7 STANDINGS
 published: '2015-05-30'
 column_slug: null

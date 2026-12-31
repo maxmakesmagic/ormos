@@ -2,7 +2,6 @@
 id: bqs9vkgv
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-3-feature-match-david-dang-vs-isaac-egan
 title: 'Round 3 Feature Match: David Dang vs. Isaac Egan'
 published: '2015-03-13'
 column_slug: null

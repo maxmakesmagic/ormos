@@ -2,7 +2,6 @@
 id: fk6sevnn
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-round-5-feature-match-douglas-maioli-vs-guilherme-dei-svald
 title: 'Round 5 Feature Match: Douglas Maioli vs Guilherme Dei Svald'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z3t5m29v
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/10-19-pro-tour-battle-for-zendikar-winning-decklist
 title: PRO TOUR BATTLE FOR ZENDIKAR WINNING DECKLIST
 published: '2015-10-19'
 column_slug: daily-deck

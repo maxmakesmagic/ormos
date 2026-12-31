@@ -2,7 +2,6 @@
 id: w0zjg4q6
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-1-black-results
 title: Grand Prix Paris Round 1 Black Results
 published: '2011-02-12'
 column_slug: null

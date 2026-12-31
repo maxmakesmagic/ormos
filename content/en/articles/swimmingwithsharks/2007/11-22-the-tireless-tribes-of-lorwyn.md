@@ -2,7 +2,6 @@
 id: 2wd7m671
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/11-22-the-tireless-tribes-of-lorwyn
 title: The Tireless Tribes of Lorwyn
 published: '2007-11-22'
 column_slug: swimmingwithsharks

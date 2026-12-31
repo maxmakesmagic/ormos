@@ -2,7 +2,6 @@
 id: atatqfr9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/11-09-grand-prix-seattle-tacoma-city-winning-decklist
 title: Grand Prix Seattle-Tacoma City Winning Decklist
 published: '2015-11-09'
 column_slug: daily-deck

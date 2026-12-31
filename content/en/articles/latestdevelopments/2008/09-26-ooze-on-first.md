@@ -2,7 +2,6 @@
 id: pw1zcqh2
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/09-26-ooze-on-first
 title: Ooze on First
 published: '2008-09-26'
 column_slug: latestdevelopments

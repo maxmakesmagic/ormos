@@ -2,7 +2,6 @@
 id: zhc92b8n
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2022-03-07/modern-challenge-2
 title: Modern Challenge
 published: '2022-03-07'
 column_slug: null

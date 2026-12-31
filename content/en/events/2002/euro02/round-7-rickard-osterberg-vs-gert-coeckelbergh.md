@@ -2,7 +2,6 @@
 id: gp9vb9hq
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-7-rickard-osterberg-vs-gert-coeckelbergh
 title: 'Round 7: Rickard Österberg vs. Gert Coeckelbergh'
 published: null
 column_slug: null

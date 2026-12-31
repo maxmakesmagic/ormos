@@ -2,7 +2,6 @@
 id: 8pxp53y6
 kind: event
 lang: en
-path: /en/events/2015/gplil15/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2015-07-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rbztbthc
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-12-results-6
 title: Round 12 Results
 published: null
 column_slug: null

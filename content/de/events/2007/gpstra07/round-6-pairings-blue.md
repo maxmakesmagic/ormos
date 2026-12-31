@@ -2,7 +2,6 @@
 id: eag00174
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-6-pairings-blue
 title: Round 6 Pairings (Blue)
 published: null
 column_slug: null

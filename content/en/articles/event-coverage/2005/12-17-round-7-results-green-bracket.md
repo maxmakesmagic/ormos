@@ -2,7 +2,6 @@
 id: sbzsd972
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-17-round-7-results-green-bracket
 title: Round 7 Results (Green Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

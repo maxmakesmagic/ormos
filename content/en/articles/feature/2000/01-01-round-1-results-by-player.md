@@ -2,7 +2,6 @@
 id: cmgdbkaf
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-1-results-by-player
 title: Round 1 Results (by Player)
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ncyqwe51
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-semifinal-turn-two-too
 title: 'Pro Tour–Berlin Semifinal: Turn Two, Too'
 published: null
 column_slug: null

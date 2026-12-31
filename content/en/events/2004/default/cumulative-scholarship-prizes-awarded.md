@@ -2,7 +2,6 @@
 id: m6txy517
 kind: event
 lang: en
-path: /en/events/2004/default/cumulative-scholarship-prizes-awarded
 title: Cumulative Scholarship Prizes Awarded
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3ak0gwqa
 kind: event
 lang: swe
-path: /swe/events/2014/gpman14/grand-prix-manchester-2014-coverage-round-14-pairings
 title: Grand Prix Manchester 2014 Coverage Round 14 Pairings
 published: '2014-06-01'
 column_slug: null

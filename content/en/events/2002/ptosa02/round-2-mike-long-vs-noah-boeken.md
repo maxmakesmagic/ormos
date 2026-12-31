@@ -2,7 +2,6 @@
 id: w9mb3p5s
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-2-mike-long-vs-noah-boeken
 title: 'Round 2: Mike Long vs. Noah Boeken'
 published: null
 column_slug: null

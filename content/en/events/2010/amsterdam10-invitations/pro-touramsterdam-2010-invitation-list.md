@@ -2,7 +2,6 @@
 id: cj6kehke
 kind: event
 lang: en
-path: /en/events/2010/amsterdam10-invitations/pro-touramsterdam-2010-invitation-list
 title: Pro Tour–Amsterdam 2010 Invitation List
 published: null
 column_slug: null

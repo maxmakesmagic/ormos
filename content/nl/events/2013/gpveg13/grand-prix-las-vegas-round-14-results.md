@@ -2,7 +2,6 @@
 id: xex2v492
 kind: event
 lang: nl
-path: /nl/events/2013/gpveg13/grand-prix-las-vegas-round-14-results
 title: Grand Prix Las Vegas Round 14 Results
 published: '2013-06-23'
 column_slug: null

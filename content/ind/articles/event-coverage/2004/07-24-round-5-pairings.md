@@ -2,7 +2,6 @@
 id: pav7vvjn
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2004/07-24-round-5-pairings
 title: Round 5 Pairings
 published: '2004-07-24'
 column_slug: event-coverage

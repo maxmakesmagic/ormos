@@ -2,7 +2,6 @@
 id: d96a5290
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-08-round-6-pairings
 title: Round 6 Pairings
 published: '2008-03-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bg73dxg1
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-28-round-4-pairings-blue-bracket
 title: 'Round 4: Pairings (Blue Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 85yrk0b0
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/07-28-i-live-i-die-i-live-again
 title: I Live, I Die, I Live Again
 published: '2015-07-28'
 column_slug: reconstructed

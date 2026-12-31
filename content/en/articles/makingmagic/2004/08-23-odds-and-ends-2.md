@@ -2,7 +2,6 @@
 id: a5fwkp01
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/08-23-odds-and-ends-2
 title: Odds and Ends
 published: '2004-08-23'
 column_slug: makingmagic

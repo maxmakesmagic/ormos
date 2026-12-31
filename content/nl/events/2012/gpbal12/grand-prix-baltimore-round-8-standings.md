@@ -2,7 +2,6 @@
 id: z4e7t50a
 kind: event
 lang: nl
-path: /nl/events/2012/gpbal12/grand-prix-baltimore-round-8-standings
 title: Grand Prix Baltimore Round 8 Standings
 published: '2012-02-25'
 column_slug: null

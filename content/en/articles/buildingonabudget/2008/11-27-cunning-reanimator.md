@@ -2,7 +2,6 @@
 id: 1sfcs5eg
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/11-27-cunning-reanimator
 title: Cunning Reanimator
 published: '2008-11-27'
 column_slug: buildingonabudget

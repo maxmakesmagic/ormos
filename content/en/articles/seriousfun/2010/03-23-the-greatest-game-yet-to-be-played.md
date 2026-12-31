@@ -2,7 +2,6 @@
 id: 51r5a9xj
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/03-23-the-greatest-game-yet-to-be-played
 title: The Greatest Game Yet to be Played
 published: '2010-03-23'
 column_slug: seriousfun

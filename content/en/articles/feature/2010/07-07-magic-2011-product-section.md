@@ -2,7 +2,6 @@
 id: d1xm1nqb
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-07-magic-2011-product-section
 title: Magic 2011 Product Section
 published: '2010-07-07'
 column_slug: feature

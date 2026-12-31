@@ -2,7 +2,6 @@
 id: 432dyfbs
 kind: article
 lang: en
-path: /en/articles/arcana/2007/06-06-bells-of-a-street-wraith
 title: Bells of a Street Wraith
 published: '2007-06-06'
 column_slug: arcana

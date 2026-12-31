@@ -2,7 +2,6 @@
 id: 2gz6cec1
 kind: event
 lang: de
-path: /de/events/2012/ptavr12/pro-tour-avacyn-restored-barcelona-final-standings
 title: Pro Tour Avacyn Restored Barcelona Final Standings
 published: '2012-05-12'
 column_slug: null

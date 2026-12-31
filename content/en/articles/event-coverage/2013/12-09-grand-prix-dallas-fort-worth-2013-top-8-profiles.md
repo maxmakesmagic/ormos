@@ -2,7 +2,6 @@
 id: 1r08j3rm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-09-grand-prix-dallas-fort-worth-2013-top-8-profiles
 title: GRAND PRIX DALLAS-FORT WORTH 2013 - TOP 8 PROFILES
 published: '2013-12-09'
 column_slug: event-coverage

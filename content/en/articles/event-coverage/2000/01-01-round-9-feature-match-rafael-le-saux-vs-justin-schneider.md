@@ -2,7 +2,6 @@
 id: ceff83h1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-rafael-le-saux-vs-justin-schneider
 title: 'Round 9 Feature Match: Rafael Le Saux vs. Justin Schneider'
 published: '2000-01-01'
 column_slug: event-coverage

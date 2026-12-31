@@ -2,7 +2,6 @@
 id: t9xdjfn3
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-4-brian-kibler-vs-peter-szigeti-2
 title: 'Round 4: Brian Kibler vs. Peter Szigeti'
 published: null
 column_slug: null

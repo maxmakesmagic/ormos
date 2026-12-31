@@ -2,7 +2,6 @@
 id: sx1ty89z
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-7-standings-by-score
 title: Round 7 Standings (by Score)
 published: '2000-01-01'
 column_slug: feature

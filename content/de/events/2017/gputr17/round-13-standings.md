@@ -2,7 +2,6 @@
 id: 3czz8kek
 kind: event
 lang: de
-path: /de/events/2017/gputr17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-02-26'
 column_slug: null

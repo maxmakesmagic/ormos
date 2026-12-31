@@ -2,7 +2,6 @@
 id: mmw6c9pc
 kind: event
 lang: de
-path: /de/events/2002/gpham02/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

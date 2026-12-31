@@ -2,7 +2,6 @@
 id: 0zt1w357
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/05-31-walking-the-planes-platinum
 title: 'Walking the Planes: Platinum'
 published: '2013-05-31'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: z94jjzcf
 kind: article
 lang: en
-path: /en/articles/feature/2020/08-05-regional-delays-for-double-masters-promos
 title: Regional Delays for Double Masters Promos
 published: '2020-08-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gsmm76r0
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/06-21-welcome-to-the-magic-online-site
 title: Welcome to the Magic Online Site
 published: '2002-06-21'
 column_slug: magiconline

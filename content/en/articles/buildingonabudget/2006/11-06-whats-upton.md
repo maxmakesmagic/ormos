@@ -2,7 +2,6 @@
 id: ce1n21b3
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/11-06-whats-upton
 title: What’s Upton?
 published: '2006-11-06'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: g6f0g5es
 kind: article
 lang: en
-path: /en/articles/feature/2008/06-18-changes-in-the-world-of-prereleases
 title: Changes in the World of Prereleases
 published: '2008-06-18'
 column_slug: feature

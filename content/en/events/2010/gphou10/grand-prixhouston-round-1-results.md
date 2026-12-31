@@ -2,7 +2,6 @@
 id: bpkm6yt9
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-1-results
 title: 'Grand Prix–Houston: Round 1 Results'
 published: '2010-04-03'
 column_slug: null

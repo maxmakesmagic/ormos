@@ -2,7 +2,6 @@
 id: jqwnbz1j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-23-grand-prix-vancouverround-4-standings
 title: Grand Prix VancouverRound 4 Standings
 published: '2012-06-23'
 column_slug: event-coverage

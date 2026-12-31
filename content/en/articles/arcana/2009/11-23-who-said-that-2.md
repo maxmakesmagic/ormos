@@ -2,7 +2,6 @@
 id: s0nqfa3c
 kind: article
 lang: en
-path: /en/articles/arcana/2009/11-23-who-said-that-2
 title: Who Said That?
 published: '2009-11-23'
 column_slug: arcana

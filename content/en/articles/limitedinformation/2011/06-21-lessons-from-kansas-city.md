@@ -2,7 +2,6 @@
 id: nfmce0x8
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/06-21-lessons-from-kansas-city
 title: Lessons from Kansas City
 published: '2011-06-21'
 column_slug: limitedinformation

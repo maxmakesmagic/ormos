@@ -2,7 +2,6 @@
 id: pg8a45v1
 kind: event
 lang: dan
-path: /dan/events/2021/legacy-preliminary-2021-03-05/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-03-05'
 column_slug: null

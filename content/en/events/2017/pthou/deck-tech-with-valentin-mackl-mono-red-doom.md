@@ -2,7 +2,6 @@
 id: ce2kp2cv
 kind: event
 lang: en
-path: /en/events/2017/pthou/deck-tech-with-valentin-mackl-mono-red-doom
 title: 'Deck Tech with Valentin Mackl: Mono Red Doom'
 published: '2017-07-28'
 column_slug: null

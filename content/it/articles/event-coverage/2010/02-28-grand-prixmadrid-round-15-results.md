@@ -2,7 +2,6 @@
 id: 45f8y7jf
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/02-28-grand-prixmadrid-round-15-results
 title: 'Grand Prix–Madrid: Round 15 Results'
 published: '2010-02-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9k85xyzb
 kind: article
 lang: en
-path: /en/articles/feature/2007/03-05-single-card-strategy-aint-no-exhumer-thrull
 title: 'Single Card Strategy: Ain''t No Exhumer Thrull!'
 published: '2007-03-05'
 column_slug: feature

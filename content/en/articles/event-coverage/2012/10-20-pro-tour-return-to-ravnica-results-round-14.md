@@ -2,7 +2,6 @@
 id: 6c586tt1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-20-pro-tour-return-to-ravnica-results-round-14
 title: Pro Tour Return to Ravnica - Results Round 14
 published: '2012-10-20'
 column_slug: event-coverage

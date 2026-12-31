@@ -2,7 +2,6 @@
 id: 6gzh7s0d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-10-final-draft-cardlist
 title: Final Draft Cardlist
 published: '2005-07-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1695e3b6
 kind: article
 lang: en
-path: /en/articles/duelist-features/1996/11-the-return-of-the-ice-agents
 title: The Return of the Ice Agents
 published: '1996'
 column_slug: duelist-features

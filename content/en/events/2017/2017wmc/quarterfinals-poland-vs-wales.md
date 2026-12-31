@@ -2,7 +2,6 @@
 id: y1hq5rgz
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/quarterfinals-poland-vs-wales
 title: 'Quarterfinals: Poland vs. Wales'
 published: '2017-12-03'
 column_slug: null

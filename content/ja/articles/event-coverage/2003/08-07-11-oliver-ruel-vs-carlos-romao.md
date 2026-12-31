@@ -2,7 +2,6 @@
 id: cx076pht
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-07-11-oliver-ruel-vs-carlos-romao
 title: 'ラウンド 11: Oliver Ruel vs Carlos Romao'
 published: '2003-08-07'
 column_slug: event-coverage

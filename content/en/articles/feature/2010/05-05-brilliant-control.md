@@ -2,7 +2,6 @@
 id: j44rqgb9
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-05-brilliant-control
 title: Brilliant Control
 published: '2010-05-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qtp4jm49
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2006-03-04'
 column_slug: event-coverage

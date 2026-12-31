@@ -2,7 +2,6 @@
 id: cpgcr44d
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/final-draft-report-nicolai-herzog
 title: 'Final Draft Report: Nicolai Herzog'
 published: null
 column_slug: null

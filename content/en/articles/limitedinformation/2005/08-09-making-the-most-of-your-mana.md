@@ -2,7 +2,6 @@
 id: qr14pyf4
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/08-09-making-the-most-of-your-mana
 title: Making the Most of Your Mana
 published: '2005-08-09'
 column_slug: limitedinformation

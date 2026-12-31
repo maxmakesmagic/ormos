@@ -2,7 +2,6 @@
 id: y8esr2nm
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/06-05-the-opposite-of-mulldrifter
 title: The Opposite of Mulldrifter
 published: '2020-06-05'
 column_slug: card-preview

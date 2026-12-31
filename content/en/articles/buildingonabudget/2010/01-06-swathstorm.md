@@ -2,7 +2,6 @@
 id: 72v801hn
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/01-06-swathstorm
 title: Swathstorm
 published: '2010-01-06'
 column_slug: buildingonabudget

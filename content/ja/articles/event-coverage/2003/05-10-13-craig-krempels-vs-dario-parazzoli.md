@@ -2,7 +2,6 @@
 id: 8497k67z
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-10-13-craig-krempels-vs-dario-parazzoli
 title: 'ラウンド 13: Craig Krempels vs. Dario Parazzoli'
 published: '2003-05-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: a7439qt0
 kind: event
 lang: en
-path: /en/events/2002/gpant02/quarterfinals-kai-budde-vs-wessel-oomens
 title: 'Quarterfinals: Kai Budde vs. Wessel Oomens'
 published: null
 column_slug: null

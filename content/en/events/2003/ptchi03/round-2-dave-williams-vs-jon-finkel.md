@@ -2,7 +2,6 @@
 id: k18z1316
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-2-dave-williams-vs-jon-finkel
 title: 'Round 2: Dave Williams vs. Jon Finkel'
 published: null
 column_slug: null

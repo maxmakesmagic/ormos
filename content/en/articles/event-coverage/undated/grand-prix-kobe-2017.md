@@ -2,7 +2,6 @@
 id: y1gfdenw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-kobe-2017
 title: Grand Prix Kobe 2017
 published: null
 column_slug: event-coverage

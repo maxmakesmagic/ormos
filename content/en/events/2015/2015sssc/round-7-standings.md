@@ -2,7 +2,6 @@
 id: jaxy8xqk
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-01-25'
 column_slug: null

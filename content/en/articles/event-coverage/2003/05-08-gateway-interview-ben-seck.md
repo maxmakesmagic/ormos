@@ -2,7 +2,6 @@
 id: zf2zmtt0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-gateway-interview-ben-seck
 title: 'Gateway Interview: Ben Seck'
 published: '2003-05-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2jvmp989
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-08-ice-age-plains
 title: Ice Age Plains
 published: '2002-04-08'
 column_slug: arcana

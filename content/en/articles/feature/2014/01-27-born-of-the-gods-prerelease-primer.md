@@ -2,7 +2,6 @@
 id: jq9gm0e7
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-27-born-of-the-gods-prerelease-primer
 title: Born of the Gods Prerelease Primer
 published: '2014-01-27'
 column_slug: feature

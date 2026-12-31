@@ -2,7 +2,6 @@
 id: p1mdx6k9
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/the-question-mark-game-show
 title: The Question Mark Game Show
 published: null
 column_slug: null

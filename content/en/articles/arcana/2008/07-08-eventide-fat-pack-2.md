@@ -2,7 +2,6 @@
 id: jvth4kky
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-08-eventide-fat-pack-2
 title: Eventide Fat Pack
 published: '2008-07-08'
 column_slug: arcana

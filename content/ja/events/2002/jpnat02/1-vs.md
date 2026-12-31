@@ -2,7 +2,6 @@
 id: 05a3v16s
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/1-vs
 title: ラウンド 1 石田格 vs. 畠弥峰
 published: '2002-05-31'
 column_slug: null

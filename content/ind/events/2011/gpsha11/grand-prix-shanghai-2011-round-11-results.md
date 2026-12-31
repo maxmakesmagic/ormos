@@ -2,7 +2,6 @@
 id: yyce7anb
 kind: event
 lang: ind
-path: /ind/events/2011/gpsha11/grand-prix-shanghai-2011-round-11-results
 title: Grand Prix Shanghai 2011 - Round 11 Results
 published: '2011-08-21'
 column_slug: null

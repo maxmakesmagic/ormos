@@ -2,7 +2,6 @@
 id: d06h8k58
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/11-21-2009-world-championships-round-13-team-standings
 title: '2009 World Championships: Round 13 Team Standings'
 published: '2009-11-21'
 column_slug: event-coverage

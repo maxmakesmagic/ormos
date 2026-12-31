@@ -2,7 +2,6 @@
 id: yt3m80dg
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-09-final-standings
 title: Final Standings
 published: '2008-03-09'
 column_slug: event-coverage

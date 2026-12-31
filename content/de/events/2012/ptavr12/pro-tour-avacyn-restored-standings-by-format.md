@@ -2,7 +2,6 @@
 id: v4stzkg9
 kind: event
 lang: de
-path: /de/events/2012/ptavr12/pro-tour-avacyn-restored-standings-by-format
 title: Pro Tour Avacyn Restored Standings by Format
 published: '2012-05-13'
 column_slug: null

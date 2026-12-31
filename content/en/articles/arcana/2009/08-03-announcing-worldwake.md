@@ -2,7 +2,6 @@
 id: dyxcdq40
 kind: article
 lang: en
-path: /en/articles/arcana/2009/08-03-announcing-worldwake
 title: Announcing Worldwake
 published: '2009-08-03'
 column_slug: arcana

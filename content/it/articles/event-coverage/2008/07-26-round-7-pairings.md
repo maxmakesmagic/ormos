@@ -2,7 +2,6 @@
 id: mg0nwbje
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-26-round-7-pairings
 title: Round 7 Pairings
 published: '2008-07-26'
 column_slug: event-coverage

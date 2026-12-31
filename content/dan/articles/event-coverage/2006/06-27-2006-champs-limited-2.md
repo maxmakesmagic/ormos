@@ -2,7 +2,6 @@
 id: 362smc33
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2006/06-27-2006-champs-limited-2
 title: '2006 Champs: Limited'
 published: '2006-06-27'
 column_slug: event-coverage

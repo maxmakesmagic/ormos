@@ -2,7 +2,6 @@
 id: 8a3rvjv0
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/12-09-grand-prix-atlanta-2011-white-round-1-pairings
 title: Grand Prix Atlanta 2011 White Round 1 Pairings
 published: '2010-12-09'
 column_slug: event-coverage

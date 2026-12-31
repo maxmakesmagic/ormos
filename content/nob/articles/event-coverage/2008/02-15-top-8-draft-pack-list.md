@@ -2,7 +2,6 @@
 id: 4a16e5n3
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/02-15-top-8-draft-pack-list
 title: Top 8 Draft Pack List
 published: '2008-02-15'
 column_slug: event-coverage

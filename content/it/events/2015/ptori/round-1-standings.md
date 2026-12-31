@@ -2,7 +2,6 @@
 id: vjryqxja
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-07-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e49tr7eg
 kind: event
 lang: sna
-path: /sna/events/2010/jpnat10/2010-japan-national-championship-round-5-pairings
 title: 2010 Japan National Championship Round 5 Pairings
 published: '2010-07-02'
 column_slug: null

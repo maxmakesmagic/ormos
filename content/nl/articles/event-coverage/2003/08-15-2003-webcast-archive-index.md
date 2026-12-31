@@ -2,7 +2,6 @@
 id: 4vqmht60
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/08-15-2003-webcast-archive-index
 title: 2003 世界選手権 Webcast Archive Index
 published: '2003-08-15'
 column_slug: event-coverage

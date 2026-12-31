@@ -2,7 +2,6 @@
 id: 70twhxsh
 kind: event
 lang: de
-path: /de/events/2020/gpcol18/final-standings
 title: Final Standings
 published: '2018-04-30'
 column_slug: null

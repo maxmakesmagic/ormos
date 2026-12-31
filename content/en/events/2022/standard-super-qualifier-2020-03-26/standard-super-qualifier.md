@@ -2,7 +2,6 @@
 id: nb8gzjzf
 kind: event
 lang: en
-path: /en/events/2022/standard-super-qualifier-2020-03-26/standard-super-qualifier
 title: Standard Super Qualifier
 published: '2020-03-26'
 column_slug: null

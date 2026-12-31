@@ -2,7 +2,6 @@
 id: mfxa6nk3
 kind: event
 lang: it
-path: /it/events/2005/2hg/two-headed-giant-tournament-fact-sheet
 title: Two-Headed Giant Tournament Fact Sheet
 published: null
 column_slug: null

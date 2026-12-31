@@ -2,7 +2,6 @@
 id: q3328vbp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/06-28-magic-goes-to-eleven
 title: Magic Goes To Eleven
 published: '2010-06-28'
 column_slug: makingmagic

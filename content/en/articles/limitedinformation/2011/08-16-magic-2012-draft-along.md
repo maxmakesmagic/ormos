@@ -2,7 +2,6 @@
 id: fr6kzr65
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/08-16-magic-2012-draft-along
 title: Magic 2012 Draft-Along
 published: '2011-08-16'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: rdhrvw2r
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-09-round-13-pods
 title: Round 13 Pods
 published: '2006-04-09'
 column_slug: event-coverage

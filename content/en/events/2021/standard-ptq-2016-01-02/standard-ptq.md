@@ -2,7 +2,6 @@
 id: q7xfgbqr
 kind: event
 lang: en
-path: /en/events/2021/standard-ptq-2016-01-02/standard-ptq
 title: Standard PTQ
 published: '2016-01-02'
 column_slug: null

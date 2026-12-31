@@ -2,7 +2,6 @@
 id: v8tjkatk
 kind: article
 lang: en
-path: /en/articles/arcana/2011/11-18-wallpaper-of-the-week-village-cannibals
 title: 'Wallpaper of the Week: Village Cannibals'
 published: '2011-11-18'
 column_slug: arcana

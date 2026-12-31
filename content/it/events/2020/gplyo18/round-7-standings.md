@@ -2,7 +2,6 @@
 id: tsy2bcv2
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-7-standings
 title: Round 7 Standings
 published: '2018-02-14'
 column_slug: null

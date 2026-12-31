@@ -2,7 +2,6 @@
 id: 7x0eqv5w
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/02-04-collaborative-interludes
 title: Collaborative Interludes
 published: '2010-02-04'
 column_slug: from-the-lab

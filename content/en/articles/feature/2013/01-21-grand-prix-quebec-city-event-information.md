@@ -2,7 +2,6 @@
 id: 70wn9v6w
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-21-grand-prix-quebec-city-event-information
 title: Grand Prix Québec City Event Information
 published: '2013-01-21'
 column_slug: feature

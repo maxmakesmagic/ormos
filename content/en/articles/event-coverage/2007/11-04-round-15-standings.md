@@ -2,7 +2,6 @@
 id: g20e6f0t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-04-round-15-standings
 title: Round 15 Standings
 published: '2007-11-04'
 column_slug: event-coverage

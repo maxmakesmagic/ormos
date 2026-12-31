@@ -2,7 +2,6 @@
 id: 1329z8yx
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

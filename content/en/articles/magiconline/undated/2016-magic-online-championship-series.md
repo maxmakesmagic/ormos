@@ -2,7 +2,6 @@
 id: 221xcegw
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/2016-magic-online-championship-series
 title: 2016 MAGIC ONLINE CHAMPIONSHIP SERIES
 published: null
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: zw3wr3h4
 kind: event
 lang: en
-path: /en/events/2022/modern-super-qualifier-2022-02-28/modern-super-qualifier-2
 title: Modern Super Qualifier
 published: '2022-02-28'
 column_slug: null

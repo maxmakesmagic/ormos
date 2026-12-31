@@ -2,7 +2,6 @@
 id: wr7zhetv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-standings-for-team-round-4
 title: Standings for Team Round 4
 published: '2011-11-19'
 column_slug: event-coverage

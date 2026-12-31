@@ -2,7 +2,6 @@
 id: w18srv04
 kind: event
 lang: nl
-path: /nl/events/2010/gpcol10/round-6-green-pairings
 title: Round 6 Green Pairings
 published: '2010-07-31'
 column_slug: null

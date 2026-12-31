@@ -2,7 +2,6 @@
 id: ay3nq47f
 kind: event
 lang: nl
-path: /nl/events/2003/gplon03/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

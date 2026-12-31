@@ -2,7 +2,6 @@
 id: 8171rwdy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-1-by-table
 title: Gateway Round 1 (By Table)
 published: '2000-01-01'
 column_slug: event-coverage

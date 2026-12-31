@@ -2,7 +2,6 @@
 id: zg0rrdpz
 kind: deck
 lang: en
-path: /en/decks/grand-prix-oakland-last-chance-trial-4-0-decklists-zg0rrdpz
 title: Grand Prix Oakland Last Chance Trial 4-0 Decklists
 published: 2019-01-05
 event_code: null

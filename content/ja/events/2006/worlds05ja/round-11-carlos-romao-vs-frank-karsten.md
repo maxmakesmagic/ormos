@@ -2,7 +2,6 @@
 id: jqv6jy55
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-11-carlos-romao-vs-frank-karsten
 title: 'Round 11: Carlos Romao(ブラジル) vs. Frank Karsten(オランダ)'
 published: null
 column_slug: null

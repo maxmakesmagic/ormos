@@ -2,7 +2,6 @@
 id: dapg4f2v
 kind: event
 lang: en
-path: /en/events/2015/gpsan15/quick-questions-2-whats-the-most-underrated-card-in-origins-limited-formats
 title: 'Quick Questions #2: What’s the most underrated card in Origins Limited formats?'
 published: '2015-08-29'
 column_slug: null

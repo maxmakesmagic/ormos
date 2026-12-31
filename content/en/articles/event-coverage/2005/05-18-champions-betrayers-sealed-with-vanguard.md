@@ -2,7 +2,6 @@
 id: 4639wy7k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-18-champions-betrayers-sealed-with-vanguard
 title: Champions-Betrayers Sealed with Vanguard
 published: '2005-05-18'
 column_slug: event-coverage

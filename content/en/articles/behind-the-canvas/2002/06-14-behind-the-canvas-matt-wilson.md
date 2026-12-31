@@ -2,7 +2,6 @@
 id: 97r57g7f
 kind: article
 lang: en
-path: /en/articles/behind-the-canvas/2002/06-14-behind-the-canvas-matt-wilson
 title: 'Behind the Canvas: Matt Wilson'
 published: '2002-06-14'
 column_slug: behind-the-canvas

@@ -2,7 +2,6 @@
 id: c61vjpga
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/01-08-episode-1-travelers
 title: 'Episode 1: Travelers'
 published: '2021-01-08'
 column_slug: magic-story

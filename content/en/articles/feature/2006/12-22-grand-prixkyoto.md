@@ -2,7 +2,6 @@
 id: by762y0m
 kind: article
 lang: en
-path: /en/articles/feature/2006/12-22-grand-prixkyoto
 title: Grand Prix–Kyoto
 published: '2006-12-22'
 column_slug: feature

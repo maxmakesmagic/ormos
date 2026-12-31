@@ -2,7 +2,6 @@
 id: amqj5m30
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-saturday-1-44-p-m-metagame-of-the-40
 title: Saturday, 1:44 p.m. – Metagame of the 40
 published: '2014-02-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: msrwh6fx
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/06-04-magic-online-2014-community-cup
 title: Magic Online 2014 Community Cup
 published: '2014-06-04'
 column_slug: magiconline

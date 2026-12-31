@@ -2,7 +2,6 @@
 id: m1yh609s
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2022-05-10/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2022-05-10'
 column_slug: null

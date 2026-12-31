@@ -2,7 +2,6 @@
 id: j8p3d0rj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-3-results
 title: Round 3 Results
 published: '2003-06-28'
 column_slug: event-coverage

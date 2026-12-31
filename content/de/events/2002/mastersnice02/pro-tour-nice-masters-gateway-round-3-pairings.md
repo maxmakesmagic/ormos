@@ -2,7 +2,6 @@
 id: 7v32ta6j
 kind: event
 lang: de
-path: /de/events/2002/mastersnice02/pro-tour-nice-masters-gateway-round-3-pairings
 title: Pro Tour Nice Masters Gateway Round 3 Pairings
 published: null
 column_slug: null

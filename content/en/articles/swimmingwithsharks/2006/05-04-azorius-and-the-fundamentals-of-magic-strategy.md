@@ -2,7 +2,6 @@
 id: 3cq6eezc
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/05-04-azorius-and-the-fundamentals-of-magic-strategy
 title: Azorius and the Fundamentals of Magic Strategy
 published: '2006-05-04'
 column_slug: swimmingwithsharks

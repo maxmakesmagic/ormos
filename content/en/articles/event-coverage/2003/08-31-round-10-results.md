@@ -2,7 +2,6 @@
 id: 79jegexk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-round-10-results
 title: Round 10 Results
 published: '2003-08-31'
 column_slug: event-coverage

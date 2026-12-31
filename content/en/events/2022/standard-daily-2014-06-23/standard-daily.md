@@ -2,7 +2,6 @@
 id: wdx3k42w
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2014-06-23/standard-daily
 title: Standard Daily
 published: '2014-06-23'
 column_slug: null

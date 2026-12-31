@@ -2,7 +2,6 @@
 id: 70536xzj
 kind: event
 lang: de
-path: /de/events/2002/jss02/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

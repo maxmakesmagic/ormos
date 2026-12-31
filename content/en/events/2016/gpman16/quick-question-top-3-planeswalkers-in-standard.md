@@ -2,7 +2,6 @@
 id: hnc2yc1w
 kind: event
 lang: en
-path: /en/events/2016/gpman16/quick-question-top-3-planeswalkers-in-standard
 title: 'Quick Question: Top 3 Planeswalkers in Standard'
 published: '2016-05-28'
 column_slug: null

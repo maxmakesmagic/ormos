@@ -2,7 +2,6 @@
 id: ka2cvc1c
 kind: event
 lang: ja
-path: /ja/events/2007/gpkit07/welcome-to-2007-grand-prix-kitakyuushuu
 title: Welcome to 2007 Grand Prix-Kitakyuushuu
 published: null
 column_slug: null

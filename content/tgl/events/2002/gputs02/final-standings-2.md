@@ -2,7 +2,6 @@
 id: p3gbyz6h
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/final-standings-2
 title: Final Standings
 published: null
 column_slug: null

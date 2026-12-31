@@ -2,7 +2,6 @@
 id: cqw1r404
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-29-quarterfinal-sam-black-vs-marijn-lybaert
 title: 'Quarterfinal: Sam Black vs. Marijn Lybaert'
 published: '2010-08-29'
 column_slug: event-coverage

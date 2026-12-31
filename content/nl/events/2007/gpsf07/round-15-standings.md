@@ -2,7 +2,6 @@
 id: yfk6mmd0
 kind: event
 lang: nl
-path: /nl/events/2007/gpsf07/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

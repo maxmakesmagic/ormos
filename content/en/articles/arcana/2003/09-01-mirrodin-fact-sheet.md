@@ -2,7 +2,6 @@
 id: an99pqw7
 kind: article
 lang: en
-path: /en/articles/arcana/2003/09-01-mirrodin-fact-sheet
 title: Mirrodin Fact Sheet
 published: '2003-09-01'
 column_slug: arcana

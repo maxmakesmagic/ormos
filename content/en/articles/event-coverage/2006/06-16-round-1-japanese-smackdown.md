@@ -2,7 +2,6 @@
 id: bb0a8k9w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-16-round-1-japanese-smackdown
 title: 'Round 1: Japanese Smackdown'
 published: '2006-06-16'
 column_slug: event-coverage

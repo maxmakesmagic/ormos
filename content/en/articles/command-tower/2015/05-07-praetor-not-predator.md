@@ -2,7 +2,6 @@
 id: 6dbggjee
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/05-07-praetor-not-predator
 title: Praetor not Predator
 published: '2015-05-07'
 column_slug: command-tower

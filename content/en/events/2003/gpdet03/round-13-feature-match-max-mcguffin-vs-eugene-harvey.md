@@ -2,7 +2,6 @@
 id: kqh9f5f4
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/round-13-feature-match-max-mcguffin-vs-eugene-harvey
 title: 'Round 13 Feature Match: Max McGuffin vs. Eugene Harvey'
 published: null
 column_slug: null

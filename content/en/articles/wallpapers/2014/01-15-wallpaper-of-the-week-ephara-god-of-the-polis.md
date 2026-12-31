@@ -2,7 +2,6 @@
 id: 8ntx40q1
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/01-15-wallpaper-of-the-week-ephara-god-of-the-polis
 title: 'Wallpaper of the Week: Ephara, God of the Polis'
 published: '2014-01-15'
 column_slug: wallpapers

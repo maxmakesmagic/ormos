@@ -2,7 +2,6 @@
 id: 5c6z50e9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-07-u-s-nationals-quarterfinals-brandon-nelson-vs-luis-scott-vargas
 title: U.S Nationals Quarterfinals – Brandon Nelson vs. Luis Scott-Vargas
 published: '2011-08-07'
 column_slug: event-coverage

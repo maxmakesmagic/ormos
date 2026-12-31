@@ -2,7 +2,6 @@
 id: qm8k6eev
 kind: event
 lang: en
-path: /en/events/2017/gpden17/grand-prix-denver-top-moments
 title: Grand Prix Denver Top Moments
 published: '2017-08-20'
 column_slug: null

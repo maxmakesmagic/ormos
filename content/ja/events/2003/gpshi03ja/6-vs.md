@@ -2,7 +2,6 @@
 id: p9pswh6w
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/6-vs
 title: 'ラウンド 6: 藤田 剛史 vs. 池田 啓'
 published: null
 column_slug: null

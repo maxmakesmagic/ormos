@@ -2,7 +2,6 @@
 id: b5wvh3w7
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpnag12/grand-prix-nagoya-round-7-pairings
 title: Grand Prix Nagoya Round 7 Pairings
 published: '2012-12-08'
 column_slug: null

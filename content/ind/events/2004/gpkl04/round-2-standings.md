@@ -2,7 +2,6 @@
 id: 3h483dp2
 kind: event
 lang: ind
-path: /ind/events/2004/gpkl04/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pzqkx0mx
 kind: event
 lang: nob
-path: /nob/events/2009/gpbos09/round-7-pairings-blue-bracket-grand-prixboston
 title: Round 7 Pairings - Blue Bracket - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

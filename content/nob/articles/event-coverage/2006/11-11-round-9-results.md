@@ -2,7 +2,6 @@
 id: m612n90z
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2006/11-11-round-9-results
 title: Round 9 Results
 published: '2006-11-11'
 column_slug: event-coverage

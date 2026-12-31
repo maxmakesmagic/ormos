@@ -2,7 +2,6 @@
 id: 7ex73pa2
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2006/12-08-the-great-designer-search-episode-6-game-set-match-part-ii
 title: 'The Great Designer Search Episode #6 “Game, Set, Match”, Part II'
 published: '2006-12-08'
 column_slug: greatdesignersearch

@@ -2,7 +2,6 @@
 id: fn1h453a
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-07-05'
 column_slug: null

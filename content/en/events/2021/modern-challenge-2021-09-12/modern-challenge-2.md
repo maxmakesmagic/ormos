@@ -2,7 +2,6 @@
 id: yc396m2t
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2021-09-12/modern-challenge-2
 title: Modern Challenge
 published: '2021-09-12'
 column_slug: null

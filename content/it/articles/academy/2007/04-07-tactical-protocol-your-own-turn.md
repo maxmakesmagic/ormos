@@ -2,7 +2,6 @@
 id: 8tm3tj7d
 kind: article
 lang: it
-path: /it/articles/academy/2007/04-07-tactical-protocol-your-own-turn
 title: 'Aspetti Tattici: Il Tuo Turno'
 published: '2007-04-07'
 column_slug: academy

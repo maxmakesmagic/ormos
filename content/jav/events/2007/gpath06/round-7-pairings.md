@@ -2,7 +2,6 @@
 id: 8yb9ek9d
 kind: event
 lang: jav
-path: /jav/events/2007/gpath06/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nax5p4qr
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpnii05/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

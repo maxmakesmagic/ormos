@@ -2,7 +2,6 @@
 id: 7ap6y57g
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/11-17-mtg-arena-announcements-november-17-2021
 title: MTG Arena Announcements, November 17, 2021
 published: '2021-11-17'
 column_slug: mtg-arena

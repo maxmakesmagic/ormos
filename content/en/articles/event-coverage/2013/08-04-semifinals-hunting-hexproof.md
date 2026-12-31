@@ -2,7 +2,6 @@
 id: 5j8ty3jf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-04-semifinals-hunting-hexproof
 title: 'Semifinals: Hunting Hexproof'
 published: '2013-08-04'
 column_slug: event-coverage

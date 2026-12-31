@@ -2,7 +2,6 @@
 id: vbc7fx2a
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-6-feature-match-i-did-that-with-my-mind
 title: 'Round 6 Feature Match: I Did That With My Mind'
 published: null
 column_slug: null

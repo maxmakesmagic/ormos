@@ -2,7 +2,6 @@
 id: 0j1prcd5
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/11-12-odds-and-zends
 title: Odds and Zends
 published: '2009-11-12'
 column_slug: from-the-lab

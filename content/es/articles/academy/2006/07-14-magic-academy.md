@@ -2,7 +2,6 @@
 id: 2kz9c8xw
 kind: article
 lang: es
-path: /es/articles/academy/2006/07-14-magic-academy
 title: Magic Academy
 published: '2006-07-14'
 column_slug: academy

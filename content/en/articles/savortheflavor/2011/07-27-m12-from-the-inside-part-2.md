@@ -2,7 +2,6 @@
 id: a0g4tvk5
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/07-27-m12-from-the-inside-part-2
 title: M12 from the Inside, Part 2
 published: '2011-07-27'
 column_slug: savortheflavor

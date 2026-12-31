@@ -2,7 +2,6 @@
 id: tw1r8sck
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/round-5-feature-match-antonino-de-la-rosa-vs-pierre-malherbaud
 title: 'Round 5 Feature Match: Antonino de la Rosa vs. Pierre Malherbaud'
 published: null
 column_slug: null

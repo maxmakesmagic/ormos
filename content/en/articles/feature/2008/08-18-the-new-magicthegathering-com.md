@@ -2,7 +2,6 @@
 id: yztm6fwj
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-the-new-magicthegathering-com
 title: The New Magicthegathering.com
 published: '2008-08-18'
 column_slug: feature

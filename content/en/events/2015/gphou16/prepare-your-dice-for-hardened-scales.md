@@ -2,7 +2,6 @@
 id: kdnafzm9
 kind: event
 lang: en
-path: /en/events/2015/gphou16/prepare-your-dice-for-hardened-scales
 title: Prepare Your Dice for Hardened Scales
 published: '2016-02-28'
 column_slug: null

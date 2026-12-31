@@ -2,7 +2,6 @@
 id: 7zaarbm8
 kind: event
 lang: es
-path: /es/events/2014/gpman14/grand-prix-manchester-2014-coverage-round-14-results
 title: Grand Prix Manchester 2014 Coverage Round 14 Results
 published: '2014-06-01'
 column_slug: null

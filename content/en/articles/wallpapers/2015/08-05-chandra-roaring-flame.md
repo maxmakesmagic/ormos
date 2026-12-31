@@ -2,7 +2,6 @@
 id: 3j2edc0p
 kind: article
 lang: en
-path: /en/articles/wallpapers/2015/08-05-chandra-roaring-flame
 title: Chandra, Roaring Flame
 published: '2015-08-05'
 column_slug: wallpapers

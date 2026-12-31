@@ -2,7 +2,6 @@
 id: cwtsyz5e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-limits-2009-season
 title: The Limits 2009 Season
 published: null
 column_slug: event-coverage

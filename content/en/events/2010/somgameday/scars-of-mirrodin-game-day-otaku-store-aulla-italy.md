@@ -2,7 +2,6 @@
 id: szrxxd10
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-otaku-store-aulla-italy
 title: 'Scars of Mirrodin Game Day: Otaku Store, Aulla, Italy'
 published: null
 column_slug: null

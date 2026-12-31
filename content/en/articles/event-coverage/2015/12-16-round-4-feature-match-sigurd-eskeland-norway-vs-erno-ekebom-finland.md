@@ -2,7 +2,6 @@
 id: ntdg8vxp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-4-feature-match-sigurd-eskeland-norway-vs-erno-ekebom-finland
 title: 'Round 4 Feature Match: Sigurd Eskeland (Norway) vs. Erno Ekebom (Finland)'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0xs9n2kr
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/2003-grand-prix-genova-photo-coverage
 title: 2003 Grand Prix Genova Photo Coverage
 published: null
 column_slug: null

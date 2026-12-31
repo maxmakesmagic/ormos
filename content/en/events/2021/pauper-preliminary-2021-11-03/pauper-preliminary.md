@@ -2,7 +2,6 @@
 id: snr63nda
 kind: event
 lang: en
-path: /en/events/2021/pauper-preliminary-2021-11-03/pauper-preliminary
 title: Pauper Preliminary
 published: '2021-11-03'
 column_slug: null

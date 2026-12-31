@@ -2,7 +2,6 @@
 id: 4an5mbwx
 kind: event
 lang: nl
-path: /nl/events/2013/gpveg13/grand-prix-las-vegas-final-standings
 title: Grand Prix Las Vegas Final Standings
 published: '2013-06-23'
 column_slug: null

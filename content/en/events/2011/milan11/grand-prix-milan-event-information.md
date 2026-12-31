@@ -2,7 +2,6 @@
 id: esr545cf
 kind: event
 lang: en
-path: /en/events/2011/milan11/grand-prix-milan-event-information
 title: Grand Prix Milan Event Information
 published: '2011-07-06'
 column_slug: null

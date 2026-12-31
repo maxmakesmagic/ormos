@@ -2,7 +2,6 @@
 id: hng408zf
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-27-fading-artwork
 title: Fading artwork
 published: '2002-11-27'
 column_slug: arcana

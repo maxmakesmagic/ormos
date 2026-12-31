@@ -2,7 +2,6 @@
 id: wjt70d0w
 kind: event
 lang: en
-path: /en/events/2005/ptphi05ja/day-2-blog-archive
 title: Day 2 Blog Archive
 published: null
 column_slug: null

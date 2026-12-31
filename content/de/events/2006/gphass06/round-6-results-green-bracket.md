@@ -2,7 +2,6 @@
 id: kzm4g6nw
 kind: event
 lang: de
-path: /de/events/2006/gphass06/round-6-results-green-bracket
 title: 'Round 6: Results (Green Bracket)'
 published: null
 column_slug: null

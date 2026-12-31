@@ -2,7 +2,6 @@
 id: 9pfmqck7
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-9-standings
 title: Round 9 Standings
 published: '2018-02-14'
 column_slug: null

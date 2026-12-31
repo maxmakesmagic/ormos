@@ -2,7 +2,6 @@
 id: 41etc4rp
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-21-make-your-choice
 title: Make Your Choice
 published: '2011-02-21'
 column_slug: feature

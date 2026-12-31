@@ -2,7 +2,6 @@
 id: 0jwfwsvx
 kind: event
 lang: en
-path: /en/events/2008/gpkc08/pairings-round-12
 title: Pairings Round 12
 published: '2008-10-18'
 column_slug: null

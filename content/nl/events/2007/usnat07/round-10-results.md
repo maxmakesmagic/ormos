@@ -2,7 +2,6 @@
 id: 3sq6ct6a
 kind: event
 lang: nl
-path: /nl/events/2007/usnat07/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

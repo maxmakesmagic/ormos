@@ -2,7 +2,6 @@
 id: 5apjyz4h
 kind: event
 lang: en
-path: /en/events/2016/gpny16/four-color-cryptolith-rites-with-eric-severson
 title: Four-Color Cryptolith Rites with Eric Severson
 published: '2016-05-08'
 column_slug: null

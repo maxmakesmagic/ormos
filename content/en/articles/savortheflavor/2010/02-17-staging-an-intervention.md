@@ -2,7 +2,6 @@
 id: eeb6nstr
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/02-17-staging-an-intervention
 title: Staging an Intervention
 published: '2010-02-17'
 column_slug: savortheflavor

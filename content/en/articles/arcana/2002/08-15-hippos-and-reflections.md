@@ -2,7 +2,6 @@
 id: 2r7130jg
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-15-hippos-and-reflections
 title: Hippos and Reflections
 published: '2002-08-15'
 column_slug: arcana

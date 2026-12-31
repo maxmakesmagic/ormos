@@ -2,7 +2,6 @@
 id: 7xyzx8aw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-round-13-results
 title: Round 13 Results
 published: '2002-04-07'
 column_slug: event-coverage

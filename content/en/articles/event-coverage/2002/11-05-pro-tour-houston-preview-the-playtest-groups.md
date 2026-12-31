@@ -2,7 +2,6 @@
 id: 6caggysn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-05-pro-tour-houston-preview-the-playtest-groups
 title: 'Pro Tour-Houston Preview: The Playtest Groups'
 published: '2002-11-05'
 column_slug: event-coverage

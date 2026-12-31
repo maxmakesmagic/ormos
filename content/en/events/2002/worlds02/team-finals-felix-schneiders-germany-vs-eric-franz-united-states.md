@@ -2,7 +2,6 @@
 id: v5sxy5ta
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-finals-felix-schneiders-germany-vs-eric-franz-united-states
 title: 'Team Finals: Felix Schneiders (Germany) vs. Eric Franz (United States)'
 published: null
 column_slug: null

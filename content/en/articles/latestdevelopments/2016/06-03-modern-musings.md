@@ -2,7 +2,6 @@
 id: 3zw96rvv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/06-03-modern-musings
 title: Modern Musings
 published: '2016-06-03'
 column_slug: latestdevelopments

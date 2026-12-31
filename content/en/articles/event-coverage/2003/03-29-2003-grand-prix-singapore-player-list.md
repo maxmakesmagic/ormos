@@ -2,7 +2,6 @@
 id: 9fm6f5t0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-2003-grand-prix-singapore-player-list
 title: 2003 Grand Prix Singapore Player List
 published: '2003-03-29'
 column_slug: event-coverage

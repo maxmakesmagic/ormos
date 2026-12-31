@@ -2,7 +2,6 @@
 id: 2834hbsr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/08-06-more-odds-ends-core-set-2019
 title: 'More Odds & Ends: Core Set 2019'
 published: '2018-08-06'
 column_slug: makingmagic

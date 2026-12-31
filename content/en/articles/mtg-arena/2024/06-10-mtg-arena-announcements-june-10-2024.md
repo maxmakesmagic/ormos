@@ -2,7 +2,6 @@
 id: ms0mhm1c
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/06-10-mtg-arena-announcements-june-10-2024
 title: MTG Arena Announcements – June 10, 2024
 published: '2024-06-10'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: qxbc2dgs
 kind: event
 lang: en
-path: /en/events/2017/ptakh/pro-tour-amonkhet-day-two-standard-metagame-breakdown
 title: Pro Tour Amonkhet Day Two Standard Metagame Breakdown
 published: '2017-05-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fkpjb2ej
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/10-13-the-bigger-they-come
 title: The Bigger They Come . . .
 published: '2015-10-13'
 column_slug: my-favorite-flavor

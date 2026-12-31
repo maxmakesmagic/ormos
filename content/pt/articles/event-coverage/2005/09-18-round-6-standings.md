@@ -2,7 +2,6 @@
 id: 09m3yrw6
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2005/09-18-round-6-standings
 title: Round 6 Standings
 published: '2005-09-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z76t3e99
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/semifinals-eric-froehlich-vs-brandon-nelson
 title: 'SEMIFINALS: ERIC FROEHLICH VS. BRANDON NELSON'
 published: '2014-09-08'
 column_slug: null

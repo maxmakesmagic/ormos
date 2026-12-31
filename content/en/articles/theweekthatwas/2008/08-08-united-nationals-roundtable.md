@@ -2,7 +2,6 @@
 id: byzm06at
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/08-08-united-nationals-roundtable
 title: United Nationals Roundtable
 published: '2008-08-08'
 column_slug: theweekthatwas

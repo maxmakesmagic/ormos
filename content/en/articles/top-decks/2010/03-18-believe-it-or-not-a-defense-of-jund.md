@@ -2,7 +2,6 @@
 id: 0tb8z57k
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/03-18-believe-it-or-not-a-defense-of-jund
 title: Believe It or Not, a Defense of Jund
 published: '2010-03-18'
 column_slug: top-decks

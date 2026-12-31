@@ -2,7 +2,6 @@
 id: tdm5ykhy
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/04-03-single-combat
 title: Single Combat
 published: '2019-04-03'
 column_slug: card-preview

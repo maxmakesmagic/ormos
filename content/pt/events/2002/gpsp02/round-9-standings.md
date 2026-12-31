@@ -2,7 +2,6 @@
 id: dnh1ne3v
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

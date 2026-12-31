@@ -2,7 +2,6 @@
 id: sy3sgzvw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-13-scourge-preview-decree-of-justice
 title: 'Scourge Preview: Decree of Justice'
 published: '2003-05-13'
 column_slug: event-coverage

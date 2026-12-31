@@ -2,7 +2,6 @@
 id: xy3fysc3
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/04-23-rise-of-the-eldrazi-common-knowledge
 title: Rise of the Eldrazi Common Knowledge
 published: '2010-04-23'
 column_slug: latestdevelopments

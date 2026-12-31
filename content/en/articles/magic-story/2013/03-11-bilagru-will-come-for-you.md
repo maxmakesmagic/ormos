@@ -2,7 +2,6 @@
 id: g1zejxp6
 kind: article
 lang: en
-path: /en/articles/magic-story/2013/03-11-bilagru-will-come-for-you
 title: Bilagru Will Come for You
 published: '2013-03-11'
 column_slug: magic-story

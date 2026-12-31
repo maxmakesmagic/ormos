@@ -2,7 +2,6 @@
 id: aywx48cq
 kind: event
 lang: en
-path: /en/events/2021/pauper-event-2014-07-06/pauper-event
 title: Pauper Event
 published: '2014-07-06'
 column_slug: null

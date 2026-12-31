@@ -2,7 +2,6 @@
 id: rys4p8ea
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-deck-analysis-five-interesting-day-2-decks
 title: 'Deck Analysis: Five Interesting Day 2 Decks'
 published: '2003-08-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tb80ankj
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/news-katsuhiro-mori-suspended
 title: 'News: Katsuhiro Mori Suspended'
 published: null
 column_slug: null

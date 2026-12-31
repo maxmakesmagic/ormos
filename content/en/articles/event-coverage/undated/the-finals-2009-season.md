@@ -2,7 +2,6 @@
 id: 02ra1x1p
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-finals-2009-season
 title: The Finals 2009 Season
 published: null
 column_slug: event-coverage

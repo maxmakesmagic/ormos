@@ -2,7 +2,6 @@
 id: ppjrtq7y
 kind: deck
 lang: en
-path: /en/decks/18-20-point-standard-decklists-ppjrtq7y
 title: 18-20 Point Standard Decklists
 published: 2017-11-05
 event_code: null

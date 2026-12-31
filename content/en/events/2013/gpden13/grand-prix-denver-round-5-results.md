@@ -2,7 +2,6 @@
 id: qe3a1kye
 kind: event
 lang: en
-path: /en/events/2013/gpden13/grand-prix-denver-round-5-results
 title: Grand Prix Denver Round 5 Results
 published: '2013-01-05'
 column_slug: null

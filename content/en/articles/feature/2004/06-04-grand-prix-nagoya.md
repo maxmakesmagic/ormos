@@ -2,7 +2,6 @@
 id: zardck5f
 kind: article
 lang: en
-path: /en/articles/feature/2004/06-04-grand-prix-nagoya
 title: Grand Prix - Nagoya
 published: '2004-06-04'
 column_slug: feature

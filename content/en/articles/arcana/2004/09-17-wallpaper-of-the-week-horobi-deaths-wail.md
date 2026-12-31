@@ -2,7 +2,6 @@
 id: 9ks9e182
 kind: article
 lang: en
-path: /en/articles/arcana/2004/09-17-wallpaper-of-the-week-horobi-deaths-wail
 title: 'Wallpaper of the Week: Horobi, Death''s Wail'
 published: '2004-09-17'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: znhscywv
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/03-20-mtg-arena-announcements-march-20-2023
 title: MTG Arena Announcements, March 20, 2023
 published: '2023-03-20'
 column_slug: mtg-arena

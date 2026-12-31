@@ -2,7 +2,6 @@
 id: gqds94zn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-24-grand-prix-detroit-05-round-12-results
 title: Grand Prix Detroit 05 - Round 12 Results
 published: '2005-04-24'
 column_slug: event-coverage

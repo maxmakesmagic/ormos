@@ -2,7 +2,6 @@
 id: kam3e274
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-22-the-one-hundred-steps
 title: The One Hundred Steps
 published: '2013-05-22'
 column_slug: feature

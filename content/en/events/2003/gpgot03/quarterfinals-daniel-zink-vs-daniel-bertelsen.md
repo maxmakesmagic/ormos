@@ -2,7 +2,6 @@
 id: gpaeczvb
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/quarterfinals-daniel-zink-vs-daniel-bertelsen
 title: 'Quarterfinals: Daniel Zink vs Daniel Bertelsen'
 published: null
 column_slug: null

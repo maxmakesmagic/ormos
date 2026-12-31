@@ -2,7 +2,6 @@
 id: wvjkxdvj
 kind: event
 lang: en
-path: /en/events/2016/gpny16/atarka-cryptolith-with-josh-utter-leyton
 title: Atarka Cryptolith with Josh Utter-Leyton
 published: '2016-05-07'
 column_slug: null

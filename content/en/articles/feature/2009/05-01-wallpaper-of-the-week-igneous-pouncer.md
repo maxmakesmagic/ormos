@@ -2,7 +2,6 @@
 id: vg63pt42
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-01-wallpaper-of-the-week-igneous-pouncer
 title: 'Wallpaper of the Week: Igneous Pouncer'
 published: '2009-05-01'
 column_slug: feature

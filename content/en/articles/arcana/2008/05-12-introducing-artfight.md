@@ -2,7 +2,6 @@
 id: 1r33p4xf
 kind: article
 lang: en
-path: /en/articles/arcana/2008/05-12-introducing-artfight
 title: Introducing ArtFight
 published: '2008-05-12'
 column_slug: arcana

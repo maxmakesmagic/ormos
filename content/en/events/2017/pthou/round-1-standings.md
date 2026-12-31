@@ -2,7 +2,6 @@
 id: neqv6hv7
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-07-28'
 column_slug: null

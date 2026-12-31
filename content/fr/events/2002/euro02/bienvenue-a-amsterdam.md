@@ -2,7 +2,6 @@
 id: 42jda04h
 kind: event
 lang: fr
-path: /fr/events/2002/euro02/bienvenue-a-amsterdam
 title: Bienvenue à Amsterdam
 published: null
 column_slug: null

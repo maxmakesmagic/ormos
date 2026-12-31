@@ -2,7 +2,6 @@
 id: k1egftv8
 kind: event
 lang: es
-path: /es/events/2007/spnat07/live-coverage-of-the-2007-spain-national-championship
 title: Live Coverage of the 2007 Spain National Championship!
 published: null
 column_slug: null

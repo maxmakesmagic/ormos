@@ -2,7 +2,6 @@
 id: ac747df7
 kind: article
 lang: en
-path: /en/articles/duelist-deck-clinic/1998/31-big-blue-wannabe
 title: Big Blue Wannabe
 published: '1998'
 column_slug: duelist-deck-clinic

@@ -2,7 +2,6 @@
 id: g1gyktjp
 kind: event
 lang: de
-path: /de/events/2012/gplil12/grand-prix-lille-round-13-pairings
 title: Grand Prix Lille Round 13 Pairings
 published: '2012-03-04'
 column_slug: null

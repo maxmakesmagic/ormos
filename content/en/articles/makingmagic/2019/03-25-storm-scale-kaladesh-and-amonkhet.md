@@ -2,7 +2,6 @@
 id: pwjrzrec
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/03-25-storm-scale-kaladesh-and-amonkhet
 title: 'Storm Scale: Kaladesh and Amonkhet'
 published: '2019-03-25'
 column_slug: makingmagic

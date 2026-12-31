@@ -2,7 +2,6 @@
 id: 3y93npaz
 kind: article
 lang: en
-path: /en/articles/sealed-deck-builder/2014/06-05-sealed-deck-builder-6-5-2014
 title: 'Sealed Deck Builder: 6/5/2014'
 published: '2014-06-05'
 column_slug: sealed-deck-builder

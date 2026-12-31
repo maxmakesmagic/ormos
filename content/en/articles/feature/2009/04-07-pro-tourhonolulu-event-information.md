@@ -2,7 +2,6 @@
 id: g1c3yx3p
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-07-pro-tourhonolulu-event-information
 title: Pro Tour–Honolulu Event Information
 published: '2009-04-07'
 column_slug: feature

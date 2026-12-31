@@ -2,7 +2,6 @@
 id: wm6j35ee
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/1-vs
 title: '国別対抗戦ラウンド 1: 日本代表 vs. スイス代表'
 published: null
 column_slug: null

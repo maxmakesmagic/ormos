@@ -2,7 +2,6 @@
 id: pqbdezb3
 kind: event
 lang: it
-path: /it/events/2009/pthon09/2009-pro-tourhonolulu-standings-by-format
 title: '2009 Pro Tour–Honolulu: Standings by Format'
 published: '2009-06-07'
 column_slug: null

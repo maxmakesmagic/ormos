@@ -2,7 +2,6 @@
 id: nrv3dhwg
 kind: event
 lang: sna
-path: /sna/events/2004/gpsen04/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

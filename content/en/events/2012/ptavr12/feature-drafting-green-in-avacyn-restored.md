@@ -2,7 +2,6 @@
 id: z1y6bk6a
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/feature-drafting-green-in-avacyn-restored
 title: 'Feature: Drafting Green in Avacyn Restored'
 published: '2012-05-12'
 column_slug: null

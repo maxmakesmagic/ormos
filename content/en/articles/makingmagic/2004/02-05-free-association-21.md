@@ -2,7 +2,6 @@
 id: 8r1fex3t
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-05-free-association-21
 title: "Free Association: History Quiz"
 published: '2004-02-05'
 column_slug: makingmagic

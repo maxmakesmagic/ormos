@@ -2,7 +2,6 @@
 id: 77nrnybs
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-6-pairings-green
 title: Grand Prix Lisbon 05 - Round 6 Pairings (Green)
 published: null
 column_slug: null

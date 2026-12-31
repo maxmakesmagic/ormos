@@ -2,7 +2,6 @@
 id: 35gm60w3
 kind: event
 lang: sna
-path: /sna/events/2017/gpshi17-2/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-09-30'
 column_slug: null

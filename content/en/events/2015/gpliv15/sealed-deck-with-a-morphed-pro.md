@@ -2,7 +2,6 @@
 id: rhhracfb
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/sealed-deck-with-a-morphed-pro
 title: Sealed Deck with a Morphed Pro
 published: '2015-03-07'
 column_slug: null

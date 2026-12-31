@@ -2,7 +2,6 @@
 id: n2h33sa0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/11-11-heartless-control
 title: Heartless Control
 published: '2011-11-11'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: ccnnzq0e
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2003/07-12-round-6-pairings
 title: Round 6 Pairings
 published: '2003-07-12'
 column_slug: event-coverage

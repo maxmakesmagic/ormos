@@ -2,7 +2,6 @@
 id: 83kt52qw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-06-round-4-raphael-levy-vs-franck-canu
 title: 'Round 4: Raphaël Lévy vs. Franck Canu'
 published: '2002-04-06'
 column_slug: event-coverage

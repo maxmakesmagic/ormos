@@ -2,7 +2,6 @@
 id: 8vgbsc1m
 kind: event
 lang: en
-path: /en/events/2006/prague06/2006-pro-tourprague-format-and-schedule
 title: 2006 Pro Tour–Prague Format and Schedule
 published: null
 column_slug: null

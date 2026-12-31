@@ -2,7 +2,6 @@
 id: 37tenyp9
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/07-19-format-the-guess
 title: Format The Guess
 published: '2005-07-19'
 column_slug: seriousfun

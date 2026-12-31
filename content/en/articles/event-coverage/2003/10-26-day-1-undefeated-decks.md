@@ -2,7 +2,6 @@
 id: gevrpp58
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-26-day-1-undefeated-decks
 title: Day 1 Undefeated Decks
 published: '2003-10-26'
 column_slug: event-coverage

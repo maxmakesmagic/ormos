@@ -2,7 +2,6 @@
 id: 5zj3j726
 kind: event
 lang: nob
-path: /nob/events/2006/mi06/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

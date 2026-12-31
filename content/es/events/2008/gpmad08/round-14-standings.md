@@ -2,7 +2,6 @@
 id: k01d6pp3
 kind: event
 lang: es
-path: /es/events/2008/gpmad08/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

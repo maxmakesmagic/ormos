@@ -2,7 +2,6 @@
 id: x3nqmy3d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-1-feature-match-cole-swannack-vs-jim-bandas
 title: 'Round 1 Feature Match: Cole Swannack vs. Jim Bandas'
 published: '2015-12-16'
 column_slug: event-coverage

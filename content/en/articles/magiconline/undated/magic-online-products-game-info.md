@@ -2,7 +2,6 @@
 id: yg5xx4pd
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/magic-online-products-game-info
 title: MAGIC ONLINE - PRODUCTS - GAME INFO
 published: null
 column_slug: magiconline

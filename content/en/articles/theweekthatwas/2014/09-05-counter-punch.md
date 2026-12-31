@@ -2,7 +2,6 @@
 id: t67344zc
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/09-05-counter-punch
 title: Counter Punch
 published: '2014-09-05'
 column_slug: theweekthatwas

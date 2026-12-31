@@ -2,7 +2,6 @@
 id: t19gvczg
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2009/04-01-pro-tourhonolulu-qualifying-season-top-8-decklists
 title: 'Pro Tour–Honolulu Qualifying Season: Top 8 Decklists'
 published: '2009-04-01'
 column_slug: event-coverage

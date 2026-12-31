@@ -2,7 +2,6 @@
 id: fbz3jkar
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/03-26-grand-prix-barcelona-round-2-green-pairings
 title: Grand Prix Barcelona Round 2 Green Pairings
 published: '2011-03-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s772mm06
 kind: article
 lang: en
-path: /en/articles/arcana/2003/11-19-mirrodin-environments-green-2
 title: 'Mirrodin Environments: Green'
 published: '2003-11-19'
 column_slug: arcana

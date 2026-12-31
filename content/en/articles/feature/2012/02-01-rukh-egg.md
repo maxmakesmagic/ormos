@@ -2,7 +2,6 @@
 id: p23behn3
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-01-rukh-egg
 title: Rukh Egg
 published: '2012-02-01'
 column_slug: feature

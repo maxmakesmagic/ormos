@@ -2,7 +2,6 @@
 id: 9xvat6vk
 kind: article
 lang: en
-path: /en/articles/feature/2006/05-30-2007-us-national-championship
 title: 2007 US National Championship
 published: '2006-05-30'
 column_slug: feature

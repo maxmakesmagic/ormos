@@ -2,7 +2,6 @@
 id: whe5p4hc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-17-grand-prix-manilaround-14-pairings
 title: Grand Prix ManilaRound 14 Pairings
 published: '2012-06-17'
 column_slug: event-coverage

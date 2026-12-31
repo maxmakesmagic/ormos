@@ -2,7 +2,6 @@
 id: kgse6v6w
 kind: event
 lang: nl
-path: /nl/events/2006/ptkob06/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

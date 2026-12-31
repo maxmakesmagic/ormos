@@ -2,7 +2,6 @@
 id: x96sm2gt
 kind: article
 lang: en
-path: /en/articles/arcana/2005/05-18-meet-the-saviors-infernal-kirin-and-saviors-faq
 title: 'Meet the Saviors: Infernal Kirin and Saviors FAQ'
 published: '2005-05-18'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: e66yv6b0
 kind: event
 lang: en
-path: /en/events/2020/2017natjp/top-stories-of-japan-nationals
 title: Top Stories of Japan Nationals
 published: '2017-09-10'
 column_slug: null

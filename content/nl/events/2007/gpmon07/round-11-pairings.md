@@ -2,7 +2,6 @@
 id: td4w1025
 kind: event
 lang: nl
-path: /nl/events/2007/gpmon07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

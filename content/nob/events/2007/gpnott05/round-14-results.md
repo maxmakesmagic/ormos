@@ -2,7 +2,6 @@
 id: 219x3tn6
 kind: event
 lang: nob
-path: /nob/events/2007/gpnott05/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

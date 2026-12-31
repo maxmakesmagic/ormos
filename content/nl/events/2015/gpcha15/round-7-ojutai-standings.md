@@ -2,7 +2,6 @@
 id: gexp4mas
 kind: event
 lang: nl
-path: /nl/events/2015/gpcha15/round-7-ojutai-standings
 title: ROUND 7 OJUTAI STANDINGS
 published: '2015-06-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dm1t1vmf
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/08-26-the-magic-2012-multiverse-dump-part-2
 title: The Magic 2012 Multiverse Dump, Part 2
 published: '2011-08-26'
 column_slug: latestdevelopments

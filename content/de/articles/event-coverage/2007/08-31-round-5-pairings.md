@@ -2,7 +2,6 @@
 id: 2f67dc15
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/08-31-round-5-pairings
 title: Round 5 Pairings
 published: '2007-08-31'
 column_slug: event-coverage

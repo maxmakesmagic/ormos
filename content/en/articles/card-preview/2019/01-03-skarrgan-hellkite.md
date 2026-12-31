@@ -2,7 +2,6 @@
 id: fx02mdej
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/01-03-skarrgan-hellkite
 title: Skarrgan Hellkite
 published: '2019-01-03'
 column_slug: card-preview

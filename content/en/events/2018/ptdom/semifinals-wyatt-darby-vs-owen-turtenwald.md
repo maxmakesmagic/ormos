@@ -2,7 +2,6 @@
 id: tss30ft5
 kind: event
 lang: en
-path: /en/events/2018/ptdom/semifinals-wyatt-darby-vs-owen-turtenwald
 title: 'Semifinals: Wyatt Darby vs. Owen Turtenwald'
 published: '2018-06-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7c6hqmv5
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/12-01-round-15-results
 title: Round 15 Results
 published: '2013-12-01'
 column_slug: event-coverage

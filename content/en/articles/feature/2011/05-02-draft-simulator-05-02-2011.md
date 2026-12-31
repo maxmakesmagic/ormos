@@ -2,7 +2,6 @@
 id: jakmhksv
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-02-draft-simulator-05-02-2011
 title: 'Draft Simulator: 05/02/2011'
 published: '2011-05-02'
 column_slug: feature

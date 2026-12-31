@@ -2,7 +2,6 @@
 id: fkyz2xme
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-09-top-moments-of-grand-prix-seattle-2018
 title: Top Moments of Grand Prix Seattle 2018
 published: '2018-04-09'
 column_slug: event-coverage

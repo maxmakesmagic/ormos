@@ -2,7 +2,6 @@
 id: vmk2r3nq
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/round-4-canada-vs-scotland
 title: 'Round 4: Canada vs. Scotland'
 published: '2016-11-18'
 column_slug: null

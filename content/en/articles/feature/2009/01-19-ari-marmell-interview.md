@@ -2,7 +2,6 @@
 id: ca3af3x8
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-19-ari-marmell-interview
 title: Ari Marmell Interview
 published: '2009-01-19'
 column_slug: feature

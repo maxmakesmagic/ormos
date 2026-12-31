@@ -2,7 +2,6 @@
 id: b02r3nb4
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-6-green-pairings
 title: Grand Prix-Florence Round 6 Green Pairings
 published: '2010-11-27'
 column_slug: null

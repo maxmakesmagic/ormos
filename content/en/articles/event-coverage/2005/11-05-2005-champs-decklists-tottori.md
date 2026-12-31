@@ -2,7 +2,6 @@
 id: mw91abgx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-05-2005-champs-decklists-tottori
 title: '2005 Champs Decklists: Tottori'
 published: '2005-11-05'
 column_slug: event-coverage

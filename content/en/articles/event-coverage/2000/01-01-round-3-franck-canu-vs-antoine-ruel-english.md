@@ -2,7 +2,6 @@
 id: p17dm09e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-franck-canu-vs-antoine-ruel-english
 title: Round 3 - Franck Canu vs. Antoine Ruel (English)
 published: '2000-01-01'
 column_slug: event-coverage

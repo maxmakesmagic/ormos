@@ -2,7 +2,6 @@
 id: 3m75sxab
 kind: article
 lang: en
-path: /en/articles/arcana/2014/06-06-wizards-of-the-coast-international-customer-service
 title: Wizards of the Coast International Customer Service
 published: '2014-06-06'
 column_slug: arcana

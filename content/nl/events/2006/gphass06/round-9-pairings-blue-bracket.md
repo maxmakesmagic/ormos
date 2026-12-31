@@ -2,7 +2,6 @@
 id: crc9gp1m
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-9-pairings-blue-bracket
 title: 'Round 9: Pairings (Blue Bracket)'
 published: null
 column_slug: null

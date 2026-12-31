@@ -2,7 +2,6 @@
 id: cae8ttkm
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/video-deck-tech-birthing-pod-with-gaudenis-vidugiris
 title: 'Video Deck Tech: Birthing Pod with Gaudenis Vidugiris'
 published: '2012-02-10'
 column_slug: null

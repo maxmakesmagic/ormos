@@ -2,7 +2,6 @@
 id: ymjfs057
 kind: article
 lang: en
-path: /en/articles/feature/2003/10-08-the-future-of-magicthegathering-com
 title: The Future of MagicTheGathering.com
 published: '2003-10-08'
 column_slug: feature

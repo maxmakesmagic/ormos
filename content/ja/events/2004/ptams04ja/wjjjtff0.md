@@ -2,7 +2,6 @@
 id: wjjjtff0
 kind: event
 lang: ja
-path: /ja/events/2004/ptams04ja/wjjjtff0
 title: 準々決勝
 published: null
 column_slug: null

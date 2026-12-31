@@ -2,7 +2,6 @@
 id: v00c6q8t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-john-balla-vs-scott-gerhardt
 title: Quarterfinals - John Balla vs. Scott Gerhardt
 published: '2000-01-01'
 column_slug: event-coverage

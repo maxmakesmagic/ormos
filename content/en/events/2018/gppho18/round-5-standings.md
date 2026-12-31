@@ -2,7 +2,6 @@
 id: qxp982zn
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-5-standings
 title: Round 5 Standings
 published: '2018-03-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: djgchsnr
 kind: event
 lang: nl
-path: /nl/events/2011/gppar11/grand-prix-paris-round-14-pairings
 title: Grand Prix Paris Round 14 Pairings
 published: '2011-02-13'
 column_slug: null

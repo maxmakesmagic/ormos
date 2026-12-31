@@ -2,7 +2,6 @@
 id: ggfzrhkq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-round-12-pairings
 title: Round 12 Pairings
 published: '2003-05-29'
 column_slug: event-coverage

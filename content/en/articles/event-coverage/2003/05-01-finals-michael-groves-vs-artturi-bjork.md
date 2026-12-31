@@ -2,7 +2,6 @@
 id: cyc3ck6p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-01-finals-michael-groves-vs-artturi-bjork
 title: 'Finals: Michael Groves vs Artturi Bjork'
 published: '2003-05-01'
 column_slug: event-coverage

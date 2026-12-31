@@ -2,7 +2,6 @@
 id: nqkxxsn9
 kind: event
 lang: cat
-path: /cat/events/2008/hollywood08-europe/pro-tour-hollywood-08-qualifiers
 title: Pro Tour Hollywood '08 - Qualifiers
 published: null
 column_slug: null

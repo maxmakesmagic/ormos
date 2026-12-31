@@ -2,7 +2,6 @@
 id: rf0gqhh7
 kind: event
 lang: en
-path: /en/events/2020/gpkyo18/grand-prix-kyoto-2018-day-1-highlights
 title: Grand Prix Kyoto 2018 Day 1 Highlights
 published: '2018-03-24'
 column_slug: null

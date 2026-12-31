@@ -2,7 +2,6 @@
 id: t21v02pz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-11-kai-budde-vs-noah-boeken
 title: 'Round 11: Kai Budde vs. Noah Boeken'
 published: '2002-08-15'
 column_slug: event-coverage

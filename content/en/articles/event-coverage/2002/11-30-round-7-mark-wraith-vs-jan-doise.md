@@ -2,7 +2,6 @@
 id: x6r2wnzv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-30-round-7-mark-wraith-vs-jan-doise
 title: 'Round 7: Mark Wraith vs. Jan Doise'
 published: '2002-11-30'
 column_slug: event-coverage

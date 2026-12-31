@@ -2,7 +2,6 @@
 id: kge0qpsj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-26-magic-pro-tour-hall-of-fame-results
 title: Magic Pro Tour Hall of Fame Results
 published: '2012-07-26'
 column_slug: event-coverage

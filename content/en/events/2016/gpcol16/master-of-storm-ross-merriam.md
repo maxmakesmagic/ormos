@@ -2,7 +2,6 @@
 id: ryrx61fr
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/master-of-storm-ross-merriam
 title: Master of Storm - Ross Merriam
 published: '2016-06-11'
 column_slug: null

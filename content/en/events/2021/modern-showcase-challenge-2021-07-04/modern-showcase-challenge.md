@@ -2,7 +2,6 @@
 id: afv5h7nc
 kind: event
 lang: en
-path: /en/events/2021/modern-showcase-challenge-2021-07-04/modern-showcase-challenge
 title: Modern Showcase Challenge
 published: '2021-07-04'
 column_slug: null

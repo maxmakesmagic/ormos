@@ -2,7 +2,6 @@
 id: 4keypydn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-round-11-bottom-set-vs-original-slackers
 title: 'Round 11: Bottom Set vs. Original Slackers'
 published: '2003-09-13'
 column_slug: event-coverage

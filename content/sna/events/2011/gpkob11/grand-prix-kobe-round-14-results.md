@@ -2,7 +2,6 @@
 id: 5f8x3ddb
 kind: event
 lang: sna
-path: /sna/events/2011/gpkob11/grand-prix-kobe-round-14-results
 title: Grand Prix Kobe Round 14 Results
 published: '2011-04-24'
 column_slug: null

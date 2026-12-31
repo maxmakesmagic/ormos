@@ -2,7 +2,6 @@
 id: p0c57rs7
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/pauper-formats-gameplay-game-info
 title: PAUPER - FORMATS - GAMEPLAY - GAME INFO
 published: null
 column_slug: magiconline

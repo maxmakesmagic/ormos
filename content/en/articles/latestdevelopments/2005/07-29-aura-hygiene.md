@@ -2,7 +2,6 @@
 id: 4x4y0g4g
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/07-29-aura-hygiene
 title: Aura Hygiene
 published: '2005-07-29'
 column_slug: latestdevelopments

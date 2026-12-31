@@ -2,7 +2,6 @@
 id: tvfn847a
 kind: event
 lang: en
-path: /en/events/2005/mi05/osyp-wins-north-american-ballot
 title: Osyp Wins North American Ballot
 published: null
 column_slug: null

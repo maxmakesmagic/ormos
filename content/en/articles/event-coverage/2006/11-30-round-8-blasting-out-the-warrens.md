@@ -2,7 +2,6 @@
 id: 71z1vkes
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-30-round-8-blasting-out-the-warrens
 title: 'Round 8: Blasting Out The Warrens'
 published: '2006-11-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5tf7q299
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-u-s-nationals-quarterfinals-david-ochoa-cawblade-vs-noah-koessel-cawblade
 title: U.S Nationals Quarterfinals – David Ochoa (CawBlade) vs. Noah Koessel (CawBlade)
 published: '2011-08-06'
 column_slug: event-coverage

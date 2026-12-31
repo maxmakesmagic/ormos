@@ -2,7 +2,6 @@
 id: d3tdkzw2
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-18-day-two-constructed-metagame-breakdown
 title: Day Two Constructed Metagame Breakdown
 published: '2013-05-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: pgay41tc
 kind: event
 lang: de
-path: /de/events/2021/gpmadison19/grand-prix-madison-2019-final-standings
 title: Grand Prix Madison 2019 Final Standings
 published: '2019-05-13'
 column_slug: null

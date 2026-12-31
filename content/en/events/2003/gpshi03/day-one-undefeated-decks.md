@@ -2,7 +2,6 @@
 id: mvcey1fj
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/day-one-undefeated-decks
 title: Day One Undefeated Decks
 published: null
 column_slug: null

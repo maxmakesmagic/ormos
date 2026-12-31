@@ -2,7 +2,6 @@
 id: 7kj44h7n
 kind: article
 lang: en
-path: /en/articles/podcasts/2006/08-05-augusts-hallowed-halls
 title: August's Hallowed Halls
 published: '2006-08-05'
 column_slug: podcasts

@@ -2,7 +2,6 @@
 id: 2ztymztr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-chris-benafel-vs-nicolas-olivieri
 title: 'Round 3: Chris Benafel vs. Nicolas Olivieri'
 published: null
 column_slug: event-coverage

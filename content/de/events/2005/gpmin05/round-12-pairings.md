@@ -2,7 +2,6 @@
 id: vz6n5n97
 kind: event
 lang: de
-path: /de/events/2005/gpmin05/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

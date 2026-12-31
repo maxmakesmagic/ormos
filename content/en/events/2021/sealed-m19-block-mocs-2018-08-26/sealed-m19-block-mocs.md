@@ -2,7 +2,6 @@
 id: 1m780n2d
 kind: event
 lang: en
-path: /en/events/2021/sealed-m19-block-mocs-2018-08-26/sealed-m19-block-mocs
 title: Sealed M19 Block MOCS
 published: '2018-08-26'
 column_slug: null

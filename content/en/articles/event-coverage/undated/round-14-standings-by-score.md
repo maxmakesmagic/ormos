@@ -2,7 +2,6 @@
 id: mwsthn5v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-14-standings-by-score
 title: Round 14 Standings (by Score)
 published: null
 column_slug: event-coverage

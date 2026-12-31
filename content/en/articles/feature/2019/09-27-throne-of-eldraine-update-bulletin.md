@@ -2,7 +2,6 @@
 id: qdksy20g
 kind: article
 lang: en
-path: /en/articles/feature/2019/09-27-throne-of-eldraine-update-bulletin
 title: Throne of Eldraine Update Bulletin
 published: '2019-09-27'
 column_slug: feature

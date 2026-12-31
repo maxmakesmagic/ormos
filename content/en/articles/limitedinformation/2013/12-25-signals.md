@@ -2,7 +2,6 @@
 id: 3ez9x4sx
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/12-25-signals
 title: Signals
 published: '2013-12-25'
 column_slug: limitedinformation

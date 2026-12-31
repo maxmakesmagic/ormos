@@ -2,7 +2,6 @@
 id: 1h7j15my
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/10-25-duin-better-all-the-time
 title: Duin Better All the Time
 published: '2013-10-25'
 column_slug: theweekthatwas

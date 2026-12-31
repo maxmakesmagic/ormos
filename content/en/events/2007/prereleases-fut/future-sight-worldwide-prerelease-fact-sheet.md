@@ -2,7 +2,6 @@
 id: t4qprych
 kind: event
 lang: en
-path: /en/events/2007/prereleases-fut/future-sight-worldwide-prerelease-fact-sheet
 title: Future Sight Worldwide Prerelease Fact Sheet
 published: null
 column_slug: null

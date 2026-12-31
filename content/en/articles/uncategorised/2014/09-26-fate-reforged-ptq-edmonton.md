@@ -2,7 +2,6 @@
 id: pa0ejvmy
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/09-26-fate-reforged-ptq-edmonton
 title: Fate Reforged PTQ Edmonton
 published: '2014-09-26'
 column_slug: uncategorised

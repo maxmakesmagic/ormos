@@ -2,7 +2,6 @@
 id: dhn1m780
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dave-adams-2016-17-team-series
 title: Dave & Adam's | 2016-17 Team Series
 published: null
 column_slug: event-coverage

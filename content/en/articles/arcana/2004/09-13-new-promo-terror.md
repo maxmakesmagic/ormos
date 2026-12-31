@@ -2,7 +2,6 @@
 id: hxgta5mp
 kind: article
 lang: en
-path: /en/articles/arcana/2004/09-13-new-promo-terror
 title: New Promo Terror
 published: '2004-09-13'
 column_slug: arcana

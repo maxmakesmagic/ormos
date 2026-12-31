@@ -2,7 +2,6 @@
 id: 1zr2fsfb
 kind: article
 lang: en
-path: /en/articles/2015-wmcq-top-8-decklists/2015/08-23-trnava-slovakia
 title: Trnava, Slovakia
 published: '2015-08-23'
 column_slug: 2015-wmcq-top-8-decklists

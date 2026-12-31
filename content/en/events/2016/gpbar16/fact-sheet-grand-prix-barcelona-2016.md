@@ -2,7 +2,6 @@
 id: ctcg6j38
 kind: event
 lang: en
-path: /en/events/2016/gpbar16/fact-sheet-grand-prix-barcelona-2016
 title: FACT SHEET GRAND PRIX BARCELONA 2016
 published: null
 column_slug: null

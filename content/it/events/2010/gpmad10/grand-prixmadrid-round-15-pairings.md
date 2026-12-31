@@ -2,7 +2,6 @@
 id: 76wgp534
 kind: event
 lang: it
-path: /it/events/2010/gpmad10/grand-prixmadrid-round-15-pairings
 title: 'Grand Prix–Madrid: Round 15 Pairings'
 published: '2010-02-28'
 column_slug: null

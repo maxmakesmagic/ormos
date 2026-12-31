@@ -2,7 +2,6 @@
 id: eh0cskj5
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/modern-deck-lists-18-points-or-better
 title: Modern Deck Lists, 18 Points or Better
 published: '2011-09-04'
 column_slug: null

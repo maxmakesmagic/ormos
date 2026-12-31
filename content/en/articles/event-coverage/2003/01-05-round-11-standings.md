@@ -2,7 +2,6 @@
 id: rwq1txpc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-05-round-11-standings
 title: Round 11 Standings
 published: '2003-01-05'
 column_slug: event-coverage

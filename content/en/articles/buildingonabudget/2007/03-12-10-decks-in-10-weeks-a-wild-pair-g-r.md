@@ -2,7 +2,6 @@
 id: 7q30yk3k
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/03-12-10-decks-in-10-weeks-a-wild-pair-g-r
 title: '10 Decks in 10 Weeks: A Wild Pair (G/R)'
 published: '2007-03-12'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: 2xtsy2kj
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/vs
 title: '準決勝: 前川 徹 vs. 藤田 修'
 published: null
 column_slug: null

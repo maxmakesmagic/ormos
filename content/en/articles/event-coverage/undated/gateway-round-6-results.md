@@ -2,7 +2,6 @@
 id: fgdwdb05
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-6-results
 title: Gateway Round 6 Results
 published: null
 column_slug: event-coverage

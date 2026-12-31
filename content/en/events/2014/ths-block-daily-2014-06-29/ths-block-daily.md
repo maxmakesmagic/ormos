@@ -2,7 +2,6 @@
 id: 833asb85
 kind: event
 lang: en
-path: /en/events/2014/ths-block-daily-2014-06-29/ths-block-daily
 title: THS Block Daily
 published: '2014-06-29'
 column_slug: null

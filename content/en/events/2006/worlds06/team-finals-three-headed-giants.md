@@ -2,7 +2,6 @@
 id: ypv2a28v
 kind: event
 lang: en
-path: /en/events/2006/worlds06/team-finals-three-headed-giants
 title: 'Team Finals: Three-Headed Giants'
 published: null
 column_slug: null

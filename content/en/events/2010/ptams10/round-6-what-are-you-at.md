@@ -2,7 +2,6 @@
 id: b2sdw6g7
 kind: event
 lang: en
-path: /en/events/2010/ptams10/round-6-what-are-you-at
 title: 'Round 6: "What Are You At?"'
 published: '2010-09-03'
 column_slug: null

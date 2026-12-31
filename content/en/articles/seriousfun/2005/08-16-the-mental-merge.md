@@ -2,7 +2,6 @@
 id: 9p24r0gy
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/08-16-the-mental-merge
 title: The Mental Merge
 published: '2005-08-16'
 column_slug: seriousfun

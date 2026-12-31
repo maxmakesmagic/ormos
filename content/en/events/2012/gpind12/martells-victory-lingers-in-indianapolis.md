@@ -2,7 +2,6 @@
 id: fcfzv4a3
 kind: event
 lang: en
-path: /en/events/2012/gpind12/martells-victory-lingers-in-indianapolis
 title: Martell’s Victory Lingers in Indianapolis
 published: '2012-03-11'
 column_slug: null

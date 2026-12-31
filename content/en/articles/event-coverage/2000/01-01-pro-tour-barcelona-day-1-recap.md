@@ -2,7 +2,6 @@
 id: prvvnxxy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-barcelona-day-1-recap
 title: Pro Tour Barcelona Day 1 Recap
 published: '2000-01-01'
 column_slug: event-coverage

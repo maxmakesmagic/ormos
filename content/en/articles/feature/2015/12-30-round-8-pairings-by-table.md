@@ -2,7 +2,6 @@
 id: hn73e4bb
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-8-pairings-by-table
 title: Round 8 Pairings (by Table)
 published: '2015-12-30'
 column_slug: feature

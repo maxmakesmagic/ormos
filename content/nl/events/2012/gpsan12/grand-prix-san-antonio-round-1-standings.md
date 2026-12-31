@@ -2,7 +2,6 @@
 id: wgwk5pf7
 kind: event
 lang: nl
-path: /nl/events/2012/gpsan12/grand-prix-san-antonio-round-1-standings
 title: Grand Prix San Antonio Round 1 Standings
 published: '2012-11-24'
 column_slug: null

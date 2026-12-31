@@ -2,7 +2,6 @@
 id: cgtc02r5
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/quarterfinals-tristan-gall-vs-milton-jian-xiong-lin
 title: 'Quarterfinals: Tristan Gall vs. Milton Jian Xiong Lin'
 published: null
 column_slug: null

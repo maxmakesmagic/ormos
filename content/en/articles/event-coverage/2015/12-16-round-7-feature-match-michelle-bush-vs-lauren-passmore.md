@@ -2,7 +2,6 @@
 id: skpxymje
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-7-feature-match-michelle-bush-vs-lauren-passmore
 title: 'Round 7 Feature Match: Michelle Bush vs. Lauren Passmore'
 published: '2015-12-16'
 column_slug: event-coverage

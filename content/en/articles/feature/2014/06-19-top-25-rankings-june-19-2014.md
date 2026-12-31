@@ -2,7 +2,6 @@
 id: z1bkqmyn
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-19-top-25-rankings-june-19-2014
 title: 'Top 25 Rankings: June 19, 2014'
 published: '2014-06-19'
 column_slug: feature

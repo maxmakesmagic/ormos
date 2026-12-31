@@ -2,7 +2,6 @@
 id: 8y524d21
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-six-standings
 title: Round Six Standings
 published: '2000-01-01'
 column_slug: event-coverage

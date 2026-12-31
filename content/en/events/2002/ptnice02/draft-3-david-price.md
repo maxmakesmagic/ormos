@@ -2,7 +2,6 @@
 id: pxryazqj
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/draft-3-david-price
 title: 'Draft 3: David Price'
 published: null
 column_slug: null

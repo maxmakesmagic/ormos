@@ -2,7 +2,6 @@
 id: 6z7ntnv5
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/quarterfinals-chris-fennell-vs-david-foster
 title: 'QUARTERFINALS: CHRIS FENNELL VS. DAVID FOSTER'
 published: '2014-12-15'
 column_slug: null

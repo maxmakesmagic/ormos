@@ -2,7 +2,6 @@
 id: kx9cq3c5
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2018/09-20-2018-world-championship-preview
 title: 2018 World Championship Preview
 published: '2018-09-20'
 column_slug: competitive-gaming

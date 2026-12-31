@@ -2,7 +2,6 @@
 id: jdfssg3z
 kind: article
 lang: en
-path: /en/articles/feature/2014/12-01-worlds-week-2014-preview
 title: Worlds Week 2014 Preview
 published: '2014-12-01'
 column_slug: feature

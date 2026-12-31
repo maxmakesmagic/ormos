@@ -2,7 +2,6 @@
 id: qmn8pzmc
 kind: article
 lang: en
-path: /en/articles/feature/2008/06-04-planeswalkers-and-the-written-page
 title: Planeswalkers and the Written Page
 published: '2008-06-04'
 column_slug: feature

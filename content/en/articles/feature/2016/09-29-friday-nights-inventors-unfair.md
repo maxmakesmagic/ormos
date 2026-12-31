@@ -2,7 +2,6 @@
 id: rhy9y9vd
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-29-friday-nights-inventors-unfair
 title: 'Friday Nights: "Inventors'' Unfair"'
 published: '2016-09-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8edk682c
 kind: article
 lang: en
-path: /en/articles/wmcq-top-8-decklists/2016/09-22-2016-world-magic-cup-qualifiers-thailand-september-2016
 title: 2016 World Magic Cup Qualifiers – Thailand, September 2016
 published: '2016-09-22'
 column_slug: wmcq-top-8-decklists

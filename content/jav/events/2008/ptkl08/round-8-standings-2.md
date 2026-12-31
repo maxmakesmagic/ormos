@@ -2,7 +2,6 @@
 id: pc75qybv
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-8-standings-2
 title: Round 8 Standings
 published: null
 column_slug: null

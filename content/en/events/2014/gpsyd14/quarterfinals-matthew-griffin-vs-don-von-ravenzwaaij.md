@@ -2,7 +2,6 @@
 id: m98ze438
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/quarterfinals-matthew-griffin-vs-don-von-ravenzwaaij
 title: 'QUARTERFINALS: MATTHEW GRIFFIN VS. DON VON RAVENZWAAIJ'
 published: '2014-08-24'
 column_slug: null

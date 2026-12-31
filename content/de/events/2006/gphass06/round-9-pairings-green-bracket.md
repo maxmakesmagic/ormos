@@ -2,7 +2,6 @@
 id: q5dcb30k
 kind: event
 lang: de
-path: /de/events/2006/gphass06/round-9-pairings-green-bracket
 title: 'Round 9: Pairings (Green Bracket)'
 published: null
 column_slug: null

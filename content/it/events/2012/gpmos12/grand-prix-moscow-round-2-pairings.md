@@ -2,7 +2,6 @@
 id: ak3yqh1c
 kind: event
 lang: it
-path: /it/events/2012/gpmos12/grand-prix-moscow-round-2-pairings
 title: Grand Prix Moscow Round 2 Pairings
 published: '2012-09-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9ys6kkbq
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-casey-mccarrel-part-2
 title: Casey McCarrel, Part 2
 published: '2000-01-01'
 column_slug: feature

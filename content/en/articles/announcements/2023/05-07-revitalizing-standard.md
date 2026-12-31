@@ -2,7 +2,6 @@
 id: x0h5f8kc
 kind: article
 lang: en
-path: /en/articles/announcements/2023/05-07-revitalizing-standard
 title: Revitalizing Standard
 published: '2023-05-07'
 column_slug: announcements

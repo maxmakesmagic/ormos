@@ -2,7 +2,6 @@
 id: 2v3cv9an
 kind: event
 lang: en
-path: /en/events/2017/pthou/finals-7-paulo-vitor-damo-da-rosa-vs-21-samuel-pardee
 title: 'Finals: (7) Paulo Vitor Damo da Rosa vs. (21) Samuel Pardee'
 published: '2017-07-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gf9w4ezh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-8-feature-match-david-williams-vs-michael-pustilnik
 title: 'Round 8 Feature Match: David Williams vs. Michael Pustilnik'
 published: '2015-12-16'
 column_slug: event-coverage

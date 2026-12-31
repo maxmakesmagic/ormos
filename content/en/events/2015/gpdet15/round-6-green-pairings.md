@@ -2,7 +2,6 @@
 id: 2160ey7p
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-6-green-pairings
 title: ROUND 6 GREEN PAIRINGS
 published: '2015-08-15'
 column_slug: null

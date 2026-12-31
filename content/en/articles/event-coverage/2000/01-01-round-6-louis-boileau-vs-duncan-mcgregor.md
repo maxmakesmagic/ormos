@@ -2,7 +2,6 @@
 id: a2ykv9ax
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-louis-boileau-vs-duncan-mcgregor
 title: 'Round 6: Louis Boileau vs. Duncan McGregor'
 published: '2000-01-01'
 column_slug: event-coverage

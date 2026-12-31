@@ -2,7 +2,6 @@
 id: 6vnwbgax
 kind: event
 lang: es
-path: /es/events/2018/gpsan18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-03-08'
 column_slug: null

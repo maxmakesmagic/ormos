@@ -2,7 +2,6 @@
 id: 4n3nge9v
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/08-15-kiki-jiki-mirror-breaker
 title: Kiki-Jiki, Mirror Breaker
 published: '2013-08-15'
 column_slug: daily-deck

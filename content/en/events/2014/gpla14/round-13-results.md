@@ -2,7 +2,6 @@
 id: bc4a3sjr
 kind: event
 lang: en
-path: /en/events/2014/gpla14/round-13-results
 title: ROUND 13 RESULTS
 published: '2014-10-19'
 column_slug: null

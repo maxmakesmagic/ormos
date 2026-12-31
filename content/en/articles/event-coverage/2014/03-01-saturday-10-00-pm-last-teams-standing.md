@@ -2,7 +2,6 @@
 id: ywbp92pp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-01-saturday-10-00-pm-last-teams-standing
 title: Saturday, 10:00 pm - Last Teams Standing
 published: '2014-03-01'
 column_slug: event-coverage

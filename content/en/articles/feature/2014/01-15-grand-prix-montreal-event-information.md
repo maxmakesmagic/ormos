@@ -2,7 +2,6 @@
 id: 84wkcsmx
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-15-grand-prix-montreal-event-information
 title: Grand Prix Montreal Event Information
 published: '2014-01-15'
 column_slug: feature

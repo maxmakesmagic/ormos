@@ -2,7 +2,6 @@
 id: 3mc5kzbg
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/07-11-commitment
 title: Commitment
 published: '2013-07-11'
 column_slug: top-decks

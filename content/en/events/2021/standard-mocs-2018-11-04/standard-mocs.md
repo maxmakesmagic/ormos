@@ -2,7 +2,6 @@
 id: 6ynmm8p5
 kind: event
 lang: en
-path: /en/events/2021/standard-mocs-2018-11-04/standard-mocs
 title: Standard MOCS
 published: '2018-11-04'
 column_slug: null

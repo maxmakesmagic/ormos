@@ -2,7 +2,6 @@
 id: x06yf17q
 kind: event
 lang: en
-path: /en/events/2021/brawl-league-2018-08-12/brawl-league
 title: Brawl League
 published: '2018-08-12'
 column_slug: null

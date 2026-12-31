@@ -2,7 +2,6 @@
 id: dzk3thct
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2014-10-10'
 column_slug: null

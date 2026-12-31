@@ -2,7 +2,6 @@
 id: 9ask3tf7
 kind: event
 lang: en
-path: /en/events/2012/gptor12/grand-prix-toronto-round-13-standings
 title: Grand Prix Toronto Round 13 Standings
 published: '2012-12-09'
 column_slug: null

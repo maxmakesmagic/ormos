@@ -2,7 +2,6 @@
 id: 7dk95jv4
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2005/08-24-the-flavor-of-magic
 title: The Flavor of Magic
 published: '2005-08-24'
 column_slug: savortheflavor

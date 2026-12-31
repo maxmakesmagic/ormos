@@ -2,7 +2,6 @@
 id: 80ewcze8
 kind: article
 lang: en
-path: /en/articles/arcana/2013/05-20-modern-masters-ultrapro-box
 title: Modern Masters Ultrapro Box
 published: '2013-05-20'
 column_slug: arcana

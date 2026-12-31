@@ -2,7 +2,6 @@
 id: 7267m2mm
 kind: event
 lang: en
-path: /en/events/2015/gpcop15/modern-trends-and-the-three-bye-metagame
 title: Modern Trends and the Three-Bye Metagame
 published: '2015-06-20'
 column_slug: null

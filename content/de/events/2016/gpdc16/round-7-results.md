@@ -2,7 +2,6 @@
 id: 36nmqrcs
 kind: event
 lang: de
-path: /de/events/2016/gpdc16/round-7-results
 title: ROUND 7 RESULTS
 published: '2016-03-13'
 column_slug: null

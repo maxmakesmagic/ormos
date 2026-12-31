@@ -2,7 +2,6 @@
 id: f3wb2d8r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/03-11-grand-prix-washington-dc
 title: Grand Prix Washington DC
 published: '2016-03-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y8kmmam7
 kind: event
 lang: en
-path: /en/events/2007/gpath06/day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: null
 column_slug: null

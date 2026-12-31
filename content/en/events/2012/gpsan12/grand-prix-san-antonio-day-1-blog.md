@@ -2,7 +2,6 @@
 id: me20bvwe
 kind: event
 lang: en
-path: /en/events/2012/gpsan12/grand-prix-san-antonio-day-1-blog
 title: Grand Prix San Antonio Day 1 Blog
 published: '2012-11-25'
 column_slug: null

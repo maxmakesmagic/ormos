@@ -2,7 +2,6 @@
 id: 0s49gfzf
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-round-8-thick-as-thieves
 title: 'Pro Tour–Austin Round 8: Thick as Thieves'
 published: '2009-10-16'
 column_slug: null

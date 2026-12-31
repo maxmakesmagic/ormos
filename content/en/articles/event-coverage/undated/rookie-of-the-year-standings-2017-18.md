@@ -2,7 +2,6 @@
 id: px8jb9hf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/rookie-of-the-year-standings-2017-18
 title: 'Rookie of the Year Standings: 2017-18'
 published: null
 column_slug: event-coverage

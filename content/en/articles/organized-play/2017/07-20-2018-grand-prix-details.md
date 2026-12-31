@@ -2,7 +2,6 @@
 id: rf17h8sm
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/07-20-2018-grand-prix-details
 title: 2018 Grand Prix Details
 published: '2017-07-20'
 column_slug: organized-play

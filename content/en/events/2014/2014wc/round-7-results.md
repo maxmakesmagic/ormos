@@ -2,7 +2,6 @@
 id: tvxreq6f
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-7-results
 title: ROUND 7 RESULTS
 published: '2014-12-02'
 column_slug: null

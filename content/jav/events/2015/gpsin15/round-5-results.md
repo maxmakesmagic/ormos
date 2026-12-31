@@ -2,7 +2,6 @@
 id: mhdprs8t
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-06-27'
 column_slug: null

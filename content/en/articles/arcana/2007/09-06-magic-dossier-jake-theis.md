@@ -2,7 +2,6 @@
 id: cp9skrf5
 kind: article
 lang: en
-path: /en/articles/arcana/2007/09-06-magic-dossier-jake-theis
 title: 'Magic Dossier: Jake Theis'
 published: '2007-09-06'
 column_slug: arcana

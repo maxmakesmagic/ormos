@@ -2,7 +2,6 @@
 id: vamw1d0f
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2014/05-10-grand-prix-warsaw-2014-coverage-round-6-results
 title: Grand Prix Warsaw 2014 Coverage Round 6 Results
 published: '2014-05-10'
 column_slug: event-coverage

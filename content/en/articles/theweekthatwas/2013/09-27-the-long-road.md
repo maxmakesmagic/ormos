@@ -2,7 +2,6 @@
 id: gmsnna5p
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/09-27-the-long-road
 title: The Long Road
 published: '2013-09-27'
 column_slug: theweekthatwas

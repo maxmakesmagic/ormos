@@ -2,7 +2,6 @@
 id: 82n8g844
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/02-29-aggro-rock
 title: Aggro Rock
 published: '2012-02-29'
 column_slug: daily-deck

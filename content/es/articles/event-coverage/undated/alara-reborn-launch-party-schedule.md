@@ -2,7 +2,6 @@
 id: kyvk90n1
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/alara-reborn-launch-party-schedule
 title: Alara Reborn Launch Party Schedule
 published: null
 column_slug: event-coverage

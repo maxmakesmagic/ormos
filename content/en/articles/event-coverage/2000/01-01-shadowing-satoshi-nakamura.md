@@ -2,7 +2,6 @@
 id: m0rpgvxb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-shadowing-satoshi-nakamura
 title: Shadowing Satoshi Nakamura
 published: '2000-01-01'
 column_slug: event-coverage

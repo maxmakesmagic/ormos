@@ -2,7 +2,6 @@
 id: 641zxdt9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-24-round-10-pairings
 title: Round 10 Pairings
 published: '2002-11-24'
 column_slug: event-coverage

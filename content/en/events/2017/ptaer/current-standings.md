@@ -2,7 +2,6 @@
 id: b74jgynn
 kind: event
 lang: en
-path: /en/events/2017/ptaer/current-standings
 title: Current Standings
 published: '2017-02-03'
 column_slug: null

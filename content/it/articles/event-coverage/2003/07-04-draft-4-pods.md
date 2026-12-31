@@ -2,7 +2,6 @@
 id: rmyepvw8
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/07-04-draft-4-pods
 title: Draft 4 Pods
 published: '2003-07-04'
 column_slug: event-coverage

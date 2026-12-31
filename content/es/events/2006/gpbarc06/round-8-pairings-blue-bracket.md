@@ -2,7 +2,6 @@
 id: rdgg7j8h
 kind: event
 lang: es
-path: /es/events/2006/gpbarc06/round-8-pairings-blue-bracket
 title: Round 8 Pairings (Blue Bracket)
 published: null
 column_slug: null

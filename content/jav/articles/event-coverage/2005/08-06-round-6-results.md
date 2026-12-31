@@ -2,7 +2,6 @@
 id: nq37pp5g
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2005/08-06-round-6-results
 title: Round 6 Results
 published: '2005-08-06'
 column_slug: event-coverage

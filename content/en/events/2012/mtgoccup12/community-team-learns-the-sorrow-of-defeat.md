@@ -2,7 +2,6 @@
 id: 7194fyc1
 kind: event
 lang: en
-path: /en/events/2012/mtgoccup12/community-team-learns-the-sorrow-of-defeat
 title: Community Team Learns the Sorrow of Defeat
 published: '2012-10-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: v3d79g0g
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-12-an-old-favorite
 title: An Old Favorite
 published: '2014-02-12'
 column_slug: feature

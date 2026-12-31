@@ -2,7 +2,6 @@
 id: 08mrrq60
 kind: article
 lang: en
-path: /en/articles/wallpapers/2010/03-31-kargan-dragonlord
 title: Kargan Dragonlord
 published: '2010-03-31'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: 8hzcyqxm
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2009/12-01-card-of-the-day-december-2009
 title: Card of the Day - December, 2009
 published: '2009-12-01'
 column_slug: cardoftheday

@@ -2,7 +2,6 @@
 id: z6r2vjmp
 kind: article
 lang: en
-path: /en/articles/announcements/2016/07-19-san-diego-comic-con-2016-magic-promos
 title: San Diego Comic-Con 2016 Magic Promos
 published: '2016-07-19'
 column_slug: announcements

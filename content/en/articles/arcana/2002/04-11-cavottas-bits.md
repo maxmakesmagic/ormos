@@ -2,7 +2,6 @@
 id: gb3c7y3z
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-11-cavottas-bits
 title: Cavotta's Bits
 published: '2002-04-11'
 column_slug: arcana

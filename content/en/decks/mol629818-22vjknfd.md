@@ -2,7 +2,6 @@
 id: 22vjknfd
 kind: deck
 lang: en
-path: /en/decks/mol629818-22vjknfd
 title: Magic Online Premier Event Top 8 Decklists (mol629818)
 published: null
 event_code: null

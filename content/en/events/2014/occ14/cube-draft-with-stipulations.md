@@ -2,7 +2,6 @@
 id: mxaaxfdd
 kind: event
 lang: en
-path: /en/events/2014/occ14/cube-draft-with-stipulations
 title: CUBE DRAFT WITH STIPULATIONS
 published: '2014-09-13'
 column_slug: null

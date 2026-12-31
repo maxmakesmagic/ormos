@@ -2,7 +2,6 @@
 id: 5t6804em
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/12-24-draft-3x-masques-collated-boosters-champs-319315711
 title: 'Draft 3x Masques Collated Boosters Champs #319315711'
 published: '2011-12-24'
 column_slug: magic-online-results

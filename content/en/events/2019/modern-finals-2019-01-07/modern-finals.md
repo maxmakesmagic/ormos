@@ -2,7 +2,6 @@
 id: p315xqt3
 kind: event
 lang: en
-path: /en/events/2019/modern-finals-2019-01-07/modern-finals
 title: Modern Finals
 published: '2019-01-07'
 column_slug: null

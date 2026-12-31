@@ -2,7 +2,6 @@
 id: sr0x0vsb
 kind: event
 lang: en
-path: /en/events/2016/gptor16/fact-sheet-grand-prix-toronto-2016
 title: FACT SHEET GRAND PRIX TORONTO 2016
 published: null
 column_slug: null

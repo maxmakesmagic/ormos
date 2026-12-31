@@ -2,7 +2,6 @@
 id: zjgtx8br
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-08-28'
 column_slug: null

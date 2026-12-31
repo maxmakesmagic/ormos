@@ -2,7 +2,6 @@
 id: xpg5x1nb
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-24-glint-hawk
 title: Glint Hawk
 published: '2011-03-24'
 column_slug: feature

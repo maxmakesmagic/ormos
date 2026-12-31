@@ -2,7 +2,6 @@
 id: mdak1zzp
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-9-results
 title: 'Grand-Prix Kobe: Round 9 Results'
 published: null
 column_slug: null

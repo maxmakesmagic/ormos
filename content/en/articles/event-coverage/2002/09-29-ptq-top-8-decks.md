@@ -2,7 +2,6 @@
 id: eq7qf2y4
 kind: article
 lang: en
-path: /en/articles/event-coverage/2002/09-29-ptq-top-8-decks
 title: PTQ Top 8 Decks
 published: '2002-09-29'
 column_slug: event-coverage

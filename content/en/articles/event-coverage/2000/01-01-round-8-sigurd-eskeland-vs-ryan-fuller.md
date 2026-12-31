@@ -2,7 +2,6 @@
 id: br1mf4we
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-sigurd-eskeland-vs-ryan-fuller
 title: 'Round 8: Sigurd Eskeland vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

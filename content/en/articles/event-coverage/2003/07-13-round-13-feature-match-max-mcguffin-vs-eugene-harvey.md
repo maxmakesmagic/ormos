@@ -2,7 +2,6 @@
 id: pqnsw878
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-round-13-feature-match-max-mcguffin-vs-eugene-harvey
 title: 'Round 13 Feature Match: Max McGuffin vs. Eugene Harvey'
 published: '2003-07-13'
 column_slug: event-coverage

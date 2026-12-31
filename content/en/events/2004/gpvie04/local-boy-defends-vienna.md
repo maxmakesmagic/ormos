@@ -2,7 +2,6 @@
 id: 2cd9ry2x
 kind: event
 lang: en
-path: /en/events/2004/gpvie04/local-boy-defends-vienna
 title: Local Boy Defends Vienna
 published: null
 column_slug: null

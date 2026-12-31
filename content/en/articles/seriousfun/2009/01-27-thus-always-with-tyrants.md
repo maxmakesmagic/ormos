@@ -2,7 +2,6 @@
 id: d0r32728
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/01-27-thus-always-with-tyrants
 title: Thus Always With Tyrants
 published: '2009-01-27'
 column_slug: seriousfun

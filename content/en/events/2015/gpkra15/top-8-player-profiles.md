@@ -2,7 +2,6 @@
 id: je2p9ej2
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2015-04-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qr12mg3e
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/09-19-announcements
 title: Announcements
 published: '2013-09-19'
 column_slug: magiconline

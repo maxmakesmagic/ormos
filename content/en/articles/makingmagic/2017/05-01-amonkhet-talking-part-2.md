@@ -2,7 +2,6 @@
 id: 75c94g8w
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/05-01-amonkhet-talking-part-2
 title: Amonkhet Talking, Part 2
 published: '2017-05-01'
 column_slug: makingmagic

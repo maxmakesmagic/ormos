@@ -2,7 +2,6 @@
 id: 7c5nabdn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-finals-feature-match-jelger-wiegersma-the-netherlands-vs-franck-canu
 title: 'Gateway Finals Feature Match: Jelger Wiegersma (The Netherlands) vs. Franck
   Canu (France)'
 published: null

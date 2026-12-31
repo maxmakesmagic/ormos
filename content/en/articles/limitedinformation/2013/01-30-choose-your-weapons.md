@@ -2,7 +2,6 @@
 id: methdx0f
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/01-30-choose-your-weapons
 title: Choose Your Weapons
 published: '2013-01-30'
 column_slug: limitedinformation

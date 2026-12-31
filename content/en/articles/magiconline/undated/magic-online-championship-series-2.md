@@ -2,7 +2,6 @@
 id: 0pt9bk32
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/magic-online-championship-series-2
 title: MAGIC ONLINE CHAMPIONSHIP SERIES
 published: null
 column_slug: magiconline

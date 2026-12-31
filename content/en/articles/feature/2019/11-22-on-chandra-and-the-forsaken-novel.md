@@ -2,7 +2,6 @@
 id: 4gsxg3d4
 kind: article
 lang: en
-path: /en/articles/feature/2019/11-22-on-chandra-and-the-forsaken-novel
 title: On Chandra and the Forsaken novel
 published: '2019-11-22'
 column_slug: feature

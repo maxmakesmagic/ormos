@@ -2,7 +2,6 @@
 id: sctsraat
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-30-grand-prix-atlanta-round-7-pairings
 title: Grand Prix Atlanta Round 7 Pairings
 published: '2012-06-30'
 column_slug: event-coverage

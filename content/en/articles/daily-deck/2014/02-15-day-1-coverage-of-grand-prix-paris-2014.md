@@ -2,7 +2,6 @@
 id: 42pasjqx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-15-day-1-coverage-of-grand-prix-paris-2014
 title: Day 1 Coverage of Grand Prix Paris 2014
 published: '2014-02-15'
 column_slug: daily-deck

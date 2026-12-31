@@ -2,7 +2,6 @@
 id: sp5qnbba
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-what-theyre-playing
 title: What They're Playing
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gq20wzgz
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/01-14-standard-champs-659227814
 title: 'Standard Champs #659227814'
 published: '2014-01-14'
 column_slug: magic-online-results

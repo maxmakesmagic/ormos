@@ -2,7 +2,6 @@
 id: f2w1wmyq
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-8-taking-a-wild-swing
 title: 'Round 8: Taking a Wild Swing'
 published: null
 column_slug: null

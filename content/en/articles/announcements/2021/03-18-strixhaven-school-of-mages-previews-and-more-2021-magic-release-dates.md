@@ -2,7 +2,6 @@
 id: j3by8qeb
 kind: article
 lang: en
-path: /en/articles/announcements/2021/03-18-strixhaven-school-of-mages-previews-and-more-2021-magic-release-dates
 title: 'Strixhaven: School of Mages Previews and More 2021 Magic Release Dates'
 published: '2021-03-18'
 column_slug: announcements

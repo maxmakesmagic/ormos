@@ -2,7 +2,6 @@
 id: s2xm9vh0
 kind: event
 lang: en
-path: /en/events/2021/pauper-challenge-2021-10-11/pauper-challenge
 title: Pauper Challenge
 published: '2021-10-11'
 column_slug: null

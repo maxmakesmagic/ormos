@@ -2,7 +2,6 @@
 id: tjythga2
 kind: event
 lang: en
-path: /en/events/2013/ptthe/constructed-archetypes-after-day-one
 title: Constructed Archetypes After Day One
 published: '2013-10-12'
 column_slug: null

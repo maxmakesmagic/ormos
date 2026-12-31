@@ -2,7 +2,6 @@
 id: pwyjptxh
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2008/09-17-grand-prixrimini-top-8-decks
 title: Grand Prix–Rimini Top 8 Decks
 published: '2008-09-17'
 column_slug: decks-of-the-week

@@ -2,7 +2,6 @@
 id: eypx63fx
 kind: article
 lang: en
-path: /en/articles/feature/2016/07-01-eldritch-moon-artweek-1
 title: Eldritch Moon Art—Week 1
 published: '2016-07-01'
 column_slug: feature

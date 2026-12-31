@@ -2,7 +2,6 @@
 id: yzwcfej6
 kind: article
 lang: en
-path: /en/articles/feature/2020/01-17-announcing-secret-lair-drop-series-year-of-the-rat
 title: 'Announcing Secret Lair Drop Series: Year of the Rat'
 published: '2020-01-17'
 column_slug: feature

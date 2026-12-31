@@ -2,7 +2,6 @@
 id: 6nkd594z
 kind: event
 lang: en
-path: /en/events/2022/pauper-constructed-league-2017-10-12/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-10-12'
 column_slug: null

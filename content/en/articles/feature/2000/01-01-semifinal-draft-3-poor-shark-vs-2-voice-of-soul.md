@@ -2,7 +2,6 @@
 id: w59jrvhr
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-semifinal-draft-3-poor-shark-vs-2-voice-of-soul
 title: 'Semifinal Draft: (3) Poor Shark vs. (2) Voice of Soul.'
 published: '2000-01-01'
 column_slug: feature

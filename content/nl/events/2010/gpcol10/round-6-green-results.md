@@ -2,7 +2,6 @@
 id: aschg438
 kind: event
 lang: nl
-path: /nl/events/2010/gpcol10/round-6-green-results
 title: Round 6 Green Results
 published: '2010-07-31'
 column_slug: null

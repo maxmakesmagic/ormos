@@ -2,7 +2,6 @@
 id: svcg73th
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/standard-part3
 title: 'Standard : ステロイド Part3'
 published: null
 column_slug: event-coverage

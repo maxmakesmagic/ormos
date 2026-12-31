@@ -2,7 +2,6 @@
 id: rgg23f6n
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/05-20-magic-online-premier-event-top-8-decklists-22
 title: Magic Online Premier Event Top 8 Decklists
 published: '2009-05-20'
 column_slug: decks-of-the-week

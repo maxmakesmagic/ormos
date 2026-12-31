@@ -2,7 +2,6 @@
 id: n3gh5hyz
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jqmr7za0
 kind: article
 lang: en
-path: /en/articles/feature/2003/01-15-drafting-blue-in-onslaught
 title: Drafting Blue In Onslaught
 published: '2003-01-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ewn13gws
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-eivind-nitter-vs-helmut-summersberger
 title: 'Round 8: Eivind Nitter vs. Helmut Summersberger'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mzx1hj55
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/12-12-standard-singleton-daily-186089610
 title: 'Standard Singleton Daily #186089610'
 published: '2010-12-12'
 column_slug: magic-online-results

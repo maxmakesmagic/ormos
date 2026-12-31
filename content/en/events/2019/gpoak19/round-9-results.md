@@ -2,7 +2,6 @@
 id: bvt96pyr
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-9-results
 title: Round 9 Results
 published: '2019-01-03'
 column_slug: null

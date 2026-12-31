@@ -2,7 +2,6 @@
 id: 263actvm
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/08-24-qualify-for-pro-tour-oath-of-the-gatewatch-on-magic-online
 title: Qualify for Pro Tour Oath of the Gatewatch on Magic Online
 published: '2015-08-24'
 column_slug: magiconline

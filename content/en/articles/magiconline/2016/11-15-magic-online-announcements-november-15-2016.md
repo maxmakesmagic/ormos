@@ -2,7 +2,6 @@
 id: nv8j6gga
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/11-15-magic-online-announcements-november-15-2016
 title: Magic Online Announcements November 15, 2016
 published: '2016-11-15'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 89qmb3gs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-david-humpherys-vs-ryan-fuller
 title: 'Finals: David Humpherys vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

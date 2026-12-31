@@ -2,7 +2,6 @@
 id: 0f2t63sm
 kind: event
 lang: en
-path: /en/events/2016/gplou17/the-many-board-states-of-legacy
 title: The Many Board States of Legacy
 published: '2017-01-08'
 column_slug: null

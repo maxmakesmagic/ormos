@@ -2,7 +2,6 @@
 id: d33hn9jp
 kind: event
 lang: ja
-path: /ja/events/2004/ptkob04ja/live-coverage-of-2004-pro-tour-kobe
 title: Live Coverage of 2004 Pro Tour Kobe
 published: null
 column_slug: null

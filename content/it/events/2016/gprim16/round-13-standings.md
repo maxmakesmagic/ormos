@@ -2,7 +2,6 @@
 id: d3nxvbwk
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-08-14'
 column_slug: null

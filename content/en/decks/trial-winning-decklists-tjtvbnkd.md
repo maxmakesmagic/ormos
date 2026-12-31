@@ -2,7 +2,6 @@
 id: tjtvbnkd
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-tjtvbnkd
 title: TRIAL WINNING DECKLISTS
 published: 2014-10-04
 event_code: null

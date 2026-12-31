@@ -2,7 +2,6 @@
 id: gqvmh8kh
 kind: event
 lang: de
-path: /de/events/2016/ptogw/round-16-results
 title: ROUND 16 RESULTS
 published: '2016-02-07'
 column_slug: null

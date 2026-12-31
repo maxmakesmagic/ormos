@@ -2,7 +2,6 @@
 id: aygjg0ab
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/01-29-breaking-into-darksteel
 title: Breaking (into) Darksteel
 published: '2004-01-29'
 column_slug: houseofcards

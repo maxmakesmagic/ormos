@@ -2,7 +2,6 @@
 id: 0fffajyz
 kind: event
 lang: en
-path: /en/events/2021/standard-constructed-league-2015-11-30/standard-constructed-league
 title: Standard Constructed League
 published: '2015-11-30'
 column_slug: null

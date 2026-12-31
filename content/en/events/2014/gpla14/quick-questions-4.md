@@ -2,7 +2,6 @@
 id: 6z7xgep2
 kind: event
 lang: en
-path: /en/events/2014/gpla14/quick-questions-4
 title: 'QUICK QUESTIONS #4'
 published: '2014-10-19'
 column_slug: null

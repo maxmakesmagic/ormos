@@ -2,7 +2,6 @@
 id: wekxxk5e
 kind: deck
 lang: en
-path: /en/decks/24-26-point-standard-decklists-wekxxk5e
 title: 24-26 Point Standard Decklists
 published: 2017-02-04
 event_code: null

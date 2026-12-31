@@ -2,7 +2,6 @@
 id: fe12g9nh
 kind: event
 lang: en
-path: /en/events/2016/gpbol16/grand-prix-bologna-2016-fact-sheet
 title: GRAND PRIX BOLOGNA 2016 FACT SHEET
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: czjgtt6q
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

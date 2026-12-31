@@ -2,7 +2,6 @@
 id: 0y24df1k
 kind: event
 lang: ind
-path: /ind/events/2004/gpkl04/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

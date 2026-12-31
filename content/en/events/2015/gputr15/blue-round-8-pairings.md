@@ -2,7 +2,6 @@
 id: bcgpmyr7
 kind: event
 lang: en
-path: /en/events/2015/gputr15/blue-round-8-pairings
 title: BLUE ROUND 8 PAIRINGS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: b3ysbyrm
 kind: event
 lang: nob
-path: /nob/events/2017/gpmet17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-08-26'
 column_slug: null

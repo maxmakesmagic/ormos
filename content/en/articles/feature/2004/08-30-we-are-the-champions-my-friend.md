@@ -2,7 +2,6 @@
 id: 5ygj8j03
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-30-we-are-the-champions-my-friend
 title: We Are the Champions, My Friend
 published: '2004-08-30'
 column_slug: feature

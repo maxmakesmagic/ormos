@@ -2,7 +2,6 @@
 id: 2czyf5th
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-1998-world-championshipsbooster-draft-day
 title: 1998 World ChampionshipsBooster Draft Day
 published: '2000-01-01'
 column_slug: event-coverage

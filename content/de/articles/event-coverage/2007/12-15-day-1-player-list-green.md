@@ -2,7 +2,6 @@
 id: aa14d4kb
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/12-15-day-1-player-list-green
 title: Day 1 Player List (Green)
 published: '2007-12-15'
 column_slug: event-coverage

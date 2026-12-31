@@ -2,7 +2,6 @@
 id: 0krnptmz
 kind: event
 lang: pt
-path: /pt/events/2007/prereleases-la/morningtide-prerelease-event-locations
 title: Morningtide Prerelease Event Locations
 published: null
 column_slug: null

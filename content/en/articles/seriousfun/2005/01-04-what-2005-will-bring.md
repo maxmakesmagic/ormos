@@ -2,7 +2,6 @@
 id: 8t7kmyrs
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/01-04-what-2005-will-bring
 title: What 2005 Will Bring
 published: '2005-01-04'
 column_slug: seriousfun

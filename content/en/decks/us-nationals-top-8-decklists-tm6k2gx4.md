@@ -2,7 +2,6 @@
 id: tm6k2gx4
 kind: deck
 lang: en
-path: /en/decks/us-nationals-top-8-decklists-tm6k2gx4
 title: US Nationals Top 8 Decklists
 published: 2017-10-15
 event_code: null

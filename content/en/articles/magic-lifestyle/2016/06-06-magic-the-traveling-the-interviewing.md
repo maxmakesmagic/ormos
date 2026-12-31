@@ -2,7 +2,6 @@
 id: 31dmqpg3
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/06-06-magic-the-traveling-the-interviewing
 title: 'Magic: The Traveling the Interviewing'
 published: '2016-06-06'
 column_slug: magic-lifestyle

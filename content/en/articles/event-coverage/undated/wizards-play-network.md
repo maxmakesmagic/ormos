@@ -2,7 +2,6 @@
 id: z970kj6a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/wizards-play-network
 title: Wizards Play Network
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 00ywh1wm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/local-boy-defends-vienna-2
 title: Local Boy Defends Vienna
 published: null
 column_slug: event-coverage

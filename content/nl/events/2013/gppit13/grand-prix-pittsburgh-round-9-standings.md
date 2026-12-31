@@ -2,7 +2,6 @@
 id: rt6jtsxt
 kind: event
 lang: nl
-path: /nl/events/2013/gppit13/grand-prix-pittsburgh-round-9-standings
 title: Grand Prix Pittsburgh Round 9 Standings
 published: '2013-03-23'
 column_slug: null

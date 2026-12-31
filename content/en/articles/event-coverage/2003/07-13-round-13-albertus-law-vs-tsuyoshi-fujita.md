@@ -2,7 +2,6 @@
 id: eremc0e4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-round-13-albertus-law-vs-tsuyoshi-fujita
 title: 'Round 13: Albertus Law vs. Tsuyoshi Fujita'
 published: '2003-07-13'
 column_slug: event-coverage

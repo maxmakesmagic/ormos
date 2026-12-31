@@ -2,7 +2,6 @@
 id: 8zjcwcds
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-3-feature-match-kenichi-fujita-v-isamu-fujieda
 title: 'Round 3 Feature Match: Ken''ichi Fujita v. Isamu Fujieda'
 published: null
 column_slug: null

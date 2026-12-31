@@ -2,7 +2,6 @@
 id: n42awht1
 kind: article
 lang: en
-path: /en/articles/arcana/2004/02-10-the-first-banned-restricted-list-2
 title: The first banned / restricted list
 published: '2004-02-10'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: sjkdebg5
 kind: event
 lang: de
-path: /de/events/2011/gernat11/2011-germany-national-championship-round-final-standings
 title: 2011 Germany National Championship - Round Final Standings
 published: '2011-08-14'
 column_slug: null

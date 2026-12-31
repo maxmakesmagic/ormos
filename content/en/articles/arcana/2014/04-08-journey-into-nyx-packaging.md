@@ -2,7 +2,6 @@
 id: 8nrvzey8
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-08-journey-into-nyx-packaging
 title: Journey into Nyx Packaging
 published: '2014-04-08'
 column_slug: arcana

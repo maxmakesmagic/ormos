@@ -2,7 +2,6 @@
 id: r9ztr285
 kind: event
 lang: en
-path: /en/events/2021/modern-mocs-2018-04-02/modern-mocs
 title: Modern MOCS
 published: '2018-04-02'
 column_slug: null

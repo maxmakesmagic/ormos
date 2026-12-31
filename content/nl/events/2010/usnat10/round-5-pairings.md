@@ -2,7 +2,6 @@
 id: 8bt7173m
 kind: event
 lang: nl
-path: /nl/events/2010/usnat10/round-5-pairings
 title: Round 5 Pairings
 published: '2010-08-20'
 column_slug: null

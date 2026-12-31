@@ -2,7 +2,6 @@
 id: b6vpa6fe
 kind: event
 lang: nob
-path: /nob/events/2007/gpday07/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

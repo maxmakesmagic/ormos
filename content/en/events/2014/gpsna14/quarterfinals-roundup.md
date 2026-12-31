@@ -2,7 +2,6 @@
 id: f4p0ws61
 kind: event
 lang: en
-path: /en/events/2014/gpsna14/quarterfinals-roundup
 title: QUARTERFINALS ROUNDUP
 published: '2014-11-30'
 column_slug: null

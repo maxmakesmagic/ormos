@@ -2,7 +2,6 @@
 id: djhz7218
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-7-brian-kibler-vs-justin-gary
 title: 'Round 7: Brian Kibler vs. Justin Gary'
 published: null
 column_slug: null

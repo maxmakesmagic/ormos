@@ -2,7 +2,6 @@
 id: nn7v8xhe
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/06-11-core-set-2019-packaging-promos-and-more
 title: Core Set 2019 Packaging, Promos, and More
 published: '2018-06-11'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: r7me8qjp
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-26-round-1-pairings-blue
 title: ROUND 1 PAIRINGS - BLUE
 published: '2014-07-26'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: yhz6vdtc
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-14-feature-match-elizabeth-lempicki-vs-mike-turian
 title: Round 14 Feature Match - Elizabeth Lempicki vs. Mike Turian
 published: null
 column_slug: null

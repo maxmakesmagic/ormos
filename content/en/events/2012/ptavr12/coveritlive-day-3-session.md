@@ -2,7 +2,6 @@
 id: 5cgh8x02
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/coveritlive-day-3-session
 title: 'CoverItLive: Day 3 Session'
 published: '2012-05-12'
 column_slug: null

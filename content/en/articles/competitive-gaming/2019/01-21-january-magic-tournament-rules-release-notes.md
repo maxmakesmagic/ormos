@@ -2,7 +2,6 @@
 id: q7bzz74t
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/01-21-january-magic-tournament-rules-release-notes
 title: January Magic Tournament Rules Release Notes
 published: '2019-01-21'
 column_slug: competitive-gaming

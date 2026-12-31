@@ -2,7 +2,6 @@
 id: 3vad6kfj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-30-draft-report-nicolai-herzog
 title: 'Draft Report: Nicolai Herzog'
 published: '2005-11-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: q22cr6qd
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-02-23'
 column_slug: null

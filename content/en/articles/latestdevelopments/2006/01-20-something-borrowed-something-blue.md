@@ -2,7 +2,6 @@
 id: b1vkbc35
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/01-20-something-borrowed-something-blue
 title: Something Borrowed, Something Blue
 published: '2006-01-20'
 column_slug: latestdevelopments

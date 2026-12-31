@@ -2,7 +2,6 @@
 id: 4y7eamre
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-jon-finkel-vs-tomi-walamies
 title: 'Round 1: Jon Finkel vs. Tomi Walamies'
 published: '2000-01-01'
 column_slug: event-coverage

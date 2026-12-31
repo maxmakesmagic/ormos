@@ -2,7 +2,6 @@
 id: 8pt81mhg
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-round-13-feature-match-william-aitken-vs-andrew-calderon
 title: ROUND 13 FEATURE MATCH - WILLIAM AITKEN VS. ANDREW CALDERON
 published: '2014-03-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 05a22m40
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/10-29-round-13-pairings-by-table
 title: Round 13 Pairings (By Table)
 published: '2000-10-29'
 column_slug: event-coverage

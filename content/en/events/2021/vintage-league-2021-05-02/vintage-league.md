@@ -2,7 +2,6 @@
 id: j2kxsp3w
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2021-05-02/vintage-league
 title: Vintage League
 published: '2021-05-02'
 column_slug: null

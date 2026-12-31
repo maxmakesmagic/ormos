@@ -2,7 +2,6 @@
 id: pphb0x0d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-feature-match-antoine-ruel-france-vs-jan-doise-belgium
 title: 'Round 11 Feature Match: Antoine Ruel (France) vs. Jan Doise (Belgium)'
 published: null
 column_slug: event-coverage

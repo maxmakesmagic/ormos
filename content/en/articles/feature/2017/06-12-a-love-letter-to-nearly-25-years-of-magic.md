@@ -2,7 +2,6 @@
 id: neks5tw7
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-12-a-love-letter-to-nearly-25-years-of-magic
 title: A Love Letter to (Nearly) 25 Years of Magic
 published: '2017-06-12'
 column_slug: feature

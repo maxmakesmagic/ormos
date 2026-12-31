@@ -2,7 +2,6 @@
 id: r3gxq60r
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/03-15-grand-prix-buenos-aires-coverage-round-5-pairings
 title: Grand Prix Buenos Aires Coverage Round 5 Pairings
 published: '2014-03-15'
 column_slug: event-coverage

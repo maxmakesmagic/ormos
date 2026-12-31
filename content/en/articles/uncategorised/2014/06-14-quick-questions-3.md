@@ -2,7 +2,6 @@
 id: 2zy0vtf0
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-14-quick-questions-3
 title: 'QUICK QUESTIONS #3'
 published: '2014-06-14'
 column_slug: uncategorised

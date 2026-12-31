@@ -2,7 +2,6 @@
 id: s08wxh5e
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-16-standings
 title: Round 16 Standings
 published: null
 column_slug: null

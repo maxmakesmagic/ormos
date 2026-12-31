@@ -2,7 +2,6 @@
 id: tph2hm1x
 kind: event
 lang: nob
-path: /nob/events/2015/gpcop15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-06-21'
 column_slug: null

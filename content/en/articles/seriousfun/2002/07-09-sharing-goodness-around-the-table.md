@@ -2,7 +2,6 @@
 id: v5h204sq
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/07-09-sharing-goodness-around-the-table
 title: Sharing Goodness Around the Table
 published: '2002-07-09'
 column_slug: seriousfun

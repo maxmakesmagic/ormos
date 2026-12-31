@@ -2,7 +2,6 @@
 id: paxd44nx
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/01-03-twenty-years-along-the-rail
 title: Twenty Years Along the Rail
 published: '2014-01-03'
 column_slug: theweekthatwas

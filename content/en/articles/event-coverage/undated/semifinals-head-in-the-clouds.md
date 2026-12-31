@@ -2,7 +2,6 @@
 id: v9jjwejd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinals-head-in-the-clouds
 title: 'Semifinals: Head in the Clouds'
 published: null
 column_slug: event-coverage

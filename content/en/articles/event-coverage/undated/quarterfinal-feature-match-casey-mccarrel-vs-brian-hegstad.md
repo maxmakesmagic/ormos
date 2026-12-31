@@ -2,7 +2,6 @@
 id: ramaw24w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-casey-mccarrel-vs-brian-hegstad
 title: 'Quarterfinal Feature Match: Casey McCarrel vs. Brian Hegstad'
 published: null
 column_slug: event-coverage

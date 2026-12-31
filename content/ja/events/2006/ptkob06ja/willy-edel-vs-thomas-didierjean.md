@@ -2,7 +2,6 @@
 id: 647zdrwv
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/willy-edel-vs-thomas-didierjean
 title: '準決勝 : Willy Edel(ブラジル) vs. Thomas Didierjean(フランス)'
 published: null
 column_slug: null

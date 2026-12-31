@@ -2,7 +2,6 @@
 id: 3fq8nzbv
 kind: event
 lang: en
-path: /en/events/2005/philadelphia05/pro-tour-philadelphia-artist-adam-rex
 title: Pro Tour Philadelphia Artist - Adam Rex
 published: null
 column_slug: null

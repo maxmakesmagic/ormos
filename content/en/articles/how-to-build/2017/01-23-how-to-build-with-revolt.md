@@ -2,7 +2,6 @@
 id: gzapq72p
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/01-23-how-to-build-with-revolt
 title: How to Build with Revolt
 published: '2017-01-23'
 column_slug: how-to-build

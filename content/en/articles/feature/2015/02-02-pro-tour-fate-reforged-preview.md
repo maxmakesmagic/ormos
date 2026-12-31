@@ -2,7 +2,6 @@
 id: 302462ng
 kind: article
 lang: en
-path: /en/articles/feature/2015/02-02-pro-tour-fate-reforged-preview
 title: Pro Tour Fate Reforged Preview
 published: '2015-02-02'
 column_slug: feature

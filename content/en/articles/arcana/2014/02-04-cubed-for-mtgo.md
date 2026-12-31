@@ -2,7 +2,6 @@
 id: 0zky9m3s
 kind: article
 lang: en
-path: /en/articles/arcana/2014/02-04-cubed-for-mtgo
 title: Cubed for MTGO
 published: '2014-02-04'
 column_slug: arcana

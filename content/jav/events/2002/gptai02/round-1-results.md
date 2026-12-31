@@ -2,7 +2,6 @@
 id: kxfbkyc8
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

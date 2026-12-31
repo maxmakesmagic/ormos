@@ -2,7 +2,6 @@
 id: 389bpedk
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-23-the-orzhov-soldier
 title: The Orzhov Soldier
 published: '2006-03-23'
 column_slug: arcana

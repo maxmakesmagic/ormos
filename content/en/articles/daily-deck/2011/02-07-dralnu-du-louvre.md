@@ -2,7 +2,6 @@
 id: rbf17am7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/02-07-dralnu-du-louvre
 title: Dralnu du Louvre
 published: '2011-02-07'
 column_slug: daily-deck

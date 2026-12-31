@@ -2,7 +2,6 @@
 id: jygp7f1y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-draft-1-noah-boeken-netherlands-and-mike-pustilnik-usa
 title: 'Draft 1: Noah Boeken (Netherlands) and Mike Pustilnik (USA)'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cwvzbmgt
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-05-sliver-ability-swaps-2
 title: Sliver Ability Swaps
 published: '2005-04-05'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: grs0aba9
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/mtgo-home-2
 title: MTGO Home
 published: null
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 29tz7s82
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-08-judge-points-new-penalty-guidelines
 title: 'Judge Points: New Penalty Guidelines'
 published: '2015-12-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3gvaf5cn
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-17-tribal-wars-roundup
 title: Tribal Wars Roundup
 published: '2007-12-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6a3247zd
 kind: article
 lang: en
-path: /en/articles/feature/2022/06-15-double-masters-2022-collector-booster-delays
 title: Double Masters 2022 Collector Booster Delays
 published: '2022-06-15'
 column_slug: feature

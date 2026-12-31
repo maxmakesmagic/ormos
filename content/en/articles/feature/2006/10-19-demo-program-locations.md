@@ -2,7 +2,6 @@
 id: 377q5wvd
 kind: article
 lang: en
-path: /en/articles/feature/2006/10-19-demo-program-locations
 title: Demo Program Locations
 published: '2006-10-19'
 column_slug: feature

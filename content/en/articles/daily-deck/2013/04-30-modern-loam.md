@@ -2,7 +2,6 @@
 id: 7rw9d5e5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-30-modern-loam
 title: Modern Loam
 published: '2013-04-30'
 column_slug: daily-deck

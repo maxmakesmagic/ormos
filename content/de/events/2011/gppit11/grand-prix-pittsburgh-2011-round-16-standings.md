@@ -2,7 +2,6 @@
 id: 943jg9mc
 kind: event
 lang: de
-path: /de/events/2011/gppit11/grand-prix-pittsburgh-2011-round-16-standings
 title: Grand Prix Pittsburgh 2011 - Round 16 Standings
 published: '2011-08-28'
 column_slug: null

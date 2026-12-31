@@ -2,7 +2,6 @@
 id: qnacdyss
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/lifetime-grand-prix-top-8s-2
 title: Lifetime Grand Prix Top 8s
 published: null
 column_slug: event-coverage

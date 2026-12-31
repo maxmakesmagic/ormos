@@ -2,7 +2,6 @@
 id: sbexgegh
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/quarterfinals-france-vs-japan
 title: 'Quarterfinals: France vs. Japan'
 published: '2015-12-13'
 column_slug: null

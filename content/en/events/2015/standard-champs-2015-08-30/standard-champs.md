@@ -2,7 +2,6 @@
 id: vbq0jgcn
 kind: event
 lang: en
-path: /en/events/2015/standard-champs-2015-08-30/standard-champs
 title: Standard Champs
 published: '2015-08-30'
 column_slug: null

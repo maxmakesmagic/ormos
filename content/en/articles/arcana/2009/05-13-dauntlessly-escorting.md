@@ -2,7 +2,6 @@
 id: e7p0fngw
 kind: article
 lang: en
-path: /en/articles/arcana/2009/05-13-dauntlessly-escorting
 title: Dauntlessly Escorting
 published: '2009-05-13'
 column_slug: arcana

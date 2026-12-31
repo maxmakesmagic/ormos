@@ -2,7 +2,6 @@
 id: 1883y39c
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-14-akira-asahara-vs-gab-tsang
 title: 'Round 14: Akira Asahara vs. Gab Tsang'
 published: null
 column_slug: null

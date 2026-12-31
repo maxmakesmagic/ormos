@@ -2,7 +2,6 @@
 id: g4255xws
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/event-types-2
 title: EVENT TYPES
 published: null
 column_slug: event-coverage

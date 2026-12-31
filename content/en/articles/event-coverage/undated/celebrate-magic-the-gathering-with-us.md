@@ -2,7 +2,6 @@
 id: 5t8q0sr8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/celebrate-magic-the-gathering-with-us
 title: 'Celebrate Magic: The Gathering with Us!'
 published: null
 column_slug: event-coverage

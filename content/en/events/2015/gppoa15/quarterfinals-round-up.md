@@ -2,7 +2,6 @@
 id: am48fmx8
 kind: event
 lang: en
-path: /en/events/2015/gppoa15/quarterfinals-round-up
 title: Quarterfinals Round-Up
 published: '2015-11-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yz4b63rt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/03-07-nuts-bolts-14-initial-ideation
 title: 'Nuts & Bolts #14: Initial Ideation'
 published: '2022-03-07'
 column_slug: makingmagic

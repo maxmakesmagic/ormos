@@ -2,7 +2,6 @@
 id: fbmsbxzj
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-09-top-25-rankings
 title: Top 25 Rankings
 published: '2014-01-09'
 column_slug: feature

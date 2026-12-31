@@ -2,7 +2,6 @@
 id: 64pbw2m9
 kind: event
 lang: en
-path: /en/events/2012/gpmex12/grand-prix-mexico-city-day-2-blog
 title: Grand Prix Mexico City Day 2 Blog
 published: '2012-03-25'
 column_slug: null

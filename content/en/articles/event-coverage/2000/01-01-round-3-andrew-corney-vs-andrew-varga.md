@@ -2,7 +2,6 @@
 id: qam2ns9y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-andrew-corney-vs-andrew-varga
 title: 'Round 3: Andrew Corney vs. Andrew Varga'
 published: '2000-01-01'
 column_slug: event-coverage

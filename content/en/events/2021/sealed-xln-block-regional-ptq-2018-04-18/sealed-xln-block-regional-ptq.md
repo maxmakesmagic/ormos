@@ -2,7 +2,6 @@
 id: csf4t5da
 kind: event
 lang: en
-path: /en/events/2021/sealed-xln-block-regional-ptq-2018-04-18/sealed-xln-block-regional-ptq
 title: Sealed XLN Block Regional PTQ
 published: '2018-04-18'
 column_slug: null

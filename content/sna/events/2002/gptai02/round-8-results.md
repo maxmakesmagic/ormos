@@ -2,7 +2,6 @@
 id: dr2bhwqp
 kind: event
 lang: sna
-path: /sna/events/2002/gptai02/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

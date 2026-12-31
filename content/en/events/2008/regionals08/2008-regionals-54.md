@@ -2,7 +2,6 @@
 id: xaq2asgq
 kind: event
 lang: en
-path: /en/events/2008/regionals08/2008-regionals-54
 title: 2008 Regionals
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4f7zh7rv
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-14-gatecrash-event-decks
 title: Gatecrash Event Decks
 published: '2013-01-14'
 column_slug: arcana

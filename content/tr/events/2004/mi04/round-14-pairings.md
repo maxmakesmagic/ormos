@@ -2,7 +2,6 @@
 id: vvkgb817
 kind: event
 lang: tr
-path: /tr/events/2004/mi04/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

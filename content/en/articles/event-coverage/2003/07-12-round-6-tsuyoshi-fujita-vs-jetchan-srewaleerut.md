@@ -2,7 +2,6 @@
 id: 0n9zrn17
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-6-tsuyoshi-fujita-vs-jetchan-srewaleerut
 title: 'Round 6: Tsuyoshi Fujita vs. Jetchan Srewaleerut'
 published: '2003-07-12'
 column_slug: event-coverage

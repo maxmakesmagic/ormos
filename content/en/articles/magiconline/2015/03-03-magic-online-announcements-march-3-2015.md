@@ -2,7 +2,6 @@
 id: 342w33wc
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/03-03-magic-online-announcements-march-3-2015
 title: Magic Online Announcements March 3, 2015
 published: '2015-03-03'
 column_slug: magiconline

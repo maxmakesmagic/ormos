@@ -2,7 +2,6 @@
 id: 50gcqx4p
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-26-deck-lists-and-card-unlocks
 title: Deck Lists and Card Unlocks
 published: '2011-05-26'
 column_slug: feature

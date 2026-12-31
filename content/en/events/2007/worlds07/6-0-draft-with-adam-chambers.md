@@ -2,7 +2,6 @@
 id: yaja8hbz
 kind: event
 lang: en
-path: /en/events/2007/worlds07/6-0-draft-with-adam-chambers
 title: 6-0 Draft with Adam Chambers
 published: null
 column_slug: null

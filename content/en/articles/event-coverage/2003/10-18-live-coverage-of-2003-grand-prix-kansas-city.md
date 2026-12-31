@@ -2,7 +2,6 @@
 id: 2h5xsv2p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-18-live-coverage-of-2003-grand-prix-kansas-city
 title: Live Coverage of 2003 Grand Prix Kansas City
 published: '2003-10-18'
 column_slug: event-coverage

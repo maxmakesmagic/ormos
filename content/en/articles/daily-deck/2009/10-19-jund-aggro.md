@@ -2,7 +2,6 @@
 id: xse242fm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/10-19-jund-aggro
 title: Jund Aggro
 published: '2009-10-19'
 column_slug: daily-deck

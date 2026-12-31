@@ -2,7 +2,6 @@
 id: br510zy3
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpkob12/grand-prix-kobe-round-3-standings
 title: Grand Prix Kobe Round 3 Standings
 published: '2012-02-18'
 column_slug: null

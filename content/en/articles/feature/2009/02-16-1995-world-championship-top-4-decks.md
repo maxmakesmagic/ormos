@@ -2,7 +2,6 @@
 id: 3h4y7qya
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-16-1995-world-championship-top-4-decks
 title: 1995 World Championship Top 4 Decks
 published: '2009-02-16'
 column_slug: feature

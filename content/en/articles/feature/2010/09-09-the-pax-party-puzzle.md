@@ -2,7 +2,6 @@
 id: bczdx3gj
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-09-the-pax-party-puzzle
 title: The PAX Party Puzzle
 published: '2010-09-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: km56edn0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-6-raphael-levy-vs-svend-geertsen
 title: 'Round 6: Raphaël Lévy vs. Svend Geertsen'
 published: '2002-06-29'
 column_slug: event-coverage

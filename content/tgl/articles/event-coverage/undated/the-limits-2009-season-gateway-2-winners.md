@@ -2,7 +2,6 @@
 id: b4gmvxt2
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/the-limits-2009-season-gateway-2-winners
 title: The Limits 2009 Season Gateway 2 Winners
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 14b498y8
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-world-championships-team-4-standings
 title: '2008 World Championships: Team 4 Standings'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zbzz5n3z
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-29-the-original-faeries-deck
 title: The Original Faeries Deck
 published: '2008-09-29'
 column_slug: feature

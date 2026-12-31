@@ -2,7 +2,6 @@
 id: 5cw4rggz
 kind: event
 lang: en
-path: /en/events/2011/gppra11/grand-prix-prague-round-6-blue-results
 title: Grand Prix Prague Round 6 Blue Results
 published: '2011-05-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kvtt75qa
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-21-word-cloud
 title: Word Cloud
 published: '2010-01-21'
 column_slug: feature

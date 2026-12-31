@@ -2,7 +2,6 @@
 id: 7pvxph5a
 kind: event
 lang: en
-path: /en/events/2006/mi06/who-is-the-european-invitationalist
 title: Who is the European Invitationalist?
 published: '2006-03-03'
 column_slug: null

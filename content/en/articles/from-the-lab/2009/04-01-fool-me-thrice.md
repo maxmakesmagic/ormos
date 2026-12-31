@@ -2,7 +2,6 @@
 id: 4q4t2ehm
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/04-01-fool-me-thrice
 title: Fool Me Thrice...
 published: '2009-04-01'
 column_slug: from-the-lab

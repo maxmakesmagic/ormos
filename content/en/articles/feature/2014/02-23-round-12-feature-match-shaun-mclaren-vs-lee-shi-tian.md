@@ -2,7 +2,6 @@
 id: xc9335be
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-23-round-12-feature-match-shaun-mclaren-vs-lee-shi-tian
 title: 'ROUND 12 FEATURE MATCH: SHAUN MCLAREN VS. LEE SHI TIAN'
 published: '2014-02-23'
 column_slug: feature

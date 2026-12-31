@@ -2,7 +2,6 @@
 id: 7mb2s688
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-26-round-8-results
 title: Round 8 Results
 published: '2004-06-26'
 column_slug: event-coverage

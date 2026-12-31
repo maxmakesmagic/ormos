@@ -2,7 +2,6 @@
 id: 2s6hq9v1
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-8-brian-kibler-vs-david-rood
 title: 'Round 8: Brian Kibler vs. David Rood'
 published: null
 column_slug: null

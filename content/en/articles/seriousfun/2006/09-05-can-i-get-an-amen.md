@@ -2,7 +2,6 @@
 id: ep5cj30s
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/09-05-can-i-get-an-amen
 title: Can I Get An Amen?!
 published: '2006-09-05'
 column_slug: seriousfun

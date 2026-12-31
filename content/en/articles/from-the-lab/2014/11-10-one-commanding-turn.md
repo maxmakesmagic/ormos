@@ -2,7 +2,6 @@
 id: 2bfyntzp
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/11-10-one-commanding-turn
 title: One Commanding Turn
 published: '2014-11-10'
 column_slug: from-the-lab

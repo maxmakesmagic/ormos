@@ -2,7 +2,6 @@
 id: 7vejt359
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2009/04-18-grand-prix-kobe-round-13-pairings
 title: 'Grand-Prix Kobe: Round 13 Pairings'
 published: '2009-04-18'
 column_slug: event-coverage

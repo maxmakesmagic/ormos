@@ -2,7 +2,6 @@
 id: y54jceae
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/quarterfinals-itaru-ishida-vs-akihiro-takakuwa
 title: 'Quarterfinals: Itaru Ishida vs. Akihiro Takakuwa'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ytjcmp09
 kind: event
 lang: en
-path: /en/events/2008/vancouver08-trials/grand-prixvancouver
 title: Grand Prix–Vancouver
 published: null
 column_slug: null

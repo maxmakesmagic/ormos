@@ -2,7 +2,6 @@
 id: wqy5r1fb
 kind: event
 lang: es
-path: /es/events/2012/gpmla12/grand-prix-manila-round-6-results
 title: Grand Prix Manila Round 6 Results
 published: '2012-06-16'
 column_slug: null

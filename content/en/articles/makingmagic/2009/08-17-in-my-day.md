@@ -2,7 +2,6 @@
 id: a3wf2sqe
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/08-17-in-my-day
 title: In My Day
 published: '2009-08-17'
 column_slug: makingmagic

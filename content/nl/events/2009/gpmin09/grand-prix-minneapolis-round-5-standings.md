@@ -2,7 +2,6 @@
 id: qsc3snvj
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-5-standings
 title: 'Grand Prix Minneapolis: Round 5 Standings'
 published: '2009-11-14'
 column_slug: null

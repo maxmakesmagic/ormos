@@ -2,7 +2,6 @@
 id: a3fxt560
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-4-standings-3
 title: Round 4 Standings
 published: null
 column_slug: event-coverage

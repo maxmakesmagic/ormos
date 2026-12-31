@@ -2,7 +2,6 @@
 id: 0chye13t
 kind: event
 lang: en
-path: /en/events/2016/gprot16/top-5-moments-of-grand-prix-rotterdam-2016
 title: Top 5 Moments of Grand Prix Rotterdam 2016
 published: '2016-11-13'
 column_slug: null

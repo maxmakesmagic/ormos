@@ -2,7 +2,6 @@
 id: c3r1hbcn
 kind: article
 lang: en
-path: /en/articles/arcana/2008/12-26-wallpaper-of-the-week-moonhold
 title: 'Wallpaper of the Week: Moonhold'
 published: '2008-12-26'
 column_slug: arcana

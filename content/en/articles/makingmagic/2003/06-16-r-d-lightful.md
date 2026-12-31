@@ -2,7 +2,6 @@
 id: farzh344
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/06-16-r-d-lightful
 title: R&D-lightful
 published: '2003-06-16'
 column_slug: makingmagic

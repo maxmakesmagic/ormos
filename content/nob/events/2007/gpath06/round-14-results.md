@@ -2,7 +2,6 @@
 id: 3s7hmqza
 kind: event
 lang: nob
-path: /nob/events/2007/gpath06/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

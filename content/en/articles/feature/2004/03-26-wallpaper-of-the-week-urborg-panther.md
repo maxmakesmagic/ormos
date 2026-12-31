@@ -2,7 +2,6 @@
 id: w7xtbdd6
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-26-wallpaper-of-the-week-urborg-panther
 title: 'Wallpaper of the Week: Urborg Panther'
 published: '2004-03-26'
 column_slug: feature

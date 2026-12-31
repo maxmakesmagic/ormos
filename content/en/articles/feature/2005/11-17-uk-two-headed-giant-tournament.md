@@ -2,7 +2,6 @@
 id: pc6k2cdg
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-17-uk-two-headed-giant-tournament
 title: UK Two-Headed Giant Tournament
 published: '2005-11-17'
 column_slug: feature

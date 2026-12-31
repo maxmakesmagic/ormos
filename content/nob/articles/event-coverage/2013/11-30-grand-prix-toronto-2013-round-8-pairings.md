@@ -2,7 +2,6 @@
 id: b53erxhr
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/11-30-grand-prix-toronto-2013-round-8-pairings
 title: Grand Prix Toronto 2013 Round 8 Pairings
 published: '2013-11-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: j8dx4bdz
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2015-04-20-0/legacy-daily
 title: Legacy Daily
 published: '2015-04-20'
 column_slug: null

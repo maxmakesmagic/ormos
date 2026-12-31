@@ -2,7 +2,6 @@
 id: hptfxey4
 kind: event
 lang: nob
-path: /nob/events/2020/competitive-standard-constructed-league-2018-04-09/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2018-04-09'
 column_slug: null

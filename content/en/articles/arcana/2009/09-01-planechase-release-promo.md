@@ -2,7 +2,6 @@
 id: 288a62fc
 kind: article
 lang: en
-path: /en/articles/arcana/2009/09-01-planechase-release-promo
 title: Planechase Release Promo
 published: '2009-09-01'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: fapc9ywz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/09-23-white-blue-control
 title: White-Blue Control
 published: '2010-09-23'
 column_slug: daily-deck

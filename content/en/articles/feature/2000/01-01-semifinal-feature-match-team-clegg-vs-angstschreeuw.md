@@ -2,7 +2,6 @@
 id: 0x94jfrx
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-semifinal-feature-match-team-clegg-vs-angstschreeuw
 title: 'Semifinal Feature Match: Team Clegg vs. Angstschreeuw'
 published: '2000-01-01'
 column_slug: feature

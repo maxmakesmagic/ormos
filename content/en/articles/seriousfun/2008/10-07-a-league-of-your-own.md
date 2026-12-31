@@ -2,7 +2,6 @@
 id: tg1gdfp0
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/10-07-a-league-of-your-own
 title: A League of Your Own
 published: '2008-10-07'
 column_slug: seriousfun

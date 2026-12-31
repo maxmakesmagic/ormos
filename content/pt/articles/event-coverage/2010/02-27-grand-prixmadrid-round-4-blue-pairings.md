@@ -2,7 +2,6 @@
 id: pvf66tpt
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2010/02-27-grand-prixmadrid-round-4-blue-pairings
 title: 'Grand Prix–Madrid: Round 4 Blue Pairings'
 published: '2010-02-27'
 column_slug: event-coverage

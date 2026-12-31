@@ -2,7 +2,6 @@
 id: ahjhgvtg
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-61
 title: 'Drive to Work: Episode 61'
 published: null
 column_slug: podcasts

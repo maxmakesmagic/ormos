@@ -2,7 +2,6 @@
 id: nqdm2c1n
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-27-ascendants-in-ascendance
 title: Ascendants in Ascendance
 published: '2005-12-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: y2pmxg4q
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/01-08-planeswalkers-guide-to-fate-reforged
 title: Planeswalker's Guide to Fate Reforged
 published: '2015-01-08'
 column_slug: magic-story

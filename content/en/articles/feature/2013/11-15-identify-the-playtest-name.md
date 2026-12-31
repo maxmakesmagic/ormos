@@ -2,7 +2,6 @@
 id: qx2aw12z
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-15-identify-the-playtest-name
 title: Identify the Playtest Name
 published: '2013-11-15'
 column_slug: feature

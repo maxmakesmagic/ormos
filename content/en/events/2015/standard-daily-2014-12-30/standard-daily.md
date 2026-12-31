@@ -2,7 +2,6 @@
 id: b1jwtymn
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2014-12-30/standard-daily
 title: Standard Daily
 published: '2014-12-30'
 column_slug: null

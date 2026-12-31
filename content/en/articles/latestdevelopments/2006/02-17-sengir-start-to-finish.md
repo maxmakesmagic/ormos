@@ -2,7 +2,6 @@
 id: mbvb403c
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/02-17-sengir-start-to-finish
 title: Sengir, Start to Finish
 published: '2006-02-17'
 column_slug: latestdevelopments

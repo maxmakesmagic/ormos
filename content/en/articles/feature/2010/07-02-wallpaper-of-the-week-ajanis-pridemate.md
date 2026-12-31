@@ -2,7 +2,6 @@
 id: fzspj2d9
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-02-wallpaper-of-the-week-ajanis-pridemate
 title: 'Wallpaper of the Week: Ajani''s Pridemate'
 published: '2010-07-02'
 column_slug: feature

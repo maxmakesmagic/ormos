@@ -2,7 +2,6 @@
 id: 8kej68wq
 kind: article
 lang: en
-path: /en/articles/wallpapers/2008/07-04-wallpaper-of-the-week-eventide
 title: 'Wallpaper of the Week: Eventide'
 published: '2008-07-04'
 column_slug: wallpapers

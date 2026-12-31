@@ -2,7 +2,6 @@
 id: 2qfghqxd
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkob15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-11-22'
 column_slug: null

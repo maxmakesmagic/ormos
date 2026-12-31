@@ -2,7 +2,6 @@
 id: gb2aq5t5
 kind: event
 lang: it
-path: /it/events/2011/gpbar11/grand-prix-barcelona-round-5-blue-results
 title: Grand Prix Barcelona Round 5 Blue Results
 published: '2011-03-26'
 column_slug: null

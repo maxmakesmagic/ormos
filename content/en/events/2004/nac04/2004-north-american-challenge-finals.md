@@ -2,7 +2,6 @@
 id: jejzpf6m
 kind: event
 lang: en
-path: /en/events/2004/nac04/2004-north-american-challenge-finals
 title: 2004 North American Challenge Finals
 published: null
 column_slug: null

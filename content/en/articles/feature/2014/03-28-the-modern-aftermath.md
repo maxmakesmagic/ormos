@@ -2,7 +2,6 @@
 id: nsn1rn65
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-28-the-modern-aftermath
 title: THE MODERN AFTERMATH
 published: '2014-03-28'
 column_slug: feature

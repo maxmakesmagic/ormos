@@ -2,7 +2,6 @@
 id: wvj1j1xg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2018-magic-world-championship-event-information
 title: 2018 Magic World Championship Event Information
 published: null
 column_slug: event-coverage

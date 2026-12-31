@@ -2,7 +2,6 @@
 id: ve0d6p9z
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/09-12-paying-tribute-to-theros
 title: Paying Tribute to Theros
 published: '2014-09-12'
 column_slug: top-decks

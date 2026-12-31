@@ -2,7 +2,6 @@
 id: 6w5zngfj
 kind: event
 lang: en
-path: /en/events/2014/gpla14/semifinals-daniel-scheid-vs-carlo-falcis
 title: 'SEMIFINALS: DANIEL SCHEID VS. CARLO FALCIS'
 published: '2014-10-19'
 column_slug: null

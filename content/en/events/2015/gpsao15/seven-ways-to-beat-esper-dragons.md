@@ -2,7 +2,6 @@
 id: we7y83qy
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/seven-ways-to-beat-esper-dragons
 title: Seven Ways to Beat Esper Dragons
 published: '2015-05-02'
 column_slug: null

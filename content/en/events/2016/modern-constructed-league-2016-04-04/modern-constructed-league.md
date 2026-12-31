@@ -2,7 +2,6 @@
 id: n3dar552
 kind: event
 lang: en
-path: /en/events/2016/modern-constructed-league-2016-04-04/modern-constructed-league
 title: Modern Constructed League
 published: '2016-04-04'
 column_slug: null

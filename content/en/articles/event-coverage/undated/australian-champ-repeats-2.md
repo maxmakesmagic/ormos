@@ -2,7 +2,6 @@
 id: jg2gjgbc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/australian-champ-repeats-2
 title: Australian Champ Repeats!
 published: null
 column_slug: event-coverage

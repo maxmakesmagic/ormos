@@ -2,7 +2,6 @@
 id: kp7a1c6f
 kind: event
 lang: nl
-path: /nl/events/2015/gplon15/round-2-red-standings
 title: ROUND 2 RED STANDINGS
 published: '2015-08-15'
 column_slug: null

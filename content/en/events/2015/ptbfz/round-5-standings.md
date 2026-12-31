@@ -2,7 +2,6 @@
 id: fxs3wwvs
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-10-16'
 column_slug: null

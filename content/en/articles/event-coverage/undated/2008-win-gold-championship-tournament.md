@@ -2,7 +2,6 @@
 id: srft2w8g
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2008-win-gold-championship-tournament
 title: 2008 WIN GOLD Championship Tournament
 published: null
 column_slug: event-coverage

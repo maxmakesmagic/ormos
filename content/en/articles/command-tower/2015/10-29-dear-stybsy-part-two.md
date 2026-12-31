@@ -2,7 +2,6 @@
 id: 7mehefhk
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/10-29-dear-stybsy-part-two
 title: Dear Stybsy, Part Two
 published: '2015-10-29'
 column_slug: command-tower

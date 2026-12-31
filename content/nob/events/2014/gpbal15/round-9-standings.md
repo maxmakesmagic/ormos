@@ -2,7 +2,6 @@
 id: b50555w7
 kind: event
 lang: nob
-path: /nob/events/2014/gpbal15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2014-12-14'
 column_slug: null

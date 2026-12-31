@@ -2,7 +2,6 @@
 id: kebk2v2f
 kind: event
 lang: en
-path: /en/events/2015/modern-ptq-2015-06-29/modern-ptq
 title: Modern PTQ
 published: '2015-06-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jda5pqza
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/07-13-round-6-pairings
 title: Round 6 Pairings
 published: '2002-07-13'
 column_slug: event-coverage

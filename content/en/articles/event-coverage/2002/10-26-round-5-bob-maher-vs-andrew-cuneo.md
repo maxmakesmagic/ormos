@@ -2,7 +2,6 @@
 id: kwhsjtyk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-round-5-bob-maher-vs-andrew-cuneo
 title: 'Round 5: Bob Maher vs. Andrew Cuneo'
 published: '2002-10-26'
 column_slug: event-coverage

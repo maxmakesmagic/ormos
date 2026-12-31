@@ -2,7 +2,6 @@
 id: 3r5tzr9x
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/round-14-whats-winning
 title: Round 14 – What’s Winning
 published: '2015-02-22'
 column_slug: null

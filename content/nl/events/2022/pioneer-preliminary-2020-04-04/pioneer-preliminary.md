@@ -2,7 +2,6 @@
 id: 2dkznj1b
 kind: event
 lang: nl
-path: /nl/events/2022/pioneer-preliminary-2020-04-04/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2020-04-04'
 column_slug: null

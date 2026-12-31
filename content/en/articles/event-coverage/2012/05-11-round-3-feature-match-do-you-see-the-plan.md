@@ -2,7 +2,6 @@
 id: my618ebp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-11-round-3-feature-match-do-you-see-the-plan
 title: 'Round 3 Feature Match: Do You See the Plan?'
 published: '2012-05-11'
 column_slug: event-coverage

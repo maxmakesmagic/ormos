@@ -2,7 +2,6 @@
 id: x0npeb4v
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

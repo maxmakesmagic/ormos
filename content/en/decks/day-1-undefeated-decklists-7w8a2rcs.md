@@ -2,7 +2,6 @@
 id: 7w8a2rcs
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-7w8a2rcs
 title: Day 1 Undefeated Decklists
 published: 2017-10-29
 event_code: null

@@ -2,7 +2,6 @@
 id: 9besjhqk
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-22-recipe-for-a-phyrexian-army-2
 title: Recipe for a Phyrexian Army
 published: '2006-08-22'
 column_slug: arcana

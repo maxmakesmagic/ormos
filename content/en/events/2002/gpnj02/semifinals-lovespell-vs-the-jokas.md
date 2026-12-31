@@ -2,7 +2,6 @@
 id: 217pt1bv
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/semifinals-lovespell-vs-the-jokas
 title: 'Semifinals: Lovespell vs. The Jokas'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: a7tds1jf
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-10-brian-davis-vs-jens-thoren
 title: 'Round 10: Brian Davis vs. Jens Thoren'
 published: null
 column_slug: null

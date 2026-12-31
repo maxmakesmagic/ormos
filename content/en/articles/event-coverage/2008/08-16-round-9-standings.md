@@ -2,7 +2,6 @@
 id: y09nb6ny
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-16-round-9-standings
 title: Round 9 Standings
 published: '2008-08-16'
 column_slug: event-coverage

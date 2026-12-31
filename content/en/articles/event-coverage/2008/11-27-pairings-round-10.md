@@ -2,7 +2,6 @@
 id: vxemgq6h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-27-pairings-round-10
 title: Pairings Round 10
 published: '2008-11-27'
 column_slug: event-coverage

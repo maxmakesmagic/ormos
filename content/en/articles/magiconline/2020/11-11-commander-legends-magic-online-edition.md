@@ -2,7 +2,6 @@
 id: kf7p2kts
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/11-11-commander-legends-magic-online-edition
 title: 'Commander Legends: Magic Online Edition'
 published: '2020-11-11'
 column_slug: magiconline

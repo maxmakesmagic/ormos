@@ -2,7 +2,6 @@
 id: w1nf57ax
 kind: event
 lang: sna
-path: /sna/events/2010/jpnat10/round-10-standings
 title: Round 10 Standings
 published: '2010-07-03'
 column_slug: null

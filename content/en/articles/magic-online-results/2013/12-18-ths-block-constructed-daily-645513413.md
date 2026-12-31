@@ -2,7 +2,6 @@
 id: k1v5vjbk
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/12-18-ths-block-constructed-daily-645513413
 title: 'THS Block Constructed Daily #645513413'
 published: '2013-12-18'
 column_slug: magic-online-results

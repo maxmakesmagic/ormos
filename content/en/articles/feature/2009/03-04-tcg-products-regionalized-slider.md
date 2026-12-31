@@ -2,7 +2,6 @@
 id: t54rr3p5
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-04-tcg-products-regionalized-slider
 title: TCG Products Regionalized Slider
 published: '2009-03-04'
 column_slug: feature

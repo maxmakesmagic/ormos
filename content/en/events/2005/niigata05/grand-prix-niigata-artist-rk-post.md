@@ -2,7 +2,6 @@
 id: pxc2h51e
 kind: event
 lang: en
-path: /en/events/2005/niigata05/grand-prix-niigata-artist-rk-post
 title: Grand Prix Niigata Artist - rk post
 published: null
 column_slug: null

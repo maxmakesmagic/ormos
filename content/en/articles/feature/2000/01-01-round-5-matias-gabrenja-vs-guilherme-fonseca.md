@@ -2,7 +2,6 @@
 id: 2jmt50wd
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-5-matias-gabrenja-vs-guilherme-fonseca
 title: 'Round 5: Matias Gabrenja vs. Guilherme Fonseca'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: drhszvds
 kind: article
 lang: en
-path: /en/articles/arcana/2005/05-16-johnny-art-quiz
 title: Johnny Art Quiz
 published: '2005-05-16'
 column_slug: arcana

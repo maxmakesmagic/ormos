@@ -2,7 +2,6 @@
 id: ntc6ge9s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-grand-prix-hiroshima-top-8-decklists
 title: Grand Prix Hiroshima Top 8 Decklists
 published: '2000-01-01'
 column_slug: event-coverage

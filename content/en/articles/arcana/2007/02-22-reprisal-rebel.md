@@ -2,7 +2,6 @@
 id: gd9zx088
 kind: article
 lang: en
-path: /en/articles/arcana/2007/02-22-reprisal-rebel
 title: Reprisal Rebel
 published: '2007-02-22'
 column_slug: arcana

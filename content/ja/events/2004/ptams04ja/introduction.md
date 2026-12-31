@@ -2,7 +2,6 @@
 id: zeabqe5r
 kind: event
 lang: ja
-path: /ja/events/2004/ptams04ja/introduction
 title: Introduction
 published: null
 column_slug: null

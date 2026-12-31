@@ -2,7 +2,6 @@
 id: pzta6764
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-12-feature-match-chiera-cavaglieri
 title: 'Round 12: Feature Match Chiera Cavaglieri'
 published: null
 column_slug: null

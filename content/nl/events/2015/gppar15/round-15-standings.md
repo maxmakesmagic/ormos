@@ -2,7 +2,6 @@
 id: 0f9ve9tb
 kind: event
 lang: nl
-path: /nl/events/2015/gppar15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-05-10'
 column_slug: null

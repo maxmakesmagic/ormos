@@ -2,7 +2,6 @@
 id: 32rwm27r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-jon-finkel-vs-gabriel-tsang
 title: 'Round 11: Jon Finkel vs. Gabriel Tsang'
 published: '2000-01-01'
 column_slug: event-coverage

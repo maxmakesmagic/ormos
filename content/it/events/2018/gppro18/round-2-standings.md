@@ -2,7 +2,6 @@
 id: rzgwm1fn
 kind: event
 lang: it
-path: /it/events/2018/gppro18/round-2-standings
 title: Round 2 Standings
 published: '2018-08-17'
 column_slug: null

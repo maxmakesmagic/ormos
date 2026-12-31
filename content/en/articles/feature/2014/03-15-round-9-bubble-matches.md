@@ -2,7 +2,6 @@
 id: f2yhbzpr
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-15-round-9-bubble-matches
 title: ROUND 9 BUBBLE MATCHES
 published: '2014-03-15'
 column_slug: feature

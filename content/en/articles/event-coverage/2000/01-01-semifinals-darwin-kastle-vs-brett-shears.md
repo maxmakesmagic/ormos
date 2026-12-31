@@ -2,7 +2,6 @@
 id: bepf99c4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-darwin-kastle-vs-brett-shears
 title: 'Semifinals: Darwin Kastle vs. Brett Shears'
 published: '2000-01-01'
 column_slug: event-coverage

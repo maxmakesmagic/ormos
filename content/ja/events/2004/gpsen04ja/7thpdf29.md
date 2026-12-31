@@ -2,7 +2,6 @@
 id: 7thpdf29
 kind: event
 lang: ja
-path: /ja/events/2004/gpsen04ja/7thpdf29
 title: 準々決勝
 published: null
 column_slug: null

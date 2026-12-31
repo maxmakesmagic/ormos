@@ -2,7 +2,6 @@
 id: cvcxmvjd
 kind: event
 lang: jav
-path: /jav/events/2013/gpbei13/grand-prix-beijing-round-3-standings
 title: Grand Prix Beijing Round 3 Standings
 published: '2013-05-11'
 column_slug: null

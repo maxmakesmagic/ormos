@@ -2,7 +2,6 @@
 id: 9b3nyred
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-6-pairings
 title: Round 6 Pairings
 published: '2019-01-03'
 column_slug: null

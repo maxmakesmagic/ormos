@@ -2,7 +2,6 @@
 id: ahey1hk0
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-06-finals-1-seth-manfield-green-white-tokens-vs-brandon-fischer-naya-tokens
 title: 'Finals: (1) Seth Manfield (Green-White Tokens) vs. Brandon Fischer (Naya Tokens)'
 published: '2016-06-06'
 column_slug: event-coverage

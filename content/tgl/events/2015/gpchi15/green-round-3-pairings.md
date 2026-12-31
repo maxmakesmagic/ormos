@@ -2,7 +2,6 @@
 id: vkq0c1sh
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/green-round-3-pairings
 title: GREEN ROUND 3 PAIRINGS
 published: '2015-05-30'
 column_slug: null

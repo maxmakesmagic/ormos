@@ -2,7 +2,6 @@
 id: 1cmmhgz8
 kind: deck
 lang: en
-path: /en/decks/mol469714-1cmmhgz8
 title: Magic Online Premier Event Top 8 Decklists (mol469714)
 published: null
 event_code: null

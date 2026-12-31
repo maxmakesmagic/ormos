@@ -2,7 +2,6 @@
 id: a5vfw0jk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-junior-super-series-quick-interview-archive
 title: Junior Super Series Quick Interview Archive
 published: '2002-06-01'
 column_slug: event-coverage

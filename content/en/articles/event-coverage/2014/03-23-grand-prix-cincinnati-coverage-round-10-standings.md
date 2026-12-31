@@ -2,7 +2,6 @@
 id: hp3ydyfm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-23-grand-prix-cincinnati-coverage-round-10-standings
 title: Grand Prix Cincinnati Coverage Round 10 Standings
 published: '2014-03-23'
 column_slug: event-coverage

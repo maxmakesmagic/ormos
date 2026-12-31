@@ -2,7 +2,6 @@
 id: ajpnvvye
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-25-new-generation-of-malaysia-raymond-tan-de-cards
 title: 'NEW GENERATION OF MALAYSIA: RAYMOND TAN, DE CARDS'
 published: '2014-01-25'
 column_slug: event-coverage

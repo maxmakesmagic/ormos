@@ -2,7 +2,6 @@
 id: zf2923pr
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2006/07-03-card-of-the-day-july-2006
 title: Card of the Day - July, 2006
 published: '2006-07-03'
 column_slug: cardoftheday

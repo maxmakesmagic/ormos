@@ -2,7 +2,6 @@
 id: s2sch2ta
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-14-artifacts-matter
 title: Artifacts Matter
 published: '2016-09-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: hmng9w60
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/02-21-round-2-pairings
 title: Round 2 Pairings
 published: '2004-02-21'
 column_slug: event-coverage

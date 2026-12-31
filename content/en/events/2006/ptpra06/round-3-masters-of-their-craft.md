@@ -2,7 +2,6 @@
 id: fygc0qdb
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/round-3-masters-of-their-craft
 title: 'Round 3: Masters of their Craft'
 published: null
 column_slug: null

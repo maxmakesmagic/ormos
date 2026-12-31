@@ -2,7 +2,6 @@
 id: nm73pgsq
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2015-04-18/legacy-daily
 title: Legacy Daily
 published: '2015-04-18'
 column_slug: null

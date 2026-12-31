@@ -2,7 +2,6 @@
 id: 9a60076m
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-3-results
 title: Round 3 Results
 published: '2018-06-29'
 column_slug: null

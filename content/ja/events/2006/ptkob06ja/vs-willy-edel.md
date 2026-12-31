@@ -2,7 +2,6 @@
 id: t8n9t659
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/vs-willy-edel
 title: '準々決勝 : 鈴木 貴大(東京) vs. Willy Edel(ブラジル)'
 published: null
 column_slug: null

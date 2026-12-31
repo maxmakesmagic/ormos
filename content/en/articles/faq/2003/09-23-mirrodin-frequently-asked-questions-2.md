@@ -2,7 +2,6 @@
 id: wckt4avx
 kind: article
 lang: en
-path: /en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions-2
 title: Mirrodin Frequently Asked Questions
 published: '2003-09-23'
 column_slug: faq

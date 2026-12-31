@@ -2,7 +2,6 @@
 id: 06zem4te
 kind: event
 lang: nl
-path: /nl/events/2006/pthon06/final-standings
 title: Final Standings
 published: null
 column_slug: null

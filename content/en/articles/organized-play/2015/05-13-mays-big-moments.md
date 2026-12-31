@@ -2,7 +2,6 @@
 id: qk7h64v3
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/05-13-mays-big-moments
 title: May's Big Moments
 published: '2015-05-13'
 column_slug: organized-play

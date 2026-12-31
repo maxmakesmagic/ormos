@@ -2,7 +2,6 @@
 id: p7nrqww0
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/01-20-cards-say-the-darnedest-things
 title: Cards Say the Darnedest Things
 published: '2009-01-20'
 column_slug: seriousfun

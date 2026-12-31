@@ -2,7 +2,6 @@
 id: hdbc969p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-justin-west-vs-sam-kissajukian
 title: 'Round 10: Justin West vs. Sam Kissajukian'
 published: '2000-01-01'
 column_slug: event-coverage

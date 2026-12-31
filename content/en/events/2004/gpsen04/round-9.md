@@ -2,7 +2,6 @@
 id: v0wkhj7s
 kind: event
 lang: en
-path: /en/events/2004/gpsen04/round-9
 title: 'Round 9:'
 published: null
 column_slug: null

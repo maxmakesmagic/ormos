@@ -2,7 +2,6 @@
 id: 0zbqr389
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-18-round-7-results
 title: Round 7 Results
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x1ypw7vq
 kind: article
 lang: es
-path: /es/articles/magic10/2003/06-09-magics-10th-anniversary
 title: Magic's 10th Anniversary
 published: '2003-06-09'
 column_slug: magic10

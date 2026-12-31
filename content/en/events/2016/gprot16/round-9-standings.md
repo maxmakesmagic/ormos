@@ -2,7 +2,6 @@
 id: sp8g3jgq
 kind: event
 lang: en
-path: /en/events/2016/gprot16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-11-12'
 column_slug: null

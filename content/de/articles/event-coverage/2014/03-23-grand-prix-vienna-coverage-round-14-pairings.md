@@ -2,7 +2,6 @@
 id: a4w1nrwc
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/03-23-grand-prix-vienna-coverage-round-14-pairings
 title: Grand Prix Vienna Coverage Round 14 Pairings
 published: '2014-03-23'
 column_slug: event-coverage

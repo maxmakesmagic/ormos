@@ -2,7 +2,6 @@
 id: 2km7f3hx
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-15-gp-prague-champ
 title: GP-Prague Champ
 published: '2009-09-15'
 column_slug: feature

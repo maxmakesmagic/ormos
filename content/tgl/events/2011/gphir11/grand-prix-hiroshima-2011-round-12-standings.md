@@ -2,7 +2,6 @@
 id: 6yynd16p
 kind: event
 lang: tgl
-path: /tgl/events/2011/gphir11/grand-prix-hiroshima-2011-round-12-standings
 title: Grand Prix Hiroshima 2011 Round 12 Standings
 published: '2011-10-30'
 column_slug: null

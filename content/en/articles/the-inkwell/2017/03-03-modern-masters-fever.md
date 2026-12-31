@@ -2,7 +2,6 @@
 id: hyd7p70e
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2017/03-03-modern-masters-fever
 title: Modern Masters Fever
 published: '2017-03-03'
 column_slug: the-inkwell

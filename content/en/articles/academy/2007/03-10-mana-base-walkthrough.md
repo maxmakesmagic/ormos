@@ -2,7 +2,6 @@
 id: ba7897fy
 kind: article
 lang: en
-path: /en/articles/academy/2007/03-10-mana-base-walkthrough
 title: Mana Base Walkthrough
 published: '2007-03-10'
 column_slug: academy

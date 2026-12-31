@@ -2,7 +2,6 @@
 id: 2bkc58kk
 kind: event
 lang: ja
-path: /ja/events/2004/ptkob04ja/day-1-introduction
 title: Day 1 Introduction
 published: null
 column_slug: null

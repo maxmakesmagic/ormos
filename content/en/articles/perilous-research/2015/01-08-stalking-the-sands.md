@@ -2,7 +2,6 @@
 id: rxeth4es
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/01-08-stalking-the-sands
 title: Stalking the Sands
 published: '2015-01-08'
 column_slug: perilous-research

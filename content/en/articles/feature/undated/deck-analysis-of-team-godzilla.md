@@ -2,7 +2,6 @@
 id: 8dkh7czm
 kind: article
 lang: en
-path: /en/articles/feature/undated/deck-analysis-of-team-godzilla
 title: Deck Analysis of team Godzilla
 published: null
 column_slug: feature

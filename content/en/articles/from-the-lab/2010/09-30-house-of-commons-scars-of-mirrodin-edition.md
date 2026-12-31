@@ -2,7 +2,6 @@
 id: 7k0sx56f
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/09-30-house-of-commons-scars-of-mirrodin-edition
 title: 'House of Commons: Scars of Mirrodin Edition!'
 published: '2010-09-30'
 column_slug: from-the-lab

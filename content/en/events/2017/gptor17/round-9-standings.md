@@ -2,7 +2,6 @@
 id: gdgk0k0w
 kind: event
 lang: en
-path: /en/events/2017/gptor17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-07-22'
 column_slug: null

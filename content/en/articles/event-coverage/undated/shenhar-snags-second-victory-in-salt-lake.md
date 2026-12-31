@@ -2,7 +2,6 @@
 id: 9prz1bf7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/shenhar-snags-second-victory-in-salt-lake
 title: Shenhar Snags Second Victory in Salt Lake!
 published: null
 column_slug: event-coverage

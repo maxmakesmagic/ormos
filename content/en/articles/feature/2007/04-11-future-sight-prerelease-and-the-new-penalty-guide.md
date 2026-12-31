@@ -2,7 +2,6 @@
 id: brqgb91f
 kind: article
 lang: en
-path: /en/articles/feature/2007/04-11-future-sight-prerelease-and-the-new-penalty-guide
 title: Future Sight Prerelease and the New Penalty Guide
 published: '2007-04-11'
 column_slug: feature

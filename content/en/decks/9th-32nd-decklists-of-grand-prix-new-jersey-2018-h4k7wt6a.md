@@ -2,7 +2,6 @@
 id: h4k7wt6a
 kind: deck
 lang: en
-path: /en/decks/9th-32nd-decklists-of-grand-prix-new-jersey-2018-h4k7wt6a
 title: 9th - 32nd Decklists of Grand Prix New Jersey 2018
 published: 2018-10-28
 event_code: null

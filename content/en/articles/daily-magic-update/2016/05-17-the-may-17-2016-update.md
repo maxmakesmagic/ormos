@@ -2,7 +2,6 @@
 id: 9b17nq43
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/05-17-the-may-17-2016-update
 title: The May 17, 2016 Update
 published: '2016-05-17'
 column_slug: daily-magic-update

@@ -2,7 +2,6 @@
 id: bf9kaw41
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-13-magic-onlinethe-executive-summary
 title: Magic Online—The Executive Summary
 published: '2013-12-13'
 column_slug: daily-deck

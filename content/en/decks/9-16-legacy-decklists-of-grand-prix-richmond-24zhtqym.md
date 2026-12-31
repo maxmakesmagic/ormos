@@ -2,7 +2,6 @@
 id: 24zhtqym
 kind: deck
 lang: en
-path: /en/decks/9-16-legacy-decklists-of-grand-prix-richmond-24zhtqym
 title: 9-16 Legacy Decklists of Grand Prix Richmond
 published: 2018-09-02
 event_code: null

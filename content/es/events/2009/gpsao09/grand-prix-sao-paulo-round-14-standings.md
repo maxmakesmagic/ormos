@@ -2,7 +2,6 @@
 id: t83prg9n
 kind: event
 lang: es
-path: /es/events/2009/gpsao09/grand-prix-sao-paulo-round-14-standings
 title: 'Grand-Prix Sao Paulo: Round 14 Standings'
 published: '2009-06-13'
 column_slug: null

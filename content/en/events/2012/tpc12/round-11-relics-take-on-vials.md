@@ -2,7 +2,6 @@
 id: jnhvnxww
 kind: event
 lang: en
-path: /en/events/2012/tpc12/round-11-relics-take-on-vials
 title: 'Round 11: Relics Take On Vials'
 published: '2012-08-30'
 column_slug: null

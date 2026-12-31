@@ -2,7 +2,6 @@
 id: n1hasz0c
 kind: event
 lang: nl
-path: /nl/events/2010/gpoak10/grand-prixoakland-round-8-results
 title: 'Grand Prix–Oakland: Round 8 Results'
 published: '2010-02-13'
 column_slug: null

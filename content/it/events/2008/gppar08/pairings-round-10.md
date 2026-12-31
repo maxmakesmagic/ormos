@@ -2,7 +2,6 @@
 id: ps6na2cn
 kind: event
 lang: it
-path: /it/events/2008/gppar08/pairings-round-10
 title: Pairings Round 10
 published: '2008-10-18'
 column_slug: null

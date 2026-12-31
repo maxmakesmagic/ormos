@@ -2,7 +2,6 @@
 id: jnzbvvf6
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-24-deck-tech-orzhov-white-weenie-with-patrick-cox
 title: DECK TECH - ORZHOV WHITE WEENIE WITH PATRICK COX
 published: '2014-03-24'
 column_slug: feature

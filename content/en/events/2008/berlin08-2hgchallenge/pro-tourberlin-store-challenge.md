@@ -2,7 +2,6 @@
 id: mr31khcw
 kind: event
 lang: en
-path: /en/events/2008/berlin08-2hgchallenge/pro-tourberlin-store-challenge
 title: Pro Tour–Berlin Store Challenge
 published: null
 column_slug: null

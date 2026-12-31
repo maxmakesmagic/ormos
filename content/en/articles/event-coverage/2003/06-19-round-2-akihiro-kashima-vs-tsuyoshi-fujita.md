@@ -2,7 +2,6 @@
 id: jxhd3wmb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-19-round-2-akihiro-kashima-vs-tsuyoshi-fujita
 title: 'Round 2: Akihiro Kashima vs. Tsuyoshi Fujita'
 published: '2003-06-19'
 column_slug: event-coverage

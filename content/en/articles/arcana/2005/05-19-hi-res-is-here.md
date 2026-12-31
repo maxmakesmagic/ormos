@@ -2,7 +2,6 @@
 id: hnqf4f53
 kind: article
 lang: en
-path: /en/articles/arcana/2005/05-19-hi-res-is-here
 title: Hi-Res is Here!
 published: '2005-05-19'
 column_slug: arcana

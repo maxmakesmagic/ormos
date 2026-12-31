@@ -2,7 +2,6 @@
 id: mh0jpbsv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-02-round-4-ben-caless-vs-mike-canu
 title: 'Round 4: Ben Caless vs. Mike Canu'
 published: '2003-05-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kh5jgq50
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/11-19-red-deck-wins
 title: Red Deck Wins
 published: '2010-11-19'
 column_slug: daily-deck

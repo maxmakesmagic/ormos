@@ -2,7 +2,6 @@
 id: 7p4qz5g9
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/04-08-respect-this-elder
 title: Respect This Elder
 published: '2009-04-08'
 column_slug: from-the-lab

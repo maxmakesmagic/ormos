@@ -2,7 +2,6 @@
 id: rxxyef3k
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-turin-2018-2
 title: Grand Prix Turin 2018
 published: null
 column_slug: event-coverage

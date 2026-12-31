@@ -2,7 +2,6 @@
 id: 1k3y47s0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/03-18-friday-nights-darkness
 title: 'Friday Nights: Darkness'
 published: '2014-03-18'
 column_slug: makingmagic

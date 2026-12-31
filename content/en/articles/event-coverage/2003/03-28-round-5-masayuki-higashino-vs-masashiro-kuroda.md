@@ -2,7 +2,6 @@
 id: 11vtdr64
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-28-round-5-masayuki-higashino-vs-masashiro-kuroda
 title: 'Round 5: Masayuki Higashino vs. Masashiro Kuroda'
 published: '2003-03-28'
 column_slug: event-coverage

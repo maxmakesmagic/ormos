@@ -2,7 +2,6 @@
 id: ga02v6k2
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-11-pairings-4
 title: Round 11 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6aba8e6r
 kind: event
 lang: es
-path: /es/events/2008/gpman08/pairings-round-14
 title: Pairings Round 14
 published: '2008-08-29'
 column_slug: null

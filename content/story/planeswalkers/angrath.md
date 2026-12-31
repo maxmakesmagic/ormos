@@ -2,7 +2,6 @@
 id: 58da551d
 kind: story
 lang: en
-path: /story/planeswalkers/angrath
 title: Angrath
 published: null
 authors: []

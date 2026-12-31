@@ -2,7 +2,6 @@
 id: wreqhnv0
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/flavors-of-delver-2
 title: Flavors of Delver
 published: '2015-04-18'
 column_slug: null

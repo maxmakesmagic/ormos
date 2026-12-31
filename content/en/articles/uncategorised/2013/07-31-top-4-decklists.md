@@ -2,7 +2,6 @@
 id: vxqf4eh0
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/07-31-top-4-decklists
 title: Top 4 Decklists
 published: '2013-07-31'
 column_slug: uncategorised

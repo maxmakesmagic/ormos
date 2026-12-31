@@ -2,7 +2,6 @@
 id: txssb8ma
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/strangers-in-a-strange-land
 title: STRANGERS IN A STRANGE LAND
 published: '2014-10-25'
 column_slug: null

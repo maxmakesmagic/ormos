@@ -2,7 +2,6 @@
 id: 5h69fnqw
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-31-kuldotha-red
 title: Kuldotha Red
 published: '2011-01-31'
 column_slug: feature

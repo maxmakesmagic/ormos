@@ -2,7 +2,6 @@
 id: v431em6a
 kind: article
 lang: en
-path: /en/articles/feature/2006/09-01-grand-prixsydney-2
 title: Grand Prix–Sydney
 published: '2006-09-01'
 column_slug: feature

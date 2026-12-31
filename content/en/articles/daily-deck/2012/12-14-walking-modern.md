@@ -2,7 +2,6 @@
 id: v5zbs63e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/12-14-walking-modern
 title: Walking Modern
 published: '2012-12-14'
 column_slug: daily-deck

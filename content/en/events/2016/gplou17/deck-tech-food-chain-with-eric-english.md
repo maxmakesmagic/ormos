@@ -2,7 +2,6 @@
 id: 3a0rnhm1
 kind: event
 lang: en
-path: /en/events/2016/gplou17/deck-tech-food-chain-with-eric-english
 title: 'Deck Tech: Food Chain with Eric English'
 published: '2017-01-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s19eadfq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-30-round-13-yujian-zhou-vs-antonino-de-rosa
 title: 'Round 13: Yujian Zhou vs. Antonino De Rosa'
 published: '2003-03-30'
 column_slug: event-coverage

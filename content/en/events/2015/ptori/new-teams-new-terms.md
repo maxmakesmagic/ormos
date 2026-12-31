@@ -2,7 +2,6 @@
 id: 2hrdrrgr
 kind: event
 lang: en
-path: /en/events/2015/ptori/new-teams-new-terms
 title: New Teams, New Terms
 published: '2015-08-01'
 column_slug: null

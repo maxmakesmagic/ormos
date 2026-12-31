@@ -2,7 +2,6 @@
 id: th84j8h9
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/01-14-greens-new-wake-up-call
 title: Green's New Wake-Up Call
 published: '2003-01-14'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 2exfh9by
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/11-17-illuxcon
 title: Illuxcon
 published: '2015-11-17'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: nmnqnmgx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-1-vs
 title: 'Round 1: 大塚智美 vs. 國井紀宏'
 published: '2000-01-01'
 column_slug: event-coverage

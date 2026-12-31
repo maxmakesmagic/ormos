@@ -2,7 +2,6 @@
 id: xjhmm6jd
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-14-round-7-bubble-match-roundup
 title: ROUND 7 BUBBLE MATCH ROUNDUP
 published: '2014-06-14'
 column_slug: uncategorised

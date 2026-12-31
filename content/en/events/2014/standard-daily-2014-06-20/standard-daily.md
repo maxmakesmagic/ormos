@@ -2,7 +2,6 @@
 id: s5367tfs
 kind: event
 lang: en
-path: /en/events/2014/standard-daily-2014-06-20/standard-daily
 title: Standard Daily
 published: '2014-06-20'
 column_slug: null

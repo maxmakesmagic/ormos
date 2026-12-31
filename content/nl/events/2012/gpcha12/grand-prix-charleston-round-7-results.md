@@ -2,7 +2,6 @@
 id: j553wy2h
 kind: event
 lang: nl
-path: /nl/events/2012/gpcha12/grand-prix-charleston-round-7-results
 title: Grand Prix Charleston Round 7 Results
 published: '2012-11-17'
 column_slug: null

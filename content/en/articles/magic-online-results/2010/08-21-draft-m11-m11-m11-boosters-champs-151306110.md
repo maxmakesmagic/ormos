@@ -2,7 +2,6 @@
 id: 00y8qwek
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/08-21-draft-m11-m11-m11-boosters-champs-151306110
 title: 'Draft M11 M11 M11 Boosters Champs #151306110'
 published: '2010-08-21'
 column_slug: magic-online-results

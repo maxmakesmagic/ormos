@@ -2,7 +2,6 @@
 id: 16gysca5
 kind: event
 lang: en
-path: /en/events/2015/standard-ptq-2015-11-01/standard-ptq
 title: Standard PTQ
 published: '2015-11-01'
 column_slug: null

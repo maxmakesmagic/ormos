@@ -2,7 +2,6 @@
 id: yewttdsx
 kind: event
 lang: sna
-path: /sna/events/2003/gpkyo03/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hdf8y0a0
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/09-19-guilds-of-ravnica-magic-online-edition
 title: 'Guilds of Ravnica: Magic Online Edition'
 published: '2018-09-19'
 column_slug: magiconline

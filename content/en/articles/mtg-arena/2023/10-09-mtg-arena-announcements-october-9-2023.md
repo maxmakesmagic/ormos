@@ -2,7 +2,6 @@
 id: p8yje1e3
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/10-09-mtg-arena-announcements-october-9-2023
 title: MTG Arena Announcements – October 9, 2023
 published: '2023-10-09'
 column_slug: mtg-arena

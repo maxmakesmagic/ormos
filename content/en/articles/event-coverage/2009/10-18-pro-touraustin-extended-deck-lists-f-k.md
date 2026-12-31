@@ -2,7 +2,6 @@
 id: ht5tnsk2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-18-pro-touraustin-extended-deck-lists-f-k
 title: 'Pro Tour–Austin: Extended Deck Lists F-K'
 published: '2009-10-18'
 column_slug: event-coverage

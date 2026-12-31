@@ -2,7 +2,6 @@
 id: dj1vznxp
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/03-23-loose-ends-2
 title: Loose Ends
 published: '2004-03-23'
 column_slug: magiconline

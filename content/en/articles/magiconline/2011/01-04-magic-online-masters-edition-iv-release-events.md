@@ -2,7 +2,6 @@
 id: m0jbszzz
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/01-04-magic-online-masters-edition-iv-release-events
 title: Magic Online Masters Edition IV Release Events
 published: '2011-01-04'
 column_slug: magiconline

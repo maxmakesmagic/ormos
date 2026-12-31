@@ -2,7 +2,6 @@
 id: xcke5767
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2003-2004-pro-tour-standings
 title: 2003-2004 Pro Tour Standings
 published: null
 column_slug: event-coverage

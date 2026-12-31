@@ -2,7 +2,6 @@
 id: hjh22dnp
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2002/11-30-le-retour-des-morts-vivants
 title: Le retour des morts vivants
 published: '2002-11-30'
 column_slug: event-coverage

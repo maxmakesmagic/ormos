@@ -2,7 +2,6 @@
 id: dhezcb81
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/07-26-on-tour-part-1
 title: On Tour, Part 1
 published: '2004-07-26'
 column_slug: makingmagic

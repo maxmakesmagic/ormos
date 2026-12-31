@@ -2,7 +2,6 @@
 id: dh690tm7
 kind: event
 lang: en
-path: /en/events/2002/canat02/canada-nationals-grinder-decks
 title: Canada Nationals Grinder Decks
 published: null
 column_slug: null

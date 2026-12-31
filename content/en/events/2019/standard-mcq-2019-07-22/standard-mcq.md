@@ -2,7 +2,6 @@
 id: n63kk9ks
 kind: event
 lang: en
-path: /en/events/2019/standard-mcq-2019-07-22/standard-mcq
 title: Standard MCQ
 published: '2019-07-22'
 column_slug: null

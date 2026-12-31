@@ -2,7 +2,6 @@
 id: nx28gyb6
 kind: event
 lang: pt
-path: /pt/events/2008/release-eu-south/shards-of-alara-launch-party-schedule
 title: Shards of Alara Launch Party Schedule
 published: null
 column_slug: null

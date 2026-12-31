@@ -2,7 +2,6 @@
 id: 1px8zf8z
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2014/12-08-samedi-1-33-p-m-interview-avec-lequipe-watchdamatch
 title: Samedi, 1:33 p.m. – Interview avec l'équipe WatchDaMatch
 published: '2014-12-08'
 column_slug: event-coverage

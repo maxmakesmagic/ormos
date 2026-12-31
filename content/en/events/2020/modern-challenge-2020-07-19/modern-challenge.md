@@ -2,7 +2,6 @@
 id: bhksvcze
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2020-07-19/modern-challenge
 title: Modern Challenge
 published: '2020-07-19'
 column_slug: null

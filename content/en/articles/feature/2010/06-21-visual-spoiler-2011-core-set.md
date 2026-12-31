@@ -2,7 +2,6 @@
 id: c5z4w3ga
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-21-visual-spoiler-2011-core-set
 title: Visual Spoiler 2011 Core Set
 published: '2010-06-21'
 column_slug: feature

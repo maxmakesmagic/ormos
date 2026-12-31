@@ -2,7 +2,6 @@
 id: v5xztrth
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/round-2-super-mage-best
 title: 'Round 2: Super Mage Best'
 published: '2011-06-10'
 column_slug: null

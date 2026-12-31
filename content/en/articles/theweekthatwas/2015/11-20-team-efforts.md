@@ -2,7 +2,6 @@
 id: acasjz3r
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/11-20-team-efforts
 title: Team Efforts
 published: '2015-11-20'
 column_slug: theweekthatwas

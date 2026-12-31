@@ -2,7 +2,6 @@
 id: 8cfrdm64
 kind: event
 lang: sna
-path: /sna/events/2002/jpnat02/round-2-pairings
 title: Round 2 Pairings
 published: '2002-05-31'
 column_slug: null

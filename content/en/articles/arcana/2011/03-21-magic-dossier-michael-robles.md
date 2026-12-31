@@ -2,7 +2,6 @@
 id: 0j26k9pv
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-21-magic-dossier-michael-robles
 title: 'Magic Dossier: Michael Robles'
 published: '2011-03-21'
 column_slug: arcana

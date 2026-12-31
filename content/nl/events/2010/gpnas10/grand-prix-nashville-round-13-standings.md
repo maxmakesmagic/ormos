@@ -2,7 +2,6 @@
 id: 6hjf37g9
 kind: event
 lang: nl
-path: /nl/events/2010/gpnas10/grand-prix-nashville-round-13-standings
 title: Grand Prix-Nashville Round 13 Standings
 published: '2010-11-20'
 column_slug: null

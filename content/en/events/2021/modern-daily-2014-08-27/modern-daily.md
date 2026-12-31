@@ -2,7 +2,6 @@
 id: rpnkkbt1
 kind: event
 lang: en
-path: /en/events/2021/modern-daily-2014-08-27/modern-daily
 title: Modern Daily
 published: '2014-08-27'
 column_slug: null

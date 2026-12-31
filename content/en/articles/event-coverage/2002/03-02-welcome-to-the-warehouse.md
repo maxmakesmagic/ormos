@@ -2,7 +2,6 @@
 id: 984xgzef
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-02-welcome-to-the-warehouse
 title: Welcome to the Warehouse
 published: '2002-03-02'
 column_slug: event-coverage

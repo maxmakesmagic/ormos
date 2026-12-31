@@ -2,7 +2,6 @@
 id: 8vp4ndv8
 kind: event
 lang: de
-path: /de/events/2009/gprot09/grand-prix-rotterdam-round-7-pairings-blue-bracket
 title: 'Grand-Prix Rotterdam: Round 7 Pairings (Blue Bracket)'
 published: '2009-02-21'
 column_slug: null

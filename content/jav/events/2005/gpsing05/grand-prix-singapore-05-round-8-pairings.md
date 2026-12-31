@@ -2,7 +2,6 @@
 id: z03e03rh
 kind: event
 lang: jav
-path: /jav/events/2005/gpsing05/grand-prix-singapore-05-round-8-pairings
 title: Grand Prix Singapore 05 - Round 8 Pairings
 published: null
 column_slug: null

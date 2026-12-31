@@ -2,7 +2,6 @@
 id: 8qt1q2ha
 kind: event
 lang: nob
-path: /nob/events/2017/gpliv17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-10-29'
 column_slug: null

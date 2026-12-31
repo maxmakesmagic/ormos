@@ -2,7 +2,6 @@
 id: 3rgcgd56
 kind: event
 lang: nl
-path: /nl/events/2005/usnat05/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

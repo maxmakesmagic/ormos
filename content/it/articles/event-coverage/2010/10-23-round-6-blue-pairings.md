@@ -2,7 +2,6 @@
 id: xg2xj865
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/10-23-round-6-blue-pairings
 title: Round 6 Blue Pairings
 published: '2010-10-23'
 column_slug: event-coverage

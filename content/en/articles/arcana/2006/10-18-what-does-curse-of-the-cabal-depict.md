@@ -2,7 +2,6 @@
 id: m071rzbb
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-18-what-does-curse-of-the-cabal-depict
 title: What Does Curse of the Cabal Depict?
 published: '2006-10-18'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: y053krc1
 kind: event
 lang: en
-path: /en/events/2002/jss02/round-7-forrest-sullens-vs-michael-senger
 title: 'Round 7: Forrest Sullens vs. Michael Senger'
 published: null
 column_slug: null

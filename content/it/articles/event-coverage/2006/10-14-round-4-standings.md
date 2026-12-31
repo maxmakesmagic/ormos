@@ -2,7 +2,6 @@
 id: 49vmv4jg
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/10-14-round-4-standings
 title: Round 4 Standings
 published: '2006-10-14'
 column_slug: event-coverage

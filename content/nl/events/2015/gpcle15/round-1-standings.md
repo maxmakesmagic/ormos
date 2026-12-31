@@ -2,7 +2,6 @@
 id: d6wrmhdk
 kind: event
 lang: nl
-path: /nl/events/2015/gpcle15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-03-15'
 column_slug: null

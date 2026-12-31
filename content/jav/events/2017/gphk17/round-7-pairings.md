@@ -2,7 +2,6 @@
 id: dd9v5kd0
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-10-28'
 column_slug: null

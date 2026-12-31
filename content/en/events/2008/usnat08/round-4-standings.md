@@ -2,7 +2,6 @@
 id: 5hk8ese0
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

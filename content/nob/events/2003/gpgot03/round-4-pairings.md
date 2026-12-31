@@ -2,7 +2,6 @@
 id: kmyzwmt7
 kind: event
 lang: nob
-path: /nob/events/2003/gpgot03/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: aebzpg7t
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-11-16'
 column_slug: null

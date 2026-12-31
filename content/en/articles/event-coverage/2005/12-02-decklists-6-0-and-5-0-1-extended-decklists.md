@@ -2,7 +2,6 @@
 id: j2h2rjt9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-decklists-6-0-and-5-0-1-extended-decklists
 title: 'Decklists: 6-0 and 5-0-1 Extended Decklists'
 published: '2005-12-02'
 column_slug: event-coverage

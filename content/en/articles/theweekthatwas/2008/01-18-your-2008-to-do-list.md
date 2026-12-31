@@ -2,7 +2,6 @@
 id: 8xqcsn7t
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/01-18-your-2008-to-do-list
 title: Your 2008 To-Do List
 published: '2008-01-18'
 column_slug: theweekthatwas

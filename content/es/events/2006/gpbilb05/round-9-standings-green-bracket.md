@@ -2,7 +2,6 @@
 id: 35jks1sj
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-9-standings-green-bracket
 title: Round 9 Standings (Green Bracket)
 published: null
 column_slug: null

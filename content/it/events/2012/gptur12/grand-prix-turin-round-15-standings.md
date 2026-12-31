@@ -2,7 +2,6 @@
 id: dmjdaz54
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-15-standings
 title: Grand Prix Turin Round 15 Standings
 published: '2012-03-31'
 column_slug: null

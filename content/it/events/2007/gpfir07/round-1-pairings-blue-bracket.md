@@ -2,7 +2,6 @@
 id: sngz07fs
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-1-pairings-blue-bracket
 title: Round 1 Pairings (Blue Bracket)
 published: null
 column_slug: null

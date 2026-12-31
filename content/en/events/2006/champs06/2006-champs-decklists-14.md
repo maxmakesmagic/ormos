@@ -2,7 +2,6 @@
 id: 86e02nbs
 kind: event
 lang: en
-path: /en/events/2006/champs06/2006-champs-decklists-14
 title: 2006 Champs Decklists
 published: null
 column_slug: null

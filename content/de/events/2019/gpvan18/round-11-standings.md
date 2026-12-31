@@ -2,7 +2,6 @@
 id: v98j3w83
 kind: event
 lang: de
-path: /de/events/2019/gpvan18/round-11-standings
 title: Round 11 Standings
 published: '2018-12-28'
 column_slug: null

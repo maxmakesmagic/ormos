@@ -2,7 +2,6 @@
 id: 9nzmz6m1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-19-pro-toursan-diego-round-4-the-rise-of-cobra
 title: 'Pro Tour–San Diego Round 4: The Rise of Cobra'
 published: '2010-02-19'
 column_slug: event-coverage

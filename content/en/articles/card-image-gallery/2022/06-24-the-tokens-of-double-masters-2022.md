@@ -2,7 +2,6 @@
 id: d0z9bzmf
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/06-24-the-tokens-of-double-masters-2022
 title: The Tokens of Double Masters 2022
 published: '2022-06-24'
 column_slug: card-image-gallery

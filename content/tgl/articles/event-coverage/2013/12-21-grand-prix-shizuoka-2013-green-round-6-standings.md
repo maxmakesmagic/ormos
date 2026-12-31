@@ -2,7 +2,6 @@
 id: skxex9fa
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2013/12-21-grand-prix-shizuoka-2013-green-round-6-standings
 title: Grand Prix Shizuoka 2013 Green Round 6 Standings
 published: '2013-12-21'
 column_slug: event-coverage

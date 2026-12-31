@@ -2,7 +2,6 @@
 id: fpe4yrz5
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2016-02-18/vintage-daily
 title: Vintage Daily
 published: '2016-02-18'
 column_slug: null

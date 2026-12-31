@@ -2,7 +2,6 @@
 id: hhdhxs3v
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-9-gerard-fabiano-vs-jon-sonne
 title: 'Round 9: Gerard Fabiano vs. Jon Sonne'
 published: null
 column_slug: null

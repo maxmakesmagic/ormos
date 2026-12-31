@@ -2,7 +2,6 @@
 id: 9a5n55g9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-round-4-kai-budde-vs-masashi-ooiso
 title: 'Round 4: Kai Budde vs. Masashi Ooiso'
 published: '2003-05-09'
 column_slug: event-coverage

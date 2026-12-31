@@ -2,7 +2,6 @@
 id: 5f47pry9
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/08-10-extending-the-invitation
 title: Extending the Invitation
 published: '2007-08-10'
 column_slug: latestdevelopments

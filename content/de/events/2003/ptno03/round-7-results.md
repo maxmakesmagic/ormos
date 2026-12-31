@@ -2,7 +2,6 @@
 id: e2prwmab
 kind: event
 lang: de
-path: /de/events/2003/ptno03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

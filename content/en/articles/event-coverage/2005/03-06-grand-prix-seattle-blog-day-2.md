@@ -2,7 +2,6 @@
 id: wwpbpzgg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-06-grand-prix-seattle-blog-day-2
 title: 'Grand Prix Seattle Blog: Day 2'
 published: '2005-03-06'
 column_slug: event-coverage

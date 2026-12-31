@@ -2,7 +2,6 @@
 id: sbmpcv0e
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-19-wallpaper-of-the-week-visions-of-beyond
 title: 'Wallpaper of the Week: Visions of Beyond'
 published: '2011-08-19'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: fkb0x2hg
 kind: event
 lang: en
-path: /en/events/2004/nac04/2004-north-american-challenge-top-32-decklists
 title: 2004 North American Challenge Top 32 Decklists
 published: null
 column_slug: null

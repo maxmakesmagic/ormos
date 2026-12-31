@@ -2,7 +2,6 @@
 id: w5nx7rte
 kind: event
 lang: en
-path: /en/events/2013/quebeccity13/grand-prix-quebec-city-event-information
 title: Grand Prix Québec City Event Information
 published: null
 column_slug: null

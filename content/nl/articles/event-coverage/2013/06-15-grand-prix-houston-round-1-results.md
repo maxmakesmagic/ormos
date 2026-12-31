@@ -2,7 +2,6 @@
 id: f2r2qh72
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/06-15-grand-prix-houston-round-1-results
 title: Grand Prix Houston Round 1 Results
 published: '2013-06-15'
 column_slug: event-coverage

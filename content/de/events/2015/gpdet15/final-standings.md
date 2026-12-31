@@ -2,7 +2,6 @@
 id: r0jcsrjz
 kind: event
 lang: de
-path: /de/events/2015/gpdet15/final-standings
 title: Final Standings
 published: '2015-08-17'
 column_slug: null

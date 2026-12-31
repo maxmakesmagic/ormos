@@ -2,7 +2,6 @@
 id: mhxnmxrp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-25-2004-champs-vermont
 title: '2004 Champs: Vermont'
 published: '2004-10-25'
 column_slug: event-coverage

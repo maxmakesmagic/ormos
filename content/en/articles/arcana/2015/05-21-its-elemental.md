@@ -2,7 +2,6 @@
 id: 0aq1wzg2
 kind: article
 lang: en
-path: /en/articles/arcana/2015/05-21-its-elemental
 title: It's Elemental
 published: '2015-05-21'
 column_slug: arcana

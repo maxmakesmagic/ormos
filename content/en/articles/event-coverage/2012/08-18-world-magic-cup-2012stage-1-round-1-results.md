@@ -2,7 +2,6 @@
 id: r3gd7cr9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-18-world-magic-cup-2012stage-1-round-1-results
 title: World Magic Cup 2012Stage 1 Round 1 Results
 published: '2012-08-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 50y0776n
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2021-02-24/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-02-24'
 column_slug: null

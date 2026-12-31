@@ -2,7 +2,6 @@
 id: 9hwyvgyr
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-4-mike-turian-vs-jelger-wiegersma
 title: 'Round 4: Mike Turian vs. Jelger Wiegersma'
 published: null
 column_slug: null

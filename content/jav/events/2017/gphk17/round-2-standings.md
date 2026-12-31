@@ -2,7 +2,6 @@
 id: 92s8d314
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-10-28'
 column_slug: null

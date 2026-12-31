@@ -2,7 +2,6 @@
 id: brf5hzxd
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-28-context-clues
 title: Context Clues
 published: '2013-10-28'
 column_slug: feature

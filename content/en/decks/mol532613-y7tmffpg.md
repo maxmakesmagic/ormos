@@ -2,7 +2,6 @@
 id: y7tmffpg
 kind: deck
 lang: en
-path: /en/decks/mol532613-y7tmffpg
 title: Magic Online Premier Event Top 8 Decklists (mol532613)
 published: null
 event_code: null

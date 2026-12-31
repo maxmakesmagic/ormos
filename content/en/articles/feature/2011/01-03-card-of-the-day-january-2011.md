@@ -2,7 +2,6 @@
 id: a2yxm49f
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-03-card-of-the-day-january-2011
 title: Card of the Day - January, 2011
 published: '2011-01-03'
 column_slug: feature

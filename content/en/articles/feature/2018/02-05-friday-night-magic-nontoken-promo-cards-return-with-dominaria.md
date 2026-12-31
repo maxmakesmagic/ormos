@@ -2,7 +2,6 @@
 id: 0zqhxryf
 kind: article
 lang: en
-path: /en/articles/feature/2018/02-05-friday-night-magic-nontoken-promo-cards-return-with-dominaria
 title: Friday Night Magic Nontoken Promo Cards Return with Dominaria
 published: '2018-02-05'
 column_slug: feature

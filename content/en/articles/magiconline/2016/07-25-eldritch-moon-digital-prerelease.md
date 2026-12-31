@@ -2,7 +2,6 @@
 id: 98b95yg4
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/07-25-eldritch-moon-digital-prerelease
 title: Eldritch Moon Digital Prerelease
 published: '2016-07-25'
 column_slug: magiconline

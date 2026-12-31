@@ -2,7 +2,6 @@
 id: 90g0782y
 kind: article
 lang: en
-path: /en/articles/arcana/2015/02-05-arcana-siege
 title: Arcana Siege
 published: '2015-02-05'
 column_slug: arcana

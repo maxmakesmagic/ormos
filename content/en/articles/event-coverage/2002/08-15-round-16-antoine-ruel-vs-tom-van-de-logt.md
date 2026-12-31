@@ -2,7 +2,6 @@
 id: 8w87e165
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-16-antoine-ruel-vs-tom-van-de-logt
 title: 'Round 16: Antoine Ruel vs. Tom Van de Logt'
 published: '2002-08-15'
 column_slug: event-coverage

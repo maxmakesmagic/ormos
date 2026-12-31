@@ -2,7 +2,6 @@
 id: 4fsghes7
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/06-21-round-5-pairings
 title: Round 5 Pairings
 published: '2008-06-21'
 column_slug: event-coverage

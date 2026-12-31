@@ -2,7 +2,6 @@
 id: bjvx64zq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-9-standings-by-table
 title: Round 9 Standings (By Table)
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4nz6e6g8
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-02-07'
 column_slug: null

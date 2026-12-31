@@ -2,7 +2,6 @@
 id: x9v00ft8
 kind: article
 lang: en
-path: /en/articles/decks/2015/11-15-martin-mullers-4-color-rally
 title: Martin Müller's 4-color Rally
 published: '2015-11-15'
 column_slug: decks

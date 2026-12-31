@@ -2,7 +2,6 @@
 id: z4pg6k5j
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/03-25-cycle-ops
 title: Cycle Ops
 published: '2004-03-25'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: azwkqvwp
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/01-12-so-you-want-to-build-with-eldrazi
 title: So You Want to Build with Eldrazi?
 published: '2016-01-12'
 column_slug: how-to-build

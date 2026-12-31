@@ -2,7 +2,6 @@
 id: gay25x7j
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-10-16'
 column_slug: null

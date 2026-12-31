@@ -2,7 +2,6 @@
 id: rqz6d340
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-01-magic-world-championship-round-10-standings
 title: Magic World Championship Round 10 Standings
 published: '2013-08-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 796c68m4
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/12-15-round-7-results-green
 title: Round 7 Results (Green)
 published: '2007-12-15'
 column_slug: event-coverage

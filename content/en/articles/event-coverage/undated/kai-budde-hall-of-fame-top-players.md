@@ -2,7 +2,6 @@
 id: 6sg3hqds
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/kai-budde-hall-of-fame-top-players
 title: KAI BUDDE - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

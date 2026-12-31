@@ -2,7 +2,6 @@
 id: q1c9yn00
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-22-wallpaper-of-the-week-body-of-jukai
 title: 'Wallpaper of the Week: Body of Jukai'
 published: '2005-04-22'
 column_slug: arcana

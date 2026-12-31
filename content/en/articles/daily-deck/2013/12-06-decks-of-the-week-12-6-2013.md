@@ -2,7 +2,6 @@
 id: ca714z53
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-06-decks-of-the-week-12-6-2013
 title: 'Decks of the Week: 12/6/2013'
 published: '2013-12-06'
 column_slug: daily-deck

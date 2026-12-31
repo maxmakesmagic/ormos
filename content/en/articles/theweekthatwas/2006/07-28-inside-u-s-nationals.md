@@ -2,7 +2,6 @@
 id: kyypcbrr
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/07-28-inside-u-s-nationals
 title: Inside U.S. Nationals
 published: '2006-07-28'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: dq9pg3x7
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2005/10-26-green-thumb-black-heart
 title: Green Thumb, Black Heart
 published: '2005-10-26'
 column_slug: savortheflavor

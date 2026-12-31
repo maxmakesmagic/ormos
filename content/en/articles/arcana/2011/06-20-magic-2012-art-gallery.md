@@ -2,7 +2,6 @@
 id: hs3ef40x
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-20-magic-2012-art-gallery
 title: Magic 2012 Art Gallery
 published: '2011-06-20'
 column_slug: arcana

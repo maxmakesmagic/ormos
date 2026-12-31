@@ -2,7 +2,6 @@
 id: 2tg6c8d2
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2010/05-19-2010-national-qualifiers-washington-standard
 title: '2010 National Qualifiers: Washington, Standard'
 published: '2010-05-19'
 column_slug: event-coverage

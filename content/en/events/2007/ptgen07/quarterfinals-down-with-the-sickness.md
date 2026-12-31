@@ -2,7 +2,6 @@
 id: rkj5dnct
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/quarterfinals-down-with-the-sickness
 title: 'Quarterfinals: Down With the Sickness'
 published: null
 column_slug: null

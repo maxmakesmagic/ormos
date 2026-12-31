@@ -2,7 +2,6 @@
 id: bv47k8bt
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2014-07-29/legacy-daily
 title: Legacy Daily
 published: '2014-07-29'
 column_slug: null

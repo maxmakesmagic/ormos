@@ -2,7 +2,6 @@
 id: h4y7mn0k
 kind: article
 lang: en
-path: /en/articles/arcana/2010/05-20-back-to-back
 title: Back to Back
 published: '2010-05-20'
 column_slug: arcana

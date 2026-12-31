@@ -2,7 +2,6 @@
 id: df4xv2nw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-18-round-12-results
 title: Round 12 Results
 published: '2007-11-18'
 column_slug: event-coverage

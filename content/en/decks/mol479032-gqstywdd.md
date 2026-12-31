@@ -2,7 +2,6 @@
 id: gqstywdd
 kind: deck
 lang: en
-path: /en/decks/mol479032-gqstywdd
 title: Magic Online Premier Event Top 8 Decklists (mol479032)
 published: null
 event_code: null

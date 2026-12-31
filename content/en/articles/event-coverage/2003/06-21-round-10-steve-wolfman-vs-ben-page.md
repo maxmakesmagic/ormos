@@ -2,7 +2,6 @@
 id: hv02zd6s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-round-10-steve-wolfman-vs-ben-page
 title: 'Round 10: Steve Wolfman vs. Ben Page'
 published: '2003-06-21'
 column_slug: event-coverage

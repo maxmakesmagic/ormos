@@ -2,7 +2,6 @@
 id: a17q9et1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-zvi-mowshowitz-vs-alan-comer
 title: 'Round 1: Zvi Mowshowitz vs. Alan Comer'
 published: null
 column_slug: event-coverage

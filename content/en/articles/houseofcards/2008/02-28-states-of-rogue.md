@@ -2,7 +2,6 @@
 id: srwq1h59
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/02-28-states-of-rogue
 title: States of Rogue
 published: '2008-02-28'
 column_slug: houseofcards

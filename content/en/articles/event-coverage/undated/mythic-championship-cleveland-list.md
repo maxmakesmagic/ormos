@@ -2,7 +2,6 @@
 id: 6f0zzqwd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mythic-championship-cleveland-list
 title: Mythic Championship Cleveland List
 published: null
 column_slug: event-coverage

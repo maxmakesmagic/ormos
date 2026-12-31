@@ -2,7 +2,6 @@
 id: ep9qtk0e
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-08-round-13-results
 title: Round 13 Results
 published: '2003-08-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fcf63cmf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-decks-potato-nation
 title: 'Semifinals decks: Potato Nation'
 published: '2000-01-01'
 column_slug: event-coverage

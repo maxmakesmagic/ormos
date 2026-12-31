@@ -2,7 +2,6 @@
 id: vcyjbgnd
 kind: deck
 lang: en
-path: /en/decks/top-4-decklists-of-grand-prix-toronto-2018-teams-vcyjbgnd
 title: Top 4 Decklists of Grand Prix Toronto 2018 (Teams)
 published: 2018-05-20
 event_code: null

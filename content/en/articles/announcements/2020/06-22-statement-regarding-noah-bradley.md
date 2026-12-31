@@ -2,7 +2,6 @@
 id: 1mszpyk2
 kind: article
 lang: en
-path: /en/articles/announcements/2020/06-22-statement-regarding-noah-bradley
 title: Statement Regarding Noah Bradley
 published: '2020-06-22'
 column_slug: announcements

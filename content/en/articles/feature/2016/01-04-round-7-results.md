@@ -2,7 +2,6 @@
 id: f1m219s5
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-7-results
 title: Round 7 Results
 published: '2016-01-04'
 column_slug: feature

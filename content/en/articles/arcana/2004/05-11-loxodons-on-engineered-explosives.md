@@ -2,7 +2,6 @@
 id: j2g2193h
 kind: article
 lang: en
-path: /en/articles/arcana/2004/05-11-loxodons-on-engineered-explosives
 title: Loxodons on Engineered Explosives
 published: '2004-05-11'
 column_slug: arcana

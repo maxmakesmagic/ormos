@@ -2,7 +2,6 @@
 id: nn3r787v
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/12-17-the-new-old-school
 title: The New Old School
 published: '2002-12-17'
 column_slug: seriousfun

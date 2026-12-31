@@ -2,7 +2,6 @@
 id: m088gmph
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-25-planes-of-existence-mirrodin
 title: 'Planes of Existence: Mirrodin'
 published: '2008-07-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: czypz2f3
 kind: event
 lang: es
-path: /es/articles/event-coverage/2000/01-01-francisco-barboza
 title: Francisco Barboza
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yj9htn5q
 kind: article
 lang: en
-path: /en/articles/arcana/2008/06-11-bloodshed-rage-2
 title: Bloodshed Rage!
 published: '2008-06-11'
 column_slug: arcana

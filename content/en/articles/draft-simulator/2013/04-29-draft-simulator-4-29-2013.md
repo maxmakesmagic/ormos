@@ -2,7 +2,6 @@
 id: pepzbt7p
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2013/04-29-draft-simulator-4-29-2013
 title: 'Draft Simulator: 4/29/2013'
 published: '2013-04-29'
 column_slug: draft-simulator

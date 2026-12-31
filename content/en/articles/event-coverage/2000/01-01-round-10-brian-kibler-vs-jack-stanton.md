@@ -2,7 +2,6 @@
 id: ed5n8s74
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-brian-kibler-vs-jack-stanton
 title: 'Round 10: Brian Kibler vs. Jack Stanton'
 published: '2000-01-01'
 column_slug: event-coverage

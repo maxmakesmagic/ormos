@@ -2,7 +2,6 @@
 id: dhvfprj2
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/final-standings
 title: Final Standings
 published: '2017-12-11'
 column_slug: null

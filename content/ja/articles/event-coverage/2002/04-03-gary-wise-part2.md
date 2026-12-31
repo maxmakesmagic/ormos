@@ -2,7 +2,6 @@
 id: sx37xmmh
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/04-03-gary-wise-part2
 title: インタビュー：Gary Wise - Part2
 published: '2002-04-03'
 column_slug: event-coverage

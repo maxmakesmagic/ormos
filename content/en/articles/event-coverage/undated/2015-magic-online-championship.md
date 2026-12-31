@@ -2,7 +2,6 @@
 id: 40tpsaqx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2015-magic-online-championship
 title: 2015 MAGIC ONLINE CHAMPIONSHIP
 published: null
 column_slug: event-coverage

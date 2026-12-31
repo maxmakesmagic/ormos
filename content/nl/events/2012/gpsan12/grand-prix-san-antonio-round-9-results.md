@@ -2,7 +2,6 @@
 id: q9g7qss4
 kind: event
 lang: nl
-path: /nl/events/2012/gpsan12/grand-prix-san-antonio-round-9-results
 title: Grand Prix San Antonio Round 9 Results
 published: '2012-11-24'
 column_slug: null

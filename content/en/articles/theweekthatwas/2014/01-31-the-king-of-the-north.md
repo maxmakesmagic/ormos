@@ -2,7 +2,6 @@
 id: 3pphyq86
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/01-31-the-king-of-the-north
 title: The King of the North
 published: '2014-01-31'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: axsdxdzt
 kind: event
 lang: tgl
-path: /tgl/events/2011/gpkob11/grand-prix-kobe-round-10-standings
 title: Grand Prix Kobe Round 10 Standings
 published: '2011-04-24'
 column_slug: null

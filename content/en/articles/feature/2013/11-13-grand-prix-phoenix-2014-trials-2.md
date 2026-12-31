@@ -2,7 +2,6 @@
 id: gy94ndk7
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-13-grand-prix-phoenix-2014-trials-2
 title: Grand Prix Phoenix 2014 Trials
 published: '2013-11-13'
 column_slug: feature

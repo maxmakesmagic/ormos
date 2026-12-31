@@ -2,7 +2,6 @@
 id: 850afhgf
 kind: event
 lang: en
-path: /en/events/2015/gpman15/round-10-feature-match-tzu-ching-kuo-vs-zax-ozaki
 title: 'ROUND 10 FEATURE MATCH: TZU CHING KUO VS. ZAX OZAKI'
 published: '2015-01-04'
 column_slug: null

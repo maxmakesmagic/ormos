@@ -2,7 +2,6 @@
 id: 7j4tj37d
 kind: event
 lang: en
-path: /en/events/2008/pthol08/day-1-top-4-decklist
 title: Day 1 Top 4 Decklist
 published: null
 column_slug: null

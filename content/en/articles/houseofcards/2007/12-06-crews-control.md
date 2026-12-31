@@ -2,7 +2,6 @@
 id: f1dnc0sh
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/12-06-crews-control
 title: Crew's Control
 published: '2007-12-06'
 column_slug: houseofcards

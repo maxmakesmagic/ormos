@@ -2,7 +2,6 @@
 id: hf72grxc
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/03-09-the-future-of-grand-prix-for-2018-and-beyond
 title: The Future of Grand Prix for 2018 and Beyond
 published: '2017-03-09'
 column_slug: organized-play

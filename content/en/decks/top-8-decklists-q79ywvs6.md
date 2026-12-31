@@ -2,7 +2,6 @@
 id: q79ywvs6
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-q79ywvs6
 title: TOP 8 DECKLISTS
 published: 2016-04-17
 event_code: null

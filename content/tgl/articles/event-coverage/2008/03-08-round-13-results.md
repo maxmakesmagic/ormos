@@ -2,7 +2,6 @@
 id: z2np354m
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-08-round-13-results
 title: Round 13 Results
 published: '2008-03-08'
 column_slug: event-coverage

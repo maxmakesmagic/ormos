@@ -2,7 +2,6 @@
 id: 2yd2g9sa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-texas-flood
 title: Texas Flood
 published: '2000-01-01'
 column_slug: event-coverage

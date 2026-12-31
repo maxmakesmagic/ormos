@@ -2,7 +2,6 @@
 id: cffwjpvn
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-04-17'
 column_slug: null

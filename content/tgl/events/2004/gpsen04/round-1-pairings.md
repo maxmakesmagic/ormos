@@ -2,7 +2,6 @@
 id: 2874qkx5
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpsen04/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

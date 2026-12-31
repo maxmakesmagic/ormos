@@ -2,7 +2,6 @@
 id: zr0grhnp
 kind: event
 lang: ind
-path: /ind/events/2011/gplon11/grand-prix-london-round-13-pairings
 title: Grand Prix London Round 13 Pairings
 published: '2011-05-01'
 column_slug: null

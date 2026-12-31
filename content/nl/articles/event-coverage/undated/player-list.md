@@ -2,7 +2,6 @@
 id: 1nrsn6js
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/player-list
 title: Player List
 published: null
 column_slug: event-coverage

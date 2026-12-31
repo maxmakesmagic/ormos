@@ -2,7 +2,6 @@
 id: wyhj9cnb
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/undated/player-list
 title: Player List
 published: null
 column_slug: event-coverage

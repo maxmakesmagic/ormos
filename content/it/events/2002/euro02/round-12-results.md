@@ -2,7 +2,6 @@
 id: gx2dzc3s
 kind: event
 lang: it
-path: /it/events/2002/euro02/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

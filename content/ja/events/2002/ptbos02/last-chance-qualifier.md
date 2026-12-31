@@ -2,7 +2,6 @@
 id: p6hgfpds
 kind: event
 lang: ja
-path: /ja/events/2002/ptbos02/last-chance-qualifier
 title: Last Chance Qualifier
 published: null
 column_slug: null

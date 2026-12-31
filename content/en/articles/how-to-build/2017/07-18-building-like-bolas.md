@@ -2,7 +2,6 @@
 id: 1xhvzseg
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/07-18-building-like-bolas
 title: Building Like Bolas
 published: '2017-07-18'
 column_slug: how-to-build

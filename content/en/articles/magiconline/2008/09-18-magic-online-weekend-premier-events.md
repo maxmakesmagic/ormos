@@ -2,7 +2,6 @@
 id: aakfn5gb
 kind: article
 lang: en
-path: /en/articles/magiconline/2008/09-18-magic-online-weekend-premier-events
 title: Magic Online Weekend Premier Events
 published: '2008-09-18'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: rxjjp8mg
 kind: event
 lang: tgl
-path: /tgl/events/2009/jpnat09/round-2-results
 title: Round 2 Results
 published: '2009-07-17'
 column_slug: null

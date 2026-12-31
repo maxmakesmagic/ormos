@@ -2,7 +2,6 @@
 id: 07vjk2wr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-02-2003-magicsingles-com-invitational-photo-coverage
 title: 2003 MagicSingles.com Invitational Photo Coverage
 published: '2003-05-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1g6kacm8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-24-top-64-decks
 title: Top 64 Decks
 published: '2008-02-24'
 column_slug: event-coverage

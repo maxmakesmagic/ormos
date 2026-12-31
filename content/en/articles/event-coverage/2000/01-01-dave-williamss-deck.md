@@ -2,7 +2,6 @@
 id: wksa6xa2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-dave-williamss-deck
 title: Dave Williams's Deck
 published: '2000-01-01'
 column_slug: event-coverage

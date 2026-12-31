@@ -2,7 +2,6 @@
 id: 5bsj8f4w
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-09-13/standard-challenge
 title: Standard Challenge
 published: '2021-09-13'
 column_slug: null

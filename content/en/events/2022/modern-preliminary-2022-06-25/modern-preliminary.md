@@ -2,7 +2,6 @@
 id: z0jjeqqs
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2022-06-25/modern-preliminary
 title: Modern Preliminary
 published: '2022-06-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cms9tp5n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-feature-match-william-jensen-vs-david-weitz
 title: 'Round 7 Feature Match: William Jensen vs. David Weitz'
 published: '2000-01-01'
 column_slug: event-coverage

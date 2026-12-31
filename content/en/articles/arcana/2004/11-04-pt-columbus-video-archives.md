@@ -2,7 +2,6 @@
 id: 1252tz9w
 kind: article
 lang: en
-path: /en/articles/arcana/2004/11-04-pt-columbus-video-archives
 title: PT Columbus Video Archives
 published: '2004-11-04'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 9wnkk5qs
 kind: event
 lang: es
-path: /es/events/2009/gpsao09/grand-prix-sao-paulo-round-5-pairing
 title: 'Grand-Prix Sao Paulo: Round 5 Pairing'
 published: '2009-06-13'
 column_slug: null

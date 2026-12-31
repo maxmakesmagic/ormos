@@ -2,7 +2,6 @@
 id: fq3ane19
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/08-16-amsterdam-aftermath
 title: Amsterdam Aftermath
 published: '2013-08-16'
 column_slug: theweekthatwas

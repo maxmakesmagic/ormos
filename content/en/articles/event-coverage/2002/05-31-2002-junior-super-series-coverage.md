@@ -2,7 +2,6 @@
 id: 6s49jvvg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-2002-junior-super-series-coverage
 title: 2002 Junior Super Series Coverage
 published: '2002-05-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ptz81gh9
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/before-finals-the-zombie-upheaval
 title: Before Finals ～The Zombie Upheaval～
 published: null
 column_slug: event-coverage

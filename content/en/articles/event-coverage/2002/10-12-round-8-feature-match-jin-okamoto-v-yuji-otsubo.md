@@ -2,7 +2,6 @@
 id: cnr029gg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-8-feature-match-jin-okamoto-v-yuji-otsubo
 title: 'Round 8 Feature Match: Jin Okamoto v. Yuji Otsubo'
 published: '2002-10-12'
 column_slug: event-coverage

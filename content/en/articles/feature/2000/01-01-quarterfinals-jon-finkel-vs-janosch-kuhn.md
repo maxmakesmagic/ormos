@@ -2,7 +2,6 @@
 id: xb85psbb
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-quarterfinals-jon-finkel-vs-janosch-kuhn
 title: Quarterfinals Jon Finkel vs. Janosch Kuhn
 published: '2000-01-01'
 column_slug: feature

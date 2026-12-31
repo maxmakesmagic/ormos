@@ -2,7 +2,6 @@
 id: aj9gv95x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-16-video-deck-tech-combo-gifts-with-lucas-siow
 title: 'Video Deck Tech: Combo Gifts with Lucas Siow'
 published: '2009-10-16'
 column_slug: event-coverage

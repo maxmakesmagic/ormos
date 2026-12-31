@@ -2,7 +2,6 @@
 id: rfsma8qm
 kind: event
 lang: it
-path: /it/events/2011/aunat11/australia-nationals-round-6-results
 title: 'Australia Nationals: Round 6 Results'
 published: '2011-07-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7fytayym
 kind: event
 lang: jav
-path: /jav/events/2008/prerelease-japan/conflux-prerelease-schedule
 title: Conflux Prerelease Schedule
 published: null
 column_slug: null

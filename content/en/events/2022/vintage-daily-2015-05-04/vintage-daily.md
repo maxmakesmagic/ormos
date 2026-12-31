@@ -2,7 +2,6 @@
 id: wmmkzr1c
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2015-05-04/vintage-daily
 title: Vintage Daily
 published: '2015-05-04'
 column_slug: null

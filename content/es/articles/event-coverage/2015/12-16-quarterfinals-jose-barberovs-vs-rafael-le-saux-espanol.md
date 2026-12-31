@@ -2,7 +2,6 @@
 id: m4yagzs4
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-quarterfinals-jose-barberovs-vs-rafael-le-saux-espanol
 title: 'Quarterfinals: Jose Barberovs vs. Rafael Le Saux (Espanol)'
 published: '2015-12-16'
 column_slug: event-coverage

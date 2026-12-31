@@ -2,7 +2,6 @@
 id: r3xfwqg9
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/download
 title: DOWNLOAD
 published: null
 column_slug: magiconline

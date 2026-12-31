@@ -2,7 +2,6 @@
 id: apwzx4x9
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/11-09-iconic-masters-comes-to-magic-online-on-november-17
 title: Iconic Masters Comes to Magic Online on November 17!
 published: '2017-11-09'
 column_slug: magiconline

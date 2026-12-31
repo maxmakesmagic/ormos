@@ -2,7 +2,6 @@
 id: 82dng562
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-the-top-8-players
 title: The Top 8 Players
 published: '2015-09-02'
 column_slug: event-coverage

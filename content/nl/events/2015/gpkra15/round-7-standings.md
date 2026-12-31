@@ -2,7 +2,6 @@
 id: bqg8xwb8
 kind: event
 lang: nl
-path: /nl/events/2015/gpkra15/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-04-18'
 column_slug: null

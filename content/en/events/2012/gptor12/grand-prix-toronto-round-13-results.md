@@ -2,7 +2,6 @@
 id: ah4xfamp
 kind: event
 lang: en
-path: /en/events/2012/gptor12/grand-prix-toronto-round-13-results
 title: Grand Prix Toronto Round 13 Results
 published: '2012-12-09'
 column_slug: null

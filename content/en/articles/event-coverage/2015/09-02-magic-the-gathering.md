@@ -2,7 +2,6 @@
 id: cvsgktk9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2015-09-02'
 column_slug: event-coverage

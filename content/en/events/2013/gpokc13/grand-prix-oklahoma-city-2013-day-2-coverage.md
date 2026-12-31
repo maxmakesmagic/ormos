@@ -2,7 +2,6 @@
 id: 2gq8t4dm
 kind: event
 lang: en
-path: /en/events/2013/gpokc13/grand-prix-oklahoma-city-2013-day-2-coverage
 title: Grand Prix Oklahoma City 2013 Day 2 Coverage
 published: '2013-10-06'
 column_slug: null

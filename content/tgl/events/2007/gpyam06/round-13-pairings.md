@@ -2,7 +2,6 @@
 id: 6r1pg2g8
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

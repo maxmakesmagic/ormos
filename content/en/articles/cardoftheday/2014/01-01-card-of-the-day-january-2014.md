@@ -2,7 +2,6 @@
 id: e603rs3r
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2014/01-01-card-of-the-day-january-2014
 title: Card of the Day - January, 2014
 published: '2014-01-01'
 column_slug: cardoftheday

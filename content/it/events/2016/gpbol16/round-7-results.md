@@ -2,7 +2,6 @@
 id: wn29medk
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-7-results
 title: ROUND 7 RESULTS
 published: '2016-03-05'
 column_slug: null

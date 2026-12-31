@@ -2,7 +2,6 @@
 id: ftrng66v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-round-11-olivier-ruel-vs-kai-budde
 title: 'Round 11: Olivier Ruel vs. Kai Budde'
 published: '2002-04-07'
 column_slug: event-coverage

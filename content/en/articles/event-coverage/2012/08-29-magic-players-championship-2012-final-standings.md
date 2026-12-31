@@ -2,7 +2,6 @@
 id: pg77gsg7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-magic-players-championship-2012-final-standings
 title: Magic Players Championship 2012 Final Standings
 published: '2012-08-29'
 column_slug: event-coverage

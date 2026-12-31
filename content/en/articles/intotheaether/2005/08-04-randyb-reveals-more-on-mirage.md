@@ -2,7 +2,6 @@
 id: 8x2he8em
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/08-04-randyb-reveals-more-on-mirage
 title: RandyB Reveals More on Mirage
 published: '2005-08-04'
 column_slug: intotheaether

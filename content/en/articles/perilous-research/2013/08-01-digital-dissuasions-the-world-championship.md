@@ -2,7 +2,6 @@
 id: r6rh3pt3
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/08-01-digital-dissuasions-the-world-championship
 title: 'Digital Dissuasions: The World Championship'
 published: '2013-08-01'
 column_slug: perilous-research

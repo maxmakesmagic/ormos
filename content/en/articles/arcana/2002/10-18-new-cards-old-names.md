@@ -2,7 +2,6 @@
 id: 728wd065
 kind: article
 lang: en
-path: /en/articles/arcana/2002/10-18-new-cards-old-names
 title: New cards, old names
 published: '2002-10-18'
 column_slug: arcana

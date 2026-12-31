@@ -2,7 +2,6 @@
 id: rh66v2qb
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/looking-at-draft-one
 title: Looking at Draft One
 published: null
 column_slug: null

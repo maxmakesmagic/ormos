@@ -2,7 +2,6 @@
 id: zqytqnjp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/06-12-round-14-results
 title: Round 14 Results
 published: '2005-06-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nga0t6y3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-25-feature-deck-tech-two-takes-on-elves
 title: 'Feature: Deck Tech – Two Takes on Elves'
 published: '2008-05-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9a0d6814
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/10-04-overpopulation
 title: Overpopulation
 published: '2012-10-04'
 column_slug: daily-deck

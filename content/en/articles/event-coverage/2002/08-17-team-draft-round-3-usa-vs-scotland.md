@@ -2,7 +2,6 @@
 id: wg5dkv54
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-team-draft-round-3-usa-vs-scotland
 title: 'Team Draft Round 3: USA vs. Scotland'
 published: '2002-08-17'
 column_slug: event-coverage

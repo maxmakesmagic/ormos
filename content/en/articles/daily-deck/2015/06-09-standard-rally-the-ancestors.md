@@ -2,7 +2,6 @@
 id: gsqype9f
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-09-standard-rally-the-ancestors
 title: Standard Rally the Ancestors
 published: '2015-06-09'
 column_slug: daily-deck

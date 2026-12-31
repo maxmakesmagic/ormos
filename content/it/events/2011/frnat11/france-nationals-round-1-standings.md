@@ -2,7 +2,6 @@
 id: 0fv2kdff
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-1-standings
 title: 'France Nationals: Round 1 Standings'
 published: '2011-07-22'
 column_slug: null

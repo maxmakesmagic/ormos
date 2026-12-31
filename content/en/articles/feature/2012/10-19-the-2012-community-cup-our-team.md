@@ -2,7 +2,6 @@
 id: 2ag989x1
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-the-2012-community-cup-our-team
 title: 'The 2012 Community Cup: Our Team'
 published: '2012-10-19'
 column_slug: feature

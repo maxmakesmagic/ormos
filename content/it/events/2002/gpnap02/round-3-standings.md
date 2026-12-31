@@ -2,7 +2,6 @@
 id: 49hwnx9w
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

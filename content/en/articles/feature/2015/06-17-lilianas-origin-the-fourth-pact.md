@@ -2,7 +2,6 @@
 id: 7eec3c7z
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-17-lilianas-origin-the-fourth-pact
 title: 'Liliana''s Origin: The Fourth Pact'
 published: '2015-06-17'
 column_slug: feature

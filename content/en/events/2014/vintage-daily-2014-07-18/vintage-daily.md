@@ -2,7 +2,6 @@
 id: 00mgxpc2
 kind: event
 lang: en
-path: /en/events/2014/vintage-daily-2014-07-18/vintage-daily
 title: Vintage Daily
 published: '2014-07-18'
 column_slug: null

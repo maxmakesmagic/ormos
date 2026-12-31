@@ -2,7 +2,6 @@
 id: 96x023ve
 kind: event
 lang: jav
-path: /jav/events/2007/gpban07/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

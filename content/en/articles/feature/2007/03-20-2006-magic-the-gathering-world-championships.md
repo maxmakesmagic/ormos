@@ -2,7 +2,6 @@
 id: 7qrjqsqd
 kind: article
 lang: en
-path: /en/articles/feature/2007/03-20-2006-magic-the-gathering-world-championships
 title: '2006 Magic: The Gathering World Championships'
 published: '2007-03-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 12q6y08a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/05-30-grand-prix-seatle-tacoma-round-9-pairings
 title: 'Grand-Prix Seatle-Tacoma: Round 9 Pairings'
 published: '2009-05-30'
 column_slug: event-coverage

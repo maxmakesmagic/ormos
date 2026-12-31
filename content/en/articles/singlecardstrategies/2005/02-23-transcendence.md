@@ -2,7 +2,6 @@
 id: 2qqtgwj4
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/02-23-transcendence
 title: Transcendence
 published: '2005-02-23'
 column_slug: singlecardstrategies

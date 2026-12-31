@@ -2,7 +2,6 @@
 id: 4xfx0n4s
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/02-15-round-13-results
 title: Round 13 Results
 published: '2014-02-15'
 column_slug: event-coverage

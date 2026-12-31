@@ -2,7 +2,6 @@
 id: nzb98z7j
 kind: article
 lang: en
-path: /en/articles/wallpapers/2007/10-19-wallpaper-of-the-week-purity
 title: 'Wallpaper of the Week: Purity'
 published: '2007-10-19'
 column_slug: wallpapers

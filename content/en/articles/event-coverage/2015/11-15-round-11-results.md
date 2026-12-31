@@ -2,7 +2,6 @@
 id: wk33tx88
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/11-15-round-11-results
 title: ROUND 11 RESULTS
 published: '2015-11-15'
 column_slug: event-coverage

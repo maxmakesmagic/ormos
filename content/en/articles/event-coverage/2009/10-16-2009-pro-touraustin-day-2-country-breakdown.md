@@ -2,7 +2,6 @@
 id: d4q5ka54
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-16-2009-pro-touraustin-day-2-country-breakdown
 title: 2009 Pro Tour–Austin Day 2 Country Breakdown
 published: '2009-10-16'
 column_slug: event-coverage

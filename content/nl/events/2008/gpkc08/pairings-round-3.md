@@ -2,7 +2,6 @@
 id: 7y2mxaj6
 kind: event
 lang: nl
-path: /nl/events/2008/gpkc08/pairings-round-3
 title: Pairings Round 3
 published: '2008-10-18'
 column_slug: null

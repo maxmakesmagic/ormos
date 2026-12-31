@@ -2,7 +2,6 @@
 id: je4bvm0c
 kind: event
 lang: de
-path: /de/events/2016/gplou17/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-01-07'
 column_slug: null

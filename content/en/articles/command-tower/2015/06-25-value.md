@@ -2,7 +2,6 @@
 id: yy7yvn5p
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/06-25-value
 title: '#Value'
 published: '2015-06-25'
 column_slug: command-tower

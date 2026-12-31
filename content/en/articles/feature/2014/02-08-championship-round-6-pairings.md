@@ -2,7 +2,6 @@
 id: 6ragmy2p
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-08-championship-round-6-pairings
 title: Championship Round 6 Pairings
 published: '2014-02-08'
 column_slug: feature

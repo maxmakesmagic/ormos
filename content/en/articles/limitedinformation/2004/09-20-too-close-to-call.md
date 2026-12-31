@@ -2,7 +2,6 @@
 id: f3g5t3jn
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/09-20-too-close-to-call
 title: Too Close to Call?
 published: '2004-09-20'
 column_slug: limitedinformation

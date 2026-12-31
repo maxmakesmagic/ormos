@@ -2,7 +2,6 @@
 id: 4kbdrhnd
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-06-29'
 column_slug: null

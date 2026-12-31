@@ -2,7 +2,6 @@
 id: n45898jk
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/5-vgg-vs-mount-cleverest
 title: 'ラウンド 5: vGG vs. Mount Cleverest'
 published: null
 column_slug: null

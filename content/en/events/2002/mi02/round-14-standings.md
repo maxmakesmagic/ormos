@@ -2,7 +2,6 @@
 id: z4s24fxc
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

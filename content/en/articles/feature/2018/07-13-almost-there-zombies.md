@@ -2,7 +2,6 @@
 id: v2td7891
 kind: article
 lang: en
-path: /en/articles/feature/2018/07-13-almost-there-zombies
 title: 'Almost There: Zombies'
 published: '2018-07-13'
 column_slug: feature

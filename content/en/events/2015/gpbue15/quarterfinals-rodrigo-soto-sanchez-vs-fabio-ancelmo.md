@@ -2,7 +2,6 @@
 id: 80ybkwqs
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/quarterfinals-rodrigo-soto-sanchez-vs-fabio-ancelmo
 title: 'Quarterfinals: Rodrigo Soto Sanchez vs Fabio Ancelmo'
 published: '2015-06-28'
 column_slug: null

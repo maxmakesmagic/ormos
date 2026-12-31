@@ -2,7 +2,6 @@
 id: 2xbfspsv
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-6-seize-the-day
 title: 'Round 6: Seize the Day'
 published: null
 column_slug: null

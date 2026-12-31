@@ -2,7 +2,6 @@
 id: 1r9vkdgs
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/round-4-thinking-things-through
 title: 'Round 4: Thinking Things Through'
 published: null
 column_slug: null

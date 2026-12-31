@@ -2,7 +2,6 @@
 id: frxc6a06
 kind: event
 lang: en
-path: /en/events/2018/gpind18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-01-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: x0ywdkw3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-02-quarterfinals-edward-solis-vs-forrest-sullens
 title: 'Quarterfinals: Edward Solis vs. Forrest Sullens'
 published: '2002-06-02'
 column_slug: event-coverage

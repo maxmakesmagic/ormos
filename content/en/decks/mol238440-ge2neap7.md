@@ -2,7 +2,6 @@
 id: ge2neap7
 kind: deck
 lang: en
-path: /en/decks/mol238440-ge2neap7
 title: Magic Online Premier Event Top 8 Decklists (mol238440)
 published: null
 event_code: null

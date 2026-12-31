@@ -2,7 +2,6 @@
 id: yky9gsnb
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-24-sealed-deck-build-exercise-with-frank-karsten
 title: SEALED DECK BUILD EXERCISE WITH FRANK KARSTEN
 published: '2014-05-24'
 column_slug: feature

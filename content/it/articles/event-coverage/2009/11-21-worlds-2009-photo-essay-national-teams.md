@@ -2,7 +2,6 @@
 id: farkp6k2
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/11-21-worlds-2009-photo-essay-national-teams
 title: 'Worlds 2009 Photo Essay: National Teams'
 published: '2009-11-21'
 column_slug: event-coverage

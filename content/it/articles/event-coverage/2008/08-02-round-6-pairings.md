@@ -2,7 +2,6 @@
 id: xd6g5v6a
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-02-round-6-pairings
 title: Round 6 Pairings
 published: '2008-08-02'
 column_slug: event-coverage

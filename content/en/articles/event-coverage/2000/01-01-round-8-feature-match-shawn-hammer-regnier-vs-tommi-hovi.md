@@ -2,7 +2,6 @@
 id: 4ym2q5qx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-shawn-hammer-regnier-vs-tommi-hovi
 title: 'Round 8 Feature Match: Shawn "Hammer" Regnier vs. Tommi Hovi'
 published: '2000-01-01'
 column_slug: event-coverage

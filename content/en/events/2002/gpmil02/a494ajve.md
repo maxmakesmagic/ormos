@@ -2,7 +2,6 @@
 id: a494ajve
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/a494ajve
 title: Untitled document
 published: null
 column_slug: null

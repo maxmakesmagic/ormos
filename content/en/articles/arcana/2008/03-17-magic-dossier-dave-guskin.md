@@ -2,7 +2,6 @@
 id: 61sfdv2p
 kind: article
 lang: en
-path: /en/articles/arcana/2008/03-17-magic-dossier-dave-guskin
 title: 'Magic Dossier: Dave Guskin'
 published: '2008-03-17'
 column_slug: arcana

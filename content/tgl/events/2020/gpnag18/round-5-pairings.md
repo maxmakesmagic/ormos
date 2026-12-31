@@ -2,7 +2,6 @@
 id: bb4hns0f
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpnag18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-10-11'
 column_slug: null

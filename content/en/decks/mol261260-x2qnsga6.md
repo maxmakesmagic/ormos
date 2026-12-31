@@ -2,7 +2,6 @@
 id: x2qnsga6
 kind: deck
 lang: en
-path: /en/decks/mol261260-x2qnsga6
 title: Magic Online Premier Event Top 8 Decklists (mol261260)
 published: null
 event_code: null

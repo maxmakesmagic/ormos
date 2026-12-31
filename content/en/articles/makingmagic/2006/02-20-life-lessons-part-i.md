@@ -2,7 +2,6 @@
 id: 8ps8xtv9
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/02-20-life-lessons-part-i
 title: Life Lessons, Part I
 published: '2006-02-20'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 8ysnbz5v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-milan
 title: Grand Prix Milan
 published: null
 column_slug: event-coverage

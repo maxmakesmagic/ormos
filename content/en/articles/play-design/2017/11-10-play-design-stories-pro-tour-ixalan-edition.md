@@ -2,7 +2,6 @@
 id: eewne7x1
 kind: article
 lang: en
-path: /en/articles/play-design/2017/11-10-play-design-stories-pro-tour-ixalan-edition
 title: 'Play Design Stories: Pro Tour Ixalan Edition'
 published: '2017-11-10'
 column_slug: play-design

@@ -2,7 +2,6 @@
 id: 5103wjfa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-23-grand-prix-kobe-day-1-coverage
 title: Grand Prix Kobe - Day 1 Coverage
 published: '2011-04-23'
 column_slug: event-coverage

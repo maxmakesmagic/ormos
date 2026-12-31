@@ -2,7 +2,6 @@
 id: 2tqzecn6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-6-daniel-bryan-vs-mitch-towner
 title: 'Round 6: Daniel Bryan vs. Mitch Towner'
 published: '2003-06-28'
 column_slug: event-coverage

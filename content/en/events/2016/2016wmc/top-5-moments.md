@@ -2,7 +2,6 @@
 id: e463sk4f
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/top-5-moments
 title: Top 5 Moments
 published: '2016-11-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ag6byq6a
 kind: event
 lang: en
-path: /en/events/2016/pauper-constructed-league-2016-07-10/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-07-10'
 column_slug: null

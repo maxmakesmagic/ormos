@@ -2,7 +2,6 @@
 id: 411hgwfs
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/03-14-the-experience-spectrum
 title: The Experience Spectrum
 published: '2008-03-14'
 column_slug: theweekthatwas

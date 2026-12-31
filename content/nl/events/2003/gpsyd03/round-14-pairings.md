@@ -2,7 +2,6 @@
 id: fch1czfw
 kind: event
 lang: nl
-path: /nl/events/2003/gpsyd03/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

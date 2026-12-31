@@ -2,7 +2,6 @@
 id: bssb87hj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-23-trials-breakdown
 title: Trials Breakdown
 published: '2004-07-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: v9zjj4ww
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-12-vs-ruel-olivier
 title: 'Round 12: 東野将幸 Vs. Ruel, Olivier'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pc0kbgwh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-31-decklists-standard
 title: 'Decklists: Standard'
 published: '2013-07-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w5zhea8n
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/2016-world-magic-cup-spirit-awards
 title: 2016 World Magic Cup Spirit Awards
 published: '2016-11-18'
 column_slug: null

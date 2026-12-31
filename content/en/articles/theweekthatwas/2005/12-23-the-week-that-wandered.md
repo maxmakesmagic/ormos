@@ -2,7 +2,6 @@
 id: 2wgq2ysv
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/12-23-the-week-that-wandered
 title: The Week That Wandered
 published: '2005-12-23'
 column_slug: theweekthatwas

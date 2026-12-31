@@ -2,7 +2,6 @@
 id: 8yx7eh6g
 kind: event
 lang: en
-path: /en/events/2013/wc13/decklists-standard
 title: 'Decklists: Standard'
 published: '2013-07-31'
 column_slug: null

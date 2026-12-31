@@ -2,7 +2,6 @@
 id: zteyp406
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-standings-round-6
 title: Standings Round 6
 published: '2008-10-18'
 column_slug: event-coverage

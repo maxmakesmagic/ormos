@@ -2,7 +2,6 @@
 id: 3x4m1d7k
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/02-10-deckbuilders-start-your-engines
 title: Deckbuilders, Start Your Engines
 published: '2009-02-10'
 column_slug: seriousfun

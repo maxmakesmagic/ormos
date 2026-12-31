@@ -2,7 +2,6 @@
 id: hmbd3g21
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/12-09-five-fun-formats-youve-probably-never-heard-of
 title: Five Fun Formats You've (Probably) Never Heard Of
 published: '2014-12-09'
 column_slug: reconstructed

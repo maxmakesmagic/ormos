@@ -2,7 +2,6 @@
 id: f2nweswp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-grand-prix-nashville-round-15-pairings
 title: Grand Prix-Nashville Round 15 Pairings
 published: '2010-11-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ar9v23m4
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-05-05-0/standard-daily
 title: Standard Daily
 published: '2015-05-05'
 column_slug: null

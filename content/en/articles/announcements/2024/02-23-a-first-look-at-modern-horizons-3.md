@@ -2,7 +2,6 @@
 id: qk7f62ty
 kind: article
 lang: en
-path: /en/articles/announcements/2024/02-23-a-first-look-at-modern-horizons-3
 title: A First Look at Modern Horizons 3
 published: '2024-02-23'
 column_slug: announcements

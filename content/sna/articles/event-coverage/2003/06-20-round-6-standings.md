@@ -2,7 +2,6 @@
 id: v277z3qt
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/06-20-round-6-standings
 title: Round 6 Standings
 published: '2003-06-20'
 column_slug: event-coverage

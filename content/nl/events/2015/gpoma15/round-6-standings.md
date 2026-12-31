@@ -2,7 +2,6 @@
 id: b79v7j90
 kind: event
 lang: nl
-path: /nl/events/2015/gpoma15/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-01-10'
 column_slug: null

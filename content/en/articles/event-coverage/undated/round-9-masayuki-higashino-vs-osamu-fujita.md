@@ -2,7 +2,6 @@
 id: zm00jrfp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-masayuki-higashino-vs-osamu-fujita
 title: 'Round 9: Masayuki Higashino vs. Osamu Fujita'
 published: null
 column_slug: event-coverage

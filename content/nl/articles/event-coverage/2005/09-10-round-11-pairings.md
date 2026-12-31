@@ -2,7 +2,6 @@
 id: qs94vhs6
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/09-10-round-11-pairings
 title: Round 11 Pairings
 published: '2005-09-10'
 column_slug: event-coverage

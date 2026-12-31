@@ -2,7 +2,6 @@
 id: kbnctxsa
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-the-2005-english-national-championship
 title: Live Coverage of the 2005 English National Championship!
 published: null
 column_slug: event-coverage

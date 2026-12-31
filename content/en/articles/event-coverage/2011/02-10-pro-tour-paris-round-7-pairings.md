@@ -2,7 +2,6 @@
 id: b8skp9gy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-10-pro-tour-paris-round-7-pairings
 title: Pro Tour Paris Round 7 Pairings
 published: '2011-02-10'
 column_slug: event-coverage

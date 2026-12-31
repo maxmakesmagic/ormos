@@ -2,7 +2,6 @@
 id: p9fnpgye
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/08-19-unlimited-limited
 title: Unlimited Limited
 published: '2003-08-19'
 column_slug: seriousfun

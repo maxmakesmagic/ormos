@@ -2,7 +2,6 @@
 id: c9f4rgqb
 kind: event
 lang: ja
-path: /ja/events/2003/jpfin02/2-vs
 title: 'ラウンド ２: 中村修平 vs. 小野田倫久'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: t492gdxt
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

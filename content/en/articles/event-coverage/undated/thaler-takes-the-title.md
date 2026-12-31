@@ -2,7 +2,6 @@
 id: rk50a8p3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/thaler-takes-the-title
 title: Thaler Takes The Title!
 published: null
 column_slug: event-coverage

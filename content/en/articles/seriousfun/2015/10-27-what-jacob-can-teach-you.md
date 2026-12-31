@@ -2,7 +2,6 @@
 id: rxgjnwyt
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/10-27-what-jacob-can-teach-you
 title: What Jacob Can Teach You
 published: '2015-10-27'
 column_slug: seriousfun

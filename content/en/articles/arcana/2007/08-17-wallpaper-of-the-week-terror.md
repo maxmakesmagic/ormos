@@ -2,7 +2,6 @@
 id: jhbf0mzs
 kind: article
 lang: en
-path: /en/articles/arcana/2007/08-17-wallpaper-of-the-week-terror
 title: 'Wallpaper of the Week: Terror'
 published: '2007-08-17'
 column_slug: arcana

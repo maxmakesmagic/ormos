@@ -2,7 +2,6 @@
 id: y4at9b04
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/12-17-round-1-standings-blue-bracket
 title: Round 1 Standings (Blue Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

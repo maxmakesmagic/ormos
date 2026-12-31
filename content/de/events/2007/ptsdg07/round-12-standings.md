@@ -2,7 +2,6 @@
 id: znce3em0
 kind: event
 lang: de
-path: /de/events/2007/ptsdg07/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

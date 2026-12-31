@@ -2,7 +2,6 @@
 id: wd9knyfn
 kind: deck
 lang: en
-path: /en/decks/24-26-point-standard-deck-lists-wd9knyfn
 title: 24-26 Point Standard Deck Lists
 published: 2017-07-30
 event_code: null

@@ -2,7 +2,6 @@
 id: j8ejdprg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-04-top-8-profiles
 title: Top 8 Profiles
 published: '2008-05-04'
 column_slug: event-coverage

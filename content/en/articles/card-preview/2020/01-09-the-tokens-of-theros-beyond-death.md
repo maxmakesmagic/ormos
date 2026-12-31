@@ -2,7 +2,6 @@
 id: 9vkwb6g1
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/01-09-the-tokens-of-theros-beyond-death
 title: The Tokens of Theros Beyond Death
 published: '2020-01-09'
 column_slug: card-preview

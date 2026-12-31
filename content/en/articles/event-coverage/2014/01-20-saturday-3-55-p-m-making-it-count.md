@@ -2,7 +2,6 @@
 id: 8rs11ktf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-20-saturday-3-55-p-m-making-it-count
 title: Saturday, 3:55 p.m. – Making It Count
 published: '2014-01-20'
 column_slug: event-coverage

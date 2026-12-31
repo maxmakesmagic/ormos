@@ -2,7 +2,6 @@
 id: c4xp8ae1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-18-round-11-results-2
 title: Round 11 Results
 published: '2009-07-18'
 column_slug: event-coverage

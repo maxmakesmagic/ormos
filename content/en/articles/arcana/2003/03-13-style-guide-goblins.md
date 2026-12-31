@@ -2,7 +2,6 @@
 id: 8qz8pvw7
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-13-style-guide-goblins
 title: Style Guide - Goblins
 published: '2003-03-13'
 column_slug: arcana

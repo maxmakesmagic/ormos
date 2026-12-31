@@ -2,7 +2,6 @@
 id: 8qy4jq5s
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/03-03-hitchhiking-on-coattails
 title: Hitchhiking on Coattails
 published: '2005-03-03'
 column_slug: houseofcards

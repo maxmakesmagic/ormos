@@ -2,7 +2,6 @@
 id: tt2fcwnc
 kind: event
 lang: en
-path: /en/events/2011/mtgoccup11/community-team-makes-it-three-in-a-row
 title: Community Team Makes it Three in a Row
 published: '2011-06-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: snyf83wq
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-3-florent-jeudon-vs-ben-ronaldson
 title: 'Round 3: Florent Jeudon vs. Ben Ronaldson'
 published: null
 column_slug: null

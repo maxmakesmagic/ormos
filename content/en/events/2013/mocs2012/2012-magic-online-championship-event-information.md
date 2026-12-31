@@ -2,7 +2,6 @@
 id: twf2d98e
 kind: event
 lang: en
-path: /en/events/2013/mocs2012/2012-magic-online-championship-event-information
 title: 2012 Magic Online Championship Event Information
 published: '2013-03-15'
 column_slug: null

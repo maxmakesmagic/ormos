@@ -2,7 +2,6 @@
 id: n7e8eav8
 kind: article
 lang: en
-path: /en/articles/feature/2007/01-29-the-color-purple
 title: The Color Purple
 published: '2007-01-29'
 column_slug: feature

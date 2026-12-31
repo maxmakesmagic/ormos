@@ -2,7 +2,6 @@
 id: fhr4qzcd
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/semifinals-double-feature
 title: 'Semifinals: Double Feature'
 published: '2011-02-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: va77as3w
 kind: event
 lang: dan
-path: /dan/events/2021/competitive-standard-constructed-league-2017-10-25/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2017-10-25'
 column_slug: null

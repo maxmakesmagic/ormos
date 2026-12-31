@@ -2,7 +2,6 @@
 id: 3t3jnf34
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/09-12-lessons-in-fire
 title: Lessons in Fire
 published: '2013-09-12'
 column_slug: perilous-research

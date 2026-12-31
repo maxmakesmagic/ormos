@@ -2,7 +2,6 @@
 id: 91kjej9w
 kind: event
 lang: en
-path: /en/events/2002/gpant02/round-5-stephan-meyer-vs-jelger-wiegersma
 title: 'Round 5: Stephan Meyer vs. Jelger Wiegersma'
 published: null
 column_slug: null

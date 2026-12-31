@@ -2,7 +2,6 @@
 id: e1br0qnn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/04-14-andy-naccis-temur-aggro
 title: Andy Nacci's Temur Aggro
 published: '2015-04-14'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: vexne7gw
 kind: event
 lang: nob
-path: /nob/events/2015/gpdet15/round-7-green-standings
 title: ROUND 7 GREEN STANDINGS
 published: '2015-08-15'
 column_slug: null

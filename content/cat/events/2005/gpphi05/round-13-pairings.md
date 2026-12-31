@@ -2,7 +2,6 @@
 id: wn3wk3hb
 kind: event
 lang: cat
-path: /cat/events/2005/gpphi05/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

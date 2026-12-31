@@ -2,7 +2,6 @@
 id: nqfpq2kp
 kind: event
 lang: en
-path: /en/events/2012/gpcol12/grand-prix-columbus-round-13-results
 title: Grand Prix Columbus Round 13 Results
 published: '2012-07-22'
 column_slug: null

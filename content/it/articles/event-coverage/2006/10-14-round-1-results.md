@@ -2,7 +2,6 @@
 id: hgpxcc66
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/10-14-round-1-results
 title: Round 1 Results
 published: '2006-10-14'
 column_slug: event-coverage

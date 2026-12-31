@@ -2,7 +2,6 @@
 id: aemsw8rd
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/a-british-gp-tradition-the-north-vs-south-football-match
 title: A British GP Tradition – The North vs. South Football Match
 published: '2015-03-07'
 column_slug: null

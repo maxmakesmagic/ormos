@@ -2,7 +2,6 @@
 id: qarjzqrg
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/10-31-server-downtime-october-31-2002
 title: Server Downtime - October 31, 2002
 published: '2002-10-31'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 3wm5dtpj
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/decklists-the-top-8-decks
 title: 'Decklists: The Top 8 Decks'
 published: null
 column_slug: null

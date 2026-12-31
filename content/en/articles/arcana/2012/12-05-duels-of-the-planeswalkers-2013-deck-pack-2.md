@@ -2,7 +2,6 @@
 id: 7wyxtkwq
 kind: article
 lang: en
-path: /en/articles/arcana/2012/12-05-duels-of-the-planeswalkers-2013-deck-pack-2
 title: Duels of the Planeswalkers 2013 Deck Pack 2
 published: '2012-12-05'
 column_slug: arcana

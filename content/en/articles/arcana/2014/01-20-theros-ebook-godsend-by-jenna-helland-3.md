@@ -2,7 +2,6 @@
 id: zhvyds2t
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-20-theros-ebook-godsend-by-jenna-helland-3
 title: 'Theros eBook: Godsend by Jenna Helland'
 published: '2014-01-20'
 column_slug: arcana

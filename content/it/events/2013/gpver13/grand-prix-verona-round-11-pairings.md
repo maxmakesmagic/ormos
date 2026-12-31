@@ -2,7 +2,6 @@
 id: nemz9rmm
 kind: event
 lang: it
-path: /it/events/2013/gpver13/grand-prix-verona-round-11-pairings
 title: Grand Prix Verona Round 11 Pairings
 published: '2013-03-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hhtnmrwg
 kind: event
 lang: de
-path: /de/events/2005/gpdetr05/grand-prix-detroit-05-round-10-pairings
 title: Grand Prix Detroit 05 - Round 10 Pairings
 published: null
 column_slug: null

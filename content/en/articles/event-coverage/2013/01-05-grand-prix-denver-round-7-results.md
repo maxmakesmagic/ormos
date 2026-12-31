@@ -2,7 +2,6 @@
 id: ve38h1ah
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-05-grand-prix-denver-round-7-results
 title: Grand Prix Denver Round 7 Results
 published: '2013-01-05'
 column_slug: event-coverage

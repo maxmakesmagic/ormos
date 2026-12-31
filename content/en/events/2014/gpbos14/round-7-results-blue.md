@@ -2,7 +2,6 @@
 id: 2d52pmgf
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-7-results-blue
 title: ROUND 7 RESULTS - BLUE
 published: '2014-07-26'
 column_slug: null

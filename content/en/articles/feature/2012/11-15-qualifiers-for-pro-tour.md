@@ -2,7 +2,6 @@
 id: 2ce8mkt7
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-15-qualifiers-for-pro-tour
 title: Qualifiers for Pro Tour
 published: '2012-11-15'
 column_slug: feature

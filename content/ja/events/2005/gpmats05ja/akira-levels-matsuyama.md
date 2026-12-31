@@ -2,7 +2,6 @@
 id: j7pt4aka
 kind: event
 lang: ja
-path: /ja/events/2005/gpmats05ja/akira-levels-matsuyama
 title: Akira Levels Matsuyama!
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zzvg4nj1
 kind: event
 lang: ja
-path: /ja/events/2004/gpnag04ja/2-vs
 title: 'ラウンド 2: 高木 鉦司 vs. 大澤 拓也'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2mgy8t3r
 kind: event
 lang: en
-path: /en/events/2009/worlds09/feature-extended-archetype-breakdown
 title: 'Feature: Extended Archetype Breakdown'
 published: '2009-11-21'
 column_slug: null

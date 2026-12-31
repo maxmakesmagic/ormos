@@ -2,7 +2,6 @@
 id: nrmfwnkj
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-3-feature-match-masashi-ooiso-vs-ben-rubin
 title: 'Round 3 Feature Match: Masashi Ooiso vs. Ben Rubin'
 published: null
 column_slug: null

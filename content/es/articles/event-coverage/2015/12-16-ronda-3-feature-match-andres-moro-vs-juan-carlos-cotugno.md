@@ -2,7 +2,6 @@
 id: zx0ekd7q
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-ronda-3-feature-match-andres-moro-vs-juan-carlos-cotugno
 title: 'Ronda 3 Feature Match: Andres Moro vs. Juan Carlos Cotugno'
 published: '2015-12-16'
 column_slug: event-coverage

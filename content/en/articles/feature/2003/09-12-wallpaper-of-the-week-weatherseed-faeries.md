@@ -2,7 +2,6 @@
 id: 057ygadw
 kind: article
 lang: en
-path: /en/articles/feature/2003/09-12-wallpaper-of-the-week-weatherseed-faeries
 title: 'Wallpaper of the Week: Weatherseed Faeries'
 published: '2003-09-12'
 column_slug: feature

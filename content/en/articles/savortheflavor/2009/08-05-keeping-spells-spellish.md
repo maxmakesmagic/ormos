@@ -2,7 +2,6 @@
 id: m4t7mdpk
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/08-05-keeping-spells-spellish
 title: Keeping Spells Spellish
 published: '2009-08-05'
 column_slug: savortheflavor

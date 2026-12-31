@@ -2,7 +2,6 @@
 id: 4n8hv66v
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-13-feature-archetype-breakdown-for-pro-tour-avacyn-restored
 title: 'Feature: Archetype Breakdown for Pro Tour Avacyn Restored'
 published: '2012-05-13'
 column_slug: feature

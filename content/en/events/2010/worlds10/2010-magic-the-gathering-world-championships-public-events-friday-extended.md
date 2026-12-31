@@ -2,7 +2,6 @@
 id: jgapk561
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-public-events-friday-extended
 title: '2010 Magic: The Gathering World Championships Public Events: Friday Extended
   Constructed'
 published: '2010-12-12'

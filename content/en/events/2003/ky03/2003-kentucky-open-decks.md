@@ -2,7 +2,6 @@
 id: kwn63bz4
 kind: event
 lang: en
-path: /en/events/2003/ky03/2003-kentucky-open-decks
 title: 2003 Kentucky Open Decks
 published: null
 column_slug: null

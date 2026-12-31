@@ -2,7 +2,6 @@
 id: 3npjgqtd
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/04-13-all-suns-dawn
 title: All Suns’ Dawn
 published: '2005-04-13'
 column_slug: singlecardstrategies

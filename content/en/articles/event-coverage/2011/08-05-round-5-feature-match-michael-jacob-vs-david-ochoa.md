@@ -2,7 +2,6 @@
 id: raeqdg6z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-05-round-5-feature-match-michael-jacob-vs-david-ochoa
 title: 'Round 5: Feature Match – Michael Jacob vs. David Ochoa'
 published: '2011-08-05'
 column_slug: event-coverage

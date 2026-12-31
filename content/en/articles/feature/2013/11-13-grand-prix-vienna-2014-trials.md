@@ -2,7 +2,6 @@
 id: fkvnpyqk
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-13-grand-prix-vienna-2014-trials
 title: Grand Prix Vienna 2014 Trials
 published: '2013-11-13'
 column_slug: feature

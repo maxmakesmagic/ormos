@@ -2,7 +2,6 @@
 id: hhyx049s
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/07-26-round-7-results
 title: Round 7 Results
 published: '2005-07-26'
 column_slug: event-coverage

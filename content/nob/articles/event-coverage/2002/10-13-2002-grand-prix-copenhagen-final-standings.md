@@ -2,7 +2,6 @@
 id: wyc10zx1
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/10-13-2002-grand-prix-copenhagen-final-standings
 title: 2002 Grand Prix Copenhagen Final Standings
 published: '2002-10-13'
 column_slug: event-coverage

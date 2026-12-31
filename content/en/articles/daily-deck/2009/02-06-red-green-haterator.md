@@ -2,7 +2,6 @@
 id: hy5pp3f9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/02-06-red-green-haterator
 title: Red-Green Haterator
 published: '2009-02-06'
 column_slug: daily-deck

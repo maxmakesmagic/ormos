@@ -2,7 +2,6 @@
 id: f3nb4re1
 kind: article
 lang: en
-path: /en/articles/arcana/2009/11-02-announcing-magic-the-gathering-tactics
 title: 'Announcing Magic: The Gathering - Tactics'
 published: '2009-11-02'
 column_slug: arcana

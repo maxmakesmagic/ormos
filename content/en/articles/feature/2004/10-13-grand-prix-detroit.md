@@ -2,7 +2,6 @@
 id: qx2ef8ab
 kind: article
 lang: en
-path: /en/articles/feature/2004/10-13-grand-prix-detroit
 title: Grand Prix - Detroit
 published: '2004-10-13'
 column_slug: feature

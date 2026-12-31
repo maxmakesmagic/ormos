@@ -2,7 +2,6 @@
 id: 0fx8eksa
 kind: event
 lang: nl
-path: /nl/events/2002/gpant02/draft-2-arjan-van-leeuwen
 title: 'Draft 2: Arjan van Leeuwen'
 published: null
 column_slug: null

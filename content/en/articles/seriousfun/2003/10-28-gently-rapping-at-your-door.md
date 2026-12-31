@@ -2,7 +2,6 @@
 id: 4vwye4ej
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/10-28-gently-rapping-at-your-door
 title: Gently Rapping At Your Door
 published: '2003-10-28'
 column_slug: seriousfun

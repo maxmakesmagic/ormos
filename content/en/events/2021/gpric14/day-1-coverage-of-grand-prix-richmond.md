@@ -2,7 +2,6 @@
 id: 4s1yhkvs
 kind: event
 lang: en
-path: /en/events/2021/gpric14/day-1-coverage-of-grand-prix-richmond
 title: Day 1 Coverage of Grand Prix Richmond
 published: '2014-03-08'
 column_slug: null

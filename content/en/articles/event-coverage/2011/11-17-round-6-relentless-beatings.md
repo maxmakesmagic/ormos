@@ -2,7 +2,6 @@
 id: 8w5bb6gx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-round-6-relentless-beatings
 title: 'Round 6: Relentless Beatings'
 published: '2011-11-17'
 column_slug: event-coverage

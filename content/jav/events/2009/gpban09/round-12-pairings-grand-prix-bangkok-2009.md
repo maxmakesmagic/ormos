@@ -2,7 +2,6 @@
 id: bebk8857
 kind: event
 lang: jav
-path: /jav/events/2009/gpban09/round-12-pairings-grand-prix-bangkok-2009
 title: 'Round 12 Pairings: Grand Prix Bangkok 2009'
 published: '2009-07-17'
 column_slug: null

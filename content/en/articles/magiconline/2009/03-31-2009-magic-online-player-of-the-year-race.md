@@ -2,7 +2,6 @@
 id: txyjkgc7
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/03-31-2009-magic-online-player-of-the-year-race
 title: 2009 Magic Online Player of the Year Race
 published: '2009-03-31'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 0fyjwfst
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-20-round-2-standings
 title: Round 2 Standings
 published: '2007-07-20'
 column_slug: event-coverage

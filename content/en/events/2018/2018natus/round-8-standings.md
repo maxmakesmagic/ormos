@@ -2,7 +2,6 @@
 id: qw2kqj6x
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-8-standings
 title: Round 8 Standings
 published: '2018-06-29'
 column_slug: null

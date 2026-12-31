@@ -2,7 +2,6 @@
 id: z7x4ygmt
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/07-08-cards-that-will-never-be
 title: Cards That Will Never Be
 published: '2005-07-08'
 column_slug: latestdevelopments

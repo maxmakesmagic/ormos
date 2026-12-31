@@ -2,7 +2,6 @@
 id: ytpehsap
 kind: event
 lang: en
-path: /en/events/2022/pioneer-challenge-2020-06-14/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-06-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pjxm0tyy
 kind: event
 lang: nl
-path: /nl/events/2015/gpveg15-2/gideon-round-4-pairings
 title: GIDEON ROUND 4 PAIRINGS
 published: '2015-05-30'
 column_slug: null

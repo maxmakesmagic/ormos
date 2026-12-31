@@ -2,7 +2,6 @@
 id: gxyqjea8
 kind: event
 lang: it
-path: /it/events/2020/gppra18/round-15-results
 title: Round 15 Results
 published: '2018-08-24'
 column_slug: null

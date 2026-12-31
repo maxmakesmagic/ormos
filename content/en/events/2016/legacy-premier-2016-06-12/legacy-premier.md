@@ -2,7 +2,6 @@
 id: 8d7js95g
 kind: event
 lang: en
-path: /en/events/2016/legacy-premier-2016-06-12/legacy-premier
 title: Legacy Premier
 published: '2016-06-12'
 column_slug: null

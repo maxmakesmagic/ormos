@@ -2,7 +2,6 @@
 id: wtvrdhjr
 kind: event
 lang: ind
-path: /ind/events/2016/gpbei16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-04-17'
 column_slug: null

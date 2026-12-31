@@ -2,7 +2,6 @@
 id: 65yjry9n
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-7-manuel-bevand-vs-gabriel-nassif
 title: 'Round 7: Manuel Bevand vs. Gabriel Nassif'
 published: null
 column_slug: null

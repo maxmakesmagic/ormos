@@ -2,7 +2,6 @@
 id: f52x41nb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-2-feature-match-john-ou-vs-stu-gillard
 title: 'Round 2 Feature Match: John Ou vs. Stu Gillard'
 published: '2015-12-16'
 column_slug: event-coverage

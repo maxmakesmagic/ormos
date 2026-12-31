@@ -2,7 +2,6 @@
 id: d9p9tfna
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-round-15-killer-queen
 title: 'Round 15: Killer Queen'
 published: '2008-05-24'
 column_slug: event-coverage

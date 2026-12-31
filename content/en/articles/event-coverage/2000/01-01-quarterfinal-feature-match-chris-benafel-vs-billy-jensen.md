@@ -2,7 +2,6 @@
 id: m6kn4cez
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-chris-benafel-vs-billy-jensen
 title: 'Quarterfinal Feature Match: Chris Benafel vs. Billy Jensen'
 published: '2000-01-01'
 column_slug: event-coverage

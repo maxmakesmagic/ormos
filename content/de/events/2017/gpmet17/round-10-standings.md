@@ -2,7 +2,6 @@
 id: a6w3qw28
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-08-27'
 column_slug: null

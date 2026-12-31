@@ -2,7 +2,6 @@
 id: 6g60kx53
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/feature-match-round-3-laura-karem-vs-andy-stokinger
 title: Feature Match Round 3 - Laura Karem vs. Andy Stokinger
 published: null
 column_slug: null

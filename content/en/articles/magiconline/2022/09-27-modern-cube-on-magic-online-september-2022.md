@@ -2,7 +2,6 @@
 id: r0wv5sjk
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/09-27-modern-cube-on-magic-online-september-2022
 title: 'Modern Cube on Magic Online: September 2022'
 published: '2022-09-27'
 column_slug: magiconline

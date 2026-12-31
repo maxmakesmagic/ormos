@@ -2,7 +2,6 @@
 id: p7p37kwp
 kind: article
 lang: en
-path: /en/articles/arcana/2010/09-02-the-history-of-the-color-pie
 title: The History of the Color Pie
 published: '2010-09-02'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: jb90c22j
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/05-10-three-lessons-from-the-new-phyrexia-prerelease
 title: Three Lessons from the New Phyrexia Prerelease
 published: '2011-05-10'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: arz38s3g
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/02-06-round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-02-06'
 column_slug: event-coverage

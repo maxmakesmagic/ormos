@@ -2,7 +2,6 @@
 id: wpg3bqf9
 kind: deck
 lang: en
-path: /en/decks/24-28-point-standard-decklists-wpg3bqf9
 title: 24-28 Point Standard Decklists
 published: 2016-04-24
 event_code: null

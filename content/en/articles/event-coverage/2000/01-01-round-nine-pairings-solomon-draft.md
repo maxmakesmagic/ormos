@@ -2,7 +2,6 @@
 id: jhvynx7t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-nine-pairings-solomon-draft
 title: Round Nine Pairings (Solomon Draft)
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7d5cq6gy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-profile-yoshikazu-ishii
 title: 'Profile: Yoshikazu Ishii'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5qg2spj6
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/06-30-round-12-standings
 title: Round 12 Standings
 published: '2007-06-30'
 column_slug: event-coverage

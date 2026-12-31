@@ -2,7 +2,6 @@
 id: fbk51hac
 kind: article
 lang: en
-path: /en/articles/feature/undated/magic-the-gathering-invitational-2000round-7-solomon-selectionschris-pikula-vs
 title: 'Magic: The Gathering Invitational 2000Round 7 Solomon SelectionsChris Pikula
   vs. Koichiro Maki'
 published: null

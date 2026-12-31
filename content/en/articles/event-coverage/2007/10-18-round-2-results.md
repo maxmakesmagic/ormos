@@ -2,7 +2,6 @@
 id: c1nnz0w0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-18-round-2-results
 title: Round 2 Results
 published: '2007-10-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mk717kcf
 kind: event
 lang: en
-path: /en/events/2021/pauper-constructed-league-2017-09-04/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-09-04'
 column_slug: null

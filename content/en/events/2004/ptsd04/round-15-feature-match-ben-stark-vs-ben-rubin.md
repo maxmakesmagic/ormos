@@ -2,7 +2,6 @@
 id: 0q942qsn
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-15-feature-match-ben-stark-vs-ben-rubin
 title: 'Round 15 Feature Match: Ben Stark vs. Ben Rubin'
 published: null
 column_slug: null

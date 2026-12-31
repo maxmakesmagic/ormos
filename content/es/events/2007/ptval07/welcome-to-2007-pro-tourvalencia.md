@@ -2,7 +2,6 @@
 id: 9w0jb89s
 kind: event
 lang: es
-path: /es/events/2007/ptval07/welcome-to-2007-pro-tourvalencia
 title: Welcome to 2007 Pro Tour–Valencia!
 published: null
 column_slug: null

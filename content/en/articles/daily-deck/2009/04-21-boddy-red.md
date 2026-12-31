@@ -2,7 +2,6 @@
 id: gcmmhfeb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/04-21-boddy-red
 title: Boddy Red
 published: '2009-04-21'
 column_slug: daily-deck

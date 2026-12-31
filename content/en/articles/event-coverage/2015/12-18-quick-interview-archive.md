@@ -2,7 +2,6 @@
 id: 2fzxexna
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-quick-interview-archive
 title: Quick Interview Archive
 published: '2015-12-18'
 column_slug: event-coverage

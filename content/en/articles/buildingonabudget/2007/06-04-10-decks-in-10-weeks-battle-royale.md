@@ -2,7 +2,6 @@
 id: 22m7c8er
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/06-04-10-decks-in-10-weeks-battle-royale
 title: '10 Decks in 10 Weeks: Battle Royale!'
 published: '2007-06-04'
 column_slug: buildingonabudget

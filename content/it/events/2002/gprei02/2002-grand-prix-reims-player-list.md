@@ -2,7 +2,6 @@
 id: 6h55s9a5
 kind: event
 lang: it
-path: /it/events/2002/gprei02/2002-grand-prix-reims-player-list
 title: 2002 Grand Prix Reims Player List
 published: null
 column_slug: null

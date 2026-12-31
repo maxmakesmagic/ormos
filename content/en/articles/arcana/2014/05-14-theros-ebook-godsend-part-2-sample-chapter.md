@@ -2,7 +2,6 @@
 id: 6r8vbrwz
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-14-theros-ebook-godsend-part-2-sample-chapter
 title: 'Theros eBook Godsend, Part 2: Sample Chapter'
 published: '2014-05-14'
 column_slug: arcana

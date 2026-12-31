@@ -2,7 +2,6 @@
 id: 4kz0jgvt
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2017/01-24-two-new-archetypes-for-aether-revolt
 title: Two New Archetypes for Aether Revolt
 published: '2017-01-24'
 column_slug: how-to-play-limited

@@ -2,7 +2,6 @@
 id: dpy0kg2m
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2018-06-17/modern-challenge
 title: Modern Challenge
 published: '2018-06-17'
 column_slug: null

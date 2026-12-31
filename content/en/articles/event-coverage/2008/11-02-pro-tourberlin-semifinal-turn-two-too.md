@@ -2,7 +2,6 @@
 id: ex07qsxs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-02-pro-tourberlin-semifinal-turn-two-too
 title: 'Pro Tour–Berlin Semifinal: Turn Two, Too'
 published: '2008-11-02'
 column_slug: event-coverage

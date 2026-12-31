@@ -2,7 +2,6 @@
 id: vwck2b4c
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/07-23-round-7-pairings
 title: Round 7 Pairings
 published: '2005-07-23'
 column_slug: event-coverage

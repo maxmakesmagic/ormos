@@ -2,7 +2,6 @@
 id: 9rmq7sca
 kind: event
 lang: it
-path: /it/events/2014/ptbng14/pro-tour-born-of-the-gods-round-11-pairings
 title: Pro Tour Born of the Gods Round 11 Pairings
 published: '2014-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: x4evv515
 kind: event
 lang: en
-path: /en/events/2015/gplil15/hall-of-fame-musings
 title: Hall of Fame Musings
 published: '2015-07-04'
 column_slug: null

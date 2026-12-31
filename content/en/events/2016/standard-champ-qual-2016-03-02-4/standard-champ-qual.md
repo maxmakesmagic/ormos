@@ -2,7 +2,6 @@
 id: rrmrkj71
 kind: event
 lang: en
-path: /en/events/2016/standard-champ-qual-2016-03-02-4/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-03-02'
 column_slug: null

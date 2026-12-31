@@ -2,7 +2,6 @@
 id: 0r3vmcqk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gerard-fabiano-wins-grand-prixphiladelphia-2
 title: Gerard Fabiano Wins Grand Prix–Philadelphia
 published: null
 column_slug: event-coverage

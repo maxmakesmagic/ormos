@@ -2,7 +2,6 @@
 id: 4044ttxf
 kind: event
 lang: de
-path: /de/events/2014/gpnj14/round-9-standings-sultai
 title: ROUND 9 STANDINGS - SULTAI
 published: '2014-11-15'
 column_slug: null

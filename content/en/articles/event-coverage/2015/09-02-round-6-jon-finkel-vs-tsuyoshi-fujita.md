@@ -2,7 +2,6 @@
 id: afnm1nb3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-6-jon-finkel-vs-tsuyoshi-fujita
 title: 'Round 6: Jon Finkel vs. Tsuyoshi Fujita'
 published: '2015-09-02'
 column_slug: event-coverage

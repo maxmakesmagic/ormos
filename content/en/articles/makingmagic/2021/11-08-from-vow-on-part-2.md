@@ -2,7 +2,6 @@
 id: yxdrrxx7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/11-08-from-vow-on-part-2
 title: From Vow On, Part 2
 published: '2021-11-08'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: pn557k6g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-29-innistrad-buy-a-box-promotion
 title: Innistrad Buy a Box Promotion
 published: '2011-09-29'
 column_slug: event-coverage

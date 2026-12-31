@@ -2,7 +2,6 @@
 id: ry6vhv66
 kind: event
 lang: en
-path: /en/events/2016/gpmel16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-03-06'
 column_slug: null

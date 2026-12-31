@@ -2,7 +2,6 @@
 id: 9v98ptd2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-02-sunday-9-30-a-m-deck-construction-with-bo-li-zhang-meng-qiu-and-hua-chao-song
 title: Sunday, 9:30 a.m. - Deck Construction with Bo Li, Zhang Meng Qiu and Hua Chao
   Song
 published: '2014-03-02'

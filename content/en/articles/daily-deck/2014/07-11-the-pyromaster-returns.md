@@ -2,7 +2,6 @@
 id: eqrshtgk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/07-11-the-pyromaster-returns
 title: The Pyromaster Returns
 published: '2014-07-11'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: f2k7nh79
 kind: event
 lang: en
-path: /en/events/2022/commander-1-v-1-challenge-2017-12-03/commander-1-v-1-challenge
 title: Commander (1 v 1) Challenge
 published: '2017-12-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q5cp21fw
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2007/11-19-card-of-the-day-week-of-november-19-2007-2
 title: Card of the Day - Week of November 19, 2007
 published: '2007-11-19'
 column_slug: cardoftheday

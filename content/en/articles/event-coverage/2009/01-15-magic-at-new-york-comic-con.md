@@ -2,7 +2,6 @@
 id: 08arwjvy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/01-15-magic-at-new-york-comic-con
 title: Magic at New York Comic Con
 published: '2009-01-15'
 column_slug: event-coverage

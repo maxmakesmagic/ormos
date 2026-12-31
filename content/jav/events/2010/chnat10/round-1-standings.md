@@ -2,7 +2,6 @@
 id: 438dw39h
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-1-standings
 title: Round 1 Standings
 published: '2010-08-14'
 column_slug: null

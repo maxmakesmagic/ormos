@@ -2,7 +2,6 @@
 id: a9eq857r
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

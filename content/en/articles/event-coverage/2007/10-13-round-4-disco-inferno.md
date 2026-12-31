@@ -2,7 +2,6 @@
 id: xw9b4st3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-13-round-4-disco-inferno
 title: 'Round 4: Disco Inferno'
 published: '2007-10-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hv9td49n
 kind: event
 lang: de
-path: /de/events/2010/gpoak10/grand-prixoakland-round-1-results
 title: 'Grand Prix–Oakland: Round 1 Results'
 published: '2010-02-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5zfzapya
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/07-07-magic-origins-multiplayer-edition
 title: 'Magic Origins: Multiplayer Edition'
 published: '2015-07-07'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: e1972g22
 kind: article
 lang: en
-path: /en/articles/makingmagic/undated/you-make-the-card-4-rules-bracket
 title: You Make the Card 4 – Rules Bracket
 published: null
 column_slug: makingmagic

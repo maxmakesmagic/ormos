@@ -2,7 +2,6 @@
 id: mgnh6sdd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-duplicate-limited-cards
 title: Duplicate Limited Cards
 published: '2015-09-02'
 column_slug: event-coverage

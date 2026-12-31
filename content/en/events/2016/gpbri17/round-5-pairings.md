@@ -2,7 +2,6 @@
 id: 93b13ztk
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-02-18'
 column_slug: null

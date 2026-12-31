@@ -2,7 +2,6 @@
 id: 2dbz6k73
 kind: event
 lang: nl
-path: /nl/events/2004/frnat04/live-coverage-of-2004-france-nationals-3
 title: Live Coverage of 2004 France Nationals
 published: null
 column_slug: null

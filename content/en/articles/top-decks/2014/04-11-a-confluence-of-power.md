@@ -2,7 +2,6 @@
 id: ccr983mt
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/04-11-a-confluence-of-power
 title: A Confluence of Power
 published: '2014-04-11'
 column_slug: top-decks

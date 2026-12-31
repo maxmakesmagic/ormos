@@ -2,7 +2,6 @@
 id: fvbzw9ya
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-feature-last-chance-qualifier-deck-lists-and-winners-2
 title: 'Feature: Last Chance Qualifier Deck Lists and Winners'
 published: '2011-06-10'
 column_slug: event-coverage

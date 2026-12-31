@@ -2,7 +2,6 @@
 id: 5vb19wvg
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/05-10-coming-back-for-more
 title: Coming Back for More
 published: '2004-05-10'
 column_slug: limitedinformation

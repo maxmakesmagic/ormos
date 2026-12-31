@@ -2,7 +2,6 @@
 id: dmjsys6y
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-16-decks-of-the-week-11-16-2012
 title: 'Decks of the Week: 11/16/2012'
 published: '2012-11-16'
 column_slug: feature

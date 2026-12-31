@@ -2,7 +2,6 @@
 id: dtmrr764
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-auction-of-the-people-the-bidding
 title: 'Auction of the People: The Bidding'
 published: '2015-09-02'
 column_slug: event-coverage

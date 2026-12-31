@@ -2,7 +2,6 @@
 id: n71htv7k
 kind: event
 lang: en
-path: /en/events/2013/mtgoccup13/140-character-recap-modern-masters-draft-rounds-1-to-3
 title: '140 Character Recap: Modern Masters Draft Rounds 1 to 3'
 published: '2012-08-30'
 column_slug: null

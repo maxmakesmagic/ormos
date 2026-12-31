@@ -2,7 +2,6 @@
 id: 163ye28d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-31-pro-tourberlin-round-2-its-harvest-time
 title: 'Pro Tour–Berlin Round 2: It''s Harvest Time'
 published: '2008-10-31'
 column_slug: event-coverage

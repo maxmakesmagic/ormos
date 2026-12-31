@@ -2,7 +2,6 @@
 id: a0fsfx96
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/round-14
 title: Round 14
 published: null
 column_slug: null

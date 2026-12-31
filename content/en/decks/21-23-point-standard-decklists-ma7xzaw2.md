@@ -2,7 +2,6 @@
 id: ma7xzaw2
 kind: deck
 lang: en
-path: /en/decks/21-23-point-standard-decklists-ma7xzaw2
 title: 21-23 Point Standard Decklists
 published: 2016-08-06
 event_code: null

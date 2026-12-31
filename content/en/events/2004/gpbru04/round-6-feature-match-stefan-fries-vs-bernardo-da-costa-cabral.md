@@ -2,7 +2,6 @@
 id: 5e5s9sfj
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/round-6-feature-match-stefan-fries-vs-bernardo-da-costa-cabral
 title: 'Round 6 Feature Match: Stefan Fries vs. Bernardo da Costa Cabral'
 published: null
 column_slug: null

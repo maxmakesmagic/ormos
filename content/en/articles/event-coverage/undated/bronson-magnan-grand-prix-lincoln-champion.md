@@ -2,7 +2,6 @@
 id: pcene5yp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/bronson-magnan-grand-prix-lincoln-champion
 title: Bronson Magnan Grand Prix Lincoln Champion!
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gceytgd1
 kind: article
 lang: en
-path: /en/articles/feature/2008/05-05-the-two-sided-coin
 title: The Two-Sided Coin
 published: '2008-05-05'
 column_slug: feature

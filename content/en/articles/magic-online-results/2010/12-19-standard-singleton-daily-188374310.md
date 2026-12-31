@@ -2,7 +2,6 @@
 id: h45jhjnp
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/12-19-standard-singleton-daily-188374310
 title: 'Standard Singleton Daily #188374310'
 published: '2010-12-19'
 column_slug: magic-online-results

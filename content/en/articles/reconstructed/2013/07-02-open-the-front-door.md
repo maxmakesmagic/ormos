@@ -2,7 +2,6 @@
 id: 1mtv96fr
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/07-02-open-the-front-door
 title: Open the Front Door!
 published: '2013-07-02'
 column_slug: reconstructed

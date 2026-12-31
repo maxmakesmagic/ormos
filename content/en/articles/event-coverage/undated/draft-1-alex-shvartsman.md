@@ -2,7 +2,6 @@
 id: dc5nebag
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-1-alex-shvartsman
 title: 'Draft 1: Alex Shvartsman'
 published: null
 column_slug: event-coverage

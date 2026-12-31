@@ -2,7 +2,6 @@
 id: 4ga87s3z
 kind: story
 lang: en
-path: /story/planeswalkers/gideon-jura
 title: GIDEON JURA
 published: null
 authors: []

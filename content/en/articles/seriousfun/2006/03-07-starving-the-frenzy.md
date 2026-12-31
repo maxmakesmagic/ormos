@@ -2,7 +2,6 @@
 id: 4cqp7mk7
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/03-07-starving-the-frenzy
 title: Starving The Frenzy
 published: '2006-03-07'
 column_slug: seriousfun

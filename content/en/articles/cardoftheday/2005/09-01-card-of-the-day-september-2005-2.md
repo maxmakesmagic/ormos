@@ -2,7 +2,6 @@
 id: b8g3f5bb
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2005/09-01-card-of-the-day-september-2005-2
 title: Card of the Day - September, 2005
 published: '2005-09-01'
 column_slug: cardoftheday

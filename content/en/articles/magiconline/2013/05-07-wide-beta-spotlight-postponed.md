@@ -2,7 +2,6 @@
 id: 881z1fdf
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/05-07-wide-beta-spotlight-postponed
 title: Wide Beta Spotlight Postponed
 published: '2013-05-07'
 column_slug: magiconline

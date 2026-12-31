@@ -2,7 +2,6 @@
 id: rfd6kexp
 kind: event
 lang: en
-path: /en/events/2013/wmc13/top-8-profiles
 title: Top 8 Profiles
 published: '2013-08-03'
 column_slug: null

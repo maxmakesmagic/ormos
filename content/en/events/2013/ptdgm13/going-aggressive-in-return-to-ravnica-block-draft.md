@@ -2,7 +2,6 @@
 id: sh7gk2my
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/going-aggressive-in-return-to-ravnica-block-draft
 title: Going Aggressive in Return to Ravnica Block Draft
 published: '2013-05-17'
 column_slug: null

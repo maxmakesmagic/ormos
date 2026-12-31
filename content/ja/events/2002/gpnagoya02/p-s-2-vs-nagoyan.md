@@ -2,7 +2,6 @@
 id: 4c35ej7m
 kind: event
 lang: ja
-path: /ja/events/2002/gpnagoya02/p-s-2-vs-nagoyan
 title: '準決勝: P.S.2 vs Nagoyan'
 published: null
 column_slug: null

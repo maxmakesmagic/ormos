@@ -2,7 +2,6 @@
 id: z27t8ywc
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-14-cuartos-de-final-daniel-rodriguez-vs-david-gonzalez
 title: 'Cuartos de Final: Daniel Rodríguez vs. David González'
 published: '2011-08-14'
 column_slug: event-coverage

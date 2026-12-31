@@ -2,7 +2,6 @@
 id: zbg35dyg
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/05-11-magic-online-championship-player-profiles-part-3
 title: 'Magic Online Championship Player Profiles: Part 3'
 published: '2015-05-11'
 column_slug: magiconline

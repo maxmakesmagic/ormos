@@ -2,7 +2,6 @@
 id: dys91kxe
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/11-22-round-3-standings
 title: Round 3 Standings
 published: '2003-11-22'
 column_slug: event-coverage

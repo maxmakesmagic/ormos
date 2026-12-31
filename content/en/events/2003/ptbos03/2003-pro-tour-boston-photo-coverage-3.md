@@ -2,7 +2,6 @@
 id: a52grmrb
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/2003-pro-tour-boston-photo-coverage-3
 title: 2003 Pro Tour Boston Photo Coverage
 published: null
 column_slug: null

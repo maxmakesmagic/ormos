@@ -2,7 +2,6 @@
 id: mnm5gv56
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/build-with-the-pros-craig-wescoe-and-andrew-brown
 title: Build with the Pros - Craig Wescoe and Andrew Brown
 published: '2016-10-08'
 column_slug: null

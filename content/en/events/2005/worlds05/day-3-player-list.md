@@ -2,7 +2,6 @@
 id: t21p2ey3
 kind: event
 lang: en
-path: /en/events/2005/worlds05/day-3-player-list
 title: Day 3 Player List
 published: null
 column_slug: null

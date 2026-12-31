@@ -2,7 +2,6 @@
 id: jj3v9nws
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2014/04-13-grand-prix-nagoya-2014-coverage-final-standings
 title: Grand Prix Nagoya 2014 Coverage Final Standings
 published: '2014-04-13'
 column_slug: event-coverage

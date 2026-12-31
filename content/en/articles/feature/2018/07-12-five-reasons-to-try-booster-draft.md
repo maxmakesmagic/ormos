@@ -2,7 +2,6 @@
 id: 7swsbt33
 kind: article
 lang: en
-path: /en/articles/feature/2018/07-12-five-reasons-to-try-booster-draft
 title: Five Reasons to Try Booster Draft
 published: '2018-07-12'
 column_slug: feature

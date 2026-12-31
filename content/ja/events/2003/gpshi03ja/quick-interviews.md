@@ -2,7 +2,6 @@
 id: 32ryxsdz
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/quick-interviews
 title: Quick Interviews
 published: null
 column_slug: null

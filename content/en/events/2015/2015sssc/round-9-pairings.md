@@ -2,7 +2,6 @@
 id: 8sv1r74b
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-01-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bp1j1nwb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-02-feature-spectacular-tentacular
 title: 'Feature: Spectacular Tentacular'
 published: '2011-09-02'
 column_slug: event-coverage

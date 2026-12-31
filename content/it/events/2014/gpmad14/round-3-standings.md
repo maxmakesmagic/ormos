@@ -2,7 +2,6 @@
 id: jw6zn1eq
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2014-11-15'
 column_slug: null

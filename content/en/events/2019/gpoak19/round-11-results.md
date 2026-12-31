@@ -2,7 +2,6 @@
 id: d2ebksn4
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-11-results
 title: Round 11 Results
 published: '2019-01-03'
 column_slug: null

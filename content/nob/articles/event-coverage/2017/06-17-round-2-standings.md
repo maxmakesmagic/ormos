@@ -2,7 +2,6 @@
 id: 1k4ncqxk
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2017/06-17-round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-06-17'
 column_slug: event-coverage

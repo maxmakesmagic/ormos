@@ -2,7 +2,6 @@
 id: 0k68k8a9
 kind: event
 lang: en
-path: /en/events/2015/ptori/deck-tech-blue-red-ensoul-artifact
 title: 'Deck Tech: Blue-Red Ensoul Artifact'
 published: '2015-08-01'
 column_slug: null

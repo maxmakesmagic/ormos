@@ -2,7 +2,6 @@
 id: b1m5d36e
 kind: event
 lang: en
-path: /en/events/2012/sanjose12/grand-prix-san-jose-2012-trials
 title: Grand Prix San Jose 2012 Trials
 published: null
 column_slug: null

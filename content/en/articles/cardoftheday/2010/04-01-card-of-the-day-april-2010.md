@@ -2,7 +2,6 @@
 id: a3v1e7ax
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2010/04-01-card-of-the-day-april-2010
 title: Card of the Day - April, 2010
 published: '2010-04-01'
 column_slug: cardoftheday

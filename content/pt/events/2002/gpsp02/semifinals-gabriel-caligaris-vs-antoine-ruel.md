@@ -2,7 +2,6 @@
 id: zxrz7e4m
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/semifinals-gabriel-caligaris-vs-antoine-ruel
 title: 'Semifinals: Gabriel Caligaris vs. Antoine Ruel'
 published: null
 column_slug: null

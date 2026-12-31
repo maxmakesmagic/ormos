@@ -2,7 +2,6 @@
 id: 9rcbmz5h
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-alex-shvartsman-vs-richard-johnston
 title: 'Semifinal: Alex Shvartsman vs. Richard Johnston'
 published: null
 column_slug: event-coverage

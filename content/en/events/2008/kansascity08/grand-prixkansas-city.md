@@ -2,7 +2,6 @@
 id: 235tr9g2
 kind: event
 lang: en
-path: /en/events/2008/kansascity08/grand-prixkansas-city
 title: Grand Prix–Kansas City
 published: null
 column_slug: null

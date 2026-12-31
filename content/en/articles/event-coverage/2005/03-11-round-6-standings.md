@@ -2,7 +2,6 @@
 id: e1hvvp80
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-11-round-6-standings
 title: Round 6 Standings
 published: '2005-03-11'
 column_slug: event-coverage

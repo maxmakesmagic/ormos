@@ -2,7 +2,6 @@
 id: 97b6xv69
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-20-white-weenie
 title: White Weenie
 published: '2011-04-20'
 column_slug: feature

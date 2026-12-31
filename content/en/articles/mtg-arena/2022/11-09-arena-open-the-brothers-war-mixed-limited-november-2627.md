@@ -2,7 +2,6 @@
 id: gmch8jv7
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/11-09-arena-open-the-brothers-war-mixed-limited-november-2627
 title: 'Arena Open: The Brothers'' War Mixed Limited, November 26–27'
 published: '2022-11-09'
 column_slug: mtg-arena

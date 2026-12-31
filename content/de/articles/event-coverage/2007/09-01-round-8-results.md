@@ -2,7 +2,6 @@
 id: s1mgxsg9
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/09-01-round-8-results
 title: Round 8 Results
 published: '2007-09-01'
 column_slug: event-coverage

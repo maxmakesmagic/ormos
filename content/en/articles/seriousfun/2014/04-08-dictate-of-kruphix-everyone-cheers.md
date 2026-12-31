@@ -2,7 +2,6 @@
 id: 0f4sathn
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/04-08-dictate-of-kruphix-everyone-cheers
 title: Dictate of Kruphix (Everyone Cheers!)
 published: '2014-04-08'
 column_slug: seriousfun

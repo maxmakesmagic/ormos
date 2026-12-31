@@ -2,7 +2,6 @@
 id: tqmtgpaj
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/09-07-round-1-pairings
 title: Round 1 Pairings
 published: '2002-09-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 461kjy2w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-eleven-bob-maher-vs-tim-mckenna
 title: Feature Match Round Eleven - Bob Maher vs. Tim McKenna
 published: '2000-01-01'
 column_slug: event-coverage

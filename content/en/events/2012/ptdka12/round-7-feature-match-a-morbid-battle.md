@@ -2,7 +2,6 @@
 id: szfp5srg
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/round-7-feature-match-a-morbid-battle
 title: 'Round 7 Feature Match: A Morbid Battle'
 published: '2012-02-10'
 column_slug: null

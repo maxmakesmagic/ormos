@@ -2,7 +2,6 @@
 id: aj1ffw4q
 kind: event
 lang: de
-path: /de/events/2011/gpsd11/2011-grand-prix-san-diego-white-bracket-round-6-pairings
 title: 2011 Grand Prix San Diego White Bracket Round 6 Pairings
 published: '2011-11-12'
 column_slug: null

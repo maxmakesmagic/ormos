@@ -2,7 +2,6 @@
 id: 9ezfky6e
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-9ezfky6e
 title: DAY 1 UNDEFEATED DECKLISTS
 published: 2014-08-24
 event_code: null

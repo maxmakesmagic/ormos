@@ -2,7 +2,6 @@
 id: wt4p5qet
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/vs-5
 title: '準々決勝 : 斉藤 友晴（東京） vs. 森 勝洋（東京）'
 published: null
 column_slug: null

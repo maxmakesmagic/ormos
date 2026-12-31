@@ -2,7 +2,6 @@
 id: eqpx2kc5
 kind: event
 lang: dan
-path: /dan/events/2015/gpcop15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-06-21'
 column_slug: null

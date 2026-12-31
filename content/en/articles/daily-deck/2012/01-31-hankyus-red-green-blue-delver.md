@@ -2,7 +2,6 @@
 id: w030gm5z
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-31-hankyus-red-green-blue-delver
 title: Hankyu’s Red-Green-Blue Delver
 published: '2012-01-31'
 column_slug: daily-deck

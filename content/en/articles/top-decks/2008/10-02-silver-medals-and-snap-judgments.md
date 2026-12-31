@@ -2,7 +2,6 @@
 id: 8gf0p0d2
 kind: article
 lang: en
-path: /en/articles/top-decks/2008/10-02-silver-medals-and-snap-judgments
 title: Silver Medals and Snap Judgments
 published: '2008-10-02'
 column_slug: top-decks

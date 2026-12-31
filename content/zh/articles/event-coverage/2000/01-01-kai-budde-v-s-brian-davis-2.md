@@ -2,7 +2,6 @@
 id: kzz9bhbj
 kind: event
 lang: zh
-path: /zh/articles/event-coverage/2000/01-01-kai-budde-v-s-brian-davis-2
 title: 第九局焦點對戰：Kai Budde（德國） v.s. Brian Davis（美國）
 published: '2000-01-01'
 column_slug: event-coverage

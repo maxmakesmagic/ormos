@@ -2,7 +2,6 @@
 id: 63n3gy5k
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-03-25'
 column_slug: null

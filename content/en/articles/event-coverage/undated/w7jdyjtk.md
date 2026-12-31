@@ -2,7 +2,6 @@
 id: w7jdyjtk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/w7jdyjtk
 title: Untitled document
 published: null
 column_slug: event-coverage

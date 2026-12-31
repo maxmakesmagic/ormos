@@ -2,7 +2,6 @@
 id: 75yg549s
 kind: event
 lang: en
-path: /en/events/2013/mocs2012cubelist/2012-magic-online-championship-cube-draft-card-list
 title: 2012 Magic Online Championship Cube Draft Card List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 14ygtfxt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-16-round-14-pairings
 title: Round 14 Pairings
 published: '2008-08-16'
 column_slug: event-coverage

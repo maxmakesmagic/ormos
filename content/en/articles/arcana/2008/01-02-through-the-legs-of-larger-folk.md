@@ -2,7 +2,6 @@
 id: 7g3b5dkj
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-02-through-the-legs-of-larger-folk
 title: Through the Legs of Larger Folk
 published: '2008-01-02'
 column_slug: arcana

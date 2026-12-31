@@ -2,7 +2,6 @@
 id: 826dn3f6
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-03-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xwme7ymv
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/05-20-regionals-weekend
 title: Regionals Weekend
 published: '2006-05-20'
 column_slug: saturdayschool

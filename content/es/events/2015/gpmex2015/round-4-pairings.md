@@ -2,7 +2,6 @@
 id: nw060r3m
 kind: event
 lang: es
-path: /es/events/2015/gpmex2015/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-01-31'
 column_slug: null

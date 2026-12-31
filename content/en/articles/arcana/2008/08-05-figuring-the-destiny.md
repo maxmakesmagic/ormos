@@ -2,7 +2,6 @@
 id: x20s2dz7
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-05-figuring-the-destiny
 title: Figuring the Destiny
 published: '2008-08-05'
 column_slug: arcana

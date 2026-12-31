@@ -2,7 +2,6 @@
 id: qmhb6j09
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/10-17-wallpaper-of-the-week-hover-barrier
 title: 'Wallpaper of the Week: Hover Barrier'
 published: '2012-10-17'
 column_slug: wallpapers

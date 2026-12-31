@@ -2,7 +2,6 @@
 id: qn40htk1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/standard
 title: 'Standard : ステロイド'
 published: null
 column_slug: event-coverage

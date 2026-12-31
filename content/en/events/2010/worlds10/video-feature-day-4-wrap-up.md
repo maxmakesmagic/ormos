@@ -2,7 +2,6 @@
 id: v7njqh6v
 kind: event
 lang: en
-path: /en/events/2010/worlds10/video-feature-day-4-wrap-up
 title: 'Video Feature: Day 4 Wrap-up'
 published: '2010-12-11'
 column_slug: null

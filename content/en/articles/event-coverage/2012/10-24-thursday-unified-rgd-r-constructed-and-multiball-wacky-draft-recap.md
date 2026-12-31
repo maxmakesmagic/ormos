@@ -2,7 +2,6 @@
 id: r4sc3v77
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-24-thursday-unified-rgd-r-constructed-and-multiball-wacky-draft-recap
 title: 'Thursday: Unified RGD-R Constructed and Multiball Wacky Draft Recap'
 published: '2012-10-24'
 column_slug: event-coverage

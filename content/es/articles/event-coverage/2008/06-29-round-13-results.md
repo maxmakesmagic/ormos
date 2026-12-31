@@ -2,7 +2,6 @@
 id: 6mfrfe06
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/06-29-round-13-results
 title: Round 13 Results
 published: '2008-06-29'
 column_slug: event-coverage

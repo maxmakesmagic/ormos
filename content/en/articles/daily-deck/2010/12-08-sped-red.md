@@ -2,7 +2,6 @@
 id: 572916az
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/12-08-sped-red
 title: Sped Red
 published: '2010-12-08'
 column_slug: daily-deck

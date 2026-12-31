@@ -2,7 +2,6 @@
 id: bghk1tjt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-15-legions-limited-review-red
 title: 'Legions Limited Review: Red'
 published: '2003-04-15'
 column_slug: event-coverage

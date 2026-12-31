@@ -2,7 +2,6 @@
 id: 009r6bg4
 kind: article
 lang: en
-path: /en/articles/arcana/2009/07-24-wallpaper-of-the-week-veteran-armorsmith-and-swordsmith
 title: 'Wallpaper of the Week: Veteran Armorsmith and Swordsmith'
 published: '2009-07-24'
 column_slug: arcana

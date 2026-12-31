@@ -2,7 +2,6 @@
 id: nsdzgf27
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-8-chris-pikula-vs-darwin-kastle
 title: 'Round 8: Chris Pikula vs. Darwin Kastle'
 published: '2002-06-01'
 column_slug: event-coverage

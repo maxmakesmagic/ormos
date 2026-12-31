@@ -2,7 +2,6 @@
 id: r62btpwh
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-02-twenty-knights
 title: Twenty Knights
 published: '2009-01-02'
 column_slug: feature

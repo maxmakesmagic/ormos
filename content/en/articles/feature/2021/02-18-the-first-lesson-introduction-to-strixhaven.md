@@ -2,7 +2,6 @@
 id: 9gagpcdh
 kind: article
 lang: en
-path: /en/articles/feature/2021/02-18-the-first-lesson-introduction-to-strixhaven
 title: 'The First Lesson: Introduction to Strixhaven'
 published: '2021-02-18'
 column_slug: feature

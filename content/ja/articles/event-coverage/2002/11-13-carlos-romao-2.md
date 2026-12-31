@@ -2,7 +2,6 @@
 id: kxqf2t3a
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-13-carlos-romao-2
 title: インタビュー：Carlos Romao ～ パート２
 published: '2002-11-13'
 column_slug: event-coverage

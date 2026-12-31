@@ -2,7 +2,6 @@
 id: degrsvdr
 kind: event
 lang: en
-path: /en/events/2012/mtgoccup12/community-cup-multiball
 title: Community Cup Multiball
 published: '2012-10-25'
 column_slug: null

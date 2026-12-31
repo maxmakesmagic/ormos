@@ -2,7 +2,6 @@
 id: ahe8a4qm
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-14-vs
 title: 'Round 14: 山田屋 耕平 vs 星野 裕亮'
 published: '2000-01-01'
 column_slug: event-coverage

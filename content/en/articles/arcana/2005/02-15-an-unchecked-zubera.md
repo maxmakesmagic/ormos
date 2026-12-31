@@ -2,7 +2,6 @@
 id: kdkg2fvr
 kind: article
 lang: en
-path: /en/articles/arcana/2005/02-15-an-unchecked-zubera
 title: An Unchecked Zubera
 published: '2005-02-15'
 column_slug: arcana

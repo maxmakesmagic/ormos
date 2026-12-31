@@ -2,7 +2,6 @@
 id: 2te3yd86
 kind: event
 lang: en
-path: /en/events/2015/gppra15/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2015-08-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dssx1wwj
 kind: article
 lang: en
-path: /en/articles/feature/2017/03-24-a-closer-look-at-the-next-three-fnm-promos
 title: A Closer Look at the Next Three FNM Promos
 published: '2017-03-24'
 column_slug: feature

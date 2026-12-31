@@ -2,7 +2,6 @@
 id: p0dzevnr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-round-3-rich-frangiosa-vs-valentin-moskovich
 title: 'Round 3: Rich Frangiosa vs. Valentin Moskovich'
 published: '2002-10-26'
 column_slug: event-coverage

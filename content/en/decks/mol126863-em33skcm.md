@@ -2,7 +2,6 @@
 id: em33skcm
 kind: deck
 lang: en
-path: /en/decks/mol126863-em33skcm
 title: Magic Online Premier Event Top 8 Decklists (mol126863)
 published: null
 event_code: null

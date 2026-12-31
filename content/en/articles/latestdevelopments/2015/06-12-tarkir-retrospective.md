@@ -2,7 +2,6 @@
 id: tbwgjzpf
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/06-12-tarkir-retrospective
 title: Tarkir Retrospective
 published: '2015-06-12'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 1a4zz4bw
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/iona-round-2-pairings
 title: IONA ROUND 2 PAIRINGS
 published: '2015-05-31'
 column_slug: null

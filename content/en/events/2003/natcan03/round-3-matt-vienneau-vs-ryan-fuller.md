@@ -2,7 +2,6 @@
 id: zy7vhwtp
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-3-matt-vienneau-vs-ryan-fuller
 title: 'Round 3: Matt Vienneau vs. Ryan Fuller'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6ge9e93e
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-25-eighth-edition-rollout-the-dark
 title: Eighth Edition Rollout - The Dark
 published: '2003-06-25'
 column_slug: eighthedition

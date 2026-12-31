@@ -2,7 +2,6 @@
 id: 8ds33snr
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-05-wpn-more-options-more-magic
 title: 'WPN: More Options, More Magic'
 published: '2008-11-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6qkj859n
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-deck-tech-jacerator
 title: 'Video Deck Tech: Jacerator'
 published: '2009-11-19'
 column_slug: null

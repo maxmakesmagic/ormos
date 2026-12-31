@@ -2,7 +2,6 @@
 id: 130dmfrh
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

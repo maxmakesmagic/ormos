@@ -2,7 +2,6 @@
 id: rjvrmm41
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-ruel-rampage-road-trip-continues
 title: The Ruel Rampage Road Trip Continues!
 published: null
 column_slug: event-coverage

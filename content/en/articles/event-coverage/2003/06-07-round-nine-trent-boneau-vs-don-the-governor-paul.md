@@ -2,7 +2,6 @@
 id: 5dte7cfs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-nine-trent-boneau-vs-don-the-governor-paul
 title: 'Round nine: Trent Boneau vs. Don “The Governor” Paul'
 published: '2003-06-07'
 column_slug: event-coverage

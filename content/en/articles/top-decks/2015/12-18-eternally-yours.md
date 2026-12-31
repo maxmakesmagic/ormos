@@ -2,7 +2,6 @@
 id: 4aemgfzd
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/12-18-eternally-yours
 title: Eternally Yours
 published: '2015-12-18'
 column_slug: top-decks

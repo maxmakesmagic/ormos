@@ -2,7 +2,6 @@
 id: csdk39hq
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/12-12-2008-magic-world-championships-photo-essay-national-teams
 title: '2008 Magic World Championships Photo Essay: National Teams'
 published: '2008-12-12'
 column_slug: event-coverage

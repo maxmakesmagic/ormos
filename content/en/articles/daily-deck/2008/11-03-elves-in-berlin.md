@@ -2,7 +2,6 @@
 id: h4gp9tsh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/11-03-elves-in-berlin
 title: Elves! in Berlin
 published: '2008-11-03'
 column_slug: daily-deck

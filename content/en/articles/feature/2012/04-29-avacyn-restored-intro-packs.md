@@ -2,7 +2,6 @@
 id: t1bsq2ze
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-29-avacyn-restored-intro-packs
 title: Avacyn Restored Intro Packs
 published: '2012-04-29'
 column_slug: feature

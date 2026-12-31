@@ -2,7 +2,6 @@
 id: 876r5w61
 kind: event
 lang: en
-path: /en/events/2015/gppra15/quick-questions-1-did-you-play-the-world-magic-cup-qualifier-last-weekend
 title: 'Quick Questions #1: Did you play the World Magic Cup Qualifier last weekend?'
 published: '2015-08-29'
 column_slug: null

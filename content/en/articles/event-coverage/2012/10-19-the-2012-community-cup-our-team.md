@@ -2,7 +2,6 @@
 id: pge6d4h7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-the-2012-community-cup-our-team
 title: 'The 2012 Community Cup: Our Team'
 published: '2012-10-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 42sc3mds
 kind: event
 lang: it
-path: /it/events/2009/gpla09/grand-prix-los-angeles-round-13-pairings
 title: 'Grand-Prix Los Angeles: Round 13 Pairings'
 published: '2008-10-18'
 column_slug: null

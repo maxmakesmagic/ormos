@@ -2,7 +2,6 @@
 id: 50sfyw91
 kind: event
 lang: en
-path: /en/events/2011/gppro11/grand-prix-providence-round-13-results
 title: Grand Prix Providence Round 13 Results
 published: '2011-05-29'
 column_slug: null

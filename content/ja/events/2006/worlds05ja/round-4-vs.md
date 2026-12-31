@@ -2,7 +2,6 @@
 id: kgba6f6x
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-4-vs
 title: Round 4:斉藤 友晴（東京）vs. 中村 修平(大阪)
 published: null
 column_slug: null

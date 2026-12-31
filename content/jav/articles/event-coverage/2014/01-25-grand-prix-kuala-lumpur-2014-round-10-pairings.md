@@ -2,7 +2,6 @@
 id: 8wr2er2a
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2014/01-25-grand-prix-kuala-lumpur-2014-round-10-pairings
 title: Grand Prix Kuala Lumpur 2014 Round 10 Pairings
 published: '2014-01-25'
 column_slug: event-coverage

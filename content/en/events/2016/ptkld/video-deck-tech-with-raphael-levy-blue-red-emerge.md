@@ -2,7 +2,6 @@
 id: c15zhh93
 kind: event
 lang: en
-path: /en/events/2016/ptkld/video-deck-tech-with-raphael-levy-blue-red-emerge
 title: 'Video Deck Tech with Raphaël Lévy: Blue-Red Emerge'
 published: '2016-10-14'
 column_slug: null

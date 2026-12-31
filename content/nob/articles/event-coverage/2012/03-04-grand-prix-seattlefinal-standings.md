@@ -2,7 +2,6 @@
 id: zn9xepdm
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/03-04-grand-prix-seattlefinal-standings
 title: Grand Prix SeattleFinal Standings
 published: '2012-03-04'
 column_slug: event-coverage

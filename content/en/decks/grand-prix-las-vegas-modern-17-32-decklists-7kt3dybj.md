@@ -2,7 +2,6 @@
 id: 7kt3dybj
 kind: deck
 lang: en
-path: /en/decks/grand-prix-las-vegas-modern-17-32-decklists-7kt3dybj
 title: Grand Prix Las Vegas (Modern) - 17-32 Decklists
 published: 2018-06-17
 event_code: null

@@ -2,7 +2,6 @@
 id: efnq84nh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-tsuyoshi-fujita-vs-tobey-tamber
 title: 'Round 8: Tsuyoshi Fujita vs. Tobey Tamber'
 published: '2000-01-01'
 column_slug: event-coverage

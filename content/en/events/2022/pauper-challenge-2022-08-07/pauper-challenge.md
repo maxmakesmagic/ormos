@@ -2,7 +2,6 @@
 id: 0dt5dvts
 kind: event
 lang: en
-path: /en/events/2022/pauper-challenge-2022-08-07/pauper-challenge
 title: Pauper Challenge
 published: '2022-08-07'
 column_slug: null

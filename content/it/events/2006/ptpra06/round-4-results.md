@@ -2,7 +2,6 @@
 id: wvtytk1b
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

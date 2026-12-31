@@ -2,7 +2,6 @@
 id: 7htzcsj5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-8-alphabetaunlimited-com-2-vs-dynasty
 title: 'Round 8: AlphaBetaUnlimited.com/2 vs. Dynasty'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: t9khg3ft
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/round-12-red-deck-whats
 title: 'Round 12: Red Deck Whats?'
 published: '2010-05-29'
 column_slug: null

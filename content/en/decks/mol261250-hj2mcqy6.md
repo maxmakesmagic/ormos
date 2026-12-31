@@ -2,7 +2,6 @@
 id: hj2mcqy6
 kind: deck
 lang: en
-path: /en/decks/mol261250-hj2mcqy6
 title: Magic Online Premier Event Top 8 Decklists (mol261250)
 published: null
 event_code: null

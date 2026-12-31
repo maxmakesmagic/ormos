@@ -2,7 +2,6 @@
 id: c917sm6a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-31-video-deck-tech-gruul-aggro-with-brian-kibler
 title: 'Video Deck Tech: Gruul Aggro with Brian Kibler'
 published: '2013-07-31'
 column_slug: event-coverage

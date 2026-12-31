@@ -2,7 +2,6 @@
 id: xtnzyr6b
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-14-changes-to-2012-tournament-and-event-structure
 title: Changes to 2012 Tournament and Event Structure
 published: '2011-04-14'
 column_slug: feature

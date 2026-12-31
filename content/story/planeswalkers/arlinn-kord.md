@@ -2,7 +2,6 @@
 id: y0vx65qb
 kind: story
 lang: en
-path: /story/planeswalkers/arlinn-kord
 title: Arlinn Kord
 published: null
 authors: []

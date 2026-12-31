@@ -2,7 +2,6 @@
 id: wkz0z36w
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2013/02-16-14-pat-cox-vs
 title: 第14回戦：投資の利益は無しPat Cox(アメリカ) vs. 渡辺 雄也(日本)
 published: '2013-02-16'
 column_slug: event-coverage

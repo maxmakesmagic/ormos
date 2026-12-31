@@ -2,7 +2,6 @@
 id: a8n1dy9c
 kind: event
 lang: en
-path: /en/events/2004/gpmad04/round-seven-feature-match
 title: 'Round Seven Feature Match:'
 published: null
 column_slug: null

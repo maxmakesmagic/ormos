@@ -2,7 +2,6 @@
 id: q500883w
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/semifinals-paul-soohwang-yeem-esper-dragons-vs-michael-majors-blue-red-tutelage
 title: 'Semifinals: Paul (Soohwang) Yeem (Esper Dragons) vs. Michael Majors (Blue-Red
   Tutelage)'
 published: '2015-08-09'

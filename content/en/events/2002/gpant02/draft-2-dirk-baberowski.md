@@ -2,7 +2,6 @@
 id: 9a1ydneb
 kind: event
 lang: en
-path: /en/events/2002/gpant02/draft-2-dirk-baberowski
 title: 'Draft 2: Dirk Baberowski'
 published: null
 column_slug: null

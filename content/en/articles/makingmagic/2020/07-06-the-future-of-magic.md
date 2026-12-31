@@ -2,7 +2,6 @@
 id: zygp05fq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/07-06-the-future-of-magic
 title: The Future of Magic
 published: '2020-07-06'
 column_slug: makingmagic

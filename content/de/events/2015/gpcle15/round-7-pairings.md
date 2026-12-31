@@ -2,7 +2,6 @@
 id: q4bd9zha
 kind: event
 lang: de
-path: /de/events/2015/gpcle15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-03-14'
 column_slug: null

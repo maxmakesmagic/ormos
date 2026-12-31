@@ -2,7 +2,6 @@
 id: ggm6pb3e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-18-round-11-pairings
 title: Round 11 Pairings
 published: '2006-03-18'
 column_slug: event-coverage

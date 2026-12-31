@@ -2,7 +2,6 @@
 id: z1vfx3fa
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-18-grand-prix-sacramento-2014-the-relevance-of-a-bear
 title: Grand Prix Sacramento 2014 - The Relevance of a Bear
 published: '2014-01-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1yjnd5vt
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-visions-theme-decks
 title: Visions Theme Decks
 published: '2008-08-18'
 column_slug: feature

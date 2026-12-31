@@ -2,7 +2,6 @@
 id: h7dvvahs
 kind: event
 lang: en
-path: /en/events/2007/gpbri07/day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: null
 column_slug: null

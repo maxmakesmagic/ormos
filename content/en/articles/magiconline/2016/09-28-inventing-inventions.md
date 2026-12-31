@@ -2,7 +2,6 @@
 id: 8qeyb474
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/09-28-inventing-inventions
 title: Inventing Inventions
 published: '2016-09-28'
 column_slug: magiconline

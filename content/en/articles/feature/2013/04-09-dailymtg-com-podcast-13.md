@@ -2,7 +2,6 @@
 id: tneyer2x
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-09-dailymtg-com-podcast-13
 title: 'DailyMTG.com Podcast #13'
 published: '2013-04-09'
 column_slug: feature

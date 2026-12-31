@@ -2,7 +2,6 @@
 id: nc381y5f
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/gideon-round-4-results
 title: GIDEON ROUND 4 RESULTS
 published: '2015-05-30'
 column_slug: null

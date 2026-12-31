@@ -2,7 +2,6 @@
 id: hyxyfgkc
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-24-round-13-pairings
 title: Round 13 Pairings
 published: '2002-08-24'
 column_slug: event-coverage

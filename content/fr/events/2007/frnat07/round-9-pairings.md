@@ -2,7 +2,6 @@
 id: ffg1a6nr
 kind: event
 lang: fr
-path: /fr/events/2007/frnat07/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

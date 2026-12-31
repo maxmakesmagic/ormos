@@ -2,7 +2,6 @@
 id: 1h6qetsk
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/02-01-a-dog-lovers-guide-to-dark-ascension
 title: A Dog Lover's Guide to Dark Ascension
 published: '2012-02-01'
 column_slug: buildingonabudget

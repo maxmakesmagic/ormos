@@ -2,7 +2,6 @@
 id: xfc3cr7j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-9-tsuyoshi-fujita-vs-osamu-fujita
 title: 'Round 9: Tsuyoshi Fujita vs. Osamu Fujita'
 published: '2003-07-12'
 column_slug: event-coverage

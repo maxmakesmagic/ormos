@@ -2,7 +2,6 @@
 id: k75177f2
 kind: deck
 lang: en
-path: /en/decks/top-16-decklists-k75177f2
 title: TOP 16 DECKLISTS
 published: 2015-04-19
 event_code: null

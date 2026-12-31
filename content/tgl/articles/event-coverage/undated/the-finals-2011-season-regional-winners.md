@@ -2,7 +2,6 @@
 id: 573acset
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/the-finals-2011-season-regional-winners
 title: The Finals 2011 Season Regional Winners
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w0pwzthe
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-9-pairings-3
 title: Round 9 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 836200jr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-05-round-10-standings
 title: 'Round 10: Standings'
 published: '2006-02-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6sstygaf
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/11-20-the-minds-eye
 title: The Mind's Eye
 published: '2012-11-20'
 column_slug: seriousfun

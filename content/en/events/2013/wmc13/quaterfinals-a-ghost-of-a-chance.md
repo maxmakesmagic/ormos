@@ -2,7 +2,6 @@
 id: dg3qk1vs
 kind: event
 lang: en
-path: /en/events/2013/wmc13/quaterfinals-a-ghost-of-a-chance
 title: 'Quaterfinals: A Ghost of a Chance'
 published: '2013-08-04'
 column_slug: null

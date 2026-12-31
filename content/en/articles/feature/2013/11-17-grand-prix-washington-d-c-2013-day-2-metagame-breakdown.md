@@ -2,7 +2,6 @@
 id: 965cnd5z
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-17-grand-prix-washington-d-c-2013-day-2-metagame-breakdown
 title: Grand Prix Washington D.C. 2013 - Day 2 Metagame Breakdown
 published: '2013-11-17'
 column_slug: feature

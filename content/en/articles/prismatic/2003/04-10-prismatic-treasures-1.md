@@ -2,7 +2,6 @@
 id: pawxmg1n
 kind: article
 lang: en
-path: /en/articles/prismatic/2003/04-10-prismatic-treasures-1
 title: Prismatic Treasures 1
 published: '2003-04-10'
 column_slug: prismatic

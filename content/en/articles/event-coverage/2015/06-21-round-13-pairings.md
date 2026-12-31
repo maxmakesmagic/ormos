@@ -2,7 +2,6 @@
 id: 6k6savkt
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/06-21-round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-06-21'
 column_slug: event-coverage

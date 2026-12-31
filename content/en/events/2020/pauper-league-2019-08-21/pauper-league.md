@@ -2,7 +2,6 @@
 id: nebd0stg
 kind: event
 lang: en
-path: /en/events/2020/pauper-league-2019-08-21/pauper-league
 title: Pauper League
 published: '2019-08-21'
 column_slug: null

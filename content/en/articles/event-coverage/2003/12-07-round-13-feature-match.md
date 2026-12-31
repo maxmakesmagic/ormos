@@ -2,7 +2,6 @@
 id: vdjthnps
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-round-13-feature-match
 title: 'Round 13 Feature Match:'
 published: '2003-12-07'
 column_slug: event-coverage

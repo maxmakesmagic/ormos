@@ -2,7 +2,6 @@
 id: 0tn30b7s
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/06-01-alchemy-new-capenna-card-image-gallery
 title: 'Alchemy: New Capenna Card Image Gallery'
 published: '2022-06-01'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: wwrszkrx
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2013/11-04-draft-simulator-11-4-2013
 title: 'Draft Simulator: 11/4/2013'
 published: '2013-11-04'
 column_slug: draft-simulator

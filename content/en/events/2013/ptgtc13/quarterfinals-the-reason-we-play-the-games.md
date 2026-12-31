@@ -2,7 +2,6 @@
 id: 1s11rp5f
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/quarterfinals-the-reason-we-play-the-games
 title: 'Quarterfinals: The Reason We Play the Games'
 published: '2013-02-17'
 column_slug: null

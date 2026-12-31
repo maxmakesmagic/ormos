@@ -2,7 +2,6 @@
 id: rjnxtx24
 kind: event
 lang: en
-path: /en/events/2021/sealed-vma-block-champ-qual-2014-08-17-4/sealed-vma-block-champ-qual
 title: Sealed VMA Block Champ Qual
 published: '2014-08-17'
 column_slug: null

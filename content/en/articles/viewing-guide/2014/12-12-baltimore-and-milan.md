@@ -2,7 +2,6 @@
 id: 0vjfdwpg
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2014/12-12-baltimore-and-milan
 title: Baltimore and Milan
 published: '2014-12-12'
 column_slug: viewing-guide

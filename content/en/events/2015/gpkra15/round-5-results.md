@@ -2,7 +2,6 @@
 id: qncasj6h
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-04-18'
 column_slug: null

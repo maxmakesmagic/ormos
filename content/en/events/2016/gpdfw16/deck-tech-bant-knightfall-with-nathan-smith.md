@@ -2,7 +2,6 @@
 id: ft0wax1g
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/deck-tech-bant-knightfall-with-nathan-smith
 title: 'Deck Tech: Bant Knightfall with Nathan Smith'
 published: '2016-11-06'
 column_slug: null

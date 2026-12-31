@@ -2,7 +2,6 @@
 id: f7rzq9sq
 kind: article
 lang: en
-path: /en/articles/feature/2006/02-20-magicthegathering-combos-guildpact-edition
 title: Magicthegathering.Combos— Guildpact Edition
 published: '2006-02-20'
 column_slug: feature

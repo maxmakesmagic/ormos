@@ -2,7 +2,6 @@
 id: p6e6y7ga
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/quarterfinals-rob-nadebaum-vs-sam-kissajukian
 title: 'Quarterfinals: Rob Nadebaum vs. Sam Kissajukian'
 published: null
 column_slug: null

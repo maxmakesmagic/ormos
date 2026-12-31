@@ -2,7 +2,6 @@
 id: mccvps22
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/magic-online-momir-vig-basic-event-deck-magic-online-momir-vig-basic-event-deck
 title: MAGIC ONLINE MOMIR VIG BASIC EVENT DECK MAGIC ONLINE MOMIR VIG BASIC EVENT
   DECK
 published: null

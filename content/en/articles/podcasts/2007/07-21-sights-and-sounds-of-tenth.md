@@ -2,7 +2,6 @@
 id: 51kr1xnt
 kind: article
 lang: en
-path: /en/articles/podcasts/2007/07-21-sights-and-sounds-of-tenth
 title: Sights and Sounds of Tenth
 published: '2007-07-21'
 column_slug: podcasts

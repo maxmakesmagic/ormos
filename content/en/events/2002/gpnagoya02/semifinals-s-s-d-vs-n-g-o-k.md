@@ -2,7 +2,6 @@
 id: f3j76tt9
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/semifinals-s-s-d-vs-n-g-o-k
 title: 'Semifinals: S.S.D. vs. N.G.O.K.'
 published: null
 column_slug: null

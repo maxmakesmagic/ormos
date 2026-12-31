@@ -2,7 +2,6 @@
 id: 73a4ct85
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/07-06-dragons-dungeons-all-access-event
 title: Dragons & Dungeons All-Access Event!
 published: '2022-07-06'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: v4xgg0t6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-12-raphael-levy-vs-william-jensen
 title: 'Round 12: Raphael Levy vs. William Jensen'
 published: '2002-08-15'
 column_slug: event-coverage

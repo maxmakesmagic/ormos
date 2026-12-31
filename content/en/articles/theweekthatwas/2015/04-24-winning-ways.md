@@ -2,7 +2,6 @@
 id: n9cjtm2f
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/04-24-winning-ways
 title: Winning Ways
 published: '2015-04-24'
 column_slug: theweekthatwas

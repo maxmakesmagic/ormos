@@ -2,7 +2,6 @@
 id: 64zbg5dd
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-07-26'
 column_slug: null

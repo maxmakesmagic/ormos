@@ -2,7 +2,6 @@
 id: t3kn1xge
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/10-12-round-4-pairings
 title: Round 4 Pairings
 published: '2002-10-12'
 column_slug: event-coverage

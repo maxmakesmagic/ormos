@@ -2,7 +2,6 @@
 id: bgn83nn9
 kind: event
 lang: en
-path: /en/events/2020/gphar18/round-4-standings
 title: Round 4 Standings
 published: '2018-04-13'
 column_slug: null

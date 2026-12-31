@@ -2,7 +2,6 @@
 id: fpt50vhk
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/11-29-speed-inevitability-and-futility
 title: Speed, Inevitability, and Futility
 published: '2007-11-29'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: 9y217c04
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/round-12-jens-thoren-vs-amiel-tenenbaum
 title: 'Round 12: Jens Thorén vs. Amiel Tenenbaum'
 published: null
 column_slug: null

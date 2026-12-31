@@ -2,7 +2,6 @@
 id: g5hser5h
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-02-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1g43rbxx
 kind: event
 lang: en
-path: /en/events/2009/main/daily-mtg-magic-the-gathering
 title: 'Daily MTG : Magic: The Gathering'
 published: null
 column_slug: null

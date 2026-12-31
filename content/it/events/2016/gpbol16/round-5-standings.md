@@ -2,7 +2,6 @@
 id: mgfg36mf
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-03-05'
 column_slug: null

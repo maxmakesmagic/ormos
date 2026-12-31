@@ -2,7 +2,6 @@
 id: pvzemspc
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/sideboards
 title: Sideboards
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nehg5brk
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

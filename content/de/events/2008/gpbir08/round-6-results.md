@@ -2,7 +2,6 @@
 id: wwf62paa
 kind: event
 lang: de
-path: /de/events/2008/gpbir08/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

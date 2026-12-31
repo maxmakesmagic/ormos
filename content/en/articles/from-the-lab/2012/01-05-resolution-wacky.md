@@ -2,7 +2,6 @@
 id: 0gmbd3ty
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/01-05-resolution-wacky
 title: Resolution Wacky
 published: '2012-01-05'
 column_slug: from-the-lab

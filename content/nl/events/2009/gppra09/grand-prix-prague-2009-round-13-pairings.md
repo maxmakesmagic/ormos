@@ -2,7 +2,6 @@
 id: vqkhv03j
 kind: event
 lang: nl
-path: /nl/events/2009/gppra09/grand-prix-prague-2009-round-13-pairings
 title: 'Grand Prix Prague 2009: Round 13 Pairings'
 published: '2009-09-06'
 column_slug: null

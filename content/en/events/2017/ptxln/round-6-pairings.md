@@ -2,7 +2,6 @@
 id: pbn10ghe
 kind: event
 lang: en
-path: /en/events/2017/ptxln/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-11-03'
 column_slug: null

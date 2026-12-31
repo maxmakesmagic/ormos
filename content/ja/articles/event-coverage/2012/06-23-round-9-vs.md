@@ -2,7 +2,6 @@
 id: 1pxxqqw5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/06-23-round-9-vs
 title: 'Round 9: 大森 健一朗(兵庫) vs. 山口 聡史(愛知)'
 published: '2012-06-23'
 column_slug: event-coverage

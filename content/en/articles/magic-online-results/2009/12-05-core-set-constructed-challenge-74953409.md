@@ -2,7 +2,6 @@
 id: jemra963
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/12-05-core-set-constructed-challenge-74953409
 title: 'Core Set Constructed Challenge #74953409'
 published: '2009-12-05'
 column_slug: magic-online-results

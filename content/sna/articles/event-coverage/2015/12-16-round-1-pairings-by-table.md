@@ -2,7 +2,6 @@
 id: 1hjdktgr
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-1-pairings-by-table
 title: Round 1 Pairings By Table
 published: '2015-12-16'
 column_slug: event-coverage

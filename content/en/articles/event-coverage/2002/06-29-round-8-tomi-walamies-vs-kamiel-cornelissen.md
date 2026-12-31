@@ -2,7 +2,6 @@
 id: m3z1rp2z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-8-tomi-walamies-vs-kamiel-cornelissen
 title: 'Round 8: Tomi Walamies vs. Kamiel Cornelissen'
 published: '2002-06-29'
 column_slug: event-coverage

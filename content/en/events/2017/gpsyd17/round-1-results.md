@@ -2,7 +2,6 @@
 id: kjtz3t7y
 kind: event
 lang: en
-path: /en/events/2017/gpsyd17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-06-24'
 column_slug: null

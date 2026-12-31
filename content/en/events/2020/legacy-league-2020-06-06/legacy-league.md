@@ -2,7 +2,6 @@
 id: pa2g6bhh
 kind: event
 lang: en
-path: /en/events/2020/legacy-league-2020-06-06/legacy-league
 title: Legacy League
 published: '2020-06-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xs12krg2
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/draft-2-2020-vs-www-star-maker-nl-lap
 title: 'Draft 2: 2020 vs. www.star-maker.nl/lap'
 published: null
 column_slug: null

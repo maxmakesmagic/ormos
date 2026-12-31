@@ -2,7 +2,6 @@
 id: 9eh3vr6d
 kind: event
 lang: nl
-path: /nl/events/2012/gpbal12/grand-prix-baltimore-round-4-pairings
 title: Grand Prix Baltimore Round 4 Pairings
 published: '2012-02-25'
 column_slug: null

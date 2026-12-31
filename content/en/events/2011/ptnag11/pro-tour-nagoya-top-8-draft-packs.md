@@ -2,7 +2,6 @@
 id: szm1f6hg
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/pro-tour-nagoya-top-8-draft-packs
 title: 'Pro Tour Nagoya: Top 8 Draft Packs'
 published: null
 column_slug: null

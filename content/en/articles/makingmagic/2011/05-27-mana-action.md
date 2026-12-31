@@ -2,7 +2,6 @@
 id: pw78zpys
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/05-27-mana-action
 title: Mana Action
 published: '2011-05-27'
 column_slug: makingmagic

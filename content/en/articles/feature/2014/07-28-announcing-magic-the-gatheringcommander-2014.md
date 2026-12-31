@@ -2,7 +2,6 @@
 id: k7w2nzj8
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-28-announcing-magic-the-gatheringcommander-2014
 title: 'Announcing Magic: The Gathering—Commander (2014)'
 published: '2014-07-28'
 column_slug: feature

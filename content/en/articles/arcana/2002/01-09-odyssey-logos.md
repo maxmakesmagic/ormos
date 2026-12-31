@@ -2,7 +2,6 @@
 id: 0nq4743f
 kind: article
 lang: en
-path: /en/articles/arcana/2002/01-09-odyssey-logos
 title: Odyssey logos
 published: '2002-01-09'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 1re361vh
 kind: event
 lang: en
-path: /en/events/2004/columbus05/america-discovers-columbus
 title: America Discovers Columbus
 published: null
 column_slug: null

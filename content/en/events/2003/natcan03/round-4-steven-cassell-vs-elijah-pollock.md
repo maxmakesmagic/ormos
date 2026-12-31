@@ -2,7 +2,6 @@
 id: c5thr0p3
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-4-steven-cassell-vs-elijah-pollock
 title: 'Round 4: Steven Cassell vs. Elijah Pollock'
 published: null
 column_slug: null

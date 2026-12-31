@@ -2,7 +2,6 @@
 id: wtzt4tfp
 kind: event
 lang: en
-path: /en/events/2005/ptla05/feature-a-final-look-around-the-metagame
 title: 'Feature: A Final Look Around the Metagame'
 published: null
 column_slug: null

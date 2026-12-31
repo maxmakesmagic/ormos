@@ -2,7 +2,6 @@
 id: 76wv61fq
 kind: event
 lang: en
-path: /en/events/2019/modern-challenge-2018-12-16/modern-challenge
 title: Modern Challenge
 published: '2018-12-16'
 column_slug: null

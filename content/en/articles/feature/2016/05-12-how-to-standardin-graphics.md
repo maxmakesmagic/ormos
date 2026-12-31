@@ -2,7 +2,6 @@
 id: w105fkrm
 kind: article
 lang: en
-path: /en/articles/feature/2016/05-12-how-to-standardin-graphics
 title: How to Standard—in Graphics
 published: '2016-05-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: bpmmzedv
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-02-01'
 column_slug: null

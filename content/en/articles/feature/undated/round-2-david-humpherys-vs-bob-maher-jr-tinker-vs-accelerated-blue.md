@@ -2,7 +2,6 @@
 id: 33nn7cvn
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-2-david-humpherys-vs-bob-maher-jr-tinker-vs-accelerated-blue
 title: 'Round 2: David Humpherys vs. Bob Maher Jr. Tinker vs. Accelerated Blue'
 published: null
 column_slug: feature

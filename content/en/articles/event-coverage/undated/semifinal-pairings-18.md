@@ -2,7 +2,6 @@
 id: j3fc70t4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-pairings-18
 title: Semifinal Pairings
 published: null
 column_slug: event-coverage

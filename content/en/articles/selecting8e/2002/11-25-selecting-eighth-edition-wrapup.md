@@ -2,7 +2,6 @@
 id: 2w42e4ph
 kind: article
 lang: en
-path: /en/articles/selecting8e/2002/11-25-selecting-eighth-edition-wrapup
 title: Selecting Eighth Edition Wrapup
 published: '2002-11-25'
 column_slug: selecting8e

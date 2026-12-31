@@ -2,7 +2,6 @@
 id: djzd3nmb
 kind: event
 lang: jav
-path: /jav/events/2013/gpbei13/grand-prix-beijing-round-4-pairings
 title: Grand Prix Beijing Round 4 Pairings
 published: '2013-05-11'
 column_slug: null

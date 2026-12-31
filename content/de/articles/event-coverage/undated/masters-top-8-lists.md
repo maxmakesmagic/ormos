@@ -2,7 +2,6 @@
 id: maysaj3e
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/masters-top-8-lists
 title: Masters Top 8 Lists
 published: null
 column_slug: event-coverage

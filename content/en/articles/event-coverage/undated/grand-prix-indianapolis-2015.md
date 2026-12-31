@@ -2,7 +2,6 @@
 id: szbw2b6v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-indianapolis-2015
 title: GRAND PRIX INDIANAPOLIS 2015
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 171mcp3b
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2021-07-01/modern-preliminary
 title: Modern Preliminary
 published: '2021-07-01'
 column_slug: null

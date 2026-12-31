@@ -2,7 +2,6 @@
 id: bfx8e91d
 kind: event
 lang: en
-path: /en/events/2016/gpmad16/deck-tech-metalwork-colossus-with-marc-tobiasch
 title: 'Deck Tech: Metalwork Colossus with Marc Tobiasch'
 published: '2016-12-04'
 column_slug: null

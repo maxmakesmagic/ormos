@@ -2,7 +2,6 @@
 id: 8v35pxjy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/10-20-dear-diary
 title: Dear Diary
 published: '2003-10-20'
 column_slug: makingmagic

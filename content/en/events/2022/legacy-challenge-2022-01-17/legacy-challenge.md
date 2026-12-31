@@ -2,7 +2,6 @@
 id: g5csx2vm
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2022-01-17/legacy-challenge
 title: Legacy Challenge
 published: '2022-01-17'
 column_slug: null

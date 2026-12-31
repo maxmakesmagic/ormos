@@ -2,7 +2,6 @@
 id: 6hm7t40m
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/09-26-1-1-for-the-road
 title: +1/+1 For the Road
 published: '2005-09-26'
 column_slug: makingmagic

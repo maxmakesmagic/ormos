@@ -2,7 +2,6 @@
 id: nyne5vtt
 kind: event
 lang: en
-path: /en/events/2015/modern-daily-2015-06-15/modern-daily
 title: Modern Daily
 published: '2015-06-15'
 column_slug: null

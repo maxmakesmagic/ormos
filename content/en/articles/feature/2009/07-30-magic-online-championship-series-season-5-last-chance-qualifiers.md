@@ -2,7 +2,6 @@
 id: wp311qyn
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-30-magic-online-championship-series-season-5-last-chance-qualifiers
 title: Magic Online Championship Series -- Season 5 Last Chance Qualifiers
 published: '2009-07-30'
 column_slug: feature

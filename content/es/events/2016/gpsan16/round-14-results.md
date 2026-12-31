@@ -2,7 +2,6 @@
 id: 9zpa9t08
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-10-26'
 column_slug: null

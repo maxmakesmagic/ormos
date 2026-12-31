@@ -2,7 +2,6 @@
 id: ptv0j9jn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/10-09-grand-prix-sydney-round-4-standings
 title: 'Grand-Prix Sydney: Round 4 Standings'
 published: '2010-10-09'
 column_slug: event-coverage

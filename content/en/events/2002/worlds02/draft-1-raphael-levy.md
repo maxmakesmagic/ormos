@@ -2,7 +2,6 @@
 id: 3tbh1e7b
 kind: event
 lang: en
-path: /en/events/2002/worlds02/draft-1-raphael-levy
 title: 'Draft 1: Raphael Levy'
 published: null
 column_slug: null

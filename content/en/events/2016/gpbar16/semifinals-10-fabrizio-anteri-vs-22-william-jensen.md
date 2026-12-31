@@ -2,7 +2,6 @@
 id: 08x4gcsw
 kind: event
 lang: en
-path: /en/events/2016/gpbar16/semifinals-10-fabrizio-anteri-vs-22-william-jensen
 title: 'Semifinals: (10) Fabrizio Anteri vs. (22) William Jensen'
 published: '2016-04-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a6d280tp
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-05-16'
 column_slug: null

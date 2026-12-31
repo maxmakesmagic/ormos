@@ -2,7 +2,6 @@
 id: 19pn0mmv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-12-wallpaper-of-the-week-fated-infatuation
 title: 'Wallpaper of the Week: Fated Infatuation'
 published: '2014-03-12'
 column_slug: daily-deck

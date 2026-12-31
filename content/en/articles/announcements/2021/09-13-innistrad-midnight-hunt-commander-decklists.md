@@ -2,7 +2,6 @@
 id: w77jxmse
 kind: article
 lang: en
-path: /en/articles/announcements/2021/09-13-innistrad-midnight-hunt-commander-decklists
 title: 'Innistrad: Midnight Hunt Commander Decklists'
 published: '2021-09-13'
 column_slug: announcements

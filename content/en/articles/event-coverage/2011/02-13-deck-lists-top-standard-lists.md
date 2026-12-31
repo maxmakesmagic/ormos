@@ -2,7 +2,6 @@
 id: cc81y67f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-13-deck-lists-top-standard-lists
 title: 'Deck Lists: Top Standard Lists'
 published: '2011-02-13'
 column_slug: event-coverage

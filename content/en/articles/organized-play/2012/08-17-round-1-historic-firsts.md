@@ -2,7 +2,6 @@
 id: h7z6tntw
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-17-round-1-historic-firsts
 title: 'Round 1: Historic Firsts'
 published: '2012-08-17'
 column_slug: organized-play

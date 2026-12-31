@@ -2,7 +2,6 @@
 id: wpb7vxz2
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/04-09-pro-tour-dragons-of-tarkir-limited-primer
 title: Pro Tour Dragons of Tarkir Limited Primer
 published: '2015-04-09'
 column_slug: perilous-research

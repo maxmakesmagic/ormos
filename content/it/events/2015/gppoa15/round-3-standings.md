@@ -2,7 +2,6 @@
 id: be8d3nwv
 kind: event
 lang: it
-path: /it/events/2015/gppoa15/round-3-standings
 title: Round 3 Standings
 published: '2015-11-01'
 column_slug: null

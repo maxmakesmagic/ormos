@@ -2,7 +2,6 @@
 id: vgb320r9
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-13-pairings
 title: Round 13 Pairings
 published: '2010-08-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cdkrr03j
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/08-13-magic-meet-up-in-minnesota
 title: Magic Meet-up in Minnesota
 published: '2010-08-13'
 column_slug: theweekthatwas

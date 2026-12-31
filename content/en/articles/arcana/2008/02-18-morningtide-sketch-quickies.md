@@ -2,7 +2,6 @@
 id: 2wbkp7v8
 kind: article
 lang: en
-path: /en/articles/arcana/2008/02-18-morningtide-sketch-quickies
 title: Morningtide Sketch Quickies
 published: '2008-02-18'
 column_slug: arcana

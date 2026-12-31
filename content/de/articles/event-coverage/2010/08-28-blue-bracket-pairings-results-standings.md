@@ -2,7 +2,6 @@
 id: dwy3t5r5
 kind: event
 lang: de
-path: /de/articles/event-coverage/2010/08-28-blue-bracket-pairings-results-standings
 title: Blue Bracket - Pairings, Results & Standings
 published: '2010-08-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qe7qhhms
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/latin-america-championship-2000
 title: LATIN AMERICA CHAMPIONSHIP 2000
 published: null
 column_slug: event-coverage

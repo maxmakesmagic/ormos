@@ -2,7 +2,6 @@
 id: 1kp5yj7r
 kind: event
 lang: en
-path: /en/events/2015/wc08/round-3-team-pairings
 title: Round 3 Team Pairings
 published: '2008-12-13'
 column_slug: null

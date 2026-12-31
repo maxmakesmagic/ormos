@@ -2,7 +2,6 @@
 id: 5jhyvrkx
 kind: event
 lang: cym
-path: /cym/events/2007/ptgen07/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

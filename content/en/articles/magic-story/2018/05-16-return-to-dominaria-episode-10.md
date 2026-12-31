@@ -2,7 +2,6 @@
 id: rg650v0g
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/05-16-return-to-dominaria-episode-10
 title: 'Return to Dominaria: Episode 10'
 published: '2018-05-16'
 column_slug: magic-story

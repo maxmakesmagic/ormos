@@ -2,7 +2,6 @@
 id: 4ngzeppd
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/sideboard-online-event-coverage
 title: Sideboard Online Event Coverage
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hjmwmb9q
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2010/09-23-decks-of-the-week-9-23-2010-2
 title: 'Decks of the Week: 9/23/2010'
 published: '2010-09-23'
 column_slug: decks-of-the-week

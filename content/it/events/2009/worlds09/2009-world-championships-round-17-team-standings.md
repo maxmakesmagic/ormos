@@ -2,7 +2,6 @@
 id: scbqj5qh
 kind: event
 lang: it
-path: /it/events/2009/worlds09/2009-world-championships-round-17-team-standings
 title: '2009 World Championships: Round 17 Team Standings'
 published: null
 column_slug: null

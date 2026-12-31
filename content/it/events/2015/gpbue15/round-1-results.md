@@ -2,7 +2,6 @@
 id: 3409pkwz
 kind: event
 lang: it
-path: /it/events/2015/gpbue15/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-06-27'
 column_slug: null

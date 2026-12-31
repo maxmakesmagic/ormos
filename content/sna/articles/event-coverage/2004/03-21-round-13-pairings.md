@@ -2,7 +2,6 @@
 id: hdmmtjqm
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-21-round-13-pairings
 title: Round 13 Pairings
 published: '2004-03-21'
 column_slug: event-coverage

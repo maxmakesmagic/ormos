@@ -2,7 +2,6 @@
 id: pesghnd1
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/11-18-round-3-results
 title: Round 3 Results
 published: '2007-11-18'
 column_slug: event-coverage

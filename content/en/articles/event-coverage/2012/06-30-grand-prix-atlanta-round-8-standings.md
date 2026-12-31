@@ -2,7 +2,6 @@
 id: 7hp8rydp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-30-grand-prix-atlanta-round-8-standings
 title: Grand Prix Atlanta Round 8 Standings
 published: '2012-06-30'
 column_slug: event-coverage

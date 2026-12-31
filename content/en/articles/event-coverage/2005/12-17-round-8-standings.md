@@ -2,7 +2,6 @@
 id: 8jjknjn3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-17-round-8-standings
 title: Round 8 Standings
 published: '2005-12-17'
 column_slug: event-coverage

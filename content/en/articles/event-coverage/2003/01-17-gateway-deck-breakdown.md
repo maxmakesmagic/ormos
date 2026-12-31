@@ -2,7 +2,6 @@
 id: zefeevdw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-gateway-deck-breakdown
 title: Gateway Deck Breakdown
 published: '2003-01-17'
 column_slug: event-coverage

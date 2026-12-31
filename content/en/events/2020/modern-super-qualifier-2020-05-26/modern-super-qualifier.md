@@ -2,7 +2,6 @@
 id: w65ddp3p
 kind: event
 lang: en
-path: /en/events/2020/modern-super-qualifier-2020-05-26/modern-super-qualifier
 title: Modern Super Qualifier
 published: '2020-05-26'
 column_slug: null

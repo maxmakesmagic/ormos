@@ -2,7 +2,6 @@
 id: 45m1wn20
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-video-matches-rounds-1-12
 title: 'Video Matches: Rounds 1-12'
 published: '2012-08-29'
 column_slug: event-coverage

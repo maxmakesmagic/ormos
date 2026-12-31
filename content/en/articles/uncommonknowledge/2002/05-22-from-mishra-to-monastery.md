@@ -2,7 +2,6 @@
 id: kfypyab3
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/05-22-from-mishra-to-monastery
 title: From Mishra to Monastery
 published: '2002-05-22'
 column_slug: uncommonknowledge

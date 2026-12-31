@@ -2,7 +2,6 @@
 id: 5mp619d0
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-20-grand-prix-atlanta-event-information
 title: Grand Prix Atlanta Event Information
 published: '2012-04-20'
 column_slug: feature

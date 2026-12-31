@@ -2,7 +2,6 @@
 id: kc6s3427
 kind: event
 lang: de
-path: /de/events/2015/gputr15/blue-round-6-standings
 title: BLUE ROUND 6 STANDINGS
 published: '2015-05-30'
 column_slug: null

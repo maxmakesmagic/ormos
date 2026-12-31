@@ -2,7 +2,6 @@
 id: snqhaw3x
 kind: event
 lang: nob
-path: /nob/events/2018/gpdc18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-05-24'
 column_slug: null

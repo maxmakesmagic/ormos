@@ -2,7 +2,6 @@
 id: 584z42kc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-06-the-changing-standard-environment
 title: The Changing Standard Environment
 published: '2003-08-06'
 column_slug: event-coverage

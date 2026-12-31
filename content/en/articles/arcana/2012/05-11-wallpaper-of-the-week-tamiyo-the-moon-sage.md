@@ -2,7 +2,6 @@
 id: 4xytn9yp
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-11-wallpaper-of-the-week-tamiyo-the-moon-sage
 title: 'Wallpaper of the Week: Tamiyo, the Moon Sage'
 published: '2012-05-11'
 column_slug: arcana

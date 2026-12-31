@@ -2,7 +2,6 @@
 id: nrjvv5hc
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/09-02-round-2-pairings-by-player
 title: Round 2 Pairings (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

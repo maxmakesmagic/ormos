@@ -2,7 +2,6 @@
 id: yxx2fb4h
 kind: event
 lang: sna
-path: /sna/events/2006/gpbeij05/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

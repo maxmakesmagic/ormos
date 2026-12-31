@@ -2,7 +2,6 @@
 id: a56cjpak
 kind: event
 lang: fr
-path: /fr/events/2004/columbus04/grand-prix-columbus-trials
 title: Grand Prix - Columbus Trials
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: sa03xkd6
 kind: event
 lang: ind
-path: /ind/events/2018/gpsin18/round-14-standings
 title: Round 14 Standings
 published: '2018-06-21'
 column_slug: null

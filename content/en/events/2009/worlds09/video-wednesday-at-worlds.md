@@ -2,7 +2,6 @@
 id: z9j3kpd5
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-wednesday-at-worlds
 title: 'Video: Wednesday at Worlds'
 published: '2009-11-19'
 column_slug: null

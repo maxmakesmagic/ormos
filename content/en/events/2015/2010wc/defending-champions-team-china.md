@@ -2,7 +2,6 @@
 id: axyfkcxm
 kind: event
 lang: en
-path: /en/events/2015/2010wc/defending-champions-team-china
 title: Defending Champions Team China
 published: '2010-12-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8jnge162
 kind: event
 lang: de
-path: /de/events/2004/gpboc04/round-10-team-mir-gegen-c1000
 title: 'Round 10: Team $MIR gegen C1000'
 published: null
 column_slug: null

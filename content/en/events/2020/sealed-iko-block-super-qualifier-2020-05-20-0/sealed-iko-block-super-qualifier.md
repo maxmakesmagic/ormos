@@ -2,7 +2,6 @@
 id: hx1eamw0
 kind: event
 lang: en
-path: /en/events/2020/sealed-iko-block-super-qualifier-2020-05-20-0/sealed-iko-block-super-qualifier
 title: Sealed IKO Block Super Qualifier
 published: '2020-05-20'
 column_slug: null

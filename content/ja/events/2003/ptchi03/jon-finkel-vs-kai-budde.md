@@ -2,7 +2,6 @@
 id: pbwaas12
 kind: event
 lang: ja
-path: /ja/events/2003/ptchi03/jon-finkel-vs-kai-budde
 title: '準決勝: Jon Finkel vs. Kai Budde'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: m88apyhw
 kind: article
 lang: en
-path: /en/articles/feature/2002/10-26-grand-prix-reims-byes
 title: Grand Prix Reims Byes
 published: '2002-10-26'
 column_slug: feature

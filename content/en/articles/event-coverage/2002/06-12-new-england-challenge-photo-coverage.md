@@ -2,7 +2,6 @@
 id: 0fgrea27
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-12-new-england-challenge-photo-coverage
 title: New England Challenge Photo Coverage
 published: '2002-06-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gj8c2khj
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/01-22-the-new-commander-fate
 title: The New Commander Fate
 published: '2015-01-22'
 column_slug: command-tower

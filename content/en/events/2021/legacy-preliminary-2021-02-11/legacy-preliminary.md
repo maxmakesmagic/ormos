@@ -2,7 +2,6 @@
 id: p5bws3yy
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-02-11/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-02-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hjr9b7dq
 kind: event
 lang: en
-path: /en/events/2008/manila08-trials/grand-prix-manila
 title: Grand Prix – Manila
 published: null
 column_slug: null

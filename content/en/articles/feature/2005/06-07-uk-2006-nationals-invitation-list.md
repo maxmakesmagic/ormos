@@ -2,7 +2,6 @@
 id: ggdsws1x
 kind: article
 lang: en
-path: /en/articles/feature/2005/06-07-uk-2006-nationals-invitation-list
 title: UK 2006 Nationals Invitation List
 published: '2005-06-07'
 column_slug: feature

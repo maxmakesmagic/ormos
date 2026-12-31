@@ -2,7 +2,6 @@
 id: 13dfkqeq
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/07-11-it-can-happen
 title: It Can Happen!
 published: '2006-07-11'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: e09kbpne
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-31-quick-questions
 title: QUICK QUESTIONS
 published: '2014-05-31'
 column_slug: feature

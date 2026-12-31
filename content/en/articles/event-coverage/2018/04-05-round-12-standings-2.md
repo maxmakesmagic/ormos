@@ -2,7 +2,6 @@
 id: cy111qw4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-05-round-12-standings-2
 title: Round 12 Standings
 published: '2018-04-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ddwdd8z5
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-03-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qw0by3y5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-trial-top-8-decklists
 title: Trial Top 8 Decklists
 published: '2000-01-01'
 column_slug: event-coverage

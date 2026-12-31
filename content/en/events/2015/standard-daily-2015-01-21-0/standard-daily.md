@@ -2,7 +2,6 @@
 id: qdqsdwdk
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-01-21-0/standard-daily
 title: Standard Daily
 published: '2015-01-21'
 column_slug: null

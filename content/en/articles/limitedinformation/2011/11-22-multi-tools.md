@@ -2,7 +2,6 @@
 id: 86t7kw56
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/11-22-multi-tools
 title: Multi-Tools
 published: '2011-11-22'
 column_slug: limitedinformation

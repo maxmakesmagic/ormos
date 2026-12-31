@@ -2,7 +2,6 @@
 id: 5n52fn16
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/vs-2
 title: '準決勝: 中村 修平 vs. 津村 健志'
 published: null
 column_slug: null

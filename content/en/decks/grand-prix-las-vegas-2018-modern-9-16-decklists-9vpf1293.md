@@ -2,7 +2,6 @@
 id: 9vpf1293
 kind: deck
 lang: en
-path: /en/decks/grand-prix-las-vegas-2018-modern-9-16-decklists-9vpf1293
 title: Grand Prix Las Vegas 2018 (Modern) - 9-16 Decklists
 published: 2018-06-17
 event_code: null

@@ -2,7 +2,6 @@
 id: kxxkn2ds
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-04-10'
 column_slug: null

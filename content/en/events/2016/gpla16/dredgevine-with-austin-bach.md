@@ -2,7 +2,6 @@
 id: 42s4d1hm
 kind: event
 lang: en
-path: /en/events/2016/gpla16/dredgevine-with-austin-bach
 title: Dredgevine with Austin Bach
 published: '2016-05-22'
 column_slug: null

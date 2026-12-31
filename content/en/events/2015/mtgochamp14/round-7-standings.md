@@ -2,7 +2,6 @@
 id: d32n2cfe
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-05-15'
 column_slug: null

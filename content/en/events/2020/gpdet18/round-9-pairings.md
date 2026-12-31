@@ -2,7 +2,6 @@
 id: v738hwqd
 kind: event
 lang: en
-path: /en/events/2020/gpdet18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-09-07'
 column_slug: null

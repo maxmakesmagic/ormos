@@ -2,7 +2,6 @@
 id: 5hhscyp4
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-10-04'
 column_slug: null

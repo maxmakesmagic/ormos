@@ -2,7 +2,6 @@
 id: v00cff04
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-round-3-itaru-ishida-vs-ken-krouner
 title: 'Round 3: Itaru Ishida vs. Ken Krouner'
 published: '2002-11-08'
 column_slug: event-coverage

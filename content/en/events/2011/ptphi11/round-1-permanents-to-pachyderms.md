@@ -2,7 +2,6 @@
 id: s5hnz59a
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/round-1-permanents-to-pachyderms
 title: 'Round 1: Permanents to Pachyderms'
 published: '2011-09-02'
 column_slug: null

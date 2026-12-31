@@ -2,7 +2,6 @@
 id: 5anfpjec
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/05-26-swan-control
 title: Swan Control
 published: '2015-05-26'
 column_slug: daily-deck

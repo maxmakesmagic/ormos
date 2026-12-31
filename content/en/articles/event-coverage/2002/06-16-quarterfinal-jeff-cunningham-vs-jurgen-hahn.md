@@ -2,7 +2,6 @@
 id: kt18d5av
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-16-quarterfinal-jeff-cunningham-vs-jurgen-hahn
 title: 'Quarterfinal: Jeff Cunningham vs. Jurgen Hahn'
 published: '2002-06-16'
 column_slug: event-coverage

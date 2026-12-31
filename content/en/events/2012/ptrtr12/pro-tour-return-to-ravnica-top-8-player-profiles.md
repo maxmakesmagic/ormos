@@ -2,7 +2,6 @@
 id: 587r8jn9
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/pro-tour-return-to-ravnica-top-8-player-profiles
 title: Pro Tour Return to Ravnica Top 8 Player Profiles
 published: '2012-10-20'
 column_slug: null

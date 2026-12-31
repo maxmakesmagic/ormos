@@ -2,7 +2,6 @@
 id: 9ymb779w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-day-one-chat-archive
 title: Day One Chat Archive
 published: '2012-08-29'
 column_slug: event-coverage

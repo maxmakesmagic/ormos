@@ -2,7 +2,6 @@
 id: 0qbf95rd
 kind: event
 lang: it
-path: /it/events/2008/gprim08/results-round-13
 title: Results Round 13
 published: '2008-09-13'
 column_slug: null

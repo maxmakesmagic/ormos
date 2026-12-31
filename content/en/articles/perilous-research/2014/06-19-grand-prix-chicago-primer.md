@@ -2,7 +2,6 @@
 id: vvp7507g
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/06-19-grand-prix-chicago-primer
 title: Grand Prix Chicago Primer
 published: '2014-06-19'
 column_slug: perilous-research

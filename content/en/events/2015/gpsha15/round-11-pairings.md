@@ -2,7 +2,6 @@
 id: 4qd55vpb
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-05-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gjsdv2n2
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-08-30'
 column_slug: null

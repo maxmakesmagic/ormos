@@ -2,7 +2,6 @@
 id: mc95rvkc
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/03-27-grand-prix-leipzig-05-round-10-pairings
 title: Grand Prix Leipzig 05 - Round 10 Pairings
 published: '2005-03-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fh0cpp99
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2017/04-14-trials-of-prerelease
 title: Trials of Prerelease
 published: '2017-04-14'
 column_slug: the-inkwell

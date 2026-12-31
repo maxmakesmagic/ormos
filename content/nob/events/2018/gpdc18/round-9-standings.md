@@ -2,7 +2,6 @@
 id: 4nrw5sp0
 kind: event
 lang: nob
-path: /nob/events/2018/gpdc18/round-9-standings
 title: Round 9 Standings
 published: '2018-05-24'
 column_slug: null

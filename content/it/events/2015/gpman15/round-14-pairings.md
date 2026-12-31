@@ -2,7 +2,6 @@
 id: zvyev9tc
 kind: event
 lang: it
-path: /it/events/2015/gpman15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-01-04'
 column_slug: null

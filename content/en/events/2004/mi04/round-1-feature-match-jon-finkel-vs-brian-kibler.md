@@ -2,7 +2,6 @@
 id: n90xxqfc
 kind: event
 lang: en
-path: /en/events/2004/mi04/round-1-feature-match-jon-finkel-vs-brian-kibler
 title: 'Round 1 Feature Match: Jon Finkel vs. Brian Kibler'
 published: null
 column_slug: null

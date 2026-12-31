@@ -2,7 +2,6 @@
 id: wp2ez7n4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-07-round-3-standings
 title: Round 3 Standings
 published: '2002-09-07'
 column_slug: event-coverage

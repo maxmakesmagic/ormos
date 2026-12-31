@@ -2,7 +2,6 @@
 id: cec31d9n
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/semifinals
 title: 'Semifinals:'
 published: null
 column_slug: null

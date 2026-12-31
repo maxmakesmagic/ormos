@@ -2,7 +2,6 @@
 id: qfbp25ct
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-2-results
 title: Round 2 Results
 published: '2018-09-19'
 column_slug: null

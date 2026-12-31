@@ -2,7 +2,6 @@
 id: fxszptxj
 kind: event
 lang: ja
-path: /ja/events/2004/gpyok04ja/1-vs
 title: 'ラウンド 1: 岸 辰則 vs. 小林 肇'
 published: null
 column_slug: null

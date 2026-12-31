@@ -2,7 +2,6 @@
 id: d4wxzchd
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-day-1-wrap-up
 title: Day 1 Wrap-up
 published: '2000-01-01'
 column_slug: feature

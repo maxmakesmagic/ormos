@@ -2,7 +2,6 @@
 id: d3t0s6ya
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/09-30-crossing-the-streams
 title: Crossing the Streams
 published: '2005-09-30'
 column_slug: latestdevelopments

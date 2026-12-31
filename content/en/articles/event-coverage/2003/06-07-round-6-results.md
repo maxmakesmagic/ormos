@@ -2,7 +2,6 @@
 id: dfdjhbyh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-6-results
 title: Round 6 Results
 published: '2003-06-07'
 column_slug: event-coverage

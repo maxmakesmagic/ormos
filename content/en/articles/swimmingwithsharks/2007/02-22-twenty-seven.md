@@ -2,7 +2,6 @@
 id: 4y94tv64
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/02-22-twenty-seven
 title: Twenty-Seven
 published: '2007-02-22'
 column_slug: swimmingwithsharks

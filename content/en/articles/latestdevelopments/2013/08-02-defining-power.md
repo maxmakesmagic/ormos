@@ -2,7 +2,6 @@
 id: zmp44a92
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/08-02-defining-power
 title: Defining "Power"
 published: '2013-08-02'
 column_slug: latestdevelopments

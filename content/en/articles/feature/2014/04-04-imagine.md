@@ -2,7 +2,6 @@
 id: 5xf0v5wh
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-04-imagine
 title: Imagine
 published: '2014-04-04'
 column_slug: feature

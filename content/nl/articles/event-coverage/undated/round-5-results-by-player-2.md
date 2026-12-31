@@ -2,7 +2,6 @@
 id: dfcckp60
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-5-results-by-player-2
 title: Round 5 Results (by Player)
 published: null
 column_slug: event-coverage

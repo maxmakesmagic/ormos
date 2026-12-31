@@ -2,7 +2,6 @@
 id: 6mj6krpt
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/02-25-rptq-decklists-and-gp-houston
 title: RPTQ Decklists and GP Houston
 published: '2016-02-25'
 column_slug: organized-play

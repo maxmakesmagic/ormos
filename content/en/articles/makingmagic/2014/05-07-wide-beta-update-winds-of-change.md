@@ -2,7 +2,6 @@
 id: d897ewf2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/05-07-wide-beta-update-winds-of-change
 title: 'Wide Beta Update: Winds of Change'
 published: '2014-05-07'
 column_slug: makingmagic

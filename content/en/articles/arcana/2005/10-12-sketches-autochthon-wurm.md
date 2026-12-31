@@ -2,7 +2,6 @@
 id: p8jy6d0j
 kind: article
 lang: en
-path: /en/articles/arcana/2005/10-12-sketches-autochthon-wurm
 title: 'Sketches: Autochthon Wurm'
 published: '2005-10-12'
 column_slug: arcana

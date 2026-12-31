@@ -2,7 +2,6 @@
 id: rgsexnj3
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/02-04-addressing-ugins-fate-promos
 title: Addressing Ugin's Fate Promos
 published: '2015-02-04'
 column_slug: magiconline

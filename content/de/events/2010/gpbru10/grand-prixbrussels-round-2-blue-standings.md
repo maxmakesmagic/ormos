@@ -2,7 +2,6 @@
 id: x80wka6q
 kind: event
 lang: de
-path: /de/events/2010/gpbru10/grand-prixbrussels-round-2-blue-standings
 title: 'Grand Prix–Brussels: Round 2 Blue Standings'
 published: '2010-03-27'
 column_slug: null

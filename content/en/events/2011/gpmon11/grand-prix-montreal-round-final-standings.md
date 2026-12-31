@@ -2,7 +2,6 @@
 id: zd8w2q9r
 kind: event
 lang: en
-path: /en/events/2011/gpmon11/grand-prix-montreal-round-final-standings
 title: Grand Prix Montreal Round Final Standings
 published: '2011-09-18'
 column_slug: null

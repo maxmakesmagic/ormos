@@ -2,7 +2,6 @@
 id: 79d2jhm0
 kind: article
 lang: en
-path: /en/articles/feature/2003/09-09-grandprix-shizuoka03-facts
 title: grandprix_shizuoka03_facts
 published: '2003-09-09'
 column_slug: feature

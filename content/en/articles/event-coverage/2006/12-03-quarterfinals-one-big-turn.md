@@ -2,7 +2,6 @@
 id: f1q9xchs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-03-quarterfinals-one-big-turn
 title: 'Quarterfinals: One Big Turn'
 published: '2006-12-03'
 column_slug: event-coverage

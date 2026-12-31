@@ -2,7 +2,6 @@
 id: 197xfncw
 kind: event
 lang: dan
-path: /dan/events/2019/competitive-standard-constructed-league-2019-04-29/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2019-04-29'
 column_slug: null

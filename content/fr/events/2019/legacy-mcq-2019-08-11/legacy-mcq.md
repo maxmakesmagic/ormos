@@ -2,7 +2,6 @@
 id: a18tqy92
 kind: event
 lang: fr
-path: /fr/events/2019/legacy-mcq-2019-08-11/legacy-mcq
 title: Legacy MCQ
 published: '2019-08-11'
 column_slug: null

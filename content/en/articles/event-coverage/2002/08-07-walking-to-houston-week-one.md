@@ -2,7 +2,6 @@
 id: yk5gqkhs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-07-walking-to-houston-week-one
 title: 'Walking to Houston: Week One'
 published: '2002-08-07'
 column_slug: event-coverage

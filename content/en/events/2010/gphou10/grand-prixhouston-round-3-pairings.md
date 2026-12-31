@@ -2,7 +2,6 @@
 id: j2109trf
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-3-pairings
 title: 'Grand Prix–Houston: Round 3 Pairings'
 published: '2010-04-03'
 column_slug: null

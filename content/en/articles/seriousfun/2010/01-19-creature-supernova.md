@@ -2,7 +2,6 @@
 id: 30pf8ckp
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/01-19-creature-supernova
 title: Creature Supernova
 published: '2010-01-19'
 column_slug: seriousfun

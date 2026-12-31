@@ -2,7 +2,6 @@
 id: ha1tcf1v
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/09-02-the-mechanics-of
 title: The Mechanics of
 published: '2013-09-02'
 column_slug: makingmagic

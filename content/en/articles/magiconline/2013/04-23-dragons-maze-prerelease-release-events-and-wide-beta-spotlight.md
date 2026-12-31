@@ -2,7 +2,6 @@
 id: j8y52j2x
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/04-23-dragons-maze-prerelease-release-events-and-wide-beta-spotlight
 title: Dragon's Maze Prerelease, Release Events, and Wide Beta Spotlight
 published: '2013-04-23'
 column_slug: magiconline

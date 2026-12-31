@@ -2,7 +2,6 @@
 id: gncffkav
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-06-sketches-meishin-the-mind-cage
 title: 'Sketches: Meishin, the Mind Cage'
 published: '2005-06-06'
 column_slug: arcana

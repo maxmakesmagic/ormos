@@ -2,7 +2,6 @@
 id: dwkn158b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-02-verdant-succession-tech
 title: Verdant Succession Tech
 published: '2003-05-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bqahk3vy
 kind: event
 lang: ja
-path: /ja/events/2004/columbus05/pro-tourcolumbus-05-qualifiers
 title: プロツア・コロンバス予選
 published: null
 column_slug: null

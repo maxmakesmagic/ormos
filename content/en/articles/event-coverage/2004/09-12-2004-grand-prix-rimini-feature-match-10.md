@@ -2,7 +2,6 @@
 id: n5gytdht
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/09-12-2004-grand-prix-rimini-feature-match-10
 title: 2004 Grand Prix Rimini Feature Match
 published: '2004-09-12'
 column_slug: event-coverage

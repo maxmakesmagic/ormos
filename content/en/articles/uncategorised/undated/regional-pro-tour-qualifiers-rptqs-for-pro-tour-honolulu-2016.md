@@ -2,7 +2,6 @@
 id: z38k9dg7
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/regional-pro-tour-qualifiers-rptqs-for-pro-tour-honolulu-2016
 title: Regional Pro Tour Qualifiers (RPTQs) for Pro Tour Honolulu 2016
 published: null
 column_slug: uncategorised

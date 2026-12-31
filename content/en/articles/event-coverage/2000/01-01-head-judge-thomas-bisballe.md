@@ -2,7 +2,6 @@
 id: qn0xy6cg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-head-judge-thomas-bisballe
 title: Head Judge Thomas Bisballe
 published: '2000-01-01'
 column_slug: event-coverage

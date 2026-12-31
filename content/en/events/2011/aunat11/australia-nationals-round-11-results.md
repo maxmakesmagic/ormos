@@ -2,7 +2,6 @@
 id: ba3kakz4
 kind: event
 lang: en
-path: /en/events/2011/aunat11/australia-nationals-round-11-results
 title: 'Australia Nationals: Round 11 Results'
 published: '2011-07-22'
 column_slug: null

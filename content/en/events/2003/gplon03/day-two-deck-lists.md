@@ -2,7 +2,6 @@
 id: 5gf8frfe
 kind: event
 lang: en
-path: /en/events/2003/gplon03/day-two-deck-lists
 title: Day Two Deck Lists
 published: null
 column_slug: null

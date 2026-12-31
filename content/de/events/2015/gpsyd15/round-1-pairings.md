@@ -2,7 +2,6 @@
 id: dka2get6
 kind: event
 lang: de
-path: /de/events/2015/gpsyd15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-10-10'
 column_slug: null

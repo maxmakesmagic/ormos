@@ -2,7 +2,6 @@
 id: 3f18zvvg
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/12-01-the-great-designer-search-2-finalists-daniel-williams
 title: 'The Great Designer Search 2 Finalists: Daniel Williams'
 published: '2010-12-01'
 column_slug: greatdesignersearch2

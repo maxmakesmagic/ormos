@@ -2,7 +2,6 @@
 id: cnqr3771
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2014-11-01'
 column_slug: null

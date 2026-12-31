@@ -2,7 +2,6 @@
 id: qagcxhc8
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-05-zen-block-constructed-daily-1002515-on-03-05-2010
 title: 'ZEN Block Constructed Daily #1002515 on 03/05/2010'
 published: '2010-03-05'
 column_slug: feature

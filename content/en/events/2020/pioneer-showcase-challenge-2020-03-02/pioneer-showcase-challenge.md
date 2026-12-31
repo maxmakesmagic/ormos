@@ -2,7 +2,6 @@
 id: 9j5r7gs3
 kind: event
 lang: en
-path: /en/events/2020/pioneer-showcase-challenge-2020-03-02/pioneer-showcase-challenge
 title: Pioneer Showcase Challenge
 published: '2020-03-02'
 column_slug: null

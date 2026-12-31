@@ -2,7 +2,6 @@
 id: 93zkeg9d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-30-round-4-tsuyoshi-fujita-vs-itaru-ishida
 title: 'Round 4: Tsuyoshi Fujita vs. Itaru Ishida'
 published: '2002-03-30'
 column_slug: event-coverage

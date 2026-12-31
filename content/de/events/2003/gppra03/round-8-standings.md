@@ -2,7 +2,6 @@
 id: wzcd7516
 kind: event
 lang: de
-path: /de/events/2003/gppra03/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

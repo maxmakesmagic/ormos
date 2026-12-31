@@ -2,7 +2,6 @@
 id: pqp1nsft
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/06-01-still-rareless-still-careless
 title: Still Rareless, Still Careless
 published: '2011-06-01'
 column_slug: buildingonabudget

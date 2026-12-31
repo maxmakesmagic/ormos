@@ -2,7 +2,6 @@
 id: 8xg2acx1
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-21-grand-prixminneapolis-event-information
 title: Grand Prix–Minneapolis Event Information
 published: '2009-09-21'
 column_slug: feature

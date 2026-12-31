@@ -2,7 +2,6 @@
 id: y8dqdbnz
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/04-20-when-a-cycle-isnt-a-cycle
 title: When a Cycle Isn't a Cycle
 published: '2007-04-20'
 column_slug: latestdevelopments

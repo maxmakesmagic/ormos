@@ -2,7 +2,6 @@
 id: 08mrhfdf
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-01-banned-restricted-update-for-september-1-2005
 title: Banned/Restricted Update for September 1, 2005
 published: '2005-09-01'
 column_slug: feature

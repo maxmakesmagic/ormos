@@ -2,7 +2,6 @@
 id: qbfq3p9x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-6-wesh-wesh-crew-vs-object-of-affection
 title: 'Round 6: Wesh Wesh Crew vs. Object of Affection'
 published: '2003-06-07'
 column_slug: event-coverage

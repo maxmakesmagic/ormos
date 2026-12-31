@@ -2,7 +2,6 @@
 id: ps4c7g0h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/10-23-2011-grand-prix-amsterdam-top-32-decks
 title: 2011 Grand Prix Amsterdam Top 32 Decks
 published: '2011-10-23'
 column_slug: event-coverage

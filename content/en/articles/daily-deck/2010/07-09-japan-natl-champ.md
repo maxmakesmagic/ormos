@@ -2,7 +2,6 @@
 id: 43t3zahk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/07-09-japan-natl-champ
 title: Japan Nat’l Champ
 published: '2010-07-09'
 column_slug: daily-deck

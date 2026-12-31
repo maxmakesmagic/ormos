@@ -2,7 +2,6 @@
 id: xf3qrqds
 kind: event
 lang: en
-path: /en/events/2007/yokohama07-uk/pro-tour-yokohama-07-qualifiers
 title: Pro Tour Yokohama '07 - Qualifiers
 published: null
 column_slug: null

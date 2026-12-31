@@ -2,7 +2,6 @@
 id: df3kd2c6
 kind: event
 lang: en
-path: /en/events/2010/worlds10/video-feature-worlds-opening-ceremonies
 title: 'Video Feature: Worlds Opening Ceremonies'
 published: '2010-12-09'
 column_slug: null

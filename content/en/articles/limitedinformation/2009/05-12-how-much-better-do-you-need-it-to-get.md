@@ -2,7 +2,6 @@
 id: 27c90nav
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/05-12-how-much-better-do-you-need-it-to-get
 title: How Much Better Do You Need It to Get?
 published: '2009-05-12'
 column_slug: limitedinformation

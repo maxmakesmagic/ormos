@@ -2,7 +2,6 @@
 id: ckdb9qw6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/10-13-round-3-pairings
 title: Round 3 Pairings
 published: '2007-10-13'
 column_slug: event-coverage

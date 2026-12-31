@@ -2,7 +2,6 @@
 id: b74wqsg6
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/08-22-old-faithfuls
 title: Old Faithfuls
 published: '2013-08-22'
 column_slug: command-tower

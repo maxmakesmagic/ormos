@@ -2,7 +2,6 @@
 id: m2w09sws
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-07-round-3-pairings
 title: Round 3 Pairings
 published: '2005-08-07'
 column_slug: event-coverage

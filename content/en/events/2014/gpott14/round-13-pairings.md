@@ -2,7 +2,6 @@
 id: bcq4x31b
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2014-11-24'
 column_slug: null

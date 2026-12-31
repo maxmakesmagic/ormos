@@ -2,7 +2,6 @@
 id: w04rmt3z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-15-draft-5-report-nicolai-herzog
 title: 'Draft 5 Report: Nicolai Herzog'
 published: '2004-05-15'
 column_slug: event-coverage

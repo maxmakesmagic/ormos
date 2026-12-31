@@ -2,7 +2,6 @@
 id: nt41kae0
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/finals-no-controlling-this-zoo
 title: 'Finals: No Controlling this Zoo'
 published: null
 column_slug: null

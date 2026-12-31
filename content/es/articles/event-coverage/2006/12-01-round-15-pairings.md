@@ -2,7 +2,6 @@
 id: 7mgs8xqr
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/12-01-round-15-pairings
 title: Round 15 Pairings
 published: '2006-12-01'
 column_slug: event-coverage

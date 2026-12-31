@@ -2,7 +2,6 @@
 id: nrts34pc
 kind: article
 lang: en
-path: /en/articles/pressreleases/2003/05-09-press-release
 title: Press Release
 published: '2003-05-09'
 column_slug: pressreleases

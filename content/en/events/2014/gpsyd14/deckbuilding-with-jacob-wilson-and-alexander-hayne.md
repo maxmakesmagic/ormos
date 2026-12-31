@@ -2,7 +2,6 @@
 id: 5a30nf0k
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/deckbuilding-with-jacob-wilson-and-alexander-hayne
 title: DECKBUILDING WITH JACOB WILSON AND ALEXANDER HAYNE
 published: '2014-08-23'
 column_slug: null

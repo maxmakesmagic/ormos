@@ -2,7 +2,6 @@
 id: m5b2acn2
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/quick-question-1-what-fate-reforged-card-have-you-enjoyed-playing-with-the-most
 title: 'Quick Question #1: What Fate Reforged card have you enjoyed playing with the
   most?'
 published: '2015-03-13'

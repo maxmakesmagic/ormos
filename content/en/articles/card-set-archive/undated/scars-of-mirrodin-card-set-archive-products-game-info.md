@@ -2,7 +2,6 @@
 id: f95yzdr1
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/scars-of-mirrodin-card-set-archive-products-game-info
 title: SCARS OF MIRRODIN - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

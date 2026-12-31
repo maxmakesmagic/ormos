@@ -2,7 +2,6 @@
 id: qk9h5d1s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-24-2005-champs-decklists-nebraska
 title: '2005 Champs Decklists: Nebraska'
 published: '2005-10-24'
 column_slug: event-coverage

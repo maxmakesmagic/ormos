@@ -2,7 +2,6 @@
 id: w0z58h70
 kind: event
 lang: en
-path: /en/events/2007/gpbri07/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

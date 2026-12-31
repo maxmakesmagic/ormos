@@ -2,7 +2,6 @@
 id: sv3j5b6w
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/11-18-beast-of-show
 title: Beast of Show
 published: '2002-11-18'
 column_slug: makingmagic

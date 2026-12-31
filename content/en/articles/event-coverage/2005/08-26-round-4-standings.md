@@ -2,7 +2,6 @@
 id: rw8bnjjz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-26-round-4-standings
 title: Round 4 Standings
 published: '2005-08-26'
 column_slug: event-coverage

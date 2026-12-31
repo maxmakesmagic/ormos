@@ -2,7 +2,6 @@
 id: 5nq6mxkn
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-15-pairings
 title: Grand Prix Prague Round 15 Pairings
 published: '2013-09-01'
 column_slug: null

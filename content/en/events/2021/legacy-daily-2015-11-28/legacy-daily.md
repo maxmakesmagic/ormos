@@ -2,7 +2,6 @@
 id: va907bk8
 kind: event
 lang: en
-path: /en/events/2021/legacy-daily-2015-11-28/legacy-daily
 title: Legacy Daily
 published: '2015-11-28'
 column_slug: null

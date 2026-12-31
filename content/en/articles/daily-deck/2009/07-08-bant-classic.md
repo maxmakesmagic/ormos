@@ -2,7 +2,6 @@
 id: n07jnrk7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/07-08-bant-classic
 title: Bant Classic
 published: '2009-07-08'
 column_slug: daily-deck

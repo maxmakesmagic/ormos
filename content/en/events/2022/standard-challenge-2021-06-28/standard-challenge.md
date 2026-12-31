@@ -2,7 +2,6 @@
 id: f9ge74de
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2021-06-28/standard-challenge
 title: Standard Challenge
 published: '2021-06-28'
 column_slug: null

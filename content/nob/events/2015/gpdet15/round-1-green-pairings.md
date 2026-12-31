@@ -2,7 +2,6 @@
 id: ajby0yv6
 kind: event
 lang: nob
-path: /nob/events/2015/gpdet15/round-1-green-pairings
 title: ROUND 1 GREEN PAIRINGS
 published: '2015-08-15'
 column_slug: null

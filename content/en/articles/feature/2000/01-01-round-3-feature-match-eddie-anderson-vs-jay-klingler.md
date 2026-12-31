@@ -2,7 +2,6 @@
 id: 33qw4xdt
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-3-feature-match-eddie-anderson-vs-jay-klingler
 title: Round 3 Feature Match - Eddie Anderson vs. Jay Klingler
 published: '2000-01-01'
 column_slug: feature

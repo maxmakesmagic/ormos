@@ -2,7 +2,6 @@
 id: kfx528k5
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/11-28-the-arena-cube-draft-december-13january-1
 title: The Arena Cube Draft, December 13–January 1
 published: '2022-11-28'
 column_slug: mtg-arena

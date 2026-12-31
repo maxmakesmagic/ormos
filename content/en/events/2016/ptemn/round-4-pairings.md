@@ -2,7 +2,6 @@
 id: 3r8ag2f4
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-08-05'
 column_slug: null

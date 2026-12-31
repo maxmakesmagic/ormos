@@ -2,7 +2,6 @@
 id: egzwh6za
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/10-04-how-to-create-kaladesh-combos
 title: How to Create Kaladesh Combos
 published: '2016-10-04'
 column_slug: how-to-build

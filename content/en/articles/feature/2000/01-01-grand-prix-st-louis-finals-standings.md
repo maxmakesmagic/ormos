@@ -2,7 +2,6 @@
 id: fnkv7nxt
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-st-louis-finals-standings
 title: Grand Prix St. Louis Finals Standings
 published: '2000-01-01'
 column_slug: feature

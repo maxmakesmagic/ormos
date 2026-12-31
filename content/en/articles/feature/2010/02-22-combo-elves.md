@@ -2,7 +2,6 @@
 id: wep5fapy
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-22-combo-elves
 title: Combo Elves
 published: '2010-02-22'
 column_slug: feature

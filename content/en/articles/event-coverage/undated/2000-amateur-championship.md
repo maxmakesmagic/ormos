@@ -2,7 +2,6 @@
 id: s6v4ca8p
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-amateur-championship
 title: 2000 AMATEUR CHAMPIONSHIP
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 12ksanq7
 kind: event
 lang: en
-path: /en/events/2015/gppra15/day-2-metagame-breakdown-of-grand-prix-prague-2015
 title: Day 2 Metagame Breakdown of Grand Prix Prague 2015
 published: '2015-08-30'
 column_slug: null

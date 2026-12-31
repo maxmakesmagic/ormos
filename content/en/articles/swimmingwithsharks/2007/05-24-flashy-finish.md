@@ -2,7 +2,6 @@
 id: 2a8ag9sd
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/05-24-flashy-finish
 title: Flashy Finish
 published: '2007-05-24'
 column_slug: swimmingwithsharks

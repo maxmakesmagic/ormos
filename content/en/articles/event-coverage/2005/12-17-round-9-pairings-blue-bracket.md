@@ -2,7 +2,6 @@
 id: 5ry7zmst
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-17-round-9-pairings-blue-bracket
 title: Round 9 Pairings (Blue Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

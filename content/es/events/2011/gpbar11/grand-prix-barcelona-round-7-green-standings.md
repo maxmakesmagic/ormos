@@ -2,7 +2,6 @@
 id: 15dqk0j1
 kind: event
 lang: es
-path: /es/events/2011/gpbar11/grand-prix-barcelona-round-7-green-standings
 title: Grand Prix Barcelona Round 7 Green Standings
 published: '2011-03-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j46dzd9x
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-08-extended
 title: 新しいExtendedの世界へようこそ!
 published: '2002-11-08'
 column_slug: event-coverage

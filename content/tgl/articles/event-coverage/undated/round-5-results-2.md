@@ -2,7 +2,6 @@
 id: v2bpr1ej
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-5-results-2
 title: Round 5 Results
 published: null
 column_slug: event-coverage

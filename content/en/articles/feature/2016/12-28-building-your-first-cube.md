@@ -2,7 +2,6 @@
 id: qgwp8mae
 kind: article
 lang: en
-path: /en/articles/feature/2016/12-28-building-your-first-cube
 title: Building Your First Cube
 published: '2016-12-28'
 column_slug: feature

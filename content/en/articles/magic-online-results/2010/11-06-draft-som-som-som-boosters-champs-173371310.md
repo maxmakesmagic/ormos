@@ -2,7 +2,6 @@
 id: ht1v7327
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/11-06-draft-som-som-som-boosters-champs-173371310
 title: 'Draft SOM SOM SOM Boosters Champs #173371310'
 published: '2010-11-06'
 column_slug: magic-online-results

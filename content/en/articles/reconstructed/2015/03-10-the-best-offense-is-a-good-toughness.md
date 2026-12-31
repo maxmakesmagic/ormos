@@ -2,7 +2,6 @@
 id: tz9jgb0p
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/03-10-the-best-offense-is-a-good-toughness
 title: The Best Offense is a Good Toughness
 published: '2015-03-10'
 column_slug: reconstructed

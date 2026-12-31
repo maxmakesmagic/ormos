@@ -2,7 +2,6 @@
 id: 83c1k58z
 kind: article
 lang: en
-path: /en/articles/arcana/2007/09-19-lorwyn-preview-crossword
 title: Lorwyn Preview Crossword
 published: '2007-09-19'
 column_slug: arcana

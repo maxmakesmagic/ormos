@@ -2,7 +2,6 @@
 id: 9srcgv34
 kind: event
 lang: en
-path: /en/events/2015/gpman15/quick-questions-3
 title: 'QUICK QUESTIONS #3'
 published: '2015-01-04'
 column_slug: null

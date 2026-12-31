@@ -2,7 +2,6 @@
 id: x5y6fmam
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-25-2005-champs-decklists-california
 title: '2005 Champs Decklists: California'
 published: '2005-10-25'
 column_slug: event-coverage

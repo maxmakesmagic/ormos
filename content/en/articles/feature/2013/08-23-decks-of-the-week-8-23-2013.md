@@ -2,7 +2,6 @@
 id: s1z13665
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-23-decks-of-the-week-8-23-2013
 title: 'Decks of the Week: 8/23/2013'
 published: '2013-08-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: edk9jspk
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2018/04-05-round-13-results
 title: Round 13 Results
 published: '2018-04-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c0f9c980
 kind: article
 lang: en
-path: /en/articles/2015-wmcq-top-8-decklists/2015/09-19-so-jos-dos-campos-brazil
 title: So Jos dos Campos, Brazil
 published: '2015-09-19'
 column_slug: 2015-wmcq-top-8-decklists

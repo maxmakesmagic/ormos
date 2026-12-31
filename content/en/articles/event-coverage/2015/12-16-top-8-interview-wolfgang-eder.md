@@ -2,7 +2,6 @@
 id: 7bvqbx26
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-interview-wolfgang-eder
 title: Top 8 Interview - Wolfgang Eder
 published: '2015-12-16'
 column_slug: event-coverage

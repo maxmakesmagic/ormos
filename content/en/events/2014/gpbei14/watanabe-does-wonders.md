@@ -2,7 +2,6 @@
 id: 3nxmnke9
 kind: event
 lang: en
-path: /en/events/2014/gpbei14/watanabe-does-wonders
 title: Watanabe Does Wonders!
 published: '2014-03-30'
 column_slug: null

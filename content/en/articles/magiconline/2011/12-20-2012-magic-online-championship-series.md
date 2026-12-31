@@ -2,7 +2,6 @@
 id: 8py21543
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/12-20-2012-magic-online-championship-series
 title: 2012 Magic Online Championship Series
 published: '2011-12-20'
 column_slug: magiconline

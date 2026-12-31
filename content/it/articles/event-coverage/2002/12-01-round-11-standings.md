@@ -2,7 +2,6 @@
 id: zt1d0632
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/12-01-round-11-standings
 title: Round 11 Standings
 published: '2002-12-01'
 column_slug: event-coverage

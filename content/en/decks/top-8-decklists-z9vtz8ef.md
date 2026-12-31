@@ -2,7 +2,6 @@
 id: z9vtz8ef
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-z9vtz8ef
 title: TOP 8 DECKLISTS
 published: 2017-02-04
 event_code: null

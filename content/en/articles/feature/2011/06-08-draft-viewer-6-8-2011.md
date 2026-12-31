@@ -2,7 +2,6 @@
 id: k7mvm1v6
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-08-draft-viewer-6-8-2011
 title: 'Draft Viewer: 6/8/2011'
 published: '2011-06-08'
 column_slug: feature

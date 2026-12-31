@@ -2,7 +2,6 @@
 id: 6d1y0jtx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/02-17-extended-fish
 title: Extended Fish
 published: '2009-02-17'
 column_slug: daily-deck

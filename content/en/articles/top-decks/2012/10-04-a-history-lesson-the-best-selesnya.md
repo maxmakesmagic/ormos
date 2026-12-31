@@ -2,7 +2,6 @@
 id: fybgv5yf
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/10-04-a-history-lesson-the-best-selesnya
 title: 'A History Lesson: The Best Selesnya'
 published: '2012-10-04'
 column_slug: top-decks

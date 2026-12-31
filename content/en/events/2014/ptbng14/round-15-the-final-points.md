@@ -2,7 +2,6 @@
 id: 71pqazgj
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/round-15-the-final-points
 title: 'Round 15: The Final Points'
 published: '2014-02-22'
 column_slug: null

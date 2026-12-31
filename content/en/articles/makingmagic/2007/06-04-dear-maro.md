@@ -2,7 +2,6 @@
 id: qgbxkqrw
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/06-04-dear-maro
 title: Dear Maro
 published: '2007-06-04'
 column_slug: makingmagic

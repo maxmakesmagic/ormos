@@ -2,7 +2,6 @@
 id: ydc6jsh6
 kind: event
 lang: ja
-path: /ja/events/2003/ptven03/ryan-fuller-disqualified
 title: Ryan Fuller Disqualified
 published: null
 column_slug: null

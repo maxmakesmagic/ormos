@@ -2,7 +2,6 @@
 id: zynfpkn8
 kind: event
 lang: es
-path: /es/events/2006/gpbarc06/round-13-pods
 title: Round 13 Pods
 published: null
 column_slug: null

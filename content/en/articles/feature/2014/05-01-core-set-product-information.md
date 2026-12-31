@@ -2,7 +2,6 @@
 id: zd308twv
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-01-core-set-product-information
 title: Core Set Product Information
 published: '2014-05-01'
 column_slug: feature

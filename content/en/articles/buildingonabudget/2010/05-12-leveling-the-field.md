@@ -2,7 +2,6 @@
 id: 9n8qzycz
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/05-12-leveling-the-field
 title: Leveling the Field
 published: '2010-05-12'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: hk2mrtb3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-09-rise-of-the-eldrazi-game-day-hiveworld-koln-germany
 title: 'Rise of the Eldrazi Game Day: Hiveworld, Koln, Germany'
 published: '2010-06-09'
 column_slug: event-coverage

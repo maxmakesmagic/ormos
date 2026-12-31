@@ -2,7 +2,6 @@
 id: 6z6g9t77
 kind: event
 lang: en
-path: /en/events/2015/ptori/the-vancouver-mulligan-rule
 title: The Vancouver Mulligan Rule
 published: '2015-07-31'
 column_slug: null

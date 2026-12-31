@@ -2,7 +2,6 @@
 id: 8abz87ta
 kind: article
 lang: en
-path: /en/articles/feature/2023/05-31-whats-new-on-the-list-for-the-lord-of-the-rings-tales-of-middle-earthtm
 title: 'What''s New on The List for The Lord of the Rings: Tales of Middle-earth™'
 published: '2023-05-31'
 column_slug: feature

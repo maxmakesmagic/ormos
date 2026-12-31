@@ -2,7 +2,6 @@
 id: 6779wzbj
 kind: event
 lang: es
-path: /es/events/2010/branat10/round-2-results
 title: Round 2 Results
 published: '2010-09-18'
 column_slug: null

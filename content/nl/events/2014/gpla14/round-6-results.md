@@ -2,7 +2,6 @@
 id: 135ck23j
 kind: event
 lang: nl
-path: /nl/events/2014/gpla14/round-6-results
 title: ROUND 6 RESULTS
 published: '2014-10-19'
 column_slug: null

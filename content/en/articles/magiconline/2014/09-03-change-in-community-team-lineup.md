@@ -2,7 +2,6 @@
 id: 50z1k1k1
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/09-03-change-in-community-team-lineup
 title: Change in Community Team Lineup
 published: '2014-09-03'
 column_slug: magiconline

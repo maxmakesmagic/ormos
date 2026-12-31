@@ -2,7 +2,6 @@
 id: dbvkemgh
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2019-12-12/pioneer-league
 title: Pioneer League
 published: '2019-12-12'
 column_slug: null

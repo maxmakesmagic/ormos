@@ -2,7 +2,6 @@
 id: q3wn1r1m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/02-01-round-15-feature-match-jesus-enriquez-mayoral-vs-eduardo-dos-santos-vieira
 title: 'Round 15 Feature Match: Jesus Enriquez Mayoral vs Eduardo dos Santos Vieira'
 published: '2015-02-01'
 column_slug: event-coverage

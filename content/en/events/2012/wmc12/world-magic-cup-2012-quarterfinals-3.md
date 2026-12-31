@@ -2,7 +2,6 @@
 id: g6gaf9d9
 kind: event
 lang: en
-path: /en/events/2012/wmc12/world-magic-cup-2012-quarterfinals-3
 title: World Magic Cup 2012 Quarterfinals
 published: '2012-08-19'
 column_slug: null

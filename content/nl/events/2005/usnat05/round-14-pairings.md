@@ -2,7 +2,6 @@
 id: 6me1wzv3
 kind: event
 lang: nl
-path: /nl/events/2005/usnat05/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

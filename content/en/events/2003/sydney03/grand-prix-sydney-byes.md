@@ -2,7 +2,6 @@
 id: dhda4e1b
 kind: event
 lang: en
-path: /en/events/2003/sydney03/grand-prix-sydney-byes
 title: Grand Prix Sydney Byes
 published: null
 column_slug: null

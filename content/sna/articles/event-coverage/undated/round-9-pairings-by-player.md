@@ -2,7 +2,6 @@
 id: tseavb6p
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-9-pairings-by-player
 title: Round 9 Pairings (by Player)
 published: null
 column_slug: event-coverage

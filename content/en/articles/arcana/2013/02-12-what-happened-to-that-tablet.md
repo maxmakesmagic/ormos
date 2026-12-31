@@ -2,7 +2,6 @@
 id: dxdqt9xb
 kind: article
 lang: en
-path: /en/articles/arcana/2013/02-12-what-happened-to-that-tablet
 title: What Happened to That Tablet?
 published: '2013-02-12'
 column_slug: arcana

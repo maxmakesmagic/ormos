@@ -2,7 +2,6 @@
 id: 7fbffyp3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-01-round-10-feature-match-gao-tan-chancellor-valakut-vs-wu-yue-blue-black-control
 title: 'Round 10: Feature Match – Gao Tan (Chancellor Valakut) vs. Wu Yue (Blue Black
   Control)'
 published: '2011-07-01'

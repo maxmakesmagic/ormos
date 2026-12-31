@@ -2,7 +2,6 @@
 id: xbf9pfpj
 kind: event
 lang: en
-path: /en/events/2003/ehi03/complete-the-block-rules
 title: Complete the Block Rules
 published: null
 column_slug: null

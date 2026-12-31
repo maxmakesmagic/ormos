@@ -2,7 +2,6 @@
 id: 5a0w09v1
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/japan-national-championship-final-standings
 title: 'Japan National Championship: Final Standings'
 published: '2008-09-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6bzca64s
 kind: event
 lang: en
-path: /en/events/2013/2013/2013-magic-world-championship
 title: 2013 Magic World Championship
 published: null
 column_slug: null

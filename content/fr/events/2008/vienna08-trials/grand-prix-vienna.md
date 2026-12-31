@@ -2,7 +2,6 @@
 id: d1kmmxc9
 kind: event
 lang: fr
-path: /fr/events/2008/vienna08-trials/grand-prix-vienna
 title: Grand Prix – Vienna
 published: null
 column_slug: null

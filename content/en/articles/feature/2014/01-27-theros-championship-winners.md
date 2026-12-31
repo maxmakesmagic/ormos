@@ -2,7 +2,6 @@
 id: frjcmj9d
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-27-theros-championship-winners
 title: Theros Championship Winners
 published: '2014-01-27'
 column_slug: feature

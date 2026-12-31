@@ -2,7 +2,6 @@
 id: 5rpxwwwr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-16-sunday-7-49-p-m-shuuhei-super-sealed
 title: Sunday, 7:49 p.m. – Shuuhei Super Sealed
 published: '2011-07-16'
 column_slug: event-coverage

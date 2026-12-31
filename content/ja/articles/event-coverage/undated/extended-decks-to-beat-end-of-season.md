@@ -2,7 +2,6 @@
 id: ja8h648h
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/extended-decks-to-beat-end-of-season
 title: Extended Decks to Beat ～End of Season～
 published: null
 column_slug: event-coverage

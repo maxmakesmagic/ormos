@@ -2,7 +2,6 @@
 id: 72q8yks4
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/gabriel-nassif-vs-dirk-baberowski
 title: '決勝: Gabriel Nassif vs. Dirk Baberowski'
 published: null
 column_slug: event-coverage

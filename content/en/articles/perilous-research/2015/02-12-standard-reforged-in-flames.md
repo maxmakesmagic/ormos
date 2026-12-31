@@ -2,7 +2,6 @@
 id: apzj7h3t
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/02-12-standard-reforged-in-flames
 title: Standard, Reforged in Flames
 published: '2015-02-12'
 column_slug: perilous-research

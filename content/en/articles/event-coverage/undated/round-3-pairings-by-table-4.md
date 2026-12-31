@@ -2,7 +2,6 @@
 id: bjc1t0en
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-pairings-by-table-4
 title: Round 3 Pairings by Table
 published: null
 column_slug: event-coverage

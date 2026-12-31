@@ -2,7 +2,6 @@
 id: hrdsbv7q
 kind: article
 lang: en
-path: /en/articles/feature/2022/03-13-the-top-8-decks-and-players-of-the-neon-dynasty-championship
 title: The Top 8 Decks and Players of the Neon Dynasty Championship
 published: '2022-03-13'
 column_slug: feature

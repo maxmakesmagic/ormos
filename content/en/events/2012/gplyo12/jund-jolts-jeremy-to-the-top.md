@@ -2,7 +2,6 @@
 id: chnraqnh
 kind: event
 lang: en
-path: /en/events/2012/gplyo12/jund-jolts-jeremy-to-the-top
 title: Jund Jolts Jeremy to the Top
 published: '2012-11-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 57mdtp9d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-09-video-deck-tech-wolf-run-ramp-with-eric-froehlich
 title: 'Video Deck Tech: Wolf-Run Ramp with Eric Froehlich'
 published: '2012-02-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3tqrd8w4
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/protour-venice-deck-analysis-cycling-the-metagame
 title: ProTour Venice Deck Analysis - Cycling the Metagame
 published: null
 column_slug: event-coverage

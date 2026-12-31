@@ -2,7 +2,6 @@
 id: sw3svcab
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/01-31-how-to-build-combo
 title: How to Build Combo
 published: '2017-01-31'
 column_slug: how-to-build

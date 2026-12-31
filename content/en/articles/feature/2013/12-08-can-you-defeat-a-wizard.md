@@ -2,7 +2,6 @@
 id: hf8ebvqz
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-can-you-defeat-a-wizard
 title: Can You Defeat a Wizard?
 published: '2013-12-08'
 column_slug: feature

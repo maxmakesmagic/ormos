@@ -2,7 +2,6 @@
 id: q448kmme
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/05-09-the-m-files-journey-into-nyx-part-1-wub
 title: 'The M Files: Journey into Nyx, Part 1 (WUB)'
 published: '2014-05-09'
 column_slug: latestdevelopments

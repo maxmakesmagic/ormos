@@ -2,7 +2,6 @@
 id: 9mf1zpkf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tourberlin-day-1-decklists-n-r
 title: 'Pro Tour–Berlin Day 1 Decklists: N-R'
 published: null
 column_slug: event-coverage

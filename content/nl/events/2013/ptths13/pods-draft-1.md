@@ -2,7 +2,6 @@
 id: dk31h511
 kind: event
 lang: nl
-path: /nl/events/2013/ptths13/pods-draft-1
 title: 'Pods: Draft 1'
 published: '2013-10-12'
 column_slug: null

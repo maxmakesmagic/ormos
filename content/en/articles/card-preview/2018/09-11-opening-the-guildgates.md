@@ -2,7 +2,6 @@
 id: 5bngec1n
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/09-11-opening-the-guildgates
 title: Opening the Guildgates
 published: '2018-09-11'
 column_slug: card-preview

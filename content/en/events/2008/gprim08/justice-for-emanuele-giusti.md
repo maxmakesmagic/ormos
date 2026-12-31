@@ -2,7 +2,6 @@
 id: xswcb10c
 kind: event
 lang: en
-path: /en/events/2008/gprim08/justice-for-emanuele-giusti
 title: Justice for Emanuele Giusti!
 published: '2008-09-13'
 column_slug: null

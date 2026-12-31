@@ -2,7 +2,6 @@
 id: gwfqgnfk
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/04-29-tempest-remastered-primer
 title: Tempest Remastered Primer
 published: '2015-04-29'
 column_slug: limitedinformation

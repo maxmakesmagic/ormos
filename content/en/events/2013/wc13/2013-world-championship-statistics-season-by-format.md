@@ -2,7 +2,6 @@
 id: 34116mgw
 kind: event
 lang: en
-path: /en/events/2013/wc13/2013-world-championship-statistics-season-by-format
 title: '2013 World Championship Statistics: Season by Format'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bbzw7j33
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-18-round-4-standings
 title: Round 4 Standings
 published: '2015-12-18'
 column_slug: event-coverage

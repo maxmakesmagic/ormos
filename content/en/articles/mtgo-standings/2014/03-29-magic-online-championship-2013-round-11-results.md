@@ -2,7 +2,6 @@
 id: kgqbawkb
 kind: article
 lang: en
-path: /en/articles/mtgo-standings/2014/03-29-magic-online-championship-2013-round-11-results
 title: MAGIC ONLINE CHAMPIONSHIP 2013 ROUND 11 RESULTS
 published: '2014-03-29'
 column_slug: mtgo-standings

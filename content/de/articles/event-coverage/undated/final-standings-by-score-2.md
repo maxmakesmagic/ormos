@@ -2,7 +2,6 @@
 id: sn134crz
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/final-standings-by-score-2
 title: Final Standings (By Score)
 published: null
 column_slug: event-coverage

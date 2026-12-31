@@ -2,7 +2,6 @@
 id: fjdpth5k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-grand-prix-prague-introduction
 title: Grand Prix Prague Introduction
 published: '2000-01-01'
 column_slug: event-coverage

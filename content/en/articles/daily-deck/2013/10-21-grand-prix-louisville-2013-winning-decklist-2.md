@@ -2,7 +2,6 @@
 id: kmry5366
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/10-21-grand-prix-louisville-2013-winning-decklist-2
 title: Grand Prix Louisville 2013 Winning Decklist
 published: '2013-10-21'
 column_slug: daily-deck

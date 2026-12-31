@@ -2,7 +2,6 @@
 id: 1zkwnbtq
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/eldritch-moon-cards
 title: Eldritch Moon Cards
 published: null
 column_slug: uncategorised

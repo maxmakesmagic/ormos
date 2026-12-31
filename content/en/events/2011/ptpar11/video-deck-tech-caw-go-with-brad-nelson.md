@@ -2,7 +2,6 @@
 id: yw7ejze4
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/video-deck-tech-caw-go-with-brad-nelson
 title: 'Video Deck Tech: Caw-Go with Brad Nelson'
 published: '2011-02-10'
 column_slug: null

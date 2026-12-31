@@ -2,7 +2,6 @@
 id: 9dwm4vqp
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/final-standings
 title: Final Standings
 published: '2018-07-23'
 column_slug: null

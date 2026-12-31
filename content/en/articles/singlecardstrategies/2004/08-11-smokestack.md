@@ -2,7 +2,6 @@
 id: 2pkppfaq
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/08-11-smokestack
 title: Smokestack
 published: '2004-08-11'
 column_slug: singlecardstrategies

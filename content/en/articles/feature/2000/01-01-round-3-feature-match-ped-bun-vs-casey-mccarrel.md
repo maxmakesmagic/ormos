@@ -2,7 +2,6 @@
 id: fwak6wes
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-3-feature-match-ped-bun-vs-casey-mccarrel
 title: Round 3 Feature Match - Ped Bun vs. Casey McCarrel
 published: '2000-01-01'
 column_slug: feature

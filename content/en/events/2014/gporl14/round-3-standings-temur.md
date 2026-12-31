@@ -2,7 +2,6 @@
 id: h7wvhwqp
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-3-standings-temur
 title: ROUND 3 STANDINGS - TEMUR
 published: '2014-10-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 04mkbsvm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-30-grand-prix-atlanta-round-5-pairings
 title: Grand Prix Atlanta Round 5 Pairings
 published: '2012-06-30'
 column_slug: event-coverage

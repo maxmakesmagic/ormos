@@ -2,7 +2,6 @@
 id: ts95b5a4
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-6-justin-gary-vs-gabriel-nassif
 title: 'Round 6: Justin Gary vs. Gabriel Nassif'
 published: null
 column_slug: null

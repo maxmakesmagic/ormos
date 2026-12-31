@@ -2,7 +2,6 @@
 id: zszpxwff
 kind: article
 lang: en
-path: /en/articles/feature/undated/pro-tour-los-angeles-2000
 title: Pro Tour-Los Angeles 2000
 published: null
 column_slug: feature

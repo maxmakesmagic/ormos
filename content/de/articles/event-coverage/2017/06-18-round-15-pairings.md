@@ -2,7 +2,6 @@
 id: c5tsjekw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/06-18-round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2017-06-18'
 column_slug: event-coverage

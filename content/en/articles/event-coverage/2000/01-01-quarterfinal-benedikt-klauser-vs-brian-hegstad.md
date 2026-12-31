@@ -2,7 +2,6 @@
 id: 0gmh9hcq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-benedikt-klauser-vs-brian-hegstad
 title: 'Quarterfinal: Benedikt Klauser vs. Brian Hegstad'
 published: '2000-01-01'
 column_slug: event-coverage

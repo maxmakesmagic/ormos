@@ -2,7 +2,6 @@
 id: 7hkrhf52
 kind: event
 lang: en
-path: /en/events/2019/legacy-league-2019-09-14/legacy-league
 title: Legacy League
 published: '2019-09-14'
 column_slug: null

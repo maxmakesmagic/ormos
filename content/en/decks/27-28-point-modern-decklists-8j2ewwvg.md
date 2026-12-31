@@ -2,7 +2,6 @@
 id: 8j2ewwvg
 kind: deck
 lang: en
-path: /en/decks/27-28-point-modern-decklists-8j2ewwvg
 title: 27-28 Point Modern Decklists
 published: 2018-02-03
 event_code: null

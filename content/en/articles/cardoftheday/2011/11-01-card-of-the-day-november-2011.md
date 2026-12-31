@@ -2,7 +2,6 @@
 id: s1cazwy0
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2011/11-01-card-of-the-day-november-2011
 title: Card of the Day - November, 2011
 published: '2011-11-01'
 column_slug: cardoftheday

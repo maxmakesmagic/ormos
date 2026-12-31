@@ -2,7 +2,6 @@
 id: bgdqdcxd
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/06-01-spotlight-cube-series-amazs-peasant-cube
 title: Spotlight Cube Series – Amaz's Peasant Cube
 published: '2020-06-01'
 column_slug: magiconline

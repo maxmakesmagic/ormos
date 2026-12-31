@@ -2,7 +2,6 @@
 id: 0kf7nyyz
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2006/01-11-seven-keys-to-beating-countermagic
 title: Seven Keys to Beating Countermagic
 published: '2006-01-11'
 column_slug: theplaysthething

@@ -2,7 +2,6 @@
 id: 6ssa5spt
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/07-01-setting-up-the-paragons
 title: Setting Up the Paragons
 published: '2014-07-01'
 column_slug: limitedinformation

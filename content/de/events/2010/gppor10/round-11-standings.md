@@ -2,7 +2,6 @@
 id: z0ympqxe
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-11-standings
 title: Round 11 Standings
 published: '2010-09-12'
 column_slug: null

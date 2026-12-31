@@ -2,7 +2,6 @@
 id: 2npaqdz5
 kind: event
 lang: en
-path: /en/events/2004/gpoka04/day-two
 title: 'Day Two:'
 published: null
 column_slug: null

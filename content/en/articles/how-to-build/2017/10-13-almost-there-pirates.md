@@ -2,7 +2,6 @@
 id: vd6f6daq
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/10-13-almost-there-pirates
 title: 'Almost There: Pirates'
 published: '2017-10-13'
 column_slug: how-to-build

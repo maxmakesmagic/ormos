@@ -2,7 +2,6 @@
 id: h4dyccv7
 kind: event
 lang: es
-path: /es/events/2011/spnat11/2011-spain-national-championship-round-11-standings
 title: 2011 Spain National Championship - Round 11 Standings
 published: '2011-08-13'
 column_slug: null

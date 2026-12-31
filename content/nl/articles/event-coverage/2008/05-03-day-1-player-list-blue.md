@@ -2,7 +2,6 @@
 id: kp6n1tvz
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-day-1-player-list-blue
 title: Day 1 Player List (Blue)
 published: '2008-05-03'
 column_slug: event-coverage

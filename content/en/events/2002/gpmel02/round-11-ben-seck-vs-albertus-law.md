@@ -2,7 +2,6 @@
 id: erf600nf
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/round-11-ben-seck-vs-albertus-law
 title: 'Round 11: Ben Seck vs. Albertus Law'
 published: null
 column_slug: null

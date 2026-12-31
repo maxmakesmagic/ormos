@@ -2,7 +2,6 @@
 id: 8qj7ger7
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/round-10-takahiro-fukuchi-vs-itaru-ishida
 title: 'Round 10: Takahiro Fukuchi vs. Itaru Ishida'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 959ed7zf
 kind: event
 lang: nob
-path: /nob/events/2019/gpatl18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-10-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7e6zhed6
 kind: article
 lang: en
-path: /en/articles/arcana/2014/02-27-esther-morena-morales
 title: Esther Morena Morales
 published: '2014-02-27'
 column_slug: arcana

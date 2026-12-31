@@ -2,7 +2,6 @@
 id: dmgjym17
 kind: event
 lang: de
-path: /de/events/2014/gppar14/grand-prix-paris-coverage-round-14-pairings
 title: Grand Prix Paris Coverage Round 14 Pairings
 published: '2014-02-16'
 column_slug: null

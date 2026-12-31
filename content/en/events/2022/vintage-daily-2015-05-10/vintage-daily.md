@@ -2,7 +2,6 @@
 id: az7b7fdr
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2015-05-10/vintage-daily
 title: Vintage Daily
 published: '2015-05-10'
 column_slug: null

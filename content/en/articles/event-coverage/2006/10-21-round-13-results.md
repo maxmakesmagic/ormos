@@ -2,7 +2,6 @@
 id: ndnncbte
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-21-round-13-results
 title: Round 13 Results
 published: '2006-10-21'
 column_slug: event-coverage

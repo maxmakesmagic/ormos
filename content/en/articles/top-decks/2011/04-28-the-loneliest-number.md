@@ -2,7 +2,6 @@
 id: f58tqvja
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/04-28-the-loneliest-number
 title: The Loneliest Number
 published: '2011-04-28'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: r5n30c9s
 kind: event
 lang: en
-path: /en/events/2004/gpcol04/semifinals
 title: 'Semifinals:'
 published: null
 column_slug: null

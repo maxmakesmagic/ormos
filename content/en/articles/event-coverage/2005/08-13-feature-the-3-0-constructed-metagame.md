@@ -2,7 +2,6 @@
 id: w2mqpnan
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-13-feature-the-3-0-constructed-metagame
 title: 'Feature: The 3-0 Constructed Metagame'
 published: '2005-08-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fgky8zxf
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2014-12-03'
 column_slug: null

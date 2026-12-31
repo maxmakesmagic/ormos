@@ -2,7 +2,6 @@
 id: y39a7qye
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/11-20-learning-to-juggle
 title: Learning to Juggle
 published: '2007-11-20'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 66nh1rj9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/12-04-all-in-red
 title: All-In Red
 published: '2009-12-04'
 column_slug: daily-deck

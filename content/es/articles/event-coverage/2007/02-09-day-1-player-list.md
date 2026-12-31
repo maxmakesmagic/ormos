@@ -2,7 +2,6 @@
 id: 0n677wk4
 kind: event
 lang: es
-path: /es/articles/event-coverage/2007/02-09-day-1-player-list
 title: Day 1 Player List
 published: '2007-02-09'
 column_slug: event-coverage

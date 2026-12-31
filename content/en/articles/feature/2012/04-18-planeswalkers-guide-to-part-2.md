@@ -2,7 +2,6 @@
 id: db8192ft
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-18-planeswalkers-guide-to-part-2
 title: 'Planeswalker''s Guide to : Part 2'
 published: '2012-04-18'
 column_slug: feature

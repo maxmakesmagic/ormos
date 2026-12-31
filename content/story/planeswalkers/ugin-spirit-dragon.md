@@ -2,7 +2,6 @@
 id: dre296cj
 kind: story
 lang: en
-path: /story/planeswalkers/ugin-spirit-dragon
 title: UGIN, THE SPIRIT DRAGON
 published: null
 authors: []

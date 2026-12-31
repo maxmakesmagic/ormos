@@ -2,7 +2,6 @@
 id: g3wva829
 kind: event
 lang: de
-path: /de/events/2003/ptyok03/draft-3-pods
 title: Draft 3 Pods
 published: null
 column_slug: null

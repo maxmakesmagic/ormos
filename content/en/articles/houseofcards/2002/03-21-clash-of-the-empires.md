@@ -2,7 +2,6 @@
 id: 4vmzkvv8
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/03-21-clash-of-the-empires
 title: Clash of the Empires
 published: '2002-03-21'
 column_slug: houseofcards

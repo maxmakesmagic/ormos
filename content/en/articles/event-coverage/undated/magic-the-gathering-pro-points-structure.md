@@ -2,7 +2,6 @@
 id: 2t25xp07
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-the-gathering-pro-points-structure
 title: 'Magic: The Gathering Pro Points Structure'
 published: null
 column_slug: event-coverage

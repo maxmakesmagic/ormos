@@ -2,7 +2,6 @@
 id: a5xvz84j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-6-raphael-levy-vs-bjorn-jocumsen
 title: 'Round 6: Raphael Levy vs. Bjorn Jocumsen'
 published: '2002-10-12'
 column_slug: event-coverage

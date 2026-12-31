@@ -2,7 +2,6 @@
 id: ctafce0q
 kind: article
 lang: en
-path: /en/articles/arcana/2004/05-05-sketches-gemini-engine
 title: 'Sketches: Gemini Engine'
 published: '2004-05-05'
 column_slug: arcana

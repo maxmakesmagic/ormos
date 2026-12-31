@@ -2,7 +2,6 @@
 id: nvxh3t7p
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/round-8-tiago-chan-vs-ricardo-guerra
 title: 'Round 8: Tiago Chan vs. Ricardo Guerra'
 published: null
 column_slug: null

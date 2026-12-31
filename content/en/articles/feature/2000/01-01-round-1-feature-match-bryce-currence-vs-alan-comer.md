@@ -2,7 +2,6 @@
 id: j73z9f84
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-1-feature-match-bryce-currence-vs-alan-comer
 title: Round 1 Feature Match - Bryce Currence vs. Alan Comer
 published: '2000-01-01'
 column_slug: feature

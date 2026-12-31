@@ -2,7 +2,6 @@
 id: 36ze5gcm
 kind: event
 lang: it
-path: /it/events/2008/gpba08/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

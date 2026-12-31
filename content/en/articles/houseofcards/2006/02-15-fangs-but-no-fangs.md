@@ -2,7 +2,6 @@
 id: med41xkt
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/02-15-fangs-but-no-fangs
 title: Fangs, but No Fangs
 published: '2006-02-15'
 column_slug: houseofcards

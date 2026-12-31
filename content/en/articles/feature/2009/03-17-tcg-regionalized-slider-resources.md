@@ -2,7 +2,6 @@
 id: yb5r1185
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-17-tcg-regionalized-slider-resources
 title: TCG Regionalized Slider Resources
 published: '2009-03-17'
 column_slug: feature

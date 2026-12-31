@@ -2,7 +2,6 @@
 id: 53ysy2kz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-i-think-i-built-it-wrong
 title: '"I Think I Built It Wrong."'
 published: '2002-10-26'
 column_slug: event-coverage

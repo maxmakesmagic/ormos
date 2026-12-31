@@ -2,7 +2,6 @@
 id: bdy46bes
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-26-player-profile-yuuya-watanabe
 title: 'Player Profile: Yuuya Watanabe'
 published: '2012-08-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4azzrqyw
 kind: article
 lang: en
-path: /en/articles/feature/undated/masters-round-3-feature-match-sigurd-eskeland-norway-vs-warren-marsh-england
 title: 'Masters Round 3 Feature Match: Sigurd Eskeland (Norway) vs. Warren Marsh (England)'
 published: null
 column_slug: feature

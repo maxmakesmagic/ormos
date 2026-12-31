@@ -2,7 +2,6 @@
 id: hdm4wztq
 kind: event
 lang: swe
-path: /swe/events/2016/gpsyd16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-07-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5jzz3gfr
 kind: event
 lang: en
-path: /en/events/2003/ptno03/top-8-player-profiles
 title: Top 8 Player Profiles
 published: null
 column_slug: null

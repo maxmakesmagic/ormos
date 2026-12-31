@@ -2,7 +2,6 @@
 id: nvhs0yh9
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/semifinals-kelvin-hoon-vs-mikael-polgary
 title: 'Semifinals: Kelvin Hoon vs. Mikael Polgary'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pr0gb13b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-grand-prix-new-jersey-round-11-standings
 title: Grand Prix New Jersey Round 11 Standings
 published: '2002-06-30'
 column_slug: event-coverage

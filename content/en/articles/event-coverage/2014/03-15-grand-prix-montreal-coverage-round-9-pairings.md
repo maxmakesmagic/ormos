@@ -2,7 +2,6 @@
 id: n2b2ebre
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-15-grand-prix-montreal-coverage-round-9-pairings
 title: Grand Prix Montreal Coverage Round 9 Pairings
 published: '2014-03-15'
 column_slug: event-coverage

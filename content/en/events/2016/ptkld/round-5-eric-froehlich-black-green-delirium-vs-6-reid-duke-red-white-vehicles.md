@@ -2,7 +2,6 @@
 id: fv8jf58e
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-5-eric-froehlich-black-green-delirium-vs-6-reid-duke-red-white-vehicles
 title: 'Round 5: Eric Froehlich (Black-Green Delirium) vs. [6] Reid Duke (Red-White
   Vehicles)'
 published: '2016-10-14'

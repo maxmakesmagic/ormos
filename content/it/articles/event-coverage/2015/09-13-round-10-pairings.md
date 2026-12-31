@@ -2,7 +2,6 @@
 id: cqt5r7k0
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/09-13-round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-09-13'
 column_slug: event-coverage

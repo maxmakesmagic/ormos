@@ -2,7 +2,6 @@
 id: vytaa1pn
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/quick-question-4
 title: 'QUICK QUESTION #4'
 published: '2014-11-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zty7znyw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-02-round-16-vs-terry-soh
 title: 'Round 16: 岡本 尋(愛知) vs. Terry Soh(マレーシア)'
 published: '2005-12-02'
 column_slug: event-coverage

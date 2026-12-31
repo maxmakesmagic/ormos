@@ -2,7 +2,6 @@
 id: 0w1e1070
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/05-20-throne-objects
 title: Throne Objects
 published: '2009-05-20'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: r6cbb0zc
 kind: event
 lang: es
-path: /es/events/2002/gpbar02/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

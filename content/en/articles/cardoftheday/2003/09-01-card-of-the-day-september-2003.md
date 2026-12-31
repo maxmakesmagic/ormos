@@ -2,7 +2,6 @@
 id: 2v0wdcvp
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2003/09-01-card-of-the-day-september-2003
 title: Card of the Day - September, 2003
 published: '2003-09-01'
 column_slug: cardoftheday

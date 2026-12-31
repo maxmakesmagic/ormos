@@ -2,7 +2,6 @@
 id: d7cnpk0n
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-5-sigurd-eskeland-vs-tomi-walamies
 title: 'Round 5: Sigurd Eskeland vs. Tomi Walamies'
 published: null
 column_slug: null

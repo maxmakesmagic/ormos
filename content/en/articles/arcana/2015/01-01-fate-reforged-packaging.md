@@ -2,7 +2,6 @@
 id: 5yyk4f9d
 kind: article
 lang: en
-path: /en/articles/arcana/2015/01-01-fate-reforged-packaging
 title: Fate Reforged Packaging
 published: '2015-01-01'
 column_slug: arcana

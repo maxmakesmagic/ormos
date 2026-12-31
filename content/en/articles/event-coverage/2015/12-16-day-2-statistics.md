@@ -2,7 +2,6 @@
 id: ar8vc8r5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-day-2-statistics
 title: Day 2 Statistics
 published: '2015-12-16'
 column_slug: event-coverage

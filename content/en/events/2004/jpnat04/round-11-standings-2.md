@@ -2,7 +2,6 @@
 id: easr0vgz
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-11-standings-2
 title: Round 11 Standings
 published: null
 column_slug: null

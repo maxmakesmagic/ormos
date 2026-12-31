@@ -2,7 +2,6 @@
 id: 0vzxx460
 kind: event
 lang: en
-path: /en/events/2018/gpbar18/top-stories-of-grand-prix-barcelona-2018
 title: Top Stories of Grand Prix Barcelona 2018
 published: '2018-07-01'
 column_slug: null

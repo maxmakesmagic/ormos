@@ -2,7 +2,6 @@
 id: b67mkmfr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/12-05-new-world-order
 title: New World Order
 published: '2011-12-05'
 column_slug: makingmagic

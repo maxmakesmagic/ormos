@@ -2,7 +2,6 @@
 id: strz0aq8
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/draft-2-color-breakdown
 title: Draft 2 Color Breakdown
 published: null
 column_slug: null

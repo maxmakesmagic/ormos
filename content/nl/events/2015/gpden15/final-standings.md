@@ -2,7 +2,6 @@
 id: c2wbqv44
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/final-standings
 title: FINAL STANDINGS
 published: '2015-01-07'
 column_slug: null

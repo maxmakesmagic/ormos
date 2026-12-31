@@ -2,7 +2,6 @@
 id: vcp70syp
 kind: event
 lang: it
-path: /it/events/2010/ptsj10/final-standings
 title: FINAL STANDINGS
 published: '2010-05-28'
 column_slug: null

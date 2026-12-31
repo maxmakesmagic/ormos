@@ -2,7 +2,6 @@
 id: ch3tbgs7
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/10-09-tribal-matters
 title: Tribal Matters
 published: '2007-10-09'
 column_slug: limitedinformation

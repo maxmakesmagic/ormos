@@ -2,7 +2,6 @@
 id: 24z6281h
 kind: event
 lang: en
-path: /en/events/2021/modern-showcase-challenge-2021-09-26/modern-showcase-challenge
 title: Modern Showcase Challenge
 published: '2021-09-26'
 column_slug: null

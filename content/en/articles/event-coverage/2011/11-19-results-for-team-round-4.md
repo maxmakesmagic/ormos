@@ -2,7 +2,6 @@
 id: 4905ct3f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-results-for-team-round-4
 title: Results for Team Round 4
 published: '2011-11-19'
 column_slug: event-coverage

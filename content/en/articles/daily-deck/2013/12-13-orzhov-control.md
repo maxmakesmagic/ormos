@@ -2,7 +2,6 @@
 id: fv15de64
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-13-orzhov-control
 title: Orzhov Control
 published: '2013-12-13'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: e2yh3jpe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-4-kyle-rose-vs-alexander-witt
 title: 'Gateway Round 4: Kyle Rose vs. Alexander Witt'
 published: '2000-01-01'
 column_slug: event-coverage

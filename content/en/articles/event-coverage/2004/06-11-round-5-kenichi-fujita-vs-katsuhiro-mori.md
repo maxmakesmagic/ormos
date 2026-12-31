@@ -2,7 +2,6 @@
 id: 7e3hbmkz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-11-round-5-kenichi-fujita-vs-katsuhiro-mori
 title: 'Round 5: Kenichi Fujita vs. Katsuhiro Mori'
 published: '2004-06-11'
 column_slug: event-coverage

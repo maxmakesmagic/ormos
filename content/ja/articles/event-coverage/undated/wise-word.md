@@ -2,7 +2,6 @@
 id: req1mnde
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/wise-word
 title: Wise Word：青
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: re4bkv7d
 kind: event
 lang: en
-path: /en/events/2016/gpcos16/temur-tentacles-with-allen-sun
 title: Temur Tentacles with Allen Sun
 published: '2016-06-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g7nytmjp
 kind: event
 lang: nl
-path: /nl/events/2005/gpdetr05/grand-prix-detroit-05-final-standings
 title: Grand Prix Detroit 05 - Final Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: r65yshk1
 kind: event
 lang: nob
-path: /nob/events/2021/modern-preliminary-2021-10-26/modern-preliminary
 title: Modern Preliminary
 published: '2021-10-26'
 column_slug: null

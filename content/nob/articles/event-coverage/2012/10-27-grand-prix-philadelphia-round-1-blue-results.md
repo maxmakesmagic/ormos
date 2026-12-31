@@ -2,7 +2,6 @@
 id: 5dw4q0x6
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-1-blue-results
 title: Grand Prix Philadelphia Round 1 Blue Results
 published: '2012-10-27'
 column_slug: event-coverage

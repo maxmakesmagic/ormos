@@ -2,7 +2,6 @@
 id: 0vvyn3rb
 kind: event
 lang: en
-path: /en/events/2015/gpflo15/highlights-on-twitch
 title: Highlights on Twitch
 published: '2015-05-17'
 column_slug: null

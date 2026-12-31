@@ -2,7 +2,6 @@
 id: mkcjv91q
 kind: event
 lang: en
-path: /en/events/2017/gpshi17/gp-shizuoka-2017-day-one-summary
 title: GP Shizuoka 2017 Day One Summary
 published: '2017-03-18'
 column_slug: null

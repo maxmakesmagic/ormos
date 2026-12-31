@@ -2,7 +2,6 @@
 id: gx0qbbvz
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/10-12-round-4-results
 title: Round 4 Results
 published: '2002-10-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nxa3e8hv
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/10-11-magic-online-announcements-october-11-2016
 title: Magic Online Announcements October 11, 2016
 published: '2016-10-11'
 column_slug: magiconline

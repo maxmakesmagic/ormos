@@ -2,7 +2,6 @@
 id: 1n83g12j
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/09-03-amsterdam-and-back-again
 title: Amsterdam and Back Again
 published: '2010-09-03'
 column_slug: theweekthatwas

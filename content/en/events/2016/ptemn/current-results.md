@@ -2,7 +2,6 @@
 id: ex1wyw3v
 kind: event
 lang: en
-path: /en/events/2016/ptemn/current-results
 title: Current Results
 published: '2016-08-06'
 column_slug: null

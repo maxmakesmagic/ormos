@@ -2,7 +2,6 @@
 id: 1fhhdzj4
 kind: article
 lang: en
-path: /en/articles/uncategorised/2012/10-30-dailymtg-com-podcast-3
 title: 'DailyMTG.com Podcast #3'
 published: '2012-10-30'
 column_slug: uncategorised

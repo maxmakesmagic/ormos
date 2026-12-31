@@ -2,7 +2,6 @@
 id: 7hsdztxk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-04-round-2-standings
 title: 'Round 2: Standings'
 published: '2006-02-04'
 column_slug: event-coverage

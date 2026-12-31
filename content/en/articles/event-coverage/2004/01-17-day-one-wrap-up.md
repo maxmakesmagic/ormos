@@ -2,7 +2,6 @@
 id: 8hjqpkj3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-day-one-wrap-up
 title: 'Day One: Wrap-up'
 published: '2004-01-17'
 column_slug: event-coverage

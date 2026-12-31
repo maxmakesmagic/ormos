@@ -2,7 +2,6 @@
 id: e18hadec
 kind: event
 lang: en
-path: /en/events/2011/austin12/grand-prix-austin-event-information
 title: Grand Prix Austin Event Information
 published: '2011-12-16'
 column_slug: null

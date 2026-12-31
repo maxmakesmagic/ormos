@@ -2,7 +2,6 @@
 id: m3egqg5e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-round-13-jens-krause-vs-mats-hogdahl
 title: 'Round 13: Jens Krause vs Mats Högdahl'
 published: '2002-10-13'
 column_slug: event-coverage

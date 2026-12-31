@@ -2,7 +2,6 @@
 id: 3qgq9t02
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-3qgq9t02
 title: Grand Prix Trial Winning Decklists
 published: 2015-08-08
 event_code: null

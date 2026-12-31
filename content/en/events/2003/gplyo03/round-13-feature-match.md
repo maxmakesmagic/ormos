@@ -2,7 +2,6 @@
 id: jkxvteey
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-13-feature-match
 title: 'Round 13 Feature Match:'
 published: null
 column_slug: null

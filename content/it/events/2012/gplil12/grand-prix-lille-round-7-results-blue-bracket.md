@@ -2,7 +2,6 @@
 id: 8nwfe9d2
 kind: event
 lang: it
-path: /it/events/2012/gplil12/grand-prix-lille-round-7-results-blue-bracket
 title: Grand Prix Lille Round 7 Results Blue Bracket
 published: '2012-03-03'
 column_slug: null

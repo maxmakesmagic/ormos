@@ -2,7 +2,6 @@
 id: f9cg9a9z
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2014-10-05'
 column_slug: null

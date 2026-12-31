@@ -2,7 +2,6 @@
 id: b1vpremq
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/11-02-planeswalkers-guide-to-kaladesh
 title: Planeswalker's Guide to Kaladesh
 published: '2016-11-02'
 column_slug: magic-story

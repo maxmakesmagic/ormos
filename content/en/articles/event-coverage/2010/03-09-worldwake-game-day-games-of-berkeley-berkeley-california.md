@@ -2,7 +2,6 @@
 id: qq0gxx35
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-09-worldwake-game-day-games-of-berkeley-berkeley-california
 title: 'Worldwake Game Day: Games of Berkeley, Berkeley, California'
 published: '2010-03-09'
 column_slug: event-coverage

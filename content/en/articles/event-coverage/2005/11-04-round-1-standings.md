@@ -2,7 +2,6 @@
 id: nzw5k60n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-04-round-1-standings
 title: Round 1 Standings
 published: '2005-11-04'
 column_slug: event-coverage

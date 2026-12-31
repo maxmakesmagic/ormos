@@ -2,7 +2,6 @@
 id: 7m0tsfqe
 kind: article
 lang: en
-path: /en/articles/arcana/2003/08-07-august-fnm-card
 title: August FNM Card
 published: '2003-08-07'
 column_slug: arcana

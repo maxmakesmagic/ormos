@@ -2,7 +2,6 @@
 id: 25mhbh7m
 kind: event
 lang: en
-path: /en/events/2016/gplon16/sealed-deck-building-with-3-lukas-blohon
 title: Sealed Deck Building with (3) Lukas Blohon
 published: '2016-10-08'
 column_slug: null

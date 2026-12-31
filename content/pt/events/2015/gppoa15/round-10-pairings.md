@@ -2,7 +2,6 @@
 id: epmfbxbp
 kind: event
 lang: pt
-path: /pt/events/2015/gppoa15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-11-01'
 column_slug: null

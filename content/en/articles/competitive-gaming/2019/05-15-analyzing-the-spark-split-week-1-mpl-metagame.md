@@ -2,7 +2,6 @@
 id: 5db9f0gs
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/05-15-analyzing-the-spark-split-week-1-mpl-metagame
 title: 'Analyzing the Spark Split: Week 1 MPL Metagame'
 published: '2019-05-15'
 column_slug: competitive-gaming

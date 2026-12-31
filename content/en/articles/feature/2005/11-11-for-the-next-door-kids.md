@@ -2,7 +2,6 @@
 id: 3ax2s30d
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-11-for-the-next-door-kids
 title: For the Next Door Kids
 published: '2005-11-11'
 column_slug: feature

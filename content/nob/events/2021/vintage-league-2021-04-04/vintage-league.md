@@ -2,7 +2,6 @@
 id: 1scf6jr2
 kind: event
 lang: nob
-path: /nob/events/2021/vintage-league-2021-04-04/vintage-league
 title: Vintage League
 published: '2021-04-04'
 column_slug: null

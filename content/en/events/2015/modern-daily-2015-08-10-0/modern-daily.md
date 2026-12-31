@@ -2,7 +2,6 @@
 id: x7qyya2a
 kind: event
 lang: en
-path: /en/events/2015/modern-daily-2015-08-10-0/modern-daily
 title: Modern Daily
 published: '2015-08-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0g43d4kp
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/draft-4-alan-comer
 title: 'Draft 4: Alan Comer'
 published: null
 column_slug: null

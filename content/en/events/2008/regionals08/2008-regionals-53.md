@@ -2,7 +2,6 @@
 id: wf04d5vn
 kind: event
 lang: en
-path: /en/events/2008/regionals08/2008-regionals-53
 title: 2008 Regionals
 published: null
 column_slug: null

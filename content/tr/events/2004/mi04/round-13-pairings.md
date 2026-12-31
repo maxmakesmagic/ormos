@@ -2,7 +2,6 @@
 id: wqmftn60
 kind: event
 lang: tr
-path: /tr/events/2004/mi04/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xnkp2kx5
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/12-04-magic-online-announcements-december-4-2018
 title: Magic Online Announcements, December 4, 2018
 published: '2018-12-04'
 column_slug: magiconline

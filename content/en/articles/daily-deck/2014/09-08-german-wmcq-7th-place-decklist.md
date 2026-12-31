@@ -2,7 +2,6 @@
 id: 3zasagtq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-08-german-wmcq-7th-place-decklist
 title: German WMCQ 7th-Place Decklist
 published: '2014-09-08'
 column_slug: daily-deck

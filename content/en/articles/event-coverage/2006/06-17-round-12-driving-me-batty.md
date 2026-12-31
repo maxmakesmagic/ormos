@@ -2,7 +2,6 @@
 id: 7gbxxzxz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-round-12-driving-me-batty
 title: 'Round 12: Driving Me Batty'
 published: '2006-06-17'
 column_slug: event-coverage

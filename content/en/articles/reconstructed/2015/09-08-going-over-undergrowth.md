@@ -2,7 +2,6 @@
 id: wgrnax0h
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/09-08-going-over-undergrowth
 title: Going Over Undergrowth
 published: '2015-09-08'
 column_slug: reconstructed

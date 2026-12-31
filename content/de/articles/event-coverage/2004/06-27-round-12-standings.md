@@ -2,7 +2,6 @@
 id: xnhsgdxx
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/06-27-round-12-standings
 title: Round 12 Standings
 published: '2004-06-27'
 column_slug: event-coverage

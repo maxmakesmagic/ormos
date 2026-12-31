@@ -2,7 +2,6 @@
 id: bscvh91j
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-12-gp-dallas-ft-worth-winner
 title: GP Dallas-Ft. Worth Winner
 published: '2011-04-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6bc8vynd
 kind: event
 lang: swe
-path: /swe/events/2008/gpvie08/round-6-pairings-blue
 title: Round 6 Pairings (Blue)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xqwcmvcm
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

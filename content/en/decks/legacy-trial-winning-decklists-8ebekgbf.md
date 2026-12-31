@@ -2,7 +2,6 @@
 id: 8ebekgbf
 kind: deck
 lang: en
-path: /en/decks/legacy-trial-winning-decklists-8ebekgbf
 title: Legacy Trial Winning Decklists
 published: 2018-05-11
 event_code: null

@@ -2,7 +2,6 @@
 id: 5qnests0
 kind: event
 lang: en
-path: /en/events/2015/standard-ptq-2015-08-24/standard-ptq
 title: Standard PTQ
 published: '2015-08-24'
 column_slug: null

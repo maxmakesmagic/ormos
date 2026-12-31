@@ -2,7 +2,6 @@
 id: c7fbjj4t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-11-round-12-results
 title: Round 12 Results
 published: '2007-03-11'
 column_slug: event-coverage

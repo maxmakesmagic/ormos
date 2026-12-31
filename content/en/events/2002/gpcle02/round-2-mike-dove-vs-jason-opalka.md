@@ -2,7 +2,6 @@
 id: takjzzkw
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-2-mike-dove-vs-jason-opalka
 title: 'Round 2: Mike Dove vs. Jason Opalka'
 published: null
 column_slug: null

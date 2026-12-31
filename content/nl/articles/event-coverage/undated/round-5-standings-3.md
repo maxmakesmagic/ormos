@@ -2,7 +2,6 @@
 id: cgpdym8b
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-5-standings-3
 title: Round 5 Standings
 published: null
 column_slug: event-coverage

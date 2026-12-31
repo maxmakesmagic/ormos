@@ -2,7 +2,6 @@
 id: 9mxff2qf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-01-the-cumulative-tiebreak
 title: The Cumulative Tiebreak
 published: '2013-08-01'
 column_slug: event-coverage

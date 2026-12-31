@@ -2,7 +2,6 @@
 id: w6vzh7p5
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/08-26-magic-online-championship-series-2010-season-8
 title: Magic Online Championship Series - 2010 Season 8
 published: '2010-08-26'
 column_slug: magic-online-results

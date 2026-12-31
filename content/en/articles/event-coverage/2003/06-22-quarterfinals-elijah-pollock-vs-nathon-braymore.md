@@ -2,7 +2,6 @@
 id: 0n6j7dwm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-22-quarterfinals-elijah-pollock-vs-nathon-braymore
 title: 'Quarterfinals: Elijah Pollock vs. Nathon Braymore'
 published: '2003-06-22'
 column_slug: event-coverage

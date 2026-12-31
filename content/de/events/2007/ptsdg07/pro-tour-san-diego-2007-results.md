@@ -2,7 +2,6 @@
 id: ym7cs3wf
 kind: event
 lang: de
-path: /de/events/2007/ptsdg07/pro-tour-san-diego-2007-results
 title: PRO TOUR SAN DIEGO 2007 RESULTS
 published: '2007-07-02'
 column_slug: null

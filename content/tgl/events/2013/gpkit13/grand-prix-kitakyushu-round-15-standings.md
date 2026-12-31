@@ -2,7 +2,6 @@
 id: zwrptt4q
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpkit13/grand-prix-kitakyushu-round-15-standings
 title: Grand Prix Kitakyushu Round 15 Standings
 published: '2013-08-25'
 column_slug: null

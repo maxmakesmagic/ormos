@@ -2,7 +2,6 @@
 id: sr4jpvjb
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2011/05-02-card-of-the-day-may-2011
 title: Card of the Day - May, 2011
 published: '2011-05-02'
 column_slug: cardoftheday

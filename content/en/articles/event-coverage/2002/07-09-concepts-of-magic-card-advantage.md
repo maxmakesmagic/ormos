@@ -2,7 +2,6 @@
 id: 6v9j9r9t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-09-concepts-of-magic-card-advantage
 title: 'Concepts of Magic: Card Advantage'
 published: '2002-07-09'
 column_slug: event-coverage

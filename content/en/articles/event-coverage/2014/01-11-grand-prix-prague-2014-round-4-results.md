@@ -2,7 +2,6 @@
 id: hyrbk22f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-11-grand-prix-prague-2014-round-4-results
 title: Grand Prix Prague 2014 Round 4 Results
 published: '2014-01-11'
 column_slug: event-coverage

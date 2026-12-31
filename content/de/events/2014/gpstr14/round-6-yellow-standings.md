@@ -2,7 +2,6 @@
 id: 5vr436x6
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-6-yellow-standings
 title: ROUND 6 YELLOW STANDINGS
 published: '2014-11-29'
 column_slug: null

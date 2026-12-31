@@ -2,7 +2,6 @@
 id: y37vvb5j
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-12-phoenix-foundation-vs-a-little-too-sick-3
 title: 'Round 12: Phoenix Foundation vs. A Little Too Sick'
 published: null
 column_slug: event-coverage

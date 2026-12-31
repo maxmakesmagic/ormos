@@ -2,7 +2,6 @@
 id: 71fn5jmb
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/06-25-day-1-metagame-breakdown
 title: Day 1 Metagame Breakdown
 published: '2016-06-25'
 column_slug: uncategorised

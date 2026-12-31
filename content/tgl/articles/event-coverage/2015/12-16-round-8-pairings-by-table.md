@@ -2,7 +2,6 @@
 id: 8ct7hbz3
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/12-16-round-8-pairings-by-table
 title: Round 8 Pairings (By Table)
 published: '2015-12-16'
 column_slug: event-coverage

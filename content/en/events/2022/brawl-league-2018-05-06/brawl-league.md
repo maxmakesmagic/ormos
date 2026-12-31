@@ -2,7 +2,6 @@
 id: 97fatfnq
 kind: event
 lang: en
-path: /en/events/2022/brawl-league-2018-05-06/brawl-league
 title: Brawl League
 published: '2018-05-06'
 column_slug: null

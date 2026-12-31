@@ -2,7 +2,6 @@
 id: efedm0h4
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-09-02'
 column_slug: null

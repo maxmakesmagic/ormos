@@ -2,7 +2,6 @@
 id: 5fd22z4p
 kind: event
 lang: pt
-path: /pt/events/2018/gpmex18/round-3-results
 title: Round 3 Results
 published: '2018-10-04'
 column_slug: null

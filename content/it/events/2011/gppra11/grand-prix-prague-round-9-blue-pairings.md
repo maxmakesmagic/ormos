@@ -2,7 +2,6 @@
 id: kx0jvqd1
 kind: event
 lang: it
-path: /it/events/2011/gppra11/grand-prix-prague-round-9-blue-pairings
 title: Grand Prix Prague Round 9 Blue Pairings
 published: '2011-05-21'
 column_slug: null

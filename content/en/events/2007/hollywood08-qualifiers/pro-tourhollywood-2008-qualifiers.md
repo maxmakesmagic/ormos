@@ -2,7 +2,6 @@
 id: tz5a2xny
 kind: event
 lang: en
-path: /en/events/2007/hollywood08-qualifiers/pro-tourhollywood-2008-qualifiers
 title: Pro Tour–Hollywood 2008 Qualifiers
 published: null
 column_slug: null

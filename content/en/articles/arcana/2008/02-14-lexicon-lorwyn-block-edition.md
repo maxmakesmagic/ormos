@@ -2,7 +2,6 @@
 id: bc1y8fpb
 kind: article
 lang: en
-path: /en/articles/arcana/2008/02-14-lexicon-lorwyn-block-edition
 title: 'Lexicon: Lorwyn Block Edition'
 published: '2008-02-14'
 column_slug: arcana

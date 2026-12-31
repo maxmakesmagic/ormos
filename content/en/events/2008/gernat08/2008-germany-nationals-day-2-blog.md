@@ -2,7 +2,6 @@
 id: 84tvefrm
 kind: event
 lang: en
-path: /en/events/2008/gernat08/2008-germany-nationals-day-2-blog
 title: 2008 Germany Nationals Day 2 Blog
 published: '2008-08-29'
 column_slug: null

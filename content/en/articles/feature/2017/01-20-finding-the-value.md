@@ -2,7 +2,6 @@
 id: vafwkv2w
 kind: article
 lang: en
-path: /en/articles/feature/2017/01-20-finding-the-value
 title: Finding the Value
 published: '2017-01-20'
 column_slug: feature

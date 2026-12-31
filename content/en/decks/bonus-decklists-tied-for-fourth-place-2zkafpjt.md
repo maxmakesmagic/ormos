@@ -2,7 +2,6 @@
 id: 2zkafpjt
 kind: deck
 lang: en
-path: /en/decks/bonus-decklists-tied-for-fourth-place-2zkafpjt
 title: 'Bonus Decklists: Tied for Fourth Place'
 published: 2017-12-10
 event_code: null

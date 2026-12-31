@@ -2,7 +2,6 @@
 id: 2w4746ft
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-alex-shvartsman-vs-kai-budde
 title: 'Round 2 Feature Match: Alex Shvartsman vs. Kai Budde'
 published: '2000-01-01'
 column_slug: event-coverage

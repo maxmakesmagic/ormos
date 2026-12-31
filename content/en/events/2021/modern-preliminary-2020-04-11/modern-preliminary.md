@@ -2,7 +2,6 @@
 id: wkrmm94z
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2020-04-11/modern-preliminary
 title: Modern Preliminary
 published: '2020-04-11'
 column_slug: null

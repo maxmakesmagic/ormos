@@ -2,7 +2,6 @@
 id: qg4wqvgx
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-10-ryan-fuller-vs-brian-lynch
 title: 'Round 10: Ryan Fuller vs. Brian Lynch'
 published: null
 column_slug: null

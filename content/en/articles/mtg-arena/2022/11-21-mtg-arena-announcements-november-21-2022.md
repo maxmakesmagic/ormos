@@ -2,7 +2,6 @@
 id: xcn1ekcn
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/11-21-mtg-arena-announcements-november-21-2022
 title: MTG Arena Announcements, November 21, 2022
 published: '2022-11-21'
 column_slug: mtg-arena

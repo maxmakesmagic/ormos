@@ -2,7 +2,6 @@
 id: vgx1xnjb
 kind: event
 lang: it
-path: /it/events/2013/gprio13/grand-prix-rio-de-janeiro-round-9-pairings
 title: Grand Prix Rio De Janeiro Round 9 Pairings
 published: '2013-03-09'
 column_slug: null

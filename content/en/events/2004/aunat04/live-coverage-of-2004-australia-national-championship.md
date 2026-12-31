@@ -2,7 +2,6 @@
 id: 5c29x429
 kind: event
 lang: en
-path: /en/events/2004/aunat04/live-coverage-of-2004-australia-national-championship
 title: Live Coverage of 2004 Australia National Championship
 published: null
 column_slug: null

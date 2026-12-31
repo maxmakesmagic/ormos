@@ -2,7 +2,6 @@
 id: 6ckfqnet
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-11-grand-prix-portland-day-2-coverage
 title: Grand Prix Portland Day 2 Coverage
 published: '2013-05-11'
 column_slug: event-coverage

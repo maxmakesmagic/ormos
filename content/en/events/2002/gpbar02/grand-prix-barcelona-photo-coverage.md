@@ -2,7 +2,6 @@
 id: e2w2wkmh
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/grand-prix-barcelona-photo-coverage
 title: Grand Prix Barcelona Photo Coverage
 published: null
 column_slug: null

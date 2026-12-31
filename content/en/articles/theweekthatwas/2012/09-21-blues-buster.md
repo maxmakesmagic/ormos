@@ -2,7 +2,6 @@
 id: nsjd0hg8
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/09-21-blues-buster
 title: Blue's Buster
 published: '2012-09-21'
 column_slug: theweekthatwas

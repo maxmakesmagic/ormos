@@ -2,7 +2,6 @@
 id: t5qg16st
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-14-eivind-nitter-vs-ed-fear
 title: 'Round 14: Eivind Nitter vs. Ed Fear'
 published: '2002-05-04'
 column_slug: event-coverage

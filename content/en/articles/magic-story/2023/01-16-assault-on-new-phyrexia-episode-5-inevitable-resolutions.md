@@ -2,7 +2,6 @@
 id: j93edkah
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/01-16-assault-on-new-phyrexia-episode-5-inevitable-resolutions
 title: 'Assault on New Phyrexia | Episode 5: Inevitable Resolutions'
 published: '2023-01-16'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: g0j9n0xn
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-01-24'
 column_slug: null

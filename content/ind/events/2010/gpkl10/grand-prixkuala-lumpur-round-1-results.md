@@ -2,7 +2,6 @@
 id: 7b7tsybe
 kind: event
 lang: ind
-path: /ind/events/2010/gpkl10/grand-prixkuala-lumpur-round-1-results
 title: 'Grand Prix–Kuala Lumpur: Round 1 Results'
 published: '2010-03-13'
 column_slug: null

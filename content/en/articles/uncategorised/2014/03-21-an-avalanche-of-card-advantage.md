@@ -2,7 +2,6 @@
 id: b1nhm28h
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/03-21-an-avalanche-of-card-advantage
 title: An Avalanche of Card Advantage
 published: '2014-03-21'
 column_slug: uncategorised

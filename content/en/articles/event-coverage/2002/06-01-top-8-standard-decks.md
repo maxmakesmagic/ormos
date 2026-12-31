@@ -2,7 +2,6 @@
 id: wh3med6g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-top-8-standard-decks
 title: Top 8 Standard Decks
 published: '2002-06-01'
 column_slug: event-coverage

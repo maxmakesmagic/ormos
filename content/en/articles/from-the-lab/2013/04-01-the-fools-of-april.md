@@ -2,7 +2,6 @@
 id: ckn7v174
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/04-01-the-fools-of-april
 title: The Fools of April
 published: '2013-04-01'
 column_slug: from-the-lab

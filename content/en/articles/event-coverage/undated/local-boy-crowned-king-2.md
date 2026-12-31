@@ -2,7 +2,6 @@
 id: hqm602aq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/local-boy-crowned-king-2
 title: Local Boy Crowned King!
 published: null
 column_slug: event-coverage

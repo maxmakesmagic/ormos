@@ -2,7 +2,6 @@
 id: 8dx4nx9s
 kind: article
 lang: en
-path: /en/articles/feature/2016/08-15-conspiracy-take-the-crown-mechanics
 title: 'Conspiracy: Take the Crown Mechanics'
 published: '2016-08-15'
 column_slug: feature

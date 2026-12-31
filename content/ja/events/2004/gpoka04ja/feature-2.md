@@ -2,7 +2,6 @@
 id: k187qjc3
 kind: event
 lang: ja
-path: /ja/events/2004/gpoka04ja/feature-2
 title: 'Feature:'
 published: null
 column_slug: null

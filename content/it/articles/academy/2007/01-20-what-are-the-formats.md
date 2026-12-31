@@ -2,7 +2,6 @@
 id: shv3ce16
 kind: article
 lang: it
-path: /it/articles/academy/2007/01-20-what-are-the-formats
 title: I formati di gioco
 published: '2007-01-20'
 column_slug: academy

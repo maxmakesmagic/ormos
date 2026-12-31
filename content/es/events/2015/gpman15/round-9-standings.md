@@ -2,7 +2,6 @@
 id: 6fxtfnkq
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-01-04'
 column_slug: null

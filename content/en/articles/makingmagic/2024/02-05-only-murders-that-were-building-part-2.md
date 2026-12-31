@@ -2,7 +2,6 @@
 id: 4t12dj24
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/02-05-only-murders-that-were-building-part-2
 title: Only Murders That We're Building, Part 2
 published: '2024-02-05'
 column_slug: makingmagic

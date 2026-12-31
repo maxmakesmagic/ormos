@@ -2,7 +2,6 @@
 id: rvr2eydy
 kind: event
 lang: en
-path: /en/events/2014/gpkob14/round-9-undefeated-roundup
 title: ROUND 9 UNDEFEATED ROUNDUP
 published: '2014-08-23'
 column_slug: null

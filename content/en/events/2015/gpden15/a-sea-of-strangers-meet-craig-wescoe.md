@@ -2,7 +2,6 @@
 id: 1ktb0d90
 kind: event
 lang: en
-path: /en/events/2015/gpden15/a-sea-of-strangers-meet-craig-wescoe
 title: 'A SEA OF STRANGERS: MEET CRAIG WESCOE'
 published: '2015-01-03'
 column_slug: null

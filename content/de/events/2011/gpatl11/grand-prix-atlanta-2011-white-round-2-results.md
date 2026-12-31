@@ -2,7 +2,6 @@
 id: mb3e27yq
 kind: event
 lang: de
-path: /de/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-2-results
 title: Grand Prix Atlanta 2011 White Round 2 Results
 published: '2011-01-22'
 column_slug: null

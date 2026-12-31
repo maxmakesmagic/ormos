@@ -2,7 +2,6 @@
 id: mm9rd8wb
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/trix-the-history-of-progress-2
 title: 'Trix - the history of progress : 前編'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w07pdsqn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/05-11-odds-ends-ikoria
 title: 'Odds & Ends: Ikoria'
 published: '2020-05-11'
 column_slug: makingmagic

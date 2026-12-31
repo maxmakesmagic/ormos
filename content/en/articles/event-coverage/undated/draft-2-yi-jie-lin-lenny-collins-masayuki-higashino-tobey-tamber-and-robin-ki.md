@@ -2,7 +2,6 @@
 id: 6vaqpq2x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-2-yi-jie-lin-lenny-collins-masayuki-higashino-tobey-tamber-and-robin-ki
 title: 'Draft 2: Yi-Jie Lin, Lenny Collins, Masayuki Higashino, Tobey Tamber and Robin
   Ki'
 published: null

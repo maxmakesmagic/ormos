@@ -2,7 +2,6 @@
 id: de8aa049
 kind: article
 lang: en
-path: /en/articles/duelist-features/1995/08-planeswalking-in-la-la-land
 title: Planeswalking in LA-LA Land
 published: '1995'
 column_slug: duelist-features

@@ -2,7 +2,6 @@
 id: exx55r2m
 kind: event
 lang: sna
-path: /sna/events/2006/gpkita05/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

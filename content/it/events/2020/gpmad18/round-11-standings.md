@@ -2,7 +2,6 @@
 id: q7rcdxf4
 kind: event
 lang: it
-path: /it/events/2020/gpmad18/round-11-standings
 title: Round 11 Standings
 published: '2018-03-08'
 column_slug: null

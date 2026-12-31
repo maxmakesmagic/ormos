@@ -2,7 +2,6 @@
 id: dwxjg5zp
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2008/12-17-click-click-click
 title: Click, Click, Click
 published: '2008-12-17'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: kptca2xn
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: event-coverage

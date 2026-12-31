@@ -2,7 +2,6 @@
 id: 5866d828
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/final-standings-by-score
 title: Final Standings (By Score)
 published: null
 column_slug: event-coverage

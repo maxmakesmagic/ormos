@@ -2,7 +2,6 @@
 id: 1jzy9kvp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/08-11-acts-of-destruction
 title: Acts of Destruction
 published: '2014-08-11'
 column_slug: makingmagic

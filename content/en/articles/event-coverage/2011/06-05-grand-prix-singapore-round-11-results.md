@@ -2,7 +2,6 @@
 id: y5yymevh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-05-grand-prix-singapore-round-11-results
 title: Grand Prix Singapore Round 11 Results
 published: '2011-06-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zp9pjx0t
 kind: event
 lang: nl
-path: /nl/events/2007/gpcol07/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

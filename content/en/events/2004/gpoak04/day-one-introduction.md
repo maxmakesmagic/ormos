@@ -2,7 +2,6 @@
 id: 5jxvvv67
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/day-one-introduction
 title: 'Day One: Introduction'
 published: null
 column_slug: null

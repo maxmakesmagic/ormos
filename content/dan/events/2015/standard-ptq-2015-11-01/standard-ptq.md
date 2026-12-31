@@ -2,7 +2,6 @@
 id: 3vtxp41e
 kind: event
 lang: dan
-path: /dan/events/2015/standard-ptq-2015-11-01/standard-ptq
 title: Standard PTQ
 published: '2015-11-01'
 column_slug: null

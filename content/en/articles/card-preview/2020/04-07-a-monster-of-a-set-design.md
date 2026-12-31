@@ -2,7 +2,6 @@
 id: 8nq4xwf4
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/04-07-a-monster-of-a-set-design
 title: A Monster of a Set Design
 published: '2020-04-07'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: 5htwpjss
 kind: article
 lang: en
-path: /en/articles/play-design/2018/07-13-m-files-m19-edition-white-blue-and-black
 title: 'M-Files: M19 Edition – White, Blue, and Black'
 published: '2018-07-13'
 column_slug: play-design

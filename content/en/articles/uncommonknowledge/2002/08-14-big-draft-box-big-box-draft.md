@@ -2,7 +2,6 @@
 id: 0mh1nrja
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/08-14-big-draft-box-big-box-draft
 title: Big Draft Box, Big Box Draft
 published: '2002-08-14'
 column_slug: uncommonknowledge

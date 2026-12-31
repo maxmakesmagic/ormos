@@ -2,7 +2,6 @@
 id: g3e3cydp
 kind: event
 lang: en
-path: /en/events/2003/gphir03/semifinals-takao-higaki-vs-motokiyo-azuma
 title: 'Semifinals: Takao Higaki vs. Motokiyo Azuma'
 published: null
 column_slug: null

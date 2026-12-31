@@ -2,7 +2,6 @@
 id: djsm9718
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

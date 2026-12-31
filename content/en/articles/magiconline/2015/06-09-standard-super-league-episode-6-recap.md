@@ -2,7 +2,6 @@
 id: 9qhy8nn7
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-09-standard-super-league-episode-6-recap
 title: Standard Super League Episode 6 Recap
 published: '2015-06-09'
 column_slug: magiconline

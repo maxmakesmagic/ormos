@@ -2,7 +2,6 @@
 id: jm47djfg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/09-25-typecasting
 title: Typecasting
 published: '2013-09-25'
 column_slug: makingmagic

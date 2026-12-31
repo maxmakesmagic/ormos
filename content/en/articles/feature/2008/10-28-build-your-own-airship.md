@@ -2,7 +2,6 @@
 id: qcpykwxr
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-28-build-your-own-airship
 title: Build Your Own Airship!
 published: '2008-10-28'
 column_slug: feature

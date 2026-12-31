@@ -2,7 +2,6 @@
 id: phtp45gp
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/06-22-a-whole-new-world
 title: A Whole New World
 published: '2011-06-22'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: xz6r57gy
 kind: event
 lang: nl
-path: /nl/events/2012/gpana12/grand-prix-anaheim-round-3-pairings
 title: Grand Prix Anaheim Round 3 Pairings
 published: '2012-05-26'
 column_slug: null

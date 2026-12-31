@@ -2,7 +2,6 @@
 id: hb874f6x
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-08-on-the-bubble-kinda-photo-essay
 title: ON THE BUBBLE (KINDA) PHOTO ESSAY
 published: '2014-03-08'
 column_slug: feature

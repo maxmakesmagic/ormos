@@ -2,7 +2,6 @@
 id: v6pfc99v
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/1st-draft-2
 title: '1st Draft: 藤田憲一'
 published: null
 column_slug: null

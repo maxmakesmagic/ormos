@@ -2,7 +2,6 @@
 id: s4dh9wn6
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/10-09-making-landfall-part-ii
 title: Making Landfall, Part II
 published: '2009-10-09'
 column_slug: latestdevelopments

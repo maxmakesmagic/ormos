@@ -2,7 +2,6 @@
 id: eyxbmbq6
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/09-24-ravnicas-prerelease-weekend
 title: Ravnica's Prerelease Weekend
 published: '2005-09-24'
 column_slug: saturdayschool

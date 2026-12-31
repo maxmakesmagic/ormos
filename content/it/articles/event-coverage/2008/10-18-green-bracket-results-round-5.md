@@ -2,7 +2,6 @@
 id: 3646w4gv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-18-green-bracket-results-round-5
 title: 'Green Bracket: Results Round 5'
 published: '2008-10-18'
 column_slug: event-coverage

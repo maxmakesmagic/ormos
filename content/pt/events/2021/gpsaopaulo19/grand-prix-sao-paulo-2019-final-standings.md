@@ -2,7 +2,6 @@
 id: h1g76fk0
 kind: event
 lang: pt
-path: /pt/events/2021/gpsaopaulo19/grand-prix-sao-paulo-2019-final-standings
 title: Grand Prix São Paulo 2019 Final Standings
 published: '2019-04-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kcjr92ra
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-25-gifts-ungiven
 title: Gifts Ungiven
 published: '2009-09-25'
 column_slug: feature

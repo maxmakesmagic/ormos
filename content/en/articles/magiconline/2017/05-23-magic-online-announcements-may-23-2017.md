@@ -2,7 +2,6 @@
 id: qepw46cb
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/05-23-magic-online-announcements-may-23-2017
 title: Magic Online Announcements May 23, 2017
 published: '2017-05-23'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: vyrdwsy9
 kind: article
 lang: en
-path: /en/articles/feature/2022/06-01-comprehensive-rules-changes
 title: Comprehensive Rules Changes
 published: '2022-06-01'
 column_slug: feature

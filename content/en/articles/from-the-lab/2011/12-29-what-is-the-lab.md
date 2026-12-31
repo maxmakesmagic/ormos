@@ -2,7 +2,6 @@
 id: 8eg3jkpf
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/12-29-what-is-the-lab
 title: What Is The Lab?
 published: '2011-12-29'
 column_slug: from-the-lab

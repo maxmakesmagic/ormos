@@ -2,7 +2,6 @@
 id: 736ph48p
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/10-13-breakouts
 title: Breakouts
 published: '2011-10-13'
 column_slug: top-decks

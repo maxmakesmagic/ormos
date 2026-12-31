@@ -2,7 +2,6 @@
 id: vp193cr4
 kind: event
 lang: en
-path: /en/events/2010/gpwas10/nelson-king-of-the-capital
 title: Nelson King of the Capital!
 published: '2010-05-22'
 column_slug: null

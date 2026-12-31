@@ -2,7 +2,6 @@
 id: 7hasbtdd
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-21-duels-of-the-planeswalkers-on-ps3-in-europe
 title: Duels of the Planeswalkers on PS3 in Europe
 published: '2010-12-21'
 column_slug: feature

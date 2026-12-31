@@ -2,7 +2,6 @@
 id: 62cmd9c2
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-10-round-1-results
 title: Round 1 Results
 published: '2004-06-10'
 column_slug: event-coverage

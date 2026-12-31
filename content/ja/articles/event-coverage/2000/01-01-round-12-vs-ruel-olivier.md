@@ -2,7 +2,6 @@
 id: 5r8m1vnn
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-12-vs-ruel-olivier
 title: 'Round 12: 東野将幸 Vs. Ruel, Olivier'
 published: '2000-01-01'
 column_slug: event-coverage

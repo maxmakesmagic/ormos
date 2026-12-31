@@ -2,7 +2,6 @@
 id: r4fj7mmz
 kind: article
 lang: ja
-path: /ja/articles/youmakethecard3/2005/02-15-you-make-the-card-3-step-3-card-mechanic
 title: 第３回「カードを作るのは君だ！」
 published: '2005-02-15'
 column_slug: youmakethecard3

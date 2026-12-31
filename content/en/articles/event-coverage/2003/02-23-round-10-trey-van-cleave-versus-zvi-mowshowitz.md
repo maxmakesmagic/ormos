@@ -2,7 +2,6 @@
 id: d8jp8y71
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-10-trey-van-cleave-versus-zvi-mowshowitz
 title: 'Round 10: Trey Van Cleave Versus Zvi Mowshowitz'
 published: '2003-02-23'
 column_slug: event-coverage

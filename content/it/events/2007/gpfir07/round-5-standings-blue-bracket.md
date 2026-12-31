@@ -2,7 +2,6 @@
 id: me5p1wgs
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-5-standings-blue-bracket
 title: Round 5 Standings (Blue Bracket)
 published: null
 column_slug: null

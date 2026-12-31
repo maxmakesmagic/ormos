@@ -2,7 +2,6 @@
 id: a0mjk3vj
 kind: deck
 lang: en
-path: /en/decks/mol238445-a0mjk3vj
 title: Magic Online Premier Event Top 8 Decklists (mol238445)
 published: null
 event_code: null

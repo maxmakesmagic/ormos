@@ -2,7 +2,6 @@
 id: y0g2j0bq
 kind: event
 lang: en
-path: /en/events/2009/worlds09/feature-top-4-teams
 title: 'Feature: Top 4 Teams'
 published: '2009-11-21'
 column_slug: null

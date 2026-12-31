@@ -2,7 +2,6 @@
 id: 1565eg58
 kind: article
 lang: en
-path: /en/articles/podcasts/2008/05-23-podcasting-from-pro-tourhollywood
 title: Podcasting from Pro Tour–Hollywood
 published: '2008-05-23'
 column_slug: podcasts

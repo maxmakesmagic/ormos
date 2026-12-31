@@ -2,7 +2,6 @@
 id: fr6jym0j
 kind: event
 lang: dan
-path: /dan/events/2016/gptor16/final-standings
 title: FINAL STANDINGS
 published: '2016-05-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: em6gpyxp
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/06-28-enchant-words
 title: Enchant Words
 published: '2007-06-28'
 column_slug: savortheflavor

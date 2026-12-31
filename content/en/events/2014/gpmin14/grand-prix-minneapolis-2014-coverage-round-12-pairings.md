@@ -2,7 +2,6 @@
 id: 1c0js17j
 kind: event
 lang: en
-path: /en/events/2014/gpmin14/grand-prix-minneapolis-2014-coverage-round-12-pairings
 title: Grand Prix Minneapolis 2014 Coverage Round 12 Pairings
 published: '2014-05-11'
 column_slug: null

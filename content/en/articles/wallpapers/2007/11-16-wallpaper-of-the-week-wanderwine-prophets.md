@@ -2,7 +2,6 @@
 id: rjg6kc8z
 kind: article
 lang: en
-path: /en/articles/wallpapers/2007/11-16-wallpaper-of-the-week-wanderwine-prophets
 title: 'Wallpaper of the Week: Wanderwine Prophets'
 published: '2007-11-16'
 column_slug: wallpapers

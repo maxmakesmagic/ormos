@@ -2,7 +2,6 @@
 id: zwawzheb
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-10-08'
 column_slug: null

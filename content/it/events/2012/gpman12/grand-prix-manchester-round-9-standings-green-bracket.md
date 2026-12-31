@@ -2,7 +2,6 @@
 id: r6ryvfs2
 kind: event
 lang: it
-path: /it/events/2012/gpman12/grand-prix-manchester-round-9-standings-green-bracket
 title: Grand Prix Manchester Round 9 Standings Green Bracket
 published: '2012-04-21'
 column_slug: null

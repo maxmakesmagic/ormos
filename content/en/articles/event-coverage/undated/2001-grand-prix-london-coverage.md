@@ -2,7 +2,6 @@
 id: hxbtqerq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-grand-prix-london-coverage
 title: 2001 GRAND PRIX LONDON COVERAGE
 published: null
 column_slug: event-coverage

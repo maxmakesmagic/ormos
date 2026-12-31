@@ -2,7 +2,6 @@
 id: 7frkn8kv
 kind: event
 lang: de
-path: /de/events/2016/gpmel16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-03-06'
 column_slug: null

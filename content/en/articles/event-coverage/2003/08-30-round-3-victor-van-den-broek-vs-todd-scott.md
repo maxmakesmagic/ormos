@@ -2,7 +2,6 @@
 id: 0e37phe9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-30-round-3-victor-van-den-broek-vs-todd-scott
 title: 'Round 3: Victor van den Broek vs. Todd Scott'
 published: '2003-08-30'
 column_slug: event-coverage

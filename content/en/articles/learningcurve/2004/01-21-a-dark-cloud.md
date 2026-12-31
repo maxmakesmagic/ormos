@@ -2,7 +2,6 @@
 id: 19k22rn6
 kind: article
 lang: en
-path: /en/articles/learningcurve/2004/01-21-a-dark-cloud
 title: A Dark Cloud
 published: '2004-01-21'
 column_slug: learningcurve

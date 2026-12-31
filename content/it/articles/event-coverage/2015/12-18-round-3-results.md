@@ -2,7 +2,6 @@
 id: b44wchdw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-18-round-3-results
 title: Round 3 Results
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5ckmhj3s
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-01-gatherer-banner-advertisement
 title: Gatherer Banner Advertisement
 published: '2008-10-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1xvq4wy2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/04-01-all-in-one-basket
 title: All in One Basket
 published: '2002-04-01'
 column_slug: makingmagic

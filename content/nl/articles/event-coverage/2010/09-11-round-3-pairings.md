@@ -2,7 +2,6 @@
 id: 5nedk5ee
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/09-11-round-3-pairings
 title: Round 3 Pairings
 published: '2010-09-11'
 column_slug: event-coverage

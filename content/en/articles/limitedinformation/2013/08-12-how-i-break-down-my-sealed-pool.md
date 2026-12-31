@@ -2,7 +2,6 @@
 id: 3z0jstam
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/08-12-how-i-break-down-my-sealed-pool
 title: How I Break Down My Sealed Pool
 published: '2013-08-12'
 column_slug: limitedinformation

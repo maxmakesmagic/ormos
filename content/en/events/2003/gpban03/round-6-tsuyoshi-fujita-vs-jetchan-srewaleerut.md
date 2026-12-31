@@ -2,7 +2,6 @@
 id: yhk3rr4z
 kind: event
 lang: en
-path: /en/events/2003/gpban03/round-6-tsuyoshi-fujita-vs-jetchan-srewaleerut
 title: 'Round 6: Tsuyoshi Fujita vs. Jetchan Srewaleerut'
 published: null
 column_slug: null

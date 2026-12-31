@@ -2,7 +2,6 @@
 id: 3djkna65
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/01-08-magic-online-bug-blog-january-8-2015
 title: Magic Online Bug Blog January 8, 2015
 published: '2015-01-08'
 column_slug: magiconline

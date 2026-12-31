@@ -2,7 +2,6 @@
 id: stzwfjtd
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-04-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: crfs55cx
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-13-robert-dougherty-vs-rui-mariani
 title: 'Round 13: Robert Dougherty vs. Rui Mariani'
 published: null
 column_slug: null

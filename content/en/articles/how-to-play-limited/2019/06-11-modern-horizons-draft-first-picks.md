@@ -2,7 +2,6 @@
 id: bkn0ty7b
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2019/06-11-modern-horizons-draft-first-picks
 title: Modern Horizons Draft First Picks
 published: '2019-06-11'
 column_slug: how-to-play-limited

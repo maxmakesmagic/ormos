@@ -2,7 +2,6 @@
 id: az40pxxs
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/az40pxxs
 title: オンスロートリミテッド攻略 –小話・小技集-
 published: null
 column_slug: event-coverage

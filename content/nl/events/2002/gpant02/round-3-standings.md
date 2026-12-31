@@ -2,7 +2,6 @@
 id: sw5w34ah
 kind: event
 lang: nl
-path: /nl/events/2002/gpant02/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

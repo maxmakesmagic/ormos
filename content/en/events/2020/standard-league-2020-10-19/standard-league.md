@@ -2,7 +2,6 @@
 id: yqd4nac0
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2020-10-19/standard-league
 title: Standard League
 published: '2020-10-19'
 column_slug: null

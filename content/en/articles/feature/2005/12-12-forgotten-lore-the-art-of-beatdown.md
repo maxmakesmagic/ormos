@@ -2,7 +2,6 @@
 id: 4x6qc7xp
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-12-forgotten-lore-the-art-of-beatdown
 title: 'Forgotten Lore: The Art of Beatdown'
 published: '2005-12-12'
 column_slug: feature

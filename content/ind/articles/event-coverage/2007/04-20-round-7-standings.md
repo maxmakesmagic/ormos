@@ -2,7 +2,6 @@
 id: v7ca8120
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2007/04-20-round-7-standings
 title: Round 7 Standings
 published: '2007-04-20'
 column_slug: event-coverage

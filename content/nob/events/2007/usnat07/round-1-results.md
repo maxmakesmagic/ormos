@@ -2,7 +2,6 @@
 id: 2w8kf4ng
 kind: event
 lang: nob
-path: /nob/events/2007/usnat07/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

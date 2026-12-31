@@ -2,7 +2,6 @@
 id: 8j2mq52p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-21-2005-champs-decklists-chiba
 title: '2005 Champs Decklists: Chiba'
 published: '2005-12-21'
 column_slug: event-coverage

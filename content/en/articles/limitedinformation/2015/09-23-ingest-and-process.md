@@ -2,7 +2,6 @@
 id: 77psk732
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/09-23-ingest-and-process
 title: Ingest and Process
 published: '2015-09-23'
 column_slug: limitedinformation

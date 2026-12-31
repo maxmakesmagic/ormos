@@ -2,7 +2,6 @@
 id: xztrj47e
 kind: event
 lang: jav
-path: /jav/events/2013/gpbei13/grand-prix-beijing-final-standings
 title: Grand Prix Beijing Final Standings
 published: '2013-05-12'
 column_slug: null

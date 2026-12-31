@@ -2,7 +2,6 @@
 id: zvp1aqx7
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-29-round-13-results
 title: ROUND 13 RESULTS
 published: '2014-06-29'
 column_slug: uncategorised

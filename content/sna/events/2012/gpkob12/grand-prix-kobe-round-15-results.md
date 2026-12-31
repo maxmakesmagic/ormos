@@ -2,7 +2,6 @@
 id: g557v1zt
 kind: event
 lang: sna
-path: /sna/events/2012/gpkob12/grand-prix-kobe-round-15-results
 title: Grand Prix Kobe Round 15 Results
 published: '2012-02-19'
 column_slug: null

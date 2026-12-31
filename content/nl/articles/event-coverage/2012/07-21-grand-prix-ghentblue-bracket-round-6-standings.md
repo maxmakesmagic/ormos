@@ -2,7 +2,6 @@
 id: 8n7s7d93
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-ghentblue-bracket-round-6-standings
 title: Grand Prix GhentBlue Bracket Round 6 Standings
 published: '2012-07-21'
 column_slug: event-coverage

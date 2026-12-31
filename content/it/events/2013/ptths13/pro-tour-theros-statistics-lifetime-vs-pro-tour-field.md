@@ -2,7 +2,6 @@
 id: ez247r80
 kind: event
 lang: it
-path: /it/events/2013/ptths13/pro-tour-theros-statistics-lifetime-vs-pro-tour-field
 title: 'Pro Tour Theros Statistics: Lifetime vs. Pro Tour Field'
 published: null
 column_slug: null

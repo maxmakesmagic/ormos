@@ -2,7 +2,6 @@
 id: 8trt4xsg
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-11-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6qgvwke2
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-10-pairings-by-table
 title: Round 10 Pairings by Table
 published: null
 column_slug: event-coverage

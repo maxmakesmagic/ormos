@@ -2,7 +2,6 @@
 id: 0cx083w1
 kind: event
 lang: nl
-path: /nl/events/2015/legacychamp15/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-08-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 18prf9r6
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2005/01-27-komuro-finishes-the-rochester
 title: Komuro Finishes the Rochester
 published: '2005-01-27'
 column_slug: event-coverage

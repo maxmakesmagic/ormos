@@ -2,7 +2,6 @@
 id: srzxaft1
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/11-16-grand-prix-washington-d-c-2013-interactions-to-watch
 title: Grand Prix Washington D.C. 2013 - Interactions to Watch
 published: '2013-11-16'
 column_slug: uncategorised

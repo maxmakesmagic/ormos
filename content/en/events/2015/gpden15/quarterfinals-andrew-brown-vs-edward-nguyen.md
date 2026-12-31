@@ -2,7 +2,6 @@
 id: acb905em
 kind: event
 lang: en
-path: /en/events/2015/gpden15/quarterfinals-andrew-brown-vs-edward-nguyen
 title: 'QUARTERFINALS: ANDREW BROWN VS. EDWARD NGUYEN'
 published: '2015-01-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kms4wz62
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2009/03-06-this-week-in-magic-history-february-28-march-6
 title: 'This Week in Magic History: February 28-March 6'
 published: '2009-03-06'
 column_slug: this-week-in-magic-history

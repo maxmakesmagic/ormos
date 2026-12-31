@@ -2,7 +2,6 @@
 id: br235ky6
 kind: article
 lang: en
-path: /en/articles/askwizards/2005/11-01-ask-wizards-november-2005
 title: Ask Wizards - November, 2005
 published: '2005-11-01'
 column_slug: askwizards

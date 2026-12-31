@@ -2,7 +2,6 @@
 id: 19djr730
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/dragons-incoming
 title: Dragons Incoming
 published: '2015-04-10'
 column_slug: null

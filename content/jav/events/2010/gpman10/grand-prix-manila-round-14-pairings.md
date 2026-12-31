@@ -2,7 +2,6 @@
 id: fqswata2
 kind: event
 lang: jav
-path: /jav/events/2010/gpman10/grand-prix-manila-round-14-pairings
 title: Grand Prix-Manila Round 14 Pairings
 published: '2010-06-12'
 column_slug: null

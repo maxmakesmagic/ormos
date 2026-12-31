@@ -2,7 +2,6 @@
 id: 0m7ngch2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-08-feature-richie-aces-his-first-draft
 title: 'Feature: Richie Aces His First Draft'
 published: '2005-07-08'
 column_slug: event-coverage

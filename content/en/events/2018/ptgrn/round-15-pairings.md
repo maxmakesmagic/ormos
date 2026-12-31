@@ -2,7 +2,6 @@
 id: h9fc7t59
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/round-15-pairings
 title: Round 15 Pairings
 published: '2018-11-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2y4fyaw8
 kind: article
 lang: en
-path: /en/articles/arcana/2003/09-16-sketches-trade-secrets
 title: 'Sketches: Trade Secrets'
 published: '2003-09-16'
 column_slug: arcana

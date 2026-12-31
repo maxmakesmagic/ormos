@@ -2,7 +2,6 @@
 id: hq09dpdd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-12-torment-limited-review-green
 title: 'Torment Limited Review: Green'
 published: '2002-03-12'
 column_slug: event-coverage

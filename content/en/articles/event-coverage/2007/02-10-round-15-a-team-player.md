@@ -2,7 +2,6 @@
 id: sftq8fnd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-round-15-a-team-player
 title: 'Round 15: A Team Player'
 published: '2007-02-10'
 column_slug: event-coverage

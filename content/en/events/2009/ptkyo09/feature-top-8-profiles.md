@@ -2,7 +2,6 @@
 id: 60vqxwgr
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/feature-top-8-profiles
 title: 'Feature: Top 8 Profiles'
 published: '2009-02-28'
 column_slug: null

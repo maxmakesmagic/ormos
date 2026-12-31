@@ -2,7 +2,6 @@
 id: y501pwb0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-12-friday-12-30-p-m-last-chance-qualifier-decklists
 title: Friday, 12:30 p.m. – Last Chance Qualifier Decklists
 published: '2011-08-12'
 column_slug: event-coverage

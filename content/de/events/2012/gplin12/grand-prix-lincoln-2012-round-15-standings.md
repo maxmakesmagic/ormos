@@ -2,7 +2,6 @@
 id: zqsjbn8t
 kind: event
 lang: de
-path: /de/events/2012/gplin12/grand-prix-lincoln-2012-round-15-standings
 title: Grand Prix Lincoln 2012 - Round 15 Standings
 published: '2012-02-19'
 column_slug: null

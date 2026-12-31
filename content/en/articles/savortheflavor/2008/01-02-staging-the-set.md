@@ -2,7 +2,6 @@
 id: 767n7z9g
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/01-02-staging-the-set
 title: Staging the Set
 published: '2008-01-02'
 column_slug: savortheflavor

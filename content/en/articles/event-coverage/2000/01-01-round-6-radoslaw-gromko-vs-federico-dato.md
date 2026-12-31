@@ -2,7 +2,6 @@
 id: p9h9zeww
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-radoslaw-gromko-vs-federico-dato
 title: 'Round 6: Radoslaw Gromko vs. Federico Dato'
 published: '2000-01-01'
 column_slug: event-coverage

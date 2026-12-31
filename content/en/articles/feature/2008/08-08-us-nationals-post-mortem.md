@@ -2,7 +2,6 @@
 id: kbx4ny2w
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-08-us-nationals-post-mortem
 title: US Nationals Post-Mortem
 published: '2008-08-08'
 column_slug: feature

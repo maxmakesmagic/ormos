@@ -2,7 +2,6 @@
 id: rw29t1qa
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/07-19-garfield-of-play
 title: Garfield of Play
 published: '2013-07-19'
 column_slug: makingmagic

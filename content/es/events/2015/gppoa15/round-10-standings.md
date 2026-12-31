@@ -2,7 +2,6 @@
 id: 2ktcfeza
 kind: event
 lang: es
-path: /es/events/2015/gppoa15/round-10-standings
 title: Round 10 Standings
 published: '2015-11-02'
 column_slug: null

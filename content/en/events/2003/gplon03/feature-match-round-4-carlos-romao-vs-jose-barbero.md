@@ -2,7 +2,6 @@
 id: 4dwe57rk
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-4-carlos-romao-vs-jose-barbero
 title: 'Feature Match Round 4: Carlos Romao vs. Jose Barbero'
 published: null
 column_slug: null

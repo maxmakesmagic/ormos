@@ -2,7 +2,6 @@
 id: r4hmzxyz
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/1-kai-budde-vs-zvi-mowshowitz
 title: 'ラウンド 1: Kai Budde vs. Zvi Mowshowitz'
 published: null
 column_slug: null

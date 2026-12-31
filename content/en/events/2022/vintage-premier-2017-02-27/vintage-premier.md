@@ -2,7 +2,6 @@
 id: phwn500g
 kind: event
 lang: en
-path: /en/events/2022/vintage-premier-2017-02-27/vintage-premier
 title: Vintage Premier
 published: '2017-02-27'
 column_slug: null

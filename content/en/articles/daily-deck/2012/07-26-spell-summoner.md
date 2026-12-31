@@ -2,7 +2,6 @@
 id: y2zm9n8y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-26-spell-summoner
 title: Spell Summoner
 published: '2012-07-26'
 column_slug: daily-deck

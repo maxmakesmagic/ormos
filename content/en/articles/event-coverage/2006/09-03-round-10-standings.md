@@ -2,7 +2,6 @@
 id: h1y5a32j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/09-03-round-10-standings
 title: Round 10 Standings
 published: '2006-09-03'
 column_slug: event-coverage

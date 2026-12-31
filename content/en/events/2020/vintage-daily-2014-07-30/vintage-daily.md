@@ -2,7 +2,6 @@
 id: wc3ym7fp
 kind: event
 lang: en
-path: /en/events/2020/vintage-daily-2014-07-30/vintage-daily
 title: Vintage Daily
 published: '2014-07-30'
 column_slug: null

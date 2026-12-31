@@ -2,7 +2,6 @@
 id: mafgy8rw
 kind: event
 lang: nl
-path: /nl/events/2008/gppar08/green-bracket-results-round-9
 title: 'Green Bracket: Results Round 9'
 published: '2008-10-18'
 column_slug: null

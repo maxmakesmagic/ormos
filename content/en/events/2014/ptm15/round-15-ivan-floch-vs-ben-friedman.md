@@ -2,7 +2,6 @@
 id: 3m0pfhap
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-15-ivan-floch-vs-ben-friedman
 title: 'ROUND 15: IVAN FLOCH VS. BEN FRIEDMAN'
 published: '2014-08-02'
 column_slug: null

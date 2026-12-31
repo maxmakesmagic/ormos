@@ -2,7 +2,6 @@
 id: pa4hjb56
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-finals-jelger-wiegersma-vs-tommi-hovi
 title: 'Finals: Jelger Wiegersma vs. Tommi Hovi'
 published: '2003-11-23'
 column_slug: event-coverage

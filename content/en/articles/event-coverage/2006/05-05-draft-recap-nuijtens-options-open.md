@@ -2,7 +2,6 @@
 id: t4c5nds8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-05-draft-recap-nuijtens-options-open
 title: 'Draft Recap: Nuijten''s Options Open'
 published: '2006-05-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m3tm8cvd
 kind: event
 lang: nob
-path: /nob/events/2016/gpdc16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-03-12'
 column_slug: null

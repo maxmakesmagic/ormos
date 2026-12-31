@@ -2,7 +2,6 @@
 id: t9v6p9p1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-2000-australian-national-championship-fact-sheet
 title: 2000 Australian National Championship Fact Sheet
 published: '2000-01-01'
 column_slug: feature

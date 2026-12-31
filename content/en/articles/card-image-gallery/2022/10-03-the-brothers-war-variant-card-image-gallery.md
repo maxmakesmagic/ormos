@@ -2,7 +2,6 @@
 id: n6ar5t9a
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/10-03-the-brothers-war-variant-card-image-gallery
 title: The Brothers' War Variant Card Image Gallery
 published: '2022-10-03'
 column_slug: card-image-gallery

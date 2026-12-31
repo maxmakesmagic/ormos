@@ -2,7 +2,6 @@
 id: atr2c713
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-30-day-1-wrap-up
 title: Day 1 Wrap-Up
 published: '2004-05-30'
 column_slug: event-coverage

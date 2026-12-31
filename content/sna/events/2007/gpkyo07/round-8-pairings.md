@@ -2,7 +2,6 @@
 id: c2y2bjq7
 kind: event
 lang: sna
-path: /sna/events/2007/gpkyo07/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

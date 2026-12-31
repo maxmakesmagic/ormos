@@ -2,7 +2,6 @@
 id: 5kt41cbf
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-15-ondrej-strasky-green-devotion-vs-13-seth-manfield-atarka-abzan
 title: 'Round 15: Ondrej Strasky (Green Devotion) vs. (13) Seth Manfield (Atarka Abzan)'
 published: '2015-04-11'
 column_slug: null

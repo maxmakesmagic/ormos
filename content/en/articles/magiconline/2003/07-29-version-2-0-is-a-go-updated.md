@@ -2,7 +2,6 @@
 id: dapj4wqf
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/07-29-version-2-0-is-a-go-updated
 title: 'Version 2.0 Is A Go: Updated'
 published: '2003-07-29'
 column_slug: magiconline

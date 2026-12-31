@@ -2,7 +2,6 @@
 id: jwmx4xq5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/05-28-join-the-ranks
 title: Join the Ranks!
 published: '2014-05-28'
 column_slug: makingmagic

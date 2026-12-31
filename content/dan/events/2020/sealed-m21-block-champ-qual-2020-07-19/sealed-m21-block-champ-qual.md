@@ -2,7 +2,6 @@
 id: e5ta90sj
 kind: event
 lang: dan
-path: /dan/events/2020/sealed-m21-block-champ-qual-2020-07-19/sealed-m21-block-champ-qual
 title: Sealed M21 Block Champ Qual
 published: '2020-07-19'
 column_slug: null

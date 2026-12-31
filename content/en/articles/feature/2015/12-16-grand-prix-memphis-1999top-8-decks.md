@@ -2,7 +2,6 @@
 id: mjc6wpcx
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-16-grand-prix-memphis-1999top-8-decks
 title: Grand Prix-Memphis 1999Top 8 Decks
 published: '2015-12-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 48krembg
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-11-magic-weekend-nagoya-moving-forward-as-scheduled
 title: Magic Weekend Nagoya Moving Forward as Scheduled
 published: '2011-04-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: fp0jbhny
 kind: event
 lang: en
-path: /en/events/2017/gpcop/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-05-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ygd8hyss
 kind: article
 lang: en
-path: /en/articles/magic10/2003/06-09-magics-10th-anniversary
 title: Magic's 10th Anniversary
 published: '2003-06-09'
 column_slug: magic10

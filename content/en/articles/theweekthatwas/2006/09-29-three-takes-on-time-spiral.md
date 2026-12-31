@@ -2,7 +2,6 @@
 id: nyq1ckf3
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/09-29-three-takes-on-time-spiral
 title: Three Takes on Time Spiral
 published: '2006-09-29'
 column_slug: theweekthatwas

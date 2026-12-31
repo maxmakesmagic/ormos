@@ -2,7 +2,6 @@
 id: y7q9ysmt
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-14-results
 title: Round 14 Results
 published: '2010-08-29'
 column_slug: null

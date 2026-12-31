@@ -2,7 +2,6 @@
 id: waj1rh7t
 kind: event
 lang: en
-path: /en/events/2006/gphama06/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

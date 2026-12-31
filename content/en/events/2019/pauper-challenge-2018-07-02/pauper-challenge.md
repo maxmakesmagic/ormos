@@ -2,7 +2,6 @@
 id: q0nynaxd
 kind: event
 lang: en
-path: /en/events/2019/pauper-challenge-2018-07-02/pauper-challenge
 title: Pauper Challenge
 published: '2018-07-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 96f8ftw1
 kind: event
 lang: nl
-path: /nl/events/2010/gpcol10/round-1-green-results
 title: Round 1 Green Results
 published: '2010-07-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hgdk25ep
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/10-14-angels-in-the-fog
 title: Angels in the Fog
 published: '2009-10-14'
 column_slug: buildingonabudget

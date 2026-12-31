@@ -2,7 +2,6 @@
 id: 8x8m147z
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-17-zoomed-guildgates
 title: Zoomed Guildgates
 published: '2013-04-17'
 column_slug: feature

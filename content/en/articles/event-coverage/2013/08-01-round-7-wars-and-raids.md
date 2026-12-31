@@ -2,7 +2,6 @@
 id: 431xcfcb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-01-round-7-wars-and-raids
 title: 'Round 7: Wars and Raids'
 published: '2013-08-01'
 column_slug: event-coverage

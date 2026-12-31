@@ -2,7 +2,6 @@
 id: 2q8zchaq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-3-kyle-rose
 title: 'Draft 3: Kyle Rose'
 published: '2000-01-01'
 column_slug: event-coverage

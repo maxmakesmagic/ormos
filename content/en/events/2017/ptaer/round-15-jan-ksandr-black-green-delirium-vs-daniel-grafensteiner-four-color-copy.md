@@ -2,7 +2,6 @@
 id: hg8g5ysy
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-15-jan-ksandr-black-green-delirium-vs-daniel-grafensteiner-four-color-copy
 title: 'Round 15: Jan Ksandr (Black-Green Delirium) vs. Daniel Gräfensteiner (Four-Color
   Copy Cat)'
 published: '2017-02-04'

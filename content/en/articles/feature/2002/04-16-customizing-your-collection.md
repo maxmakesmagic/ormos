@@ -2,7 +2,6 @@
 id: s25gr01b
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-16-customizing-your-collection
 title: Customizing Your Collection
 published: '2002-04-16'
 column_slug: feature

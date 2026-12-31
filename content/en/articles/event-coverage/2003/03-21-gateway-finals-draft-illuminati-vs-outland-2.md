@@ -2,7 +2,6 @@
 id: j8z5brpq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-gateway-finals-draft-illuminati-vs-outland-2
 title: 'Gateway Finals Draft: Illuminati vs. Outland 2'
 published: '2003-03-21'
 column_slug: event-coverage

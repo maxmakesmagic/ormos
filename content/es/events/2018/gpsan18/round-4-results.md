@@ -2,7 +2,6 @@
 id: d86czna8
 kind: event
 lang: es
-path: /es/events/2018/gpsan18/round-4-results
 title: Round 4 Results
 published: '2018-03-08'
 column_slug: null

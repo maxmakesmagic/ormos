@@ -2,7 +2,6 @@
 id: ws86h6h4
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/08-08-making-your-picks-matter
 title: Making Your Picks Matter
 published: '2012-08-08'
 column_slug: limitedinformation

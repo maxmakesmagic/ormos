@@ -2,7 +2,6 @@
 id: m80qbwfx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-27-day-one-introduction
 title: Day One Introduction
 published: '2004-03-27'
 column_slug: event-coverage

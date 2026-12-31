@@ -2,7 +2,6 @@
 id: 66k9579p
 kind: event
 lang: en
-path: /en/events/2021/modern-league-2021-04-23/modern-league
 title: Modern League
 published: '2021-04-23'
 column_slug: null

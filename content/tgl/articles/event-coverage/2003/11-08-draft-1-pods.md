@@ -2,7 +2,6 @@
 id: 0g0yzn74
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/11-08-draft-1-pods
 title: Draft 1 Pods
 published: '2003-11-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 86p8hkdm
 kind: event
 lang: nl
-path: /nl/events/2015/gpliv15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-03-07'
 column_slug: null

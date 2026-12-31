@@ -2,7 +2,6 @@
 id: nya90g6x
 kind: event
 lang: it
-path: /it/events/2006/gpbeij05/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

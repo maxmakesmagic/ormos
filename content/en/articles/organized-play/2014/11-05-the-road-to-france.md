@@ -2,7 +2,6 @@
 id: gq9ffdsr
 kind: article
 lang: en
-path: /en/articles/organized-play/2014/11-05-the-road-to-france
 title: The Road to France
 published: '2014-11-05'
 column_slug: organized-play

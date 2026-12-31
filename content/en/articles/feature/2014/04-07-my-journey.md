@@ -2,7 +2,6 @@
 id: 2vfk32j7
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-07-my-journey
 title: My Journey
 published: '2014-04-07'
 column_slug: feature

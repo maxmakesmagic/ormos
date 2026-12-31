@@ -2,7 +2,6 @@
 id: 4c68dwp4
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/05-15-drover-enthusiastic
 title: Drover Enthusiastic
 published: '2003-05-15'
 column_slug: houseofcards

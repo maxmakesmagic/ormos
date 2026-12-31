@@ -2,7 +2,6 @@
 id: 6ggz5pzx
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/07-23-we-did-start-the-fire
 title: We Did Start the Fire
 published: '2013-07-23'
 column_slug: reconstructed

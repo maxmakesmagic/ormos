@@ -2,7 +2,6 @@
 id: w6yafqp7
 kind: article
 lang: en
-path: /en/articles/organized-play/2014/11-19-2014-world-championship-competitors-stanislav-cifka
 title: '2014 World Championship Competitors: Stanislav Cifka'
 published: '2014-11-19'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: h0br2d4y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-14-round-4-results
 title: Round 4 Results
 published: '2010-08-14'
 column_slug: event-coverage

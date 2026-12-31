@@ -2,7 +2,6 @@
 id: phpa5z5f
 kind: event
 lang: en
-path: /en/events/2005/gpsing05/grand-prix-singapore-05-round-12-pairings-3
 title: Grand Prix Singapore 05 - Round 12 Pairings
 published: null
 column_slug: null

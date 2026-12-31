@@ -2,7 +2,6 @@
 id: hp0003qx
 kind: article
 lang: en
-path: /en/articles/selecting9e/2004/06-21-selecting-ninth-edition-week-2-2
 title: Selecting Ninth Edition Week 2
 published: '2004-06-21'
 column_slug: selecting9e

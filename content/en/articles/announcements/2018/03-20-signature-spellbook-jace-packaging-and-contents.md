@@ -2,7 +2,6 @@
 id: ew03f0m5
 kind: article
 lang: en
-path: /en/articles/announcements/2018/03-20-signature-spellbook-jace-packaging-and-contents
 title: 'Signature Spellbook: Jace Packaging and Contents'
 published: '2018-03-20'
 column_slug: announcements

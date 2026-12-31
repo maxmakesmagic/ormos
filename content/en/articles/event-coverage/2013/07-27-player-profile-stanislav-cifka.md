@@ -2,7 +2,6 @@
 id: k7gjq634
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-27-player-profile-stanislav-cifka
 title: 'Player Profile: Stanislav Cifka'
 published: '2013-07-27'
 column_slug: event-coverage

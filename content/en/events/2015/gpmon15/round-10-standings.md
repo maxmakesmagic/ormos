@@ -2,7 +2,6 @@
 id: 0srdctwd
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-07-05'
 column_slug: null

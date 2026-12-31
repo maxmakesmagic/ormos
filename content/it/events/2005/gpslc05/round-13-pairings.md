@@ -2,7 +2,6 @@
 id: 0sryd7ha
 kind: event
 lang: it
-path: /it/events/2005/gpslc05/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8849x0xq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/03-04-spellslinging
 title: Spellslinging
 published: '2011-03-04'
 column_slug: latestdevelopments

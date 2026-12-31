@@ -2,7 +2,6 @@
 id: sj4rhvm4
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/group-2-round-3-standings-2
 title: GROUP 2, ROUND 3 STANDINGS
 published: '2014-12-13'
 column_slug: null

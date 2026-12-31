@@ -2,7 +2,6 @@
 id: 99wer2nm
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/semifinals-no-geists-no-glory
 title: 'Semifinals: No Geists, No Glory'
 published: '2012-05-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: b3m9qrks
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-23-day-1-playerlist
 title: Day 1 Playerlist
 published: '2010-07-23'
 column_slug: event-coverage

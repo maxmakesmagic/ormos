@@ -2,7 +2,6 @@
 id: vx6ercx3
 kind: deck
 lang: en
-path: /en/decks/mol300567-vx6ercx3
 title: Magic Online Premier Event Top 8 Decklists (mol300567)
 published: null
 event_code: null

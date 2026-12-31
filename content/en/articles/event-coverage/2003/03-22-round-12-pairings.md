@@ -2,7 +2,6 @@
 id: 2mw4y7w1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-22-round-12-pairings
 title: Round 12 Pairings
 published: '2003-03-22'
 column_slug: event-coverage

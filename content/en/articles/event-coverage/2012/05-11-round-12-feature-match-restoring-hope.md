@@ -2,7 +2,6 @@
 id: 4741gg8a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-11-round-12-feature-match-restoring-hope
 title: 'Round 12 Feature Match: Restoring Hope'
 published: '2012-05-11'
 column_slug: event-coverage

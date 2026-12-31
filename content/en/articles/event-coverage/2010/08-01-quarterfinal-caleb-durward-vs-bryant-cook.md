@@ -2,7 +2,6 @@
 id: n25ffkcc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-01-quarterfinal-caleb-durward-vs-bryant-cook
 title: Quarterfinal - Caleb Durward vs Bryant Cook
 published: '2010-08-01'
 column_slug: event-coverage

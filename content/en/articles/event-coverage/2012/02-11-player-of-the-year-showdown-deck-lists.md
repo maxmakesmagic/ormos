@@ -2,7 +2,6 @@
 id: qqdh29ha
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-11-player-of-the-year-showdown-deck-lists
 title: 'Player of the Year Showdown: Deck Lists'
 published: '2012-02-11'
 column_slug: event-coverage

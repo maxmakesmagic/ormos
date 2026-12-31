@@ -2,7 +2,6 @@
 id: fwf4fwvc
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/07-25-heroes-and-monsters-of-ravnica
 title: Heroes (and Monsters) of Ravnica
 published: '2013-07-25'
 column_slug: command-tower

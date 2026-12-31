@@ -2,7 +2,6 @@
 id: 4axegtv1
 kind: event
 lang: de
-path: /de/events/2014/gputr14/final-standings
 title: FINAL STANDINGS
 published: '2014-08-10'
 column_slug: null

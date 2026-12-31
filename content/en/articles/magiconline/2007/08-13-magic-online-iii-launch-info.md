@@ -2,7 +2,6 @@
 id: 4g79ja79
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/08-13-magic-online-iii-launch-info
 title: Magic Online III Launch Info
 published: '2007-08-13'
 column_slug: magiconline

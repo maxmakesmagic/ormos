@@ -2,7 +2,6 @@
 id: hspjw4sg
 kind: event
 lang: en
-path: /en/events/2019/gpvan18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-12-28'
 column_slug: null

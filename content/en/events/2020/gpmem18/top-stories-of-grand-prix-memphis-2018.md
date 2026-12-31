@@ -2,7 +2,6 @@
 id: 4yc7xgga
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/top-stories-of-grand-prix-memphis-2018
 title: Top Stories of Grand Prix Memphis 2018
 published: '2018-02-26'
 column_slug: null

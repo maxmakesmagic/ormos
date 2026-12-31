@@ -2,7 +2,6 @@
 id: 74q5g58c
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2010/07-08-decks-of-the-week-7-08-2010
 title: 'Decks of the Week: 7/08/2010'
 published: '2010-07-08'
 column_slug: decks-of-the-week

@@ -2,7 +2,6 @@
 id: bpw25b2p
 kind: article
 lang: en
-path: /en/articles/feature/undated/magic-the-gathering-invitational-2000round-8-solomon-selectionsdavid-price-vs
 title: 'Magic: The Gathering Invitational 2000Round 8 Solomon SelectionsDavid Price
   vs. Patrick Chapin'
 published: null

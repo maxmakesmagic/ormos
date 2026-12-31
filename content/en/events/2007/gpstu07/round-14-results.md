@@ -2,7 +2,6 @@
 id: 0zh76dkk
 kind: event
 lang: en
-path: /en/events/2007/gpstu07/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

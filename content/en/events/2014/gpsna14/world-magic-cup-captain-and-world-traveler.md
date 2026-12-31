@@ -2,7 +2,6 @@
 id: j5pvp608
 kind: event
 lang: en
-path: /en/events/2014/gpsna14/world-magic-cup-captain-and-world-traveler
 title: WORLD MAGIC CUP CAPTAIN AND WORLD TRAVELER
 published: '2014-11-29'
 column_slug: null

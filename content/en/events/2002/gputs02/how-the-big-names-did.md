@@ -2,7 +2,6 @@
 id: 7rn7fc1g
 kind: event
 lang: en
-path: /en/events/2002/gputs02/how-the-big-names-did
 title: How the Big Names Did
 published: null
 column_slug: null

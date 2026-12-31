@@ -2,7 +2,6 @@
 id: 0kp1p3fp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/01-16-the-legacy-of-jund
 title: The Legacy of Jund
 published: '2013-01-16'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: bkbzw8d9
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2002/03-29-round-2-pairings
 title: Round 2 Pairings
 published: '2002-03-29'
 column_slug: event-coverage

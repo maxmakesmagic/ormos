@@ -2,7 +2,6 @@
 id: 6j75b5rh
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-09-life-imitates-mana
 title: Life Imitates Mana
 published: '2008-09-09'
 column_slug: feature

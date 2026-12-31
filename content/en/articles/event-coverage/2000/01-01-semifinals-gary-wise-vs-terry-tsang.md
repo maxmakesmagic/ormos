@@ -2,7 +2,6 @@
 id: f16g0knf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-gary-wise-vs-terry-tsang
 title: 'Semifinals: Gary Wise vs. Terry Tsang'
 published: '2000-01-01'
 column_slug: event-coverage

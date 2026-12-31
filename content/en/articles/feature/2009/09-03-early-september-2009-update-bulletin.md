@@ -2,7 +2,6 @@
 id: es2wxg6y
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-03-early-september-2009-update-bulletin
 title: Early September 2009 Update Bulletin
 published: '2009-09-03'
 column_slug: feature

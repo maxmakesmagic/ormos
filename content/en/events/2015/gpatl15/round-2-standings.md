@@ -2,7 +2,6 @@
 id: 0zs1p1fs
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-11-15'
 column_slug: null

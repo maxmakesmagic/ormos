@@ -2,7 +2,6 @@
 id: m0gs9rt9
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-31-pro-tourberlin-round-6-standings
 title: Pro Tour–Berlin Round 6 Standings
 published: '2008-10-31'
 column_slug: event-coverage

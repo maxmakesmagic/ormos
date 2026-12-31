@@ -2,7 +2,6 @@
 id: v9g1hbsk
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/09-18-living-a-double-life-part-1-of-2
 title: Living a Double Life (Part 1 of 2)
 published: '2006-09-18'
 column_slug: buildingonabudget

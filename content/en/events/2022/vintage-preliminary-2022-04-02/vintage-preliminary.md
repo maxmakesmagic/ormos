@@ -2,7 +2,6 @@
 id: mmrrzwb5
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2022-04-02/vintage-preliminary
 title: Vintage Preliminary
 published: '2022-04-02'
 column_slug: null

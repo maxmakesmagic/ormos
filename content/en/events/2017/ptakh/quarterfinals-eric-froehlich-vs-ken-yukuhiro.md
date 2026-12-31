@@ -2,7 +2,6 @@
 id: bkt5nccr
 kind: event
 lang: en
-path: /en/events/2017/ptakh/quarterfinals-eric-froehlich-vs-ken-yukuhiro
 title: 'Quarterfinals: Eric Froehlich vs. Ken Yukuhiro'
 published: '2017-05-14'
 column_slug: null

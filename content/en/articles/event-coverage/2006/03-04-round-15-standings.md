@@ -2,7 +2,6 @@
 id: d0z5ywjj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-round-15-standings
 title: 'Round 15: Standings'
 published: '2006-03-04'
 column_slug: event-coverage

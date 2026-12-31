@@ -2,7 +2,6 @@
 id: cm4gj6tk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/10-08-city-mail
 title: City Mail
 published: '2012-10-08'
 column_slug: makingmagic

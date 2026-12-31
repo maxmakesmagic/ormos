@@ -2,7 +2,6 @@
 id: 039hdbm9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-12-german-nationals-report-kai-budde
 title: 'German Nationals Report: Kai Budde'
 published: '2003-06-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: npp988xn
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-21-in-ravnica-there-is-room-for-everyone
 title: In Ravnica, There Is Room for Everyone
 published: '2005-09-21'
 column_slug: feature

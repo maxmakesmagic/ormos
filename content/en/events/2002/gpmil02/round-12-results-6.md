@@ -2,7 +2,6 @@
 id: v03m6w1c
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-12-results-6
 title: Round 12 Results
 published: null
 column_slug: null

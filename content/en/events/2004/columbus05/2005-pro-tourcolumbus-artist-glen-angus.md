@@ -2,7 +2,6 @@
 id: 0ke9hcza
 kind: event
 lang: en
-path: /en/events/2004/columbus05/2005-pro-tourcolumbus-artist-glen-angus
 title: '2005 Pro Tour–Columbus Artist: Glen Angus'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qc3mcfpk
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/05-16-whats-truly-important
 title: What's Truly Important
 published: '2013-05-16'
 column_slug: command-tower

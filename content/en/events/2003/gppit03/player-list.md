@@ -2,7 +2,6 @@
 id: wb59g4ys
 kind: event
 lang: en
-path: /en/events/2003/gppit03/player-list
 title: Player List
 published: null
 column_slug: null

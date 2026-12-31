@@ -2,7 +2,6 @@
 id: qqznjxtx
 kind: article
 lang: en
-path: /en/articles/arcana/2015/09-16-the-tokens-of-battle-for-zendikar
 title: The Tokens of Battle for Zendikar
 published: '2015-09-16'
 column_slug: arcana

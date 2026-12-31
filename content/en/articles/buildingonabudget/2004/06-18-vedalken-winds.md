@@ -2,7 +2,6 @@
 id: ref53v09
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/06-18-vedalken-winds
 title: Vedalken Winds
 published: '2004-06-18'
 column_slug: buildingonabudget

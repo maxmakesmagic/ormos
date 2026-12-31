@@ -2,7 +2,6 @@
 id: 2vqvj2dj
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/04-28-magic-pro-league-competition-begins-may-11
 title: Magic Pro League Competition Begins May 11
 published: '2019-04-28'
 column_slug: competitive-gaming

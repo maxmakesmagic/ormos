@@ -2,7 +2,6 @@
 id: 4458phgv
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-green-round-5-standings
 title: Grand Prix Bochum Green Round 5 Standings
 published: '2012-11-17'
 column_slug: null

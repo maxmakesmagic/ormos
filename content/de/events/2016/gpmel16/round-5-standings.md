@@ -2,7 +2,6 @@
 id: rcasak3p
 kind: event
 lang: de
-path: /de/events/2016/gpmel16/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-03-06'
 column_slug: null

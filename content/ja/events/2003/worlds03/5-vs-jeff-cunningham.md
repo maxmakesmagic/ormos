@@ -2,7 +2,6 @@
 id: cy6a0dn6
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/5-vs-jeff-cunningham
 title: 'ラウンド 5: 石田格 vs. Jeff Cunningham'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ktckwq27
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-day-2-recap
 title: Day 2 Recap
 published: '2003-06-21'
 column_slug: event-coverage

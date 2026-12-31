@@ -2,7 +2,6 @@
 id: q0hd89bw
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/07-07-new-decks-and-new-play-options-with-explorer-anthology-1
 title: New Decks and New Play Options with Explorer Anthology 1
 published: '2022-07-07'
 column_slug: mtg-arena

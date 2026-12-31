@@ -2,7 +2,6 @@
 id: 324n8xfm
 kind: article
 lang: en
-path: /en/articles/announcements/2023/11-13-explore-the-deepest-recesses-of-our-vaults-with-secret-lair-x-tomb-raider
 title: Explore the Deepest Recesses of Our Vaults with Secret Lair x Tomb Raider
 published: '2023-11-13'
 column_slug: announcements

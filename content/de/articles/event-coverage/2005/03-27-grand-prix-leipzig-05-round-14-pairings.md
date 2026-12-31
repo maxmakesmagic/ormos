@@ -2,7 +2,6 @@
 id: 9dza9dkj
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/03-27-grand-prix-leipzig-05-round-14-pairings
 title: Grand Prix Leipzig 05 - Round 14 Pairings
 published: '2005-03-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ajkkb7je
 kind: event
 lang: en
-path: /en/events/2015/gpnag16/finals-tomonori-hirami-vs-ryota-takeuchi
 title: 'Finals: Tomonori Hirami vs. Ryota Takeuchi'
 published: '2016-01-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7e4rwr47
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-27-round-6-results-2
 title: Round 6 Results
 published: '2004-03-27'
 column_slug: event-coverage

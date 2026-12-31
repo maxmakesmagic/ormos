@@ -2,7 +2,6 @@
 id: xdxs7vf2
 kind: event
 lang: de
-path: /de/events/2006/gernat06/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

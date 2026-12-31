@@ -2,7 +2,6 @@
 id: rxrkqsx4
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/09-20-battle-for-zendikar-booster-draft
 title: Battle for Zendikar Booster Draft
 published: '2015-09-20'
 column_slug: magiconline

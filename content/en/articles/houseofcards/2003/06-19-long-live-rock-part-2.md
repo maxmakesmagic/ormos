@@ -2,7 +2,6 @@
 id: 1rv63dr1
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/06-19-long-live-rock-part-2
 title: Long Live Rock, Part 2
 published: '2003-06-19'
 column_slug: houseofcards

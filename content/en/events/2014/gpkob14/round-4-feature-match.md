@@ -2,7 +2,6 @@
 id: 4rhf0xt5
 kind: event
 lang: en
-path: /en/events/2014/gpkob14/round-4-feature-match
 title: ROUND 4 FEATURE MATCH
 published: '2014-08-22'
 column_slug: null

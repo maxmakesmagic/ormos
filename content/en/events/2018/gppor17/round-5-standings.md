@@ -2,7 +2,6 @@
 id: vcrh14hk
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-11-18'
 column_slug: null

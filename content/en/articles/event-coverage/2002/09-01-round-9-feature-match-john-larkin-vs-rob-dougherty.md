@@ -2,7 +2,6 @@
 id: 19zdhbcs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-round-9-feature-match-john-larkin-vs-rob-dougherty
 title: 'Round 9 Feature Match: John Larkin vs. Rob Dougherty'
 published: '2002-09-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: v91w6ggc
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-feature-cards-of-alara-a-new-block-in-extended
 title: 'Pro Tour–Berlin Feature: Cards of Alara – A New Block in Extended'
 published: null
 column_slug: null

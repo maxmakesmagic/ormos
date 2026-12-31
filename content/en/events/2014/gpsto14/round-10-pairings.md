@@ -2,7 +2,6 @@
 id: 3n7x16kw
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2014-10-26'
 column_slug: null

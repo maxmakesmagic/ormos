@@ -2,7 +2,6 @@
 id: k3y1fznj
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2014-11-22'
 column_slug: null

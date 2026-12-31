@@ -2,7 +2,6 @@
 id: 0dd1ymnq
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/round-16-vargas-value
 title: 'Round 16: Vargas Value'
 published: '2013-05-18'
 column_slug: null

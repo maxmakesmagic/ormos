@@ -2,7 +2,6 @@
 id: t5ghfbdx
 kind: event
 lang: en
-path: /en/events/2002/saopaulo02/grand-prix-sao-paulo
 title: Grand Prix - São Paulo
 published: null
 column_slug: null

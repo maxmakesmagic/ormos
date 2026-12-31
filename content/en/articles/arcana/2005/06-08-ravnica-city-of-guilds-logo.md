@@ -2,7 +2,6 @@
 id: knjde4hg
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-08-ravnica-city-of-guilds-logo
 title: 'Ravnica: City of Guilds Logo'
 published: '2005-06-08'
 column_slug: arcana

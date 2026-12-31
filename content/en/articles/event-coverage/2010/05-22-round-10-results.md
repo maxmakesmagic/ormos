@@ -2,7 +2,6 @@
 id: atdws4jj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-round-10-results
 title: Round 10 Results
 published: '2010-05-22'
 column_slug: event-coverage

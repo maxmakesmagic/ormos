@@ -2,7 +2,6 @@
 id: 51869zaq
 kind: event
 lang: es
-path: /es/events/2011/gpbar11/grand-prix-barcelona-round-2-green-standings
 title: Grand Prix Barcelona Round 2 Green Standings
 published: '2011-03-26'
 column_slug: null

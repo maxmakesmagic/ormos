@@ -2,7 +2,6 @@
 id: eaatedns
 kind: event
 lang: es
-path: /es/events/2017/gpmex17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-04-08'
 column_slug: null

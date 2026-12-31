@@ -2,7 +2,6 @@
 id: wdz80ysb
 kind: event
 lang: en
-path: /en/events/2002/gptam02/draft-1-ben-rubin
 title: 'Draft 1: Ben Rubin'
 published: null
 column_slug: null

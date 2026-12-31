@@ -2,7 +2,6 @@
 id: rgacwg5s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-15-round-3-results
 title: Round 3 Results
 published: '2005-10-15'
 column_slug: event-coverage

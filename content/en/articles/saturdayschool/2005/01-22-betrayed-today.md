@@ -2,7 +2,6 @@
 id: gj20xb29
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/01-22-betrayed-today
 title: Betrayed Today
 published: '2005-01-22'
 column_slug: saturdayschool

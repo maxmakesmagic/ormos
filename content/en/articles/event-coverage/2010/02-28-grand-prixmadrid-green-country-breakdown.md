@@ -2,7 +2,6 @@
 id: s02pq013
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-28-grand-prixmadrid-green-country-breakdown
 title: 'Grand Prix–Madrid: Green Country Breakdown'
 published: '2010-02-28'
 column_slug: event-coverage

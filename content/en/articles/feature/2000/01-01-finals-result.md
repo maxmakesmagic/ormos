@@ -2,7 +2,6 @@
 id: prftc9ex
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-finals-result
 title: Finals Result
 published: '2000-01-01'
 column_slug: feature

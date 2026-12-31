@@ -2,7 +2,6 @@
 id: 7v4cygx4
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/03-16-the-better-part-of-a-decade
 title: The Better Part of a Decade
 published: '2007-03-16'
 column_slug: theweekthatwas

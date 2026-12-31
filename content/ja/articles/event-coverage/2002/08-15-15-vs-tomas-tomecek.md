@@ -2,7 +2,6 @@
 id: 9wvez2q0
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-15-15-vs-tomas-tomecek
 title: 'ラウンド 15: 池田剛 vs. Tomas Tomecek'
 published: '2002-08-15'
 column_slug: event-coverage

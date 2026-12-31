@@ -2,7 +2,6 @@
 id: 3dz35wdj
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-04-wallpaper-of-the-week-planeswalkers
 title: 'Wallpaper of the Week: Planeswalkers'
 published: '2008-01-04'
 column_slug: arcana

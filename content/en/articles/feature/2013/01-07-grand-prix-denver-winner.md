@@ -2,7 +2,6 @@
 id: fxz0a1p3
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-07-grand-prix-denver-winner
 title: Grand Prix Denver Winner
 published: '2013-01-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: wks3rf3h
 kind: event
 lang: en
-path: /en/events/2007/gpdal07/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

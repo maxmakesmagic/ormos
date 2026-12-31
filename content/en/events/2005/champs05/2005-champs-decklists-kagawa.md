@@ -2,7 +2,6 @@
 id: k4vjs6ky
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-kagawa
 title: '2005 Champs Decklists : Kagawa'
 published: null
 column_slug: null

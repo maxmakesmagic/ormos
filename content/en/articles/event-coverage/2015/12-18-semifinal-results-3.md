@@ -2,7 +2,6 @@
 id: w2hk5cv3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-semifinal-results-3
 title: Semifinal Results
 published: '2015-12-18'
 column_slug: event-coverage

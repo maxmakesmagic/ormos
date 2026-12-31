@@ -2,7 +2,6 @@
 id: bw43m27k
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/12-05-magic-online-announcements-december-5-2017
 title: Magic Online Announcements December 5, 2017
 published: '2017-12-05'
 column_slug: magiconline

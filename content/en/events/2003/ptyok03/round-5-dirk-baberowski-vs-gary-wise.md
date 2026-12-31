@@ -2,7 +2,6 @@
 id: sccatmyg
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-5-dirk-baberowski-vs-gary-wise
 title: 'Round 5: Dirk Baberowski vs. Gary Wise'
 published: null
 column_slug: null

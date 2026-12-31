@@ -2,7 +2,6 @@
 id: mbheq7md
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-14-avacyn-restored-art-quiz
 title: Avacyn Restored Art Quiz
 published: '2012-05-14'
 column_slug: arcana

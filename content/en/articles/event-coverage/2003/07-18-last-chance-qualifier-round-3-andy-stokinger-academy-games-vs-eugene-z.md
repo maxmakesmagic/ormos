@@ -2,7 +2,6 @@
 id: gfxy5x8e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-18-last-chance-qualifier-round-3-andy-stokinger-academy-games-vs-eugene-z
 title: Last Chance Qualifier - Round 3 - Andy Stokinger (Academy Games) vs. Eugene
   “Z” Zolotuskiy (Kings Games)
 published: '2003-07-18'

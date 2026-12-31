@@ -2,7 +2,6 @@
 id: meq68zth
 kind: event
 lang: jav
-path: /jav/events/2011/gpsin11/grand-prix-singapore-round-4-standings
 title: Grand Prix Singapore Round 4 Standings
 published: '2011-06-04'
 column_slug: null

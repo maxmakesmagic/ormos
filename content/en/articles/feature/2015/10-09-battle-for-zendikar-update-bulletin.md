@@ -2,7 +2,6 @@
 id: 2sdcm0kn
 kind: article
 lang: en
-path: /en/articles/feature/2015/10-09-battle-for-zendikar-update-bulletin
 title: Battle for Zendikar Update Bulletin
 published: '2015-10-09'
 column_slug: feature

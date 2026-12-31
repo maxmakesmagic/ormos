@@ -2,7 +2,6 @@
 id: wdr7613x
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/metagame-breakdown-elephant-hunting
 title: 'Metagame Breakdown: Elephant Hunting'
 published: '2011-06-10'
 column_slug: null

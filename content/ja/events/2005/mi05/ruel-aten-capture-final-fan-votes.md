@@ -2,7 +2,6 @@
 id: rxe5atnm
 kind: event
 lang: ja
-path: /ja/events/2005/mi05/ruel-aten-capture-final-fan-votes
 title: ファン投票部門
 published: null
 column_slug: null

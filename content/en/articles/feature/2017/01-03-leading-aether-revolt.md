@@ -2,7 +2,6 @@
 id: aq5p961q
 kind: article
 lang: en
-path: /en/articles/feature/2017/01-03-leading-aether-revolt
 title: Leading Aether Revolt
 published: '2017-01-03'
 column_slug: feature

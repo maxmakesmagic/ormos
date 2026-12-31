@@ -2,7 +2,6 @@
 id: g31entz9
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/results-round-2
 title: Results Round 2
 published: '2008-11-21'
 column_slug: null

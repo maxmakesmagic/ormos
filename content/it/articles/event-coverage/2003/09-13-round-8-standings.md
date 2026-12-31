@@ -2,7 +2,6 @@
 id: b22he2kk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/09-13-round-8-standings
 title: Round 8 Standings
 published: '2003-09-13'
 column_slug: event-coverage

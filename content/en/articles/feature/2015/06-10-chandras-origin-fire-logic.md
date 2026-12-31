@@ -2,7 +2,6 @@
 id: hrm8f7qt
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-10-chandras-origin-fire-logic
 title: 'Chandra’s Origin: Fire Logic'
 published: '2015-06-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ttq8hgte
 kind: article
 lang: en
-path: /en/articles/card-preview/2023/11-03-the-tokens-of-the-lost-caverns-of-ixalan
 title: The Tokens of The Lost Caverns of Ixalan
 published: '2023-11-03'
 column_slug: card-preview

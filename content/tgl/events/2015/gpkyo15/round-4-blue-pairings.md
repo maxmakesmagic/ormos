@@ -2,7 +2,6 @@
 id: v5f3pkrx
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-4-blue-pairings
 title: ROUND 4 BLUE PAIRINGS
 published: '2015-04-18'
 column_slug: null

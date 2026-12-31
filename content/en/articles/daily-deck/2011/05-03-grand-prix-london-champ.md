@@ -2,7 +2,6 @@
 id: eb9y5smh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/05-03-grand-prix-london-champ
 title: Grand Prix London Champ
 published: '2011-05-03'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: m8d37m6e
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-09-announcing-battle-for-zendikar
 title: Announcing Battle for Zendikar
 published: '2015-03-09'
 column_slug: feature

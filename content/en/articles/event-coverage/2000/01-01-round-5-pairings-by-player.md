@@ -2,7 +2,6 @@
 id: 4tndrd06
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-pairings-by-player
 title: Round 5 Pairings (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n3994zfw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-norway-national-championship
 title: 2011 Norway National Championship
 published: null
 column_slug: event-coverage

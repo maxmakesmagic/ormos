@@ -2,7 +2,6 @@
 id: fxeyqep4
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-03-path-of-the-planeswalker-2
 title: Path of the Planeswalker 2
 published: '2011-05-03'
 column_slug: feature

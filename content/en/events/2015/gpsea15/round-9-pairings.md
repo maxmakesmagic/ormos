@@ -2,7 +2,6 @@
 id: pbgw1cwr
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-11-08'
 column_slug: null

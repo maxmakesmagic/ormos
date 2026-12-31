@@ -2,7 +2,6 @@
 id: 7e3ca2tt
 kind: article
 lang: en
-path: /en/articles/feature/2016/12-09-standard-showdown-decks-week-2
 title: Standard Showdown Decks, Week 2
 published: '2016-12-09'
 column_slug: feature

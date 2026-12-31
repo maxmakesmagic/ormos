@@ -2,7 +2,6 @@
 id: 6beb2nvk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-olle-rade-the-return
 title: 'Olle Råde: The Return'
 published: '2000-01-01'
 column_slug: event-coverage

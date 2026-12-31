@@ -2,7 +2,6 @@
 id: 452yx5my
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/05-03-spotlight-cube-series-caleb-gannons-powered-synergy-cube
 title: Spotlight Cube Series – Caleb Gannon's Powered Synergy Cube
 published: '2022-05-03'
 column_slug: magiconline

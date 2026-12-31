@@ -2,7 +2,6 @@
 id: ppg86ztw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-round-16-pairings
 title: Round 16 Pairings
 published: '2002-08-16'
 column_slug: event-coverage

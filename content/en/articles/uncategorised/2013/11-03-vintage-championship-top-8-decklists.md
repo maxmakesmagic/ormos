@@ -2,7 +2,6 @@
 id: 6fq8s1vf
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/11-03-vintage-championship-top-8-decklists
 title: 'Vintage Championship: Top 8 Decklists'
 published: '2013-11-03'
 column_slug: uncategorised

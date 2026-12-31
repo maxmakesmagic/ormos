@@ -2,7 +2,6 @@
 id: egqktqrq
 kind: article
 lang: en
-path: /en/articles/arcana/2010/10-15-wallpaper-of-the-week-sol-ring
 title: 'Wallpaper of the Week: Sol Ring'
 published: '2010-10-15'
 column_slug: arcana

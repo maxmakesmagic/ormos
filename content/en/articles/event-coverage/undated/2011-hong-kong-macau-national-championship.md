@@ -2,7 +2,6 @@
 id: 28nf24zz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-hong-kong-macau-national-championship
 title: 2011 Hong Kong/Macau National Championship
 published: null
 column_slug: event-coverage

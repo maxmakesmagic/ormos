@@ -2,7 +2,6 @@
 id: whj0k867
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-12-feature-match-david-williams-vs-mike-bregoli
 title: 'Round 12 Feature Match: David Williams vs. Mike Bregoli'
 published: '2015-12-16'
 column_slug: event-coverage

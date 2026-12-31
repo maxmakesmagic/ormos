@@ -2,7 +2,6 @@
 id: 7ppws0qv
 kind: event
 lang: fr
-path: /fr/events/2011/gppar11/grand-prix-paris-round-2-green-pairings
 title: Grand Prix Paris Round 2 Green Pairings
 published: '2011-02-12'
 column_slug: null

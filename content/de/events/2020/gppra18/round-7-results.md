@@ -2,7 +2,6 @@
 id: jygdqvjt
 kind: event
 lang: de
-path: /de/events/2020/gppra18/round-7-results
 title: Round 7 Results
 published: '2018-08-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ha4xf8rk
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-10-pairings
 title: Grand Prix Turin Round 10 Pairings
 published: '2012-03-31'
 column_slug: null

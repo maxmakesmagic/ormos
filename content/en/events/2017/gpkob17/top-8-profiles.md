@@ -2,7 +2,6 @@
 id: v5ajyyse
 kind: event
 lang: en
-path: /en/events/2017/gpkob17/top-8-profiles
 title: Top 8 Profiles
 published: '2017-05-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8kf30ptd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-grinder-4-top-4-decklists
 title: Grinder 4 Top 4 Decklists
 published: '2003-06-27'
 column_slug: event-coverage

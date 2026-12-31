@@ -2,7 +2,6 @@
 id: psmp66p0
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/04-29-the-april-29-2016-update
 title: The April 29, 2016 Update
 published: '2016-04-29'
 column_slug: daily-magic-update

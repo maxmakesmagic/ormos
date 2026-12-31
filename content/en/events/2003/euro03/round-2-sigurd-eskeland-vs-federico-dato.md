@@ -2,7 +2,6 @@
 id: farec6x8
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-2-sigurd-eskeland-vs-federico-dato
 title: 'Round 2: Sigurd Eskeland vs. Federico Dato'
 published: null
 column_slug: null

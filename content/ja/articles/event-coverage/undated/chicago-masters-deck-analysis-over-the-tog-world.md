@@ -2,7 +2,6 @@
 id: j9f7n67b
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/chicago-masters-deck-analysis-over-the-tog-world
 title: Chicago Masters Deck Analysis - Over the Tog World
 published: null
 column_slug: event-coverage

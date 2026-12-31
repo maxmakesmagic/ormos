@@ -2,7 +2,6 @@
 id: f1tkdtck
 kind: event
 lang: it
-path: /it/events/2019/2019mc4/mythic-championship-iv-final-standings
 title: Mythic Championship IV Final Standings
 published: '2019-07-28'
 column_slug: null

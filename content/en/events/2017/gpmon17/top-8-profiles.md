@@ -2,7 +2,6 @@
 id: n435hrp3
 kind: event
 lang: en
-path: /en/events/2017/gpmon17/top-8-profiles
 title: Top 8 Profiles
 published: '2017-05-21'
 column_slug: null

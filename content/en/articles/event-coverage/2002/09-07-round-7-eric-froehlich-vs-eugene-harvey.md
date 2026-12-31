@@ -2,7 +2,6 @@
 id: 9gzpmj65
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-07-round-7-eric-froehlich-vs-eugene-harvey
 title: 'Round 7: Eric Froehlich vs. Eugene Harvey'
 published: '2002-09-07'
 column_slug: event-coverage

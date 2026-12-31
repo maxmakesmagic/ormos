@@ -2,7 +2,6 @@
 id: vjtynrp9
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2009/07-31-this-week-in-magic-history-july-25-31
 title: 'This Week in Magic History: July 25-31'
 published: '2009-07-31'
 column_slug: this-week-in-magic-history

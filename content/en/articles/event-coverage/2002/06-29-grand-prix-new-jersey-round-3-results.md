@@ -2,7 +2,6 @@
 id: z8ndv9yk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-grand-prix-new-jersey-round-3-results
 title: Grand Prix New Jersey Round 3 Results
 published: '2002-06-29'
 column_slug: event-coverage

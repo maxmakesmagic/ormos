@@ -2,7 +2,6 @@
 id: 61jx97w5
 kind: event
 lang: it
-path: /it/events/2010/gpmad10/grand-prixmadrid-round-14-pairings
 title: 'Grand Prix–Madrid: Round 14 Pairings'
 published: '2010-02-28'
 column_slug: null

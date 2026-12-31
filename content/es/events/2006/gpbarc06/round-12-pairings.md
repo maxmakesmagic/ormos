@@ -2,7 +2,6 @@
 id: 0vm3f0c9
 kind: event
 lang: es
-path: /es/events/2006/gpbarc06/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

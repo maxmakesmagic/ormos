@@ -2,7 +2,6 @@
 id: eqdyrqz4
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/03-09-media-coverage
 title: Media Coverage
 published: '2012-03-09'
 column_slug: theweekthatwas

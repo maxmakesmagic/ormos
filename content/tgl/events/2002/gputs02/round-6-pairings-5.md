@@ -2,7 +2,6 @@
 id: rkfpdy3t
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/round-6-pairings-5
 title: Round 6 Pairings
 published: null
 column_slug: null

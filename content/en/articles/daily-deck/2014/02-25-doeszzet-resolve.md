@@ -2,7 +2,6 @@
 id: 2qhsg2q5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-25-doeszzet-resolve
 title: Doeszzet Resolve?
 published: '2014-02-25'
 column_slug: daily-deck

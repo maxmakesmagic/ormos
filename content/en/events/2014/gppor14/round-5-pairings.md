@@ -2,7 +2,6 @@
 id: crkch2r4
 kind: event
 lang: en
-path: /en/events/2014/gppor14/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2014-08-09'
 column_slug: null

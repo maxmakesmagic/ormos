@@ -2,7 +2,6 @@
 id: 9k7624mq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-round-3-feature-match-snapcast-crackle-and-pop
 title: 'Round 3 Feature Match: Snapcast, Crackle, and Pop'
 published: '2012-02-10'
 column_slug: event-coverage

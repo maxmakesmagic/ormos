@@ -2,7 +2,6 @@
 id: 2crasfha
 kind: deck
 lang: en
-path: /en/decks/mol274614-2crasfha
 title: Magic Online Premier Event Top 8 Decklists (mol274614)
 published: null
 event_code: null

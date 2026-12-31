@@ -2,7 +2,6 @@
 id: nq9b729n
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/06-16-sealed-6-mma-boosters-mocs-556122113
 title: 'Sealed 6 MMA boosters MOCS #556122113'
 published: '2013-06-16'
 column_slug: magic-online-results

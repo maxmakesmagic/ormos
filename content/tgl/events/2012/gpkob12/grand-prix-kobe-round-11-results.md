@@ -2,7 +2,6 @@
 id: jp4g9g9g
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpkob12/grand-prix-kobe-round-11-results
 title: Grand Prix Kobe Round 11 Results
 published: '2012-02-19'
 column_slug: null

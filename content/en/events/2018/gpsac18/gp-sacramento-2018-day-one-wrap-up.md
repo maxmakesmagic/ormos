@@ -2,7 +2,6 @@
 id: yyxtvc5j
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/gp-sacramento-2018-day-one-wrap-up
 title: GP Sacramento 2018 Day One Wrap-Up
 published: '2018-07-22'
 column_slug: null

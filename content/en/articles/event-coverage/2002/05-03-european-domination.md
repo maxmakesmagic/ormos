@@ -2,7 +2,6 @@
 id: fe469k54
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-european-domination
 title: European Domination
 published: '2002-05-03'
 column_slug: event-coverage

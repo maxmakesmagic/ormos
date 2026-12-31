@@ -2,7 +2,6 @@
 id: 04h99r5b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-feature-drafting-ravnica
 title: 'Feature: Drafting Ravnica'
 published: '2005-12-01'
 column_slug: event-coverage

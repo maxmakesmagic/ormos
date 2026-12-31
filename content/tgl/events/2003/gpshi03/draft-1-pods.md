@@ -2,7 +2,6 @@
 id: 167y29rw
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpshi03/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

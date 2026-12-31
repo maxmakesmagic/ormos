@@ -2,7 +2,6 @@
 id: t0cgjffx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-5-terry-tsang-vs-pete-radonjic
 title: 'Round 5: Terry Tsang vs. Pete Radonjic'
 published: '2015-09-02'
 column_slug: event-coverage

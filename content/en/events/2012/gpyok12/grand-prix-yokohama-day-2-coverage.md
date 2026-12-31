@@ -2,7 +2,6 @@
 id: h59sg6mp
 kind: event
 lang: en
-path: /en/events/2012/gpyok12/grand-prix-yokohama-day-2-coverage
 title: Grand Prix Yokohama Day 2 Coverage
 published: '2012-06-24'
 column_slug: null

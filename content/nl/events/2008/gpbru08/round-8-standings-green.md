@@ -2,7 +2,6 @@
 id: m87my8s1
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-8-standings-green
 title: Round 8 Standings (Green)
 published: null
 column_slug: null

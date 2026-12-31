@@ -2,7 +2,6 @@
 id: s0m7pg58
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/08-10-grand-prix-warsaw-round-8-results
 title: Grand Prix Warsaw Round 8 Results
 published: '2013-08-10'
 column_slug: event-coverage

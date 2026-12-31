@@ -2,7 +2,6 @@
 id: xmtyxf2s
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2021-12-01/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-12-01'
 column_slug: null

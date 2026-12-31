@@ -2,7 +2,6 @@
 id: 4gbksz6d
 kind: article
 lang: en
-path: /en/articles/podcasts/2008/02-15-podcasting-from-pro-tourkuala-lumpur
 title: Podcasting from Pro Tour–Kuala Lumpur
 published: '2008-02-15'
 column_slug: podcasts

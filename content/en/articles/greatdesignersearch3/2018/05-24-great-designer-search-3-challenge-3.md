@@ -2,7 +2,6 @@
 id: gchsa8za
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch3/2018/05-24-great-designer-search-3-challenge-3
 title: 'Great Designer Search 3 – Challenge #3'
 published: '2018-05-24'
 column_slug: greatdesignersearch3

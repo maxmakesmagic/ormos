@@ -2,7 +2,6 @@
 id: d3kqxkd7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-toronto-2016
 title: GRAND PRIX TORONTO 2016
 published: null
 column_slug: event-coverage

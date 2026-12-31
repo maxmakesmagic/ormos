@@ -2,7 +2,6 @@
 id: j2fd04mj
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/08-23-round-3-pairings
 title: Round 3 Pairings
 published: '2008-08-23'
 column_slug: event-coverage

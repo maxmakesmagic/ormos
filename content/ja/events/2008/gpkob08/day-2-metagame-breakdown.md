@@ -2,7 +2,6 @@
 id: pps7myg8
 kind: event
 lang: ja
-path: /ja/events/2008/gpkob08/day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: null
 column_slug: null

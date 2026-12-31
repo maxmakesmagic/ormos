@@ -2,7 +2,6 @@
 id: md6ztt74
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-14-back-from-the-dead
 title: Back from the Dead
 published: '2014-02-14'
 column_slug: daily-deck

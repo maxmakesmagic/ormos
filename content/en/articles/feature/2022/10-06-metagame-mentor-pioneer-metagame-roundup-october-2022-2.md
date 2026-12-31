@@ -2,7 +2,6 @@
 id: e5wzbpte
 kind: article
 lang: en
-path: /en/articles/feature/2022/10-06-metagame-mentor-pioneer-metagame-roundup-october-2022-2
 title: 'Metagame Mentor: Pioneer Metagame Roundup – October 2022'
 published: '2022-10-06'
 column_slug: feature

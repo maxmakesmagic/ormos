@@ -2,7 +2,6 @@
 id: 84k53v1k
 kind: deck
 lang: en
-path: /en/decks/finals-decklists-84k53v1k
 title: Finals Decklists
 published: 2016-07-04
 event_code: null

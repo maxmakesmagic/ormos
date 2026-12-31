@@ -2,7 +2,6 @@
 id: e51fn07q
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-3-dave-humpherys-vs-eivind-nitter
 title: 'Round 3: Dave Humpherys vs. Eivind Nitter'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4rehypjf
 kind: event
 lang: swe
-path: /swe/events/2017/gpcop/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2017-05-28'
 column_slug: null

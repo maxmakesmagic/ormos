@@ -2,7 +2,6 @@
 id: pn1kqcd9
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-12-elf-and-nail
 title: Elf and Nail
 published: '2009-05-12'
 column_slug: feature

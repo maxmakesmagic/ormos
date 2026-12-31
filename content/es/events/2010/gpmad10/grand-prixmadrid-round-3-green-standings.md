@@ -2,7 +2,6 @@
 id: a6mmg5xg
 kind: event
 lang: es
-path: /es/events/2010/gpmad10/grand-prixmadrid-round-3-green-standings
 title: 'Grand Prix–Madrid: Round 3 Green Standings'
 published: '2010-02-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ea2bxpms
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-2000-pro-tour-standings
 title: 1999-2000 Pro Tour Standings
 published: null
 column_slug: event-coverage

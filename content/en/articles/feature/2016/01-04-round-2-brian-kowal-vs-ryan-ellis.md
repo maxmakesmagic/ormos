@@ -2,7 +2,6 @@
 id: r06xntwg
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-2-brian-kowal-vs-ryan-ellis
 title: 'Round 2: Brian Kowal vs. Ryan Ellis'
 published: '2016-01-04'
 column_slug: feature

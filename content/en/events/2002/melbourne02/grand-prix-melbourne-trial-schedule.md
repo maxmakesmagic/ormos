@@ -2,7 +2,6 @@
 id: m9q0bf4g
 kind: event
 lang: en
-path: /en/events/2002/melbourne02/grand-prix-melbourne-trial-schedule
 title: Grand Prix - Melbourne Trial Schedule
 published: null
 column_slug: null

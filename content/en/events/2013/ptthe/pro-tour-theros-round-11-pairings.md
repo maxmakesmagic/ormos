@@ -2,7 +2,6 @@
 id: nf226vns
 kind: event
 lang: en
-path: /en/events/2013/ptthe/pro-tour-theros-round-11-pairings
 title: Pro Tour Theros Round 11 Pairings
 published: '2013-10-12'
 column_slug: null

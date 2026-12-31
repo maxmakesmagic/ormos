@@ -2,7 +2,6 @@
 id: z64pxqkq
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-eleven-feature-match-stefano-fiore-ita-vs-oscar-perez-paez-esp
 title: 'Round Eleven Feature Match: Stefano Fiore (ITA) vs. Oscar Perez Paez (ESP)'
 published: null
 column_slug: null

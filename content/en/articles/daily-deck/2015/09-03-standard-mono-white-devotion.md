@@ -2,7 +2,6 @@
 id: 4g5vaz83
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/09-03-standard-mono-white-devotion
 title: Standard Mono-White Devotion
 published: '2015-09-03'
 column_slug: daily-deck

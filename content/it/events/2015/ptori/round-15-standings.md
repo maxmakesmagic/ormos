@@ -2,7 +2,6 @@
 id: jtmk3yk4
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-08-01'
 column_slug: null

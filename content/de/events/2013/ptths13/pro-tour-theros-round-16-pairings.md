@@ -2,7 +2,6 @@
 id: rq8wmpcw
 kind: event
 lang: de
-path: /de/events/2013/ptths13/pro-tour-theros-round-16-pairings
 title: Pro Tour Theros Round 16 Pairings
 published: '2013-10-12'
 column_slug: null

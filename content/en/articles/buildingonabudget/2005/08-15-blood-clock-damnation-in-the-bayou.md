@@ -2,7 +2,6 @@
 id: 2am9s35e
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/08-15-blood-clock-damnation-in-the-bayou
 title: 'Blood Clock: Damnation In The Bayou'
 published: '2005-08-15'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: 5twzcncp
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-18-darksteel-mutation
 title: Darksteel Mutation
 published: '2013-10-18'
 column_slug: arcana

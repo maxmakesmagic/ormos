@@ -2,7 +2,6 @@
 id: 9p1crrgg
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-31-whos-on-the-stage
 title: Who's on the Stage?
 published: '2013-01-31'
 column_slug: arcana

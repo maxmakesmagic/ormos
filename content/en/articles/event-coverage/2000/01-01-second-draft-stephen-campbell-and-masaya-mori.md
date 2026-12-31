@@ -2,7 +2,6 @@
 id: dgx3mnz5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-second-draft-stephen-campbell-and-masaya-mori
 title: 'Second Draft: Stephen Campbell and Masaya Mori'
 published: '2000-01-01'
 column_slug: event-coverage

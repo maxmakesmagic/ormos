@@ -2,7 +2,6 @@
 id: ttzvexn3
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/06-28-european-championship-player-list
 title: European Championship Player List
 published: '2002-06-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ddptwn2n
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/06-28-round-5-pairings
 title: Round 5 Pairings
 published: '2008-06-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gtcr7ws4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2017-18-premier-play-leaderboard-2
 title: 2017-18 Premier Play Leaderboard
 published: null
 column_slug: event-coverage

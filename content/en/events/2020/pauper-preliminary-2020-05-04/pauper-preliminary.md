@@ -2,7 +2,6 @@
 id: zcmt6kvp
 kind: event
 lang: en
-path: /en/events/2020/pauper-preliminary-2020-05-04/pauper-preliminary
 title: Pauper Preliminary
 published: '2020-05-04'
 column_slug: null

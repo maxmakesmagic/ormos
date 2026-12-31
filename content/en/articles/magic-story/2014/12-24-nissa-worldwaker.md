@@ -2,7 +2,6 @@
 id: pq0vxgkr
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/12-24-nissa-worldwaker
 title: Nissa, Worldwaker
 published: '2014-12-24'
 column_slug: magic-story

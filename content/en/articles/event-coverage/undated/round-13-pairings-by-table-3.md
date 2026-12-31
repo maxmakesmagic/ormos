@@ -2,7 +2,6 @@
 id: 1rxc7798
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-pairings-by-table-3
 title: Round 13 Pairings (by Table)
 published: null
 column_slug: event-coverage

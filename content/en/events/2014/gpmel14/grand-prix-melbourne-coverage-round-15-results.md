@@ -2,7 +2,6 @@
 id: thx2pq0w
 kind: event
 lang: en
-path: /en/events/2014/gpmel14/grand-prix-melbourne-coverage-round-15-results
 title: Grand Prix Melbourne Coverage Round 15 Results
 published: '2014-03-02'
 column_slug: null

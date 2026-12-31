@@ -2,7 +2,6 @@
 id: qx6j0pzx
 kind: article
 lang: en
-path: /en/articles/feature/2019/10-21-announcing-the-pioneer-format
 title: Announcing the Pioneer Format
 published: '2019-10-21'
 column_slug: feature

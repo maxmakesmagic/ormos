@@ -2,7 +2,6 @@
 id: dh1avb4e
 kind: article
 lang: en
-path: /en/articles/arcana/2010/09-17-wallpaper-of-the-week-ancient-hellkite
 title: 'Wallpaper of the Week: Ancient Hellkite'
 published: '2010-09-17'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: x7jk8r4r
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-01-pro-toursan-diego-in-review-2
 title: Pro Tour–San Diego in Review
 published: '2010-03-01'
 column_slug: feature

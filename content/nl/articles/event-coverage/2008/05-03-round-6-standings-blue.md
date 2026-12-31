@@ -2,7 +2,6 @@
 id: 62stc7kd
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-6-standings-blue
 title: Round 6 Standings (Blue)
 published: '2008-05-03'
 column_slug: event-coverage

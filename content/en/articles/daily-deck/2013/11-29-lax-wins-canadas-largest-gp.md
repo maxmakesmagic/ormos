@@ -2,7 +2,6 @@
 id: qbp2qqs4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/11-29-lax-wins-canadas-largest-gp
 title: Lax Wins Canada's Largest GP
 published: '2013-11-29'
 column_slug: daily-deck

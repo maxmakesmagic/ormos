@@ -2,7 +2,6 @@
 id: gfnz6gp7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/05-03-gateway-decklists
 title: Gateway Decklists
 published: '2001-05-03'
 column_slug: event-coverage

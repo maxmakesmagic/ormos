@@ -2,7 +2,6 @@
 id: qtp6z305
 kind: event
 lang: de
-path: /de/events/2015/gputr15/green-round-3-pairings
 title: GREEN ROUND 3 PAIRINGS
 published: '2015-05-30'
 column_slug: null

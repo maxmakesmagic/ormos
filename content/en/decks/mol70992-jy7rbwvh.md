@@ -2,7 +2,6 @@
 id: jy7rbwvh
 kind: deck
 lang: en
-path: /en/decks/mol70992-jy7rbwvh
 title: Magic Online Premiere Event Top 8 Decklists (mol70992)
 published: null
 event_code: null

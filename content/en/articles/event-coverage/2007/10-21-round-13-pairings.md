@@ -2,7 +2,6 @@
 id: vgxy3pyv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-21-round-13-pairings
 title: Round 13 Pairings
 published: '2007-10-21'
 column_slug: event-coverage

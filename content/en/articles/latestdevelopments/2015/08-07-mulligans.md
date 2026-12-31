@@ -2,7 +2,6 @@
 id: pzh6g85a
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/08-07-mulligans
 title: Mulligans
 published: '2015-08-07'
 column_slug: latestdevelopments

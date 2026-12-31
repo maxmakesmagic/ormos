@@ -2,7 +2,6 @@
 id: cqf45k67
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/11-15-where-the-wild-things-are
 title: Where the Wild Things Are
 published: '2013-11-15'
 column_slug: latestdevelopments

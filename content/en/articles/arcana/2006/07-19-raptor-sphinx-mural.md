@@ -2,7 +2,6 @@
 id: x561eqv5
 kind: article
 lang: en
-path: /en/articles/arcana/2006/07-19-raptor-sphinx-mural
 title: Raptor/Sphinx Mural
 published: '2006-07-19'
 column_slug: arcana

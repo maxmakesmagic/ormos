@@ -2,7 +2,6 @@
 id: 4bb69jzb
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

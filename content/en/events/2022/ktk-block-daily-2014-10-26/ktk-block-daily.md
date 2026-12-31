@@ -2,7 +2,6 @@
 id: 8sse3657
 kind: event
 lang: en
-path: /en/events/2022/ktk-block-daily-2014-10-26/ktk-block-daily
 title: KTK Block Daily
 published: '2014-10-26'
 column_slug: null

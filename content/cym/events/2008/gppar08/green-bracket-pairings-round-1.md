@@ -2,7 +2,6 @@
 id: sjvssaqc
 kind: event
 lang: cym
-path: /cym/events/2008/gppar08/green-bracket-pairings-round-1
 title: 'Green Bracket: Pairings Round 1'
 published: '2008-10-18'
 column_slug: null

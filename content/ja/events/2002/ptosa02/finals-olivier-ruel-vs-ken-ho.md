@@ -2,7 +2,6 @@
 id: g0v8p84b
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/finals-olivier-ruel-vs-ken-ho
 title: '決勝: Ken Ho vs. Olivier Ruel'
 published: null
 column_slug: null

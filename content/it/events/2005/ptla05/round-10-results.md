@@ -2,7 +2,6 @@
 id: 16zxmcf8
 kind: event
 lang: it
-path: /it/events/2005/ptla05/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

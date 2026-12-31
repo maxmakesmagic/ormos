@@ -2,7 +2,6 @@
 id: nsq4yte4
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/round-2-peter-pohlman-vs-adam-kemp
 title: 'Round 2: Peter Pohlman vs. Adam Kemp'
 published: null
 column_slug: null

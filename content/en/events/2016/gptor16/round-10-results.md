@@ -2,7 +2,6 @@
 id: 6w682pvq
 kind: event
 lang: en
-path: /en/events/2016/gptor16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-05-01'
 column_slug: null

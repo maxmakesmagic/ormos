@@ -2,7 +2,6 @@
 id: 8fwdjr01
 kind: event
 lang: en
-path: /en/events/2016/gppar16/quick-question-your-favorite-shadows-over-innistrad-card-so-far
 title: 'Quick Question: Your Favorite Shadows over Innistrad Card So Far?'
 published: '2016-03-20'
 column_slug: null

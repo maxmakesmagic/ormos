@@ -2,7 +2,6 @@
 id: bfxhtk83
 kind: event
 lang: es
-path: /es/events/2007/ptval07/pro-tour-valencia-player-list
 title: Pro Tour-Valencia Player List
 published: null
 column_slug: null

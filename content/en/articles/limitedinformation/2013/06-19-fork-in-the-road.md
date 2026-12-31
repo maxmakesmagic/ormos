@@ -2,7 +2,6 @@
 id: hdkdwzgr
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/06-19-fork-in-the-road
 title: Fork in the Road
 published: '2013-06-19'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: xa2dn9v7
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-13-welcome-to-bant
 title: Welcome to Bant
 published: '2008-10-13'
 column_slug: feature

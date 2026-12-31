@@ -2,7 +2,6 @@
 id: c2b0ymx0
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-mini-movies-from-2000-european-championship
 title: Mini-Movies from 2000 European Championship
 published: '2000-01-01'
 column_slug: feature

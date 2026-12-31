@@ -2,7 +2,6 @@
 id: 0555yq33
 kind: event
 lang: nl
-path: /nl/events/2010/gptor10/round-13-results
 title: Round 13 Results
 published: '2010-10-23'
 column_slug: null

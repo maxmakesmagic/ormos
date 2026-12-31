@@ -2,7 +2,6 @@
 id: qsm8g4v2
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/quarterfinals-do-the-twist
 title: 'Quarterfinals: Do the Twist'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bjgm188b
 kind: event
 lang: it
-path: /it/events/2005/london05/2005-pro-tourlondon
 title: 2005 Pro Tour–London
 published: null
 column_slug: null

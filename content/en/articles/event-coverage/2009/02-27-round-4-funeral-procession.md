@@ -2,7 +2,6 @@
 id: 0gcbx4fd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-27-round-4-funeral-procession
 title: 'Round 4: Funeral Procession'
 published: '2009-02-27'
 column_slug: event-coverage

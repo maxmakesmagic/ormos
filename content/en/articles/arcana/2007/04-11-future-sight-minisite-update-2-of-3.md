@@ -2,7 +2,6 @@
 id: cvs0a93q
 kind: article
 lang: en
-path: /en/articles/arcana/2007/04-11-future-sight-minisite-update-2-of-3
 title: Future Sight Minisite Update 2 of 3
 published: '2007-04-11'
 column_slug: arcana

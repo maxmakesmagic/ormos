@@ -2,7 +2,6 @@
 id: v23k27m9
 kind: event
 lang: en
-path: /en/events/2020/legacy-champs-2020-01-06/legacy-champs
 title: Legacy Champs
 published: '2020-01-06'
 column_slug: null

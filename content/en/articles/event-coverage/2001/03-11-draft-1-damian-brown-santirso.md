@@ -2,7 +2,6 @@
 id: vr7y8473
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/03-11-draft-1-damian-brown-santirso
 title: 'Draft 1: Damian Brown-Santirso'
 published: '2001-03-11'
 column_slug: event-coverage

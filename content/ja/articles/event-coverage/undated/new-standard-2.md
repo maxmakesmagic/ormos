@@ -2,7 +2,6 @@
 id: 8h64sqsr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/new-standard-2
 title: New Standard-アグロブラック
 published: null
 column_slug: event-coverage

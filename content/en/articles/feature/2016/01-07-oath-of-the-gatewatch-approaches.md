@@ -2,7 +2,6 @@
 id: 6ps3hv4e
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-07-oath-of-the-gatewatch-approaches
 title: Oath of the Gatewatch Approaches!
 published: '2016-01-07'
 column_slug: feature

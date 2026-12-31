@@ -2,7 +2,6 @@
 id: tb3jn35r
 kind: article
 lang: en
-path: /en/articles/organized-play/2018/06-14-grand-prix-coverage-through-july
 title: Grand Prix Coverage through July
 published: '2018-06-14'
 column_slug: organized-play

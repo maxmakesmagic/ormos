@@ -2,7 +2,6 @@
 id: 7ma3ykkn
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2012/06-23-grand-prix-yokohamaround-9-pairings
 title: Grand Prix YokohamaRound 9 Pairings
 published: '2012-06-23'
 column_slug: event-coverage

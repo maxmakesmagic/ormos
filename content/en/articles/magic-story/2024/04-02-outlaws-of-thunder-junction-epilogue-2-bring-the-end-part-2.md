@@ -2,7 +2,6 @@
 id: 8vmv5j5h
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/04-02-outlaws-of-thunder-junction-epilogue-2-bring-the-end-part-2
 title: 'Outlaws of Thunder Junction | Epilogue 2: Bring the End, Part 2'
 published: '2024-04-02'
 column_slug: magic-story

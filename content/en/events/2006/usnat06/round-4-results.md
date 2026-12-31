@@ -2,7 +2,6 @@
 id: j36vrjbk
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: yg6w78ch
 kind: article
 lang: en
-path: /en/articles/feature/2018/10-23-magic-art-comes-alive
 title: Magic Art Comes Alive
 published: '2018-10-23'
 column_slug: feature

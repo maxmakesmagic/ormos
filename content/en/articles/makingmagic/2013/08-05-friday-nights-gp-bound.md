@@ -2,7 +2,6 @@
 id: 028b1zkc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/08-05-friday-nights-gp-bound
 title: Friday Nights—"GP Bound"
 published: '2013-08-05'
 column_slug: makingmagic

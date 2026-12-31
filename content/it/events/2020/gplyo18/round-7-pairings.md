@@ -2,7 +2,6 @@
 id: 11zxvpp9
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-02-14'
 column_slug: null

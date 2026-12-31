@@ -2,7 +2,6 @@
 id: 57aca80f
 kind: article
 lang: en
-path: /en/articles/duelist-deck-deconstruction/1996/12-weenie-decks
 title: Weenie Decks
 published: '1996'
 column_slug: duelist-deck-deconstruction

@@ -2,7 +2,6 @@
 id: fy0507p1
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/08-29-mtg-arena-state-of-the-beta-august-2019
 title: 'MTG Arena: State of the Beta – August 2019'
 published: '2019-08-29'
 column_slug: mtg-arena

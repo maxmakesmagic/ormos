@@ -2,7 +2,6 @@
 id: md65wsgy
 kind: event
 lang: tgl
-path: /tgl/events/2011/gpkob11/grand-prix-kobe-round-8-results
 title: Grand Prix Kobe Round 8 Results
 published: '2011-04-23'
 column_slug: null

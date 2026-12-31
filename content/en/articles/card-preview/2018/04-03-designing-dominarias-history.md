@@ -2,7 +2,6 @@
 id: bcm2t19j
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/04-03-designing-dominarias-history
 title: Designing Dominaria's History
 published: '2018-04-03'
 column_slug: card-preview

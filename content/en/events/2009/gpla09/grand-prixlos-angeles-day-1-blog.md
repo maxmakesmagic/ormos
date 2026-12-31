@@ -2,7 +2,6 @@
 id: dgbnxzkt
 kind: event
 lang: en
-path: /en/events/2009/gpla09/grand-prixlos-angeles-day-1-blog
 title: 'Grand Prix–Los Angeles: Day 1 Blog'
 published: '2009-01-17'
 column_slug: null

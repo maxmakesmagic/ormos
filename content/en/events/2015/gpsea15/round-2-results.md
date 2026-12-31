@@ -2,7 +2,6 @@
 id: cpkfhmjh
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-11-08'
 column_slug: null

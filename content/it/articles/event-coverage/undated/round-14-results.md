@@ -2,7 +2,6 @@
 id: bcp6sb0h
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-14-results
 title: Round 14 Results
 published: null
 column_slug: event-coverage

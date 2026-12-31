@@ -2,7 +2,6 @@
 id: 63yc4sr7
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat06/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zgmcyqsx
 kind: event
 lang: it
-path: /it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-8-standings
 title: Grand Prix Milan 2011 Blue Round 8 Standings
 published: '2011-10-08'
 column_slug: null

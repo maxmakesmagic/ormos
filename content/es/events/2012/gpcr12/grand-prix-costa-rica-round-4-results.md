@@ -2,7 +2,6 @@
 id: 6jsvshzd
 kind: event
 lang: es
-path: /es/events/2012/gpcr12/grand-prix-costa-rica-round-4-results
 title: Grand Prix Costa Rica Round 4 Results
 published: '2012-09-15'
 column_slug: null

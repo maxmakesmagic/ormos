@@ -2,7 +2,6 @@
 id: hrnjfkr2
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/vs-4
 title: '準決勝 : 石丸 健（熊本） vs. 森 勝洋（東京）'
 published: null
 column_slug: null

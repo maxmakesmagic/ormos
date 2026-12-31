@@ -2,7 +2,6 @@
 id: 4e62h2g3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-23-magic-online-championship-round-11-pairings
 title: Magic Online Championship Round 11 Pairings
 published: '2013-02-23'
 column_slug: event-coverage

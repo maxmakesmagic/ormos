@@ -2,7 +2,6 @@
 id: hdtenw82
 kind: event
 lang: es
-path: /es/events/2017/gpman17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-06-03'
 column_slug: null

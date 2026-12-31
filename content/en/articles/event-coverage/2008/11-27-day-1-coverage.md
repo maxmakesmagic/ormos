@@ -2,7 +2,6 @@
 id: 5js4hmrp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-27-day-1-coverage
 title: Day 1 Coverage
 published: '2008-11-27'
 column_slug: event-coverage

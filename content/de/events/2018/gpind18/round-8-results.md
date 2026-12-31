@@ -2,7 +2,6 @@
 id: w5cfgqvq
 kind: event
 lang: de
-path: /de/events/2018/gpind18/round-8-results
 title: Round 8 Results
 published: '2018-01-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: phywy27a
 kind: event
 lang: it
-path: /it/events/2010/itnat10/day-1-coverage
 title: Day 1 Coverage
 published: '2010-07-31'
 column_slug: null

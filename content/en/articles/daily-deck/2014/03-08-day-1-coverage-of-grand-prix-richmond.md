@@ -2,7 +2,6 @@
 id: p0nk5byk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-08-day-1-coverage-of-grand-prix-richmond
 title: Day 1 Coverage of Grand Prix Richmond
 published: '2014-03-08'
 column_slug: daily-deck

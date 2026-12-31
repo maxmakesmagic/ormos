@@ -2,7 +2,6 @@
 id: ez0apm84
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-05-08'
 column_slug: null

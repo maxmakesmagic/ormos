@@ -2,7 +2,6 @@
 id: 2wawpac0
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/round-11-antonio-corbino-vs-patrick-mello
 title: 'Round 11: Antonio Corbino vs. Patrick Mello'
 published: null
 column_slug: null

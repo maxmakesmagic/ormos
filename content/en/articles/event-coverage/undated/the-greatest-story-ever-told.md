@@ -2,7 +2,6 @@
 id: c1977qjs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-greatest-story-ever-told
 title: The Greatest Story Ever Told
 published: null
 column_slug: event-coverage

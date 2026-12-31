@@ -2,7 +2,6 @@
 id: 24sqpymh
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/quick-interviews
 title: Quick Interviews
 published: null
 column_slug: null

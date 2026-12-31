@@ -2,7 +2,6 @@
 id: jdvejzhk
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-05-theros-world-building-panel-2
 title: Theros World Building Panel
 published: '2013-09-05'
 column_slug: arcana

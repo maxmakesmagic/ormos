@@ -2,7 +2,6 @@
 id: nxabss8t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-artist-interview-tom-wanerstrand
 title: 'Artist Interview: Tom Wanerstrand'
 published: '2015-12-16'
 column_slug: event-coverage

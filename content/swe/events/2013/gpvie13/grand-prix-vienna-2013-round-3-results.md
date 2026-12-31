@@ -2,7 +2,6 @@
 id: fbjv4en3
 kind: event
 lang: swe
-path: /swe/events/2013/gpvie13/grand-prix-vienna-2013-round-3-results
 title: Grand Prix Vienna 2013 Round 3 Results
 published: '2013-11-30'
 column_slug: null

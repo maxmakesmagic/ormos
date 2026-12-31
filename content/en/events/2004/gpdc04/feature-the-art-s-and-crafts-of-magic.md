@@ -2,7 +2,6 @@
 id: 6stwdg0f
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/feature-the-art-s-and-crafts-of-magic
 title: 'Feature: The Art(s and Crafts) of Magic'
 published: null
 column_slug: null

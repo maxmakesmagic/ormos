@@ -2,7 +2,6 @@
 id: 90qhmvkn
 kind: article
 lang: en
-path: /en/articles/arcana/2014/07-25-august-through-october-fnm-promo-update
 title: August through October FNM Promo Update
 published: '2014-07-25'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: wyc0xatv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-09-live-coverage-of-2004-pro-tour-seattle-30
 title: Live Coverage of 2004 Pro Tour Seattle
 published: '2004-07-09'
 column_slug: event-coverage

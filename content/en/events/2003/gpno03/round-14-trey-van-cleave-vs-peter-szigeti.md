@@ -2,7 +2,6 @@
 id: dz9r9nys
 kind: event
 lang: en
-path: /en/events/2003/gpno03/round-14-trey-van-cleave-vs-peter-szigeti
 title: 'Round 14: Trey Van Cleave vs. Peter Szigeti'
 published: null
 column_slug: null

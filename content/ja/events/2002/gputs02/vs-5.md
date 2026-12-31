@@ -2,7 +2,6 @@
 id: zy73q2s8
 kind: event
 lang: ja
-path: /ja/events/2002/gputs02/vs-5
 title: '準決勝: 橋本玲 vs 大礒正嗣'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zct8946f
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2021-05-01/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-05-01'
 column_slug: null

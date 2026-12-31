@@ -2,7 +2,6 @@
 id: hccf9244
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-23-all-articles
 title: ALL ARTICLES
 published: '2013-09-23'
 column_slug: feature

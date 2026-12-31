@@ -2,7 +2,6 @@
 id: dppb20k0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/12-15-standard-commander
 title: Standard Commander
 published: '2011-12-15'
 column_slug: daily-deck

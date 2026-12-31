@@ -2,7 +2,6 @@
 id: 7qwsxgd7
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-08-27'
 column_slug: null

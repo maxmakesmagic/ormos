@@ -2,7 +2,6 @@
 id: gr38d6en
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/odyssey-card-set-archive-products-game-info
 title: ODYSSEY - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

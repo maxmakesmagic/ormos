@@ -2,7 +2,6 @@
 id: rsjvpadw
 kind: deck
 lang: en
-path: /en/decks/mol313843-rsjvpadw
 title: Magic Online Premier Event Top 8 Decklists (mol313843)
 published: null
 event_code: null

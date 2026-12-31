@@ -2,7 +2,6 @@
 id: gxg5dv3e
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/08-03-pro-tour-hour-of-devastation-first-timers
 title: Pro Tour Hour of Devastation First Timers
 published: '2017-08-03'
 column_slug: organized-play

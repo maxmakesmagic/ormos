@@ -2,7 +2,6 @@
 id: a90byh8h
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2013/11-24-grand-prix-kyoto-2013-final-standings
 title: Grand Prix Kyoto 2013 Final Standings
 published: '2013-11-24'
 column_slug: event-coverage

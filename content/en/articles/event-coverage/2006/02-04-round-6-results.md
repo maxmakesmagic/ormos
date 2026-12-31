@@ -2,7 +2,6 @@
 id: c1vq443k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-04-round-6-results
 title: 'Round 6: Results'
 published: '2006-02-04'
 column_slug: event-coverage

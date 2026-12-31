@@ -2,7 +2,6 @@
 id: rgke45rj
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/round-15-win-and-youre-in
 title: 'Round 15: Win and You''re In'
 published: null
 column_slug: null

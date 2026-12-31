@@ -2,7 +2,6 @@
 id: c5xw5m8x
 kind: event
 lang: en
-path: /en/events/2003/kansascity03/grand-prix-kansas-city-byes
 title: Grand Prix Kansas City Byes
 published: null
 column_slug: null

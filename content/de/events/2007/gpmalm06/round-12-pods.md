@@ -2,7 +2,6 @@
 id: hg9njnsb
 kind: event
 lang: de
-path: /de/events/2007/gpmalm06/round-12-pods
 title: Round 12 Pods
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: edtnqvpp
 kind: event
 lang: nl
-path: /nl/events/2012/gpmin12/grand-prix-minneapolis-round-5-results
 title: Grand Prix Minneapolis Round 5 Results
 published: '2012-05-19'
 column_slug: null

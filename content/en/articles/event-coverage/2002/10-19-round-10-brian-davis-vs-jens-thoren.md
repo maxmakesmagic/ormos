@@ -2,7 +2,6 @@
 id: zcxyqv6g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-19-round-10-brian-davis-vs-jens-thoren
 title: 'Round 10: Brian Davis vs. Jens Thoren'
 published: '2002-10-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h6myg88v
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-19-a-planeswalkers-guide-to-innistrad-nephalia-and-the-undead
 title: 'A Planeswalker''s Guide to Innistrad: Nephalia and the Undead'
 published: '2011-10-19'
 column_slug: feature

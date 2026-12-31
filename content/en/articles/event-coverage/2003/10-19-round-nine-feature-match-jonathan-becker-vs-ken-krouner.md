@@ -2,7 +2,6 @@
 id: ph9gsynb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-19-round-nine-feature-match-jonathan-becker-vs-ken-krouner
 title: 'Round Nine Feature Match: Jonathan Becker vs. Ken Krouner'
 published: '2003-10-19'
 column_slug: event-coverage

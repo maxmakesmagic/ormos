@@ -2,7 +2,6 @@
 id: ds944s5w
 kind: event
 lang: it
-path: /it/events/2007/gpath06/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

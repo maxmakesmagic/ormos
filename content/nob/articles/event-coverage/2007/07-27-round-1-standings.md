@@ -2,7 +2,6 @@
 id: qk39snac
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/07-27-round-1-standings
 title: Round 1 Standings
 published: '2007-07-27'
 column_slug: event-coverage

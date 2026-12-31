@@ -2,7 +2,6 @@
 id: 5p0ympm4
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/06-06-2009-pro-tourhonolulu-round-13-results
 title: '2009 Pro Tour–Honolulu: Round 13 Results'
 published: '2009-06-06'
 column_slug: event-coverage

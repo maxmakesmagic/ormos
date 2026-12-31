@@ -2,7 +2,6 @@
 id: 7pwdhgya
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/02-15-round-3-results
 title: Round 3 Results
 published: '2014-02-15'
 column_slug: event-coverage

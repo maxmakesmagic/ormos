@@ -2,7 +2,6 @@
 id: 00gg7dba
 kind: event
 lang: en
-path: /en/events/2015/gputr15/meet-adrian-rosada-limited-master
 title: Meet Adrian Rosada, Limited Master
 published: '2015-05-30'
 column_slug: null

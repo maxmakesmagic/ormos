@@ -2,7 +2,6 @@
 id: q1gazwmd
 kind: event
 lang: en
-path: /en/events/2010/sanjuan10/pro-toursan-juan-event-information
 title: Pro Tour–San Juan Event Information
 published: '2010-03-30'
 column_slug: null

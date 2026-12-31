@@ -2,7 +2,6 @@
 id: 3xbp85cg
 kind: article
 lang: en
-path: /en/articles/arcana/2009/09-14-magic-party-at-pax
 title: Magic Party at PAX
 published: '2009-09-14'
 column_slug: arcana

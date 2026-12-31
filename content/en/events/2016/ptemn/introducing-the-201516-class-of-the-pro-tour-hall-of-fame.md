@@ -2,7 +2,6 @@
 id: 9rvh3nh0
 kind: event
 lang: en
-path: /en/events/2016/ptemn/introducing-the-201516-class-of-the-pro-tour-hall-of-fame
 title: Introducing the 2015–16 Class of the Pro Tour Hall of Fame
 published: '2016-08-06'
 column_slug: null

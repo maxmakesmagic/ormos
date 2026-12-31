@@ -2,7 +2,6 @@
 id: wtwyzrwn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/05-16-ramp-of-approval
 title: Ramp of Approval
 published: '2016-05-16'
 column_slug: makingmagic

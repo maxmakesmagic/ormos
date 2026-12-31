@@ -2,7 +2,6 @@
 id: h64whx53
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/cosplaying-modern-masters-weekend
 title: Cosplaying Modern Masters Weekend
 published: '2015-05-30'
 column_slug: null

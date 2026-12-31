@@ -2,7 +2,6 @@
 id: y7k4wgjy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/11-19-black-green-constellation-at-stockholm
 title: Black-Green Constellation at Stockholm
 published: '2014-11-19'
 column_slug: daily-deck

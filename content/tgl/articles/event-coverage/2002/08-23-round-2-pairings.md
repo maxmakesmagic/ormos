@@ -2,7 +2,6 @@
 id: 9qah5zg0
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-23-round-2-pairings
 title: Round 2 Pairings
 published: '2002-08-23'
 column_slug: event-coverage

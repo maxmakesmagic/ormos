@@ -2,7 +2,6 @@
 id: 6gp44bmp
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-4-kai-budde-vs-masashi-ooiso
 title: 'Round 4: Kai Budde vs. Masashi Ooiso'
 published: null
 column_slug: null

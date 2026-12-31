@@ -2,7 +2,6 @@
 id: 03v7gbsf
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-11-14'
 column_slug: null

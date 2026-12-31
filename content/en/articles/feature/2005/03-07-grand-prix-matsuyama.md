@@ -2,7 +2,6 @@
 id: 86a003vt
 kind: article
 lang: en
-path: /en/articles/feature/2005/03-07-grand-prix-matsuyama
 title: Grand Prix - Matsuyama
 published: '2005-03-07'
 column_slug: feature

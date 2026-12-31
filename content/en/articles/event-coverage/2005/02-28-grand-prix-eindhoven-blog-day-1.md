@@ -2,7 +2,6 @@
 id: 0njzb498
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/02-28-grand-prix-eindhoven-blog-day-1
 title: 'Grand Prix-Eindhoven Blog: Day 1'
 published: '2005-02-28'
 column_slug: event-coverage

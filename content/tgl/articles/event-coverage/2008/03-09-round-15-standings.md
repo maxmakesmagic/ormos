@@ -2,7 +2,6 @@
 id: 3s5dr61x
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-09-round-15-standings
 title: Round 15 Standings
 published: '2008-03-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nshjh31n
 kind: event
 lang: en
-path: /en/events/2021/pauper-event-2014-06-09/pauper-event
 title: Pauper Event
 published: '2014-06-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qjwzrmbp
 kind: event
 lang: en
-path: /en/events/2019/modern-challenge-2019-06-09/modern-challenge
 title: Modern Challenge
 published: '2019-06-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tnaw4fkq
 kind: event
 lang: it
-path: /it/events/2007/gpath06/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

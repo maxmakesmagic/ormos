@@ -2,7 +2,6 @@
 id: t81sffbb
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-west-virginia
 title: '2004 Champs: West Virginia'
 published: null
 column_slug: null

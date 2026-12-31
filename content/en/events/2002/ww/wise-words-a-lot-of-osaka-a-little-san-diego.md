@@ -2,7 +2,6 @@
 id: 50ydvws7
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-a-lot-of-osaka-a-little-san-diego
 title: Wise Words - A lot of Osaka, a little San Diego
 published: '2002-03-22'
 column_slug: null

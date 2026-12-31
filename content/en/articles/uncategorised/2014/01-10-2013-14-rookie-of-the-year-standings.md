@@ -2,7 +2,6 @@
 id: t6bbm556
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/01-10-2013-14-rookie-of-the-year-standings
 title: 2013-14 Rookie of the Year Standings
 published: '2014-01-10'
 column_slug: uncategorised

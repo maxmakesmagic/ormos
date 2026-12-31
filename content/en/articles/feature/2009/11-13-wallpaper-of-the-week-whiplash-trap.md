@@ -2,7 +2,6 @@
 id: yp8gyv80
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-13-wallpaper-of-the-week-whiplash-trap
 title: 'Wallpaper of the Week: Whiplash Trap'
 published: '2009-11-13'
 column_slug: feature

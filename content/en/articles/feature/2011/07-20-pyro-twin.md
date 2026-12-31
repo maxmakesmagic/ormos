@@ -2,7 +2,6 @@
 id: 273ag6r5
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-20-pyro-twin
 title: Pyro Twin
 published: '2011-07-20'
 column_slug: feature

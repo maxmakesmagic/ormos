@@ -2,7 +2,6 @@
 id: vwekf00d
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-18-keep-your-eyes-on-the-top
 title: 'Round 18: Keep Your Eyes on the Top'
 published: null
 column_slug: null

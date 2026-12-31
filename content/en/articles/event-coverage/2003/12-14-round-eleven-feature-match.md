@@ -2,7 +2,6 @@
 id: f262j18z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-round-eleven-feature-match
 title: 'Round Eleven Feature Match:'
 published: '2003-12-14'
 column_slug: event-coverage

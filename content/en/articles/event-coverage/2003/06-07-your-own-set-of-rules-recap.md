@@ -2,7 +2,6 @@
 id: sg7x032w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-your-own-set-of-rules-recap
 title: Your Own Set of Rules Recap
 published: '2003-06-07'
 column_slug: event-coverage

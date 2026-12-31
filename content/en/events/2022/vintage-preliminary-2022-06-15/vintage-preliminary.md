@@ -2,7 +2,6 @@
 id: mve5mc7m
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2022-06-15/vintage-preliminary
 title: Vintage Preliminary
 published: '2022-06-15'
 column_slug: null

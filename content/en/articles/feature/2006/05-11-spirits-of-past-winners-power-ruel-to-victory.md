@@ -2,7 +2,6 @@
 id: tyz4x058
 kind: article
 lang: en
-path: /en/articles/feature/2006/05-11-spirits-of-past-winners-power-ruel-to-victory
 title: Spirits of Past Winners Power Ruel to Victory
 published: '2006-05-11'
 column_slug: feature

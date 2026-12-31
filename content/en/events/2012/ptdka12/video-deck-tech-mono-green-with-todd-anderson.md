@@ -2,7 +2,6 @@
 id: 9zzahb7q
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/video-deck-tech-mono-green-with-todd-anderson
 title: 'Video Deck Tech: Mono-Green with Todd Anderson'
 published: '2012-02-10'
 column_slug: null

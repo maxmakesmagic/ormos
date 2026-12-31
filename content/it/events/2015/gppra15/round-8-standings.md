@@ -2,7 +2,6 @@
 id: gda9e9ed
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-08-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gxkgc9xn
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/top-4-team-profiles
 title: Top 4 Team Profiles
 published: '2015-08-16'
 column_slug: null

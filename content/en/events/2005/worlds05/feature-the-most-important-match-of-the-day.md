@@ -2,7 +2,6 @@
 id: 85gvgj8d
 kind: event
 lang: en
-path: /en/events/2005/worlds05/feature-the-most-important-match-of-the-day
 title: 'Feature: The Most Important Match of the Day'
 published: null
 column_slug: null

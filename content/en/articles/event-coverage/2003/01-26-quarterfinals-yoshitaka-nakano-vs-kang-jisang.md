@@ -2,7 +2,6 @@
 id: rsnqmdjn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-26-quarterfinals-yoshitaka-nakano-vs-kang-jisang
 title: 'Quarterfinals: Yoshitaka Nakano vs. Kang Jisang'
 published: '2003-01-26'
 column_slug: event-coverage

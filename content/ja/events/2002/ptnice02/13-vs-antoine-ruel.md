@@ -2,7 +2,6 @@
 id: hsj8370c
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/13-vs-antoine-ruel
 title: 'ラウンド 13: 森勝洋 vs. Antoine Ruel'
 published: null
 column_slug: null

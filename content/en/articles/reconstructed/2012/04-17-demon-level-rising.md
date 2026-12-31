@@ -2,7 +2,6 @@
 id: 098bzwzy
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/04-17-demon-level-rising
 title: 'Demon Level: Rising!'
 published: '2012-04-17'
 column_slug: reconstructed

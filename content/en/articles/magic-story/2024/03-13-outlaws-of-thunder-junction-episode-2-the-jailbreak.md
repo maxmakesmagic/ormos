@@ -2,7 +2,6 @@
 id: 79bdb651
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/03-13-outlaws-of-thunder-junction-episode-2-the-jailbreak
 title: 'Outlaws of Thunder Junction | Episode 2: The Jailbreak'
 published: '2024-03-13'
 column_slug: magic-story

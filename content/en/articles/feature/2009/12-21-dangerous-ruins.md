@@ -2,7 +2,6 @@
 id: pajn4f5r
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-21-dangerous-ruins
 title: Dangerous Ruins
 published: '2009-12-21'
 column_slug: feature

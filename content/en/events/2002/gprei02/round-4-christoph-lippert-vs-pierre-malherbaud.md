@@ -2,7 +2,6 @@
 id: fcaw01bs
 kind: event
 lang: en
-path: /en/events/2002/gprei02/round-4-christoph-lippert-vs-pierre-malherbaud
 title: 'Round 4: Christoph Lippert vs. Pierre Malherbaud'
 published: null
 column_slug: null

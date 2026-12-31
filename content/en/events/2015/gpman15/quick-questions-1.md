@@ -2,7 +2,6 @@
 id: r4k6jj31
 kind: event
 lang: en
-path: /en/events/2015/gpman15/quick-questions-1
 title: 'QUICK QUESTIONS #1'
 published: '2015-01-03'
 column_slug: null

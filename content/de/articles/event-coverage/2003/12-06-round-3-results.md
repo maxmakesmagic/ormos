@@ -2,7 +2,6 @@
 id: t7qcawre
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/12-06-round-3-results
 title: Round 3 Results
 published: '2003-12-06'
 column_slug: event-coverage

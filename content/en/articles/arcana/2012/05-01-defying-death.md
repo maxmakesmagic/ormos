@@ -2,7 +2,6 @@
 id: prnvw14v
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-01-defying-death
 title: Defying Death
 published: '2012-05-01'
 column_slug: arcana

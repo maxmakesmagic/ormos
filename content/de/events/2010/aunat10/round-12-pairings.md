@@ -2,7 +2,6 @@
 id: d98aazmx
 kind: event
 lang: de
-path: /de/events/2010/aunat10/round-12-pairings
 title: Round 12 Pairings
 published: '2010-07-23'
 column_slug: null

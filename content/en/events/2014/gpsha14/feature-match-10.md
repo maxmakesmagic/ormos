@@ -2,7 +2,6 @@
 id: pkm1xcyy
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/feature-match-10
 title: FEATURE MATCH 10
 published: '2014-10-05'
 column_slug: null

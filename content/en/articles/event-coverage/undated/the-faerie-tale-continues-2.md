@@ -2,7 +2,6 @@
 id: 6bsxjzra
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-faerie-tale-continues-2
 title: The Faerie Tale Continues
 published: null
 column_slug: event-coverage

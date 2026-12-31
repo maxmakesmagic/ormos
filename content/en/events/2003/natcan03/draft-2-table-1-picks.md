@@ -2,7 +2,6 @@
 id: 0qdmta03
 kind: event
 lang: en
-path: /en/events/2003/natcan03/draft-2-table-1-picks
 title: 'Draft 2: Table 1 Picks'
 published: null
 column_slug: null

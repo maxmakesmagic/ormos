@@ -2,7 +2,6 @@
 id: rp6ng91e
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-7-william-jensen-vs-mike-long
 title: 'Round 7: William Jensen vs. Mike Long'
 published: null
 column_slug: null

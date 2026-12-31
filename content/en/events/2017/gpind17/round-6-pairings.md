@@ -2,7 +2,6 @@
 id: 2hwy6svg
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-08-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bxv6ddba
 kind: event
 lang: en
-path: /en/events/2015/standard-champ-qual-2015-08-26-4/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-08-26'
 column_slug: null

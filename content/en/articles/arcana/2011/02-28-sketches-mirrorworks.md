@@ -2,7 +2,6 @@
 id: 3zy06b5e
 kind: article
 lang: en
-path: /en/articles/arcana/2011/02-28-sketches-mirrorworks
 title: 'Sketches: Mirrorworks'
 published: '2011-02-28'
 column_slug: arcana

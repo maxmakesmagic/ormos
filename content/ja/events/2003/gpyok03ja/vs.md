@@ -2,7 +2,6 @@
 id: 5n9ktm9d
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03ja/vs
 title: 'アマチュア選手権決勝戦: 国吉 真木朗 vs. 柳 宏樹'
 published: null
 column_slug: null

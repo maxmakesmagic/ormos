@@ -2,7 +2,6 @@
 id: r8ymgewx
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/05-08-wallpaper-of-the-week-protect-serve-2
 title: 'Wallpaper of the Week: Protect & Serve'
 published: '2013-05-08'
 column_slug: wallpapers

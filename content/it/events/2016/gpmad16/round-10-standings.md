@@ -2,7 +2,6 @@
 id: es6bs26s
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-12-04'
 column_slug: null

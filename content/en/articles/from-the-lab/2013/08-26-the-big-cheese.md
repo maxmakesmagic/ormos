@@ -2,7 +2,6 @@
 id: 40ertzsh
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/08-26-the-big-cheese
 title: The Big Cheese
 published: '2013-08-26'
 column_slug: from-the-lab

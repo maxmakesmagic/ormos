@@ -2,7 +2,6 @@
 id: x103nhhr
 kind: event
 lang: en
-path: /en/events/2005/eindhoven05/grand-prix-eindhoven
 title: Grand Prix - Eindhoven
 published: null
 column_slug: null

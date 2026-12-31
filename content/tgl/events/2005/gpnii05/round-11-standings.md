@@ -2,7 +2,6 @@
 id: g9mq944v
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpnii05/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

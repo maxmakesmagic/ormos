@@ -2,7 +2,6 @@
 id: bc1scty3
 kind: event
 lang: jav
-path: /jav/events/2014/gpsha14/round-2-results
 title: ROUND 2 RESULTS
 published: '2014-10-04'
 column_slug: null

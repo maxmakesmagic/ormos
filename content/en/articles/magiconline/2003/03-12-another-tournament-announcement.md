@@ -2,7 +2,6 @@
 id: 3376srn6
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/03-12-another-tournament-announcement
 title: Another Tournament Announcement
 published: '2003-03-12'
 column_slug: magiconline

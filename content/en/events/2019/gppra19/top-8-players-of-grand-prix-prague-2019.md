@@ -2,7 +2,6 @@
 id: 07nem35y
 kind: event
 lang: en
-path: /en/events/2019/gppra19/top-8-players-of-grand-prix-prague-2019
 title: Top 8 Players of Grand Prix Prague 2019
 published: '2019-01-13'
 column_slug: null

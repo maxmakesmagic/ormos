@@ -2,7 +2,6 @@
 id: 353n8jv8
 kind: event
 lang: en
-path: /en/events/2002/gpla02/round-4-brian-kibler-v-tony-tsai
 title: 'Round 4: Brian Kibler v. Tony Tsai'
 published: null
 column_slug: null

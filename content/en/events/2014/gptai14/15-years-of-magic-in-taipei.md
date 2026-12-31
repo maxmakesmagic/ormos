@@ -2,7 +2,6 @@
 id: 3tdzdedr
 kind: event
 lang: en
-path: /en/events/2014/gptai14/15-years-of-magic-in-taipei
 title: 15 Years of Magic in Taipei
 published: '2014-07-26'
 column_slug: null

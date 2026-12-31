@@ -2,7 +2,6 @@
 id: tbhf6sy3
 kind: event
 lang: en
-path: /en/events/2006/worlds05ja/rochester-draft-picks-vs
 title: 'Rochester Draft Picks: 日本代表 vs. 中国代表'
 published: null
 column_slug: null

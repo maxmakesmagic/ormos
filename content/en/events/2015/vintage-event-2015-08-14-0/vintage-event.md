@@ -2,7 +2,6 @@
 id: 05pq9am4
 kind: event
 lang: en
-path: /en/events/2015/vintage-event-2015-08-14-0/vintage-event
 title: Vintage Event
 published: '2015-08-14'
 column_slug: null

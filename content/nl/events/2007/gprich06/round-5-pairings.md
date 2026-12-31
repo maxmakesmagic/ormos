@@ -2,7 +2,6 @@
 id: tb44crbj
 kind: event
 lang: nl
-path: /nl/events/2007/gprich06/round-5-pairings
 title: 'Round 5: Pairings'
 published: null
 column_slug: null

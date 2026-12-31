@@ -2,7 +2,6 @@
 id: ayzpxnc7
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/round-13-standings
 title: Round 13 Standings
 published: '2019-04-24'
 column_slug: null

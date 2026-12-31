@@ -2,7 +2,6 @@
 id: 3s8f1zz8
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/01-24-pro-tour-players-club-gold-level-magic-online-pro-tour-qualifiers-dragons-maze
 title: 'Pro Tour Players Club – Gold Level Magic Online Pro Tour Qualifiers: Dragon''s
   Maze in San Diego'
 published: '2013-01-24'

@@ -2,7 +2,6 @@
 id: satem8pm
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/11-30-round-10-results
 title: Round 10 Results
 published: '2006-11-30'
 column_slug: event-coverage

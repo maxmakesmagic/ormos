@@ -2,7 +2,6 @@
 id: twqw9wah
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-29-decklists-day-one-decklists-n-z
 title: 'Decklists: Day One Decklists, N-Z'
 published: '2008-05-29'
 column_slug: event-coverage

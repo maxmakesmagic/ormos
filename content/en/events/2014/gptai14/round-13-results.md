@@ -2,7 +2,6 @@
 id: v216x9nj
 kind: event
 lang: en
-path: /en/events/2014/gptai14/round-13-results
 title: ROUND 13 RESULTS
 published: '2014-07-27'
 column_slug: null

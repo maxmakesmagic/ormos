@@ -2,7 +2,6 @@
 id: a95vb7e6
 kind: event
 lang: en
-path: /en/events/2017/gpbol17/top-8-players-of-grand-prix-bologna-2017
 title: Top 8 Players of Grand Prix Bologna 2017
 published: '2017-05-07'
 column_slug: null

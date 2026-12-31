@@ -2,7 +2,6 @@
 id: 7e25s35v
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-10-16'
 column_slug: null

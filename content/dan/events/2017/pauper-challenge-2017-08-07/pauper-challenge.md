@@ -2,7 +2,6 @@
 id: xdb6pn3f
 kind: event
 lang: dan
-path: /dan/events/2017/pauper-challenge-2017-08-07/pauper-challenge
 title: Pauper Challenge
 published: '2017-08-07'
 column_slug: null

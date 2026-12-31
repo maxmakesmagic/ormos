@@ -2,7 +2,6 @@
 id: p9s1rtt8
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-10-06'
 column_slug: null

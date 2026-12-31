@@ -2,7 +2,6 @@
 id: 8dnhw3w0
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/05-21-the-keystone-of-fifth-dawn
 title: The Keystone of Fifth Dawn
 published: '2004-05-21'
 column_slug: latestdevelopments

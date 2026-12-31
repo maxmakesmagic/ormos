@@ -2,7 +2,6 @@
 id: 81np8t2e
 kind: event
 lang: lat
-path: /lat/events/2007/worlds07/round-20-pairings
 title: Round 20 Pairings
 published: null
 column_slug: null

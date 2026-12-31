@@ -2,7 +2,6 @@
 id: 11bfbfa9
 kind: event
 lang: es
-path: /es/articles/event-coverage/2012/06-16-grand-prix-manilaround-9-results
 title: Grand Prix ManilaRound 9 Results
 published: '2012-06-16'
 column_slug: event-coverage

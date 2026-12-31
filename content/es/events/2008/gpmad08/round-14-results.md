@@ -2,7 +2,6 @@
 id: 0agsvspr
 kind: event
 lang: es
-path: /es/events/2008/gpmad08/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

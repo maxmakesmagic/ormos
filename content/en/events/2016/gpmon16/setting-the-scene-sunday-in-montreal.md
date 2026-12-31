@@ -2,7 +2,6 @@
 id: msq9ct0z
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/setting-the-scene-sunday-in-montreal
 title: Setting the scene – Sunday in Montreal
 published: '2016-07-31'
 column_slug: null

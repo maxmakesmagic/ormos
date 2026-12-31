@@ -2,7 +2,6 @@
 id: 0p6m8kkv
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/06-13-a-rare-treat
 title: A Rare Treat
 published: '2006-06-13'
 column_slug: limitedinformation

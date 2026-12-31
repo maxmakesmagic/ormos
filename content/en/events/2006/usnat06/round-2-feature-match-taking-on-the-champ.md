@@ -2,7 +2,6 @@
 id: s3yx76xf
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-2-feature-match-taking-on-the-champ
 title: 'Round 2 Feature Match: Taking on the Champ'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: fr8xk3p7
 kind: article
 lang: en
-path: /en/articles/feature/2002/02-14-love-is-in-the-cards
 title: Love Is in the Cards
 published: '2002-02-14'
 column_slug: feature

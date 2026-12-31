@@ -2,7 +2,6 @@
 id: gtb8p91q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-brian-davis-vs-craig-wescoe
 title: Quarterfinals - Brian Davis vs Craig Wescoe
 published: null
 column_slug: event-coverage

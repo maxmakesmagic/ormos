@@ -2,7 +2,6 @@
 id: a5t8xhc0
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-11-round-9-pairings
 title: Round 9 Pairings
 published: '2004-06-11'
 column_slug: event-coverage

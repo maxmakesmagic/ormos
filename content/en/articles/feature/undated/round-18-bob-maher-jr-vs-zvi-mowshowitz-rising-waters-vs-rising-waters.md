@@ -2,7 +2,6 @@
 id: 24fcfyc2
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-18-bob-maher-jr-vs-zvi-mowshowitz-rising-waters-vs-rising-waters
 title: 'Round 18: Bob Maher, Jr. vs. Zvi Mowshowitz Rising Waters vs. Rising Waters'
 published: null
 column_slug: feature

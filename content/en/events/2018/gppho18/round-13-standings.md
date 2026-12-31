@@ -2,7 +2,6 @@
 id: jvmrsf2d
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-13-standings
 title: Round 13 Standings
 published: '2018-03-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: arj4h641
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-19-deck-tech
 title: 'Deck Tech:'
 published: '2004-03-19'
 column_slug: event-coverage

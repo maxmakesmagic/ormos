@@ -2,7 +2,6 @@
 id: xzmyj0px
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/05-03-round-2-results
 title: Round 2 Results
 published: '2002-05-03'
 column_slug: event-coverage

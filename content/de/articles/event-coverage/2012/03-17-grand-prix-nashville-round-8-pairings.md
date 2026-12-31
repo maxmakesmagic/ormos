@@ -2,7 +2,6 @@
 id: 29p0hp6t
 kind: event
 lang: de
-path: /de/articles/event-coverage/2012/03-17-grand-prix-nashville-round-8-pairings
 title: Grand Prix Nashville Round 8 Pairings
 published: '2012-03-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2b81z0av
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/01-12-grand-prix-prague-2014-round-15-standings
 title: Grand Prix Prague 2014 Round 15 Standings
 published: '2014-01-12'
 column_slug: event-coverage

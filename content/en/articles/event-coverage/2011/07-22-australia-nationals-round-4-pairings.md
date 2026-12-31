@@ -2,7 +2,6 @@
 id: b40hmj2v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-22-australia-nationals-round-4-pairings
 title: 'Australia Nationals: Round 4 Pairings'
 published: '2011-07-22'
 column_slug: event-coverage

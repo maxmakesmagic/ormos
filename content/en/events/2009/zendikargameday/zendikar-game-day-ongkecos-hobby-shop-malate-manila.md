@@ -2,7 +2,6 @@
 id: rwn0bptg
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-ongkecos-hobby-shop-malate-manila
 title: 'Zendikar Game Day: Ongkecos Hobby Shop, Malate, Manila'
 published: null
 column_slug: null

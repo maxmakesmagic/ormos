@@ -2,7 +2,6 @@
 id: jwdxc0n4
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/06-04-magic-online-announcements-june-4-2019
 title: Magic Online Announcements, June 4, 2019
 published: '2019-06-04'
 column_slug: magiconline

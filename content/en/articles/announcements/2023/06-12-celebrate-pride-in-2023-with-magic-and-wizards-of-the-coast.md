@@ -2,7 +2,6 @@
 id: 9c1pmk7c
 kind: article
 lang: en
-path: /en/articles/announcements/2023/06-12-celebrate-pride-in-2023-with-magic-and-wizards-of-the-coast
 title: Celebrate Pride in 2023 with Magic and Wizards of the Coast
 published: '2023-06-12'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: 27jpm7x3
 kind: event
 lang: en
-path: /en/events/2016/ptogw/pro-tour-oath-of-the-gatewatch-modern-metagame-breakdown
 title: Pro Tour Oath of the Gatewatch Modern Metagame Breakdown
 published: '2016-02-05'
 column_slug: null

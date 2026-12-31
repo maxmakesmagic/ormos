@@ -2,7 +2,6 @@
 id: k4vzzf6v
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-08-26'
 column_slug: null

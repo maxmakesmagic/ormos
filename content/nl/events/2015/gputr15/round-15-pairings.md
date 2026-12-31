@@ -2,7 +2,6 @@
 id: h7ev7hc6
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2015-06-01'
 column_slug: null

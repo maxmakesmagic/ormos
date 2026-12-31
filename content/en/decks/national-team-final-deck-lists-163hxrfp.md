@@ -2,7 +2,6 @@
 id: 163hxrfp
 kind: deck
 lang: en
-path: /en/decks/national-team-final-deck-lists-163hxrfp
 title: National Team Final Deck Lists
 published: 2015-12-10
 event_code: null

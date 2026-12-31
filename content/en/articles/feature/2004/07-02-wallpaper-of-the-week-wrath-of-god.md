@@ -2,7 +2,6 @@
 id: y09tdwsp
 kind: article
 lang: en
-path: /en/articles/feature/2004/07-02-wallpaper-of-the-week-wrath-of-god
 title: 'Wallpaper of the Week: Wrath of God'
 published: '2004-07-02'
 column_slug: feature

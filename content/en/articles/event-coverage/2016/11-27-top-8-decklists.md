@@ -2,7 +2,6 @@
 id: 15yy0bk4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/11-27-top-8-decklists
 title: Top 8 Decklists
 published: '2016-11-27'
 column_slug: event-coverage

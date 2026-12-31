@@ -2,7 +2,6 @@
 id: j2ff06je
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-10-standings
 title: 'Round 10: Standings'
 published: null
 column_slug: null

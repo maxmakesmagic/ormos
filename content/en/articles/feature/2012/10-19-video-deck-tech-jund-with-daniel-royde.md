@@ -2,7 +2,6 @@
 id: 71hmea4e
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-video-deck-tech-jund-with-daniel-royde
 title: 'Video Deck Tech: Jund with Daniel Royde'
 published: '2012-10-19'
 column_slug: feature

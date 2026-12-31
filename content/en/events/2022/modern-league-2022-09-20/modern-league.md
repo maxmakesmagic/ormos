@@ -2,7 +2,6 @@
 id: sc3bkpnc
 kind: event
 lang: en
-path: /en/events/2022/modern-league-2022-09-20/modern-league
 title: Modern League
 published: '2022-09-20'
 column_slug: null

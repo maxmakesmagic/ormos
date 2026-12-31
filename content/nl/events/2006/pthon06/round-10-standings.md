@@ -2,7 +2,6 @@
 id: 87mjs3tn
 kind: event
 lang: nl
-path: /nl/events/2006/pthon06/round-10-standings
 title: 'Round 10: Standings'
 published: null
 column_slug: null

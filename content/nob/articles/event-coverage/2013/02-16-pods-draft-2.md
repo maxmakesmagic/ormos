@@ -2,7 +2,6 @@
 id: 1zq4rt5h
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/02-16-pods-draft-2
 title: 'Pods: Draft 2'
 published: '2013-02-16'
 column_slug: event-coverage

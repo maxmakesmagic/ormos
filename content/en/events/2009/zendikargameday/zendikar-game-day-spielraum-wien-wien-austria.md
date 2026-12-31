@@ -2,7 +2,6 @@
 id: 5hh6yfg0
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-spielraum-wien-wien-austria
 title: 'Zendikar Game Day: SpielRaum Wien, Wien, Austria'
 published: null
 column_slug: null

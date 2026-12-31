@@ -2,7 +2,6 @@
 id: 0hfgzhgd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-turin-2017
 title: Grand Prix Turin 2017
 published: null
 column_slug: event-coverage

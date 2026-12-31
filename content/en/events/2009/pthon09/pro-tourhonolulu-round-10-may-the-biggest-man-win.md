@@ -2,7 +2,6 @@
 id: 89na25jt
 kind: event
 lang: en
-path: /en/events/2009/pthon09/pro-tourhonolulu-round-10-may-the-biggest-man-win
 title: 'Pro Tour–Honolulu Round 10: May the Biggest Man Win'
 published: '2009-06-06'
 column_slug: null

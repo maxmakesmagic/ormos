@@ -2,7 +2,6 @@
 id: 0zzvhb98
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/09-19-wallpaper-of-the-week-transguild-promenade
 title: 'Wallpaper of the Week: Transguild Promenade'
 published: '2012-09-19'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: 5t3cv6c3
 kind: event
 lang: en
-path: /en/events/2018/ptdom/round-8-matthew-severa-vs-slater-claudel
 title: 'Round 8: Matthew Severa vs Slater Claudel'
 published: '2018-06-01'
 column_slug: null

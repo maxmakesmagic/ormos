@@ -2,7 +2,6 @@
 id: 4zpgamz6
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-03-08'
 column_slug: null

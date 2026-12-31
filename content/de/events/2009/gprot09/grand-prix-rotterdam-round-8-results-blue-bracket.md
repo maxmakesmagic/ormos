@@ -2,7 +2,6 @@
 id: 5vkcm3yf
 kind: event
 lang: de
-path: /de/events/2009/gprot09/grand-prix-rotterdam-round-8-results-blue-bracket
 title: 'Grand-Prix Rotterdam: Round 8 Results (Blue Bracket)'
 published: '2009-02-21'
 column_slug: null

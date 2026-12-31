@@ -2,7 +2,6 @@
 id: cg9gs42m
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-01-11'
 column_slug: null

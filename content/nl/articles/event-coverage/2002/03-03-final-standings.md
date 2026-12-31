@@ -2,7 +2,6 @@
 id: f6p1k5k6
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/03-03-final-standings
 title: Final Standings
 published: '2002-03-03'
 column_slug: event-coverage

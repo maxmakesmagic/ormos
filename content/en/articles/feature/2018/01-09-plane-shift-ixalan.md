@@ -2,7 +2,6 @@
 id: 32gv99tw
 kind: article
 lang: en
-path: /en/articles/feature/2018/01-09-plane-shift-ixalan
 title: 'Plane Shift: Ixalan'
 published: '2018-01-09'
 column_slug: feature

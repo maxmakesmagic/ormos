@@ -2,7 +2,6 @@
 id: aptf51je
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/11-12-round-1-pairings
 title: Round 1 Pairings
 published: '2005-11-12'
 column_slug: event-coverage

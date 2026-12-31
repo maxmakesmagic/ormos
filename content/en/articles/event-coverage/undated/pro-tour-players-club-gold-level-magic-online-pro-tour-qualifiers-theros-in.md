@@ -2,7 +2,6 @@
 id: pw0sks4v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-players-club-gold-level-magic-online-pro-tour-qualifiers-theros-in
 title: 'Pro Tour Players Club – Gold Level Magic Online Pro Tour Qualifiers: Theros
   in Dublin'
 published: null

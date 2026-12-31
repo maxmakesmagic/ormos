@@ -2,7 +2,6 @@
 id: twjpagsx
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-6-christophe-haim-vs-chris-benafel
 title: 'Round 6: Christophe Haim vs. Chris Benafel'
 published: null
 column_slug: null

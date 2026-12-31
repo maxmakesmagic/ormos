@@ -2,7 +2,6 @@
 id: px8yyjae
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-6-standings
 title: Round 6 Standings
 published: '2015-10-31'
 column_slug: null

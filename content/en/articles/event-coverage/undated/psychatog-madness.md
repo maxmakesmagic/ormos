@@ -2,7 +2,6 @@
 id: jehk6yyf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/psychatog-madness
 title: Psychatog Madness!
 published: null
 column_slug: event-coverage

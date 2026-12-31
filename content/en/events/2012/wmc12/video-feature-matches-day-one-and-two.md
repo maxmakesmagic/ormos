@@ -2,7 +2,6 @@
 id: 86fqeby7
 kind: event
 lang: en
-path: /en/events/2012/wmc12/video-feature-matches-day-one-and-two
 title: 'Video Feature Matches: Day One and Two'
 published: '2012-08-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d6bky045
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-11-results-round-13
 title: Results Round 13
 published: '2012-02-11'
 column_slug: event-coverage

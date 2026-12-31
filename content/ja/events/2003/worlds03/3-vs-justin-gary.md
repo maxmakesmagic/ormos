@@ -2,7 +2,6 @@
 id: xmn1t3yj
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/3-vs-justin-gary
 title: 'ラウンド 3: 岡本尋 vs. Justin Gary'
 published: null
 column_slug: null

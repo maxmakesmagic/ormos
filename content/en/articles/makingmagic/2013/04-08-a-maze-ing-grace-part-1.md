@@ -2,7 +2,6 @@
 id: j9pv8g79
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/04-08-a-maze-ing-grace-part-1
 title: A Maze-ing Grace, Part 1
 published: '2013-04-08'
 column_slug: makingmagic

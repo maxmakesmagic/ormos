@@ -2,7 +2,6 @@
 id: k25dwh7t
 kind: event
 lang: en
-path: /en/events/2002/euro02/quarterfinal-marco-lombardi-vs-roland-bode
 title: 'Quarterfinal: Marco Lombardi vs. Roland Bode'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: gjc7feyq
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/04-21-rise-of-the-inbox
 title: Rise of the Inbox
 published: '2010-04-21'
 column_slug: savortheflavor

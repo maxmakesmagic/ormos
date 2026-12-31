@@ -2,7 +2,6 @@
 id: q3ka6f7f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-18-live-coverage-of-2004-france-nationals-13
 title: Live Coverage of 2004 France Nationals
 published: '2004-07-18'
 column_slug: event-coverage

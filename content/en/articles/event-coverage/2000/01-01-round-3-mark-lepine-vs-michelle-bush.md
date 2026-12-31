@@ -2,7 +2,6 @@
 id: sdrymfrr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-mark-lepine-vs-michelle-bush
 title: 'Round 3: Mark LePine vs. Michelle Bush'
 published: '2000-01-01'
 column_slug: event-coverage

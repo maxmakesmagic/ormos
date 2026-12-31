@@ -2,7 +2,6 @@
 id: xnwbm2bk
 kind: event
 lang: de
-path: /de/events/2006/gernat06/round-4-pods
 title: Round 4 Pods
 published: null
 column_slug: null

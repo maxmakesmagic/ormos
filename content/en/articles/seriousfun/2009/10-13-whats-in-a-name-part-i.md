@@ -2,7 +2,6 @@
 id: 55cmdseh
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/10-13-whats-in-a-name-part-i
 title: What's In a Name, Part I
 published: '2009-10-13'
 column_slug: seriousfun

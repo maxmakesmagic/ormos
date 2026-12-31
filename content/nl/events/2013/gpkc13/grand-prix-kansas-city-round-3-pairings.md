@@ -2,7 +2,6 @@
 id: 6ncajmnd
 kind: event
 lang: nl
-path: /nl/events/2013/gpkc13/grand-prix-kansas-city-round-3-pairings
 title: Grand Prix Kansas City Round 3 Pairings
 published: '2013-07-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 32ag7tq5
 kind: article
 lang: en
-path: /en/articles/feature/2015/10-16-friday-nights-zendikar-murder-mystery
 title: 'Friday Nights: Zendikar Murder Mystery'
 published: '2015-10-16'
 column_slug: feature

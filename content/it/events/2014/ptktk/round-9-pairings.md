@@ -2,7 +2,6 @@
 id: 3as3f8pb
 kind: event
 lang: it
-path: /it/events/2014/ptktk/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2014-10-11'
 column_slug: null

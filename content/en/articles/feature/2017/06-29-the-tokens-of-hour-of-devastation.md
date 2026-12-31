@@ -2,7 +2,6 @@
 id: w24jkxkq
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-29-the-tokens-of-hour-of-devastation
 title: The Tokens of Hour of Devastation
 published: '2017-06-29'
 column_slug: feature

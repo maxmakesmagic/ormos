@@ -2,7 +2,6 @@
 id: p2y55y5z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-15-hall-of-fame-one-womans-ballot
 title: 'Hall of Fame: One Woman''s Ballot'
 published: '2005-07-15'
 column_slug: event-coverage

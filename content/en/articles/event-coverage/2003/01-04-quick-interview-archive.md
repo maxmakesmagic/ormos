@@ -2,7 +2,6 @@
 id: eknkewb0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-quick-interview-archive
 title: Quick Interview Archive
 published: '2003-01-04'
 column_slug: event-coverage

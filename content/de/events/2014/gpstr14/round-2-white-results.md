@@ -2,7 +2,6 @@
 id: zmh6qyxs
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-2-white-results
 title: ROUND 2 WHITE RESULTS
 published: '2014-11-29'
 column_slug: null

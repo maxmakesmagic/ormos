@@ -2,7 +2,6 @@
 id: 8rbav846
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-25-decks-of-the-week-8-25-2011
 title: 'Decks of the Week: 8/25/2011'
 published: '2011-08-25'
 column_slug: feature

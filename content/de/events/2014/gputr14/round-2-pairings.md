@@ -2,7 +2,6 @@
 id: gczkzt1c
 kind: event
 lang: de
-path: /de/events/2014/gputr14/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2014-08-09'
 column_slug: null

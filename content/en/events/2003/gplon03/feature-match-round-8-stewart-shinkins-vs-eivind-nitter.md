@@ -2,7 +2,6 @@
 id: b4f6877p
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-8-stewart-shinkins-vs-eivind-nitter
 title: 'Feature Match Round 8: Stewart Shinkins vs. Eivind Nitter'
 published: null
 column_slug: null

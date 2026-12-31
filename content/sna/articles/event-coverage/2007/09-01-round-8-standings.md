@@ -2,7 +2,6 @@
 id: pvcnj0ay
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/09-01-round-8-standings
 title: Round 8 Standings
 published: '2007-09-01'
 column_slug: event-coverage

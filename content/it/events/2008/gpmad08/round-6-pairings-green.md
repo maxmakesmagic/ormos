@@ -2,7 +2,6 @@
 id: hk48zvs9
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-6-pairings-green
 title: Round 6 Pairings (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 652xzwq1
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-21-magic-online-pauper
 title: Magic Online Pauper
 published: '2012-12-21'
 column_slug: feature

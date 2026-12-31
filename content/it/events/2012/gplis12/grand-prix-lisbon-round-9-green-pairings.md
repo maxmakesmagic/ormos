@@ -2,7 +2,6 @@
 id: h0y31j94
 kind: event
 lang: it
-path: /it/events/2012/gplis12/grand-prix-lisbon-round-9-green-pairings
 title: Grand Prix Lisbon Round 9 Green Pairings
 published: '2012-12-01'
 column_slug: null

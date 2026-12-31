@@ -2,7 +2,6 @@
 id: 91e30y0s
 kind: event
 lang: nl
-path: /nl/events/2003/ptchi03/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

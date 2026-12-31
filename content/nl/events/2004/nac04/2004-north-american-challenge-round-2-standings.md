@@ -2,7 +2,6 @@
 id: zwd0736d
 kind: event
 lang: nl
-path: /nl/events/2004/nac04/2004-north-american-challenge-round-2-standings
 title: 2004 North American Challenge Round 2 Standings
 published: null
 column_slug: null

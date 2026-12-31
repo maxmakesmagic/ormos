@@ -2,7 +2,6 @@
 id: qxmyetb1
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/quarterfinals-david-williams-vs-matthew-schempp
 title: 'Quarterfinals: David Williams vs. Matthew Schempp'
 published: null
 column_slug: null

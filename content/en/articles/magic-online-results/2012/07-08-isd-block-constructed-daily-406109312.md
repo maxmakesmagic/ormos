@@ -2,7 +2,6 @@
 id: gcrv366k
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/07-08-isd-block-constructed-daily-406109312
 title: 'ISD Block Constructed Daily #406109312'
 published: '2012-07-08'
 column_slug: magic-online-results

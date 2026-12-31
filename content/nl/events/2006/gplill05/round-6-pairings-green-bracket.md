@@ -2,7 +2,6 @@
 id: 1wrk0m2z
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-6-pairings-green-bracket
 title: Round 6 Pairings (Green Bracket)
 published: null
 column_slug: null

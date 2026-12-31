@@ -2,7 +2,6 @@
 id: 2jzbapn7
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/04-29-getting-to-the-core-of-commander-or-cheating-to-jin
 title: Getting to the Core of Commander (or, Cheating to Jin)
 published: '2011-04-29'
 column_slug: theweekthatwas

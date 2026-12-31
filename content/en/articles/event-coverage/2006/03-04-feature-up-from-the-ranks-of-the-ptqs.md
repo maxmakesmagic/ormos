@@ -2,7 +2,6 @@
 id: pzrp5qpj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-feature-up-from-the-ranks-of-the-ptqs
 title: 'Feature: Up from the Ranks of the PTQs'
 published: '2006-03-04'
 column_slug: event-coverage

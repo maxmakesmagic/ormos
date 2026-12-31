@@ -2,7 +2,6 @@
 id: ay0b2xvp
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/01-19-the-bottomless-tank-of-never-say-die
 title: The Bottomless Tank of Never Say Die
 published: '2006-01-19'
 column_slug: swimmingwithsharks

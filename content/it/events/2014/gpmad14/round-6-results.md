@@ -2,7 +2,6 @@
 id: gnnpsd6t
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-6-results
 title: ROUND 6 RESULTS
 published: '2014-11-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jmwyeatd
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/04-06-one-team-two-team-2
 title: One Team, Two Team…
 published: '2004-04-06'
 column_slug: magiconline

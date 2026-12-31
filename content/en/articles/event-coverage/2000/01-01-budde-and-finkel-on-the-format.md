@@ -2,7 +2,6 @@
 id: e0avaa2x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-budde-and-finkel-on-the-format
 title: Budde and Finkel on the Format
 published: '2000-01-01'
 column_slug: event-coverage

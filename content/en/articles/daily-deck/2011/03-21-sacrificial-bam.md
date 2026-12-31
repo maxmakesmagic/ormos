@@ -2,7 +2,6 @@
 id: me6rj908
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/03-21-sacrificial-bam
 title: Sacrificial Bam
 published: '2011-03-21'
 column_slug: daily-deck

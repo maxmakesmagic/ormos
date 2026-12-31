@@ -2,7 +2,6 @@
 id: 46r3vwz6
 kind: event
 lang: it
-path: /it/events/2010/gplyon10/grand-prixlyon-round-5-blue-results
 title: 'Grand Prix–Lyon: Round 5 Blue Results'
 published: '2010-05-08'
 column_slug: null

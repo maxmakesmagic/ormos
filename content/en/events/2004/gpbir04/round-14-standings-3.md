@@ -2,7 +2,6 @@
 id: hfq8s2je
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-14-standings-3
 title: Round 14 Standings
 published: null
 column_slug: null

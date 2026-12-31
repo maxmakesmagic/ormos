@@ -2,7 +2,6 @@
 id: t0g3mdwq
 kind: event
 lang: en
-path: /en/events/2020/legacy-format-playoff-2019-09-09/legacy-format-playoff
 title: Legacy Format Playoff
 published: '2019-09-09'
 column_slug: null

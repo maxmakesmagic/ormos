@@ -2,7 +2,6 @@
 id: rwnqsg5t
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/06-03-evolution-and-creation
 title: Evolution and Creation?
 published: '2008-06-03'
 column_slug: limitedinformation

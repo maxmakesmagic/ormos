@@ -2,7 +2,6 @@
 id: 2d54vb39
 kind: event
 lang: en
-path: /en/events/2016/gplon16/top-8-draft-with-neil-rigby
 title: Top 8 Draft with Neil Rigby
 published: '2016-10-10'
 column_slug: null

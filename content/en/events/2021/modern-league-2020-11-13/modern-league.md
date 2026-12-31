@@ -2,7 +2,6 @@
 id: 01ax5yzr
 kind: event
 lang: en
-path: /en/events/2021/modern-league-2020-11-13/modern-league
 title: Modern League
 published: '2020-11-13'
 column_slug: null

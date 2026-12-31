@@ -2,7 +2,6 @@
 id: na0dd0v9
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-8-green-standings
 title: Round 8 Green Standings
 published: '2010-08-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: c8akqbsg
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-17-standings
 title: Round 17 Standings
 published: null
 column_slug: null

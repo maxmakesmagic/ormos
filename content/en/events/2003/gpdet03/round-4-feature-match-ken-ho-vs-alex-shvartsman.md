@@ -2,7 +2,6 @@
 id: 82g3yw1w
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/round-4-feature-match-ken-ho-vs-alex-shvartsman
 title: 'Round 4 Feature Match: Ken Ho vs. Alex Shvartsman'
 published: null
 column_slug: null

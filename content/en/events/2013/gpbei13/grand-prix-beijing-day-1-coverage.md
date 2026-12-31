@@ -2,7 +2,6 @@
 id: w3p9kf4r
 kind: event
 lang: en
-path: /en/events/2013/gpbei13/grand-prix-beijing-day-1-coverage
 title: Grand Prix Beijing Day 1 Coverage
 published: '2013-05-11'
 column_slug: null

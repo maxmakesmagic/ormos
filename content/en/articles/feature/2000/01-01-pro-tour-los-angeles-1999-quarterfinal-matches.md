@@ -2,7 +2,6 @@
 id: ejsh5wnb
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-los-angeles-1999-quarterfinal-matches
 title: Pro Tour-Los Angeles 1999 - Quarterfinal Matches
 published: '2000-01-01'
 column_slug: feature

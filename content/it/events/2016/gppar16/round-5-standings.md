@@ -2,7 +2,6 @@
 id: x6w3ewda
 kind: event
 lang: it
-path: /it/events/2016/gppar16/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-03-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mwnc5azk
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-08-a-sliver-story-2
 title: A Sliver Story
 published: '2004-03-08'
 column_slug: feature

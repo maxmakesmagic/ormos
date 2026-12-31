@@ -2,7 +2,6 @@
 id: 2xe8nr3x
 kind: event
 lang: cat
-path: /cat/events/2005/gpphi05/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

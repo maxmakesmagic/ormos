@@ -2,7 +2,6 @@
 id: 5aa52qvm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/day-3-recap
 title: Day 3 Recap
 published: null
 column_slug: event-coverage

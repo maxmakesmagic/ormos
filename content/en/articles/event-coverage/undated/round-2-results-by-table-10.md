@@ -2,7 +2,6 @@
 id: psx29e5q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-results-by-table-10
 title: Round 2 Results (by Table)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0k4rzgbn
 kind: deck
 lang: en
-path: /en/decks/mol160696-0k4rzgbn
 title: Magic Online Premier Event Top 8 Decklists (mol160696)
 published: null
 event_code: null

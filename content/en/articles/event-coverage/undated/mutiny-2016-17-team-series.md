@@ -2,7 +2,6 @@
 id: t83jrbqx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mutiny-2016-17-team-series
 title: Mutiny | 2016-17 Team Series
 published: null
 column_slug: event-coverage

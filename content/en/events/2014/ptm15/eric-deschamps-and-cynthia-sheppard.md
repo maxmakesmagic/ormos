@@ -2,7 +2,6 @@
 id: t1g9wenx
 kind: event
 lang: en
-path: /en/events/2014/ptm15/eric-deschamps-and-cynthia-sheppard
 title: ERIC DESCHAMPS AND CYNTHIA SHEPPARD
 published: '2014-08-01'
 column_slug: null

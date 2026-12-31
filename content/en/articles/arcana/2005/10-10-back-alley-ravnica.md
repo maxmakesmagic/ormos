@@ -2,7 +2,6 @@
 id: jy18xm1g
 kind: article
 lang: en
-path: /en/articles/arcana/2005/10-10-back-alley-ravnica
 title: Back-Alley Ravnica
 published: '2005-10-10'
 column_slug: arcana

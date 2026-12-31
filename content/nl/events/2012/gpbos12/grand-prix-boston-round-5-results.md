@@ -2,7 +2,6 @@
 id: 5e2eemt4
 kind: event
 lang: nl
-path: /nl/events/2012/gpbos12/grand-prix-boston-round-5-results
 title: Grand Prix Boston Round 5 Results
 published: '2012-08-25'
 column_slug: null

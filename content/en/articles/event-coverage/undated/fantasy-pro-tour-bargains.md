@@ -2,7 +2,6 @@
 id: wm6tc93x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/fantasy-pro-tour-bargains
 title: Fantasy Pro Tour Bargains
 published: null
 column_slug: event-coverage

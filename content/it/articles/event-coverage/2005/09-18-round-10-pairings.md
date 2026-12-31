@@ -2,7 +2,6 @@
 id: tn0bdg8j
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/09-18-round-10-pairings
 title: Round 10 Pairings
 published: '2005-09-18'
 column_slug: event-coverage

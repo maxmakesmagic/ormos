@@ -2,7 +2,6 @@
 id: 4g7z81dk
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2017/01-10-first-pass-at-aether-revolt
 title: First Pass at Aether Revolt
 published: '2017-01-10'
 column_slug: how-to-play-limited

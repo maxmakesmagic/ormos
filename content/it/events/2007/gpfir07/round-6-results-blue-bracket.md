@@ -2,7 +2,6 @@
 id: cb46k57b
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-6-results-blue-bracket
 title: Round 6 Results (Blue Bracket)
 published: null
 column_slug: null

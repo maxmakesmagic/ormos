@@ -2,7 +2,6 @@
 id: y85ptd5k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-live-coverage-of-2003-us-national-championship
 title: Live Coverage of 2003 US National Championship
 published: '2003-06-27'
 column_slug: event-coverage

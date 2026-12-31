@@ -2,7 +2,6 @@
 id: 4gkem906
 kind: event
 lang: nob
-path: /nob/events/2015/modern-mocs-2015-12-21/modern-mocs
 title: Modern MOCS
 published: '2015-12-21'
 column_slug: null

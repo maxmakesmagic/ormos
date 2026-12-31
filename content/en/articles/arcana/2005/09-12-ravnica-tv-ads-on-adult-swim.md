@@ -2,7 +2,6 @@
 id: ejzgq5kt
 kind: article
 lang: en
-path: /en/articles/arcana/2005/09-12-ravnica-tv-ads-on-adult-swim
 title: Ravnica TV ads on [adult swim]
 published: '2005-09-12'
 column_slug: arcana

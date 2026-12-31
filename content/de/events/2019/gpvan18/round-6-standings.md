@@ -2,7 +2,6 @@
 id: fk81k3r1
 kind: event
 lang: de
-path: /de/events/2019/gpvan18/round-6-standings
 title: Round 6 Standings
 published: '2018-12-28'
 column_slug: null

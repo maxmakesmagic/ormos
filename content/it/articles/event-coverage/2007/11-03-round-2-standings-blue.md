@@ -2,7 +2,6 @@
 id: 04b8sgv9
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/11-03-round-2-standings-blue
 title: Round 2 Standings (Blue)
 published: '2007-11-03'
 column_slug: event-coverage

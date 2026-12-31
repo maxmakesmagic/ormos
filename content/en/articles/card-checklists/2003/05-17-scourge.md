@@ -2,7 +2,6 @@
 id: f8vp9azk
 kind: article
 lang: en
-path: /en/articles/card-checklists/2003/05-17-scourge
 title: Scourge
 published: '2003-05-17'
 column_slug: card-checklists

@@ -2,7 +2,6 @@
 id: 8ad0d9fx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-12-day-three-introduction
 title: Day Three Introduction
 published: '2004-06-12'
 column_slug: event-coverage

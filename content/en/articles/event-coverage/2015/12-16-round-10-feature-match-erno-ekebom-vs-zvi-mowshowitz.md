@@ -2,7 +2,6 @@
 id: 5d131hge
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-10-feature-match-erno-ekebom-vs-zvi-mowshowitz
 title: 'Round 10 Feature Match: Erno Ekebom vs. Zvi Mowshowitz'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sa5nrv38
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-22-pro-tour-born-of-the-gods-round-12-pairings
 title: Pro Tour Born of the Gods Round 12 Pairings
 published: '2014-02-22'
 column_slug: event-coverage

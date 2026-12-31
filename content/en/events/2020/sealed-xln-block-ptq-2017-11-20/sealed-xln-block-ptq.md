@@ -2,7 +2,6 @@
 id: 57s5r1d8
 kind: event
 lang: en
-path: /en/events/2020/sealed-xln-block-ptq-2017-11-20/sealed-xln-block-ptq
 title: Sealed XLN Block PTQ
 published: '2017-11-20'
 column_slug: null

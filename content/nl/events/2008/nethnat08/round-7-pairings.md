@@ -2,7 +2,6 @@
 id: ay0zxebe
 kind: event
 lang: nl
-path: /nl/events/2008/nethnat08/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

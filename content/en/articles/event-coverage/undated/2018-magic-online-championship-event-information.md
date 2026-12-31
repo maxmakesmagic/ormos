@@ -2,7 +2,6 @@
 id: sjs3f2rd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2018-magic-online-championship-event-information
 title: 2018 Magic Online Championship Event Information
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3yr8yhq4
 kind: event
 lang: en
-path: /en/events/2016/gppro16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-10-23'
 column_slug: null

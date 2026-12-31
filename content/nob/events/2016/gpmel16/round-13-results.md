@@ -2,7 +2,6 @@
 id: vd8k8khd
 kind: event
 lang: nob
-path: /nob/events/2016/gpmel16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-03-07'
 column_slug: null

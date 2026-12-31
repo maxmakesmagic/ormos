@@ -2,7 +2,6 @@
 id: bs8b9wcq
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/02-28-stitched-in-the-middle-with-you
 title: Stitched in the Middle with You
 published: '2012-02-28'
 column_slug: seriousfun

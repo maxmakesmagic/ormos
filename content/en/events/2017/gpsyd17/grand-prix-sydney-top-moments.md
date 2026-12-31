@@ -2,7 +2,6 @@
 id: c1fv1z70
 kind: event
 lang: en
-path: /en/events/2017/gpsyd17/grand-prix-sydney-top-moments
 title: Grand Prix Sydney Top Moments
 published: '2017-06-25'
 column_slug: null

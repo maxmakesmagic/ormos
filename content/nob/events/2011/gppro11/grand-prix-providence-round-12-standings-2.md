@@ -2,7 +2,6 @@
 id: mshw7e9v
 kind: event
 lang: nob
-path: /nob/events/2011/gppro11/grand-prix-providence-round-12-standings-2
 title: Grand Prix Providence Round 12 Standings
 published: '2011-05-29'
 column_slug: null

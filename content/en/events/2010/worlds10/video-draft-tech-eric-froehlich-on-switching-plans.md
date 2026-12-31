@@ -2,7 +2,6 @@
 id: 2qe4pat6
 kind: event
 lang: en
-path: /en/events/2010/worlds10/video-draft-tech-eric-froehlich-on-switching-plans
 title: 'Video Draft Tech: Eric Froehlich on Switching Plans'
 published: '2010-12-09'
 column_slug: null

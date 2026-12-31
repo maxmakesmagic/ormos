@@ -2,7 +2,6 @@
 id: tdrgaaaf
 kind: event
 lang: en
-path: /en/events/2014/gpvan14/hayne-wins-third-gp-in-six-months
 title: Hayne Wins Third GP in Six Months!
 published: '2014-01-26'
 column_slug: null

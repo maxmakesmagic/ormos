@@ -2,7 +2,6 @@
 id: thm7tcrb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-2-carlos-romao-vs-kai-budde
 title: 'Round 2: Carlos Romao vs. Kai Budde'
 published: '2003-01-17'
 column_slug: event-coverage

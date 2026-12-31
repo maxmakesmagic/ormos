@@ -2,7 +2,6 @@
 id: q8xachrc
 kind: event
 lang: de
-path: /de/events/2012/gpsea12/grand-prix-seattle-round-13-pairings
 title: Grand Prix Seattle Round 13 Pairings
 published: '2012-03-04'
 column_slug: null

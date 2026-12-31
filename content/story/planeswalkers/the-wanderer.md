@@ -2,7 +2,6 @@
 id: f9e85f0e
 kind: story
 lang: en
-path: /story/planeswalkers/the-wanderer
 title: The Wanderer
 published: null
 authors: []

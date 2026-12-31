@@ -2,7 +2,6 @@
 id: ds7vgcws
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-30-grand-prix-miami-round-10-standings
 title: Grand Prix Miami Round 10 Standings
 published: '2013-06-30'
 column_slug: event-coverage

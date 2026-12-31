@@ -2,7 +2,6 @@
 id: knngxaxc
 kind: event
 lang: es
-path: /es/events/2017/gppoa17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-03-19'
 column_slug: null

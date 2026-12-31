@@ -2,7 +2,6 @@
 id: nwn37m3v
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2014-10-26'
 column_slug: null

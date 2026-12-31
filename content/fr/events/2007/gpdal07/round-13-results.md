@@ -2,7 +2,6 @@
 id: 94ttd8c5
 kind: event
 lang: fr
-path: /fr/events/2007/gpdal07/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: twxr4gdr
 kind: article
 lang: en
-path: /en/articles/uncategorised/2008/12-22-happy-holidays
 title: Happy Holidays!
 published: '2008-12-22'
 column_slug: uncategorised

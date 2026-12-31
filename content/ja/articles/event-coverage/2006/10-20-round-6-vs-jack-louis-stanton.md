@@ -2,7 +2,6 @@
 id: 6mp1pk2y
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2006/10-20-round-6-vs-jack-louis-stanton
 title: 'Round 6: 浅原 晃(神奈川) vs. Jack Louis Stanton(アメリカ)'
 published: '2006-10-20'
 column_slug: event-coverage

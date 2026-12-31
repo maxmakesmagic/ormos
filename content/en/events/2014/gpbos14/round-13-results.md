@@ -2,7 +2,6 @@
 id: 827f61pk
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-13-results
 title: ROUND 13 RESULTS
 published: '2014-07-27'
 column_slug: null

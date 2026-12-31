@@ -2,7 +2,6 @@
 id: jz8km6y9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-draft-1-pods
 title: Draft 1 Pods
 published: '2015-12-18'
 column_slug: event-coverage

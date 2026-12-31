@@ -2,7 +2,6 @@
 id: 1fxnnt22
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-complete-the-block-rules
 title: Complete the Block Rules
 published: '2003-06-07'
 column_slug: event-coverage

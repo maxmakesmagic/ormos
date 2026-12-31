@@ -2,7 +2,6 @@
 id: 0439hhkb
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-09-cats-vs-dogs
 title: Cats vs. Dogs
 published: '2020-06-09'
 column_slug: feature

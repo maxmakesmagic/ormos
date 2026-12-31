@@ -2,7 +2,6 @@
 id: 3nwk7z3p
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/draft-1-kai-budde-and-patrick-mello
 title: 'Draft 1: Kai Budde and Patrick Mello'
 published: null
 column_slug: null

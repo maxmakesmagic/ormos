@@ -2,7 +2,6 @@
 id: 4rragk6b
 kind: article
 lang: en
-path: /en/articles/arcana/2005/09-20-ravnica-theme-deck-4
 title: 'Ravnica Theme Deck #4'
 published: '2005-09-20'
 column_slug: arcana

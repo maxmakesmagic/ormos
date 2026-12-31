@@ -2,7 +2,6 @@
 id: zb5a231t
 kind: event
 lang: es
-path: /es/articles/event-coverage/2007/10-13-feature-la-importancia-de-la-reducion-del-numero-de-rondas
 title: 'Feature: La Importancia de la Redución del Número de Rondas'
 published: '2007-10-13'
 column_slug: event-coverage

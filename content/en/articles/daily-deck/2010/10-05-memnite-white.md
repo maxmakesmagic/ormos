@@ -2,7 +2,6 @@
 id: j67tc661
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/10-05-memnite-white
 title: Memnite White
 published: '2010-10-05'
 column_slug: daily-deck

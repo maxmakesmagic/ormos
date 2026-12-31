@@ -2,7 +2,6 @@
 id: 754dja6y
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/05-09-first-look-into-the-maze
 title: First Look into the Maze
 published: '2013-05-09'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: 11q6mxxb
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-12-spirit-sketches
 title: Spirit Sketches
 published: '2004-10-12'
 column_slug: arcana

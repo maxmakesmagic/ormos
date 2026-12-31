@@ -2,7 +2,6 @@
 id: 14er9x0r
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/05-13-party-pauper
 title: Party Pauper
 published: '2014-05-13'
 column_slug: reconstructed

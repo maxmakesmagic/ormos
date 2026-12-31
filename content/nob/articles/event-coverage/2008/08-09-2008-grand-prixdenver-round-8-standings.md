@@ -2,7 +2,6 @@
 id: 7r4whbq0
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/08-09-2008-grand-prixdenver-round-8-standings
 title: 2008 Grand Prix–Denver Round 8 Standings
 published: '2008-08-09'
 column_slug: event-coverage

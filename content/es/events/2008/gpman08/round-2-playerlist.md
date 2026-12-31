@@ -2,7 +2,6 @@
 id: ay4ab0ne
 kind: event
 lang: es
-path: /es/events/2008/gpman08/round-2-playerlist
 title: Round 2 Playerlist
 published: null
 column_slug: null

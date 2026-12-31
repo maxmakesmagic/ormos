@@ -2,7 +2,6 @@
 id: chks3ea4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-round-14-standings
 title: Round 14 Standings
 published: '2006-06-17'
 column_slug: event-coverage

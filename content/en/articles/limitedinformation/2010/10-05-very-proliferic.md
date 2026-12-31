@@ -2,7 +2,6 @@
 id: 4gvzemwr
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/10-05-very-proliferic
 title: Very Proliferic
 published: '2010-10-05'
 column_slug: limitedinformation

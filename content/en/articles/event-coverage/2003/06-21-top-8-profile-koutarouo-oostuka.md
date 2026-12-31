@@ -2,7 +2,6 @@
 id: 4jrkjy2d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-top-8-profile-koutarouo-oostuka
 title: Top 8 Profile：Koutarouo Oostuka
 published: '2003-06-21'
 column_slug: event-coverage

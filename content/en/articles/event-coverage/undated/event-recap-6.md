@@ -2,7 +2,6 @@
 id: j5sddrey
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/event-recap-6
 title: Event Recap
 published: null
 column_slug: event-coverage

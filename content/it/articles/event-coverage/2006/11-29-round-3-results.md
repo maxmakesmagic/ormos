@@ -2,7 +2,6 @@
 id: 4bqdw2xx
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/11-29-round-3-results
 title: Round 3 Results
 published: '2006-11-29'
 column_slug: event-coverage

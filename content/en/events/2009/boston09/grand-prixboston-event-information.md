@@ -2,7 +2,6 @@
 id: fewrg9w9
 kind: event
 lang: en
-path: /en/events/2009/boston09/grand-prixboston-event-information
 title: Grand Prix–Boston Event Information
 published: '2009-06-23'
 column_slug: null

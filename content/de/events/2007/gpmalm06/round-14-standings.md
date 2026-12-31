@@ -2,7 +2,6 @@
 id: hxz6b78w
 kind: event
 lang: de
-path: /de/events/2007/gpmalm06/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

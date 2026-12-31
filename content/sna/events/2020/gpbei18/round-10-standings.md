@@ -2,7 +2,6 @@
 id: 5faxa330
 kind: event
 lang: sna
-path: /sna/events/2020/gpbei18/round-10-standings
 title: Round 10 Standings
 published: '2018-05-04'
 column_slug: null

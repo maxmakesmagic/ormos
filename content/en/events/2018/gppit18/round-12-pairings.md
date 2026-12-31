@@ -2,7 +2,6 @@
 id: zcd4m0te
 kind: event
 lang: en
-path: /en/events/2018/gppit18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-06-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6m0ht4g3
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-23-wallpaper-of-the-week-chandras-outrage
 title: 'Wallpaper of the Week: Chandra''s Outrage'
 published: '2010-07-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 24v512g1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-pairings
 title: Round 2 Pairings
 published: '2000-01-01'
 column_slug: event-coverage

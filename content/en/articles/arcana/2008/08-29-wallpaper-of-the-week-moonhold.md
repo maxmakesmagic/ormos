@@ -2,7 +2,6 @@
 id: 8jyn784n
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-29-wallpaper-of-the-week-moonhold
 title: 'Wallpaper of the Week: Moonhold'
 published: '2008-08-29'
 column_slug: arcana

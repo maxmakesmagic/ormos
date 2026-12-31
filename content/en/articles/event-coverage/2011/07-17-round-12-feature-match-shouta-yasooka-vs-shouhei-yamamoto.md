@@ -2,7 +2,6 @@
 id: 75r4mrkv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-17-round-12-feature-match-shouta-yasooka-vs-shouhei-yamamoto
 title: 'Round 12: Feature Match – Shouta Yasooka vs. Shouhei Yamamoto'
 published: '2011-07-17'
 column_slug: event-coverage

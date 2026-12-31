@@ -2,7 +2,6 @@
 id: rhn0efe8
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/top-8-profile-6
 title: Top 8 Profile：熱田直央
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: amqde85e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-11-day-1-coverage-2
 title: Day 1 Coverage
 published: '2010-09-11'
 column_slug: event-coverage

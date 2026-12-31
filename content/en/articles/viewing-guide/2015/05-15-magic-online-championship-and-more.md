@@ -2,7 +2,6 @@
 id: 3nmc32cz
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/05-15-magic-online-championship-and-more
 title: Magic Online Championship and More
 published: '2015-05-15'
 column_slug: viewing-guide

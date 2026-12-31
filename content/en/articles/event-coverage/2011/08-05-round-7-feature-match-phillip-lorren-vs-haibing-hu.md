@@ -2,7 +2,6 @@
 id: 5028575p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-05-round-7-feature-match-phillip-lorren-vs-haibing-hu
 title: 'Round 7: Feature Match – Phillip Lorren vs. Haibing Hu'
 published: '2011-08-05'
 column_slug: event-coverage

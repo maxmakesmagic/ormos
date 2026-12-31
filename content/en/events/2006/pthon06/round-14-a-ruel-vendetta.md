@@ -2,7 +2,6 @@
 id: 2qj5v76f
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-14-a-ruel-vendetta
 title: 'Round 14: A Ruel Vendetta'
 published: null
 column_slug: null

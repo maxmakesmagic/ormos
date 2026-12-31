@@ -2,7 +2,6 @@
 id: 56cbe60p
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-16-cross-your-fingers-and-hope-for-tiebreaks
 title: 'Round 16: Cross Your Fingers and Hope for Tiebreaks'
 published: null
 column_slug: null

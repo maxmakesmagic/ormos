@@ -2,7 +2,6 @@
 id: 5ary9e7b
 kind: event
 lang: nob
-path: /nob/events/2012/gporl12/grand-prix-orlando-round-9-pairings
 title: Grand Prix Orlando Round 9 Pairings
 published: '2012-01-14'
 column_slug: null

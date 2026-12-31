@@ -2,7 +2,6 @@
 id: 5ww6mg9q
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-08-24'
 column_slug: null

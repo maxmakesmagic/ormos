@@ -2,7 +2,6 @@
 id: bxk7xaam
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/08-28-magic-online-announcements-august-28-2014-player-of-the-year-standings
 title: 'Magic Online Announcements August 28, 2014: Player of the Year Standings'
 published: '2014-08-28'
 column_slug: magiconline

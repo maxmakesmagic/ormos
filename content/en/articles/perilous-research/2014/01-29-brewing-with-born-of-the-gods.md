@@ -2,7 +2,6 @@
 id: g3exyty2
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/01-29-brewing-with-born-of-the-gods
 title: Brewing with Born of the Gods
 published: '2014-01-29'
 column_slug: perilous-research

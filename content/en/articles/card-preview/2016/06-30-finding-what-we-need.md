@@ -2,7 +2,6 @@
 id: gyrrx29h
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/06-30-finding-what-we-need
 title: Finding What We Need
 published: '2016-06-30'
 column_slug: card-preview

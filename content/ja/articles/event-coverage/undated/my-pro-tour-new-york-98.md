@@ -2,7 +2,6 @@
 id: 6x4zdckk
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/my-pro-tour-new-york-98
 title: MY PRO TOUR -New York 98-
 published: null
 column_slug: event-coverage

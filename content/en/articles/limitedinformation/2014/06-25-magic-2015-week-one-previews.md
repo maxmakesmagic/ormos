@@ -2,7 +2,6 @@
 id: kzk9q6w8
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/06-25-magic-2015-week-one-previews
 title: Magic 2015 Week One Previews
 published: '2014-06-25'
 column_slug: limitedinformation

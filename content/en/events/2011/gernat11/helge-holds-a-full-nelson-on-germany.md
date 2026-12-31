@@ -2,7 +2,6 @@
 id: w93k1ewy
 kind: event
 lang: en
-path: /en/events/2011/gernat11/helge-holds-a-full-nelson-on-germany
 title: Helge Holds a Full Nelson on Germany
 published: '2011-08-14'
 column_slug: null

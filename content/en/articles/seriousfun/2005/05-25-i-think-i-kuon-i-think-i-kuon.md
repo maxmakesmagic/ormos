@@ -2,7 +2,6 @@
 id: 1ydcec0f
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/05-25-i-think-i-kuon-i-think-i-kuon
 title: I Think I Kuon, I Think I Kuon
 published: '2005-05-25'
 column_slug: seriousfun

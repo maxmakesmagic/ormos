@@ -2,7 +2,6 @@
 id: 6geqhd34
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-6geqhd34
 title: TRIAL WINNING DECKLISTS
 published: 2014-09-06
 event_code: null

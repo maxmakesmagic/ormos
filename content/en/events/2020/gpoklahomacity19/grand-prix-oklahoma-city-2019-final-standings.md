@@ -2,7 +2,6 @@
 id: panvm9n7
 kind: event
 lang: en
-path: /en/events/2020/gpoklahomacity19/grand-prix-oklahoma-city-2019-final-standings
 title: Grand Prix Oklahoma City 2019 Final Standings
 published: '2019-12-19'
 column_slug: null

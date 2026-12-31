@@ -2,7 +2,6 @@
 id: 5cky4bsc
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-11-round-5-results
 title: Round 5 Results
 published: '2006-08-11'
 column_slug: event-coverage

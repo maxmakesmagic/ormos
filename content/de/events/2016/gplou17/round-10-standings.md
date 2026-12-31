@@ -2,7 +2,6 @@
 id: 5k3t3ab7
 kind: event
 lang: de
-path: /de/events/2016/gplou17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-01-08'
 column_slug: null

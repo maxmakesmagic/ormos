@@ -2,7 +2,6 @@
 id: 2jvbzm9z
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2018/01-15-card-list
 title: 'Magic Online Treasure Chests: January 15, 2018'
 column_slug: treasure-chests
 column: Treasure Chests

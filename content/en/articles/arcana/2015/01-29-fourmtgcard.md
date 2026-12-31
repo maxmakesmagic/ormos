@@ -2,7 +2,6 @@
 id: atcw5h2k
 kind: article
 lang: en
-path: /en/articles/arcana/2015/01-29-fourmtgcard
 title: '#FourMTGCard'
 published: '2015-01-29'
 column_slug: arcana

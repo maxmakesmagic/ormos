@@ -2,7 +2,6 @@
 id: a3zvy81d
 kind: event
 lang: en
-path: /en/events/2003/kobe04/pro-tour-kobe-artist-d-alexander-gregory
 title: 'Pro Tour Kobe Artist: D. Alexander Gregory'
 published: null
 column_slug: null

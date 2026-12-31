@@ -2,7 +2,6 @@
 id: vbkt44ag
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-29-deck-lists-grand-prix-trial-top-4-legacy
 title: 'Deck Lists: Grand Prix Trial Top 4 (Legacy)'
 published: '2010-05-29'
 column_slug: event-coverage

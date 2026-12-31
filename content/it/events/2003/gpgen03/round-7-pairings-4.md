@@ -2,7 +2,6 @@
 id: mnamnx87
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-7-pairings-4
 title: Round 7 Pairings
 published: null
 column_slug: null

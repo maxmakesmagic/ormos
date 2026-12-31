@@ -2,7 +2,6 @@
 id: sjhk4fye
 kind: article
 lang: en
-path: /en/articles/feature/2004/12-03-wallpaper-of-the-week-pegasus-stampede
 title: 'Wallpaper of the Week: Pegasus Stampede'
 published: '2004-12-03'
 column_slug: feature

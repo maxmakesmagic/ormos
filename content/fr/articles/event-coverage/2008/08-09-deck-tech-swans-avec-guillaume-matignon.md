@@ -2,7 +2,6 @@
 id: rq3pxscd
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2008/08-09-deck-tech-swans-avec-guillaume-matignon
 title: 'Deck Tech: Swans avec Guillaume Matignon'
 published: '2008-08-09'
 column_slug: event-coverage

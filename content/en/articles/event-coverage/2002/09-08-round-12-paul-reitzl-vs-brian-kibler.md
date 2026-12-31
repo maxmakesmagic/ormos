@@ -2,7 +2,6 @@
 id: t9bdmbea
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-round-12-paul-reitzl-vs-brian-kibler
 title: 'Round 12: Paul Reitzl vs. Brian Kibler'
 published: '2002-09-08'
 column_slug: event-coverage

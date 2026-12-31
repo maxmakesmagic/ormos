@@ -2,7 +2,6 @@
 id: ev8exg5k
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

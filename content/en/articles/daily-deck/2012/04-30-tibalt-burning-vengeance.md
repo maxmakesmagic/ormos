@@ -2,7 +2,6 @@
 id: en0are18
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/04-30-tibalt-burning-vengeance
 title: Tibalt Burning Vengeance
 published: '2012-04-30'
 column_slug: daily-deck

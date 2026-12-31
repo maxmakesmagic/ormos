@@ -2,7 +2,6 @@
 id: swxhcrwb
 kind: event
 lang: en
-path: /en/events/2012/gpind12/grand-prix-indianapolis-round-12-results
 title: Grand Prix Indianapolis Round 12 Results
 published: '2012-03-11'
 column_slug: null

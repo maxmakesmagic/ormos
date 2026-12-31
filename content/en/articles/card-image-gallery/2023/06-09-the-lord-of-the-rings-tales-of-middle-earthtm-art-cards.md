@@ -2,7 +2,6 @@
 id: ebfjvfew
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2023/06-09-the-lord-of-the-rings-tales-of-middle-earthtm-art-cards
 title: 'The Lord of the Rings: Tales of Middle-earth™ Art Cards'
 published: '2023-06-09'
 column_slug: card-image-gallery

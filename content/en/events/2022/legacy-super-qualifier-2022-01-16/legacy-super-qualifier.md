@@ -2,7 +2,6 @@
 id: j1ev8rqe
 kind: event
 lang: en
-path: /en/events/2022/legacy-super-qualifier-2022-01-16/legacy-super-qualifier
 title: Legacy Super Qualifier
 published: '2022-01-16'
 column_slug: null

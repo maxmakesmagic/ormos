@@ -2,7 +2,6 @@
 id: tdzsm0jy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-22-australia-nationals-round-2-results
 title: 'Australia Nationals: Round 2 Results'
 published: '2011-07-22'
 column_slug: event-coverage

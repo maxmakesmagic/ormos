@@ -2,7 +2,6 @@
 id: 3zz1k1wd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-05-round-12-results
 title: Round 12 Results
 published: '2018-04-05'
 column_slug: event-coverage

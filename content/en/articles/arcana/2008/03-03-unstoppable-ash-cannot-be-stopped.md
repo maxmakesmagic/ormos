@@ -2,7 +2,6 @@
 id: dfg6b3z1
 kind: article
 lang: en
-path: /en/articles/arcana/2008/03-03-unstoppable-ash-cannot-be-stopped
 title: Unstoppable Ash Cannot Be Stopped!
 published: '2008-03-03'
 column_slug: arcana

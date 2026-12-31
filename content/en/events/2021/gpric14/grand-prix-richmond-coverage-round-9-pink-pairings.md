@@ -2,7 +2,6 @@
 id: te10wfex
 kind: event
 lang: en
-path: /en/events/2021/gpric14/grand-prix-richmond-coverage-round-9-pink-pairings
 title: Grand Prix Richmond Coverage Round 9 Pink Pairings
 published: '2014-03-08'
 column_slug: null

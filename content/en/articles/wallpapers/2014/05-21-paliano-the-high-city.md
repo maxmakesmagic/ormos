@@ -2,7 +2,6 @@
 id: 6ph4c72t
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/05-21-paliano-the-high-city
 title: Paliano, the High City
 published: '2014-05-21'
 column_slug: wallpapers

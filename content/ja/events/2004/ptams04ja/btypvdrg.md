@@ -2,7 +2,6 @@
 id: btypvdrg
 kind: event
 lang: ja
-path: /ja/events/2004/ptams04ja/btypvdrg
 title: 準決勝
 published: null
 column_slug: null

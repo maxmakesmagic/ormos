@@ -2,7 +2,6 @@
 id: d7rwwtw3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-20-pro-toursan-diego-round-13-results
 title: Pro Tour–San Diego Round 13 Results
 published: '2010-02-20'
 column_slug: event-coverage

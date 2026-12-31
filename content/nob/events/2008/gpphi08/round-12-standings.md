@@ -2,7 +2,6 @@
 id: 8yc36jzd
 kind: event
 lang: nob
-path: /nob/events/2008/gpphi08/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

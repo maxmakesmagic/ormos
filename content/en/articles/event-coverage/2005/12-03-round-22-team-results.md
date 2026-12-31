@@ -2,7 +2,6 @@
 id: 0v1yneg5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-03-round-22-team-results
 title: Round 22 (Team) Results
 published: '2005-12-03'
 column_slug: event-coverage

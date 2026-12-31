@@ -2,7 +2,6 @@
 id: t4sq6ckh
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2012/06-24-grand-prix-yokohamaround-15-pairings
 title: Grand Prix YokohamaRound 15 Pairings
 published: '2012-06-24'
 column_slug: event-coverage

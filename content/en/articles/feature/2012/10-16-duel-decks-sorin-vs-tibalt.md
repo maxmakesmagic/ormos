@@ -2,7 +2,6 @@
 id: tnzc8qm7
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-16-duel-decks-sorin-vs-tibalt
 title: 'Duel Decks: Sorin vs. Tibalt'
 published: '2012-10-16'
 column_slug: feature

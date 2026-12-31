@@ -2,7 +2,6 @@
 id: 3pzj137r
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/06-27-its-a-long-story
 title: It’s a Long Story
 published: '2005-06-27'
 column_slug: makingmagic

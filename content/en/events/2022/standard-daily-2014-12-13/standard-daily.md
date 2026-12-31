@@ -2,7 +2,6 @@
 id: v66mbj4f
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2014-12-13/standard-daily
 title: Standard Daily
 published: '2014-12-13'
 column_slug: null

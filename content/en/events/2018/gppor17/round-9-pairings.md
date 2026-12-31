@@ -2,7 +2,6 @@
 id: p5506szx
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-11-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7n30adha
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/02-08-zephyr-say-zephyr-again
 title: Zephyr Say Zephyr Again
 published: '2006-02-08'
 column_slug: houseofcards

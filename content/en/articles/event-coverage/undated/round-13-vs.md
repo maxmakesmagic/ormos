@@ -2,7 +2,6 @@
 id: 8hg8tagq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-vs
 title: 'Round 13: 長岡崇之 vs. 星野裕亮'
 published: null
 column_slug: event-coverage

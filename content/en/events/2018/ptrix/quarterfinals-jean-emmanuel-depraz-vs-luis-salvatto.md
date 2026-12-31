@@ -2,7 +2,6 @@
 id: c7ywb82m
 kind: event
 lang: en
-path: /en/events/2018/ptrix/quarterfinals-jean-emmanuel-depraz-vs-luis-salvatto
 title: 'Quarterfinals: Jean-Emmanuel Depraz vs. Luis Salvatto'
 published: '2018-02-04'
 column_slug: null

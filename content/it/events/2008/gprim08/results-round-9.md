@@ -2,7 +2,6 @@
 id: m6pcaaj4
 kind: event
 lang: it
-path: /it/events/2008/gprim08/results-round-9
 title: Results Round 9
 published: '2008-09-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bg00x13k
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/08-08-pearl-division-top-4-preview
 title: Pearl Division Top 4 Preview
 published: '2019-08-08'
 column_slug: competitive-gaming

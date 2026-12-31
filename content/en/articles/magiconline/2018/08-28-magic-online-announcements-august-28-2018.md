@@ -2,7 +2,6 @@
 id: z2bjftgq
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/08-28-magic-online-announcements-august-28-2018
 title: Magic Online Announcements, August 28, 2018
 published: '2018-08-28'
 column_slug: magiconline

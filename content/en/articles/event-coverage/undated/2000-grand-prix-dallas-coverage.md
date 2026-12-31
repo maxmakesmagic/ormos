@@ -2,7 +2,6 @@
 id: 11b0fjc8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-grand-prix-dallas-coverage
 title: 2000 GRAND PRIX DALLAS COVERAGE
 published: null
 column_slug: event-coverage

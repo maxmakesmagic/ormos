@@ -2,7 +2,6 @@
 id: bang09xh
 kind: event
 lang: en
-path: /en/events/2006/gpcard06/round-9-pods
 title: Round 9 Pods
 published: null
 column_slug: null

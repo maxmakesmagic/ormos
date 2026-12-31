@@ -2,7 +2,6 @@
 id: fcj0ggqq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-28-round-16-results
 title: Round 16 Results
 published: '2004-02-28'
 column_slug: event-coverage

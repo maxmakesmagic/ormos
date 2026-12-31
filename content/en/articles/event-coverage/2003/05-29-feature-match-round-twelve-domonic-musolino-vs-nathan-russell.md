@@ -2,7 +2,6 @@
 id: 737me4g4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-feature-match-round-twelve-domonic-musolino-vs-nathan-russell
 title: 'Feature Match Round Twelve: Domonic Musolino vs Nathan Russell'
 published: '2003-05-29'
 column_slug: event-coverage

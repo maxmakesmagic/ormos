@@ -2,7 +2,6 @@
 id: mchq7bne
 kind: event
 lang: en
-path: /en/events/2016/gplon16/quick-question-crazy-cards-stunning-stories
 title: 'Quick Question: Crazy Cards, Stunning Stories?'
 published: '2016-10-09'
 column_slug: null

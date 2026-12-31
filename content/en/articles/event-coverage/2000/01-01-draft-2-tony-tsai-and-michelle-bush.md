@@ -2,7 +2,6 @@
 id: swnc16yg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-2-tony-tsai-and-michelle-bush
 title: 'Draft 2: Tony Tsai and Michelle Bush'
 published: '2000-01-01'
 column_slug: event-coverage

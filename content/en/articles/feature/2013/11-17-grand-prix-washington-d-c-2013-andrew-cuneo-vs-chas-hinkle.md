@@ -2,7 +2,6 @@
 id: k5eejbpb
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-17-grand-prix-washington-d-c-2013-andrew-cuneo-vs-chas-hinkle
 title: Grand Prix Washington D.C. 2013 - Andrew Cuneo vs. Chas Hinkle
 published: '2013-11-17'
 column_slug: feature

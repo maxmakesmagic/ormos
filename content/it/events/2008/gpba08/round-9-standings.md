@@ -2,7 +2,6 @@
 id: h9q272tz
 kind: event
 lang: it
-path: /it/events/2008/gpba08/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

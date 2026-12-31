@@ -2,7 +2,6 @@
 id: tp2z73ka
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-7-kai-budde-vs-david-brucker
 title: 'Round 7: Kai Budde vs. David Brucker'
 published: '2002-10-12'
 column_slug: event-coverage

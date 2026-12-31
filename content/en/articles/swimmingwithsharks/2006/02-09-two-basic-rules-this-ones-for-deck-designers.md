@@ -2,7 +2,6 @@
 id: z16ha31s
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/02-09-two-basic-rules-this-ones-for-deck-designers
 title: 'Two Basic Rules: This One’s for Deck Designers'
 published: '2006-02-09'
 column_slug: swimmingwithsharks

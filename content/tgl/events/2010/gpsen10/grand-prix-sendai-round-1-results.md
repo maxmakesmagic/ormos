@@ -2,7 +2,6 @@
 id: 647z8nk2
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpsen10/grand-prix-sendai-round-1-results
 title: Grand Prix-Sendai Round 1 Results
 published: '2010-06-04'
 column_slug: null

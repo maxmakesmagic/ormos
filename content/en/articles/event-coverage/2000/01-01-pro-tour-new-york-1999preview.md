@@ -2,7 +2,6 @@
 id: 4cvrpf93
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-new-york-1999preview
 title: Pro Tour-New York 1999Preview
 published: '2000-01-01'
 column_slug: event-coverage

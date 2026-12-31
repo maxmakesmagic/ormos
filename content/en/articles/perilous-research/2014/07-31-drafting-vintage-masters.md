@@ -2,7 +2,6 @@
 id: np0e7ms1
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/07-31-drafting-vintage-masters
 title: Drafting Vintage Masters
 published: '2014-07-31'
 column_slug: perilous-research

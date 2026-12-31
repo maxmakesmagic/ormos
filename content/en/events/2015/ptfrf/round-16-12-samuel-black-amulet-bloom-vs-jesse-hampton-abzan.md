@@ -2,7 +2,6 @@
 id: hf50e1rz
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-16-12-samuel-black-amulet-bloom-vs-jesse-hampton-abzan
 title: 'Round 16: (12) Samuel Black (Amulet Bloom) vs. Jesse Hampton (Abzan)'
 published: '2015-02-07'
 column_slug: null

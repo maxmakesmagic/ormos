@@ -2,7 +2,6 @@
 id: 3wrw12pz
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/05-22-classic-modern-match-ups-abzan-versus-affinity
 title: 'Classic Modern Match-Ups: Abzan versus Affinity'
 published: '2016-05-22'
 column_slug: event-coverage

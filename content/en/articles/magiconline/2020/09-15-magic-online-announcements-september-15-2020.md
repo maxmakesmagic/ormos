@@ -2,7 +2,6 @@
 id: qss3rdrw
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/09-15-magic-online-announcements-september-15-2020
 title: Magic Online Announcements, September 15, 2020
 published: '2020-09-15'
 column_slug: magiconline

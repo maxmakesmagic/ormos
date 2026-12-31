@@ -2,7 +2,6 @@
 id: tqjzp2vy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/02-11-un-boxing-part-1
 title: Un-Boxing, Part 1
 published: '2020-02-11'
 column_slug: makingmagic

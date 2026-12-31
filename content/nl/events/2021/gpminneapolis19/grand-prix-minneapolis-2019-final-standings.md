@@ -2,7 +2,6 @@
 id: 2a213f0f
 kind: event
 lang: nl
-path: /nl/events/2021/gpminneapolis19/grand-prix-minneapolis-2019-final-standings
 title: Grand Prix Minneapolis 2019 Final Standings
 published: '2019-08-12'
 column_slug: null

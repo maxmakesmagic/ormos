@@ -2,7 +2,6 @@
 id: 8vqcfajn
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-16-round-4-frank-karsten-vs-matt-sperling
 title: 'ROUND 4: FRANK KARSTEN VS. MATT SPERLING'
 published: '2014-05-16'
 column_slug: feature

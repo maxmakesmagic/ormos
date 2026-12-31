@@ -2,7 +2,6 @@
 id: kxcehz40
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2009/02-27-this-week-in-magic-history-february-21-27
 title: 'This Week in Magic History: February 21-27'
 published: '2009-02-27'
 column_slug: this-week-in-magic-history

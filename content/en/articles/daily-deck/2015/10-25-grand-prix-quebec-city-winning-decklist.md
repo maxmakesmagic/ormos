@@ -2,7 +2,6 @@
 id: hpme0vzw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/10-25-grand-prix-quebec-city-winning-decklist
 title: GRAND PRIX QUEBEC CITY WINNING DECKLIST
 published: '2015-10-25'
 column_slug: daily-deck

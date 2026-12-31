@@ -2,7 +2,6 @@
 id: x5renvm0
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/01-26-not-their-place
 title: Not Their Place
 published: '2007-01-26'
 column_slug: latestdevelopments

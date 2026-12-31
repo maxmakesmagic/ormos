@@ -2,7 +2,6 @@
 id: p2ptfdsg
 kind: article
 lang: en
-path: /en/articles/arcana/2005/07-14-draft-viewer-pro-tour-london-top-8
 title: 'Draft Viewer: Pro Tour-London Top 8'
 published: '2005-07-14'
 column_slug: arcana

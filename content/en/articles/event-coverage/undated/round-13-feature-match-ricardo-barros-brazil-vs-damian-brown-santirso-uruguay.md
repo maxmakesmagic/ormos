@@ -2,7 +2,6 @@
 id: 7b4p2tcg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-feature-match-ricardo-barros-brazil-vs-damian-brown-santirso-uruguay
 title: 'Round 13 Feature Match: Ricardo Barros (Brazil) vs. Damian Brown-Santirso
   (Uruguay/New Zealand)'
 published: null

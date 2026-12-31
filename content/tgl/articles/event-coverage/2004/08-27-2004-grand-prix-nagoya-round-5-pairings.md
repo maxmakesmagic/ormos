@@ -2,7 +2,6 @@
 id: jw8e1pvp
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/08-27-2004-grand-prix-nagoya-round-5-pairings
 title: 2004 Grand Prix Nagoya Round 5 Pairings
 published: '2004-08-27'
 column_slug: event-coverage

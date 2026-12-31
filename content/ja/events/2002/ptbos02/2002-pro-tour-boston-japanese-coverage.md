@@ -2,7 +2,6 @@
 id: xsbc97bs
 kind: event
 lang: ja
-path: /ja/events/2002/ptbos02/2002-pro-tour-boston-japanese-coverage
 title: 2002 Pro Tour Boston Japanese Coverage
 published: '2002-09-28'
 column_slug: null

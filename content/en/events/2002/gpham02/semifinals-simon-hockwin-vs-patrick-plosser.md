@@ -2,7 +2,6 @@
 id: w6tr3g85
 kind: event
 lang: en
-path: /en/events/2002/gpham02/semifinals-simon-hockwin-vs-patrick-plosser
 title: 'Semifinals: Simon Hockwin vs Patrick Plösser'
 published: null
 column_slug: null

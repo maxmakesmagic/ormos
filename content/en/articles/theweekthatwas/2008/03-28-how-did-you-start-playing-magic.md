@@ -2,7 +2,6 @@
 id: zd1ybpvv
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/03-28-how-did-you-start-playing-magic
 title: How Did You Start Playing Magic?
 published: '2008-03-28'
 column_slug: theweekthatwas

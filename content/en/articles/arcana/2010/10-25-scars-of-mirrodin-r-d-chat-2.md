@@ -2,7 +2,6 @@
 id: hb7vmewc
 kind: article
 lang: en
-path: /en/articles/arcana/2010/10-25-scars-of-mirrodin-r-d-chat-2
 title: Scars of Mirrodin R&D Chat
 published: '2010-10-25'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: g07pxfkd
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-3-results-by-table-3
 title: Round 3 Results (by Table)
 published: null
 column_slug: event-coverage

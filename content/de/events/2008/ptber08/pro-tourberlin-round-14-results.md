@@ -2,7 +2,6 @@
 id: e3aeaean
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-round-14-results
 title: Pro Tour–Berlin Round 14 Results
 published: null
 column_slug: null

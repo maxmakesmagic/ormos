@@ -2,7 +2,6 @@
 id: 84j00pey
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-video-feature-day-1-wrap-up
 title: 'Video Feature: Day 1 Wrap-up'
 published: '2012-02-10'
 column_slug: event-coverage

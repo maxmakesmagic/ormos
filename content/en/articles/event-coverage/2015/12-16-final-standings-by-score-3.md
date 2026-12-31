@@ -2,7 +2,6 @@
 id: zz7eztxz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-final-standings-by-score-3
 title: Final Standings (By Score)
 published: '2015-12-16'
 column_slug: event-coverage

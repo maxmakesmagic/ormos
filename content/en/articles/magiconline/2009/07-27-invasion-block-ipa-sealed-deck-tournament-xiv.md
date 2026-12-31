@@ -2,7 +2,6 @@
 id: xtdkqf39
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/07-27-invasion-block-ipa-sealed-deck-tournament-xiv
 title: Invasion Block (IPA) Sealed Deck Tournament XIV
 published: '2009-07-27'
 column_slug: magiconline

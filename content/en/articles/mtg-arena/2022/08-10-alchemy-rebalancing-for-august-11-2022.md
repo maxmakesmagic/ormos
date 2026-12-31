@@ -2,7 +2,6 @@
 id: 9dbat3h9
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/08-10-alchemy-rebalancing-for-august-11-2022
 title: Alchemy Rebalancing for August 11, 2022
 published: '2022-08-10'
 column_slug: mtg-arena

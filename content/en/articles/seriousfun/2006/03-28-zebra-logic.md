@@ -2,7 +2,6 @@
 id: csjyh37j
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/03-28-zebra-logic
 title: Zebra Logic
 published: '2006-03-28'
 column_slug: seriousfun

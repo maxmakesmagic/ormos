@@ -2,7 +2,6 @@
 id: 9rfvgdtb
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/06-13-five-silver-rings
 title: Five Silver Rings...
 published: '2012-06-13'
 column_slug: limitedinformation

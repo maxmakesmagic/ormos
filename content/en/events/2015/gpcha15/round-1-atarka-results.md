@@ -2,7 +2,6 @@
 id: nhgys7sp
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-1-atarka-results
 title: ROUND 1 ATARKA RESULTS
 published: '2015-06-13'
 column_slug: null

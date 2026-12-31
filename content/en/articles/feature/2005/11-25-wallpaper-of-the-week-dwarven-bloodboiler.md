@@ -2,7 +2,6 @@
 id: cm799vk2
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-25-wallpaper-of-the-week-dwarven-bloodboiler
 title: 'Wallpaper of the Week: Dwarven Bloodboiler'
 published: '2005-11-25'
 column_slug: feature

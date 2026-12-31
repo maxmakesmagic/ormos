@@ -2,7 +2,6 @@
 id: 1v59b2z6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-feature-matches
 title: Round 1 Feature Matches
 published: '2000-01-01'
 column_slug: event-coverage

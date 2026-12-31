@@ -2,7 +2,6 @@
 id: bx14rvd1
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/final-standings-by-score-2
 title: Final Standings (By Score)
 published: null
 column_slug: event-coverage

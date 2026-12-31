@@ -2,7 +2,6 @@
 id: f2n3hha8
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/04-19-round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-04-19'
 column_slug: event-coverage

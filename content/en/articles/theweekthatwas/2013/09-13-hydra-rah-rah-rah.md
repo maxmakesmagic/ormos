@@ -2,7 +2,6 @@
 id: yh8qqxb0
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/09-13-hydra-rah-rah-rah
 title: Hydra-rah-rah-rah!
 published: '2013-09-13'
 column_slug: theweekthatwas

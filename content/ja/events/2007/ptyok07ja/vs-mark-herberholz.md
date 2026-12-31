@@ -2,7 +2,6 @@
 id: csjb4m2q
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/vs-mark-herberholz
 title: '準々決勝 : 大礒 正嗣（広島） vs. Mark Herberholz（アメリカ）'
 published: null
 column_slug: null

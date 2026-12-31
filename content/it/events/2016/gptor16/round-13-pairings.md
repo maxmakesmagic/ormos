@@ -2,7 +2,6 @@
 id: 10gxwg3j
 kind: event
 lang: it
-path: /it/events/2016/gptor16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-05-01'
 column_slug: null

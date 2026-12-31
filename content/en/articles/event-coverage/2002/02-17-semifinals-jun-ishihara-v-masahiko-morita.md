@@ -2,7 +2,6 @@
 id: cy72dkzw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-17-semifinals-jun-ishihara-v-masahiko-morita
 title: 'Semifinals: Jun Ishihara v. Masahiko Morita'
 published: '2002-02-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y2g6hjn7
 kind: event
 lang: en
-path: /en/events/2003/gpana03/gp-trial-decks-6pm
 title: GP Trial Decks - 6PM
 published: null
 column_slug: null

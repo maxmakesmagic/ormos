@@ -2,7 +2,6 @@
 id: 92m5e66x
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-29-round-14-standings
 title: 'Round 14: Standings'
 published: '2006-01-29'
 column_slug: event-coverage

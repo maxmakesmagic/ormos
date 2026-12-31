@@ -2,7 +2,6 @@
 id: 0w6k2151
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

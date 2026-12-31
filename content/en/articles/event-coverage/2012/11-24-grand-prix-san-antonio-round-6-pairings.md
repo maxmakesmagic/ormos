@@ -2,7 +2,6 @@
 id: 5v6jr8nh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-24-grand-prix-san-antonio-round-6-pairings
 title: Grand Prix San Antonio Round 6 Pairings
 published: '2012-11-24'
 column_slug: event-coverage

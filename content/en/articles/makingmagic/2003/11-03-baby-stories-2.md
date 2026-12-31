@@ -2,7 +2,6 @@
 id: h8ck984p
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/11-03-baby-stories-2
 title: Baby Stories
 published: '2003-11-03'
 column_slug: makingmagic

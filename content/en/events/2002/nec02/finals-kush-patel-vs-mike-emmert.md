@@ -2,7 +2,6 @@
 id: ars6nx23
 kind: event
 lang: en
-path: /en/events/2002/nec02/finals-kush-patel-vs-mike-emmert
 title: 'Finals: Kush Patel vs. Mike Emmert'
 published: null
 column_slug: null

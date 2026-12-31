@@ -2,7 +2,6 @@
 id: 9c3mrhzp
 kind: event
 lang: en
-path: /en/events/2003/gpmun03/round-13-feature-match
 title: 'Round 13 Feature Match:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: haksp1qy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/11-07-abzan-aggro-at-big-magic-open
 title: Abzan Aggro at BIG MAGIC Open
 published: '2014-11-07'
 column_slug: daily-deck

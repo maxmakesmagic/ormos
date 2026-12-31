@@ -2,7 +2,6 @@
 id: mxzy09ex
 kind: event
 lang: en
-path: /en/events/2004/gppari04/mxzy09ex
 title: Untitled document
 published: null
 column_slug: null

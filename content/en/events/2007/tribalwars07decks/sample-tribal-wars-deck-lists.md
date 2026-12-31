@@ -2,7 +2,6 @@
 id: q1vtbqhs
 kind: event
 lang: en
-path: /en/events/2007/tribalwars07decks/sample-tribal-wars-deck-lists
 title: Sample Tribal Wars Deck Lists
 published: null
 column_slug: null

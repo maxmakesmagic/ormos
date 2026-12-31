@@ -2,7 +2,6 @@
 id: qnjceafx
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rw386x2x
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-11-05'
 column_slug: null

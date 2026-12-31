@@ -2,7 +2,6 @@
 id: h9bb722n
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/08-03-magic-online-eldritch-moon-championship-event-details
 title: Magic Online Eldritch Moon Championship Event Details
 published: '2016-08-03'
 column_slug: magiconline

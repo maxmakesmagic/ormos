@@ -2,7 +2,6 @@
 id: h5bs51xr
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/05-04-round-13-results
 title: Round 13 Results
 published: '2008-05-04'
 column_slug: event-coverage

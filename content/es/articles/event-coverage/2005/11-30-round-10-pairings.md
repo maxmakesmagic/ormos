@@ -2,7 +2,6 @@
 id: jj2w1247
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-30-round-10-pairings
 title: Round 10 Pairings
 published: '2005-11-30'
 column_slug: event-coverage

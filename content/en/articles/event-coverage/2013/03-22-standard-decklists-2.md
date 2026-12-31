@@ -2,7 +2,6 @@
 id: r5cyftw0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-22-standard-decklists-2
 title: Standard Decklists
 published: '2013-03-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zg7ayzv9
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-2-results-by-team
 title: Round 2 Results (by Team)
 published: '2015-12-30'
 column_slug: feature

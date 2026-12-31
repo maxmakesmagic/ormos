@@ -2,7 +2,6 @@
 id: rmammz41
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-draft-1-feature-darwin-kastle-united-states-tom-harle-england-rob-dougherty
 title: 'Draft 1 Feature: Darwin Kastle (United States), Tom Harle (England), Rob Dougherty
   (United States)'
 published: '2015-12-16'

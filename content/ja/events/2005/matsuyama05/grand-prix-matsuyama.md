@@ -2,7 +2,6 @@
 id: nd1ks7as
 kind: event
 lang: ja
-path: /ja/events/2005/matsuyama05/grand-prix-matsuyama
 title: グランプリ松山
 published: null
 column_slug: null

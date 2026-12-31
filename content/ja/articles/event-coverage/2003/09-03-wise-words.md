@@ -2,7 +2,6 @@
 id: ymrypq4v
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-03-wise-words
 title: 'Wise Words: 大急ぎ'
 published: '2003-09-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wfjzn1rx
 kind: event
 lang: en
-path: /en/events/2002/mastershou02/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

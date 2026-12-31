@@ -2,7 +2,6 @@
 id: 5vcb0sbd
 kind: article
 lang: en
-path: /en/articles/youmakethecard/2002/10-08-you-make-the-card-step-24
 title: You Make The Card - Step 24
 published: '2002-10-08'
 column_slug: youmakethecard

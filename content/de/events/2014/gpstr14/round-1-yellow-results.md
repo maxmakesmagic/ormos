@@ -2,7 +2,6 @@
 id: bvg8a6em
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-1-yellow-results
 title: ROUND 1 YELLOW RESULTS
 published: '2014-11-29'
 column_slug: null

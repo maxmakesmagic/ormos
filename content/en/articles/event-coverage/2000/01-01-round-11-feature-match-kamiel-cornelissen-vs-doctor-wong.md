@@ -2,7 +2,6 @@
 id: anxmp7fg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-kamiel-cornelissen-vs-doctor-wong
 title: 'Round 11 Feature Match: Kamiel Cornelissen vs. Doctor Wong'
 published: '2000-01-01'
 column_slug: event-coverage

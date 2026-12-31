@@ -2,7 +2,6 @@
 id: 89ar1jqb
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/01-10-ravnica-allegiance-planeswalker-deck-lists
 title: Ravnica Allegiance Planeswalker Deck Lists
 published: '2019-01-10'
 column_slug: card-preview

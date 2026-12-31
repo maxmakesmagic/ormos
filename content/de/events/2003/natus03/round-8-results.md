@@ -2,7 +2,6 @@
 id: ccrz6rjm
 kind: event
 lang: de
-path: /de/events/2003/natus03/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

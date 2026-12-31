@@ -2,7 +2,6 @@
 id: kjayck3x
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2017/09-15-ixalan
 title: Ixalan
 published: '2017-09-15'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: 0bg2r44c
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-copenhagen-2017
 title: Grand Prix Copenhagen 2017
 published: null
 column_slug: event-coverage

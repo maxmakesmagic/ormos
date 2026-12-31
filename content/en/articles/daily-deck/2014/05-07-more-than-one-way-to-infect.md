@@ -2,7 +2,6 @@
 id: e2h58z24
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/05-07-more-than-one-way-to-infect
 title: More Than One Way to Infect
 published: '2014-05-07'
 column_slug: daily-deck

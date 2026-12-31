@@ -2,7 +2,6 @@
 id: y9033xmg
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-6-results
 title: Round 6 Results
 published: '2018-08-10'
 column_slug: null

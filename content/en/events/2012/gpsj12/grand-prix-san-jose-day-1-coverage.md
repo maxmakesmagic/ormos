@@ -2,7 +2,6 @@
 id: 7xq2kcnx
 kind: event
 lang: en
-path: /en/events/2012/gpsj12/grand-prix-san-jose-day-1-coverage
 title: Grand Prix San Jose Day 1 Coverage
 published: '2012-10-13'
 column_slug: null

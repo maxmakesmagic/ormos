@@ -2,7 +2,6 @@
 id: g4t1egjh
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/11-14-welcome-to-flavortown-or-not
 title: Welcome to Flavortown! (Or Not)
 published: '2017-11-14'
 column_slug: card-preview

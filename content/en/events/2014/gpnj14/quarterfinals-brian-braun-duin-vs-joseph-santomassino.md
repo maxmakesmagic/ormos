@@ -2,7 +2,6 @@
 id: 9skrfya2
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/quarterfinals-brian-braun-duin-vs-joseph-santomassino
 title: Quarterfinals - Brian Braun-Duin vs. Joseph Santomassino
 published: '2014-11-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7raeyt0n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-4-gabriel-nassif-vs-oyvind-odegaard
 title: 'Gateway Round 4: Gabriel Nassif vs. Oyvind Odegaard'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nrktyqmd
 kind: event
 lang: en
-path: /en/events/2016/gpny16/top-5-moments-of-grand-prix-new-york
 title: Top 5 Moments of Grand Prix New York
 published: '2016-05-09'
 column_slug: null

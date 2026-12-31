@@ -2,7 +2,6 @@
 id: e1cbw371
 kind: event
 lang: nl
-path: /nl/events/2013/gpsin13/grand-prix-singapore-round-1-pairings
 title: Grand Prix Singapore Round 1 Pairings
 published: '2013-01-12'
 column_slug: null

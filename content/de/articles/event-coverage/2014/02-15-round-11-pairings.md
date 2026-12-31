@@ -2,7 +2,6 @@
 id: q52r96pj
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/02-15-round-11-pairings
 title: Round 11 Pairings
 published: '2014-02-15'
 column_slug: event-coverage

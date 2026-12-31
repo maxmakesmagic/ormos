@@ -2,7 +2,6 @@
 id: tbw3xfhk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/02-04-heres-looking-at-you-squid
 title: Here's Looking at You, Squid
 published: '2002-02-04'
 column_slug: makingmagic

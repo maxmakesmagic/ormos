@@ -2,7 +2,6 @@
 id: eppt60fq
 kind: deck
 lang: en
-path: /en/decks/mol248672-eppt60fq
 title: Magic Online Premier Event Top 8 Decklists (mol248672)
 published: null
 event_code: null

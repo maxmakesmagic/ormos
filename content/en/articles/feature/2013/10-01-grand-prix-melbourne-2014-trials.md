@@ -2,7 +2,6 @@
 id: 0r64g303
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-01-grand-prix-melbourne-2014-trials
 title: Grand Prix Melbourne 2014 Trials
 published: '2013-10-01'
 column_slug: feature

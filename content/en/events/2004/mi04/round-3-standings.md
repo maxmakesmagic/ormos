@@ -2,7 +2,6 @@
 id: 67efrk0x
 kind: event
 lang: en
-path: /en/events/2004/mi04/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

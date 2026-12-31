@@ -2,7 +2,6 @@
 id: x0g97f6v
 kind: event
 lang: it
-path: /it/events/2003/natfra03/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

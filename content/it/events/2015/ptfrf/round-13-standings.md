@@ -2,7 +2,6 @@
 id: nkkjqjdg
 kind: event
 lang: it
-path: /it/events/2015/ptfrf/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-02-07'
 column_slug: null

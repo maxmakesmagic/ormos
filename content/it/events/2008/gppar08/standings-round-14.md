@@ -2,7 +2,6 @@
 id: j42qygw4
 kind: event
 lang: it
-path: /it/events/2008/gppar08/standings-round-14
 title: Standings Round 14
 published: '2008-10-18'
 column_slug: null

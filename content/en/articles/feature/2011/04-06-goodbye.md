@@ -2,7 +2,6 @@
 id: 2ys3rwcj
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-06-goodbye
 title: Goodbye
 published: '2011-04-06'
 column_slug: feature

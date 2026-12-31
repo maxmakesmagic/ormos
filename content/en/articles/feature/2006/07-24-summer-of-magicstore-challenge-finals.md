@@ -2,7 +2,6 @@
 id: 78pp0704
 kind: article
 lang: en
-path: /en/articles/feature/2006/07-24-summer-of-magicstore-challenge-finals
 title: Summer of MagicStore Challenge Finals
 published: '2006-07-24'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7ykhjss1
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/05-22-saturday-school-79
 title: 'Saturday School #79'
 published: '2004-05-22'
 column_slug: saturdayschool

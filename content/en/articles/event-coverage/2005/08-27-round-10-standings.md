@@ -2,7 +2,6 @@
 id: mqp2qkjj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-27-round-10-standings
 title: Round 10 Standings
 published: '2005-08-27'
 column_slug: event-coverage

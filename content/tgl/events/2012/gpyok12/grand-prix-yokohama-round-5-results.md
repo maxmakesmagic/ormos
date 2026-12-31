@@ -2,7 +2,6 @@
 id: 21en8a36
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpyok12/grand-prix-yokohama-round-5-results
 title: Grand Prix Yokohama Round 5 Results
 published: '2012-06-23'
 column_slug: null

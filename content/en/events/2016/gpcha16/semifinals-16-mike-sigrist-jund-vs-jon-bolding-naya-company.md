@@ -2,7 +2,6 @@
 id: qkvkabew
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/semifinals-16-mike-sigrist-jund-vs-jon-bolding-naya-company
 title: 'Semifinals: (16) Mike Sigrist (Jund) vs. Jon Bolding (Naya Company)'
 published: '2016-05-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: r6efp15a
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/standings-round-13
 title: Standings Round 13
 published: '2008-11-21'
 column_slug: null

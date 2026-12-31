@@ -2,7 +2,6 @@
 id: r20vbnd9
 kind: event
 lang: de
-path: /de/events/2008/gppar08/pairings-round-14
 title: Pairings Round 14
 published: '2008-10-18'
 column_slug: null

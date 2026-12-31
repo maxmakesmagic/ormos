@@ -2,7 +2,6 @@
 id: t74b76p6
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-10-26'
 column_slug: null

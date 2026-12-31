@@ -2,7 +2,6 @@
 id: wc8phrh4
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-30-top-4-player-profiles
 title: TOP 4 PLAYER PROFILES
 published: '2014-03-30'
 column_slug: feature

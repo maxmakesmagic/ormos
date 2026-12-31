@@ -2,7 +2,6 @@
 id: 81fpvwx4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-interview-with-collin-jackson
 title: Interview with Collin Jackson
 published: '2000-01-01'
 column_slug: event-coverage

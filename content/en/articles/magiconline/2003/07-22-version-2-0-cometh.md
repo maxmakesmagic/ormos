@@ -2,7 +2,6 @@
 id: gbvazxhh
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/07-22-version-2-0-cometh
 title: Version 2.0 Cometh
 published: '2003-07-22'
 column_slug: magiconline

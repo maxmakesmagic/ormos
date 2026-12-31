@@ -2,7 +2,6 @@
 id: nqev43bj
 kind: event
 lang: nl
-path: /nl/events/2003/dutchnat03/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

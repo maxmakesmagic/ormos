@@ -2,7 +2,6 @@
 id: qps1np3r
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-12-17'
 column_slug: null

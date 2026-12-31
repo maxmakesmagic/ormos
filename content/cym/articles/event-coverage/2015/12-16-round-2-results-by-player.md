@@ -2,7 +2,6 @@
 id: emw1s1hz
 kind: event
 lang: cym
-path: /cym/articles/event-coverage/2015/12-16-round-2-results-by-player
 title: Round 2 Results By Player
 published: '2015-12-16'
 column_slug: event-coverage

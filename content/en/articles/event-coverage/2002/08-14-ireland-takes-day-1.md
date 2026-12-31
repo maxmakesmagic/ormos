@@ -2,7 +2,6 @@
 id: 05t32y5b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-ireland-takes-day-1
 title: Ireland Takes Day 1
 published: '2002-08-14'
 column_slug: event-coverage

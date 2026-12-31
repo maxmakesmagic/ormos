@@ -2,7 +2,6 @@
 id: 15x72qwz
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

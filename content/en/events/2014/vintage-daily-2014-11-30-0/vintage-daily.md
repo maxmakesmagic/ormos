@@ -2,7 +2,6 @@
 id: jhr2vyte
 kind: event
 lang: en
-path: /en/events/2014/vintage-daily-2014-11-30-0/vintage-daily
 title: Vintage Daily
 published: '2014-11-30'
 column_slug: null

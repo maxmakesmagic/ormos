@@ -2,7 +2,6 @@
 id: vjnszk4s
 kind: event
 lang: en
-path: /en/events/2020/sealed-eld-block-ptq-2019-10-05/sealed-eld-block-ptq
 title: Sealed ELD Block PTQ
 published: '2019-10-05'
 column_slug: null

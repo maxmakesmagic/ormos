@@ -2,7 +2,6 @@
 id: dq7xa351
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-04-16'
 column_slug: null

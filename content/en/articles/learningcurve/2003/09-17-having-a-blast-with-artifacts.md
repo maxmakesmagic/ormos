@@ -2,7 +2,6 @@
 id: cadv6wa5
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/09-17-having-a-blast-with-artifacts
 title: Having a Blast with Artifacts
 published: '2003-09-17'
 column_slug: learningcurve

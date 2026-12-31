@@ -2,7 +2,6 @@
 id: xr4v5nkd
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/01-21-designing-for-the-99
 title: Designing for the 99%
 published: '2014-01-21'
 column_slug: magiconline

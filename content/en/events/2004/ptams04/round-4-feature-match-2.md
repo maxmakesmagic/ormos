@@ -2,7 +2,6 @@
 id: wmmxm30h
 kind: event
 lang: en
-path: /en/events/2004/ptams04/round-4-feature-match-2
 title: 'Round 4 Feature Match:'
 published: null
 column_slug: null

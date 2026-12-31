@@ -2,7 +2,6 @@
 id: rkgwf0yy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-24-a-look-at-the-field
 title: A Look at the Field
 published: '2003-01-24'
 column_slug: event-coverage

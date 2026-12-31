@@ -2,7 +2,6 @@
 id: jxen9t6s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-31-final-standings-by-format
 title: Final Standings by Format
 published: '2012-08-31'
 column_slug: event-coverage

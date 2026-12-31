@@ -2,7 +2,6 @@
 id: 8ssdsjpm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/02-25-living-in-synergy
 title: Living in Synergy
 published: '2013-02-25'
 column_slug: makingmagic

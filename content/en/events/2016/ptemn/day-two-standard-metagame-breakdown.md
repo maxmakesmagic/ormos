@@ -2,7 +2,6 @@
 id: zdg2j612
 kind: event
 lang: en
-path: /en/events/2016/ptemn/day-two-standard-metagame-breakdown
 title: Day Two Standard Metagame Breakdown
 published: '2016-08-07'
 column_slug: null

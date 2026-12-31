@@ -2,7 +2,6 @@
 id: m8a2jg6r
 kind: event
 lang: jav
-path: /jav/events/2010/gpsyd10/grand-prix-sydney-round-6-pairings
 title: 'Grand-Prix Sydney: Round 6 Pairings'
 published: '2010-10-09'
 column_slug: null

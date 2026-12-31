@@ -2,7 +2,6 @@
 id: v9a177yh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-togit-interview
 title: Team TOGIT Interview
 published: '2000-01-01'
 column_slug: event-coverage

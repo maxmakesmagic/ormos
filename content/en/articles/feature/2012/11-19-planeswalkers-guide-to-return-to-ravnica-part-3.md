@@ -2,7 +2,6 @@
 id: rgragx59
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-19-planeswalkers-guide-to-return-to-ravnica-part-3
 title: 'Planeswalker''s Guide to Return to Ravnica: Part 3'
 published: '2012-11-19'
 column_slug: feature

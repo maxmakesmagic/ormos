@@ -2,7 +2,6 @@
 id: mjn9a8zd
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-country-breakdown-grand-prix-milan-2014
 title: Country Breakdown Grand Prix Milan 2014
 published: '2014-06-28'
 column_slug: feature

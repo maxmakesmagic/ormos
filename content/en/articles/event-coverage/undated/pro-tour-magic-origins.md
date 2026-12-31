@@ -2,7 +2,6 @@
 id: 9ta5x8tj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-magic-origins
 title: PRO TOUR MAGIC ORIGINS
 published: null
 column_slug: event-coverage

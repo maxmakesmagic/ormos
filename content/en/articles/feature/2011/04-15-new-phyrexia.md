@@ -2,7 +2,6 @@
 id: bfa63jjk
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-15-new-phyrexia
 title: New Phyrexia
 published: '2011-04-15'
 column_slug: feature

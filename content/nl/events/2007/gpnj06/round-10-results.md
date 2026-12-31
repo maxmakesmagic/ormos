@@ -2,7 +2,6 @@
 id: q5ds953q
 kind: event
 lang: nl
-path: /nl/events/2007/gpnj06/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

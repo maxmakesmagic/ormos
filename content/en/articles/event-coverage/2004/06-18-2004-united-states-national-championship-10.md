@@ -2,7 +2,6 @@
 id: 9he9c29f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-18-2004-united-states-national-championship-10
 title: 2004 United States National Championship
 published: '2004-06-18'
 column_slug: event-coverage

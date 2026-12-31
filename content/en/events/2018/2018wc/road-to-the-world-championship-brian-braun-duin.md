@@ -2,7 +2,6 @@
 id: 7f32fpsf
 kind: event
 lang: en
-path: /en/events/2018/2018wc/road-to-the-world-championship-brian-braun-duin
 title: 'Road to the World Championship: Brian Braun-Duin'
 published: '2018-09-22'
 column_slug: null

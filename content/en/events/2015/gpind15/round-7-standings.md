@@ -2,7 +2,6 @@
 id: dfven9jb
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-7-standings
 title: Round 7 Standings
 published: '2015-10-31'
 column_slug: null

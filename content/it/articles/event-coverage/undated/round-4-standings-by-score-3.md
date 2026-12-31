@@ -2,7 +2,6 @@
 id: sc0x6mgr
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-4-standings-by-score-3
 title: Round 4 Standings (by Score)
 published: null
 column_slug: event-coverage

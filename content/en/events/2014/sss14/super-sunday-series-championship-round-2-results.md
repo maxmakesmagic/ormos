@@ -2,7 +2,6 @@
 id: pgswm0gj
 kind: event
 lang: en
-path: /en/events/2014/sss14/super-sunday-series-championship-round-2-results
 title: Super Sunday Series Championship Round 2 Results
 published: '2014-02-08'
 column_slug: null

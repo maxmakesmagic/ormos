@@ -2,7 +2,6 @@
 id: rtv4npqw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-tsuyoshi-ikeda-vs-masashiro-kuroda
 title: 'Round 12: Tsuyoshi Ikeda vs. Masashiro Kuroda'
 published: '2000-01-01'
 column_slug: event-coverage

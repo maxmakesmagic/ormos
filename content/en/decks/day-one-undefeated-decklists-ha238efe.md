@@ -2,7 +2,6 @@
 id: ha238efe
 kind: deck
 lang: en
-path: /en/decks/day-one-undefeated-decklists-ha238efe
 title: Day One Undefeated Decklists
 published: 2016-02-28
 event_code: null

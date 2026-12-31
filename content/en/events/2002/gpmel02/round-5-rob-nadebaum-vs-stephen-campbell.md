@@ -2,7 +2,6 @@
 id: 9fm2003f
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/round-5-rob-nadebaum-vs-stephen-campbell
 title: 'Round 5: Rob Nadebaum vs. Stephen Campbell'
 published: null
 column_slug: null

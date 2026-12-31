@@ -2,7 +2,6 @@
 id: qvz32qp3
 kind: event
 lang: de
-path: /de/events/2012/gpmin12/grand-prix-minneapolis-round-9-standings
 title: Grand Prix Minneapolis Round 9 Standings
 published: '2012-05-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1b78tm8z
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-11-11'
 column_slug: null

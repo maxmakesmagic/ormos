@@ -2,7 +2,6 @@
 id: 2m7e5v5r
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-03-03'
 column_slug: null

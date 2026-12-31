@@ -2,7 +2,6 @@
 id: dpx87wvj
 kind: article
 lang: en
-path: /en/articles/announcements/2024/05-08-a-new-dungeon-awaits-with-battle-for-baldurs-gate-50th-anniversary-edition
 title: A New Dungeon Awaits with Battle for Baldur's Gate – 50th Anniversary Edition
 published: '2024-05-08'
 column_slug: announcements

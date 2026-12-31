@@ -2,7 +2,6 @@
 id: td5k8ff8
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-01-magic-2015duels-of-the-planeswalkers-presale
 title: Magic 2015—Duels of the Planeswalkers Presale
 published: '2014-07-01'
 column_slug: feature

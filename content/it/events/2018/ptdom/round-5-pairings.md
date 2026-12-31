@@ -2,7 +2,6 @@
 id: cpwm6hzf
 kind: event
 lang: it
-path: /it/events/2018/ptdom/round-5-pairings
 title: Round 5 Pairings
 published: '2018-05-30'
 column_slug: null

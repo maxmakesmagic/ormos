@@ -2,7 +2,6 @@
 id: t8v7wvfs
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/07-20-magic-online-1v1-commander-update
 title: Magic Online 1v1 Commander Update
 published: '2018-07-20'
 column_slug: magiconline

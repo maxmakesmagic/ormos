@@ -2,7 +2,6 @@
 id: 9e980z44
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/07-18-round-6-pairings
 title: Round 6 Pairings
 published: '2009-07-18'
 column_slug: event-coverage

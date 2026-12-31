@@ -2,7 +2,6 @@
 id: hz96qdac
 kind: article
 lang: en
-path: /en/articles/feature/2020/04-06-ruthless-regiment
 title: Ruthless Regiment
 published: '2020-04-06'
 column_slug: feature

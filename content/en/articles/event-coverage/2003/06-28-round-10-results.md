@@ -2,7 +2,6 @@
 id: gpf9dzc1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-10-results
 title: Round 10 Results
 published: '2003-06-28'
 column_slug: event-coverage

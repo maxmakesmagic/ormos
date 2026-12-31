@@ -2,7 +2,6 @@
 id: vfym3q07
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2007/03-11-round-10-pairings
 title: Round 10 Pairings
 published: '2007-03-11'
 column_slug: event-coverage

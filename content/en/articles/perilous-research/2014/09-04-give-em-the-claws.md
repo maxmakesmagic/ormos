@@ -2,7 +2,6 @@
 id: sqj6g06z
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/09-04-give-em-the-claws
 title: Give 'em the Claws
 published: '2014-09-04'
 column_slug: perilous-research

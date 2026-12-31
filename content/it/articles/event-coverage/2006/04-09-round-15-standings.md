@@ -2,7 +2,6 @@
 id: fr1n2s5c
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-09-round-15-standings
 title: Round 15 Standings
 published: '2006-04-09'
 column_slug: event-coverage

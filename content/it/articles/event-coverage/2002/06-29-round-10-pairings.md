@@ -2,7 +2,6 @@
 id: 41353xv8
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/06-29-round-10-pairings
 title: Round 10 Pairings
 published: '2002-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: km7cnhvr
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/05-16-video-deck-tech-ivan-floch-with-rw-heroic
 title: 'VIDEO DECK TECH: IVAN FLOCH WITH RW HEROIC'
 published: '2014-05-16'
 column_slug: uncategorised

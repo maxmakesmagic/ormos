@@ -2,7 +2,6 @@
 id: npdsd01d
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2021-07-20/modern-preliminary
 title: Modern Preliminary
 published: '2021-07-20'
 column_slug: null

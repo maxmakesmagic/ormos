@@ -2,7 +2,6 @@
 id: 9g5ra507
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/round-9-frank-van-den-hanenberg-vs-frank-karsten
 title: 'Round 9: Frank van den Hanenberg vs Frank Karsten'
 published: null
 column_slug: null

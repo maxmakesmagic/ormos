@@ -2,7 +2,6 @@
 id: 6qg5kqw0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-2003-grand-prix-london-country-breakdown
 title: 2003 Grand Prix London Country Breakdown
 published: '2003-08-23'
 column_slug: event-coverage

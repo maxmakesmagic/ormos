@@ -2,7 +2,6 @@
 id: 6kjfv0kb
 kind: event
 lang: de
-path: /de/articles/event-coverage/2012/02-10-pairings-round-7
 title: Pairings Round 7
 published: '2012-02-10'
 column_slug: event-coverage

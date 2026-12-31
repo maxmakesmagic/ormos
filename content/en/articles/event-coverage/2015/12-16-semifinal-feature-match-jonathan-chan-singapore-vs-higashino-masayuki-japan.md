@@ -2,7 +2,6 @@
 id: 8yxks9h2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-semifinal-feature-match-jonathan-chan-singapore-vs-higashino-masayuki-japan
 title: 'Semifinal Feature Match: Jonathan Chan (Singapore) vs. Higashino Masayuki
   (Japan)'
 published: '2015-12-16'

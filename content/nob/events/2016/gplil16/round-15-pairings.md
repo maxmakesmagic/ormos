@@ -2,7 +2,6 @@
 id: 6v1n6vh9
 kind: event
 lang: nob
-path: /nob/events/2016/gplil16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-08-24'
 column_slug: null

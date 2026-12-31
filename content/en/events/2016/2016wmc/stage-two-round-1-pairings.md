@@ -2,7 +2,6 @@
 id: qsvg7z8e
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/stage-two-round-1-pairings
 title: STAGE TWO ROUND 1 PAIRINGS
 published: '2016-11-19'
 column_slug: null

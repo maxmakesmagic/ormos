@@ -2,7 +2,6 @@
 id: 94bk63v5
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/01-23-seek-ye-the-darkness
 title: Seek Ye the Darkness
 published: '2003-01-23'
 column_slug: houseofcards

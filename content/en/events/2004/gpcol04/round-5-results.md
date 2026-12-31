@@ -2,7 +2,6 @@
 id: dnqmfb7k
 kind: event
 lang: en
-path: /en/events/2004/gpcol04/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

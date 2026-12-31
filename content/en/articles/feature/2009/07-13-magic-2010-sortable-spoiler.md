@@ -2,7 +2,6 @@
 id: 1g6wady4
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-13-magic-2010-sortable-spoiler
 title: Magic 2010 Sortable Spoiler
 published: '2009-07-13'
 column_slug: feature

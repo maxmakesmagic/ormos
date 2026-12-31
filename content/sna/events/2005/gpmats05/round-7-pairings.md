@@ -2,7 +2,6 @@
 id: s3t4ad1x
 kind: event
 lang: sna
-path: /sna/events/2005/gpmats05/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

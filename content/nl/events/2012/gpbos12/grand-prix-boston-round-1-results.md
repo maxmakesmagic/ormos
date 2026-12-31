@@ -2,7 +2,6 @@
 id: rts1y2m2
 kind: event
 lang: nl
-path: /nl/events/2012/gpbos12/grand-prix-boston-round-1-results
 title: Grand Prix Boston Round 1 Results
 published: '2012-08-25'
 column_slug: null

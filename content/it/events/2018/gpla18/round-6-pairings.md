@@ -2,7 +2,6 @@
 id: 1fg1584c
 kind: event
 lang: it
-path: /it/events/2018/gpla18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-08-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2zac2mp8
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/05-05-round-3-standings
 title: Round 3 Standings
 published: '2006-05-05'
 column_slug: event-coverage

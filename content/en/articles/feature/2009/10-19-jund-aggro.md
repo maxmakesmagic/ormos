@@ -2,7 +2,6 @@
 id: wt16tq9y
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-19-jund-aggro
 title: Jund Aggro
 published: '2009-10-19'
 column_slug: feature

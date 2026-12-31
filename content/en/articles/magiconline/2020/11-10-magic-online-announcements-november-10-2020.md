@@ -2,7 +2,6 @@
 id: ythf1fyx
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/11-10-magic-online-announcements-november-10-2020
 title: Magic Online Announcements, November 10, 2020
 published: '2020-11-10'
 column_slug: magiconline

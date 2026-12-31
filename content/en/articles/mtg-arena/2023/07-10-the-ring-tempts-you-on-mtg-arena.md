@@ -2,7 +2,6 @@
 id: vz8ts8p1
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/07-10-the-ring-tempts-you-on-mtg-arena
 title: The Ring Tempts You on MTG Arena
 published: '2023-07-10'
 column_slug: mtg-arena

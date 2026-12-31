@@ -2,7 +2,6 @@
 id: stdff59g
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/feature-from-draft-to-block-constructed
 title: 'Feature: From Draft to Block Constructed'
 published: '2012-05-12'
 column_slug: null

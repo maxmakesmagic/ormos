@@ -2,7 +2,6 @@
 id: h6j5q0ft
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/12-03-feature-national-teams-photo-gallery-rosters
 title: 'Feature: National Teams Photo Gallery / Rosters'
 published: '2005-12-03'
 column_slug: event-coverage

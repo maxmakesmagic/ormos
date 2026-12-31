@@ -2,7 +2,6 @@
 id: y3g9xk4b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-16-semifinals-2
 title: 'Semifinals:'
 published: '2004-05-16'
 column_slug: event-coverage

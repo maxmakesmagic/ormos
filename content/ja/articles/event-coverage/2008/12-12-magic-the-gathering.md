@@ -2,7 +2,6 @@
 id: 05d92fak
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2008/12-12-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2008-12-12'
 column_slug: event-coverage

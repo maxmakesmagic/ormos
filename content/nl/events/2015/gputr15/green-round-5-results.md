@@ -2,7 +2,6 @@
 id: 8nwesa1b
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/green-round-5-results
 title: GREEN ROUND 5 RESULTS
 published: '2015-05-30'
 column_slug: null

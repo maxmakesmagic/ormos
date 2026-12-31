@@ -2,7 +2,6 @@
 id: vtrtv7mp
 kind: event
 lang: en
-path: /en/events/2004/gphk04/feature
 title: 'Feature:'
 published: null
 column_slug: null

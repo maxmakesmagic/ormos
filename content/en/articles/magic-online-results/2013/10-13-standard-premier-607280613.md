@@ -2,7 +2,6 @@
 id: 8zabjcsv
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/10-13-standard-premier-607280613
 title: 'Standard Premier #607280613'
 published: '2013-10-13'
 column_slug: magic-online-results

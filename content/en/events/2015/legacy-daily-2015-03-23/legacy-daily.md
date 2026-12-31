@@ -2,7 +2,6 @@
 id: pt970ad8
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-03-23/legacy-daily
 title: Legacy Daily
 published: '2015-03-23'
 column_slug: null

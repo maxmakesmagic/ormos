@@ -2,7 +2,6 @@
 id: g6dpq5fm
 kind: event
 lang: jav
-path: /jav/events/2015/gpbej15/round-1-standings
 title: Round 1 Standings
 published: '2015-10-21'
 column_slug: null

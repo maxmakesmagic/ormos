@@ -2,7 +2,6 @@
 id: fmtzv6ef
 kind: article
 lang: en
-path: /en/articles/feature/2005/06-13-tales-from-beyond-the-veil
 title: Tales From Beyond the Veil
 published: '2005-06-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: cpeeshxb
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2005/06-01-card-of-the-day-june-2005
 title: Card of the Day - June, 2005
 published: '2005-06-01'
 column_slug: cardoftheday

@@ -2,7 +2,6 @@
 id: a865ajv3
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-19-vs
 title: 'Round 19: 日本代表 vs. 中国代表'
 published: null
 column_slug: null

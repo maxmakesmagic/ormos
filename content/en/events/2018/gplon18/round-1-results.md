@@ -2,7 +2,6 @@
 id: 50mt8ekn
 kind: event
 lang: en
-path: /en/events/2018/gplon18/round-1-results
 title: Round 1 Results
 published: '2018-01-25'
 column_slug: null

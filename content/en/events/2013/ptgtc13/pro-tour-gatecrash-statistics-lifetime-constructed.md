@@ -2,7 +2,6 @@
 id: prrt9z26
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/pro-tour-gatecrash-statistics-lifetime-constructed
 title: 'Pro Tour Gatecrash Statistics: Lifetime Constructed'
 published: null
 column_slug: null

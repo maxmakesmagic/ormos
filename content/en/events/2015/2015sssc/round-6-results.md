@@ -2,7 +2,6 @@
 id: c7st26cy
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-01-25'
 column_slug: null

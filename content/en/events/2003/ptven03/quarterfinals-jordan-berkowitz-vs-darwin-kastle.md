@@ -2,7 +2,6 @@
 id: enxxmetn
 kind: event
 lang: en
-path: /en/events/2003/ptven03/quarterfinals-jordan-berkowitz-vs-darwin-kastle
 title: 'Quarterfinals: Jordan Berkowitz vs. Darwin Kastle'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2exhd2rk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-24-round-10-results
 title: Round 10 Results
 published: '2007-06-24'
 column_slug: event-coverage

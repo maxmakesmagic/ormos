@@ -2,7 +2,6 @@
 id: fr0xttbf
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-12-11'
 column_slug: null

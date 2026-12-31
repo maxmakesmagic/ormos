@@ -2,7 +2,6 @@
 id: 5rkcb000
 kind: event
 lang: jav
-path: /jav/events/2015/gpsha15/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-05-17'
 column_slug: null

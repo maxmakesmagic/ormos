@@ -2,7 +2,6 @@
 id: ca25k233
 kind: deck
 lang: en
-path: /en/decks/finals-decklists-of-grand-prix-amsterdam-2018-ca25k233
 title: Finals Decklists of Grand Prix Amsterdam 2018
 published: 2018-04-01
 event_code: null

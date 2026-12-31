@@ -2,7 +2,6 @@
 id: pefxw9hy
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-21-storyboarding-the-poodle
 title: Storyboarding the Poodle
 published: '2010-06-21'
 column_slug: arcana

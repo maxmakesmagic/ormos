@@ -2,7 +2,6 @@
 id: mpwahez2
 kind: event
 lang: en
-path: /en/events/2015/vintagechamp15/top-8-profiles
 title: TOP 8 PROFILES
 published: '2015-08-23'
 column_slug: null

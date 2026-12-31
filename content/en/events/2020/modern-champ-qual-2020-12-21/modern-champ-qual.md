@@ -2,7 +2,6 @@
 id: 9xyc7je2
 kind: event
 lang: en
-path: /en/events/2020/modern-champ-qual-2020-12-21/modern-champ-qual
 title: Modern Champ Qual
 published: '2020-12-21'
 column_slug: null

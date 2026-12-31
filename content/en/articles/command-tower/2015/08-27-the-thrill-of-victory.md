@@ -2,7 +2,6 @@
 id: tvhdmph0
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/08-27-the-thrill-of-victory
 title: The Thrill of Victory
 published: '2015-08-27'
 column_slug: command-tower

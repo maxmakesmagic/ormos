@@ -2,7 +2,6 @@
 id: 4akchza7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-1-feature-car-acrobatic-team-vs-hampton-court-palace
 title: 'Draft 1 Feature: Car Acrobatic Team vs. Hampton Court Palace'
 published: null
 column_slug: event-coverage

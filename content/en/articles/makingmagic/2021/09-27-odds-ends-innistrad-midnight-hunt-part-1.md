@@ -2,7 +2,6 @@
 id: 3nbdsdp9
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/09-27-odds-ends-innistrad-midnight-hunt-part-1
 title: 'Odds & Ends – Innistrad: Midnight Hunt, Part 1'
 published: '2021-09-27'
 column_slug: makingmagic

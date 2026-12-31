@@ -2,7 +2,6 @@
 id: z6dkq745
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2017/11-15-card-list
 title: 'Magic Online Treasure Chests: November 15, 2017'
 column_slug: treasure-chests
 column: Treasure Chests

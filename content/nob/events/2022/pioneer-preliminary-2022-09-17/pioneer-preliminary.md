@@ -2,7 +2,6 @@
 id: ye7b5a2n
 kind: event
 lang: nob
-path: /nob/events/2022/pioneer-preliminary-2022-09-17/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2022-09-17'
 column_slug: null

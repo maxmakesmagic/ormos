@@ -2,7 +2,6 @@
 id: e4z17xhw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-10-results
 title: Round 10 Results
 published: '2002-06-29'
 column_slug: event-coverage

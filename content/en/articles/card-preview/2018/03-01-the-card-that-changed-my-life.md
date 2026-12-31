@@ -2,7 +2,6 @@
 id: 3xbh8b6r
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/03-01-the-card-that-changed-my-life
 title: The Card That Changed My Life
 published: '2018-03-01'
 column_slug: card-preview

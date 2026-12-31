@@ -2,7 +2,6 @@
 id: h7kf3zhk
 kind: article
 lang: en
-path: /en/articles/feature/2022/09-20-almost-everything-to-know-about-unfinity-boosters
 title: (Almost) Everything to Know About Unfinity Boosters!
 published: '2022-09-20'
 column_slug: feature

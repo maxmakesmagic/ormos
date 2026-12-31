@@ -2,7 +2,6 @@
 id: wx1kva1t
 kind: event
 lang: nob
-path: /nob/events/2014/gppor14/round-9-results
 title: ROUND 9 RESULTS
 published: '2014-08-10'
 column_slug: null

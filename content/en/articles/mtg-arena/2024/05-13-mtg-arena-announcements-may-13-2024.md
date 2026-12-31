@@ -2,7 +2,6 @@
 id: m34rk57a
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/05-13-mtg-arena-announcements-may-13-2024
 title: MTG Arena Announcements – May 13, 2024
 published: '2024-05-13'
 column_slug: mtg-arena

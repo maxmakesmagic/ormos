@@ -2,7 +2,6 @@
 id: 9kzfcacz
 kind: deck
 lang: en
-path: /en/decks/mol79837-9kzfcacz
 title: Magic Online Premiere Event Top 8 Decklists (mol79837)
 published: null
 event_code: null

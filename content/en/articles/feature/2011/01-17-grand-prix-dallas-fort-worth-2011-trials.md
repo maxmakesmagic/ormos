@@ -2,7 +2,6 @@
 id: 4g31dqqm
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-17-grand-prix-dallas-fort-worth-2011-trials
 title: Grand Prix Dallas/Fort Worth 2011 Trials
 published: '2011-01-17'
 column_slug: feature

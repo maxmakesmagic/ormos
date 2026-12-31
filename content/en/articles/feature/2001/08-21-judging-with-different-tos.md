@@ -2,7 +2,6 @@
 id: dczgwjwp
 kind: article
 lang: en
-path: /en/articles/feature/2001/08-21-judging-with-different-tos
 title: Judging with Different TO's
 published: '2001-08-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 88v4rs81
 kind: event
 lang: en
-path: /en/events/2003/gpno03/2003-grand-prix-new-orleans-photo-coverage
 title: 2003 Grand Prix New Orleans Photo Coverage
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ymwqentj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-interview-with-thomas-bisballe
 title: Interview with Thomas Bisballe
 published: '2015-12-16'
 column_slug: event-coverage

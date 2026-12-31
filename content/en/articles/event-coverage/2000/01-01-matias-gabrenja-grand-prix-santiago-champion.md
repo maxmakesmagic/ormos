@@ -2,7 +2,6 @@
 id: 37fp27k3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-matias-gabrenja-grand-prix-santiago-champion
 title: Matias Gabrenja, Grand Prix Santiago Champion
 published: '2000-01-01'
 column_slug: event-coverage

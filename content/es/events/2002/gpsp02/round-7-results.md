@@ -2,7 +2,6 @@
 id: 1zygtss3
 kind: event
 lang: es
-path: /es/events/2002/gpsp02/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

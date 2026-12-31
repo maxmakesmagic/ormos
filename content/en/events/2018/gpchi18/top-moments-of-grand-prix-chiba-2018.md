@@ -2,7 +2,6 @@
 id: nc1z5nhr
 kind: event
 lang: en
-path: /en/events/2018/gpchi18/top-moments-of-grand-prix-chiba-2018
 title: Top Moments of Grand Prix Chiba 2018
 published: '2018-07-22'
 column_slug: null

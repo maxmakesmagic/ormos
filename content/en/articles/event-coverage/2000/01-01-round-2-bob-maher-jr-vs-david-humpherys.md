@@ -2,7 +2,6 @@
 id: nmh9e3ca
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-bob-maher-jr-vs-david-humpherys
 title: 'Round 2: Bob Maher, Jr. vs. David Humpherys'
 published: '2000-01-01'
 column_slug: event-coverage

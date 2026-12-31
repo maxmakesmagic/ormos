@@ -2,7 +2,6 @@
 id: t48qfenz
 kind: deck
 lang: en
-path: /en/decks/finals-decklists-of-grand-prix-santiago-2018-t48qfenz
 title: Finals Decklists of Grand Prix Santiago 2018
 published: 2018-03-12
 event_code: null

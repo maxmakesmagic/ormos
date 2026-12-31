@@ -2,7 +2,6 @@
 id: 1djexyee
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-8-results
 title: Round 8 Results
 published: null
 column_slug: event-coverage

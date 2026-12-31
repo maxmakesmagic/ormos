@@ -2,7 +2,6 @@
 id: 8q40qwsa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-29-quick-questions-1
 title: 'Quick Questions #1'
 published: '2014-11-29'
 column_slug: event-coverage

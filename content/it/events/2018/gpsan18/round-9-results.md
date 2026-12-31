@@ -2,7 +2,6 @@
 id: 0ky0stqp
 kind: event
 lang: it
-path: /it/events/2018/gpsan18/round-9-results
 title: Round 9 Results
 published: '2018-03-08'
 column_slug: null

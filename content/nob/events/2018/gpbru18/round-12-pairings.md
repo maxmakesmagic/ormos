@@ -2,7 +2,6 @@
 id: 2zkcq3zn
 kind: event
 lang: nob
-path: /nob/events/2018/gpbru18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-08-10'
 column_slug: null

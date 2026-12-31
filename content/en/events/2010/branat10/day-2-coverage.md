@@ -2,7 +2,6 @@
 id: sz06kdq9
 kind: event
 lang: en
-path: /en/events/2010/branat10/day-2-coverage
 title: Day 2 Coverage
 published: '2010-09-19'
 column_slug: null

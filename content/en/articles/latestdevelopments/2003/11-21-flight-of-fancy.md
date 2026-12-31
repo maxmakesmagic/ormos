@@ -2,7 +2,6 @@
 id: gfceqjvy
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/11-21-flight-of-fancy
 title: Flight of Fancy
 published: '2003-11-21'
 column_slug: latestdevelopments

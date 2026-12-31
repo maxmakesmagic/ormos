@@ -2,7 +2,6 @@
 id: nrhr4kax
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2021-06-07/modern-challenge-2
 title: Modern Challenge
 published: '2021-06-07'
 column_slug: null

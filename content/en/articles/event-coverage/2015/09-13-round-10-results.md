@@ -2,7 +2,6 @@
 id: qqzfrh9f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-round-10-results
 title: ROUND 10 RESULTS
 published: '2015-09-13'
 column_slug: event-coverage

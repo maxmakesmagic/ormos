@@ -2,7 +2,6 @@
 id: 74dcff1k
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/10-03-2002-magic-invitational
 title: 2002 Magic Invitational
 published: '2002-10-03'
 column_slug: magiconline

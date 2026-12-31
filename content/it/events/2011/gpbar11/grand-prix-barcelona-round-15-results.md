@@ -2,7 +2,6 @@
 id: z5swght7
 kind: event
 lang: it
-path: /it/events/2011/gpbar11/grand-prix-barcelona-round-15-results
 title: Grand Prix Barcelona Round 15 Results
 published: '2011-03-27'
 column_slug: null

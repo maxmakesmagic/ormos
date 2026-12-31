@@ -2,7 +2,6 @@
 id: e4v96cv2
 kind: event
 lang: fr
-path: /fr/events/2007/frnat07/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

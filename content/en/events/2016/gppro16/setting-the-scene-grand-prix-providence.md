@@ -2,7 +2,6 @@
 id: nr9cnxm5
 kind: event
 lang: en
-path: /en/events/2016/gppro16/setting-the-scene-grand-prix-providence
 title: Setting the Scene – Grand Prix Providence
 published: '2016-10-22'
 column_slug: null

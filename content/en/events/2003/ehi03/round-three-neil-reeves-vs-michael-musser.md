@@ -2,7 +2,6 @@
 id: qkx8pc6k
 kind: event
 lang: en
-path: /en/events/2003/ehi03/round-three-neil-reeves-vs-michael-musser
 title: 'Round three: Neil Reeves vs. Michael Musser'
 published: null
 column_slug: null

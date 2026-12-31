@@ -2,7 +2,6 @@
 id: 4n6shany
 kind: event
 lang: en
-path: /en/events/2015/gphk15/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-08-10'
 column_slug: null

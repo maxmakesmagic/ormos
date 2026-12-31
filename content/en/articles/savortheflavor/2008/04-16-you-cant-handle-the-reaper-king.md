@@ -2,7 +2,6 @@
 id: jnh42rzq
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/04-16-you-cant-handle-the-reaper-king
 title: You Can't Handle the Reaper King
 published: '2008-04-16'
 column_slug: savortheflavor

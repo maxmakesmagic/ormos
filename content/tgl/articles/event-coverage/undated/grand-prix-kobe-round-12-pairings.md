@@ -2,7 +2,6 @@
 id: 2q4qnbsw
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/grand-prix-kobe-round-12-pairings
 title: 'Grand-Prix Kobe: Round 12 Pairings'
 published: null
 column_slug: event-coverage

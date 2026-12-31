@@ -2,7 +2,6 @@
 id: 815n0wn5
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

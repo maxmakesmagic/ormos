@@ -2,7 +2,6 @@
 id: 9je6erap
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/round-9-feature-match-pascal-maynard-vs-mark-jacobson
 title: 'Round 9 Feature Match: Pascal Maynard vs Mark Jacobson'
 published: '2015-02-21'
 column_slug: null

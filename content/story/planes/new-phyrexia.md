@@ -2,7 +2,6 @@
 id: ryd4qbvb
 kind: story
 lang: en
-path: /story/planes/new-phyrexia
 title: NEW PHYREXIA
 published: null
 authors: []

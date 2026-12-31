@@ -2,7 +2,6 @@
 id: 59ag5cxw
 kind: event
 lang: it
-path: /it/events/2012/gplil12/grand-prix-lille-round-1-pairings-blue-bracket
 title: Grand Prix Lille Round 1 Pairings Blue Bracket
 published: '2012-03-03'
 column_slug: null

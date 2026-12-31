@@ -2,7 +2,6 @@
 id: tg6j0vt8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-2-chris-kelly-vs-jason-rose
 title: 'Round 2: Chris Kelly vs. Jason Rose'
 published: '2015-12-16'
 column_slug: event-coverage

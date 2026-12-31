@@ -2,7 +2,6 @@
 id: 7wqqa3tq
 kind: event
 lang: en
-path: /en/events/2004/atlanta05/pro-tour-atlanta-artist-jim-nelson
 title: Pro Tour Atlanta Artist - Jim Nelson
 published: null
 column_slug: null

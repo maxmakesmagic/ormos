@@ -2,7 +2,6 @@
 id: x8rx1vkq
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-22-quarterfinals-yuta-takahashi-vs-oscar-jones
 title: 'Quarterfinals: Yuta Takahashi vs. Oscar Jones'
 published: '2014-06-22'
 column_slug: feature

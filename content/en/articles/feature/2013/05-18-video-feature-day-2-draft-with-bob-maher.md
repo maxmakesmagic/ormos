@@ -2,7 +2,6 @@
 id: wp4f392g
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-18-video-feature-day-2-draft-with-bob-maher
 title: 'Video Feature: Day 2 Draft with Bob Maher'
 published: '2013-05-18'
 column_slug: feature

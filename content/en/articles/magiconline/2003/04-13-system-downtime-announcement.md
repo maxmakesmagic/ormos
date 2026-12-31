@@ -2,7 +2,6 @@
 id: pt5rv58f
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/04-13-system-downtime-announcement
 title: System Downtime Announcement
 published: '2003-04-13'
 column_slug: magiconline

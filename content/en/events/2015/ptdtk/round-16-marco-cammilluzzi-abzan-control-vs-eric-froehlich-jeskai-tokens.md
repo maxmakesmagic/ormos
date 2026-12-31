@@ -2,7 +2,6 @@
 id: jdvmgjwe
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-16-marco-cammilluzzi-abzan-control-vs-eric-froehlich-jeskai-tokens
 title: 'Round 16: Marco Cammilluzzi (Abzan Control) vs. Eric Froehlich (Jeskai Tokens)'
 published: '2015-04-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jtvny0ax
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-11-round-6-results
 title: Round 6 Results
 published: '2004-05-11'
 column_slug: event-coverage

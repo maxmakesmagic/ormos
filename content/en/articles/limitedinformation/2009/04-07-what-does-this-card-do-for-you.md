@@ -2,7 +2,6 @@
 id: v1q8egn1
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/04-07-what-does-this-card-do-for-you
 title: What Does This Card Do For You?
 published: '2009-04-07'
 column_slug: limitedinformation

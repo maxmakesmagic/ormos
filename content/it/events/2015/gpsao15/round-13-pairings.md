@@ -2,7 +2,6 @@
 id: 6mj5eg9e
 kind: event
 lang: it
-path: /it/events/2015/gpsao15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-05-03'
 column_slug: null

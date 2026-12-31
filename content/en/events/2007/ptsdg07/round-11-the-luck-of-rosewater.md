@@ -2,7 +2,6 @@
 id: vh76dqe6
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/round-11-the-luck-of-rosewater
 title: 'Round 11: The Luck of Rosewater'
 published: null
 column_slug: null

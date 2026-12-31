@@ -2,7 +2,6 @@
 id: 5wzbwf5d
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/01-27-news-flash-and-we-do-mean-flash
 title: News Flash (and We Do Mean "Flash")
 published: '2011-01-27'
 column_slug: top-decks

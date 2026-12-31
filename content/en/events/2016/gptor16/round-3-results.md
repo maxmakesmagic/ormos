@@ -2,7 +2,6 @@
 id: z7hk387d
 kind: event
 lang: en
-path: /en/events/2016/gptor16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-04-30'
 column_slug: null

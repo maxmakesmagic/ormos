@@ -2,7 +2,6 @@
 id: esxeexc1
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/01-04-milk-and-cookies-with-anthony-s-waters
 title: Milk and Cookies With Anthony S. Waters
 published: '2006-01-04'
 column_slug: savortheflavor

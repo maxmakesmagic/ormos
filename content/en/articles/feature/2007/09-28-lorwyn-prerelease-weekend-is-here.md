@@ -2,7 +2,6 @@
 id: gayfshj8
 kind: article
 lang: en
-path: /en/articles/feature/2007/09-28-lorwyn-prerelease-weekend-is-here
 title: Lorwyn Prerelease Weekend is Here!
 published: '2007-09-28'
 column_slug: feature

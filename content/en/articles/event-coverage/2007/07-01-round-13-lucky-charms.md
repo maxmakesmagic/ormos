@@ -2,7 +2,6 @@
 id: j29m6ew7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-01-round-13-lucky-charms
 title: 'Round 13: Lucky Charms'
 published: '2007-07-01'
 column_slug: event-coverage

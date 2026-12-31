@@ -2,7 +2,6 @@
 id: rmhqx8a3
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/06-27-war-falcon
 title: War Falcon
 published: '2012-06-27'
 column_slug: buildingonabudget

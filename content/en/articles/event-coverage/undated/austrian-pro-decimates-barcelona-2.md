@@ -2,7 +2,6 @@
 id: hvwn4wkc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/austrian-pro-decimates-barcelona-2
 title: Austrian Pro Decimates Barcelona!
 published: null
 column_slug: event-coverage

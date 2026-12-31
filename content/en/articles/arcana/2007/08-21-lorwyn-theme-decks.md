@@ -2,7 +2,6 @@
 id: qjv5dj6r
 kind: article
 lang: en
-path: /en/articles/arcana/2007/08-21-lorwyn-theme-decks
 title: Lorwyn Theme Decks
 published: '2007-08-21'
 column_slug: arcana

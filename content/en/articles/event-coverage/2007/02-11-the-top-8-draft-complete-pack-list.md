@@ -2,7 +2,6 @@
 id: 1yzwph7c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-11-the-top-8-draft-complete-pack-list
 title: 'The Top 8 Draft: Complete Pack List'
 published: '2007-02-11'
 column_slug: event-coverage

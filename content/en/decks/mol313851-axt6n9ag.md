@@ -2,7 +2,6 @@
 id: axt6n9ag
 kind: deck
 lang: en
-path: /en/decks/mol313851-axt6n9ag
 title: Magic Online Premier Event Top 8 Decklists (mol313851)
 published: null
 event_code: null

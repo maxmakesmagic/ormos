@@ -2,7 +2,6 @@
 id: q121bqyj
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2014-11-22'
 column_slug: null

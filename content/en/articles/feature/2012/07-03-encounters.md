@@ -2,7 +2,6 @@
 id: dtk5s9xr
 kind: article
 lang: en
-path: /en/articles/feature/2012/07-03-encounters
 title: Encounters
 published: '2012-07-03'
 column_slug: feature

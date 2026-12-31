@@ -2,7 +2,6 @@
 id: 25q7qgnj
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-01-30'
 column_slug: null

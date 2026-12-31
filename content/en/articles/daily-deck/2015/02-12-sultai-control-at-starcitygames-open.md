@@ -2,7 +2,6 @@
 id: msw4anp1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/02-12-sultai-control-at-starcitygames-open
 title: Sultai Control at StarCityGames Open
 published: '2015-02-12'
 column_slug: daily-deck

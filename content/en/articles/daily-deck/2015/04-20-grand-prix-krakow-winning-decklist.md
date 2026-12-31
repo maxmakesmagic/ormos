@@ -2,7 +2,6 @@
 id: 1xxvq9rj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/04-20-grand-prix-krakow-winning-decklist
 title: Grand Prix Kraków Winning Decklist
 published: '2015-04-20'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: m3z0rb82
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpchi16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-11-27'
 column_slug: null

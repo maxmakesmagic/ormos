@@ -2,7 +2,6 @@
 id: 2vdqfq0d
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

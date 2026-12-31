@@ -2,7 +2,6 @@
 id: 1kn3hgz9
 kind: article
 lang: en
-path: /en/articles/makingmagic/undated/a-merfolks-tale
 title: A Merfolk's Tale
 published: null
 column_slug: makingmagic

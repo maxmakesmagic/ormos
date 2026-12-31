@@ -2,7 +2,6 @@
 id: 1m29j7zz
 kind: event
 lang: it
-path: /it/events/2013/gpver13/grand-prix-verona-round-1-pairings
 title: Grand Prix Verona Round 1 Pairings
 published: '2013-03-09'
 column_slug: null

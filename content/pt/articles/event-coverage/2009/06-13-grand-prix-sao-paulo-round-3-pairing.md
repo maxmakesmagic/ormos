@@ -2,7 +2,6 @@
 id: sw14xmb1
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2009/06-13-grand-prix-sao-paulo-round-3-pairing
 title: 'Grand-Prix Sao Paulo: Round 3 Pairing'
 published: '2009-06-13'
 column_slug: event-coverage

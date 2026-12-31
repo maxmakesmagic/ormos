@@ -2,7 +2,6 @@
 id: a06rcqep
 kind: article
 lang: en
-path: /en/articles/arcana/2012/06-20-magic-2013-promo-cards
 title: Magic 2013 Promo Cards
 published: '2012-06-20'
 column_slug: arcana

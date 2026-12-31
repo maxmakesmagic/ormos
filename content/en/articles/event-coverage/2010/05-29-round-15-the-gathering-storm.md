@@ -2,7 +2,6 @@
 id: qmgw0ze0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-29-round-15-the-gathering-storm
 title: 'Round 15: The Gathering Storm'
 published: '2010-05-29'
 column_slug: event-coverage

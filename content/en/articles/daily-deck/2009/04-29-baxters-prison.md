@@ -2,7 +2,6 @@
 id: c15aay80
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/04-29-baxters-prison
 title: Baxter's Prison
 published: '2009-04-29'
 column_slug: daily-deck

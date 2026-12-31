@@ -2,7 +2,6 @@
 id: cgg1d3pq
 kind: event
 lang: en
-path: /en/events/2022/commander-constructed-league-2017-08-07/commander-constructed-league
 title: Commander Constructed League
 published: '2017-08-07'
 column_slug: null

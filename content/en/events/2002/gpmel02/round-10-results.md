@@ -2,7 +2,6 @@
 id: 2m1x56he
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

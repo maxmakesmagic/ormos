@@ -2,7 +2,6 @@
 id: 2cdtmk28
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/07-26-round-9-pairings-green
 title: Round 9 Pairings (Green)
 published: '2008-07-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6ggt54mh
 kind: event
 lang: en
-path: /en/events/2006/vintage06/2006-vintage-championship-c-c-combos-acomin
 title: '2006 Vintage Championship: C-c-combo''s a''comin''!'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4t6emram
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/06-21-que-serra-serra
 title: Que Serra, Serra
 published: '2004-06-21'
 column_slug: makingmagic

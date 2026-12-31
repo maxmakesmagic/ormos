@@ -2,7 +2,6 @@
 id: hkfe7dc5
 kind: event
 lang: pt
-path: /pt/events/2004/gppor04/live-coverage-of-2004-grand-prix-porto-alegre-9
 title: Live Coverage of 2004 Grand Prix Porto Alegre
 published: null
 column_slug: null

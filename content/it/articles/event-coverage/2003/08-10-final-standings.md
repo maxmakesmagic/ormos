@@ -2,7 +2,6 @@
 id: kjyz6g7b
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-10-final-standings
 title: Final Standings
 published: '2003-08-10'
 column_slug: event-coverage

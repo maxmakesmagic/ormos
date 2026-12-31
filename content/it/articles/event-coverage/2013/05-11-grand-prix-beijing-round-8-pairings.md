@@ -2,7 +2,6 @@
 id: 1hfwmw41
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/05-11-grand-prix-beijing-round-8-pairings
 title: Grand Prix Beijing Round 8 Pairings
 published: '2013-05-11'
 column_slug: event-coverage

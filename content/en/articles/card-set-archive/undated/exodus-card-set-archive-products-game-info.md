@@ -2,7 +2,6 @@
 id: sjdvryeg
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/exodus-card-set-archive-products-game-info
 title: EXODUS - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

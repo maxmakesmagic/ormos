@@ -2,7 +2,6 @@
 id: dpzytygf
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-05-live-like-a-gamer
 title: Live Like a Gamer
 published: '2013-12-05'
 column_slug: makingmagic

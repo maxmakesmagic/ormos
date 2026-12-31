@@ -2,7 +2,6 @@
 id: fzg9etq8
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/06-11-grenzo-dungeon-warden
 title: Grenzo, Dungeon Warden
 published: '2014-06-11'
 column_slug: wallpapers

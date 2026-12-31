@@ -2,7 +2,6 @@
 id: nctt6nty
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/live-coverage-of-2004-grand-prix-bochum
 title: Live Coverage of 2004 Grand Prix Bochum
 published: null
 column_slug: null

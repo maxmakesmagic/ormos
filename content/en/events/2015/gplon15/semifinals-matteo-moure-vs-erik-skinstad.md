@@ -2,7 +2,6 @@
 id: swv6v8hw
 kind: event
 lang: en
-path: /en/events/2015/gplon15/semifinals-matteo-moure-vs-erik-skinstad
 title: 'Semifinals: Matteo Moure vs. Erik Skinstad'
 published: '2015-08-16'
 column_slug: null

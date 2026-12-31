@@ -2,7 +2,6 @@
 id: fekr5nqn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-12-8-0-players-of-grand-prix-birmingham-legacy
 title: 8-0 Players of Grand Prix Birmingham (Legacy)
 published: '2018-05-12'
 column_slug: event-coverage

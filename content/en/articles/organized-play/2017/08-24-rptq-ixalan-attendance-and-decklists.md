@@ -2,7 +2,6 @@
 id: 5gsnd9vh
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/08-24-rptq-ixalan-attendance-and-decklists
 title: RPTQ Ixalan Attendance and Decklists
 published: '2017-08-24'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: dpgn0zde
 kind: event
 lang: nob
-path: /nob/events/2013/gpden13/grand-prix-denver-round-12-standings
 title: Grand Prix Denver Round 12 Standings
 published: '2013-01-06'
 column_slug: null

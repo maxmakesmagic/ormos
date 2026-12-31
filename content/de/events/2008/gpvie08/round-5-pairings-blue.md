@@ -2,7 +2,6 @@
 id: v8krk297
 kind: event
 lang: de
-path: /de/events/2008/gpvie08/round-5-pairings-blue
 title: Round 5 Pairings (Blue)
 published: null
 column_slug: null

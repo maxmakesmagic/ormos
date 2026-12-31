@@ -2,7 +2,6 @@
 id: jp4xvqsg
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/09-10-community-cup-voting-round-7
 title: Community Cup Voting, Round 7
 published: '2014-09-10'
 column_slug: magiconline

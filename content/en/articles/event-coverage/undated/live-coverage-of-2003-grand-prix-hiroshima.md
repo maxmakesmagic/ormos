@@ -2,7 +2,6 @@
 id: n8yr17bw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2003-grand-prix-hiroshima
 title: Live Coverage of 2003 Grand Prix Hiroshima
 published: null
 column_slug: event-coverage

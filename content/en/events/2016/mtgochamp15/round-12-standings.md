@@ -2,7 +2,6 @@
 id: mjgs06cr
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-05-14'
 column_slug: null

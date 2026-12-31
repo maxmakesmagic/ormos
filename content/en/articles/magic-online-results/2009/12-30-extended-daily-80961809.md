@@ -2,7 +2,6 @@
 id: afajc931
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/12-30-extended-daily-80961809
 title: 'Extended Daily #80961809'
 published: '2009-12-30'
 column_slug: magic-online-results

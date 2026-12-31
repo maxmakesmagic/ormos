@@ -2,7 +2,6 @@
 id: bwqf68vm
 kind: event
 lang: nob
-path: /nob/events/2021/legacy-daily-2015-02-23/legacy-daily
 title: Legacy Daily
 published: '2015-02-23'
 column_slug: null

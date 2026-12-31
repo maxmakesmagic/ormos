@@ -2,7 +2,6 @@
 id: z0k6qxfc
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-03-18'
 column_slug: null

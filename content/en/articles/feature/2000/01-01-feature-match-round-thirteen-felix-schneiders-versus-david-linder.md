@@ -2,7 +2,6 @@
 id: 7emv7q8d
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-feature-match-round-thirteen-felix-schneiders-versus-david-linder
 title: Feature Match Round Thirteen - Felix Schneiders versus David Linder
 published: '2000-01-01'
 column_slug: feature

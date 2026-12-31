@@ -2,7 +2,6 @@
 id: hmpjcmq1
 kind: article
 lang: en
-path: /en/articles/arcana/2008/10-14-vanguard-portraits-2
 title: Vanguard Portraits
 published: '2008-10-14'
 column_slug: arcana

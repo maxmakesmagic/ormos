@@ -2,7 +2,6 @@
 id: ycpgtkzh
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-07-scars-of-mirrodin-intro-packs
 title: Scars of Mirrodin Intro Packs
 published: '2010-10-07'
 column_slug: feature

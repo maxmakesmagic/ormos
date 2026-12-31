@@ -2,7 +2,6 @@
 id: m93dw6g7
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-18-homarid-armor
 title: Homarid Armor
 published: '2002-04-18'
 column_slug: arcana

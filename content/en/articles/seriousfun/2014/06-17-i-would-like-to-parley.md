@@ -2,7 +2,6 @@
 id: bgxgysew
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/06-17-i-would-like-to-parley
 title: I Would Like to Parley
 published: '2014-06-17'
 column_slug: seriousfun

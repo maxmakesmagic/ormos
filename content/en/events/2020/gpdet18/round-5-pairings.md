@@ -2,7 +2,6 @@
 id: 0ch74072
 kind: event
 lang: en
-path: /en/events/2020/gpdet18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-09-07'
 column_slug: null

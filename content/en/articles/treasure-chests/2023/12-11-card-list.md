@@ -2,7 +2,6 @@
 id: 1cr8rd1v
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2023/12-11-card-list
 title: 'Magic Online Treasure Chests: December 11, 2023'
 column_slug: treasure-chests
 column: Treasure Chests

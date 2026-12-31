@@ -2,7 +2,6 @@
 id: fvqjsx7a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/06-24-2008-regionals
 title: 2008 Regionals
 published: '2008-06-24'
 column_slug: event-coverage

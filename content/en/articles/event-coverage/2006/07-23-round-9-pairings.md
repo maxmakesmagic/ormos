@@ -2,7 +2,6 @@
 id: 3tds362j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-23-round-9-pairings
 title: Round 9 Pairings
 published: '2006-07-23'
 column_slug: event-coverage

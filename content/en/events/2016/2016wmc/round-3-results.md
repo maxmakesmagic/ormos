@@ -2,7 +2,6 @@
 id: 2m4et2ge
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-11-18'
 column_slug: null

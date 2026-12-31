@@ -2,7 +2,6 @@
 id: b5dmjb4f
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/03-08-developing-the-attack-step
 title: Developing the Attack Step
 published: '2013-03-08'
 column_slug: latestdevelopments

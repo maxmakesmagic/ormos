@@ -2,7 +2,6 @@
 id: 3t7w117k
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-03-round-20-vs
 title: 'Round 20: 日本代表 vs. ポルトガル代表'
 published: '2005-12-03'
 column_slug: event-coverage

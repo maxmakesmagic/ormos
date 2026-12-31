@@ -2,7 +2,6 @@
 id: g1hhn7bc
 kind: event
 lang: en
-path: /en/events/2003/natcan03/finals-josh-rider-vs-nathon-braymore
 title: 'Finals: Josh Rider vs. Nathon Braymore'
 published: null
 column_slug: null

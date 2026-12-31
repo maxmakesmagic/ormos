@@ -2,7 +2,6 @@
 id: zf1r0c3x
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-worlds
 title: Wise Words - Worlds
 published: '2002-08-08'
 column_slug: null

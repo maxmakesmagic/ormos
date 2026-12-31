@@ -2,7 +2,6 @@
 id: anm651ja
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-round-2-ghosts-in-the-machines-2
 title: 'Round 2: Ghosts in the Machines'
 published: '2011-11-17'
 column_slug: event-coverage

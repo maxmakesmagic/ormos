@@ -2,7 +2,6 @@
 id: kasn1k3z
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-03-11'
 column_slug: null

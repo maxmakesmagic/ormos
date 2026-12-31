@@ -2,7 +2,6 @@
 id: mxws5g3x
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/round-3-dg-in-dc-vs-www-westcoastgames-com
 title: 'Round 3: DG in DC vs. www.westcoastgames.com'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ycs8yzm6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-report-scott-richards-vs-victor-galimbertti
 title: 'Semifinals Report: Scott Richards vs. Victor Galimbertti'
 published: '2000-01-01'
 column_slug: event-coverage

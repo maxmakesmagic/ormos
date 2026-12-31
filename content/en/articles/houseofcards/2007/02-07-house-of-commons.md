@@ -2,7 +2,6 @@
 id: bpk1rdq2
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/02-07-house-of-commons
 title: House of Commons
 published: '2007-02-07'
 column_slug: houseofcards

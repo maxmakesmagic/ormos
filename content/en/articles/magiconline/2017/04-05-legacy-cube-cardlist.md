@@ -2,7 +2,6 @@
 id: tp5wd12z
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/04-05-legacy-cube-cardlist
 title: Legacy Cube Cardlist
 published: '2017-04-05'
 column_slug: magiconline

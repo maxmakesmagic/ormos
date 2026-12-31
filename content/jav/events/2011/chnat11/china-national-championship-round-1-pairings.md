@@ -2,7 +2,6 @@
 id: w9bcst66
 kind: event
 lang: jav
-path: /jav/events/2011/chnat11/china-national-championship-round-1-pairings
 title: China National Championship Round 1 Pairings
 published: '2011-07-01'
 column_slug: null

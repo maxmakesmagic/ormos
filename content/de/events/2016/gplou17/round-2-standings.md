@@ -2,7 +2,6 @@
 id: fzerpcg6
 kind: event
 lang: de
-path: /de/events/2016/gplou17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-01-07'
 column_slug: null

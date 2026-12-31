@@ -2,7 +2,6 @@
 id: 1kyxtsrv
 kind: event
 lang: nl
-path: /nl/events/2008/gpkc08/standings-round-5
 title: Standings Round 5
 published: '2008-10-18'
 column_slug: null

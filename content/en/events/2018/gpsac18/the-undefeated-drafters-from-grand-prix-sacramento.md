@@ -2,7 +2,6 @@
 id: 4hjq8n4n
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/the-undefeated-drafters-from-grand-prix-sacramento
 title: The Undefeated Drafters from Grand Prix Sacramento
 published: '2018-07-23'
 column_slug: null

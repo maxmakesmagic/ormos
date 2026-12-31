@@ -2,7 +2,6 @@
 id: rmea4fbh
 kind: event
 lang: en
-path: /en/events/2021/pioneer-super-qualifier-2021-07-31/pioneer-super-qualifier
 title: Pioneer Super Qualifier
 published: '2021-07-31'
 column_slug: null

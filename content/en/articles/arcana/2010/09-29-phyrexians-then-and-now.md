@@ -2,7 +2,6 @@
 id: 17wex6nq
 kind: article
 lang: en
-path: /en/articles/arcana/2010/09-29-phyrexians-then-and-now
 title: Phyrexians Then and Now
 published: '2010-09-29'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 6j4m8jpt
 kind: event
 lang: de
-path: /de/events/2011/gernat11/2011-germany-national-championship-round-13-pairings
 title: 2011 Germany National Championship - Round 13 Pairings
 published: '2011-08-13'
 column_slug: null

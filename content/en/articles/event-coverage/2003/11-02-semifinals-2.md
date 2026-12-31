@@ -2,7 +2,6 @@
 id: bs5qt94h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-02-semifinals-2
 title: Semifinals
 published: '2003-11-02'
 column_slug: event-coverage

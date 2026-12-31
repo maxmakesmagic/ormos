@@ -2,7 +2,6 @@
 id: a6fcbs20
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-12-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ny23q4kw
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-2-pairings-jeskai
 title: ROUND 2 PAIRINGS - JESKAI
 published: '2014-10-04'
 column_slug: null

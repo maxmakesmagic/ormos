@@ -2,7 +2,6 @@
 id: cm8ashqs
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/fallen-empires-card-set-archive-products-game-info
 title: FALLEN EMPIRES - CARD SET ARCHIVE – PRODUCTS – GAME INFO
 published: null
 column_slug: card-set-archive

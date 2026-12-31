@@ -2,7 +2,6 @@
 id: myjmqyfv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/07-04-please-sir-i-want-some-core
 title: Please Sir, I Want Some Core
 published: '2011-07-04'
 column_slug: makingmagic

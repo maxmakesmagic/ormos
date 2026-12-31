@@ -2,7 +2,6 @@
 id: 7y7ygpaj
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-03-the-armor-in-the-crypt
 title: The Armor in the Crypt
 published: '2013-07-03'
 column_slug: feature

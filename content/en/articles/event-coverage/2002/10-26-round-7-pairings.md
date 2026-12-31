@@ -2,7 +2,6 @@
 id: 2m6zfbgp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-round-7-pairings
 title: Round 7 Pairings
 published: '2002-10-26'
 column_slug: event-coverage

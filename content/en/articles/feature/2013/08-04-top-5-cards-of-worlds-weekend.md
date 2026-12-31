@@ -2,7 +2,6 @@
 id: c2gbgs4m
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-04-top-5-cards-of-worlds-weekend
 title: Top 5 Cards of Worlds Weekend
 published: '2013-08-04'
 column_slug: feature

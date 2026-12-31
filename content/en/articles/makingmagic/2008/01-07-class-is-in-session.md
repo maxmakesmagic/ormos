@@ -2,7 +2,6 @@
 id: rtc2bnsm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/01-07-class-is-in-session
 title: Class Is in Session
 published: '2008-01-07'
 column_slug: makingmagic

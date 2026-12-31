@@ -2,7 +2,6 @@
 id: p18jm080
 kind: article
 lang: en
-path: /en/articles/inside-magic-online/2004/03-16-system-status-whiteboard-blues-2
 title: 'System Status: Whiteboard Blues'
 published: '2004-03-16'
 column_slug: inside-magic-online

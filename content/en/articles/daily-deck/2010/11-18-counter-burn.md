@@ -2,7 +2,6 @@
 id: pe2heg05
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/11-18-counter-burn
 title: Counter Burn
 published: '2010-11-18'
 column_slug: daily-deck

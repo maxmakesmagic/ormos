@@ -2,7 +2,6 @@
 id: h55kzgr4
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/black-round-5-results
 title: BLACK ROUND 5 RESULTS
 published: '2015-05-30'
 column_slug: null

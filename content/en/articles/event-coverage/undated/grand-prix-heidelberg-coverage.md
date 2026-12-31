@@ -2,7 +2,6 @@
 id: n56kscew
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-heidelberg-coverage
 title: Grand Prix Heidelberg Coverage
 published: null
 column_slug: event-coverage

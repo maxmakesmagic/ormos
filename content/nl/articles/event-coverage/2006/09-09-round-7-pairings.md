@@ -2,7 +2,6 @@
 id: 5203kckw
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/09-09-round-7-pairings
 title: Round 7 Pairings
 published: '2006-09-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: edde40nr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-vintage-draft
 title: Vintage Draft
 published: '2000-01-01'
 column_slug: event-coverage

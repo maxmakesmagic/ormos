@@ -2,7 +2,6 @@
 id: dsmg1c45
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-25-pro-toursan-juan-artists
 title: Pro Tour–San Juan Artists
 published: '2010-03-25'
 column_slug: feature

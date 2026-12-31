@@ -2,7 +2,6 @@
 id: zkw80ghz
 kind: event
 lang: es
-path: /es/events/2013/gpgua13/grand-prix-guadalajara-round-1-results
 title: Grand Prix Guadalajara Round 1 Results
 published: '2013-05-25'
 column_slug: null

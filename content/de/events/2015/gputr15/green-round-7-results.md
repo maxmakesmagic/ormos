@@ -2,7 +2,6 @@
 id: bzw8qewb
 kind: event
 lang: de
-path: /de/events/2015/gputr15/green-round-7-results
 title: GREEN ROUND 7 RESULTS
 published: '2015-05-30'
 column_slug: null

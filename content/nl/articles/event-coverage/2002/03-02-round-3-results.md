@@ -2,7 +2,6 @@
 id: t4bqszw5
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/03-02-round-3-results
 title: Round 3 Results
 published: '2002-03-02'
 column_slug: event-coverage

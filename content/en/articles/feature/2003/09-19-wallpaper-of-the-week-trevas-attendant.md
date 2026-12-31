@@ -2,7 +2,6 @@
 id: xwav3092
 kind: article
 lang: en
-path: /en/articles/feature/2003/09-19-wallpaper-of-the-week-trevas-attendant
 title: 'Wallpaper of the Week: Treva''s Attendant'
 published: '2003-09-19'
 column_slug: feature

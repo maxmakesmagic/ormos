@@ -2,7 +2,6 @@
 id: dxsmhh6r
 kind: event
 lang: es
-path: /es/events/2017/gpman17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-06-03'
 column_slug: null

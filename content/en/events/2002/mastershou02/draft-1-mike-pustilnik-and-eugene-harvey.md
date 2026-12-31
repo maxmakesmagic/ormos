@@ -2,7 +2,6 @@
 id: ffxv9vq8
 kind: event
 lang: en
-path: /en/events/2002/mastershou02/draft-1-mike-pustilnik-and-eugene-harvey
 title: 'Draft 1: Mike Pustilnik and Eugene Harvey'
 published: null
 column_slug: null

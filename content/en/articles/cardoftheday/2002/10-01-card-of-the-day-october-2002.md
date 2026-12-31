@@ -2,7 +2,6 @@
 id: 866m02n8
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2002/10-01-card-of-the-day-october-2002
 title: Card of the Day - October, 2002
 published: '2002-10-01'
 column_slug: cardoftheday

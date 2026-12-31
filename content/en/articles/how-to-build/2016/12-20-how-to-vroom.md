@@ -2,7 +2,6 @@
 id: ms03nxtd
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/12-20-how-to-vroom
 title: How to Vroom
 published: '2016-12-20'
 column_slug: how-to-build

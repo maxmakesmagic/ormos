@@ -2,7 +2,6 @@
 id: 8kg2gmx2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-round-12-dan-clegg-vs-laurie-dunning
 title: 'Round 12: Dan Clegg vs. Laurie Dunning'
 published: '2002-02-24'
 column_slug: event-coverage

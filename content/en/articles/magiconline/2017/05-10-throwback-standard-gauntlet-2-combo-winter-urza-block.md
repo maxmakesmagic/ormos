@@ -2,7 +2,6 @@
 id: webzrqdn
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/05-10-throwback-standard-gauntlet-2-combo-winter-urza-block
 title: 'Throwback Standard Gauntlet 2: Combo Winter (Urza Block)'
 published: '2017-05-10'
 column_slug: magiconline

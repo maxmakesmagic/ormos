@@ -2,7 +2,6 @@
 id: s6y7pbbv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-deck-tech-blue-black-braids
 title: 'Deck Tech: Blue-Black Braids'
 published: '2002-08-16'
 column_slug: event-coverage

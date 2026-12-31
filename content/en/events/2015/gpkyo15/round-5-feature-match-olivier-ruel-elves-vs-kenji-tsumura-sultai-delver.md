@@ -2,7 +2,6 @@
 id: 9v4azs8a
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/round-5-feature-match-olivier-ruel-elves-vs-kenji-tsumura-sultai-delver
 title: 'Round 5 Feature Match: Olivier Ruel (Elves) vs. Kenji Tsumura (Sultai Delver)'
 published: '2015-04-18'
 column_slug: null

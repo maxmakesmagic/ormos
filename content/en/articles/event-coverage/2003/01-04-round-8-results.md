@@ -2,7 +2,6 @@
 id: swptzy7c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-round-8-results
 title: Round 8 Results
 published: '2003-01-04'
 column_slug: event-coverage

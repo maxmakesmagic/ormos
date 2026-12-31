@@ -2,7 +2,6 @@
 id: 8yesyakr
 kind: article
 lang: en
-path: /en/articles/arcana/2009/01-07-conflux-orb-of-insight
 title: Conflux Orb of Insight
 published: '2009-01-07'
 column_slug: arcana

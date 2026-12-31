@@ -2,7 +2,6 @@
 id: nntwjt77
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-10-gatecrash-article-3
 title: GATECRASH ARTICLE 3
 published: '2013-10-10'
 column_slug: feature

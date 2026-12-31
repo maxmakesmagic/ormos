@@ -2,7 +2,6 @@
 id: gs5h622h
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/07-22-grand-prix-ghentround-10-results
 title: Grand Prix GhentRound 10 Results
 published: '2012-07-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jd4ay05y
 kind: article
 lang: en
-path: /en/articles/arcana/2010/04-05-rise-of-the-eldrazi-tokens-2
 title: Rise of the Eldrazi Tokens
 published: '2010-04-05'
 column_slug: arcana

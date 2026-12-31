@@ -2,7 +2,6 @@
 id: 9ramy7qr
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-1-pairings
 title: Round 1 Pairings
 published: '2018-02-02'
 column_slug: null

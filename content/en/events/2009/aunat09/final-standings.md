@@ -2,7 +2,6 @@
 id: 9nrsh21n
 kind: event
 lang: en
-path: /en/events/2009/aunat09/final-standings
 title: Final Standings
 published: '2009-07-18'
 column_slug: null

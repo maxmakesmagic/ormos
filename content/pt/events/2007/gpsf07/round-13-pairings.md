@@ -2,7 +2,6 @@
 id: 3sw28118
 kind: event
 lang: pt
-path: /pt/events/2007/gpsf07/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

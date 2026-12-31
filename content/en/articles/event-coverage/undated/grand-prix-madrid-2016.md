@@ -2,7 +2,6 @@
 id: 9e3kyf9h
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-madrid-2016
 title: GRAND PRIX MADRID 2016
 published: null
 column_slug: event-coverage

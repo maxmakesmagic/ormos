@@ -2,7 +2,6 @@
 id: 4apydec0
 kind: article
 lang: en
-path: /en/articles/banned-and-restricted-announcements/2022/05-11-may-11-2022-banned-and-restricted-announcement
 title: May 11, 2022 Banned and Restricted Announcement
 published: '2022-05-11'
 column_slug: banned-and-restricted-announcements

@@ -2,7 +2,6 @@
 id: se01sajn
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-02-05'
 column_slug: null

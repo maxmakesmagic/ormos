@@ -2,7 +2,6 @@
 id: 8ad2x6a2
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-23-grand-prixkobe-2009-trials
 title: Grand Prix–Kobe 2009 Trials
 published: '2009-01-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9vcg15v2
 kind: event
 lang: en
-path: /en/events/2015/legacychamp15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-08-22'
 column_slug: null

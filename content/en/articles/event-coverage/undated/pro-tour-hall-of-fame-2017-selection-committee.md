@@ -2,7 +2,6 @@
 id: 665fw023
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hall-of-fame-2017-selection-committee
 title: Pro Tour Hall of Fame 2017 Selection Committee
 published: null
 column_slug: event-coverage

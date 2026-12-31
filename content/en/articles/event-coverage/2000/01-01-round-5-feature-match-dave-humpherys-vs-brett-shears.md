@@ -2,7 +2,6 @@
 id: 7tkjmmvq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-dave-humpherys-vs-brett-shears
 title: Round 5 Feature Match - Dave Humpherys vs. Brett Shears
 published: '2000-01-01'
 column_slug: event-coverage

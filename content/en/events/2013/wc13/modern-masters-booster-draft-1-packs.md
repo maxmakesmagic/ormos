@@ -2,7 +2,6 @@
 id: 96sc97df
 kind: event
 lang: en
-path: /en/events/2013/wc13/modern-masters-booster-draft-1-packs
 title: 'Modern Masters Booster Draft 1: Packs'
 published: '2013-07-31'
 column_slug: null

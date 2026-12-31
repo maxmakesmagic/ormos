@@ -2,7 +2,6 @@
 id: 7rmjnre0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-1999-canadian-nationalspreview-and-first-draft-report
 title: 1999 Canadian NationalsPreview and First Draft Report
 published: '2015-09-02'
 column_slug: event-coverage

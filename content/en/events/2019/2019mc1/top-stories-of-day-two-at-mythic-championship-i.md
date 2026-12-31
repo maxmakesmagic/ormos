@@ -2,7 +2,6 @@
 id: nzscz8ac
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/top-stories-of-day-two-at-mythic-championship-i
 title: Top Stories of Day Two at Mythic Championship I
 published: '2019-02-24'
 column_slug: null

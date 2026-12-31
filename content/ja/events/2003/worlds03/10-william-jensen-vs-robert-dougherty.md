@@ -2,7 +2,6 @@
 id: sk364t51
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/10-william-jensen-vs-robert-dougherty
 title: 'ラウンド 10: William Jensen vs. Robert Dougherty'
 published: null
 column_slug: null

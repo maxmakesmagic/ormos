@@ -2,7 +2,6 @@
 id: y8ec6v5g
 kind: event
 lang: nob
-path: /nob/events/2016/gpmel16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-03-07'
 column_slug: null

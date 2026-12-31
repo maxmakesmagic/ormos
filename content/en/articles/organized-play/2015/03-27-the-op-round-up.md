@@ -2,7 +2,6 @@
 id: d6m048tj
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/03-27-the-op-round-up
 title: The OP Round-Up
 published: '2015-03-27'
 column_slug: organized-play

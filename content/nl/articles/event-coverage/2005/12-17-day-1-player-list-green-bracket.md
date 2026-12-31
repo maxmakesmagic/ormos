@@ -2,7 +2,6 @@
 id: p182t5jm
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/12-17-day-1-player-list-green-bracket
 title: Day 1 Player List (Green Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

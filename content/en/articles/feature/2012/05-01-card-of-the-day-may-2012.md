@@ -2,7 +2,6 @@
 id: 20er2b4n
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-01-card-of-the-day-may-2012
 title: Card of the Day - May, 2012
 published: '2012-05-01'
 column_slug: feature

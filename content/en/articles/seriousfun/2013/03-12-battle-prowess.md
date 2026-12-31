@@ -2,7 +2,6 @@
 id: rfmmgzv7
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/03-12-battle-prowess
 title: Battle Prowess
 published: '2013-03-12'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 2mkk801y
 kind: article
 lang: en
-path: /en/articles/arcana/2012/09-18-return-to-ravnica-tokens
 title: Return to Ravnica Tokens
 published: '2012-09-18'
 column_slug: arcana

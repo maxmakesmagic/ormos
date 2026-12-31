@@ -2,7 +2,6 @@
 id: vex60n0n
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-11-pairings-13
 title: Round 11 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: d47pvw3k
 kind: article
 lang: en
-path: /en/articles/feature/2024/03-26-collecting-outlaws-of-thunder-junction
 title: Collecting Outlaws of Thunder Junction
 published: '2024-03-26'
 column_slug: feature

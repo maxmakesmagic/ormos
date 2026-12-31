@@ -2,7 +2,6 @@
 id: mqzkmv8k
 kind: event
 lang: en
-path: /en/events/2018/gppro18/round-1-results
 title: Round 1 Results
 published: '2018-08-17'
 column_slug: null

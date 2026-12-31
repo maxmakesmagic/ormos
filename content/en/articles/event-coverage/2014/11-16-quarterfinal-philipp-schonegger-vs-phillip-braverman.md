@@ -2,7 +2,6 @@
 id: 8bj9d0ns
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-16-quarterfinal-philipp-schonegger-vs-phillip-braverman
 title: 'Quarterfinal: Philipp Schönegger vs.Phillip Braverman'
 published: '2014-11-16'
 column_slug: event-coverage

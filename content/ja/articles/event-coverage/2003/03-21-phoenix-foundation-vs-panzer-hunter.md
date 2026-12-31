@@ -2,7 +2,6 @@
 id: hd9vcgcj
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/03-21-phoenix-foundation-vs-panzer-hunter
 title: '準々決勝: Phoenix Foundation vs. Panzer Hunter'
 published: '2003-03-21'
 column_slug: event-coverage

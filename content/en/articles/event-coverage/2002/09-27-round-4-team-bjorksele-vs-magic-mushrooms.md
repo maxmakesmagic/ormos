@@ -2,7 +2,6 @@
 id: 3w0k1e6b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-round-4-team-bjorksele-vs-magic-mushrooms
 title: 'Round 4: Team Bjorksele vs. Magic Mushrooms'
 published: '2002-09-27'
 column_slug: event-coverage

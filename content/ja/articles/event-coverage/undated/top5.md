@@ -2,7 +2,6 @@
 id: 0q5qfcr1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/top5
 title: スカージレアTOP５
 published: null
 column_slug: event-coverage

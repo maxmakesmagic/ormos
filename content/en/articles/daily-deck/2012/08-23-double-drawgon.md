@@ -2,7 +2,6 @@
 id: 2dk10361
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/08-23-double-drawgon
 title: Double Drawgon
 published: '2012-08-23'
 column_slug: daily-deck

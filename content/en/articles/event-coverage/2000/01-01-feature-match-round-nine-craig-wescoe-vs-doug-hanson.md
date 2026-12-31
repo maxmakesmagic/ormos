@@ -2,7 +2,6 @@
 id: 3csbwwyw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-nine-craig-wescoe-vs-doug-hanson
 title: Feature Match Round Nine - Craig Wescoe vs Doug Hanson
 published: '2000-01-01'
 column_slug: event-coverage

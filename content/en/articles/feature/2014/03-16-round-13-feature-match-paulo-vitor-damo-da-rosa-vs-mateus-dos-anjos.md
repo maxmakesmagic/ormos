@@ -2,7 +2,6 @@
 id: k7k6a25e
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-round-13-feature-match-paulo-vitor-damo-da-rosa-vs-mateus-dos-anjos
 title: 'ROUND 13 FEATURE MATCH: PAULO VITOR DAMO DA ROSA VS. MATEUS DOS ANJOS'
 published: '2014-03-16'
 column_slug: feature

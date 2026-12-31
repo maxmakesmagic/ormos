@@ -2,7 +2,6 @@
 id: 00edg343
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-draft-2-pods
 title: Draft 2 Pods
 published: '2002-05-03'
 column_slug: event-coverage

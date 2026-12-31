@@ -2,7 +2,6 @@
 id: h8q120gc
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/11-28-how-to-build-with-blue
 title: How to Build with Blue
 published: '2016-11-28'
 column_slug: how-to-build

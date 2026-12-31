@@ -2,7 +2,6 @@
 id: zwjnmkwr
 kind: event
 lang: en
-path: /en/events/2002/mastersosa02/gateway-round-2-team-antarctica-vs-team-outland-2
 title: 'Gateway Round 2: Team Antarctica vs. Team Outland 2'
 published: null
 column_slug: null

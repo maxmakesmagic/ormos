@@ -2,7 +2,6 @@
 id: 583bzkdh
 kind: event
 lang: en
-path: /en/events/2002/chicago02/2003-pro-tourchicago
 title: 2003 Pro Tour–Chicago
 published: null
 column_slug: null

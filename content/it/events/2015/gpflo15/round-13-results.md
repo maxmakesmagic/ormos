@@ -2,7 +2,6 @@
 id: cdr1pzze
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-05-17'
 column_slug: null

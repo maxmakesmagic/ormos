@@ -2,7 +2,6 @@
 id: 82zmh8hq
 kind: event
 lang: cym
-path: /cym/events/2007/kyoto07-trials/grand-prixkyoto
 title: Grand Prix–Kyoto
 published: null
 column_slug: null

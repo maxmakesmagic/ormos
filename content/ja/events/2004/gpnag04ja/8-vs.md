@@ -2,7 +2,6 @@
 id: 16g48kdt
 kind: event
 lang: ja
-path: /ja/events/2004/gpnag04ja/8-vs
 title: 'ラウンド 8: 志岐 和政 vs. 中野 史樹'
 published: null
 column_slug: null

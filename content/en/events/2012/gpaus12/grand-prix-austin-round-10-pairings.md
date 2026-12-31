@@ -2,7 +2,6 @@
 id: 04ckgyg5
 kind: event
 lang: en
-path: /en/events/2012/gpaus12/grand-prix-austin-round-10-pairings
 title: Grand Prix Austin Round 10 Pairings
 published: '2012-01-07'
 column_slug: null

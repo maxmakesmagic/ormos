@@ -2,7 +2,6 @@
 id: 617djsbd
 kind: event
 lang: en
-path: /en/events/2019/modern-league-2019-11-01/modern-league
 title: Modern League
 published: '2019-11-01'
 column_slug: null

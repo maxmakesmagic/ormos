@@ -2,7 +2,6 @@
 id: 1yvtnrpr
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-21-magic-in-iraq
 title: Magic in Iraq
 published: '2005-04-21'
 column_slug: arcana

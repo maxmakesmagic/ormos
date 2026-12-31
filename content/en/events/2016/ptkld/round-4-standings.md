@@ -2,7 +2,6 @@
 id: cd1r8zme
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-10-14'
 column_slug: null

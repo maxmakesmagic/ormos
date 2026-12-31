@@ -2,7 +2,6 @@
 id: ks8y8tzz
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/03-22-grand-prix-vienna-coverage-round-5-results
 title: Grand Prix Vienna Coverage Round 5 Results
 published: '2014-03-22'
 column_slug: event-coverage

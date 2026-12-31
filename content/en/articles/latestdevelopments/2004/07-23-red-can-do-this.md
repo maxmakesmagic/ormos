@@ -2,7 +2,6 @@
 id: ktez7z58
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/07-23-red-can-do-this
 title: Red Can Do This?
 published: '2004-07-23'
 column_slug: latestdevelopments

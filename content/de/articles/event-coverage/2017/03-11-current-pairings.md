@@ -2,7 +2,6 @@
 id: aka386vk
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/03-11-current-pairings
 title: Current Pairings
 published: '2017-03-11'
 column_slug: event-coverage

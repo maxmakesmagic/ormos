@@ -2,7 +2,6 @@
 id: dspe1mh0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-01-round-10-results
 title: Round 10 Results
 published: '2007-04-01'
 column_slug: event-coverage

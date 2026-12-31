@@ -2,7 +2,6 @@
 id: k284bc74
 kind: event
 lang: en
-path: /en/events/2017/gporl17/top-8-profiles
 title: Top 8 Profiles
 published: '2017-03-27'
 column_slug: null

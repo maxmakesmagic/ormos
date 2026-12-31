@@ -2,7 +2,6 @@
 id: ksxnmmf1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/08-15-so-much-for-big-ideas
 title: So Much For Big Ideas
 published: '2006-08-15'
 column_slug: seriousfun

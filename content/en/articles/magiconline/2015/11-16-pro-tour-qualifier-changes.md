@@ -2,7 +2,6 @@
 id: s038mddk
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/11-16-pro-tour-qualifier-changes
 title: Pro Tour Qualifier Changes
 published: '2015-11-16'
 column_slug: magiconline

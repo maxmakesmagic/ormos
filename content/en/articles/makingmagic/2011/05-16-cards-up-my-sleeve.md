@@ -2,7 +2,6 @@
 id: xfhf2425
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/05-16-cards-up-my-sleeve
 title: Cards Up My Sleeve
 published: '2011-05-16'
 column_slug: makingmagic

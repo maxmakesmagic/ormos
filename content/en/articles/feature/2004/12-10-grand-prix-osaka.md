@@ -2,7 +2,6 @@
 id: rzkyhmtq
 kind: article
 lang: en
-path: /en/articles/feature/2004/12-10-grand-prix-osaka
 title: Grand Prix - Osaka
 published: '2004-12-10'
 column_slug: feature

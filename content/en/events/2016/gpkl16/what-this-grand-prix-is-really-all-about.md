@@ -2,7 +2,6 @@
 id: 0za0ryyy
 kind: event
 lang: en
-path: /en/events/2016/gpkl16/what-this-grand-prix-is-really-all-about
 title: What This Grand Prix Is Really All About
 published: '2016-10-22'
 column_slug: null

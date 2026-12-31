@@ -2,7 +2,6 @@
 id: 2tk1cq0f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-feature-match-pierre-alain-laur-vs-manuel-faustino-ramos
 title: 'Round 13 Feature Match: Pierre-Alain Laur vs. Manuel Faustino Ramos'
 published: null
 column_slug: event-coverage

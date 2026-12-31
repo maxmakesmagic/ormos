@@ -2,7 +2,6 @@
 id: a6m38f8g
 kind: deck
 lang: en
-path: /en/decks/20-23-point-standard-decklists-a6m38f8g
 title: 21-23 Point Standard Decklists
 published: 2017-11-05
 event_code: null

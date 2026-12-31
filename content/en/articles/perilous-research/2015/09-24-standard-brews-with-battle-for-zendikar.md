@@ -2,7 +2,6 @@
 id: y3eperfp
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/09-24-standard-brews-with-battle-for-zendikar
 title: Standard Brews with Battle for Zendikar
 published: '2015-09-24'
 column_slug: perilous-research

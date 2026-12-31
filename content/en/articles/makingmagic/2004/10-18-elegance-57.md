@@ -2,7 +2,6 @@
 id: km3020g0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/10-18-elegance-57
 title: Elegance
 published: '2004-10-18'
 column_slug: makingmagic

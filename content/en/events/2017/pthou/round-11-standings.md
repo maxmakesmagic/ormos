@@ -2,7 +2,6 @@
 id: m6fqsgxs
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-07-29'
 column_slug: null

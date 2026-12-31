@@ -2,7 +2,6 @@
 id: k03gv1v3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-12-round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-09-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1mvnz2b6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/duplicate-limited-decklists
 title: Duplicate Limited Decklists
 published: null
 column_slug: event-coverage

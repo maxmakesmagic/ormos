@@ -2,7 +2,6 @@
 id: vr0s8k2h
 kind: event
 lang: en
-path: /en/events/2021/standard-daily-2015-03-10/standard-daily
 title: Standard Daily
 published: '2015-03-10'
 column_slug: null

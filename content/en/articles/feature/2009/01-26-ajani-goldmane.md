@@ -2,7 +2,6 @@
 id: 91rndey2
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-26-ajani-goldmane
 title: Ajani Goldmane
 published: '2009-01-26'
 column_slug: feature

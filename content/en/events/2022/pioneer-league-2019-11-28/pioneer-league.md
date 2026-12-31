@@ -2,7 +2,6 @@
 id: etx9b6wd
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2019-11-28/pioneer-league
 title: Pioneer League
 published: '2019-11-28'
 column_slug: null

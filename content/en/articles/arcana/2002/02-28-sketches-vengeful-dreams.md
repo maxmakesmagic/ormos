@@ -2,7 +2,6 @@
 id: 0fd7vpnj
 kind: article
 lang: en
-path: /en/articles/arcana/2002/02-28-sketches-vengeful-dreams
 title: 'Sketches: Vengeful Dreams'
 published: '2002-02-28'
 column_slug: arcana

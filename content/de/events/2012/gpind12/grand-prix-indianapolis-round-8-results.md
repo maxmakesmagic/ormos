@@ -2,7 +2,6 @@
 id: gsxq89a4
 kind: event
 lang: de
-path: /de/events/2012/gpind12/grand-prix-indianapolis-round-8-results
 title: Grand Prix Indianapolis Round 8 Results
 published: '2012-03-10'
 column_slug: null

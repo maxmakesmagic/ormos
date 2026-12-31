@@ -2,7 +2,6 @@
 id: a61mvax0
 kind: event
 lang: en
-path: /en/events/2020/standard-daily-2014-07-07/standard-daily
 title: Standard Daily
 published: '2014-07-07'
 column_slug: null

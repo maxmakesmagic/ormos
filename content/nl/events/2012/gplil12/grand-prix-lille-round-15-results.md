@@ -2,7 +2,6 @@
 id: bs0xkjbm
 kind: event
 lang: nl
-path: /nl/events/2012/gplil12/grand-prix-lille-round-15-results
 title: Grand Prix Lille Round 15 Results
 published: '2012-03-04'
 column_slug: null

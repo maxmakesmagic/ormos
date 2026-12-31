@@ -2,7 +2,6 @@
 id: 7zda0cjp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/qualifiers-for-pro-tour-theros-in-dublin
 title: Qualifiers for Pro Tour Theros in Dublin
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vx6jy400
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/03-16-final-standings
 title: Final Standings
 published: '2008-03-16'
 column_slug: event-coverage

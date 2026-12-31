@@ -2,7 +2,6 @@
 id: pcrh4n5v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-12-round-15-feature-match-seconds-please-2
 title: 'Round 15 Feature Match: Seconds, Please'
 published: '2012-05-12'
 column_slug: event-coverage

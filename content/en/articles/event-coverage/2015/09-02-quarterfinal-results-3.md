@@ -2,7 +2,6 @@
 id: pp20bxj7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinal-results-3
 title: Quarterfinal Results
 published: '2015-09-02'
 column_slug: event-coverage

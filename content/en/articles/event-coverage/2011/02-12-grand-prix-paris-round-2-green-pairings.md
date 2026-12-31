@@ -2,7 +2,6 @@
 id: tmdj1vde
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-12-grand-prix-paris-round-2-green-pairings
 title: Grand Prix Paris Round 2 Green Pairings
 published: '2011-02-12'
 column_slug: event-coverage

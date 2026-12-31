@@ -2,7 +2,6 @@
 id: smdm8v11
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/round-4-jens-thoren-vs-victor-van-de-broek
 title: 'Round 4: Jens Thoren vs. Victor van de Broek'
 published: null
 column_slug: null

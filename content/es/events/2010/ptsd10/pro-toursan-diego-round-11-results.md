@@ -2,7 +2,6 @@
 id: khdaww3k
 kind: event
 lang: es
-path: /es/events/2010/ptsd10/pro-toursan-diego-round-11-results
 title: Pro Tour–San Diego Round 11 Results
 published: '2010-02-20'
 column_slug: null

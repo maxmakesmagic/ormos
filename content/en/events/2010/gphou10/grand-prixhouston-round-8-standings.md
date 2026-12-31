@@ -2,7 +2,6 @@
 id: 47tr6qzb
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-8-standings
 title: 'Grand Prix–Houston: Round 8 Standings'
 published: '2010-04-03'
 column_slug: null

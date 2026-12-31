@@ -2,7 +2,6 @@
 id: yq5y0qy0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-11-2008-world-championships-round-3-team-standings
 title: '2008 World Championships: Round 3 Team Standings'
 published: '2008-12-11'
 column_slug: event-coverage

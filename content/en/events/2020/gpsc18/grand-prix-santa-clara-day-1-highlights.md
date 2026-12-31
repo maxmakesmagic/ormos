@@ -2,7 +2,6 @@
 id: pwjk0cc3
 kind: event
 lang: en
-path: /en/events/2020/gpsc18/grand-prix-santa-clara-day-1-highlights
 title: Grand Prix Santa Clara Day 1 Highlights
 published: '2018-01-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ws6xanq2
 kind: event
 lang: en
-path: /en/events/2020/gpokc17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-12-09'
 column_slug: null

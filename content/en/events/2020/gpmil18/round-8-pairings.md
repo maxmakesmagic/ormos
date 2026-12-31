@@ -2,7 +2,6 @@
 id: 71j26t2a
 kind: event
 lang: en
-path: /en/events/2020/gpmil18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-11-15'
 column_slug: null

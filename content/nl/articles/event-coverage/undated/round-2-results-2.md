@@ -2,7 +2,6 @@
 id: b1ns007k
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-2-results-2
 title: Round 2 Results
 published: null
 column_slug: event-coverage

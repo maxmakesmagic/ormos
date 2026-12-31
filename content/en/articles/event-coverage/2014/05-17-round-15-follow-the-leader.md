@@ -2,7 +2,6 @@
 id: mz9bfjpt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-17-round-15-follow-the-leader
 title: 'Round 15: Follow the Leader'
 published: '2014-05-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rdpvqbvr
 kind: event
 lang: en
-path: /en/events/2021/vintage-preliminary-2020-12-31/vintage-preliminary
 title: Vintage Preliminary
 published: '2020-12-31'
 column_slug: null

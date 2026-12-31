@@ -2,7 +2,6 @@
 id: 8p6hjmct
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-26-friday-nights-archfrenemies
 title: 'Friday Nights: Archfrenemies'
 published: '2015-06-26'
 column_slug: feature

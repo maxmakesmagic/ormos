@@ -2,7 +2,6 @@
 id: 12ekbkys
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-round-4-standings
 title: Round 4 Standings
 published: '2003-05-09'
 column_slug: event-coverage

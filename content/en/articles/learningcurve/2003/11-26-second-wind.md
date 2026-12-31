@@ -2,7 +2,6 @@
 id: 5e2y2aqa
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/11-26-second-wind
 title: Second Wind
 published: '2003-11-26'
 column_slug: learningcurve

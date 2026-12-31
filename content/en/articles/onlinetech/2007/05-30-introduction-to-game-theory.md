@@ -2,7 +2,6 @@
 id: qb9vhmpe
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/05-30-introduction-to-game-theory
 title: Introduction to Game Theory
 published: '2007-05-30'
 column_slug: onlinetech

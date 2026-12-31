@@ -2,7 +2,6 @@
 id: 2494vp1g
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/08-19-ninth-edition-release-events
 title: Ninth Edition Release Events
 published: '2005-08-19'
 column_slug: magiconline

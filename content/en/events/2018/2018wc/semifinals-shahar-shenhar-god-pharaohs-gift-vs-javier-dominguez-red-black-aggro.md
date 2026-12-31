@@ -2,7 +2,6 @@
 id: dcje0hgs
 kind: event
 lang: en
-path: /en/events/2018/2018wc/semifinals-shahar-shenhar-god-pharaohs-gift-vs-javier-dominguez-red-black-aggro
 title: 'Semifinals: Shahar Shenhar (God-Pharaoh''s Gift) vs. Javier Dominguez (Red-black
   Aggro)'
 published: '2018-09-23'

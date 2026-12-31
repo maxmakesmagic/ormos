@@ -2,7 +2,6 @@
 id: cbgqthad
 kind: event
 lang: en
-path: /en/events/2003/magicsingles03/quarterfinals-ken-krouner-vs-chris-chin
 title: 'Quarterfinals: Ken Krouner vs Chris Chin'
 published: null
 column_slug: null

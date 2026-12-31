@@ -2,7 +2,6 @@
 id: n1z7tn9a
 kind: event
 lang: en
-path: /en/articles/event-coverage/1997/04-03-pro-tour-paris-1997
 title: Pro Tour Paris 1997
 published: '1997-04-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2s4a7ph3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/03-11-deck-lists-other-standard-lists-a-g
 title: 'Deck Lists: Other Standard Lists A-G'
 published: '2009-03-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0bwfawb1
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/03-20-combat-tactics
 title: Combat Tactics
 published: '2007-03-20'
 column_slug: limitedinformation

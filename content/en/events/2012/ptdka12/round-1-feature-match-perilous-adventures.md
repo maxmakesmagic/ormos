@@ -2,7 +2,6 @@
 id: 7rd43z2z
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/round-1-feature-match-perilous-adventures
 title: 'Round 1 Feature Match: Perilous Adventures'
 published: '2012-02-10'
 column_slug: null

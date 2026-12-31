@@ -2,7 +2,6 @@
 id: gfg2x9f2
 kind: event
 lang: nob
-path: /nob/events/2018/gpcop18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-06-07'
 column_slug: null

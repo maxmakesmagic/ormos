@@ -2,7 +2,6 @@
 id: kqf7byjk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-round-9-patrick-mello-vs-kamiel-cornelissen
 title: 'Round 9: Patrick Mello vs. Kamiel Cornelissen'
 published: '2003-05-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 85d8f8kg
 kind: event
 lang: de
-path: /de/events/2014/gpsac14/grand-prix-sacramento-2014-round-14-standings
 title: Grand Prix Sacramento 2014 Round 14 Standings
 published: '2014-01-18'
 column_slug: null

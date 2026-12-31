@@ -2,7 +2,6 @@
 id: 4pzv8mav
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-07-dont-get-left-behind-two-heads-are-more-fun-than-one
 title: Don't Get Left Behind – Two Heads Are More Fun Than One
 published: '2005-11-07'
 column_slug: feature

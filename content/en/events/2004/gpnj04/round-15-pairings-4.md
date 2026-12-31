@@ -2,7 +2,6 @@
 id: z7psy78y
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/round-15-pairings-4
 title: Round 15 Pairings
 published: null
 column_slug: null

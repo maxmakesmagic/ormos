@@ -2,7 +2,6 @@
 id: j1rky502
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-01-round-4-feature-match-isaac-egan-vs-zheng-jingwei
 title: ROUND 4 FEATURE MATCH - ISAAC EGAN VS. ZHENG JINGWEI
 published: '2014-03-01'
 column_slug: feature

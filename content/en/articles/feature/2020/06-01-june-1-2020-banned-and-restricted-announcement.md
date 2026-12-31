@@ -2,7 +2,6 @@
 id: qeqadk8z
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-01-june-1-2020-banned-and-restricted-announcement
 title: June 1, 2020 Banned and Restricted Announcement
 published: '2020-06-01'
 column_slug: feature

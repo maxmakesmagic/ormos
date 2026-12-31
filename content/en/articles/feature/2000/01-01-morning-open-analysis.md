@@ -2,7 +2,6 @@
 id: 23h9cq33
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-morning-open-analysis
 title: Morning Open Analysis
 published: '2000-01-01'
 column_slug: feature

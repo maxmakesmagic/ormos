@@ -2,7 +2,6 @@
 id: wk7a00jr
 kind: event
 lang: en
-path: /en/events/2017/2017wc/the-keys-to-fridays-3-0-drafters
 title: The keys to Friday's 3-0 drafters
 published: '2017-10-06'
 column_slug: null

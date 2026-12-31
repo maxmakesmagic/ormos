@@ -2,7 +2,6 @@
 id: hvs8mxvn
 kind: article
 lang: en
-path: /en/articles/arcana/2003/07-02-first-prerelease-card
 title: First prerelease card
 published: '2003-07-02'
 column_slug: arcana

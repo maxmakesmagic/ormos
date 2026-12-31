@@ -2,7 +2,6 @@
 id: ekjhk3xq
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2017/09-22-splendid-ixalan
 title: Splendid Ixalan
 published: '2017-09-22'
 column_slug: the-inkwell

@@ -2,7 +2,6 @@
 id: 0db94k2z
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-interesting-decks-from-the-gateway-tournament
 title: Interesting Decks from the Gateway Tournament
 published: '2000-01-01'
 column_slug: feature

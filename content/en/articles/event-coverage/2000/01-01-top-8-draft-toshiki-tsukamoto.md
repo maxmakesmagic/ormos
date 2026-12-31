@@ -2,7 +2,6 @@
 id: 2act1b0n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-draft-toshiki-tsukamoto
 title: Top 8 Draft - Toshiki Tsukamoto
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w2zwgj3z
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-18-wallpaper
 title: Wallpaper
 published: '2014-06-18'
 column_slug: feature

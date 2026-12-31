@@ -2,7 +2,6 @@
 id: 2hwqtvch
 kind: event
 lang: nl
-path: /nl/events/2012/gporl12/grand-prix-orlando-round-6-results
 title: Grand Prix Orlando Round 6 Results
 published: '2012-01-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 85p5qy5z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-10-noah-boeken-vs-carlos-barrado
 title: 'Round 10: Noah Boeken vs. Carlos Barrado'
 published: '2015-12-18'
 column_slug: event-coverage

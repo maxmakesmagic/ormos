@@ -2,7 +2,6 @@
 id: 1y6s4xqd
 kind: event
 lang: de
-path: /de/events/2003/gpmun03/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

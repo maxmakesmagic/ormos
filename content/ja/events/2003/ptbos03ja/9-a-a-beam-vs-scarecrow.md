@@ -2,7 +2,6 @@
 id: fbtf18vv
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/9-a-a-beam-vs-scarecrow
 title: 'ラウンド 9 チームロチェスター: A.A Beam vs. Scarecrow'
 published: null
 column_slug: null

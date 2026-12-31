@@ -2,7 +2,6 @@
 id: m1hgfwj3
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-05-the-phyrexians
 title: The Phyrexians
 published: '2011-04-05'
 column_slug: feature

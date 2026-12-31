@@ -2,7 +2,6 @@
 id: wha7hpah
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/07-26-x-week-special-xxx-x-spells-more-or-less
 title: 'X-Week Special: XXX X Spells, More or Less'
 published: '2007-07-26'
 column_slug: swimmingwithsharks

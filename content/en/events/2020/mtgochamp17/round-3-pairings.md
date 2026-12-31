@@ -2,7 +2,6 @@
 id: 2hrfsmqg
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2018-02-28'
 column_slug: null

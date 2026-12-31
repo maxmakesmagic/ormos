@@ -2,7 +2,6 @@
 id: dj3c33p9
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/06-03-fond-memories
 title: Fond Memories
 published: '2005-06-03'
 column_slug: theweekthatwas

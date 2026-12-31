@@ -2,7 +2,6 @@
 id: mg9k6n4w
 kind: event
 lang: swe
-path: /swe/events/2006/ptkob06/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

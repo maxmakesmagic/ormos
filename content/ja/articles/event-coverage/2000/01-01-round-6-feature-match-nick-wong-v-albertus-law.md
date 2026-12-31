@@ -2,7 +2,6 @@
 id: kh413pq5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-6-feature-match-nick-wong-v-albertus-law
 title: 'Round 6 Feature Match: Nick Wong v. Albertus Law'
 published: '2000-01-01'
 column_slug: event-coverage

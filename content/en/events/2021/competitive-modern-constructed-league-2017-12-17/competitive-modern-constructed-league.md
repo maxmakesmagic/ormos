@@ -2,7 +2,6 @@
 id: b24grpd3
 kind: event
 lang: en
-path: /en/events/2021/competitive-modern-constructed-league-2017-12-17/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2017-12-17'
 column_slug: null

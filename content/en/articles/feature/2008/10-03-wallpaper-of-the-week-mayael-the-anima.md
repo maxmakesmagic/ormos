@@ -2,7 +2,6 @@
 id: 1hk24wz4
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-03-wallpaper-of-the-week-mayael-the-anima
 title: 'Wallpaper of the Week: Mayael the Anima'
 published: '2008-10-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: knxe3m70
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/stage-one-round-3-pairings
 title: Stage One Round 3 Pairings
 published: '2017-12-02'
 column_slug: null

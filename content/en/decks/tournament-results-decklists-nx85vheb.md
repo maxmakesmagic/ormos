@@ -2,7 +2,6 @@
 id: nx85vheb
 kind: deck
 lang: en
-path: /en/decks/tournament-results-decklists-nx85vheb
 title: Tournament Results & Decklists
 published: null
 event_code: null

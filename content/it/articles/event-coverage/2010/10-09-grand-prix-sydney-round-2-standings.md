@@ -2,7 +2,6 @@
 id: xr2mkcex
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/10-09-grand-prix-sydney-round-2-standings
 title: 'Grand-Prix Sydney: Round 2 Standings'
 published: '2010-10-09'
 column_slug: event-coverage

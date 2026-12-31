@@ -2,7 +2,6 @@
 id: 52cyyf3m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-24-grand-prix-quebec-city-round-10-pairings
 title: Grand Prix Quebec City Round 10 Pairings
 published: '2013-02-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: my5a75f1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-5-feature-match-david-humpherys-vs-will-copeman
 title: 'Round 5 Feature Match: David Humpherys vs Will Copeman'
 published: '2015-12-16'
 column_slug: event-coverage

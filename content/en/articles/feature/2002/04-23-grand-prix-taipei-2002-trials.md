@@ -2,7 +2,6 @@
 id: n19xt3za
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-23-grand-prix-taipei-2002-trials
 title: Grand Prix - Taipei 2002 Trials
 published: '2002-04-23'
 column_slug: feature

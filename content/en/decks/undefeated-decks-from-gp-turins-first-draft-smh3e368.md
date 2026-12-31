@@ -2,7 +2,6 @@
 id: smh3e368
 kind: deck
 lang: en
-path: /en/decks/undefeated-decks-from-gp-turins-first-draft-smh3e368
 title: Undefeated Decks from GP Turin's First Draft
 published: 2018-07-29
 event_code: null

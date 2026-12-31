@@ -2,7 +2,6 @@
 id: p1e06aar
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-09-angels-rise-and-demons-release
 title: Angel's Rise and Demon's Release
 published: '2012-04-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: kv30cax4
 kind: event
 lang: en
-path: /en/events/2015/2010wc/video-feature-a-look-at-commander
 title: 'Video Feature: A Look at Commander'
 published: '2010-12-09'
 column_slug: null

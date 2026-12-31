@@ -2,7 +2,6 @@
 id: 80v2e8kf
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-01-intro-packs
 title: Intro Packs
 published: '2013-07-01'
 column_slug: feature

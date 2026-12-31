@@ -2,7 +2,6 @@
 id: 29cbarky
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/01-27-the-tyrant-of-the-cliffs
 title: The Tyrant of the Cliffs
 published: '2010-01-27'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: hkkfdesm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/helge-holds-a-full-nelson-on-germany
 title: Helge Holds a Full Nelson on Germany
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e3h9n7jp
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

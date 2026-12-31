@@ -2,7 +2,6 @@
 id: 6x1qtqxr
 kind: event
 lang: en
-path: /en/events/2016/gpchi16/ten-classic-legacy-archetypes
 title: Ten Classic Legacy Archetypes
 published: '2016-11-26'
 column_slug: null

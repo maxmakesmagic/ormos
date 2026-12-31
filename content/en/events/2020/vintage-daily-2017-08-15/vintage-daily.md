@@ -2,7 +2,6 @@
 id: 7wm702qz
 kind: event
 lang: en
-path: /en/events/2020/vintage-daily-2017-08-15/vintage-daily
 title: Vintage Daily
 published: '2017-08-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ne49sf2z
 kind: event
 lang: nl
-path: /nl/events/2010/gpbru10/grand-prixbrussels-round-1-green-pairings
 title: 'Grand Prix–Brussels: Round 1 Green Pairings'
 published: '2010-03-27'
 column_slug: null

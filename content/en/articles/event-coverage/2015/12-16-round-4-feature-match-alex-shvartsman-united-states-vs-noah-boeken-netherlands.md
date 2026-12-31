@@ -2,7 +2,6 @@
 id: aphkdpwt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-4-feature-match-alex-shvartsman-united-states-vs-noah-boeken-netherlands
 title: 'Round 4 Feature Match: Alex Shvartsman (United States) vs. Noah Boeken (Netherlands)'
 published: '2015-12-16'
 column_slug: event-coverage

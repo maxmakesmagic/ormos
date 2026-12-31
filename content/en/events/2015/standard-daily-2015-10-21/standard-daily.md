@@ -2,7 +2,6 @@
 id: 37hgqvd7
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-10-21/standard-daily
 title: Standard Daily
 published: '2015-10-21'
 column_slug: null

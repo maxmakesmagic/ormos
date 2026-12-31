@@ -2,7 +2,6 @@
 id: exrk559h
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/07-03-the-magic-online-cube-is-back
 title: The Magic Online Cube is Back!
 published: '2012-07-03'
 column_slug: magiconline

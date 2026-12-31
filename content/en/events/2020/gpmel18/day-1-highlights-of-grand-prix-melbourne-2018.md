@@ -2,7 +2,6 @@
 id: zrc648hg
 kind: event
 lang: en
-path: /en/events/2020/gpmel18/day-1-highlights-of-grand-prix-melbourne-2018
 title: Day 1 Highlights of Grand Prix Melbourne 2018
 published: '2018-11-17'
 column_slug: null

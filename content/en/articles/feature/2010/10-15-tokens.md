@@ -2,7 +2,6 @@
 id: c7dj813y
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-15-tokens
 title: Tokens
 published: '2010-10-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qnn1zr7v
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-01-24/standard-challenge
 title: Standard Challenge
 published: '2021-01-24'
 column_slug: null

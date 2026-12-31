@@ -2,7 +2,6 @@
 id: 70nvc3x5
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-08-27'
 column_slug: null

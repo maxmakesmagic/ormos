@@ -2,7 +2,6 @@
 id: wvf5nqeg
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/10-03-bog-is-for-boggart
 title: Bog is for Boggart
 published: '2007-10-03'
 column_slug: savortheflavor

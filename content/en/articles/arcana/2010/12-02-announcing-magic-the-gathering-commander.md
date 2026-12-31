@@ -2,7 +2,6 @@
 id: xzhvr8d9
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-02-announcing-magic-the-gathering-commander
 title: 'Announcing Magic: The Gathering Commander'
 published: '2010-12-02'
 column_slug: arcana

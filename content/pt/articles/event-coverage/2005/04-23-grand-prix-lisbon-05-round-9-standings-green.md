@@ -2,7 +2,6 @@
 id: mwqj4t69
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2005/04-23-grand-prix-lisbon-05-round-9-standings-green
 title: Grand Prix Lisbon 05 - Round 9 Standings (Green)
 published: '2005-04-23'
 column_slug: event-coverage

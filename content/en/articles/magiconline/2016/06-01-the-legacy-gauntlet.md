@@ -2,7 +2,6 @@
 id: 0k01m9t9
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/06-01-the-legacy-gauntlet
 title: The Legacy Gauntlet
 published: '2016-06-01'
 column_slug: magiconline

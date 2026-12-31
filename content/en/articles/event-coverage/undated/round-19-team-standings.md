@@ -2,7 +2,6 @@
 id: fkgw01a9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-19-team-standings
 title: Round 19 Team Standings
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w30vz616
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-2-pairings-by-player
 title: Round 2 Pairings by Player
 published: null
 column_slug: event-coverage

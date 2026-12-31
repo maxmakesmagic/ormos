@@ -2,7 +2,6 @@
 id: 1d1ae2t4
 kind: event
 lang: en
-path: /en/events/2016/gpcos16/the-dream-grand-prix-locale
 title: The Dream Grand Prix Locale
 published: '2016-06-04'
 column_slug: null

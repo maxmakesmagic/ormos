@@ -2,7 +2,6 @@
 id: 3dyszcd4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/01-09-top-25-rankings-january-9-2014
 title: 'Top 25 Rankings: January 9, 2014'
 published: '2014-01-09'
 column_slug: makingmagic

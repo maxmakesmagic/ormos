@@ -2,7 +2,6 @@
 id: 55ad8v5y
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-11-round-8-standings
 title: ROUND 8 STANDINGS
 published: '2016-06-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pf4zd0wz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-15-day-2-introduction
 title: Day 2 Introduction
 published: '2004-05-15'
 column_slug: event-coverage

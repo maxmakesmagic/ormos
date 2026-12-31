@@ -2,7 +2,6 @@
 id: 6nbqdxsm
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/feature-massive-magic
 title: 'Feature: Massive Magic'
 published: '2010-05-29'
 column_slug: null

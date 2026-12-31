@@ -2,7 +2,6 @@
 id: 4efg8vfz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-05-round-14-standings
 title: 'Round 14: Standings'
 published: '2006-02-05'
 column_slug: event-coverage

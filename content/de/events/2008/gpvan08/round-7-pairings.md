@@ -2,7 +2,6 @@
 id: pbff4799
 kind: event
 lang: de
-path: /de/events/2008/gpvan08/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

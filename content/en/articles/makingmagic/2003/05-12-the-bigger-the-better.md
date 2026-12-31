@@ -2,7 +2,6 @@
 id: xnzrrtzw
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/05-12-the-bigger-the-better
 title: The Bigger, the Better
 published: '2003-05-12'
 column_slug: makingmagic

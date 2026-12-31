@@ -2,7 +2,6 @@
 id: bfxczp6v
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/05-08-deck-building-for-barcelona
 title: Deck Building for Barcelona
 published: '2012-05-08'
 column_slug: reconstructed

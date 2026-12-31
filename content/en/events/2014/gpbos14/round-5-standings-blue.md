@@ -2,7 +2,6 @@
 id: nmsgbt2x
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-5-standings-blue
 title: ROUND 5 STANDINGS - BLUE
 published: '2014-07-26'
 column_slug: null

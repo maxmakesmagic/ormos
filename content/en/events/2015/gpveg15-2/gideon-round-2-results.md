@@ -2,7 +2,6 @@
 id: p2zdshx5
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/gideon-round-2-results
 title: GIDEON ROUND 2 RESULTS
 published: '2015-05-30'
 column_slug: null

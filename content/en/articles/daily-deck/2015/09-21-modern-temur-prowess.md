@@ -2,7 +2,6 @@
 id: qvp3zwqe
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/09-21-modern-temur-prowess
 title: Modern Temur Prowess
 published: '2015-09-21'
 column_slug: daily-deck

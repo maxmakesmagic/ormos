@@ -2,7 +2,6 @@
 id: jarg19vy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-24-grand-prix-tampa-2009-round-3-results
 title: 'Grand Prix Tampa 2009: Round 3 Results'
 published: '2009-10-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ffmrhajr
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/04-06-standard-premier-526415613
 title: 'Standard Premier #526415613'
 published: '2013-04-06'
 column_slug: magic-online-results

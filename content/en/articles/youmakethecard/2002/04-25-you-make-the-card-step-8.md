@@ -2,7 +2,6 @@
 id: 95da4e6h
 kind: article
 lang: en
-path: /en/articles/youmakethecard/2002/04-25-you-make-the-card-step-8
 title: You Make The Card - Step 8
 published: '2002-04-25'
 column_slug: youmakethecard

@@ -2,7 +2,6 @@
 id: msqf3srw
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2007/06-30-round-9-pairings
 title: Round 9 Pairings
 published: '2007-06-30'
 column_slug: event-coverage

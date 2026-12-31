@@ -2,7 +2,6 @@
 id: 4cj6jnh7
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/2015-world-championship
 title: 2015 WORLD CHAMPIONSHIP
 published: null
 column_slug: uncategorised

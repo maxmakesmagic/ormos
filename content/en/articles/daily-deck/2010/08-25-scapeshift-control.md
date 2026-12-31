@@ -2,7 +2,6 @@
 id: jergrx7p
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/08-25-scapeshift-control
 title: Scapeshift Control
 published: '2010-08-25'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: cttqkdqe
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-washington-dc-2014-coverage-events
 title: GRAND PRIX WASHINGTON DC 2014 - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

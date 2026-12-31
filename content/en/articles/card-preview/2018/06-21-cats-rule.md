@@ -2,7 +2,6 @@
 id: fgksqk8s
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/06-21-cats-rule
 title: Cats Rule
 published: '2018-06-21'
 column_slug: card-preview

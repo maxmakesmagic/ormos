@@ -2,7 +2,6 @@
 id: yas3ywcm
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/01-12-standard-champs-659226314
 title: 'Standard Champs #659226314'
 published: '2014-01-12'
 column_slug: magic-online-results

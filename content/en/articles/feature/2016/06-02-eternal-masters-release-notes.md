@@ -2,7 +2,6 @@
 id: 7cbqd2bj
 kind: article
 lang: en
-path: /en/articles/feature/2016/06-02-eternal-masters-release-notes
 title: Eternal Masters Release Notes
 published: '2016-06-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: g7gh39av
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-quarterfinals-feature-match-jon-finkel-vs-aaron-forsythe
 title: Quarterfinals Feature Match - Jon Finkel vs. Aaron Forsythe
 published: '2000-01-01'
 column_slug: feature

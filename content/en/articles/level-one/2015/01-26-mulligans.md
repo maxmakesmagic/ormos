@@ -2,7 +2,6 @@
 id: xsjy2a50
 kind: article
 lang: en
-path: /en/articles/level-one/2015/01-26-mulligans
 title: Mulligans
 published: '2015-01-26'
 column_slug: level-one

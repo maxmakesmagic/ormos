@@ -2,7 +2,6 @@
 id: nw30hymz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/08-06-new-jund
 title: New Jund
 published: '2010-08-06'
 column_slug: daily-deck

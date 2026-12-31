@@ -2,7 +2,6 @@
 id: xws9j8ft
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/10-28-sharing-is-caring
 title: Sharing is Caring
 published: '2014-10-28'
 column_slug: seriousfun

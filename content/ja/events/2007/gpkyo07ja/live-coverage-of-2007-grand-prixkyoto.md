@@ -2,7 +2,6 @@
 id: 8fbm1vxt
 kind: event
 lang: ja
-path: /ja/events/2007/gpkyo07ja/live-coverage-of-2007-grand-prixkyoto
 title: Live Coverage of 2007 Grand Prix–Kyoto!
 published: null
 column_slug: null

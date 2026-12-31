@@ -2,7 +2,6 @@
 id: jsftv9k6
 kind: article
 lang: en
-path: /en/articles/feature/2018/01-15-january-15-2018-banned-and-restricted-announcement
 title: January 15, 2018 Banned and Restricted Announcement
 published: '2018-01-15'
 column_slug: feature

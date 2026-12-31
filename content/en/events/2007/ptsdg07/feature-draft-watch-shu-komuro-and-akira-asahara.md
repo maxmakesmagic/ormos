@@ -2,7 +2,6 @@
 id: 5f97ynb0
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/feature-draft-watch-shu-komuro-and-akira-asahara
 title: 'Feature: Draft Watch – Shu Komuro and Akira Asahara'
 published: null
 column_slug: null

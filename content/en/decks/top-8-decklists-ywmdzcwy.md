@@ -2,7 +2,6 @@
 id: ywmdzcwy
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-ywmdzcwy
 title: TOP 8 DECKLISTS
 published: 2016-04-18
 event_code: null

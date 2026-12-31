@@ -2,7 +2,6 @@
 id: gj53281v
 kind: event
 lang: en
-path: /en/events/2013/gpsd13/grand-prix-san-diego-round-7-pairings
 title: Grand Prix San Diego Round 7 Pairings
 published: '2013-03-16'
 column_slug: null

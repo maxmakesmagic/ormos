@@ -2,7 +2,6 @@
 id: r21mxf0x
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/08-10-the-tricks-of-the-trade
 title: The Tricks of the Trade
 published: '2010-08-10'
 column_slug: limitedinformation

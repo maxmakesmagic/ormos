@@ -2,7 +2,6 @@
 id: apf6gn8e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-jacob-re-ignites-great-chicago-fire
 title: 'Finals: Jacob Re-ignites Great Chicago Fire'
 published: null
 column_slug: event-coverage

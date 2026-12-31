@@ -2,7 +2,6 @@
 id: 3f95q65g
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/05-11-bruce-banner-and-barry-allen-walk-into-a-bar
 title: Bruce Banner and Barry Allen Walk into a Bar...
 published: '2007-05-11'
 column_slug: theweekthatwas

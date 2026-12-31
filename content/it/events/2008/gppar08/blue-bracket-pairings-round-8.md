@@ -2,7 +2,6 @@
 id: 3b1krram
 kind: event
 lang: it
-path: /it/events/2008/gppar08/blue-bracket-pairings-round-8
 title: 'Blue Bracket: Pairings Round 8'
 published: '2008-10-18'
 column_slug: null

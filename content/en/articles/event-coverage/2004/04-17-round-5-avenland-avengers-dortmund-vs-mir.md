@@ -2,7 +2,6 @@
 id: a1sy2ghk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-round-5-avenland-avengers-dortmund-vs-mir
 title: 'Round 5: Avenland Avengers Dortmund vs. $MIR'
 published: '2004-04-17'
 column_slug: event-coverage

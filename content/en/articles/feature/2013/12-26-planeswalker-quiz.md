@@ -2,7 +2,6 @@
 id: jf49f61n
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-26-planeswalker-quiz
 title: Planeswalker Quiz
 published: '2013-12-26'
 column_slug: feature

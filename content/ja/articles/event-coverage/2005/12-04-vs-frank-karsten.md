@@ -2,7 +2,6 @@
 id: 1evbm2hs
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-04-vs-frank-karsten
 title: '準決勝: 浅原 晃(神奈川) vs. Frank Karsten(オランダ)'
 published: '2005-12-04'
 column_slug: event-coverage

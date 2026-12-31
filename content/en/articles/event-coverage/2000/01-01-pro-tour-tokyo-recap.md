@@ -2,7 +2,6 @@
 id: vc1tc2zq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-tokyo-recap
 title: Pro Tour Tokyo Recap
 published: '2000-01-01'
 column_slug: event-coverage

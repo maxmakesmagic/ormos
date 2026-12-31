@@ -2,7 +2,6 @@
 id: rwct22vn
 kind: event
 lang: it
-path: /it/events/2018/gpsan18/round-10-results
 title: Round 10 Results
 published: '2018-03-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3559en52
 kind: event
 lang: sna
-path: /sna/events/2007/gpkit07/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

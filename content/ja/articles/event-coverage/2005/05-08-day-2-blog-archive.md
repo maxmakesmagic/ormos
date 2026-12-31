@@ -2,7 +2,6 @@
 id: p80yt64g
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2005/05-08-day-2-blog-archive
 title: Day 2 Blog Archive
 published: '2005-05-08'
 column_slug: event-coverage

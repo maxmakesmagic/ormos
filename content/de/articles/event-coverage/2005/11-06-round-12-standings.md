@@ -2,7 +2,6 @@
 id: 2nz2wa31
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/11-06-round-12-standings
 title: Round 12 Standings
 published: '2005-11-06'
 column_slug: event-coverage

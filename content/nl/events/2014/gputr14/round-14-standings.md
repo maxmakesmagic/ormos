@@ -2,7 +2,6 @@
 id: 28n142pn
 kind: event
 lang: nl
-path: /nl/events/2014/gputr14/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2014-08-10'
 column_slug: null

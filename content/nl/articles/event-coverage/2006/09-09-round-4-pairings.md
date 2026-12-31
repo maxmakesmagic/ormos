@@ -2,7 +2,6 @@
 id: 93njap45
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/09-09-round-4-pairings
 title: Round 4 Pairings
 published: '2006-09-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ssjwwaa8
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/03-17-just-a-game
 title: Just a Game?
 published: '2015-03-17'
 column_slug: seriousfun

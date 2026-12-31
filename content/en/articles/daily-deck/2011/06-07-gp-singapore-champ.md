@@ -2,7 +2,6 @@
 id: qts7dhww
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/06-07-gp-singapore-champ
 title: GP Singapore Champ
 published: '2011-06-07'
 column_slug: daily-deck

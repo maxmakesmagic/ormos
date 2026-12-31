@@ -2,7 +2,6 @@
 id: fpcgr1kd
 kind: event
 lang: en
-path: /en/events/2004/bochum04/grand-prix-bochum-byes
 title: Grand Prix Bochum Byes
 published: null
 column_slug: null

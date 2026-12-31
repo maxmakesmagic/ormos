@@ -2,7 +2,6 @@
 id: re0xm4f6
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-28-legends-playtest-cards
 title: Legends playtest cards
 published: '2002-03-28'
 column_slug: arcana

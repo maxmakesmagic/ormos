@@ -2,7 +2,6 @@
 id: j6enx2c5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/05-20-pro-tour-dragons-maze-winning-decklist
 title: Pro Tour Dragon's Maze Winning Decklist
 published: '2013-05-20'
 column_slug: daily-deck

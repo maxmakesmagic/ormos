@@ -2,7 +2,6 @@
 id: ykxk9ra2
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/11-12-2011-grand-prix-san-diego-blue-bracket-round-1-standings
 title: 2011 Grand Prix San Diego Blue Bracket Round 1 Standings
 published: '2011-11-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kwg44hdb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-28-draft-1-eivind-nitter
 title: 'Draft 1: Eivind Nitter'
 published: '2002-06-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3skhw5yy
 kind: event
 lang: en
-path: /en/events/2007/usnat07/quarterfinals-the-big-comeback
 title: 'Quarterfinals: The Big Comeback'
 published: null
 column_slug: null

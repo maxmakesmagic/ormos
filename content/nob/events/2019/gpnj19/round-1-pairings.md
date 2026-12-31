@@ -2,7 +2,6 @@
 id: bj6azy8v
 kind: event
 lang: nob
-path: /nob/events/2019/gpnj19/round-1-pairings
 title: Round 1 Pairings
 published: '2019-01-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2yeggy15
 kind: event
 lang: en
-path: /en/events/2011/gppar11/sharfman-triumphs-in-paris
 title: Sharfman Triumphs in Paris
 published: '2011-02-12'
 column_slug: null

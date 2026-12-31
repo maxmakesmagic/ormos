@@ -2,7 +2,6 @@
 id: t2kf0dm1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-22-day-1-undefeated-decks
 title: Day 1 Undefeated Decks
 published: '2003-08-22'
 column_slug: event-coverage

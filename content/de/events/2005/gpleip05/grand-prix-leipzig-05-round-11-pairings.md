@@ -2,7 +2,6 @@
 id: whbkj8wd
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-11-pairings
 title: Grand Prix Leipzig 05 - Round 11 Pairings
 published: null
 column_slug: null

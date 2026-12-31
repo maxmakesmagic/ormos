@@ -2,7 +2,6 @@
 id: 2aj7n0fx
 kind: event
 lang: cat
-path: /cat/events/2014/sss14/super-sunday-series-championship-round-1-standings
 title: Super Sunday Series Championship Round 1 Standings
 published: '2014-02-08'
 column_slug: null

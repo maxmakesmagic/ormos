@@ -2,7 +2,6 @@
 id: g14we11z
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/2nd-draft-2
 title: '2nd Draft : 池田剛'
 published: '2002-06-01'
 column_slug: null

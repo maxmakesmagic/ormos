@@ -2,7 +2,6 @@
 id: m5vz9h38
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-11-14'
 column_slug: null

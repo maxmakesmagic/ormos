@@ -2,7 +2,6 @@
 id: 1b8jajay
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2020-08-10/modern-challenge
 title: Modern Challenge
 published: '2020-08-10'
 column_slug: null

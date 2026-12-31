@@ -2,7 +2,6 @@
 id: v8364qt8
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/05-06-round-14-results
 title: Round 14 Results
 published: '2006-05-06'
 column_slug: event-coverage

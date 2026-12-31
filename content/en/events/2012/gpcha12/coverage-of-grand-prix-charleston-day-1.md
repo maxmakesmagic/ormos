@@ -2,7 +2,6 @@
 id: 8py4005x
 kind: event
 lang: en
-path: /en/events/2012/gpcha12/coverage-of-grand-prix-charleston-day-1
 title: Coverage of Grand Prix Charleston Day 1
 published: '2012-11-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s4xa5w96
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-round-13-feature-match-mike-turian-vs-michael-flores
 title: Round 13 Feature Match - Mike Turian vs. Michael Flores
 published: '2002-05-12'
 column_slug: event-coverage

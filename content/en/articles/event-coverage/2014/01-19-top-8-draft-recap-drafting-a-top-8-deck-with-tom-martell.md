@@ -2,7 +2,6 @@
 id: 5hjymwbs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-19-top-8-draft-recap-drafting-a-top-8-deck-with-tom-martell
 title: Top 8 Draft Recap – Drafting a Top 8 Deck with Tom Martell
 published: '2014-01-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d25j5ewn
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/ptq-nice
 title: PTQ Nice:大阪予選
 published: null
 column_slug: event-coverage

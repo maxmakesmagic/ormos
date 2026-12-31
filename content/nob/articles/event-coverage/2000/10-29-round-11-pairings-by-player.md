@@ -2,7 +2,6 @@
 id: esecmr5v
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2000/10-29-round-11-pairings-by-player
 title: Round 11 Pairings (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

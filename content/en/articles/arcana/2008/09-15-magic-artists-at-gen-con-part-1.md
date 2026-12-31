@@ -2,7 +2,6 @@
 id: mn18rjjx
 kind: article
 lang: en
-path: /en/articles/arcana/2008/09-15-magic-artists-at-gen-con-part-1
 title: Magic Artists at Gen Con, Part 1
 published: '2008-09-15'
 column_slug: arcana

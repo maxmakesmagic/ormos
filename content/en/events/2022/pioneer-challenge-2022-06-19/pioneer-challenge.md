@@ -2,7 +2,6 @@
 id: a0m2xdws
 kind: event
 lang: en
-path: /en/events/2022/pioneer-challenge-2022-06-19/pioneer-challenge
 title: Pioneer Challenge
 published: '2022-06-19'
 column_slug: null

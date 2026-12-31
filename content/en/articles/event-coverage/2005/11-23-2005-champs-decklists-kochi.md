@@ -2,7 +2,6 @@
 id: q6b8r9dq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-23-2005-champs-decklists-kochi
 title: '2005 Champs Decklists: Kochi'
 published: '2005-11-23'
 column_slug: event-coverage

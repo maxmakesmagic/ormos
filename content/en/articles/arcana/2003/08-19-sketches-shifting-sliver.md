@@ -2,7 +2,6 @@
 id: 9vt07hmt
 kind: article
 lang: en
-path: /en/articles/arcana/2003/08-19-sketches-shifting-sliver
 title: 'Sketches: Shifting Sliver'
 published: '2003-08-19'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: y9c3v84b
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/4th-draft-picks
 title: 4th Draft Picks:森勝洋
 published: null
 column_slug: null

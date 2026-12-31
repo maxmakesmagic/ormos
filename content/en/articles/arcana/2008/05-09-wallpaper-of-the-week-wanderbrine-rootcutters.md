@@ -2,7 +2,6 @@
 id: hn7a8940
 kind: article
 lang: en
-path: /en/articles/arcana/2008/05-09-wallpaper-of-the-week-wanderbrine-rootcutters
 title: 'Wallpaper of the Week: Wanderbrine Rootcutters'
 published: '2008-05-09'
 column_slug: arcana

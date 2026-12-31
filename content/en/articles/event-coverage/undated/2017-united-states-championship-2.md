@@ -2,7 +2,6 @@
 id: tfmj6d31
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2017-united-states-championship-2
 title: 2017 United States Championship
 published: null
 column_slug: event-coverage

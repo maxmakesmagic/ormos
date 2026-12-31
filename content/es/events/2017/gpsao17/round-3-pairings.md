@@ -2,7 +2,6 @@
 id: 58wt3vnd
 kind: event
 lang: es
-path: /es/events/2017/gpsao17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-08-12'
 column_slug: null

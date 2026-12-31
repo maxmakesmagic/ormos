@@ -2,7 +2,6 @@
 id: xq54k8hr
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-13-david-ball-vs-josh-rider
 title: 'Feature Match Round 13: David Ball vs. Josh Rider'
 published: null
 column_slug: null

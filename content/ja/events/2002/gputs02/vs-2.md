@@ -2,7 +2,6 @@
 id: 54tk5hrs
 kind: event
 lang: ja
-path: /ja/events/2002/gputs02/vs-2
 title: '準々決勝: 藤田剛史 vs 岡本尋'
 published: null
 column_slug: null

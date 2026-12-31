@@ -2,7 +2,6 @@
 id: mvksv82d
 kind: event
 lang: en
-path: /en/events/2015/vintage-daily-2015-04-20/vintage-daily
 title: Vintage Daily
 published: '2015-04-20'
 column_slug: null

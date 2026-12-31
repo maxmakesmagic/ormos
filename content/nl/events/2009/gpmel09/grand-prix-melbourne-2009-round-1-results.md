@@ -2,7 +2,6 @@
 id: nz49myy9
 kind: event
 lang: nl
-path: /nl/events/2009/gpmel09/grand-prix-melbourne-2009-round-1-results
 title: 'Grand Prix Melbourne 2009: Round 1 Results'
 published: '2009-10-10'
 column_slug: null

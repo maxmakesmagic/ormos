@@ -2,7 +2,6 @@
 id: m8e6bg2g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/01-21-pro-tournagoya-preview
 title: Pro Tour–Nagoya Preview
 published: '2005-01-21'
 column_slug: event-coverage

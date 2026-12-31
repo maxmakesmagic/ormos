@@ -2,7 +2,6 @@
 id: w6f9kp9f
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-06-magic-2011-videos
 title: Magic 2011 Videos
 published: '2010-07-06'
 column_slug: feature

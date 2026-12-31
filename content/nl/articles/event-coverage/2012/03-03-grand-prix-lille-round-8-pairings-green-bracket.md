@@ -2,7 +2,6 @@
 id: st1fw7jc
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/03-03-grand-prix-lille-round-8-pairings-green-bracket
 title: Grand Prix Lille Round 8 Pairings Green Bracket
 published: '2012-03-03'
 column_slug: event-coverage

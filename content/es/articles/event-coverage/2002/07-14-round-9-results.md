@@ -2,7 +2,6 @@
 id: mp52592b
 kind: event
 lang: es
-path: /es/articles/event-coverage/2002/07-14-round-9-results
 title: Round 9 Results
 published: '2002-07-14'
 column_slug: event-coverage

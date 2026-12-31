@@ -2,7 +2,6 @@
 id: n305nbe2
 kind: event
 lang: en
-path: /en/events/2007/gpmon07/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

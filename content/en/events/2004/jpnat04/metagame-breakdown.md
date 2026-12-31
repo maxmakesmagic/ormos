@@ -2,7 +2,6 @@
 id: pmxzvx8v
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/metagame-breakdown
 title: Metagame Breakdown
 published: null
 column_slug: null

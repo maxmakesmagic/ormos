@@ -2,7 +2,6 @@
 id: ewajg3hb
 kind: article
 lang: en
-path: /en/articles/arcana/2006/12-15-wallpaper-of-the-week-coral-trickster
 title: 'Wallpaper of the Week: Coral Trickster'
 published: '2006-12-15'
 column_slug: arcana

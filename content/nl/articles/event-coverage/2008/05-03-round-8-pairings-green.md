@@ -2,7 +2,6 @@
 id: xhxqx7en
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-8-pairings-green
 title: Round 8 Pairings (Green)
 published: '2008-05-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rdf4xtgz
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/round-4-pods
 title: Round 4 Pods
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qgz9vnyr
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-qgz9vnyr
 title: Top 8 Decklists
 published: 2017-05-08
 event_code: null

@@ -2,7 +2,6 @@
 id: zm9s4gvt
 kind: event
 lang: it
-path: /it/events/2007/itnat07/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

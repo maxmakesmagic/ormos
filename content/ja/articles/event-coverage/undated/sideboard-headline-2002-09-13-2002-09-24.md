@@ -2,7 +2,6 @@
 id: dm01rjvt
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/sideboard-headline-2002-09-13-2002-09-24
 title: SideBoard Headline [2002/09/13 - 2002/09/24]
 published: null
 column_slug: event-coverage

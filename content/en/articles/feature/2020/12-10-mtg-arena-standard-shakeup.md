@@ -2,7 +2,6 @@
 id: 3p11axz6
 kind: article
 lang: en
-path: /en/articles/feature/2020/12-10-mtg-arena-standard-shakeup
 title: MTG Arena Standard Shakeup
 published: '2020-12-10'
 column_slug: feature

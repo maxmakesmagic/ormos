@@ -2,7 +2,6 @@
 id: wgm402zb
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-1-pairings-by-player-3
 title: Round 1 Pairings (by Player)
 published: null
 column_slug: event-coverage

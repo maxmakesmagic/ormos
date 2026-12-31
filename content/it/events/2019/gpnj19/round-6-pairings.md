@@ -2,7 +2,6 @@
 id: 43vrbpq4
 kind: event
 lang: it
-path: /it/events/2019/gpnj19/round-6-pairings
 title: Round 6 Pairings
 published: '2019-01-24'
 column_slug: null

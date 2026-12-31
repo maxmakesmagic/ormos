@@ -2,7 +2,6 @@
 id: 3bbr1dab
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-25-wallpaper-of-the-week-onakke-catacomb
 title: 'Wallpaper of the Week: Onakke Catacomb'
 published: '2012-05-25'
 column_slug: arcana

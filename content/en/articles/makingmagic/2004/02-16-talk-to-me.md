@@ -2,7 +2,6 @@
 id: rjqy75xz
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-16-talk-to-me
 title: Talk To Me
 published: '2004-02-16'
 column_slug: makingmagic

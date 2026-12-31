@@ -2,7 +2,6 @@
 id: gxck7gq1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/05-21-infinity-angels
 title: Infinity Angels
 published: '2014-05-21'
 column_slug: daily-deck

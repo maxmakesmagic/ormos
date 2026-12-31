@@ -2,7 +2,6 @@
 id: sttxfktw
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-12-draft-simulator-03-12-2012
 title: 'Draft Simulator: 03/12/2012'
 published: '2012-03-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: tasa2yg1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/06-10-modern-times
 title: Modern Times
 published: '2019-06-10'
 column_slug: makingmagic

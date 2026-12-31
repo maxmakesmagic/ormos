@@ -2,7 +2,6 @@
 id: ayg58h95
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-04-23'
 column_slug: null

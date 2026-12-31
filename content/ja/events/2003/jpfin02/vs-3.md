@@ -2,7 +2,6 @@
 id: ev14b71n
 kind: event
 lang: ja
-path: /ja/events/2003/jpfin02/vs-3
 title: '準々決勝: 西村徳仁 vs. 八朔人平'
 published: null
 column_slug: null

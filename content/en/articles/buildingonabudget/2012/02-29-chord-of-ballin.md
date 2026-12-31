@@ -2,7 +2,6 @@
 id: a3n9zfex
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/02-29-chord-of-ballin
 title: Chord of Ballin'
 published: '2012-02-29'
 column_slug: buildingonabudget

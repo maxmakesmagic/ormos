@@ -2,7 +2,6 @@
 id: mcch304m
 kind: deck
 lang: en
-path: /en/decks/33-64-decklists-mcch304m
 title: 33-64 Decklists
 published: 2016-06-12
 event_code: null

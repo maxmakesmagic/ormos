@@ -2,7 +2,6 @@
 id: 605hhy8e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/03-12-tom-martells-gp-indianapolis-winning-deck
 title: Tom Martell's GP Indianapolis Winning Deck
 published: '2012-03-12'
 column_slug: daily-deck

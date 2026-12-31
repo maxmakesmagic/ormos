@@ -2,7 +2,6 @@
 id: gmw4n7vf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-eivind-nitter-vs-nicolai-herzog
 title: 'Semifinals: Eivind Nitter vs. Nicolai Herzog'
 published: '2000-01-01'
 column_slug: event-coverage

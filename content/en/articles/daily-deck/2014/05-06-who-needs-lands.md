@@ -2,7 +2,6 @@
 id: m63xj438
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/05-06-who-needs-lands
 title: Who Needs Lands?
 published: '2014-05-06'
 column_slug: daily-deck

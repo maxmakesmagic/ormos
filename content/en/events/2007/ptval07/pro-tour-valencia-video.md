@@ -2,7 +2,6 @@
 id: 0hk5z51j
 kind: event
 lang: en
-path: /en/events/2007/ptval07/pro-tour-valencia-video
 title: Pro Tour-Valencia Video
 published: '2007-10-12'
 column_slug: null

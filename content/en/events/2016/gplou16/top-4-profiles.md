@@ -2,7 +2,6 @@
 id: n17510f5
 kind: event
 lang: en
-path: /en/events/2016/gplou16/top-4-profiles
 title: Top 4 Profiles
 published: '2016-09-11'
 column_slug: null

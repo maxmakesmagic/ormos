@@ -2,7 +2,6 @@
 id: z19edzzm
 kind: deck
 lang: en
-path: /en/decks/gp-atlanta-9-32-decklists-z19edzzm
 title: GP Atlanta 9-32 Decklists
 published: 2018-11-04
 event_code: null

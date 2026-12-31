@@ -2,7 +2,6 @@
 id: 1xta32kq
 kind: event
 lang: en
-path: /en/events/2008/usnat08/vintage-round-4-the-cool-mat-and-everything
 title: 'Vintage Round 4: The Cool Mat and Everything'
 published: null
 column_slug: null

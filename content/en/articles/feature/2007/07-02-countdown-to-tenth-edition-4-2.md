@@ -2,7 +2,6 @@
 id: stydgs8v
 kind: article
 lang: en
-path: /en/articles/feature/2007/07-02-countdown-to-tenth-edition-4-2
 title: Countdown to Tenth Edition 4
 published: '2007-07-02'
 column_slug: feature

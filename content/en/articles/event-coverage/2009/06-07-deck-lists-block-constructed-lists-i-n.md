@@ -2,7 +2,6 @@
 id: tgm325b7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-07-deck-lists-block-constructed-lists-i-n
 title: 'Deck Lists: Block Constructed Lists I-N'
 published: '2009-06-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7f8wjbky
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/05-16-transitioning-limited-archetypes
 title: TRANSITIONING LIMITED ARCHETYPES
 published: '2014-05-16'
 column_slug: uncategorised

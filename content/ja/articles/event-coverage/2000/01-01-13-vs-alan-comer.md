@@ -2,7 +2,6 @@
 id: 6trbz2sd
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-13-vs-alan-comer
 title: 'ラウンド 13: 森雅也 VS Alan Comer'
 published: '2000-01-01'
 column_slug: event-coverage

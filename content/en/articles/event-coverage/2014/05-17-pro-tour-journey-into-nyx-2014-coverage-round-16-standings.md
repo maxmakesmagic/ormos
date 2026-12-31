@@ -2,7 +2,6 @@
 id: vks8bmxc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-17-pro-tour-journey-into-nyx-2014-coverage-round-16-standings
 title: Pro Tour Journey into Nyx 2014 Coverage Round 16 Standings
 published: '2014-05-17'
 column_slug: event-coverage

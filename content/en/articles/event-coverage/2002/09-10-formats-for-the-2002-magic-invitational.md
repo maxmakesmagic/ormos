@@ -2,7 +2,6 @@
 id: awd2hrj5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-10-formats-for-the-2002-magic-invitational
 title: Formats for the 2002 Magic Invitational
 published: '2002-09-10'
 column_slug: event-coverage

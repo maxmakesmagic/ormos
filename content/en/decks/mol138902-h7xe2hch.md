@@ -2,7 +2,6 @@
 id: h7xe2hch
 kind: deck
 lang: en
-path: /en/decks/mol138902-h7xe2hch
 title: Magic Online Premier Event Top 8 Decklists (mol138902)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: dfek987j
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-13-let-the-spirit-guide-you
 title: Round 13:Let the Spirit Guide You
 published: null
 column_slug: null

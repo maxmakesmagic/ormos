@@ -2,7 +2,6 @@
 id: dgkpcfy1
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/3rd-draft-picks-2
 title: 3rd Draft Picks:森勝洋
 published: null
 column_slug: null

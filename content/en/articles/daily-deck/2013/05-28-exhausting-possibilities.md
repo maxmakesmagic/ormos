@@ -2,7 +2,6 @@
 id: 1xcmp6hp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/05-28-exhausting-possibilities
 title: Exhausting Possibilities
 published: '2013-05-28'
 column_slug: daily-deck

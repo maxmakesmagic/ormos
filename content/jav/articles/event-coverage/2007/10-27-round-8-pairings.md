@@ -2,7 +2,6 @@
 id: mhjafyme
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/10-27-round-8-pairings
 title: Round 8 Pairings
 published: '2007-10-27'
 column_slug: event-coverage

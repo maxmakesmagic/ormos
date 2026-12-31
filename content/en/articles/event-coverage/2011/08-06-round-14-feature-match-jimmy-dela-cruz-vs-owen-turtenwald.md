@@ -2,7 +2,6 @@
 id: d5yc724h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-round-14-feature-match-jimmy-dela-cruz-vs-owen-turtenwald
 title: 'Round 14: Feature Match – Jimmy Dela Cruz vs. Owen Turtenwald'
 published: '2011-08-06'
 column_slug: event-coverage

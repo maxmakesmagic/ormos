@@ -2,7 +2,6 @@
 id: ddtpepbx
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/09-04-bestow-the-gift-of-value
 title: Bestow The Gift of Value
 published: '2013-09-04'
 column_slug: limitedinformation

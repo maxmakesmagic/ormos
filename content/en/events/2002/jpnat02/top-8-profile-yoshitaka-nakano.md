@@ -2,7 +2,6 @@
 id: n06505fv
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/top-8-profile-yoshitaka-nakano
 title: Top 8 Profile：Yoshitaka Nakano
 published: '2002-06-02'
 column_slug: null

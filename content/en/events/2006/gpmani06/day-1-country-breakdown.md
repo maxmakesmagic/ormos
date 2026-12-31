@@ -2,7 +2,6 @@
 id: 9gw84ctr
 kind: event
 lang: en
-path: /en/events/2006/gpmani06/day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: null
 column_slug: null

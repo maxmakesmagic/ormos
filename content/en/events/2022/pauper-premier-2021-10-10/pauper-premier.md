@@ -2,7 +2,6 @@
 id: krztzjsc
 kind: event
 lang: en
-path: /en/events/2022/pauper-premier-2021-10-10/pauper-premier
 title: Pauper Premier
 published: '2021-10-10'
 column_slug: null

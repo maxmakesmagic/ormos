@@ -2,7 +2,6 @@
 id: k3adhbce
 kind: event
 lang: de
-path: /de/events/2020/gplyo17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-11-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w08zfqf2
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-02-22'
 column_slug: null

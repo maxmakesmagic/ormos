@@ -2,7 +2,6 @@
 id: n5s4sbnj
 kind: event
 lang: en
-path: /en/events/2018/gpbru18/round-15-pairings-2
 title: Round 15 Pairings
 published: '2018-08-10'
 column_slug: null

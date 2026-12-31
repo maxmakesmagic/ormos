@@ -2,7 +2,6 @@
 id: 87ph73wv
 kind: event
 lang: de
-path: /de/events/2003/gplon03/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

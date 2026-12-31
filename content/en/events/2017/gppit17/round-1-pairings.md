@@ -2,7 +2,6 @@
 id: zgqw4wrg
 kind: event
 lang: en
-path: /en/events/2017/gppit17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-02-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qkttyk7c
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/06-10-the-truth-with-ben-stark
 title: The Truth With Ben Stark
 published: '2015-06-10'
 column_slug: limitedinformation

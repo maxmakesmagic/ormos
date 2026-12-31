@@ -2,7 +2,6 @@
 id: pskqzd9n
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-09-decks-of-the-week-8-9-2013
 title: 'Decks of the Week: 8/9/2013'
 published: '2013-08-09'
 column_slug: feature

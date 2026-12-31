@@ -2,7 +2,6 @@
 id: hyac33qn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-reiji-ando-vs-toshiki-tsukamoto
 title: 'Round 10: Reiji Ando vs. Toshiki Tsukamoto'
 published: null
 column_slug: event-coverage

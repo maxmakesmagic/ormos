@@ -2,7 +2,6 @@
 id: hna6jzn6
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/09-13-pairings-round-9
 title: Pairings Round 9
 published: '2008-09-13'
 column_slug: event-coverage

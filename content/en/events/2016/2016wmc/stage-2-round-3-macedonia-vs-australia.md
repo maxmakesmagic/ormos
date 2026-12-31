@@ -2,7 +2,6 @@
 id: 03wn4w5c
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/stage-2-round-3-macedonia-vs-australia
 title: 'Stage 2, Round 3: Macedonia vs. Australia'
 published: '2016-11-19'
 column_slug: null

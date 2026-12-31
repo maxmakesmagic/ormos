@@ -2,7 +2,6 @@
 id: yvtd4jvp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-23-round-6-seize-the-day
 title: 'Round 6: Seize the Day'
 published: '2008-05-23'
 column_slug: event-coverage

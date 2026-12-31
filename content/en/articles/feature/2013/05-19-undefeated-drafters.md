@@ -2,7 +2,6 @@
 id: ccd510tq
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-19-undefeated-drafters
 title: Undefeated Drafters
 published: '2013-05-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: pjt8z5r0
 kind: event
 lang: en
-path: /en/events/2002/worlds02/draft-2-breakdown
 title: Draft 2 Breakdown
 published: null
 column_slug: null

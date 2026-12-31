@@ -2,7 +2,6 @@
 id: ny540gad
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/living-on-heezy-street-2
 title: Living on Heezy Street
 published: null
 column_slug: event-coverage

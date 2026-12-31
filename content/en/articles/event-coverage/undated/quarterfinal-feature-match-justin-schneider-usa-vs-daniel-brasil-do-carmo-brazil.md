@@ -2,7 +2,6 @@
 id: cg4h9cjw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-justin-schneider-usa-vs-daniel-brasil-do-carmo-brazil
 title: 'Quarterfinal Feature Match: Justin Schneider (USA) vs. Daniel Brasil do Carmo
   (Brazil)'
 published: null

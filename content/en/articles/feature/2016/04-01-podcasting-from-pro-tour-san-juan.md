@@ -2,7 +2,6 @@
 id: 4e977571
 kind: article
 lang: en
-path: /en/articles/feature/2016/04-01-podcasting-from-pro-tour-san-juan
 title: Podcasting from Pro Tour San Juan
 published: '2016-04-01'
 column_slug: feature

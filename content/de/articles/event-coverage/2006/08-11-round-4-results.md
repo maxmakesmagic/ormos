@@ -2,7 +2,6 @@
 id: 56ne93cg
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-11-round-4-results
 title: Round 4 Results
 published: '2006-08-11'
 column_slug: event-coverage

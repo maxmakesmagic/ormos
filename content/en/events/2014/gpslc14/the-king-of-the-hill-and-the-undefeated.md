@@ -2,7 +2,6 @@
 id: 65j6pq8q
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/the-king-of-the-hill-and-the-undefeated
 title: THE KING OF THE HILL AND THE UNDEFEATED
 published: '2014-09-07'
 column_slug: null

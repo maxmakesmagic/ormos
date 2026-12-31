@@ -2,7 +2,6 @@
 id: hyxhxtrf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-13-round-14-paired-down-and-possibly-out-alex-lieberman-vs-michael-jacob
 title: 'Round 14: Paired Down, and Possibly Out: Alex Lieberman vs. Michael Jacob'
 published: '2005-08-13'
 column_slug: event-coverage

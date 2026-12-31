@@ -2,7 +2,6 @@
 id: k5306yty
 kind: event
 lang: en
-path: /en/events/2017/ptxln/pro-tour-ixalan-day-one-metagame-breakdown
 title: Pro Tour Ixalan Day One Metagame Breakdown
 published: '2017-11-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hvtnw7ag
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-01-29'
 column_slug: null

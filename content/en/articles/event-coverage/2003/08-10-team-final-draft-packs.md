@@ -2,7 +2,6 @@
 id: h4wf01v3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-10-team-final-draft-packs
 title: Team Final Draft Packs
 published: '2003-08-10'
 column_slug: event-coverage

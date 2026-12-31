@@ -2,7 +2,6 @@
 id: zk2696zz
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2007/02-25-round-14-pairings
 title: Round 14 Pairings
 published: '2007-02-25'
 column_slug: event-coverage

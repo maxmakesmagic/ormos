@@ -2,7 +2,6 @@
 id: fjreda1f
 kind: event
 lang: ind
-path: /ind/events/2011/worlds11/2011-world-championships-round-16-team-standings
 title: 2011 World Championships Round 16 Team Standings
 published: '2011-11-19'
 column_slug: null

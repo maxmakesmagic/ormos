@@ -2,7 +2,6 @@
 id: zx939kb6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-03-round-12-pairings
 title: Round 12 Pairings
 published: '2008-08-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rhm58fme
 kind: event
 lang: en
-path: /en/events/2020/competitive-modern-constructed-league-2018-11-30/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2018-11-30'
 column_slug: null

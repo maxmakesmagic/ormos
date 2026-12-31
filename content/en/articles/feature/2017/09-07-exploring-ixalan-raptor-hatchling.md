@@ -2,7 +2,6 @@
 id: eebfmchn
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-07-exploring-ixalan-raptor-hatchling
 title: Exploring Ixalan – Raptor Hatchling
 published: '2017-09-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2we3afdt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/02-26-nights-of-the-round-table
 title: Nights of the Round Table
 display_title: <i>Nights</i> of the Round Table
 published: '2007-02-26'

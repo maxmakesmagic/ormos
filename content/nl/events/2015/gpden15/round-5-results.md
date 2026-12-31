@@ -2,7 +2,6 @@
 id: fs419mvf
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-01-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 41wy430p
 kind: event
 lang: en
-path: /en/events/2017/gpmon17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-05-21'
 column_slug: null

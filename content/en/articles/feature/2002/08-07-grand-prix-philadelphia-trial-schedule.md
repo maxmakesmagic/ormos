@@ -2,7 +2,6 @@
 id: m9r495yy
 kind: article
 lang: en
-path: /en/articles/feature/2002/08-07-grand-prix-philadelphia-trial-schedule
 title: Grand Prix - Philadelphia Trial Schedule
 published: '2002-08-07'
 column_slug: feature

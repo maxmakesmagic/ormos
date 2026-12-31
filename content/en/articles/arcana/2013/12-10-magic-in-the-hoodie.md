@@ -2,7 +2,6 @@
 id: afh3f00b
 kind: article
 lang: en
-path: /en/articles/arcana/2013/12-10-magic-in-the-hoodie
 title: Magic in the Hoodie
 published: '2013-12-10'
 column_slug: arcana

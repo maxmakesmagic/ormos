@@ -2,7 +2,6 @@
 id: afkpjw6t
 kind: event
 lang: fr
-path: /fr/events/2003/natcan03/ronde-deux-gabriel-tsang-contre-david-rood
 title: 'Ronde Deux : Gabriel Tsang contre David Rood'
 published: null
 column_slug: null

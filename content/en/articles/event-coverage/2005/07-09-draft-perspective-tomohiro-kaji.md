@@ -2,7 +2,6 @@
 id: k9px410h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-09-draft-perspective-tomohiro-kaji
 title: 'Draft Perspective: Tomohiro Kaji'
 published: '2005-07-09'
 column_slug: event-coverage

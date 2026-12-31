@@ -2,7 +2,6 @@
 id: 582j3qfn
 kind: article
 lang: en
-path: /en/articles/mtgo-standings/2014/03-28-magic-online-championship-2013-round-5-results
 title: MAGIC ONLINE CHAMPIONSHIP 2013 ROUND 5 RESULTS
 published: '2014-03-28'
 column_slug: mtgo-standings

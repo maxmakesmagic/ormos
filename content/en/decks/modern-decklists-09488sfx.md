@@ -2,7 +2,6 @@
 id: 09488sfx
 kind: deck
 lang: en
-path: /en/decks/modern-decklists-09488sfx
 title: Modern Decklists
 published: 2016-09-03
 event_code: null

@@ -2,7 +2,6 @@
 id: gabb360c
 kind: event
 lang: en
-path: /en/events/2017/2017wc/finals-12-william-jensen-temur-energy-vs-17-javier-dominguez-ramunap-red
 title: 'Finals: (12) William Jensen (Temur Energy) vs. (17) Javier Dominguez (Ramunap
   Red)'
 published: '2017-10-08'

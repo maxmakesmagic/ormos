@@ -2,7 +2,6 @@
 id: h4vdqxgf
 kind: article
 lang: en
-path: /en/articles/announcements/2019/10-10-announcing-unsanctioned
 title: Announcing Unsanctioned
 published: '2019-10-10'
 column_slug: announcements

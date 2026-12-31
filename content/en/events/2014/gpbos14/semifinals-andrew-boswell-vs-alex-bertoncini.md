@@ -2,7 +2,6 @@
 id: yjt2x0b2
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/semifinals-andrew-boswell-vs-alex-bertoncini
 title: 'SEMIFINALS: ANDREW BOSWELL VS. ALEX BERTONCINI'
 published: '2014-07-28'
 column_slug: null

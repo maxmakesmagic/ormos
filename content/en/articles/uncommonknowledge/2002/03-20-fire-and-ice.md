@@ -2,7 +2,6 @@
 id: 94rdasje
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/03-20-fire-and-ice
 title: Fire and Ice
 published: '2002-03-20'
 column_slug: uncommonknowledge

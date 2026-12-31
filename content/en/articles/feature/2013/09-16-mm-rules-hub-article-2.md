@@ -2,7 +2,6 @@
 id: xmy2x47y
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-16-mm-rules-hub-article-2
 title: MM rules hub article 2
 published: '2013-09-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: neepzwbe
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-17-khans-of-tarkir-ptq-indianapolis
 title: Khans of Tarkir PTQ Indianapolis
 published: '2014-07-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: jz3b22f2
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/01-04-unbreaking-transcendence
 title: Unbreaking Transcendence
 published: '2002-01-04'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: v4a1k87a
 kind: event
 lang: en
-path: /en/events/2022/pioneer-showcase-challenge-2022-05-09/pioneer-showcase-challenge
 title: Pioneer Showcase Challenge
 published: '2022-05-09'
 column_slug: null

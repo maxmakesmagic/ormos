@@ -2,7 +2,6 @@
 id: sq32nqt8
 kind: event
 lang: de
-path: /de/events/2015/gputr15/blue-round-2-standings
 title: BLUE ROUND 2 STANDINGS
 published: '2015-05-30'
 column_slug: null

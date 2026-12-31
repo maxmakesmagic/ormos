@@ -2,7 +2,6 @@
 id: fy2138xr
 kind: event
 lang: en
-path: /en/events/2011/gpsin11/grand-prix-singapore-day-1-coverage
 title: Grand Prix Singapore Day 1 Coverage
 published: '2011-06-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j24zssjv
 kind: event
 lang: en
-path: /en/events/2016/gppit16/the-grand-prix-master-piece
 title: The Grand Prix Master Piece
 published: '2016-06-25'
 column_slug: null

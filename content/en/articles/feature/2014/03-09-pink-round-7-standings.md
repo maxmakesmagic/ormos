@@ -2,7 +2,6 @@
 id: nb2n8d7m
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-pink-round-7-standings
 title: PINK ROUND 7 STANDINGS
 published: '2014-03-09'
 column_slug: feature

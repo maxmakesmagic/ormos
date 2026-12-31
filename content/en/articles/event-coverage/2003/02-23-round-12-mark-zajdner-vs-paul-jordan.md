@@ -2,7 +2,6 @@
 id: 6b2xjxby
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-12-mark-zajdner-vs-paul-jordan
 title: 'Round 12: Mark Zajdner vs. Paul Jordan'
 published: '2003-02-23'
 column_slug: event-coverage

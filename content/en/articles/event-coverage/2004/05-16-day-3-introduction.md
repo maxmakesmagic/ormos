@@ -2,7 +2,6 @@
 id: ye5e4zr9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-16-day-3-introduction
 title: Day 3 Introduction
 published: '2004-05-16'
 column_slug: event-coverage

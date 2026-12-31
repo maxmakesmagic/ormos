@@ -2,7 +2,6 @@
 id: v0gwytvz
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-12-vs-2
 title: 'Feature Match Round 12: 石田格 vs. 中島主税'
 published: null
 column_slug: null

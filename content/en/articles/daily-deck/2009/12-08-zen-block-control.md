@@ -2,7 +2,6 @@
 id: zmr6fmwj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/12-08-zen-block-control
 title: ZEN Block Control
 published: '2009-12-08'
 column_slug: daily-deck

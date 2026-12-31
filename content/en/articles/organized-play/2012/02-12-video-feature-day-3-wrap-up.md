@@ -2,7 +2,6 @@
 id: 5ygnbr2h
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-12-video-feature-day-3-wrap-up
 title: 'Video Feature: Day 3 Wrap Up'
 published: '2012-02-12'
 column_slug: organized-play

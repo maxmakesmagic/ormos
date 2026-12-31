@@ -2,7 +2,6 @@
 id: b9gg2pd7
 kind: event
 lang: nl
-path: /nl/events/2004/gpbru04/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

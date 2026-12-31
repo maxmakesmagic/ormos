@@ -2,7 +2,6 @@
 id: qn11c006
 kind: event
 lang: en
-path: /en/events/2011/gppar11/grand-prix-paris-day-1
 title: Grand Prix Paris Day 1
 published: '2011-02-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hahdr4sz
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/top-8-profile-4
 title: Top 8 Profile：前川徹
 published: null
 column_slug: null

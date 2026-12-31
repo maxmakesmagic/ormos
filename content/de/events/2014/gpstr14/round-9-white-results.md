@@ -2,7 +2,6 @@
 id: amj0k4sj
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-9-white-results
 title: ROUND 9 WHITE RESULTS
 published: '2014-11-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tmbma9k2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-24-top-5-magic-2012-cards-from-the-australian-national-championships
 title: Top 5 Magic 2012 Cards from the Australian National Championships
 published: '2011-07-24'
 column_slug: event-coverage

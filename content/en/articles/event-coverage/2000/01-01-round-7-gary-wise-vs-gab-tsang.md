@@ -2,7 +2,6 @@
 id: 66tzajq1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-gary-wise-vs-gab-tsang
 title: 'Round 7: Gary Wise vs. Gab Tsang'
 published: '2000-01-01'
 column_slug: event-coverage

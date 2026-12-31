@@ -2,7 +2,6 @@
 id: xw4fx6kc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-world-championships-team-results-round-1-results
 title: World Championships Team Results Round 1 Results
 published: '2011-11-17'
 column_slug: event-coverage

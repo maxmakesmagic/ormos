@@ -2,7 +2,6 @@
 id: akk6m083
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/09-09-more-restore
 title: More Restore
 published: '2009-09-09'
 column_slug: buildingonabudget

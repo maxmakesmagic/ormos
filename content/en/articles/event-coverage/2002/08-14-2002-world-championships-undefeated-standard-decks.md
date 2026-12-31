@@ -2,7 +2,6 @@
 id: nd9rmt7z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-2002-world-championships-undefeated-standard-decks
 title: 2002 World Championships Undefeated Standard Decks
 published: '2002-08-14'
 column_slug: event-coverage

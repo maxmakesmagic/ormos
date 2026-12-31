@@ -2,7 +2,6 @@
 id: 09pdgrq6
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/05-22-lets-make-a-deal
 title: Let's Make a Deal
 published: '2014-05-22'
 column_slug: command-tower

@@ -2,7 +2,6 @@
 id: y4bnr0k3
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-6-renewing-regionals-rivalries
 title: 'Round 6: Renewing Regionals Rivalries'
 published: null
 column_slug: null

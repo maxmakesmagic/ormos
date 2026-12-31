@@ -2,7 +2,6 @@
 id: 6rgjgq4c
 kind: event
 lang: de
-path: /de/events/2011/ptphi11/pro-tour-philadelphia-round-10-pairings
 title: Pro Tour Philadelphia Round 10 Pairings
 published: '2011-09-03'
 column_slug: null

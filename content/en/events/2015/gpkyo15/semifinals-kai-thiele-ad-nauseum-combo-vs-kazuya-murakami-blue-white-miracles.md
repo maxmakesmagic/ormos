@@ -2,7 +2,6 @@
 id: tvf6dv7d
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/semifinals-kai-thiele-ad-nauseum-combo-vs-kazuya-murakami-blue-white-miracles
 title: 'Semifinals: Kai Thiele (Ad Nauseum Combo) vs. Kazuya Murakami (Blue White
   Miracles)'
 published: '2015-04-19'

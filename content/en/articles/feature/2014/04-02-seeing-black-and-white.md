@@ -2,7 +2,6 @@
 id: z1vgwapj
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-02-seeing-black-and-white
 title: Seeing Black and White
 published: '2014-04-02'
 column_slug: feature

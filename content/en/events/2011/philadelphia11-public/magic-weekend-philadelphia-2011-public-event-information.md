@@ -2,7 +2,6 @@
 id: cxrh5tdf
 kind: event
 lang: en
-path: /en/events/2011/philadelphia11-public/magic-weekend-philadelphia-2011-public-event-information
 title: Magic Weekend Philadelphia 2011 Public Event Information
 published: '2011-07-28'
 column_slug: null

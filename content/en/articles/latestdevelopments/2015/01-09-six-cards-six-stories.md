@@ -2,7 +2,6 @@
 id: n054245w
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/01-09-six-cards-six-stories
 title: Six Cards, Six Stories
 published: '2015-01-09'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 62549w82
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-07-pro-toursan-juan-metagame-breakdown
 title: Pro Tour–San Juan Metagame Breakdown
 published: '2010-06-07'
 column_slug: feature

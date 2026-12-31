@@ -2,7 +2,6 @@
 id: ssmv87ep
 kind: event
 lang: ja
-path: /ja/events/2008/shizuoka08/grand-prixshizuoka
 title: グランプリ静岡
 published: null
 column_slug: null

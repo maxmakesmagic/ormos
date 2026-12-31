@@ -2,7 +2,6 @@
 id: tdr81163
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/semifinals-olivier-ruel-vs-kenji-tsumura-5-000-the-fracas-of-far-flung-friends
 title: 'Semifinals: Olivier Ruel vs. Kenji Tsumura ($5,000): The Fracas of Far-flung
   Friends'
 published: null

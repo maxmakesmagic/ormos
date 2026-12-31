@@ -2,7 +2,6 @@
 id: z0rv18fv
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2008/09-18-coverage-of-2008-japan-national-championship
 title: Coverage of 2008 Japan National Championship
 published: '2008-09-18'
 column_slug: event-coverage

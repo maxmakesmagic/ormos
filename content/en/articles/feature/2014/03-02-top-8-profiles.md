@@ -2,7 +2,6 @@
 id: nbnjxj8m
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-03-02'
 column_slug: feature

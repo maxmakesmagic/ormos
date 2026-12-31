@@ -2,7 +2,6 @@
 id: 20gk2byw
 kind: event
 lang: fr
-path: /fr/events/2004/webcast/20gk2byw
 title: マジック・ザ・ギャザリング、プロツアー・ウェブキャスト
 published: null
 column_slug: null

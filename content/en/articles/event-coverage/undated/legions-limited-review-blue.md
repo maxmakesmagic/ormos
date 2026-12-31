@@ -2,7 +2,6 @@
 id: agh9ahs9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/legions-limited-review-blue
 title: 'Legions Limited Review: Blue'
 published: null
 column_slug: event-coverage

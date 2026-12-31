@@ -2,7 +2,6 @@
 id: 1vjqapee
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-7-results
 title: Round 7 Results
 published: '2003-06-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ejcxfyx4
 kind: event
 lang: it
-path: /it/events/2020/gpliv18/round-2-standings
 title: Round 2 Standings
 published: '2018-12-06'
 column_slug: null

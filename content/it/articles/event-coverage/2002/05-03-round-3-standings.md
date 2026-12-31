@@ -2,7 +2,6 @@
 id: 09ygqbv2
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/05-03-round-3-standings
 title: Round 3 Standings
 published: '2002-05-03'
 column_slug: event-coverage

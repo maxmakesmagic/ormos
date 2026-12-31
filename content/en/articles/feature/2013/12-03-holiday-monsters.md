@@ -2,7 +2,6 @@
 id: mpyph3k3
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-03-holiday-monsters
 title: Holiday Monsters
 published: '2013-12-03'
 column_slug: feature

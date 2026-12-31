@@ -2,7 +2,6 @@
 id: 74kn238k
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-24-day-1-undefeated-decklists
 title: DAY 1 UNDEFEATED DECKLISTS
 published: '2014-05-24'
 column_slug: feature

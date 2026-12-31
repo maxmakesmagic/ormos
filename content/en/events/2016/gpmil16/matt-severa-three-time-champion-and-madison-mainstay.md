@@ -2,7 +2,6 @@
 id: c91vch2z
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/matt-severa-three-time-champion-and-madison-mainstay
 title: 'Matt Severa: Three-time Champion, and Madison Mainstay'
 published: '2016-12-10'
 column_slug: null

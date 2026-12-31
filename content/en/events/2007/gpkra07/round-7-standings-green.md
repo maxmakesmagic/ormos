@@ -2,7 +2,6 @@
 id: gesfe72z
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/round-7-standings-green
 title: Round 7 Standings (Green)
 published: null
 column_slug: null

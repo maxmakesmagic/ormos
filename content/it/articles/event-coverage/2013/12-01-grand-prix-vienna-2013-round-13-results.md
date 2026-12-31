@@ -2,7 +2,6 @@
 id: m5ebzjfq
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/12-01-grand-prix-vienna-2013-round-13-results
 title: Grand Prix Vienna 2013 Round 13 Results
 published: '2013-12-01'
 column_slug: event-coverage

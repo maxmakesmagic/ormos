@@ -2,7 +2,6 @@
 id: 1gc1vmj9
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-16-shards-of-alara-wallpaper-3
 title: Shards of Alara Wallpaper 3
 published: '2008-09-16'
 column_slug: feature

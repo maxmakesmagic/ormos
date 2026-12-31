@@ -2,7 +2,6 @@
 id: txdrpv5t
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-8-tommi-hovi-vs-raffaele-lo-moro
 title: 'Round 8: Tommi Hovi vs. Raffaele Lo Moro'
 published: null
 column_slug: null

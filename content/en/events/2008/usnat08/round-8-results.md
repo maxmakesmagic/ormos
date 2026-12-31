@@ -2,7 +2,6 @@
 id: vcgg1rsx
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

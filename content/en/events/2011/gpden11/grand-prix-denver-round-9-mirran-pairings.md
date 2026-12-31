@@ -2,7 +2,6 @@
 id: 6ebw5sz3
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-9-mirran-pairings
 title: Grand Prix Denver Round 9 Mirran Pairings
 published: '2011-02-19'
 column_slug: null

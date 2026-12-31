@@ -2,7 +2,6 @@
 id: 9p8246dn
 kind: event
 lang: nob
-path: /nob/events/2002/usnat02/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

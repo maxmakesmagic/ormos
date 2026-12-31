@@ -2,7 +2,6 @@
 id: wyqyxzvq
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/08-08-the-second-big-idea
 title: The Second Big Idea
 published: '2006-08-08'
 column_slug: seriousfun

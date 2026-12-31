@@ -2,7 +2,6 @@
 id: h9kqt8fk
 kind: article
 lang: en
-path: /en/articles/decks/undated/haibing-hus-mono-black-devotion
 title: Haibing Hu's Mono-Black Devotion
 published: null
 column_slug: decks

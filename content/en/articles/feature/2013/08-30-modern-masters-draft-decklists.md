@@ -2,7 +2,6 @@
 id: dqnqp0g2
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-30-modern-masters-draft-decklists
 title: Modern Masters Draft Decklists
 published: '2013-08-30'
 column_slug: feature

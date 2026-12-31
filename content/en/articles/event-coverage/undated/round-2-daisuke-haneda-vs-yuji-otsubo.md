@@ -2,7 +2,6 @@
 id: znkyffhs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-daisuke-haneda-vs-yuji-otsubo
 title: 'Round 2: Daisuke Haneda vs. Yuji Otsubo'
 published: null
 column_slug: event-coverage

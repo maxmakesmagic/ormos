@@ -2,7 +2,6 @@
 id: 1xbjj440
 kind: event
 lang: en
-path: /en/events/2005/mi05/olivier-books-road-trip-to-invitational
 title: Olivier Books Road Trip to Invitational
 published: null
 column_slug: null

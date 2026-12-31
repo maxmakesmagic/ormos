@@ -2,7 +2,6 @@
 id: eycmbnky
 kind: event
 lang: sna
-path: /sna/events/2012/gpkob12/grand-prix-kobe-round-12-pairings
 title: Grand Prix Kobe Round 12 Pairings
 published: '2012-02-19'
 column_slug: null

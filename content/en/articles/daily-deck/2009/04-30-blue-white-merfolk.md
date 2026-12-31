@@ -2,7 +2,6 @@
 id: mwfep99p
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/04-30-blue-white-merfolk
 title: Blue-White Merfolk
 published: '2009-04-30'
 column_slug: daily-deck

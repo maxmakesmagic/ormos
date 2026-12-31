@@ -2,7 +2,6 @@
 id: ccsarc5j
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-results-2
 title: Round 11 Results
 published: null
 column_slug: event-coverage

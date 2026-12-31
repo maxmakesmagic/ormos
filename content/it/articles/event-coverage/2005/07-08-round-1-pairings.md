@@ -2,7 +2,6 @@
 id: s6z400ak
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/07-08-round-1-pairings
 title: Round 1 Pairings
 published: '2005-07-08'
 column_slug: event-coverage

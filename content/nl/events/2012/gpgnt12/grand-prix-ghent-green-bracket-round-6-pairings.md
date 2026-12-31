@@ -2,7 +2,6 @@
 id: stdafwhg
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-green-bracket-round-6-pairings
 title: Grand Prix Ghent Green Bracket Round 6 Pairings
 published: '2012-07-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ewtqx3sf
 kind: article
 lang: en
-path: /en/articles/arcana/2010/05-28-wallpaper-of-the-week-staggershock
 title: 'Wallpaper of the Week: Staggershock'
 published: '2010-05-28'
 column_slug: arcana

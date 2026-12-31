@@ -2,7 +2,6 @@
 id: w4vz391x
 kind: event
 lang: en
-path: /en/events/2007/gpphx06/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

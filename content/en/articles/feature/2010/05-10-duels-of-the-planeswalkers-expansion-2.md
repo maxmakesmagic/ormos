@@ -2,7 +2,6 @@
 id: t3er8m6x
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-10-duels-of-the-planeswalkers-expansion-2
 title: Duels of the Planeswalkers Expansion 2
 published: '2010-05-10'
 column_slug: feature

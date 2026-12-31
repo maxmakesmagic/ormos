@@ -2,7 +2,6 @@
 id: 4tp8q09g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-2008-worlds-decklists-undefeated-extended-decklists
 title: '2008 Worlds Decklists: Undefeated Extended Decklists'
 published: '2008-12-13'
 column_slug: event-coverage

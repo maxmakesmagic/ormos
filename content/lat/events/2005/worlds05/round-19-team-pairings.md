@@ -2,7 +2,6 @@
 id: 9mjtc2ep
 kind: event
 lang: lat
-path: /lat/events/2005/worlds05/round-19-team-pairings
 title: Round 19 (Team) Pairings
 published: null
 column_slug: null

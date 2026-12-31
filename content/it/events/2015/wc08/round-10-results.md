@@ -2,7 +2,6 @@
 id: 6ckh681f
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-10-results
 title: ROUND 10 RESULTS
 published: '2008-12-12'
 column_slug: null

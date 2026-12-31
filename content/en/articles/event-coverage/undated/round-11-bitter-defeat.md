@@ -2,7 +2,6 @@
 id: kx3dcyez
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-bitter-defeat
 title: 'Round 11: Bitter Defeat'
 published: null
 column_slug: event-coverage

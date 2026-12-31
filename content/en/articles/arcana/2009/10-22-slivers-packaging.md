@@ -2,7 +2,6 @@
 id: 5yv66xjk
 kind: article
 lang: en
-path: /en/articles/arcana/2009/10-22-slivers-packaging
 title: Slivers Packaging
 published: '2009-10-22'
 column_slug: arcana

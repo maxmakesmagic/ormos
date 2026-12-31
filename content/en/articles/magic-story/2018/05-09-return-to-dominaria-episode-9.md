@@ -2,7 +2,6 @@
 id: c8pf5fje
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/05-09-return-to-dominaria-episode-9
 title: 'Return to Dominaria: Episode 9'
 published: '2018-05-09'
 column_slug: magic-story

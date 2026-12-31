@@ -2,7 +2,6 @@
 id: 6za6kvh3
 kind: event
 lang: en
-path: /en/events/2002/euro02/raise-dead
 title: Raise Dead
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rsfnjr70
 kind: event
 lang: nob
-path: /nob/events/2017/gpbir17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-08-12'
 column_slug: null

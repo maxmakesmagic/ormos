@@ -2,7 +2,6 @@
 id: hej1k03n
 kind: event
 lang: de
-path: /de/articles/event-coverage/2018/06-14-round-5-standings-2
 title: Round 5 Standings
 published: '2018-06-14'
 column_slug: event-coverage

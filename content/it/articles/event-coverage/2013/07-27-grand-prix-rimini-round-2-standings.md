@@ -2,7 +2,6 @@
 id: txcf05h3
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-27-grand-prix-rimini-round-2-standings
 title: Grand Prix Rimini Round 2 Standings
 published: '2013-07-27'
 column_slug: event-coverage

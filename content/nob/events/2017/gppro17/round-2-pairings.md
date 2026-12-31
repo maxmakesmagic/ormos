@@ -2,7 +2,6 @@
 id: 2yh5g7g8
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-09-30'
 column_slug: null

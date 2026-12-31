@@ -2,7 +2,6 @@
 id: 0jmp0eg7
 kind: event
 lang: sna
-path: /sna/events/2010/jpnat10/round-13-pairings
 title: Round 13 Pairings
 published: '2010-07-03'
 column_slug: null

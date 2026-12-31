@@ -2,7 +2,6 @@
 id: h7vn1kq4
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/01-29-worldwake-up-call
 title: Worldwake-Up Call
 published: '2010-01-29'
 column_slug: theweekthatwas

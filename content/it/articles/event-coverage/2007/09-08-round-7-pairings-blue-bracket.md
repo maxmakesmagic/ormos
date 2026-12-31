@@ -2,7 +2,6 @@
 id: xc7bk41e
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-round-7-pairings-blue-bracket
 title: Round 7 Pairings (Blue Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

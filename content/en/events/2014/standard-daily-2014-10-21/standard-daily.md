@@ -2,7 +2,6 @@
 id: 11c775xg
 kind: event
 lang: en
-path: /en/events/2014/standard-daily-2014-10-21/standard-daily
 title: Standard Daily
 published: '2014-10-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jytqxpm1
 kind: event
 lang: en
-path: /en/events/2015/gpflo15/team-up-test-and-triumph
 title: Team Up, Test, and Triumph
 published: '2015-05-16'
 column_slug: null

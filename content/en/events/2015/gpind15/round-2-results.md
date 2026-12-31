@@ -2,7 +2,6 @@
 id: j102xv6n
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-2-results
 title: Round 2 Results
 published: '2015-10-31'
 column_slug: null

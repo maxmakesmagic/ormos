@@ -2,7 +2,6 @@
 id: yd1g50wx
 kind: article
 lang: en
-path: /en/articles/decks/2015/08-01-mike-sigrists-blue-red-ensoul-artifact
 title: Mike Sigrist's Blue-Red Ensoul Artifact
 published: '2015-08-01'
 column_slug: decks

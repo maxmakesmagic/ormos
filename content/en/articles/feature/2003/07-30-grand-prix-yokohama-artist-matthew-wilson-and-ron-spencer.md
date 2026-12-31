@@ -2,7 +2,6 @@
 id: xgzcgh6k
 kind: article
 lang: en
-path: /en/articles/feature/2003/07-30-grand-prix-yokohama-artist-matthew-wilson-and-ron-spencer
 title: 'Grand Prix Yokohama Artist: Matthew Wilson and Ron Spencer'
 published: '2003-07-30'
 column_slug: feature

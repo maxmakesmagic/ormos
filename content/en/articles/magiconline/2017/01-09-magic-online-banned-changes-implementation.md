@@ -2,7 +2,6 @@
 id: 42zjy9wk
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/01-09-magic-online-banned-changes-implementation
 title: Magic Online Banned Changes Implementation
 published: '2017-01-09'
 column_slug: magiconline

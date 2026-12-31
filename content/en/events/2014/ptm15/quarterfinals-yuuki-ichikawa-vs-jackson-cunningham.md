@@ -2,7 +2,6 @@
 id: vd3qh7wr
 kind: event
 lang: en
-path: /en/events/2014/ptm15/quarterfinals-yuuki-ichikawa-vs-jackson-cunningham
 title: 'QUARTERFINALS: YUUKI ICHIKAWA VS. JACKSON CUNNINGHAM'
 published: '2014-08-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pmmn6hg8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-attendance-statistics
 title: Attendance Statistics
 published: '2000-01-01'
 column_slug: event-coverage

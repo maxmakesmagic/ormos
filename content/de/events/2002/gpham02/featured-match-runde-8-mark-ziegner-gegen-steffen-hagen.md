@@ -2,7 +2,6 @@
 id: ypcyvwtj
 kind: event
 lang: de
-path: /de/events/2002/gpham02/featured-match-runde-8-mark-ziegner-gegen-steffen-hagen
 title: 'Featured Match Runde 8: Mark Ziegner gegen Steffen Hagen'
 published: null
 column_slug: null

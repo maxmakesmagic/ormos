@@ -2,7 +2,6 @@
 id: qq2ac9t3
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2008/02-14-round-2-results
 title: Round 2 Results
 published: '2008-02-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6fs30wb1
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/02-26-standard-updates-and-oddities
 title: 'Standard: Updates and Oddities'
 published: '2015-02-26'
 column_slug: perilous-research

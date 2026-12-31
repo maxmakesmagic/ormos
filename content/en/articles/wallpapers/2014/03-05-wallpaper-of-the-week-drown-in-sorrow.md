@@ -2,7 +2,6 @@
 id: 4s0bt8y8
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/03-05-wallpaper-of-the-week-drown-in-sorrow
 title: 'Wallpaper of the Week: Drown in Sorrow'
 published: '2014-03-05'
 column_slug: wallpapers

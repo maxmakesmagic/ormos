@@ -2,7 +2,6 @@
 id: zf49f97w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-26-2003-grand-prix-singapore-photo-coverage
 title: 2003 Grand Prix Singapore Photo Coverage
 published: '2003-03-26'
 column_slug: event-coverage

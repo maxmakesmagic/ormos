@@ -2,7 +2,6 @@
 id: vpzpc3md
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-04-meet-the-digital-event-coordinators
 title: Meet The Digital Event Coordinators
 published: '2014-06-04'
 column_slug: feature

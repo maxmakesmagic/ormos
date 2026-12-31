@@ -2,7 +2,6 @@
 id: dtpzrw2t
 kind: event
 lang: nob
-path: /nob/events/2007/gpsto07/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

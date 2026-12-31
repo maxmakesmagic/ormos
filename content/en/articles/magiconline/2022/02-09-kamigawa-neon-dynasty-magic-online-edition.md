@@ -2,7 +2,6 @@
 id: 8z09medj
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/02-09-kamigawa-neon-dynasty-magic-online-edition
 title: 'Kamigawa: Neon Dynasty – Magic Online Edition'
 published: '2022-02-09'
 column_slug: magiconline

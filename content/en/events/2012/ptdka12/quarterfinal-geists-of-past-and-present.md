@@ -2,7 +2,6 @@
 id: m62nymtk
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/quarterfinal-geists-of-past-and-present
 title: Quarterfinal Geists of Past and Present
 published: '2012-02-12'
 column_slug: null

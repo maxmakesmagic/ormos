@@ -2,7 +2,6 @@
 id: pbmrwsd2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-19-pro-tour-los-angeles-preview-deck-doctors-without-borders
 title: 'Pro Tour-Los Angeles Preview: Deck Doctors Without Borders'
 published: '2005-10-19'
 column_slug: event-coverage

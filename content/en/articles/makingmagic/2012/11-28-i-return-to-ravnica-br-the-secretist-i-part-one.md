@@ -2,7 +2,6 @@
 id: y9w7keey
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/11-28-i-return-to-ravnica-br-the-secretist-i-part-one
 title: '<i>Return to Ravnica: <br/>The Secretist</i>, Part One'
 published: '2012-11-28'
 column_slug: makingmagic

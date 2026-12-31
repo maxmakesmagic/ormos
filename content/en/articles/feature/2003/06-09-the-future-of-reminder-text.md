@@ -2,7 +2,6 @@
 id: nbcmer3b
 kind: article
 lang: en
-path: /en/articles/feature/2003/06-09-the-future-of-reminder-text
 title: The Future of Reminder Text
 published: '2003-06-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 06mjpg80
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/quarterfinals-philip-napoli-vs-wesley-hovanec
 title: 'QUARTERFINALS: PHILIP NAPOLI VS. WESLEY HOVANEC'
 published: '2014-07-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wwctng6w
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/09-10-round-6-results
 title: Round 6 Results
 published: '2005-09-10'
 column_slug: event-coverage

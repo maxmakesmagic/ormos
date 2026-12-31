@@ -2,7 +2,6 @@
 id: n2274khm
 kind: event
 lang: en
-path: /en/events/2014/ptktk/pro-tour-khans-of-tarkir-photo-essay
 title: PRO TOUR KHANS OF TARKIR PHOTO ESSAY
 published: '2014-10-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 01w1hgd6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/11-24-standard-abzan-warriors
 title: Standard Abzan Warriors
 published: '2015-11-24'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 2859dnwv
 kind: article
 lang: en
-path: /en/articles/arcana/2006/01-05-mistform-ultimus-watch-ravnica-edition
 title: 'Mistform Ultimus Watch: Ravnica Edition'
 published: '2006-01-05'
 column_slug: arcana

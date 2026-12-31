@@ -2,7 +2,6 @@
 id: pwr32v92
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-15-day-1-player-list
 title: Day 1 Player List
 published: '2005-10-15'
 column_slug: event-coverage

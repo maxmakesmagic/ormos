@@ -2,7 +2,6 @@
 id: sffe092r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-09-round-3-results
 title: Round 3 Results
 published: '2007-02-09'
 column_slug: event-coverage

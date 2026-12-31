@@ -2,7 +2,6 @@
 id: x673emx3
 kind: event
 lang: en
-path: /en/events/2015/modern-premier-2014-07-29/modern-premier
 title: Modern Premier
 published: '2014-07-29'
 column_slug: null

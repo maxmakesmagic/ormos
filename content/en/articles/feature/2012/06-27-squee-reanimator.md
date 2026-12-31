@@ -2,7 +2,6 @@
 id: 46ztvj6g
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-27-squee-reanimator
 title: Squee Reanimator
 published: '2012-06-27'
 column_slug: feature

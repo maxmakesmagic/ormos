@@ -2,7 +2,6 @@
 id: mk2fz2cf
 kind: event
 lang: en
-path: /en/events/2016/vintage-daily-2016-03-28/vintage-daily
 title: Vintage Daily
 published: '2016-03-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z0qnkqb8
 kind: event
 lang: en
-path: /en/events/2016/gppit16/semifinals-3-steve-rubin-green-white-tokens-vs-evan-petre-green-white-tokens
 title: 'Semifinals: (3) Steve Rubin (Green-White Tokens) vs. Evan Petre (Green-White
   Tokens)'
 published: '2016-06-27'

@@ -2,7 +2,6 @@
 id: 30xzthej
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2017-12-11/pauper-challenge
 title: Pauper Challenge
 published: '2017-12-11'
 column_slug: null

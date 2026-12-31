@@ -2,7 +2,6 @@
 id: p0nqg7yy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-top-32-decks
 title: Top 32 Decks
 published: '2003-08-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h120znzr
 kind: event
 lang: en
-path: /en/events/2022/competitive-legacy-constructed-league-2017-11-13/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2017-11-13'
 column_slug: null

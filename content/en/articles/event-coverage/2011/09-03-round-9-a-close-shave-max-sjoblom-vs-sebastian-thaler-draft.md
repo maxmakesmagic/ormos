@@ -2,7 +2,6 @@
 id: 5cp51ve4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-round-9-a-close-shave-max-sjoblom-vs-sebastian-thaler-draft
 title: 'Round 9: A Close Shave Max Sjöblom vs. Sebastian Thaler (Draft)'
 published: '2011-09-03'
 column_slug: event-coverage

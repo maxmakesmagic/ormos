@@ -2,7 +2,6 @@
 id: 0g1zftpy
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/04-18-magic-online-bug-blog-april-18-2019
 title: Magic Online Bug Blog April 18, 2019
 published: '2019-04-18'
 column_slug: magiconline

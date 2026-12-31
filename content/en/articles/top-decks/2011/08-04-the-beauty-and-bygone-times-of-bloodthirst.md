@@ -2,7 +2,6 @@
 id: 2rnrfj0w
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/08-04-the-beauty-and-bygone-times-of-bloodthirst
 title: The Beauty and Bygone Times of Bloodthirst
 published: '2011-08-04'
 column_slug: top-decks

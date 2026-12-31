@@ -2,7 +2,6 @@
 id: 28dw6yj6
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-28dw6yj6
 title: TOP 8 DECKLISTS
 published: 2016-01-11
 event_code: null

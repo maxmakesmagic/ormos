@@ -2,7 +2,6 @@
 id: r71em816
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2010/03-21-grand-prixyokohama-round-13-pairings
 title: 'Grand Prix–Yokohama: Round 13 Pairings'
 published: '2010-03-21'
 column_slug: event-coverage

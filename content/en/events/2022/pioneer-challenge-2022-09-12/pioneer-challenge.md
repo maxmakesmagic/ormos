@@ -2,7 +2,6 @@
 id: 2ng4baya
 kind: event
 lang: en
-path: /en/events/2022/pioneer-challenge-2022-09-12/pioneer-challenge
 title: Pioneer Challenge
 published: '2022-09-12'
 column_slug: null

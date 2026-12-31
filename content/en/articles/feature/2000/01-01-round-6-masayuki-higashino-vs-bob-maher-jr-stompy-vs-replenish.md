@@ -2,7 +2,6 @@
 id: zwzvrzh6
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-6-masayuki-higashino-vs-bob-maher-jr-stompy-vs-replenish
 title: 'Round 6: Masayuki Higashino vs. Bob Maher, Jr. Stompy vs. Replenish'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: bfwb0bq9
 kind: event
 lang: en
-path: /en/events/2017/ptxln/pro-tour-ixalan-3-0-drafters
 title: Pro Tour Ixalan 3-0 Drafters
 published: '2017-11-03'
 column_slug: null

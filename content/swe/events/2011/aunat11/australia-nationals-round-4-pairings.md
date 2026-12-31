@@ -2,7 +2,6 @@
 id: kpa3qa3v
 kind: event
 lang: swe
-path: /swe/events/2011/aunat11/australia-nationals-round-4-pairings
 title: 'Australia Nationals: Round 4 Pairings'
 published: '2011-07-22'
 column_slug: null

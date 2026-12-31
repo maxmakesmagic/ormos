@@ -2,7 +2,6 @@
 id: qk185tk9
 kind: event
 lang: en
-path: /en/events/2011/league-facts/return-to-ravnica-league
 title: Return to Ravnica League
 published: null
 column_slug: null

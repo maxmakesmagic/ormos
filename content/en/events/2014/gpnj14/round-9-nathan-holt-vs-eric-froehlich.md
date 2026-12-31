@@ -2,7 +2,6 @@
 id: zpg35bq9
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-9-nathan-holt-vs-eric-froehlich
 title: 'ROUND 9: NATHAN HOLT VS. ERIC FROEHLICH'
 published: '2014-11-16'
 column_slug: null

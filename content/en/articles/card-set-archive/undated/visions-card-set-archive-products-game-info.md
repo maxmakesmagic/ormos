@@ -2,7 +2,6 @@
 id: az8cq2fn
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/visions-card-set-archive-products-game-info
 title: VISIONS - CARD SET ARCHIVE – PRODUCTS – GAME INFO
 published: null
 column_slug: card-set-archive

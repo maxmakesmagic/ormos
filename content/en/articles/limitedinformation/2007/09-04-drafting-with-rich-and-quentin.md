@@ -2,7 +2,6 @@
 id: rptr75se
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/09-04-drafting-with-rich-and-quentin
 title: Drafting with Rich and Quentin
 published: '2007-09-04'
 column_slug: limitedinformation

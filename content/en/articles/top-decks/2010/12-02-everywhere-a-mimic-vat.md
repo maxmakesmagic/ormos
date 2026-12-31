@@ -2,7 +2,6 @@
 id: 0pm1j368
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/12-02-everywhere-a-mimic-vat
 title: Everywhere a Mimic Vat
 published: '2010-12-02'
 column_slug: top-decks

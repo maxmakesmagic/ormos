@@ -2,7 +2,6 @@
 id: 42ae98e2
 kind: story
 lang: en
-path: /story/planeswalkers/geyadrone-dihada
 title: Geyadrone Dihada
 published: null
 authors: []

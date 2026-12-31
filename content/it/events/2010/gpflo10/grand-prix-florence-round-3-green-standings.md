@@ -2,7 +2,6 @@
 id: ccd05gz1
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-3-green-standings
 title: Grand Prix-Florence Round 3 Green Standings
 published: '2010-11-27'
 column_slug: null

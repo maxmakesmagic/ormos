@@ -2,7 +2,6 @@
 id: xrbttraf
 kind: event
 lang: en
-path: /en/events/2019/standard-ptq-2018-05-27/standard-ptq
 title: Standard PTQ
 published: '2018-05-27'
 column_slug: null

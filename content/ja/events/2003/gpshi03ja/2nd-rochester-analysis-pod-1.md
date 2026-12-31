@@ -2,7 +2,6 @@
 id: egr5b9w4
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/2nd-rochester-analysis-pod-1
 title: '2nd Rochester Analysis: Pod 1'
 published: null
 column_slug: null

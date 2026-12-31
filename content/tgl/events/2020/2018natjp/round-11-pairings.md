@@ -2,7 +2,6 @@
 id: 4pc1kgnk
 kind: event
 lang: tgl
-path: /tgl/events/2020/2018natjp/round-11-pairings
 title: Round 11 Pairings
 published: '2018-09-07'
 column_slug: null

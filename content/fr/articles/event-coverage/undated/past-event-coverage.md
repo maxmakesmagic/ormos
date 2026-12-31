@@ -2,7 +2,6 @@
 id: p7aw6web
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/past-event-coverage
 title: Past Event Coverage
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: v05g2gby
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-18-round-2-feature-match-kush-patel-tj-collectibles-vs-jordan-mckible-hammers
 title: 'Round 2 Feature Match: Kush Patel (TJ Collectibles) vs. Jordan McKible (Hammer’s
   Comics)'
 published: '2003-07-18'

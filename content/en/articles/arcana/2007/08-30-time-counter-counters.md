@@ -2,7 +2,6 @@
 id: 4mj1jbc6
 kind: article
 lang: en
-path: /en/articles/arcana/2007/08-30-time-counter-counters
 title: Time Counter Counters
 published: '2007-08-30'
 column_slug: arcana

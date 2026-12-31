@@ -2,7 +2,6 @@
 id: vpv70gh4
 kind: event
 lang: nob
-path: /nob/events/2016/gprot16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-11-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w7fmda63
 kind: event
 lang: swe
-path: /swe/events/2013/gpvie13/grand-prix-vienna-2013-round-12-standings
 title: Grand Prix Vienna 2013 Round 12 Standings
 published: '2013-12-01'
 column_slug: null

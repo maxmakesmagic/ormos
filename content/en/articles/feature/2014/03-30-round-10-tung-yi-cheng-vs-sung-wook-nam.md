@@ -2,7 +2,6 @@
 id: k87k7r1q
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-30-round-10-tung-yi-cheng-vs-sung-wook-nam
 title: 'ROUND 10: TUNG-YI CHENG VS. SUNG WOOK NAM'
 published: '2014-03-30'
 column_slug: feature

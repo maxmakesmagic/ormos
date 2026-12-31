@@ -2,7 +2,6 @@
 id: 1ha63v2e
 kind: event
 lang: en
-path: /en/events/2008/gpcop08/day-1-coverage
 title: Day 1 Coverage
 published: null
 column_slug: null

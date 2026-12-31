@@ -2,7 +2,6 @@
 id: 5zsscrbf
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/03-14-deckbuilding-on-a-diet
 title: Deckbuilding on a Diet
 published: '2002-03-14'
 column_slug: houseofcards

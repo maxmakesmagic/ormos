@@ -2,7 +2,6 @@
 id: zazrk1hw
 kind: event
 lang: en
-path: /en/events/2011/amsterdam10-wpnrules/wpn-championshipamsterdam-official-rules-2
 title: WPN Championship–Amsterdam Official Rules
 published: null
 column_slug: null

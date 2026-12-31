@@ -2,7 +2,6 @@
 id: 1y0dp5sm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-memphis-1999
 title: Grand-Prix Memphis 1999
 published: null
 column_slug: event-coverage

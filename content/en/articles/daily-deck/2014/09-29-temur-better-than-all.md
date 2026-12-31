@@ -2,7 +2,6 @@
 id: jrvrwasv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-29-temur-better-than-all
 title: Temur, Better Than All
 published: '2014-09-29'
 column_slug: daily-deck

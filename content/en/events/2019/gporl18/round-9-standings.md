@@ -2,7 +2,6 @@
 id: pztmp9b2
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-9-standings
 title: Round 9 Standings
 published: '2018-08-10'
 column_slug: null

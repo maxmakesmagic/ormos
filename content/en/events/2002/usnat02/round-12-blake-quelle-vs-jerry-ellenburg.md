@@ -2,7 +2,6 @@
 id: qjq3wsq3
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-12-blake-quelle-vs-jerry-ellenburg
 title: 'Round 12: Blake Quelle vs. Jerry Ellenburg'
 published: null
 column_slug: null

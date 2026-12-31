@@ -2,7 +2,6 @@
 id: nkcqfm60
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/06-05-magic-online-announcements-june-05-2018
 title: Magic Online Announcements, June 05, 2018
 published: '2018-06-05'
 column_slug: magiconline

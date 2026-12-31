@@ -2,7 +2,6 @@
 id: mcn9x68f
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-7-nicolas-labarre-vs-roc-herms-pont-r-w-vs-r-g
 title: 'Round 7: Nicolas Labarre vs. Roc Herms Pont R/W vs. R/G'
 published: '2000-01-01'
 column_slug: feature

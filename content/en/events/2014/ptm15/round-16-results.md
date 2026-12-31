@@ -2,7 +2,6 @@
 id: nsvv91v2
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-16-results
 title: ROUND 16 RESULTS
 published: '2014-08-03'
 column_slug: null

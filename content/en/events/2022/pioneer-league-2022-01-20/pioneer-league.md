@@ -2,7 +2,6 @@
 id: 47c2tqv0
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2022-01-20/pioneer-league
 title: Pioneer League
 published: '2022-01-20'
 column_slug: null

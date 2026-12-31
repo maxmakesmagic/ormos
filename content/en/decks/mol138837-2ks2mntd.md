@@ -2,7 +2,6 @@
 id: 2ks2mntd
 kind: deck
 lang: en
-path: /en/decks/mol138837-2ks2mntd
 title: Magic Online Premier Event Top 8 Decklists (mol138837)
 published: null
 event_code: null

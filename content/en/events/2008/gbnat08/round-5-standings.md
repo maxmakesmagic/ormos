@@ -2,7 +2,6 @@
 id: eh6g1p6e
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

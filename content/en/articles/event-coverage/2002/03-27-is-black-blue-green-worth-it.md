@@ -2,7 +2,6 @@
 id: 0mzjg2jh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-27-is-black-blue-green-worth-it
 title: Is Black-Blue-Green Worth It?
 published: '2002-03-27'
 column_slug: event-coverage

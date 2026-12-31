@@ -2,7 +2,6 @@
 id: fz23ce7p
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-4-standings
 title: Round 4 Standings
 published: '2018-08-10'
 column_slug: null

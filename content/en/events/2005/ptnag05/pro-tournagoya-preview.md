@@ -2,7 +2,6 @@
 id: epsa1yy4
 kind: event
 lang: en
-path: /en/events/2005/ptnag05/pro-tournagoya-preview
 title: Pro Tour–Nagoya Preview
 published: null
 column_slug: null

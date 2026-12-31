@@ -2,7 +2,6 @@
 id: efj7rppc
 kind: event
 lang: de
-path: /de/articles/event-coverage/2018/06-14-round-11-standings
 title: Round 11 Standings
 published: '2018-06-14'
 column_slug: event-coverage

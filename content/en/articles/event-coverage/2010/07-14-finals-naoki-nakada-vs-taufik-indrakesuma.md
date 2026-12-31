@@ -2,7 +2,6 @@
 id: 9zydys6y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-14-finals-naoki-nakada-vs-taufik-indrakesuma
 title: Finals - Naoki Nakada vs Taufik Indrakesuma
 published: '2010-07-14'
 column_slug: event-coverage

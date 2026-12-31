@@ -2,7 +2,6 @@
 id: hbbj9zm4
 kind: event
 lang: en
-path: /en/events/2003/natjp03/quarterfinals-nao-atsuta-vs-tooru-maegawa
 title: 'Quarterfinals: Nao Atsuta vs. Tooru Maegawa'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: tc1yqd90
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/11-30-round-3-pairings
 title: Round 3 Pairings
 published: '2013-11-30'
 column_slug: event-coverage

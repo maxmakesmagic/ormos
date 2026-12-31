@@ -2,7 +2,6 @@
 id: 2fcq9mpj
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-streaks
 title: 'Wise Words: Streaks'
 published: '2003-07-11'
 column_slug: null

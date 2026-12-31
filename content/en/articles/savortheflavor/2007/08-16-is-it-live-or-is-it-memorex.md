@@ -2,7 +2,6 @@
 id: zhecwe7r
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/08-16-is-it-live-or-is-it-memorex
 title: Is it Live, or Is it Memorex?
 published: '2007-08-16'
 column_slug: savortheflavor

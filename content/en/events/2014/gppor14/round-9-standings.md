@@ -2,7 +2,6 @@
 id: c2vv42n9
 kind: event
 lang: en
-path: /en/events/2014/gppor14/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2014-08-10'
 column_slug: null

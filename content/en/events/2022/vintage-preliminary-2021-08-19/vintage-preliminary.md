@@ -2,7 +2,6 @@
 id: 5e34pfhe
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2021-08-19/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-08-19'
 column_slug: null

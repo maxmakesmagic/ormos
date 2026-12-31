@@ -2,7 +2,6 @@
 id: 4mnaf2ej
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-1-results
 title: ROUND 1 RESULTS
 published: '2014-08-01'
 column_slug: null

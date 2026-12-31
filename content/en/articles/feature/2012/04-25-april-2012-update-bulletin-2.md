@@ -2,7 +2,6 @@
 id: knzqqh9y
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-25-april-2012-update-bulletin-2
 title: April 2012 Update Bulletin
 published: '2012-04-25'
 column_slug: feature

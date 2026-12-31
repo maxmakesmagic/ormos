@@ -2,7 +2,6 @@
 id: 6njwn30d
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/06-30-welcome-to-the-block
 title: Welcome to the Block
 published: '2004-06-30'
 column_slug: swimmingwithsharks

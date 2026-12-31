@@ -2,7 +2,6 @@
 id: b60s18w3
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/02-13-100-card-singleton-daily-206458211
 title: '100 Card Singleton Daily #206458211'
 published: '2011-02-13'
 column_slug: magic-online-results

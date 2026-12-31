@@ -2,7 +2,6 @@
 id: p8b2sgqa
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-09-02'
 column_slug: null

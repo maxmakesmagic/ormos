@@ -2,7 +2,6 @@
 id: p3xh3ebq
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/pairings-round-9
 title: Pairings Round 9
 published: '2008-11-21'
 column_slug: null

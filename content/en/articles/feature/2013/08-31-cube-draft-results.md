@@ -2,7 +2,6 @@
 id: ba3swa9f
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-31-cube-draft-results
 title: Cube Draft Results
 published: '2013-08-31'
 column_slug: feature

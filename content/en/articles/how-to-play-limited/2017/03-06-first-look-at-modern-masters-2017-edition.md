@@ -2,7 +2,6 @@
 id: 9fz94rd6
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2017/03-06-first-look-at-modern-masters-2017-edition
 title: First Look at Modern Masters 2017 Edition
 published: '2017-03-06'
 column_slug: how-to-play-limited

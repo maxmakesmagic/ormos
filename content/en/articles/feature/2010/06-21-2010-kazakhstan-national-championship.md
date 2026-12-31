@@ -2,7 +2,6 @@
 id: 3036jzed
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-21-2010-kazakhstan-national-championship
 title: 2010 Kazakhstan National Championship
 published: '2010-06-21'
 column_slug: feature

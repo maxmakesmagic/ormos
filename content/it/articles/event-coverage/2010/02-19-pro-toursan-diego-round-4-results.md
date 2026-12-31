@@ -2,7 +2,6 @@
 id: p2szdc4e
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/02-19-pro-toursan-diego-round-4-results
 title: Pro Tour–San Diego Round 4 Results
 published: '2010-02-19'
 column_slug: event-coverage

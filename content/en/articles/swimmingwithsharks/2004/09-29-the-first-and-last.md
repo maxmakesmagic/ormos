@@ -2,7 +2,6 @@
 id: sd6sgkc7
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/09-29-the-first-and-last
 title: The First and Last
 published: '2004-09-29'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: p31f56kb
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-1-stan-van-der-velden-vs-jelger-wiegersma
 title: 'Round 1: Stan van der Velden vs. Jelger Wiegersma'
 published: null
 column_slug: null

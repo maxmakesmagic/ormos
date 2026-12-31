@@ -2,7 +2,6 @@
 id: gnz8kwx6
 kind: event
 lang: en
-path: /en/events/2002/euro02/european-championship-recap
 title: European Championship Recap
 published: null
 column_slug: null

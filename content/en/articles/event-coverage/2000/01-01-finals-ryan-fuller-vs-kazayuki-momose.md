@@ -2,7 +2,6 @@
 id: 29xh55bb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-ryan-fuller-vs-kazayuki-momose
 title: 'Finals: Ryan Fuller vs. Kazayuki Momose'
 published: '2000-01-01'
 column_slug: event-coverage

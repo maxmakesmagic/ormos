@@ -2,7 +2,6 @@
 id: r809stfg
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/06-29-deck-challenge-iii-vote-off
 title: Deck Challenge III Vote Off!
 published: '2006-06-29'
 column_slug: intotheaether

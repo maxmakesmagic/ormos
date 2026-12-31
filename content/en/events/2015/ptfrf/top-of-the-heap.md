@@ -2,7 +2,6 @@
 id: tnj53m5k
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/top-of-the-heap
 title: Top of the Heap
 published: '2015-02-08'
 column_slug: null

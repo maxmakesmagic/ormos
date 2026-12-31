@@ -2,7 +2,6 @@
 id: 7yt6axmc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-second-draft-kasuyuki-momose
 title: 'Second Draft: Kasuyuki Momose'
 published: '2002-06-01'
 column_slug: event-coverage

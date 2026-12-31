@@ -2,7 +2,6 @@
 id: 8t7derav
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/05-20-building-on-a-budget-recycled-zombies
 title: Building On A Budget - Recycled Zombies
 published: '2003-05-20'
 column_slug: buildingonabudget

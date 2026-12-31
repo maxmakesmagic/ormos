@@ -2,7 +2,6 @@
 id: cevt3h4d
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2004/05-30-round-12-standings
 title: Round 12 Standings
 published: '2004-05-30'
 column_slug: event-coverage

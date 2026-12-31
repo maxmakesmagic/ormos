@@ -2,7 +2,6 @@
 id: yv9nxz8x
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-09-pyromancers-howl
 title: Pyromancer's Howl
 published: '2009-12-09'
 column_slug: feature

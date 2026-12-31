@@ -2,7 +2,6 @@
 id: wyprvrws
 kind: deck
 lang: en
-path: /en/decks/mol104614-wyprvrws
 title: Magic Online Premier Event Top 8 Decklists (mol104614)
 published: null
 event_code: null

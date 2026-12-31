@@ -2,7 +2,6 @@
 id: d1xf5jf6
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/round-3-the-minds-that-bind
 title: 'Round 3: The Minds that Bind'
 published: '2013-02-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e30s5ksy
 kind: deck
 lang: en
-path: /en/decks/21-23-point-standard-decklists-e30s5ksy
 title: 21-23 Point Standard Decklists
 published: 2017-05-14
 event_code: null

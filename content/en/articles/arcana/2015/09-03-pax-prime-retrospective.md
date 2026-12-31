@@ -2,7 +2,6 @@
 id: pa5e5nqr
 kind: article
 lang: en
-path: /en/articles/arcana/2015/09-03-pax-prime-retrospective
 title: PAX Prime Retrospective
 published: '2015-09-03'
 column_slug: arcana

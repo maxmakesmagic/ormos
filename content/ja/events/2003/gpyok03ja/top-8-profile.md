@@ -2,7 +2,6 @@
 id: cfkm25cz
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03ja/top-8-profile
 title: Top 8 Profile
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: fkn181g2
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/player-list
 title: Player List
 published: null
 column_slug: null

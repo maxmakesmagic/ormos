@@ -2,7 +2,6 @@
 id: d666c0z5
 kind: event
 lang: en
-path: /en/events/2005/mi05/a-photo-tour-of-e3
 title: A Photo Tour of E3
 published: null
 column_slug: null

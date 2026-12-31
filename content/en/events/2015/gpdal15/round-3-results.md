@@ -2,7 +2,6 @@
 id: snge54wn
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-07-25'
 column_slug: null

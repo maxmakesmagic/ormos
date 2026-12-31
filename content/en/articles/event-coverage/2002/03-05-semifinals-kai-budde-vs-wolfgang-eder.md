@@ -2,7 +2,6 @@
 id: bx5vy1ca
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-05-semifinals-kai-budde-vs-wolfgang-eder
 title: 'Semifinals: Kai Budde vs. Wolfgang Eder'
 published: '2002-03-05'
 column_slug: event-coverage

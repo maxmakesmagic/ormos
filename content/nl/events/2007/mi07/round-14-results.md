@@ -2,7 +2,6 @@
 id: ja5hb48b
 kind: event
 lang: nl
-path: /nl/events/2007/mi07/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

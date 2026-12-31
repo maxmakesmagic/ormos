@@ -2,7 +2,6 @@
 id: xfsdbemg
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-xfsdbemg
 title: Day 1 Undefeated Decklists
 published: 2017-02-26
 event_code: null

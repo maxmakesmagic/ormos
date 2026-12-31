@@ -2,7 +2,6 @@
 id: m03djwjb
 kind: article
 lang: en
-path: /en/articles/feature/2022/06-27-updated-release-timing-for-warhammer-40-000-commander-decks
 title: Updated Release Timing for Warhammer 40,000 Commander Decks
 published: '2022-06-27'
 column_slug: feature

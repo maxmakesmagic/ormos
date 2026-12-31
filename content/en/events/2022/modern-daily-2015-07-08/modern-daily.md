@@ -2,7 +2,6 @@
 id: 4bcgyapv
 kind: event
 lang: en
-path: /en/events/2022/modern-daily-2015-07-08/modern-daily
 title: Modern Daily
 published: '2015-07-08'
 column_slug: null

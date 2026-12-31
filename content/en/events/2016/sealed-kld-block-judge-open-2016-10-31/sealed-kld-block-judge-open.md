@@ -2,7 +2,6 @@
 id: r9whk6j6
 kind: event
 lang: en
-path: /en/events/2016/sealed-kld-block-judge-open-2016-10-31/sealed-kld-block-judge-open
 title: Sealed KLD Block Judge Open
 published: '2016-10-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ezc49qh4
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-01-04'
 column_slug: null

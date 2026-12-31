@@ -2,7 +2,6 @@
 id: 33144m63
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/01-24-the-all-winners-squad
 title: The All-Winners Squad
 published: '2008-01-24'
 column_slug: swimmingwithsharks

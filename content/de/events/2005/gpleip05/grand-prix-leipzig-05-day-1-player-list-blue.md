@@ -2,7 +2,6 @@
 id: 4b37zt14
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-day-1-player-list-blue
 title: Grand Prix Leipzig 05 - Day 1 Player List (Blue)
 published: null
 column_slug: null

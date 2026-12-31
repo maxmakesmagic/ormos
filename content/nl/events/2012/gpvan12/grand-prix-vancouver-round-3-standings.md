@@ -2,7 +2,6 @@
 id: 3wc1phns
 kind: event
 lang: nl
-path: /nl/events/2012/gpvan12/grand-prix-vancouver-round-3-standings
 title: Grand Prix Vancouver Round 3 Standings
 published: '2012-06-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j3ynf4dx
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/round-9-feature-match-gao-yan-liu-vs-watanabe-mihara-ichikawa
 title: 'Round 9 Feature Match: Gao/Yan/Liu vs. Watanabe/Mihara/Ichikawa'
 published: '2015-10-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ny8kkqxp
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-20-decks-of-the-week-10-20-2011
 title: 'Decks of the Week: 10/20/2011'
 published: '2011-10-20'
 column_slug: feature

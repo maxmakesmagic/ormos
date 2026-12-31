@@ -2,7 +2,6 @@
 id: 9a54tyap
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2012/07-28-grand-prix-shanghairound-3-pairings
 title: Grand Prix ShanghaiRound 3 Pairings
 published: '2012-07-28'
 column_slug: event-coverage

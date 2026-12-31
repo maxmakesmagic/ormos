@@ -2,7 +2,6 @@
 id: 82vdn8em
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-deck-tech-cheesequake
 title: 'Deck Tech: Cheesequake'
 published: '2004-08-15'
 column_slug: event-coverage

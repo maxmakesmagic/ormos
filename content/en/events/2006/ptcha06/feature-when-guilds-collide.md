@@ -2,7 +2,6 @@
 id: 1vx5nhyh
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/feature-when-guilds-collide
 title: 'Feature: When Guilds Collide'
 published: null
 column_slug: null

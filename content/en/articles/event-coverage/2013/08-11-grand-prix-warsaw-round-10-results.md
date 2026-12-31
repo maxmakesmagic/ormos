@@ -2,7 +2,6 @@
 id: 5cw8ms39
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-11-grand-prix-warsaw-round-10-results
 title: Grand Prix Warsaw Round 10 Results
 published: '2013-08-11'
 column_slug: event-coverage

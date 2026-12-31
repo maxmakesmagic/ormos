@@ -2,7 +2,6 @@
 id: by3xw6dn
 kind: event
 lang: en
-path: /en/events/2021/vintage-preliminary-2021-01-21/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-01-21'
 column_slug: null

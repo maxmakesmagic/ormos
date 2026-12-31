@@ -2,7 +2,6 @@
 id: mq5pnjty
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-12-rich-hoaen-temur-aetherworks-vs-makis-matsoukas-red-white-tokens
 title: 'Round 12: Rich Hoaen (Temur Aetherworks) vs. Makis Matsoukas (Red-White Tokens)'
 published: '2016-10-15'
 column_slug: null

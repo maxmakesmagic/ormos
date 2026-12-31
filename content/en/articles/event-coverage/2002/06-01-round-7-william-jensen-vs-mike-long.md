@@ -2,7 +2,6 @@
 id: 0sxw3fbs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-7-william-jensen-vs-mike-long
 title: 'Round 7: William Jensen vs. Mike Long'
 published: '2002-06-01'
 column_slug: event-coverage

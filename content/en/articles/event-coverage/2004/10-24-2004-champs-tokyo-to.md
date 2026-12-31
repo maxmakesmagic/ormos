@@ -2,7 +2,6 @@
 id: nj0deybk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-24-2004-champs-tokyo-to
 title: '2004 Champs: Tokyo-to'
 published: '2004-10-24'
 column_slug: event-coverage

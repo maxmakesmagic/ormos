@@ -2,7 +2,6 @@
 id: ettw1tcn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-phoenix-foundation-vs-a-little-too-sick
 title: 'Round 12: Phoenix Foundation vs. A Little Too Sick'
 published: '2000-01-01'
 column_slug: event-coverage

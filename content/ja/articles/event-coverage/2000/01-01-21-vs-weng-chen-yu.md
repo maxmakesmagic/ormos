@@ -2,7 +2,6 @@
 id: dk5v562a
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-21-vs-weng-chen-yu
 title: 'ラウンド 21: 森田雅彦 VS Weng chen yu'
 published: '2000-01-01'
 column_slug: event-coverage

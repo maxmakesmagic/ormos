@@ -2,7 +2,6 @@
 id: 9ysm1bt3
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/07-14-power-level-errata-b-gone
 title: Power-Level-Errata-B-Gone
 published: '2006-07-14'
 column_slug: latestdevelopments

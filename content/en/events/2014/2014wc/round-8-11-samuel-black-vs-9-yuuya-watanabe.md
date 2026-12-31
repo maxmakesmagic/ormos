@@ -2,7 +2,6 @@
 id: phf67481
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-8-11-samuel-black-vs-9-yuuya-watanabe
 title: 'ROUND 8: (11) SAMUEL BLACK VS. (9) YUUYA WATANABE'
 published: '2014-12-03'
 column_slug: null

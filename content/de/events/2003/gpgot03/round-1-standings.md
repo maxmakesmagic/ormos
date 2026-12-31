@@ -2,7 +2,6 @@
 id: z1k3kfmg
 kind: event
 lang: de
-path: /de/events/2003/gpgot03/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

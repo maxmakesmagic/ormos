@@ -2,7 +2,6 @@
 id: jdbq5vp4
 kind: event
 lang: en
-path: /en/events/2013/wc13/modern-metagame-overview-and-analysis
 title: Modern Metagame Overview and Analysis
 published: '2013-08-04'
 column_slug: null

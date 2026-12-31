@@ -2,7 +2,6 @@
 id: 971ck3d0
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-04-product-shots
 title: Product Shots
 published: '2013-06-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4cq77wkg
 kind: event
 lang: de
-path: /de/events/2003/ptno03/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

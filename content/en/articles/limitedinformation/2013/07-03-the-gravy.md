@@ -2,7 +2,6 @@
 id: s0ea8qdq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/07-03-the-gravy
 title: The Gravy
 published: '2013-07-03'
 column_slug: limitedinformation

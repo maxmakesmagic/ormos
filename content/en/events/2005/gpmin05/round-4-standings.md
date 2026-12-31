@@ -2,7 +2,6 @@
 id: dw4p0m2y
 kind: event
 lang: en
-path: /en/events/2005/gpmin05/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

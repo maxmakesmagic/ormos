@@ -2,7 +2,6 @@
 id: q5hjbjks
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/08-28-round-5-green-results
 title: Round 5 Green Results
 published: '2010-08-28'
 column_slug: event-coverage

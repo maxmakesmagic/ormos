@@ -2,7 +2,6 @@
 id: xm2rvdqx
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-8-results-by-table-2
 title: Round 8 Results (by Table)
 published: null
 column_slug: feature

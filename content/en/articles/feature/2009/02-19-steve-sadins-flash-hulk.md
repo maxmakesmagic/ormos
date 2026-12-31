@@ -2,7 +2,6 @@
 id: dpff7phc
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-19-steve-sadins-flash-hulk
 title: Steve Sadin's Flash Hulk
 published: '2009-02-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 5ffkzgy5
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/12-04-control-in-standard
 title: Control in Standard
 published: '2014-12-04'
 column_slug: perilous-research

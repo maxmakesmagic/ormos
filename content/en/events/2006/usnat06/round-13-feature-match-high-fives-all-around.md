@@ -2,7 +2,6 @@
 id: bvkxnv88
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-13-feature-match-high-fives-all-around
 title: 'Round 13 Feature Match: High Fives All Around'
 published: null
 column_slug: null

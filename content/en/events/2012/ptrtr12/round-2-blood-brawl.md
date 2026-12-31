@@ -2,7 +2,6 @@
 id: h7y0jv0j
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/round-2-blood-brawl
 title: 'Round 2: Blood Brawl'
 published: '2012-10-19'
 column_slug: null

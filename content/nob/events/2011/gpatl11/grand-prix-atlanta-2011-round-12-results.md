@@ -2,7 +2,6 @@
 id: c5jdcptf
 kind: event
 lang: nob
-path: /nob/events/2011/gpatl11/grand-prix-atlanta-2011-round-12-results
 title: Grand Prix Atlanta 2011 Round 12 Results
 published: '2011-01-23'
 column_slug: null

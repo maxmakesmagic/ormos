@@ -2,7 +2,6 @@
 id: ypnk95mw
 kind: event
 lang: it
-path: /it/events/2006/frnat06/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

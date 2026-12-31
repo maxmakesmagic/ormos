@@ -2,7 +2,6 @@
 id: j3cwec1v
 kind: event
 lang: nob
-path: /nob/events/2012/gpsj12/grand-prix-san-jose-round-13-standings
 title: Grand Prix San Jose Round 13 Standings
 published: '2012-10-14'
 column_slug: null

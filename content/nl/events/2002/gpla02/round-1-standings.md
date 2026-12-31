@@ -2,7 +2,6 @@
 id: 18s4mjm6
 kind: event
 lang: nl
-path: /nl/events/2002/gpla02/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

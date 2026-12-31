@@ -2,7 +2,6 @@
 id: skvfrbew
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/04-23-blue-green-ribbons
 title: Blue-Green Ribbons
 published: '2021-04-23'
 column_slug: magic-story

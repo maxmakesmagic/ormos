@@ -2,7 +2,6 @@
 id: rt774nbr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-29-semifinals-joshua-wagener-vs-justin-gary
 title: 'Semifinals: Joshua Wagener vs. Justin Gary'
 published: '2003-06-29'
 column_slug: event-coverage

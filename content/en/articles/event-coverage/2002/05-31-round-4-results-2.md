@@ -2,7 +2,6 @@
 id: jw7qtqs5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-4-results-2
 title: Round 4 Results
 published: '2002-05-31'
 column_slug: event-coverage

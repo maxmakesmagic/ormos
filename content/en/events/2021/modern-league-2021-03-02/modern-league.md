@@ -2,7 +2,6 @@
 id: cesr90e3
 kind: event
 lang: en
-path: /en/events/2021/modern-league-2021-03-02/modern-league
 title: Modern League
 published: '2021-03-02'
 column_slug: null

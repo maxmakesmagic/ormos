@@ -2,7 +2,6 @@
 id: kr8ax1hh
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-11-pairings-by-player
 title: Round 11 Pairings (by Player)
 published: null
 column_slug: event-coverage

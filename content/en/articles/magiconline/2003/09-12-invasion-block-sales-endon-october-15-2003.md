@@ -2,7 +2,6 @@
 id: xdcnk85e
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/09-12-invasion-block-sales-endon-october-15-2003
 title: Invasion Block Sales EndOn October 15, 2003
 published: '2003-09-12'
 column_slug: magiconline

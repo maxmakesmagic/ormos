@@ -2,7 +2,6 @@
 id: vnm88gdn
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-13-round-1-feature-match-raul-mestre-valakut-vs-eugeni-sanchez-cawblade
 title: 'Round 1: Feature Match - Raúl Mestre (Valakut) vs. Eugeni Sánchez (CawBlade)'
 published: '2011-08-13'
 column_slug: event-coverage

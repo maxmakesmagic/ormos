@@ -2,7 +2,6 @@
 id: 3kwhhpga
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/02-07-round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-02-07'
 column_slug: event-coverage

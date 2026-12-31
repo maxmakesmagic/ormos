@@ -2,7 +2,6 @@
 id: fbbw9ae2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-10-round-14-pairings
 title: Round 14 Pairings
 published: '2003-05-10'
 column_slug: event-coverage

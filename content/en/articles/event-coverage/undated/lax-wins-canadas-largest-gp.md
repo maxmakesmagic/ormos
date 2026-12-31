@@ -2,7 +2,6 @@
 id: fpz1ezrq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/lax-wins-canadas-largest-gp
 title: Lax Wins Canada's Largest GP
 published: null
 column_slug: event-coverage

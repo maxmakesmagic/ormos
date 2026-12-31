@@ -2,7 +2,6 @@
 id: zfkx9dr8
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/2011-campeonato-nacional-guatemala
 title: 2011 Campeonato Nacional Guatemala
 published: null
 column_slug: event-coverage

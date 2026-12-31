@@ -2,7 +2,6 @@
 id: 7awa7nrg
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/02-26-live-coverage-of-2005-grand-prix-eindhoven-3
 title: Live Coverage of 2005 Grand Prix Eindhoven
 published: '2005-02-26'
 column_slug: event-coverage

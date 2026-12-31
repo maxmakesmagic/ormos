@@ -2,7 +2,6 @@
 id: mt0he1nk
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-03-grand-prix-lisbon-event-information
 title: Grand Prix Lisbon Event Information
 published: '2012-10-03'
 column_slug: feature

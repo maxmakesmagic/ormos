@@ -2,7 +2,6 @@
 id: 0bmz3j3w
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/road-trip-of-a-lifetime
 title: Road Trip of a Lifetime
 published: '2016-06-11'
 column_slug: null

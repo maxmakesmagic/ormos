@@ -2,7 +2,6 @@
 id: 3r1tkysr
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/05-11-round-4-pairings
 title: Round 4 Pairings
 published: '2002-05-11'
 column_slug: event-coverage

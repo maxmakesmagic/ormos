@@ -2,7 +2,6 @@
 id: ftf8gdvd
 kind: event
 lang: en
-path: /en/events/2016/gpsto16/crossing-the-finish-line-on-day-1-undefeated
 title: Crossing the Finish Line on Day 1, Undefeated
 published: '2016-07-30'
 column_slug: null

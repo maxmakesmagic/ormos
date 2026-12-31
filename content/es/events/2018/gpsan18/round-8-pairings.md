@@ -2,7 +2,6 @@
 id: mx4zsjj9
 kind: event
 lang: es
-path: /es/events/2018/gpsan18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-03-08'
 column_slug: null

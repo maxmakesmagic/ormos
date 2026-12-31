@@ -2,7 +2,6 @@
 id: 2hrqmc3q
 kind: event
 lang: it
-path: /it/events/2008/gppar08/blue-bracket-pairings-round-3
 title: 'Blue Bracket: Pairings Round 3'
 published: '2008-10-18'
 column_slug: null

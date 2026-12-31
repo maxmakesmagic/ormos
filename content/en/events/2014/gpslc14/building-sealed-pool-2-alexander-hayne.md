@@ -2,7 +2,6 @@
 id: nvrt9hsx
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/building-sealed-pool-2-alexander-hayne
 title: 'BUILDING SEALED POOL #2: ALEXANDER HAYNE'
 published: '2014-09-06'
 column_slug: null

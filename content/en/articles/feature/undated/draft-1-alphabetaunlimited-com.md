@@ -2,7 +2,6 @@
 id: 87er8f15
 kind: article
 lang: en
-path: /en/articles/feature/undated/draft-1-alphabetaunlimited-com
 title: 'Draft 1: AlphaBetaUnlimited.com'
 published: null
 column_slug: feature

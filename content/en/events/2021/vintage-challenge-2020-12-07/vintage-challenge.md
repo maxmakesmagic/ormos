@@ -2,7 +2,6 @@
 id: eecjxyfe
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2020-12-07/vintage-challenge
 title: Vintage Challenge
 published: '2020-12-07'
 column_slug: null

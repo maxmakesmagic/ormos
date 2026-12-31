@@ -2,7 +2,6 @@
 id: d7ppmzn9
 kind: deck
 lang: en
-path: /en/decks/day-1-9-0-decklists-d7ppmzn9
 title: Day 1 9-0 Decklists
 published: 2015-08-09
 event_code: null

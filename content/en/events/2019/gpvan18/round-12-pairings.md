@@ -2,7 +2,6 @@
 id: v63n4ma5
 kind: event
 lang: en
-path: /en/events/2019/gpvan18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-12-28'
 column_slug: null

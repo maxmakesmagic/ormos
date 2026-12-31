@@ -2,7 +2,6 @@
 id: hktv482q
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/08-10-1700-room-gone-8-4-queue-back
 title: 1700 Room Gone; 8/4 Queue Back
 published: '2004-08-10'
 column_slug: magiconline

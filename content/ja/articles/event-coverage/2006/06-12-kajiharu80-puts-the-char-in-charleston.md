@@ -2,7 +2,6 @@
 id: 1kyfctkv
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2006/06-12-kajiharu80-puts-the-char-in-charleston
 title: Kajiharu80 puts the Char in Charleston!
 published: '2006-06-12'
 column_slug: event-coverage

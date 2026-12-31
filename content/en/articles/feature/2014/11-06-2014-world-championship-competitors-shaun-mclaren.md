@@ -2,7 +2,6 @@
 id: 3d2nf8tv
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-06-2014-world-championship-competitors-shaun-mclaren
 title: '2014 World Championship Competitors: Shaun McLaren'
 published: '2014-11-06'
 column_slug: feature

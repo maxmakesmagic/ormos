@@ -2,7 +2,6 @@
 id: x43kjbq1
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/09-14-gnarls-barkley
 title: Gnarls Barkley
 published: '2007-09-14'
 column_slug: latestdevelopments

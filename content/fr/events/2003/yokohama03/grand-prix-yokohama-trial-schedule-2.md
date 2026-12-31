@@ -2,7 +2,6 @@
 id: hbf98asx
 kind: event
 lang: fr
-path: /fr/events/2003/yokohama03/grand-prix-yokohama-trial-schedule-2
 title: Grand Prix - Yokohama Trial Schedule
 published: null
 column_slug: null

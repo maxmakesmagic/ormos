@@ -2,7 +2,6 @@
 id: r3vs6nvd
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-13-pairings
 title: Round 13 Pairings
 published: '2015-11-01'
 column_slug: null

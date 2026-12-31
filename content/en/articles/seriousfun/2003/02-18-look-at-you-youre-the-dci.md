@@ -2,7 +2,6 @@
 id: 6wxbk7zh
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/02-18-look-at-you-youre-the-dci
 title: Look at You, You're The DCI
 published: '2003-02-18'
 column_slug: seriousfun

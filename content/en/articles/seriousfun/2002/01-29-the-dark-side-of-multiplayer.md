@@ -2,7 +2,6 @@
 id: xx4ez71c
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/01-29-the-dark-side-of-multiplayer
 title: The Dark Side of Multiplayer
 published: '2002-01-29'
 column_slug: seriousfun

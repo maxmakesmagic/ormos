@@ -2,7 +2,6 @@
 id: rhxxejnj
 kind: event
 lang: en
-path: /en/events/2017/ptakh/pro-tour-amonkhet-photo-essay
 title: Pro Tour Amonkhet Photo Essay
 published: '2017-05-15'
 column_slug: null

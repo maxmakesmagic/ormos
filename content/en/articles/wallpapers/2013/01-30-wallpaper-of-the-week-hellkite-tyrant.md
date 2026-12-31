@@ -2,7 +2,6 @@
 id: 2cg1wje9
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/01-30-wallpaper-of-the-week-hellkite-tyrant
 title: 'Wallpaper of the Week: Hellkite Tyrant'
 published: '2013-01-30'
 column_slug: wallpapers

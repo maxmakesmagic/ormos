@@ -2,7 +2,6 @@
 id: r5xqre3x
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2012/07-21-grand-prix-columbusround-7-pairings
 title: Grand Prix ColumbusRound 7 Pairings
 published: '2012-07-21'
 column_slug: event-coverage

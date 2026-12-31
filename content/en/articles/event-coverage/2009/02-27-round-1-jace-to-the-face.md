@@ -2,7 +2,6 @@
 id: 722zk61v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-27-round-1-jace-to-the-face
 title: 'Round 1: Jace to the Face'
 published: '2009-02-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dtq2vs16
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/05-30-mana-action
 title: Mana Action
 published: '2011-05-30'
 column_slug: makingmagic

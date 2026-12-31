@@ -2,7 +2,6 @@
 id: xeqczaw3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-21-mardu-control-at-pro-tour-khans-of-tarkir
 title: Mardu Control at Pro Tour Khans of Tarkir
 published: '2014-10-21'
 column_slug: daily-deck

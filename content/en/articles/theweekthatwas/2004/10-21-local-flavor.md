@@ -2,7 +2,6 @@
 id: txh3envt
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2004/10-21-local-flavor
 title: Local Flavor
 published: '2004-10-21'
 column_slug: theweekthatwas

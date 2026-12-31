@@ -2,7 +2,6 @@
 id: mvdahvcm
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-11-vs-antonino-de-rosa
 title: 'Round 11: 藤田 修(京都) vs. Antonino De Rosa(アメリカ)'
 published: null
 column_slug: null

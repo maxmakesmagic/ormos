@@ -2,7 +2,6 @@
 id: 0cxmsjqj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-30-round-5-joseph-crosby-vs-patrick-sullivan
 title: 'Round 5: Joseph Crosby vs. Patrick Sullivan'
 published: '2003-08-30'
 column_slug: event-coverage

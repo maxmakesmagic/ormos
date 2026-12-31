@@ -2,7 +2,6 @@
 id: 7ybp5ptt
 kind: event
 lang: en
-path: /en/events/2007/gpkit07/day-1-undefeated-decks
 title: Day 1 Undefeated Decks
 published: null
 column_slug: null

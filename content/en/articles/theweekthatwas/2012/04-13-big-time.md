@@ -2,7 +2,6 @@
 id: gz3ttfxe
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/04-13-big-time
 title: Big Time
 published: '2012-04-13'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: eg7t5j7c
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2005/10-05-digging-into-the-conclave
 title: Digging Into The Conclave
 published: '2005-10-05'
 column_slug: savortheflavor

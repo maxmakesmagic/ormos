@@ -2,7 +2,6 @@
 id: qjbvrpw3
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2021-12-12/pioneer-challenge
 title: Pioneer Challenge
 published: '2021-12-12'
 column_slug: null

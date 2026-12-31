@@ -2,7 +2,6 @@
 id: jm66j5b9
 kind: event
 lang: it
-path: /it/events/2005/itnat05/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

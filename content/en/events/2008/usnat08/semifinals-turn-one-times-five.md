@@ -2,7 +2,6 @@
 id: xmpemdae
 kind: event
 lang: en
-path: /en/events/2008/usnat08/semifinals-turn-one-times-five
 title: 'Semifinals: Turn One, Times Five'
 published: null
 column_slug: null

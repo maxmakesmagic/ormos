@@ -2,7 +2,6 @@
 id: 5wz34f79
 kind: article
 lang: en
-path: /en/articles/arcana/2012/04-24-the-achievement-card
 title: The Achievement Card
 published: '2012-04-24'
 column_slug: arcana

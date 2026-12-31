@@ -2,7 +2,6 @@
 id: gg843q7d
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/11-23-round-10-standings
 title: Round 10 Standings
 published: '2002-11-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xhe7jrkq
 kind: event
 lang: en
-path: /en/events/2009/worlds09/magic-rules-at-worlds-in-rome
 title: Magic Rules at Worlds in Rome
 published: '2009-09-15'
 column_slug: null

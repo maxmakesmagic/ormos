@@ -2,7 +2,6 @@
 id: dqtzrbhe
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/06-06-wise-words
 title: Wise Words：横浜
 published: '2003-06-06'
 column_slug: event-coverage

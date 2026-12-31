@@ -2,7 +2,6 @@
 id: vh0tzg5v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-19-grand-prix-lincoln-2012-round-11-results
 title: Grand Prix Lincoln 2012 - Round 11 Results
 published: '2012-02-19'
 column_slug: event-coverage

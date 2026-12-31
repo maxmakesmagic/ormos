@@ -2,7 +2,6 @@
 id: hz7z8sje
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-15-wallpaper-of-the-week-baneslayer-angel
 title: 'Wallpaper of the Week: Baneslayer Angel'
 published: '2010-01-15'
 column_slug: feature

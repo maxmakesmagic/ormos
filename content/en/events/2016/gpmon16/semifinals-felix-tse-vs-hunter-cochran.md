@@ -2,7 +2,6 @@
 id: np02csf8
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/semifinals-felix-tse-vs-hunter-cochran
 title: 'Semifinals: Felix Tse vs Hunter Cochran'
 published: '2016-08-01'
 column_slug: null

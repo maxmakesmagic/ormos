@@ -2,7 +2,6 @@
 id: t6es4tm6
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-02-28'
 column_slug: null

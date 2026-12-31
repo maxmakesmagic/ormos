@@ -2,7 +2,6 @@
 id: qk3seb0e
 kind: event
 lang: dan
-path: /dan/events/2020/gplyo17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-11-25'
 column_slug: null

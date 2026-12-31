@@ -2,7 +2,6 @@
 id: q4wq6ky7
 kind: event
 lang: en
-path: /en/events/2004/brussels04/grand-prix-brussels-2
 title: Grand Prix - Brussels
 published: null
 column_slug: null

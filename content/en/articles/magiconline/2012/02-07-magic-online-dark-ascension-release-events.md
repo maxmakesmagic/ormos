@@ -2,7 +2,6 @@
 id: pe74v8e3
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/02-07-magic-online-dark-ascension-release-events
 title: Magic Online Dark Ascension Release Events
 published: '2012-02-07'
 column_slug: magiconline

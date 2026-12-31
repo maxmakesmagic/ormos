@@ -2,7 +2,6 @@
 id: fg1qwzgg
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/03-27-player-list
 title: Player List
 published: '2004-03-27'
 column_slug: event-coverage

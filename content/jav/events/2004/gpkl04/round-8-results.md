@@ -2,7 +2,6 @@
 id: xj7h0t4r
 kind: event
 lang: jav
-path: /jav/events/2004/gpkl04/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mppcnrye
 kind: event
 lang: en
-path: /en/events/2015/gpmex2015/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-02-01'
 column_slug: null

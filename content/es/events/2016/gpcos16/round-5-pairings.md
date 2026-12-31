@@ -2,7 +2,6 @@
 id: 0t4zv295
 kind: event
 lang: es
-path: /es/events/2016/gpcos16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-06-05'
 column_slug: null

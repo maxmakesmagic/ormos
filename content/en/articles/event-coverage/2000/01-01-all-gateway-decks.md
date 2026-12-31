@@ -2,7 +2,6 @@
 id: xyfbzh6h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-all-gateway-decks
 title: All Gateway Decks
 published: '2000-01-01'
 column_slug: event-coverage

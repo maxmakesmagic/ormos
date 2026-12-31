@@ -2,7 +2,6 @@
 id: hy5123s7
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-01-round-13-vs
 title: 'Round 13: 森 勝洋(東京) vs. 中村 修平(大阪)'
 published: '2005-12-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9djyms56
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-16-eighth-edition-rollout-urzas-destiny
 title: Eighth Edition Rollout - Urza's Destiny
 published: '2003-06-16'
 column_slug: eighthedition

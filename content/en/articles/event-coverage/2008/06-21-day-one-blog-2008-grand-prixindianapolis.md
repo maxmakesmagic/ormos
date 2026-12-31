@@ -2,7 +2,6 @@
 id: jvgwpsv7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/06-21-day-one-blog-2008-grand-prixindianapolis
 title: Day One Blog - 2008 Grand Prix–Indianapolis!
 published: '2008-06-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7075c3mc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-deck-tech-deep-dog
 title: 'Deck Tech: Deep Dog'
 published: '2002-05-31'
 column_slug: event-coverage

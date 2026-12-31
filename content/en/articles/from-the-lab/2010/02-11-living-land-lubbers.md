@@ -2,7 +2,6 @@
 id: d49y0r1t
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/02-11-living-land-lubbers
 title: Living Land Lubbers
 published: '2010-02-11'
 column_slug: from-the-lab

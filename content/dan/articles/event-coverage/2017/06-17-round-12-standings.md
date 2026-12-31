@@ -2,7 +2,6 @@
 id: p3z21n65
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2017/06-17-round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-06-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8kr00ve0
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/regional-ptqs-for-pro-tour-hour-of-devastation-rptq-player-invitation-list
 title: Regional PTQs for Pro Tour Hour of Devastation - RPTQ Player Invitation List
 published: null
 column_slug: event-coverage

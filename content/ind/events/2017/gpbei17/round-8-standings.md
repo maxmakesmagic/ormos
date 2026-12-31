@@ -2,7 +2,6 @@
 id: pe431gk5
 kind: event
 lang: ind
-path: /ind/events/2017/gpbei17/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-05-06'
 column_slug: null

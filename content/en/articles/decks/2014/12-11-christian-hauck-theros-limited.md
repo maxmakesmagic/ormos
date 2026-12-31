@@ -2,7 +2,6 @@
 id: vfxge8m5
 kind: article
 lang: en
-path: /en/articles/decks/2014/12-11-christian-hauck-theros-limited
 title: Christian Hauck, Theros Limited
 published: '2014-12-11'
 column_slug: decks

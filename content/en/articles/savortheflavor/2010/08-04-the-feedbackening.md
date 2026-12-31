@@ -2,7 +2,6 @@
 id: ytk3n76e
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/08-04-the-feedbackening
 title: The Feedbackening
 published: '2010-08-04'
 column_slug: savortheflavor

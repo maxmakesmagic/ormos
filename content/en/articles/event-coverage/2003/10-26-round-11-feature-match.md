@@ -2,7 +2,6 @@
 id: pjz029tx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-26-round-11-feature-match
 title: 'Round 11 Feature Match:'
 published: '2003-10-26'
 column_slug: event-coverage

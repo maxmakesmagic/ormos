@@ -2,7 +2,6 @@
 id: 419t5cbh
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/11-15-attack-of-the-flying-wurms
 title: Attack of the Flying Wurms
 published: '2005-11-15'
 column_slug: limitedinformation

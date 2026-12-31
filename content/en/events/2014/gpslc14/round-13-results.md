@@ -2,7 +2,6 @@
 id: 86hkkr35
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-13-results
 title: ROUND 13 RESULTS
 published: '2014-09-07'
 column_slug: null

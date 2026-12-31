@@ -2,7 +2,6 @@
 id: c7f11cge
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/08-02-round-9-pairings
 title: Round 9 Pairings
 published: '2008-08-02'
 column_slug: event-coverage

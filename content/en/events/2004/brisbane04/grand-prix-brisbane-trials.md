@@ -2,7 +2,6 @@
 id: h5rdj6v4
 kind: event
 lang: en
-path: /en/events/2004/brisbane04/grand-prix-brisbane-trials
 title: Grand Prix - Brisbane Trials
 published: null
 column_slug: null

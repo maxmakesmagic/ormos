@@ -2,7 +2,6 @@
 id: jc8ad284
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/11-17-round-8-standings
 title: Round 8 Standings
 published: '2007-11-17'
 column_slug: event-coverage

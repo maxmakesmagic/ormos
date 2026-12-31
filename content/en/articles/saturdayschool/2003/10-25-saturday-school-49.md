@@ -2,7 +2,6 @@
 id: b4qgxqxx
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/10-25-saturday-school-49
 title: 'Saturday School #49'
 published: '2003-10-25'
 column_slug: saturdayschool

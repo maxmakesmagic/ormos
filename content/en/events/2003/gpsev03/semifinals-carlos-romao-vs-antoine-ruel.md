@@ -2,7 +2,6 @@
 id: 44fwxmfe
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/semifinals-carlos-romao-vs-antoine-ruel
 title: 'Semifinals: Carlos Romão vs. Antoine Ruel'
 published: null
 column_slug: null

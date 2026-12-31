@@ -2,7 +2,6 @@
 id: vtdn9bna
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-teaming-up-preparing-for-the-best-in-the-world
 title: 'Teaming up: Preparing for the Best in the World'
 published: '2013-07-31'
 column_slug: feature

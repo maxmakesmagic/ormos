@@ -2,7 +2,6 @@
 id: yhxggrqd
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/06-08-the-archmage-of-goldnight
 title: The Archmage of Goldnight
 published: '2016-06-08'
 column_slug: magic-story

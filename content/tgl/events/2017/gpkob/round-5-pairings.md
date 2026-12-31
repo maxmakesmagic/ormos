@@ -2,7 +2,6 @@
 id: d2xnfsxy
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-05-27'
 column_slug: null

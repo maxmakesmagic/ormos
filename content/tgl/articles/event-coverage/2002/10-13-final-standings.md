@@ -2,7 +2,6 @@
 id: gcn2jb0p
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/10-13-final-standings
 title: Final Standings
 published: '2002-10-13'
 column_slug: event-coverage

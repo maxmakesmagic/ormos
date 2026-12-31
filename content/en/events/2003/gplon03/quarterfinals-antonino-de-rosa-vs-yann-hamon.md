@@ -2,7 +2,6 @@
 id: 2tzch7p8
 kind: event
 lang: en
-path: /en/events/2003/gplon03/quarterfinals-antonino-de-rosa-vs-yann-hamon
 title: 'Quarterfinals: Antonino De Rosa vs. Yann Hamon'
 published: null
 column_slug: null

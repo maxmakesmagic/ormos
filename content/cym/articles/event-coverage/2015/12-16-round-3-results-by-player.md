@@ -2,7 +2,6 @@
 id: 8th4d083
 kind: event
 lang: cym
-path: /cym/articles/event-coverage/2015/12-16-round-3-results-by-player
 title: Round 3 Results By Player
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rff7a1sj
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-14-chandra-control
 title: Chandra Control
 published: '2011-07-14'
 column_slug: feature

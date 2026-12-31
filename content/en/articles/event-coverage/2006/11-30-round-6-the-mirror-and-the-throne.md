@@ -2,7 +2,6 @@
 id: 0cc82yb3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-30-round-6-the-mirror-and-the-throne
 title: 'Round 6: The Mirror and the Throne'
 published: '2006-11-30'
 column_slug: event-coverage

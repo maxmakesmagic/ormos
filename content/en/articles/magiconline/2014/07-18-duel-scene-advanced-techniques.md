@@ -2,7 +2,6 @@
 id: 4xmyzs6h
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/07-18-duel-scene-advanced-techniques
 title: 'Duel Scene: Advanced Techniques'
 published: '2014-07-18'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 141pc2v9
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/08-14-marriage-return
 title: Marriage Return
 published: '2008-08-14'
 column_slug: houseofcards

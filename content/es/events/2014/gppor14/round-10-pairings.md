@@ -2,7 +2,6 @@
 id: 10fx2fed
 kind: event
 lang: es
-path: /es/events/2014/gppor14/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2014-08-10'
 column_slug: null

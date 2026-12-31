@@ -2,7 +2,6 @@
 id: x30vmbhc
 kind: event
 lang: nl
-path: /nl/events/2006/gpdort06/round-9-results-green-bracket
 title: 'Round 9: Results (Green Bracket)'
 published: null
 column_slug: null

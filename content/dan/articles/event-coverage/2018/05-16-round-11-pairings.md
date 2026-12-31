@@ -2,7 +2,6 @@
 id: 7xggvqje
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2018/05-16-round-11-pairings
 title: Round 11 Pairings
 published: '2018-05-16'
 column_slug: event-coverage

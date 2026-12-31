@@ -2,7 +2,6 @@
 id: xsy2c2w4
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/09-19-the-september-19-2016-update
 title: The September 19, 2016 Update
 published: '2016-09-19'
 column_slug: daily-magic-update

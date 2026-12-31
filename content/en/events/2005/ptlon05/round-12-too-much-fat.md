@@ -2,7 +2,6 @@
 id: szzj39mc
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/round-12-too-much-fat
 title: 'Round 12: Too Much Fat'
 published: null
 column_slug: null

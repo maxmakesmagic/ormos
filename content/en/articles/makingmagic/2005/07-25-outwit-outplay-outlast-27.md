@@ -2,7 +2,6 @@
 id: vh2aqk47
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-27
 title: Outwit, Outplay, Outlast
 published: '2005-07-25'
 column_slug: makingmagic

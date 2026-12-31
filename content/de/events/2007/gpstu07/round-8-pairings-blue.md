@@ -2,7 +2,6 @@
 id: jjh2c2ky
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-8-pairings-blue
 title: Round 8 Pairings (Blue)
 published: null
 column_slug: null

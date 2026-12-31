@@ -2,7 +2,6 @@
 id: 045t5mjt
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/archetype-breakdown-for-pro-tour-dark-ascension
 title: Archetype Breakdown for Pro Tour Dark Ascension
 published: '2012-02-10'
 column_slug: null

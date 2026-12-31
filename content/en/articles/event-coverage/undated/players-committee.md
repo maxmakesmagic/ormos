@@ -2,7 +2,6 @@
 id: n7a7y4bq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/players-committee
 title: PLAYERS COMMITTEE
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bf5wrjp7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-round-2-brian-kibler-vs-patrick-mello
 title: 'Round 2: Brian Kibler vs. Patrick Mello'
 published: '2002-11-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: amtd0g56
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/06-18-madbent-part-2-of-2
 title: Madbent! (Part 2 of 2)
 published: '2007-06-18'
 column_slug: buildingonabudget

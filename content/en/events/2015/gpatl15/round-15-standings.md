@@ -2,7 +2,6 @@
 id: 9e73hqd2
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-11-15'
 column_slug: null

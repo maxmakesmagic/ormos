@@ -2,7 +2,6 @@
 id: xbjz2sr0
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2014-12-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gjj8wp36
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

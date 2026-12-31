@@ -2,7 +2,6 @@
 id: dh1h3qts
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-semifinals-carlos-romao-vs-antoine-ruel
 title: 'Semifinals: Carlos Romão vs. Antoine Ruel'
 published: '2003-02-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jrtvx8gg
 kind: event
 lang: en
-path: /en/events/2016/gptor16/the-continuing-evolution-of-team-face-to-face-games
 title: The Continuing Evolution of Team Face-to-Face Games
 published: '2016-05-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f16zxr4z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-23-round-2-pairings
 title: Round 2 Pairings
 published: '2007-06-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: msbxvb0q
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-10-23'
 column_slug: null

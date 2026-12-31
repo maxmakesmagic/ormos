@@ -2,7 +2,6 @@
 id: e09f9q68
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/decks-s-z
 title: Decks S-Z
 published: null
 column_slug: null

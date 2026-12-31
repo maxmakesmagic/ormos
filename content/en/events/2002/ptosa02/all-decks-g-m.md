@@ -2,7 +2,6 @@
 id: tk5pgagw
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/all-decks-g-m
 title: All Decks G-M
 published: null
 column_slug: null

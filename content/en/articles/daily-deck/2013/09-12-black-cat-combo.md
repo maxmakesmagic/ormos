@@ -2,7 +2,6 @@
 id: n4cpzc1f
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/09-12-black-cat-combo
 title: Black Cat Combo
 published: '2013-09-12'
 column_slug: daily-deck

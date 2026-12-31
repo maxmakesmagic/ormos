@@ -2,7 +2,6 @@
 id: 8c1cp9y6
 kind: event
 lang: en
-path: /en/events/2017/gppit17/grand-prix-pittsburgh-day-1-highlights-2
 title: Grand Prix Pittsburgh Day 1 Highlights
 published: '2017-02-11'
 column_slug: null

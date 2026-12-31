@@ -2,7 +2,6 @@
 id: 73yrgffm
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/draft-perspective-eugene-harvey
 title: 'Draft Perspective: Eugene Harvey'
 published: null
 column_slug: null

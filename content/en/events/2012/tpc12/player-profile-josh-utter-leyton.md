@@ -2,7 +2,6 @@
 id: 8dmhy9ev
 kind: event
 lang: en
-path: /en/events/2012/tpc12/player-profile-josh-utter-leyton
 title: 'Player Profile: Josh Utter-Leyton'
 published: null
 column_slug: null

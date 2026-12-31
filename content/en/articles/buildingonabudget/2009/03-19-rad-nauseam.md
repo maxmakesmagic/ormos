@@ -2,7 +2,6 @@
 id: ff2ae24m
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/03-19-rad-nauseam
 title: Rad Nauseam
 published: '2009-03-19'
 column_slug: buildingonabudget

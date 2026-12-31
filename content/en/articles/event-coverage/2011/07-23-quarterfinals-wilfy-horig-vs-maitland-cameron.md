@@ -2,7 +2,6 @@
 id: 4gcry15c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-23-quarterfinals-wilfy-horig-vs-maitland-cameron
 title: Quarterfinals – Wilfy Horig vs. Maitland Cameron
 published: '2011-07-23'
 column_slug: event-coverage

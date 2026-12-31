@@ -2,7 +2,6 @@
 id: qf09e6px
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-16-jumping-the-shark
 title: 'Round 16: Jumping the Shark'
 published: '2010-12-11'
 column_slug: null

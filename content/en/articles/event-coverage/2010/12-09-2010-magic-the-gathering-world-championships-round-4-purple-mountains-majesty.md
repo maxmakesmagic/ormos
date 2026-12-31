@@ -2,7 +2,6 @@
 id: dwgmnwg2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-09-2010-magic-the-gathering-world-championships-round-4-purple-mountains-majesty
 title: '2010 Magic: The Gathering World Championships Round 4: Purple Mountains''
   Majesty'
 published: '2010-12-09'

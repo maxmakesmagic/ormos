@@ -2,7 +2,6 @@
 id: g15z50wz
 kind: event
 lang: en
-path: /en/events/2012/yokohama13/grand-prix-yokohama-event-information
 title: Grand Prix Yokohama Event Information
 published: null
 column_slug: null

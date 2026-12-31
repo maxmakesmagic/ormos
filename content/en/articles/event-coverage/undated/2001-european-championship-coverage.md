@@ -2,7 +2,6 @@
 id: vdmqm1s9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-european-championship-coverage
 title: 2001 European Championship Coverage
 published: null
 column_slug: event-coverage

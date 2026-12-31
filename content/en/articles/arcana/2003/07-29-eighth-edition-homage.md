@@ -2,7 +2,6 @@
 id: 0ter3emc
 kind: article
 lang: en
-path: /en/articles/arcana/2003/07-29-eighth-edition-homage
 title: Eighth Edition homage
 published: '2003-07-29'
 column_slug: arcana

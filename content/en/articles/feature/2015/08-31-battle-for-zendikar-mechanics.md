@@ -2,7 +2,6 @@
 id: 1g7rvvyb
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-31-battle-for-zendikar-mechanics
 title: Battle for Zendikar Mechanics
 published: '2015-08-31'
 column_slug: feature

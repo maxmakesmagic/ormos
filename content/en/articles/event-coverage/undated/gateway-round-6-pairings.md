@@ -2,7 +2,6 @@
 id: kqnv18wf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-6-pairings
 title: Gateway Round 6 Pairings
 published: null
 column_slug: event-coverage

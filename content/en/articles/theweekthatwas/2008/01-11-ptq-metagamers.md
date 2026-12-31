@@ -2,7 +2,6 @@
 id: 86g4tt0p
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/01-11-ptq-metagamers
 title: PTQ Metagamers
 published: '2008-01-11'
 column_slug: theweekthatwas

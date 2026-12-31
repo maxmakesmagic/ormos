@@ -2,7 +2,6 @@
 id: vf5t828c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-06-round-2-julien-nuijten-vs-itaru-ishida-making-the-list
 title: 'Round 2: Julien Nuijten vs. Itaru Ishida: Making the List'
 published: '2005-05-06'
 column_slug: event-coverage

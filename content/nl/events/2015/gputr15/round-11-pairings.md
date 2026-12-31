@@ -2,7 +2,6 @@
 id: r600sta9
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-06-01'
 column_slug: null

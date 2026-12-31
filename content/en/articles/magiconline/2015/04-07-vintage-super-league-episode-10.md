@@ -2,7 +2,6 @@
 id: jkajj2hc
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/04-07-vintage-super-league-episode-10
 title: Vintage Super League Episode 10
 published: '2015-04-07'
 column_slug: magiconline

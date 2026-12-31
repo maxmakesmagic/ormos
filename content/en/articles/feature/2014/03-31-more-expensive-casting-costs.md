@@ -2,7 +2,6 @@
 id: avzw9ede
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-31-more-expensive-casting-costs
 title: '[More] Expensive Casting Costs'
 published: '2014-03-31'
 column_slug: feature

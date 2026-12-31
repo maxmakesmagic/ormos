@@ -2,7 +2,6 @@
 id: 1wfypwby
 kind: event
 lang: en
-path: /en/events/2016/sealed-kld-block-mocs-2016-12-05/sealed-kld-block-mocs
 title: Sealed KLD Block MOCS
 published: '2016-12-05'
 column_slug: null

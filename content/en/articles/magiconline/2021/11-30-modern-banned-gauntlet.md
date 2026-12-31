@@ -2,7 +2,6 @@
 id: bb1svbgc
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/11-30-modern-banned-gauntlet
 title: Modern Banned Gauntlet
 published: '2021-11-30'
 column_slug: magiconline

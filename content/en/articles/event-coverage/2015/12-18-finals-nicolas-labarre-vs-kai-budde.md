@@ -2,7 +2,6 @@
 id: yn7wze9v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-finals-nicolas-labarre-vs-kai-budde
 title: 'Finals: Nicolas Labarre vs. Kai Budde'
 published: '2015-12-18'
 column_slug: event-coverage

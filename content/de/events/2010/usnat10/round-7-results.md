@@ -2,7 +2,6 @@
 id: dsfzszwn
 kind: event
 lang: de
-path: /de/events/2010/usnat10/round-7-results
 title: Round 7 Results
 published: '2010-08-20'
 column_slug: null

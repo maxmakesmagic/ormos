@@ -2,7 +2,6 @@
 id: gvkpfn87
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-28-pro-tour-honolulu-preview-welcome-to-paradise
 title: 'Pro Tour-Honolulu Preview: Welcome to Paradise'
 published: '2006-02-28'
 column_slug: event-coverage

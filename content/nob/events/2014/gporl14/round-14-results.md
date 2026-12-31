@@ -2,7 +2,6 @@
 id: 3t8w1z0n
 kind: event
 lang: nob
-path: /nob/events/2014/gporl14/round-14-results
 title: ROUND 14 RESULTS
 published: '2014-10-05'
 column_slug: null

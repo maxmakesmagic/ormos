@@ -2,7 +2,6 @@
 id: yw16emb5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-20-round-13-results
 title: Round 13 Results
 published: '2006-08-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0tkv2exm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-20-2002-magic-invitational-onslaught-standard-decks
 title: 2002 Magic Invitational Onslaught Standard Decks
 published: '2002-10-20'
 column_slug: event-coverage

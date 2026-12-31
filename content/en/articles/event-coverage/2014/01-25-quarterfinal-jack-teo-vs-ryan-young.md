@@ -2,7 +2,6 @@
 id: heeyd1em
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-25-quarterfinal-jack-teo-vs-ryan-young
 title: Quarterfinal - Jack Teo vs Ryan Young
 published: '2014-01-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w7z6bkxf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-round-12-hisaya-tanaka-vs-osamu-fujita
 title: 'Round 12: Hisaya Tanaka vs. Osamu Fujita'
 published: '2003-03-29'
 column_slug: event-coverage

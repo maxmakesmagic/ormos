@@ -2,7 +2,6 @@
 id: kma9z82x
 kind: event
 lang: en
-path: /en/events/2010/gbnat10/round-6-pairings
 title: Round 6 Pairings
 published: '2010-08-20'
 column_slug: null

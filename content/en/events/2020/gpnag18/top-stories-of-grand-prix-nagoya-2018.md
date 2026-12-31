@@ -2,7 +2,6 @@
 id: bg811mzw
 kind: event
 lang: en
-path: /en/events/2020/gpnag18/top-stories-of-grand-prix-nagoya-2018
 title: Top Stories of Grand Prix Nagoya 2018
 published: '2018-10-14'
 column_slug: null

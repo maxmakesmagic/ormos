@@ -2,7 +2,6 @@
 id: 8b6cf4n0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-19-round-13-pairings
 title: Round 13 Pairings
 published: '2003-10-19'
 column_slug: event-coverage

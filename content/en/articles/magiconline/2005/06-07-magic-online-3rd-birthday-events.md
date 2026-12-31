@@ -2,7 +2,6 @@
 id: w2gg1fe0
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/06-07-magic-online-3rd-birthday-events
 title: Magic Online – 3rd Birthday Events
 published: '2005-06-07'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 93mtgvjc
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/10-21-the-art-of-transforming
 title: The Art of Transforming
 published: '2014-10-21'
 column_slug: reconstructed

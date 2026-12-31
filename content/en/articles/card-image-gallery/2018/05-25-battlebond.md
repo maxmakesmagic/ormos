@@ -2,7 +2,6 @@
 id: 93pke2hk
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2018/05-25-battlebond
 title: Battlebond
 published: '2018-05-25'
 column_slug: card-image-gallery

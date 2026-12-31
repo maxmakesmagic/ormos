@@ -2,7 +2,6 @@
 id: m9fnnr18
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-11-round-8-standings
 title: Round 8 Standings
 published: '2006-11-11'
 column_slug: event-coverage

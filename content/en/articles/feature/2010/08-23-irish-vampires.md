@@ -2,7 +2,6 @@
 id: f30cfwaq
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-23-irish-vampires
 title: Irish Vampires
 published: '2010-08-23'
 column_slug: feature

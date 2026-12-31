@@ -2,7 +2,6 @@
 id: 594028k3
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-22-friday-night-countdown
 title: Friday Night Countdown
 published: '2013-02-22'
 column_slug: feature

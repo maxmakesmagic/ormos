@@ -2,7 +2,6 @@
 id: gcpwqjzf
 kind: event
 lang: sna
-path: /sna/events/2010/jpnat10/round-13-results
 title: Round 13 Results
 published: '2010-07-03'
 column_slug: null

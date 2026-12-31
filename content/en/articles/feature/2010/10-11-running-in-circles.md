@@ -2,7 +2,6 @@
 id: 61c71edt
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-11-running-in-circles
 title: Running In Circles
 published: '2010-10-11'
 column_slug: feature

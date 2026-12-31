@@ -2,7 +2,6 @@
 id: 1ep36bxp
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-green-round-3-standings
 title: Grand Prix Bochum Green Round 3 Standings
 published: '2012-11-17'
 column_slug: null

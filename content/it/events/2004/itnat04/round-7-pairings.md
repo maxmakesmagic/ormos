@@ -2,7 +2,6 @@
 id: 0etnwxv5
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

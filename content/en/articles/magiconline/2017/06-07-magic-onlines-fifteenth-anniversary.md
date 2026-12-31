@@ -2,7 +2,6 @@
 id: mp02smqp
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/06-07-magic-onlines-fifteenth-anniversary
 title: Magic Online's Fifteenth Anniversary
 published: '2017-06-07'
 column_slug: magiconline

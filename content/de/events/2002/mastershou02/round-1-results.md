@@ -2,7 +2,6 @@
 id: 3gzr09wz
 kind: event
 lang: de
-path: /de/events/2002/mastershou02/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

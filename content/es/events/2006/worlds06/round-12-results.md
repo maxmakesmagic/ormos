@@ -2,7 +2,6 @@
 id: 9wm8qkfp
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

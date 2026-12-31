@@ -2,7 +2,6 @@
 id: 1ndey09j
 kind: article
 lang: en
-path: /en/articles/arcana/2010/10-21-from-the-library-of-leng-serra-angel
 title: 'From the Library of Leng: Serra Angel'
 published: '2010-10-21'
 column_slug: arcana

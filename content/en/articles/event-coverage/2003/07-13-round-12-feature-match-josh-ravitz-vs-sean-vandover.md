@@ -2,7 +2,6 @@
 id: 4nm4ztw1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-round-12-feature-match-josh-ravitz-vs-sean-vandover
 title: 'Round 12 Feature Match: Josh Ravitz vs. Sean Vandover'
 published: '2003-07-13'
 column_slug: event-coverage

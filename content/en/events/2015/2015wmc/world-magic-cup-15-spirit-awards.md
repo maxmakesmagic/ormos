@@ -2,7 +2,6 @@
 id: zgwfsy9b
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/world-magic-cup-15-spirit-awards
 title: World Magic Cup '15 Spirit Awards
 published: '2015-12-11'
 column_slug: null

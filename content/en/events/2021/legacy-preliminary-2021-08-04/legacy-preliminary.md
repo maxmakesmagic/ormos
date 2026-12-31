@@ -2,7 +2,6 @@
 id: 4yjbx698
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-08-04/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-08-04'
 column_slug: null

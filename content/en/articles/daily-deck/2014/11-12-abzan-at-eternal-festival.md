@@ -2,7 +2,6 @@
 id: 0aha5vg9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/11-12-abzan-at-eternal-festival
 title: Abzan at Eternal Festival
 published: '2014-11-12'
 column_slug: daily-deck

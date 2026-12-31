@@ -2,7 +2,6 @@
 id: 7d9x66nx
 kind: event
 lang: jav
-path: /jav/events/2002/gpkl02/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

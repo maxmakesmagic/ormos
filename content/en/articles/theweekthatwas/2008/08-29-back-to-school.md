@@ -2,7 +2,6 @@
 id: jw39vzcy
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/08-29-back-to-school
 title: Back to School
 published: '2008-08-29'
 column_slug: theweekthatwas

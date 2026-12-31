@@ -2,7 +2,6 @@
 id: kx4pm52t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-30-quarterfinals-sok-yong-lee-vs-martin-juza
 title: Quarterfinals – Sok-Yong Lee vs Martin Juza
 published: '2010-10-30'
 column_slug: event-coverage

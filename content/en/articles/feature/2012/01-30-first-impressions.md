@@ -2,7 +2,6 @@
 id: rvn3szg1
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-30-first-impressions
 title: First Impressions
 published: '2012-01-30'
 column_slug: feature

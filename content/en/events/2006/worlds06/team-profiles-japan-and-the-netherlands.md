@@ -2,7 +2,6 @@
 id: ppj3x5p8
 kind: event
 lang: en
-path: /en/events/2006/worlds06/team-profiles-japan-and-the-netherlands
 title: 'Team Profiles: Japan and the Netherlands'
 published: null
 column_slug: null

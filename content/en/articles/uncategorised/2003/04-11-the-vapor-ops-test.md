@@ -2,7 +2,6 @@
 id: 1vqeghm4
 kind: article
 lang: en
-path: /en/articles/uncategorised/2003/04-11-the-vapor-ops-test
 title: The Vapor Ops Test
 published: '2003-04-11'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 251wfc0d
 kind: event
 lang: de
-path: /de/events/2015/gpsj2015/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-01-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ym5537q8
 kind: event
 lang: de
-path: /de/events/2014/gppor14/round-7-results
 title: ROUND 7 RESULTS
 published: '2014-08-09'
 column_slug: null

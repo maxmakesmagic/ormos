@@ -2,7 +2,6 @@
 id: enrv5z9j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-11-round-5-results
 title: Round 5 Results
 published: '2018-05-11'
 column_slug: event-coverage

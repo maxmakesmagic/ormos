@@ -2,7 +2,6 @@
 id: vbrb91w0
 kind: event
 lang: it
-path: /it/events/2008/gprim08/standings-round-3
 title: Standings Round 3
 published: '2008-09-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ymr7ccym
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-12-team-standings
 title: Round 12 Team Standings
 published: '2002-08-15'
 column_slug: event-coverage

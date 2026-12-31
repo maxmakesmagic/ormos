@@ -2,7 +2,6 @@
 id: 3teswf7c
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-01-worldwake-sortable-spoiler
 title: Worldwake Sortable Spoiler
 published: '2010-02-01'
 column_slug: feature

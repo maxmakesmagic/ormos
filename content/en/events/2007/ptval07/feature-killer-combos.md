@@ -2,7 +2,6 @@
 id: k2ka5fgf
 kind: event
 lang: en
-path: /en/events/2007/ptval07/feature-killer-combos
 title: 'Feature: Killer Combos'
 published: null
 column_slug: null

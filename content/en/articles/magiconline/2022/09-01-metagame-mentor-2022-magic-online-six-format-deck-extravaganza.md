@@ -2,7 +2,6 @@
 id: w7gxe2ry
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/09-01-metagame-mentor-2022-magic-online-six-format-deck-extravaganza
 title: 'Metagame Mentor: 2022 Magic Online Six-Format Deck Extravaganza'
 published: '2022-09-01'
 column_slug: magiconline

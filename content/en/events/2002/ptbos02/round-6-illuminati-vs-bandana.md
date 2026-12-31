@@ -2,7 +2,6 @@
 id: zahn296a
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/round-6-illuminati-vs-bandana
 title: 'Round 6: Illuminati vs. Bandana'
 published: null
 column_slug: null

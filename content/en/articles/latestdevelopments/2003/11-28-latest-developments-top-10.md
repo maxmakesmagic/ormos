@@ -2,7 +2,6 @@
 id: 6z4hfyft
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/11-28-latest-developments-top-10
 title: Latest Developments Top 10
 published: '2003-11-28'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 8vjf8s28
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-magic-the-gathering-invitational-2000round-1-recap
 title: 'Magic: The Gathering Invitational 2000Round 1 Recap'
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dfjmrjj2
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/06-23-grand-prix-vancouverround-5-pairings
 title: Grand Prix VancouverRound 5 Pairings
 published: '2012-06-23'
 column_slug: event-coverage

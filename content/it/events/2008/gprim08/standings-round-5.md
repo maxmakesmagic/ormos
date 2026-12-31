@@ -2,7 +2,6 @@
 id: 0dvp4dgj
 kind: event
 lang: it
-path: /it/events/2008/gprim08/standings-round-5
 title: Standings Round 5
 published: '2008-09-13'
 column_slug: null

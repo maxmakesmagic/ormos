@@ -2,7 +2,6 @@
 id: 6b77wck5
 kind: event
 lang: en
-path: /en/events/2003/gplon03/day-two-main-deck-stats
 title: Day Two Main Deck Stats
 published: null
 column_slug: null

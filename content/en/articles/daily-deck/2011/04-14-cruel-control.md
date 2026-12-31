@@ -2,7 +2,6 @@
 id: 3fwzdx6v
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/04-14-cruel-control
 title: Cruel Control
 published: '2011-04-14'
 column_slug: daily-deck

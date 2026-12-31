@@ -2,7 +2,6 @@
 id: hx82refk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-decks-played-by-the-top-8-from-day-1
 title: Decks Played by the Top 8 from Day 1
 published: '2000-01-01'
 column_slug: event-coverage

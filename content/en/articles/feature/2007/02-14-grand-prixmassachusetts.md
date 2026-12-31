@@ -2,7 +2,6 @@
 id: a334waf3
 kind: article
 lang: en
-path: /en/articles/feature/2007/02-14-grand-prixmassachusetts
 title: Grand Prix–Massachusetts
 published: '2007-02-14'
 column_slug: feature

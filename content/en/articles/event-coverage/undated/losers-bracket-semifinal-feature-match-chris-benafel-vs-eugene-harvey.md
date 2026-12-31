@@ -2,7 +2,6 @@
 id: nd60n7n3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/losers-bracket-semifinal-feature-match-chris-benafel-vs-eugene-harvey
 title: 'Losers Bracket Semifinal Feature Match: Chris Benafel vs. Eugene Harvey'
 published: null
 column_slug: event-coverage

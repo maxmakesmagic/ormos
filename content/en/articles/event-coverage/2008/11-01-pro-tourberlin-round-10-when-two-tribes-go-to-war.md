@@ -2,7 +2,6 @@
 id: bn1ab6ft
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-01-pro-tourberlin-round-10-when-two-tribes-go-to-war
 title: 'Pro Tour–Berlin Round 10: When Two Tribes Go to War'
 published: '2008-11-01'
 column_slug: event-coverage

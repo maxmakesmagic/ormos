@@ -2,7 +2,6 @@
 id: vf39rvk9
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/spotlight-on-side-events-at-grand-prix-d-c
 title: Spotlight on Side Events at Grand Prix D.C.
 published: '2016-03-12'
 column_slug: null

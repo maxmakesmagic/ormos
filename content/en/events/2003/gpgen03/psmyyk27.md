@@ -2,7 +2,6 @@
 id: psmyyk27
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/psmyyk27
 title: Untitled document
 published: null
 column_slug: null

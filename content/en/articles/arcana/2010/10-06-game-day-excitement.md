@@ -2,7 +2,6 @@
 id: enk45bpy
 kind: article
 lang: en
-path: /en/articles/arcana/2010/10-06-game-day-excitement
 title: Game Day Excitement
 published: '2010-10-06'
 column_slug: arcana

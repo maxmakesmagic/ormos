@@ -2,7 +2,6 @@
 id: vqq8ek43
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/08-22-an-enchanting-dream
 title: An Enchanting Dream
 published: '2013-08-22'
 column_slug: daily-deck

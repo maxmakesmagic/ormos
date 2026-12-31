@@ -2,7 +2,6 @@
 id: 4tx6dvvc
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/03-23-legendary-cube-returns
 title: Legendary Cube Returns!
 published: '2016-03-23'
 column_slug: magiconline

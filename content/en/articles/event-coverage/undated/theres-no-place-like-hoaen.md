@@ -2,7 +2,6 @@
 id: 49a620w1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/theres-no-place-like-hoaen
 title: There's No Place Like Hoaen
 published: null
 column_slug: event-coverage

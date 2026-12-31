@@ -2,7 +2,6 @@
 id: pa2qjjpd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-round-8-feature-match
 title: 'Round 8 Feature Match:'
 published: '2004-01-17'
 column_slug: event-coverage

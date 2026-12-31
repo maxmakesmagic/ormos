@@ -2,7 +2,6 @@
 id: 1f2ty4t9
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-9-green-pairings
 title: ROUND 9 GREEN PAIRINGS
 published: '2015-08-15'
 column_slug: null

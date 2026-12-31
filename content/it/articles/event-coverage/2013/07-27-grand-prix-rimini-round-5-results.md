@@ -2,7 +2,6 @@
 id: a2va44xq
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-27-grand-prix-rimini-round-5-results
 title: Grand Prix Rimini Round 5 Results
 published: '2013-07-27'
 column_slug: event-coverage

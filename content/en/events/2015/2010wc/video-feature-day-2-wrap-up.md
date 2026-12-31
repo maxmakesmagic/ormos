@@ -2,7 +2,6 @@
 id: 2bahp8v9
 kind: event
 lang: en
-path: /en/events/2015/2010wc/video-feature-day-2-wrap-up
 title: 'Video Feature: Day 2 Wrap-up'
 published: '2010-12-09'
 column_slug: null

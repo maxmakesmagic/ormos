@@ -2,7 +2,6 @@
 id: 79znadey
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

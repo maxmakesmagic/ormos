@@ -2,7 +2,6 @@
 id: hbnq3bxj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-25-inside-team-your-move-games
 title: Inside Team Your Move Games
 published: '2002-11-25'
 column_slug: event-coverage

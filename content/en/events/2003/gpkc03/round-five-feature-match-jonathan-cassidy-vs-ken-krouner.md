@@ -2,7 +2,6 @@
 id: 952pv91p
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-five-feature-match-jonathan-cassidy-vs-ken-krouner
 title: 'Round Five Feature Match: Jonathan Cassidy vs. Ken Krouner'
 published: null
 column_slug: null

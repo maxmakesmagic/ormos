@@ -2,7 +2,6 @@
 id: vj42y45v
 kind: event
 lang: en
-path: /en/events/2014/ptktk/final-standings
 title: FINAL STANDINGS
 published: '2014-10-13'
 column_slug: null

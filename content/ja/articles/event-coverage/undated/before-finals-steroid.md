@@ -2,7 +2,6 @@
 id: a9jwnd2k
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/before-finals-steroid
 title: Before Finals ～Steroid～
 published: null
 column_slug: event-coverage

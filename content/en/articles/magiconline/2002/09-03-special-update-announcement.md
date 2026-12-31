@@ -2,7 +2,6 @@
 id: mbmfsdkn
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/09-03-special-update-announcement
 title: Special Update Announcement
 published: '2002-09-03'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 78shee0d
 kind: article
 lang: en
-path: /en/articles/feature/2004/01-17-live-coverage-of-2004-pro-tour-amsterdam
 title: Live Coverage of 2004 Pro Tour Amsterdam
 published: '2004-01-17'
 column_slug: feature

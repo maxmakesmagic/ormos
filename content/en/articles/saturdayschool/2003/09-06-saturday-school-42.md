@@ -2,7 +2,6 @@
 id: hmhrawr5
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/09-06-saturday-school-42
 title: 'Saturday School #42'
 published: '2003-09-06'
 column_slug: saturdayschool

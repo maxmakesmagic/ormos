@@ -2,7 +2,6 @@
 id: e7zpz16c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-01-china-national-championship-round-4-pairings
 title: China National Championship Round 4 Pairings
 published: '2011-07-01'
 column_slug: event-coverage

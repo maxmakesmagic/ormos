@@ -2,7 +2,6 @@
 id: sxwzqr8e
 kind: event
 lang: en
-path: /en/events/2015/gplil15/grand-prix-lille-day-2-metagame
 title: Grand Prix Lille Day 2 Metagame
 published: '2015-07-05'
 column_slug: null

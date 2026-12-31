@@ -2,7 +2,6 @@
 id: mrf3m7mg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-05-2005-champs-decklists-kagawa
 title: '2005 Champs Decklists: Kagawa'
 published: '2005-11-05'
 column_slug: event-coverage

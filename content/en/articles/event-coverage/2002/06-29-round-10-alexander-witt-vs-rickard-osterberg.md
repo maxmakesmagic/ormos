@@ -2,7 +2,6 @@
 id: yth6zf9m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-10-alexander-witt-vs-rickard-osterberg
 title: 'Round 10: Alexander Witt vs. Rickard Österberg'
 published: '2002-06-29'
 column_slug: event-coverage

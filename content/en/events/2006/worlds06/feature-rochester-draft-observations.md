@@ -2,7 +2,6 @@
 id: dywv3fmj
 kind: event
 lang: en
-path: /en/events/2006/worlds06/feature-rochester-draft-observations
 title: 'Feature: Rochester Draft Observations'
 published: null
 column_slug: null

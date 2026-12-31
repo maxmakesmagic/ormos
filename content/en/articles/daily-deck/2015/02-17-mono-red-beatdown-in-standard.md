@@ -2,7 +2,6 @@
 id: 60kesdpb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/02-17-mono-red-beatdown-in-standard
 title: Mono-Red Beatdown in Standard
 published: '2015-02-17'
 column_slug: daily-deck

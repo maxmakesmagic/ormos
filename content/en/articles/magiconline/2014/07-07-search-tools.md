@@ -2,7 +2,6 @@
 id: dx1d2z9m
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/07-07-search-tools
 title: Search Tools
 published: '2014-07-07'
 column_slug: magiconline

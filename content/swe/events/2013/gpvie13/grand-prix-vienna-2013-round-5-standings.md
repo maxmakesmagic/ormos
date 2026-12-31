@@ -2,7 +2,6 @@
 id: xbhm1279
 kind: event
 lang: swe
-path: /swe/events/2013/gpvie13/grand-prix-vienna-2013-round-5-standings
 title: Grand Prix Vienna 2013 Round 5 Standings
 published: '2013-11-30'
 column_slug: null

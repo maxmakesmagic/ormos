@@ -2,7 +2,6 @@
 id: gx7naqde
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-darwin-kastle-vs-dave-humphreys
 title: 'Round 5: Darwin Kastle vs. Dave Humphreys'
 published: '2000-01-01'
 column_slug: event-coverage

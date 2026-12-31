@@ -2,7 +2,6 @@
 id: t9g4a4ym
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-04-24'
 column_slug: null

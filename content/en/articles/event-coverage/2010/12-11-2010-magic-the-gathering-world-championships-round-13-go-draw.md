@@ -2,7 +2,6 @@
 id: nrw3yn50
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-11-2010-magic-the-gathering-world-championships-round-13-go-draw
 title: '2010 Magic: The Gathering World Championships Round 13: Go, Draw'
 published: '2010-12-11'
 column_slug: event-coverage

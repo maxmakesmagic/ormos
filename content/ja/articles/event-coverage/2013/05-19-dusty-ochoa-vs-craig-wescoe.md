@@ -2,7 +2,6 @@
 id: a8bbps3m
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2013/05-19-dusty-ochoa-vs-craig-wescoe
 title: 決勝：至高の敗北 Dusty Ochoa(アメリカ) vs. Craig Wescoe(アメリカ)
 published: '2013-05-19'
 column_slug: event-coverage

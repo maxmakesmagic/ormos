@@ -2,7 +2,6 @@
 id: s8bpv811
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-quarterfinals-olivier-ruel-vs-lucio-moratinos
 title: 'Quarterfinals: Olivier Ruel vs. Lucio Moratinos'
 published: '2015-12-18'
 column_slug: event-coverage

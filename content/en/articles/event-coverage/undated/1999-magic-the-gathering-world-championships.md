@@ -2,7 +2,6 @@
 id: wx5h67vw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championships
 title: '1999 Magic: The Gathering World Championships'
 published: null
 column_slug: event-coverage

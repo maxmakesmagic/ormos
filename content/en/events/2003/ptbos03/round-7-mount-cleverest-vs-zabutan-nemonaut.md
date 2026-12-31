@@ -2,7 +2,6 @@
 id: bvsvsezc
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/round-7-mount-cleverest-vs-zabutan-nemonaut
 title: 'Round 7: Mount Cleverest vs. Zabutan Nemonaut'
 published: null
 column_slug: null

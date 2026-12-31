@@ -2,7 +2,6 @@
 id: 7f63em20
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-2-naoki-higono-vs-tomohiro-tatsumi
 title: 'Round 2: Naoki Higono vs. Tomohiro Tatsumi'
 published: '2015-09-02'
 column_slug: event-coverage

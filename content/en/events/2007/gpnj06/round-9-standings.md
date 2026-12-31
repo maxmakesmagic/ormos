@@ -2,7 +2,6 @@
 id: 43fd24vc
 kind: event
 lang: en
-path: /en/events/2007/gpnj06/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

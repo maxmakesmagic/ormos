@@ -2,7 +2,6 @@
 id: 5x1jjfj9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-25-2004-champs-nagano-ken
 title: '2004 Champs: Nagano-ken'
 published: '2004-10-25'
 column_slug: event-coverage

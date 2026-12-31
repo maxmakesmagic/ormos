@@ -2,7 +2,6 @@
 id: teq6g3p6
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-30-magic-online-champion-lars-dam
 title: Magic Online Champion - Lars Dam
 published: '2014-03-30'
 column_slug: feature

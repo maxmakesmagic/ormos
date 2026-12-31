@@ -2,7 +2,6 @@
 id: fbwz91ep
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/day-1-recap
 title: Day 1 Recap
 published: null
 column_slug: event-coverage

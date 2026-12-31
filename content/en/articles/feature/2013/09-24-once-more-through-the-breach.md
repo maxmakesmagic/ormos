@@ -2,7 +2,6 @@
 id: 34w8rntv
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-24-once-more-through-the-breach
 title: Once More Through the Breach
 published: '2013-09-24'
 column_slug: feature

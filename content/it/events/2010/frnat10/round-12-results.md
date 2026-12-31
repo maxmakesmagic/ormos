@@ -2,7 +2,6 @@
 id: 7p2nz490
 kind: event
 lang: it
-path: /it/events/2010/frnat10/round-12-results
 title: Round 12 Results
 published: '2010-07-23'
 column_slug: null

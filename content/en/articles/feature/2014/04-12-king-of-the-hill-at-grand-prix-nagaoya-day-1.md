@@ -2,7 +2,6 @@
 id: 1mpqn423
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-12-king-of-the-hill-at-grand-prix-nagaoya-day-1
 title: KING OF THE HILL AT GRAND PRIX NAGAOYA - DAY 1
 published: '2014-04-12'
 column_slug: feature

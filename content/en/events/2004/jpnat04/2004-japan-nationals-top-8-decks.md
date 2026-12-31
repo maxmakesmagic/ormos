@@ -2,7 +2,6 @@
 id: 0ha8n0qg
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/2004-japan-nationals-top-8-decks
 title: 2004 Japan Nationals Top 8 Decks
 published: null
 column_slug: null

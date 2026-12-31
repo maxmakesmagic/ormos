@@ -2,7 +2,6 @@
 id: 098w8xc8
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/04-20-lilianas-indignation
 title: Liliana's Indignation
 published: '2016-04-20'
 column_slug: magic-story

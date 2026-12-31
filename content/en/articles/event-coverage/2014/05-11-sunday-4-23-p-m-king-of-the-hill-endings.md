@@ -2,7 +2,6 @@
 id: q7athvap
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-11-sunday-4-23-p-m-king-of-the-hill-endings
 title: Sunday, 4:23 p.m. – King of the Hill – Endings
 published: '2014-05-11'
 column_slug: event-coverage

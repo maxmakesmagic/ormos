@@ -2,7 +2,6 @@
 id: 78cg4pe2
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-18-day-1-recap
 title: Day 1 Recap
 published: '2003-01-18'
 column_slug: event-coverage

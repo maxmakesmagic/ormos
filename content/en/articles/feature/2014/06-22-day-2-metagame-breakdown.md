@@ -2,7 +2,6 @@
 id: c198s1xd
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-22-day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2014-06-22'
 column_slug: feature

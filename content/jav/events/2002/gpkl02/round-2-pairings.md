@@ -2,7 +2,6 @@
 id: 33d51dc0
 kind: event
 lang: jav
-path: /jav/events/2002/gpkl02/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

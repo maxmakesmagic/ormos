@@ -2,7 +2,6 @@
 id: 32dskqwf
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-15-standings
 title: 'Grand-Prix Rotterdam: Round 15 Standings'
 published: '2009-02-21'
 column_slug: null

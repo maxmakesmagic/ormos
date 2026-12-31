@@ -2,7 +2,6 @@
 id: ke0k5rhd
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/10-22-encounter-at-the-necropolis
 title: Encounter at the Necropolis
 published: '2008-10-22'
 column_slug: savortheflavor

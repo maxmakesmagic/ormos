@@ -2,7 +2,6 @@
 id: a11823ym
 kind: event
 lang: en
-path: /en/events/2011/gppro11/grand-prix-providence-green-round-8-pairings
 title: Grand Prix Providence Green Round 8 Pairings
 published: '2011-05-28'
 column_slug: null

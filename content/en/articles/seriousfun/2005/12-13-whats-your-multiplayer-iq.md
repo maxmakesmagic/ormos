@@ -2,7 +2,6 @@
 id: 0d9kn37z
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/12-13-whats-your-multiplayer-iq
 title: What’s Your Multiplayer IQ?
 published: '2005-12-13'
 column_slug: seriousfun

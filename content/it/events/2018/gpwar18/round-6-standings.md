@@ -2,7 +2,6 @@
 id: wj68rd46
 kind: event
 lang: it
-path: /it/events/2018/gpwar18/round-6-standings
 title: Round 6 Standings
 published: '2018-11-21'
 column_slug: null

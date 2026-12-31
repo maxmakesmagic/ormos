@@ -2,7 +2,6 @@
 id: smm7hqn5
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/10-25-prepare-to-defend-your-turf
 title: Prepare to Defend Your Turf
 published: '2007-10-25'
 column_slug: swimmingwithsharks

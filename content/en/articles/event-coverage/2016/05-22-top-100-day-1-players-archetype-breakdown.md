@@ -2,7 +2,6 @@
 id: 284yq4t0
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/05-22-top-100-day-1-players-archetype-breakdown
 title: Top 100 Day 1 Players' Archetype Breakdown
 published: '2016-05-22'
 column_slug: event-coverage

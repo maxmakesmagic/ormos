@@ -2,7 +2,6 @@
 id: xgsv2dd7
 kind: article
 lang: en
-path: /en/articles/feature/2008/05-19-my-first-week-at-wizards
 title: My First Week at Wizards
 published: '2008-05-19'
 column_slug: feature

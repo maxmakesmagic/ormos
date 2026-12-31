@@ -2,7 +2,6 @@
 id: k2pc6br6
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-08-basics-of-the-game
 title: Basics of the Game
 published: '2008-08-08'
 column_slug: feature

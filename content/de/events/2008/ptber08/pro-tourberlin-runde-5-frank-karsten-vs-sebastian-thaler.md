@@ -2,7 +2,6 @@
 id: p0vrmwwv
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-runde-5-frank-karsten-vs-sebastian-thaler
 title: Pro Tour–Berlin Runde 5 – Frank Karsten vs. Sebastian Thaler
 published: null
 column_slug: null

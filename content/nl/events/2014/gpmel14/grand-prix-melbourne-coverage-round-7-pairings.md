@@ -2,7 +2,6 @@
 id: fwnn255a
 kind: event
 lang: nl
-path: /nl/events/2014/gpmel14/grand-prix-melbourne-coverage-round-7-pairings
 title: Grand Prix Melbourne Coverage Round 7 Pairings
 published: '2014-03-01'
 column_slug: null

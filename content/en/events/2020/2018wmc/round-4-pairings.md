@@ -2,7 +2,6 @@
 id: 7zs8m8e6
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/round-4-pairings
 title: Round 4 Pairings
 published: '2018-12-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1tx9n99x
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/drafting-with-paul-rietzl
 title: DRAFTING WITH PAUL RIETZL
 published: '2014-09-07'
 column_slug: null

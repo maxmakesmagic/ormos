@@ -2,7 +2,6 @@
 id: 7j68t660
 kind: article
 lang: en
-path: /en/articles/uncategorised/2020/03-04-new-to-companion
 title: New to Companion
 published: '2020-03-04'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: sgcm0fys
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-06-25'
 column_slug: null

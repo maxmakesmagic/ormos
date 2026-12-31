@@ -2,7 +2,6 @@
 id: j9babsqg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-27-round-1-standings
 title: Round 1 Standings
 published: '2004-03-27'
 column_slug: event-coverage

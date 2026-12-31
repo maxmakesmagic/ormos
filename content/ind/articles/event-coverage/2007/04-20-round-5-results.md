@@ -2,7 +2,6 @@
 id: 1bxjfx0f
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2007/04-20-round-5-results
 title: Round 5 Results
 published: '2007-04-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m9jva8tc
 kind: article
 lang: en
-path: /en/articles/feature/2006/09-13-magic-the-puzzling-a-time-spiral-sneaky-preview-solutions
 title: 'Magic: the Puzzling - A Time Spiral Sneaky Preview - Solutions'
 published: '2006-09-13'
 column_slug: feature

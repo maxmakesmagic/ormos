@@ -2,7 +2,6 @@
 id: cfxmmmf9
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/03-18-a-guide-to-cooperating
 title: A Guide to Cooperating
 published: '2008-03-18'
 column_slug: limitedinformation

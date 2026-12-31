@@ -2,7 +2,6 @@
 id: nsddq68v
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-08-29'
 column_slug: null

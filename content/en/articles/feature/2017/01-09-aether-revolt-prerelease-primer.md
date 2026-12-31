@@ -2,7 +2,6 @@
 id: 5w4smvc9
 kind: article
 lang: en
-path: /en/articles/feature/2017/01-09-aether-revolt-prerelease-primer
 title: Aether Revolt Prerelease Primer
 published: '2017-01-09'
 column_slug: feature

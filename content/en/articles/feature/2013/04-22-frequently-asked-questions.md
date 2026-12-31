@@ -2,7 +2,6 @@
 id: 78wz4g8h
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-22-frequently-asked-questions
 title: Frequently Asked Questions
 published: '2013-04-22'
 column_slug: feature

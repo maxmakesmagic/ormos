@@ -2,7 +2,6 @@
 id: 0yje9kc1
 kind: event
 lang: en
-path: /en/events/2015/2010wc/video-feature-the-year-of-fffreak
 title: 'Video Feature: The Year of FFfreak'
 published: '2010-12-09'
 column_slug: null

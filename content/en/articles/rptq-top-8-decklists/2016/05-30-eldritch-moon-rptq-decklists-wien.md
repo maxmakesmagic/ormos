@@ -2,7 +2,6 @@
 id: 6eyws4xq
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/05-30-eldritch-moon-rptq-decklists-wien
 title: Eldritch Moon RPTQ Decklists Wien
 published: '2016-05-30'
 column_slug: rptq-top-8-decklists

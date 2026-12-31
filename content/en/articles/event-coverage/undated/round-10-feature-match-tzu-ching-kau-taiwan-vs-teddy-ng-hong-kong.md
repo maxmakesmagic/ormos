@@ -2,7 +2,6 @@
 id: h1cb1vf1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-feature-match-tzu-ching-kau-taiwan-vs-teddy-ng-hong-kong
 title: 'Round 10 Feature Match: Tzu Ching Kau (Taiwan) vs. Teddy Ng (Hong Kong)'
 published: null
 column_slug: event-coverage

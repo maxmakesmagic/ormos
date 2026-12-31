@@ -2,7 +2,6 @@
 id: k3x5gvwx
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/04-09-round-robin-part-3
 title: Round Robin Part 3
 published: '2008-04-09'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: 0y7n8r2f
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/07-12-rounding-third
 title: Rounding Third
 published: '2007-07-12'
 column_slug: swimmingwithsharks

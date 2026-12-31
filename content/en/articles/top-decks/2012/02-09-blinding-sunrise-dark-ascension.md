@@ -2,7 +2,6 @@
 id: fbgb6n05
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/02-09-blinding-sunrise-dark-ascension
 title: Blinding Sunrise, Dark Ascension
 published: '2012-02-09'
 column_slug: top-decks

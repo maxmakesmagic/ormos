@@ -2,7 +2,6 @@
 id: xdcbgyr2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-16-1995-world-championships
 title: 1995 World Championships
 published: '2009-02-16'
 column_slug: event-coverage

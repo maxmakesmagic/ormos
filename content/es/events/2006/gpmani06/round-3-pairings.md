@@ -2,7 +2,6 @@
 id: wg0avr1r
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

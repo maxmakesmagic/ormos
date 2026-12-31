@@ -2,7 +2,6 @@
 id: dtnhawvv
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-401-games-toronto-ontario
 title: 'Rise of the Eldrazi Game Day: 401 Games, Toronto, Ontario'
 published: '2010-05-26'
 column_slug: event-coverage

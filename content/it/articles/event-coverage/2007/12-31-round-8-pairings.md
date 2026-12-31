@@ -2,7 +2,6 @@
 id: cefmk884
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/12-31-round-8-pairings
 title: Round 8 Pairings
 published: '2007-12-31'
 column_slug: event-coverage

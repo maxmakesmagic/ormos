@@ -2,7 +2,6 @@
 id: e2qv7qtf
 kind: event
 lang: en
-path: /en/events/2005/gpmats05/decklists-day-1-undefeated-decks
 title: 'Decklists: Day 1 Undefeated Decks'
 published: null
 column_slug: null

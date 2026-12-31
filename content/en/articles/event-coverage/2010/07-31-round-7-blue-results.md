@@ -2,7 +2,6 @@
 id: 2jr10tym
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-31-round-7-blue-results
 title: Round 7 Blue Results
 published: '2010-07-31'
 column_slug: event-coverage

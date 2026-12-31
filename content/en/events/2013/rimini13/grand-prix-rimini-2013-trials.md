@@ -2,7 +2,6 @@
 id: 3d1x4kwn
 kind: event
 lang: en
-path: /en/events/2013/rimini13/grand-prix-rimini-2013-trials
 title: Grand Prix Rimini 2013 Trials
 published: null
 column_slug: null

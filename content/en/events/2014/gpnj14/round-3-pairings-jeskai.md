@@ -2,7 +2,6 @@
 id: 0c15m0wk
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-3-pairings-jeskai
 title: ROUND 3 PAIRINGS - JESKAI
 published: '2014-11-15'
 column_slug: null

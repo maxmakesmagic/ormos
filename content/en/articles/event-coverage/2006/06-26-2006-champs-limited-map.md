@@ -2,7 +2,6 @@
 id: s29t2xa3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-26-2006-champs-limited-map
 title: '2006 Champs: Limited Map'
 published: '2006-06-26'
 column_slug: event-coverage

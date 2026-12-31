@@ -2,7 +2,6 @@
 id: bxj9pj1v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-21-pro-tour-return-to-ravnica-top-modern-decks
 title: Pro Tour Return to Ravnica Top Modern Decks
 published: '2012-10-21'
 column_slug: event-coverage

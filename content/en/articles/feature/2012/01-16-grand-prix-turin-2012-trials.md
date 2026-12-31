@@ -2,7 +2,6 @@
 id: qwb4bx0r
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-16-grand-prix-turin-2012-trials
 title: Grand Prix Turin 2012 Trials
 published: '2012-01-16'
 column_slug: feature

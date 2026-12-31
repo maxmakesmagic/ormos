@@ -2,7 +2,6 @@
 id: tw7weab7
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/round-8-micro-match
 title: 'Round 8: Micro-Match'
 published: '2010-05-28'
 column_slug: null

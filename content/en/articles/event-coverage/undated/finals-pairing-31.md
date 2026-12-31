@@ -2,7 +2,6 @@
 id: tpzw6v32
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-pairing-31
 title: Finals Pairing
 published: null
 column_slug: event-coverage

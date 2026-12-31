@@ -2,7 +2,6 @@
 id: 8s6wkp0c
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-09-magic-2015duels-of-the-planeswalkers-now-on-ipad
 title: Magic 2015—Duels of the Planeswalkers Now on iPad
 published: '2014-07-09'
 column_slug: feature

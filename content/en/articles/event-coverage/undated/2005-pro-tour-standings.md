@@ -2,7 +2,6 @@
 id: n40473e9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2005-pro-tour-standings
 title: 2005 Pro Tour Standings
 published: null
 column_slug: event-coverage

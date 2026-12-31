@@ -2,7 +2,6 @@
 id: 8eq9292g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-8-feature-match-justin-gary-usa-vs-benedikt-klauser-germany
 title: 'Round 8 Feature Match: Justin Gary (USA) vs. Benedikt Klauser (Germany)'
 published: '2015-12-16'
 column_slug: event-coverage

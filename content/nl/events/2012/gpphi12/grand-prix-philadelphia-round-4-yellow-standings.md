@@ -2,7 +2,6 @@
 id: ev2zaaxf
 kind: event
 lang: nl
-path: /nl/events/2012/gpphi12/grand-prix-philadelphia-round-4-yellow-standings
 title: Grand Prix Philadelphia Round 4 Yellow Standings
 published: '2012-10-27'
 column_slug: null

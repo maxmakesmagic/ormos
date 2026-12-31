@@ -2,7 +2,6 @@
 id: 1ccejk1c
 kind: event
 lang: en
-path: /en/events/2017/gputr17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-02-26'
 column_slug: null

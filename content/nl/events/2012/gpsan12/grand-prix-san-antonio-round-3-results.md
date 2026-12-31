@@ -2,7 +2,6 @@
 id: ke6y0ppz
 kind: event
 lang: nl
-path: /nl/events/2012/gpsan12/grand-prix-san-antonio-round-3-results
 title: Grand Prix San Antonio Round 3 Results
 published: '2012-11-24'
 column_slug: null

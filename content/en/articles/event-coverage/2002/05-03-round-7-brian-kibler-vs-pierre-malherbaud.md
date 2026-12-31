@@ -2,7 +2,6 @@
 id: tkawnhv9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-7-brian-kibler-vs-pierre-malherbaud
 title: 'Round 7: Brian Kibler vs. Pierre Malherbaud'
 published: '2002-05-03'
 column_slug: event-coverage

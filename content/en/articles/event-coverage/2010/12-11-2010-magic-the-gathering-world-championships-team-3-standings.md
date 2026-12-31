@@ -2,7 +2,6 @@
 id: k7cnzcqg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-11-2010-magic-the-gathering-world-championships-team-3-standings
 title: '2010 Magic: The Gathering World Championships Team 3 Standings'
 published: '2010-12-11'
 column_slug: event-coverage

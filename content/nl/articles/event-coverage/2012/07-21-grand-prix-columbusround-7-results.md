@@ -2,7 +2,6 @@
 id: 9ma53s33
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-columbusround-7-results
 title: Grand Prix ColumbusRound 7 Results
 published: '2012-07-21'
 column_slug: event-coverage

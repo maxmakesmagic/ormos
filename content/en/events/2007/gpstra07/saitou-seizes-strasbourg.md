@@ -2,7 +2,6 @@
 id: a6ztf7z6
 kind: event
 lang: en
-path: /en/events/2007/gpstra07/saitou-seizes-strasbourg
 title: Saitou Seizes Strasbourg!
 published: null
 column_slug: null

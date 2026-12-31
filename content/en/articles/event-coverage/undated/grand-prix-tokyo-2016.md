@@ -2,7 +2,6 @@
 id: sx3nsw5f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-tokyo-2016
 title: GRAND PRIX TOKYO 2016
 published: null
 column_slug: event-coverage

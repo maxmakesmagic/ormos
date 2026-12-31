@@ -2,7 +2,6 @@
 id: 2g32x2d7
 kind: event
 lang: tgl
-path: /tgl/events/2020/2017natjp/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-09-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3j4p7m76
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/09-05-grand-prix-prague-2009-round-3-results-blue-bracket
 title: 'Grand Prix Prague 2009: Round 3 Results, Blue Bracket'
 published: '2009-09-05'
 column_slug: event-coverage

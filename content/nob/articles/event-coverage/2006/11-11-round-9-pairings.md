@@ -2,7 +2,6 @@
 id: 9rpsexht
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2006/11-11-round-9-pairings
 title: Round 9 Pairings
 published: '2006-11-11'
 column_slug: event-coverage

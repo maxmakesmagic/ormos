@@ -2,7 +2,6 @@
 id: 2878jktg
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/video-preview-cards-to-watch
 title: 'Video Preview: Cards to Watch'
 published: '2012-05-11'
 column_slug: null

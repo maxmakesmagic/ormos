@@ -2,7 +2,6 @@
 id: ngdfbvd9
 kind: event
 lang: it
-path: /it/events/2016/ptemn/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-08-06'
 column_slug: null

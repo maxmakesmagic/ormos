@@ -2,7 +2,6 @@
 id: ky9fe415
 kind: event
 lang: nl
-path: /nl/events/2003/gpdet03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

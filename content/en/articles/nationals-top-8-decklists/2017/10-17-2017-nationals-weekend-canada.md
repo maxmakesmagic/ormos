@@ -2,7 +2,6 @@
 id: kbvy5ct1
 kind: article
 lang: en
-path: /en/articles/nationals-top-8-decklists/2017/10-17-2017-nationals-weekend-canada
 title: 2017 Nationals Weekend Canada
 published: '2017-10-17'
 column_slug: nationals-top-8-decklists

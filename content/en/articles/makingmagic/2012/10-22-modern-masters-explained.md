@@ -2,7 +2,6 @@
 id: yw0vp5sp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/10-22-modern-masters-explained
 title: Modern Masters Explained
 published: '2012-10-22'
 column_slug: makingmagic

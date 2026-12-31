@@ -2,7 +2,6 @@
 id: p8t68av9
 kind: event
 lang: en
-path: /en/events/2003/sevilla03/grand-prix-sevilla-byes
 title: Grand Prix Sevilla Byes
 published: null
 column_slug: null

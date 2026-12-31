@@ -2,7 +2,6 @@
 id: pf2dynnz
 kind: event
 lang: nl
-path: /nl/events/2007/gpbri07/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

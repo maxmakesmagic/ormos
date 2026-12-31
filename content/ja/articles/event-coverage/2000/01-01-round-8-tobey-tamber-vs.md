@@ -2,7 +2,6 @@
 id: kd0we8kn
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-8-tobey-tamber-vs
 title: 'Round 8: Tobey Tamber vs. 藤田剛史'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 38mhzhg4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-11-magic-online-community-cup-unified-standard-deck-lists
 title: 'Magic Online Community Cup: Unified Standard Deck Lists'
 published: '2010-06-11'
 column_slug: event-coverage

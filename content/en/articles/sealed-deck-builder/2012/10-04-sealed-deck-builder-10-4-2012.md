@@ -2,7 +2,6 @@
 id: hhrab3kw
 kind: article
 lang: en
-path: /en/articles/sealed-deck-builder/2012/10-04-sealed-deck-builder-10-4-2012
 title: 'Sealed Deck Builder: 10/4/2012'
 published: '2012-10-04'
 column_slug: sealed-deck-builder

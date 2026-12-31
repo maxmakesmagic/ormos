@@ -2,7 +2,6 @@
 id: mh786mm2
 kind: event
 lang: dan
-path: /dan/events/2016/gpvan17/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-02-19'
 column_slug: null

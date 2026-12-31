@@ -2,7 +2,6 @@
 id: p8jcrrc7
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-06-grand-prix-oakland-2010-trials
 title: Grand Prix-Oakland 2010 Trials
 published: '2010-01-06'
 column_slug: feature

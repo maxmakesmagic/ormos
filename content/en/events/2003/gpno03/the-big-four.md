@@ -2,7 +2,6 @@
 id: 8cnntf7x
 kind: event
 lang: en
-path: /en/events/2003/gpno03/the-big-four
 title: The Big Four
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bgn2n4v4
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-round-3-no-dice
 title: '2008 Worlds Round 3: No Dice'
 published: null
 column_slug: null

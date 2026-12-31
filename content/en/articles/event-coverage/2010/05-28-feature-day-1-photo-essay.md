@@ -2,7 +2,6 @@
 id: tvqyb459
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-28-feature-day-1-photo-essay
 title: 'Feature: Day 1 Photo Essay'
 published: '2010-05-28'
 column_slug: event-coverage

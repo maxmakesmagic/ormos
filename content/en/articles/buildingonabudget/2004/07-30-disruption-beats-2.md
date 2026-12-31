@@ -2,7 +2,6 @@
 id: rkn9y10e
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/07-30-disruption-beats-2
 title: Disruption Beats
 published: '2004-07-30'
 column_slug: buildingonabudget

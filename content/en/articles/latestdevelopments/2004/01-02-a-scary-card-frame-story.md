@@ -2,7 +2,6 @@
 id: ycngg518
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/01-02-a-scary-card-frame-story
 title: A Scary Card Frame Story
 published: '2004-01-02'
 column_slug: latestdevelopments

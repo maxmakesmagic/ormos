@@ -2,7 +2,6 @@
 id: ymzsyqg5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-13-9-phoenix-foundation-vs-3x1-1-1
 title: 'ラウンド 9: Phoenix Foundation vs (3x1)-1+1'
 published: '2003-09-13'
 column_slug: event-coverage

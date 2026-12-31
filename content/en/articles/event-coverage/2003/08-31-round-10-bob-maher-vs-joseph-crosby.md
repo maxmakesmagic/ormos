@@ -2,7 +2,6 @@
 id: g4a8220j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-round-10-bob-maher-vs-joseph-crosby
 title: 'Round 10: Bob Maher vs. Joseph Crosby'
 published: '2003-08-31'
 column_slug: event-coverage

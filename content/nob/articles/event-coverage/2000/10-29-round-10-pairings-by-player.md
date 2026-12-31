@@ -2,7 +2,6 @@
 id: vj1gw16p
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2000/10-29-round-10-pairings-by-player
 title: Round 10 Pairings (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

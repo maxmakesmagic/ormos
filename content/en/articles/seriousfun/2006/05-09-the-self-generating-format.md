@@ -2,7 +2,6 @@
 id: fbe9zb00
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/05-09-the-self-generating-format
 title: The Self-Generating Format
 published: '2006-05-09'
 column_slug: seriousfun

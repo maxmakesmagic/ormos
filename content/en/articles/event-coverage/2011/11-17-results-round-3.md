@@ -2,7 +2,6 @@
 id: kta864ra
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-results-round-3
 title: Results Round 3
 published: '2011-11-17'
 column_slug: event-coverage

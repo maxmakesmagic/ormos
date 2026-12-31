@@ -2,7 +2,6 @@
 id: ayk7p1wr
 kind: event
 lang: en
-path: /en/events/2007/ptval07/round-4-disco-inferno
 title: 'Round 4: Disco Inferno'
 published: null
 column_slug: null

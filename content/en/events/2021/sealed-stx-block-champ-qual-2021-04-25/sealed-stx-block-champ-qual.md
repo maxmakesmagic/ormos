@@ -2,7 +2,6 @@
 id: 032rry32
 kind: event
 lang: en
-path: /en/events/2021/sealed-stx-block-champ-qual-2021-04-25/sealed-stx-block-champ-qual
 title: Sealed STX Block Champ Qual
 published: '2021-04-25'
 column_slug: null

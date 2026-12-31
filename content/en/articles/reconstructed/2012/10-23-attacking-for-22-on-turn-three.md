@@ -2,7 +2,6 @@
 id: 18vb320k
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/10-23-attacking-for-22-on-turn-three
 title: Attacking for 22 on Turn Three
 published: '2012-10-23'
 column_slug: reconstructed

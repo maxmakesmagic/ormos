@@ -2,7 +2,6 @@
 id: ednf69d7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/tsuyoshi-fujita-magic-pro-tour-hall-of-fame
 title: 'Tsuyoshi Fujita : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

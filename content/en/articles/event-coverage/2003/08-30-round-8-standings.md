@@ -2,7 +2,6 @@
 id: 12wc28jk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-30-round-8-standings
 title: Round 8 Standings
 published: '2003-08-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4qhf80nc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/06-28-round-6-results
 title: Round 6 Results
 published: '2002-06-28'
 column_slug: event-coverage

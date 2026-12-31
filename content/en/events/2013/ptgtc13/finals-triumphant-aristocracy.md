@@ -2,7 +2,6 @@
 id: nzasqtr3
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/finals-triumphant-aristocracy
 title: 'Finals: Triumphant Aristocracy'
 published: '2013-02-17'
 column_slug: null

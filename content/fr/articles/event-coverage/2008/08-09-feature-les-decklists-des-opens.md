@@ -2,7 +2,6 @@
 id: g5c462td
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2008/08-09-feature-les-decklists-des-opens
 title: 'Feature: Les decklists des Opens'
 published: '2008-08-09'
 column_slug: event-coverage

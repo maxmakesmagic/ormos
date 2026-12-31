@@ -2,7 +2,6 @@
 id: 9at37anh
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-31-innistrad-product-section
 title: Innistrad Product Section
 published: '2011-08-31'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 0jy9qcx6
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-29-announcing-from-the-vault-realms
 title: 'Announcing From the Vault: Realms'
 published: '2012-02-29'
 column_slug: arcana

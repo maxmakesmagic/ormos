@@ -2,7 +2,6 @@
 id: aejwpmxv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/11-05-the-bolas-arc-part-2
 title: The Bolas Arc, Part 2
 published: '2019-11-05'
 column_slug: makingmagic

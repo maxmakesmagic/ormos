@@ -2,7 +2,6 @@
 id: 4v2s42ev
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-03-the-solution-part-2
 title: The Solution Part 2
 published: '2015-09-03'
 column_slug: feature

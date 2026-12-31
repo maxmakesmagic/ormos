@@ -2,7 +2,6 @@
 id: y0bz9vwz
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/mtgo-3
 title: MTGO奮闘記 第3回
 published: null
 column_slug: event-coverage

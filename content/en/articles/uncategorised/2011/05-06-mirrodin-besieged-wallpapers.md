@@ -2,7 +2,6 @@
 id: hvz8a10d
 kind: article
 lang: en
-path: /en/articles/uncategorised/2011/05-06-mirrodin-besieged-wallpapers
 title: Mirrodin Besieged Wallpapers
 published: '2011-05-06'
 column_slug: uncategorised

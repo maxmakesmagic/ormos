@@ -2,7 +2,6 @@
 id: e69b5wxn
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

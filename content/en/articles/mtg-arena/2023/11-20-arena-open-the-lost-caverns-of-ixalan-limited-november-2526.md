@@ -2,7 +2,6 @@
 id: p4s06axm
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/11-20-arena-open-the-lost-caverns-of-ixalan-limited-november-2526
 title: 'Arena Open: The Lost Caverns of Ixalan Limited November 25–26'
 published: '2023-11-20'
 column_slug: mtg-arena

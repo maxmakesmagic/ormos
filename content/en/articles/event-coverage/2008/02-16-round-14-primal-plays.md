@@ -2,7 +2,6 @@
 id: dyft4g41
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-16-round-14-primal-plays
 title: 'Round 14: Primal Plays'
 published: '2008-02-16'
 column_slug: event-coverage

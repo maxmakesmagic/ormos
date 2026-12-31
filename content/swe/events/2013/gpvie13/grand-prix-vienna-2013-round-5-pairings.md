@@ -2,7 +2,6 @@
 id: 1r91rmkk
 kind: event
 lang: swe
-path: /swe/events/2013/gpvie13/grand-prix-vienna-2013-round-5-pairings
 title: Grand Prix Vienna 2013 Round 5 Pairings
 published: '2013-11-30'
 column_slug: null

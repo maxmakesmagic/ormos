@@ -2,7 +2,6 @@
 id: 6tghesjd
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpoka04/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

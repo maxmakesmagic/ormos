@@ -2,7 +2,6 @@
 id: 447a27zt
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/grand-prix-boston-round-10-results
 title: Grand Prix Boston Round 10 Results
 published: '2012-08-25'
 column_slug: null

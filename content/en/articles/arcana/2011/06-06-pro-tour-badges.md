@@ -2,7 +2,6 @@
 id: wv03fx3x
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-06-pro-tour-badges
 title: Pro Tour Badges
 published: '2011-06-06'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: qsx7y93k
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/02-12-magic-online-announcements-february-12-2019
 title: Magic Online Announcements, February 12, 2019
 published: '2019-02-12'
 column_slug: magiconline

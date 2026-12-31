@@ -2,7 +2,6 @@
 id: qkq4ez1a
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/11-11-un-seen-2-electric-bugaloo
 title: 'Un-Seen 2: Electric Bugaloo'
 published: '2014-11-11'
 column_slug: makingmagic

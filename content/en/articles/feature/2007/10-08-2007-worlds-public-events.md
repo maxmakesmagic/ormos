@@ -2,7 +2,6 @@
 id: 39vvm668
 kind: article
 lang: en
-path: /en/articles/feature/2007/10-08-2007-worlds-public-events
 title: 2007 Worlds Public Events
 published: '2007-10-08'
 column_slug: feature

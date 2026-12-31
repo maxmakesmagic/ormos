@@ -2,7 +2,6 @@
 id: w93v37h2
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-12-round-13-results
 title: Round 13 Results
 published: '2004-06-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: acfsw42b
 kind: event
 lang: it
-path: /it/events/2015/gplil15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-07-05'
 column_slug: null

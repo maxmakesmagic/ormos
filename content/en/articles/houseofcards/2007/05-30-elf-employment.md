@@ -2,7 +2,6 @@
 id: n8d9tsvt
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/05-30-elf-employment
 title: Elf Employment
 published: '2007-05-30'
 column_slug: houseofcards

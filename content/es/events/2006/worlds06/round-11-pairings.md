@@ -2,7 +2,6 @@
 id: bt7sxepg
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

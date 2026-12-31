@@ -2,7 +2,6 @@
 id: 30gs40vm
 kind: article
 lang: en
-path: /en/articles/arcana/2007/06-07-no-really-youll-lose-the-game
 title: No Really, You'll Lose the Game
 published: '2007-06-07'
 column_slug: arcana

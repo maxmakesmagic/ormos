@@ -2,7 +2,6 @@
 id: 9g9jzj1t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-30-player-list
 title: Player List
 published: '2003-08-30'
 column_slug: event-coverage

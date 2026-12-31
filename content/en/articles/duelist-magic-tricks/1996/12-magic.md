@@ -2,7 +2,6 @@
 id: '20283721'
 kind: article
 lang: en
-path: /en/articles/duelist-magic-tricks/1996/12-magic
 title: 'Magic: The Puzzling'
 published: '1996'
 column_slug: duelist-magic-tricks

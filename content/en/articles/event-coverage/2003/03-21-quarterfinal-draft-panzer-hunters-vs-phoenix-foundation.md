@@ -2,7 +2,6 @@
 id: xhcc7qrt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-quarterfinal-draft-panzer-hunters-vs-phoenix-foundation
 title: 'Quarterfinal Draft: Panzer Hunters vs. Phoenix Foundation'
 published: '2003-03-21'
 column_slug: event-coverage

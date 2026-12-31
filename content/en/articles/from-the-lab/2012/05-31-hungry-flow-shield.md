@@ -2,7 +2,6 @@
 id: kqsjfe4x
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/05-31-hungry-flow-shield
 title: Hungry Flow Shield
 published: '2012-05-31'
 column_slug: from-the-lab

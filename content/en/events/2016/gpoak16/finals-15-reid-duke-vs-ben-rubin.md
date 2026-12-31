@@ -2,7 +2,6 @@
 id: nfa92eyx
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/finals-15-reid-duke-vs-ben-rubin
 title: 'Finals: (15) Reid Duke vs. Ben Rubin'
 published: '2016-01-10'
 column_slug: null

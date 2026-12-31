@@ -2,7 +2,6 @@
 id: 09j2mnhq
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

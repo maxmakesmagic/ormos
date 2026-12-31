@@ -2,7 +2,6 @@
 id: zyjm04y3
 kind: event
 lang: dan
-path: /dan/events/2016/standard-ptq-2016-10-16/standard-ptq
 title: Standard PTQ
 published: '2016-10-16'
 column_slug: null

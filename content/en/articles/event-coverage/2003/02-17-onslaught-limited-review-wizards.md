@@ -2,7 +2,6 @@
 id: p7x2q4pr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-17-onslaught-limited-review-wizards
 title: 'Onslaught Limited Review: Wizards'
 published: '2003-02-17'
 column_slug: event-coverage

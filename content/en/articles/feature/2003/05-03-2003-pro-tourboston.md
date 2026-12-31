@@ -2,7 +2,6 @@
 id: k8e3tfqr
 kind: article
 lang: en
-path: /en/articles/feature/2003/05-03-2003-pro-tourboston
 title: 2003 Pro Tour–Boston
 published: '2003-05-03'
 column_slug: feature

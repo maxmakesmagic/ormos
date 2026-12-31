@@ -2,7 +2,6 @@
 id: rebck6ea
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-27-deck-tech-red-green-and-mono-red
 title: 'Deck Tech: Red/Green and Mono-Red'
 published: '2004-02-27'
 column_slug: event-coverage

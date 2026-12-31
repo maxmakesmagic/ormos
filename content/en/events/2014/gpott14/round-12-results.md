@@ -2,7 +2,6 @@
 id: 8a940zk1
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-12-results
 title: ROUND 12 RESULTS
 published: '2014-11-24'
 column_slug: null

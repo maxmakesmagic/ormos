@@ -2,7 +2,6 @@
 id: 940wrnmj
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/07-11-world-magic-cup-mania
 title: World Magic Cup Mania
 published: '2014-07-11'
 column_slug: theweekthatwas

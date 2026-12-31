@@ -2,7 +2,6 @@
 id: ee0evem8
 kind: event
 lang: it
-path: /it/events/2006/worlds06/round-13-team-standings
 title: Round 13 Team Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 88nt5db1
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/stage-two-round-3-results
 title: STAGE TWO ROUND 3 RESULTS
 published: '2015-12-13'
 column_slug: null

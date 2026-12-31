@@ -2,7 +2,6 @@
 id: sg2cep6p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-round-2-josh-bennett-vs-steve-horowitz
 title: 'Round 2: Josh Bennett vs. Steve Horowitz'
 published: '2002-10-26'
 column_slug: event-coverage

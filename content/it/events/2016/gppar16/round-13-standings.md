@@ -2,7 +2,6 @@
 id: qz7chj90
 kind: event
 lang: it
-path: /it/events/2016/gppar16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-03-21'
 column_slug: null

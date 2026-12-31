@@ -2,7 +2,6 @@
 id: dn3zd79w
 kind: event
 lang: nl
-path: /nl/events/2012/gpbos12/grand-prix-boston-round-9-pairings
 title: Grand Prix Boston Round 9 Pairings
 published: '2012-08-25'
 column_slug: null

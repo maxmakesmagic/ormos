@@ -2,7 +2,6 @@
 id: 5kck79xn
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/07-23-round-8-pairings
 title: Round 8 Pairings
 published: '2005-07-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: j0911ssf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-16-round-3-the-minds-that-bind
 title: 'Round 3: The Minds that Bind'
 published: '2013-02-16'
 column_slug: event-coverage

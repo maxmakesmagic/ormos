@@ -2,7 +2,6 @@
 id: 87kasa7t
 kind: article
 lang: en
-path: /en/articles/play-design/2019/05-01-war-of-the-spark-limited-first-pass
 title: War of the Spark Limited First Pass
 published: '2019-05-01'
 column_slug: play-design

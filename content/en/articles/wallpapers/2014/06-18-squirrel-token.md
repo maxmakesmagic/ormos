@@ -2,7 +2,6 @@
 id: rrt5dbma
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/06-18-squirrel-token
 title: Squirrel Token
 published: '2014-06-18'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: 01n3q3ww
 kind: article
 lang: en
-path: /en/articles/feature/2022/04-19-streets-of-new-capenna-commander-decklists
 title: Streets of New Capenna Commander Decklists
 published: '2022-04-19'
 column_slug: feature

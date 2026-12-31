@@ -2,7 +2,6 @@
 id: 70zjb5zh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-15-2005-us-national-championship-final-standings
 title: 2005 US National Championship Final Standings
 published: '2005-08-15'
 column_slug: event-coverage

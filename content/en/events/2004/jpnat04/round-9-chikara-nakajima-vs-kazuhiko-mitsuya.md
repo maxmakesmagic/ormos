@@ -2,7 +2,6 @@
 id: mmcvtqje
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-9-chikara-nakajima-vs-kazuhiko-mitsuya
 title: 'Round 9: Chikara Nakajima vs. Kazuhiko Mitsuya'
 published: null
 column_slug: null

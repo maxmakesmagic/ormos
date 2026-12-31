@@ -2,7 +2,6 @@
 id: 8chzt5ex
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-players-tour-nagoya-8chzt5ex
 title: Top 8 Decklists of Players Tour Nagoya
 published: 2020-02-02
 event_code: null

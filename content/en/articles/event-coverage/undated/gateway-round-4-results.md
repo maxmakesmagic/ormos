@@ -2,7 +2,6 @@
 id: j0cggjsb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-4-results
 title: Gateway Round 4 Results
 published: null
 column_slug: event-coverage

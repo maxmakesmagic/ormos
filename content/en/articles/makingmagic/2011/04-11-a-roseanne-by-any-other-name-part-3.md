@@ -2,7 +2,6 @@
 id: 5pqean9q
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/04-11-a-roseanne-by-any-other-name-part-3
 title: A Roseanne By Any Other Name, Part 3
 published: '2011-04-11'
 column_slug: makingmagic

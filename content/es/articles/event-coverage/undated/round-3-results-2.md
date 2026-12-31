@@ -2,7 +2,6 @@
 id: 5qz23t9a
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-3-results-2
 title: Round 3 Results
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4m4mmrcm
 kind: event
 lang: nl
-path: /nl/events/2015/gpvan15/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-02-21'
 column_slug: null

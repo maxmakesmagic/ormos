@@ -2,7 +2,6 @@
 id: c6jd713a
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/04-14-the-defiance-of-angels
 title: The Defiance of Angels
 published: '2010-04-14'
 column_slug: savortheflavor

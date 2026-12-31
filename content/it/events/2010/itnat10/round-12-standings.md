@@ -2,7 +2,6 @@
 id: vfbhae2r
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-12-standings
 title: Round 12 Standings
 published: '2010-08-01'
 column_slug: null

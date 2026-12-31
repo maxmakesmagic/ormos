@@ -2,7 +2,6 @@
 id: ghfpr0za
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-2-results
 title: Gateway Round 2 Results
 published: null
 column_slug: event-coverage

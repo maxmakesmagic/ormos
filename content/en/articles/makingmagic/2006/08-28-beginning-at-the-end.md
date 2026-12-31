@@ -2,7 +2,6 @@
 id: bws8pej6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/08-28-beginning-at-the-end
 title: Beginning At the End
 published: '2006-08-28'
 column_slug: makingmagic

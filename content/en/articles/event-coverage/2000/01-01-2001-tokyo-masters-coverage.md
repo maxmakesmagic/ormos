@@ -2,7 +2,6 @@
 id: 6p1twzbz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-tokyo-masters-coverage
 title: 2001 Tokyo Masters Coverage
 published: '2000-01-01'
 column_slug: event-coverage

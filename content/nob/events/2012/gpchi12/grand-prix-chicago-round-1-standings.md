@@ -2,7 +2,6 @@
 id: 7dp43vhc
 kind: event
 lang: nob
-path: /nob/events/2012/gpchi12/grand-prix-chicago-round-1-standings
 title: Grand Prix Chicago Round 1 Standings
 published: '2012-11-10'
 column_slug: null

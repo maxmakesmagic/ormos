@@ -2,7 +2,6 @@
 id: ks8yymv3
 kind: article
 lang: en
-path: /en/articles/announcements/2023/10-19-a-first-look-at-magic-the-gathering-fallout-available-march-8-2024
 title: 'A First Look at Magic: The Gathering® – Fallout®, Available March 8, 2024'
 published: '2023-10-19'
 column_slug: announcements

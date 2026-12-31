@@ -2,7 +2,6 @@
 id: 602g7n6t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/05-30-the-king-of-the-hill
 title: The King of the Hill
 published: '2014-05-30'
 column_slug: daily-deck

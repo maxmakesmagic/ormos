@@ -2,7 +2,6 @@
 id: 3stvab25
 kind: article
 lang: en
-path: /en/articles/feature/2017/03-21-keep-your-dci-wizards-account-up-to-date
 title: Keep Your DCI/Wizards Account Up to Date
 published: '2017-03-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 5fvp8ekq
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-20-happy-holidays
 title: Happy Holidays!
 published: '2010-12-20'
 column_slug: feature

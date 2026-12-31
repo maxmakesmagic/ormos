@@ -2,7 +2,6 @@
 id: 7hbs84q7
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/06-12-round-4-results
 title: Round 4 Results
 published: '2004-06-12'
 column_slug: event-coverage

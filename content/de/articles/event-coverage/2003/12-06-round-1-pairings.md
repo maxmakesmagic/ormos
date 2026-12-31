@@ -2,7 +2,6 @@
 id: rq8t4emw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/12-06-round-1-pairings
 title: Round 1 Pairings
 published: '2003-12-06'
 column_slug: event-coverage

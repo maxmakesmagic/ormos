@@ -2,7 +2,6 @@
 id: v3vst927
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/03-25-how-i-play
 title: How I Play
 published: '2008-03-25'
 column_slug: limitedinformation

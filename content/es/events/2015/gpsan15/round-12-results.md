@@ -2,7 +2,6 @@
 id: tejj2ca7
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-08-30'
 column_slug: null

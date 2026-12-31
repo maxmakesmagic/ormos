@@ -2,7 +2,6 @@
 id: vqt99hck
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-03-round-3-a-clash-of-styles
 title: 'Round 3: A Clash of Styles'
 published: '2006-03-03'
 column_slug: event-coverage

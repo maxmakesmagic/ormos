@@ -2,7 +2,6 @@
 id: 6ws2gn7m
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/06-25-round-10-standings
 title: Round 10 Standings
 published: '2006-06-25'
 column_slug: event-coverage

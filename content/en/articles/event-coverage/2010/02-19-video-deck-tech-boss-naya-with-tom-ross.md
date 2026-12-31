@@ -2,7 +2,6 @@
 id: s1yt3ck8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-19-video-deck-tech-boss-naya-with-tom-ross
 title: 'Video Deck Tech: Boss Naya with Tom Ross'
 published: '2010-02-19'
 column_slug: event-coverage

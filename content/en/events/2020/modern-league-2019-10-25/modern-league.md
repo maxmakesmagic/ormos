@@ -2,7 +2,6 @@
 id: 5wjhe66f
 kind: event
 lang: en
-path: /en/events/2020/modern-league-2019-10-25/modern-league
 title: Modern League
 published: '2019-10-25'
 column_slug: null

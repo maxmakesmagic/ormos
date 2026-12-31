@@ -2,7 +2,6 @@
 id: h0w492gr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/08-01-round-4-results-blue-bracket-grand-prixboston
 title: Round 4 Results - Blue Bracket - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: event-coverage

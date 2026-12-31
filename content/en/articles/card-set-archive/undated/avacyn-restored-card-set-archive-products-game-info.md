@@ -2,7 +2,6 @@
 id: xqww00n2
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/avacyn-restored-card-set-archive-products-game-info
 title: AVACYN RESTORED - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

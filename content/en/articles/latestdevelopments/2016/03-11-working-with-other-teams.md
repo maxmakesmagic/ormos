@@ -2,7 +2,6 @@
 id: wyeqvhzx
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/03-11-working-with-other-teams
 title: Working with Other Teams
 published: '2016-03-11'
 column_slug: latestdevelopments

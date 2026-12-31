@@ -2,7 +2,6 @@
 id: da48htm4
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpnag18/round-3-results
 title: Round 3 Results
 published: '2018-10-11'
 column_slug: null

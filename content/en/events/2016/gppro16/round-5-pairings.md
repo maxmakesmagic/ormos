@@ -2,7 +2,6 @@
 id: qv8qf6dd
 kind: event
 lang: en
-path: /en/events/2016/gppro16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-10-22'
 column_slug: null

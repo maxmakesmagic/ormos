@@ -2,7 +2,6 @@
 id: z43h35wg
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/round-11-pairings
 title: Round 11 Pairings
 published: '2015-10-25'
 column_slug: null

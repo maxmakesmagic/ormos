@@ -2,7 +2,6 @@
 id: knyshskd
 kind: article
 lang: en
-path: /en/articles/arcana/2004/02-27-wallpaper-of-the-week-tethered-griffin
 title: 'Wallpaper of the Week: Tethered Griffin'
 published: '2004-02-27'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: vaw8cqv6
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-06-grand-prix-kobe-2012-trials
 title: Grand Prix Kobe 2012 Trials
 published: '2012-01-06'
 column_slug: feature

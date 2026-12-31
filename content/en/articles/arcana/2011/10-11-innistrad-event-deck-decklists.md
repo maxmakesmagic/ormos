@@ -2,7 +2,6 @@
 id: wfzfdnmq
 kind: article
 lang: en
-path: /en/articles/arcana/2011/10-11-innistrad-event-deck-decklists
 title: Innistrad Event Deck Decklists
 published: '2011-10-11'
 column_slug: arcana

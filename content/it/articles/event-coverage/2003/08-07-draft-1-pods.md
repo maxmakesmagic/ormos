@@ -2,7 +2,6 @@
 id: a1n4ar3g
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-07-draft-1-pods
 title: Draft 1 Pods
 published: '2003-08-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3eyznbvm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-21-2005-champs-decklists-yamanashi
 title: '2005 Champs Decklists: Yamanashi'
 published: '2005-12-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 928m0q3b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-23-round-7-pairings
 title: Round 7 Pairings
 published: '2010-07-23'
 column_slug: event-coverage

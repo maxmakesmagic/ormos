@@ -2,7 +2,6 @@
 id: 7hkjvqdd
 kind: event
 lang: en
-path: /en/events/2014/gpsac14/grand-prix-sacramento-2014-round-8-pairings
 title: Grand Prix Sacramento 2014 Round 8 Pairings
 published: '2014-01-18'
 column_slug: null

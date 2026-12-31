@@ -2,7 +2,6 @@
 id: z5dc3xy5
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/top-8-profile-eivind-nitter
 title: 'Top 8 Profile: Eivind Nitter'
 published: null
 column_slug: null

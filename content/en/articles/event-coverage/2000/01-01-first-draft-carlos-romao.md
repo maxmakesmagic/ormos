@@ -2,7 +2,6 @@
 id: 31vsaznh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-first-draft-carlos-romao
 title: First Draft - Carlos Romao
 published: '2000-01-01'
 column_slug: event-coverage

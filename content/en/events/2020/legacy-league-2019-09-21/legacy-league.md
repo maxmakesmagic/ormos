@@ -2,7 +2,6 @@
 id: 7tza9nw0
 kind: event
 lang: en
-path: /en/events/2020/legacy-league-2019-09-21/legacy-league
 title: Legacy League
 published: '2019-09-21'
 column_slug: null

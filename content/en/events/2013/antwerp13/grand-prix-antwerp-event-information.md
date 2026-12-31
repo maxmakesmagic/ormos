@@ -2,7 +2,6 @@
 id: x17j7czm
 kind: event
 lang: en
-path: /en/events/2013/antwerp13/grand-prix-antwerp-event-information
 title: Grand Prix Antwerp Event Information
 published: null
 column_slug: null

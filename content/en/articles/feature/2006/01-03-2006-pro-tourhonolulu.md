@@ -2,7 +2,6 @@
 id: frbxpz2r
 kind: article
 lang: en
-path: /en/articles/feature/2006/01-03-2006-pro-tourhonolulu
 title: 2006 Pro Tour–Honolulu
 published: '2006-01-03'
 column_slug: feature

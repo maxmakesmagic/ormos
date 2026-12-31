@@ -2,7 +2,6 @@
 id: h30tb9f0
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/01-03-new-years-evil
 title: New Year’s Evil
 published: '2007-01-03'
 column_slug: houseofcards

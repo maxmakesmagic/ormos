@@ -2,7 +2,6 @@
 id: 8abm0dwe
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/11-28-top-8-lessons-ive-learned-from-leading-a-development-team
 title: Top 8 Lessons I've Learned from Leading a Development Team
 published: '2014-11-28'
 column_slug: latestdevelopments

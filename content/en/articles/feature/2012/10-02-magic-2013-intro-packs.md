@@ -2,7 +2,6 @@
 id: f17w3y7m
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-02-magic-2013-intro-packs
 title: Magic 2013 Intro Packs
 published: '2012-10-02'
 column_slug: feature

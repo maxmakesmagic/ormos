@@ -2,7 +2,6 @@
 id: 73w6vh35
 kind: article
 lang: en
-path: /en/articles/arcana/2009/09-24-boots-of-the-trailblazer
 title: Boots of the Trailblazer
 published: '2009-09-24'
 column_slug: arcana

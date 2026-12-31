@@ -2,7 +2,6 @@
 id: av1faszr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/03-16-nuts-bolts-12-part-2-limited-themes
 title: 'Nuts & Bolts #12, Part 2: Limited (Themes)'
 published: '2020-03-16'
 column_slug: makingmagic

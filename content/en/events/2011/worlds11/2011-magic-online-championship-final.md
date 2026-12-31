@@ -2,7 +2,6 @@
 id: w9w35a9s
 kind: event
 lang: en
-path: /en/events/2011/worlds11/2011-magic-online-championship-final
 title: 2011 Magic Online Championship Final
 published: '2011-11-19'
 column_slug: null

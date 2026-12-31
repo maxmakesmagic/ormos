@@ -2,7 +2,6 @@
 id: 5td8hp7f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-28-round-2-nagoya-rematch-on-constructed-soil
 title: 'Round 2: Nagoya Rematch on Constructed Soil'
 published: '2005-10-28'
 column_slug: event-coverage

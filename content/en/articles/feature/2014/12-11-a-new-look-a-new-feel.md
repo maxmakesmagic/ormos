@@ -2,7 +2,6 @@
 id: mdy2xabp
 kind: article
 lang: en
-path: /en/articles/feature/2014/12-11-a-new-look-a-new-feel
 title: A New Look; A New Feel
 published: '2014-12-11'
 column_slug: feature

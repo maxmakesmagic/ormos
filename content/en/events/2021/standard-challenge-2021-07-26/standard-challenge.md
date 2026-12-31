@@ -2,7 +2,6 @@
 id: 723rqa74
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-07-26/standard-challenge
 title: Standard Challenge
 published: '2021-07-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gfr88kd4
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-01-30'
 column_slug: null

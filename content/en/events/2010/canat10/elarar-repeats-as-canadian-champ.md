@@ -2,7 +2,6 @@
 id: 9ykq99rx
 kind: event
 lang: en
-path: /en/events/2010/canat10/elarar-repeats-as-canadian-champ
 title: Elarar Repeats as Canadian Champ
 published: '2010-07-24'
 column_slug: null

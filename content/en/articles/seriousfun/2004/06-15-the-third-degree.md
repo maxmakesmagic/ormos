@@ -2,7 +2,6 @@
 id: qvkh6857
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/06-15-the-third-degree
 title: The Third Degree
 published: '2004-06-15'
 column_slug: seriousfun

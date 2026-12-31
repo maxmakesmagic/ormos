@@ -2,7 +2,6 @@
 id: ag8xwcgz
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/round-7-takayuki-nagaoka-vs-shinsuke-hayashi
 title: 'Round 7: Takayuki Nagaoka vs. Shinsuke Hayashi'
 published: null
 column_slug: null

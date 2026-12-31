@@ -2,7 +2,6 @@
 id: ks1pxvkk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-fantasy-pro-tour-update
 title: Fantasy Pro Tour Update
 published: '2000-01-01'
 column_slug: event-coverage

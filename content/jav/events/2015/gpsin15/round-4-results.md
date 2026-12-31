@@ -2,7 +2,6 @@
 id: 5amwrqxw
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-06-27'
 column_slug: null

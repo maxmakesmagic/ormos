@@ -2,7 +2,6 @@
 id: ywc3nkqn
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-03-03'
 column_slug: null

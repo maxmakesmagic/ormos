@@ -2,7 +2,6 @@
 id: rxtr2c0t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-barcelona-winners-list
 title: Grand Prix-Barcelona Winners List
 published: null
 column_slug: event-coverage

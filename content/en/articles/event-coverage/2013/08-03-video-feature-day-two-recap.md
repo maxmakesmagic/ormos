@@ -2,7 +2,6 @@
 id: p07w3g8z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-03-video-feature-day-two-recap
 title: 'Video Feature: Day Two Recap'
 published: '2013-08-03'
 column_slug: event-coverage

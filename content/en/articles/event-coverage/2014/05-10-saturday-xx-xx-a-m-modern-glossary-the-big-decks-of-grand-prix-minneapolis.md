@@ -2,7 +2,6 @@
 id: 38mas5hb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-10-saturday-xx-xx-a-m-modern-glossary-the-big-decks-of-grand-prix-minneapolis
 title: Saturday, xx:xx a.m. – Modern Glossary – The Big Decks of Grand Prix Minneapolis
 published: '2014-05-10'
 column_slug: event-coverage

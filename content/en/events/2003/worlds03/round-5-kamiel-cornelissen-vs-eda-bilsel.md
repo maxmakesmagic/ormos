@@ -2,7 +2,6 @@
 id: cv7zma5f
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-5-kamiel-cornelissen-vs-eda-bilsel
 title: 'Round 5: Kamiel Cornelissen vs. Eda Bilsel'
 published: null
 column_slug: null

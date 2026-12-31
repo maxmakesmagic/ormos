@@ -2,7 +2,6 @@
 id: 0a0xpk6d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gary-wise-hall-of-fame-top-players
 title: GARY WISE - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

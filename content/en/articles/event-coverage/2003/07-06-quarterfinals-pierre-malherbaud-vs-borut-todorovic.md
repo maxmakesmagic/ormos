@@ -2,7 +2,6 @@
 id: g9m3yxag
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-06-quarterfinals-pierre-malherbaud-vs-borut-todorovic
 title: 'Quarterfinals: Pierre Malherbaud vs. Borut Todorovic'
 published: '2003-07-06'
 column_slug: event-coverage

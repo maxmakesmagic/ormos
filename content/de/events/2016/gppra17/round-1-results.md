@@ -2,7 +2,6 @@
 id: few6yz3m
 kind: event
 lang: de
-path: /de/events/2016/gppra17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-01-28'
 column_slug: null

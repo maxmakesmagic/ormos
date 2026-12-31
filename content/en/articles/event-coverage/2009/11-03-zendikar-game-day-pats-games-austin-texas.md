@@ -2,7 +2,6 @@
 id: 0cjjecrf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-03-zendikar-game-day-pats-games-austin-texas
 title: 'Zendikar Game Day: Pat''s Games, Austin, Texas'
 published: '2009-11-03'
 column_slug: event-coverage

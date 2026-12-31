@@ -2,7 +2,6 @@
 id: h3dr6xjf
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/finals-eric-taylor-vs-pat-chapin
 title: Finals - Eric Taylor vs. Pat Chapin
 published: null
 column_slug: null

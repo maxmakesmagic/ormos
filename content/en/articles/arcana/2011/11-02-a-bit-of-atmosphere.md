@@ -2,7 +2,6 @@
 id: 5hdj7ha1
 kind: article
 lang: en
-path: /en/articles/arcana/2011/11-02-a-bit-of-atmosphere
 title: A Bit of Atmosphere
 published: '2011-11-02'
 column_slug: arcana

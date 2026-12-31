@@ -2,7 +2,6 @@
 id: h24megck
 kind: article
 lang: en
-path: /en/articles/sealed-deck-builder/2012/02-09-sealed-deck-builder-02-09-2012
 title: 'Sealed Deck Builder: 02/09/2012'
 published: '2012-02-09'
 column_slug: sealed-deck-builder

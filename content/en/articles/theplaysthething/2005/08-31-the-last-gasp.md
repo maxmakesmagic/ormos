@@ -2,7 +2,6 @@
 id: b774tv1c
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/08-31-the-last-gasp
 title: The Last Gasp
 published: '2005-08-31'
 column_slug: theplaysthething

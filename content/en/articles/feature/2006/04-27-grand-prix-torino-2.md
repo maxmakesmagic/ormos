@@ -2,7 +2,6 @@
 id: bv1tmgsz
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-27-grand-prix-torino-2
 title: Grand Prix - Torino
 published: '2006-04-27'
 column_slug: feature

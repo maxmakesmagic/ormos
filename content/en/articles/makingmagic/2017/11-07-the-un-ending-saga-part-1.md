@@ -2,7 +2,6 @@
 id: 3hgk04tj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/11-07-the-un-ending-saga-part-1
 title: The Un-Ending Saga, Part 1
 published: '2017-11-07'
 column_slug: makingmagic

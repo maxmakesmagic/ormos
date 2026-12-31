@@ -2,7 +2,6 @@
 id: z69dnr7t
 kind: event
 lang: de
-path: /de/events/2012/gpatl12/grand-prix-atlanta-round-7-pairings
 title: Grand Prix Atlanta Round 7 Pairings
 published: '2012-06-30'
 column_slug: null

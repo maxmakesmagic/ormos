@@ -2,7 +2,6 @@
 id: r97f4vph
 kind: event
 lang: en
-path: /en/events/2007/gpbri07/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

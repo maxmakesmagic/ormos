@@ -2,7 +2,6 @@
 id: z0yst7hz
 kind: event
 lang: nl
-path: /nl/events/2008/gpkc08/pairings-round-6
 title: Pairings Round 6
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pkw5y4kt
 kind: event
 lang: nob
-path: /nob/events/2005/mi05/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

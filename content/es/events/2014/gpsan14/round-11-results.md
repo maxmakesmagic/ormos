@@ -2,7 +2,6 @@
 id: rfynnnry
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-11-results
 title: ROUND 11 RESULTS
 published: '2014-11-02'
 column_slug: null

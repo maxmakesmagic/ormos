@@ -2,7 +2,6 @@
 id: bvd0m0ww
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/06-28-round-3-results
 title: Round 3 Results
 published: '2008-06-28'
 column_slug: event-coverage

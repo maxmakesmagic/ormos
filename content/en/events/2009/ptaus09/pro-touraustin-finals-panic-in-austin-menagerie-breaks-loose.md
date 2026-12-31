@@ -2,7 +2,6 @@
 id: 8jaj9vsd
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-finals-panic-in-austin-menagerie-breaks-loose
 title: 'Pro Tour–Austin Finals: Panic in Austin – Menagerie Breaks Loose!'
 published: '2009-10-18'
 column_slug: null

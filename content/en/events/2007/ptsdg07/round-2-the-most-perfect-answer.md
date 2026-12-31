@@ -2,7 +2,6 @@
 id: 2g2mf8cn
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/round-2-the-most-perfect-answer
 title: 'Round 2: The Most Perfect Answer'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6xb1py3x
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/05-11-magic-online-modern-festival
 title: Magic Online Modern Festival
 published: '2015-05-11'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: hd0p0ndj
 kind: event
 lang: ja
-path: /ja/events/2003/gphir03/8-vs
 title: 'ラウンド 8: 桧垣貴生 vs. 石田格'
 published: null
 column_slug: null

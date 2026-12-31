@@ -2,7 +2,6 @@
 id: zb8tgfj5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-three-results-duplicate-limited
 title: Round Three Results (Duplicate Limited)
 published: '2000-01-01'
 column_slug: event-coverage

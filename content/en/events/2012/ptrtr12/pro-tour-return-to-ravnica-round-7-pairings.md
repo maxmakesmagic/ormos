@@ -2,7 +2,6 @@
 id: ed93zbtj
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/pro-tour-return-to-ravnica-round-7-pairings
 title: Pro Tour Return to Ravnica Round 7 Pairings
 published: '2012-10-19'
 column_slug: null

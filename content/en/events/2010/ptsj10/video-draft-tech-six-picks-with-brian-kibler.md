@@ -2,7 +2,6 @@
 id: pwr8j45c
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/video-draft-tech-six-picks-with-brian-kibler
 title: 'Video Draft Tech: Six Picks with Brian Kibler'
 published: '2010-05-28'
 column_slug: null

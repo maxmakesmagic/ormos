@@ -2,7 +2,6 @@
 id: gww4j832
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-australian-grinder-breakdown
 title: Australian Grinder Breakdown
 published: '2000-01-01'
 column_slug: event-coverage

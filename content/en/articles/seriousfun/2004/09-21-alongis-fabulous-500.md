@@ -2,7 +2,6 @@
 id: rh35bx6r
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/09-21-alongis-fabulous-500
 title: Alongi’s Fabulous 500!
 published: '2004-09-21'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: pgvqywc2
 kind: event
 lang: ja
-path: /ja/events/2003/ptven03/10-vs-kai-budde
 title: 'ラウンド 10: 藤田剛史 vs. Kai Budde'
 published: null
 column_slug: null

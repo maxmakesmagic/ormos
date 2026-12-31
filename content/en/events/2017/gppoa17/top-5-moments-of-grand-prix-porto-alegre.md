@@ -2,7 +2,6 @@
 id: sdm32bar
 kind: event
 lang: en
-path: /en/events/2017/gppoa17/top-5-moments-of-grand-prix-porto-alegre
 title: Top 5 Moments of Grand Prix Porto Alegre
 published: '2017-03-20'
 column_slug: null

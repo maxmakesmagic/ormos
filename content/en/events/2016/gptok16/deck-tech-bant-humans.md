@@ -2,7 +2,6 @@
 id: evg26ge9
 kind: event
 lang: en
-path: /en/events/2016/gptok16/deck-tech-bant-humans
 title: 'Deck Tech: Bant Humans'
 published: '2016-05-08'
 column_slug: null

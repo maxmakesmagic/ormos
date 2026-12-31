@@ -2,7 +2,6 @@
 id: 0kjnnh9v
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/08-13-standard-jund-delve
 title: Standard Jund Delve
 published: '2015-08-13'
 column_slug: daily-deck

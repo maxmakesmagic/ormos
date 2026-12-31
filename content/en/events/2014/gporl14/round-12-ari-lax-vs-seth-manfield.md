@@ -2,7 +2,6 @@
 id: 5v5g5hvv
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-12-ari-lax-vs-seth-manfield
 title: 'ROUND 12: ARI LAX VS. SETH MANFIELD'
 published: '2014-10-05'
 column_slug: null

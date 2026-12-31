@@ -2,7 +2,6 @@
 id: 71hp7npz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-05-boss-jund
 title: Boss Jund
 published: '2014-03-05'
 column_slug: daily-deck

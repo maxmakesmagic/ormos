@@ -2,7 +2,6 @@
 id: hnd51frr
 kind: event
 lang: en
-path: /en/events/2004/ptams04/round-13-feature-match
 title: 'Round 13 Feature Match:'
 published: null
 column_slug: null

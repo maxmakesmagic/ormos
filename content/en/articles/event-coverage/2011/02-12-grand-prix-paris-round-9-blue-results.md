@@ -2,7 +2,6 @@
 id: 8th6j66c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-12-grand-prix-paris-round-9-blue-results
 title: Grand Prix Paris Round 9 Blue Results
 published: '2011-02-12'
 column_slug: event-coverage

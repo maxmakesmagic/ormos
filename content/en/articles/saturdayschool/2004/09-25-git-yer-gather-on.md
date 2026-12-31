@@ -2,7 +2,6 @@
 id: kenpv0z5
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/09-25-git-yer-gather-on
 title: Git Yer Gather On
 published: '2004-09-25'
 column_slug: saturdayschool

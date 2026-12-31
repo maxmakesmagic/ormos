@@ -2,7 +2,6 @@
 id: agyftnaz
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-24-elves
 title: Elves!
 published: '2008-11-24'
 column_slug: feature

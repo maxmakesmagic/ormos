@@ -2,7 +2,6 @@
 id: vmtm7mrq
 kind: article
 lang: en
-path: /en/articles/sealed-deck-builder/2014/04-03-sealed-deck-builder-4-3-2014
 title: 'Sealed Deck Builder: 4/3/2014'
 published: '2014-04-03'
 column_slug: sealed-deck-builder

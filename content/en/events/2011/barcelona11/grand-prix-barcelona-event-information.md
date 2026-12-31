@@ -2,7 +2,6 @@
 id: e1e30gvh
 kind: event
 lang: en
-path: /en/events/2011/barcelona11/grand-prix-barcelona-event-information
 title: Grand Prix Barcelona Event Information
 published: '2011-02-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0edrysdy
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-draft-report-everything-on-the-line
 title: 'Pro Tour Atlanta Draft Report: Everything on the Line'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 38q7bg2w
 kind: event
 lang: en
-path: /en/events/2008/berlin08-journey/a-planeswalkers-journey-through-the-pro-tour
 title: A Planeswalker's Journey through the Pro Tour
 published: null
 column_slug: null

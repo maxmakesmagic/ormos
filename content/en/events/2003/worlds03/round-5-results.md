@@ -2,7 +2,6 @@
 id: k90ewnty
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

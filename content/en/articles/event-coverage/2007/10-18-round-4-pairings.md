@@ -2,7 +2,6 @@
 id: ndqfqs6f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-18-round-4-pairings
 title: Round 4 Pairings
 published: '2007-10-18'
 column_slug: event-coverage

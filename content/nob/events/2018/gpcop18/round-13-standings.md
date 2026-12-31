@@ -2,7 +2,6 @@
 id: r4ah14s1
 kind: event
 lang: nob
-path: /nob/events/2018/gpcop18/round-13-standings
 title: Round 13 Standings
 published: '2018-06-07'
 column_slug: null

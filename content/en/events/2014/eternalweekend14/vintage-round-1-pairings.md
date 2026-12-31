@@ -2,7 +2,6 @@
 id: t3p0xf8r
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/vintage-round-1-pairings
 title: VINTAGE ROUND 1 PAIRINGS
 published: '2014-10-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z0j6b9ag
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/final-standings
 title: Final Standings
 published: null
 column_slug: null

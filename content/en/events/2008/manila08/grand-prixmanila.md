@@ -2,7 +2,6 @@
 id: ad2wm7fj
 kind: event
 lang: en
-path: /en/events/2008/manila08/grand-prixmanila
 title: Grand Prix–Manila
 published: '2008-08-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gdw6a8g3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-12-2008-worlds-feature-hall-of-fame-video-retrospectives
 title: '2008 Worlds Feature: Hall of Fame Video Retrospectives'
 published: '2008-12-12'
 column_slug: event-coverage

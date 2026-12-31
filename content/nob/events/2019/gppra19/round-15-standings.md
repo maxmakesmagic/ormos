@@ -2,7 +2,6 @@
 id: 1dgx37yt
 kind: event
 lang: nob
-path: /nob/events/2019/gppra19/round-15-standings
 title: Round 15 Standings
 published: '2019-01-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tjssxwx7
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-22-world-magic-cup-qualifier-china
 title: World Magic Cup Qualifier China
 published: '2014-08-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2eac58n0
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-12-standings
 title: Round 12 Standings
 published: '2019-01-03'
 column_slug: null

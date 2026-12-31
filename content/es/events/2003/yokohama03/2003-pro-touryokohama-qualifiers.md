@@ -2,7 +2,6 @@
 id: zr56mkw5
 kind: event
 lang: es
-path: /es/events/2003/yokohama03/2003-pro-touryokohama-qualifiers
 title: 2003 Pro Tour–Yokohama Qualifiers
 published: null
 column_slug: null

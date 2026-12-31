@@ -2,7 +2,6 @@
 id: pr5zgwk6
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-09-championship-round-8-results
 title: Championship Round 8 Results
 published: '2014-02-09'
 column_slug: feature

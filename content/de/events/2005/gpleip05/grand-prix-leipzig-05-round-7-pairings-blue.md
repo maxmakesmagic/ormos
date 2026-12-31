@@ -2,7 +2,6 @@
 id: gs8jqx0x
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-7-pairings-blue
 title: Grand Prix Leipzig 05 - Round 7 Pairings (Blue)
 published: null
 column_slug: null

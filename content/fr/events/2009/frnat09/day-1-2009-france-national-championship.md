@@ -2,7 +2,6 @@
 id: dcsxfkkz
 kind: event
 lang: fr
-path: /fr/events/2009/frnat09/day-1-2009-france-national-championship
 title: 'Day 1: 2009 France National Championship'
 published: '2009-07-25'
 column_slug: null

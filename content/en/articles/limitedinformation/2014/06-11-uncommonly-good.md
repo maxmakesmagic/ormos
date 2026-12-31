@@ -2,7 +2,6 @@
 id: nd6zahxv
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/06-11-uncommonly-good
 title: Uncommonly Good
 published: '2014-06-11'
 column_slug: limitedinformation

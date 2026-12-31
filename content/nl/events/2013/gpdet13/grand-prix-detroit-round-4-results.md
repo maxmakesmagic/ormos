@@ -2,7 +2,6 @@
 id: hnn4htxn
 kind: event
 lang: nl
-path: /nl/events/2013/gpdet13/grand-prix-detroit-round-4-results
 title: Grand Prix Detroit Round 4 Results
 published: '2013-09-14'
 column_slug: null

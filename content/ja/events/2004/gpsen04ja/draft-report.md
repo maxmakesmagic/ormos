@@ -2,7 +2,6 @@
 id: 4vv8r9t2
 kind: event
 lang: ja
-path: /ja/events/2004/gpsen04ja/draft-report
 title: 'Draft Report:'
 published: null
 column_slug: null

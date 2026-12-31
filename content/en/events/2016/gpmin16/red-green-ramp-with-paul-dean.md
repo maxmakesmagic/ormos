@@ -2,7 +2,6 @@
 id: 9d7mcvb5
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/red-green-ramp-with-paul-dean
 title: Red-Green Ramp with Paul Dean
 published: '2016-05-29'
 column_slug: null

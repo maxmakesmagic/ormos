@@ -2,7 +2,6 @@
 id: 8bhe93xn
 kind: event
 lang: fr
-path: /fr/events/2008/frnat08/2008-france-national-championship
 title: 2008 France National Championship
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1hhnf0je
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/08-18-delving-into-year-two
 title: Delving into Year Two
 published: '2006-08-18'
 column_slug: theweekthatwas

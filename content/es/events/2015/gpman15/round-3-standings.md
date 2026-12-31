@@ -2,7 +2,6 @@
 id: fdka4ssb
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-01-03'
 column_slug: null

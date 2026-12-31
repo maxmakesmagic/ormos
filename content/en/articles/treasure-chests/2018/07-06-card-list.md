@@ -2,7 +2,6 @@
 id: trhhx1jr
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2018/07-06-card-list
 title: 'Magic Online Treasure Chests: July 6, 2018'
 column_slug: treasure-chests
 column: Treasure Chests

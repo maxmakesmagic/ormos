@@ -2,7 +2,6 @@
 id: g49fb7ah
 kind: event
 lang: tgl
-path: /tgl/events/2003/jpfin02/the-finals-2002-photo-coverage
 title: The Finals 2002 Photo Coverage
 published: null
 column_slug: null

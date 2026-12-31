@@ -2,7 +2,6 @@
 id: wvrp0q4x
 kind: article
 lang: en
-path: /en/articles/arcana/2008/02-12-announcing-eventide
 title: Announcing Eventide
 published: '2008-02-12'
 column_slug: arcana

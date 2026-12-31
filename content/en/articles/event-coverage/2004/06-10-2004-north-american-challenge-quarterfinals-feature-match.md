@@ -2,7 +2,6 @@
 id: 1adh7n7v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-10-2004-north-american-challenge-quarterfinals-feature-match
 title: 2004 North American Challenge Quarterfinals Feature Match
 published: '2004-06-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n8d5w05r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-19-round-3-salut-maman
 title: 'Round 3: Salut Maman!'
 published: '2007-04-19'
 column_slug: event-coverage

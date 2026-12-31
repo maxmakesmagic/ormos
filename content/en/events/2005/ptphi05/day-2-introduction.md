@@ -2,7 +2,6 @@
 id: ahxawsak
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/day-2-introduction
 title: Day 2 Introduction
 published: null
 column_slug: null

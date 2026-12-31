@@ -2,7 +2,6 @@
 id: twrawzya
 kind: event
 lang: cat
-path: /cat/events/2014/gpbar14/grand-prix-barcelona-coverage-round-13-results
 title: Grand Prix Barcelona Coverage Round 13 Results
 published: '2014-03-02'
 column_slug: null

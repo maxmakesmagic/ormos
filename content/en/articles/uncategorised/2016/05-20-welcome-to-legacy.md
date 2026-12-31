@@ -2,7 +2,6 @@
 id: v91jy5zh
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/05-20-welcome-to-legacy
 title: Welcome to Legacy
 published: '2016-05-20'
 column_slug: uncategorised

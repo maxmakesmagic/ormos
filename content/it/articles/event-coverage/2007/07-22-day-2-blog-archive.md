@@ -2,7 +2,6 @@
 id: a3qh43vb
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/07-22-day-2-blog-archive
 title: Day 2 Blog Archive
 published: '2007-07-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 36k2n4vh
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/01-19-hi-yah
 title: Hi-Yah
 published: '2005-01-19'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: 6k3ns3cf
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-4-marcio-carvalho-bant-company-vs-jiachen-tao-black-green-delirium
 title: 'Round 4: Márcio Carvalho (Bant Company) vs. Jiachen Tao (Black-Green Delirium)'
 published: '2016-09-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vrwx1a1j
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-feature-day-1-archetype-breakdown
 title: 'Pro Tour–Berlin Feature: Day 1 Archetype Breakdown'
 published: null
 column_slug: null

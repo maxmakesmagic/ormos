@@ -2,7 +2,6 @@
 id: 9x59yjya
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-semifinal-feature-match-alphabetaunlimited-com-vs-one-day-fly
 title: 'Semifinal Feature Match: AlphaBetaUnlimited.com vs. One Day Fly'
 published: '2000-01-01'
 column_slug: feature

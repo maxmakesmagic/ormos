@@ -2,7 +2,6 @@
 id: x3xdd49m
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/11-17-building-on-a-budget-combo
 title: Building On A Budget - Combo
 published: '2003-11-17'
 column_slug: buildingonabudget

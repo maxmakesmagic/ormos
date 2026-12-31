@@ -2,7 +2,6 @@
 id: kavf9b57
 kind: event
 lang: fr
-path: /fr/events/2003/gplyo03/autour-de-4-feature-match
 title: 'Autour de 4: Feature Match'
 published: null
 column_slug: null

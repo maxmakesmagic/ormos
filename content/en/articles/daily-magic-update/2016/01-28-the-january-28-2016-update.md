@@ -2,7 +2,6 @@
 id: 2de89vfj
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/01-28-the-january-28-2016-update
 title: The January 28, 2016 Update
 published: '2016-01-28'
 column_slug: daily-magic-update

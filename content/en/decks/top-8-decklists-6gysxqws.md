@@ -2,7 +2,6 @@
 id: 6gysxqws
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-6gysxqws
 title: Top 8 Decklists
 published: 2016-08-15
 event_code: null

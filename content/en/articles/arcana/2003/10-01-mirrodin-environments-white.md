@@ -2,7 +2,6 @@
 id: dyym22zd
 kind: article
 lang: en
-path: /en/articles/arcana/2003/10-01-mirrodin-environments-white
 title: 'Mirrodin Environments: White'
 published: '2003-10-01'
 column_slug: arcana

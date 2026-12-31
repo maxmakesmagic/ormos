@@ -2,7 +2,6 @@
 id: a9mt82xt
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2017/06-16-round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-06-16'
 column_slug: event-coverage

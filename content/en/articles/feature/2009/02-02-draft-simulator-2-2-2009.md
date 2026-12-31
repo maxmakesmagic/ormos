@@ -2,7 +2,6 @@
 id: 2khep88w
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-02-draft-simulator-2-2-2009
 title: 'Draft Simulator: 2/2/2009'
 published: '2009-02-02'
 column_slug: feature

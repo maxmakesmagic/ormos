@@ -2,7 +2,6 @@
 id: 2zepxqyh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-16-feature-tackling-theros-block-draft-with-ben-stark
 title: 'Feature: Tackling Theros Block Draft with Ben Stark'
 published: '2014-05-16'
 column_slug: event-coverage

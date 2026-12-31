@@ -2,7 +2,6 @@
 id: mqbzq3ey
 kind: event
 lang: tgl
-path: /tgl/events/2006/jpnat06/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

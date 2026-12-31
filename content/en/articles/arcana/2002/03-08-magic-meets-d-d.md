@@ -2,7 +2,6 @@
 id: 6gvag1gp
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-08-magic-meets-d-d
 title: Magic meets D&D
 published: '2002-03-08'
 column_slug: arcana

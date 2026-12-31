@@ -2,7 +2,6 @@
 id: ahdxe4ft
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/10-05-release
 title: Release
 published: '2016-10-05'
 column_slug: magic-story

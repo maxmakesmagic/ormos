@@ -2,7 +2,6 @@
 id: rzkj3vt7
 kind: event
 lang: nl
-path: /nl/events/2015/gpmem15/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-02-21'
 column_slug: null

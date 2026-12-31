@@ -2,7 +2,6 @@
 id: 7375dm5y
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/09-20-ironroot-chef-just-desserts
 title: Ironroot Chef – Just Desserts
 published: '2015-09-20'
 column_slug: magiconline

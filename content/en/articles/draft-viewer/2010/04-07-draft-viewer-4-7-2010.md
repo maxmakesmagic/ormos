@@ -2,7 +2,6 @@
 id: 6t16t16s
 kind: article
 lang: en
-path: /en/articles/draft-viewer/2010/04-07-draft-viewer-4-7-2010
 title: 'Draft Viewer: 4/7/2010'
 published: '2010-04-07'
 column_slug: draft-viewer

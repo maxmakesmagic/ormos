@@ -2,7 +2,6 @@
 id: 0z7f8y3d
 kind: event
 lang: en
-path: /en/events/2017/pthou/old-blood-and-new-blood-at-the-seasons-end
 title: Old Blood and New Blood at the Season's End
 published: '2017-07-28'
 column_slug: null

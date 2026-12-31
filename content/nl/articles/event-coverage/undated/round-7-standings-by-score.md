@@ -2,7 +2,6 @@
 id: 3wf8ch54
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-7-standings-by-score
 title: Round 7 Standings (by Score)
 published: null
 column_slug: event-coverage

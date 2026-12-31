@@ -2,7 +2,6 @@
 id: 2qabqmwg
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/06-03-all-over-the-place
 title: All Over the Place
 published: '2010-06-03'
 column_slug: top-decks

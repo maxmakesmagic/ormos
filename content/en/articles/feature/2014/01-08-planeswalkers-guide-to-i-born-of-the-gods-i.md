@@ -2,7 +2,6 @@
 id: f2haz7zb
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-08-planeswalkers-guide-to-i-born-of-the-gods-i
 title: Planeswalker's Guide to <i>Born of the Gods</i>
 published: '2014-01-08'
 column_slug: feature

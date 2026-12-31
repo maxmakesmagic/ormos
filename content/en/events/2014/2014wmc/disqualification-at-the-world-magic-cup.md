@@ -2,7 +2,6 @@
 id: n33w1p15
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/disqualification-at-the-world-magic-cup
 title: DISQUALIFICATION AT THE WORLD MAGIC CUP
 published: '2014-12-05'
 column_slug: null

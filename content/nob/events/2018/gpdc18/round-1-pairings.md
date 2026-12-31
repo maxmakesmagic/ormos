@@ -2,7 +2,6 @@
 id: 6p3xfwhv
 kind: event
 lang: nob
-path: /nob/events/2018/gpdc18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-05-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xr48yy8v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-feature-match-round-8-john-larkin-vs-amiel-tenembaum
 title: 'Feature Match Round 8: John Larkin vs. Amiel Tenembaum'
 published: '2003-08-24'
 column_slug: event-coverage

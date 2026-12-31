@@ -2,7 +2,6 @@
 id: pdetwbpm
 kind: event
 lang: pt
-path: /pt/events/2002/saopaulo02/grand-prix-sao-paulo-2002-trials
 title: Grand Prix - São Paulo 2002 Trials
 published: null
 column_slug: null

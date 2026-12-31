@@ -2,7 +2,6 @@
 id: gxrt6ddz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-player-information-document-1999-world-championships
 title: Player Information Document - 1999 World Championships
 published: '2000-01-01'
 column_slug: event-coverage

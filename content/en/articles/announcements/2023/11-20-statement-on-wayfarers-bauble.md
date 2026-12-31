@@ -2,7 +2,6 @@
 id: 3a1vvtcg
 kind: article
 lang: en
-path: /en/articles/announcements/2023/11-20-statement-on-wayfarers-bauble
 title: Statement on Wayfarer's Bauble
 published: '2023-11-20'
 column_slug: announcements

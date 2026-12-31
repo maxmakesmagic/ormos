@@ -2,7 +2,6 @@
 id: ag4rngx6
 kind: event
 lang: en
-path: /en/events/2004/gporl04/deck-tech-big-red
 title: 'Deck Tech: Big Red'
 published: null
 column_slug: null

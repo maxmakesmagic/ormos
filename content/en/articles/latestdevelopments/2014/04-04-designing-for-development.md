@@ -2,7 +2,6 @@
 id: 27d653nb
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/04-04-designing-for-development
 title: Designing for Development
 published: '2014-04-04'
 column_slug: latestdevelopments

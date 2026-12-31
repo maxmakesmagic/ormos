@@ -2,7 +2,6 @@
 id: zsq435a8
 kind: deck
 lang: en
-path: /en/decks/grand-prix-kyoto-2017-tournament-results-decklists-zsq435a8
 title: Grand Prix Kyoto 2017 Tournament Results & Decklists
 published: null
 event_code: null

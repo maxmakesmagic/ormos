@@ -2,7 +2,6 @@
 id: z1rwjt4t
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-16-results
 title: ROUND 16 RESULTS
 published: '2015-01-07'
 column_slug: null

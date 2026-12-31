@@ -2,7 +2,6 @@
 id: vktgk4n3
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/chandra-round-9-pairings
 title: CHANDRA ROUND 9 PAIRINGS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6x6c7yrd
 kind: event
 lang: nl
-path: /nl/events/2014/gputr14/round-15-results
 title: ROUND 15 RESULTS
 published: '2014-08-10'
 column_slug: null

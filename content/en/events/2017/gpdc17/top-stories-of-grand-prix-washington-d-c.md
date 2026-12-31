@@ -2,7 +2,6 @@
 id: be7aybhx
 kind: event
 lang: en
-path: /en/events/2017/gpdc17/top-stories-of-grand-prix-washington-d-c
 title: Top Stories of Grand Prix Washington D.C.
 published: '2017-09-03'
 column_slug: null

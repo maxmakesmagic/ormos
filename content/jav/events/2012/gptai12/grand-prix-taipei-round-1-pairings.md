@@ -2,7 +2,6 @@
 id: 6e5d6vy6
 kind: event
 lang: jav
-path: /jav/events/2012/gptai12/grand-prix-taipei-round-1-pairings
 title: Grand Prix Taipei Round 1 Pairings
 published: '2012-11-24'
 column_slug: null

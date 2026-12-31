@@ -2,7 +2,6 @@
 id: r9ar0c9e
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/06-22-deck-tech
 title: 'Deck Tech: プラチナメソッド〜横浜に向けた強者の思考〜'
 published: '2012-06-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d9jzpzz4
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/06-22-emrakul-rises
 title: Emrakul Rises
 published: '2016-06-22'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: xy37mr5f
 kind: event
 lang: en
-path: /en/events/2007/gpmalm06/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

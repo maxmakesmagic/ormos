@@ -2,7 +2,6 @@
 id: kpqg5r8n
 kind: article
 lang: en
-path: /en/articles/arcana/2002/05-01-invasion-design-names
 title: Invasion design names
 published: '2002-05-01'
 column_slug: arcana

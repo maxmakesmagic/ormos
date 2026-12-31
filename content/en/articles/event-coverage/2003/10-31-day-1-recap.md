@@ -2,7 +2,6 @@
 id: epadb8qt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-31-day-1-recap
 title: Day 1 Recap
 published: '2003-10-31'
 column_slug: event-coverage

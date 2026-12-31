@@ -2,7 +2,6 @@
 id: hasahgww
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-round-4-standings-by-player
 title: Round 4 Standings by Player
 published: '2015-12-16'
 column_slug: event-coverage

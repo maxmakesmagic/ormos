@@ -2,7 +2,6 @@
 id: 1qspe3r3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-20-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2006-10-20'
 column_slug: event-coverage

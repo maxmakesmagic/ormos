@@ -2,7 +2,6 @@
 id: cezqdpam
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-07-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a9vt3rr4
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/05-19-prague-postgame-part-two-missed-it-by-that-much
 title: 'Prague Postgame Part Two: Missed It By That Much…'
 published: '2006-05-19'
 column_slug: theweekthatwas

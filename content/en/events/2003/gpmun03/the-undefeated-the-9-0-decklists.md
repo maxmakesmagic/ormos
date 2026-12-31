@@ -2,7 +2,6 @@
 id: epxms033
 kind: event
 lang: en
-path: /en/events/2003/gpmun03/the-undefeated-the-9-0-decklists
 title: 'The Undefeated: The 9-0 Decklists.'
 published: null
 column_slug: null

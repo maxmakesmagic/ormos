@@ -2,7 +2,6 @@
 id: 57azk7ce
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-30-from-worlds-to-boston-magics-grand-tour
 title: 'From Worlds to Boston: Magic''s Grand Tour'
 published: '2003-08-30'
 column_slug: event-coverage

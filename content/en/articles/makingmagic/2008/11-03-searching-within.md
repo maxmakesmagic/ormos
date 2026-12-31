@@ -2,7 +2,6 @@
 id: cvzj5dm1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/11-03-searching-within
 title: Searching Within
 published: '2008-11-03'
 column_slug: makingmagic

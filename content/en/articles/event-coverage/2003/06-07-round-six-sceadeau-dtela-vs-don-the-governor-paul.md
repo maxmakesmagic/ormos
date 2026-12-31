@@ -2,7 +2,6 @@
 id: mnb3mvev
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-six-sceadeau-dtela-vs-don-the-governor-paul
 title: 'Round six: Sceadeau D’Tela vs. Don “The Governor” Paul'
 published: '2003-06-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9zd2vscx
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/round-9-a-close-shave
 title: 'Round 9: A Close Shave'
 published: '2011-09-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gtwdae0x
 kind: event
 lang: en
-path: /en/events/2012/gpmla12/grand-prix-manila-round-10-pairings
 title: Grand Prix Manila Round 10 Pairings
 published: '2012-06-17'
 column_slug: null

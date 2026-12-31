@@ -2,7 +2,6 @@
 id: f6atd4hn
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/grand-prix-fukuoka-coverage
 title: Grand Prix Fukuoka Coverage
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2vpbj4jc
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-6-results
 title: Round 6 Results
 published: '2010-07-31'
 column_slug: null

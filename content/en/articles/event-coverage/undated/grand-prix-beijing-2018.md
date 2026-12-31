@@ -2,7 +2,6 @@
 id: 1efn85zw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-beijing-2018
 title: Grand Prix Beijing 2018
 published: null
 column_slug: event-coverage

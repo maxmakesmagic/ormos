@@ -2,7 +2,6 @@
 id: fc8b71w0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-18-semifinals-carlos-romao-vs-diego-ostrovich
 title: 'Semifinals: Carlos Romao vs. Diego Ostrovich'
 published: '2002-08-18'
 column_slug: event-coverage

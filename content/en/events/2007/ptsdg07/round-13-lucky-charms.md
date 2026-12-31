@@ -2,7 +2,6 @@
 id: 1gd5r0e4
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/round-13-lucky-charms
 title: 'Round 13: Lucky Charms'
 published: null
 column_slug: null

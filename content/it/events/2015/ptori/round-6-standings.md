@@ -2,7 +2,6 @@
 id: x2p9786c
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-07-31'
 column_slug: null

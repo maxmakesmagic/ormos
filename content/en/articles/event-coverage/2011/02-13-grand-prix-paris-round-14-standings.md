@@ -2,7 +2,6 @@
 id: ygere6j6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-13-grand-prix-paris-round-14-standings
 title: Grand Prix Paris Round 14 Standings
 published: '2011-02-13'
 column_slug: event-coverage

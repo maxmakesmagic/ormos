@@ -2,7 +2,6 @@
 id: m31evjac
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-30-round-14-tomohiro-kaji-vs-ryouma-shiozu
 title: 'Round 14: Tomohiro Kaji vs. Ryouma Shiozu'
 published: '2003-03-30'
 column_slug: event-coverage

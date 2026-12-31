@@ -2,7 +2,6 @@
 id: 2w7qn0hp
 kind: event
 lang: de
-path: /de/events/2015/gpdet15/round-2-white-results
 title: ROUND 2 WHITE RESULTS
 published: '2015-08-15'
 column_slug: null

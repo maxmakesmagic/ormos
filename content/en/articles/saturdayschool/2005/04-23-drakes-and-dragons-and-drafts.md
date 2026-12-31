@@ -2,7 +2,6 @@
 id: c3qpnpdy
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/04-23-drakes-and-dragons-and-drafts
 title: Drakes and Dragons and Drafts
 published: '2005-04-23'
 column_slug: saturdayschool

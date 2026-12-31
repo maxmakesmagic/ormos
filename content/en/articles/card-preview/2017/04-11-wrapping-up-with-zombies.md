@@ -2,7 +2,6 @@
 id: jz541r1t
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/04-11-wrapping-up-with-zombies
 title: Wrapping Up with Zombies
 published: '2017-04-11'
 column_slug: card-preview

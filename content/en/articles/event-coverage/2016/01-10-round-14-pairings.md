@@ -2,7 +2,6 @@
 id: z5ngwsxe
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/01-10-round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-01-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qfsesjy7
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2005/08-01-card-of-the-day-august-2005
 title: Card of the Day - August, 2005
 published: '2005-08-01'
 column_slug: cardoftheday

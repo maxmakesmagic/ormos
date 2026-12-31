@@ -2,7 +2,6 @@
 id: bbyac8da
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-25-videos
 title: Videos
 published: '2008-09-25'
 column_slug: feature

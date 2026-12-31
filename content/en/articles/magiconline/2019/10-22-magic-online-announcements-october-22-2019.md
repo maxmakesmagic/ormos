@@ -2,7 +2,6 @@
 id: atjc2jz4
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/10-22-magic-online-announcements-october-22-2019
 title: Magic Online Announcements, October 22, 2019
 published: '2019-10-22'
 column_slug: magiconline

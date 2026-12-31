@@ -2,7 +2,6 @@
 id: g9hxehv3
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/04-12-round-4-standings
 title: Round 4 Standings
 published: '2003-04-12'
 column_slug: event-coverage

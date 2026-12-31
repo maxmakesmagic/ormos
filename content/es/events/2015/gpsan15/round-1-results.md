@@ -2,7 +2,6 @@
 id: 5py41w09
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-08-29'
 column_slug: null

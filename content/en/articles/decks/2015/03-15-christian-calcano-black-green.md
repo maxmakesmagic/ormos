@@ -2,7 +2,6 @@
 id: gaq448dz
 kind: article
 lang: en
-path: /en/articles/decks/2015/03-15-christian-calcano-black-green
 title: Christian Calcano - Black-Green
 published: '2015-03-15'
 column_slug: decks

@@ -2,7 +2,6 @@
 id: a9vkttrq
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/top-8-profile-reinhard-blech
 title: 'Top 8 Profile: Reinhard Blech'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wg2kvrxn
 kind: event
 lang: en
-path: /en/events/2016/gpmad16/deck-tech-black-green-zombies-with-daan-pruijt-and-jan-van-der-vegt
 title: 'Deck Tech: Black-Green Zombies with Daan Pruijt and Jan van der Vegt'
 published: '2016-12-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3agzdvz5
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-04-16'
 column_slug: null

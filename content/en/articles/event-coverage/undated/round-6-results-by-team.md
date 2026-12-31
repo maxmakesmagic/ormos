@@ -2,7 +2,6 @@
 id: 83fb2phn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-results-by-team
 title: Round 6 Results (by Team)
 published: null
 column_slug: event-coverage

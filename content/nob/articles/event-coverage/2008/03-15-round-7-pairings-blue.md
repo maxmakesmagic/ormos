@@ -2,7 +2,6 @@
 id: q623g3bv
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/03-15-round-7-pairings-blue
 title: Round 7 Pairings (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: t139qmpt
 kind: event
 lang: de
-path: /de/events/2019/gppra19/round-13-results
 title: Round 13 Results
 published: '2019-01-09'
 column_slug: null

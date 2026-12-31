@@ -2,7 +2,6 @@
 id: dyyam5yy
 kind: article
 lang: en
-path: /en/articles/arcana/2011/07-05-ajani-vs-nicol-bolas
 title: Ajani vs. Nicol Bolas
 published: '2011-07-05'
 column_slug: arcana

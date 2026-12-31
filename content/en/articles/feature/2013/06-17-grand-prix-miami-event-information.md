@@ -2,7 +2,6 @@
 id: 9sgj4jgp
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-17-grand-prix-miami-event-information
 title: Grand Prix Miami Event Information
 published: '2013-06-17'
 column_slug: feature

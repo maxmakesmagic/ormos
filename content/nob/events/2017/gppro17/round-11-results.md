@@ -2,7 +2,6 @@
 id: 3eg0dw0m
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-10-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ejjgzr4d
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-12-feature-match-rei-hashimoto-v-shuuhei-nakamura
 title: 'Round 12 Feature Match: Rei Hashimoto v. Shuuhei Nakamura'
 published: null
 column_slug: null

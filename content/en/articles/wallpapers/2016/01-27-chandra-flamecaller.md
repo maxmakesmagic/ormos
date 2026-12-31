@@ -2,7 +2,6 @@
 id: 7eq2an4v
 kind: article
 lang: en
-path: /en/articles/wallpapers/2016/01-27-chandra-flamecaller
 title: Chandra, Flamecaller
 published: '2016-01-27'
 column_slug: wallpapers

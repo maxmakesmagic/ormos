@@ -2,7 +2,6 @@
 id: xy9nadrp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-12-quarterfinals-nicholas-lynn-vs-thomas-kiene
 title: Quarterfinals - Nicholas Lynn vs Thomas Kiene
 published: '2010-09-12'
 column_slug: event-coverage

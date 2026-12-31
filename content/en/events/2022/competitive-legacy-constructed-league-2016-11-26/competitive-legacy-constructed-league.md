@@ -2,7 +2,6 @@
 id: sjnwbcnf
 kind: event
 lang: en
-path: /en/events/2022/competitive-legacy-constructed-league-2016-11-26/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2016-11-26'
 column_slug: null

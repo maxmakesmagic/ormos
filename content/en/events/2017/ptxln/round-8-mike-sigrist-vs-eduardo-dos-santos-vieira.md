@@ -2,7 +2,6 @@
 id: 5c3q915t
 kind: event
 lang: en
-path: /en/events/2017/ptxln/round-8-mike-sigrist-vs-eduardo-dos-santos-vieira
 title: 'Round 8: Mike Sigrist vs. Eduardo dos Santos Vieira'
 published: '2017-11-03'
 column_slug: null

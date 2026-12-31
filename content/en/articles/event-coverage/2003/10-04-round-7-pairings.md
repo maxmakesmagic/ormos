@@ -2,7 +2,6 @@
 id: amw52rj3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-04-round-7-pairings
 title: Round 7 Pairings
 published: '2003-10-04'
 column_slug: event-coverage

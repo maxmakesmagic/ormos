@@ -2,7 +2,6 @@
 id: 20a2nm8k
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-round-15-standings
 title: Grand Prix Bochum Round 15 Standings
 published: '2012-11-18'
 column_slug: null

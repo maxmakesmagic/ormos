@@ -2,7 +2,6 @@
 id: wj1p8a2p
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/grand-prix-nashville-round-3-blue-standings
 title: Grand Prix-Nashville Round 3 Blue Standings
 published: '2010-11-20'
 column_slug: null

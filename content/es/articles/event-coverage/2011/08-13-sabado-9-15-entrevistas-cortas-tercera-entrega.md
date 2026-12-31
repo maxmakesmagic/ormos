@@ -2,7 +2,6 @@
 id: 107p4z4w
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-13-sabado-9-15-entrevistas-cortas-tercera-entrega
 title: Sábado, 9:15 - Entrevistas cortas, tercera entrega
 published: '2011-08-13'
 column_slug: event-coverage

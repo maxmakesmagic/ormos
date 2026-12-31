@@ -2,7 +2,6 @@
 id: 7r8snr94
 kind: article
 lang: en
-path: /en/articles/arcana/2013/02-13-fantasy-pro-tour-the-dailymtg-podcast-challenge
 title: 'Fantasy Pro Tour: The DailyMTG Podcast Challenge'
 published: '2013-02-13'
 column_slug: arcana

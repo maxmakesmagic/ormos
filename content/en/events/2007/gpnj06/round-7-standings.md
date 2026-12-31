@@ -2,7 +2,6 @@
 id: 1kv2dh1d
 kind: event
 lang: en
-path: /en/events/2007/gpnj06/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

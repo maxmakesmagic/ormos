@@ -2,7 +2,6 @@
 id: nxrzrwy0
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-warsaw-2017-nxrzrwy0
 title: Top 8 Decklists of Grand Prix Warsaw 2017
 published: 2017-11-12
 event_code: null

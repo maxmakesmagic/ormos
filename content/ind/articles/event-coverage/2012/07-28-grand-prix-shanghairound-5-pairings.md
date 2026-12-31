@@ -2,7 +2,6 @@
 id: srsa0qmz
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2012/07-28-grand-prix-shanghairound-5-pairings
 title: Grand Prix ShanghaiRound 5 Pairings
 published: '2012-07-28'
 column_slug: event-coverage

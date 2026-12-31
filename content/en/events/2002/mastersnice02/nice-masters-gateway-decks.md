@@ -2,7 +2,6 @@
 id: 6r3w5qz1
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/nice-masters-gateway-decks
 title: Nice Masters Gateway Decks
 published: null
 column_slug: null

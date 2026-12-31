@@ -2,7 +2,6 @@
 id: p27xwk0g
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/round-fifteen-shootout
 title: ROUND FIFTEEN SHOOTOUT
 published: '2014-11-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vb5nsbvj
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/11-23-standard-daily-70475909
 title: 'Standard Daily #70475909'
 published: '2009-11-23'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: 6wk44yy8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-draft-2-color-breakdown
 title: Draft 2 Color Breakdown
 published: '2002-05-03'
 column_slug: event-coverage

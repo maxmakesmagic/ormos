@@ -2,7 +2,6 @@
 id: e1j8xsq0
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-23-recapturing-the-magic-with-magic-2010
 title: Recapturing the Magic with Magic 2010
 published: '2009-02-23'
 column_slug: feature

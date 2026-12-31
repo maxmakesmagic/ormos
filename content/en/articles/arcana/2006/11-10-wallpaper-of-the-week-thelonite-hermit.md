@@ -2,7 +2,6 @@
 id: 03hpa7at
 kind: article
 lang: en
-path: /en/articles/arcana/2006/11-10-wallpaper-of-the-week-thelonite-hermit
 title: 'Wallpaper of the Week: Thelonite Hermit'
 published: '2006-11-10'
 column_slug: arcana

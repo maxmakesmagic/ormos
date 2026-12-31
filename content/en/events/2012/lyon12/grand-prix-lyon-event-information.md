@@ -2,7 +2,6 @@
 id: 4ep08rsx
 kind: event
 lang: en
-path: /en/events/2012/lyon12/grand-prix-lyon-event-information
 title: Grand Prix Lyon Event Information
 published: null
 column_slug: null

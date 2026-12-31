@@ -2,7 +2,6 @@
 id: kvhqv2wp
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/05-03-round-4-standings
 title: Round 4 Standings
 published: '2003-05-03'
 column_slug: event-coverage

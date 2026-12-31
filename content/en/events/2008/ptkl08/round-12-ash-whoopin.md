@@ -2,7 +2,6 @@
 id: mkbm12h4
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/round-12-ash-whoopin
 title: 'Round 12: Ash Whoopin'''
 published: null
 column_slug: null

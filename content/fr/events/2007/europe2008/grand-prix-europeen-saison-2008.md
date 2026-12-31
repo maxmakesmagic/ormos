@@ -2,7 +2,6 @@
 id: wjc8ebnq
 kind: event
 lang: fr
-path: /fr/events/2007/europe2008/grand-prix-europeen-saison-2008
 title: Grand Prix Européen - Saison 2008
 published: null
 column_slug: null

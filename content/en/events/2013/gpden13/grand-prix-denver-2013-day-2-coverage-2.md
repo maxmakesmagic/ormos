@@ -2,7 +2,6 @@
 id: w5qbkee5
 kind: event
 lang: en
-path: /en/events/2013/gpden13/grand-prix-denver-2013-day-2-coverage-2
 title: Grand Prix Denver 2013 Day 2 Coverage
 published: '2013-01-06'
 column_slug: null

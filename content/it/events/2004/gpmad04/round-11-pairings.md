@@ -2,7 +2,6 @@
 id: 2phtp4h9
 kind: event
 lang: it
-path: /it/events/2004/gpmad04/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

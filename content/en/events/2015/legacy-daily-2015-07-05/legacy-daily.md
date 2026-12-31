@@ -2,7 +2,6 @@
 id: ms94mcab
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-07-05/legacy-daily
 title: Legacy Daily
 published: '2015-07-05'
 column_slug: null

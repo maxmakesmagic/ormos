@@ -2,7 +2,6 @@
 id: 3taq3wz1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-magic-the-gathering-invitational-2000round-4-recap
 title: 'Magic: The Gathering Invitational 2000Round 4 Recap'
 published: '2000-01-01'
 column_slug: feature

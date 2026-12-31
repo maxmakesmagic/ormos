@@ -2,7 +2,6 @@
 id: 7jgh6tfx
 kind: deck
 lang: en
-path: /en/decks/mol313853-7jgh6tfx
 title: Magic Online Premier Event Top 8 Decklists (mol313853)
 published: null
 event_code: null

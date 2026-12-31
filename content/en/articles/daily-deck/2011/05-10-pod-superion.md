@@ -2,7 +2,6 @@
 id: b5bx7thc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/05-10-pod-superion
 title: Pod Superion
 published: '2011-05-10'
 column_slug: daily-deck

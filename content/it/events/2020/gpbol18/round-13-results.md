@@ -2,7 +2,6 @@
 id: dry334d3
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/round-13-results
 title: Round 13 Results
 published: '2018-04-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: b0esnvry
 kind: event
 lang: jav
-path: /jav/events/2014/gpkl14/grand-prix-kuala-lumpur-2014-final-standings
 title: Grand Prix Kuala Lumpur 2014 Final Standings
 published: '2014-01-25'
 column_slug: null

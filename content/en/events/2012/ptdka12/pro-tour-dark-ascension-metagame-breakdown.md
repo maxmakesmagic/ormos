@@ -2,7 +2,6 @@
 id: fjtpesew
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/pro-tour-dark-ascension-metagame-breakdown
 title: Pro Tour Dark Ascension Metagame Breakdown
 published: '2012-02-10'
 column_slug: null

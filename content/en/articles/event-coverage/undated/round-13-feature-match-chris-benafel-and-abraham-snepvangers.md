@@ -2,7 +2,6 @@
 id: 37kxz28q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-feature-match-chris-benafel-and-abraham-snepvangers
 title: 'Round 13 Feature Match: Chris Benafel and Abraham Snepvangers'
 published: null
 column_slug: event-coverage

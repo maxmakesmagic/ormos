@@ -2,7 +2,6 @@
 id: hk30evqf
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-the-electronic-judge-web-enabled
 title: The Electronic Judge - Web Enabled
 published: '2015-12-07'
 column_slug: feature

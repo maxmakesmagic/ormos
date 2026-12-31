@@ -2,7 +2,6 @@
 id: xcx3a242
 kind: event
 lang: cat
-path: /cat/events/2007/stuttgart07-trials/grand-prix-stuttgart
 title: Grand Prix – Stuttgart
 published: null
 column_slug: null

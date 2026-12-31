@@ -2,7 +2,6 @@
 id: dnwznhyy
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/03-26-the-gods-of-born
 title: The Gods of Born
 published: '2014-03-26'
 column_slug: limitedinformation

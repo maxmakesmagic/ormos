@@ -2,7 +2,6 @@
 id: 7x04x0fj
 kind: event
 lang: sna
-path: /sna/events/2020/gpkyo18/round-1-standings
 title: Round 1 Standings
 published: '2018-03-15'
 column_slug: null

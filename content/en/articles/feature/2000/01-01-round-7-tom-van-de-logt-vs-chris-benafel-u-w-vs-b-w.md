@@ -2,7 +2,6 @@
 id: z428cdtq
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-7-tom-van-de-logt-vs-chris-benafel-u-w-vs-b-w
 title: 'Round 7: Tom van de Logt vs. Chris Benafel U/W vs. B/W'
 published: '2000-01-01'
 column_slug: feature

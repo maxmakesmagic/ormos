@@ -2,7 +2,6 @@
 id: ka259nrh
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/02-01-week-in-review-january-17-23-2002
 title: 'Week In Review: January 17 - 23, 2002'
 published: '2002-02-01'
 column_slug: event-coverage

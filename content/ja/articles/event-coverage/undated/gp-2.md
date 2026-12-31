@@ -2,7 +2,6 @@
 id: k4g2209t
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/gp-2
 title: ＧＰ宇都宮レポート
 published: null
 column_slug: event-coverage

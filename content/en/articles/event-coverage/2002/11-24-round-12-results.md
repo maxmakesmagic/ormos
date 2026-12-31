@@ -2,7 +2,6 @@
 id: 9v8ke0e2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-24-round-12-results
 title: Round 12 Results
 published: '2002-11-24'
 column_slug: event-coverage

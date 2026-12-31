@@ -2,7 +2,6 @@
 id: 305ft16s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-video-deck-tech-tempered-steel-with-conley-woods
 title: 'Video Deck Tech: Tempered Steel with Conley Woods'
 published: '2011-11-17'
 column_slug: event-coverage

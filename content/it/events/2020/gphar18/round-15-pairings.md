@@ -2,7 +2,6 @@
 id: ekgfcz02
 kind: event
 lang: it
-path: /it/events/2020/gphar18/round-15-pairings
 title: Round 15 Pairings
 published: '2018-04-13'
 column_slug: null

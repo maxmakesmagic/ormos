@@ -2,7 +2,6 @@
 id: a7cn8j3s
 kind: event
 lang: en
-path: /en/events/2003/gpmun03/quarterfinals-match
 title: 'Quarterfinals Match:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: t0w7c33r
 kind: event
 lang: lat
-path: /lat/events/2006/worlds06/round-21-pairings
 title: Round 21 Pairings
 published: null
 column_slug: null

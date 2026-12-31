@@ -2,7 +2,6 @@
 id: ks46fabw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/11-30-round-8-standings
 title: Round 8 Standings
 published: '2002-11-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wv50n7d9
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-03-19'
 column_slug: null

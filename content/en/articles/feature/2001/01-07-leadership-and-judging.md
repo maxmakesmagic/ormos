@@ -2,7 +2,6 @@
 id: 7f25v2h8
 kind: article
 lang: en
-path: /en/articles/feature/2001/01-07-leadership-and-judging
 title: Leadership and Judging
 published: '2001-01-07'
 column_slug: feature

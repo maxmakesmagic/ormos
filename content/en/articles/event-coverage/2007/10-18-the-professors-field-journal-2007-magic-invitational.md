@@ -2,7 +2,6 @@
 id: sdejak8d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-18-the-professors-field-journal-2007-magic-invitational
 title: 'The Professor''s Field Journal: 2007 Magic Invitational'
 published: '2007-10-18'
 column_slug: event-coverage

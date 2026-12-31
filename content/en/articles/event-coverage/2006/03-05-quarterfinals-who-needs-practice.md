@@ -2,7 +2,6 @@
 id: hz13ex14
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-05-quarterfinals-who-needs-practice
 title: 'Quarterfinals: Who Needs Practice?'
 published: '2006-03-05'
 column_slug: event-coverage

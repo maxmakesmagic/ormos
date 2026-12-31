@@ -2,7 +2,6 @@
 id: fhdcwq8j
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-20-eighth-edition-rollout-tempest
 title: Eighth Edition Rollout - Tempest
 published: '2003-06-20'
 column_slug: eighthedition

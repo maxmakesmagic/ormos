@@ -2,7 +2,6 @@
 id: wx4kq9jg
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-30-round-6-results
 title: Round 6 Results
 published: '2005-11-30'
 column_slug: event-coverage

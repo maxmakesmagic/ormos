@@ -2,7 +2,6 @@
 id: 09c1a44k
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/09-23-five-by-five-by-five-by-five-by-five-by-five
 title: Five by Five by Five by Five by Five ... by Five?
 published: '2010-09-23'
 column_slug: top-decks

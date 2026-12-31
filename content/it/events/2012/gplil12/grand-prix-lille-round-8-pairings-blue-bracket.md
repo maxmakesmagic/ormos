@@ -2,7 +2,6 @@
 id: nx282ah3
 kind: event
 lang: it
-path: /it/events/2012/gplil12/grand-prix-lille-round-8-pairings-blue-bracket
 title: Grand Prix Lille Round 8 Pairings Blue Bracket
 published: '2012-03-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 20dh174q
 kind: event
 lang: en
-path: /en/events/2014/gpmel14/day-1-coverage-of-grand-prix-melbourne
 title: Day 1 Coverage of Grand Prix Melbourne
 published: '2014-03-01'
 column_slug: null

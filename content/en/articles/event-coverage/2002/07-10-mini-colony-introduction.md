@@ -2,7 +2,6 @@
 id: mxv15xxw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-10-mini-colony-introduction
 title: 'Mini-Colony: Introduction'
 published: '2002-07-10'
 column_slug: event-coverage

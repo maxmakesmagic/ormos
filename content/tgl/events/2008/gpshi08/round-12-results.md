@@ -2,7 +2,6 @@
 id: s89sdhtn
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpshi08/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1v6nmz2y
 kind: event
 lang: en
-path: /en/events/2022/standard-showcase-last-chance-2020-08-13/standard-showcase-last-chance
 title: Standard Showcase Last Chance
 published: '2020-08-13'
 column_slug: null

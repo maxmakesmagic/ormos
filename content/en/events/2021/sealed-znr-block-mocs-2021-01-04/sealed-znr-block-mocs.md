@@ -2,7 +2,6 @@
 id: y2zj0s8n
 kind: event
 lang: en
-path: /en/events/2021/sealed-znr-block-mocs-2021-01-04/sealed-znr-block-mocs
 title: Sealed ZNR Block MOCS
 published: '2021-01-04'
 column_slug: null

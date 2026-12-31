@@ -2,7 +2,6 @@
 id: kfw19c5e
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/10-20-round-7-pairings
 title: Round 7 Pairings
 published: '2007-10-20'
 column_slug: event-coverage

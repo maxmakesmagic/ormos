@@ -2,7 +2,6 @@
 id: 6zdyqsgp
 kind: event
 lang: de
-path: /de/events/2012/gplil12/grand-prix-lille-round-7-standings-green-bracket
 title: Grand Prix Lille Round 7 Standings Green Bracket
 published: '2012-03-03'
 column_slug: null

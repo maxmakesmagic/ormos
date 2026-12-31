@@ -2,7 +2,6 @@
 id: 0r98m3cv
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-27-october-through-december-fnm-promos
 title: October through December FNM Promos
 published: '2013-09-27'
 column_slug: arcana

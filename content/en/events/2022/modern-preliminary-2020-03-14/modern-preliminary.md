@@ -2,7 +2,6 @@
 id: ss56mcdd
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2020-03-14/modern-preliminary
 title: Modern Preliminary
 published: '2020-03-14'
 column_slug: null

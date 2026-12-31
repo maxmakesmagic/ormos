@@ -2,7 +2,6 @@
 id: 5baxwtv4
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/final-standings
 title: FINAL STANDINGS
 published: '2014-11-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q4ngt5aq
 kind: event
 lang: ja
-path: /ja/events/2007/ptgen07ja/photo-essay-craig-in-geneva
 title: 'Photo Essay: Craig 天才写真館 in Geneva'
 published: null
 column_slug: null

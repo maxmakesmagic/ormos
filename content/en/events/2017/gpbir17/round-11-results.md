@@ -2,7 +2,6 @@
 id: nd8ra2bh
 kind: event
 lang: en
-path: /en/events/2017/gpbir17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-08-13'
 column_slug: null

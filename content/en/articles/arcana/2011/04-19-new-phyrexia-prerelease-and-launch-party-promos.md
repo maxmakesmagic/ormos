@@ -2,7 +2,6 @@
 id: vyt5t03d
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-19-new-phyrexia-prerelease-and-launch-party-promos
 title: New Phyrexia Prerelease and Launch Party Promos
 published: '2011-04-19'
 column_slug: arcana

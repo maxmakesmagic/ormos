@@ -2,7 +2,6 @@
 id: fjx24hsp
 kind: event
 lang: en
-path: /en/events/2014/gporl14/lands-and-spells
 title: LANDS. AND SPELLS.
 published: '2014-10-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: thzxn9nc
 kind: event
 lang: es
-path: /es/events/2014/gppor14/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2014-08-10'
 column_slug: null

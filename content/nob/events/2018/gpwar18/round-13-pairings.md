@@ -2,7 +2,6 @@
 id: jffj8ma4
 kind: event
 lang: nob
-path: /nob/events/2018/gpwar18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-11-21'
 column_slug: null

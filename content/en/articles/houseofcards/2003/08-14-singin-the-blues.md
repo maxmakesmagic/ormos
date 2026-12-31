@@ -2,7 +2,6 @@
 id: ej2ydrcj
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/08-14-singin-the-blues
 title: Singin' the Blues
 published: '2003-08-14'
 column_slug: houseofcards

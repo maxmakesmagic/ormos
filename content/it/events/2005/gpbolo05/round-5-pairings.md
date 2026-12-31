@@ -2,7 +2,6 @@
 id: 6cwgzx9s
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

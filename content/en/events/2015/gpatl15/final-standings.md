@@ -2,7 +2,6 @@
 id: grcf6bjn
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/final-standings
 title: Final Standings
 published: '2015-11-17'
 column_slug: null

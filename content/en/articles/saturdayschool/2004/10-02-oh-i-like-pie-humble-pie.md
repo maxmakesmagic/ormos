@@ -2,7 +2,6 @@
 id: s2stv4pq
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/10-02-oh-i-like-pie-humble-pie
 title: Oh I Like Pie… Humble Pie
 published: '2004-10-02'
 column_slug: saturdayschool

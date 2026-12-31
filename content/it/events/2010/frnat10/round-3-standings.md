@@ -2,7 +2,6 @@
 id: ycvhcajf
 kind: event
 lang: it
-path: /it/events/2010/frnat10/round-3-standings
 title: Round 3 Standings
 published: '2010-07-23'
 column_slug: null

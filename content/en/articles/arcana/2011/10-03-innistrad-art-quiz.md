@@ -2,7 +2,6 @@
 id: f0s4nnyc
 kind: article
 lang: en
-path: /en/articles/arcana/2011/10-03-innistrad-art-quiz
 title: Innistrad Art Quiz
 published: '2011-10-03'
 column_slug: arcana

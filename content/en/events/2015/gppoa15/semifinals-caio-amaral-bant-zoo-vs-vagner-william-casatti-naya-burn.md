@@ -2,7 +2,6 @@
 id: kwhhvcve
 kind: event
 lang: en
-path: /en/events/2015/gppoa15/semifinals-caio-amaral-bant-zoo-vs-vagner-william-casatti-naya-burn
 title: 'Semifinals: Caio Amaral (Bant Zoo) VS. Vagner William Casatti (Naya Burn)'
 published: '2015-11-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1kaevqnt
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2019-07-22/standard-league
 title: Standard League
 published: '2019-07-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4k7qa5ww
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-12-03'
 column_slug: null

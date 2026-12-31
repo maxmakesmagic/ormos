@@ -2,7 +2,6 @@
 id: m2pbhy3e
 kind: event
 lang: nob
-path: /nob/events/2015/gplon15/round-6-red-pairings
 title: ROUND 6 RED PAIRINGS
 published: '2015-08-15'
 column_slug: null

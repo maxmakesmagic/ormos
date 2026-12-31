@@ -2,7 +2,6 @@
 id: d641960q
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2018/10-02-guilds-of-ravnica-first-pass-for-limited
 title: Guilds of Ravnica First Pass for Limited
 published: '2018-10-02'
 column_slug: how-to-play-limited

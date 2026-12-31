@@ -2,7 +2,6 @@
 id: 5w50zmz2
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/10-31-the-role-of-hate
 title: The Role of Hate
 published: '2008-10-31'
 column_slug: latestdevelopments

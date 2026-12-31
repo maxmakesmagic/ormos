@@ -2,7 +2,6 @@
 id: yx5ymhgn
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/feature-modern-across-its-sets
 title: 'Feature: Modern Across Its Sets'
 published: '2011-09-03'
 column_slug: null

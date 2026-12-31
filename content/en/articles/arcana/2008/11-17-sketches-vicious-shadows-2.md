@@ -2,7 +2,6 @@
 id: msavv9bn
 kind: article
 lang: en
-path: /en/articles/arcana/2008/11-17-sketches-vicious-shadows-2
 title: 'Sketches: Vicious Shadows'
 published: '2008-11-17'
 column_slug: arcana

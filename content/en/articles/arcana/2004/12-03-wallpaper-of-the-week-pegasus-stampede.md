@@ -2,7 +2,6 @@
 id: 18wqsbm2
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-03-wallpaper-of-the-week-pegasus-stampede
 title: 'Wallpaper of the Week: Pegasus Stampede'
 published: '2004-12-03'
 column_slug: arcana

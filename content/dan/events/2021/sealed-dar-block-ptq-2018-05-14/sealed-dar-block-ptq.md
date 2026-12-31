@@ -2,7 +2,6 @@
 id: gt49km5z
 kind: event
 lang: dan
-path: /dan/events/2021/sealed-dar-block-ptq-2018-05-14/sealed-dar-block-ptq
 title: Sealed DAR Block PTQ
 published: '2018-05-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sg06ea8t
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-25-tog-again
 title: Tog Again ?
 published: '2003-01-25'
 column_slug: event-coverage

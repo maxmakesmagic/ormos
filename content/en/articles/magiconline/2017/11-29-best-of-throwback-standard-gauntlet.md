@@ -2,7 +2,6 @@
 id: 28amr9ax
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/11-29-best-of-throwback-standard-gauntlet
 title: Best of Throwback Standard Gauntlet
 published: '2017-11-29'
 column_slug: magiconline

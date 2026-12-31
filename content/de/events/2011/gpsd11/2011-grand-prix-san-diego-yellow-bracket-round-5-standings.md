@@ -2,7 +2,6 @@
 id: vmy4ag6h
 kind: event
 lang: de
-path: /de/events/2011/gpsd11/2011-grand-prix-san-diego-yellow-bracket-round-5-standings
 title: 2011 Grand Prix San Diego Yellow Bracket Round 5 Standings
 published: '2011-11-12'
 column_slug: null

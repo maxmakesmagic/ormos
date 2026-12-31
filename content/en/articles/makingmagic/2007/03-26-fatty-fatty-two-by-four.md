@@ -2,7 +2,6 @@
 id: vf0kxawh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/03-26-fatty-fatty-two-by-four
 title: Fatty, Fatty, Two By Four
 published: '2007-03-26'
 column_slug: makingmagic

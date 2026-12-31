@@ -2,7 +2,6 @@
 id: x0zmrhmd
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/the-brockafellars-parker-vs-original-slackers-crnobori
 title: '決勝: The Brockafellars (Parker) vs. Original Slackers (Crnobori)'
 published: null
 column_slug: null

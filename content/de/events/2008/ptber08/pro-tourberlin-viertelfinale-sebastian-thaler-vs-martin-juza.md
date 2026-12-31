@@ -2,7 +2,6 @@
 id: bvy1fzj9
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-viertelfinale-sebastian-thaler-vs-martin-juza
 title: Pro Tour–Berlin Viertelfinale – Sebastian Thaler vs. Martin Juza
 published: null
 column_slug: null

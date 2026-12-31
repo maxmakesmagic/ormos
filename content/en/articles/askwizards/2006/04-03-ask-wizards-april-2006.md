@@ -2,7 +2,6 @@
 id: yby48w7x
 kind: article
 lang: en
-path: /en/articles/askwizards/2006/04-03-ask-wizards-april-2006
 title: Ask Wizards - April, 2006
 published: '2006-04-03'
 column_slug: askwizards

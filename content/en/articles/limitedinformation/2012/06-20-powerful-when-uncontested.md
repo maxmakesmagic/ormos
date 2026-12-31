@@ -2,7 +2,6 @@
 id: at5w1758
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/06-20-powerful-when-uncontested
 title: Powerful When Uncontested
 published: '2012-06-20'
 column_slug: limitedinformation

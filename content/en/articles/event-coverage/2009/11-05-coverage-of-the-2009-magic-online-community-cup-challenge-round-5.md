@@ -2,7 +2,6 @@
 id: eck78yf5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-05-coverage-of-the-2009-magic-online-community-cup-challenge-round-5
 title: 'Coverage of the 2009 Magic Online Community Cup Challenge: Round 5'
 published: '2009-11-05'
 column_slug: event-coverage

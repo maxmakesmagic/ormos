@@ -2,7 +2,6 @@
 id: dkasxr2p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-16-feature-the-basics-of-theros-block-constructed
 title: 'Feature: The Basics of Theros Block Constructed'
 published: '2014-05-16'
 column_slug: event-coverage

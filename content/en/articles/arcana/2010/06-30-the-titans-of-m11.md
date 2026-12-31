@@ -2,7 +2,6 @@
 id: h0y4s8da
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-30-the-titans-of-m11
 title: The Titans of M11
 published: '2010-06-30'
 column_slug: arcana

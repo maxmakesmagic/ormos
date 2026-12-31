@@ -2,7 +2,6 @@
 id: 4mzrpvhq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/01-04-picking-a-plan
 title: Picking a Plan
 published: '2011-01-04'
 column_slug: limitedinformation

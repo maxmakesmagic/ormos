@@ -2,7 +2,6 @@
 id: zashnvck
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/friday-night-magic-9
 title: Friday Night Magic
 published: null
 column_slug: event-coverage

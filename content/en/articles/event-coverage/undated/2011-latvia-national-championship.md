@@ -2,7 +2,6 @@
 id: sqdr50mn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-latvia-national-championship
 title: 2011 Latvia National Championship
 published: null
 column_slug: event-coverage

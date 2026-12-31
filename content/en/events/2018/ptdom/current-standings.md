@@ -2,7 +2,6 @@
 id: z1046nbp
 kind: event
 lang: en
-path: /en/events/2018/ptdom/current-standings
 title: Current Standings
 published: '2018-06-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5j1herjb
 kind: article
 lang: en
-path: /en/articles/play-design/2018/01-12-takeaways-from-the-rivals-of-ixalan-pre-prerelease
 title: Takeaways from the Rivals of Ixalan Pre-Prerelease
 published: '2018-01-12'
 column_slug: play-design

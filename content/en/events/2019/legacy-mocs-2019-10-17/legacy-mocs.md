@@ -2,7 +2,6 @@
 id: fn8gfxj7
 kind: event
 lang: en
-path: /en/events/2019/legacy-mocs-2019-10-17/legacy-mocs
 title: Legacy MOCS
 published: '2019-10-17'
 column_slug: null

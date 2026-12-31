@@ -2,7 +2,6 @@
 id: q1fzrtwe
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2014-11-15'
 column_slug: null

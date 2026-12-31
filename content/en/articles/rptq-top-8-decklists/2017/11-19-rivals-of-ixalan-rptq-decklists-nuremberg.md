@@ -2,7 +2,6 @@
 id: ndjbdymy
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/11-19-rivals-of-ixalan-rptq-decklists-nuremberg
 title: Rivals of Ixalan RPTQ Decklists Nuremberg
 published: '2017-11-19'
 column_slug: rptq-top-8-decklists

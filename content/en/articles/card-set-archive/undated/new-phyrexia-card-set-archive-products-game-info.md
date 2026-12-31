@@ -2,7 +2,6 @@
 id: b35j2m3w
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/new-phyrexia-card-set-archive-products-game-info
 title: NEW PHYREXIA - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

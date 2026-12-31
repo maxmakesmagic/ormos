@@ -2,7 +2,6 @@
 id: drq2rjtx
 kind: event
 lang: de
-path: /de/events/2007/gernat07/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

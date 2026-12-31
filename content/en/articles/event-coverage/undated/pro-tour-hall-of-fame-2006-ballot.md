@@ -2,7 +2,6 @@
 id: 1nvv6tgx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hall-of-fame-2006-ballot
 title: PRO TOUR HALL OF FAME 2006 BALLOT
 published: null
 column_slug: event-coverage

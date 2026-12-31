@@ -2,7 +2,6 @@
 id: fjz595b4
 kind: event
 lang: en
-path: /en/events/2011/shanghai11/grand-prix-shanghai-event-information
 title: Grand Prix Shanghai Event Information
 published: '2011-06-14'
 column_slug: null

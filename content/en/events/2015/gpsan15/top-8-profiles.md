@@ -2,7 +2,6 @@
 id: pjjd0j49
 kind: event
 lang: en
-path: /en/events/2015/gpsan15/top-8-profiles
 title: Top 8 Profiles
 published: '2015-08-30'
 column_slug: null

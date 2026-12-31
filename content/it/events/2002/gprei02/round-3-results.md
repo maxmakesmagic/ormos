@@ -2,7 +2,6 @@
 id: hd493rab
 kind: event
 lang: it
-path: /it/events/2002/gprei02/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

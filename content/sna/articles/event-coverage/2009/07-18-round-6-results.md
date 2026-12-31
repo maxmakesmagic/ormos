@@ -2,7 +2,6 @@
 id: nn3facv0
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/07-18-round-6-results
 title: Round 6 Results
 published: '2009-07-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ff1gzdqd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-18-round-1-feature-match-rob-dougherty-street-toys-vs-greg-schwartz-tj-collectibles
 title: 'Round 1 Feature Match: Rob Dougherty (Street Toys) vs. Greg Schwartz (TJ Collectibles)'
 published: '2003-07-18'
 column_slug: event-coverage

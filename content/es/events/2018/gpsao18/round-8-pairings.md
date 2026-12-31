@@ -2,7 +2,6 @@
 id: vdf5cg6a
 kind: event
 lang: es
-path: /es/events/2018/gpsao18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-07-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6wxvge8w
 kind: article
 lang: en
-path: /en/articles/arcana/2007/12-18-lorwyn-treefolk-sketches
 title: Lorwyn Treefolk Sketches
 published: '2007-12-18'
 column_slug: arcana

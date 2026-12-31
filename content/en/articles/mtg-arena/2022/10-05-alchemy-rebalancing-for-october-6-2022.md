@@ -2,7 +2,6 @@
 id: hvw19gth
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/10-05-alchemy-rebalancing-for-october-6-2022
 title: Alchemy Rebalancing for October 6, 2022
 published: '2022-10-05'
 column_slug: mtg-arena

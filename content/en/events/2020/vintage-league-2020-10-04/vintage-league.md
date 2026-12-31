@@ -2,7 +2,6 @@
 id: hke2503n
 kind: event
 lang: en
-path: /en/events/2020/vintage-league-2020-10-04/vintage-league
 title: Vintage League
 published: '2020-10-04'
 column_slug: null

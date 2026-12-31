@@ -2,7 +2,6 @@
 id: xsrjhmjg
 kind: article
 lang: en
-path: /en/articles/arcana/2009/11-10-playtesting-planechase
 title: Playtesting Planechase
 published: '2009-11-10'
 column_slug: arcana

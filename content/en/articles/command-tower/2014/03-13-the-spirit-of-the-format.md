@@ -2,7 +2,6 @@
 id: axcbpe0b
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/03-13-the-spirit-of-the-format
 title: The Spirit of the Format
 published: '2014-03-13'
 column_slug: command-tower

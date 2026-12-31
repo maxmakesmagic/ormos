@@ -2,7 +2,6 @@
 id: 58fwt4n0
 kind: event
 lang: it
-path: /it/events/2015/gppar15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-05-09'
 column_slug: null

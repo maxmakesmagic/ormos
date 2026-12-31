@@ -2,7 +2,6 @@
 id: 3h5dkb19
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-11-standings-by-player
 title: Round 11 Standings by Player
 published: '2015-09-02'
 column_slug: event-coverage

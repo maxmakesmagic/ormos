@@ -2,7 +2,6 @@
 id: 6hjz820k
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/03-28-lessons-from-the-magic-online-championship
 title: Lessons from the Magic Online Championship
 published: '2013-03-28'
 column_slug: perilous-research

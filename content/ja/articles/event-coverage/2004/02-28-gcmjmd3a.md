@@ -2,7 +2,6 @@
 id: gcmjmd3a
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/02-28-gcmjmd3a
 title: '準決勝:'
 published: '2004-02-28'
 column_slug: event-coverage

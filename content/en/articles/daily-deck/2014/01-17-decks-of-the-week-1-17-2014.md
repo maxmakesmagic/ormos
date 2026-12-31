@@ -2,7 +2,6 @@
 id: mzwd74qs
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-17-decks-of-the-week-1-17-2014
 title: 'Decks of the Week: 1/17/2014'
 published: '2014-01-17'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: pvmhaqf2
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/03-30-unfinished-business
 title: Unfinished Business
 published: '2007-03-30'
 column_slug: theweekthatwas

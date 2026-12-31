@@ -2,7 +2,6 @@
 id: 60cqb9wk
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/08-07-tending-the-nest
 title: Tending the Nest
 published: '2019-08-07'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: zywx4xm1
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2021-11-14/vintage-league
 title: Vintage League
 published: '2021-11-14'
 column_slug: null

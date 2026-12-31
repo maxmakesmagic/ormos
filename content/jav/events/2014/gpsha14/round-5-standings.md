@@ -2,7 +2,6 @@
 id: xfwf6hpm
 kind: event
 lang: jav
-path: /jav/events/2014/gpsha14/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2014-10-04'
 column_slug: null

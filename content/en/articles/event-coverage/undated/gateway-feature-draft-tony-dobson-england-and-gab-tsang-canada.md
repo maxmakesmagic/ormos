@@ -2,7 +2,6 @@
 id: dh8054e0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-feature-draft-tony-dobson-england-and-gab-tsang-canada
 title: 'Gateway Feature Draft: Tony Dobson (England) and Gab Tsang (Canada)'
 published: null
 column_slug: event-coverage

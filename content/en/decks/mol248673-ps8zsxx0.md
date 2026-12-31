@@ -2,7 +2,6 @@
 id: ps8zsxx0
 kind: deck
 lang: en
-path: /en/decks/mol248673-ps8zsxx0
 title: Magic Online Premier Event Top 8 Decklists (mol248673)
 published: null
 event_code: null

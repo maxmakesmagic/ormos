@@ -2,7 +2,6 @@
 id: f4fwp29w
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-18-contacting-rules-advisors-the-hidden-part-of-the-gp
 title: 'Contacting Rules Advisors: The Hidden Part of the GP'
 published: '2010-05-18'
 column_slug: feature

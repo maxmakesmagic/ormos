@@ -2,7 +2,6 @@
 id: 18hypnbp
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2014-11-01'
 column_slug: null

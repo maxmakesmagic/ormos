@@ -2,7 +2,6 @@
 id: m7w36n23
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/semifinals-spiraling-out-of-control
 title: 'Semifinals: Spiraling Out of Control'
 published: '2013-02-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vtk3c3e0
 kind: article
 lang: en
-path: /en/articles/feature/2006/03-16-two-for-one
 title: Two For One
 published: '2006-03-16'
 column_slug: feature

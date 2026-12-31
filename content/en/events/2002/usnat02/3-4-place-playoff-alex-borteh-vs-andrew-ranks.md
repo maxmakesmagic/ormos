@@ -2,7 +2,6 @@
 id: cwnwx4at
 kind: event
 lang: en
-path: /en/events/2002/usnat02/3-4-place-playoff-alex-borteh-vs-andrew-ranks
 title: '3/4-Place Playoff: Alex Borteh vs. Andrew Ranks'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8vb7arrd
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/02-13-power-toughness-and-the-flavor-thereof
 title: Power, Toughness, and the Flavor Thereof
 published: '2008-02-13'
 column_slug: savortheflavor

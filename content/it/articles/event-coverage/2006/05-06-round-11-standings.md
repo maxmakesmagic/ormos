@@ -2,7 +2,6 @@
 id: a09pdpa3
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/05-06-round-11-standings
 title: Round 11 Standings
 published: '2006-05-06'
 column_slug: event-coverage

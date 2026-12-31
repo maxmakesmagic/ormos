@@ -2,7 +2,6 @@
 id: pkzgbe2m
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/10-30-chromatic-cube-draft-on-mtg-arena
 title: Chromatic Cube Draft on MTG Arena
 published: '2023-10-30'
 column_slug: mtg-arena

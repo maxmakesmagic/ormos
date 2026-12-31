@@ -2,7 +2,6 @@
 id: jtr1s7ve
 kind: article
 lang: en
-path: /en/articles/feature/2002/06-26-grand-prix-cleveland-2002-trials
 title: Grand Prix - Cleveland 2002 Trials
 published: '2002-06-26'
 column_slug: feature

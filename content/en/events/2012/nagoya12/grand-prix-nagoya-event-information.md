@@ -2,7 +2,6 @@
 id: gmtmqy5m
 kind: event
 lang: en
-path: /en/events/2012/nagoya12/grand-prix-nagoya-event-information
 title: Grand Prix Nagoya Event Information
 published: null
 column_slug: null

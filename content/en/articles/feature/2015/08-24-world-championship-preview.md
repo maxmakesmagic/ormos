@@ -2,7 +2,6 @@
 id: s9p5hvkp
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-24-world-championship-preview
 title: World Championship Preview
 published: '2015-08-24'
 column_slug: feature

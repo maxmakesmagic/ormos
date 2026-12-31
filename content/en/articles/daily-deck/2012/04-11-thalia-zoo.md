@@ -2,7 +2,6 @@
 id: qn3m5kzj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/04-11-thalia-zoo
 title: Thalia Zoo
 published: '2012-04-11'
 column_slug: daily-deck

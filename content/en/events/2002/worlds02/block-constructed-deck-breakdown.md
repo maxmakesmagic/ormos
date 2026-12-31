@@ -2,7 +2,6 @@
 id: z5kwnnj4
 kind: event
 lang: en
-path: /en/events/2002/worlds02/block-constructed-deck-breakdown
 title: Block Constructed Deck Breakdown
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: g9ep5ngt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-30-grand-prix-miami-round-12-results
 title: Grand Prix Miami Round 12 Results
 published: '2013-06-30'
 column_slug: event-coverage

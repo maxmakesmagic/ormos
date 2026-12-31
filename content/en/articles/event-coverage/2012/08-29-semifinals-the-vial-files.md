@@ -2,7 +2,6 @@
 id: r9xf49cj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-semifinals-the-vial-files
 title: 'Semifinals: The Vial Files'
 published: '2012-08-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jvg4eq19
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-04-dark-ascension-art-gallery
 title: Dark Ascension Art Gallery
 published: '2012-01-04'
 column_slug: arcana

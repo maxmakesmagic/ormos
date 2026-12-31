@@ -2,7 +2,6 @@
 id: 5c70kgbe
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/02-24-tales-from-the-format-that-wasnt
 title: Tales from the Format That Wasn’t
 published: '2006-02-24'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: jdb6mqxr
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/07-27-round-1-pairings
 title: Round 1 Pairings
 published: '2007-07-27'
 column_slug: event-coverage

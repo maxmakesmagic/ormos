@@ -2,7 +2,6 @@
 id: tqrgthy0
 kind: deck
 lang: en
-path: /en/decks/finals-decklists-tqrgthy0
 title: Finals Decklists
 published: 2016-09-11
 event_code: null

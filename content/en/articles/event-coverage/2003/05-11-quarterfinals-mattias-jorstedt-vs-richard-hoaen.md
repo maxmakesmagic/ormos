@@ -2,7 +2,6 @@
 id: dte3qws7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-11-quarterfinals-mattias-jorstedt-vs-richard-hoaen
 title: 'Quarterfinals: Mattias Jorstedt vs. Richard Hoaen'
 published: '2003-05-11'
 column_slug: event-coverage

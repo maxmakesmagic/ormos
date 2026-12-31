@@ -2,7 +2,6 @@
 id: 4nmpr1yf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-cyrille-de-foucaud-interview
 title: Cyrille de Foucaud Interview
 published: '2000-01-01'
 column_slug: event-coverage

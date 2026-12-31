@@ -2,7 +2,6 @@
 id: 93c3f349
 kind: story
 lang: en
-path: /story/planeswalkers/huatli
 title: HUATLI
 published: null
 authors: []

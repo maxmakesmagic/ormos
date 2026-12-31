@@ -2,7 +2,6 @@
 id: x6r8nshs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-21-inside-magic-colony
 title: Inside Magic Colony
 published: '2002-02-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6k64y8ka
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpshi03/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

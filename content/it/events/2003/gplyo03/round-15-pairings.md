@@ -2,7 +2,6 @@
 id: h0xbcrnq
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

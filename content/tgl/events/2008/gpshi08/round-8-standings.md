@@ -2,7 +2,6 @@
 id: t8jbk3s1
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpshi08/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

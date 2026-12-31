@@ -2,7 +2,6 @@
 id: 8yvxkpdd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-7-forrest-sullens-vs-michael-senger
 title: 'Round 7: Forrest Sullens vs. Michael Senger'
 published: '2002-06-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wx0f9ym5
 kind: event
 lang: nl
-path: /nl/events/2015/gpcle15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-03-16'
 column_slug: null

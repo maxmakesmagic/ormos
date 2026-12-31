@@ -2,7 +2,6 @@
 id: d6wm2ft2
 kind: event
 lang: en
-path: /en/events/2020/gpams18/round-14-pairings
 title: Round 14 Pairings
 published: '2018-03-30'
 column_slug: null

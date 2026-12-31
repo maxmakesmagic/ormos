@@ -2,7 +2,6 @@
 id: cm4500qt
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-2-pairings-by-table
 title: Round 2 Pairings (By Table)
 published: '2000-10-29'
 column_slug: event-coverage

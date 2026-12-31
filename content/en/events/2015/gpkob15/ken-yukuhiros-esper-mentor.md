@@ -2,7 +2,6 @@
 id: nz83zg6w
 kind: event
 lang: en
-path: /en/events/2015/gpkob15/ken-yukuhiros-esper-mentor
 title: Ken Yukuhiro’s Esper Mentor
 published: '2015-11-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6nws28ap
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-12-grand-prix-paris-event-information
 title: Grand Prix Paris Event Information
 published: '2011-01-12'
 column_slug: feature

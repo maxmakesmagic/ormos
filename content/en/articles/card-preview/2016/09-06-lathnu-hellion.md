@@ -2,7 +2,6 @@
 id: q0mtzhnc
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/09-06-lathnu-hellion
 title: Lathnu Hellion
 published: '2016-09-06'
 column_slug: card-preview

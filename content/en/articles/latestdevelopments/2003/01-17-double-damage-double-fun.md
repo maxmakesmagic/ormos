@@ -2,7 +2,6 @@
 id: m5jvk0cj
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/01-17-double-damage-double-fun
 title: Double Damage, Double Fun
 published: '2003-01-17'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 05b5dey0
 kind: article
 lang: en
-path: /en/articles/feature/2015/11-25-answering-online
 title: Answering Online
 published: '2015-11-25'
 column_slug: feature

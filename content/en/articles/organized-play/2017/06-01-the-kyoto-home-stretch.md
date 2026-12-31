@@ -2,7 +2,6 @@
 id: 81bw36mz
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/06-01-the-kyoto-home-stretch
 title: The Kyoto Home Stretch
 published: '2017-06-01'
 column_slug: organized-play

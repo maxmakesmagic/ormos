@@ -2,7 +2,6 @@
 id: 973twkjz
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2012/05-19-grand-prix-malmo-round-8-results-blue-bracket
 title: Grand Prix Malmo Round 8 Results Blue Bracket
 published: '2012-05-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vyjhpwg0
 kind: event
 lang: es
-path: /es/events/2012/gpsp12/grand-prix-sao-paulo-round-8-results
 title: Grand Prix São Paulo Round 8 Results
 published: '2012-07-21'
 column_slug: null

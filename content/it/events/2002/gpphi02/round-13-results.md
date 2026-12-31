@@ -2,7 +2,6 @@
 id: ereg478h
 kind: event
 lang: it
-path: /it/events/2002/gpphi02/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

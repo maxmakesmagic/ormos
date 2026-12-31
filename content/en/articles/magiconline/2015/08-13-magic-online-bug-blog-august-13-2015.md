@@ -2,7 +2,6 @@
 id: py4ecndg
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/08-13-magic-online-bug-blog-august-13-2015
 title: Magic Online Bug Blog August 13, 2015
 published: '2015-08-13'
 column_slug: magiconline

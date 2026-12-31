@@ -2,7 +2,6 @@
 id: xw9psreb
 kind: event
 lang: en
-path: /en/events/2015/gputr15/the-modern-master-patrick-dickmann
 title: 'The Modern Master: Patrick Dickmann'
 published: '2015-05-30'
 column_slug: null

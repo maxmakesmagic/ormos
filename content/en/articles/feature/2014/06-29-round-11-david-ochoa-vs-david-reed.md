@@ -2,7 +2,6 @@
 id: x0wavqd1
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-round-11-david-ochoa-vs-david-reed
 title: 'ROUND 11: DAVID OCHOA VS. DAVID REED'
 published: '2014-06-29'
 column_slug: feature

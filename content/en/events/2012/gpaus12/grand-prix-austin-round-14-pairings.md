@@ -2,7 +2,6 @@
 id: j6c7qas9
 kind: event
 lang: en
-path: /en/events/2012/gpaus12/grand-prix-austin-round-14-pairings
 title: Grand Prix Austin Round 14 Pairings
 published: '2012-01-07'
 column_slug: null

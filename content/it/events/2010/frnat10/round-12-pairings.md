@@ -2,7 +2,6 @@
 id: pyn94mcd
 kind: event
 lang: it
-path: /it/events/2010/frnat10/round-12-pairings
 title: Round 12 Pairings
 published: '2010-07-23'
 column_slug: null

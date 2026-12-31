@@ -2,7 +2,6 @@
 id: v6zcz2xb
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-16-standings
 title: Round 16 Standings
 published: '2018-02-03'
 column_slug: null

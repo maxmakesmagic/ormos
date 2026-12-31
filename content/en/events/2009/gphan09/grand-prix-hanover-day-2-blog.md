@@ -2,7 +2,6 @@
 id: wycmzs4g
 kind: event
 lang: en
-path: /en/events/2009/gphan09/grand-prix-hanover-day-2-blog
 title: 'Grand-Prix Hanover: Day 2 Blog'
 published: '2009-02-21'
 column_slug: null

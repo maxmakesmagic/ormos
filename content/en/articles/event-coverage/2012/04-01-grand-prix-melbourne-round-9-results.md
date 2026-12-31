@@ -2,7 +2,6 @@
 id: 17jxfqn5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/04-01-grand-prix-melbourne-round-9-results
 title: Grand Prix Melbourne Round 9 Results
 published: '2012-04-01'
 column_slug: event-coverage

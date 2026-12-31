@@ -2,7 +2,6 @@
 id: ats1pa13
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-1-white-results
 title: ROUND 1 WHITE RESULTS
 published: '2015-08-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6ad9k6cn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-eugeny-okin-vs-helmut-summersberger
 title: 'Round 12: Eugeny Okin vs. Helmut Summersberger'
 published: '2000-01-01'
 column_slug: event-coverage

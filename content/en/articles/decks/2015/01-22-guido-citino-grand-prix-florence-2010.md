@@ -2,7 +2,6 @@
 id: 29et3dz8
 kind: article
 lang: en
-path: /en/articles/decks/2015/01-22-guido-citino-grand-prix-florence-2010
 title: Guido Citino - Grand Prix Florence 2010
 published: '2015-01-22'
 column_slug: decks

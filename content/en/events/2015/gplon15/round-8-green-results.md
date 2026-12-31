@@ -2,7 +2,6 @@
 id: 1wpkfsfe
 kind: event
 lang: en
-path: /en/events/2015/gplon15/round-8-green-results
 title: ROUND 8 GREEN RESULTS
 published: '2015-08-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jqqpts3k
 kind: article
 lang: en
-path: /en/articles/feature/2023/10-03-collecting-magic-the-gathering-doctor-whotm
 title: 'Collecting Magic: The Gathering® – Doctor Who™'
 published: '2023-10-03'
 column_slug: feature

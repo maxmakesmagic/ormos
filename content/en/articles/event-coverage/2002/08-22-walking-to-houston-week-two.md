@@ -2,7 +2,6 @@
 id: zc1p5j0p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-22-walking-to-houston-week-two
 title: 'Walking to Houston: Week Two'
 published: '2002-08-22'
 column_slug: event-coverage

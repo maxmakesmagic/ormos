@@ -2,7 +2,6 @@
 id: qdtyd02r
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-the-right-read
 title: 'Round 7: The Right Read'
 published: null
 column_slug: event-coverage

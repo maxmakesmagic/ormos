@@ -2,7 +2,6 @@
 id: 9cy6qy7h
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-columbusround-8-results
 title: Grand Prix ColumbusRound 8 Results
 published: '2012-07-21'
 column_slug: event-coverage

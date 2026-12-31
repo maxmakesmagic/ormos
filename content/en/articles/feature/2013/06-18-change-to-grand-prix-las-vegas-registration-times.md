@@ -2,7 +2,6 @@
 id: kvevzp7c
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-18-change-to-grand-prix-las-vegas-registration-times
 title: Change to Grand Prix Las Vegas Registration Times
 published: '2013-06-18'
 column_slug: feature

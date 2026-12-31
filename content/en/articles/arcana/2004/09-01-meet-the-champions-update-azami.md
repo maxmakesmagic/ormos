@@ -2,7 +2,6 @@
 id: 4jyd2fns
 kind: article
 lang: en
-path: /en/articles/arcana/2004/09-01-meet-the-champions-update-azami
 title: 'Meet the Champions Update: Azami'
 published: '2004-09-01'
 column_slug: arcana

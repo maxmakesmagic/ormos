@@ -2,7 +2,6 @@
 id: tvwah7k3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-7-scott-wills-vs-dirk-baberowski
 title: 'Round 7: Scott Wills vs. Dirk Baberowski'
 published: '2002-10-12'
 column_slug: event-coverage

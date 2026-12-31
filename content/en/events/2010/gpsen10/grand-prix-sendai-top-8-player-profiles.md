@@ -2,7 +2,6 @@
 id: pe3h4svx
 kind: event
 lang: en
-path: /en/events/2010/gpsen10/grand-prix-sendai-top-8-player-profiles
 title: Grand Prix-Sendai Top 8 Player Profiles
 published: '2010-06-04'
 column_slug: null

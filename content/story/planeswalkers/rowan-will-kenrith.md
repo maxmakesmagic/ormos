@@ -2,7 +2,6 @@
 id: 5fafc134
 kind: story
 lang: en
-path: /story/planeswalkers/rowan-will-kenrith
 title: Rowan & Will Kenrith
 published: null
 authors: []

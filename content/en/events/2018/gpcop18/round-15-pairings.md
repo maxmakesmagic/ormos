@@ -2,7 +2,6 @@
 id: 1q3k7m2r
 kind: event
 lang: en
-path: /en/events/2018/gpcop18/round-15-pairings
 title: Round 15 Pairings
 published: '2018-06-07'
 column_slug: null

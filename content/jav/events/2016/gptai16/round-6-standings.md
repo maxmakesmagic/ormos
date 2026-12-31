@@ -2,7 +2,6 @@
 id: sbjj7phx
 kind: event
 lang: jav
-path: /jav/events/2016/gptai16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-06-25'
 column_slug: null

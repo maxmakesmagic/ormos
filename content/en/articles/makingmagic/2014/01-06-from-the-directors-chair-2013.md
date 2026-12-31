@@ -2,7 +2,6 @@
 id: 2btjetpa
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/01-06-from-the-directors-chair-2013
 title: 'From the Director''s Chair: 2013'
 published: '2014-01-06'
 column_slug: makingmagic

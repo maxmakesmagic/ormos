@@ -2,7 +2,6 @@
 id: 122n96tn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/06-11-round-7-pairings
 title: Round 7 Pairings
 published: '2005-06-11'
 column_slug: event-coverage

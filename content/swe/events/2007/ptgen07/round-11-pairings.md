@@ -2,7 +2,6 @@
 id: vw1rn6aa
 kind: event
 lang: swe
-path: /swe/events/2007/ptgen07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

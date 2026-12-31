@@ -2,7 +2,6 @@
 id: etndyyhk
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-12-exploring-ixalan-captivating-crew
 title: Exploring Ixalan - Captivating Crew
 published: '2017-09-12'
 column_slug: feature

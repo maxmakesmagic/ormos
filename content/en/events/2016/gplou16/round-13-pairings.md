@@ -2,7 +2,6 @@
 id: b9n4zd33
 kind: event
 lang: en
-path: /en/events/2016/gplou16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-09-11'
 column_slug: null

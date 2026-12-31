@@ -2,7 +2,6 @@
 id: c6201f85
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-02-feedback-to-basics
 title: Feedback To Basics
 published: '2010-08-02'
 column_slug: feature

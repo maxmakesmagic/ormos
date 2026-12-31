@@ -2,7 +2,6 @@
 id: 6jts0j75
 kind: event
 lang: nob
-path: /nob/events/2015/pauper-daily-2015-04-07-0/pauper-daily
 title: Pauper Daily
 published: '2015-04-07'
 column_slug: null

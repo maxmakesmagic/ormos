@@ -2,7 +2,6 @@
 id: tctxrzev
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-results-by-player-12
 title: Round 10 Results (by Player)
 published: null
 column_slug: event-coverage

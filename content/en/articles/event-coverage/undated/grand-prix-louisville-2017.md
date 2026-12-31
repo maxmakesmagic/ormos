@@ -2,7 +2,6 @@
 id: d0t3mq79
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-louisville-2017
 title: GRAND PRIX LOUISVILLE 2017
 published: null
 column_slug: event-coverage

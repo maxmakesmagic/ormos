@@ -2,7 +2,6 @@
 id: y1xrfyzd
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-22-ten-most-owned-mtgo-cards-2
 title: Ten Most Owned MTGO Cards
 published: '2012-08-22'
 column_slug: feature

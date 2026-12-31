@@ -2,7 +2,6 @@
 id: x0xzed7e
 kind: event
 lang: de
-path: /de/events/2005/gpmin05/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7wr0f140
 kind: event
 lang: en
-path: /en/events/2009/gernat09/thaler-takes-the-title
 title: Thaler Takes The Title!
 published: '2009-08-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4jrpd01c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-17-deck-tech-drafting-with-paulo-vitor-damo-da-rosa
 title: Deck Tech - Drafting with Paulo Vitor Damo da Rosa
 published: '2011-09-17'
 column_slug: event-coverage

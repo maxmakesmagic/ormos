@@ -2,7 +2,6 @@
 id: wpyrgjv0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-12-2010-magic-the-gathering-world-championships-public-events-friday-extended
 title: '2010 Magic: The Gathering World Championships Public Events: Friday Extended
   Constructed'
 published: '2010-12-12'

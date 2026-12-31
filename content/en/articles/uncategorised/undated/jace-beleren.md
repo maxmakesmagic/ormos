@@ -2,7 +2,6 @@
 id: q8696tke
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/jace-beleren
 title: Jace Beleren
 published: null
 column_slug: uncategorised

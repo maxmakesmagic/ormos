@@ -2,7 +2,6 @@
 id: yvkbz3pe
 kind: event
 lang: it
-path: /it/events/2010/ptams10/round-2-results
 title: Round 2 Results
 published: '2010-09-03'
 column_slug: null

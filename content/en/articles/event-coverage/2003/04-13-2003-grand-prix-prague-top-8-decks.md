@@ -2,7 +2,6 @@
 id: cggf59nw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-2003-grand-prix-prague-top-8-decks
 title: 2003 Grand Prix Prague Top 8 Decks
 published: '2003-04-13'
 column_slug: event-coverage

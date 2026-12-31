@@ -2,7 +2,6 @@
 id: hwecvey7
 kind: article
 lang: en
-path: /en/articles/arcana/2015/10-13-return-to-battle-for-zendikar
 title: Return to Battle for Zendikar
 published: '2015-10-13'
 column_slug: arcana

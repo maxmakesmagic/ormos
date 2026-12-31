@@ -2,7 +2,6 @@
 id: 9wt7dak6
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

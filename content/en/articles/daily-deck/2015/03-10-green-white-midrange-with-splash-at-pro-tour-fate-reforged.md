@@ -2,7 +2,6 @@
 id: 0923k59j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/03-10-green-white-midrange-with-splash-at-pro-tour-fate-reforged
 title: Green-White Midrange (with Splash) at Pro Tour Fate Reforged
 published: '2015-03-10'
 column_slug: daily-deck

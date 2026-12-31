@@ -2,7 +2,6 @@
 id: h1akyd2j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-10-semfinals-tsuyoshi-ikeda-vs-masashi-ooiso
 title: 'Semfinals: Tsuyoshi Ikeda vs. Masashi Ooiso'
 published: '2003-05-10'
 column_slug: event-coverage

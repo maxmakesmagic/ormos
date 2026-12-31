@@ -2,7 +2,6 @@
 id: ebzfc7fy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-29-semifinals-mulligan-to-what
 title: 'Semifinals: Mulligan to What?'
 published: '2007-07-29'
 column_slug: event-coverage

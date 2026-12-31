@@ -2,7 +2,6 @@
 id: 496zjqz8
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/02-19-looking-east
 title: Looking East
 published: '2004-02-19'
 column_slug: weekinreview

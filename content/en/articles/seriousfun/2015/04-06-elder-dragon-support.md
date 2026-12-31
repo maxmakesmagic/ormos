@@ -2,7 +2,6 @@
 id: k3kvx9z5
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/04-06-elder-dragon-support
 title: Elder Dragon Support
 published: '2015-04-06'
 column_slug: seriousfun

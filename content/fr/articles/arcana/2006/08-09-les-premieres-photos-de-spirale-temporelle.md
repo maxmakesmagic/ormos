@@ -2,7 +2,6 @@
 id: mpdcr1gk
 kind: article
 lang: fr
-path: /fr/articles/arcana/2006/08-09-les-premieres-photos-de-spirale-temporelle
 title: Les premières photos de Spirale Temporelle
 published: '2006-08-09'
 column_slug: arcana

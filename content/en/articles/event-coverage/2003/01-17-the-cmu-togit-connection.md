@@ -2,7 +2,6 @@
 id: d9f7xk78
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-the-cmu-togit-connection
 title: The CMU / TOGIT Connection
 published: '2003-01-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n5prh78a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-12-christophe-lippert-vs-jeroen-remie
 title: 'Round 12: Christophe Lippert vs. Jeroen Remie'
 published: '2002-06-29'
 column_slug: event-coverage

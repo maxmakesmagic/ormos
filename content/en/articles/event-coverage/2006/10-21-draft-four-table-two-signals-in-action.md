@@ -2,7 +2,6 @@
 id: jyfxhqev
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-21-draft-four-table-two-signals-in-action
 title: 'Draft Four: Table Two – Signals in Action'
 published: '2006-10-21'
 column_slug: event-coverage

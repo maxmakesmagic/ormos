@@ -2,7 +2,6 @@
 id: 94cwtvnw
 kind: event
 lang: en
-path: /en/events/2017/gpden17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-08-20'
 column_slug: null

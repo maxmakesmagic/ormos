@@ -2,7 +2,6 @@
 id: yqy610fm
 kind: event
 lang: de
-path: /de/events/2012/gpcha12/grand-prix-charleston-round-15-results
 title: Grand Prix Charleston Round 15 Results
 published: '2012-11-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qx5v7vxs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-02-semifinals-kush-patel-vs-edward-solis
 title: 'Semifinals: Kush Patel vs. Edward Solis'
 published: '2002-06-02'
 column_slug: event-coverage

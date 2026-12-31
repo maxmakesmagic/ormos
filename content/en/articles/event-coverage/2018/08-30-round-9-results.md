@@ -2,7 +2,6 @@
 id: 5hhwhf73
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/08-30-round-9-results
 title: Round 9 Results
 published: '2018-08-30'
 column_slug: event-coverage

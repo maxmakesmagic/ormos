@@ -2,7 +2,6 @@
 id: 5dmmhcbh
 kind: event
 lang: swe
-path: /swe/events/2009/gpbri09/round-7-standings-2009-grand-prixbrighton
 title: 'Round 7 Standings: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: null

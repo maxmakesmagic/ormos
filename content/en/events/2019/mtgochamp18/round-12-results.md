@@ -2,7 +2,6 @@
 id: kdvnkdzb
 kind: event
 lang: en
-path: /en/events/2019/mtgochamp18/round-12-results
 title: Round 12 Results
 published: '2019-05-17'
 column_slug: null

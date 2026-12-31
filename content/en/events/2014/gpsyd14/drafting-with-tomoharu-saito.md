@@ -2,7 +2,6 @@
 id: hpwct0wr
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/drafting-with-tomoharu-saito
 title: DRAFTING WITH TOMOHARU SAITO
 published: '2014-08-24'
 column_slug: null

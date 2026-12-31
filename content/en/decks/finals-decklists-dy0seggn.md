@@ -2,7 +2,6 @@
 id: dy0seggn
 kind: deck
 lang: en
-path: /en/decks/finals-decklists-dy0seggn
 title: Finals Decklists
 published: 2018-10-14
 event_code: null

@@ -2,7 +2,6 @@
 id: fy7326yc
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/06-15-bloodcrank
 title: Bloodcrank
 published: '2011-06-15'
 column_slug: buildingonabudget

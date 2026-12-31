@@ -2,7 +2,6 @@
 id: k92w0nd8
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-06-designing-for-the-99
 title: Designing for the 99%
 published: '2014-01-06'
 column_slug: feature

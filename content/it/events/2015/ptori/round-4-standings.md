@@ -2,7 +2,6 @@
 id: tvd6gya3
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-07-31'
 column_slug: null

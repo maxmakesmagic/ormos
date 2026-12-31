@@ -2,7 +2,6 @@
 id: 9g2t3zsj
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2015/09-13-round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-09-13'
 column_slug: event-coverage

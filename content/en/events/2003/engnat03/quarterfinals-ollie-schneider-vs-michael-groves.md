@@ -2,7 +2,6 @@
 id: ktpjq7qh
 kind: event
 lang: en
-path: /en/events/2003/engnat03/quarterfinals-ollie-schneider-vs-michael-groves
 title: 'Quarterfinals: Ollie Schneider vs Michael Groves'
 published: null
 column_slug: null

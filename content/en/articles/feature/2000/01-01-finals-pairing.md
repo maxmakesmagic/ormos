@@ -2,7 +2,6 @@
 id: f0w57zpf
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-finals-pairing
 title: Finals Pairing
 published: '2000-01-01'
 column_slug: feature

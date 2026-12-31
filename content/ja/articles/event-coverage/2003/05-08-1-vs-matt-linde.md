@@ -2,7 +2,6 @@
 id: 998hjdtw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-08-1-vs-matt-linde
 title: 'ラウンド 1: 藤田 剛史vs. Matt Linde'
 published: '2003-05-08'
 column_slug: event-coverage

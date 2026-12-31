@@ -2,7 +2,6 @@
 id: 0jnx61sk
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/round-8-the-right-tools-for-the-job
 title: 'Round 8: The Right Tools for the Job'
 published: '2011-06-10'
 column_slug: null

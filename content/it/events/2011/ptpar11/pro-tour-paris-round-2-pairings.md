@@ -2,7 +2,6 @@
 id: 2jhk64qf
 kind: event
 lang: it
-path: /it/events/2011/ptpar11/pro-tour-paris-round-2-pairings
 title: Pro Tour Paris Round 2 Pairings
 published: '2011-02-10'
 column_slug: null

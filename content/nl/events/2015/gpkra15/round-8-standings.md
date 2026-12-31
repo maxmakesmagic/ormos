@@ -2,7 +2,6 @@
 id: qcs9t050
 kind: event
 lang: nl
-path: /nl/events/2015/gpkra15/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-04-18'
 column_slug: null

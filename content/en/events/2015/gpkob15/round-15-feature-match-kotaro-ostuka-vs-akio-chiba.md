@@ -2,7 +2,6 @@
 id: cb7wwbe3
 kind: event
 lang: en
-path: /en/events/2015/gpkob15/round-15-feature-match-kotaro-ostuka-vs-akio-chiba
 title: 'Round 15 Feature Match: Kotaro Ostuka vs. Akio Chiba'
 published: '2015-11-21'
 column_slug: null

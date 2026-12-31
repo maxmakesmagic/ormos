@@ -2,7 +2,6 @@
 id: rmghskcx
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/11-08-round-6-pairings
 title: Round 6 Pairings
 published: '2002-11-08'
 column_slug: event-coverage

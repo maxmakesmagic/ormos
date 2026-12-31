@@ -2,7 +2,6 @@
 id: ksp3wt8p
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-15-ask-wizards
 title: Ask Wizards
 published: '2013-10-15'
 column_slug: feature

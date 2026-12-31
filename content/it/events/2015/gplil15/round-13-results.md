@@ -2,7 +2,6 @@
 id: 0z40ney1
 kind: event
 lang: it
-path: /it/events/2015/gplil15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-07-05'
 column_slug: null

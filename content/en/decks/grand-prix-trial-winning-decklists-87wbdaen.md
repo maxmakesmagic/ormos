@@ -2,7 +2,6 @@
 id: 87wbdaen
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-87wbdaen
 title: Grand Prix Trial Winning Decklists
 published: 2017-03-18
 event_code: null

@@ -2,7 +2,6 @@
 id: kb7nvzj1
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/02-11-how-to-stream-magic
 title: How to Stream Magic
 published: '2016-02-11'
 column_slug: magic-lifestyle

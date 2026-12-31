@@ -2,7 +2,6 @@
 id: z8rhn2pe
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/10-28-episode-1-tithes-and-invitations
 title: 'Episode 1: Tithes and Invitations'
 published: '2021-10-28'
 column_slug: magic-story

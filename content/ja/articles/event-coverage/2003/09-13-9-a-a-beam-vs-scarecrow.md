@@ -2,7 +2,6 @@
 id: mg6wgsp1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-13-9-a-a-beam-vs-scarecrow
 title: 'ラウンド 9 チームロチェスター: A.A Beam vs. Scarecrow'
 published: '2003-09-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vd73bnwk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-round-3-breaking-the-ruels-vs-nagoyan
 title: 'Round 3: Breaking the Ruels vs. Nagoyan'
 published: '2002-05-11'
 column_slug: event-coverage

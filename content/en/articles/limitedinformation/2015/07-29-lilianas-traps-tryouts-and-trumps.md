@@ -2,7 +2,6 @@
 id: rr3qxp9w
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/07-29-lilianas-traps-tryouts-and-trumps
 title: Liliana's Traps, Tryouts, and Trumps
 published: '2015-07-29'
 column_slug: limitedinformation

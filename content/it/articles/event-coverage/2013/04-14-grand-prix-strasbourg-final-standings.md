@@ -2,7 +2,6 @@
 id: 6pfftr8h
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/04-14-grand-prix-strasbourg-final-standings
 title: Grand Prix Strasbourg Final Standings
 published: '2013-04-14'
 column_slug: event-coverage

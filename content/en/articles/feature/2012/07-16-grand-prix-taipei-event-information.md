@@ -2,7 +2,6 @@
 id: 7d15r8d7
 kind: article
 lang: en
-path: /en/articles/feature/2012/07-16-grand-prix-taipei-event-information
 title: Grand Prix Taipei Event Information
 published: '2012-07-16'
 column_slug: feature

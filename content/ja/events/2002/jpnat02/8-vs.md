@@ -2,7 +2,6 @@
 id: byzdd29k
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/8-vs
 title: ラウンド 8 八朔人平 vs 藤田修
 published: '2002-06-01'
 column_slug: null

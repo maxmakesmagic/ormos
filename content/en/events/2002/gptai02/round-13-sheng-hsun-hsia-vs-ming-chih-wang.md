@@ -2,7 +2,6 @@
 id: zawd0541
 kind: event
 lang: en
-path: /en/events/2002/gptai02/round-13-sheng-hsun-hsia-vs-ming-chih-wang
 title: 'Round 13: Sheng Hsun Hsia vs. Ming-Chih Wang'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 336agq6j
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/04-27-round-1-standings
 title: Round 1 Standings
 published: '2003-04-27'
 column_slug: event-coverage

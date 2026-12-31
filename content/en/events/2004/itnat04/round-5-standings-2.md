@@ -2,7 +2,6 @@
 id: 5hv9kb62
 kind: event
 lang: en
-path: /en/events/2004/itnat04/round-5-standings-2
 title: Round 5 Standings
 published: null
 column_slug: null

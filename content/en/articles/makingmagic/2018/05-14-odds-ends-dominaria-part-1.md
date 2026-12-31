@@ -2,7 +2,6 @@
 id: gedt38hh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/05-14-odds-ends-dominaria-part-1
 title: 'Odds & Ends: Dominaria, Part 1'
 published: '2018-05-14'
 column_slug: makingmagic

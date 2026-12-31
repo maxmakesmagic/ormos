@@ -2,7 +2,6 @@
 id: 8zwwxn34
 kind: article
 lang: en
-path: /en/articles/magic-story/2019/05-29-war-of-the-spark-ravnicadesperate-operatives
 title: 'War of the Spark: Ravnica—Desperate Operatives'
 published: '2019-05-29'
 column_slug: magic-story

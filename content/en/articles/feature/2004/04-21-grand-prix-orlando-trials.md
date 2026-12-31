@@ -2,7 +2,6 @@
 id: yjh3bv1e
 kind: article
 lang: en
-path: /en/articles/feature/2004/04-21-grand-prix-orlando-trials
 title: Grand Prix - Orlando Trials
 published: '2004-04-21'
 column_slug: feature

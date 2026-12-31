@@ -2,7 +2,6 @@
 id: mvt1sbt5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/12-07-my-weatherlight-deck-box
 title: My Weatherlight Deck Box
 published: '2007-12-07'
 column_slug: latestdevelopments

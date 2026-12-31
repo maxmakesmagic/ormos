@@ -2,7 +2,6 @@
 id: yzm1hzkr
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-09-03'
 column_slug: null

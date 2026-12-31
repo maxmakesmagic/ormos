@@ -2,7 +2,6 @@
 id: e27rx0ee
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-07-22'
 column_slug: null

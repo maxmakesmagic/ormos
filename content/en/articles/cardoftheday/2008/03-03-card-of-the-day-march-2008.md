@@ -2,7 +2,6 @@
 id: exxwgeht
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2008/03-03-card-of-the-day-march-2008
 title: Card of the Day - March, 2008
 published: '2008-03-03'
 column_slug: cardoftheday

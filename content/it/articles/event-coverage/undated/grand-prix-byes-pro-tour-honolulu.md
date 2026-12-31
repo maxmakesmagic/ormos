@@ -2,7 +2,6 @@
 id: 4m0wdhfk
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/grand-prix-byes-pro-tour-honolulu
 title: Grand Prix Byes (Pro Tour-Honolulu)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7m6vt280
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/03-06-standard-matchmaker
 title: Standard Matchmaker
 published: '2014-03-06'
 column_slug: perilous-research

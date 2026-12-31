@@ -2,7 +2,6 @@
 id: vvmdt5mn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-06-round-5-pairings
 title: Round 5 Pairings
 published: '2003-08-06'
 column_slug: event-coverage

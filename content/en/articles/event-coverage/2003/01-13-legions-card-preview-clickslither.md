@@ -2,7 +2,6 @@
 id: ybnqwy2v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-13-legions-card-preview-clickslither
 title: 'Legions Card Preview: Clickslither'
 published: '2003-01-13'
 column_slug: event-coverage

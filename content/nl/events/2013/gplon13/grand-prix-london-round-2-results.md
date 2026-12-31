@@ -2,7 +2,6 @@
 id: mr4kc05g
 kind: event
 lang: nl
-path: /nl/events/2013/gplon13/grand-prix-london-round-2-results
 title: Grand Prix London Round 2 Results
 published: '2013-02-09'
 column_slug: null

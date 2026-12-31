@@ -2,7 +2,6 @@
 id: cxwtz4m8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-20-grand-prix-bilbao-round-12-results
 title: Grand Prix Bilbao Round 12 Results
 published: '2013-01-20'
 column_slug: event-coverage

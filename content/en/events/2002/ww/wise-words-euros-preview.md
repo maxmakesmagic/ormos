@@ -2,7 +2,6 @@
 id: ha6sth4b
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-euros-preview
 title: Wise Words - Euros Preview
 published: '2002-06-27'
 column_slug: null

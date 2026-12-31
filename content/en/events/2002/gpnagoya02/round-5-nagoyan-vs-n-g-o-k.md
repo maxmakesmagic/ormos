@@ -2,7 +2,6 @@
 id: qs3j59sk
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/round-5-nagoyan-vs-n-g-o-k
 title: 'Round 5: Nagoyan vs. N.G.O.K.'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: x4qp37z0
 kind: event
 lang: en
-path: /en/events/2021/legacy-challenge-2017-10-23/legacy-challenge
 title: Legacy Challenge
 published: '2017-10-23'
 column_slug: null

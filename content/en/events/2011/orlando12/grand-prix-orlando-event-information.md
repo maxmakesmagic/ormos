@@ -2,7 +2,6 @@
 id: zt0e6n54
 kind: event
 lang: en
-path: /en/events/2011/orlando12/grand-prix-orlando-event-information
 title: Grand Prix Orlando Event Information
 published: '2012-01-09'
 column_slug: null

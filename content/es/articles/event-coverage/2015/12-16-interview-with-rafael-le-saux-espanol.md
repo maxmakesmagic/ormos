@@ -2,7 +2,6 @@
 id: 1dc3s883
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-interview-with-rafael-le-saux-espanol
 title: Interview with Rafael Le Saux (Espanol)
 published: '2015-12-16'
 column_slug: event-coverage

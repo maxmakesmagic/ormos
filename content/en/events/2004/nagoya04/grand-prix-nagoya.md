@@ -2,7 +2,6 @@
 id: bzd4q9gw
 kind: event
 lang: en
-path: /en/events/2004/nagoya04/grand-prix-nagoya
 title: Grand Prix - Nagoya
 published: null
 column_slug: null

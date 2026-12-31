@@ -2,7 +2,6 @@
 id: sr2px7dk
 kind: event
 lang: nob
-path: /nob/events/2015/gputr15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-05-31'
 column_slug: null

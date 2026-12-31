@@ -2,7 +2,6 @@
 id: 5gp1ghe4
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-12-counter-cat
 title: Counter Cat
 published: '2011-09-12'
 column_slug: feature

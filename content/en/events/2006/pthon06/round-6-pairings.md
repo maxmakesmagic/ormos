@@ -2,7 +2,6 @@
 id: w76vnm0k
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-6-pairings
 title: 'Round 6: Pairings'
 published: null
 column_slug: null

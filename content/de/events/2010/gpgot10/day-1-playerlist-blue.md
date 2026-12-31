@@ -2,7 +2,6 @@
 id: hjwp8n0g
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/day-1-playerlist-blue
 title: Day 1 Playerlist Blue
 published: '2010-08-28'
 column_slug: null

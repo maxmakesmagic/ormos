@@ -2,7 +2,6 @@
 id: js5j3fkr
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/05-22-commanding-the-planes
 title: Commanding the Planes
 published: '2012-05-22'
 column_slug: reconstructed

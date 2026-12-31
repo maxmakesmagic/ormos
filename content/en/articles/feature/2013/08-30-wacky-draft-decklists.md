@@ -2,7 +2,6 @@
 id: 1qht31xf
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-30-wacky-draft-decklists
 title: Wacky Draft Decklists
 published: '2013-08-30'
 column_slug: feature

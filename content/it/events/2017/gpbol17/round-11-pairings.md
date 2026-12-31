@@ -2,7 +2,6 @@
 id: zbh6td58
 kind: event
 lang: it
-path: /it/events/2017/gpbol17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-05-07'
 column_slug: null

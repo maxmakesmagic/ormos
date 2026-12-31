@@ -2,7 +2,6 @@
 id: k7xb0e9f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-kai-budde
 title: 'Top 8: Kai Budde'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2g92qc1w
 kind: event
 lang: en
-path: /en/events/2013/wc13/video-deck-tech-jund-with-eric-froehlich
 title: 'Video Deck Tech: Jund with Eric Froehlich'
 published: '2013-07-31'
 column_slug: null

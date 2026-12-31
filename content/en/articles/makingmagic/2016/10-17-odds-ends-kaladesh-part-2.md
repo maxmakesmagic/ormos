@@ -2,7 +2,6 @@
 id: dysc4a4t
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/10-17-odds-ends-kaladesh-part-2
 title: 'Odds & Ends: Kaladesh, Part 2'
 published: '2016-10-17'
 column_slug: makingmagic

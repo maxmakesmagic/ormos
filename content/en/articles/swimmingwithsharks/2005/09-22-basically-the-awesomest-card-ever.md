@@ -2,7 +2,6 @@
 id: mh7cmn8m
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/09-22-basically-the-awesomest-card-ever
 title: Basically the Awesomest Card Ever
 published: '2005-09-22'
 column_slug: swimmingwithsharks

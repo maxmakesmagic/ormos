@@ -2,7 +2,6 @@
 id: hb11z2qd
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2014-11-02'
 column_slug: null

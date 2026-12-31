@@ -2,7 +2,6 @@
 id: x4e1b4p1
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/freeform-formats-gameplay-game-info
 title: FREEFORM - FORMATS - GAMEPLAY - GAME INFO
 published: null
 column_slug: magiconline

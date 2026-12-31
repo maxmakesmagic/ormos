@@ -2,7 +2,6 @@
 id: r3kww6ty
 kind: article
 lang: en
-path: /en/articles/theplaysthething/undated/guidelines-for-the-plays-the-thing-submissions
 title: Guidelines for The Play’s The Thing Submissions
 published: null
 column_slug: theplaysthething

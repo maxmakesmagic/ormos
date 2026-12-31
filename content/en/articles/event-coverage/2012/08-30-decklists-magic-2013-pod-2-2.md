@@ -2,7 +2,6 @@
 id: qq9stfs3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-30-decklists-magic-2013-pod-2-2
 title: 'Decklists: Magic 2013, Pod 2'
 published: '2012-08-30'
 column_slug: event-coverage

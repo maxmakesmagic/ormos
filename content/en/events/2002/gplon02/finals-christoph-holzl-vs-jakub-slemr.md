@@ -2,7 +2,6 @@
 id: e4v4bjfw
 kind: event
 lang: en
-path: /en/events/2002/gplon02/finals-christoph-holzl-vs-jakub-slemr
 title: 'Finals: Christoph Hölzl vs Jakub Slemr'
 published: null
 column_slug: null

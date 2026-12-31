@@ -2,7 +2,6 @@
 id: 7dydsx0s
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/08-31-round-3-results
 title: Round 3 Results
 published: '2007-08-31'
 column_slug: event-coverage

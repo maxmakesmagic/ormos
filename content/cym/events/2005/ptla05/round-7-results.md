@@ -2,7 +2,6 @@
 id: kv6dgr3j
 kind: event
 lang: cym
-path: /cym/events/2005/ptla05/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

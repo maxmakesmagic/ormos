@@ -2,7 +2,6 @@
 id: 18xkj8va
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/12-16-standard-with-flare
 title: Standard, with Flare
 published: '2009-12-16'
 column_slug: buildingonabudget

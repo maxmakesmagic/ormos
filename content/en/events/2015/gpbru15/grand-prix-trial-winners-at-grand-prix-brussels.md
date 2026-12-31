@@ -2,7 +2,6 @@
 id: h1sm217t
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/grand-prix-trial-winners-at-grand-prix-brussels
 title: Grand Prix Trial Winners at Grand Prix Brussels
 published: '2015-11-14'
 column_slug: null

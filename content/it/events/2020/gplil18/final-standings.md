@@ -2,7 +2,6 @@
 id: 8qqsjjby
 kind: event
 lang: it
-path: /it/events/2020/gplil18/final-standings
 title: Final Standings
 published: '2018-10-29'
 column_slug: null

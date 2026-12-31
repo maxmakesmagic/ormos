@@ -2,7 +2,6 @@
 id: xspf46yk
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/video-quick-questions-origin-stories
 title: 'Video Quick Questions: Origin Stories'
 published: '2009-10-17'
 column_slug: null

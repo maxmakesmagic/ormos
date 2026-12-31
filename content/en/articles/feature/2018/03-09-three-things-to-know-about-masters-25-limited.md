@@ -2,7 +2,6 @@
 id: nmescqfz
 kind: article
 lang: en
-path: /en/articles/feature/2018/03-09-three-things-to-know-about-masters-25-limited
 title: Three Things to Know about Masters 25 Limited
 published: '2018-03-09'
 column_slug: feature

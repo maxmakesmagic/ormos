@@ -2,7 +2,6 @@
 id: bh0n26x4
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-12-17'
 column_slug: null

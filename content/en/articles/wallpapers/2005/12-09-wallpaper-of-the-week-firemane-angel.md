@@ -2,7 +2,6 @@
 id: d1zkeyhd
 kind: article
 lang: en
-path: /en/articles/wallpapers/2005/12-09-wallpaper-of-the-week-firemane-angel
 title: 'Wallpaper of the Week: Firemane Angel'
 published: '2005-12-09'
 column_slug: wallpapers

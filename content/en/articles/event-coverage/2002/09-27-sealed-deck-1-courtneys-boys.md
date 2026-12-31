@@ -2,7 +2,6 @@
 id: tcywwpzp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-sealed-deck-1-courtneys-boys
 title: 'Sealed Deck 1: Courtney''s Boys'
 published: '2002-09-27'
 column_slug: event-coverage

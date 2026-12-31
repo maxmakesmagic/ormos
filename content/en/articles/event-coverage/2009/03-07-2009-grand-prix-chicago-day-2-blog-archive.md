@@ -2,7 +2,6 @@
 id: 7b21b20q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/03-07-2009-grand-prix-chicago-day-2-blog-archive
 title: '2009 Grand Prix Chicago: Day 2 Blog Archive'
 published: '2009-03-07'
 column_slug: event-coverage

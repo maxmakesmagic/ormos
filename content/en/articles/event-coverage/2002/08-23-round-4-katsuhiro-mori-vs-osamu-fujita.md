@@ -2,7 +2,6 @@
 id: 0ezathp3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-23-round-4-katsuhiro-mori-vs-osamu-fujita
 title: 'Round 4: Katsuhiro Mori vs. Osamu Fujita'
 published: '2002-08-23'
 column_slug: event-coverage

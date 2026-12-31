@@ -2,7 +2,6 @@
 id: 7rddypwz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2016-super-sunday-series-championship
 title: 2016 SUPER SUNDAY SERIES CHAMPIONSHIP
 published: null
 column_slug: event-coverage

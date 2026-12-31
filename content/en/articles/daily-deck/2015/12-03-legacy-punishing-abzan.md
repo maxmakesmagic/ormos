@@ -2,7 +2,6 @@
 id: tatsjh2t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/12-03-legacy-punishing-abzan
 title: Legacy Punishing Abzan
 published: '2015-12-03'
 column_slug: daily-deck

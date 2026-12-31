@@ -2,7 +2,6 @@
 id: jz6g3mjr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-feature-match-john-shuler-vs-chris-benafel
 title: Round 4 Feature Match - John Shuler vs. Chris Benafel
 published: '2000-01-01'
 column_slug: event-coverage

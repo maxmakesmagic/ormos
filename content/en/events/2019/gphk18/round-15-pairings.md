@@ -2,7 +2,6 @@
 id: rb8ab664
 kind: event
 lang: en
-path: /en/events/2019/gphk18/round-15-pairings
 title: Round 15 Pairings
 published: '2018-09-11'
 column_slug: null

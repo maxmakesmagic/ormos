@@ -2,7 +2,6 @@
 id: 6k8ap7j1
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-06-28'
 column_slug: null

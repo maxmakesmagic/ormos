@@ -2,7 +2,6 @@
 id: 1387gaz5
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-feature-match-round-seven-rickard-osterberg-versus-stefano-fiore
 title: Feature Match Round Seven - Rickard Österberg versus Stefano Fiore
 published: '2000-01-01'
 column_slug: feature

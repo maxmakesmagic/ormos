@@ -2,7 +2,6 @@
 id: 5gwskfwc
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/planeshift-card-set-archive-products-game-info
 title: PLANESHIFT - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

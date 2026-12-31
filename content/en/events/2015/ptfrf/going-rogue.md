@@ -2,7 +2,6 @@
 id: p3ff2j2p
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/going-rogue
 title: Going Rogue
 published: '2015-02-06'
 column_slug: null

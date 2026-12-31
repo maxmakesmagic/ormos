@@ -2,7 +2,6 @@
 id: jggd4nkk
 kind: article
 lang: en
-path: /en/articles/arcana/2011/12-20-so-many-zombies
 title: So Many Zombies
 published: '2011-12-20'
 column_slug: arcana

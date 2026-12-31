@@ -2,7 +2,6 @@
 id: s1dkjbx0
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/07-08-stop-the-world-and-meld-with-you
 title: Stop the World and Meld with You
 published: '2016-07-08'
 column_slug: latestdevelopments

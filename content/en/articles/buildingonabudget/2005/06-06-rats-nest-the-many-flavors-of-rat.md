@@ -2,7 +2,6 @@
 id: 460hhfz3
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/06-06-rats-nest-the-many-flavors-of-rat
 title: 'Rat’s Nest: The Many Flavors of Rat'
 published: '2005-06-06'
 column_slug: buildingonabudget

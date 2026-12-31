@@ -2,7 +2,6 @@
 id: 4v66mt9z
 kind: event
 lang: de
-path: /de/events/2021/gplasvegas19limited/grand-prix-las-vegas-2019-limited-final-standings
 title: Grand Prix Las Vegas 2019 Limited Final Standings
 published: '2019-08-27'
 column_slug: null

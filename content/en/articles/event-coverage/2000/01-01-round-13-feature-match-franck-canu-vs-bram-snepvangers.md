@@ -2,7 +2,6 @@
 id: 9kg6n4zq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-feature-match-franck-canu-vs-bram-snepvangers
 title: 'Round 13 Feature Match: Franck Canu vs. Bram Snepvangers'
 published: '2000-01-01'
 column_slug: event-coverage

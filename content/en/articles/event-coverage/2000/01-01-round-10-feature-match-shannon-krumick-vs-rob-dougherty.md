@@ -2,7 +2,6 @@
 id: 0h5vqpp4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-feature-match-shannon-krumick-vs-rob-dougherty
 title: Round 10 Feature Match - Shannon Krumick vs. Rob Dougherty
 published: '2000-01-01'
 column_slug: event-coverage

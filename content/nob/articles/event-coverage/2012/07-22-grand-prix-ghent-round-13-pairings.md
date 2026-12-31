@@ -2,7 +2,6 @@
 id: fyd3cfah
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/07-22-grand-prix-ghent-round-13-pairings
 title: Grand Prix Ghent Round 13 Pairings
 published: '2012-07-22'
 column_slug: event-coverage

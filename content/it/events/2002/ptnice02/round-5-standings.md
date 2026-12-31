@@ -2,7 +2,6 @@
 id: 4ty5s8b9
 kind: event
 lang: it
-path: /it/events/2002/ptnice02/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

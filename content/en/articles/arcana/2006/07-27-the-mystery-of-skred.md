@@ -2,7 +2,6 @@
 id: 7wsgjbp5
 kind: article
 lang: en
-path: /en/articles/arcana/2006/07-27-the-mystery-of-skred
 title: The Mystery of Skred
 published: '2006-07-27'
 column_slug: arcana

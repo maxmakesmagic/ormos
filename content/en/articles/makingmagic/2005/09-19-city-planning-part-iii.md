@@ -2,7 +2,6 @@
 id: fswsdy5k
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/09-19-city-planning-part-iii
 title: City Planning, Part III
 published: '2005-09-19'
 column_slug: makingmagic

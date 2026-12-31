@@ -2,7 +2,6 @@
 id: j9dgr0sn
 kind: event
 lang: en
-path: /en/events/2008/rimini08/grand-prix-rimini
 title: Grand Prix-Rimini
 published: null
 column_slug: null

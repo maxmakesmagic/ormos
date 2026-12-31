@@ -2,7 +2,6 @@
 id: kx6a7czq
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-28-round-8-pairings-green-bracket
 title: 'Round 8: Pairings (Green Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

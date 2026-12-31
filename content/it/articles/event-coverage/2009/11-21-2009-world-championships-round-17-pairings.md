@@ -2,7 +2,6 @@
 id: t6m0z7mq
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/11-21-2009-world-championships-round-17-pairings
 title: '2009 World Championships: Round 17 Pairings'
 published: '2009-11-21'
 column_slug: event-coverage

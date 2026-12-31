@@ -2,7 +2,6 @@
 id: e5tt7gyk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-27-red-black-metalcraft
 title: Red-Black Metalcraft
 published: '2012-01-27'
 column_slug: daily-deck

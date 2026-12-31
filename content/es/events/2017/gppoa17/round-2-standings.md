@@ -2,7 +2,6 @@
 id: v266ep45
 kind: event
 lang: es
-path: /es/events/2017/gppoa17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-03-18'
 column_slug: null

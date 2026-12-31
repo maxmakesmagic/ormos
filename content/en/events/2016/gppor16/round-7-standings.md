@@ -2,7 +2,6 @@
 id: 7he13z32
 kind: event
 lang: en
-path: /en/events/2016/gppor16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-08-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pky4wnan
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/02-09-som-block-constructed-daily-204479711
 title: 'SOM Block Constructed Daily #204479711'
 published: '2011-02-09'
 column_slug: magic-online-results

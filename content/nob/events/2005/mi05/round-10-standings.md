@@ -2,7 +2,6 @@
 id: t0jh40ds
 kind: event
 lang: nob
-path: /nob/events/2005/mi05/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

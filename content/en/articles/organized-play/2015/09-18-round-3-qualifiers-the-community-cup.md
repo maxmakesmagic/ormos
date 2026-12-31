@@ -2,7 +2,6 @@
 id: 53vj423w
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/09-18-round-3-qualifiers-the-community-cup
 title: Round 3 Qualifiers & the Community Cup
 published: '2015-09-18'
 column_slug: organized-play

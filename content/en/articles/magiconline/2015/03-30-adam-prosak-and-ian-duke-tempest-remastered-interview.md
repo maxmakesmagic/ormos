@@ -2,7 +2,6 @@
 id: tk1yahxz
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/03-30-adam-prosak-and-ian-duke-tempest-remastered-interview
 title: Adam Prosak and Ian Duke Tempest Remastered Interview
 published: '2015-03-30'
 column_slug: magiconline

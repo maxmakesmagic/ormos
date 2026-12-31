@@ -2,7 +2,6 @@
 id: dqg20j9e
 kind: event
 lang: nob
-path: /nob/events/2008/gpvie08/round-7-pairings-blue
 title: Round 7 Pairings (Blue)
 published: null
 column_slug: null

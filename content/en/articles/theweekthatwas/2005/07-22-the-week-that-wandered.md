@@ -2,7 +2,6 @@
 id: db1e8a6j
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/07-22-the-week-that-wandered
 title: The Week That Wandered
 published: '2005-07-22'
 column_slug: theweekthatwas

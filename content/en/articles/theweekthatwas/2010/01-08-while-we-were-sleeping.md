@@ -2,7 +2,6 @@
 id: hmnnmmyy
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/01-08-while-we-were-sleeping
 title: While We Were Sleeping
 published: '2010-01-08'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: mke0b7j0
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-ravnica
 title: RAVNICA
 published: '2013-09-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: d2x3zemb
 kind: event
 lang: sna
-path: /sna/events/2017/gpshi17-2/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-10-01'
 column_slug: null

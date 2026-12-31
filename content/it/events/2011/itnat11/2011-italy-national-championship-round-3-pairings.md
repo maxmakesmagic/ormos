@@ -2,7 +2,6 @@
 id: 0abhk5ev
 kind: event
 lang: it
-path: /it/events/2011/itnat11/2011-italy-national-championship-round-3-pairings
 title: 2011 Italy National Championship - Round 3 Pairings
 published: '2011-07-30'
 column_slug: null

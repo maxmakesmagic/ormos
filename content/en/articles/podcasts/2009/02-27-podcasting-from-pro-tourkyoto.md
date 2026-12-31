@@ -2,7 +2,6 @@
 id: kf0fkr5a
 kind: article
 lang: en
-path: /en/articles/podcasts/2009/02-27-podcasting-from-pro-tourkyoto
 title: Podcasting from Pro Tour–Kyoto
 published: '2009-02-27'
 column_slug: podcasts

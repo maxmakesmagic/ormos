@@ -2,7 +2,6 @@
 id: 881sqrxf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-05-2005-champs-decklists-toyama
 title: '2005 Champs Decklists: Toyama'
 published: '2005-11-05'
 column_slug: event-coverage

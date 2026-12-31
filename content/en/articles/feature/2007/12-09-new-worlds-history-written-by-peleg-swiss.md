@@ -2,7 +2,6 @@
 id: hgqxh1sp
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-09-new-worlds-history-written-by-peleg-swiss
 title: New Worlds History Written by Peleg, Swiss
 published: '2007-12-09'
 column_slug: feature

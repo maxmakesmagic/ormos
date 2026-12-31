@@ -2,7 +2,6 @@
 id: p4m008k1
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-07-31'
 column_slug: null

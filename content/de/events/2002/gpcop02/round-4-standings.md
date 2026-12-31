@@ -2,7 +2,6 @@
 id: 8h930f07
 kind: event
 lang: de
-path: /de/events/2002/gpcop02/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

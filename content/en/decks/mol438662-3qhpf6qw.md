@@ -2,7 +2,6 @@
 id: 3qhpf6qw
 kind: deck
 lang: en
-path: /en/decks/mol438662-3qhpf6qw
 title: Magic Online Premier Event Top 8 Decklists (mol438662)
 published: null
 event_code: null

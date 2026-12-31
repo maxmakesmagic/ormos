@@ -2,7 +2,6 @@
 id: 1merjaq8
 kind: article
 lang: en
-path: /en/articles/arcana/2014/02-10-announcing-from-the-vault-annihilation
 title: 'Announcing From the Vault: Annihilation'
 published: '2014-02-10'
 column_slug: arcana

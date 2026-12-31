@@ -2,7 +2,6 @@
 id: 7bv0narq
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/06-08-pro-tour-hall-of-fame-updates-plus-rptq-decks
 title: Pro Tour Hall of Fame Updates Plus RPTQ Decks
 published: '2017-06-08'
 column_slug: organized-play

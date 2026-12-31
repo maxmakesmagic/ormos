@@ -2,7 +2,6 @@
 id: kaqfv8hq
 kind: event
 lang: es
-path: /es/events/2020/gpmad17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-12-09'
 column_slug: null

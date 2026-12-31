@@ -2,7 +2,6 @@
 id: nzzdtbps
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-6-eric-franz-vs-gerard-fabiano
 title: 'Round 6: Eric Franz vs. Gerard Fabiano'
 published: null
 column_slug: null

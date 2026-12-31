@@ -2,7 +2,6 @@
 id: 7n6btsw9
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2014-12-14'
 column_slug: null

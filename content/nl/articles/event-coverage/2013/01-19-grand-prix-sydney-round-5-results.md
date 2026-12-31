@@ -2,7 +2,6 @@
 id: ktxg65j6
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/01-19-grand-prix-sydney-round-5-results
 title: Grand Prix Sydney Round 5 Results
 published: '2013-01-19'
 column_slug: event-coverage

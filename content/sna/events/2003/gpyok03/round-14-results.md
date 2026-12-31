@@ -2,7 +2,6 @@
 id: xk9me1g5
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

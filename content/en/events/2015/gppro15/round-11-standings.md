@@ -2,7 +2,6 @@
 id: 5e7c94ta
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-06-21'
 column_slug: null

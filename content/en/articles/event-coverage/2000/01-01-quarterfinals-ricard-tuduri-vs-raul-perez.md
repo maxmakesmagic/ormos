@@ -2,7 +2,6 @@
 id: k5nsjytx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-ricard-tuduri-vs-raul-perez
 title: 'Quarterfinals: Ricard Tuduri vs. Raul Perez'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x55mmg7t
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpshi03/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

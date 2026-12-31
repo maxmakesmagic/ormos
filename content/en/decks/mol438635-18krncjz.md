@@ -2,7 +2,6 @@
 id: 18krncjz
 kind: deck
 lang: en
-path: /en/decks/mol438635-18krncjz
 title: Magic Online Premier Event Top 8 Decklists (mol438635)
 published: null
 event_code: null

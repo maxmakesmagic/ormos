@@ -2,7 +2,6 @@
 id: 5wrbb41k
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/09-15-you-make-the-card-4-rules-bracket
 title: You Make the Card 4 – Rules Bracket
 published: '2015-09-15'
 column_slug: makingmagic

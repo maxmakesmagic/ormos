@@ -2,7 +2,6 @@
 id: hfzhth5d
 kind: article
 lang: en
-path: /en/articles/feature/2006/01-06-holding-a-regional-judging-seminar
 title: Holding a Regional Judging Seminar
 published: '2006-01-06'
 column_slug: feature

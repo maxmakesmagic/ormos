@@ -2,7 +2,6 @@
 id: gdk6d4vh
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-09-dark-fires
 title: Dark Fires
 published: '2010-12-09'
 column_slug: feature

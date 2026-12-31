@@ -2,7 +2,6 @@
 id: wpwjy48m
 kind: event
 lang: en
-path: /en/events/2011/gppro11/grand-prix-providence-round-10-pairings
 title: Grand Prix Providence Round 10 Pairings
 published: '2011-05-29'
 column_slug: null

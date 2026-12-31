@@ -2,7 +2,6 @@
 id: pc80gkb2
 kind: event
 lang: nl
-path: /nl/events/2002/gpla02/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

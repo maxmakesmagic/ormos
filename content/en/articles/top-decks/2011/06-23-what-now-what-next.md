@@ -2,7 +2,6 @@
 id: fk635y61
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/06-23-what-now-what-next
 title: What Now? What Next?
 published: '2011-06-23'
 column_slug: top-decks

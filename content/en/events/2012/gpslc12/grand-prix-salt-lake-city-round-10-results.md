@@ -2,7 +2,6 @@
 id: w9s13x84
 kind: event
 lang: en
-path: /en/events/2012/gpslc12/grand-prix-salt-lake-city-round-10-results
 title: Grand Prix Salt Lake City Round 10 Results
 published: '2012-04-01'
 column_slug: null

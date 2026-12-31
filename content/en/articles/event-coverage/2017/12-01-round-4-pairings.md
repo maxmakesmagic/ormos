@@ -2,7 +2,6 @@
 id: 062ywr4b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/12-01-round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-12-01'
 column_slug: event-coverage

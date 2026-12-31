@@ -2,7 +2,6 @@
 id: cq9tvj8e
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-05-14'
 column_slug: null

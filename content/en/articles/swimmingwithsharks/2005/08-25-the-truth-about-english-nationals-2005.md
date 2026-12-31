@@ -2,7 +2,6 @@
 id: 5gnc045j
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/08-25-the-truth-about-english-nationals-2005
 title: The Truth About English Nationals... 2005
 published: '2005-08-25'
 column_slug: swimmingwithsharks

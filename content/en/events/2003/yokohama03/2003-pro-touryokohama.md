@@ -2,7 +2,6 @@
 id: pshnassd
 kind: event
 lang: en
-path: /en/events/2003/yokohama03/2003-pro-touryokohama
 title: 2003 Pro Tour–Yokohama
 published: '2003-03-13'
 column_slug: null

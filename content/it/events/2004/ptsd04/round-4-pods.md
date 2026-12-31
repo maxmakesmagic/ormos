@@ -2,7 +2,6 @@
 id: j6b29h3a
 kind: event
 lang: it
-path: /it/events/2004/ptsd04/round-4-pods
 title: Round 4 Pods
 published: null
 column_slug: null

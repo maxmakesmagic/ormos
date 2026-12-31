@@ -2,7 +2,6 @@
 id: ab4bv9da
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/05-16-mtg-arena-state-of-the-beta-may-2019
 title: 'MTG Arena: State of the Beta – May 2019'
 published: '2019-05-16'
 column_slug: mtg-arena

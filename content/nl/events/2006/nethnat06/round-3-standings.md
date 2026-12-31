@@ -2,7 +2,6 @@
 id: xtspbrhg
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat06/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

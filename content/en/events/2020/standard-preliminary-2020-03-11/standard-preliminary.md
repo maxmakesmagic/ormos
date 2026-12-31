@@ -2,7 +2,6 @@
 id: 5yxt648d
 kind: event
 lang: en
-path: /en/events/2020/standard-preliminary-2020-03-11/standard-preliminary
 title: Standard Preliminary
 published: '2020-03-11'
 column_slug: null

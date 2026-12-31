@@ -2,7 +2,6 @@
 id: 03szxrnk
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/12-03-round-14-standings
 title: ROUND 14 STANDINGS
 published: '2014-12-03'
 column_slug: uncategorised

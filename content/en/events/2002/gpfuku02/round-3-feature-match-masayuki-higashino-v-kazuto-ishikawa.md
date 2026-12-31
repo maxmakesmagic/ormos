@@ -2,7 +2,6 @@
 id: 057sr83r
 kind: event
 lang: en
-path: /en/events/2002/gpfuku02/round-3-feature-match-masayuki-higashino-v-kazuto-ishikawa
 title: 'Round 3 Feature Match: Masayuki Higashino v. Kazuto Ishikawa'
 published: null
 column_slug: null

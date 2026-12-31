@@ -2,7 +2,6 @@
 id: 9y4k819t
 kind: article
 lang: en
-path: /en/articles/arcana/2008/03-27-sketches-sensation-gorger
 title: 'Sketches: Sensation Gorger'
 published: '2008-03-27'
 column_slug: arcana

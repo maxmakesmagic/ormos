@@ -2,7 +2,6 @@
 id: yx2hrc51
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-feature-match-david-price-usa-vs-chen-yu-doctor-wong-taiwan
 title: 'Round 4 Feature Match: David Price (USA) vs. Chen Yu "Doctor" Wong (Taiwan)'
 published: null
 column_slug: event-coverage

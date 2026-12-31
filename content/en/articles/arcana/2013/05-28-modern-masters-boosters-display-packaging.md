@@ -2,7 +2,6 @@
 id: 17a2gen0
 kind: article
 lang: en
-path: /en/articles/arcana/2013/05-28-modern-masters-boosters-display-packaging
 title: Modern Masters Boosters & Display Packaging
 published: '2013-05-28'
 column_slug: arcana

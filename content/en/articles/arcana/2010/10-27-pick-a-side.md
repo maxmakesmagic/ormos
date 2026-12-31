@@ -2,7 +2,6 @@
 id: gc08ye55
 kind: article
 lang: en
-path: /en/articles/arcana/2010/10-27-pick-a-side
 title: Pick a Side!
 published: '2010-10-27'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: nr9r7fmy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-11-mike-turian-vs-paul-rietzl
 title: 'Round 11: Mike Turian vs. Paul Rietzl'
 published: '2003-06-28'
 column_slug: event-coverage

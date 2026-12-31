@@ -2,7 +2,6 @@
 id: 59kc1ptq
 kind: event
 lang: jav
-path: /jav/events/2020/gpsin17/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-12-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dfwe6nmp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/12-06-thats-going-to-leave-scars-part-2
 title: That's Going To Leave Scars, Part 2
 published: '2010-12-06'
 column_slug: makingmagic

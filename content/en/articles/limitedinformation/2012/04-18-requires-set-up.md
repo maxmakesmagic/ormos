@@ -2,7 +2,6 @@
 id: p9q6q7wg
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/04-18-requires-set-up
 title: Requires Set Up
 published: '2012-04-18'
 column_slug: limitedinformation

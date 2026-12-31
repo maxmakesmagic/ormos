@@ -2,7 +2,6 @@
 id: gpckchd1
 kind: deck
 lang: en
-path: /en/decks/gp-portland-9-16-decklists-gpckchd1
 title: GP Portland 9-16 Decklists
 published: 2017-11-20
 event_code: null

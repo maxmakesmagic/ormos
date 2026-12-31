@@ -2,7 +2,6 @@
 id: 34wnek7c
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-19-rise-of-the-eldrazi
 title: Rise of the Eldrazi
 published: '2009-11-19'
 column_slug: feature

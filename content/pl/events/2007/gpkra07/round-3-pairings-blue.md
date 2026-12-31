@@ -2,7 +2,6 @@
 id: 446g3v1y
 kind: event
 lang: pl
-path: /pl/events/2007/gpkra07/round-3-pairings-blue
 title: Round 3 Pairings (Blue)
 published: null
 column_slug: null

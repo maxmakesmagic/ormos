@@ -2,7 +2,6 @@
 id: 36b15k2g
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/03-09-heads-up
 title: Heads Up!
 published: '2007-03-09'
 column_slug: theweekthatwas

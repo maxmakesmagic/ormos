@@ -2,7 +2,6 @@
 id: kp5h5qzx
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

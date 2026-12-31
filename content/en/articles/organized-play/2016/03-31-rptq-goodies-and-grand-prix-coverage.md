@@ -2,7 +2,6 @@
 id: dq5cedy9
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/03-31-rptq-goodies-and-grand-prix-coverage
 title: RPTQ Goodies and Grand Prix Coverage
 published: '2016-03-31'
 column_slug: organized-play

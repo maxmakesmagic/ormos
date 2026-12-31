@@ -2,7 +2,6 @@
 id: ww3h35hf
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-16-results
 title: ROUND 16 RESULTS
 published: '2016-04-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y6xfdkr5
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/11-09-mtg-arena-release-notes-the-lost-caverns-of-ixalan
 title: MTG Arena Release Notes – The Lost Caverns of Ixalan
 published: '2023-11-09'
 column_slug: mtg-arena

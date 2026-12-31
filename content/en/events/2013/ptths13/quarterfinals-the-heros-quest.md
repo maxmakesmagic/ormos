@@ -2,7 +2,6 @@
 id: cp7nh4qv
 kind: event
 lang: en
-path: /en/events/2013/ptths13/quarterfinals-the-heros-quest
 title: 'Quarterfinals: The Hero''s Quest'
 published: '2013-10-13'
 column_slug: null

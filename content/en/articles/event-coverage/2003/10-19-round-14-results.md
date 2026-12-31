@@ -2,7 +2,6 @@
 id: 8pk1zf48
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-19-round-14-results
 title: Round 14 Results
 published: '2003-10-19'
 column_slug: event-coverage

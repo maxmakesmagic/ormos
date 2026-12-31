@@ -2,7 +2,6 @@
 id: wtcxzv3m
 kind: event
 lang: en
-path: /en/events/2017/gpind17/grand-prix-indianapolis-top-moments
 title: Grand Prix Indianapolis Top Moments
 published: '2017-08-27'
 column_slug: null

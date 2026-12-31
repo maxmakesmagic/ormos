@@ -2,7 +2,6 @@
 id: fyfqffxw
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/round-5-better-homes-and-gardens
 title: 'Round 5: Better Homes and Gardens'
 published: null
 column_slug: null

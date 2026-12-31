@@ -2,7 +2,6 @@
 id: 0mgm98vs
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/03-29-the-weird-and-the-white
 title: The Weird and the White
 published: '2012-03-29'
 column_slug: from-the-lab

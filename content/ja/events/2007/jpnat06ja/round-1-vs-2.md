@@ -2,7 +2,6 @@
 id: z0kz93x0
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-1-vs-2
 title: 'Round 1: 大礒 正嗣 （広島） vs. 浅原 晃（神奈川）'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: advma2yj
 kind: event
 lang: en
-path: /en/events/2022/pauper-constructed-league-2015-12-25/pauper-constructed-league
 title: Pauper Constructed League
 published: '2015-12-25'
 column_slug: null

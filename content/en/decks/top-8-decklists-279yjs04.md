@@ -2,7 +2,6 @@
 id: 279yjs04
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-279yjs04
 title: Top 8 Decklists
 published: 2017-11-20
 event_code: null

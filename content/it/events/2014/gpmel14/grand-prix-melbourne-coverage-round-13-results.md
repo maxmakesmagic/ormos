@@ -2,7 +2,6 @@
 id: w71gp1da
 kind: event
 lang: it
-path: /it/events/2014/gpmel14/grand-prix-melbourne-coverage-round-13-results
 title: Grand Prix Melbourne Coverage Round 13 Results
 published: '2014-03-02'
 column_slug: null

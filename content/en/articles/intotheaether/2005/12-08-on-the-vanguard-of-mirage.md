@@ -2,7 +2,6 @@
 id: dxykpqjv
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/12-08-on-the-vanguard-of-mirage
 title: On the Vanguard of Mirage
 published: '2005-12-08'
 column_slug: intotheaether

@@ -2,7 +2,6 @@
 id: xhmppkz1
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/day-1-undefeated-roundup
 title: DAY 1 UNDEFEATED ROUNDUP
 published: '2014-12-14'
 column_slug: null

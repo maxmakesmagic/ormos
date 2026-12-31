@@ -2,7 +2,6 @@
 id: 21z9f1m0
 kind: event
 lang: fr
-path: /fr/events/2011/gppar11/grand-prix-paris-round-3-green-pairings
 title: Grand Prix Paris Round 3 Green Pairings
 published: '2011-02-12'
 column_slug: null

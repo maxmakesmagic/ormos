@@ -2,7 +2,6 @@
 id: vst5hrwk
 kind: event
 lang: dan
-path: /dan/events/2017/gpden17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-08-19'
 column_slug: null

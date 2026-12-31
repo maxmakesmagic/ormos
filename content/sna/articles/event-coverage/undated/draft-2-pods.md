@@ -2,7 +2,6 @@
 id: jfysxhjy
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: event-coverage

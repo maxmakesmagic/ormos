@@ -2,7 +2,6 @@
 id: f4tbax8w
 kind: event
 lang: it
-path: /it/events/2015/gpcha15/round-5-dromoka-pairings
 title: ROUND 5 DROMOKA PAIRINGS
 published: '2015-06-13'
 column_slug: null

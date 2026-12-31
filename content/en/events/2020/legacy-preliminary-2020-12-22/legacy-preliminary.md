@@ -2,7 +2,6 @@
 id: 5qgkzrx4
 kind: event
 lang: en
-path: /en/events/2020/legacy-preliminary-2020-12-22/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-12-22'
 column_slug: null

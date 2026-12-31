@@ -2,7 +2,6 @@
 id: k98hvvy0
 kind: event
 lang: en
-path: /en/events/2005/worlds05/draft-report-nicolai-herzog
 title: 'Draft Report: Nicolai Herzog'
 published: null
 column_slug: null

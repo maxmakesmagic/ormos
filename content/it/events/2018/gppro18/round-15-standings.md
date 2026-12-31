@@ -2,7 +2,6 @@
 id: nkww7xa2
 kind: event
 lang: it
-path: /it/events/2018/gppro18/round-15-standings
 title: Round 15 Standings
 published: '2018-08-17'
 column_slug: null

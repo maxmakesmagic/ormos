@@ -2,7 +2,6 @@
 id: 8685mqkp
 kind: event
 lang: en
-path: /en/events/2015/ptbng/round-4-slippery-slopes
 title: 'Round 4: Slippery Slopes'
 published: '2014-02-21'
 column_slug: null

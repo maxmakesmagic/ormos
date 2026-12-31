@@ -2,7 +2,6 @@
 id: 5ykw3f2v
 kind: event
 lang: it
-path: /it/events/2003/masterschi03/round-1-results-2
 title: Round 1 Results
 published: null
 column_slug: null

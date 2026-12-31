@@ -2,7 +2,6 @@
 id: x5d45gyn
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/round-5-jelger-wiegersma-vs-juan-vidal
 title: 'Round 5: Jelger Wiegersma vs. Juan Vidal'
 published: null
 column_slug: null

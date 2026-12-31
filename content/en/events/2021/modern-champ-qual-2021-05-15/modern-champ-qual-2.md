@@ -2,7 +2,6 @@
 id: 80jb1081
 kind: event
 lang: en
-path: /en/events/2021/modern-champ-qual-2021-05-15/modern-champ-qual-2
 title: Modern Champ Qual
 published: '2021-05-15'
 column_slug: null

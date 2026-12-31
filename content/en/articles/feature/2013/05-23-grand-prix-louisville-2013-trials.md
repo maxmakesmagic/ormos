@@ -2,7 +2,6 @@
 id: qb6kmz0a
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-23-grand-prix-louisville-2013-trials
 title: Grand Prix Louisville 2013 Trials
 published: '2013-05-23'
 column_slug: feature

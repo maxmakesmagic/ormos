@@ -2,7 +2,6 @@
 id: bs2cvv1q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-news-player-disqualification
 title: 'News: Player Disqualification'
 published: '2011-09-03'
 column_slug: event-coverage

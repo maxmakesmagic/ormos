@@ -2,7 +2,6 @@
 id: 8ebt58ta
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-11-grand-prix-portland-round-5-standings
 title: Grand Prix Portland Round 5 Standings
 published: '2013-05-11'
 column_slug: event-coverage

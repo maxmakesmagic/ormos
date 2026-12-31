@@ -2,7 +2,6 @@
 id: af441d2m
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/round-12-merlyn-evans-vs-gregory-romans
 title: 'Round 12: Merlyn Evans vs. Gregory Romans'
 published: null
 column_slug: null

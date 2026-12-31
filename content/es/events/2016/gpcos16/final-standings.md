@@ -2,7 +2,6 @@
 id: ckgk72fe
 kind: event
 lang: es
-path: /es/events/2016/gpcos16/final-standings
 title: FINAL STANDINGS
 published: '2016-06-07'
 column_slug: null

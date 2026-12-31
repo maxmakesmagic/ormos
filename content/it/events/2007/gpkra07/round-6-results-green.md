@@ -2,7 +2,6 @@
 id: jdvrsyp8
 kind: event
 lang: it
-path: /it/events/2007/gpkra07/round-6-results-green
 title: Round 6 Results (Green)
 published: null
 column_slug: null

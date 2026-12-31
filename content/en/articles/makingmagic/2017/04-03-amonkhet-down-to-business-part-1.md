@@ -2,7 +2,6 @@
 id: jhx6c9xn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/04-03-amonkhet-down-to-business-part-1
 title: Amonkhet Down to Business, Part 1
 published: '2017-04-03'
 column_slug: makingmagic

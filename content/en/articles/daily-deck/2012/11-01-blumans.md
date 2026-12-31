@@ -2,7 +2,6 @@
 id: 6aq7mj45
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/11-01-blumans
 title: Blumans
 published: '2012-11-01'
 column_slug: daily-deck

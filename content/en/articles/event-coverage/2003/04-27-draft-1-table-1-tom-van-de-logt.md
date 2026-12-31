@@ -2,7 +2,6 @@
 id: 0yhenh22
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-draft-1-table-1-tom-van-de-logt
 title: 'Draft 1 Table 1: Tom van de Logt.'
 published: '2003-04-27'
 column_slug: event-coverage

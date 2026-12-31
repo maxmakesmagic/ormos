@@ -2,7 +2,6 @@
 id: gj2jabg1
 kind: event
 lang: jav
-path: /jav/events/2015/gphk15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-08-09'
 column_slug: null

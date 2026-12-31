@@ -2,7 +2,6 @@
 id: kns2yay0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-24-decks
 title: 'Decks:'
 published: '2004-01-24'
 column_slug: event-coverage

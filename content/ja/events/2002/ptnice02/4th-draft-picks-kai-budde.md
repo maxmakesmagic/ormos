@@ -2,7 +2,6 @@
 id: 9bckpzhk
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/4th-draft-picks-kai-budde
 title: 4th Draft Picks:Kai Budde
 published: null
 column_slug: null

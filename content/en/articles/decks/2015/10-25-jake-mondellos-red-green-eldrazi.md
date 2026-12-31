@@ -2,7 +2,6 @@
 id: nnna016b
 kind: article
 lang: en
-path: /en/articles/decks/2015/10-25-jake-mondellos-red-green-eldrazi
 title: Jake Mondello's Red-Green Eldrazi
 published: '2015-10-25'
 column_slug: decks

@@ -2,7 +2,6 @@
 id: 44x0ns8r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-03-2004-champs-hokkaido-ken
 title: '2004 Champs: Hokkaido-ken'
 published: '2004-11-03'
 column_slug: event-coverage

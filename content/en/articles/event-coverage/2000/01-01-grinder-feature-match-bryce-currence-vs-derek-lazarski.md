@@ -2,7 +2,6 @@
 id: 1ye5bass
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-grinder-feature-match-bryce-currence-vs-derek-lazarski
 title: 'Grinder Feature Match: Bryce Currence vs. Derek Lazarski'
 published: '2000-01-01'
 column_slug: event-coverage

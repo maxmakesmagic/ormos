@@ -2,7 +2,6 @@
 id: 4e5gh159
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/09-27-welcome-to-the-city-of-guilds
 title: Welcome to the City of Guilds
 published: '2005-09-27'
 column_slug: limitedinformation

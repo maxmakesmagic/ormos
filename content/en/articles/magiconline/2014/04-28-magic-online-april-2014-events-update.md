@@ -2,7 +2,6 @@
 id: bj3pgx1c
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/04-28-magic-online-april-2014-events-update
 title: Magic Online April 2014 Events Update
 published: '2014-04-28'
 column_slug: magiconline

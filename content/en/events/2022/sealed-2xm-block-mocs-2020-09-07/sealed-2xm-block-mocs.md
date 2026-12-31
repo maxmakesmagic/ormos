@@ -2,7 +2,6 @@
 id: zrrkgp7d
 kind: event
 lang: en
-path: /en/events/2022/sealed-2xm-block-mocs-2020-09-07/sealed-2xm-block-mocs
 title: Sealed 2XM Block MOCS
 published: '2020-09-07'
 column_slug: null

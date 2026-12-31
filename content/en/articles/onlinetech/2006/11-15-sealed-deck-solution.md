@@ -2,7 +2,6 @@
 id: 6x6q3xn6
 kind: article
 lang: en
-path: /en/articles/onlinetech/2006/11-15-sealed-deck-solution
 title: Sealed Deck Solution
 published: '2006-11-15'
 column_slug: onlinetech

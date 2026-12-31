@@ -2,7 +2,6 @@
 id: 3ytthber
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2021-12-19/vintage-league
 title: Vintage League
 published: '2021-12-19'
 column_slug: null

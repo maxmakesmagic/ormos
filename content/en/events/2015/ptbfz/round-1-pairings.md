@@ -2,7 +2,6 @@
 id: 07dvyevn
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-10-16'
 column_slug: null

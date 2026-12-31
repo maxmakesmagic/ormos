@@ -2,7 +2,6 @@
 id: 6qfmvx2v
 kind: event
 lang: en
-path: /en/events/2014/ptktk/top-standard-decks-o-z
 title: TOP STANDARD DECKS O-Z
 published: '2014-10-12'
 column_slug: null

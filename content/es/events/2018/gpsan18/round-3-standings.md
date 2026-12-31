@@ -2,7 +2,6 @@
 id: vf2w96y4
 kind: event
 lang: es
-path: /es/events/2018/gpsan18/round-3-standings
 title: Round 3 Standings
 published: '2018-03-08'
 column_slug: null

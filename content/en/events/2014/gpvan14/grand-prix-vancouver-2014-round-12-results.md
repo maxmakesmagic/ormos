@@ -2,7 +2,6 @@
 id: fg472tne
 kind: event
 lang: en
-path: /en/events/2014/gpvan14/grand-prix-vancouver-2014-round-12-results
 title: Grand Prix Vancouver 2014 Round 12 Results
 published: '2014-01-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7s7tgxw2
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-12-teruya-kakumae-vs-kenji-tsuruma
 title: 'Round 12: Teruya Kakumae vs. Kenji Tsuruma'
 published: null
 column_slug: null

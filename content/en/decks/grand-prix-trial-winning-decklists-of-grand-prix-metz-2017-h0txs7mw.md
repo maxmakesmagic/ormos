@@ -2,7 +2,6 @@
 id: h0txs7mw
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-of-grand-prix-metz-2017-h0txs7mw
 title: Grand Prix Trial Winning Decklists of Grand Prix Metz 2017
 published: 2017-08-26
 event_code: null

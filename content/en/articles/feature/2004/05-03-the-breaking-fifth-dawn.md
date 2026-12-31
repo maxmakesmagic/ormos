@@ -2,7 +2,6 @@
 id: 6484q238
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-03-the-breaking-fifth-dawn
 title: The Breaking Fifth Dawn
 published: '2004-05-03'
 column_slug: feature

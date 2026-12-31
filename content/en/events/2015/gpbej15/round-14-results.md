@@ -2,7 +2,6 @@
 id: qvkh4v0z
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/round-14-results
 title: Round 14 Results
 published: '2015-10-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qvh572ds
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/10-30-a-lasting-legacy
 title: A Lasting Legacy
 published: '2014-10-30'
 column_slug: perilous-research

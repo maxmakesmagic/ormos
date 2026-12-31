@@ -2,7 +2,6 @@
 id: x1dkbfb3
 kind: deck
 lang: en
-path: /en/decks/mol336709-x1dkbfb3
 title: Magic Online Premier Event Top 8 Decklists (mol336709)
 published: null
 event_code: null

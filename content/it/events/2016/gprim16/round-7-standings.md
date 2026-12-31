@@ -2,7 +2,6 @@
 id: vbhk0xrb
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-08-13'
 column_slug: null

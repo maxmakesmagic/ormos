@@ -2,7 +2,6 @@
 id: 8dzdjz17
 kind: event
 lang: nob
-path: /nob/events/2005/gpslc05/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

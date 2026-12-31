@@ -2,7 +2,6 @@
 id: xqm4c6zj
 kind: event
 lang: en
-path: /en/events/2007/worlds07/quarterfinals-getting-a-leg-up
 title: 'Quarterfinals: Getting a Leg Up'
 published: null
 column_slug: null

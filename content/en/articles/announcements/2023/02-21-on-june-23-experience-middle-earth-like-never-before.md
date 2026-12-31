@@ -2,7 +2,6 @@
 id: sab5aekt
 kind: article
 lang: en
-path: /en/articles/announcements/2023/02-21-on-june-23-experience-middle-earth-like-never-before
 title: On June 23, Experience Middle-earth Like Never Before
 published: '2023-02-21'
 column_slug: announcements

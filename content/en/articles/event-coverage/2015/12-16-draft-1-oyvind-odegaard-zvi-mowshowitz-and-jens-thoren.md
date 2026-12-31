@@ -2,7 +2,6 @@
 id: t7qy1b3x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-draft-1-oyvind-odegaard-zvi-mowshowitz-and-jens-thoren
 title: 'Draft 1: Oyvind Odegaard, Zvi Mowshowitz and Jens Thoren'
 published: '2015-12-16'
 column_slug: event-coverage

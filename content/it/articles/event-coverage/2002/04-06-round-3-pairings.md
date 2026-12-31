@@ -2,7 +2,6 @@
 id: ehp4xbr0
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/04-06-round-3-pairings
 title: Round 3 Pairings
 published: '2002-04-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hpvt143n
 kind: article
 lang: en
-path: /en/articles/arcana/2011/05-10-land-callbacks-2
 title: Land Callbacks
 published: '2011-05-10'
 column_slug: arcana

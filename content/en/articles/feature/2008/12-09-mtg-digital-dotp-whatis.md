@@ -2,7 +2,6 @@
 id: g7p4fzje
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-09-mtg-digital-dotp-whatis
 title: mtg_digital_dotp_whatis
 published: '2008-12-09'
 column_slug: feature

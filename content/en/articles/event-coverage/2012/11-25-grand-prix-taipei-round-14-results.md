@@ -2,7 +2,6 @@
 id: 41qzs2wx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-25-grand-prix-taipei-round-14-results
 title: Grand Prix Taipei Round 14 Results
 published: '2012-11-25'
 column_slug: event-coverage

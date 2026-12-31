@@ -2,7 +2,6 @@
 id: ye074qf9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinal-feature-match-jesper-thrane-denmark-vs-jimmy-oman-sweden
 title: 'Quarterfinal Feature Match: Jesper Thrane (Denmark) vs. Jimmy Öman (Sweden)'
 published: '2015-09-02'
 column_slug: event-coverage

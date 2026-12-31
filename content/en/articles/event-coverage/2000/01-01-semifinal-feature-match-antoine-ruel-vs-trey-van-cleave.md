@@ -2,7 +2,6 @@
 id: yedsqe44
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-feature-match-antoine-ruel-vs-trey-van-cleave
 title: 'Semifinal Feature Match: Antoine Ruel vs. Trey Van Cleave'
 published: '2000-01-01'
 column_slug: event-coverage

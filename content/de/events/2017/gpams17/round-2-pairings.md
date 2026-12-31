@@ -2,7 +2,6 @@
 id: kb62fmqz
 kind: event
 lang: de
-path: /de/events/2017/gpams17/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-06-03'
 column_slug: null

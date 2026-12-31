@@ -2,7 +2,6 @@
 id: et1zkxtz
 kind: article
 lang: en
-path: /en/articles/arcana/2013/05-09-captivating-covers
 title: Captivating Covers
 published: '2013-05-09'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 22demqc1
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-02-19'
 column_slug: null

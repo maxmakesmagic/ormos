@@ -2,7 +2,6 @@
 id: kbrk9bgg
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-11-standings-2
 title: ROUND 11 STANDINGS
 published: '2016-05-23'
 column_slug: null

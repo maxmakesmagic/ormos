@@ -2,7 +2,6 @@
 id: 3ey0xrvw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-08-all-time-mvps-counterspell
 title: 'All-Time MVPs: Counterspell'
 published: '2003-07-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2x1yyc7p
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-1-pairings-by-player
 title: Round 1 Pairings by Player
 published: null
 column_slug: event-coverage

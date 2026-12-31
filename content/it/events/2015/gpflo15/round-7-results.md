@@ -2,7 +2,6 @@
 id: awd938ep
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-05-16'
 column_slug: null

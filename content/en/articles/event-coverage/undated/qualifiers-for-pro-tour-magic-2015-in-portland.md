@@ -2,7 +2,6 @@
 id: f64vr5xt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/qualifiers-for-pro-tour-magic-2015-in-portland
 title: Qualifiers for Pro Tour Magic 2015 in Portland
 published: null
 column_slug: event-coverage

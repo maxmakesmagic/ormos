@@ -2,7 +2,6 @@
 id: v9p5dtse
 kind: event
 lang: en
-path: /en/events/2018/2018wc/final-standings
 title: Final Standings
 published: '2018-09-24'
 column_slug: null

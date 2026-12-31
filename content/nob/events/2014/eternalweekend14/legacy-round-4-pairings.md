@@ -2,7 +2,6 @@
 id: e9v15qn8
 kind: event
 lang: nob
-path: /nob/events/2014/eternalweekend14/legacy-round-4-pairings
 title: LEGACY ROUND 4 PAIRINGS
 published: '2014-10-25'
 column_slug: null

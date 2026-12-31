@@ -2,7 +2,6 @@
 id: zveahby1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-12-feature-drafting-with-patrick-sullivan
 title: 'Feature: Drafting with Patrick Sullivan'
 published: '2005-08-12'
 column_slug: event-coverage

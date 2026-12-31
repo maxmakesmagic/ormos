@@ -2,7 +2,6 @@
 id: v5ptjpp1
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/darksteel-card-set-archive-products-game-info
 title: DARKSTEEL - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

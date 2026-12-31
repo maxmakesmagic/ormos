@@ -2,7 +2,6 @@
 id: yrgshyg7
 kind: event
 lang: it
-path: /it/events/2004/itnat04/day-2-intervista-a-luca-chiera
 title: 'Day 2: Intervista a Luca Chiera'
 published: null
 column_slug: null

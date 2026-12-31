@@ -2,7 +2,6 @@
 id: qaetgkvk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-4-feature-b-i-g-vs-potato-nation
 title: 'Draft 4 Feature: B.I.G. vs. Potato Nation'
 published: '2000-01-01'
 column_slug: event-coverage

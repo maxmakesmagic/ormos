@@ -2,7 +2,6 @@
 id: 8a9cecyb
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-9-3-lee-shi-tian-vs-gerry-thompson
 title: 'Round 9: (3) Lee Shi Tian vs. Gerry Thompson'
 published: '2015-08-01'
 column_slug: null

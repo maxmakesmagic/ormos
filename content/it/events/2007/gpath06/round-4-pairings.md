@@ -2,7 +2,6 @@
 id: 5ffpc4c2
 kind: event
 lang: it
-path: /it/events/2007/gpath06/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

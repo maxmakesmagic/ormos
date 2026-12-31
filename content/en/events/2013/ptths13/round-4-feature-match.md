@@ -2,7 +2,6 @@
 id: kf276ftw
 kind: event
 lang: en
-path: /en/events/2013/ptths13/round-4-feature-match
 title: Round 4 Feature Match
 published: '2013-10-11'
 column_slug: null

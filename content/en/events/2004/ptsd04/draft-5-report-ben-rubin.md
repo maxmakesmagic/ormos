@@ -2,7 +2,6 @@
 id: dtvyv2t0
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/draft-5-report-ben-rubin
 title: 'Draft 5 Report: Ben Rubin'
 published: null
 column_slug: null

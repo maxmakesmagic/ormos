@@ -2,7 +2,6 @@
 id: t7zrmkz6
 kind: event
 lang: en
-path: /en/events/2016/gpgua16/dredging-with-the-modern-master
 title: Dredging with the Modern Master
 published: '2016-08-27'
 column_slug: null

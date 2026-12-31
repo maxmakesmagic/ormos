@@ -2,7 +2,6 @@
 id: nchm22b4
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-9-standings
 title: Round 9 Standings
 published: '2018-06-29'
 column_slug: null

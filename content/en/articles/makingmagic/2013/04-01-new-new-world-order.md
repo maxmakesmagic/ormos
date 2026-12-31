@@ -2,7 +2,6 @@
 id: dn85c1k6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/04-01-new-new-world-order
 title: New New World Order
 published: '2013-04-01'
 column_slug: makingmagic

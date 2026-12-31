@@ -2,7 +2,6 @@
 id: yms2ecn2
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-7-black-results
 title: ROUND 7 BLACK RESULTS
 published: '2015-01-10'
 column_slug: null

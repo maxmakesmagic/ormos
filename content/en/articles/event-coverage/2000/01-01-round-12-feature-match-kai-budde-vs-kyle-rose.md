@@ -2,7 +2,6 @@
 id: 82rea6fk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-kai-budde-vs-kyle-rose
 title: 'Round 12 Feature Match: Kai Budde vs. Kyle Rose'
 published: '2000-01-01'
 column_slug: event-coverage

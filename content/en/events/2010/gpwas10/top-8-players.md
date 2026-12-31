@@ -2,7 +2,6 @@
 id: 68dn6075
 kind: event
 lang: en
-path: /en/events/2010/gpwas10/top-8-players
 title: Top 8 Players
 published: '2010-05-22'
 column_slug: null

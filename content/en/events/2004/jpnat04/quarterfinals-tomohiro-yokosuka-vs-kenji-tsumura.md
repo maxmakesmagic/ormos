@@ -2,7 +2,6 @@
 id: jvt5khw0
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/quarterfinals-tomohiro-yokosuka-vs-kenji-tsumura
 title: 'Quarterfinals: Tomohiro Yokosuka vs. Kenji Tsumura'
 published: null
 column_slug: null

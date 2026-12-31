@@ -2,7 +2,6 @@
 id: 8nrj9crw
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-15-the-gaping-doom
 title: The Gaping Doom
 published: '2008-07-15'
 column_slug: arcana

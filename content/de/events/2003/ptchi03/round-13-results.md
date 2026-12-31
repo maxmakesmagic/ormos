@@ -2,7 +2,6 @@
 id: 18hzkkr3
 kind: event
 lang: de
-path: /de/events/2003/ptchi03/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

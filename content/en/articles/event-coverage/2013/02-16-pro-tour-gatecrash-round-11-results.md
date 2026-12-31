@@ -2,7 +2,6 @@
 id: jrq3m832
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-16-pro-tour-gatecrash-round-11-results
 title: Pro Tour Gatecrash Round 11 Results
 published: '2013-02-16'
 column_slug: event-coverage

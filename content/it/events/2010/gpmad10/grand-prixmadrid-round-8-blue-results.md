@@ -2,7 +2,6 @@
 id: d5ry1gxv
 kind: event
 lang: it
-path: /it/events/2010/gpmad10/grand-prixmadrid-round-8-blue-results
 title: 'Grand Prix–Madrid: Round 8 Blue Results'
 published: '2010-02-27'
 column_slug: null

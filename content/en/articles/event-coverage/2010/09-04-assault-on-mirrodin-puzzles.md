@@ -2,7 +2,6 @@
 id: rrvr3p2x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-04-assault-on-mirrodin-puzzles
 title: Assault on Mirrodin Puzzles
 published: '2010-09-04'
 column_slug: event-coverage

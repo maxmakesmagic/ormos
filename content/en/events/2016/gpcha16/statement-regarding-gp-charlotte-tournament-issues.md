@@ -2,7 +2,6 @@
 id: abshhdwc
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/statement-regarding-gp-charlotte-tournament-issues
 title: Statement Regarding GP Charlotte Tournament Issues
 published: '2016-05-21'
 column_slug: null

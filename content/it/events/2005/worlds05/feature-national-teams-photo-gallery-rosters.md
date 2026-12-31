@@ -2,7 +2,6 @@
 id: 9t3sqyzw
 kind: event
 lang: it
-path: /it/events/2005/worlds05/feature-national-teams-photo-gallery-rosters
 title: 'Feature: National Teams Photo Gallery / Rosters'
 published: null
 column_slug: null

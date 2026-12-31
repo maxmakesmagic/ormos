@@ -2,7 +2,6 @@
 id: 3hhyd5g8
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-02-magic-2014-event-deck-packaging
 title: Magic 2014 Event Deck Packaging
 published: '2013-07-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: zq4gycbk
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

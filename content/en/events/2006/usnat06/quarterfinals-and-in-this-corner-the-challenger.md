@@ -2,7 +2,6 @@
 id: qey903bf
 kind: event
 lang: en
-path: /en/events/2006/usnat06/quarterfinals-and-in-this-corner-the-challenger
 title: 'Quarterfinals: And in this Corner, the Challenger…'
 published: null
 column_slug: null

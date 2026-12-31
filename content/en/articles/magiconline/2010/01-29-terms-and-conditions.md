@@ -2,7 +2,6 @@
 id: 23m54d0d
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/01-29-terms-and-conditions
 title: Terms and Conditions
 published: '2010-01-29'
 column_slug: magiconline

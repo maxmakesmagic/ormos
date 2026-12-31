@@ -2,7 +2,6 @@
 id: s7y491vk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-11-pro-tour-atlanta-feature-grand-prix-teams-at-the-pro-tour
 title: 'Pro Tour Atlanta Feature: Grand Prix Teams at the Pro Tour'
 published: '2005-03-11'
 column_slug: event-coverage

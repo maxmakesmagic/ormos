@@ -2,7 +2,6 @@
 id: 0b4hwtds
 kind: event
 lang: nob
-path: /nob/events/2014/gppor14/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2014-08-10'
 column_slug: null

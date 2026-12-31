@@ -2,7 +2,6 @@
 id: gvzvjy4p
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/11-05-round-1-standings
 title: Round 1 Standings
 published: '2005-11-05'
 column_slug: event-coverage

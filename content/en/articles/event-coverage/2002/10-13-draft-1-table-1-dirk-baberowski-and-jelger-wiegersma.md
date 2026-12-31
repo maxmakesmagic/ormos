@@ -2,7 +2,6 @@
 id: mvtesm4w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-draft-1-table-1-dirk-baberowski-and-jelger-wiegersma
 title: 'Draft 1: Table 1 (Dirk Baberowski and Jelger Wiegersma)'
 published: '2002-10-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ve1zd29h
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/09-08-magic-online-announcements-september-8-2020
 title: Magic Online Announcements, September 8, 2020
 published: '2020-09-08'
 column_slug: magiconline

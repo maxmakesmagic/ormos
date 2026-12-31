@@ -2,7 +2,6 @@
 id: f272240m
 kind: event
 lang: de
-path: /de/events/2011/gernat11/2011-germany-national-championship-round-8-results
 title: 2011 Germany National Championship - Round 8 Results
 published: '2011-08-13'
 column_slug: null

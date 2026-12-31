@@ -2,7 +2,6 @@
 id: z8e1vd37
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-04-round-7-standings
 title: Round 7 Standings
 published: '2003-10-04'
 column_slug: event-coverage

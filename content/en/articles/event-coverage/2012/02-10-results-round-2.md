@@ -2,7 +2,6 @@
 id: eddhd92n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-results-round-2
 title: Results Round 2
 published: '2012-02-10'
 column_slug: event-coverage

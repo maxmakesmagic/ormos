@@ -2,7 +2,6 @@
 id: 9p6qe7x0
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-duplicate-limited-decks
 title: Duplicate Limited Decks
 published: '2000-01-01'
 column_slug: feature

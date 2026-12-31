@@ -2,7 +2,6 @@
 id: e7zcsz0s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-toshiki-tsukamoto-vs-koichiro-maki
 title: 'Round 1: Toshiki Tsukamoto vs. Koichiro Maki'
 published: '2000-01-01'
 column_slug: event-coverage

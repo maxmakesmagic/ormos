@@ -2,7 +2,6 @@
 id: 2ma7praa
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-22-event-coverage-archive
 title: Event Coverage Archive
 published: '2008-08-22'
 column_slug: feature

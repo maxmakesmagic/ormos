@@ -2,7 +2,6 @@
 id: kjq63psh
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-14-feature-match-tadayoshi-komiya-v-toshiyuki-kuroda
 title: 'Round 14 Feature Match: Tadayoshi Komiya v. Toshiyuki Kuroda'
 published: null
 column_slug: null

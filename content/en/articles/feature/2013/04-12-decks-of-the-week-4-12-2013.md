@@ -2,7 +2,6 @@
 id: 31ptck4p
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-12-decks-of-the-week-4-12-2013
 title: 'Decks of the Week: 4/12/2013'
 published: '2013-04-12'
 column_slug: feature

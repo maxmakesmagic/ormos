@@ -2,7 +2,6 @@
 id: mepvqd2p
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/11-10-time-spiral-q-a
 title: Time Spiral Q&A
 published: '2006-11-10'
 column_slug: latestdevelopments

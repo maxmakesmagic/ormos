@@ -2,7 +2,6 @@
 id: 90tjbzgs
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-8-standings-blue
 title: Round 8 Standings (Blue)
 published: null
 column_slug: null

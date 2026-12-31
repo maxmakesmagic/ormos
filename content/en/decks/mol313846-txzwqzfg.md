@@ -2,7 +2,6 @@
 id: txzwqzfg
 kind: deck
 lang: en
-path: /en/decks/mol313846-txzwqzfg
 title: Magic Online Premier Event Top 8 Decklists (mol313846)
 published: null
 event_code: null

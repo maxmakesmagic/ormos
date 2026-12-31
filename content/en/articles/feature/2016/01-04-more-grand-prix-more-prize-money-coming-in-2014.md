@@ -2,7 +2,6 @@
 id: xv1a27nc
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-more-grand-prix-more-prize-money-coming-in-2014
 title: More Grand Prix, More Prize Money Coming in 2014
 published: '2016-01-04'
 column_slug: feature

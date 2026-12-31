@@ -2,7 +2,6 @@
 id: q0p5zxhn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-25-walking-the-planes-the-stranger
 title: 'Walking the Planes: The Stranger'
 published: '2013-04-25'
 column_slug: daily-deck

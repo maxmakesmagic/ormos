@@ -2,7 +2,6 @@
 id: h4ja26v0
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-01-pro-tour-hour-of-devastation-photo-essay
 title: Pro Tour Hour of Devastation Photo Essay
 published: '2017-08-01'
 column_slug: feature

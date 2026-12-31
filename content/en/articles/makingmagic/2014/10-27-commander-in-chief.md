@@ -2,7 +2,6 @@
 id: vtcm1f53
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/10-27-commander-in-chief
 title: Commander in Chief
 published: '2014-10-27'
 column_slug: makingmagic

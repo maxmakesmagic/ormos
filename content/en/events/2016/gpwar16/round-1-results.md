@@ -2,7 +2,6 @@
 id: wyrsraxw
 kind: event
 lang: en
-path: /en/events/2016/gpwar16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-10-26'
 column_slug: null

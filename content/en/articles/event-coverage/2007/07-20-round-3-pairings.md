@@ -2,7 +2,6 @@
 id: n85kxdf1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-20-round-3-pairings
 title: Round 3 Pairings
 published: '2007-07-20'
 column_slug: event-coverage

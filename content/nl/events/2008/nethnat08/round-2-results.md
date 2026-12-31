@@ -2,7 +2,6 @@
 id: 42b2n5s7
 kind: event
 lang: nl
-path: /nl/events/2008/nethnat08/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

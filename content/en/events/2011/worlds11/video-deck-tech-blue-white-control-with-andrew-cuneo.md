@@ -2,7 +2,6 @@
 id: psjfy0js
 kind: event
 lang: en
-path: /en/events/2011/worlds11/video-deck-tech-blue-white-control-with-andrew-cuneo
 title: 'Video Deck Tech: Blue-white Control with Andrew Cuneo'
 published: '2011-11-17'
 column_slug: null

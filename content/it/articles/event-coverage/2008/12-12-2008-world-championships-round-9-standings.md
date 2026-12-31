@@ -2,7 +2,6 @@
 id: g6d9vgew
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/12-12-2008-world-championships-round-9-standings
 title: '2008 World Championships: Round 9 Standings'
 published: '2008-12-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z8dc3h5c
 kind: event
 lang: nl
-path: /nl/events/2003/gpbos03/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2he1q2zj
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/standard-recap
 title: Standard Recap
 published: '2015-05-17'
 column_slug: null

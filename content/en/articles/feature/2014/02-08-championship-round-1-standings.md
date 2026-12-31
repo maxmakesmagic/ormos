@@ -2,7 +2,6 @@
 id: g2czb8eb
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-08-championship-round-1-standings
 title: Championship Round 1 Standings
 published: '2014-02-08'
 column_slug: feature

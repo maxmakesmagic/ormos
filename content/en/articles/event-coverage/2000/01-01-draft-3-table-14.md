@@ -2,7 +2,6 @@
 id: avv0vmwz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-3-table-14
 title: 'Draft 3: Table 14'
 published: '2000-01-01'
 column_slug: event-coverage

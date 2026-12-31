@@ -2,7 +2,6 @@
 id: b1skne5f
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/archetype-breakdown-for-pro-tour-dragons-maze
 title: Archetype Breakdown for Pro Tour Dragon's Maze
 published: '2013-05-19'
 column_slug: null

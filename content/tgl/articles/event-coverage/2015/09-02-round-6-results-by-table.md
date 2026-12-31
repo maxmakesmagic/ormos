@@ -2,7 +2,6 @@
 id: 0s1gc0w6
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/09-02-round-6-results-by-table
 title: Round 6 Results (by Table)
 published: '2015-09-02'
 column_slug: event-coverage

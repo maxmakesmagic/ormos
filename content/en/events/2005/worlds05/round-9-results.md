@@ -2,7 +2,6 @@
 id: 08cjx69e
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

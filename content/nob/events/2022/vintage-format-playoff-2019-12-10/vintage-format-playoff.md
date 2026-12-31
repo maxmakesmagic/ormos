@@ -2,7 +2,6 @@
 id: byepw2sj
 kind: event
 lang: nob
-path: /nob/events/2022/vintage-format-playoff-2019-12-10/vintage-format-playoff
 title: Vintage Format Playoff
 published: '2019-12-10'
 column_slug: null

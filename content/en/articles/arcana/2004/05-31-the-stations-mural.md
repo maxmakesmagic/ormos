@@ -2,7 +2,6 @@
 id: bgrv4c8f
 kind: article
 lang: en
-path: /en/articles/arcana/2004/05-31-the-stations-mural
 title: The Stations mural
 published: '2004-05-31'
 column_slug: arcana

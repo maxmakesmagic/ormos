@@ -2,7 +2,6 @@
 id: z8xkx0mc
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-08-raiders-of-the-lost-cabinet
 title: Raiders of the Lost Cabinet
 published: '2010-03-08'
 column_slug: feature

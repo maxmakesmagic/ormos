@@ -2,7 +2,6 @@
 id: wks7nmn6
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/04-06-legacy-cube-updates
 title: Legacy Cube Updates
 published: '2016-04-06'
 column_slug: magiconline

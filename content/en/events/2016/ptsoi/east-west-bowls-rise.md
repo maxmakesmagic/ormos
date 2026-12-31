@@ -2,7 +2,6 @@
 id: 1f8rzg11
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/east-west-bowls-rise
 title: East West Bowl's Rise
 published: '2016-04-22'
 column_slug: null

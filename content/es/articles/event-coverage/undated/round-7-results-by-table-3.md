@@ -2,7 +2,6 @@
 id: xwmm1pvs
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-7-results-by-table-3
 title: Round 7 Results (by Table)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5g4m47pz
 kind: article
 lang: en
-path: /en/articles/feature/2003/10-31-wallpaper-of-the-week-halloween-special
 title: 'Wallpaper of the Week: Halloween Special'
 published: '2003-10-31'
 column_slug: feature

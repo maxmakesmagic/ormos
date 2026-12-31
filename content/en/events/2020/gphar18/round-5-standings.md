@@ -2,7 +2,6 @@
 id: 3rsr6btv
 kind: event
 lang: en
-path: /en/events/2020/gphar18/round-5-standings
 title: Round 5 Standings
 published: '2018-04-13'
 column_slug: null

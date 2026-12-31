@@ -2,7 +2,6 @@
 id: qe6cjmnr
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/round-10-down-to-the-wire
 title: 'Round 10: Down to the Wire'
 published: null
 column_slug: null

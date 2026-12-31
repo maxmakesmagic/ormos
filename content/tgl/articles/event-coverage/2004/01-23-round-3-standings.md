@@ -2,7 +2,6 @@
 id: r16q5atd
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/01-23-round-3-standings
 title: Round 3 Standings
 published: '2004-01-23'
 column_slug: event-coverage

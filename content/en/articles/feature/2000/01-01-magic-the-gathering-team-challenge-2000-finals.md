@@ -2,7 +2,6 @@
 id: jw10em5v
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-magic-the-gathering-team-challenge-2000-finals
 title: 'Magic: The Gathering Team Challenge 2000 Finals'
 published: '2000-01-01'
 column_slug: feature

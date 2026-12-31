@@ -2,7 +2,6 @@
 id: 8z5y9gbg
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/12-03-worlds-week-limited-focus
 title: 'Worlds Week: Limited Focus'
 published: '2014-12-03'
 column_slug: limitedinformation

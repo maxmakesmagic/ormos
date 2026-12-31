@@ -2,7 +2,6 @@
 id: 2y8whkb4
 kind: event
 lang: nl
-path: /nl/events/2014/gpla14/round-1-results
 title: ROUND 1 RESULTS
 published: '2014-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 04mzhefb
 kind: article
 lang: en
-path: /en/articles/organized-play/2014/08-13-utrecht-portland-and-beyond
 title: Utrecht, Portland, and Beyond
 published: '2014-08-13'
 column_slug: organized-play

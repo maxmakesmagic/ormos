@@ -2,7 +2,6 @@
 id: ac6n8wv3
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/12-17-unfinished-business
 title: Unfinished Business
 published: '2010-12-17'
 column_slug: theweekthatwas

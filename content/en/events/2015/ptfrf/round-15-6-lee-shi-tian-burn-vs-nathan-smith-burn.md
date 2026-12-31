@@ -2,7 +2,6 @@
 id: n63wp6kf
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-15-6-lee-shi-tian-burn-vs-nathan-smith-burn
 title: 'Round 15: (6) Lee Shi Tian (Burn) vs. Nathan Smith (Burn)'
 published: '2015-02-07'
 column_slug: null

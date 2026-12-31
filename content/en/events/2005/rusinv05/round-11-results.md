@@ -2,7 +2,6 @@
 id: b0q1kvme
 kind: event
 lang: en
-path: /en/events/2005/rusinv05/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

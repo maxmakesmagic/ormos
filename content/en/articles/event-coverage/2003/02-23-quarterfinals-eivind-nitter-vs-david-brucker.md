@@ -2,7 +2,6 @@
 id: xbhzjdw3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-quarterfinals-eivind-nitter-vs-david-brucker
 title: 'Quarterfinals: Eivind Nitter vs. David Brucker'
 published: '2003-02-23'
 column_slug: event-coverage

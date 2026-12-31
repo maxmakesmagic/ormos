@@ -2,7 +2,6 @@
 id: 63p7rbdc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-20-highlights-of-grand-prix-toronto-2018-teams
 title: Highlights of Grand Prix Toronto 2018 (Teams)
 published: '2018-05-20'
 column_slug: event-coverage

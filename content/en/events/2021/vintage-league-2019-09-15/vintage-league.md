@@ -2,7 +2,6 @@
 id: rz0326w7
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2019-09-15/vintage-league
 title: Vintage League
 published: '2019-09-15'
 column_slug: null

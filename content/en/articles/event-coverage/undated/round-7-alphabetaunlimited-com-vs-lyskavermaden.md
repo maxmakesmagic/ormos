@@ -2,7 +2,6 @@
 id: yrd3s186
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-alphabetaunlimited-com-vs-lyskavermaden
 title: 'Round 7: AlphaBetaUnlimited.com vs. Lyskavermaden'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mj2rx0qv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-draft-report-www-toernooicentrum-nl-faal-and-schietkoe
 title: 'Draft Report: www.toernooicentrum.nl/faal and Schietkoe'
 published: '2004-04-18'
 column_slug: event-coverage

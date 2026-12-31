@@ -2,7 +2,6 @@
 id: ps1hmw9e
 kind: event
 lang: en
-path: /en/events/2020/pioneer-league-2020-06-15/pioneer-league
 title: Pioneer League
 published: '2020-06-15'
 column_slug: null

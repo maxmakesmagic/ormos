@@ -2,7 +2,6 @@
 id: wdzt9z4t
 kind: event
 lang: en
-path: /en/events/2012/tpc12/feature-drafting-with-jon-finkel
 title: 'Feature: Drafting with Jon Finkel'
 published: '2012-08-30'
 column_slug: null

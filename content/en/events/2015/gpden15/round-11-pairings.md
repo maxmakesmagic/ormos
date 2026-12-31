@@ -2,7 +2,6 @@
 id: e9h87f06
 kind: event
 lang: en
-path: /en/events/2015/gpden15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-01-04'
 column_slug: null

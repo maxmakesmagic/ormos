@@ -2,7 +2,6 @@
 id: xv0zq075
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2004/09-04-daily-mtg-magic-the-gathering
 title: 'Daily MTG : Magic: The Gathering'
 published: '2004-09-04'
 column_slug: event-coverage

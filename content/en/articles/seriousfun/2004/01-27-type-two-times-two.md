@@ -2,7 +2,6 @@
 id: 99wenfpg
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/01-27-type-two-times-two
 title: Type Two, Times Two?
 published: '2004-01-27'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: wb0kkb77
 kind: event
 lang: de
-path: /de/events/2008/gpbir08/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

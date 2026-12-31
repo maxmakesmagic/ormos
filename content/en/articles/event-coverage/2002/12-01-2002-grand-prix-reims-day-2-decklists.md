@@ -2,7 +2,6 @@
 id: vxvkc3y0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-2002-grand-prix-reims-day-2-decklists
 title: 2002 Grand Prix Reims Day 2 Decklists
 published: '2002-12-01'
 column_slug: event-coverage

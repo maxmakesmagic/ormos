@@ -2,7 +2,6 @@
 id: bcdpbmhf
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/11-14-the-seven-bells-part-2
 title: The Seven Bells, Part 2
 published: '2012-11-14'
 column_slug: seriousfun

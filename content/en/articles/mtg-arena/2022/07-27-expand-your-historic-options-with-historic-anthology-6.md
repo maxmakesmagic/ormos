@@ -2,7 +2,6 @@
 id: e6mqwnvf
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/07-27-expand-your-historic-options-with-historic-anthology-6
 title: Expand Your Historic Options with Historic Anthology 6!
 published: '2022-07-27'
 column_slug: mtg-arena

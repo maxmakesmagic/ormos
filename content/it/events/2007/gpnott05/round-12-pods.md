@@ -2,7 +2,6 @@
 id: 4b2pggrd
 kind: event
 lang: it
-path: /it/events/2007/gpnott05/round-12-pods
 title: Round 12 Pods
 published: null
 column_slug: null

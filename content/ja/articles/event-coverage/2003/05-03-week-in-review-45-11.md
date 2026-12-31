@@ -2,7 +2,6 @@
 id: 3a7pvt6n
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-03-week-in-review-45-11
 title: 'Week in Review: ４月５日～11日'
 published: '2003-05-03'
 column_slug: event-coverage

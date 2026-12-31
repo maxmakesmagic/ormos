@@ -2,7 +2,6 @@
 id: cvrh0gds
 kind: event
 lang: en
-path: /en/events/2021/sealed-mh2-block-super-qualifier-2021-07-25/sealed-mh2-block-super-qualifier
 title: Sealed MH2 Block Super Qualifier
 published: '2021-07-25'
 column_slug: null

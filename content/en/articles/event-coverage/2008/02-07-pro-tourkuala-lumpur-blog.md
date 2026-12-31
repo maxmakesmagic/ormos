@@ -2,7 +2,6 @@
 id: 5hkcqd7e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-07-pro-tourkuala-lumpur-blog
 title: Pro Tour–Kuala Lumpur Blog
 published: '2008-02-07'
 column_slug: event-coverage

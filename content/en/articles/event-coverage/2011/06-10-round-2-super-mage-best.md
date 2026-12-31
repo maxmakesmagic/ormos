@@ -2,7 +2,6 @@
 id: 0dsnxbxd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-round-2-super-mage-best
 title: 'Round 2: Super Mage Best'
 published: '2011-06-10'
 column_slug: event-coverage

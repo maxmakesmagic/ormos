@@ -2,7 +2,6 @@
 id: j3pr6k28
 kind: article
 lang: en
-path: /en/articles/arcana/2010/03-09-rise-of-the-eldrazi-intro-packs
 title: Rise of the Eldrazi Intro Packs
 published: '2010-03-09'
 column_slug: arcana

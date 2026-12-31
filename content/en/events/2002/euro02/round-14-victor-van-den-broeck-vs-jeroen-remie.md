@@ -2,7 +2,6 @@
 id: xnd5eh5z
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-14-victor-van-den-broeck-vs-jeroen-remie
 title: 'Round 14: Victor van den Broeck vs Jeroen Remie'
 published: null
 column_slug: null

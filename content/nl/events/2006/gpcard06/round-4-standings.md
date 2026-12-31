@@ -2,7 +2,6 @@
 id: myzzxc7t
 kind: event
 lang: nl
-path: /nl/events/2006/gpcard06/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

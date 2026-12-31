@@ -2,7 +2,6 @@
 id: k30r434a
 kind: event
 lang: en
-path: /en/events/2002/mastersosa02/gateway-round-3-metagames-vs-outland-2
 title: 'Gateway Round 3: Metagames vs. Outland 2'
 published: null
 column_slug: null

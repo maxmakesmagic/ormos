@@ -2,7 +2,6 @@
 id: qdpjsd1m
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/11-26-draft-som-som-som-boosters-ptq-180667810
 title: 'Draft SOM SOM SOM Boosters PTQ #180667810'
 published: '2010-11-26'
 column_slug: magic-online-results

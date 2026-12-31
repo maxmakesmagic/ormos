@@ -2,7 +2,6 @@
 id: t8shs93c
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-26-german-champ
 title: German Champ
 published: '2009-08-26'
 column_slug: feature

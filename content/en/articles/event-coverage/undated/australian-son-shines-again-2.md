@@ -2,7 +2,6 @@
 id: kq9978ky
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/australian-son-shines-again-2
 title: Australian Son Shines Again!
 published: null
 column_slug: event-coverage

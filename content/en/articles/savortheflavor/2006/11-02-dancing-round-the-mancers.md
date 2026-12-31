@@ -2,7 +2,6 @@
 id: ky0q2p1c
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/11-02-dancing-round-the-mancers
 title: Dancing ’Round The Mancers
 published: '2006-11-02'
 column_slug: savortheflavor

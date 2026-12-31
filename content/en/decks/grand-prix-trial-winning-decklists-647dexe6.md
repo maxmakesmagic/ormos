@@ -2,7 +2,6 @@
 id: 647dexe6
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-647dexe6
 title: Grand Prix Trial Winning Decklists
 published: 2017-07-23
 event_code: null

@@ -2,7 +2,6 @@
 id: zt1w31p2
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/02-27-delving-into-the-pro-tour
 title: Delving Into the Pro Tour
 published: '2015-02-27'
 column_slug: theweekthatwas

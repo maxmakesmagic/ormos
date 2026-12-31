@@ -2,7 +2,6 @@
 id: gywcjc6k
 kind: event
 lang: swe
-path: /swe/events/2013/gplon13/grand-prix-london-round-2-pairings
 title: Grand Prix London Round 2 Pairings
 published: '2013-02-09'
 column_slug: null

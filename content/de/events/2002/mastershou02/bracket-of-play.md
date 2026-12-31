@@ -2,7 +2,6 @@
 id: 4cqrrah0
 kind: event
 lang: de
-path: /de/events/2002/mastershou02/bracket-of-play
 title: Bracket of Play
 published: null
 column_slug: null

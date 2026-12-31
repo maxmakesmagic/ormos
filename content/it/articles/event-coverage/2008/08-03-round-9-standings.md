@@ -2,7 +2,6 @@
 id: 1sjn5ejd
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-03-round-9-standings
 title: Round 9 Standings
 published: '2008-08-03'
 column_slug: event-coverage

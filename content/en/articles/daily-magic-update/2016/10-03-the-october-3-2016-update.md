@@ -2,7 +2,6 @@
 id: myxwaam7
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/10-03-the-october-3-2016-update
 title: The October 3, 2016 update
 published: '2016-10-03'
 column_slug: daily-magic-update

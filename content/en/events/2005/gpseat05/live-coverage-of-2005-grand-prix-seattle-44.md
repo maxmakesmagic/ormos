@@ -2,7 +2,6 @@
 id: py9gjjdk
 kind: event
 lang: en
-path: /en/events/2005/gpseat05/live-coverage-of-2005-grand-prix-seattle-44
 title: Live Coverage of 2005 Grand Prix Seattle
 published: null
 column_slug: null

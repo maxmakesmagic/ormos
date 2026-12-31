@@ -2,7 +2,6 @@
 id: 1h7yrhjn
 kind: article
 lang: en
-path: /en/articles/arcana/2005/02-21-phasing-to-the-rescue
 title: Phasing to the Rescue?
 published: '2005-02-21'
 column_slug: arcana

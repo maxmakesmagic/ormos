@@ -2,7 +2,6 @@
 id: 5sk27dy8
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/09-08-phyrexia-and-the-vaultlord
 title: Phyrexia and the Vaultlord
 published: '2010-09-08'
 column_slug: savortheflavor

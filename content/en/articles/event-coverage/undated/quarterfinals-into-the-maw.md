@@ -2,7 +2,6 @@
 id: 9sty31k1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-into-the-maw
 title: 'Quarterfinals: Into the Maw'
 published: null
 column_slug: event-coverage

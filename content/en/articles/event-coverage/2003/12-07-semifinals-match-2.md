@@ -2,7 +2,6 @@
 id: aapd77sb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-semifinals-match-2
 title: 'Semifinals Match:'
 published: '2003-12-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: newgfvnw
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/08-12-annihilation-and-the-creatures-who-love-it
 title: Annihilation! And the Creatures Who Love It!
 published: '2014-08-12'
 column_slug: seriousfun

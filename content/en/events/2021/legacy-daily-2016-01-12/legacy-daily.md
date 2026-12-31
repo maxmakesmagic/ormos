@@ -2,7 +2,6 @@
 id: 9ww2469b
 kind: event
 lang: en
-path: /en/events/2021/legacy-daily-2016-01-12/legacy-daily
 title: Legacy Daily
 published: '2016-01-12'
 column_slug: null

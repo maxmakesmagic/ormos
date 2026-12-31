@@ -2,7 +2,6 @@
 id: xpxj2tza
 kind: event
 lang: en
-path: /en/events/2014/minneapolis14-2/grand-prix-minneapolis-2014-event-information
 title: Grand Prix Minneapolis 2014 Event Information
 published: null
 column_slug: null

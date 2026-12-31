@@ -2,7 +2,6 @@
 id: jhd35qrj
 kind: event
 lang: de
-path: /de/events/2011/gppit11/grand-prix-pittsburgh-2011-round-1-standings
 title: Grand Prix Pittsburgh 2011 - Round 1 Standings
 published: '2011-08-27'
 column_slug: null

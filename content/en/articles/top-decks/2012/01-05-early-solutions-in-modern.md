@@ -2,7 +2,6 @@
 id: jjxq2vc2
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/01-05-early-solutions-in-modern
 title: Early Solutions in Modern
 published: '2012-01-05'
 column_slug: top-decks

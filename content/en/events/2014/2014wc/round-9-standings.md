@@ -2,7 +2,6 @@
 id: 0xp5fbxz
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2014-12-03'
 column_slug: null

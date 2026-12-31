@@ -2,7 +2,6 @@
 id: y0kvy1b4
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/2002-pro-tour-boston-photo-coverage
 title: 2002 Pro Tour Boston Photo Coverage
 published: null
 column_slug: null

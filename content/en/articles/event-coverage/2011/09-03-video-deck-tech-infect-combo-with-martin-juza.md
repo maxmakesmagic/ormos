@@ -2,7 +2,6 @@
 id: zcrtam1q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-video-deck-tech-infect-combo-with-martin-juza
 title: 'Video Deck Tech: Infect Combo with Martin Juza'
 published: '2011-09-03'
 column_slug: event-coverage

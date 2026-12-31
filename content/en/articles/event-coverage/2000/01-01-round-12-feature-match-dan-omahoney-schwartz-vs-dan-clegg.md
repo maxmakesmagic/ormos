@@ -2,7 +2,6 @@
 id: eef9w6yq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-dan-omahoney-schwartz-vs-dan-clegg
 title: 'Round 12 Feature Match: Dan O''Mahoney-Schwartz vs. Dan Clegg'
 published: '2000-01-01'
 column_slug: event-coverage

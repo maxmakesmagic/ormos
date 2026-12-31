@@ -2,7 +2,6 @@
 id: w2nk8mks
 kind: event
 lang: en
-path: /en/events/2016/ptkld/final-standings
 title: FINAL STANDINGS
 published: '2016-10-16'
 column_slug: null

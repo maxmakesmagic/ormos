@@ -2,7 +2,6 @@
 id: hws1yyr4
 kind: event
 lang: en
-path: /en/events/2014/gpla14/round-10-results
 title: ROUND 10 RESULTS
 published: '2014-10-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rzq8xb20
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/09-09-now-open-the-butcher-shop
 title: 'Now Open: The Butcher Shop'
 published: '2014-09-09'
 column_slug: reconstructed

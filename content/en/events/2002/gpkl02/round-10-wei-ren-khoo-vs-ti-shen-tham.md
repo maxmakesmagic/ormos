@@ -2,7 +2,6 @@
 id: cjdhdqa0
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/round-10-wei-ren-khoo-vs-ti-shen-tham
 title: 'Round 10: Wei Ren Khoo vs. Ti Shen Tham'
 published: null
 column_slug: null

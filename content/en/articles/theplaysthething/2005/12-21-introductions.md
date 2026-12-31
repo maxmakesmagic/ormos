@@ -2,7 +2,6 @@
 id: q30zg58h
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/12-21-introductions
 title: Introductions
 published: '2005-12-21'
 column_slug: theplaysthething

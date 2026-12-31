@@ -2,7 +2,6 @@
 id: 2x4p3k0y
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/eldritch-moon-story
 title: Eldritch Moon Story
 published: null
 column_slug: uncategorised

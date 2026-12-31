@@ -2,7 +2,6 @@
 id: 1mfghv0k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-feature-match-round-13-brian-kibler-vs-antonino-de-rosa
 title: 'Feature Match Round 13: Brian Kibler vs. Antonino De Rosa'
 published: '2003-08-24'
 column_slug: event-coverage

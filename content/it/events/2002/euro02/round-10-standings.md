@@ -2,7 +2,6 @@
 id: zrrbxr4h
 kind: event
 lang: it
-path: /it/events/2002/euro02/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

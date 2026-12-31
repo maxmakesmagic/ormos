@@ -2,7 +2,6 @@
 id: pmbp7p5g
 kind: event
 lang: en
-path: /en/events/2017/gpmet17/grand-prix-metz-2017-day-1-highlights
 title: Grand Prix Metz 2017 Day 1 Highlights
 published: '2017-08-26'
 column_slug: null

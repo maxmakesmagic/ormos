@@ -2,7 +2,6 @@
 id: vnkbbc7n
 kind: event
 lang: pt
-path: /pt/events/2002/boston02/2002-pro-tourboston-qualifiers
 title: 2002 Pro Tour–Boston Qualifiers
 published: null
 column_slug: null

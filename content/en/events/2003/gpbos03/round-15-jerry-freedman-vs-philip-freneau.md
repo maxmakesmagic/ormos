@@ -2,7 +2,6 @@
 id: 3ctqp19q
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-15-jerry-freedman-vs-philip-freneau
 title: 'Round 15: Jerry Freedman vs. Philip Freneau'
 published: null
 column_slug: null

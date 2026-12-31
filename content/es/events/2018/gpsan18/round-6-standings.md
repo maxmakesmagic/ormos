@@ -2,7 +2,6 @@
 id: hyr3g8df
 kind: event
 lang: es
-path: /es/events/2018/gpsan18/round-6-standings
 title: Round 6 Standings
 published: '2018-03-08'
 column_slug: null

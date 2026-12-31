@@ -2,7 +2,6 @@
 id: 0984a3mv
 kind: event
 lang: de
-path: /de/events/2020/gpmel18/round-4-standings
 title: Round 4 Standings
 published: '2018-11-15'
 column_slug: null

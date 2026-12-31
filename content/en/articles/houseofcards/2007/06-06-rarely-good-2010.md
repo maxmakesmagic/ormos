@@ -2,7 +2,6 @@
 id: 7kvrkzs8
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/06-06-rarely-good-2010
 title: Rarely Good 2010
 published: '2007-06-06'
 column_slug: houseofcards

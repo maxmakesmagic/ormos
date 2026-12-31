@@ -2,7 +2,6 @@
 id: nhjvrpd1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-01-round-9-2020-vs-the-fun-police
 title: 'Round 9: 2020 vs. The Fun Police'
 published: '2003-06-01'
 column_slug: event-coverage

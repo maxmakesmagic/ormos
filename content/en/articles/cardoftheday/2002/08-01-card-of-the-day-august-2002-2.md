@@ -2,7 +2,6 @@
 id: nvs7qb0j
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2002/08-01-card-of-the-day-august-2002-2
 title: Card of the Day - August, 2002
 published: '2002-08-01'
 column_slug: cardoftheday

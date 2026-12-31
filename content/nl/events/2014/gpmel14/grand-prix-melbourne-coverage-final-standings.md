@@ -2,7 +2,6 @@
 id: yq48y28q
 kind: event
 lang: nl
-path: /nl/events/2014/gpmel14/grand-prix-melbourne-coverage-final-standings
 title: Grand Prix Melbourne Coverage Final Standings
 published: '2014-03-02'
 column_slug: null

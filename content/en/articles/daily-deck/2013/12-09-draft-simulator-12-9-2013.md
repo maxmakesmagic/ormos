@@ -2,7 +2,6 @@
 id: xbkzvved
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-09-draft-simulator-12-9-2013
 title: 'Draft Simulator: 12/9/2013'
 published: '2013-12-09'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 1k3rgkep
 kind: event
 lang: en
-path: /en/events/2016/pauper-constructed-league-2016-05-22/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-05-22'
 column_slug: null

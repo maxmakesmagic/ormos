@@ -2,7 +2,6 @@
 id: 993j1x2g
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2014-12-20/legacy-daily
 title: Legacy Daily
 published: '2014-12-20'
 column_slug: null

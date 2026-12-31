@@ -2,7 +2,6 @@
 id: gnma4gse
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2008/12-15-draft-simulator-12-15-2008
 title: 'Draft Simulator: 12/15/2008'
 published: '2008-12-15'
 column_slug: draft-simulator

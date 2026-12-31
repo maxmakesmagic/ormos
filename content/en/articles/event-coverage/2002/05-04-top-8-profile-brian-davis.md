@@ -2,7 +2,6 @@
 id: 45gp0bbj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-top-8-profile-brian-davis
 title: 'Top 8 Profile: Brian Davis'
 published: '2002-05-04'
 column_slug: event-coverage

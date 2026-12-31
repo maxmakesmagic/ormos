@@ -2,7 +2,6 @@
 id: ha28p939
 kind: event
 lang: fr
-path: /fr/events/2011/gppar11/grand-prix-paris-round-3-green-standings
 title: Grand Prix Paris Round 3 Green Standings
 published: '2011-02-12'
 column_slug: null

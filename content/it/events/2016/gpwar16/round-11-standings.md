@@ -2,7 +2,6 @@
 id: 111dghfq
 kind: event
 lang: it
-path: /it/events/2016/gpwar16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-10-26'
 column_slug: null

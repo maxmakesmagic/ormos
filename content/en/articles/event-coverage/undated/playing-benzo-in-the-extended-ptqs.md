@@ -2,7 +2,6 @@
 id: x35450zf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/playing-benzo-in-the-extended-ptqs
 title: Playing Benzo in the Extended PTQ's
 published: null
 column_slug: event-coverage

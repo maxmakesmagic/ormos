@@ -2,7 +2,6 @@
 id: 0prsg5de
 kind: event
 lang: nl
-path: /nl/events/2004/gpnj04/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

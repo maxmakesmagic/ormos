@@ -2,7 +2,6 @@
 id: bzefynng
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/11-05-magic-online-announcements-november-5-2019
 title: Magic Online Announcements, November 5, 2019
 published: '2019-11-05'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 40jbbd3a
 kind: event
 lang: en
-path: /en/events/2011/nagoya11ptq/pro-tour-nagoya-qualifier-season-top-8-extended-deck-lists-7
 title: 'Pro Tour Nagoya Qualifier Season: Top 8 Extended Deck Lists'
 published: null
 column_slug: null

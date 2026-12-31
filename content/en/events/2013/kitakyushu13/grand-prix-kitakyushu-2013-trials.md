@@ -2,7 +2,6 @@
 id: xqst6268
 kind: event
 lang: en
-path: /en/events/2013/kitakyushu13/grand-prix-kitakyushu-2013-trials
 title: Grand Prix Kitakyushu 2013 Trials
 published: null
 column_slug: null

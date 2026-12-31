@@ -2,7 +2,6 @@
 id: 3x7m888r
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/draft-3-eric-froehlich
 title: 'Draft 3: Eric Froehlich'
 published: null
 column_slug: null

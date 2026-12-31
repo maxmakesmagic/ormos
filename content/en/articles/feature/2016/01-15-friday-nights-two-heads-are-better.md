@@ -2,7 +2,6 @@
 id: rns9rbpx
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-15-friday-nights-two-heads-are-better
 title: 'Friday Nights: "Two Heads Are Better"'
 published: '2016-01-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: e0cvwe7m
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/unhinged-card-set-archive-products-game-info
 title: UNHINGED - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

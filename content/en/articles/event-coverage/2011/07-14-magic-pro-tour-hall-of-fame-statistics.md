@@ -2,7 +2,6 @@
 id: 8mdcrgzd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-14-magic-pro-tour-hall-of-fame-statistics
 title: Magic Pro Tour Hall of Fame Statistics
 published: '2011-07-14'
 column_slug: event-coverage

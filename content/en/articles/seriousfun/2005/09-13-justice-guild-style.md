@@ -2,7 +2,6 @@
 id: twxyhm75
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/09-13-justice-guild-style
 title: Justice, Guild-Style
 published: '2005-09-13'
 column_slug: seriousfun

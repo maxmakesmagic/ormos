@@ -2,7 +2,6 @@
 id: 1tvvc0sz
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/12-04-lessons-learned-part-7
 title: Lessons Learned, Part 7
 published: '2023-12-04'
 column_slug: makingmagic

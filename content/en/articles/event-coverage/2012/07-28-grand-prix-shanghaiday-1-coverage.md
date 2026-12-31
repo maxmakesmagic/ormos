@@ -2,7 +2,6 @@
 id: jwbsfkrc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-28-grand-prix-shanghaiday-1-coverage
 title: Grand Prix ShanghaiDay 1 Coverage
 published: '2012-07-28'
 column_slug: event-coverage

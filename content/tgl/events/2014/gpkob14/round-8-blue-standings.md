@@ -2,7 +2,6 @@
 id: jtmj17e7
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-8-blue-standings
 title: ROUND 8 BLUE STANDINGS
 published: '2014-08-23'
 column_slug: null

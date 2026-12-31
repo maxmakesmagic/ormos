@@ -2,7 +2,6 @@
 id: wmcwptqm
 kind: event
 lang: en
-path: /en/events/2003/magicsingles03/finals-alex-shvartsman-vs-andy-stokinger
 title: 'Finals: Alex Shvartsman vs Andy Stokinger'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4bsvyr34
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-21-grand-prix-prague-round-3-green-pairings
 title: Grand Prix Prague Round 3 Green Pairings
 published: '2011-05-21'
 column_slug: event-coverage

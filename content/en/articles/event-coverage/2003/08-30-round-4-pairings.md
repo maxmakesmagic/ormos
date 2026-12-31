@@ -2,7 +2,6 @@
 id: 01yv4hrm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-30-round-4-pairings
 title: Round 4 Pairings
 published: '2003-08-30'
 column_slug: event-coverage

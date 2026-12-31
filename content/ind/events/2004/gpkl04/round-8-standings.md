@@ -2,7 +2,6 @@
 id: 9c3n54n9
 kind: event
 lang: ind
-path: /ind/events/2004/gpkl04/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

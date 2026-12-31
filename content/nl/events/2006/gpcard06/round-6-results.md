@@ -2,7 +2,6 @@
 id: jzvghzta
 kind: event
 lang: nl
-path: /nl/events/2006/gpcard06/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

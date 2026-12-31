@@ -2,7 +2,6 @@
 id: kh7v93k8
 kind: event
 lang: en
-path: /en/events/2008/gpphi08/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

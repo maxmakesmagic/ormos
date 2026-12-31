@@ -2,7 +2,6 @@
 id: 5tyjhb7n
 kind: event
 lang: en
-path: /en/events/2003/natus03/draft-2-brian-kibler-paul-rietzl-and-david-humpherys
 title: 'Draft 2: Brian Kibler, Paul Rietzl, and David Humpherys'
 published: null
 column_slug: null

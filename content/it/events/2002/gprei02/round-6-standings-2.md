@@ -2,7 +2,6 @@
 id: m4vxvth6
 kind: event
 lang: it
-path: /it/events/2002/gprei02/round-6-standings-2
 title: Round 6 Standings
 published: null
 column_slug: null

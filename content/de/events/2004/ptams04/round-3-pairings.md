@@ -2,7 +2,6 @@
 id: v95tbmhk
 kind: event
 lang: de
-path: /de/events/2004/ptams04/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

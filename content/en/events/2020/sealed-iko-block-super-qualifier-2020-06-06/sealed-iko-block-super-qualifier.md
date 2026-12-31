@@ -2,7 +2,6 @@
 id: gfjshrz3
 kind: event
 lang: en
-path: /en/events/2020/sealed-iko-block-super-qualifier-2020-06-06/sealed-iko-block-super-qualifier
 title: Sealed IKO Block Super Qualifier
 published: '2020-06-06'
 column_slug: null

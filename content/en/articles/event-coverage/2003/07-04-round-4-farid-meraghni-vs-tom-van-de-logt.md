@@ -2,7 +2,6 @@
 id: 93jgg4nd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-04-round-4-farid-meraghni-vs-tom-van-de-logt
 title: 'Round 4: Farid Meraghni vs. Tom van de Logt'
 published: '2003-07-04'
 column_slug: event-coverage

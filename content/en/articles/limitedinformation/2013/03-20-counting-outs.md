@@ -2,7 +2,6 @@
 id: e18e32zv
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/03-20-counting-outs
 title: Counting Outs
 published: '2013-03-20'
 column_slug: limitedinformation

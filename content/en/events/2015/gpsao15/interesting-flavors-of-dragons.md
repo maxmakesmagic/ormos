@@ -2,7 +2,6 @@
 id: se4vxy22
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/interesting-flavors-of-dragons
 title: Interesting Flavors of Dragons
 published: '2015-05-03'
 column_slug: null

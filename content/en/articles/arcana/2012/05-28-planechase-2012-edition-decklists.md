@@ -2,7 +2,6 @@
 id: b7v8y43d
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-28-planechase-2012-edition-decklists
 title: Planechase (2012 Edition) Decklists
 published: '2012-05-28'
 column_slug: arcana

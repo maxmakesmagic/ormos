@@ -2,7 +2,6 @@
 id: bxhrhr77
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-02-friday-nights-clanmanders
 title: 'Friday Nights: Clanmanders'
 published: '2014-10-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7nrkjr2p
 kind: event
 lang: en
-path: /en/events/2012/shanghai12/grand-prix-shanghai-event-information
 title: Grand Prix Shanghai Event Information
 published: null
 column_slug: null

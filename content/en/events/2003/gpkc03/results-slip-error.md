@@ -2,7 +2,6 @@
 id: x2nbh5t2
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/results-slip-error
 title: Results slip error!
 published: null
 column_slug: null

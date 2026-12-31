@@ -2,7 +2,6 @@
 id: 9kaqevh6
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/08-07-khans-of-tarkir-ptq-honolulu
 title: Khans of Tarkir PTQ Honolulu
 published: '2014-08-07'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: wvmb9k95
 kind: article
 lang: en
-path: /en/articles/feature/2008/04-03-grand-prixbuenos-aires
 title: Grand Prix–Buenos Aires
 published: '2008-04-03'
 column_slug: feature

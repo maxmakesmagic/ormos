@@ -2,7 +2,6 @@
 id: 1fbmj0cr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/05-20-round-11-pairings
 title: Round 11 Pairings
 published: '2007-05-20'
 column_slug: event-coverage

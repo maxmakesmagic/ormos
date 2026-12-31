@@ -2,7 +2,6 @@
 id: bbjfbrbc
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/09-27-innistrad-limited-first-impressions
 title: 'Innistrad Limited: First Impressions'
 published: '2011-09-27'
 column_slug: limitedinformation

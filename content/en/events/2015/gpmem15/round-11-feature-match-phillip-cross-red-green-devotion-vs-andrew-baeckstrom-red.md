@@ -2,7 +2,6 @@
 id: nna7gj52
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/round-11-feature-match-phillip-cross-red-green-devotion-vs-andrew-baeckstrom-red
 title: 'Round 11 Feature Match: Phillip Cross (Red-Green Devotion) vs. Andrew Baeckstrom
   (Red-Green Devotion)'
 published: '2015-02-22'

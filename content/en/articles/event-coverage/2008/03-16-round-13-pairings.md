@@ -2,7 +2,6 @@
 id: 0d8h8dt9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-16-round-13-pairings
 title: Round 13 Pairings
 published: '2008-03-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dw2tpqz1
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-17-photo-essay
 title: PHOTO ESSAY
 published: '2014-05-17'
 column_slug: feature

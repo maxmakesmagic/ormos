@@ -2,7 +2,6 @@
 id: j37xjm7x
 kind: event
 lang: en
-path: /en/events/2005/lisbon05/grand-prix-lisbon
 title: Grand Prix - Lisbon
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: swft9v05
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/10-21-its-not-easy-being-green
 title: It's Not Easy Being Green
 published: '2002-10-21'
 column_slug: makingmagic

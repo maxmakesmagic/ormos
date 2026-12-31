@@ -2,7 +2,6 @@
 id: nje30b1g
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-06-12'
 column_slug: null

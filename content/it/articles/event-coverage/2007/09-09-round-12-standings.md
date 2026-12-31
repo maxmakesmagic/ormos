@@ -2,7 +2,6 @@
 id: 89ewdkaa
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-09-round-12-standings
 title: Round 12 Standings
 published: '2007-09-09'
 column_slug: event-coverage

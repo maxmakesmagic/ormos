@@ -2,7 +2,6 @@
 id: 0rxm6wbx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-25-2004-champs-new-mexico
 title: '2004 Champs: New Mexico'
 published: '2004-10-25'
 column_slug: event-coverage

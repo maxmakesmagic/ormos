@@ -2,7 +2,6 @@
 id: f0az0d0y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-28-week-in-review-march-22-28
 title: 'Week in Review: March 22-28'
 published: '2003-03-28'
 column_slug: event-coverage

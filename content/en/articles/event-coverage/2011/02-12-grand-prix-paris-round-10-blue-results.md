@@ -2,7 +2,6 @@
 id: hyx2yga2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-12-grand-prix-paris-round-10-blue-results
 title: Grand Prix Paris Round 10 Blue Results
 published: '2011-02-12'
 column_slug: event-coverage

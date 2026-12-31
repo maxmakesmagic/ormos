@@ -2,7 +2,6 @@
 id: 6bfhkqk9
 kind: event
 lang: en
-path: /en/events/2006/mi06/olivier-ruel-is-the-road-warrior
 title: Olivier Ruel is the Road Warrior!
 published: '2006-01-30'
 column_slug: null

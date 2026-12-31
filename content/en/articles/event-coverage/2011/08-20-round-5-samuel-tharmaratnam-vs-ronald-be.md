@@ -2,7 +2,6 @@
 id: kjjqj79k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-round-5-samuel-tharmaratnam-vs-ronald-be
 title: Round 5 - Samuel Tharmaratnam vs Ronald Be
 published: '2011-08-20'
 column_slug: event-coverage

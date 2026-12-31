@@ -2,7 +2,6 @@
 id: cbyj89dt
 kind: article
 lang: en
-path: /en/articles/feature/2022/02-03-whats-new-on-the-list-for-kamigawa-neon-dynasty
 title: 'What''s New on The List for Kamigawa: Neon Dynasty'
 published: '2022-02-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: e145zm1m
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-10-15'
 column_slug: null

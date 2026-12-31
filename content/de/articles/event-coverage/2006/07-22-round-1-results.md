@@ -2,7 +2,6 @@
 id: fzdh9a5e
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/07-22-round-1-results
 title: Round 1 Results
 published: '2006-07-22'
 column_slug: event-coverage

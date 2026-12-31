@@ -2,7 +2,6 @@
 id: afkzqazb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-round-11-feature-match-2
 title: 'Round 11 Feature Match:'
 published: '2004-01-17'
 column_slug: event-coverage

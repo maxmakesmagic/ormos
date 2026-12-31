@@ -2,7 +2,6 @@
 id: e36ye66g
 kind: event
 lang: it
-path: /it/events/2006/gpbeij05/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

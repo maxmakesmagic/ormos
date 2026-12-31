@@ -2,7 +2,6 @@
 id: pgzgekyg
 kind: article
 lang: en
-path: /en/articles/announcements/2023/11-13-2023-magic-the-gathering-holiday-promo-card
 title: '2023 Magic: The Gathering Holiday Promo Card'
 published: '2023-11-13'
 column_slug: announcements

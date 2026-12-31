@@ -2,7 +2,6 @@
 id: s2wfj90t
 kind: event
 lang: en
-path: /en/events/2015/2010wc/feature-extended-metagame-breakdown
 title: 'Feature: Extended Metagame Breakdown'
 published: '2010-12-11'
 column_slug: null

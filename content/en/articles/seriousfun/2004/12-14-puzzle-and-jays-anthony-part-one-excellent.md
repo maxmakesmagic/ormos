@@ -2,7 +2,6 @@
 id: qehp96g9
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/12-14-puzzle-and-jays-anthony-part-one-excellent
 title: Puzzle And Jay’s Anthony (Part One) Excellent
 published: '2004-12-14'
 column_slug: seriousfun

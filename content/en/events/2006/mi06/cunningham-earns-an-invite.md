@@ -2,7 +2,6 @@
 id: cvyzteg4
 kind: event
 lang: en
-path: /en/events/2006/mi06/cunningham-earns-an-invite
 title: Cunningham Earns an Invite
 published: '2006-03-10'
 column_slug: null

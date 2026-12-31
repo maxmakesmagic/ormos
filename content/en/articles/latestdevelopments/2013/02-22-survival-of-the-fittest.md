@@ -2,7 +2,6 @@
 id: 8mn26yaz
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/02-22-survival-of-the-fittest
 title: Survival of the Fittest
 published: '2013-02-22'
 column_slug: latestdevelopments

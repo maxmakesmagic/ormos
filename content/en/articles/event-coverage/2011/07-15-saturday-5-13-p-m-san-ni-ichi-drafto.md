@@ -2,7 +2,6 @@
 id: w6a1aktb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-15-saturday-5-13-p-m-san-ni-ichi-drafto
 title: Saturday, 5:13 p.m. – San...Ni...Ichi...Drafto
 published: '2011-07-15'
 column_slug: event-coverage

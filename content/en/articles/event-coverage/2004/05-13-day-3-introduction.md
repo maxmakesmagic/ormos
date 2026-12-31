@@ -2,7 +2,6 @@
 id: ds7cn31b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-13-day-3-introduction
 title: Day 3 Introduction
 published: '2004-05-13'
 column_slug: event-coverage

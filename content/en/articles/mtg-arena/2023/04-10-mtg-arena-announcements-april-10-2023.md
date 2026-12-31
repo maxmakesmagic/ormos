@@ -2,7 +2,6 @@
 id: gfgppj5k
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/04-10-mtg-arena-announcements-april-10-2023
 title: MTG Arena Announcements – April 10, 2023
 published: '2023-04-10'
 column_slug: mtg-arena

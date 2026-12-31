@@ -2,7 +2,6 @@
 id: mpftacvr
 kind: event
 lang: en
-path: /en/events/2019/2019mc4/the-6-0-draft-metagame-at-mythic-championship-iv
 title: The 6-0 Draft Metagame at Mythic Championship IV
 published: '2019-07-27'
 column_slug: null

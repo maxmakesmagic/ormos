@@ -2,7 +2,6 @@
 id: krhdpnyf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/12-09-pro-tour-paris-day-2-playerlist
 title: Pro Tour Paris Day 2 Playerlist
 published: '2014-12-09'
 column_slug: event-coverage

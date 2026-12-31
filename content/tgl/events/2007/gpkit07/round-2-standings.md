@@ -2,7 +2,6 @@
 id: xg7n86mr
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkit07/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

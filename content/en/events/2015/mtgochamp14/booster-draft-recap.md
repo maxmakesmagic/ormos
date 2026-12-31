@@ -2,7 +2,6 @@
 id: vqsbsdq4
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/booster-draft-recap
 title: Booster Draft Recap
 published: '2015-05-16'
 column_slug: null

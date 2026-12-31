@@ -2,7 +2,6 @@
 id: gga36b78
 kind: event
 lang: en
-path: /en/events/2011/gpmon11/theres-no-place-like-hoaen
 title: There's No Place Like Hoaen
 published: '2011-09-18'
 column_slug: null

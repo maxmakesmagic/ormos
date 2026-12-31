@@ -2,7 +2,6 @@
 id: xmwb1ns0
 kind: event
 lang: de
-path: /de/events/2014/gppar14/grand-prix-paris-coverage-round-10-pairings
 title: Grand Prix Paris Coverage Round 10 Pairings
 published: '2014-02-16'
 column_slug: null

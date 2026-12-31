@@ -2,7 +2,6 @@
 id: vmjfgpek
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-10-09'
 column_slug: null

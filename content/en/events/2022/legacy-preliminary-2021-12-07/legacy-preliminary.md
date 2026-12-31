@@ -2,7 +2,6 @@
 id: 6s68gbr0
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2021-12-07/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-12-07'
 column_slug: null

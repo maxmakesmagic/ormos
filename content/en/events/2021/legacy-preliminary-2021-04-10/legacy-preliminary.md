@@ -2,7 +2,6 @@
 id: 85h1nnxy
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-04-10/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-04-10'
 column_slug: null

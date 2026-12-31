@@ -2,7 +2,6 @@
 id: b2nxfm4g
 kind: event
 lang: nob
-path: /nob/events/2011/gpdal11/grand-prix-dallas-round-2-pairings
 title: Grand Prix Dallas Round 2 Pairings
 published: '2011-04-09'
 column_slug: null

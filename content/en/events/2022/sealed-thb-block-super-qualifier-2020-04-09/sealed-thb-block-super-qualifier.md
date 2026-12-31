@@ -2,7 +2,6 @@
 id: mgsaxa9b
 kind: event
 lang: en
-path: /en/events/2022/sealed-thb-block-super-qualifier-2020-04-09/sealed-thb-block-super-qualifier
 title: Sealed THB Block Super Qualifier
 published: '2020-04-09'
 column_slug: null

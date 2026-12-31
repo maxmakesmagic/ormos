@@ -2,7 +2,6 @@
 id: jm1z5j3h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-11-standings-round-9
 title: Standings Round 9
 published: '2012-02-11'
 column_slug: event-coverage

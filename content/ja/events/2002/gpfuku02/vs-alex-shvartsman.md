@@ -2,7 +2,6 @@
 id: 7bhbgzgq
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/vs-alex-shvartsman
 title: '準決勝: 石田格 vs. Alex Shvartsman'
 published: null
 column_slug: null

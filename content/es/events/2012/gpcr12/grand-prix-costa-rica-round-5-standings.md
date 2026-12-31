@@ -2,7 +2,6 @@
 id: gy5xgwts
 kind: event
 lang: es
-path: /es/events/2012/gpcr12/grand-prix-costa-rica-round-5-standings
 title: Grand Prix Costa Rica Round 5 Standings
 published: '2012-09-15'
 column_slug: null

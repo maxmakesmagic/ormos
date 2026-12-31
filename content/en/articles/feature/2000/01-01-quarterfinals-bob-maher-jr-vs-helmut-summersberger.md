@@ -2,7 +2,6 @@
 id: vqf70vqx
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-quarterfinals-bob-maher-jr-vs-helmut-summersberger
 title: Quarterfinals Bob Maher, Jr. vs. Helmut Summersberger
 published: '2000-01-01'
 column_slug: feature

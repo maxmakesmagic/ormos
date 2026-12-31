@@ -2,7 +2,6 @@
 id: tf7e2jb3
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/quarterfinals-joshua-yang-temur-delver-vs-keita-kawasaki-jund
 title: 'Quarterfinals: Joshua Yang (Temur Delver) vs. Keita Kawasaki (Jund)'
 published: '2015-06-28'
 column_slug: null

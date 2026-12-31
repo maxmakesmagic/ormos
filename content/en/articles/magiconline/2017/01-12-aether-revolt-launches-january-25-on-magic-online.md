@@ -2,7 +2,6 @@
 id: p7crvey5
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/01-12-aether-revolt-launches-january-25-on-magic-online
 title: Aether Revolt Launches January 25 on Magic Online!
 published: '2017-01-12'
 column_slug: magiconline

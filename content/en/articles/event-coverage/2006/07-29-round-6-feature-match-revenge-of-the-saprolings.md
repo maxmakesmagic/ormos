@@ -2,7 +2,6 @@
 id: 37g01pva
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-6-feature-match-revenge-of-the-saprolings
 title: 'Round 6 Feature Match: Revenge of the Saprolings'
 published: '2006-07-29'
 column_slug: event-coverage

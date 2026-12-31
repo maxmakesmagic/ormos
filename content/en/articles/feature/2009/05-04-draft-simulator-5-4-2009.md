@@ -2,7 +2,6 @@
 id: kvwc1vty
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-04-draft-simulator-5-4-2009
 title: 'Draft Simulator: 5/4/2009'
 published: '2009-05-04'
 column_slug: feature

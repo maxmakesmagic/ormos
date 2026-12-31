@@ -2,7 +2,6 @@
 id: arm02xzg
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-28-draft-viewer-cube-draft-2
 title: 'DRAFT VIEWER: CUBE DRAFT 2'
 published: '2014-03-28'
 column_slug: feature

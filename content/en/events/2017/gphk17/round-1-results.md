@@ -2,7 +2,6 @@
 id: r4ced2s1
 kind: event
 lang: en
-path: /en/events/2017/gphk17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-10-28'
 column_slug: null

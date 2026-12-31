@@ -2,7 +2,6 @@
 id: mhc829np
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/10-michael-pustilnik-vs-kai-budde
 title: 'ラウンド 10: Michael Pustilnik vs. Kai Budde'
 published: null
 column_slug: null

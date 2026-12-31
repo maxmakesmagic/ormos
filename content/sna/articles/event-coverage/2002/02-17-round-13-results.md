@@ -2,7 +2,6 @@
 id: k3grkk31
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2002/02-17-round-13-results
 title: Round 13 Results
 published: '2002-02-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ye0wvh3n
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/12-17-round-2-results-green-bracket
 title: Round 2 Results (Green Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

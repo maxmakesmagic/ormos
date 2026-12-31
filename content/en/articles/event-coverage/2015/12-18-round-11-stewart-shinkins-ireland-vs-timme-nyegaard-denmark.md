@@ -2,7 +2,6 @@
 id: axmafhmx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-11-stewart-shinkins-ireland-vs-timme-nyegaard-denmark
 title: 'Round 11: Stewart Shinkins (Ireland) vs. Timme Nyegaard (Denmark)'
 published: '2015-12-18'
 column_slug: event-coverage

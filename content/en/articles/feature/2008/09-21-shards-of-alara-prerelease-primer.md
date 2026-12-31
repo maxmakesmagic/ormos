@@ -2,7 +2,6 @@
 id: wrz6zrrx
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-21-shards-of-alara-prerelease-primer
 title: Shards of Alara Prerelease Primer
 published: '2008-09-21'
 column_slug: feature

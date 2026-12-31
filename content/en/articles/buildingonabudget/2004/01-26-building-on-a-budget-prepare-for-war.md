@@ -2,7 +2,6 @@
 id: nhaywxdb
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/01-26-building-on-a-budget-prepare-for-war
 title: Building On A Budget - Prepare For War
 published: '2004-01-26'
 column_slug: buildingonabudget

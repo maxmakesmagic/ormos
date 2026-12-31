@@ -2,7 +2,6 @@
 id: a7gtanfv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-30-round-10-the-hexproof-hustle-2
 title: 'Round 10: The Hexproof Hustle'
 published: '2012-08-30'
 column_slug: event-coverage

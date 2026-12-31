@@ -2,7 +2,6 @@
 id: 9abnjb7v
 kind: event
 lang: ja
-path: /ja/events/2009/gpkob09/photo-essay
 title: 'Photo Essay : 神戸国際展示場より ― 土曜日編'
 published: '2009-04-18'
 column_slug: null

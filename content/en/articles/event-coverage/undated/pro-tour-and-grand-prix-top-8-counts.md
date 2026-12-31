@@ -2,7 +2,6 @@
 id: tx6tprz3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-and-grand-prix-top-8-counts
 title: Pro Tour and Grand Prix Top 8 Counts
 published: null
 column_slug: event-coverage

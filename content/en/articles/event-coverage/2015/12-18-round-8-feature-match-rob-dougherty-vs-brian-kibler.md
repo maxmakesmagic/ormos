@@ -2,7 +2,6 @@
 id: par7z33k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-8-feature-match-rob-dougherty-vs-brian-kibler
 title: 'Round 8 Feature Match: Rob Dougherty vs. Brian Kibler'
 published: '2015-12-18'
 column_slug: event-coverage

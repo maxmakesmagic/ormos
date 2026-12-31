@@ -2,7 +2,6 @@
 id: 835b6778
 kind: story
 lang: en
-path: /story/planeswalkers/kaya-ghost-assassin
 title: Kaya, Ghost Assassin
 published: null
 authors: []

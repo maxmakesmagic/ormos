@@ -2,7 +2,6 @@
 id: 6awjzq60
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-12-jake-hart-vs-ben-fleming
 title: 'Round 12: Jake Hart vs. Ben Fleming'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rzn49bx6
 kind: article
 lang: en
-path: /en/articles/arcana/2007/11-01-twinning-glass
 title: Twinning Glass
 published: '2007-11-01'
 column_slug: arcana

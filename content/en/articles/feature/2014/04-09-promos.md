@@ -2,7 +2,6 @@
 id: 7mpd04hm
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-09-promos
 title: Promos
 published: '2014-04-09'
 column_slug: feature

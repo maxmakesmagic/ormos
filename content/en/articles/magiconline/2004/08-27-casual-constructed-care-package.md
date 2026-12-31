@@ -2,7 +2,6 @@
 id: txgfd4m2
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/08-27-casual-constructed-care-package
 title: Casual Constructed Care Package
 published: '2004-08-27'
 column_slug: magiconline

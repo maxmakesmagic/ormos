@@ -2,7 +2,6 @@
 id: 106pfmee
 kind: event
 lang: en
-path: /en/events/2007/gpstu07/day-1-player-list-green
 title: Day 1 Player List (Green)
 published: null
 column_slug: null

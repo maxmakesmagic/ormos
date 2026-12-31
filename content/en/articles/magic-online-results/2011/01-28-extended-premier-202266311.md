@@ -2,7 +2,6 @@
 id: tfp2nsk0
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/01-28-extended-premier-202266311
 title: 'Extended Premier #202266311'
 published: '2011-01-28'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: v2tzaj0p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-magic-the-gathering-invitational-2000round-6-standings
 title: 'Magic: The Gathering Invitational 2000Round 6 Standings'
 published: '2015-12-18'
 column_slug: event-coverage

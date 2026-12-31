@@ -2,7 +2,6 @@
 id: mhx935vb
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/02-17-thalia-guardian-of-thraben
 title: Thalia, Guardian of Thraben
 published: '2012-02-17'
 column_slug: wallpapers

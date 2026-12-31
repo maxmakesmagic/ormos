@@ -2,7 +2,6 @@
 id: x38gtzd3
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qq6hqrn4
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-05-the-history-of-the-sarpadian-empires
 title: The History of the Sarpadian Empires
 published: '2006-10-05'
 column_slug: arcana

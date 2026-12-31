@@ -2,7 +2,6 @@
 id: 5346ztqt
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/11-01-magic-online-bug-blog-november-1-2018
 title: Magic Online Bug Blog November 1, 2018
 published: '2018-11-01'
 column_slug: magiconline

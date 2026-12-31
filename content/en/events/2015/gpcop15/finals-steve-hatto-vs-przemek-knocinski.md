@@ -2,7 +2,6 @@
 id: 2327xts8
 kind: event
 lang: en
-path: /en/events/2015/gpcop15/finals-steve-hatto-vs-przemek-knocinski
 title: 'Finals: Steve Hatto vs. Przemek Knocinski'
 published: '2015-06-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f9wtcwg6
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/06-04-the-flyin-lion
 title: The Flyin' Lion
 published: '2013-06-04'
 column_slug: seriousfun

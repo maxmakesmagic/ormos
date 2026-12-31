@@ -2,7 +2,6 @@
 id: n49r9say
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-8-standings-2
 title: Round 8 Standings
 published: '2015-12-18'
 column_slug: event-coverage

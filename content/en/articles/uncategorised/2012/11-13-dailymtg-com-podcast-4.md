@@ -2,7 +2,6 @@
 id: ngw40sah
 kind: article
 lang: en
-path: /en/articles/uncategorised/2012/11-13-dailymtg-com-podcast-4
 title: 'DailyMTG.com Podcast #4'
 published: '2012-11-13'
 column_slug: uncategorised

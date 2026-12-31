@@ -2,7 +2,6 @@
 id: td5220yw
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpnag18/round-7-standings
 title: Round 7 Standings
 published: '2018-10-11'
 column_slug: null

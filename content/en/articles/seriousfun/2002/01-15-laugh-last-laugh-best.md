@@ -2,7 +2,6 @@
 id: 45k8kyk9
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/01-15-laugh-last-laugh-best
 title: Laugh Last, Laugh Best
 published: '2002-01-15'
 column_slug: seriousfun

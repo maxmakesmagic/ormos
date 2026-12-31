@@ -2,7 +2,6 @@
 id: tf35a8nn
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/03-09-the-march-9-2017-update
 title: The March 9, 2017 Update
 published: '2017-03-09'
 column_slug: daily-magic-update

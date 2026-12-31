@@ -2,7 +2,6 @@
 id: s5pp7gkn
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-05-14'
 column_slug: null

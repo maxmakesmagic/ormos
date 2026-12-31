@@ -2,7 +2,6 @@
 id: nzna3k39
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/02-06-magic-online-announcements-february-6-2018
 title: Magic Online Announcements, February 6, 2018
 published: '2018-02-06'
 column_slug: magiconline

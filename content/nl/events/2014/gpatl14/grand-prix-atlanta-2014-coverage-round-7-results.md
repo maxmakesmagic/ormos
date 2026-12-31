@@ -2,7 +2,6 @@
 id: vymbxpcd
 kind: event
 lang: nl
-path: /nl/events/2014/gpatl14/grand-prix-atlanta-2014-coverage-round-7-results
 title: Grand Prix Atlanta 2014 Coverage Round 7 Results
 published: '2014-05-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7x0zkej1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/06-26-the-best-multiplayer-enchantment-of-all-time-and-fifty-others
 title: The Best Multiplayer Enchantment of All Time (And Fifty Others)
 published: '2007-06-26'
 column_slug: seriousfun

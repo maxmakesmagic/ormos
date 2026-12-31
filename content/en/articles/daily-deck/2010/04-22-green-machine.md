@@ -2,7 +2,6 @@
 id: wnz454br
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/04-22-green-machine
 title: Green Machine
 published: '2010-04-22'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: dh95e3wr
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/mark-ziegner-vs-dave-humpherys
 title: '準決勝: Mark Ziegner vs. Dave Humpherys'
 published: null
 column_slug: null

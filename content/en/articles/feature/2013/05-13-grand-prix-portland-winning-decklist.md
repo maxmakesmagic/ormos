@@ -2,7 +2,6 @@
 id: zdqsb1j7
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-13-grand-prix-portland-winning-decklist
 title: Grand Prix Portland Winning Decklist
 published: '2013-05-13'
 column_slug: feature

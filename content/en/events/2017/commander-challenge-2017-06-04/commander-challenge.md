@@ -2,7 +2,6 @@
 id: y0m4c990
 kind: event
 lang: en
-path: /en/events/2017/commander-challenge-2017-06-04/commander-challenge
 title: Commander Challenge
 published: '2017-06-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qgwkd8cb
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-19-round-15-standings
 title: 'Round 15: Standings'
 published: '2006-02-19'
 column_slug: event-coverage

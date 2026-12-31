@@ -2,7 +2,6 @@
 id: 3xbc2g2m
 kind: event
 lang: de
-path: /de/events/2010/gernat10/round-7-standings
 title: Round 7 Standings
 published: '2010-08-20'
 column_slug: null

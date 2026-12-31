@@ -2,7 +2,6 @@
 id: j5hgmrrs
 kind: deck
 lang: en
-path: /en/decks/mol408909-j5hgmrrs
 title: Magic Online Premier Event Top 8 Decklists (mol408909)
 published: null
 event_code: null

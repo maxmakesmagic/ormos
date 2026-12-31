@@ -2,7 +2,6 @@
 id: b15ebrzg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/01-17-leylines
 title: Leylines!
 published: '2011-01-17'
 column_slug: daily-deck

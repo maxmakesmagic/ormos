@@ -2,7 +2,6 @@
 id: ntzk0j36
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/round-12-a-turkey-rubin
 title: 'Round 12: A Turkey, Rubin'
 published: null
 column_slug: null

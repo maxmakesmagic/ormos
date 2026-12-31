@@ -2,7 +2,6 @@
 id: s17pwqah
 kind: event
 lang: en
-path: /en/events/2011/gplon11/grand-prix-london-round-7-green-results
 title: Grand Prix London Round 7 Green Results
 published: '2011-04-29'
 column_slug: null

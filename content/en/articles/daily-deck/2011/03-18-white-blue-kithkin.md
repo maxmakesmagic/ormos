@@ -2,7 +2,6 @@
 id: q6eb5qe4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/03-18-white-blue-kithkin
 title: White-Blue Kithkin
 published: '2011-03-18'
 column_slug: daily-deck

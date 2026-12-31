@@ -2,7 +2,6 @@
 id: k062z7pt
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/01-21-one-way-aura-nother
 title: One Way Aura 'Nother
 published: '2013-01-21'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: rwac3avg
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/1-vs
 title: 'ラウンド 1: 森勝洋 vs. 黒田正城'
 published: null
 column_slug: null

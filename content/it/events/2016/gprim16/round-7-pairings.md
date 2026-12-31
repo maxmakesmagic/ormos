@@ -2,7 +2,6 @@
 id: gr94v4t5
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-08-13'
 column_slug: null

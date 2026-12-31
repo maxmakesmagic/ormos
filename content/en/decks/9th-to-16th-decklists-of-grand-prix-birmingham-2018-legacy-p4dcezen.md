@@ -2,7 +2,6 @@
 id: p4dcezen
 kind: deck
 lang: en
-path: /en/decks/9th-to-16th-decklists-of-grand-prix-birmingham-2018-legacy-p4dcezen
 title: 9th to 16th Decklists of Grand Prix Birmingham 2018 (Legacy)
 published: 2018-05-12
 event_code: null

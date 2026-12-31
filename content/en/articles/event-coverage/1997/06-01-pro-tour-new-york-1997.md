@@ -2,7 +2,6 @@
 id: r79jg608
 kind: event
 lang: en
-path: /en/articles/event-coverage/1997/06-01-pro-tour-new-york-1997
 title: Pro Tour New York 1997
 published: '1997-06-01'
 column_slug: event-coverage

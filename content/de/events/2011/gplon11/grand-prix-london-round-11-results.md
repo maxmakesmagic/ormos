@@ -2,7 +2,6 @@
 id: 8f31zq7s
 kind: event
 lang: de
-path: /de/events/2011/gplon11/grand-prix-london-round-11-results
 title: Grand Prix London Round 11 Results
 published: '2011-05-01'
 column_slug: null

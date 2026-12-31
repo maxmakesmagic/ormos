@@ -2,7 +2,6 @@
 id: zr31tgtp
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/pro-tour-gatecrash-round-6-results
 title: Pro Tour Gatecrash Round 6 Results
 published: '2013-02-15'
 column_slug: null

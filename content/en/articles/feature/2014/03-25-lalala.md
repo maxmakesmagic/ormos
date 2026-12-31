@@ -2,7 +2,6 @@
 id: 6ynf6ep1
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-25-lalala
 title: LaLaLa
 published: '2014-03-25'
 column_slug: feature

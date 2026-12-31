@@ -2,7 +2,6 @@
 id: 81yrry7a
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-12-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gwd12ar8
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-11-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: whhvx908
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/09-03-server-downtime-september-3-2002
 title: Server Downtime - September 3, 2002
 published: '2002-09-03'
 column_slug: magiconline

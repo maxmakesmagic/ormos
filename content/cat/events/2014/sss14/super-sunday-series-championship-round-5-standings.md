@@ -2,7 +2,6 @@
 id: kfsznfr5
 kind: event
 lang: cat
-path: /cat/events/2014/sss14/super-sunday-series-championship-round-5-standings
 title: Super Sunday Series Championship Round 5 Standings
 published: '2014-02-08'
 column_slug: null

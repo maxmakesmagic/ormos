@@ -2,7 +2,6 @@
 id: 5k384b82
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/01-09-arena-open-kaldheim-january-2122
 title: 'Arena Open: Kaldheim January 21–22'
 published: '2023-01-09'
 column_slug: mtg-arena

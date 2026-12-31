@@ -2,7 +2,6 @@
 id: g5a40s6k
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/top-8-player-profiles
 title: TOP 8 PLAYER PROFILES
 published: '2014-12-14'
 column_slug: null

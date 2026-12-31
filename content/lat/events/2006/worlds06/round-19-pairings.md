@@ -2,7 +2,6 @@
 id: k86fmfv4
 kind: event
 lang: lat
-path: /lat/events/2006/worlds06/round-19-pairings
 title: Round 19 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: s7k37dh3
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/08-07-personalizing-commander-2018-adaptive-enchantment
 title: 'Personalizing Commander 2018: Adaptive Enchantment'
 published: '2018-08-07'
 column_slug: how-to-build

@@ -2,7 +2,6 @@
 id: 6g315s0b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/danes-make-their-mark-in-strasbourg
 title: Danes Make Their Mark in Strasbourg
 published: null
 column_slug: event-coverage

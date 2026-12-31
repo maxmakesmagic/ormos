@@ -2,7 +2,6 @@
 id: tn7hemqs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-13-feature-match-ken-ho-vs-alex-borteh
 title: 'Round 13 Feature Match: Ken Ho vs. Alex Borteh'
 published: '2015-12-18'
 column_slug: event-coverage

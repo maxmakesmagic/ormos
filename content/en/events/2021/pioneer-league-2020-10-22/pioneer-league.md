@@ -2,7 +2,6 @@
 id: yva7pmrm
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2020-10-22/pioneer-league
 title: Pioneer League
 published: '2020-10-22'
 column_slug: null

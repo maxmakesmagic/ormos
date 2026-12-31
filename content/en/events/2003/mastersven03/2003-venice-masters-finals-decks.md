@@ -2,7 +2,6 @@
 id: zabfxbr4
 kind: event
 lang: en
-path: /en/events/2003/mastersven03/2003-venice-masters-finals-decks
 title: 2003 Venice Masters Finals Decks
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pdp50g1a
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-pdp50g1a
 title: 9-32 DECKLISTS
 published: 2016-02-29
 event_code: null

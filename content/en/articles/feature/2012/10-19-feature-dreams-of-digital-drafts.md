@@ -2,7 +2,6 @@
 id: 89p338ck
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-feature-dreams-of-digital-drafts
 title: 'Feature: Dreams of Digital Drafts'
 published: '2012-10-19'
 column_slug: feature

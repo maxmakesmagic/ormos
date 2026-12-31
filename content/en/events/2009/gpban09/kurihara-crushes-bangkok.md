@@ -2,7 +2,6 @@
 id: mc3m2tv0
 kind: event
 lang: en
-path: /en/events/2009/gpban09/kurihara-crushes-bangkok
 title: Kurihara Crushes Bangkok
 published: '2009-08-21'
 column_slug: null

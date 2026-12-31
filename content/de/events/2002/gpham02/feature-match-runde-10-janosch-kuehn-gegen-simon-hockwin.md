@@ -2,7 +2,6 @@
 id: p1x9xe8d
 kind: event
 lang: de
-path: /de/events/2002/gpham02/feature-match-runde-10-janosch-kuehn-gegen-simon-hockwin
 title: 'Feature Match Runde 10: Janosch Kuehn gegen Simon Hockwin'
 published: null
 column_slug: null

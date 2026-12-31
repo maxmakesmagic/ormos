@@ -2,7 +2,6 @@
 id: vjn4g6fz
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/06-13-interlude-no-birds-no-problem
 title: 'Interlude: No Birds? No Problem!'
 published: '2005-06-13'
 column_slug: buildingonabudget

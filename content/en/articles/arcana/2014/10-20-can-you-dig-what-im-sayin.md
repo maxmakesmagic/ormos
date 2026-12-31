@@ -2,7 +2,6 @@
 id: mn7t7hdk
 kind: article
 lang: en
-path: /en/articles/arcana/2014/10-20-can-you-dig-what-im-sayin
 title: Can You Dig What I'm Sayin'?
 published: '2014-10-20'
 column_slug: arcana

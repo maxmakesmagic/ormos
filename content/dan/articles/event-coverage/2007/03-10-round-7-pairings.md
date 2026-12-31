@@ -2,7 +2,6 @@
 id: t8ey8np7
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2007/03-10-round-7-pairings
 title: Round 7 Pairings
 published: '2007-03-10'
 column_slug: event-coverage

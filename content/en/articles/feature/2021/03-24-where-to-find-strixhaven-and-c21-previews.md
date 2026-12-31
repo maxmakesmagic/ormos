@@ -2,7 +2,6 @@
 id: wcxab7k6
 kind: article
 lang: en
-path: /en/articles/feature/2021/03-24-where-to-find-strixhaven-and-c21-previews
 title: Where to Find Strixhaven and C21 Previews
 published: '2021-03-24'
 column_slug: feature

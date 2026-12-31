@@ -2,7 +2,6 @@
 id: vbh1793n
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2013/01-12-grand-prix-singapore-round-2-pairings
 title: Grand Prix Singapore Round 2 Pairings
 published: '2013-01-12'
 column_slug: event-coverage

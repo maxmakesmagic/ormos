@@ -2,7 +2,6 @@
 id: yn2qbfq0
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2014-12-02'
 column_slug: null

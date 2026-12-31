@@ -2,7 +2,6 @@
 id: 88c8y2xw
 kind: article
 lang: en
-path: /en/articles/faq/2004/09-22-gatherer-frequently-asked-questions
 title: Gatherer Frequently Asked Questions
 published: '2004-09-22'
 column_slug: faq

@@ -2,7 +2,6 @@
 id: 73tad10t
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-09-16'
 column_slug: null

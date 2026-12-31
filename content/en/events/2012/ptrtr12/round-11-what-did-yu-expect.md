@@ -2,7 +2,6 @@
 id: 5yk0m60k
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/round-11-what-did-yu-expect
 title: 'Round 11: What Did Yu Expect?'
 published: '2012-10-20'
 column_slug: null

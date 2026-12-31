@@ -2,7 +2,6 @@
 id: h9nt1a2m
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-03-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hn4n7vgr
 kind: event
 lang: it
-path: /it/events/2016/gpwar16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-10-26'
 column_slug: null

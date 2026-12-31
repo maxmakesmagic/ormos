@@ -2,7 +2,6 @@
 id: yds678a0
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-10-07'
 column_slug: null

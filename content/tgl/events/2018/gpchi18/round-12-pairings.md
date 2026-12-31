@@ -2,7 +2,6 @@
 id: y0404nhs
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-07-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1fsx6bsa
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/william-jensen-hall-of-fame-top-players
 title: WILLIAM JENSEN - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

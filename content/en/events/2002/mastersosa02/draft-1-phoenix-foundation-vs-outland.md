@@ -2,7 +2,6 @@
 id: dzxdwzn2
 kind: event
 lang: en
-path: /en/events/2002/mastersosa02/draft-1-phoenix-foundation-vs-outland
 title: 'Draft 1: Phoenix Foundation vs. Outland'
 published: null
 column_slug: null

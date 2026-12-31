@@ -2,7 +2,6 @@
 id: smjqbfsw
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-14-revised-edition
 title: Revised Edition
 published: '2008-08-14'
 column_slug: feature

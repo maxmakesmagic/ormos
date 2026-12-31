@@ -2,7 +2,6 @@
 id: fk1bbmkh
 kind: event
 lang: en
-path: /en/events/2008/gpind08/no-stopping-jelger
 title: No Stopping Jelger!
 published: null
 column_slug: null

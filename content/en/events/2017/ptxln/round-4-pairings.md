@@ -2,7 +2,6 @@
 id: 8dchp2yk
 kind: event
 lang: en
-path: /en/events/2017/ptxln/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-11-03'
 column_slug: null

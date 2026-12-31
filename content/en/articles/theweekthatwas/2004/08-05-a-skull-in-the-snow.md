@@ -2,7 +2,6 @@
 id: 01vxwx7t
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2004/08-05-a-skull-in-the-snow
 title: A Skull in the Snow
 published: '2004-08-05'
 column_slug: theweekthatwas

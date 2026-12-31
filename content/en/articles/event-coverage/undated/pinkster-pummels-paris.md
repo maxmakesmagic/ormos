@@ -2,7 +2,6 @@
 id: g4vjmyjx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pinkster-pummels-paris
 title: Pinkster Pummels Paris!
 published: null
 column_slug: event-coverage

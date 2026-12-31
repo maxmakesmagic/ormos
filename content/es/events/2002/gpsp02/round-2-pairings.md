@@ -2,7 +2,6 @@
 id: khyxbd8w
 kind: event
 lang: es
-path: /es/events/2002/gpsp02/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

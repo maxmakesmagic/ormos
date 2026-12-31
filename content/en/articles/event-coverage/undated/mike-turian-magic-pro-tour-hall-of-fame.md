@@ -2,7 +2,6 @@
 id: 279d3jj7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mike-turian-magic-pro-tour-hall-of-fame
 title: 'Mike Turian : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

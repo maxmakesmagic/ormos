@@ -2,7 +2,6 @@
 id: q100kxb1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/10-23-propheting-wildly
 title: Propheting Wildly
 published: '2013-10-23'
 column_slug: daily-deck

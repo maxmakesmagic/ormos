@@ -2,7 +2,6 @@
 id: gz00wqyk
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-08-13'
 column_slug: null

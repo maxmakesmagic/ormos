@@ -2,7 +2,6 @@
 id: qh62sap7
 kind: event
 lang: en
-path: /en/events/2017/gpsa17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-04-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2826sv6p
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-round-5-standings
 title: Grand Prix Strasbourg Round 5 Standings
 published: '2013-04-13'
 column_slug: null

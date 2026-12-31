@@ -2,7 +2,6 @@
 id: c00xqeb4
 kind: event
 lang: it
-path: /it/events/2016/ptemn/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-08-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gtpvnf99
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2021-12-28/modern-preliminary
 title: Modern Preliminary
 published: '2021-12-28'
 column_slug: null

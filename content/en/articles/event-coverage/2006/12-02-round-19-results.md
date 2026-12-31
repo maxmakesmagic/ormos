@@ -2,7 +2,6 @@
 id: 5pk894f8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-02-round-19-results
 title: Round 19 Results
 published: '2006-12-02'
 column_slug: event-coverage

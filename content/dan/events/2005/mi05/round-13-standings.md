@@ -2,7 +2,6 @@
 id: 9g91q136
 kind: event
 lang: dan
-path: /dan/events/2005/mi05/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

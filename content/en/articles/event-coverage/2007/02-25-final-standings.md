@@ -2,7 +2,6 @@
 id: v6mwgqpe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-25-final-standings
 title: Final Standings
 published: '2007-02-25'
 column_slug: event-coverage

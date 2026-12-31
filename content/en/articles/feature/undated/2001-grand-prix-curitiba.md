@@ -2,7 +2,6 @@
 id: nk3s3r0c
 kind: article
 lang: en
-path: /en/articles/feature/undated/2001-grand-prix-curitiba
 title: 2001 Grand Prix Curitiba
 published: null
 column_slug: feature

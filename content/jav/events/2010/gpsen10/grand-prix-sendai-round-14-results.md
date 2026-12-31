@@ -2,7 +2,6 @@
 id: 2401xce8
 kind: event
 lang: jav
-path: /jav/events/2010/gpsen10/grand-prix-sendai-round-14-results
 title: Grand Prix-Sendai Round 14 Results
 published: '2010-06-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vagh1kzv
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/12-06-round-5-results
 title: Round 5 Results
 published: '2003-12-06'
 column_slug: event-coverage

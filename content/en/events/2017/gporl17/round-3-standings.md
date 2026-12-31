@@ -2,7 +2,6 @@
 id: r9qhbah8
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-03-25'
 column_slug: null

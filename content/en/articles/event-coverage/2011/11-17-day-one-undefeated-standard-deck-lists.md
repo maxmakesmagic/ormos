@@ -2,7 +2,6 @@
 id: c76cv90w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-day-one-undefeated-standard-deck-lists
 title: Day One Undefeated Standard Deck Lists
 published: '2011-11-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2pm3j36e
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: event-coverage

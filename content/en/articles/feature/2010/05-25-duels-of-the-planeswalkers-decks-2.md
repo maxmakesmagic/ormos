@@ -2,7 +2,6 @@
 id: zjs07ek5
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-25-duels-of-the-planeswalkers-decks-2
 title: Duels of the Planeswalkers Decks
 published: '2010-05-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2xdh57c4
 kind: event
 lang: nl
-path: /nl/events/2010/gpcol10/round-7-green-results
 title: Round 7 Green Results
 published: '2010-07-31'
 column_slug: null

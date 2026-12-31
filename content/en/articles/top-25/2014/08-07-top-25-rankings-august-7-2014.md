@@ -2,7 +2,6 @@
 id: psr7s62m
 kind: article
 lang: en
-path: /en/articles/top-25/2014/08-07-top-25-rankings-august-7-2014
 title: Top 25 Rankings, August 7, 2014
 published: '2014-08-07'
 column_slug: top-25

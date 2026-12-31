@@ -2,7 +2,6 @@
 id: he53pv9g
 kind: event
 lang: de
-path: /de/events/2012/gptor12/grand-prix-toronto-round-10-pairings
 title: Grand Prix Toronto Round 10 Pairings
 published: '2012-12-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d4t8c6fm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-30-grand-prix-atlanta-round-4-standings
 title: Grand Prix Atlanta Round 4 Standings
 published: '2012-06-30'
 column_slug: event-coverage

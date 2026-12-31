@@ -2,7 +2,6 @@
 id: 2tajh279
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/vintage-round-2-results
 title: VINTAGE ROUND 2 RESULTS
 published: '2014-10-26'
 column_slug: null

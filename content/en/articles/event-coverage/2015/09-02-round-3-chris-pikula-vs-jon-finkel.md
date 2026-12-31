@@ -2,7 +2,6 @@
 id: 78yjm536
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-3-chris-pikula-vs-jon-finkel
 title: 'Round 3: Chris Pikula vs. Jon Finkel'
 published: '2015-09-02'
 column_slug: event-coverage

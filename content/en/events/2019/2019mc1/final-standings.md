@@ -2,7 +2,6 @@
 id: wd3r62y3
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/final-standings
 title: Final Standings
 published: '2019-02-26'
 column_slug: null

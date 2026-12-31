@@ -2,7 +2,6 @@
 id: m7x0nb8x
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-2-pairings-blue-bracket
 title: Round 2 Pairings (Blue Bracket)
 published: null
 column_slug: null

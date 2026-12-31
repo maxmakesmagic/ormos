@@ -2,7 +2,6 @@
 id: 88s750am
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-29-grand-prix-shanghairound-14-pairings
 title: Grand Prix ShanghaiRound 14 Pairings
 published: '2012-07-29'
 column_slug: event-coverage

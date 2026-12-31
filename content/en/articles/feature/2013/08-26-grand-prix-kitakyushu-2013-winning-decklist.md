@@ -2,7 +2,6 @@
 id: 1pvpv7h4
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-26-grand-prix-kitakyushu-2013-winning-decklist
 title: Grand Prix Kitakyūshū 2013 Winning Decklist
 published: '2013-08-26'
 column_slug: feature

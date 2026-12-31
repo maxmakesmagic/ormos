@@ -2,7 +2,6 @@
 id: 1v7khg7x
 kind: event
 lang: en
-path: /en/events/2007/worlds07/final-standings
 title: Final Standings
 published: null
 column_slug: null

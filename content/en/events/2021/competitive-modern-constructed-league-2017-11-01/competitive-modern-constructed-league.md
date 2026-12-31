@@ -2,7 +2,6 @@
 id: 86ewxm9p
 kind: event
 lang: en
-path: /en/events/2021/competitive-modern-constructed-league-2017-11-01/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2017-11-01'
 column_slug: null

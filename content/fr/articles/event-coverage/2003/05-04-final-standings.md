@@ -2,7 +2,6 @@
 id: 4k7zf1n7
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2003/05-04-final-standings
 title: Final Standings
 published: '2003-05-04'
 column_slug: event-coverage

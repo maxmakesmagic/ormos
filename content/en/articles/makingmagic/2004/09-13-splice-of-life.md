@@ -2,7 +2,6 @@
 id: map9bm9e
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/09-13-splice-of-life
 title: Splice of Life
 published: '2004-09-13'
 column_slug: makingmagic

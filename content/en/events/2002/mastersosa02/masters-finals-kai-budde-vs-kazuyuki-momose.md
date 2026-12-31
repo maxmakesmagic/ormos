@@ -2,7 +2,6 @@
 id: h26a8hsc
 kind: event
 lang: en
-path: /en/events/2002/mastersosa02/masters-finals-kai-budde-vs-kazuyuki-momose
 title: 'Masters Finals: Kai Budde vs. Kazuyuki Momose'
 published: null
 column_slug: null

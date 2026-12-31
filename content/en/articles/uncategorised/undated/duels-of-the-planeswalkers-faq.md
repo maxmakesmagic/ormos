@@ -2,7 +2,6 @@
 id: keaff54a
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/duels-of-the-planeswalkers-faq
 title: DUELS OF THE PLANESWALKERS FAQ
 published: null
 column_slug: uncategorised

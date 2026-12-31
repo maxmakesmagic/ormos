@@ -2,7 +2,6 @@
 id: zk30bcay
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-05-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wv4z84mh
 kind: event
 lang: en
-path: /en/events/2011/canat11/2011-canada-national-championship-round-7-results
 title: 2011 Canada National Championship - Round 7 Results
 published: '2011-08-19'
 column_slug: null

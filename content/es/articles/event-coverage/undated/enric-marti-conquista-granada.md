@@ -2,7 +2,6 @@
 id: dqacdst5
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/enric-marti-conquista-granada
 title: ¡Enric Martí conquista Granada!
 published: null
 column_slug: event-coverage

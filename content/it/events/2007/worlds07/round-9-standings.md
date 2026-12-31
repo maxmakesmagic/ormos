@@ -2,7 +2,6 @@
 id: 4chm2jf9
 kind: event
 lang: it
-path: /it/events/2007/worlds07/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

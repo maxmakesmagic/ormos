@@ -2,7 +2,6 @@
 id: 6gnkbh60
 kind: event
 lang: it
-path: /it/events/2009/gppra09/grand-prix-prague-2009-round-2-standings-green-bracket
 title: 'Grand Prix Prague 2009: Round 2 Standings, Green Bracket'
 published: '2009-09-05'
 column_slug: null

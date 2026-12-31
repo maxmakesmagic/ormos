@@ -2,7 +2,6 @@
 id: x67nq2en
 kind: article
 lang: en
-path: /en/articles/announcements/2023/09-08-sheldon-menery-magic-great-passes
 title: Sheldon Menery, Magic Great, Passes
 published: '2023-09-08'
 column_slug: announcements

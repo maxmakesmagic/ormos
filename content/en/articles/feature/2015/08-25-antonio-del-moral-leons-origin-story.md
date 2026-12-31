@@ -2,7 +2,6 @@
 id: jrnfqqtc
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-25-antonio-del-moral-leons-origin-story
 title: Antonio Del Moral León's Origin Story
 published: '2015-08-25'
 column_slug: feature

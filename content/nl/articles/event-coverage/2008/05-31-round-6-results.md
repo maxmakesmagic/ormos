@@ -2,7 +2,6 @@
 id: 13wws9fr
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-31-round-6-results
 title: Round 6 Results
 published: '2008-05-31'
 column_slug: event-coverage

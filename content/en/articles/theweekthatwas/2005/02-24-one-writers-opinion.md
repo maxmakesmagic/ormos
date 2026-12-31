@@ -2,7 +2,6 @@
 id: 7agx2jph
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/02-24-one-writers-opinion
 title: One Writer’s Opinion
 published: '2005-02-24'
 column_slug: theweekthatwas

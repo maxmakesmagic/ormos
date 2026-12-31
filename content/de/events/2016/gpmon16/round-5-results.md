@@ -2,7 +2,6 @@
 id: z3a9ef58
 kind: event
 lang: de
-path: /de/events/2016/gpmon16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-07-30'
 column_slug: null

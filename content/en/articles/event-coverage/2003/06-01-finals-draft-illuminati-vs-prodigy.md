@@ -2,7 +2,6 @@
 id: y1r334e2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-01-finals-draft-illuminati-vs-prodigy
 title: 'Finals Draft: Illuminati vs. Prodigy'
 published: '2003-06-01'
 column_slug: event-coverage

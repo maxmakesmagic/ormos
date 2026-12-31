@@ -2,7 +2,6 @@
 id: mfqzkqyd
 kind: event
 lang: it
-path: /it/events/2008/gppar08/blue-bracket-standings-round-7
 title: 'Blue Bracket: Standings Round 7'
 published: '2008-10-18'
 column_slug: null

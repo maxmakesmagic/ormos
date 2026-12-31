@@ -2,7 +2,6 @@
 id: amsm2ewp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/08-03-ur-dragon-this-on
 title: Ur Dragon This On
 published: '2012-08-03'
 column_slug: daily-deck

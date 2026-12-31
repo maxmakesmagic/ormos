@@ -2,7 +2,6 @@
 id: v6hndv4w
 kind: event
 lang: nob
-path: /nob/events/2020/gpdet18/round-7-standings
 title: Round 7 Standings
 published: '2018-09-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wp9mf8zj
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-08-29'
 column_slug: null

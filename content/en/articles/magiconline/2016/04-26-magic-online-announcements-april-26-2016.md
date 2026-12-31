@@ -2,7 +2,6 @@
 id: 160y33q1
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/04-26-magic-online-announcements-april-26-2016
 title: Magic Online Announcements April 26, 2016
 published: '2016-04-26'
 column_slug: magiconline

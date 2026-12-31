@@ -2,7 +2,6 @@
 id: 6te5fkcm
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-7-pairings-green-bracket
 title: Round 7 Pairings (Green Bracket)
 published: null
 column_slug: null

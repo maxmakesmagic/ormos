@@ -2,7 +2,6 @@
 id: 1js2r9e4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-olivier-ruel-vs-jinpei-hassaku
 title: 'Round 5: Olivier Ruel vs. Jinpei Hassaku'
 published: null
 column_slug: event-coverage

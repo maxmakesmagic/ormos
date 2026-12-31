@@ -2,7 +2,6 @@
 id: wdv1d7mc
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-26-merchandise-maintenance
 title: Merchandise Maintenance
 published: '2012-10-26'
 column_slug: feature

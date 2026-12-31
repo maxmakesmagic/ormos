@@ -2,7 +2,6 @@
 id: 9h2rcacv
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-round-3-standings
 title: Grand Prix Shanghai 2011 - Round 3 Standings
 published: '2011-08-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qtja33aw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-world-championships-round-17-results
 title: World Championships Round 17 Results
 published: '2011-11-19'
 column_slug: event-coverage

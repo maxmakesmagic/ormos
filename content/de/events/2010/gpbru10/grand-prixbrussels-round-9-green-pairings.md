@@ -2,7 +2,6 @@
 id: 2ex7ee43
 kind: event
 lang: de
-path: /de/events/2010/gpbru10/grand-prixbrussels-round-9-green-pairings
 title: 'Grand Prix–Brussels: Round 9 Green Pairings'
 published: '2010-03-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: x7tyvgr3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/08-17-state-of-design-2020
 title: State of Design 2020
 published: '2020-08-17'
 column_slug: makingmagic

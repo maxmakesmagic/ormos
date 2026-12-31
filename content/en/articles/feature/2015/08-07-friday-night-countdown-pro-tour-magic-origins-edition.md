@@ -2,7 +2,6 @@
 id: edgtc3tz
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-07-friday-night-countdown-pro-tour-magic-origins-edition
 title: 'Friday Night Countdown: Pro Tour Magic Origins Edition'
 published: '2015-08-07'
 column_slug: feature

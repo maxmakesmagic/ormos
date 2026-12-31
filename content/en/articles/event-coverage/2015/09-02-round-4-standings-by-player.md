@@ -2,7 +2,6 @@
 id: a5e14jfm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-4-standings-by-player
 title: Round 4 Standings (By Player)
 published: '2015-09-02'
 column_slug: event-coverage

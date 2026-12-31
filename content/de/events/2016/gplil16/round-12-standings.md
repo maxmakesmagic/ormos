@@ -2,7 +2,6 @@
 id: gcwe4jfa
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-08-24'
 column_slug: null

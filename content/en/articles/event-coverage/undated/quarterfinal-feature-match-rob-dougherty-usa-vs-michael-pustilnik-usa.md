@@ -2,7 +2,6 @@
 id: ba35b90q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-rob-dougherty-usa-vs-michael-pustilnik-usa
 title: 'Quarterfinal Feature Match: Rob Dougherty (USA) vs. Michael Pustilnik (USA)'
 published: null
 column_slug: event-coverage

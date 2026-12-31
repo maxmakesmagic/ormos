@@ -2,7 +2,6 @@
 id: yq0g6hsr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-10-top-8-luis-scott-vargas-vs-jarron-puszet
 title: 'Top 8: Luis Scott-Vargas vs Jarron Puszet'
 published: '2010-10-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 10dzmhak
 kind: article
 lang: en
-path: /en/articles/arcana/2007/02-07-ten-generations-of-chronozoa
 title: Ten Generations of Chronozoa
 published: '2007-02-07'
 column_slug: arcana

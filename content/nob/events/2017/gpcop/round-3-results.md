@@ -2,7 +2,6 @@
 id: j13zk2ym
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-05-27'
 column_slug: null

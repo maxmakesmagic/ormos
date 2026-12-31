@@ -2,7 +2,6 @@
 id: eswkjyad
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-16-round-8-standings
 title: Round 8 Standings
 published: '2010-08-16'
 column_slug: event-coverage

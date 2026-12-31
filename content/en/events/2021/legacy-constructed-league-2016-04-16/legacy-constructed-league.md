@@ -2,7 +2,6 @@
 id: ng10ncx2
 kind: event
 lang: en
-path: /en/events/2021/legacy-constructed-league-2016-04-16/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-04-16'
 column_slug: null

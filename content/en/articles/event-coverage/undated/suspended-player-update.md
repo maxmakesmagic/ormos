@@ -2,7 +2,6 @@
 id: pbjwvskw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/suspended-player-update
 title: Suspended Player Update
 published: null
 column_slug: event-coverage

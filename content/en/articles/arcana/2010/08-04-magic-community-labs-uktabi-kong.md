@@ -2,7 +2,6 @@
 id: ds7p8591
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-04-magic-community-labs-uktabi-kong
 title: 'Magic Community Labs: Uktabi Kong'
 published: '2010-08-04'
 column_slug: arcana

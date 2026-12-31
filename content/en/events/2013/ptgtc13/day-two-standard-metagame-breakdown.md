@@ -2,7 +2,6 @@
 id: 9ars2fx4
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/day-two-standard-metagame-breakdown
 title: Day Two Standard Metagame Breakdown
 published: '2013-02-16'
 column_slug: null

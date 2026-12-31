@@ -2,7 +2,6 @@
 id: 7zpvzvtx
 kind: event
 lang: en
-path: /en/events/2019/gporl18/top-stories-of-grand-prix-orlando-2018
 title: Top Stories of Grand Prix Orlando 2018
 published: '2018-08-13'
 column_slug: null

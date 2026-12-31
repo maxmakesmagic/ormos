@@ -2,7 +2,6 @@
 id: 5v8k69yh
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/12-09-booster-quest
 title: Booster Quest!
 published: '2009-12-09'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: c2aqhrya
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

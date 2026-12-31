@@ -2,7 +2,6 @@
 id: s1ayd3z5
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/top-8-team-profiles
 title: Top 8 Team Profiles
 published: '2015-12-12'
 column_slug: null

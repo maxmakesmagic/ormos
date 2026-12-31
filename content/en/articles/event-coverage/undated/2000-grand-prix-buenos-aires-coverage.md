@@ -2,7 +2,6 @@
 id: x94742sf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-grand-prix-buenos-aires-coverage
 title: 2000 Grand Prix Buenos Aires Coverage
 published: null
 column_slug: event-coverage

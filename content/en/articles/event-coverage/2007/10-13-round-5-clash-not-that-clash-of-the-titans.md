@@ -2,7 +2,6 @@
 id: mm2zn7dt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-13-round-5-clash-not-that-clash-of-the-titans
 title: 'Round 5: Clash (Not That Clash) of the Titans'
 published: '2007-10-13'
 column_slug: event-coverage

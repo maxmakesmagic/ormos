@@ -2,7 +2,6 @@
 id: j2crm69n
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-11-round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-06-11'
 column_slug: event-coverage

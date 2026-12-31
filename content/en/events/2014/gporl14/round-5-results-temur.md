@@ -2,7 +2,6 @@
 id: q0ewpnyc
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-5-results-temur
 title: ROUND 5 RESULTS - TEMUR
 published: '2014-10-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xs7pacxf
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/09-04-round-11-results
 title: Round 11 Results
 published: '2005-09-04'
 column_slug: event-coverage

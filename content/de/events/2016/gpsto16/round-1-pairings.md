@@ -2,7 +2,6 @@
 id: 3s520s75
 kind: event
 lang: de
-path: /de/events/2016/gpsto16/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-07-08'
 column_slug: null

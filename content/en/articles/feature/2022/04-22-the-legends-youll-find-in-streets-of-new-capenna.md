@@ -2,7 +2,6 @@
 id: h8js8p08
 kind: article
 lang: en
-path: /en/articles/feature/2022/04-22-the-legends-youll-find-in-streets-of-new-capenna
 title: The Legends You'll Find in Streets of New Capenna
 published: '2022-04-22'
 column_slug: feature

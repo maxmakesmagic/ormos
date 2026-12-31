@@ -2,7 +2,6 @@
 id: jhx0r7hv
 kind: event
 lang: it
-path: /it/events/2013/gprio13/grand-prix-rio-de-janeiro-final-standings
 title: Grand Prix Rio De Janeiro Final Standings
 published: '2013-03-10'
 column_slug: null

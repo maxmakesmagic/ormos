@@ -2,7 +2,6 @@
 id: t817dkr5
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-round-4-results
 title: ROUND 4 RESULTS
 published: '2014-06-28'
 column_slug: feature

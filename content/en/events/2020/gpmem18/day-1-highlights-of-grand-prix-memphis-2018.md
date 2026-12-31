@@ -2,7 +2,6 @@
 id: vqhwgda5
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/day-1-highlights-of-grand-prix-memphis-2018
 title: Day 1 Highlights of Grand Prix Memphis 2018
 published: '2018-02-25'
 column_slug: null

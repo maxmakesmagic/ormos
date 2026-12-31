@@ -2,7 +2,6 @@
 id: dpz9g8s5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/last-samurai-2016-17-team-series
 title: Last Samurai | 2016-17 Team Series
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9f7e99j6
 kind: article
 lang: en
-path: /en/articles/feature/2021/11-08-innistrad-crimson-vow-commander-decklists
 title: 'Innistrad: Crimson Vow Commander Decklists'
 published: '2021-11-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 68hwayyh
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-68hwayyh
 title: 9-32 DECKLISTS
 published: 2017-03-12
 event_code: null

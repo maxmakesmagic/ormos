@@ -2,7 +2,6 @@
 id: 6pk9wemp
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/02-16-step-into-the-neon-arcade
 title: Step into the Neon Arcade
 published: '2022-02-16'
 column_slug: mtg-arena

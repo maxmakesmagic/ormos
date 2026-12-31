@@ -2,7 +2,6 @@
 id: j11mnd6q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-round-9-schietkoe-vs-the-unusual-suspects
 title: 'Round 9: Schietkoe vs. The Unusual Suspects'
 published: '2004-04-18'
 column_slug: event-coverage

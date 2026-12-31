@@ -2,7 +2,6 @@
 id: 965jcpta
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-24-grand-prix-chicago-2012-trials
 title: Grand Prix Chicago 2012 Trials
 published: '2012-08-24'
 column_slug: feature

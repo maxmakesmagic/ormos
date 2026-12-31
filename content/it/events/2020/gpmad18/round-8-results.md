@@ -2,7 +2,6 @@
 id: ejjrtvs3
 kind: event
 lang: it
-path: /it/events/2020/gpmad18/round-8-results
 title: Round 8 Results
 published: '2018-03-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a953rd8n
 kind: article
 lang: it
-path: /it/articles/feature/2002/12-23-legioni-game-features
 title: Legioni game features
 published: '2002-12-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7c06a5w7
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-05-31'
 column_slug: null

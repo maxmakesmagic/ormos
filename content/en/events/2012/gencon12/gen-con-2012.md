@@ -2,7 +2,6 @@
 id: 40n84vn3
 kind: event
 lang: en
-path: /en/events/2012/gencon12/gen-con-2012
 title: Gen Con 2012
 published: '2012-08-17'
 column_slug: null

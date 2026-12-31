@@ -2,7 +2,6 @@
 id: s74pyqr6
 kind: article
 lang: en
-path: /en/articles/arcana/2009/02-04-how-to-draw-a-nucklavee
 title: How to Draw a Nucklavee
 published: '2009-02-04'
 column_slug: arcana

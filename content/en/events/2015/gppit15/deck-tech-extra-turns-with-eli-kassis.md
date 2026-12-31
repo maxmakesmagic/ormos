@@ -2,7 +2,6 @@
 id: a3sap59b
 kind: event
 lang: en
-path: /en/events/2015/gppit15/deck-tech-extra-turns-with-eli-kassis
 title: 'Deck Tech: Extra Turns with Eli Kassis'
 published: '2015-11-22'
 column_slug: null

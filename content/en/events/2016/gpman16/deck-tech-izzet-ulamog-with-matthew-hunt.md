@@ -2,7 +2,6 @@
 id: qtty4rmc
 kind: event
 lang: en
-path: /en/events/2016/gpman16/deck-tech-izzet-ulamog-with-matthew-hunt
 title: 'Deck Tech: Izzet Ulamog with Matthew Hunt'
 published: '2016-05-29'
 column_slug: null

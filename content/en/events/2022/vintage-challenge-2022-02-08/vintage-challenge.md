@@ -2,7 +2,6 @@
 id: v5xe107g
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2022-02-08/vintage-challenge
 title: Vintage Challenge
 published: '2022-02-08'
 column_slug: null

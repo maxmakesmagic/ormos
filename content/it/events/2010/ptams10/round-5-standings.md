@@ -2,7 +2,6 @@
 id: 42erddpf
 kind: event
 lang: it
-path: /it/events/2010/ptams10/round-5-standings
 title: Round 5 Standings
 published: '2010-09-03'
 column_slug: null

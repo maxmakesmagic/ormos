@@ -2,7 +2,6 @@
 id: kfwpjqxp
 kind: event
 lang: es
-path: /es/events/2012/gpmex12/grand-prix-mexico-city-round-14-results
 title: Grand Prix Mexico City Round 14 Results
 published: '2012-03-25'
 column_slug: null

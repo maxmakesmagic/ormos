@@ -2,7 +2,6 @@
 id: 3x3q9msc
 kind: event
 lang: en
-path: /en/events/2003/mastersven03/quarterfinal-draft-illuminati-vs-courtneys-boys
 title: 'Quarterfinal Draft: Illuminati vs. Courtney''s Boys'
 published: null
 column_slug: null

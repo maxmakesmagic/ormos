@@ -2,7 +2,6 @@
 id: k78ch56w
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-16-pairings
 title: ROUND 16 PAIRINGS
 published: '2016-10-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2gv98w1f
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/reforging-the-format
 title: Reforging the Format
 published: '2015-02-01'
 column_slug: null

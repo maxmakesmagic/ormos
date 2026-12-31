@@ -2,7 +2,6 @@
 id: yjfvddgb
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-09-duels-of-the-planeswalkers-slider
 title: Duels of the Planeswalkers Slider
 published: '2008-12-09'
 column_slug: feature

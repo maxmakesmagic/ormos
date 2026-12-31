@@ -2,7 +2,6 @@
 id: j4tzvgc0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-draft-1-raphael-levy
 title: 'Draft 1: Raphael Levy'
 published: '2002-08-15'
 column_slug: event-coverage

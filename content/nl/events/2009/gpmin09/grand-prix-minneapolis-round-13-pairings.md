@@ -2,7 +2,6 @@
 id: ze3dwg1v
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-13-pairings
 title: 'Grand Prix Minneapolis: Round 13 Pairings'
 published: '2009-11-15'
 column_slug: null

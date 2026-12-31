@@ -2,7 +2,6 @@
 id: 8twvf5x0
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/quarterfinals-anton-jonsson-vs-masashi-oiso
 title: 'Quarterfinals: Anton Jonsson vs. Masashi Oiso'
 published: null
 column_slug: null

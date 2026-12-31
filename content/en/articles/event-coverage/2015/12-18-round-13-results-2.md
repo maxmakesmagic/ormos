@@ -2,7 +2,6 @@
 id: cz0pvm7j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-13-results-2
 title: Round 13 Results
 published: '2015-12-18'
 column_slug: event-coverage

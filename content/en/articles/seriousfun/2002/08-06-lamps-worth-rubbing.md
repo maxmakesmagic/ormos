@@ -2,7 +2,6 @@
 id: 8kwmntsg
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/08-06-lamps-worth-rubbing
 title: Lamps Worth Rubbing
 published: '2002-08-06'
 column_slug: seriousfun

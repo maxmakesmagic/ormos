@@ -2,7 +2,6 @@
 id: 29dxk3hz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-31-sealed-deck-1-your-move-games
 title: 'Sealed Deck 1: Your Move Games'
 published: '2003-05-31'
 column_slug: event-coverage

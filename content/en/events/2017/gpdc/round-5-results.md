@@ -2,7 +2,6 @@
 id: 9c5wh4sa
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-09-02'
 column_slug: null

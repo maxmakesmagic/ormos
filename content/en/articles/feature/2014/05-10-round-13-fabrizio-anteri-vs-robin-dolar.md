@@ -2,7 +2,6 @@
 id: k44ftgdf
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-10-round-13-fabrizio-anteri-vs-robin-dolar
 title: 'ROUND 13: FABRIZIO ANTERI VS. ROBIN DOLAR'
 published: '2014-05-10'
 column_slug: feature

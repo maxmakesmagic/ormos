@@ -2,7 +2,6 @@
 id: 2epcryq0
 kind: event
 lang: it
-path: /it/events/2017/gpbol17/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2017-05-07'
 column_slug: null

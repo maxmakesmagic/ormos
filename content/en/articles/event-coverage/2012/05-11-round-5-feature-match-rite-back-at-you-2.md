@@ -2,7 +2,6 @@
 id: xpb57aj6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-11-round-5-feature-match-rite-back-at-you-2
 title: 'Round 5 Feature Match: Rite Back At You!'
 published: '2012-05-11'
 column_slug: event-coverage

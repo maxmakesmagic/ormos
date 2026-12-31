@@ -2,7 +2,6 @@
 id: 1xmka2e0
 kind: deck
 lang: en
-path: /en/decks/semifinals-draft-decklists-anteri-royde-sajgalik-and-maij-rosada-schafer-1xmka2e0
 title: 'Semifinals Draft Decklists: Anteri/Royde/Sajgalik and Maij/Rosada/Schäfer'
 published: 2015-05-17
 event_code: null

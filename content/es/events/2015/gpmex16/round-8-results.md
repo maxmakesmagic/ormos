@@ -2,7 +2,6 @@
 id: n3f294k7
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-01-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z3dnfcw6
 kind: event
 lang: nob
-path: /nob/events/2016/gpsyd16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-07-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cherk2jb
 kind: event
 lang: en
-path: /en/events/2020/modern-event-2019-10-13/modern-event
 title: Modern Event
 published: '2019-10-13'
 column_slug: null

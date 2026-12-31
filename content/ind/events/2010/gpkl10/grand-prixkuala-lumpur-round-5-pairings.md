@@ -2,7 +2,6 @@
 id: e7k4sahf
 kind: event
 lang: ind
-path: /ind/events/2010/gpkl10/grand-prixkuala-lumpur-round-5-pairings
 title: 'Grand Prix–Kuala Lumpur: Round 5 Pairings'
 published: '2010-03-13'
 column_slug: null

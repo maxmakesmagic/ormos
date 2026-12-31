@@ -2,7 +2,6 @@
 id: gndphn2b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-quick-interviews
 title: Quick Interviews
 published: '2002-05-31'
 column_slug: event-coverage

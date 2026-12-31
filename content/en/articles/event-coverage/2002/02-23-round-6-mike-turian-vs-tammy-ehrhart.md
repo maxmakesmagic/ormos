@@ -2,7 +2,6 @@
 id: 9cemr30g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-23-round-6-mike-turian-vs-tammy-ehrhart
 title: 'Round 6: Mike Turian vs. Tammy Ehrhart'
 published: '2002-02-23'
 column_slug: event-coverage

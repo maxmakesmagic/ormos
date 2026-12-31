@@ -2,7 +2,6 @@
 id: 4j3accb7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-auction-of-champions-standings
 title: Auction of Champions Standings
 published: '2000-01-01'
 column_slug: event-coverage

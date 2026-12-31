@@ -2,7 +2,6 @@
 id: f0b8c85p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-23-grand-prix-vancouverround-1-standings
 title: Grand Prix VancouverRound 1 Standings
 published: '2012-06-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 259rnv1s
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/01-25-the-frown-yard
 title: The Frown Yard
 published: '2013-01-25'
 column_slug: daily-deck

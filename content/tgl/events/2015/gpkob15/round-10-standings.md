@@ -2,7 +2,6 @@
 id: ze69k5fw
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkob15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-11-23'
 column_slug: null

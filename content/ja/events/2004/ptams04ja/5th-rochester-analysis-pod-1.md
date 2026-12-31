@@ -2,7 +2,6 @@
 id: 67fvadwh
 kind: event
 lang: ja
-path: /ja/events/2004/ptams04ja/5th-rochester-analysis-pod-1
 title: '5th Rochester Analysis: Pod 1'
 published: null
 column_slug: null

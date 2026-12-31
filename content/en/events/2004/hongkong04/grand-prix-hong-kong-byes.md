@@ -2,7 +2,6 @@
 id: q1sgnzr1
 kind: event
 lang: en
-path: /en/events/2004/hongkong04/grand-prix-hong-kong-byes
 title: Grand Prix Hong Kong Byes
 published: null
 column_slug: null

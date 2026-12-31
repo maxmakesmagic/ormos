@@ -2,7 +2,6 @@
 id: e6vts8ws
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-9-william-jensen-vs-steve-wolfman
 title: 'Round 9: William Jensen vs. Steve Wolfman'
 published: null
 column_slug: null

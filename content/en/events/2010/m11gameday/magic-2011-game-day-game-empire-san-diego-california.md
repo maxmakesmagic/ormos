@@ -2,7 +2,6 @@
 id: 4f2pgq2a
 kind: event
 lang: en
-path: /en/events/2010/m11gameday/magic-2011-game-day-game-empire-san-diego-california
 title: 'Magic 2011 Game Day: Game Empire, San Diego, California'
 published: null
 column_slug: null

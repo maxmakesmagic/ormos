@@ -2,7 +2,6 @@
 id: dhh2h4f8
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-01-i-never-metagame-i-didnt-like-the-history-of-the-magic-metagame
 title: 'I Never Metagame I Didn''t Like: The History of the Magic Metagame'
 published: '2009-06-01'
 column_slug: feature

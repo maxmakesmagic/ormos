@@ -2,7 +2,6 @@
 id: fwd0j2sy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-07-finals-the-golden-spike
 title: 'Finals: The Golden Spike'
 published: '2009-06-07'
 column_slug: event-coverage

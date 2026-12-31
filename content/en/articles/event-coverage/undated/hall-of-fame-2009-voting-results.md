@@ -2,7 +2,6 @@
 id: dds8qq20
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hall-of-fame-2009-voting-results
 title: HALL OF FAME 2009 VOTING RESULTS
 published: null
 column_slug: event-coverage

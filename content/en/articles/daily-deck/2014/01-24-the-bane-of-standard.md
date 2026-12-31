@@ -2,7 +2,6 @@
 id: 37t39974
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-24-the-bane-of-standard
 title: The Bane of Standard?
 published: '2014-01-24'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 78jcg35x
 kind: article
 lang: en
-path: /en/articles/announcements/2019/08-19-bringing-mtg-arena-to-more-players-and-places-this-winter
 title: Bringing MTG Arena to More Players and Places This Winter
 published: '2019-08-19'
 column_slug: announcements

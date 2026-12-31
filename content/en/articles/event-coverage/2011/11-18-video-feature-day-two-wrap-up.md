@@ -2,7 +2,6 @@
 id: j5k1bdk1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-video-feature-day-two-wrap-up
 title: 'Video Feature: Day Two Wrap-up'
 published: '2011-11-18'
 column_slug: event-coverage

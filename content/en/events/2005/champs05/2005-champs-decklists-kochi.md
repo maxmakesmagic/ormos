@@ -2,7 +2,6 @@
 id: 1pfvhm3w
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-kochi
 title: '2005 Champs Decklists: Kochi'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dxfb32vk
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-02-03'
 column_slug: null

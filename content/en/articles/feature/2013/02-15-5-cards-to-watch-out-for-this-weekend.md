@@ -2,7 +2,6 @@
 id: 37aqdb8s
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-15-5-cards-to-watch-out-for-this-weekend
 title: 5 Cards to Watch Out For This Weekend
 published: '2013-02-15'
 column_slug: feature

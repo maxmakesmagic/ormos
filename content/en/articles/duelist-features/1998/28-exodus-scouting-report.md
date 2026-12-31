@@ -2,7 +2,6 @@
 id: '56427276'
 kind: article
 lang: en
-path: /en/articles/duelist-features/1998/28-exodus-scouting-report
 title: Exodus Scouting Report
 published: '1998'
 column_slug: duelist-features

@@ -2,7 +2,6 @@
 id: hajvxrnk
 kind: event
 lang: it
-path: /it/events/2013/gprio13/grand-prix-rio-de-janeiro-round-3-standings
 title: Grand Prix Rio De Janeiro Round 3 Standings
 published: '2013-03-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vp4hncnt
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-05-03'
 column_slug: null

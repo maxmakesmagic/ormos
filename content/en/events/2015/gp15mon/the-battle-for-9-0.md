@@ -2,7 +2,6 @@
 id: 4x1tkts9
 kind: event
 lang: en
-path: /en/events/2015/gp15mon/the-battle-for-9-0
 title: The Battle for 9-0
 published: '2015-07-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fpb7tv8a
 kind: article
 lang: en
-path: /en/articles/feature/2021/10-20-secret-lair-extra-life-2021
 title: 'Secret Lair: Extra Life 2021'
 published: '2021-10-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: tzj11scb
 kind: event
 lang: de
-path: /de/events/2006/gernat06/round-8-pods
 title: Round 8 Pods
 published: null
 column_slug: null

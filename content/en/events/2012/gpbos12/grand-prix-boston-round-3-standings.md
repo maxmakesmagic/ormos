@@ -2,7 +2,6 @@
 id: 5r3y8h5j
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/grand-prix-boston-round-3-standings
 title: Grand Prix Boston Round 3 Standings
 published: '2012-08-25'
 column_slug: null

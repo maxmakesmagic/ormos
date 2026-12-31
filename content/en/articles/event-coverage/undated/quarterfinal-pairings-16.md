@@ -2,7 +2,6 @@
 id: bntpap0w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-pairings-16
 title: Quarterfinal Pairings
 published: null
 column_slug: event-coverage

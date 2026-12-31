@@ -2,7 +2,6 @@
 id: 2e6315wg
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2020-06-01/vintage-preliminary
 title: Vintage Preliminary
 published: '2020-06-01'
 column_slug: null

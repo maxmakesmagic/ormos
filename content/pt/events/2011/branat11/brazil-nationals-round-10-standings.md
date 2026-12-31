@@ -2,7 +2,6 @@
 id: fm2kdwt9
 kind: event
 lang: pt
-path: /pt/events/2011/branat11/brazil-nationals-round-10-standings
 title: Brazil Nationals Round 10 Standings
 published: '2011-09-18'
 column_slug: null

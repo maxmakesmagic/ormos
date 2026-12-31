@@ -2,7 +2,6 @@
 id: jy3xcgy4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-21-2007-magic-invitational-blog
 title: 2007 Magic Invitational Blog
 published: '2007-10-21'
 column_slug: event-coverage

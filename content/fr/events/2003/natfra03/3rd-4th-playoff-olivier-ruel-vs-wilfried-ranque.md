@@ -2,7 +2,6 @@
 id: y53chb8q
 kind: event
 lang: fr
-path: /fr/events/2003/natfra03/3rd-4th-playoff-olivier-ruel-vs-wilfried-ranque
 title: '3rd/4th Playoff: Olivier Ruel vs. Wilfried Ranque'
 published: null
 column_slug: null

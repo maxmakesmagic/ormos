@@ -2,7 +2,6 @@
 id: 5w4dwy22
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/12-01-throwing-it-back-red-style
 title: Throwing it Back Red Style
 published: '2004-12-01'
 column_slug: swimmingwithsharks

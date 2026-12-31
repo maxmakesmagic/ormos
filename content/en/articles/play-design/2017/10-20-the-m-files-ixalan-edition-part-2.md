@@ -2,7 +2,6 @@
 id: pny6yvtk
 kind: article
 lang: en
-path: /en/articles/play-design/2017/10-20-the-m-files-ixalan-edition-part-2
 title: 'The M-Files: Ixalan Edition, Part 2'
 published: '2017-10-20'
 column_slug: play-design

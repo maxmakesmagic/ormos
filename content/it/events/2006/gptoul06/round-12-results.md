@@ -2,7 +2,6 @@
 id: 81ahdcqh
 kind: event
 lang: it
-path: /it/events/2006/gptoul06/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

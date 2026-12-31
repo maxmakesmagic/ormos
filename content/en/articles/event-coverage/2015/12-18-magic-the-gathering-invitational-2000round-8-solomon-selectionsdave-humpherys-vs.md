@@ -2,7 +2,6 @@
 id: z63ssep1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-magic-the-gathering-invitational-2000round-8-solomon-selectionsdave-humpherys-vs
 title: 'Magic: The Gathering Invitational 2000Round 8 Solomon SelectionsDave Humpherys
   vs. Koichiro Maki'
 published: '2015-12-18'

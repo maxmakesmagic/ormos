@@ -2,7 +2,6 @@
 id: e944sknv
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/round-3-standings-by-player
 title: Round 3 Standings (by Player)
 published: null
 column_slug: event-coverage

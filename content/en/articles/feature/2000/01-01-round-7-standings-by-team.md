@@ -2,7 +2,6 @@
 id: 9tt7q3y1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-7-standings-by-team
 title: Round 7 Standings (by Team)
 published: '2000-01-01'
 column_slug: feature

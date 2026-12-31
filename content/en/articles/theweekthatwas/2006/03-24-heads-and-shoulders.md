@@ -2,7 +2,6 @@
 id: g6a5sz2m
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/03-24-heads-and-shoulders
 title: Heads and Shoulders
 published: '2006-03-24'
 column_slug: theweekthatwas

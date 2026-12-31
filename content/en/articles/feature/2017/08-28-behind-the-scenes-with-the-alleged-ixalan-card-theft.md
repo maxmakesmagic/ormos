@@ -2,7 +2,6 @@
 id: dt8xzbc6
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-28-behind-the-scenes-with-the-alleged-ixalan-card-theft
 title: Behind the Scenes with the Alleged Ixalan Card Theft
 published: '2017-08-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: yzw4bv9e
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-semifinal-2-ash-webster-vs-nam-sung-wook
 title: SEMIFINAL 2 - ASH WEBSTER VS. NAM SUNG-WOOK
 published: '2014-03-02'
 column_slug: feature

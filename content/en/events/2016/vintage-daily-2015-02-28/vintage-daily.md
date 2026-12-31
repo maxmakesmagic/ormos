@@ -2,7 +2,6 @@
 id: vahkbrpp
 kind: event
 lang: en
-path: /en/events/2016/vintage-daily-2015-02-28/vintage-daily
 title: Vintage Daily
 published: '2015-02-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 066xkn0n
 kind: event
 lang: jav
-path: /jav/events/2019/gphk18/round-13-standings
 title: Round 13 Standings
 published: '2018-09-11'
 column_slug: null

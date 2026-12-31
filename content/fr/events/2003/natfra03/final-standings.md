@@ -2,7 +2,6 @@
 id: apyr8qjp
 kind: event
 lang: fr
-path: /fr/events/2003/natfra03/final-standings
 title: Final Standings
 published: null
 column_slug: null

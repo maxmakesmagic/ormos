@@ -2,7 +2,6 @@
 id: yfchksw0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-10-pairings-for-grand-prix-sydney-2010
 title: Pairings for Grand Prix Sydney 2010
 published: '2010-10-10'
 column_slug: event-coverage

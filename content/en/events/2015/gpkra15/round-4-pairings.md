@@ -2,7 +2,6 @@
 id: ndfywkzx
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-04-19'
 column_slug: null

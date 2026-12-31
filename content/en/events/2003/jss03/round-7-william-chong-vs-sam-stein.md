@@ -2,7 +2,6 @@
 id: tw80n7f9
 kind: event
 lang: en
-path: /en/events/2003/jss03/round-7-william-chong-vs-sam-stein
 title: 'Round 7: William Chong vs. Sam Stein'
 published: null
 column_slug: null

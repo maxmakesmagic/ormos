@@ -2,7 +2,6 @@
 id: nz3wygm3
 kind: event
 lang: de
-path: /de/events/2011/ptphi11/pro-tour-philadelphia-final-standings
 title: Pro Tour Philadelphia Final Standings
 published: '2011-09-04'
 column_slug: null

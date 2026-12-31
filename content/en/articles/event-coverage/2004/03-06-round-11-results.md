@@ -2,7 +2,6 @@
 id: q2293752
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-06-round-11-results
 title: Round 11 Results
 published: '2004-03-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yh2m4vpa
 kind: event
 lang: en
-path: /en/events/2013/mocs12/magic-online-championship-round-8-pairings
 title: Magic Online Championship Round 8 Pairings
 published: '2013-02-23'
 column_slug: null

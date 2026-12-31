@@ -2,7 +2,6 @@
 id: py6xvdd2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-grand-prix-shizuoka
 title: 2001 Grand Prix Shizuoka
 published: null
 column_slug: event-coverage

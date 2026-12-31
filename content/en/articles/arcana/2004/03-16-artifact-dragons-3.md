@@ -2,7 +2,6 @@
 id: s65a0xwy
 kind: article
 lang: en
-path: /en/articles/arcana/2004/03-16-artifact-dragons-3
 title: Artifact dragons
 published: '2004-03-16'
 column_slug: arcana

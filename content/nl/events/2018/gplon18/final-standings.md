@@ -2,7 +2,6 @@
 id: 0esycn40
 kind: event
 lang: nl
-path: /nl/events/2018/gplon18/final-standings
 title: Final Standings
 published: '2018-01-29'
 column_slug: null

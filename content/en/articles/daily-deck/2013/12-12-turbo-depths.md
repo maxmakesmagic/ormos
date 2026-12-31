@@ -2,7 +2,6 @@
 id: 3xf2bbxj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-12-turbo-depths
 title: Turbo-Depths
 published: '2013-12-12'
 column_slug: daily-deck

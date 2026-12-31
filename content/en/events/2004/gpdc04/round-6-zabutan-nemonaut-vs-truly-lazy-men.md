@@ -2,7 +2,6 @@
 id: hht5dk72
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/round-6-zabutan-nemonaut-vs-truly-lazy-men
 title: 'Round 6: Zabutan Nemonaut vs. Truly Lazy Men'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5hfadmw4
 kind: event
 lang: en
-path: /en/events/2016/ptkld/single-card-spotlight-aetherworks-marvel
 title: 'Single Card Spotlight: Aetherworks Marvel'
 published: '2016-10-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cyvkb6n8
 kind: article
 lang: en
-path: /en/articles/arcana/2013/12-05-the-returned
 title: The Returned
 published: '2013-12-05'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: q0kw7mg4
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/vs-7
 title: '準々決勝: 志村 一郎 vs. 信下 淳'
 published: '2005-09-02'
 column_slug: null

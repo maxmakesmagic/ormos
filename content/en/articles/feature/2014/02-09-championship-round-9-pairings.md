@@ -2,7 +2,6 @@
 id: 12xj25h5
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-09-championship-round-9-pairings
 title: Championship Round 9 Pairings
 published: '2014-02-09'
 column_slug: feature

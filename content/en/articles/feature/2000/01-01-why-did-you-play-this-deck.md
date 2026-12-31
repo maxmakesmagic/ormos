@@ -2,7 +2,6 @@
 id: 31wyyppk
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-why-did-you-play-this-deck
 title: Why Did You Play This Deck?
 published: '2000-01-01'
 column_slug: feature

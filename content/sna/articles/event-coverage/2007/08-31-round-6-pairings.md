@@ -2,7 +2,6 @@
 id: nmxmtptk
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/08-31-round-6-pairings
 title: Round 6 Pairings
 published: '2007-08-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sjbynqhq
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-07-29'
 column_slug: null

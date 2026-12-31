@@ -2,7 +2,6 @@
 id: mnewg729
 kind: event
 lang: jav
-path: /jav/events/2003/jpfin02/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

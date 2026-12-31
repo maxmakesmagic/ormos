@@ -2,7 +2,6 @@
 id: h58caq7t
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/12-28-from-the-kitchen-table-to-friday-night-magic
 title: From the Kitchen Table to Friday Night Magic
 published: '2016-12-28'
 column_slug: uncategorised

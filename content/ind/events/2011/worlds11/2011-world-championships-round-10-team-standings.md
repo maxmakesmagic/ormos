@@ -2,7 +2,6 @@
 id: y2203egf
 kind: event
 lang: ind
-path: /ind/events/2011/worlds11/2011-world-championships-round-10-team-standings
 title: 2011 World Championships Round 10 Team Standings
 published: '2011-11-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5bfgbszq
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-09-the-rise-of-kozilek
 title: The Rise of Kozilek
 published: '2015-12-09'
 column_slug: feature

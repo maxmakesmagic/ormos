@@ -2,7 +2,6 @@
 id: 65vj435j
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/da-rosa-reigns-supreme-in-singapore
 title: da Rosa Reigns Supreme in Singapore
 published: null
 column_slug: event-coverage

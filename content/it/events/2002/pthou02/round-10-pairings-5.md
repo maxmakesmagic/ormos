@@ -2,7 +2,6 @@
 id: p9y908g7
 kind: event
 lang: it
-path: /it/events/2002/pthou02/round-10-pairings-5
 title: Round 10 Pairings
 published: null
 column_slug: null

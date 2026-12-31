@@ -2,7 +2,6 @@
 id: q6cg3kyf
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/blue-bracket-round-9-results
 title: BLUE BRACKET ROUND 9 RESULTS
 published: '2010-11-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9vc37j26
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-10-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4gnqvfv6
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-semifinals-nova-vs-one-spin
 title: 'Pro Tour Atlanta Semifinals: Nova vs. One Spin'
 published: null
 column_slug: null

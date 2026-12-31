@@ -2,7 +2,6 @@
 id: h7qmhb0t
 kind: event
 lang: en
-path: /en/events/2016/gptok16/finals-riku-kumagai-naya-midrange-vs-kazushige-suzuki-grixis-control
 title: 'Finals: Riku Kumagai (Naya Midrange) vs. Kazushige Suzuki (Grixis Control)'
 published: '2016-05-08'
 column_slug: null

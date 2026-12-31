@@ -2,7 +2,6 @@
 id: q00134vm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-10-saturday-7-56-p-m-traveling-with-team-mtg-mint-card
 title: Saturday, 7:56 p.m. – Traveling with Team MTG Mint Card
 published: '2014-05-10'
 column_slug: event-coverage

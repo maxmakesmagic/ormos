@@ -2,7 +2,6 @@
 id: 1zw24c37
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-sealed-deck-1-potato-nation
 title: 'Sealed Deck #1: Potato Nation'
 published: '2000-01-01'
 column_slug: event-coverage

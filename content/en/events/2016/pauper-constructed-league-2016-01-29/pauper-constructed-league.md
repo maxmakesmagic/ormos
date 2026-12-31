@@ -2,7 +2,6 @@
 id: rwc60ep2
 kind: event
 lang: en
-path: /en/events/2016/pauper-constructed-league-2016-01-29/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-01-29'
 column_slug: null

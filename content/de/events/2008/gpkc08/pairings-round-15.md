@@ -2,7 +2,6 @@
 id: 9q8paae7
 kind: event
 lang: de
-path: /de/events/2008/gpkc08/pairings-round-15
 title: Pairings Round 15
 published: '2008-10-18'
 column_slug: null

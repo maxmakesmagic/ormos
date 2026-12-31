@@ -2,7 +2,6 @@
 id: 4mesnc45
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/05-13-2009-regionals-top-8-deck-lists
 title: 2009 Regionals Top 8 Deck Lists
 published: '2009-05-13'
 column_slug: event-coverage

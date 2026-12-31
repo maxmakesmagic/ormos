@@ -2,7 +2,6 @@
 id: phc6s1k8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/losers-bracket-finals-feature-match-cael-mcgann-vs-michael-mercer
 title: 'Loser''s Bracket Finals Feature Match: Cael McGann vs. Michael Mercer'
 published: null
 column_slug: event-coverage

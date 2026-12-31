@@ -2,7 +2,6 @@
 id: k7vvp2k5
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-13-standings
 title: 'Grand-Prix Rotterdam: Round 13 Standings'
 published: '2009-02-21'
 column_slug: null

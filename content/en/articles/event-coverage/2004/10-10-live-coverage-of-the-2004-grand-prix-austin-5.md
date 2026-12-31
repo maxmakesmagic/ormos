@@ -2,7 +2,6 @@
 id: 8a9k4jfj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-10-live-coverage-of-the-2004-grand-prix-austin-5
 title: Live Coverage of the 2004 Grand Prix Austin
 published: '2004-10-10'
 column_slug: event-coverage

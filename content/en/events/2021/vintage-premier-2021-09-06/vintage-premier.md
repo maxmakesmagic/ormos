@@ -2,7 +2,6 @@
 id: mtthkhwh
 kind: event
 lang: en
-path: /en/events/2021/vintage-premier-2021-09-06/vintage-premier
 title: Vintage Premier
 published: '2021-09-06'
 column_slug: null

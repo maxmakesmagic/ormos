@@ -2,7 +2,6 @@
 id: 9eb3gn44
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/yokohama-masters-deck-analysis-the-end-of-masters
 title: Yokohama Masters Deck Analysis - The End of Masters
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ehp626fp
 kind: event
 lang: nl
-path: /nl/events/2013/gpsyd13/grand-prix-sydney-round-10-standings
 title: Grand Prix Sydney Round 10 Standings
 published: '2013-01-20'
 column_slug: null

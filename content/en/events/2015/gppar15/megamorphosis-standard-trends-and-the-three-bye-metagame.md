@@ -2,7 +2,6 @@
 id: wzg2z3zn
 kind: event
 lang: en
-path: /en/events/2015/gppar15/megamorphosis-standard-trends-and-the-three-bye-metagame
 title: 'Megamorphosis: Standard Trends and the Three-Bye Metagame'
 published: '2015-05-09'
 column_slug: null

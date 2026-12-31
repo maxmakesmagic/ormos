@@ -2,7 +2,6 @@
 id: pyjm1k25
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpyok13/grand-prix-yokohama-black-round-9-pairings
 title: Grand Prix Yokohama Black Round 9 Pairings
 published: '2013-03-02'
 column_slug: null

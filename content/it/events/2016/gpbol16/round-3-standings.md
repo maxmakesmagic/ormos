@@ -2,7 +2,6 @@
 id: 9wn4dt77
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-03-05'
 column_slug: null

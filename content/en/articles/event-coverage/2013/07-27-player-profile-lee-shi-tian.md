@@ -2,7 +2,6 @@
 id: ma4jnd1h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-27-player-profile-lee-shi-tian
 title: 'Player Profile: Lee Shi Tian'
 published: '2013-07-27'
 column_slug: event-coverage

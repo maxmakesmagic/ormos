@@ -2,7 +2,6 @@
 id: 9j6d179v
 kind: event
 lang: en
-path: /en/events/2008/usnat08/quarterfinals-the-gift-of-the-magi
 title: 'Quarterfinals: The Gift of the Magi'
 published: null
 column_slug: null

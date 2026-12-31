@@ -2,7 +2,6 @@
 id: fvs2gt95
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/10-26-set-the-target-be-the-man
 title: Set the Target. Be the Man.
 published: '2006-10-26'
 column_slug: swimmingwithsharks

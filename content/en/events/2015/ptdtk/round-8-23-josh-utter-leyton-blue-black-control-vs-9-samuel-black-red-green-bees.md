@@ -2,7 +2,6 @@
 id: 4jvz9npz
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-8-23-josh-utter-leyton-blue-black-control-vs-9-samuel-black-red-green-bees
 title: 'Round 8: (23) Josh Utter-Leyton (Blue-Black Control) vs. (9) Samuel Black
   (Red-Green Bees)'
 published: '2015-04-10'

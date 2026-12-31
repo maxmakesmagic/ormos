@@ -2,7 +2,6 @@
 id: eymzfe2z
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/03-26-sunbond
 title: Sunbond
 published: '2014-03-26'
 column_slug: wallpapers

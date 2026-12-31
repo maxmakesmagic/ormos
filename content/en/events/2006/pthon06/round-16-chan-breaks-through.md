@@ -2,7 +2,6 @@
 id: b61e3465
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-16-chan-breaks-through
 title: 'Round 16: Chan Breaks Through'
 published: null
 column_slug: null

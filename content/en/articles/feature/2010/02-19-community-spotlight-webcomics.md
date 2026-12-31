@@ -2,7 +2,6 @@
 id: emv38m8d
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-19-community-spotlight-webcomics
 title: 'Community Spotlight: Webcomics'
 published: '2010-02-19'
 column_slug: feature

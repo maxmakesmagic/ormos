@@ -2,7 +2,6 @@
 id: ce3ya0fv
 kind: article
 lang: en
-path: /en/articles/feature/2005/06-13-the-hardest-tournament-you-will-ever-love-to-play-in
 title: The Hardest Tournament You Will Ever Love To Play In
 published: '2005-06-13'
 column_slug: feature

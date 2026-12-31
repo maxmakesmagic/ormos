@@ -2,7 +2,6 @@
 id: b2x9x7wq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-28-round-2-shoved-under-the-plow
 title: 'Round 2: Shoved Under the Plow'
 published: '2012-08-28'
 column_slug: event-coverage

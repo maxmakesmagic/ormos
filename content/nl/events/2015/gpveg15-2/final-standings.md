@@ -2,7 +2,6 @@
 id: nbntfg32
 kind: event
 lang: nl
-path: /nl/events/2015/gpveg15-2/final-standings
 title: FINAL STANDINGS
 published: '2015-06-02'
 column_slug: null

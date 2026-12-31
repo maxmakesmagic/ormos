@@ -2,7 +2,6 @@
 id: 7q670nr5
 kind: event
 lang: es
-path: /es/events/2013/gpsnt13/grand-prix-santiago-2013-round-10-standings
 title: Grand Prix Santiago 2013 Round 10 Standings
 published: '2013-11-03'
 column_slug: null

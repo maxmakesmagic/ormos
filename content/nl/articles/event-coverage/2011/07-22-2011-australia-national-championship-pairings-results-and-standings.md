@@ -2,7 +2,6 @@
 id: ez8qww7b
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/07-22-2011-australia-national-championship-pairings-results-and-standings
 title: 2011 Australia National Championship - Pairings, Results, and Standings
 published: '2011-07-22'
 column_slug: event-coverage

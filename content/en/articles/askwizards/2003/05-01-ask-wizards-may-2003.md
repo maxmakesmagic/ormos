@@ -2,7 +2,6 @@
 id: xdz3mzg5
 kind: article
 lang: en
-path: /en/articles/askwizards/2003/05-01-ask-wizards-may-2003
 title: Ask Wizards - May, 2003
 published: '2003-05-01'
 column_slug: askwizards

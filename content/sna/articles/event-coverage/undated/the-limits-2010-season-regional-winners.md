@@ -2,7 +2,6 @@
 id: ph9qzq1m
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/the-limits-2010-season-regional-winners
 title: The Limits 2010 Season Regional Winners
 published: null
 column_slug: event-coverage

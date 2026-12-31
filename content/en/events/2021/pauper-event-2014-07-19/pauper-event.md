@@ -2,7 +2,6 @@
 id: 0gwvz4mt
 kind: event
 lang: en
-path: /en/events/2021/pauper-event-2014-07-19/pauper-event
 title: Pauper Event
 published: '2014-07-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k1731zr5
 kind: event
 lang: en
-path: /en/events/2018/pt25a/round-2-pairings
 title: Round 2 Pairings
 published: '2018-08-02'
 column_slug: null

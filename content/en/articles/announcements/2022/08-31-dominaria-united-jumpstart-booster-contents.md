@@ -2,7 +2,6 @@
 id: 4xjq58mk
 kind: article
 lang: en
-path: /en/articles/announcements/2022/08-31-dominaria-united-jumpstart-booster-contents
 title: Dominaria United Jumpstart Booster Contents
 published: '2022-08-31'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: 06m1nbe3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-feature-match-round-11-daniel-zink-vs-sebastian-zink
 title: 'Feature Match Round 11: Daniel Zink vs. Sebastian Zink'
 published: '2003-11-23'
 column_slug: event-coverage

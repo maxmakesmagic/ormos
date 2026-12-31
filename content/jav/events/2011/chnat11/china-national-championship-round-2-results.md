@@ -2,7 +2,6 @@
 id: gjzq4ent
 kind: event
 lang: jav
-path: /jav/events/2011/chnat11/china-national-championship-round-2-results
 title: China National Championship Round 2 Results
 published: '2011-07-01'
 column_slug: null

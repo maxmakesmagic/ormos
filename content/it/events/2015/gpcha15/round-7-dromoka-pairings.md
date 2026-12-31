@@ -2,7 +2,6 @@
 id: vyx5mev0
 kind: event
 lang: it
-path: /it/events/2015/gpcha15/round-7-dromoka-pairings
 title: ROUND 7 DROMOKA PAIRINGS
 published: '2015-06-13'
 column_slug: null

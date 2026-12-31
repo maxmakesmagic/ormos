@@ -2,7 +2,6 @@
 id: 0gsma5zd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-pro-tour-nagoya-round-14-pairings
 title: Pro Tour Nagoya Round 14 Pairings
 published: '2011-06-10'
 column_slug: event-coverage

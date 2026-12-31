@@ -2,7 +2,6 @@
 id: s1fktyz8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-01-pro-tourberlin-round-15-trace-buster-buster
 title: 'Pro Tour–Berlin Round 15: Trace Buster Buster'
 published: '2008-11-01'
 column_slug: event-coverage

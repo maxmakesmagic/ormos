@@ -2,7 +2,6 @@
 id: fct0xhk9
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/08-20-mail-i-am
 title: Mail, I Am
 published: '2012-08-20'
 column_slug: from-the-lab

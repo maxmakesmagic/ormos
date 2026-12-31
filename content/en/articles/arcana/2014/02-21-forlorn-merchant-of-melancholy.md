@@ -2,7 +2,6 @@
 id: 44m8ky04
 kind: article
 lang: en
-path: /en/articles/arcana/2014/02-21-forlorn-merchant-of-melancholy
 title: Forlorn Merchant of Melancholy
 published: '2014-02-21'
 column_slug: arcana

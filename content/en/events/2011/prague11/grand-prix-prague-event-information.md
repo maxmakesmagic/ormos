@@ -2,7 +2,6 @@
 id: a4wyw7es
 kind: event
 lang: en
-path: /en/events/2011/prague11/grand-prix-prague-event-information
 title: Grand Prix Prague Event Information
 published: '2011-03-23'
 column_slug: null

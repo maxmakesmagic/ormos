@@ -2,7 +2,6 @@
 id: yjf44gad
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/11-13-the-grandest-of-scales
 title: The Grandest of Scales
 published: '2014-11-13'
 column_slug: perilous-research

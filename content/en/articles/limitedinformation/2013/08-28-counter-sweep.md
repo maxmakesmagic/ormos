@@ -2,7 +2,6 @@
 id: pka02mj1
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/08-28-counter-sweep
 title: Counter Sweep
 published: '2013-08-28'
 column_slug: limitedinformation

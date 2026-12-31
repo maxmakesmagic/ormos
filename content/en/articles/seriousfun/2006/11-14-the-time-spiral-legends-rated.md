@@ -2,7 +2,6 @@
 id: 14dqwzn7
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/11-14-the-time-spiral-legends-rated
 title: The Time Spiral Legends, Rated!
 published: '2006-11-14'
 column_slug: seriousfun

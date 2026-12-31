@@ -2,7 +2,6 @@
 id: djp1tws3
 kind: event
 lang: nob
-path: /nob/events/2013/gpsd13/grand-prix-san-diego-round-4-standings
 title: Grand Prix San Diego Round 4 Standings
 published: '2013-03-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d2k63nxp
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-7-cmd-vs-a-little-too-sick
 title: 'Round 7: CMD vs. A Little Too Sick'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bdy96jwy
 kind: event
 lang: tgl
-path: /tgl/events/2020/2018natjp/round-10-pairings
 title: Round 10 Pairings
 published: '2018-09-07'
 column_slug: null

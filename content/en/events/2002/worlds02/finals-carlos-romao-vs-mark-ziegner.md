@@ -2,7 +2,6 @@
 id: q744h5ww
 kind: event
 lang: en
-path: /en/events/2002/worlds02/finals-carlos-romao-vs-mark-ziegner
 title: 'Finals: Carlos Romao vs. Mark Ziegner'
 published: null
 column_slug: null

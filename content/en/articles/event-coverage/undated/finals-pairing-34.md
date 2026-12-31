@@ -2,7 +2,6 @@
 id: yf6v998x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-pairing-34
 title: Finals Pairing
 published: null
 column_slug: event-coverage

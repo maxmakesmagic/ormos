@@ -2,7 +2,6 @@
 id: snesmygp
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/round-9-standings
 title: Round 9 Standings
 published: '2018-11-07'
 column_slug: null

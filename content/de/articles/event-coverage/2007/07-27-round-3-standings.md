@@ -2,7 +2,6 @@
 id: 957ezrmg
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/07-27-round-3-standings
 title: Round 3 Standings
 published: '2007-07-27'
 column_slug: event-coverage

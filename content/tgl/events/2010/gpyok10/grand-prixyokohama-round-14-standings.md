@@ -2,7 +2,6 @@
 id: dk26anp4
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpyok10/grand-prixyokohama-round-14-standings
 title: 'Grand Prix–Yokohama: Round 14 Standings'
 published: '2010-03-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t3jn2vgj
 kind: article
 lang: en
-path: /en/articles/arcana/2012/06-27-magic-at-san-diego-comic-con
 title: Magic at San Diego Comic Con
 published: '2012-06-27'
 column_slug: arcana

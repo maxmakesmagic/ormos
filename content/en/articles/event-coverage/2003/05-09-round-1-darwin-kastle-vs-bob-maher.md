@@ -2,7 +2,6 @@
 id: n4p0dep6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-round-1-darwin-kastle-vs-bob-maher
 title: 'Round 1: Darwin Kastle vs. Bob Maher'
 published: '2003-05-09'
 column_slug: event-coverage

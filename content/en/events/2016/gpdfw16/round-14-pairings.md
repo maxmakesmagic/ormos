@@ -2,7 +2,6 @@
 id: k5gm39s1
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-11-06'
 column_slug: null

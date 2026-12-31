@@ -2,7 +2,6 @@
 id: txcc18r1
 kind: event
 lang: en
-path: /en/events/2002/gpfuku02/quick-interview
 title: Quick Interview
 published: null
 column_slug: null

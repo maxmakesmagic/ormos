@@ -2,7 +2,6 @@
 id: pwexqtds
 kind: event
 lang: nl
-path: /nl/events/2007/ptcol96/pro-tour-columbus-1996-results
 title: Pro Tour Columbus 1996 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4pe37tv1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-feature-match-round-2-josh-rider-vs-lukas-egloff
 title: 'Feature Match Round 2: Josh Rider vs. Lukas Egloff'
 published: '2003-08-23'
 column_slug: event-coverage

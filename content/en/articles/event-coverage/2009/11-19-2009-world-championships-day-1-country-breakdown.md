@@ -2,7 +2,6 @@
 id: 62162b8q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-19-2009-world-championships-day-1-country-breakdown
 title: '2009 World Championships: Day 1 Country Breakdown'
 published: '2009-11-19'
 column_slug: event-coverage

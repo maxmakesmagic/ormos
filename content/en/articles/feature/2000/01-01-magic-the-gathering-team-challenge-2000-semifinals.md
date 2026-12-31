@@ -2,7 +2,6 @@
 id: jwmbwz00
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-magic-the-gathering-team-challenge-2000-semifinals
 title: 'Magic: The Gathering Team Challenge 2000 Semifinals'
 published: '2000-01-01'
 column_slug: feature

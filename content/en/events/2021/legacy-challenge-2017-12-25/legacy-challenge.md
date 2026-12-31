@@ -2,7 +2,6 @@
 id: tsv0546k
 kind: event
 lang: en
-path: /en/events/2021/legacy-challenge-2017-12-25/legacy-challenge
 title: Legacy Challenge
 published: '2017-12-25'
 column_slug: null

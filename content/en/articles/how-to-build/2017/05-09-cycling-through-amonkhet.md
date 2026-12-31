@@ -2,7 +2,6 @@
 id: jbdcbpjf
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/05-09-cycling-through-amonkhet
 title: Cycling through Amonkhet
 published: '2017-05-09'
 column_slug: how-to-build

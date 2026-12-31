@@ -2,7 +2,6 @@
 id: ecb6ssyy
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: event-coverage

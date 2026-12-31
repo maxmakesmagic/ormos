@@ -2,7 +2,6 @@
 id: v9pandgh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/final-standings-by-score-11
 title: Final Standings (by Score)
 published: null
 column_slug: event-coverage

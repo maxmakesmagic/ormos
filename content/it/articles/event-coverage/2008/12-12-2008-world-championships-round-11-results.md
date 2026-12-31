@@ -2,7 +2,6 @@
 id: yyzcncp0
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/12-12-2008-world-championships-round-11-results
 title: '2008 World Championships: Round 11 Results'
 published: '2008-12-12'
 column_slug: event-coverage

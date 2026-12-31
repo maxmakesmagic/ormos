@@ -2,7 +2,6 @@
 id: s3w2kyn2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/06-26-appreciating-the-spectacle-of-grand-prix-las-vegas
 title: Appreciating the Spectacle of Grand Prix Las Vegas
 published: '2013-06-26'
 column_slug: makingmagic

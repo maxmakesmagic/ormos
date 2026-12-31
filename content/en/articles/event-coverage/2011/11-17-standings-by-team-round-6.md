@@ -2,7 +2,6 @@
 id: w1er5671
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-standings-by-team-round-6
 title: 'Standings by Team: Round 6'
 published: '2011-11-17'
 column_slug: event-coverage

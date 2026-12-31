@@ -2,7 +2,6 @@
 id: h7fvykh4
 kind: event
 lang: de
-path: /de/events/2017/gpind17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-08-26'
 column_slug: null

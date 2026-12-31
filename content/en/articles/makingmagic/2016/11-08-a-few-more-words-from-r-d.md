@@ -2,7 +2,6 @@
 id: e3pq5dw1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/11-08-a-few-more-words-from-r-d
 title: A Few More Words from R&D
 published: '2016-11-08'
 column_slug: makingmagic

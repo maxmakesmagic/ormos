@@ -2,7 +2,6 @@
 id: e7ahj3b7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-09-video-deck-tech-mono-black-with-jasper-johnson-epstein
 title: 'Video Deck Tech: Mono-Black with Jasper Johnson-Epstein'
 published: '2012-02-09'
 column_slug: event-coverage

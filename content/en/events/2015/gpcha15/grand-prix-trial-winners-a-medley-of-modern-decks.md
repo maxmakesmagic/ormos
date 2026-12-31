@@ -2,7 +2,6 @@
 id: ctdgjsvr
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/grand-prix-trial-winners-a-medley-of-modern-decks
 title: 'Grand Prix Trial Winners: A Medley of Modern Decks'
 published: '2015-06-13'
 column_slug: null

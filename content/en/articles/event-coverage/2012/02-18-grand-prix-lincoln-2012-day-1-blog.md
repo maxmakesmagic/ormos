@@ -2,7 +2,6 @@
 id: j8fyjsn9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-18-grand-prix-lincoln-2012-day-1-blog
 title: Grand Prix Lincoln 2012 - Day 1 Blog
 published: '2012-02-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tcf7bh48
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/04-03-something-old-new-borrowed-and-colourless
 title: Something Old, New, Borrowed, and Colourless
 published: '2008-04-03'
 column_slug: houseofcards

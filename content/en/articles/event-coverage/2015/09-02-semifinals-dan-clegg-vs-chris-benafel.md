@@ -2,7 +2,6 @@
 id: wamyxd2f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-semifinals-dan-clegg-vs-chris-benafel
 title: 'Semifinals: Dan Clegg vs. Chris Benafel'
 published: '2015-09-02'
 column_slug: event-coverage

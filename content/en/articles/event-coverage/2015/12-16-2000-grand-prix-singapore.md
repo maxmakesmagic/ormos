@@ -2,7 +2,6 @@
 id: nsb2wm7j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-2000-grand-prix-singapore
 title: 2000 Grand Prix Singapore
 published: '2015-12-16'
 column_slug: event-coverage

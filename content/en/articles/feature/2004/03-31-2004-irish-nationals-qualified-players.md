@@ -2,7 +2,6 @@
 id: 96tmwxe3
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-31-2004-irish-nationals-qualified-players
 title: 2004 Irish Nationals Qualified Players
 published: '2004-03-31'
 column_slug: feature

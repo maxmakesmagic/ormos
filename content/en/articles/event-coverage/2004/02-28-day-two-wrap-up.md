@@ -2,7 +2,6 @@
 id: r13nwymr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-28-day-two-wrap-up
 title: 'Day Two: Wrap-Up'
 published: '2004-02-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h5dbt6bn
 kind: event
 lang: en
-path: /en/events/2015/gpkob15/finals-joe-soh-vs-takuma-morofuji
 title: 'Finals: Joe Soh vs. Takuma Morofuji'
 published: '2015-11-22'
 column_slug: null

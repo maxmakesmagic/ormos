@@ -2,7 +2,6 @@
 id: sw6vdxq0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/10-05-standard-temur-unwritten
 title: Standard Temur Unwritten
 published: '2015-10-05'
 column_slug: daily-deck

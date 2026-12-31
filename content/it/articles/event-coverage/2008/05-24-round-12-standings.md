@@ -2,7 +2,6 @@
 id: nrbj2smg
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/05-24-round-12-standings
 title: Round 12 Standings
 published: '2008-05-24'
 column_slug: event-coverage

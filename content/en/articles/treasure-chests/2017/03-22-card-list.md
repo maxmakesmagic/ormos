@@ -2,7 +2,6 @@
 id: 7bfd7hdw
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2017/03-22-card-list
 title: 'Magic Online Treasure Chests: March 22, 2017 (1)'
 column_slug: treasure-chests
 column: Treasure Chests

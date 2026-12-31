@@ -2,7 +2,6 @@
 id: 3e19d507
 kind: article
 lang: en
-path: /en/articles/duelist-features/1997/16-fifth-times-a-charm
 title: 'Fifth Time''s a Charm: A First Look at Magic''s Newest Addition--er, Edition'
 published: '1997'
 column_slug: duelist-features

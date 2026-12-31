@@ -2,7 +2,6 @@
 id: d77g2k35
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-21-quarterfinals-washing-the-world-away
 title: 'Quarterfinals: Washing the World Away'
 published: '2012-10-21'
 column_slug: event-coverage

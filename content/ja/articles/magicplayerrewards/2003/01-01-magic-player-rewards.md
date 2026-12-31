@@ -2,7 +2,6 @@
 id: b3rhy045
 kind: article
 lang: ja
-path: /ja/articles/magicplayerrewards/2003/01-01-magic-player-rewards
 title: マジック•プレイヤー報奨プログラム
 published: '2003-01-01'
 column_slug: magicplayerrewards

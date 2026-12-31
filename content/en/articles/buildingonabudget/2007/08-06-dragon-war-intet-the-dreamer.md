@@ -2,7 +2,6 @@
 id: 46qvkfy0
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/08-06-dragon-war-intet-the-dreamer
 title: 'Dragon War: Intet, the Dreamer!'
 published: '2007-08-06'
 column_slug: buildingonabudget

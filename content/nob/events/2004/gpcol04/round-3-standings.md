@@ -2,7 +2,6 @@
 id: 25mp44v7
 kind: event
 lang: nob
-path: /nob/events/2004/gpcol04/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

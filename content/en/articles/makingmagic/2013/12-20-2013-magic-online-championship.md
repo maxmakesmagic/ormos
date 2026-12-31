@@ -2,7 +2,6 @@
 id: pqb5g1xd
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-20-2013-magic-online-championship
 title: 2013 Magic Online Championship
 published: '2013-12-20'
 column_slug: makingmagic

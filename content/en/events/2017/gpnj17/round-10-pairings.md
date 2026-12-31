@@ -2,7 +2,6 @@
 id: qp2a4ybz
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-03-12'
 column_slug: null

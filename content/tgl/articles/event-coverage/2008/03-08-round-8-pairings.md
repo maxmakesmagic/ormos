@@ -2,7 +2,6 @@
 id: bza5884d
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-08-round-8-pairings
 title: Round 8 Pairings
 published: '2008-03-08'
 column_slug: event-coverage

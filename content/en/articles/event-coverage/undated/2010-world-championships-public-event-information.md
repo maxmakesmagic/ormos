@@ -2,7 +2,6 @@
 id: y1c7745x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2010-world-championships-public-event-information
 title: 2010 World Championships Public Event Information
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dx7hbczm
 kind: event
 lang: ja
-path: /ja/events/2005/mi05/canali-rises-above-to-earn-invite
 title: ライジング・スター部門
 published: null
 column_slug: null

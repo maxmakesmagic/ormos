@@ -2,7 +2,6 @@
 id: eh0vevja
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2014-11-30'
 column_slug: null

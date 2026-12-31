@@ -2,7 +2,6 @@
 id: 82rxd6as
 kind: event
 lang: de
-path: /de/events/2018/gpmin18/round-5-results
 title: Round 5 Results
 published: '2018-07-26'
 column_slug: null

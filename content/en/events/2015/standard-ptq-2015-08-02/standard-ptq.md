@@ -2,7 +2,6 @@
 id: xy6p2b0w
 kind: event
 lang: en
-path: /en/events/2015/standard-ptq-2015-08-02/standard-ptq
 title: Standard PTQ
 published: '2015-08-02'
 column_slug: null

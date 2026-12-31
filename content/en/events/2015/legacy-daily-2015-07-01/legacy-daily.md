@@ -2,7 +2,6 @@
 id: hpyr02be
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-07-01/legacy-daily
 title: Legacy Daily
 published: '2015-07-01'
 column_slug: null

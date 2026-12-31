@@ -2,7 +2,6 @@
 id: wje8gkbz
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/sideboard-headline-2002-06-29-2002-07-02
 title: SideBoard Headline [2002/06/29 - 2002/07/02]
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qje7ejny
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-29-intro-pack-decklists
 title: Intro Pack Decklists
 published: '2014-01-29'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: n6x6xgv7
 kind: event
 lang: nl
-path: /nl/events/2015/gpveg15-2/nissa-round-5-standings
 title: NISSA ROUND 5 STANDINGS
 published: '2015-05-30'
 column_slug: null

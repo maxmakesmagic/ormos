@@ -2,7 +2,6 @@
 id: 9yzch6ek
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-07-23'
 column_slug: null

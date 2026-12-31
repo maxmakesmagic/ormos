@@ -2,7 +2,6 @@
 id: gqs0me33
 kind: event
 lang: en
-path: /en/events/2004/gporl04/2004-grand-prix-orlando-top-8-decks
 title: 2004 Grand Prix Orlando Top 8 Decks
 published: null
 column_slug: null

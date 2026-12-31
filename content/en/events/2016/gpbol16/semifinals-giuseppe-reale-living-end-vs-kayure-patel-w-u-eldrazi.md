@@ -2,7 +2,6 @@
 id: t36ep7n7
 kind: event
 lang: en
-path: /en/events/2016/gpbol16/semifinals-giuseppe-reale-living-end-vs-kayure-patel-w-u-eldrazi
 title: 'Semifinals: Giuseppe Reale (Living End) vs. Kayure Patel (W/U Eldrazi)'
 published: '2016-03-06'
 column_slug: null

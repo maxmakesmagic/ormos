@@ -2,7 +2,6 @@
 id: cncxsnh2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-pairings-round-3
 title: Pairings Round 3
 published: '2011-11-17'
 column_slug: event-coverage

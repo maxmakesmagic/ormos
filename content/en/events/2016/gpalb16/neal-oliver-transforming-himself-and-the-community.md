@@ -2,7 +2,6 @@
 id: 9m4kzsg8
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/neal-oliver-transforming-himself-and-the-community
 title: Neal Oliver Transforming Himself and the Community
 published: '2016-04-17'
 column_slug: null

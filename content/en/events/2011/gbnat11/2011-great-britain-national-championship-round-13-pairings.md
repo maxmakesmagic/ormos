@@ -2,7 +2,6 @@
 id: r52ns1s6
 kind: event
 lang: en
-path: /en/events/2011/gbnat11/2011-great-britain-national-championship-round-13-pairings
 title: 2011 Great Britain National Championship - Round 13 Pairings
 published: '2011-08-20'
 column_slug: null

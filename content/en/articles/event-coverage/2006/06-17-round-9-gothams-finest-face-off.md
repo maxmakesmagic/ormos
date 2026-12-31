@@ -2,7 +2,6 @@
 id: xq8rphwn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-round-9-gothams-finest-face-off
 title: 'Round 9: Gotham''s Finest Face Off'
 published: '2006-06-17'
 column_slug: event-coverage

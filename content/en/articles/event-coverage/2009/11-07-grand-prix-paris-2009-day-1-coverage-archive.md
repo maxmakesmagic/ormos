@@ -2,7 +2,6 @@
 id: frhxe0cc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-07-grand-prix-paris-2009-day-1-coverage-archive
 title: 'Grand Prix Paris 2009: Day 1 Coverage Archive'
 published: '2009-11-07'
 column_slug: event-coverage

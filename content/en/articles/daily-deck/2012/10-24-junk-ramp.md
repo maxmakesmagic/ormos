@@ -2,7 +2,6 @@
 id: hgtft8tj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/10-24-junk-ramp
 title: Junk Ramp
 published: '2012-10-24'
 column_slug: daily-deck

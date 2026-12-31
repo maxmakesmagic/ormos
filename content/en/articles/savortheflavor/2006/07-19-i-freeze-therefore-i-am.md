@@ -2,7 +2,6 @@
 id: rw4fvka2
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/07-19-i-freeze-therefore-i-am
 title: I Freeze, Therefore I Am
 published: '2006-07-19'
 column_slug: savortheflavor

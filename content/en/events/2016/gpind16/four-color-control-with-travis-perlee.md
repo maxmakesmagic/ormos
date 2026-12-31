@@ -2,7 +2,6 @@
 id: 8pj95yf3
 kind: event
 lang: en
-path: /en/events/2016/gpind16/four-color-control-with-travis-perlee
 title: Four-Color Control, with Travis Perlee
 published: '2016-08-28'
 column_slug: null

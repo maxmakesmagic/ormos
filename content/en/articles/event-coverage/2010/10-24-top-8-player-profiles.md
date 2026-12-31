@@ -2,7 +2,6 @@
 id: zefczqy2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-24-top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2010-10-24'
 column_slug: event-coverage

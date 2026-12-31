@@ -2,7 +2,6 @@
 id: bpwsh1ja
 kind: event
 lang: it
-path: /it/events/2008/gpcop08/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

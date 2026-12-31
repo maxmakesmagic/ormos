@@ -2,7 +2,6 @@
 id: jf8rp7eg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-20-judgment-limited-review-white
 title: Judgment Limited Review - White
 published: '2002-05-20'
 column_slug: event-coverage

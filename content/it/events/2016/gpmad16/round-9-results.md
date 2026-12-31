@@ -2,7 +2,6 @@
 id: bhyw0sjb
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-12-03'
 column_slug: null

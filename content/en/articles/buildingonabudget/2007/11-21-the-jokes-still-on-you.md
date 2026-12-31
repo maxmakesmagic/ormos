@@ -2,7 +2,6 @@
 id: jrvmp2pz
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/11-21-the-jokes-still-on-you
 title: The Joke's Still on You!
 published: '2007-11-21'
 column_slug: buildingonabudget

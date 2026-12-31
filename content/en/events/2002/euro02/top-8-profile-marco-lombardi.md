@@ -2,7 +2,6 @@
 id: d9j793hy
 kind: event
 lang: en
-path: /en/events/2002/euro02/top-8-profile-marco-lombardi
 title: 'Top 8 Profile: Marco Lombardi'
 published: null
 column_slug: null

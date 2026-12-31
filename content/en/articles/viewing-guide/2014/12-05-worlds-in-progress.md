@@ -2,7 +2,6 @@
 id: qmw84h9t
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2014/12-05-worlds-in-progress
 title: Worlds in Progress
 published: '2014-12-05'
 column_slug: viewing-guide

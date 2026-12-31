@@ -2,7 +2,6 @@
 id: kxm4dssv
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-20-team-pairings
 title: Round 20 (Team) Pairings
 published: null
 column_slug: null

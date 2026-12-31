@@ -2,7 +2,6 @@
 id: gnpt4asy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-round-12-carlos-barrado-vs-franck-canu
 title: 'Round 12: Carlos Barrado vs. Franck Canu'
 published: '2002-03-24'
 column_slug: event-coverage

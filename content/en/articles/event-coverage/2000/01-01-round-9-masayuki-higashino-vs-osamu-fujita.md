@@ -2,7 +2,6 @@
 id: hr7q8n1w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-masayuki-higashino-vs-osamu-fujita
 title: 'Round 9: Masayuki Higashino vs. Osamu Fujita'
 published: '2000-01-01'
 column_slug: event-coverage

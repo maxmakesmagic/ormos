@@ -2,7 +2,6 @@
 id: tce277s1
 kind: article
 lang: en
-path: /en/articles/feature/2006/11-10-wallpaper-of-the-week-thelonite-hermit
 title: 'Wallpaper of the Week: Thelonite Hermit'
 published: '2006-11-10'
 column_slug: feature

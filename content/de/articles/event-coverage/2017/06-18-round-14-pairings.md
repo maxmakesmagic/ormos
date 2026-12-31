@@ -2,7 +2,6 @@
 id: q1ajvmrw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/06-18-round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-06-18'
 column_slug: event-coverage

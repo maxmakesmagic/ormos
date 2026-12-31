@@ -2,7 +2,6 @@
 id: qssw5r0p
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-03-13'
 column_slug: null

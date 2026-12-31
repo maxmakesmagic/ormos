@@ -2,7 +2,6 @@
 id: 124hrtb2
 kind: event
 lang: en
-path: /en/events/2018/gpsan18/grand-prix-santiago-2018-highlights
 title: Grand Prix Santiago 2018 Highlights
 published: '2018-03-12'
 column_slug: null

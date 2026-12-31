@@ -2,7 +2,6 @@
 id: y9vgs71k
 kind: article
 lang: en
-path: /en/articles/organized-play/2014/11-26-two-gps-and-one-big-week
 title: Two GPs and One Big Week
 published: '2014-11-26'
 column_slug: organized-play

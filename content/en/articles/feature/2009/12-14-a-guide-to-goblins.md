@@ -2,7 +2,6 @@
 id: ybed0r7w
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-14-a-guide-to-goblins
 title: A Guide to Goblins
 published: '2009-12-14'
 column_slug: feature

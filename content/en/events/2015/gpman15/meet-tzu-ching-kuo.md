@@ -2,7 +2,6 @@
 id: 6m4ay9ev
 kind: event
 lang: en
-path: /en/events/2015/gpman15/meet-tzu-ching-kuo
 title: MEET TZU CHING KUO
 published: '2015-01-03'
 column_slug: null

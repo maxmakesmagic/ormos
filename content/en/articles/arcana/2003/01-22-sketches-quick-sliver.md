@@ -2,7 +2,6 @@
 id: hxfy27vm
 kind: article
 lang: en
-path: /en/articles/arcana/2003/01-22-sketches-quick-sliver
 title: 'Sketches: Quick Sliver'
 published: '2003-01-22'
 column_slug: arcana

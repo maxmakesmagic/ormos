@@ -2,7 +2,6 @@
 id: sk018rqm
 kind: event
 lang: en
-path: /en/events/2008/usnat08/finals-jacob-re-ignites-great-chicago-fire
 title: 'Finals: Jacob Re-ignites Great Chicago Fire'
 published: null
 column_slug: null

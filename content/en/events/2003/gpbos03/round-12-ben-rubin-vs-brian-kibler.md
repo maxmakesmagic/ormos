@@ -2,7 +2,6 @@
 id: tvrh67sx
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-12-ben-rubin-vs-brian-kibler
 title: 'Round 12: Ben Rubin vs. Brian Kibler'
 published: null
 column_slug: null

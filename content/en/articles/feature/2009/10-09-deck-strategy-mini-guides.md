@@ -2,7 +2,6 @@
 id: pwrzn48z
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-09-deck-strategy-mini-guides
 title: Deck Strategy Mini-Guides
 published: '2009-10-09'
 column_slug: feature

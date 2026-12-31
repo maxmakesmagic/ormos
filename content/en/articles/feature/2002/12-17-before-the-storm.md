@@ -2,7 +2,6 @@
 id: w0fbbkrr
 kind: article
 lang: en
-path: /en/articles/feature/2002/12-17-before-the-storm
 title: Before the Storm
 published: '2002-12-17'
 column_slug: feature

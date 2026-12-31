@@ -2,7 +2,6 @@
 id: jqcbdqfq
 kind: event
 lang: en
-path: /en/events/2018/pt25a/deck-tech-legacy-deaths-shadow
 title: 'Deck Tech: Legacy Death''s Shadow'
 published: '2018-08-04'
 column_slug: null

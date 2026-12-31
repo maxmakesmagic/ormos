@@ -2,7 +2,6 @@
 id: 4vj17whb
 kind: article
 lang: en
-path: /en/articles/selecting9e/2004/08-09-selecting-ninth-edition-week-9
 title: Selecting Ninth Edition Week 9
 published: '2004-08-09'
 column_slug: selecting9e

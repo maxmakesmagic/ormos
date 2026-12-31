@@ -2,7 +2,6 @@
 id: efv23pg2
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/09-21-all-the-ixalan-grand-prix-playmats
 title: All the Ixalan Grand Prix Playmats
 published: '2017-09-21'
 column_slug: organized-play

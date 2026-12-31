@@ -2,7 +2,6 @@
 id: yzhs1gkz
 kind: article
 lang: en
-path: /en/articles/arcana/2013/11-27-fowl-play-on-magic-online-2
 title: Fowl Play on Magic Online
 published: '2013-11-27'
 column_slug: arcana

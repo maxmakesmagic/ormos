@@ -2,7 +2,6 @@
 id: q36pr4dk
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/is-that-huck-seed
 title: IS THAT HUCK SEED?
 published: '2015-03-14'
 column_slug: null

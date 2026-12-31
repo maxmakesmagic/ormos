@@ -2,7 +2,6 @@
 id: mt15p42s
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-sunday-6-00-p-m-round-6-mishras-picture-book
 title: 'Sunday, 6:00 p.m. – Round 6: Mishra’s Picture Book'
 published: '2013-11-03'
 column_slug: feature

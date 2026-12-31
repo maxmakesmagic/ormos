@@ -2,7 +2,6 @@
 id: tefhvgmk
 kind: event
 lang: nl
-path: /nl/events/2015/gpveg15-2/chandra-round-5-pairings
 title: CHANDRA ROUND 5 PAIRINGS
 published: '2015-05-30'
 column_slug: null

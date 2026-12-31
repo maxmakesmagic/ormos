@@ -2,7 +2,6 @@
 id: t886mfp6
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-08-1st-draft-analysis
 title: 1st Draft Analysis：藤田憲一
 published: '2003-05-08'
 column_slug: event-coverage

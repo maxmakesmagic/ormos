@@ -2,7 +2,6 @@
 id: 1cwfn1hj
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-07-magic-online-theros-championships
 title: Magic Online Theros Championships
 published: '2013-10-07'
 column_slug: feature

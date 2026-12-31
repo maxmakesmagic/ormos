@@ -2,7 +2,6 @@
 id: 7bq480hr
 kind: event
 lang: pt
-path: /pt/events/2003/gpsev03/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

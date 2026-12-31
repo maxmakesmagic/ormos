@@ -2,7 +2,6 @@
 id: crwqtm9q
 kind: article
 lang: en
-path: /en/articles/arcana/2007/04-30-vanilla-doesnt-do-them-justice
 title: '"Vanilla" Doesn''t Do Them Justice'
 published: '2007-04-30'
 column_slug: arcana

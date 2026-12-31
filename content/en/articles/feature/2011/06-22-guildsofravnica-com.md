@@ -2,7 +2,6 @@
 id: 8c4pscbg
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-22-guildsofravnica-com
 title: GuildsofRavnica.com
 published: '2011-06-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8y84e3ff
 kind: article
 lang: fr
-path: /fr/articles/feature/2005/11-14-magic-online-customer-service-survey
 title: Magic Online Customer Service Survey
 published: '2005-11-14'
 column_slug: feature

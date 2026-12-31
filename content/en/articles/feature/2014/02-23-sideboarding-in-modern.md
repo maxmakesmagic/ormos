@@ -2,7 +2,6 @@
 id: jjnczf1n
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-23-sideboarding-in-modern
 title: SIDEBOARDING IN MODERN
 published: '2014-02-23'
 column_slug: feature

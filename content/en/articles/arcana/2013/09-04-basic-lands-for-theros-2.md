@@ -2,7 +2,6 @@
 id: 9ak882r2
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-04-basic-lands-for-theros-2
 title: Basic Lands for Theros
 published: '2013-09-04'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 90dbbn3w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-23-third-place-playoff-andrew-bennett-vs-maitland-cameron
 title: 'Third-Place Playoff: Andrew Bennett vs Maitland Cameron'
 published: '2011-07-23'
 column_slug: event-coverage

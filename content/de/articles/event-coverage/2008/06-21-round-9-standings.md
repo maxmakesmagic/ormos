@@ -2,7 +2,6 @@
 id: 1f2hpgrz
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/06-21-round-9-standings
 title: Round 9 Standings
 published: '2008-06-21'
 column_slug: event-coverage

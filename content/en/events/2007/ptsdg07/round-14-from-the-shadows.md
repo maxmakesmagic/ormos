@@ -2,7 +2,6 @@
 id: 9wn02trm
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/round-14-from-the-shadows
 title: 'Round 14: From the Shadows'
 published: null
 column_slug: null

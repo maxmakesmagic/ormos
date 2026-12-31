@@ -2,7 +2,6 @@
 id: 9tfpm118
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-round-10-feature-match-shaheen-soorani-vs-ben-hayes
 title: 'Round 10: Feature Match – Shaheen Soorani vs. Ben Hayes'
 published: '2011-08-06'
 column_slug: event-coverage

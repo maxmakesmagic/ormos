@@ -2,7 +2,6 @@
 id: wvq9dx0m
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/04-01-super-ficial
 title: SUPER-ficial
 published: '2010-04-01'
 column_slug: top-decks

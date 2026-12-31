@@ -2,7 +2,6 @@
 id: 1nybx3nn
 kind: event
 lang: it
-path: /it/events/2009/gpbar09/grand-prix-barcelona-round-3-pairings-blue-bracket
 title: 'Grand-Prix Barcelona: Round 3 Pairings (Blue Bracket)'
 published: '2009-05-23'
 column_slug: null

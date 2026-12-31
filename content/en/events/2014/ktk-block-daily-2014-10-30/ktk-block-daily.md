@@ -2,7 +2,6 @@
 id: sq22kx2d
 kind: event
 lang: en
-path: /en/events/2014/ktk-block-daily-2014-10-30/ktk-block-daily
 title: KTK Block Daily
 published: '2014-10-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xm6y8yy5
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/finding-the-third-deck
 title: FINDING THE THIRD DECK
 published: '2014-12-06'
 column_slug: null

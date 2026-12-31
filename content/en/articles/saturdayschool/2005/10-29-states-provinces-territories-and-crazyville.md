@@ -2,7 +2,6 @@
 id: nz1t55te
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/10-29-states-provinces-territories-and-crazyville
 title: States, Provinces, Territories, and Crazyville
 published: '2005-10-29'
 column_slug: saturdayschool

@@ -2,7 +2,6 @@
 id: wy2pv3fr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-day-4-recap
 title: Day 4 Recap
 published: '2000-01-01'
 column_slug: event-coverage

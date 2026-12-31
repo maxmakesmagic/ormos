@@ -2,7 +2,6 @@
 id: va4mcr37
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-prague-2017
 title: GRAND PRIX PRAGUE 2017
 published: null
 column_slug: event-coverage

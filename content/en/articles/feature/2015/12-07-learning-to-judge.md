@@ -2,7 +2,6 @@
 id: s91qspp5
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-learning-to-judge
 title: Learning to Judge
 published: '2015-12-07'
 column_slug: feature

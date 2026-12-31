@@ -2,7 +2,6 @@
 id: f6k6kek6
 kind: article
 lang: en
-path: /en/articles/feature/2019/09-13-standard-2020-event-info
 title: Standard 2020 Event Info
 published: '2019-09-13'
 column_slug: feature

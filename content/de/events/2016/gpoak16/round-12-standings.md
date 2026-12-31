@@ -2,7 +2,6 @@
 id: 0nq3sahk
 kind: event
 lang: de
-path: /de/events/2016/gpoak16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-01-10'
 column_slug: null

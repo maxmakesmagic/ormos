@@ -2,7 +2,6 @@
 id: r6d5xc3k
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-oregon
 title: '2004 Champs: Oregon'
 published: null
 column_slug: null

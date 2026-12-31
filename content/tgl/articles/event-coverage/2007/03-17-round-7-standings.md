@@ -2,7 +2,6 @@
 id: fvfva0xj
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2007/03-17-round-7-standings
 title: Round 7 Standings
 published: '2007-03-17'
 column_slug: event-coverage

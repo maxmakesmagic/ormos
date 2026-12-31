@@ -2,7 +2,6 @@
 id: ay9j3mes
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-pairings-round-1
 title: Pairings Round 1
 published: '2011-11-17'
 column_slug: event-coverage

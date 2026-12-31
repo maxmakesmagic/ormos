@@ -2,7 +2,6 @@
 id: 8mwdh0p9
 kind: article
 lang: en
-path: /en/articles/announcements/2021/01-14-january-14-2021-banned-and-restricted-announcement
 title: January 14, 2021 Banned and Restricted Announcement
 published: '2021-01-14'
 column_slug: announcements

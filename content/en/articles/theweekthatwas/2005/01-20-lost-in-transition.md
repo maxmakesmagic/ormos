@@ -2,7 +2,6 @@
 id: f2v5wm8s
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/01-20-lost-in-transition
 title: Lost in Transition
 published: '2005-01-20'
 column_slug: theweekthatwas

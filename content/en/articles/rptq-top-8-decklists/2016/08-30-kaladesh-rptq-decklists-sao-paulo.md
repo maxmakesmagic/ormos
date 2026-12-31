@@ -2,7 +2,6 @@
 id: p3fhb9bc
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/08-30-kaladesh-rptq-decklists-sao-paulo
 title: Kaladesh RPTQ Decklists São Paulo
 published: '2016-08-30'
 column_slug: rptq-top-8-decklists

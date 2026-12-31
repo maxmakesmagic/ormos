@@ -2,7 +2,6 @@
 id: df13hmn6
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2021-11-21/vintage-league
 title: Vintage League
 published: '2021-11-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n569dczm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-16-pro-touraustin-round-3-dredge-on-parade
 title: 'Pro Tour–Austin Round 3: Dredge on Parade'
 published: '2009-10-16'
 column_slug: event-coverage

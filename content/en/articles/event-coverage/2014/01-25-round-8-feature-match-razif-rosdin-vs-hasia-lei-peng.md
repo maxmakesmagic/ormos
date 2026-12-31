@@ -2,7 +2,6 @@
 id: zqd4d4d8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-25-round-8-feature-match-razif-rosdin-vs-hasia-lei-peng
 title: ROUND 8 FEATURE MATCH - RAZIF ROSDIN VS. HASIA LEI PENG
 published: '2014-01-25'
 column_slug: event-coverage

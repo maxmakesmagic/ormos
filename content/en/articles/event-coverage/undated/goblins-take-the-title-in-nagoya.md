@@ -2,7 +2,6 @@
 id: 0m04vdt1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/goblins-take-the-title-in-nagoya
 title: Goblins Take the Title in Nagoya
 published: null
 column_slug: event-coverage

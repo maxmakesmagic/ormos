@@ -2,7 +2,6 @@
 id: kqpqfatn
 kind: event
 lang: en
-path: /en/events/2019/modern-mocs-2019-01-21/modern-mocs
 title: Modern MOCS
 published: '2019-01-21'
 column_slug: null

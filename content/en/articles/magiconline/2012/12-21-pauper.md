@@ -2,7 +2,6 @@
 id: 5zn0d8r6
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/12-21-pauper
 title: Pauper
 published: '2012-12-21'
 column_slug: magiconline

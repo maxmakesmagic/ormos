@@ -2,7 +2,6 @@
 id: bfds0wj5
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/08-25-magic-online-announcements-august-25-2020
 title: Magic Online Announcements, August 25, 2020
 published: '2020-08-25'
 column_slug: magiconline

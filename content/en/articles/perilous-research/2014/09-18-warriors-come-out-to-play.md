@@ -2,7 +2,6 @@
 id: 93pvm07h
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/09-18-warriors-come-out-to-play
 title: Warriors, Come Out to Play!
 published: '2014-09-18'
 column_slug: perilous-research

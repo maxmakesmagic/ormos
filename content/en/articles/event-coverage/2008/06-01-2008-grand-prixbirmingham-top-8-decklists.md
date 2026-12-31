@@ -2,7 +2,6 @@
 id: ywks60y5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/06-01-2008-grand-prixbirmingham-top-8-decklists
 title: 2008 Grand Prix–Birmingham Top 8 Decklists
 published: '2008-06-01'
 column_slug: event-coverage

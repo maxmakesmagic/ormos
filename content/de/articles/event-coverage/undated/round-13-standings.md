@@ -2,7 +2,6 @@
 id: 42g30ym1
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: trx7qme1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-itaru-ishida-vs-kouji-nose
 title: 'Round 3: Itaru Ishida vs. Kouji Nose'
 published: '2000-01-01'
 column_slug: event-coverage

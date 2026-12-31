@@ -2,7 +2,6 @@
 id: xgs4ckds
 kind: event
 lang: en
-path: /en/events/2010/sandiego10-asia/pro-tour-san-diego-2010-qualifiers
 title: Pro Tour San Diego 2010 - Qualifiers
 published: null
 column_slug: null

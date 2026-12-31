@@ -2,7 +2,6 @@
 id: qc2zrenc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/05-02-blue-red-miracles
 title: Blue-Red Miracles
 published: '2012-05-02'
 column_slug: daily-deck

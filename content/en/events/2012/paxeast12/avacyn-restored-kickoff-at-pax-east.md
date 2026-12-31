@@ -2,7 +2,6 @@
 id: 96b7kpk0
 kind: event
 lang: en
-path: /en/events/2012/paxeast12/avacyn-restored-kickoff-at-pax-east
 title: Avacyn Restored Kickoff at PAX East
 published: '2012-04-07'
 column_slug: null

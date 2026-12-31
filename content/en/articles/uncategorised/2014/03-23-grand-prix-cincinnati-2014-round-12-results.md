@@ -2,7 +2,6 @@
 id: 27w6fcp8
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/03-23-grand-prix-cincinnati-2014-round-12-results
 title: GRAND PRIX CINCINNATI 2014 ROUND 12 RESULTS
 published: '2014-03-23'
 column_slug: uncategorised

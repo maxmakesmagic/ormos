@@ -2,7 +2,6 @@
 id: 6stb0zse
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-invitational-2002-players-ballot
 title: Magic Invitational 2002 Player’s Ballot
 published: null
 column_slug: event-coverage

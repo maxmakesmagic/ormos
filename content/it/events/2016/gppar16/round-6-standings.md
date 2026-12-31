@@ -2,7 +2,6 @@
 id: esbksakj
 kind: event
 lang: it
-path: /it/events/2016/gppar16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-03-20'
 column_slug: null

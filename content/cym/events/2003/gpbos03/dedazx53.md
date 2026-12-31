@@ -2,7 +2,6 @@
 id: dedazx53
 kind: event
 lang: cym
-path: /cym/events/2003/gpbos03/dedazx53
 title: Untitled document
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jty3vks2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-23-grand-prix-barcelona-photo-coverage
 title: Grand Prix Barcelona Photo Coverage
 published: '2002-03-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cx4h5pwz
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-12-03'
 column_slug: null

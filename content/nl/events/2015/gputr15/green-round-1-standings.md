@@ -2,7 +2,6 @@
 id: exmbw058
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/green-round-1-standings
 title: GREEN ROUND 1 STANDINGS
 published: '2015-05-30'
 column_slug: null

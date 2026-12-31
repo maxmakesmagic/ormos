@@ -2,7 +2,6 @@
 id: 24kv4j6b
 kind: event
 lang: nl
-path: /nl/events/2004/gpnj04/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

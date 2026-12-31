@@ -2,7 +2,6 @@
 id: ca1ktwsa
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

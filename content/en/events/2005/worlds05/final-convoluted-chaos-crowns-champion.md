@@ -2,7 +2,6 @@
 id: djry42ga
 kind: event
 lang: en
-path: /en/events/2005/worlds05/final-convoluted-chaos-crowns-champion
 title: 'Final: Convoluted Chaos Crowns Champion'
 published: null
 column_slug: null

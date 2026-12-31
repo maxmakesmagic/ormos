@@ -2,7 +2,6 @@
 id: zfbgyg8d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-10-standings
 title: Round 10 Standings
 published: '2007-11-03'
 column_slug: event-coverage

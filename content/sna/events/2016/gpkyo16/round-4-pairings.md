@@ -2,7 +2,6 @@
 id: qth4wm8m
 kind: event
 lang: sna
-path: /sna/events/2016/gpkyo16/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-09-10'
 column_slug: null

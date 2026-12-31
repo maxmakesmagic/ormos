@@ -2,7 +2,6 @@
 id: fw03fyak
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-08-legacy-reanimator
 title: Legacy Reanimator
 published: '2010-03-08'
 column_slug: feature

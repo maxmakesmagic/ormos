@@ -2,7 +2,6 @@
 id: av8d16wk
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/01-14-assault-on-new-phyrexia-episode-3-inconceivable-losses
 title: 'Assault on New Phyrexia | Episode 3: Inconceivable Losses'
 published: '2023-01-14'
 column_slug: magic-story

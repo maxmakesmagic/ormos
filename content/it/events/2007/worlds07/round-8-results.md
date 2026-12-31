@@ -2,7 +2,6 @@
 id: q469spxc
 kind: event
 lang: it
-path: /it/events/2007/worlds07/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

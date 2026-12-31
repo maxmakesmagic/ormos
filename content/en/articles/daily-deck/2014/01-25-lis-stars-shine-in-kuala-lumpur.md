@@ -2,7 +2,6 @@
 id: 7jnqe7nw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-25-lis-stars-shine-in-kuala-lumpur
 title: Li's Stars Shine in Kuala Lumpur
 published: '2014-01-25'
 column_slug: daily-deck

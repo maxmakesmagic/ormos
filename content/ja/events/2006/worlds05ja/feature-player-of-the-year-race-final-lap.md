@@ -2,7 +2,6 @@
 id: tbwkccgn
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/feature-player-of-the-year-race-final-lap
 title: 'Feature: Player of the Year Race Final Lap'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: b2rez864
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-quarterfinals-koby-kennison-vs-adam-prokopin
 title: 'Quarterfinals: Koby Kennison vs. Adam Prokopin'
 published: '2002-02-24'
 column_slug: event-coverage

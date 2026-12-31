@@ -2,7 +2,6 @@
 id: ymmgz5fx
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-17-pyromancer-ascension
 title: Pyromancer Ascension
 published: '2009-11-17'
 column_slug: feature

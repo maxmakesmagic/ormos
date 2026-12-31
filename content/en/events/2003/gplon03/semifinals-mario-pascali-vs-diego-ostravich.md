@@ -2,7 +2,6 @@
 id: dfrh7dn2
 kind: event
 lang: en
-path: /en/events/2003/gplon03/semifinals-mario-pascali-vs-diego-ostravich
 title: 'Semifinals: Mario Pascali vs. Diego Ostravich'
 published: null
 column_slug: null

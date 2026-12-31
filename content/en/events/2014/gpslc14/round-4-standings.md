@@ -2,7 +2,6 @@
 id: rdnfq4hx
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2014-09-06'
 column_slug: null

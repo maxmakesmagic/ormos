@@ -2,7 +2,6 @@
 id: 2vfs2sm4
 kind: event
 lang: en
-path: /en/events/2013/gpkit13/tans-courage-crushes-kitakyushu
 title: Tan's Courage Crushes Kitakyushu
 published: '2013-08-25'
 column_slug: null

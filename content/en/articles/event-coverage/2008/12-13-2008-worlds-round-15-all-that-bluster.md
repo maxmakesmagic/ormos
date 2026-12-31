@@ -2,7 +2,6 @@
 id: qarzv67a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-2008-worlds-round-15-all-that-bluster
 title: '2008 Worlds Round 15: All That Bluster....'
 published: '2008-12-13'
 column_slug: event-coverage

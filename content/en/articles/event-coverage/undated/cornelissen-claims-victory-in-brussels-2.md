@@ -2,7 +2,6 @@
 id: 8k4bskyn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/cornelissen-claims-victory-in-brussels-2
 title: Cornelissen Claims Victory in Brussels
 published: null
 column_slug: event-coverage

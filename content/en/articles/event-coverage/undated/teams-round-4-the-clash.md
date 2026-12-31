@@ -2,7 +2,6 @@
 id: r32cbfmh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/teams-round-4-the-clash
 title: 'Teams Round 4: The Clash'
 published: null
 column_slug: event-coverage

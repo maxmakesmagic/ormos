@@ -2,7 +2,6 @@
 id: ey4t8kfy
 kind: event
 lang: nob
-path: /nob/events/2012/gpsea12/grand-prix-seattle-round-7-results
 title: Grand Prix Seattle Round 7 Results
 published: '2012-03-03'
 column_slug: null

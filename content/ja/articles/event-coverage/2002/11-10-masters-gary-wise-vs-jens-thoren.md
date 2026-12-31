@@ -2,7 +2,6 @@
 id: 0w9mvnhy
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-10-masters-gary-wise-vs-jens-thoren
 title: 'Masters決勝: Gary Wise vs. Jens Thoren'
 published: '2002-11-10'
 column_slug: event-coverage

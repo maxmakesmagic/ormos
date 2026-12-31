@@ -2,7 +2,6 @@
 id: w0mxeae5
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/03-18-round-15-pairings
 title: Round 15 Pairings
 published: '2007-03-18'
 column_slug: event-coverage

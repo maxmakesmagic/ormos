@@ -2,7 +2,6 @@
 id: jp6f1q66
 kind: event
 lang: en
-path: /en/events/2013/gpkc13/grand-prix-kansas-city-round-14-pairings
 title: Grand Prix Kansas City Round 14 Pairings
 published: '2013-07-07'
 column_slug: null

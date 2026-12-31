@@ -2,7 +2,6 @@
 id: etgxw75r
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/08-22-round-12-standings
 title: Round 12 Standings
 published: '2003-08-22'
 column_slug: event-coverage

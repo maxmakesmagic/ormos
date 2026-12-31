@@ -2,7 +2,6 @@
 id: 5wxr1phm
 kind: article
 lang: en
-path: /en/articles/academy/2007/02-03-your-first-tournament
 title: Your First Tournament
 published: '2007-02-03'
 column_slug: academy

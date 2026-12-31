@@ -2,7 +2,6 @@
 id: pdt9mkev
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/10-14-creature-feature
 title: Creature Feature
 published: '2002-10-14'
 column_slug: makingmagic

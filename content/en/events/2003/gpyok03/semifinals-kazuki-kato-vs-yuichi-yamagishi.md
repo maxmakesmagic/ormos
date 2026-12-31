@@ -2,7 +2,6 @@
 id: 6w4y9j2q
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/semifinals-kazuki-kato-vs-yuichi-yamagishi
 title: 'Semifinals: Kazuki Kato vs. Yuichi Yamagishi'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: fekwjy7v
 kind: event
 lang: en
-path: /en/events/2007/gpphx06/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

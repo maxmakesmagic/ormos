@@ -2,7 +2,6 @@
 id: gajm21rj
 kind: event
 lang: nl
-path: /nl/events/2015/gpwis15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-10-10'
 column_slug: null

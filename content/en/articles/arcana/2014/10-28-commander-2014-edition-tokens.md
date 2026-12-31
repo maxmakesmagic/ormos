@@ -2,7 +2,6 @@
 id: xhd967ck
 kind: article
 lang: en
-path: /en/articles/arcana/2014/10-28-commander-2014-edition-tokens
 title: Commander (2014 Edition) Tokens
 published: '2014-10-28'
 column_slug: arcana

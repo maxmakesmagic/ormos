@@ -2,7 +2,6 @@
 id: 2qmw48ay
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

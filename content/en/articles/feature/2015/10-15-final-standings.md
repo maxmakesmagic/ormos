@@ -2,7 +2,6 @@
 id: cdj2j9vv
 kind: article
 lang: en
-path: /en/articles/feature/2015/10-15-final-standings
 title: Final Standings
 published: '2015-10-15'
 column_slug: feature

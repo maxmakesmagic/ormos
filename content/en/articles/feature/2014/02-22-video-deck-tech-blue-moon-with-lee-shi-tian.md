@@ -2,7 +2,6 @@
 id: cv4sm6pf
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-22-video-deck-tech-blue-moon-with-lee-shi-tian
 title: 'VIDEO DECK TECH: BLUE MOON WITH LEE SHI TIAN'
 published: '2014-02-22'
 column_slug: feature

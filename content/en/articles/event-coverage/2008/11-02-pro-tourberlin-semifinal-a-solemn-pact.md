@@ -2,7 +2,6 @@
 id: gmh4rhfq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-02-pro-tourberlin-semifinal-a-solemn-pact
 title: 'Pro Tour–Berlin Semifinal: A Solemn Pact'
 published: '2008-11-02'
 column_slug: event-coverage

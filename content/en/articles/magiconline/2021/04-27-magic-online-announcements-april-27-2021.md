@@ -2,7 +2,6 @@
 id: atv9h2bt
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/04-27-magic-online-announcements-april-27-2021
 title: Magic Online Announcements, April 27, 2021
 published: '2021-04-27'
 column_slug: magiconline

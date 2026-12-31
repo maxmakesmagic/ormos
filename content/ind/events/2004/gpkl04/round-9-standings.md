@@ -2,7 +2,6 @@
 id: v65ddqq3
 kind: event
 lang: ind
-path: /ind/events/2004/gpkl04/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

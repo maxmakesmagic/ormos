@@ -2,7 +2,6 @@
 id: wydayvrb
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/04-19-mirrored-infinity-3
 title: Mirrored Infinity
 published: '2012-04-19'
 column_slug: from-the-lab

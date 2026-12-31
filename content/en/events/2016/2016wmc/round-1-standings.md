@@ -2,7 +2,6 @@
 id: qxamzknc
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-11-18'
 column_slug: null

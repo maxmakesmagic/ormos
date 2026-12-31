@@ -2,7 +2,6 @@
 id: qhj27h27
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-21-the-new-tutor-understanding-the-wishes
 title: 'The New Tutor: Understanding the Wishes'
 published: '2002-06-21'
 column_slug: event-coverage

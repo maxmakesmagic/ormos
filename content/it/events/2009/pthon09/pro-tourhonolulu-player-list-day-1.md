@@ -2,7 +2,6 @@
 id: 97t685q9
 kind: event
 lang: it
-path: /it/events/2009/pthon09/pro-tourhonolulu-player-list-day-1
 title: 'Pro Tour–Honolulu Player List: Day 1'
 published: '2009-06-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zagg5xh1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-1-neil-reeves-vs-rob-dougherty
 title: 'Round 1: Neil Reeves vs. Rob Dougherty'
 published: '2003-01-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8xagckqk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-round-13-feature-match-3
 title: 'Round 13 Feature Match:'
 published: '2004-03-28'
 column_slug: event-coverage

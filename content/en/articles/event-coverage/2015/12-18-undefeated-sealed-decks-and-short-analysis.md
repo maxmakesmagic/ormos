@@ -2,7 +2,6 @@
 id: ks5sfr8b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-undefeated-sealed-decks-and-short-analysis
 title: Undefeated Sealed Decks and Short Analysis
 published: '2015-12-18'
 column_slug: event-coverage

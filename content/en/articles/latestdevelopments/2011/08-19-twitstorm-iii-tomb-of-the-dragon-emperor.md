@@ -2,7 +2,6 @@
 id: kxm78j1e
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/08-19-twitstorm-iii-tomb-of-the-dragon-emperor
 title: 'Twitstorm III: Tomb of the Dragon Emperor'
 published: '2011-08-19'
 column_slug: latestdevelopments

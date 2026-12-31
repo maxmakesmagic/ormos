@@ -2,7 +2,6 @@
 id: 70w2mr5n
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-2nd-rochester
 title: 2nd Rochester:森勝洋
 published: '2000-01-01'
 column_slug: event-coverage

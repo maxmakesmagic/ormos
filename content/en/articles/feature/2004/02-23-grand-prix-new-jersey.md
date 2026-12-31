@@ -2,7 +2,6 @@
 id: wypg3g1a
 kind: article
 lang: en
-path: /en/articles/feature/2004/02-23-grand-prix-new-jersey
 title: Grand Prix - New Jersey
 published: '2004-02-23'
 column_slug: feature

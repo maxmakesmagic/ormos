@@ -2,7 +2,6 @@
 id: xvm3b544
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-13-feature-match-ichiro-shimura-v-tsuyoshi-fujita
 title: 'Round 13 Feature Match: Ichiro Shimura v. Tsuyoshi Fujita'
 published: null
 column_slug: null

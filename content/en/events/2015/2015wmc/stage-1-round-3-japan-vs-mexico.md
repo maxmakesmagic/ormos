@@ -2,7 +2,6 @@
 id: 9v077e45
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/stage-1-round-3-japan-vs-mexico
 title: 'Stage 1, Round 3: Japan vs. Mexico'
 published: '2015-12-12'
 column_slug: null

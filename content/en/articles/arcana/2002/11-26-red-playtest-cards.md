@@ -2,7 +2,6 @@
 id: 399efyrv
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-26-red-playtest-cards
 title: Red playtest cards
 published: '2002-11-26'
 column_slug: arcana

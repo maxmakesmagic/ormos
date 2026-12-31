@@ -2,7 +2,6 @@
 id: aykt23gh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-28-round-3-feature-match-the-darker-side-of-bob
 title: 'Round 3 Feature Match: The Darker Side of Bob'
 published: '2006-07-28'
 column_slug: event-coverage

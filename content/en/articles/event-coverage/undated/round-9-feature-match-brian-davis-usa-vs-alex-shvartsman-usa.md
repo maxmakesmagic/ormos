@@ -2,7 +2,6 @@
 id: kbnkpjw9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-feature-match-brian-davis-usa-vs-alex-shvartsman-usa
 title: 'Round 9 Feature Match: Brian Davis (USA) vs. Alex Shvartsman (USA)'
 published: null
 column_slug: event-coverage

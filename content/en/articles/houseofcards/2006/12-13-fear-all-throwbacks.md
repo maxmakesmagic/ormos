@@ -2,7 +2,6 @@
 id: qescpysp
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/12-13-fear-all-throwbacks
 title: Fear All Throwbacks!
 published: '2006-12-13'
 column_slug: houseofcards

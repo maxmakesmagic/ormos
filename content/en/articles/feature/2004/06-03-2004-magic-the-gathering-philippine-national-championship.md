@@ -2,7 +2,6 @@
 id: 9v7gtq7b
 kind: article
 lang: en
-path: /en/articles/feature/2004/06-03-2004-magic-the-gathering-philippine-national-championship
 title: '2004 Magic: The Gathering Philippine National Championship'
 published: '2004-06-03'
 column_slug: feature

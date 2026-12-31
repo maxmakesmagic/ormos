@@ -2,7 +2,6 @@
 id: yacm24jk
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/05-29-top-8-decklists
 title: TOP 8 DECKLISTS
 published: '2016-05-29'
 column_slug: event-coverage

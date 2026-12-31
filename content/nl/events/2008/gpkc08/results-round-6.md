@@ -2,7 +2,6 @@
 id: 228mb5pt
 kind: event
 lang: nl
-path: /nl/events/2008/gpkc08/results-round-6
 title: Results Round 6
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1kd29jes
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-11-14'
 column_slug: null

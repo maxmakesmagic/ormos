@@ -2,7 +2,6 @@
 id: szfcmmz8
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/3-vs-zvi-mowshowitz
 title: 'ラウンド 3: 大礒 正嗣 vs. Zvi Mowshowitz'
 published: null
 column_slug: null

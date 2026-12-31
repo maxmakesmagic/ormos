@@ -2,7 +2,6 @@
 id: 4vj99d7p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-same-players-new-teams
 title: Same Players, New Teams
 published: '2002-08-13'
 column_slug: event-coverage

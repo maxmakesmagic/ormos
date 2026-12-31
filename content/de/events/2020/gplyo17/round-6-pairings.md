@@ -2,7 +2,6 @@
 id: 9aeen9j7
 kind: event
 lang: de
-path: /de/events/2020/gplyo17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-11-25'
 column_slug: null

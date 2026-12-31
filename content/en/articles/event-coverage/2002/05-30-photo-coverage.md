@@ -2,7 +2,6 @@
 id: htfqx3ff
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-30-photo-coverage
 title: Photo Coverage
 published: '2002-05-30'
 column_slug: event-coverage

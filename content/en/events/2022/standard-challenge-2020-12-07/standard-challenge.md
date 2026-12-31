@@ -2,7 +2,6 @@
 id: 8xjp0vjj
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2020-12-07/standard-challenge
 title: Standard Challenge
 published: '2020-12-07'
 column_slug: null

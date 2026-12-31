@@ -2,7 +2,6 @@
 id: 08vf5e8m
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/03-09-islandwalk-or-how-i-learned-to-stop-worrying-and-forgive-the-counterspell
 title: 'Islandwalk or: How I Learned to Stop Worrying and Forgive the Counterspell'
 published: '2010-03-09'
 column_slug: seriousfun

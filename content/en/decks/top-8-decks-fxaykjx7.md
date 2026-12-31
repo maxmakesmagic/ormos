@@ -2,7 +2,6 @@
 id: fxaykjx7
 kind: deck
 lang: en
-path: /en/decks/top-8-decks-fxaykjx7
 title: TOP 8 DECKS
 published: 2014-12-14
 event_code: null

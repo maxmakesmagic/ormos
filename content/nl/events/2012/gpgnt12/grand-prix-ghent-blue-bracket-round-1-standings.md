@@ -2,7 +2,6 @@
 id: cyqj2e4k
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-blue-bracket-round-1-standings
 title: Grand Prix Ghent Blue Bracket Round 1 Standings
 published: '2012-07-21'
 column_slug: null

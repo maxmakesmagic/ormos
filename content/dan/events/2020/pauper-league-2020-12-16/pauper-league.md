@@ -2,7 +2,6 @@
 id: b0jbyqrd
 kind: event
 lang: dan
-path: /dan/events/2020/pauper-league-2020-12-16/pauper-league
 title: Pauper League
 published: '2020-12-16'
 column_slug: null

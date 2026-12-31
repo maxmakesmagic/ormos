@@ -2,7 +2,6 @@
 id: zhfpf1mp
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/standings-round-8
 title: Standings Round 8
 published: '2008-11-27'
 column_slug: null

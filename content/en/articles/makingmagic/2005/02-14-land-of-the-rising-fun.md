@@ -2,7 +2,6 @@
 id: g7py9nkz
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/02-14-land-of-the-rising-fun
 title: Land of the Rising Fun
 published: '2005-02-14'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: s21h7qz0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-05-kitten-zoo
 title: Kitten Zoo
 published: '2014-02-05'
 column_slug: daily-deck

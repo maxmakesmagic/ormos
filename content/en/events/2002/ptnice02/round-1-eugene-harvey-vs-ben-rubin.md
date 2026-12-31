@@ -2,7 +2,6 @@
 id: pv7cb11r
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-1-eugene-harvey-vs-ben-rubin
 title: 'Round 1: Eugene Harvey vs. Ben Rubin'
 published: null
 column_slug: null

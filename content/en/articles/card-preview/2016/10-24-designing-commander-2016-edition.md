@@ -2,7 +2,6 @@
 id: 29q3fy2s
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/10-24-designing-commander-2016-edition
 title: Designing Commander (2016 Edition)
 published: '2016-10-24'
 column_slug: card-preview

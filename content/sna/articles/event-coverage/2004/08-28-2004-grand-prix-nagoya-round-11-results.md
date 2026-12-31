@@ -2,7 +2,6 @@
 id: y0jmsnef
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/08-28-2004-grand-prix-nagoya-round-11-results
 title: 2004 Grand Prix Nagoya Round 11 Results
 published: '2004-08-28'
 column_slug: event-coverage

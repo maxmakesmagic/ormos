@@ -2,7 +2,6 @@
 id: 7fe7esc2
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-24-round-7-results
 title: Round 7 Results
 published: '2002-08-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3jn486g8
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-11-standings
 title: Grand Prix Lisbon 05 - Round 11 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7zfz2bwg
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/11-02-eternal-championships-2013-round-2-results
 title: Eternal Championships 2013 Round 2 Results
 published: '2013-11-02'
 column_slug: event-coverage

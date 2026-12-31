@@ -2,7 +2,6 @@
 id: j6m17wma
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-7-dan-clegg-vs-mike-turian
 title: 'Round 7: Dan Clegg vs. Mike Turian'
 published: null
 column_slug: null

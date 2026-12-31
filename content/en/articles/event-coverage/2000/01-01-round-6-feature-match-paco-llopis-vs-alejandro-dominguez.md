@@ -2,7 +2,6 @@
 id: ayp34rt6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-feature-match-paco-llopis-vs-alejandro-dominguez
 title: 'Round 6 Feature Match: Paco Llopis vs. Alejandro Dominguez'
 published: '2000-01-01'
 column_slug: event-coverage

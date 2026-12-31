@@ -2,7 +2,6 @@
 id: 5kt8zfdv
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/feature-match-round-10-jonny-chapman-vs-raphael-levy
 title: 'Feature Match Round 10: Jonny Chapman vs. Raphael Levy'
 published: null
 column_slug: null

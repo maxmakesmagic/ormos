@@ -2,7 +2,6 @@
 id: m32c3xs7
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/09-25-tribute
 title: Tribute
 published: '2012-09-25'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 5t64c4sf
 kind: event
 lang: nob
-path: /nob/events/2012/gpsj12/grand-prix-san-jose-round-3-results
 title: Grand Prix San Jose Round 3 Results
 published: '2012-10-13'
 column_slug: null

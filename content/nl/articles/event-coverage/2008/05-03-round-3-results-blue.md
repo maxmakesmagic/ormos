@@ -2,7 +2,6 @@
 id: gf37waaa
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-3-results-blue
 title: Round 3 Results (Blue)
 published: '2008-05-03'
 column_slug: event-coverage

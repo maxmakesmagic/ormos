@@ -2,7 +2,6 @@
 id: g5twstqf
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/08-30-quick-questions-5-what-do-you-think-about-the-vancouver-mulligan-thats-being
 title: 'Quick Questions #5: What do you think about the "Vancouver-mulligan" that''s
   being introduced with Battle for Zendikar?'
 published: '2015-08-30'

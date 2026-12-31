@@ -2,7 +2,6 @@
 id: 6zffexen
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/01-25-fateful-ooze
 title: Fateful Ooze
 published: '2012-01-25'
 column_slug: buildingonabudget

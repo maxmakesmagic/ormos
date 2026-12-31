@@ -2,7 +2,6 @@
 id: 6y9qvx5k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-live-coverage-of-2002-pro-tour-boston
 title: Live Coverage of 2002 Pro Tour Boston
 published: '2002-09-27'
 column_slug: event-coverage

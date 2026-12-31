@@ -2,7 +2,6 @@
 id: 3fzepa2c
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/06-14-milk-and-cookies-with-ron-spears
 title: Milk and Cookies with Ron Spears
 published: '2006-06-14'
 column_slug: savortheflavor

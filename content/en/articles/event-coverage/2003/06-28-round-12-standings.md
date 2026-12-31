@@ -2,7 +2,6 @@
 id: 2474yk1k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-12-standings
 title: Round 12 Standings
 published: '2003-06-28'
 column_slug: event-coverage

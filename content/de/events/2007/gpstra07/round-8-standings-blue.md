@@ -2,7 +2,6 @@
 id: w2p1z9b2
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-8-standings-blue
 title: Round 8 Standings (Blue)
 published: null
 column_slug: null

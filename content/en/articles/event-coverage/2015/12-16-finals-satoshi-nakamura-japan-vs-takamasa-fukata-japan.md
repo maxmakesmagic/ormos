@@ -2,7 +2,6 @@
 id: r55yf7gn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-finals-satoshi-nakamura-japan-vs-takamasa-fukata-japan
 title: 'Finals: Satoshi Nakamura (Japan) vs. Takamasa Fukata (Japan)'
 published: '2015-12-16'
 column_slug: event-coverage

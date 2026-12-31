@@ -2,7 +2,6 @@
 id: wmhjn5h5
 kind: event
 lang: es
-path: /es/events/2002/gpbar02/grand-prix-barcelona-player-list
 title: Grand Prix Barcelona Player List
 published: null
 column_slug: null

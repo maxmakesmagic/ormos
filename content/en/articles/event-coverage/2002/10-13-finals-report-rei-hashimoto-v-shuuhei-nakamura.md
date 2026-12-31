@@ -2,7 +2,6 @@
 id: 6jx5xwe6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-finals-report-rei-hashimoto-v-shuuhei-nakamura
 title: 'Finals Report: Rei Hashimoto v. Shuuhei Nakamura'
 published: '2002-10-13'
 column_slug: event-coverage

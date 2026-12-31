@@ -2,7 +2,6 @@
 id: g0g5n3nt
 kind: article
 lang: en
-path: /en/articles/arcana/2012/07-13-walking-the-planes-grand-prix-atlanta
 title: 'Walking the Planes: Grand Prix Atlanta'
 published: '2012-07-13'
 column_slug: arcana

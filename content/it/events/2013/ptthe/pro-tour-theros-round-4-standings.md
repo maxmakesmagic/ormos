@@ -2,7 +2,6 @@
 id: vam378ey
 kind: event
 lang: it
-path: /it/events/2013/ptthe/pro-tour-theros-round-4-standings
 title: Pro Tour Theros Round 4 Standings
 published: '2013-10-10'
 column_slug: null

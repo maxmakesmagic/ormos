@@ -2,7 +2,6 @@
 id: j92gx0je
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-04-19'
 column_slug: null

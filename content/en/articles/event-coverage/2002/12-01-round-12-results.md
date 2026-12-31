@@ -2,7 +2,6 @@
 id: na9jve75
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-round-12-results
 title: Round 12 Results
 published: '2002-12-01'
 column_slug: event-coverage

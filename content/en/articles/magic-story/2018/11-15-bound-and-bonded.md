@@ -2,7 +2,6 @@
 id: nfkdeacd
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/11-15-bound-and-bonded
 title: Bound and Bonded
 published: '2018-11-15'
 column_slug: magic-story

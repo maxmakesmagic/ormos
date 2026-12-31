@@ -2,7 +2,6 @@
 id: zexn1e9b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-round-9-pairings
 title: Round 9 Pairings
 published: '2006-06-17'
 column_slug: event-coverage

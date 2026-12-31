@@ -2,7 +2,6 @@
 id: nhyq1nbp
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/05-23-round-4-results
 title: Round 4 Results
 published: '2008-05-23'
 column_slug: event-coverage

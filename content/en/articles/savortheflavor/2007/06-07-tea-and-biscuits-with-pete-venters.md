@@ -2,7 +2,6 @@
 id: vdgcqrr8
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/06-07-tea-and-biscuits-with-pete-venters
 title: Tea and Biscuits with Pete Venters
 published: '2007-06-07'
 column_slug: savortheflavor

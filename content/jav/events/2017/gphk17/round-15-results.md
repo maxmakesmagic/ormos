@@ -2,7 +2,6 @@
 id: 9yt1gq9b
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-10-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e329x6dr
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-6-pairings-blue-bracket
 title: Round 6 Pairings (Blue Bracket)
 published: null
 column_slug: null

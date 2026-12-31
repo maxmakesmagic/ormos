@@ -2,7 +2,6 @@
 id: cxseqqtc
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2012/02-27-draft-simulator-02-27-2012
 title: 'Draft Simulator: 02/27/2012'
 published: '2012-02-27'
 column_slug: draft-simulator

@@ -2,7 +2,6 @@
 id: 3z95fztw
 kind: article
 lang: en
-path: /en/articles/decks/2014/06-12-jon-finkel-pro-tour-los-angeles-2001
 title: Jon Finkel - Pro Tour-Los Angeles 2001
 published: '2014-06-12'
 column_slug: decks

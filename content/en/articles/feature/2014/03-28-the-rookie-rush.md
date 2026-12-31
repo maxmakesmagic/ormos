@@ -2,7 +2,6 @@
 id: 0dp15xrh
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-28-the-rookie-rush
 title: The Rookie Rush
 published: '2014-03-28'
 column_slug: feature

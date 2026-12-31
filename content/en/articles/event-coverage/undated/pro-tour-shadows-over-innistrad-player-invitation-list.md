@@ -2,7 +2,6 @@
 id: m5yp356n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-shadows-over-innistrad-player-invitation-list
 title: Pro Tour Shadows over Innistrad Player Invitation List
 published: null
 column_slug: event-coverage

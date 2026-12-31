@@ -2,7 +2,6 @@
 id: 81w7d83m
 kind: article
 lang: en
-path: /en/articles/announcements/2023/06-30-youre-invited-to-a-party-of-great-importancethe-magic-celebration-event
 title: You're Invited to a Party of Great Importance—The Magic Celebration Event!
 published: '2023-06-30'
 column_slug: announcements

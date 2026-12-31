@@ -2,7 +2,6 @@
 id: p0fag1n4
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-20-standard-bannings-explained
 title: Standard Bannings Explained
 published: '2011-06-20'
 column_slug: feature

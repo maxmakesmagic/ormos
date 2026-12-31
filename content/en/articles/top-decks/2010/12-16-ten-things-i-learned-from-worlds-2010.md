@@ -2,7 +2,6 @@
 id: 2vmk1r1s
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/12-16-ten-things-i-learned-from-worlds-2010
 title: Ten Things I Learned from Worlds 2010
 published: '2010-12-16'
 column_slug: top-decks

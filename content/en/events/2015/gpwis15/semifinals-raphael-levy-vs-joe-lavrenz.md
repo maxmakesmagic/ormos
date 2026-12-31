@@ -2,7 +2,6 @@
 id: 4b4e8mvw
 kind: event
 lang: en
-path: /en/events/2015/gpwis15/semifinals-raphael-levy-vs-joe-lavrenz
 title: 'Semifinals: Raphaël Lévy vs. Joe Lavrenz'
 published: '2015-10-11'
 column_slug: null

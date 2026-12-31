@@ -2,7 +2,6 @@
 id: 0dwp2z7j
 kind: article
 lang: en
-path: /en/articles/arcana/2009/08-20-metallic-dreams
 title: Metallic Dreams
 published: '2009-08-20'
 column_slug: arcana

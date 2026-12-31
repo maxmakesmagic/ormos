@@ -2,7 +2,6 @@
 id: h6tp3zvw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/ptq-new-orleans-top-8-decklists
 title: PTQ New Orleans Top 8 Decklists
 published: null
 column_slug: event-coverage

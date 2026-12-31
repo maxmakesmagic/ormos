@@ -2,7 +2,6 @@
 id: ywm8d8zk
 kind: article
 lang: en
-path: /en/articles/announcements/2020/04-06-enhanced-evolution
 title: Enhanced Evolution
 published: '2020-04-06'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: nxymq03m
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/11-30-round-14-standings
 title: Round 14 Standings
 published: '2013-11-30'
 column_slug: event-coverage

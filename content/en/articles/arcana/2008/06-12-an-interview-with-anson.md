@@ -2,7 +2,6 @@
 id: akj8rz83
 kind: article
 lang: en
-path: /en/articles/arcana/2008/06-12-an-interview-with-anson
 title: An Interview With Anson
 published: '2008-06-12'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 38p3kdxk
 kind: event
 lang: jav
-path: /jav/events/2004/gphk04/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

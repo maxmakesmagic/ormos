@@ -2,7 +2,6 @@
 id: k8qvce2k
 kind: event
 lang: en
-path: /en/events/2020/legacy-league-2019-06-29/legacy-league
 title: Legacy League
 published: '2019-06-29'
 column_slug: null

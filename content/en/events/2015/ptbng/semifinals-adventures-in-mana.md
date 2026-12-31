@@ -2,7 +2,6 @@
 id: m9bm0a2z
 kind: event
 lang: en
-path: /en/events/2015/ptbng/semifinals-adventures-in-mana
 title: 'Semifinals: Adventures in Mana'
 published: '2014-02-23'
 column_slug: null

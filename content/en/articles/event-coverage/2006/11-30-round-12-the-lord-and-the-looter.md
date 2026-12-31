@@ -2,7 +2,6 @@
 id: zy6q8y6g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-30-round-12-the-lord-and-the-looter
 title: 'Round 12: The Lord and the Looter'
 published: '2006-11-30'
 column_slug: event-coverage

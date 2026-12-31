@@ -2,7 +2,6 @@
 id: mj6f82pe
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/08-05-keeping-up-with-eventide
 title: Keeping Up with Eventide
 published: '2008-08-05'
 column_slug: limitedinformation

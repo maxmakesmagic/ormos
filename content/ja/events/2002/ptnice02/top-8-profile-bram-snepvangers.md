@@ -2,7 +2,6 @@
 id: ppfv2n3f
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/top-8-profile-bram-snepvangers
 title: Top 8:Bram Snepvangers
 published: null
 column_slug: null

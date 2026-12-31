@@ -2,7 +2,6 @@
 id: e2898262
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-9-results-green-bracket
 title: Round 9 Results (Green Bracket)
 published: null
 column_slug: null

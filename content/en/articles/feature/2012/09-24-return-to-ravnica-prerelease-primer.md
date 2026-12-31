@@ -2,7 +2,6 @@
 id: 0k1hfh72
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-24-return-to-ravnica-prerelease-primer
 title: Return to Ravnica Prerelease Primer
 published: '2012-09-24'
 column_slug: feature

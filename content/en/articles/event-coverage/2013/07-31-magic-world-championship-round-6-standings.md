@@ -2,7 +2,6 @@
 id: zykae114
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-31-magic-world-championship-round-6-standings
 title: Magic World Championship Round 6 Standings
 published: '2013-07-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jqtk12y7
 kind: event
 lang: en
-path: /en/events/2007/gpcol07/hulk-flash-smashes-columbus
 title: Hulk Flash Smashes Columbus!
 published: null
 column_slug: null

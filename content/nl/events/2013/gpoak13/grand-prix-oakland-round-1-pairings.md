@@ -2,7 +2,6 @@
 id: s1yvw606
 kind: event
 lang: nl
-path: /nl/events/2013/gpoak13/grand-prix-oakland-round-1-pairings
 title: Grand Prix Oakland Round 1 Pairings
 published: '2013-08-24'
 column_slug: null

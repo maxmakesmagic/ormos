@@ -2,7 +2,6 @@
 id: n1v81n8d
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/04-03-ikoria-commander
 title: Ikoria Commander
 published: '2020-04-03'
 column_slug: card-preview

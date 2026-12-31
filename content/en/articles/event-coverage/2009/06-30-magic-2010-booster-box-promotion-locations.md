@@ -2,7 +2,6 @@
 id: 4ez3ev5d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-30-magic-2010-booster-box-promotion-locations
 title: Magic 2010 Booster Box Promotion Locations
 published: '2009-06-30'
 column_slug: event-coverage

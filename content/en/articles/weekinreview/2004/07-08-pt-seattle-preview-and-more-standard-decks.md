@@ -2,7 +2,6 @@
 id: zqqx8wrp
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/07-08-pt-seattle-preview-and-more-standard-decks
 title: PT Seattle Preview and More Standard Decks
 published: '2004-07-08'
 column_slug: weekinreview

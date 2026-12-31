@@ -2,7 +2,6 @@
 id: v4v3pgns
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/05-08-pro-tour-amonkhet-preview
 title: Pro Tour Amonkhet Preview
 published: '2017-05-08'
 column_slug: organized-play

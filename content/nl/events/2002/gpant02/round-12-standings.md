@@ -2,7 +2,6 @@
 id: akgv1kya
 kind: event
 lang: nl
-path: /nl/events/2002/gpant02/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

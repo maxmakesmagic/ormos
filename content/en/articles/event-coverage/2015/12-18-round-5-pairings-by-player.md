@@ -2,7 +2,6 @@
 id: 08crwt1q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-5-pairings-by-player
 title: Round 5 Pairings by Player
 published: '2015-12-18'
 column_slug: event-coverage

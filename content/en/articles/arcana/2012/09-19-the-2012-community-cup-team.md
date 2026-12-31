@@ -2,7 +2,6 @@
 id: snwyrrer
 kind: article
 lang: en
-path: /en/articles/arcana/2012/09-19-the-2012-community-cup-team
 title: The 2012 Community Cup Team
 published: '2012-09-19'
 column_slug: arcana

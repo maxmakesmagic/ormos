@@ -2,7 +2,6 @@
 id: tvz8tzzj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-08-grand-prix-dallas-fort-worth-2013-day-2-blog
 title: GRAND PRIX DALLAS-FORT WORTH 2013 - DAY 2 BLOG
 published: '2013-12-08'
 column_slug: event-coverage

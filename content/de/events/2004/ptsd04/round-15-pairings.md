@@ -2,7 +2,6 @@
 id: m3r9cppy
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

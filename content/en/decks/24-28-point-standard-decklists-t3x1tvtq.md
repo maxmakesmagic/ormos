@@ -2,7 +2,6 @@
 id: t3x1tvtq
 kind: deck
 lang: en
-path: /en/decks/24-28-point-standard-decklists-t3x1tvtq
 title: 24-28 Point Standard Decklists
 published: 2016-08-06
 event_code: null

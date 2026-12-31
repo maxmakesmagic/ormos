@@ -2,7 +2,6 @@
 id: wav7ta1e
 kind: event
 lang: de
-path: /de/events/2006/gpcop05/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

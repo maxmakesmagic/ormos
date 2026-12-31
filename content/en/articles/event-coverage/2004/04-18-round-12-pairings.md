@@ -2,7 +2,6 @@
 id: d7ff5tan
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-round-12-pairings
 title: Round 12 Pairings
 published: '2004-04-18'
 column_slug: event-coverage

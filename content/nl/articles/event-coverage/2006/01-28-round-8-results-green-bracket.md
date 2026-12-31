@@ -2,7 +2,6 @@
 id: 6kkb0e58
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-28-round-8-results-green-bracket
 title: 'Round 8: Results (Green Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

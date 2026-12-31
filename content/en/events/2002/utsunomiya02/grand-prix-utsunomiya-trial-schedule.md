@@ -2,7 +2,6 @@
 id: 1ewj18rv
 kind: event
 lang: en
-path: /en/events/2002/utsunomiya02/grand-prix-utsunomiya-trial-schedule
 title: Grand Prix - Utsunomiya Trial Schedule
 published: null
 column_slug: null

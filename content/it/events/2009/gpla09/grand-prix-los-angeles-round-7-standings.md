@@ -2,7 +2,6 @@
 id: 1k43z94e
 kind: event
 lang: it
-path: /it/events/2009/gpla09/grand-prix-los-angeles-round-7-standings
 title: 'Grand-Prix Los Angeles: Round 7 Standings'
 published: '2008-10-18'
 column_slug: null

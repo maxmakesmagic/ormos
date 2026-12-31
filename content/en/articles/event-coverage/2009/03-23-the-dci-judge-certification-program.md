@@ -2,7 +2,6 @@
 id: h5f4ge47
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/03-23-the-dci-judge-certification-program
 title: The DCI Judge Certification Program
 published: '2009-03-23'
 column_slug: event-coverage

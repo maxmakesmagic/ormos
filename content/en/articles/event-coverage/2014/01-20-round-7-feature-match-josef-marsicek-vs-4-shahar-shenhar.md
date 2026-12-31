@@ -2,7 +2,6 @@
 id: qmhzqf2c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-20-round-7-feature-match-josef-marsicek-vs-4-shahar-shenhar
 title: Round 7 Feature Match - Josef Marsicek vs. (4) Shahar Shenhar
 published: '2014-01-20'
 column_slug: event-coverage

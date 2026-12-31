@@ -2,7 +2,6 @@
 id: 0hx8hdqn
 kind: event
 lang: nob
-path: /nob/events/2011/gpkan11/grand-prix-kansas-city-final-standings
 title: Grand Prix Kansas City Final Standings
 published: '2011-06-19'
 column_slug: null

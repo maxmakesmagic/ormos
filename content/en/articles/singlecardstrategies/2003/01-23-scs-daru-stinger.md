@@ -2,7 +2,6 @@
 id: kxk8gfy9
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2003/01-23-scs-daru-stinger
 title: 'SCS: Daru Stinger'
 published: '2003-01-23'
 column_slug: singlecardstrategies

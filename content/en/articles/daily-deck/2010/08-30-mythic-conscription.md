@@ -2,7 +2,6 @@
 id: 5meexdw8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/08-30-mythic-conscription
 title: Mythic Conscription
 published: '2010-08-30'
 column_slug: daily-deck

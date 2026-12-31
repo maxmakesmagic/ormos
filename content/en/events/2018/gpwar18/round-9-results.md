@@ -2,7 +2,6 @@
 id: wrbn8a3j
 kind: event
 lang: en
-path: /en/events/2018/gpwar18/round-9-results
 title: Round 9 Results
 published: '2018-11-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0zbdrpvk
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-country-breakdown
 title: Pro Tour–San Diego Country Breakdown
 published: '2010-02-19'
 column_slug: null

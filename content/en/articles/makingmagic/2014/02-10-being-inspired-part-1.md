@@ -2,7 +2,6 @@
 id: j2w6h2h3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/02-10-being-inspired-part-1
 title: Being Inspired, Part 1
 published: '2014-02-10'
 column_slug: makingmagic

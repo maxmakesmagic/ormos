@@ -2,7 +2,6 @@
 id: qn6bdr1f
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-09-why-so-outraged
 title: Why So Outraged?
 published: '2010-08-09'
 column_slug: arcana

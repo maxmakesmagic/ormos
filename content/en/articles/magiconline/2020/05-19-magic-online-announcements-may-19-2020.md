@@ -2,7 +2,6 @@
 id: trxsptg8
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/05-19-magic-online-announcements-may-19-2020
 title: Magic Online Announcements, May 19, 2020
 published: '2020-05-19'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: d9nk1kxx
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/03-09-round-16-pairings
 title: Round 16 Pairings
 published: '2008-03-09'
 column_slug: event-coverage

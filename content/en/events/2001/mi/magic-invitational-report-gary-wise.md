@@ -2,7 +2,6 @@
 id: axhfah8f
 kind: event
 lang: en
-path: /en/events/2001/mi/magic-invitational-report-gary-wise
 title: 'Magic Invitational Report: Gary Wise'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qzrtmvab
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-28-big-iconic-art
 title: Big Iconic Art
 published: '2004-04-28'
 column_slug: arcana

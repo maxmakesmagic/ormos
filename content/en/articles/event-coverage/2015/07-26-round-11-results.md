@@ -2,7 +2,6 @@
 id: pjhj4cgd
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/07-26-round-11-results
 title: ROUND 11 RESULTS
 published: '2015-07-26'
 column_slug: event-coverage

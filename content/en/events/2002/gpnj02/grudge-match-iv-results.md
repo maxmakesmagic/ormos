@@ -2,7 +2,6 @@
 id: sa1912r9
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grudge-match-iv-results
 title: Grudge Match IV Results
 published: null
 column_slug: null

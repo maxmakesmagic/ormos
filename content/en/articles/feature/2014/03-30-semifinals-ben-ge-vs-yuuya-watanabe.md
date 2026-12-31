@@ -2,7 +2,6 @@
 id: p5gs8qa5
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-30-semifinals-ben-ge-vs-yuuya-watanabe
 title: 'SEMIFINALS: BEN GE VS. YUUYA WATANABE'
 published: '2014-03-30'
 column_slug: feature

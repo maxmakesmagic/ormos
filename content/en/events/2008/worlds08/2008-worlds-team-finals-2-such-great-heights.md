@@ -2,7 +2,6 @@
 id: d0xgxz4m
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-team-finals-2-such-great-heights
 title: '2008 Worlds Team Finals 2: Such Great Heights'
 published: null
 column_slug: null

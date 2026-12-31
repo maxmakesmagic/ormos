@@ -2,7 +2,6 @@
 id: 8qfyjkwr
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-13-sick-centaurs
 title: Sick Centaurs
 published: '2013-03-13'
 column_slug: feature

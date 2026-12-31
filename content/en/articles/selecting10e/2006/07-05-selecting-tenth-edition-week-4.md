@@ -2,7 +2,6 @@
 id: 9nxxzjzw
 kind: article
 lang: en
-path: /en/articles/selecting10e/2006/07-05-selecting-tenth-edition-week-4
 title: Selecting Tenth Edition Week 4
 published: '2006-07-05'
 column_slug: selecting10e

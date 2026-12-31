@@ -2,7 +2,6 @@
 id: x3kh0ngr
 kind: event
 lang: de
-path: /de/events/2017/gpoma17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-06-03'
 column_slug: null

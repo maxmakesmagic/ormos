@@ -2,7 +2,6 @@
 id: sz50rfar
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2022-07-03/modern-challenge
 title: Modern Challenge
 published: '2022-07-03'
 column_slug: null

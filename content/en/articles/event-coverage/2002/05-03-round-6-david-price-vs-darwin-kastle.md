@@ -2,7 +2,6 @@
 id: qcewpbdf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-6-david-price-vs-darwin-kastle
 title: 'Round 6: David Price vs. Darwin Kastle'
 published: '2002-05-03'
 column_slug: event-coverage

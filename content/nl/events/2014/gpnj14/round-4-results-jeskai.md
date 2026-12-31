@@ -2,7 +2,6 @@
 id: kwbfv1jn
 kind: event
 lang: nl
-path: /nl/events/2014/gpnj14/round-4-results-jeskai
 title: ROUND 4 RESULTS - JESKAI
 published: '2014-11-15'
 column_slug: null

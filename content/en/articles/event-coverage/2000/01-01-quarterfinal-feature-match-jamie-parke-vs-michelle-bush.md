@@ -2,7 +2,6 @@
 id: sx41r2ac
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-jamie-parke-vs-michelle-bush
 title: 'Quarterfinal Feature Match: Jamie Parke vs. Michelle Bush'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jvv4anad
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/04-20-round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-04-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wf746vj9
 kind: event
 lang: es
-path: /es/events/2008/gpmad08/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5n75683z
 kind: event
 lang: en
-path: /en/events/2013/gpsyd13/grand-prix-sydney-round-10-pairings
 title: Grand Prix Sydney Round 10 Pairings
 published: '2013-01-20'
 column_slug: null

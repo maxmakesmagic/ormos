@@ -2,7 +2,6 @@
 id: 02h02zan
 kind: event
 lang: de
-path: /de/events/2020/gpmel18/round-5-standings
 title: Round 5 Standings
 published: '2018-11-15'
 column_slug: null

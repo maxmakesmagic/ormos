@@ -2,7 +2,6 @@
 id: d2dgy7hm
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-round-7-wars-and-raids
 title: 'Round 7: Wars and Raids'
 published: '2013-08-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: kfvdz3es
 kind: article
 lang: en
-path: /en/articles/wizards-asks/2011/04-05-wizards-asks-4-5-2011
 title: 'Wizards Asks: 4/5/2011'
 published: '2011-04-05'
 column_slug: wizards-asks

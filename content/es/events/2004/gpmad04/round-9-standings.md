@@ -2,7 +2,6 @@
 id: ky9hf137
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

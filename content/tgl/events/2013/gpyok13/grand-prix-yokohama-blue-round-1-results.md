@@ -2,7 +2,6 @@
 id: yp7mh3qx
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpyok13/grand-prix-yokohama-blue-round-1-results
 title: Grand Prix Yokohama Blue Round 1 Results
 published: '2013-03-02'
 column_slug: null

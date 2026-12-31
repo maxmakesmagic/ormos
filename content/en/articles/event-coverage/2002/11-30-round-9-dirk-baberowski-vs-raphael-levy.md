@@ -2,7 +2,6 @@
 id: vwffrkh7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-30-round-9-dirk-baberowski-vs-raphael-levy
 title: 'Round 9: Dirk Baberowski vs. Raphael Levy'
 published: '2002-11-30'
 column_slug: event-coverage

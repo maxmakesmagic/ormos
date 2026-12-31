@@ -2,7 +2,6 @@
 id: 5x1ssdy5
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/09-03-round-11-standings
 title: Round 11 Standings
 published: '2005-09-03'
 column_slug: event-coverage

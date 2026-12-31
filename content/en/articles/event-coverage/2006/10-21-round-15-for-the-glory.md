@@ -2,7 +2,6 @@
 id: 9pcgfmge
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-21-round-15-for-the-glory
 title: 'Round 15: For the Glory'
 published: '2006-10-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6934dddf
 kind: event
 lang: en
-path: /en/events/2011/gphir11/grand-prix-hiroshima-top-32-decklists
 title: Grand Prix Hiroshima Top 32 Decklists
 published: '2011-10-30'
 column_slug: null

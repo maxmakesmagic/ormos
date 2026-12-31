@@ -2,7 +2,6 @@
 id: qefmq204
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-05-round-4-results
 title: Round 4 Results
 published: '2018-04-05'
 column_slug: event-coverage

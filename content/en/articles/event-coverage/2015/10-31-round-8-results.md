@@ -2,7 +2,6 @@
 id: qt6j6q76
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/10-31-round-8-results
 title: Round 8 Results
 published: '2015-10-31'
 column_slug: event-coverage

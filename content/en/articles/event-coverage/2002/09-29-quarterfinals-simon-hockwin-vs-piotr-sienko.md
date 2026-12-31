@@ -2,7 +2,6 @@
 id: fq6r055p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-quarterfinals-simon-hockwin-vs-piotr-sienko
 title: 'Quarterfinals: Simon Hockwin vs Piotr Sienko'
 published: '2002-09-29'
 column_slug: event-coverage

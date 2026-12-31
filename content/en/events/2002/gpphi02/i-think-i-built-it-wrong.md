@@ -2,7 +2,6 @@
 id: 0dcevcvr
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/i-think-i-built-it-wrong
 title: '"I Think I Built It Wrong."'
 published: null
 column_slug: null

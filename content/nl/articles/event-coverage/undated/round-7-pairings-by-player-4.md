@@ -2,7 +2,6 @@
 id: tv0nx62t
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-7-pairings-by-player-4
 title: Round 7 Pairings (by Player)
 published: null
 column_slug: event-coverage

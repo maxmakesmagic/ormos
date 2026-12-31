@@ -2,7 +2,6 @@
 id: vnk74511
 kind: event
 lang: it
-path: /it/events/2007/worlds07/round-16-pairings
 title: Round 16 Pairings
 published: null
 column_slug: null

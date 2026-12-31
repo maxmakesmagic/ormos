@@ -2,7 +2,6 @@
 id: 4fgz1a4t
 kind: event
 lang: en
-path: /en/events/2020/gpsha17/grand-prix-shanghai-2017-day-1-highlights
 title: Grand Prix Shanghai 2017 Day 1 Highlights
 published: '2017-11-11'
 column_slug: null

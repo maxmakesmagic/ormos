@@ -2,7 +2,6 @@
 id: 045yx2j4
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2017/03-04-modern-masters-2017-edition
 title: Modern Masters 2017 Edition
 published: '2017-03-04'
 column_slug: card-image-gallery

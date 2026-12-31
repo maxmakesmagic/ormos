@@ -2,7 +2,6 @@
 id: n1861395
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/08-23-round-15-standings
 title: Round 15 Standings
 published: '2003-08-23'
 column_slug: event-coverage

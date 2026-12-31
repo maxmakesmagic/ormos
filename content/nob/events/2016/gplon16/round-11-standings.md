@@ -2,7 +2,6 @@
 id: 37930wkx
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-10-09'
 column_slug: null

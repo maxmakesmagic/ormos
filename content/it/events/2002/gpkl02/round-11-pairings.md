@@ -2,7 +2,6 @@
 id: k9b5zk2m
 kind: event
 lang: it
-path: /it/events/2002/gpkl02/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

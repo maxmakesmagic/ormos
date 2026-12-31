@@ -2,7 +2,6 @@
 id: r91p2xrw
 kind: article
 lang: en
-path: /en/articles/uncategorised/2019/10-30-player-solutions-with-companion
 title: Player Solutions with Companion
 published: '2019-10-30'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 3yvd7tyz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/02-17-sliver-kids
 title: Sliver Kids
 published: '2010-02-17'
 column_slug: daily-deck

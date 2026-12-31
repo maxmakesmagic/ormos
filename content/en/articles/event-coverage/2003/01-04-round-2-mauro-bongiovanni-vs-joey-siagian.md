@@ -2,7 +2,6 @@
 id: psnftkrj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-round-2-mauro-bongiovanni-vs-joey-siagian
 title: 'Round 2: Mauro Bongiovanni vs. Joey Siagian'
 published: '2003-01-04'
 column_slug: event-coverage

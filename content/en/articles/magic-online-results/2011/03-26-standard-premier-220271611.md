@@ -2,7 +2,6 @@
 id: dbmhekbk
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/03-26-standard-premier-220271611
 title: 'Standard Premier #220271611'
 published: '2011-03-26'
 column_slug: magic-online-results

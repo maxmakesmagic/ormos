@@ -2,7 +2,6 @@
 id: dqgahy40
 kind: event
 lang: en
-path: /en/events/2004/gporl04/round-11-brock-parker-vs-jeff-garza
 title: 'Round 11: Brock Parker vs. Jeff Garza'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3hrahe4t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-27-round-11-pairings
 title: Round 11 Pairings
 published: '2005-08-27'
 column_slug: event-coverage

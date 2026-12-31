@@ -2,7 +2,6 @@
 id: w47mp7sj
 kind: event
 lang: en
-path: /en/events/2004/gpyok04ja/decklists-the-top-8-decklists
 title: 'Decklists: The Top 8 Decklists'
 published: null
 column_slug: null

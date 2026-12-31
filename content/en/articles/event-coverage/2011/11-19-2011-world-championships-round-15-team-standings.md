@@ -2,7 +2,6 @@
 id: tq4yskp5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-2011-world-championships-round-15-team-standings
 title: 2011 World Championships Round 15 Team Standings
 published: '2011-11-19'
 column_slug: event-coverage

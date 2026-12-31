@@ -2,7 +2,6 @@
 id: ecybbm4r
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/05-12-round-10-standings
 title: Round 10 Standings
 published: '2002-05-12'
 column_slug: event-coverage

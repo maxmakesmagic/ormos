@@ -2,7 +2,6 @@
 id: 93tts35f
 kind: article
 lang: en
-path: /en/articles/arcana/2005/02-16-day-of-two-destinies
 title: Day of Two Destinies
 published: '2005-02-16'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: z4fkgh5j
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-02-a-flowstone-core-2
 title: A Flowstone Core
 published: '2005-08-02'
 column_slug: arcana

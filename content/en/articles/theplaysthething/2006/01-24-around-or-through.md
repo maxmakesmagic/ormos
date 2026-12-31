@@ -2,7 +2,6 @@
 id: 9a6f8jym
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2006/01-24-around-or-through
 title: Around or Through?
 published: '2006-01-24'
 column_slug: theplaysthething

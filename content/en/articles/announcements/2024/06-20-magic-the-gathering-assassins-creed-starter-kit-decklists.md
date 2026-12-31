@@ -2,7 +2,6 @@
 id: 6a2bs2p8
 kind: article
 lang: en
-path: /en/articles/announcements/2024/06-20-magic-the-gathering-assassins-creed-starter-kit-decklists
 title: 'Magic: The Gathering® – Assassin''s Creed® Starter Kit Decklists'
 published: '2024-06-20'
 column_slug: announcements

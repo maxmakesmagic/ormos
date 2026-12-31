@@ -2,7 +2,6 @@
 id: pzb8px5p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-round-5-eric-froehlich-vs-tom-van-de-logt
 title: 'Round 5: Eric Froehlich vs. Tom Van de Logt'
 published: '2002-08-14'
 column_slug: event-coverage

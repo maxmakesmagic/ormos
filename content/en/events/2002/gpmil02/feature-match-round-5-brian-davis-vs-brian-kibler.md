@@ -2,7 +2,6 @@
 id: 4gvhvsmw
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/feature-match-round-5-brian-davis-vs-brian-kibler
 title: Feature Match Round 5 - Brian Davis vs. Brian Kibler
 published: null
 column_slug: null

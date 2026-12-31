@@ -2,7 +2,6 @@
 id: 05c5w8v8
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/02-11-my-inspiration
 title: My Inspiration
 published: '2014-02-11'
 column_slug: seriousfun

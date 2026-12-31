@@ -2,7 +2,6 @@
 id: 8v940937
 kind: event
 lang: en
-path: /en/events/2012/gpmal12/grand-prix-malmo-day-1-coverage
 title: Grand Prix Malmo Day 1 Coverage
 published: '2012-05-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1s8ykzet
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2015-05-03'
 column_slug: null

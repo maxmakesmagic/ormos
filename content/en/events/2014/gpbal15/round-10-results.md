@@ -2,7 +2,6 @@
 id: trkkx2gs
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-10-results
 title: ROUND 10 RESULTS
 published: '2014-12-14'
 column_slug: null

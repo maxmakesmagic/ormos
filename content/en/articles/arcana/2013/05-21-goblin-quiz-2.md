@@ -2,7 +2,6 @@
 id: bpvszfkv
 kind: article
 lang: en
-path: /en/articles/arcana/2013/05-21-goblin-quiz-2
 title: Goblin Quiz
 published: '2013-05-21'
 column_slug: arcana

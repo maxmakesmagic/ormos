@@ -2,7 +2,6 @@
 id: md6pfgs2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-final-draft-rolled-up-aces-vs-alphabetaunlimited-com
 title: 'Gateway Final Draft: Rolled-Up Aces vs. AlphaBetaUnlimited.com'
 published: '2000-01-01'
 column_slug: event-coverage

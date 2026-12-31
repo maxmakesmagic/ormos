@@ -2,7 +2,6 @@
 id: 9sk85bbv
 kind: article
 lang: en
-path: /en/articles/arcana/2007/12-14-wallpaper-of-the-week-nova-chaser
 title: 'Wallpaper of the Week: Nova Chaser'
 published: '2007-12-14'
 column_slug: arcana

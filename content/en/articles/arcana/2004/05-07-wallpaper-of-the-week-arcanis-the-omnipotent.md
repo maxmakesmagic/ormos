@@ -2,7 +2,6 @@
 id: 2ne0g91m
 kind: article
 lang: en
-path: /en/articles/arcana/2004/05-07-wallpaper-of-the-week-arcanis-the-omnipotent
 title: 'Wallpaper of the Week: Arcanis the Omnipotent'
 published: '2004-05-07'
 column_slug: arcana

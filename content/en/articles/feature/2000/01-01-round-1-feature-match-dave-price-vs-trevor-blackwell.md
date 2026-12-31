@@ -2,7 +2,6 @@
 id: 50sckgyy
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-1-feature-match-dave-price-vs-trevor-blackwell
 title: Round 1 Feature Match - Dave Price vs. Trevor Blackwell
 published: '2000-01-01'
 column_slug: feature

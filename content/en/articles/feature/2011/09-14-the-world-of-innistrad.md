@@ -2,7 +2,6 @@
 id: yxm93xqm
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-14-the-world-of-innistrad
 title: The World of Innistrad
 published: '2011-09-14'
 column_slug: feature

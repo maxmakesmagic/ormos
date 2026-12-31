@@ -2,7 +2,6 @@
 id: bspyyanv
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/11-17-round-2-pairings
 title: Round 2 Pairings
 published: '2006-11-17'
 column_slug: event-coverage

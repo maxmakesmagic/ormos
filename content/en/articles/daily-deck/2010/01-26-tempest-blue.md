@@ -2,7 +2,6 @@
 id: y8nf0fr4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/01-26-tempest-blue
 title: Tempest Blue
 published: '2010-01-26'
 column_slug: daily-deck

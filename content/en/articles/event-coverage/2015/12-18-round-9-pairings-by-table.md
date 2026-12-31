@@ -2,7 +2,6 @@
 id: 03s04g4z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-9-pairings-by-table
 title: Round 9 Pairings by Table
 published: '2015-12-18'
 column_slug: event-coverage

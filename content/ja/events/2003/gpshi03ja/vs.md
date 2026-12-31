@@ -2,7 +2,6 @@
 id: 1fxgbj02
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/vs
 title: '準々決勝: 加藤 一貴 vs. 塩津 龍馬'
 published: null
 column_slug: null

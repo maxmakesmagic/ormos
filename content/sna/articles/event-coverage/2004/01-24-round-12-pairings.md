@@ -2,7 +2,6 @@
 id: 796b0pnc
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/01-24-round-12-pairings
 title: Round 12 Pairings
 published: '2004-01-24'
 column_slug: event-coverage

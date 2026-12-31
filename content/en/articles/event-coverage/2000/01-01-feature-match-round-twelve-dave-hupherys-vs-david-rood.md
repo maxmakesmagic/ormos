@@ -2,7 +2,6 @@
 id: y0w6239z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-twelve-dave-hupherys-vs-david-rood
 title: Feature Match Round Twelve - Dave Hupherys vs David Rood
 published: '2000-01-01'
 column_slug: event-coverage

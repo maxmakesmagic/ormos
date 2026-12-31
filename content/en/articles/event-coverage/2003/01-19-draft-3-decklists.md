@@ -2,7 +2,6 @@
 id: yq2dh3g4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-19-draft-3-decklists
 title: Draft 3 Decklists
 published: '2003-01-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: j2mtngg3
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2008/07-26-player-list
 title: Player List
 published: '2008-07-26'
 column_slug: event-coverage

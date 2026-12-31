@@ -2,7 +2,6 @@
 id: 6zq81eme
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/02-24-complexity-creep
 title: Complexity Creep
 published: '2017-02-24'
 column_slug: latestdevelopments

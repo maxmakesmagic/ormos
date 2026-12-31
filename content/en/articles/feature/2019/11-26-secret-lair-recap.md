@@ -2,7 +2,6 @@
 id: 4pyn33hc
 kind: article
 lang: en
-path: /en/articles/feature/2019/11-26-secret-lair-recap
 title: Secret Lair Recap
 published: '2019-11-26'
 column_slug: feature

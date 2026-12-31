@@ -2,7 +2,6 @@
 id: eaejt8qp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-canadian-nationals-coverage
 title: 1999 Canadian Nationals Coverage
 published: null
 column_slug: event-coverage

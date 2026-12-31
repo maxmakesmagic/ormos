@@ -2,7 +2,6 @@
 id: mtd6p9q7
 kind: event
 lang: nl
-path: /nl/events/2009/gppra09/grand-prix-prague-2009-round-14-pairings
 title: 'Grand Prix Prague 2009: Round 14 Pairings'
 published: '2009-09-06'
 column_slug: null

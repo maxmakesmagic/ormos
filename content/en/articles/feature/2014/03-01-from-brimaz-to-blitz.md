@@ -2,7 +2,6 @@
 id: s70frry8
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-01-from-brimaz-to-blitz
 title: From Brimaz to Blitz
 published: '2014-03-01'
 column_slug: feature

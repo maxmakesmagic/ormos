@@ -2,7 +2,6 @@
 id: hsn1t2cd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-12-quick-questions-1
 title: 'Quick Questions #1'
 published: '2015-09-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4t4akwah
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/undated/round-1-standings-by-player
 title: Round 1 Standings (by Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8swves4t
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-4-standings-by-player
 title: Round 4 Standings (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

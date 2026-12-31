@@ -2,7 +2,6 @@
 id: w22n9xky
 kind: event
 lang: en
-path: /en/events/2003/worlds03/quarterfinals-tuomo-nieminen-vs-gabe-walls
 title: 'Quarterfinals: Tuomo Nieminen vs. Gabe Walls'
 published: null
 column_slug: null

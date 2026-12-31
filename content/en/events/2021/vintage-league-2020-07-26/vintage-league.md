@@ -2,7 +2,6 @@
 id: p2pt5s70
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2020-07-26/vintage-league
 title: Vintage League
 published: '2020-07-26'
 column_slug: null

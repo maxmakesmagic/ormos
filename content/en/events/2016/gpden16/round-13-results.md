@@ -2,7 +2,6 @@
 id: f8563hp0
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-12-04'
 column_slug: null

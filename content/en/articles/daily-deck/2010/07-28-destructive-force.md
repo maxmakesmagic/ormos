@@ -2,7 +2,6 @@
 id: bs8g3wp8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/07-28-destructive-force
 title: Destructive Force
 published: '2010-07-28'
 column_slug: daily-deck

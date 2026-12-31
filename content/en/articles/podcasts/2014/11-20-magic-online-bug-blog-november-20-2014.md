@@ -2,7 +2,6 @@
 id: dr2f48xx
 kind: article
 lang: en
-path: /en/articles/podcasts/2014/11-20-magic-online-bug-blog-november-20-2014
 title: Magic Online Bug Blog November 20, 2014
 published: '2014-11-20'
 column_slug: podcasts

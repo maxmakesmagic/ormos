@@ -2,7 +2,6 @@
 id: w2vmft8d
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-round-15-pairings
 title: Grand Prix Ghent Round 15 Pairings
 published: '2012-07-22'
 column_slug: null

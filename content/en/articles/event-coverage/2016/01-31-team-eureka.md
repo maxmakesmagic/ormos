@@ -2,7 +2,6 @@
 id: k8nafp9v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/01-31-team-eureka
 title: Team EUreka
 published: '2016-01-31'
 column_slug: event-coverage

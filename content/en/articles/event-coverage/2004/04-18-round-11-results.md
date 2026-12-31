@@ -2,7 +2,6 @@
 id: 9a8gwa51
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-round-11-results
 title: Round 11 Results
 published: '2004-04-18'
 column_slug: event-coverage

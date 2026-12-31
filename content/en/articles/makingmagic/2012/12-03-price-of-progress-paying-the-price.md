@@ -2,7 +2,6 @@
 id: f3yr6xs1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/12-03-price-of-progress-paying-the-price
 title: 'Price of Progress: Paying the Price'
 published: '2012-12-03'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: xnc2jcc8
 kind: event
 lang: en
-path: /en/events/2017/standard-mocs-2017-05-21/standard-mocs
 title: Standard MOCS
 published: '2017-05-21'
 column_slug: null

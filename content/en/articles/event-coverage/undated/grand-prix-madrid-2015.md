@@ -2,7 +2,6 @@
 id: vzzn4mdb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-madrid-2015
 title: GRAND PRIX MADRID 2015
 published: null
 column_slug: event-coverage

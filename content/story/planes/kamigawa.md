@@ -2,7 +2,6 @@
 id: s9vp4bta
 kind: story
 lang: en
-path: /story/planes/kamigawa
 title: KAMIGAWA
 published: null
 authors: []

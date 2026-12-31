@@ -2,7 +2,6 @@
 id: jxzvrpyk
 kind: event
 lang: nl
-path: /nl/events/2014/eternalweekend14/legacy-round-6-results
 title: LEGACY ROUND 6 RESULTS
 published: '2014-10-25'
 column_slug: null

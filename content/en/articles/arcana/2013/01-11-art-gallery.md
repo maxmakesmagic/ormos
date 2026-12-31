@@ -2,7 +2,6 @@
 id: qvzkq0jt
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-11-art-gallery
 title: Art Gallery
 published: '2013-01-11'
 column_slug: arcana

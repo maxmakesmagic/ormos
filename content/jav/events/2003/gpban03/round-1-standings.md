@@ -2,7 +2,6 @@
 id: fdzz6xw8
 kind: event
 lang: jav
-path: /jav/events/2003/gpban03/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

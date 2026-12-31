@@ -2,7 +2,6 @@
 id: ew3gx634
 kind: event
 lang: tgl
-path: /tgl/events/2002/bigcup02/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

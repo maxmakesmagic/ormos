@@ -2,7 +2,6 @@
 id: v5ykrky6
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-6-green-standings
 title: Round 6 Green Standings
 published: '2010-05-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wewjgz4k
 kind: event
 lang: en
-path: /en/events/2007/dallas07/grand-prixdallas-2007
 title: Grand Prix–Dallas 2007
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: b9yn98w6
 kind: article
 lang: en
-path: /en/articles/arcana/2015/10-28-eldrazi-fun-fact-countdown
 title: Eldrazi Fun Fact Countdown
 published: '2015-10-28'
 column_slug: arcana

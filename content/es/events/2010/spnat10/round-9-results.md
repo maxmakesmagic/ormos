@@ -2,7 +2,6 @@
 id: 8g4hn8f0
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-9-results
 title: Round 9 Results
 published: '2010-08-07'
 column_slug: null

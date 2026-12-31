@@ -2,7 +2,6 @@
 id: n0v991ze
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-10-drafting-with-alessandro-portaro
 title: DRAFTING WITH ALESSANDRO PORTARO
 published: '2014-05-10'
 column_slug: feature

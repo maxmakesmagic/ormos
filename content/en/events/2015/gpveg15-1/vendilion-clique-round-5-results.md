@@ -2,7 +2,6 @@
 id: fjev08a1
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/vendilion-clique-round-5-results
 title: VENDILION CLIQUE ROUND 5 RESULTS
 published: '2015-05-31'
 column_slug: null

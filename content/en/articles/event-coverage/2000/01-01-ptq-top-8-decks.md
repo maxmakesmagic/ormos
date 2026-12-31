@@ -2,7 +2,6 @@
 id: a3g641sf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-ptq-top-8-decks
 title: PTQ Top 8 Decks
 published: '2000-01-01'
 column_slug: event-coverage

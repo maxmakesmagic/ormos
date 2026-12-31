@@ -2,7 +2,6 @@
 id: tk6na29z
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/chandra-round-9-results
 title: CHANDRA ROUND 9 RESULTS
 published: '2015-05-30'
 column_slug: null

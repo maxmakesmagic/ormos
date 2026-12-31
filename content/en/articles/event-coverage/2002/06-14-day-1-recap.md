@@ -2,7 +2,6 @@
 id: bwqwfh8r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-day-1-recap
 title: Day 1 Recap
 published: '2002-06-14'
 column_slug: event-coverage

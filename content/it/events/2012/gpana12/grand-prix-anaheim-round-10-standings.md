@@ -2,7 +2,6 @@
 id: 3prksxd3
 kind: event
 lang: it
-path: /it/events/2012/gpana12/grand-prix-anaheim-round-10-standings
 title: Grand Prix Anaheim Round 10 Standings
 published: '2012-05-27'
 column_slug: null

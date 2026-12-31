@@ -2,7 +2,6 @@
 id: x0b2z6gj
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-03-03'
 column_slug: null

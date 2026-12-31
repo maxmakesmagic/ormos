@@ -2,7 +2,6 @@
 id: wzqd27wq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-22-2004-champs-washington
 title: '2004 Champs: Washington'
 published: '2004-10-22'
 column_slug: event-coverage

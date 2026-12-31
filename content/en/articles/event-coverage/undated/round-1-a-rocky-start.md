@@ -2,7 +2,6 @@
 id: ww3j4c0t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-a-rocky-start
 title: 'Round 1: A Rocky Start'
 published: null
 column_slug: event-coverage

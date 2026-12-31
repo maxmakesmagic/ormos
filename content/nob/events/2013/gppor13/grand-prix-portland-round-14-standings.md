@@ -2,7 +2,6 @@
 id: zcthvfvf
 kind: event
 lang: nob
-path: /nob/events/2013/gppor13/grand-prix-portland-round-14-standings
 title: Grand Prix Portland Round 14 Standings
 published: '2013-05-12'
 column_slug: null

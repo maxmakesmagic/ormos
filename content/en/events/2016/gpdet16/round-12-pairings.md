@@ -2,7 +2,6 @@
 id: 76za71gx
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-03-07'
 column_slug: null

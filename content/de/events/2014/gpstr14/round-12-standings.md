@@ -2,7 +2,6 @@
 id: t8exan0v
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2014-11-30'
 column_slug: null

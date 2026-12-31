@@ -2,7 +2,6 @@
 id: 42t236jm
 kind: event
 lang: en
-path: /en/events/2014/standard-daily-2014-06-17/standard-daily
 title: Standard Daily
 published: '2014-06-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kb5ff01c
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/11-07-developmental-prowess
 title: Developmental Prowess
 published: '2014-11-07'
 column_slug: latestdevelopments

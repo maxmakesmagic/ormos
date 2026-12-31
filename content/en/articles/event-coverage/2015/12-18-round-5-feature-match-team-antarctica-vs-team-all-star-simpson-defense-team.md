@@ -2,7 +2,6 @@
 id: ret9efqt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-5-feature-match-team-antarctica-vs-team-all-star-simpson-defense-team
 title: Round 5 Feature Match - Team Antarctica vs. Team All Star Simpson Defense Team
 published: '2015-12-18'
 column_slug: event-coverage

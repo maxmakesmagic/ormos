@@ -2,7 +2,6 @@
 id: khh5pppe
 kind: event
 lang: en
-path: /en/events/2017/gpoma17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-06-03'
 column_slug: null

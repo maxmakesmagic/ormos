@@ -2,7 +2,6 @@
 id: hyb1k2tf
 kind: event
 lang: en
-path: /en/events/2014/gppar14/grand-prix-paris-coverage-round-15-results
 title: Grand Prix Paris Coverage Round 15 Results
 published: '2014-02-16'
 column_slug: null

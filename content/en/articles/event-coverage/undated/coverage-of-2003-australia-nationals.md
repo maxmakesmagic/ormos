@@ -2,7 +2,6 @@
 id: yzw9m6yn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/coverage-of-2003-australia-nationals
 title: Coverage of 2003 Australia Nationals
 published: null
 column_slug: event-coverage

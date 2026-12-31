@@ -2,7 +2,6 @@
 id: nq57wgc4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-day-2-grand-prix-vienna-coverage
 title: Day 2 Grand Prix Vienna Coverage
 published: '2013-12-01'
 column_slug: event-coverage

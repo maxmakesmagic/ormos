@@ -2,7 +2,6 @@
 id: 52tbt1p7
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-27-promo-premium-rukh-egg
 title: Promo premium Rukh Egg
 published: '2003-06-27'
 column_slug: arcana

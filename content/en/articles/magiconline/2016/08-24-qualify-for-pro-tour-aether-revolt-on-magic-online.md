@@ -2,7 +2,6 @@
 id: wb2941qd
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/08-24-qualify-for-pro-tour-aether-revolt-on-magic-online
 title: Qualify for Pro Tour Aether Revolt on Magic Online
 published: '2016-08-24'
 column_slug: magiconline

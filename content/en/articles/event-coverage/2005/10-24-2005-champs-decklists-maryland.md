@@ -2,7 +2,6 @@
 id: rhqpb81y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-24-2005-champs-decklists-maryland
 title: '2005 Champs Decklists: Maryland'
 published: '2005-10-24'
 column_slug: event-coverage

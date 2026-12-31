@@ -2,7 +2,6 @@
 id: 7tth9svd
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2003/10-18-grand-prix-kansas-city-player-list
 title: Grand Prix Kansas City Player List
 published: '2003-10-18'
 column_slug: event-coverage

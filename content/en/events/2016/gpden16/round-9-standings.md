@@ -2,7 +2,6 @@
 id: bnzee05a
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-12-03'
 column_slug: null

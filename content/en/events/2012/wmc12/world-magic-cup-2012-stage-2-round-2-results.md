@@ -2,7 +2,6 @@
 id: 2hejz014
 kind: event
 lang: en
-path: /en/events/2012/wmc12/world-magic-cup-2012-stage-2-round-2-results
 title: World Magic Cup 2012 Stage 2 Round 2 Results
 published: '2012-08-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jm1zqmdt
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-white-round-3-pairings
 title: WHITE ROUND 3 PAIRINGS
 published: '2014-03-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3mvw45kj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/jacob-wilson-is-first-in-the-second-city
 title: Jacob Wilson is First in the Second City!
 published: null
 column_slug: event-coverage

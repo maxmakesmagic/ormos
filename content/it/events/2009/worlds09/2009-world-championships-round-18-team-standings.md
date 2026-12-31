@@ -2,7 +2,6 @@
 id: x98299r5
 kind: event
 lang: it
-path: /it/events/2009/worlds09/2009-world-championships-round-18-team-standings
 title: '2009 World Championships: Round 18 Team Standings'
 published: null
 column_slug: null

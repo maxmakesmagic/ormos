@@ -2,7 +2,6 @@
 id: kkjztakc
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/quarterfinals-oh-joohyun-vs-han-bing
 title: 'QUARTERFINALS: OH JOOHYUN VS HAN BING'
 published: '2014-10-05'
 column_slug: null

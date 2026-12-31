@@ -2,7 +2,6 @@
 id: x49jhbq6
 kind: event
 lang: tgl
-path: /tgl/events/2002/bigcup02/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

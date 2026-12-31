@@ -2,7 +2,6 @@
 id: 2rscpkyw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-01-2003-grand-prix-pittsburgh-final-standings
 title: 2003 Grand Prix Pittsburgh Final Standings
 published: '2003-06-01'
 column_slug: event-coverage

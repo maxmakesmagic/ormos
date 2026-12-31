@@ -2,7 +2,6 @@
 id: xw5zjfnt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-20-round-6-feature-match-stanislav-cifka-vs-jonas-koestler
 title: Round 6 Feature Match - Stanislav Cifka vs. Jonas Koestler
 published: '2014-01-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wwzxjhqs
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/08-16-state-of-design-2021
 title: State of Design 2021
 published: '2021-08-16'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 49tgkyxe
 kind: event
 lang: en
-path: /en/events/2006/gpcop05/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

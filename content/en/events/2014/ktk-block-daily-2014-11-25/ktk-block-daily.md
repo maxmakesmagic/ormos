@@ -2,7 +2,6 @@
 id: gngkv23p
 kind: event
 lang: en
-path: /en/events/2014/ktk-block-daily-2014-11-25/ktk-block-daily
 title: KTK Block Daily
 published: '2014-11-25'
 column_slug: null

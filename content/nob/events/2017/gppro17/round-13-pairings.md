@@ -2,7 +2,6 @@
 id: cs75vc05
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-10-01'
 column_slug: null

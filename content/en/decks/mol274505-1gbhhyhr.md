@@ -2,7 +2,6 @@
 id: 1gbhhyhr
 kind: deck
 lang: en
-path: /en/decks/mol274505-1gbhhyhr
 title: Magic Online Premier Event Top 8 Decklists (mol274505)
 published: null
 event_code: null

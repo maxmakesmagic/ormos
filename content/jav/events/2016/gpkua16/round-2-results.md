@@ -2,7 +2,6 @@
 id: 82dqj4ew
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-10-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xe7pj9hm
 kind: event
 lang: lat
-path: /lat/events/2006/gphama06/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

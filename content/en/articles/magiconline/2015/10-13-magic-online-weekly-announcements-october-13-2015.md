@@ -2,7 +2,6 @@
 id: m8937kqt
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/10-13-magic-online-weekly-announcements-october-13-2015
 title: Magic Online Weekly Announcements October 13, 2015
 published: '2015-10-13'
 column_slug: magiconline

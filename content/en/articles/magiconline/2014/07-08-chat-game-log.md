@@ -2,7 +2,6 @@
 id: 9pxhs18t
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/07-08-chat-game-log
 title: Chat & Game Log
 published: '2014-07-08'
 column_slug: magiconline

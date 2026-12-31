@@ -2,7 +2,6 @@
 id: kq4t4brh
 kind: article
 lang: en
-path: /en/articles/arcana/2005/12-16-wallpaper-of-the-week-grozoth
 title: 'Wallpaper of the Week: Grozoth'
 published: '2005-12-16'
 column_slug: arcana

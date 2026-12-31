@@ -2,7 +2,6 @@
 id: 4r9km2ew
 kind: article
 lang: en
-path: /en/articles/feature/2008/01-23-no-really-why-do-we-judge
 title: No Really, Why Do We Judge?
 published: '2008-01-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: g97jz592
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/06-12-final-standings
 title: Final Standings
 published: '2005-06-12'
 column_slug: event-coverage

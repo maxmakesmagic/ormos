@@ -2,7 +2,6 @@
 id: m42aphg7
 kind: article
 lang: en
-path: /en/articles/feature/1999/08-24-how-to-get-more-from-a-tournament
 title: How To Get More From A Tournament
 published: '1999-08-24'
 column_slug: feature

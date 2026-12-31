@@ -2,7 +2,6 @@
 id: y2fq04ag
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-06-magic-vans-warped-tour-2013
 title: Magic & Vans Warped Tour 2013
 published: '2013-06-06'
 column_slug: feature

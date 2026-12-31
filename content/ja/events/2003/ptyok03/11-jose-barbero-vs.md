@@ -2,7 +2,6 @@
 id: ddaf5kpn
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/11-jose-barbero-vs
 title: 'ラウンド 11: Jose Barbero vs. 池田 剛'
 published: null
 column_slug: null

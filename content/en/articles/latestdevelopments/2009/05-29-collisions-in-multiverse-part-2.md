@@ -2,7 +2,6 @@
 id: qtgmdbv3
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/05-29-collisions-in-multiverse-part-2
 title: Collisions in Multiverse, Part 2
 published: '2009-05-29'
 column_slug: latestdevelopments

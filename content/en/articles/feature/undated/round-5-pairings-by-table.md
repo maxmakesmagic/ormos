@@ -2,7 +2,6 @@
 id: 8yvd4a5e
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-5-pairings-by-table
 title: Round 5 Pairings (by Table)
 published: null
 column_slug: feature

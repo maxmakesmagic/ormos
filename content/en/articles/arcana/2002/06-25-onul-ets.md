@@ -2,7 +2,6 @@
 id: 3nk7f9gp
 kind: article
 lang: en
-path: /en/articles/arcana/2002/06-25-onul-ets
 title: oNul etS
 published: '2002-06-25'
 column_slug: arcana

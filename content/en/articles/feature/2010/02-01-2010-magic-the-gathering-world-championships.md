@@ -2,7 +2,6 @@
 id: ryz75dw2
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-01-2010-magic-the-gathering-world-championships
 title: '2010 Magic: The Gathering World Championships'
 published: '2010-02-01'
 column_slug: feature

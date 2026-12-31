@@ -2,7 +2,6 @@
 id: 2rtg8cz9
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-9-feature-match-selvaggi-santin
 title: 'Round 9: Feature Match Selvaggi - Santin'
 published: null
 column_slug: null

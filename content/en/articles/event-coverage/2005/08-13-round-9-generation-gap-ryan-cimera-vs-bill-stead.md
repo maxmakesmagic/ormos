@@ -2,7 +2,6 @@
 id: jqfcrb4p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-13-round-9-generation-gap-ryan-cimera-vs-bill-stead
 title: 'Round 9: Generation Gap: Ryan Cimera vs. Bill Stead'
 published: '2005-08-13'
 column_slug: event-coverage

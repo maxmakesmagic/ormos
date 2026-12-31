@@ -2,7 +2,6 @@
 id: 5yspjfry
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2012/07-29-grand-prix-shanghairound-14-standings
 title: Grand Prix ShanghaiRound 14 Standings
 published: '2012-07-29'
 column_slug: event-coverage

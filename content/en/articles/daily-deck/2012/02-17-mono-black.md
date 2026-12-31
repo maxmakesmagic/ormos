@@ -2,7 +2,6 @@
 id: 4zzmjs45
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/02-17-mono-black
 title: Mono Black
 published: '2012-02-17'
 column_slug: daily-deck

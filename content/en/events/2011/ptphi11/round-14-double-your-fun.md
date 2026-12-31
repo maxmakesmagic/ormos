@@ -2,7 +2,6 @@
 id: dt2g3cyn
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/round-14-double-your-fun
 title: 'Round 14: Double Your Fun'
 published: '2011-09-03'
 column_slug: null

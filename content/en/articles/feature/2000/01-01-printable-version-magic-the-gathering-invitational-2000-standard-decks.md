@@ -2,7 +2,6 @@
 id: z71dzd2g
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-printable-version-magic-the-gathering-invitational-2000-standard-decks
 title: 'PRINTABLE VERSION Magic: The Gathering Invitational 2000 Standard Decks'
 published: '2000-01-01'
 column_slug: feature

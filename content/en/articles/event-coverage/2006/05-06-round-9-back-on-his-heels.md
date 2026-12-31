@@ -2,7 +2,6 @@
 id: p5qhvmn4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-06-round-9-back-on-his-heels
 title: 'Round 9: Back on His Heels'
 published: '2006-05-06'
 column_slug: event-coverage

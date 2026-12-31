@@ -2,7 +2,6 @@
 id: r95vr7yh
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-11-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m82gdrf9
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/02-16-round-4-pairings
 title: Round 4 Pairings
 published: '2002-02-16'
 column_slug: event-coverage

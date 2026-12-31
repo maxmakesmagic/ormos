@@ -2,7 +2,6 @@
 id: 0yy4dz10
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-fifth-dawn-theme-decks
 title: Fifth Dawn Theme Decks
 published: '2008-08-18'
 column_slug: feature

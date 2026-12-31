@@ -2,7 +2,6 @@
 id: vrs5hbhq
 kind: event
 lang: nl
-path: /nl/events/2005/ptla05/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

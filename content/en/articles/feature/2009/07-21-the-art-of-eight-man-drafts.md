@@ -2,7 +2,6 @@
 id: 886qedgd
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-21-the-art-of-eight-man-drafts
 title: The Art of Eight-Man Drafts
 published: '2009-07-21'
 column_slug: feature

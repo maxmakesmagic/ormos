@@ -2,7 +2,6 @@
 id: am480xmr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-25-round-5-results
 title: Round 5 Results
 published: '2006-03-25'
 column_slug: event-coverage

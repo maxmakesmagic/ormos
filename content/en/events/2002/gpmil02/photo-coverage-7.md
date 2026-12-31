@@ -2,7 +2,6 @@
 id: yy03vydq
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/photo-coverage-7
 title: Photo Coverage
 published: null
 column_slug: null

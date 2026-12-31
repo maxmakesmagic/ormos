@@ -2,7 +2,6 @@
 id: 0eghxf6b
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2016/04-26-limited-build-arounds-in-shadows-over-innistrad
 title: Limited Build-Arounds in Shadows over Innistrad
 published: '2016-04-26'
 column_slug: how-to-play-limited

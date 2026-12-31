@@ -2,7 +2,6 @@
 id: 8hp5fnhf
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/12-15-magic-online-announcements-december-15-2020
 title: Magic Online Announcements, December 15, 2020
 published: '2020-12-15'
 column_slug: magiconline

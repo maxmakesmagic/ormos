@@ -2,7 +2,6 @@
 id: fa1we2mg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hometown-hero-seizes-the-initiative
 title: Hometown Hero Seizes the Initiative!
 published: null
 column_slug: event-coverage

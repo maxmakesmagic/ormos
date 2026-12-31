@@ -2,7 +2,6 @@
 id: zbkanyzm
 kind: event
 lang: de
-path: /de/events/2006/gernat06/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

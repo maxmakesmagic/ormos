@@ -2,7 +2,6 @@
 id: vvd1vwc5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-feature-match-andrew-cuneo-usa-vs-aaron-forsythe-usa
 title: 'Round 1 Feature Match: Andrew Cuneo (USA) vs. Aaron Forsythe (USA)'
 published: null
 column_slug: event-coverage

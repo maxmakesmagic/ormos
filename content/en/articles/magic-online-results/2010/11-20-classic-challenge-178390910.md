@@ -2,7 +2,6 @@
 id: x696ngsj
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/11-20-classic-challenge-178390910
 title: 'Classic Challenge #178390910'
 published: '2010-11-20'
 column_slug: magic-online-results

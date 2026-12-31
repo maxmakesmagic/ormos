@@ -2,7 +2,6 @@
 id: p275czfm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-31-round-11-alex-shvartsman-vs-hanshen-tham
 title: 'Round 11: Alex Shvartsman vs. Hanshen Tham'
 published: '2002-03-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nestxryy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-pro-tour-return-to-ravnica-round-5-results
 title: Pro Tour Return to Ravnica Round 5 Results
 published: '2012-10-19'
 column_slug: event-coverage

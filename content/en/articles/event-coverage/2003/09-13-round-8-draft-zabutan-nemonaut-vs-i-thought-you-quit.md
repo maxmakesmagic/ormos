@@ -2,7 +2,6 @@
 id: gw8sc2jw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-round-8-draft-zabutan-nemonaut-vs-i-thought-you-quit
 title: 'Round 8 Draft: Zabutan Nemonaut vs. I Thought You Quit'
 published: '2003-09-13'
 column_slug: event-coverage

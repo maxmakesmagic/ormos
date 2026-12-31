@@ -2,7 +2,6 @@
 id: 9dm1m88w
 kind: article
 lang: en
-path: /en/articles/decks/2014/12-11-reid-duke
 title: Reid Duke
 published: '2014-12-11'
 column_slug: decks

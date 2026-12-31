@@ -2,7 +2,6 @@
 id: 31rrv1mq
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-mirage-theme-decks
 title: Mirage Theme Decks
 published: '2008-08-18'
 column_slug: feature

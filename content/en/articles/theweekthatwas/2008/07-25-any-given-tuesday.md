@@ -2,7 +2,6 @@
 id: ac30gszb
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/07-25-any-given-tuesday
 title: Any Given Tuesday
 published: '2008-07-25'
 column_slug: theweekthatwas

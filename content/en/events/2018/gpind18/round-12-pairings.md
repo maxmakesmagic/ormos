@@ -2,7 +2,6 @@
 id: yj7k031f
 kind: event
 lang: en
-path: /en/events/2018/gpind18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-01-17'
 column_slug: null

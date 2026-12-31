@@ -2,7 +2,6 @@
 id: 627yhcs6
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2014-09-07'
 column_slug: null

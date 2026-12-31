@@ -2,7 +2,6 @@
 id: 4665thpc
 kind: event
 lang: en
-path: /en/events/2021/pauper-constructed-league-2016-01-19/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-01-19'
 column_slug: null

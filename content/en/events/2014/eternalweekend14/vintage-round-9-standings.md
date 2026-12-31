@@ -2,7 +2,6 @@
 id: rzt8va79
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/vintage-round-9-standings
 title: VINTAGE ROUND 9 STANDINGS
 published: '2014-10-27'
 column_slug: null

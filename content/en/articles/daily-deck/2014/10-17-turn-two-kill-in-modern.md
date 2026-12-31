@@ -2,7 +2,6 @@
 id: 1cvgnjvz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-17-turn-two-kill-in-modern
 title: Turn-Two Kill in Modern
 published: '2014-10-17'
 column_slug: daily-deck

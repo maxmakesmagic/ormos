@@ -2,7 +2,6 @@
 id: fdmgx880
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-14-draft-simulator-6-14-2010
 title: 'Draft Simulator: 6/14/2010'
 published: '2010-06-14'
 column_slug: feature

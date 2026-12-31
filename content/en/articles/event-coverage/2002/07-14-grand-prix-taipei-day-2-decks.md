@@ -2,7 +2,6 @@
 id: hkag28ta
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-14-grand-prix-taipei-day-2-decks
 title: Grand Prix Taipei Day 2 Decks
 published: '2002-07-14'
 column_slug: event-coverage

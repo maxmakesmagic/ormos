@@ -2,7 +2,6 @@
 id: 9psg16tq
 kind: event
 lang: es
-path: /es/articles/event-coverage/2013/11-03-grand-prix-santiago-2013-round-11-standings
 title: Grand Prix Santiago 2013 Round 11 Standings
 published: '2013-11-03'
 column_slug: event-coverage

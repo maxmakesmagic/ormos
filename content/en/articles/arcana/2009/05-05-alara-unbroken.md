@@ -2,7 +2,6 @@
 id: 7q38vfef
 kind: article
 lang: en
-path: /en/articles/arcana/2009/05-05-alara-unbroken
 title: Alara Unbroken
 published: '2009-05-05'
 column_slug: arcana

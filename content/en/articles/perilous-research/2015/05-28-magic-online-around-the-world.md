@@ -2,7 +2,6 @@
 id: xj61c9ge
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/05-28-magic-online-around-the-world
 title: Magic (Online) Around the World
 published: '2015-05-28'
 column_slug: perilous-research

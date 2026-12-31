@@ -2,7 +2,6 @@
 id: kv24x2h7
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/01-09-interlude-the-budget-house-dimir
 title: 'Interlude: The Budget House Dimir'
 published: '2006-01-09'
 column_slug: buildingonabudget

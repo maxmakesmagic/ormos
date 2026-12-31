@@ -2,7 +2,6 @@
 id: 4am0zy5z
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/10-19-super-league-championship-last-chance-qualifier-decklists
 title: Super League Championship Last Chance Qualifier Decklists
 published: '2015-10-19'
 column_slug: magiconline

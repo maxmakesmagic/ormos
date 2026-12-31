@@ -2,7 +2,6 @@
 id: qt2mx9f7
 kind: event
 lang: en
-path: /en/events/2020/gpnj18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-10-25'
 column_slug: null

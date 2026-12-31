@@ -2,7 +2,6 @@
 id: 625gjxaq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-day-two-stage-2-pools
 title: Day Two Stage 2 Pools
 published: '2013-08-02'
 column_slug: event-coverage

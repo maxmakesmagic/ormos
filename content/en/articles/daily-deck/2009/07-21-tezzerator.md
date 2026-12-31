@@ -2,7 +2,6 @@
 id: 8ckwyzen
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/07-21-tezzerator
 title: Tezzerator
 published: '2009-07-21'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: pkkjd8qr
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/04-03-postcards-from-ld
 title: Postcards From LD
 published: '2002-04-03'
 column_slug: uncommonknowledge

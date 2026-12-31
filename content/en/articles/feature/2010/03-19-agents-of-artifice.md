@@ -2,7 +2,6 @@
 id: cn70m3zv
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-19-agents-of-artifice
 title: Agents of Artifice
 published: '2010-03-19'
 column_slug: feature

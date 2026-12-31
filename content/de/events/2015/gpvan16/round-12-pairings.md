@@ -2,7 +2,6 @@
 id: c5x22rw0
 kind: event
 lang: de
-path: /de/events/2015/gpvan16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-01-31'
 column_slug: null

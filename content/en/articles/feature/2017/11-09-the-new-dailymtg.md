@@ -2,7 +2,6 @@
 id: 1341gk7t
 kind: article
 lang: en
-path: /en/articles/feature/2017/11-09-the-new-dailymtg
 title: The New DailyMTG
 published: '2017-11-09'
 column_slug: feature

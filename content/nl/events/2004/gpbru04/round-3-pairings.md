@@ -2,7 +2,6 @@
 id: 84xvnsmk
 kind: event
 lang: nl
-path: /nl/events/2004/gpbru04/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

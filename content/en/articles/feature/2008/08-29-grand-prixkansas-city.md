@@ -2,7 +2,6 @@
 id: zm9w2vr3
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-29-grand-prixkansas-city
 title: Grand Prix–Kansas City
 published: '2008-08-29'
 column_slug: feature

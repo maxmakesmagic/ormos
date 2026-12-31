@@ -2,7 +2,6 @@
 id: rtjtetb4
 kind: event
 lang: en
-path: /en/events/2002/worlds02/three-wishes
 title: Three Wishes
 published: null
 column_slug: null

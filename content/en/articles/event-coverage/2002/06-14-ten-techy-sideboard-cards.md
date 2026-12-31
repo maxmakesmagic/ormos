@@ -2,7 +2,6 @@
 id: 6gjg4146
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-ten-techy-sideboard-cards
 title: Ten Techy Sideboard Cards
 published: '2002-06-14'
 column_slug: event-coverage

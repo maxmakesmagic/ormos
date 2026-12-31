@@ -2,7 +2,6 @@
 id: 3r0e35sf
 kind: article
 lang: en
-path: /en/articles/feature/2002/11-12-worldwide-prerelease-fact-sheet
 title: Worldwide Prerelease Fact Sheet
 published: '2002-11-12'
 column_slug: feature

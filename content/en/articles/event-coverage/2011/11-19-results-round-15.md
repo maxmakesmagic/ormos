@@ -2,7 +2,6 @@
 id: sjq49f8m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-results-round-15
 title: Results Round 15
 published: '2011-11-19'
 column_slug: event-coverage

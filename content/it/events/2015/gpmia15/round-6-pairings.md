@@ -2,7 +2,6 @@
 id: qx9vm9mc
 kind: event
 lang: it
-path: /it/events/2015/gpmia15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-03-07'
 column_slug: null

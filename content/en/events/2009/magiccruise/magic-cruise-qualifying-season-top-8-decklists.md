@@ -2,7 +2,6 @@
 id: 7xmt4mwv
 kind: event
 lang: en
-path: /en/events/2009/magiccruise/magic-cruise-qualifying-season-top-8-decklists
 title: 'Magic Cruise Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: null

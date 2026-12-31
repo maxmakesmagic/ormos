@@ -2,7 +2,6 @@
 id: vkj4fdav
 kind: event
 lang: nob
-path: /nob/events/2018/gpcop18/round-2-standings
 title: Round 2 Standings
 published: '2018-06-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w5kjyma1
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-03-15'
 column_slug: null

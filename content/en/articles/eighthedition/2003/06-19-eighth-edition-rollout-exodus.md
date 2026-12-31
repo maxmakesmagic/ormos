@@ -2,7 +2,6 @@
 id: 1d4cjzx8
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-19-eighth-edition-rollout-exodus
 title: Eighth Edition Rollout - Exodus
 published: '2003-06-19'
 column_slug: eighthedition

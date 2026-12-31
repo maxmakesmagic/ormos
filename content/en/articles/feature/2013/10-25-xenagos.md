@@ -2,7 +2,6 @@
 id: 2c0ema0z
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-25-xenagos
 title: XENAGOS
 published: '2013-10-25'
 column_slug: feature

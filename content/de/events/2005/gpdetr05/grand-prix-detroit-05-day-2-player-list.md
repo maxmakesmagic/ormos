@@ -2,7 +2,6 @@
 id: 7hcmytqv
 kind: event
 lang: de
-path: /de/events/2005/gpdetr05/grand-prix-detroit-05-day-2-player-list
 title: Grand Prix Detroit 05 - Day 2 Player List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: grygmgq8
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/12-08-magic-online-pro-tour-born-of-the-gods-qualifiers
 title: Magic Online Pro Tour Born of the Gods Qualifiers
 published: '2013-12-08'
 column_slug: magiconline

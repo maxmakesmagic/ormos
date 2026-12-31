@@ -2,7 +2,6 @@
 id: rkrc16ee
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-02-pro-tourberlin-2008-format-schedule-and-prizes
 title: Pro Tour–Berlin 2008 Format, Schedule, and Prizes
 published: '2008-07-02'
 column_slug: feature

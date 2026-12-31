@@ -2,7 +2,6 @@
 id: g4jxwafj
 kind: event
 lang: en
-path: /en/events/2013/2013/2013-magic-world-championship-event-information
 title: 2013 Magic World Championship Event Information
 published: null
 column_slug: null

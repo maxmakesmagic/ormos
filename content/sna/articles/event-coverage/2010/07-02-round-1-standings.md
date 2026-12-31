@@ -2,7 +2,6 @@
 id: 84cq6yn0
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2010/07-02-round-1-standings
 title: Round 1 Standings
 published: '2010-07-02'
 column_slug: event-coverage

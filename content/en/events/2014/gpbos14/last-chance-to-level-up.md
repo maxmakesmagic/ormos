@@ -2,7 +2,6 @@
 id: 7npwpvxn
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/last-chance-to-level-up
 title: LAST CHANCE TO LEVEL UP
 published: '2014-07-26'
 column_slug: null

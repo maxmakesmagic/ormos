@@ -2,7 +2,6 @@
 id: 9nhkmbg7
 kind: event
 lang: nl
-path: /nl/events/2013/gpkc13/grand-prix-kansas-city-round-13-standings
 title: Grand Prix Kansas City Round 13 Standings
 published: '2013-07-07'
 column_slug: null

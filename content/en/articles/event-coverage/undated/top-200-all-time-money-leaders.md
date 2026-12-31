@@ -2,7 +2,6 @@
 id: wjfxtp6k
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/top-200-all-time-money-leaders
 title: Top 200 All-Time Money Leaders
 published: null
 column_slug: event-coverage

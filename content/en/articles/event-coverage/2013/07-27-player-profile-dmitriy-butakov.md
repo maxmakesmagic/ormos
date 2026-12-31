@@ -2,7 +2,6 @@
 id: nxh2ne85
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-27-player-profile-dmitriy-butakov
 title: 'Player Profile: Dmitriy Butakov'
 published: '2013-07-27'
 column_slug: event-coverage

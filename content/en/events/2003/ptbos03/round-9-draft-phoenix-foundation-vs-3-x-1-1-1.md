@@ -2,7 +2,6 @@
 id: h2w4r5gg
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/round-9-draft-phoenix-foundation-vs-3-x-1-1-1
 title: 'Round 9 Draft: Phoenix Foundation vs. (3 x 1) -1 + 1'
 published: null
 column_slug: null

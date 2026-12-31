@@ -2,7 +2,6 @@
 id: hcxc615a
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/02-24-world-magic-cup-runneth-over
 title: World Magic Cup Runneth Over
 published: '2012-02-24'
 column_slug: theweekthatwas

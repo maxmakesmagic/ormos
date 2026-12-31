@@ -2,7 +2,6 @@
 id: 95qazkjj
 kind: event
 lang: ja
-path: /ja/events/2003/jpfin02/95qazkjj
 title: 森田雅彦インタビュー ： クレリックデッキ
 published: null
 column_slug: null

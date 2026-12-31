@@ -2,7 +2,6 @@
 id: qmxqw97x
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-18-round-1-standings-green-bracket
 title: 'Round 1: Standings (Green Bracket)'
 published: '2006-02-18'
 column_slug: event-coverage

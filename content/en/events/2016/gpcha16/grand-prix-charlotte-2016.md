@@ -2,7 +2,6 @@
 id: z6mk4ve2
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/grand-prix-charlotte-2016
 title: GRAND PRIX CHARLOTTE 2016
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: akyw6m2s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-4-jun-wei-hew-vs-tsuyoshi-fujita
 title: 'Round 4: Jun-Wei Hew vs. Tsuyoshi Fujita'
 published: '2003-07-12'
 column_slug: event-coverage

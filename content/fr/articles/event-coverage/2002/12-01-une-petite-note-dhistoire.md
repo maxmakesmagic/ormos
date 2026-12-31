@@ -2,7 +2,6 @@
 id: dnjfn0ne
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2002/12-01-une-petite-note-dhistoire
 title: Une petite note d'histoire
 published: '2002-12-01'
 column_slug: event-coverage

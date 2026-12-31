@@ -2,7 +2,6 @@
 id: qxcnxmht
 kind: deck
 lang: en
-path: /en/decks/mol154418-qxcnxmht
 title: Magic Online Premier Event Top 8 Decklists (mol154418)
 published: null
 event_code: null

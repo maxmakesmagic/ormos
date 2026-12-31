@@ -2,7 +2,6 @@
 id: rh0q4zcb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-antarctica-vs-juggernaut
 title: 'Round 9 Feature Match: Antarctica vs. Juggernaut'
 published: '2000-01-01'
 column_slug: event-coverage

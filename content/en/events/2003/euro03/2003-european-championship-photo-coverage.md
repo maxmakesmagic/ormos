@@ -2,7 +2,6 @@
 id: 2cx5j6aq
 kind: event
 lang: en
-path: /en/events/2003/euro03/2003-european-championship-photo-coverage
 title: 2003 European Championship Photo Coverage
 published: null
 column_slug: null

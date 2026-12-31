@@ -2,7 +2,6 @@
 id: qsz1qwsd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinal-feature-match-john-ormerod-england-vs-zvi-mowshowitz-united-states
 title: 'Quarterfinal Feature Match: John Ormerod (England) vs. Zvi Mowshowitz (United
   States)'
 published: '2015-12-16'

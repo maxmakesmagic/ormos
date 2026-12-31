@@ -2,7 +2,6 @@
 id: thaczs0p
 kind: event
 lang: en
-path: /en/events/2014/legacy-daily-2014-10-04/legacy-daily
 title: Legacy Daily
 published: '2014-10-04'
 column_slug: null

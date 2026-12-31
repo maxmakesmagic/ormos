@@ -2,7 +2,6 @@
 id: 7fp3w8jk
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2002/03-30-round-5-pairings
 title: Round 5 Pairings
 published: '2002-03-30'
 column_slug: event-coverage

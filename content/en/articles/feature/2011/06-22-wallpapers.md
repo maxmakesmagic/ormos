@@ -2,7 +2,6 @@
 id: hgw87ap7
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-22-wallpapers
 title: Wallpapers
 published: '2011-06-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: jf5s3g98
 kind: event
 lang: en
-path: /en/events/2014/gpott14/semifinals-neal-oliver-vs-xavier-allegrucci
 title: 'SEMIFINALS: NEAL OLIVER VS. XAVIER ALLEGRUCCI'
 published: '2014-11-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e96t18x6
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-2-pairings-by-player-3
 title: Round 2 Pairings (by Player)
 published: null
 column_slug: event-coverage

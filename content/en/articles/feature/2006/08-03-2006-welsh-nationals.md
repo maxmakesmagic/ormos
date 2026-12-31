@@ -2,7 +2,6 @@
 id: 0aat9cqs
 kind: article
 lang: en
-path: /en/articles/feature/2006/08-03-2006-welsh-nationals
 title: 2006 Welsh Nationals
 published: '2006-08-03'
 column_slug: feature

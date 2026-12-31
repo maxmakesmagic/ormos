@@ -2,7 +2,6 @@
 id: 81dghbbq
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2011/06-01-card-of-the-day-june-2011
 title: Card of the Day - June, 2011
 published: '2011-06-01'
 column_slug: cardoftheday

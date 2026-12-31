@@ -2,7 +2,6 @@
 id: gjx3272d
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-09-30'
 column_slug: null

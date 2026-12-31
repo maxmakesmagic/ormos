@@ -2,7 +2,6 @@
 id: c1pja66r
 kind: event
 lang: ind
-path: /ind/events/2020/gpsin17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-12-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9qqeksjn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/07-12-canadian-ascension
 title: Canadian Ascension
 published: '2011-07-12'
 column_slug: daily-deck

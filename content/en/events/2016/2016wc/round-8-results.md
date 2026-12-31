@@ -2,7 +2,6 @@
 id: aq4pm1m5
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-09-02'
 column_slug: null

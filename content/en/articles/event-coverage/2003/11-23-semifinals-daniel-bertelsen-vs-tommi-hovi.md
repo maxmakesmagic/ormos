@@ -2,7 +2,6 @@
 id: 3e0kjypx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-semifinals-daniel-bertelsen-vs-tommi-hovi
 title: 'Semifinals: Daniel Bertelsen vs. Tommi Hovi'
 published: '2003-11-23'
 column_slug: event-coverage

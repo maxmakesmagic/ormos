@@ -2,7 +2,6 @@
 id: kr3gjejy
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-12-sketches-brittle-effigy
 title: 'Sketches: Brittle Effigy'
 published: '2010-08-12'
 column_slug: arcana

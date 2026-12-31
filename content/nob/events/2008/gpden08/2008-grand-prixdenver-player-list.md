@@ -2,7 +2,6 @@
 id: 19tg224p
 kind: event
 lang: nob
-path: /nob/events/2008/gpden08/2008-grand-prixdenver-player-list
 title: 2008 Grand Prix–Denver Player List
 published: null
 column_slug: null

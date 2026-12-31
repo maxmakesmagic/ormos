@@ -2,7 +2,6 @@
 id: 1a8p6szb
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/01-18-saturday-school-11
 title: 'Saturday School #11'
 published: '2003-01-18'
 column_slug: saturdayschool

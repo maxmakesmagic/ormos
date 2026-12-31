@@ -2,7 +2,6 @@
 id: 2kaeb293
 kind: event
 lang: nl
-path: /nl/events/2012/gpauc12/grand-prix-auckland-2012-round-4-results
 title: Grand Prix Auckland 2012 Round 4 Results
 published: '2012-11-02'
 column_slug: null

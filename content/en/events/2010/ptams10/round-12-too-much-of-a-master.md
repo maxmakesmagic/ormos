@@ -2,7 +2,6 @@
 id: am0w74s9
 kind: event
 lang: en
-path: /en/events/2010/ptams10/round-12-too-much-of-a-master
 title: 'Round 12: Too Much of a Master'
 published: '2010-09-04'
 column_slug: null

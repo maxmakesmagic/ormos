@@ -2,7 +2,6 @@
 id: z5mc51et
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-gateway-round-3-results
 title: Gateway Round 3 Results
 published: '2003-03-21'
 column_slug: event-coverage

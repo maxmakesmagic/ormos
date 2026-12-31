@@ -2,7 +2,6 @@
 id: tkc7dkjj
 kind: event
 lang: it
-path: /it/events/2020/gpmon18/round-7-results
 title: Round 7 Results
 published: '2018-10-04'
 column_slug: null

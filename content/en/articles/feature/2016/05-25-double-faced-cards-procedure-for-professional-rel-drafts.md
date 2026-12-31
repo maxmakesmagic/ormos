@@ -2,7 +2,6 @@
 id: dzafrcnb
 kind: article
 lang: en
-path: /en/articles/feature/2016/05-25-double-faced-cards-procedure-for-professional-rel-drafts
 title: Double-Faced Cards Procedure for Professional REL Drafts
 published: '2016-05-25'
 column_slug: feature

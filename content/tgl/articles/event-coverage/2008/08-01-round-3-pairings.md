@@ -2,7 +2,6 @@
 id: ygd33q4f
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/08-01-round-3-pairings
 title: Round 3 Pairings
 published: '2008-08-01'
 column_slug: event-coverage

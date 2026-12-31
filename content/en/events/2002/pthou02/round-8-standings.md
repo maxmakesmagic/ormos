@@ -2,7 +2,6 @@
 id: tcjwmt0e
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

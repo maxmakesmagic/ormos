@@ -2,7 +2,6 @@
 id: 3hybr91w
 kind: event
 lang: th
-path: /th/events/2003/gpban03/round-10-fujita-osamu-v-s-noppadol-srirattana
 title: 'Round 10: Fujita Osamu V.S. Noppadol Srirattana'
 published: null
 column_slug: null

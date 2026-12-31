@@ -2,7 +2,6 @@
 id: jdtc71eq
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-day-1-coverage
 title: 'Grand Prix–Houston: Day 1 Coverage'
 published: '2010-04-03'
 column_slug: null

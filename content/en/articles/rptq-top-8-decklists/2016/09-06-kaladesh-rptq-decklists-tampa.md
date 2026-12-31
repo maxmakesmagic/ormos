@@ -2,7 +2,6 @@
 id: r7gvvrfw
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/09-06-kaladesh-rptq-decklists-tampa
 title: Kaladesh RPTQ Decklists - Tampa
 published: '2016-09-06'
 column_slug: rptq-top-8-decklists

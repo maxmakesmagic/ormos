@@ -2,7 +2,6 @@
 id: 131bz0ed
 kind: article
 lang: en
-path: /en/articles/announcements/2019/06-27-pauper-comes-to-paper
 title: Pauper Comes to Paper
 published: '2019-06-27'
 column_slug: announcements

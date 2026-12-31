@@ -2,7 +2,6 @@
 id: v05vhp64
 kind: event
 lang: swe
-path: /swe/events/2021/competitive-standard-constructed-league-2018-06-28/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2018-06-28'
 column_slug: null

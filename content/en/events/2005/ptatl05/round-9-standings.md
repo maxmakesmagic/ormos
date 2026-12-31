@@ -2,7 +2,6 @@
 id: gbad9d5v
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

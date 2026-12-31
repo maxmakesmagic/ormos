@@ -2,7 +2,6 @@
 id: nzw55sap
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-5-standings
 title: Round 5 Standings
 published: '2010-07-31'
 column_slug: null

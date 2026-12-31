@@ -2,7 +2,6 @@
 id: 31e2pry3
 kind: event
 lang: es
-path: /es/events/2002/gprei02/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

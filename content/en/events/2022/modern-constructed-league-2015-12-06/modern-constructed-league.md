@@ -2,7 +2,6 @@
 id: 1nvagmst
 kind: event
 lang: en
-path: /en/events/2022/modern-constructed-league-2015-12-06/modern-constructed-league
 title: Modern Constructed League
 published: '2015-12-06'
 column_slug: null

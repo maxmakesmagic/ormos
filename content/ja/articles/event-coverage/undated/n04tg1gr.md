@@ -2,7 +2,6 @@
 id: n04tg1gr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/n04tg1gr
 title: オンスロートリミテッドレヴュ−：ゾンビ
 published: null
 column_slug: event-coverage

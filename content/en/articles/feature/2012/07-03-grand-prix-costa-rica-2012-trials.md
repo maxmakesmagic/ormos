@@ -2,7 +2,6 @@
 id: 3nb4k8ck
 kind: article
 lang: en
-path: /en/articles/feature/2012/07-03-grand-prix-costa-rica-2012-trials
 title: Grand Prix Costa Rica 2012 Trials
 published: '2012-07-03'
 column_slug: feature

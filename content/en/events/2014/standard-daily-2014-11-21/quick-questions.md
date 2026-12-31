@@ -2,7 +2,6 @@
 id: 7mx0pd1w
 kind: event
 lang: en
-path: /en/events/2014/standard-daily-2014-11-21/quick-questions
 title: Quick Questions
 published: '2011-06-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z9wj2e9y
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-los-angeles-2000round-1-results
 title: Pro Tour-Los Angeles 2000Round 1 Results
 published: '2000-01-01'
 column_slug: feature

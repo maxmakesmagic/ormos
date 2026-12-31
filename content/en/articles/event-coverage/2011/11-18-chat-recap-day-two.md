@@ -2,7 +2,6 @@
 id: 2n3d20kp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-chat-recap-day-two
 title: 'Chat Recap: Day Two'
 published: '2011-11-18'
 column_slug: event-coverage

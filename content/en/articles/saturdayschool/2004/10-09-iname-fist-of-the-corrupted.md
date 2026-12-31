@@ -2,7 +2,6 @@
 id: feg2mwdk
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/10-09-iname-fist-of-the-corrupted
 title: Iname, Fist of the Corrupted
 published: '2004-10-09'
 column_slug: saturdayschool

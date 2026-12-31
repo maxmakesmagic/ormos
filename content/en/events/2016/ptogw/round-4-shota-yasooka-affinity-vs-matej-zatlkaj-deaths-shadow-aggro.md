@@ -2,7 +2,6 @@
 id: 6eeepcde
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-4-shota-yasooka-affinity-vs-matej-zatlkaj-deaths-shadow-aggro
 title: 'Round 4: Shota Yasooka (Affinity) vs. Matej Zatlkaj (Death’s Shadow Aggro)'
 published: '2016-02-05'
 column_slug: null

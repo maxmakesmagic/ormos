@@ -2,7 +2,6 @@
 id: ts9cqrbm
 kind: event
 lang: en
-path: /en/events/2009/pthon09/deck-lists-block-constructed-decks-of-top-8-players
 title: 'Deck Lists: Block Constructed Decks of Top 8 Players'
 published: '2009-06-07'
 column_slug: null

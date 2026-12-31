@@ -2,7 +2,6 @@
 id: 7chctg7h
 kind: event
 lang: en
-path: /en/events/2015/standard-premier-2015-03-14/standard-premier
 title: Standard Premier
 published: '2015-03-14'
 column_slug: null

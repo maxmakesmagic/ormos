@@ -2,7 +2,6 @@
 id: vef7zvbe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-07-u-s-nationals-quarterfinals-james-mcleod-vs-ali-aintrazi
 title: U.S. Nationals Quarterfinals – James McLeod vs. Ali Aintrazi
 published: '2011-08-07'
 column_slug: event-coverage

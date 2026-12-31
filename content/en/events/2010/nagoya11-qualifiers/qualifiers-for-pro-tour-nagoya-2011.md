@@ -2,7 +2,6 @@
 id: dvszrx53
 kind: event
 lang: en
-path: /en/events/2010/nagoya11-qualifiers/qualifiers-for-pro-tour-nagoya-2011
 title: Qualifiers for Pro Tour Nagoya 2011
 published: null
 column_slug: null

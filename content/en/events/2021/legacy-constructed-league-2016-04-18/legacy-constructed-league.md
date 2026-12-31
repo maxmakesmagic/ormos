@@ -2,7 +2,6 @@
 id: bkxd05me
 kind: event
 lang: en
-path: /en/events/2021/legacy-constructed-league-2016-04-18/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-04-18'
 column_slug: null

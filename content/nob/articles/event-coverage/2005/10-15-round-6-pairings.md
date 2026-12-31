@@ -2,7 +2,6 @@
 id: 17a5djff
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2005/10-15-round-6-pairings
 title: Round 6 Pairings
 published: '2005-10-15'
 column_slug: event-coverage

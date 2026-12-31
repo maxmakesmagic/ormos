@@ -2,7 +2,6 @@
 id: zgte6bht
 kind: event
 lang: en
-path: /en/events/2020/gpsc18/round-14-results
 title: Round 14 Results
 published: '2018-01-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vtdyefe0
 kind: event
 lang: de
-path: /de/events/2020/gptor18/round-6-results
 title: Round 6 Results
 published: '2018-02-07'
 column_slug: null

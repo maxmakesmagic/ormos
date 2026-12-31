@@ -2,7 +2,6 @@
 id: 52paxjyk
 kind: event
 lang: en
-path: /en/articles/event-coverage/1999/04-25-grand-prix-taipei-1999
 title: Grand Prix Taipei 1999
 published: '1999-04-25'
 column_slug: event-coverage

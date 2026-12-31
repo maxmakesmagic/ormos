@@ -2,7 +2,6 @@
 id: wrfvhg2k
 kind: event
 lang: en
-path: /en/events/2015/gppra15/green-devotion-with-patrick-dickmann
 title: Green Devotion with Patrick Dickmann
 published: '2015-08-29'
 column_slug: null

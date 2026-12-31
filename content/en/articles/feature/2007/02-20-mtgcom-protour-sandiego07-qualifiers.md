@@ -2,7 +2,6 @@
 id: 70r8fged
 kind: article
 lang: en
-path: /en/articles/feature/2007/02-20-mtgcom-protour-sandiego07-qualifiers
 title: mtgcom_protour_sandiego07-qualifiers
 published: '2007-02-20'
 column_slug: feature

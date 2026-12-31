@@ -2,7 +2,6 @@
 id: kk593qnz
 kind: event
 lang: en
-path: /en/events/2012/wmc12/round-6-the-gitaxion-probe-test
 title: 'Round 6: The Gitaxion Probe Test'
 published: '2012-08-17'
 column_slug: null

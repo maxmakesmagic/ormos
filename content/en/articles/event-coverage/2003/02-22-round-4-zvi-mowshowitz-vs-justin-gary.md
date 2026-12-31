@@ -2,7 +2,6 @@
 id: psr3p7tc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-4-zvi-mowshowitz-vs-justin-gary
 title: 'Round 4: Zvi Mowshowitz vs. Justin Gary'
 published: '2003-02-22'
 column_slug: event-coverage

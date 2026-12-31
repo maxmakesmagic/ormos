@@ -2,7 +2,6 @@
 id: qv4aa01d
 kind: event
 lang: nl
-path: /nl/events/2011/aunat11/australia-nationals-round-4-standings
 title: 'Australia Nationals: Round 4 Standings'
 published: '2011-07-22'
 column_slug: null

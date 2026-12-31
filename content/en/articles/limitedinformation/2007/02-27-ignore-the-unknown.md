@@ -2,7 +2,6 @@
 id: 97trqg0z
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/02-27-ignore-the-unknown
 title: Ignore the Unknown!
 published: '2007-02-27'
 column_slug: limitedinformation

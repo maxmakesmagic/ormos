@@ -2,7 +2,6 @@
 id: 72erbac0
 kind: event
 lang: de
-path: /de/events/2003/gplyo03/round-14-pairings-5
 title: Round 14 Pairings
 published: null
 column_slug: null

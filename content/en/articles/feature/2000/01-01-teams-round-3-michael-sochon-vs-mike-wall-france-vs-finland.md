@@ -2,7 +2,6 @@
 id: tfyzc73h
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-teams-round-3-michael-sochon-vs-mike-wall-france-vs-finland
 title: 'Teams Round 3: Michael Sochon vs. Mike Wall France vs. Finland'
 published: '2000-01-01'
 column_slug: feature

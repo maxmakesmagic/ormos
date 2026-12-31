@@ -2,7 +2,6 @@
 id: 3j6869yt
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-10-monkey-dog-vs-car-acrobatic-team
 title: 'Round 10: Monkey Dog vs. Car Acrobatic Team'
 published: null
 column_slug: event-coverage

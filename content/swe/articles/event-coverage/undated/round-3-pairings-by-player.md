@@ -2,7 +2,6 @@
 id: 5y4kcbbq
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/undated/round-3-pairings-by-player
 title: Round 3 Pairings (by Player)
 published: null
 column_slug: event-coverage

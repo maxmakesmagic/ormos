@@ -2,7 +2,6 @@
 id: g495vm8t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-15-worldwake-game-day-winners
 title: Worldwake Game Day Winners
 published: '2010-03-15'
 column_slug: event-coverage

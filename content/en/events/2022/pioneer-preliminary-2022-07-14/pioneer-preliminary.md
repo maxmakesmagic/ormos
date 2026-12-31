@@ -2,7 +2,6 @@
 id: ymxv73db
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2022-07-14/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2022-07-14'
 column_slug: null

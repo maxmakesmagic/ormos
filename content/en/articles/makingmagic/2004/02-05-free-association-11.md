@@ -2,7 +2,6 @@
 id: 2c5s7167
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-05-free-association-11
 title: "Free Association: How My Mind Works"
 published: '2004-02-05'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: e6pwv1j5
 kind: event
 lang: nob
-path: /nob/events/2018/gppor17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-11-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: b0c5fj2c
 kind: event
 lang: de
-path: /de/events/2003/ptno03/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

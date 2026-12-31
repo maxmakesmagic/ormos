@@ -2,7 +2,6 @@
 id: ct2gb1qf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-melbourne-1998-results
 title: Grand Prix Melbourne 1998 Results
 published: null
 column_slug: event-coverage

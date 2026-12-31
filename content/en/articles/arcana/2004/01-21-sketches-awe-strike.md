@@ -2,7 +2,6 @@
 id: 3t432rxv
 kind: article
 lang: en
-path: /en/articles/arcana/2004/01-21-sketches-awe-strike
 title: 'Sketches: Awe Strike'
 published: '2004-01-21'
 column_slug: arcana

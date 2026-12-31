@@ -2,7 +2,6 @@
 id: z7wqk8my
 kind: event
 lang: de
-path: /de/events/2016/gppar16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-03-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 704bsjaj
 kind: event
 lang: dan
-path: /dan/events/2019/standard-event-2019-03-04/standard-event
 title: Standard Event
 published: '2019-03-04'
 column_slug: null

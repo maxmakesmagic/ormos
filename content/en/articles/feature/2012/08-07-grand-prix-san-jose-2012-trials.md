@@ -2,7 +2,6 @@
 id: 3j23tmb8
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-07-grand-prix-san-jose-2012-trials
 title: Grand Prix San Jose 2012 Trials
 published: '2012-08-07'
 column_slug: feature

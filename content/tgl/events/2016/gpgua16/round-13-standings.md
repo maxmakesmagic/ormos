@@ -2,7 +2,6 @@
 id: swp8y302
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpgua16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-08-22'
 column_slug: null

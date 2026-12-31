@@ -2,7 +2,6 @@
 id: 6ng32pw9
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/video-draft-tech-with-jon-finkel
 title: Video Draft Tech with Jon Finkel
 published: '2012-05-11'
 column_slug: null

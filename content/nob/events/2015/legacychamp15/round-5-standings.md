@@ -2,7 +2,6 @@
 id: 9602m837
 kind: event
 lang: nob
-path: /nob/events/2015/legacychamp15/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-08-23'
 column_slug: null

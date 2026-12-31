@@ -2,7 +2,6 @@
 id: 7a3zxept
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-magic-the-gathering-invitational-2001-invitational-criteria
 title: 'Magic: the Gathering Invitational 2001 Invitational Criteria'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3db279ac
 kind: article
 lang: en
-path: /en/articles/duelist-picks-and-tricks/1997/16-wotc-picks
 title: WotC Picks
 published: '1997'
 column_slug: duelist-picks-and-tricks

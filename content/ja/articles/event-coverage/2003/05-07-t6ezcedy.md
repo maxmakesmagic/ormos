@@ -2,7 +2,6 @@
 id: t6ezcedy
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-07-t6ezcedy
 title: スカージカードプレヴュ−：銀騎士
 published: '2003-05-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0tcyqvzs
 kind: event
 lang: en
-path: /en/events/2019/gppor18/round-13-results
 title: Round 13 Results
 published: '2018-12-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8gbq407g
 kind: event
 lang: es
-path: /es/events/2018/gpsao18/round-4-results
 title: Round 4 Results
 published: '2018-07-05'
 column_slug: null

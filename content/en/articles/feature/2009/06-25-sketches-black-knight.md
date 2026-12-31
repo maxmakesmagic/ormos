@@ -2,7 +2,6 @@
 id: e9gt94ey
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-25-sketches-black-knight
 title: 'Sketches: Black Knight'
 published: '2009-06-25'
 column_slug: feature

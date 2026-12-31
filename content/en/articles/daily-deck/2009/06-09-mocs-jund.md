@@ -2,7 +2,6 @@
 id: pp7qwcbd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/06-09-mocs-jund
 title: MOCS Jund
 published: '2009-06-09'
 column_slug: daily-deck

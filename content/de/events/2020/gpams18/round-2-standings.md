@@ -2,7 +2,6 @@
 id: t8x4jn5b
 kind: event
 lang: de
-path: /de/events/2020/gpams18/round-2-standings
 title: Round 2 Standings
 published: '2018-03-30'
 column_slug: null

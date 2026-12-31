@@ -2,7 +2,6 @@
 id: yq2q3mcd
 kind: event
 lang: en
-path: /en/events/2017/pauper-challenge-2017-05-29/pauper-challenge
 title: Pauper Challenge
 published: '2017-05-29'
 column_slug: null

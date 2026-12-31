@@ -2,7 +2,6 @@
 id: 7dwcahn5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-2002-grand-prix-copenhagen-draft-2-kai-budde
 title: '2002 Grand Prix Copenhagen Draft 2: Kai Budde'
 published: '2002-10-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mk848jyr
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-11-05'
 column_slug: null

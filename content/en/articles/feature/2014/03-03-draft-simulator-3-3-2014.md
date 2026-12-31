@@ -2,7 +2,6 @@
 id: vvnph796
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-03-draft-simulator-3-3-2014
 title: 'Draft Simulator: 3/3/2014'
 published: '2014-03-03'
 column_slug: feature

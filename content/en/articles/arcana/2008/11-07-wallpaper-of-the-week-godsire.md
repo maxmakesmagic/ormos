@@ -2,7 +2,6 @@
 id: r7zr0dxg
 kind: article
 lang: en
-path: /en/articles/arcana/2008/11-07-wallpaper-of-the-week-godsire
 title: 'Wallpaper of the Week: Godsire'
 published: '2008-11-07'
 column_slug: arcana

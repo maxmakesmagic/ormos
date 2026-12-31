@@ -2,7 +2,6 @@
 id: y65czwbz
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-1-results-sultai
 title: ROUND 1 RESULTS - SULTAI
 published: '2014-11-15'
 column_slug: null

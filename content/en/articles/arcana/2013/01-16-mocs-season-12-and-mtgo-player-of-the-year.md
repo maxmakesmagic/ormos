@@ -2,7 +2,6 @@
 id: 6wa9s92n
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-16-mocs-season-12-and-mtgo-player-of-the-year
 title: MOCS Season 12 and MTGO Player of the Year
 published: '2013-01-16'
 column_slug: arcana

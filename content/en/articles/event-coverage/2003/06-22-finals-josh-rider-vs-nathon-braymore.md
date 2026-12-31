@@ -2,7 +2,6 @@
 id: atnc61mq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-22-finals-josh-rider-vs-nathon-braymore
 title: 'Finals: Josh Rider vs. Nathon Braymore'
 published: '2003-06-22'
 column_slug: event-coverage

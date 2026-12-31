@@ -2,7 +2,6 @@
 id: 6j0h8sjd
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-11-making-enemies-designing-decks-in-pairs
 title: 'Making Enemies: Designing Decks in Pairs'
 published: '2011-04-11'
 column_slug: feature

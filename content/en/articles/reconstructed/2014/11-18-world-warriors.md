@@ -2,7 +2,6 @@
 id: 39qp69vv
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/11-18-world-warriors
 title: World Warriors
 published: '2014-11-18'
 column_slug: reconstructed

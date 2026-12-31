@@ -2,7 +2,6 @@
 id: wba2c1kp
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

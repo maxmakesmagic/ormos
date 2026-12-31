@@ -2,7 +2,6 @@
 id: 424x9zxr
 kind: event
 lang: en
-path: /en/events/2003/worlds03/national-team-rosters
 title: National Team Rosters
 published: null
 column_slug: null

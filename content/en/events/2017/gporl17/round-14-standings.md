@@ -2,7 +2,6 @@
 id: x8g9cnzn
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-03-26'
 column_slug: null

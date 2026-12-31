@@ -2,7 +2,6 @@
 id: 52ysb33a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-10-feature-match-round-1-sitting-down-for-a-feast
 title: 'Feature Match Round 1: Sitting Down for a Feast'
 published: '2011-02-10'
 column_slug: event-coverage

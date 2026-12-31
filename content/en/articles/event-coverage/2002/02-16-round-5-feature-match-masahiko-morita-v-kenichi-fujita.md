@@ -2,7 +2,6 @@
 id: 4pbchp12
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-16-round-5-feature-match-masahiko-morita-v-kenichi-fujita
 title: 'Round 5 Feature Match: Masahiko Morita v. Kenichi Fujita'
 published: '2002-02-16'
 column_slug: event-coverage

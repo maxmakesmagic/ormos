@@ -2,7 +2,6 @@
 id: 4gcmjjk6
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/10-12-round-2-pairings
 title: Round 2 Pairings
 published: '2002-10-12'
 column_slug: event-coverage

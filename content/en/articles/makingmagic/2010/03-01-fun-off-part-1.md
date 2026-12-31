@@ -2,7 +2,6 @@
 id: 33tq2r2k
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/03-01-fun-off-part-1
 title: Fun-Off, Part 1
 published: '2010-03-01'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: z8sntsyb
 kind: event
 lang: es
-path: /es/events/2015/gpmex2015/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-01-31'
 column_slug: null

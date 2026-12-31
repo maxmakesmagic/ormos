@@ -2,7 +2,6 @@
 id: hg11tnp8
 kind: event
 lang: de
-path: /de/events/2005/usnat05/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

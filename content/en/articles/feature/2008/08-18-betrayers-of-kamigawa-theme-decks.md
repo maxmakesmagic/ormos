@@ -2,7 +2,6 @@
 id: 1v8b9js8
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-betrayers-of-kamigawa-theme-decks
 title: Betrayers of Kamigawa Theme Decks
 published: '2008-08-18'
 column_slug: feature

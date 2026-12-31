@@ -2,7 +2,6 @@
 id: tdswrzvn
 kind: event
 lang: en
-path: /en/events/2012/sanantonio12/grand-prix-san-antonio-event-information
 title: Grand Prix San Antonio Event Information
 published: null
 column_slug: null

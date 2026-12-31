@@ -2,7 +2,6 @@
 id: y6c1zr7k
 kind: event
 lang: de
-path: /de/events/2016/gpmil16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-12-10'
 column_slug: null

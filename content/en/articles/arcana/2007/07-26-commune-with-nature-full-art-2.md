@@ -2,7 +2,6 @@
 id: rat5t9d1
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-26-commune-with-nature-full-art-2
 title: Commune with Nature Full Art
 published: '2007-07-26'
 column_slug: arcana

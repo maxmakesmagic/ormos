@@ -2,7 +2,6 @@
 id: vxc4d98e
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-4-john-ormerod-vs-sylvain-lauriol
 title: 'Round 4: John Ormerod vs. Sylvain Lauriol'
 published: null
 column_slug: null

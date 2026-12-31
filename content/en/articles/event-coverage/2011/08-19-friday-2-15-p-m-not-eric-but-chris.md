@@ -2,7 +2,6 @@
 id: 86wasyh2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-19-friday-2-15-p-m-not-eric-but-chris
 title: 'Friday, 2:15 p.m.: Not Eric, But Chris'
 published: '2011-08-19'
 column_slug: event-coverage

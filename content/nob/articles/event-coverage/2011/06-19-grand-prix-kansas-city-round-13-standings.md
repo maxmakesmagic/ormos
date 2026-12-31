@@ -2,7 +2,6 @@
 id: dd3kn111
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2011/06-19-grand-prix-kansas-city-round-13-standings
 title: Grand Prix Kansas City Round 13 Standings
 published: '2011-06-19'
 column_slug: event-coverage

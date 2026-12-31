@@ -2,7 +2,6 @@
 id: qvtjst7n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-10-magic-the-gathering-2
 title: '| MAGIC: THE GATHERING'
 published: '2009-11-10'
 column_slug: event-coverage

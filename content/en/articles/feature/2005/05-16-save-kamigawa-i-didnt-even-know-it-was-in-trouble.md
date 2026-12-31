@@ -2,7 +2,6 @@
 id: zctcfznb
 kind: article
 lang: en
-path: /en/articles/feature/2005/05-16-save-kamigawa-i-didnt-even-know-it-was-in-trouble
 title: Save Kamigawa? I Didn’t Even Know It Was in Trouble
 published: '2005-05-16'
 column_slug: feature

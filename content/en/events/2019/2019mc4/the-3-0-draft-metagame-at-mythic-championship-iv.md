@@ -2,7 +2,6 @@
 id: 4971n4c8
 kind: event
 lang: en
-path: /en/events/2019/2019mc4/the-3-0-draft-metagame-at-mythic-championship-iv
 title: The 3-0 Draft Metagame at Mythic Championship IV
 published: '2019-07-26'
 column_slug: null

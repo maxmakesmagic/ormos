@@ -2,7 +2,6 @@
 id: x1ra2v3w
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

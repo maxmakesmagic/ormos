@@ -2,7 +2,6 @@
 id: 2c4bpb9d
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/06-07-no-main-event-no-problem
 title: No Main Event, No Problem
 published: '2016-06-07'
 column_slug: uncategorised

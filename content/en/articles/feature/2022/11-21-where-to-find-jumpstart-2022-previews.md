@@ -2,7 +2,6 @@
 id: 4mxtm46g
 kind: article
 lang: en
-path: /en/articles/feature/2022/11-21-where-to-find-jumpstart-2022-previews
 title: Where to Find Jumpstart 2022 Previews
 published: '2022-11-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: p43rdx4k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-28-round-1-dirk-baberowski-vs-benedikt-klauser
 title: 'Round 1: Dirk Baberowski vs. Benedikt Klauser'
 published: '2002-06-28'
 column_slug: event-coverage

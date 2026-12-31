@@ -2,7 +2,6 @@
 id: 7egtp8r8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-16-round-5-ordeal-or-no-deal
 title: 'Round 5: Ordeal or No Deal?'
 published: '2014-05-16'
 column_slug: event-coverage

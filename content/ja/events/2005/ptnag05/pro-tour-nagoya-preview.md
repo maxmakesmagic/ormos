@@ -2,7 +2,6 @@
 id: rx8xkvp8
 kind: event
 lang: ja
-path: /ja/events/2005/ptnag05/pro-tour-nagoya-preview
 title: Pro Tour Nagoya Preview
 published: null
 column_slug: null

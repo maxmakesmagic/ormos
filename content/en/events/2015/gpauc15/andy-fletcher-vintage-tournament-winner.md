@@ -2,7 +2,6 @@
 id: e3q68r5x
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/andy-fletcher-vintage-tournament-winner
 title: Andy Fletcher Vintage Tournament Winner
 published: '2015-03-14'
 column_slug: null

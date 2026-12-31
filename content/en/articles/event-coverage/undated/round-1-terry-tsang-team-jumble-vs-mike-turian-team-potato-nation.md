@@ -2,7 +2,6 @@
 id: cj1kxqww
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-terry-tsang-team-jumble-vs-mike-turian-team-potato-nation
 title: 'Round 1: Terry Tsang (Team Jumble) vs. Mike Turian (Team Potato Nation)'
 published: null
 column_slug: event-coverage

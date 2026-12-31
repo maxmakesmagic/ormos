@@ -2,7 +2,6 @@
 id: 4w4p495s
 kind: event
 lang: it
-path: /it/events/2006/gpbeij05/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

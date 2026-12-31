@@ -2,7 +2,6 @@
 id: w86qmqnn
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/08-23-fancy-play-syndrome
 title: Fancy Play Syndrome
 published: '2011-08-23'
 column_slug: limitedinformation

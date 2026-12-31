@@ -2,7 +2,6 @@
 id: nb01bq08
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/09-03-benzo
 title: Benzo
 published: '2008-09-03'
 column_slug: daily-deck

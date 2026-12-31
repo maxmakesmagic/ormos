@@ -2,7 +2,6 @@
 id: w86mfq4r
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-02-in-these-desperate-times-a-backstory-update-for-dark-ascension
 title: 'In These Desperate Times: A Backstory Update for Dark Ascension'
 published: '2012-01-02'
 column_slug: feature

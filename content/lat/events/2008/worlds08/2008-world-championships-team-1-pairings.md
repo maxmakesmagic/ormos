@@ -2,7 +2,6 @@
 id: dtqrpq7c
 kind: event
 lang: lat
-path: /lat/events/2008/worlds08/2008-world-championships-team-1-pairings
 title: '2008 World Championships: Team 1 Pairings'
 published: '2008-10-18'
 column_slug: null

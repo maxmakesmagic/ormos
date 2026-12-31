@@ -2,7 +2,6 @@
 id: h0tt589p
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpnag18/round-1-standings
 title: Round 1 Standings
 published: '2018-10-11'
 column_slug: null

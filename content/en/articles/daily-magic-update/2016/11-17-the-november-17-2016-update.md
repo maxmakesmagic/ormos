@@ -2,7 +2,6 @@
 id: 9p9tcb3f
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/11-17-the-november-17-2016-update
 title: The November 17, 2016 Update
 published: '2016-11-17'
 column_slug: daily-magic-update

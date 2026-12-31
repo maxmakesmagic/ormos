@@ -2,7 +2,6 @@
 id: jkx65h6z
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/06-06-freaks-oddities-and-innovations
 title: Freaks, Oddities, and Innovations
 published: '2013-06-06'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: 45dp1g5n
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-10-goblins
 title: Goblins
 published: '2011-03-10'
 column_slug: feature

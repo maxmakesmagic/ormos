@@ -2,7 +2,6 @@
 id: xvnce1mz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-24-round-9-kentaro-yuasa-vs-katsuhiro-mori
 title: 'Round 9: Kentaro Yuasa vs. Katsuhiro Mori'
 published: '2002-08-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nbwhhfa6
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-hartford-2018-nbwhhfa6
 title: Top 8 Decklists of Grand Prix Hartford 2018
 published: 2018-04-15
 event_code: null

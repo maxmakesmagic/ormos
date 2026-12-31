@@ -2,7 +2,6 @@
 id: 80m28q13
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/02-09-into-the-aethers-deck-challenge-10-tombstone-stairwell-decks-for-your
 title: 'Into The Aether’s Deck Challenge: 10 Tombstone Stairwell Decks for Your Consideration'
 published: '2006-02-09'
 column_slug: intotheaether

@@ -2,7 +2,6 @@
 id: mv9q6c4d
 kind: event
 lang: en
-path: /en/events/2012/gpmad12/grinning-while-youre-flinging
 title: Grinning While You're Flinging
 published: '2012-02-26'
 column_slug: null

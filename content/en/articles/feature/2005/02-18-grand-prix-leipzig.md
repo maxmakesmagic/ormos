@@ -2,7 +2,6 @@
 id: khtdwhcy
 kind: article
 lang: en
-path: /en/articles/feature/2005/02-18-grand-prix-leipzig
 title: Grand Prix - Leipzig
 published: '2005-02-18'
 column_slug: feature

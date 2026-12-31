@@ -2,7 +2,6 @@
 id: b51pdgyq
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-1-pairings
 title: Grand Prix New Jersey Round 1 Pairings
 published: null
 column_slug: null

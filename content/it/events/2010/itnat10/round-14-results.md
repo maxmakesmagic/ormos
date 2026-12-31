@@ -2,7 +2,6 @@
 id: zf41wa9p
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-14-results
 title: Round 14 Results
 published: '2010-08-01'
 column_slug: null

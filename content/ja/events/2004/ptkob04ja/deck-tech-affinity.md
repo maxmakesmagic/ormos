@@ -2,7 +2,6 @@
 id: ehmgth32
 kind: event
 lang: ja
-path: /ja/events/2004/ptkob04ja/deck-tech-affinity
 title: 'Deck Tech: Affinity'
 published: null
 column_slug: null

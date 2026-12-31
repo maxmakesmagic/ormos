@@ -2,7 +2,6 @@
 id: 1h11hj2p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-30-round-4-christoph-lippert-vs-pierre-malherbaud
 title: 'Round 4: Christoph Lippert vs. Pierre Malherbaud'
 published: '2002-11-30'
 column_slug: event-coverage

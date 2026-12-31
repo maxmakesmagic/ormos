@@ -2,7 +2,6 @@
 id: 0jsh6v5a
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/07-24-round-14-standings
 title: Round 14 Standings
 published: '2005-07-24'
 column_slug: event-coverage

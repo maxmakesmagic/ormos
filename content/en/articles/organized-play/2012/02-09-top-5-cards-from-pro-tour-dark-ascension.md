@@ -2,7 +2,6 @@
 id: jzhydge2
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-09-top-5-cards-from-pro-tour-dark-ascension
 title: Top 5 Cards from Pro Tour Dark Ascension
 published: '2012-02-09'
 column_slug: organized-play

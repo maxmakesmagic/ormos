@@ -2,7 +2,6 @@
 id: 04ypgwxv
 kind: event
 lang: nl
-path: /nl/events/2012/gpbos12/grand-prix-boston-round-2-pairings
 title: Grand Prix Boston Round 2 Pairings
 published: '2012-08-25'
 column_slug: null

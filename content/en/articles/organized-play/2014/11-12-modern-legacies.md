@@ -2,7 +2,6 @@
 id: zw0mt0k0
 kind: article
 lang: en
-path: /en/articles/organized-play/2014/11-12-modern-legacies
 title: Modern Legacies
 published: '2014-11-12'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: phnnfchg
 kind: event
 lang: en
-path: /en/events/2017/gpkob17/grand-prix-copenhagen-2017-day-1-highlights
 title: Grand Prix Copenhagen 2017 Day 1 Highlights
 published: '2017-05-27'
 column_slug: null

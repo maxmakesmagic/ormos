@@ -2,7 +2,6 @@
 id: h6m64jbj
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-16-grand-prix-taipei-2014-trials
 title: Grand Prix Taipei 2014 Trials
 published: '2014-01-16'
 column_slug: feature

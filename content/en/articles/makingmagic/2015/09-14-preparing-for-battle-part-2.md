@@ -2,7 +2,6 @@
 id: qz49b8qn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/09-14-preparing-for-battle-part-2
 title: Preparing for Battle, Part 2
 published: '2015-09-14'
 column_slug: makingmagic

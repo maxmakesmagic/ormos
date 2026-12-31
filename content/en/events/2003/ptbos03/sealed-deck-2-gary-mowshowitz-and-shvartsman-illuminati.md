@@ -2,7 +2,6 @@
 id: cg95hq5v
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/sealed-deck-2-gary-mowshowitz-and-shvartsman-illuminati
 title: 'Sealed Deck 2: Gary, Mowshowitz, and Shvartsman (Illuminati)'
 published: null
 column_slug: null

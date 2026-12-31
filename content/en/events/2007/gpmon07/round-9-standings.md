@@ -2,7 +2,6 @@
 id: 39p7w8kv
 kind: event
 lang: en
-path: /en/events/2007/gpmon07/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

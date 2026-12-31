@@ -2,7 +2,6 @@
 id: hgetvg0w
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/02-20-the-year-of-more-for-competitive-magic
 title: The Year of More for Competitive Magic
 published: '2019-02-20'
 column_slug: competitive-gaming

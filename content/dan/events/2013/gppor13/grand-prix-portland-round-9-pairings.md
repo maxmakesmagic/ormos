@@ -2,7 +2,6 @@
 id: hhchrxaq
 kind: event
 lang: dan
-path: /dan/events/2013/gppor13/grand-prix-portland-round-9-pairings
 title: Grand Prix Portland Round 9 Pairings
 published: '2013-05-11'
 column_slug: null

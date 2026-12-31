@@ -2,7 +2,6 @@
 id: hcqs42mv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinal-feature-match-erik-leander-vs-erno-ekebom
 title: 'Quarterfinal Feature Match: Erik Leander vs. Erno Ekebom'
 published: '2015-12-16'
 column_slug: event-coverage

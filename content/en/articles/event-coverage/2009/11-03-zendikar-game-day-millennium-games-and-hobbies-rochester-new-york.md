@@ -2,7 +2,6 @@
 id: 6tnmcfdg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-03-zendikar-game-day-millennium-games-and-hobbies-rochester-new-york
 title: 'Zendikar Game Day: Millennium Games and Hobbies, Rochester, New York'
 published: '2009-11-03'
 column_slug: event-coverage

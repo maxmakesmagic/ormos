@@ -2,7 +2,6 @@
 id: hwp54mae
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-12-results
 title: Round 12 Results
 published: '2018-06-29'
 column_slug: null

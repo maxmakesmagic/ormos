@@ -2,7 +2,6 @@
 id: kw996tfg
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-03-duels-of-the-planeswalkers-expansion-1
 title: Duels of the Planeswalkers Expansion 1
 published: '2010-05-03'
 column_slug: feature

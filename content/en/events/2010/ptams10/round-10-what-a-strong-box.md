@@ -2,7 +2,6 @@
 id: qna6r707
 kind: event
 lang: en
-path: /en/events/2010/ptams10/round-10-what-a-strong-box
 title: 'Round 10: What a Strong Box!'
 published: '2010-09-04'
 column_slug: null

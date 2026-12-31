@@ -2,7 +2,6 @@
 id: 29e940p0
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/02-02-gruul-in-translation
 title: Gruul in Translation
 published: '2006-02-02'
 column_slug: swimmingwithsharks

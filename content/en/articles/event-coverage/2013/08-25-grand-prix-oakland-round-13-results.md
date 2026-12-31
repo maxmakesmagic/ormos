@@ -2,7 +2,6 @@
 id: 00cchmnr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-25-grand-prix-oakland-round-13-results
 title: Grand Prix Oakland Round 13 Results
 published: '2013-08-25'
 column_slug: event-coverage

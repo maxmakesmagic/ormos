@@ -2,7 +2,6 @@
 id: j9z0z1w8
 kind: event
 lang: en
-path: /en/events/2020/gptor18/round-15-results
 title: Round 15 Results
 published: '2018-02-07'
 column_slug: null

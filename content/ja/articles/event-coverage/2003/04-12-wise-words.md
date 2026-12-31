@@ -2,7 +2,6 @@
 id: 0skn8mz8
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/04-12-wise-words
 title: 'Wise Words: ヴェニス'
 published: '2003-04-12'
 column_slug: event-coverage

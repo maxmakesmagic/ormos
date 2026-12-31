@@ -2,7 +2,6 @@
 id: mw478r80
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2022-08-13/legacy-league
 title: Legacy League
 published: '2022-08-13'
 column_slug: null

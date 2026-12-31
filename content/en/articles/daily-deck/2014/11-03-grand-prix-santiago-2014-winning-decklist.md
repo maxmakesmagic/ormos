@@ -2,7 +2,6 @@
 id: pzwv1cek
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/11-03-grand-prix-santiago-2014-winning-decklist
 title: GRAND PRIX SANTIAGO 2014 WINNING DECKLIST
 published: '2014-11-03'
 column_slug: daily-deck

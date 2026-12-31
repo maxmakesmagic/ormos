@@ -2,7 +2,6 @@
 id: nr0kfvfz
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-2-blue-standings
 title: Grand Prix Lyon Round 2 Blue Standings
 published: '2012-11-03'
 column_slug: null

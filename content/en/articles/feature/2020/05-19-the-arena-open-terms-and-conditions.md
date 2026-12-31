@@ -2,7 +2,6 @@
 id: r1yaqy2p
 kind: article
 lang: en
-path: /en/articles/feature/2020/05-19-the-arena-open-terms-and-conditions
 title: The Arena Open - Terms and Conditions
 published: '2020-05-19'
 column_slug: feature

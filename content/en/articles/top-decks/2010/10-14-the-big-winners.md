@@ -2,7 +2,6 @@
 id: 196151yh
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/10-14-the-big-winners
 title: The Big Winners
 published: '2010-10-14'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: vf8pnfbp
 kind: article
 lang: en
-path: /en/articles/askwizards/2003/11-03-ask-wizards-november-2003
 title: Ask Wizards - November, 2003
 published: '2003-11-03'
 column_slug: askwizards

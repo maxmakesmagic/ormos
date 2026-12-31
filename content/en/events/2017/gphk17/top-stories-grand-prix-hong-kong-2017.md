@@ -2,7 +2,6 @@
 id: x8q394vw
 kind: event
 lang: en
-path: /en/events/2017/gphk17/top-stories-grand-prix-hong-kong-2017
 title: Top Stories Grand Prix Hong Kong 2017
 published: '2017-10-29'
 column_slug: null

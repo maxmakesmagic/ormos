@@ -2,7 +2,6 @@
 id: xjw6q3px
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-de-dobbelsteen-s-hertogenbosch-den-bosch-netherlands
 title: 'Scars of Mirrodin Game Day: De Dobbelsteen s-Hertogenbosch, Den Bosch, Netherlands'
 published: null
 column_slug: null

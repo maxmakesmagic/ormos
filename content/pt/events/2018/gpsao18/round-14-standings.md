@@ -2,7 +2,6 @@
 id: 77kg3wag
 kind: event
 lang: pt
-path: /pt/events/2018/gpsao18/round-14-standings
 title: Round 14 Standings
 published: '2018-07-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bza626bs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-17-round-10-pairings
 title: Round 10 Pairings
 published: '2005-07-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6k9g8rs4
 kind: event
 lang: en
-path: /en/events/2005/gpsing05/grand-prix-singapore-05-round-11-pairings
 title: Grand Prix Singapore 05 - Round 11 Pairings
 published: null
 column_slug: null

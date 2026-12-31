@@ -2,7 +2,6 @@
 id: c86w94yg
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-02-time-spiral-style-guide-green
 title: 'Time Spiral Style Guide: Green'
 published: '2006-10-02'
 column_slug: arcana

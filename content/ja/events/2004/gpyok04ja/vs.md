@@ -2,7 +2,6 @@
 id: 9pzsmstc
 kind: event
 lang: ja
-path: /ja/events/2004/gpyok04ja/vs
 title: '準々決勝 : 橋本 玲 vs. 鍛冶 友浩'
 published: null
 column_slug: null

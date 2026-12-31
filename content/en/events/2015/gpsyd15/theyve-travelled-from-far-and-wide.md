@@ -2,7 +2,6 @@
 id: eb6aejpy
 kind: event
 lang: en
-path: /en/events/2015/gpsyd15/theyve-travelled-from-far-and-wide
 title: They’ve Travelled from Far and Wide
 published: '2015-10-11'
 column_slug: null

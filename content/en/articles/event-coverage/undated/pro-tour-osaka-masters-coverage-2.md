@@ -2,7 +2,6 @@
 id: excr7w3w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-osaka-masters-coverage-2
 title: Pro Tour Osaka Masters Coverage
 published: null
 column_slug: event-coverage

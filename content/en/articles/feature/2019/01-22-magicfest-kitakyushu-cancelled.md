@@ -2,7 +2,6 @@
 id: wa6zszmn
 kind: article
 lang: en
-path: /en/articles/feature/2019/01-22-magicfest-kitakyushu-cancelled
 title: MagicFest Kitakyushu Cancelled
 published: '2019-01-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8afg47ts
 kind: event
 lang: en
-path: /en/events/2018/gppro18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-08-17'
 column_slug: null

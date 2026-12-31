@@ -2,7 +2,6 @@
 id: bc4d6ywt
 kind: event
 lang: en
-path: /en/events/2003/gpams03/finals-draft-rankko-bongo-wheshiwheshi-vs-ace-ten-off
 title: 'Finals Draft: Rankko Bongo Wheshiwheshi vs. Ace Ten Off'
 published: null
 column_slug: null

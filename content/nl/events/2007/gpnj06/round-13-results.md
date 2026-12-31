@@ -2,7 +2,6 @@
 id: 84by3567
 kind: event
 lang: nl
-path: /nl/events/2007/gpnj06/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

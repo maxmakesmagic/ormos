@@ -2,7 +2,6 @@
 id: 69hbw11g
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-10-standings
 title: Grand Prix Bangkok Round 10 Standings
 published: '2013-06-23'
 column_slug: null

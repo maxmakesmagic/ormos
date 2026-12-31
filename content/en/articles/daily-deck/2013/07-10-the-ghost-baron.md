@@ -2,7 +2,6 @@
 id: hawz1sj1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-10-the-ghost-baron
 title: The Ghost Baron
 published: '2013-07-10'
 column_slug: daily-deck

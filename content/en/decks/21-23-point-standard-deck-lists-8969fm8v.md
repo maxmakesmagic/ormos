@@ -2,7 +2,6 @@
 id: 8969fm8v
 kind: deck
 lang: en
-path: /en/decks/21-23-point-standard-deck-lists-8969fm8v
 title: 21-23 Point Standard Deck Lists
 published: 2017-07-30
 event_code: null

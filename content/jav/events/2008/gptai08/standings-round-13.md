@@ -2,7 +2,6 @@
 id: g4ka4xke
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/standings-round-13
 title: Standings Round 13
 published: '2008-11-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: azz92w3f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-24-round-15-pairings
 title: Round 15 Pairings
 published: '2008-08-24'
 column_slug: event-coverage

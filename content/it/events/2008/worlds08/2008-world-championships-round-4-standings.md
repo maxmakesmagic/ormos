@@ -2,7 +2,6 @@
 id: yq6rpb2r
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-4-standings
 title: '2008 World Championships: Round 4 Standings'
 published: '2008-10-18'
 column_slug: null

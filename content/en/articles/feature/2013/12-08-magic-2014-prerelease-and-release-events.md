@@ -2,7 +2,6 @@
 id: aa0bj50e
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-magic-2014-prerelease-and-release-events
 title: Magic 2014 Prerelease and Release Events
 published: '2013-12-08'
 column_slug: feature

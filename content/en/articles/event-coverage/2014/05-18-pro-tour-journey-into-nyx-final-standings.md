@@ -2,7 +2,6 @@
 id: htke9cjq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-18-pro-tour-journey-into-nyx-final-standings
 title: Pro Tour Journey into Nyx Final Standings
 published: '2014-05-18'
 column_slug: event-coverage

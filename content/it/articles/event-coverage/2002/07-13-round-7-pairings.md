@@ -2,7 +2,6 @@
 id: 8vn9vjpc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/07-13-round-7-pairings
 title: Round 7 Pairings
 published: '2002-07-13'
 column_slug: event-coverage

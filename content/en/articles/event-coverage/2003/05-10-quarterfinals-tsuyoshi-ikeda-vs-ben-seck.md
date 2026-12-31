@@ -2,7 +2,6 @@
 id: 0dcv7xmx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-10-quarterfinals-tsuyoshi-ikeda-vs-ben-seck
 title: 'Quarterfinals: Tsuyoshi Ikeda vs. Ben Seck'
 published: '2003-05-10'
 column_slug: event-coverage

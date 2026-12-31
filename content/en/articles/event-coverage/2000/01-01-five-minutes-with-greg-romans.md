@@ -2,7 +2,6 @@
 id: 15cz0z5v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-five-minutes-with-greg-romans
 title: Five Minutes with Greg Romans
 published: '2000-01-01'
 column_slug: event-coverage

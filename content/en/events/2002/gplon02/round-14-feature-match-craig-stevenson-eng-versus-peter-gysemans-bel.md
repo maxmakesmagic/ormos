@@ -2,7 +2,6 @@
 id: qth42wwx
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-14-feature-match-craig-stevenson-eng-versus-peter-gysemans-bel
 title: 'Round 14 Feature Match: Craig Stevenson (ENG) versus Peter Gysemans (BEL)'
 published: null
 column_slug: null

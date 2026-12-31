@@ -2,7 +2,6 @@
 id: 1jayhnzd
 kind: event
 lang: de
-path: /de/events/2016/gpmon16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-07-30'
 column_slug: null

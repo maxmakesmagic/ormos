@@ -2,7 +2,6 @@
 id: hnc7m9h9
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/04-15-the-face-of-war
 title: The Face of War
 published: '2009-04-15'
 column_slug: savortheflavor

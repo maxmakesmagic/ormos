@@ -2,7 +2,6 @@
 id: rqd4ydpc
 kind: event
 lang: en
-path: /en/events/2013/gptor13/grand-prix-toronto-2013-round-12-results
 title: Grand Prix Toronto 2013 Round 12 Results
 published: '2013-12-01'
 column_slug: null

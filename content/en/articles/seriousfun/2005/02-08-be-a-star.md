@@ -2,7 +2,6 @@
 id: 0exf36j1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/02-08-be-a-star
 title: Be A Star!
 published: '2005-02-08'
 column_slug: seriousfun

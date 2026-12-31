@@ -2,7 +2,6 @@
 id: 7fk4c99n
 kind: article
 lang: en
-path: /en/articles/arcana/2012/04-26-avacyn-restored-intro-pack-decklists
 title: Avacyn Restored Intro Pack Decklists
 published: '2012-04-26'
 column_slug: arcana

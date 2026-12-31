@@ -2,7 +2,6 @@
 id: 1c0e5779
 kind: article
 lang: en
-path: /en/articles/duelist-features/1995/05-attack-attack
 title: Attack! Attack!
 published: '1995'
 column_slug: duelist-features

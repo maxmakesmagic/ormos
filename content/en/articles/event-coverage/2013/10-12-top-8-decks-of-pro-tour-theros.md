@@ -2,7 +2,6 @@
 id: cn7nn100
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-12-top-8-decks-of-pro-tour-theros
 title: Top 8 Decks of Pro Tour Theros
 published: '2013-10-12'
 column_slug: event-coverage

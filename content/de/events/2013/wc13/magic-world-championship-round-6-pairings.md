@@ -2,7 +2,6 @@
 id: wpk79dnj
 kind: event
 lang: de
-path: /de/events/2013/wc13/magic-world-championship-round-6-pairings
 title: Magic World Championship Round 6 Pairings
 published: '2013-07-31'
 column_slug: null

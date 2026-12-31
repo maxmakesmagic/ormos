@@ -2,7 +2,6 @@
 id: x3nh6etq
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpnag04/2004-grand-prix-nagoya-round-4-standings
 title: 2004 Grand Prix Nagoya Round 4 Standings
 published: null
 column_slug: null

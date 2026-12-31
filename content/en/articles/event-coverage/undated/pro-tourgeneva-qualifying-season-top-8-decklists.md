@@ -2,7 +2,6 @@
 id: t3ccavyv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tourgeneva-qualifying-season-top-8-decklists
 title: 'Pro Tour–Geneva Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: event-coverage

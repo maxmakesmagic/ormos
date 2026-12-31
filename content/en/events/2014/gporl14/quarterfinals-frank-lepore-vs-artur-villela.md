@@ -2,7 +2,6 @@
 id: szs03t9z
 kind: event
 lang: en
-path: /en/events/2014/gporl14/quarterfinals-frank-lepore-vs-artur-villela
 title: 'QUARTERFINALS: FRANK LEPORE VS. ARTUR VILLELA'
 published: '2014-10-05'
 column_slug: null

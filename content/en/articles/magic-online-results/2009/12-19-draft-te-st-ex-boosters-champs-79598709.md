@@ -2,7 +2,6 @@
 id: 4jm0aqav
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/12-19-draft-te-st-ex-boosters-champs-79598709
 title: 'Draft TE ST EX Boosters Champs #79598709'
 published: '2009-12-19'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: sp61dxex
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-23-honor-bound-part-1-3
 title: Honor Bound, Part 1
 published: '2009-04-23'
 column_slug: feature

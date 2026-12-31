@@ -2,7 +2,6 @@
 id: 05kzkj18
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-08-towers-of-urza
 title: Towers of Urza
 published: '2006-08-08'
 column_slug: arcana

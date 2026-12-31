@@ -2,7 +2,6 @@
 id: pt2bkpex
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-2-black-standings
 title: ROUND 2 BLACK STANDINGS
 published: '2015-04-18'
 column_slug: null

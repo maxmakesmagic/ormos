@@ -2,7 +2,6 @@
 id: v9b1bwr7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-2-pairings-blue
 title: Round 2 Pairings (Blue)
 published: '2007-11-03'
 column_slug: event-coverage

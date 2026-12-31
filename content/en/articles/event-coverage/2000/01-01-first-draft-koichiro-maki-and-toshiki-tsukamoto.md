@@ -2,7 +2,6 @@
 id: 3j889r8c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-first-draft-koichiro-maki-and-toshiki-tsukamoto
 title: 'First Draft: Koichiro Maki and Toshiki Tsukamoto'
 published: '2000-01-01'
 column_slug: event-coverage

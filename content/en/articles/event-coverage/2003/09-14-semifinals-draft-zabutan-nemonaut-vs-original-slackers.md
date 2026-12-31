@@ -2,7 +2,6 @@
 id: 4tya4845
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-14-semifinals-draft-zabutan-nemonaut-vs-original-slackers
 title: 'Semifinals Draft: Zabutan Nemonaut vs. Original Slackers'
 published: '2003-09-14'
 column_slug: event-coverage

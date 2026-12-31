@@ -2,7 +2,6 @@
 id: a579tc6p
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpyok13/grand-prix-yokohama-black-round-4-pairings
 title: Grand Prix Yokohama Black Round 4 Pairings
 published: '2013-03-02'
 column_slug: null

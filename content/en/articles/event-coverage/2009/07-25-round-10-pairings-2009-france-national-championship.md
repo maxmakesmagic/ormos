@@ -2,7 +2,6 @@
 id: 7v685p9v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-25-round-10-pairings-2009-france-national-championship
 title: Round 10 Pairings 2009 France National Championship
 published: '2009-07-25'
 column_slug: event-coverage

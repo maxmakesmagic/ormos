@@ -2,7 +2,6 @@
 id: bd6prby9
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/08-14-wallpaper-of-the-week-gilded-lotus
 title: 'Wallpaper of the Week: Gilded Lotus'
 published: '2013-08-14'
 column_slug: wallpapers

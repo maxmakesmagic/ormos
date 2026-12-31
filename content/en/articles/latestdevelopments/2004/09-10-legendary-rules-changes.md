@@ -2,7 +2,6 @@
 id: yg1smy3v
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/09-10-legendary-rules-changes
 title: Legendary Rules Changes
 published: '2004-09-10'
 column_slug: latestdevelopments

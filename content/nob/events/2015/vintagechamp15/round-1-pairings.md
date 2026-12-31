@@ -2,7 +2,6 @@
 id: z20jgxk3
 kind: event
 lang: nob
-path: /nob/events/2015/vintagechamp15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-08-23'
 column_slug: null

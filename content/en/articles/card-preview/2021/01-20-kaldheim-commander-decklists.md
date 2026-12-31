@@ -2,7 +2,6 @@
 id: h7s2rtar
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/01-20-kaldheim-commander-decklists
 title: Kaldheim Commander Decklists
 published: '2021-01-20'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: h7bwkcks
 kind: article
 lang: en
-path: /en/articles/onlinetech/2006/10-18-standard-before-and-after-the-rotation
 title: Standard Before and After the Rotation
 published: '2006-10-18'
 column_slug: onlinetech

@@ -2,7 +2,6 @@
 id: 6j6rw8bn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-05-round-3-how-can-you-beat-that-which-does-not-kill-kyle-sanchez-vs-orrin-beasley
 title: 'Round 3: How Can You Beat That Which Does Not Kill? – Kyle Sanchez vs. Orrin
   Beasley'
 published: '2011-08-05'

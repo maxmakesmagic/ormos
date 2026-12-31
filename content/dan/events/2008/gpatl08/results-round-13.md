@@ -2,7 +2,6 @@
 id: jj3v91n4
 kind: event
 lang: dan
-path: /dan/events/2008/gpatl08/results-round-13
 title: Results Round 13
 published: '2008-10-18'
 column_slug: null

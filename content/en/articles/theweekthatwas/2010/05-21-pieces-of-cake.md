@@ -2,7 +2,6 @@
 id: a1bh2kyz
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/05-21-pieces-of-cake
 title: Pieces of Cake
 published: '2010-05-21'
 column_slug: theweekthatwas

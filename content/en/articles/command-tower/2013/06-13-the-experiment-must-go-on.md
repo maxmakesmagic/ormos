@@ -2,7 +2,6 @@
 id: as5e958d
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/06-13-the-experiment-must-go-on
 title: The Experiment Must Go On
 published: '2013-06-13'
 column_slug: command-tower

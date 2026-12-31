@@ -2,7 +2,6 @@
 id: qbxsy7cq
 kind: event
 lang: en
-path: /en/events/2020/gpnj18/round-13-standings
 title: Round 13 Standings
 published: '2018-10-25'
 column_slug: null

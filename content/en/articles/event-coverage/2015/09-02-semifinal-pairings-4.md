@@ -2,7 +2,6 @@
 id: z1vyt61t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-semifinal-pairings-4
 title: Semifinal Pairings
 published: '2015-09-02'
 column_slug: event-coverage

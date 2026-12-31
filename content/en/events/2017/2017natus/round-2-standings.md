@@ -2,7 +2,6 @@
 id: sjp4ew65
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-10-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yx0pc6cv
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/12-17-magic-online-the-executive-summary
 title: Magic Online, The Executive Summary
 published: '2012-12-17'
 column_slug: magiconline

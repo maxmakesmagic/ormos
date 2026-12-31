@@ -2,7 +2,6 @@
 id: nds1dpyh
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2025/12-15-card-list
 title: 'Magic Online Treasure Chests: December 15, 2025'
 column_slug: treasure-chests
 column: Treasure Chests

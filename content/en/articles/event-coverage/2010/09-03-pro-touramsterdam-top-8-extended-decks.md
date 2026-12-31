@@ -2,7 +2,6 @@
 id: er4hc6vk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-pro-touramsterdam-top-8-extended-decks
 title: Pro Tour–Amsterdam Top 8 Extended Decks
 published: '2010-09-03'
 column_slug: event-coverage

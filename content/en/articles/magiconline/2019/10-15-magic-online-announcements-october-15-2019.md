@@ -2,7 +2,6 @@
 id: z3jgdwrv
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/10-15-magic-online-announcements-october-15-2019
 title: Magic Online Announcements, October 15, 2019
 published: '2019-10-15'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 4nwp0tht
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/04-14-building-to-grand-prix-dc
 title: Building To Grand Prix DC
 published: '2004-04-14'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: h0gbfrfz
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-08-how-do-you-bottle-the-beast
 title: HOW DO YOU BOTTLE THE BEAST?
 published: '2014-03-08'
 column_slug: feature

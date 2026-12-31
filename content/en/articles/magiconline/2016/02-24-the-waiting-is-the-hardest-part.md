@@ -2,7 +2,6 @@
 id: 607y67bf
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/02-24-the-waiting-is-the-hardest-part
 title: The Waiting Is the Hardest Part
 published: '2016-02-24'
 column_slug: magiconline

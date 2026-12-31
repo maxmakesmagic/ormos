@@ -2,7 +2,6 @@
 id: etvyvtkg
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-8-results
 title: ROUND 8 RESULTS
 published: '2014-09-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7bqpp50a
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/grandprix-reims-deck-analysis-revival-the-beatdown
 title: GrandPrix Reims Deck Analysis - Revival the Beatdown
 published: null
 column_slug: event-coverage

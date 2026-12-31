@@ -2,7 +2,6 @@
 id: hy5p435c
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/10-30-looking-at-the-tribes
 title: Looking at the Tribes
 published: '2007-10-30'
 column_slug: seriousfun

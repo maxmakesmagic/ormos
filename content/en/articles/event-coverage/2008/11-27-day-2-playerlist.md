@@ -2,7 +2,6 @@
 id: sef6xb7d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-27-day-2-playerlist
 title: Day 2 Playerlist
 published: '2008-11-27'
 column_slug: event-coverage

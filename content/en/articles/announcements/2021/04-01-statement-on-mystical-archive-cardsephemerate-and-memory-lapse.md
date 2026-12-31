@@ -2,7 +2,6 @@
 id: 684r83s2
 kind: article
 lang: en
-path: /en/articles/announcements/2021/04-01-statement-on-mystical-archive-cardsephemerate-and-memory-lapse
 title: Statement on Mystical Archive Cards—Ephemerate and Memory Lapse
 published: '2021-04-01'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: 4vpcwws1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/03-26-grand-prix-barcelona-complete-day-1-coverage
 title: Grand Prix Barcelona - Complete Day 1 Coverage
 published: '2011-03-26'
 column_slug: event-coverage

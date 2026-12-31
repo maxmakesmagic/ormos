@@ -2,7 +2,6 @@
 id: bg3103yx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-2-ryan-fuller
 title: 'Draft 2: Ryan Fuller'
 published: null
 column_slug: event-coverage

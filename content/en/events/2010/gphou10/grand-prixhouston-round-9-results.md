@@ -2,7 +2,6 @@
 id: gzwv8ras
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-9-results
 title: 'Grand Prix–Houston: Round 9 Results'
 published: '2010-04-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4w7f7ea7
 kind: event
 lang: sna
-path: /sna/events/2017/gpshi17-2/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-10-01'
 column_slug: null

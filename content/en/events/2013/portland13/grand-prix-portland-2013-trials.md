@@ -2,7 +2,6 @@
 id: 0j16ykac
 kind: event
 lang: en
-path: /en/events/2013/portland13/grand-prix-portland-2013-trials
 title: Grand Prix Portland 2013 Trials
 published: null
 column_slug: null

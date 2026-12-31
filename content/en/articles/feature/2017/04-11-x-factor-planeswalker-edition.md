@@ -2,7 +2,6 @@
 id: 3hwt21s9
 kind: article
 lang: en
-path: /en/articles/feature/2017/04-11-x-factor-planeswalker-edition
 title: 'X Factor: Planeswalker Edition'
 published: '2017-04-11'
 column_slug: feature

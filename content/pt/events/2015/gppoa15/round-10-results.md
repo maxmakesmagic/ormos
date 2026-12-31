@@ -2,7 +2,6 @@
 id: vmzmg8z9
 kind: event
 lang: pt
-path: /pt/events/2015/gppoa15/round-10-results
 title: Round 10 Results
 published: '2015-11-02'
 column_slug: null

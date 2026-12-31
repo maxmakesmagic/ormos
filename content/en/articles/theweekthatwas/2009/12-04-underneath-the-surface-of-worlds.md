@@ -2,7 +2,6 @@
 id: bdy4e9fs
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/12-04-underneath-the-surface-of-worlds
 title: Underneath the Surface of Worlds
 published: '2009-12-04'
 column_slug: theweekthatwas

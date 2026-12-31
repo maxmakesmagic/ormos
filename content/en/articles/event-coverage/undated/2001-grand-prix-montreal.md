@@ -2,7 +2,6 @@
 id: ddrz0tb1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-grand-prix-montreal
 title: 2001 Grand Prix Montreal
 published: null
 column_slug: event-coverage

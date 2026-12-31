@@ -2,7 +2,6 @@
 id: zwpjk56x
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/07-10-magic-origins-rtpq-la-habra
 title: Magic Origins RTPQ La Habra
 published: '2015-07-10'
 column_slug: rptq-top-8-decklists

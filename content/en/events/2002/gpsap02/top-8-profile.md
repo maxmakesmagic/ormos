@@ -2,7 +2,6 @@
 id: pxngjnq3
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/top-8-profile
 title: Top 8 Profile
 published: null
 column_slug: null

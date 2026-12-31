@@ -2,7 +2,6 @@
 id: 7fd835e8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateways-rogue-tech
 title: Gateway's Rogue Tech
 published: null
 column_slug: event-coverage

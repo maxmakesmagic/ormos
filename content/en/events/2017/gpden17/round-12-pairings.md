@@ -2,7 +2,6 @@
 id: djgka00q
 kind: event
 lang: en
-path: /en/events/2017/gpden17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-08-20'
 column_slug: null

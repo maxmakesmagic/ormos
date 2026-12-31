@@ -2,7 +2,6 @@
 id: wta4ra6x
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

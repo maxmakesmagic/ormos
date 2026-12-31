@@ -2,7 +2,6 @@
 id: czf7qcnb
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/draft-report-2
 title: 'Draft Report: 決勝ドラフト―齋藤 友晴'
 published: null
 column_slug: null

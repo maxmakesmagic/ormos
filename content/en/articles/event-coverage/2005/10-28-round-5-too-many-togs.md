@@ -2,7 +2,6 @@
 id: 09myzcqm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-28-round-5-too-many-togs
 title: 'Round 5: Too Many Togs'
 published: '2005-10-28'
 column_slug: event-coverage

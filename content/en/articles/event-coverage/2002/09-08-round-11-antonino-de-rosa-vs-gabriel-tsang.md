@@ -2,7 +2,6 @@
 id: c7737ffq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-round-11-antonino-de-rosa-vs-gabriel-tsang
 title: 'Round 11: Antonino De Rosa vs. Gabriel Tsang'
 published: '2002-09-08'
 column_slug: event-coverage

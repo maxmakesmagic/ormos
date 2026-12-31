@@ -2,7 +2,6 @@
 id: 2q0458zv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-round-1-standings
 title: Round 1 Standings
 published: '2002-09-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: whzqnn35
 kind: article
 lang: en
-path: /en/articles/selecting9e/2004/06-14-selecting-ninth-edition-week-1
 title: Selecting Ninth Edition Week 1
 published: '2004-06-14'
 column_slug: selecting9e

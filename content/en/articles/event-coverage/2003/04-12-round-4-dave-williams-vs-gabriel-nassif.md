@@ -2,7 +2,6 @@
 id: zf6jtdtf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-12-round-4-dave-williams-vs-gabriel-nassif
 title: 'Round 4: Dave Williams vs. Gabriel Nassif'
 published: '2003-04-12'
 column_slug: event-coverage

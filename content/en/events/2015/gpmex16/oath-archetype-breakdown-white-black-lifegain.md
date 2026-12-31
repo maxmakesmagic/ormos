@@ -2,7 +2,6 @@
 id: by288mc8
 kind: event
 lang: en
-path: /en/events/2015/gpmex16/oath-archetype-breakdown-white-black-lifegain
 title: Oath Archetype Breakdown – White-Black Lifegain
 published: '2016-01-31'
 column_slug: null

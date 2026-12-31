@@ -2,7 +2,6 @@
 id: yfvtp66h
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: tsrvg31q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-24-round-10-results
 title: Round 10 Results
 published: '2002-11-24'
 column_slug: event-coverage

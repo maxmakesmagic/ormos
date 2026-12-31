@@ -2,7 +2,6 @@
 id: 70sm7maw
 kind: event
 lang: en
-path: /en/events/2008/gpvie08/round-9-standings-green
 title: Round 9 Standings (Green)
 published: null
 column_slug: null

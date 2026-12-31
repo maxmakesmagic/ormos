@@ -2,7 +2,6 @@
 id: 6r35zsgg
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/09-09-getting-to-the-points-with-aaron-and-scott
 title: Getting to the Points with Aaron and Scott
 published: '2011-09-09'
 column_slug: theweekthatwas

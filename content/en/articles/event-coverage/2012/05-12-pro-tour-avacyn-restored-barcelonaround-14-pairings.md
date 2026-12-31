@@ -2,7 +2,6 @@
 id: dfms98yf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-12-pro-tour-avacyn-restored-barcelonaround-14-pairings
 title: Pro Tour Avacyn Restored BarcelonaRound 14 Pairings
 published: '2012-05-12'
 column_slug: event-coverage

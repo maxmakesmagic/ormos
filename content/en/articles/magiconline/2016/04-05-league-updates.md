@@ -2,7 +2,6 @@
 id: k830hjqg
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/04-05-league-updates
 title: League Updates
 published: '2016-04-05'
 column_slug: magiconline

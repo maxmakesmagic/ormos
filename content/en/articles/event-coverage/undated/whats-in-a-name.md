@@ -2,7 +2,6 @@
 id: 4grendy4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/whats-in-a-name
 title: What's In A Name?
 published: null
 column_slug: event-coverage

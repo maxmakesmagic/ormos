@@ -2,7 +2,6 @@
 id: r17sfzd0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-players-club-3
 title: Pro Players Club
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gh88kbwm
 kind: article
 lang: en
-path: /en/articles/feature/2006/07-03-coldsnap-worldwide-prerelease-locations
 title: Coldsnap Worldwide Prerelease Locations
 published: '2006-07-03'
 column_slug: feature

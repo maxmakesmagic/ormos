@@ -2,7 +2,6 @@
 id: t6d4f7wt
 kind: article
 lang: en
-path: /en/articles/arcana/2015/02-10-in-it-to-twin-it
 title: In It to Twin It
 published: '2015-02-10'
 column_slug: arcana

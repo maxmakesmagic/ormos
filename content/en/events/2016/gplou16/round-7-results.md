@@ -2,7 +2,6 @@
 id: 5ch6mb0a
 kind: event
 lang: en
-path: /en/events/2016/gplou16/round-7-results
 title: ROUND 7 RESULTS
 published: '2016-09-10'
 column_slug: null

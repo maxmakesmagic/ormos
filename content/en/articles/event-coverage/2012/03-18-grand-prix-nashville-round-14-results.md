@@ -2,7 +2,6 @@
 id: 6029e8m0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-18-grand-prix-nashville-round-14-results
 title: Grand Prix Nashville Round 14 Results
 published: '2012-03-18'
 column_slug: event-coverage

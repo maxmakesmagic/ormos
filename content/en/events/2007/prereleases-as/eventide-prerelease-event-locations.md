@@ -2,7 +2,6 @@
 id: pv7sk496
 kind: event
 lang: en
-path: /en/events/2007/prereleases-as/eventide-prerelease-event-locations
 title: Eventide Prerelease Event Locations
 published: null
 column_slug: null

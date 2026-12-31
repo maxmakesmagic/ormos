@@ -2,7 +2,6 @@
 id: k30ahv01
 kind: event
 lang: en
-path: /en/events/2009/gpmel09/coverage-of-grand-prixmelbourne-2
 title: Coverage of Grand Prix–Melbourne
 published: '2009-10-11'
 column_slug: null

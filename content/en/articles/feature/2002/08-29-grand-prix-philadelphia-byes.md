@@ -2,7 +2,6 @@
 id: njjvyy8h
 kind: article
 lang: en
-path: /en/articles/feature/2002/08-29-grand-prix-philadelphia-byes
 title: Grand Prix Philadelphia Byes
 published: '2002-08-29'
 column_slug: feature

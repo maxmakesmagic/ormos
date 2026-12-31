@@ -2,7 +2,6 @@
 id: sc3n9b68
 kind: article
 lang: en
-path: /en/articles/onlinetech/2006/09-13-the-latest-online-standard-and-mtgo-iii-news
 title: The latest Online Standard and MTGO III news
 published: '2006-09-13'
 column_slug: onlinetech

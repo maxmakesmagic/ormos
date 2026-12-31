@@ -2,7 +2,6 @@
 id: mjgjhyrj
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/09-13-round-8-pairings
 title: Round 8 Pairings
 published: '2003-09-13'
 column_slug: event-coverage

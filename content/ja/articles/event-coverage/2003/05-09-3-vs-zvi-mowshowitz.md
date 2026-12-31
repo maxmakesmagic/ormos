@@ -2,7 +2,6 @@
 id: 9h3qeecb
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-09-3-vs-zvi-mowshowitz
 title: 'ラウンド 3: 大礒 正嗣 vs. Zvi Mowshowitz'
 published: '2003-05-09'
 column_slug: event-coverage

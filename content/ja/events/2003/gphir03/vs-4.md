@@ -2,7 +2,6 @@
 id: pcgcgx4m
 kind: event
 lang: ja
-path: /ja/events/2003/gphir03/vs-4
 title: '準々決勝: 藤田剛史 vs. 東大陽'
 published: null
 column_slug: null

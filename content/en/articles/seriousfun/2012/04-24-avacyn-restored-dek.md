@@ -2,7 +2,6 @@
 id: qkrs6exe
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/04-24-avacyn-restored-dek
 title: Avacyn_Restored.dek
 published: '2012-04-24'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: r4h94gzn
 kind: event
 lang: en
-path: /en/events/2020/standard-challenge-2020-07-27/standard-challenge
 title: Standard Challenge
 published: '2020-07-27'
 column_slug: null

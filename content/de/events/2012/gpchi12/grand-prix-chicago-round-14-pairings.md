@@ -2,7 +2,6 @@
 id: r22z4dhm
 kind: event
 lang: de
-path: /de/events/2012/gpchi12/grand-prix-chicago-round-14-pairings
 title: Grand Prix Chicago Round 14 Pairings
 published: '2012-11-11'
 column_slug: null

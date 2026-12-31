@@ -2,7 +2,6 @@
 id: gm67pks4
 kind: event
 lang: de
-path: /de/events/2019/gpvan18/round-8-standings
 title: Round 8 Standings
 published: '2018-12-28'
 column_slug: null

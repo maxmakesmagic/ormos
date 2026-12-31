@@ -2,7 +2,6 @@
 id: svsze38j
 kind: event
 lang: en
-path: /en/events/2014/gptai14/round-12-feature-match
 title: Round 12 Feature Match
 published: '2014-07-27'
 column_slug: null

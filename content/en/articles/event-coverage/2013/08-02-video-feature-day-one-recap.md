@@ -2,7 +2,6 @@
 id: k5z766nj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-video-feature-day-one-recap
 title: 'Video Feature: Day One Recap'
 published: '2013-08-02'
 column_slug: event-coverage

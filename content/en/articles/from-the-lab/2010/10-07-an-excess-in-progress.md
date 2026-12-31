@@ -2,7 +2,6 @@
 id: tcxqpgmh
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/10-07-an-excess-in-progress
 title: An Excess In Progress
 published: '2010-10-07'
 column_slug: from-the-lab

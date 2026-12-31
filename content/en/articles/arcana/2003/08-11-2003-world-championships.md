@@ -2,7 +2,6 @@
 id: g1m3z0me
 kind: article
 lang: en
-path: /en/articles/arcana/2003/08-11-2003-world-championships
 title: 2003 World Championships
 published: '2003-08-11'
 column_slug: arcana

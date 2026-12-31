@@ -2,7 +2,6 @@
 id: 9mpbk1hj
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-04-the-veils-curse-part-ii
 title: The Veil's Curse, Part II
 published: '2009-08-04'
 column_slug: feature

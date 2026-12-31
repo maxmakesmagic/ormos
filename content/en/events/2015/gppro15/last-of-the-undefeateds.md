@@ -2,7 +2,6 @@
 id: yb82gv2b
 kind: event
 lang: en
-path: /en/events/2015/gppro15/last-of-the-undefeateds
 title: Last of the Undefeateds
 published: '2015-06-21'
 column_slug: null

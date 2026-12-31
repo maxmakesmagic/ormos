@@ -2,7 +2,6 @@
 id: t776wfwx
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/06-09-approaching-the-temple
 title: Approaching the Temple
 published: '2020-06-09'
 column_slug: card-preview

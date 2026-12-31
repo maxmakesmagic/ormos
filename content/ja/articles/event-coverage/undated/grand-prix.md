@@ -2,7 +2,6 @@
 id: 5ztjrkz7
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/grand-prix
 title: Grand Prix
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: easn7sbz
 kind: article
 lang: en
-path: /en/articles/arcana/2011/10-20-yo-dawg
 title: Yo Dawg...
 published: '2011-10-20'
 column_slug: arcana

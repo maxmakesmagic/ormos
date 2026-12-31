@@ -2,7 +2,6 @@
 id: 1mq90j3g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-round-11-results
 title: Round 11 Results
 published: '2003-05-29'
 column_slug: event-coverage

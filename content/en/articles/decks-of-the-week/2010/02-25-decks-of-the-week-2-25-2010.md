@@ -2,7 +2,6 @@
 id: w8prt0vq
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2010/02-25-decks-of-the-week-2-25-2010
 title: 'Decks of the Week: 2/25/2010'
 published: '2010-02-25'
 column_slug: decks-of-the-week

@@ -2,7 +2,6 @@
 id: ce43r7z0
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/quarterfinals-controlling-the-fat
 title: 'Quarterfinals: Controlling the Fat'
 published: null
 column_slug: null

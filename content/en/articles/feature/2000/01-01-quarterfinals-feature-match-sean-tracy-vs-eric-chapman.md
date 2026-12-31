@@ -2,7 +2,6 @@
 id: 6c66kjyz
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-quarterfinals-feature-match-sean-tracy-vs-eric-chapman
 title: Quarterfinals Feature Match - Sean Tracy vs. Eric Chapman
 published: '2000-01-01'
 column_slug: feature

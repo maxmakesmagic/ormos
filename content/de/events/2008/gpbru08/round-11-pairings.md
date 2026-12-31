@@ -2,7 +2,6 @@
 id: 9rfs56eq
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

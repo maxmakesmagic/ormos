@@ -2,7 +2,6 @@
 id: sfcfy75m
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-08-the-lich-lord-rises
 title: The Lich Lord Rises
 published: '2013-07-08'
 column_slug: daily-deck

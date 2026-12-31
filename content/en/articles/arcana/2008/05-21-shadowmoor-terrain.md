@@ -2,7 +2,6 @@
 id: mzte93t8
 kind: article
 lang: en
-path: /en/articles/arcana/2008/05-21-shadowmoor-terrain
 title: Shadowmoor Terrain
 published: '2008-05-21'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 5amwzwmf
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/final-standings
 title: FINAL STANDINGS
 published: '2015-04-15'
 column_slug: null

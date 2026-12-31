@@ -2,7 +2,6 @@
 id: n6cg8a8k
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-4-black-standings
 title: ROUND 4 BLACK STANDINGS
 published: '2014-08-22'
 column_slug: null

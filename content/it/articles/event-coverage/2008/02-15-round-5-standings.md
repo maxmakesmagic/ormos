@@ -2,7 +2,6 @@
 id: hsn5zdgj
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/02-15-round-5-standings
 title: Round 5 Standings
 published: '2008-02-15'
 column_slug: event-coverage

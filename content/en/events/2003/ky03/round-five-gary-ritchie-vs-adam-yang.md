@@ -2,7 +2,6 @@
 id: egcephkz
 kind: event
 lang: en
-path: /en/events/2003/ky03/round-five-gary-ritchie-vs-adam-yang
 title: 'Round Five: Gary Ritchie vs. Adam Yang'
 published: null
 column_slug: null

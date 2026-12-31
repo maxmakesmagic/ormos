@@ -2,7 +2,6 @@
 id: ef3q863c
 kind: event
 lang: nob
-path: /nob/events/2008/gpcop08/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

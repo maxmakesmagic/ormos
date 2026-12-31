@@ -2,7 +2,6 @@
 id: 5nn1zx0a
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/01-22-provoking-the-enemy
 title: Provoking the Enemy
 published: '2003-01-22'
 column_slug: learningcurve

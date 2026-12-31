@@ -2,7 +2,6 @@
 id: 0cxcfbw4
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/6-vs
 title: 'ラウンド 6: 浅原 晃 vs. 田中 久也'
 published: null
 column_slug: null

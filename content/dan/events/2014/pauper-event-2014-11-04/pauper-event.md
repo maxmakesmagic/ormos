@@ -2,7 +2,6 @@
 id: r48grp71
 kind: event
 lang: dan
-path: /dan/events/2014/pauper-event-2014-11-04/pauper-event
 title: Pauper Event
 published: '2014-11-04'
 column_slug: null

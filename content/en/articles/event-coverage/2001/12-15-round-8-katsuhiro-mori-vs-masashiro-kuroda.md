@@ -2,7 +2,6 @@
 id: nk55600d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/12-15-round-8-katsuhiro-mori-vs-masashiro-kuroda
 title: 'Round 8: Katsuhiro Mori vs. Masashiro Kuroda'
 published: '2001-12-15'
 column_slug: event-coverage

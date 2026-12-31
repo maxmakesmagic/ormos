@@ -2,7 +2,6 @@
 id: mrg7vz9y
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-6-results
 title: 'Grand Prix–Houston: Round 6 Results'
 published: '2010-04-03'
 column_slug: null

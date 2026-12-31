@@ -2,7 +2,6 @@
 id: xksnvy24
 kind: event
 lang: de
-path: /de/events/2016/gppar16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-03-19'
 column_slug: null

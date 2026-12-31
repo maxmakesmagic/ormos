@@ -2,7 +2,6 @@
 id: 4zx1v1bj
 kind: article
 lang: en
-path: /en/articles/arcana/2007/04-20-wallpaper-of-the-week-korlash-heir-to-blackblade
 title: 'Wallpaper of the Week: Korlash, Heir to Blackblade'
 published: '2007-04-20'
 column_slug: arcana

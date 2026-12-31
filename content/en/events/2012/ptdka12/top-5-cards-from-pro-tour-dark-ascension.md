@@ -2,7 +2,6 @@
 id: 0fxcchmg
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/top-5-cards-from-pro-tour-dark-ascension
 title: Top 5 Cards from Pro Tour Dark Ascension
 published: '2012-02-10'
 column_slug: null

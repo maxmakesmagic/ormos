@@ -2,7 +2,6 @@
 id: 3m95djps
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mirrodin-besieged-booster-box-promotion-locations
 title: Mirrodin Besieged Booster Box Promotion Locations
 published: null
 column_slug: event-coverage

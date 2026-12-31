@@ -2,7 +2,6 @@
 id: zh8kaw45
 kind: event
 lang: en
-path: /en/events/2004/columbus05/2005-pro-tourcolumbus-artist-jeff-miracola
 title: '2005 Pro Tour–Columbus Artist: Jeff Miracola'
 published: null
 column_slug: null

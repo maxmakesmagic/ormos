@@ -2,7 +2,6 @@
 id: w7x3vyne
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/draft-2-pods-3
 title: Draft 2 Pods
 published: null
 column_slug: null

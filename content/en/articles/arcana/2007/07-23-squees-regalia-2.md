@@ -2,7 +2,6 @@
 id: dt9d0cy3
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-23-squees-regalia-2
 title: Squee's Regalia
 published: '2007-07-23'
 column_slug: arcana

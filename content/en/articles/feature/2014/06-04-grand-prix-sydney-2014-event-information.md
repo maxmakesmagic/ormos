@@ -2,7 +2,6 @@
 id: eyvfjhe5
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-04-grand-prix-sydney-2014-event-information
 title: Grand Prix Sydney 2014 Event Information
 published: '2014-06-04'
 column_slug: feature

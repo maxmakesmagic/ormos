@@ -2,7 +2,6 @@
 id: ph7eb669
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpnag04/2004-grand-prix-nagoya-round-6-pairings
 title: 2004 Grand Prix Nagoya Round 6 Pairings
 published: null
 column_slug: null

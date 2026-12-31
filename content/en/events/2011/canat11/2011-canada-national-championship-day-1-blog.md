@@ -2,7 +2,6 @@
 id: 0ffnn38s
 kind: event
 lang: en
-path: /en/events/2011/canat11/2011-canada-national-championship-day-1-blog
 title: 2011 Canada National Championship - Day 1 Blog
 published: '2011-08-20'
 column_slug: null

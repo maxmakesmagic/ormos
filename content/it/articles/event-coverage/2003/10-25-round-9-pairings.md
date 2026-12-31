@@ -2,7 +2,6 @@
 id: y23csh3b
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-25-round-9-pairings
 title: Round 9 Pairings
 published: '2003-10-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vzyhg6c7
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-round-3-b-versus-shonichide-pon
 title: 'Pro Tour Atlanta Round 3: :B versus Shonichide Pon'
 published: null
 column_slug: null

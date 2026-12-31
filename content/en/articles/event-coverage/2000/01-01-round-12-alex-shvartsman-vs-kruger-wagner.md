@@ -2,7 +2,6 @@
 id: n13bmhx2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-alex-shvartsman-vs-kruger-wagner
 title: 'Round 12: Alex Shvartsman vs. Kruger Wagner'
 published: '2000-01-01'
 column_slug: event-coverage

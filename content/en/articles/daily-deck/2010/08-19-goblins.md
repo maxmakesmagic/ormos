@@ -2,7 +2,6 @@
 id: 3r59stb5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/08-19-goblins
 title: Goblins
 published: '2010-08-19'
 column_slug: daily-deck

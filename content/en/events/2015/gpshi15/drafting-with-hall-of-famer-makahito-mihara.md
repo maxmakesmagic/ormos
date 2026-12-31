@@ -2,7 +2,6 @@
 id: h9tmw6zk
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/drafting-with-hall-of-famer-makahito-mihara
 title: DRAFTING WITH HALL OF FAMER MAKAHITO MIHARA
 published: '2015-01-11'
 column_slug: null

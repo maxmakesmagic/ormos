@@ -2,7 +2,6 @@
 id: ge63xnzd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-day-one-undefeated-decklists
 title: Day One Undefeated Decklists
 published: '2015-09-13'
 column_slug: event-coverage

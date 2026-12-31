@@ -2,7 +2,6 @@
 id: m6m9gx64
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/quick-questions-what-are-you-most-excited-for-from-commander-2015
 title: 'Quick Questions: What are you most excited for from Commander 2015?'
 published: '2015-11-14'
 column_slug: null

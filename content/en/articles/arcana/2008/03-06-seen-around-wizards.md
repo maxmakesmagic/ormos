@@ -2,7 +2,6 @@
 id: 4d25veft
 kind: article
 lang: en
-path: /en/articles/arcana/2008/03-06-seen-around-wizards
 title: Seen Around Wizards
 published: '2008-03-06'
 column_slug: arcana

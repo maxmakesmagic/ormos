@@ -2,7 +2,6 @@
 id: mas3wqe3
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2018/05-22-valors-overreach
 title: Valor's Overreach
 published: '2018-05-22'
 column_slug: the-inkwell

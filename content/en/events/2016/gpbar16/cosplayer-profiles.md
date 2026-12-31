@@ -2,7 +2,6 @@
 id: bt2xcgnd
 kind: event
 lang: en
-path: /en/events/2016/gpbar16/cosplayer-profiles
 title: Cosplayer Profiles
 published: '2016-04-17'
 column_slug: null

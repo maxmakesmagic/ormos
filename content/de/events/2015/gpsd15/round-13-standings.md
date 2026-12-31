@@ -2,7 +2,6 @@
 id: bw6ed6cc
 kind: event
 lang: de
-path: /de/events/2015/gpsd15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-08-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t78d8mez
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

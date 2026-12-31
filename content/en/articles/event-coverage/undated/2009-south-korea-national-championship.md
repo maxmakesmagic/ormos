@@ -2,7 +2,6 @@
 id: 5mhwwycr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-south-korea-national-championship
 title: 2009 South Korea National Championship
 published: null
 column_slug: event-coverage

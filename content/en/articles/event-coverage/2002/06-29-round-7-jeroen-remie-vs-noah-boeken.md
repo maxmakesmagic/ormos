@@ -2,7 +2,6 @@
 id: rzmfxnqn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-7-jeroen-remie-vs-noah-boeken
 title: 'Round 7: Jeroen Remie vs. Noah Boeken'
 published: '2002-06-29'
 column_slug: event-coverage

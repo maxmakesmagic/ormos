@@ -2,7 +2,6 @@
 id: 651s50v2
 kind: article
 lang: en
-path: /en/articles/feature/2008/04-02-shadowmoor-minisite-update
 title: Shadowmoor Minisite Update!
 published: '2008-04-02'
 column_slug: feature

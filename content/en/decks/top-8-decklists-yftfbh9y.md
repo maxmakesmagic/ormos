@@ -2,7 +2,6 @@
 id: yftfbh9y
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-yftfbh9y
 title: Top 8 Decklists
 published: 2015-06-21
 event_code: null

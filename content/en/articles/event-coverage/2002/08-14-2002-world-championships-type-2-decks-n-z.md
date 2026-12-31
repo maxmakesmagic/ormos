@@ -2,7 +2,6 @@
 id: 7kjkt3h9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-2002-world-championships-type-2-decks-n-z
 title: 2002 World Championships Type 2 Decks (N-Z)
 published: '2002-08-14'
 column_slug: event-coverage

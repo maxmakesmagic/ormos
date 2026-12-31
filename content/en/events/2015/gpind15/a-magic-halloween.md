@@ -2,7 +2,6 @@
 id: 3wdjs5hh
 kind: event
 lang: en
-path: /en/events/2015/gpind15/a-magic-halloween
 title: A Magic Halloween
 published: '2015-10-31'
 column_slug: null

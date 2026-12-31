@@ -2,7 +2,6 @@
 id: my70s2py
 kind: event
 lang: it
-path: /it/events/2018/ptrix/round-15-results
 title: Round 15 Results
 published: '2018-02-03'
 column_slug: null

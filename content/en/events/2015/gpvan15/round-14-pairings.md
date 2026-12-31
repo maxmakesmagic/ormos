@@ -2,7 +2,6 @@
 id: afqkq7hk
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-02-22'
 column_slug: null

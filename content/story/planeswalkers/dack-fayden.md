@@ -2,7 +2,6 @@
 id: wt1sdcz8
 kind: story
 lang: en
-path: /story/planeswalkers/dack-fayden
 title: DACK FAYDEN
 published: null
 authors: []

@@ -2,7 +2,6 @@
 id: 1ftc91p2
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/kaladesh-information
 title: Kaladesh Information
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 2bfyzq0v
 kind: event
 lang: it
-path: /it/events/2014/ptktk/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2014-10-10'
 column_slug: null

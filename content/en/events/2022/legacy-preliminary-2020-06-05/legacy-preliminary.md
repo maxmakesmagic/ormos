@@ -2,7 +2,6 @@
 id: dyds8dvx
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2020-06-05/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-06-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7mh90p5f
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2007/07-01-vs-eugene-harveyjoho-fiorillo
 title: 準決勝 高橋優太・山本賢太郎 vs. Eugene Harvey・Joho Fiorillo
 published: '2007-07-01'
 column_slug: event-coverage

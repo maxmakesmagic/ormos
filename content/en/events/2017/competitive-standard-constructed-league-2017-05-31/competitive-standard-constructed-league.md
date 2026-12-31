@@ -2,7 +2,6 @@
 id: hv12v60h
 kind: event
 lang: en
-path: /en/events/2017/competitive-standard-constructed-league-2017-05-31/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2017-05-31'
 column_slug: null

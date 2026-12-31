@@ -2,7 +2,6 @@
 id: h3bydrrv
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpsen04/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: kwxnq48c
 kind: article
 lang: en
-path: /en/articles/arcana/2011/07-28-2011-vintage-championship-award
 title: 2011 Vintage Championship Award
 published: '2011-07-28'
 column_slug: arcana

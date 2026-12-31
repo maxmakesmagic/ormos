@@ -2,7 +2,6 @@
 id: 1y44hxhr
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/11-09-jump-in-packets-update-for-the-brothers-war
 title: Jump In! Packets Update for The Brothers' War
 published: '2022-11-09'
 column_slug: mtg-arena

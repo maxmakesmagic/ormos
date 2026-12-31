@@ -2,7 +2,6 @@
 id: tjetbqmk
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/top-8-profile-raphael-levy
 title: 'Top 8 Profile: Raphael Levy'
 published: null
 column_slug: null

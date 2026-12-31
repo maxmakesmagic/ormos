@@ -2,7 +2,6 @@
 id: f1c4kshy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/11-21-a-bugs-life
 title: A BUG's Life
 published: '2012-11-21'
 column_slug: daily-deck

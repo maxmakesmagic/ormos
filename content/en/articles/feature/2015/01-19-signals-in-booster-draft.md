@@ -2,7 +2,6 @@
 id: 1qffnvs3
 kind: article
 lang: en
-path: /en/articles/feature/2015/01-19-signals-in-booster-draft
 title: Signals in Booster Draft
 published: '2015-01-19'
 column_slug: feature

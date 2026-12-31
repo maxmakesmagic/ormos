@@ -2,7 +2,6 @@
 id: xs45jvcv
 kind: article
 lang: en
-path: /en/articles/level-one/2014/04-28-life-and-cards-i-philosophy-of-fire
 title: 'Life and Cards I: Philosophy of Fire'
 published: '2014-04-28'
 column_slug: level-one

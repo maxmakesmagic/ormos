@@ -2,7 +2,6 @@
 id: y31mc6ac
 kind: event
 lang: ind
-path: /ind/events/2017/gpbei17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-05-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: v4wwzvxw
 kind: event
 lang: nl
-path: /nl/events/2011/aunat11/australia-nationals-round-1-standings
 title: 'Australia Nationals: Round 1 Standings'
 published: '2011-07-22'
 column_slug: null

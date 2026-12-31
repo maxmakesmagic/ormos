@@ -2,7 +2,6 @@
 id: 185qt3tj
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/09-16-night-makes-right
 title: Night Makes Right
 published: '2004-09-16'
 column_slug: houseofcards

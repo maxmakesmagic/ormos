@@ -2,7 +2,6 @@
 id: 1b8mb13n
 kind: event
 lang: en
-path: /en/events/2019/gpatl18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-10-31'
 column_slug: null

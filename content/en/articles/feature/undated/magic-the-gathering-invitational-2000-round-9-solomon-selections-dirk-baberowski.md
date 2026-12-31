@@ -2,7 +2,6 @@
 id: ep350m0r
 kind: article
 lang: en
-path: /en/articles/feature/undated/magic-the-gathering-invitational-2000-round-9-solomon-selections-dirk-baberowski
 title: 'Magic: The Gathering Invitational 2000 Round 9 Solomon Selections Dirk Baberowski
   vs. Chris Pikula'
 published: null

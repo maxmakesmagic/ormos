@@ -2,7 +2,6 @@
 id: efm1t1h4
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-us-nationals-2000-day-one-wrapup
 title: US Nationals 2000 - Day One Wrapup
 published: '2000-01-01'
 column_slug: feature

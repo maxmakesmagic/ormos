@@ -2,7 +2,6 @@
 id: vt0kfa9z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-14-2008-worlds-team-finals-2-such-great-heights
 title: '2008 Worlds Team Finals 2: Such Great Heights'
 published: '2008-12-14'
 column_slug: event-coverage

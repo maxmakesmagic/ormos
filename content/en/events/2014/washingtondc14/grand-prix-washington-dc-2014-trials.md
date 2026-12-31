@@ -2,7 +2,6 @@
 id: s4c2yx4h
 kind: event
 lang: en
-path: /en/events/2014/washingtondc14/grand-prix-washington-dc-2014-trials
 title: Grand Prix Washington DC 2014 Trials
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: j6nwmtqm
 kind: event
 lang: en
-path: /en/events/2015/vintagechamp15/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-08-23'
 column_slug: null

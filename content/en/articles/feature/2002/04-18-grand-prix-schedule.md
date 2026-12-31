@@ -2,7 +2,6 @@
 id: rshmwqfw
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-18-grand-prix-schedule
 title: Grand Prix Schedule
 published: '2002-04-18'
 column_slug: feature

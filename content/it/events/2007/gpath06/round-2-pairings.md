@@ -2,7 +2,6 @@
 id: 95mag1m5
 kind: event
 lang: it
-path: /it/events/2007/gpath06/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 605p0nyp
 kind: article
 lang: en
-path: /en/articles/feature/2007/05-07-the-italicized-world-of-future-sight
 title: The Italicized World of Future Sight
 published: '2007-05-07'
 column_slug: feature

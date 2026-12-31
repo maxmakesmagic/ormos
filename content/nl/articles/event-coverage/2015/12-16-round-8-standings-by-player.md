@@ -2,7 +2,6 @@
 id: mba5c2f8
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2015/12-16-round-8-standings-by-player
 title: Round 8 Standings by Player
 published: '2015-12-16'
 column_slug: event-coverage

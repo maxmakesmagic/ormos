@@ -2,7 +2,6 @@
 id: f6svmgq9
 kind: event
 lang: nl
-path: /nl/events/2002/gptam02/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

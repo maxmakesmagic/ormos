@@ -2,7 +2,6 @@
 id: w22wwq76
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/06-07-block-red-deck-wins
 title: Block Red Deck Wins
 published: '2010-06-07'
 column_slug: daily-deck

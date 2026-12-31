@@ -2,7 +2,6 @@
 id: dpje8vbw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-8-my-team-part-17-vs-lyskavermaden
 title: 'Round 8: My Team Part 17 vs. Lyskavermaden'
 published: null
 column_slug: event-coverage

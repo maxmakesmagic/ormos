@@ -2,7 +2,6 @@
 id: h955zawz
 kind: event
 lang: de
-path: /de/events/2014/gputr14/round-3-results
 title: ROUND 3 RESULTS
 published: '2014-08-09'
 column_slug: null

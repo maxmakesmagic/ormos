@@ -2,7 +2,6 @@
 id: n1gdbfmj
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/09-18-masters-edition-2-release-events
 title: Masters Edition 2 Release Events
 published: '2008-09-18'
 column_slug: buildingonabudget

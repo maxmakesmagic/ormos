@@ -2,7 +2,6 @@
 id: w25t5a98
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/06-16-seeing-double-masters-2022
 title: Seeing Double Masters 2022
 published: '2022-06-16'
 column_slug: makingmagic

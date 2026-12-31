@@ -2,7 +2,6 @@
 id: gp17qnxk
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/03-14-watch-out-for-two-headed-giants
 title: Watch Out for Two-Headed Giants!
 published: '2008-03-14'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: a6t4k934
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/10-03-invasiontm-block-ipa-sealed-deck-tournament-xi
 title: Invasion™ Block (IPA) Sealed Deck Tournament XI
 published: '2007-10-03'
 column_slug: magiconline

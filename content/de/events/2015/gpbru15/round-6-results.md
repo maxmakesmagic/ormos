@@ -2,7 +2,6 @@
 id: 4t49xpp3
 kind: event
 lang: de
-path: /de/events/2015/gpbru15/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-11-14'
 column_slug: null

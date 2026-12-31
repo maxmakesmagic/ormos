@@ -2,7 +2,6 @@
 id: sm0k0g0z
 kind: event
 lang: en
-path: /en/events/2014/2014wc/finals-shahar-shenhar-vs-patrick-chapin
 title: 'FINALS: SHAHAR SHENHAR VS. PATRICK CHAPIN'
 published: '2014-12-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d56f0z6b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinals-matt-vienneau-vs-trevor-blackwell
 title: 'Quarterfinals: Matt Vienneau vs. Trevor Blackwell'
 published: '2015-09-02'
 column_slug: event-coverage

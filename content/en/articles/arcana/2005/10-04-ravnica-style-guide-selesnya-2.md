@@ -2,7 +2,6 @@
 id: w7dq0qm6
 kind: article
 lang: en
-path: /en/articles/arcana/2005/10-04-ravnica-style-guide-selesnya-2
 title: 'Ravnica Style Guide: Selesnya'
 published: '2005-10-04'
 column_slug: arcana

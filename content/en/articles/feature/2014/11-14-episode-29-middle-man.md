@@ -2,7 +2,6 @@
 id: k2egv25f
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-14-episode-29-middle-man
 title: 'Episode #29: "Middle Man"'
 published: '2014-11-14'
 column_slug: feature

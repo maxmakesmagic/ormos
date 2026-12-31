@@ -2,7 +2,6 @@
 id: sfm3bnce
 kind: article
 lang: en
-path: /en/articles/arcana/2013/06-19-overwhelming-tell
 title: Overwhelming Tell
 published: '2013-06-19'
 column_slug: arcana

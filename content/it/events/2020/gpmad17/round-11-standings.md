@@ -2,7 +2,6 @@
 id: me5xj3j4
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-12-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j02z8abh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-communication-and-leadership-with-team-usa
 title: Communication and Leadership with Team USA
 published: '2013-08-02'
 column_slug: event-coverage

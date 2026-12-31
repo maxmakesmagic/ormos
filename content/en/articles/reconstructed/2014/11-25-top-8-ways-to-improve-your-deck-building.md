@@ -2,7 +2,6 @@
 id: 238kak9t
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/11-25-top-8-ways-to-improve-your-deck-building
 title: Top 8 Ways to Improve Your Deck Building
 published: '2014-11-25'
 column_slug: reconstructed

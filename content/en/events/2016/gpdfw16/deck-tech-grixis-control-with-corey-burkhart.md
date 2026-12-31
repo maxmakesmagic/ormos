@@ -2,7 +2,6 @@
 id: dfmtgb5f
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/deck-tech-grixis-control-with-corey-burkhart
 title: 'Deck Tech: Grixis Control with Corey Burkhart'
 published: '2016-11-06'
 column_slug: null

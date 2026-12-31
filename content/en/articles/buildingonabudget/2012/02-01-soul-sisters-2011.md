@@ -2,7 +2,6 @@
 id: mgzrp1n6
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/02-01-soul-sisters-2011
 title: Soul Sisters 2011
 published: '2012-02-01'
 column_slug: buildingonabudget

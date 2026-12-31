@@ -2,7 +2,6 @@
 id: 2f815rcz
 kind: event
 lang: es
-path: /es/articles/event-coverage/2009/11-20-2009-world-championships-round-8-results
 title: '2009 World Championships: Round 8 Results'
 published: '2009-11-20'
 column_slug: event-coverage

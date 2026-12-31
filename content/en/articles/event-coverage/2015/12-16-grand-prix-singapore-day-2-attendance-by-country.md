@@ -2,7 +2,6 @@
 id: t8qfy4mw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-grand-prix-singapore-day-2-attendance-by-country
 title: Grand Prix Singapore Day 2 Attendance by Country
 published: '2015-12-16'
 column_slug: event-coverage

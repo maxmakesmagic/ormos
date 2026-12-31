@@ -2,7 +2,6 @@
 id: 567e5jvt
 kind: event
 lang: en
-path: /en/events/2010/ptams10/video-feature-delving-into-public-events
 title: 'Video Feature: Delving into Public Events'
 published: '2010-09-03'
 column_slug: null

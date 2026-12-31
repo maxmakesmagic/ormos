@@ -2,7 +2,6 @@
 id: x9ftmvc9
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-7-green-standings
 title: Round 7 Green Standings
 published: '2010-05-22'
 column_slug: null

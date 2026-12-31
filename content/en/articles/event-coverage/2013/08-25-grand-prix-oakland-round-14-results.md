@@ -2,7 +2,6 @@
 id: ez0a3x9x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-25-grand-prix-oakland-round-14-results
 title: Grand Prix Oakland Round 14 Results
 published: '2013-08-25'
 column_slug: event-coverage

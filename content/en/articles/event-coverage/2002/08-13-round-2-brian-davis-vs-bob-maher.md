@@ -2,7 +2,6 @@
 id: w4q1n5t7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-round-2-brian-davis-vs-bob-maher
 title: 'Round 2: Brian Davis vs. Bob Maher'
 published: '2002-08-13'
 column_slug: event-coverage

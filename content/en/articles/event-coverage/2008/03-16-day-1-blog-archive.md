@@ -2,7 +2,6 @@
 id: bh03x8jc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-16-day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2008-03-16'
 column_slug: event-coverage

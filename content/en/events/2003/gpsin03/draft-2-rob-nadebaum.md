@@ -2,7 +2,6 @@
 id: 6re79kfp
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/draft-2-rob-nadebaum
 title: 'Draft 2: Rob Nadebaum'
 published: null
 column_slug: null

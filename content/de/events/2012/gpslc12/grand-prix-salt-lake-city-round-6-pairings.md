@@ -2,7 +2,6 @@
 id: cy6k0qzf
 kind: event
 lang: de
-path: /de/events/2012/gpslc12/grand-prix-salt-lake-city-round-6-pairings
 title: Grand Prix Salt Lake City Round 6 Pairings
 published: '2012-03-31'
 column_slug: null

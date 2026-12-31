@@ -2,7 +2,6 @@
 id: k92fe505
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-09-01'
 column_slug: null

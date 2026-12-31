@@ -2,7 +2,6 @@
 id: gj449dhq
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/01-12-phyrexia-all-will-be-one-a-hollow-body
 title: 'Phyrexia: All Will Be One | A Hollow Body'
 published: '2023-01-12'
 column_slug: magic-story

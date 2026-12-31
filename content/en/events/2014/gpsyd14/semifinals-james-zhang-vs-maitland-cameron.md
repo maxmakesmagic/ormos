@@ -2,7 +2,6 @@
 id: y8t3qkk2
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/semifinals-james-zhang-vs-maitland-cameron
 title: 'SEMIFINALS: JAMES ZHANG VS. MAITLAND CAMERON'
 published: '2014-08-24'
 column_slug: null

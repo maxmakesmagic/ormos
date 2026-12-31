@@ -2,7 +2,6 @@
 id: ywpnv4z0
 kind: event
 lang: es
-path: /es/events/2010/branat10/round-2-standings
 title: Round 2 Standings
 published: '2010-09-18'
 column_slug: null

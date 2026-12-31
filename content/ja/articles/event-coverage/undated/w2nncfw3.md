@@ -2,7 +2,6 @@
 id: w2nncfw3
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/w2nncfw3
 title: 黒コンは今
 published: null
 column_slug: event-coverage

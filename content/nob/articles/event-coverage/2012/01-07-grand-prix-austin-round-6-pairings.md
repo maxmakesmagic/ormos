@@ -2,7 +2,6 @@
 id: bfkzszzf
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/01-07-grand-prix-austin-round-6-pairings
 title: Grand Prix Austin Round 6 Pairings
 published: '2012-01-07'
 column_slug: event-coverage

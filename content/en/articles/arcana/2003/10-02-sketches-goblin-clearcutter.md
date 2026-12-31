@@ -2,7 +2,6 @@
 id: e53vv0es
 kind: article
 lang: en
-path: /en/articles/arcana/2003/10-02-sketches-goblin-clearcutter
 title: 'Sketches: Goblin Clearcutter'
 published: '2003-10-02'
 column_slug: arcana

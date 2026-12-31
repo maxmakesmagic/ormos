@@ -2,7 +2,6 @@
 id: j4zjq875
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-2-results
 title: ROUND 2 RESULTS
 published: '2014-11-15'
 column_slug: null

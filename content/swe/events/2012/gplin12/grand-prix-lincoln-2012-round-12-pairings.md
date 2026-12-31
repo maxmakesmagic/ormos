@@ -2,7 +2,6 @@
 id: 6mj4q1rh
 kind: event
 lang: swe
-path: /swe/events/2012/gplin12/grand-prix-lincoln-2012-round-12-pairings
 title: Grand Prix Lincoln 2012 - Round 12 Pairings
 published: '2012-02-19'
 column_slug: null

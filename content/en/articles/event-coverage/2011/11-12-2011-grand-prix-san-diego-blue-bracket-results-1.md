@@ -2,7 +2,6 @@
 id: s28qr3ve
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-12-2011-grand-prix-san-diego-blue-bracket-results-1
 title: 2011 Grand Prix San Diego Blue Bracket Results 1
 published: '2011-11-12'
 column_slug: event-coverage

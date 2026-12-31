@@ -2,7 +2,6 @@
 id: 18rrjz7x
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/07-30-itll-never-last
 title: It'll Never Last
 published: '2003-07-30'
 column_slug: learningcurve

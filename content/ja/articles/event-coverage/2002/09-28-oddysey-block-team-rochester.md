@@ -2,7 +2,6 @@
 id: tpstd0cz
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/09-28-oddysey-block-team-rochester
 title: Oddysey Block Team Rochester
 published: '2002-09-28'
 column_slug: event-coverage

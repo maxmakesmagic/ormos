@@ -2,7 +2,6 @@
 id: g471e65v
 kind: event
 lang: en
-path: /en/events/2008/aunat08/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

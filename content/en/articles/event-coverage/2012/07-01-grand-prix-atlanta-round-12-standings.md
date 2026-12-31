@@ -2,7 +2,6 @@
 id: r691mt46
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-01-grand-prix-atlanta-round-12-standings
 title: Grand Prix Atlanta Round 12 Standings
 published: '2012-07-01'
 column_slug: event-coverage

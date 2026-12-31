@@ -2,7 +2,6 @@
 id: sycydesy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dont-call-it-a-comeback-2
 title: Don't Call it a Comeback!
 published: null
 column_slug: event-coverage

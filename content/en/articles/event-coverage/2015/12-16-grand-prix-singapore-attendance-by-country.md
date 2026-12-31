@@ -2,7 +2,6 @@
 id: bjj7d234
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-grand-prix-singapore-attendance-by-country
 title: Grand Prix Singapore Attendance by Country
 published: '2015-12-16'
 column_slug: event-coverage

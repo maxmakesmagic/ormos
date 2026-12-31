@@ -2,7 +2,6 @@
 id: r4sw0psm
 kind: event
 lang: en
-path: /en/events/2017/ptakh/the-6-0-drafters-of-pro-tour-amonkhet
 title: The 6-0 Drafters of Pro Tour Amonkhet
 published: '2017-05-13'
 column_slug: null

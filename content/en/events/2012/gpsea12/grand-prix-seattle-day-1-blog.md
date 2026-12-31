@@ -2,7 +2,6 @@
 id: dqy3mv87
 kind: event
 lang: en
-path: /en/events/2012/gpsea12/grand-prix-seattle-day-1-blog
 title: Grand Prix Seattle Day 1 Blog
 published: '2012-03-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ymykbtjh
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-21-a-courser-of-action
 title: A COURSER OF ACTION
 published: '2014-02-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: cz6y0vr3
 kind: article
 lang: en
-path: /en/articles/feature/undated/skitgubbe-rules
 title: Skitgubbe Rules
 published: null
 column_slug: feature

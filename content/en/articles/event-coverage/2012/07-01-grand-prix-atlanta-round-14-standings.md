@@ -2,7 +2,6 @@
 id: 6ctrsswr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-01-grand-prix-atlanta-round-14-standings
 title: Grand Prix Atlanta Round 14 Standings
 published: '2012-07-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ezxkne0p
 kind: event
 lang: en
-path: /en/events/2002/gpant02/quarterfinals-arjan-van-leeuwen-vs-wolfgang-eder
 title: 'Quarterfinals: Arjan van Leeuwen vs. Wolfgang Eder'
 published: null
 column_slug: null

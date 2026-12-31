@@ -2,7 +2,6 @@
 id: 4f9tg3k7
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-07-green-blue-black-control
 title: Green-Blue-Black Control
 published: '2011-01-07'
 column_slug: feature

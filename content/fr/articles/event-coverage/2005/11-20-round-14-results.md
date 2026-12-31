@@ -2,7 +2,6 @@
 id: b32fnsv4
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2005/11-20-round-14-results
 title: Round 14 Results
 published: '2005-11-20'
 column_slug: event-coverage

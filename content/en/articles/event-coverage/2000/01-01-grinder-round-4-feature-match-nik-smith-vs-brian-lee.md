@@ -2,7 +2,6 @@
 id: ce3reytf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-grinder-round-4-feature-match-nik-smith-vs-brian-lee
 title: 'Grinder Round 4 Feature Match: Nik Smith vs. Brian Lee'
 published: '2000-01-01'
 column_slug: event-coverage

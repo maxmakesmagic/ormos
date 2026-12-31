@@ -2,7 +2,6 @@
 id: 1txcy4c0
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2002/06-29-conclusao-do-europeu-tuga
 title: Conclusão do Europeu Tuga
 published: '2002-06-29'
 column_slug: event-coverage

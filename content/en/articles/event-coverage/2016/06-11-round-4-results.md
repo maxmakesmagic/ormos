@@ -2,7 +2,6 @@
 id: nhdynm0x
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-11-round-4-results
 title: ROUND 4 RESULTS
 published: '2016-06-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: a85fmqwr
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-10-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 389x19gt
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/09-25-living-a-double-life-life-support-part-2-of-3
 title: 'Living a Double Life: Life Support (Part 2 of 3)'
 published: '2006-09-25'
 column_slug: buildingonabudget

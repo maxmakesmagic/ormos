@@ -2,7 +2,6 @@
 id: yanddkjg
 kind: event
 lang: en
-path: /en/events/2016/gplil16/setting-the-scene-the-modern-metagame
 title: Setting the Scene – The Modern Metagame
 published: '2016-08-27'
 column_slug: null

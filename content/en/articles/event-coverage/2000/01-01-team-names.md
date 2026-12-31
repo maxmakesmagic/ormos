@@ -2,7 +2,6 @@
 id: nv6f0zk0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-names
 title: Team Names
 published: '2000-01-01'
 column_slug: event-coverage

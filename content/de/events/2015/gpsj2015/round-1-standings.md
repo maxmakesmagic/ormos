@@ -2,7 +2,6 @@
 id: ypk6qk79
 kind: event
 lang: de
-path: /de/events/2015/gpsj2015/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-01-31'
 column_slug: null

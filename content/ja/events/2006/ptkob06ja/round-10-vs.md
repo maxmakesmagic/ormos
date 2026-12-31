@@ -2,7 +2,6 @@
 id: 6kw70cgm
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-10-vs
 title: 'Round 10 : 射場本 正巳（東京） vs. 斎藤 友晴（東京）'
 published: null
 column_slug: null

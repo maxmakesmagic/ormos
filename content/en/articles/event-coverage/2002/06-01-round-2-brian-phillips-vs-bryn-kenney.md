@@ -2,7 +2,6 @@
 id: car1eng5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-2-brian-phillips-vs-bryn-kenney
 title: 'Round 2: Brian Phillips vs. Bryn Kenney'
 published: '2002-06-01'
 column_slug: event-coverage

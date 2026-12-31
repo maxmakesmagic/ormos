@@ -2,7 +2,6 @@
 id: xwdswyar
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2014-12-05'
 column_slug: null

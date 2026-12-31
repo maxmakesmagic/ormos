@@ -2,7 +2,6 @@
 id: 50j8r91q
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/core-set-tenth-edition-card-set-archive-products-game-info
 title: CORE SET TENTH EDITION - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

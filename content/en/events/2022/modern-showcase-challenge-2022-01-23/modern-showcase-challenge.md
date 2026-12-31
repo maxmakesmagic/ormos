@@ -2,7 +2,6 @@
 id: 47asg0yr
 kind: event
 lang: en
-path: /en/events/2022/modern-showcase-challenge-2022-01-23/modern-showcase-challenge
 title: Modern Showcase Challenge
 published: '2022-01-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rw0qcd6p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinal-feature-match-darwin-kastle-united-states-vs-marc-hernandez-france
 title: 'Quarterfinal Feature Match: Darwin Kastle (United States) vs. Marc Hernandez
   (France)'
 published: '2015-12-16'

@@ -2,7 +2,6 @@
 id: 69zw0rg0
 kind: event
 lang: nl
-path: /nl/events/2012/gpind12/grand-prix-indianapolis-round-1-pairings
 title: Grand Prix Indianapolis Round 1 Pairings
 published: '2012-03-10'
 column_slug: null

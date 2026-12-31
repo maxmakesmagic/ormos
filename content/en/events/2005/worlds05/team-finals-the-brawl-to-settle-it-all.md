@@ -2,7 +2,6 @@
 id: eff9hmcm
 kind: event
 lang: en
-path: /en/events/2005/worlds05/team-finals-the-brawl-to-settle-it-all
 title: 'Team Finals: The Brawl to Settle it All'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cgp4xe8r
 kind: event
 lang: nob
-path: /nob/events/2008/ptkl08/top-8-decks
 title: Top 8 Decks
 published: null
 column_slug: null

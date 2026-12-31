@@ -2,7 +2,6 @@
 id: pervmeyg
 kind: event
 lang: en
-path: /en/events/2002/gprei02/round-3-ruud-warmenhoven-vs-mats-clays
 title: 'Round 3: Ruud Warmenhoven vs. Mats Clays'
 published: null
 column_slug: null

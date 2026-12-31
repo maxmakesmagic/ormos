@@ -2,7 +2,6 @@
 id: 9x42w0z5
 kind: event
 lang: en
-path: /en/events/2022/standard-showcase-challenge-2020-04-12/standard-showcase-challenge
 title: Standard Showcase Challenge
 published: '2020-04-12'
 column_slug: null

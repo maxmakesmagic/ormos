@@ -2,7 +2,6 @@
 id: 256bzmsb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinal-feature-match-scott-johns-vs-robert-swarowski
 title: 'Quarterfinal Feature Match: Scott Johns vs. Robert Swarowski'
 published: '2015-12-16'
 column_slug: event-coverage

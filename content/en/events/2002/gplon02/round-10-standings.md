@@ -2,7 +2,6 @@
 id: ttganye0
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

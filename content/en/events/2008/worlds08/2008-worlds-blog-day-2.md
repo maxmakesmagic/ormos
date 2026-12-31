@@ -2,7 +2,6 @@
 id: b9zrrwka
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-blog-day-2
 title: '2008 Worlds Blog: Day 2'
 published: null
 column_slug: null

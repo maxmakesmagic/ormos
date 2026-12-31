@@ -2,7 +2,6 @@
 id: wbjztmfc
 kind: event
 lang: en
-path: /en/events/2020/vintage-challenge-2020-04-05/vintage-challenge
 title: Vintage Challenge
 published: '2020-04-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ch16bszj
 kind: article
 lang: en
-path: /en/articles/arcana/2009/05-07-the-further-adventures-of-braincat
 title: The Further Adventures of Braincat
 published: '2009-05-07'
 column_slug: arcana

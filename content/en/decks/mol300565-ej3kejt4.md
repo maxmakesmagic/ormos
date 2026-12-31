@@ -2,7 +2,6 @@
 id: ej3kejt4
 kind: deck
 lang: en
-path: /en/decks/mol300565-ej3kejt4
 title: Magic Online Premier Event Top 8 Decklists (mol300565)
 published: null
 event_code: null

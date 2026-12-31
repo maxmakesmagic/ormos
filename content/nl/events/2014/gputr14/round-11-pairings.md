@@ -2,7 +2,6 @@
 id: 674f4060
 kind: event
 lang: nl
-path: /nl/events/2014/gputr14/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2014-08-10'
 column_slug: null

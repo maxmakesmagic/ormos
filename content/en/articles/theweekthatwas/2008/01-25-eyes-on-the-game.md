@@ -2,7 +2,6 @@
 id: ntg976es
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/01-25-eyes-on-the-game
 title: Eyes on the Game
 published: '2008-01-25'
 column_slug: theweekthatwas

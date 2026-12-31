@@ -2,7 +2,6 @@
 id: v3548pm8
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/quarterfinals-when-life-doesnt-matter
 title: 'Quarterfinals: When Life Doesn''t Matter'
 published: null
 column_slug: null

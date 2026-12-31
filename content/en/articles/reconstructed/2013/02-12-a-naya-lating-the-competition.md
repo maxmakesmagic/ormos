@@ -2,7 +2,6 @@
 id: 65d607v1
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/02-12-a-naya-lating-the-competition
 title: A-Naya-lating the Competition
 published: '2013-02-12'
 column_slug: reconstructed

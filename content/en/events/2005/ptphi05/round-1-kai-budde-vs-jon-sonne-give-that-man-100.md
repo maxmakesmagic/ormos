@@ -2,7 +2,6 @@
 id: a6khg2x4
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/round-1-kai-budde-vs-jon-sonne-give-that-man-100
 title: 'Round 1: Kai Budde vs. Jon Sonne: Give That Man $100'
 published: null
 column_slug: null

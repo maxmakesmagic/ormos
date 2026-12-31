@@ -2,7 +2,6 @@
 id: r8c7pn22
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-03-12'
 column_slug: null

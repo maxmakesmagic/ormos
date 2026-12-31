@@ -2,7 +2,6 @@
 id: 7zdh42jc
 kind: event
 lang: en
-path: /en/events/2017/pthou/deck-tech-with-sam-pardee-black-green-constrictor
 title: 'Deck Tech with Sam Pardee: Black-Green Constrictor'
 published: '2017-07-29'
 column_slug: null

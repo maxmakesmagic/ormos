@@ -2,7 +2,6 @@
 id: 0bmrgdhg
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/12-04-driving-mages-insane
 title: Driving Mages Insane
 published: '2002-12-04'
 column_slug: uncommonknowledge

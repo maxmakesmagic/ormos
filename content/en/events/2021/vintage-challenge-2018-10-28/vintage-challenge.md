@@ -2,7 +2,6 @@
 id: 85za79yp
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2018-10-28/vintage-challenge
 title: Vintage Challenge
 published: '2018-10-28'
 column_slug: null

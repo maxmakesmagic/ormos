@@ -2,7 +2,6 @@
 id: 014tme4h
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/09-13-a-question-of-confidence
 title: A Question of Confidence
 published: '2017-09-13'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: n8ze1562
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/06-21-magic-online-announcements-june-21-2016
 title: Magic Online Announcements June 21, 2016
 published: '2016-06-21'
 column_slug: magiconline

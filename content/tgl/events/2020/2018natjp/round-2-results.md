@@ -2,7 +2,6 @@
 id: 71a1agy8
 kind: event
 lang: tgl
-path: /tgl/events/2020/2018natjp/round-2-results
 title: Round 2 Results
 published: '2018-09-07'
 column_slug: null

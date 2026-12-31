@@ -2,7 +2,6 @@
 id: 07fgt9k7
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/12-01-grand-prix-vienna-2013-round-15-results
 title: Grand Prix Vienna 2013 Round 15 Results
 published: '2013-12-01'
 column_slug: event-coverage

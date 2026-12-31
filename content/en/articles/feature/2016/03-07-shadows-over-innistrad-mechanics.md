@@ -2,7 +2,6 @@
 id: 6yfxmzbe
 kind: article
 lang: en
-path: /en/articles/feature/2016/03-07-shadows-over-innistrad-mechanics
 title: Shadows over Innistrad Mechanics
 published: '2016-03-07'
 column_slug: feature

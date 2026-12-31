@@ -2,7 +2,6 @@
 id: khd2cahz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-11-day-2-coverage-of-grand-prix-warsaw
 title: Day 2 Coverage of Grand Prix Warsaw
 published: '2013-08-11'
 column_slug: event-coverage

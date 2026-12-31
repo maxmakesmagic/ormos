@@ -2,7 +2,6 @@
 id: efkf0c66
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-round-2-thunderclouds-over-the-battlefield
 title: 'Round 2: Thunderclouds Over the Battlefield'
 published: '2013-07-31'
 column_slug: feature

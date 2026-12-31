@@ -2,7 +2,6 @@
 id: r07rm56d
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/grand-prix-taipei-day-2-player-breakdown
 title: Grand Prix Taipei Day 2 Player Breakdown
 published: null
 column_slug: null

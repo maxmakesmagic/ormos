@@ -2,7 +2,6 @@
 id: xn261rdt
 kind: event
 lang: nl
-path: /nl/events/2012/gpvan12/grand-prix-vancouver-round-4-pairings
 title: Grand Prix Vancouver Round 4 Pairings
 published: '2012-06-23'
 column_slug: null

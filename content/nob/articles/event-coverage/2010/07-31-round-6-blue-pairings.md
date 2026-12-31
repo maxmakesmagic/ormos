@@ -2,7 +2,6 @@
 id: 0g9pw8gk
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/07-31-round-6-blue-pairings
 title: Round 6 Blue Pairings
 published: '2010-07-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vwnydkxv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-2012-rookie-of-the-year-standings
 title: 2011-2012 Rookie of the Year Standings
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x549jp8w
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/08-09-drive-to-work-podcast-archive
 title: Drive To Work Podcast Archive
 published: '2013-08-09'
 column_slug: makingmagic

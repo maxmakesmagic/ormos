@@ -2,7 +2,6 @@
 id: kqc6ryq3
 kind: event
 lang: tgl
-path: /tgl/events/2002/mastersosa02/round-1-pairings-gateway
 title: Round 1 Pairings - Gateway
 published: null
 column_slug: null

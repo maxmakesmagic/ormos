@@ -2,7 +2,6 @@
 id: z9f6qf8b
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-12-04'
 column_slug: null

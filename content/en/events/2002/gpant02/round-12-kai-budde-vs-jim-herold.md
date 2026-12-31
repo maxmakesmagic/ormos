@@ -2,7 +2,6 @@
 id: x26frban
 kind: event
 lang: en
-path: /en/events/2002/gpant02/round-12-kai-budde-vs-jim-herold
 title: 'Round 12: Kai Budde vs Jim Herold'
 published: null
 column_slug: null

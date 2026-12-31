@@ -2,7 +2,6 @@
 id: p102ac32
 kind: event
 lang: es
-path: /es/events/2015/gpsev15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-02-14'
 column_slug: null

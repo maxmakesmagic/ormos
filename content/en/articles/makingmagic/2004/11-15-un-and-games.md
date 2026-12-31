@@ -2,7 +2,6 @@
 id: kktnzpdn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/11-15-un-and-games
 title: Un and Games
 published: '2004-11-15'
 column_slug: makingmagic

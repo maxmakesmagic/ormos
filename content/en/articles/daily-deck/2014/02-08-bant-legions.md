@@ -2,7 +2,6 @@
 id: zwhy7jeh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-08-bant-legions
 title: Bant Legions
 published: '2014-02-08'
 column_slug: daily-deck

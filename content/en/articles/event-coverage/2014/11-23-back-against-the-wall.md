@@ -2,7 +2,6 @@
 id: zzgbbv4n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-23-back-against-the-wall
 title: BACK AGAINST THE WALL
 published: '2014-11-23'
 column_slug: event-coverage

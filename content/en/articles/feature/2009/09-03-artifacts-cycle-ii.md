@@ -2,7 +2,6 @@
 id: 4ac84x08
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-03-artifacts-cycle-ii
 title: Artifacts Cycle II
 published: '2009-09-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: x9rzd62h
 kind: article
 lang: en
-path: /en/articles/uncategorised/2009/03-02-get-your-nicol-bolas-playmat
 title: Get Your Nicol Bolas Playmat
 published: '2009-03-02'
 column_slug: uncategorised

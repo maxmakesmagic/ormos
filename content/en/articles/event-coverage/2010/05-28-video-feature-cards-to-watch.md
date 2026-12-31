@@ -2,7 +2,6 @@
 id: pgqr1tdd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-28-video-feature-cards-to-watch
 title: 'Video Feature: Cards to Watch'
 published: '2010-05-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gd2h6qrv
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/a-sneak-peek-at-coldsnap
 title: A Sneak Peek at Coldsnap
 published: null
 column_slug: null

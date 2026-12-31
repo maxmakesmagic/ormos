@@ -2,7 +2,6 @@
 id: 74zgkf8f
 kind: event
 lang: en
-path: /en/events/2015/gplon15/finals-fabrizio-anteri-vs-matteo-moure
 title: 'Finals: Fabrizio Anteri vs. Matteo Moure'
 published: '2015-08-16'
 column_slug: null

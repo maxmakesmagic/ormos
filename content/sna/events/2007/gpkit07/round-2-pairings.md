@@ -2,7 +2,6 @@
 id: yg8jz415
 kind: event
 lang: sna
-path: /sna/events/2007/gpkit07/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

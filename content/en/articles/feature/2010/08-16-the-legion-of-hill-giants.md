@@ -2,7 +2,6 @@
 id: 73yz4vm0
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-16-the-legion-of-hill-giants
 title: The Legion of Hill Giants
 published: '2010-08-16'
 column_slug: feature

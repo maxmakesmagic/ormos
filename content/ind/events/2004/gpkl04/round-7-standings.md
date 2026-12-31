@@ -2,7 +2,6 @@
 id: dxvw0pah
 kind: event
 lang: ind
-path: /ind/events/2004/gpkl04/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

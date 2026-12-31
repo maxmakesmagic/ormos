@@ -2,7 +2,6 @@
 id: tq24bezf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-08-draft-1-magiccorporation-com-vs-free-pat-chapin
 title: 'Draft 1: magiccorporation.com vs. Free Pat Chapin'
 published: '2003-06-08'
 column_slug: event-coverage

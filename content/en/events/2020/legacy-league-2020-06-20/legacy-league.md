@@ -2,7 +2,6 @@
 id: h75rkywm
 kind: event
 lang: en
-path: /en/events/2020/legacy-league-2020-06-20/legacy-league
 title: Legacy League
 published: '2020-06-20'
 column_slug: null

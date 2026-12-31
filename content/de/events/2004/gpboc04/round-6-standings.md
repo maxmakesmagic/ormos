@@ -2,7 +2,6 @@
 id: 6zxd27d0
 kind: event
 lang: de
-path: /de/events/2004/gpboc04/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

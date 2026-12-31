@@ -2,7 +2,6 @@
 id: sjbqa0w9
 kind: event
 lang: en
-path: /en/events/2016/gpkl16/top-5-moments-of-grand-prix-kuala-lumpur-2016
 title: Top 5 Moments of Grand Prix Kuala Lumpur 2016
 published: '2016-10-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sgv0npx4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/01-22-more-city-talk
 title: More City Talk
 published: '2019-01-22'
 column_slug: makingmagic

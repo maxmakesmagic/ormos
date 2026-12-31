@@ -2,7 +2,6 @@
 id: pcb18qh5
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-11-18'
 column_slug: null

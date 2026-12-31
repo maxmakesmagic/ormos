@@ -2,7 +2,6 @@
 id: 60mkgdqg
 kind: article
 lang: en
-path: /en/articles/feature/2021/11-04-updating-the-list-for-innistrad-crimson-vow
 title: 'Updating The List for Innistrad: Crimson Vow'
 published: '2021-11-04'
 column_slug: feature

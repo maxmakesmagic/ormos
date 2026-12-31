@@ -2,7 +2,6 @@
 id: x89bs288
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-04-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 10s5b453
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-6-black-pairings
 title: ROUND 6 BLACK PAIRINGS
 published: '2015-04-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ms8q5kwb
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-01-29'
 column_slug: null

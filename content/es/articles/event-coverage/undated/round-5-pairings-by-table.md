@@ -2,7 +2,6 @@
 id: a37v6ajb
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-5-pairings-by-table
 title: Round 5 Pairings (by Table)
 published: null
 column_slug: event-coverage

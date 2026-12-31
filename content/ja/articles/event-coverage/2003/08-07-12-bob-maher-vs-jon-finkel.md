@@ -2,7 +2,6 @@
 id: epq9mn5t
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-07-12-bob-maher-vs-jon-finkel
 title: 'ラウンド 12: Bob Maher vs. Jon Finkel'
 published: '2003-08-07'
 column_slug: event-coverage

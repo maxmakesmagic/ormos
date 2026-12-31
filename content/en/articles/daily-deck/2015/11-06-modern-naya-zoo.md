@@ -2,7 +2,6 @@
 id: f2pxzv75
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/11-06-modern-naya-zoo
 title: Modern Naya Zoo
 published: '2015-11-06'
 column_slug: daily-deck

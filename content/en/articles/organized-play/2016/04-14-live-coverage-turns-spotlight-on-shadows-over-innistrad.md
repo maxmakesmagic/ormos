@@ -2,7 +2,6 @@
 id: d0650v4z
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/04-14-live-coverage-turns-spotlight-on-shadows-over-innistrad
 title: Live Coverage Turns Spotlight on Shadows over Innistrad
 published: '2016-04-14'
 column_slug: organized-play

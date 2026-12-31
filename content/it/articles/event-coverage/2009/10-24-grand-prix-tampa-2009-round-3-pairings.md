@@ -2,7 +2,6 @@
 id: 0evaa7ev
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/10-24-grand-prix-tampa-2009-round-3-pairings
 title: 'Grand Prix Tampa 2009: Round 3 Pairings'
 published: '2009-10-24'
 column_slug: event-coverage

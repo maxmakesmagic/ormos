@@ -2,7 +2,6 @@
 id: xmytyqam
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-01-04'
 column_slug: null

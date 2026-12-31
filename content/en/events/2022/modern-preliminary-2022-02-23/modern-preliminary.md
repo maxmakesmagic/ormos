@@ -2,7 +2,6 @@
 id: 7c03prvx
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2022-02-23/modern-preliminary
 title: Modern Preliminary
 published: '2022-02-23'
 column_slug: null

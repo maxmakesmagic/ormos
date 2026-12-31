@@ -2,7 +2,6 @@
 id: ym67r774
 kind: event
 lang: en
-path: /en/events/2008/auckland08-trials/grand-prixauckland-trials
 title: Grand Prix–Auckland Trials
 published: null
 column_slug: null

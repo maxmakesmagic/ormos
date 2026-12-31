@@ -2,7 +2,6 @@
 id: tjd1azft
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-guilds-of-ravnica-2
 title: Pro Tour Guilds of Ravnica
 published: null
 column_slug: event-coverage

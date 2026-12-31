@@ -2,7 +2,6 @@
 id: 0ewas0w5
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/06-22-hall-of-fame-calisthenics
 title: Hall of Fame Calisthenics
 published: '2012-06-22'
 column_slug: theweekthatwas

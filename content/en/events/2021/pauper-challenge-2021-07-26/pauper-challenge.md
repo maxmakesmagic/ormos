@@ -2,7 +2,6 @@
 id: 21g8xh44
 kind: event
 lang: en
-path: /en/events/2021/pauper-challenge-2021-07-26/pauper-challenge
 title: Pauper Challenge
 published: '2021-07-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h9hqjxtq
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/quarterfinals-11-eric-froehlich-abzan-vs-jesse-hampton-abzan
 title: 'Quarterfinals: (11) Eric Froehlich (Abzan) vs. Jesse Hampton (Abzan)'
 published: '2015-02-08'
 column_slug: null

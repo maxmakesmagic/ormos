@@ -2,7 +2,6 @@
 id: g3508d4j
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/round-7-feature-match-your-move-games-vs-yourmovegames-com
 title: 'Round 7 Feature Match: Your Move Games vs. YourMoveGames.com'
 published: null
 column_slug: null

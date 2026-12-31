@@ -2,7 +2,6 @@
 id: f9src2ry
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/02-21-player-list
 title: Player List
 published: '2004-02-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5b22hgrq
 kind: event
 lang: en
-path: /en/events/2002/gplon02/all-64-day-2-decks
 title: All 64 Day 2 Decks
 published: null
 column_slug: null

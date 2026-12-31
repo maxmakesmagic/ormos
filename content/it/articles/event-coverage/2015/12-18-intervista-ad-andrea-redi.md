@@ -2,7 +2,6 @@
 id: 84rf10m6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-18-intervista-ad-andrea-redi
 title: Intervista ad Andrea Redi
 published: '2015-12-18'
 column_slug: event-coverage

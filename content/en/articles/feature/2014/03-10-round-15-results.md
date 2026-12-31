@@ -2,7 +2,6 @@
 id: k7tpddqc
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-10-round-15-results
 title: ROUND 15 RESULTS
 published: '2014-03-10'
 column_slug: feature

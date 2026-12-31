@@ -2,7 +2,6 @@
 id: jnass520
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2018-10-01/pauper-challenge
 title: Pauper Challenge
 published: '2018-10-01'
 column_slug: null

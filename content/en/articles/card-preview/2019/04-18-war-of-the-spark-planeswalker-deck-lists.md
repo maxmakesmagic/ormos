@@ -2,7 +2,6 @@
 id: 7bd3qgbn
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/04-18-war-of-the-spark-planeswalker-deck-lists
 title: War of the Spark Planeswalker Deck Lists
 published: '2019-04-18'
 column_slug: card-preview

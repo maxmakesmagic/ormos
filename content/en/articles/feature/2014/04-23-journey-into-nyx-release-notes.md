@@ -2,7 +2,6 @@
 id: n4m5d2wj
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-23-journey-into-nyx-release-notes
 title: Journey into Nyx Release Notes
 published: '2014-04-23'
 column_slug: feature

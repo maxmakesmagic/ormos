@@ -2,7 +2,6 @@
 id: sc284q1g
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/05-13-the-lithomancer
 title: The Lithomancer
 published: '2024-05-13'
 column_slug: magic-story

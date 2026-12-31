@@ -2,7 +2,6 @@
 id: z47tae8n
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-7-lukas-blohan-blue-red-twin-vs-15-jacob-wilson-abzan
 title: 'Round 7: Lukas Blohan (Blue-Red Twin) vs. (15) Jacob Wilson (Abzan)'
 published: '2015-02-06'
 column_slug: null

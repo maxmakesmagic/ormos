@@ -2,7 +2,6 @@
 id: 2bt1cyad
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-feature-match-round-12-dominik-hothow-vs-kai-budde
 title: 'Feature Match Round 12: Dominik Hothow vs Kai Budde'
 published: '2003-11-23'
 column_slug: event-coverage

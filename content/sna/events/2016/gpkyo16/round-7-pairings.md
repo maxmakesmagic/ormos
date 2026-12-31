@@ -2,7 +2,6 @@
 id: 2ma7d4yy
 kind: event
 lang: sna
-path: /sna/events/2016/gpkyo16/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-09-10'
 column_slug: null

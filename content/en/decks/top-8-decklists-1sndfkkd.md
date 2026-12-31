@@ -2,7 +2,6 @@
 id: 1sndfkkd
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-1sndfkkd
 title: TOP 8 DECKLISTS
 published: 2016-12-12
 event_code: null

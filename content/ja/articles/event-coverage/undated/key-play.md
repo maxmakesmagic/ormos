@@ -2,7 +2,6 @@
 id: 06cv31jy
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/key-play
 title: 我が Key Play ～藤田憲一の場合～
 published: null
 column_slug: event-coverage

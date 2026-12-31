@@ -2,7 +2,6 @@
 id: v1rntn11
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/green-round-4-results
 title: GREEN ROUND 4 RESULTS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zm8exs3d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-round-four-feature-match
 title: 'Round Four Feature Match:'
 published: '2003-12-13'
 column_slug: event-coverage

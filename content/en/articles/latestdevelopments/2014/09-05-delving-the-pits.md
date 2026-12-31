@@ -2,7 +2,6 @@
 id: p6210jvs
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/09-05-delving-the-pits
 title: Delving the Pits
 published: '2014-09-05'
 column_slug: latestdevelopments

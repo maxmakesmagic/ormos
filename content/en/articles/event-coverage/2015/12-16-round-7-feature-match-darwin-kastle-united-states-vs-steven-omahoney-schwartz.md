@@ -2,7 +2,6 @@
 id: vnbpvz0q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-7-feature-match-darwin-kastle-united-states-vs-steven-omahoney-schwartz
 title: 'Round 7 Feature Match: Darwin Kastle (United States) vs. Steven O''Mahoney-Schwartz
   (United States)'
 published: '2015-12-16'

@@ -2,7 +2,6 @@
 id: n3y9yz3w
 kind: event
 lang: nl
-path: /nl/events/2012/gpana12/grand-prix-anaheim-round-4-pairings
 title: Grand Prix Anaheim Round 4 Pairings
 published: '2012-05-26'
 column_slug: null

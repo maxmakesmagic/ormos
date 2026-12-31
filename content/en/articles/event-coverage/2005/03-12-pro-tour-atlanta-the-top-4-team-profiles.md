@@ -2,7 +2,6 @@
 id: dvctspfr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-pro-tour-atlanta-the-top-4-team-profiles
 title: 'Pro Tour Atlanta: The Top 4 Team Profiles'
 published: '2005-03-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2tjrex7a
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-20-twelve-labors
 title: Twelve Labors
 published: '2014-01-20'
 column_slug: feature

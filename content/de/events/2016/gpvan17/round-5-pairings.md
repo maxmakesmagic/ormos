@@ -2,7 +2,6 @@
 id: d74cc09x
 kind: event
 lang: de
-path: /de/events/2016/gpvan17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-02-18'
 column_slug: null

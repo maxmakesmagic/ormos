@@ -2,7 +2,6 @@
 id: jvy549ma
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-14-results-by-table-7
 title: Round 14 Results (by Table)
 published: null
 column_slug: event-coverage

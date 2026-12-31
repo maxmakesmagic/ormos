@@ -2,7 +2,6 @@
 id: qr3mcq53
 kind: article
 lang: en
-path: /en/articles/level-one/2014/06-02-fancypants-and-the-prime-directive
 title: Fancypants and the Prime Directive
 published: '2014-06-02'
 column_slug: level-one

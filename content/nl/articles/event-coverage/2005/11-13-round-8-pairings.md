@@ -2,7 +2,6 @@
 id: 0q7jxqr6
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/11-13-round-8-pairings
 title: Round 8 Pairings
 published: '2005-11-13'
 column_slug: event-coverage

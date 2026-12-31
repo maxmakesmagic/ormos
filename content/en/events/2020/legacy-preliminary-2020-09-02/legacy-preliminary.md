@@ -2,7 +2,6 @@
 id: fe299xrv
 kind: event
 lang: en
-path: /en/events/2020/legacy-preliminary-2020-09-02/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-09-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tfs52h0v
 kind: event
 lang: de
-path: /de/events/2007/gernat07/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

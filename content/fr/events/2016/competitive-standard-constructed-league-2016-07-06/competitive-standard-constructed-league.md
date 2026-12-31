@@ -2,7 +2,6 @@
 id: c71prv80
 kind: event
 lang: fr
-path: /fr/events/2016/competitive-standard-constructed-league-2016-07-06/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2016-07-06'
 column_slug: null

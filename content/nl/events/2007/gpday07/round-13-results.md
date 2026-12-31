@@ -2,7 +2,6 @@
 id: vy3qjyp7
 kind: event
 lang: nl
-path: /nl/events/2007/gpday07/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

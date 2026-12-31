@@ -2,7 +2,6 @@
 id: b5a0f6gc
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-01-03'
 column_slug: null

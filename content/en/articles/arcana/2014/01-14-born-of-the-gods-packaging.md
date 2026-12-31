@@ -2,7 +2,6 @@
 id: nsy4pzqd
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-14-born-of-the-gods-packaging
 title: Born of the Gods Packaging
 published: '2014-01-14'
 column_slug: arcana

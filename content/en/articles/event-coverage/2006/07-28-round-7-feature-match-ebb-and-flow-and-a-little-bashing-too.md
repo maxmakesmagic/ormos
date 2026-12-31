@@ -2,7 +2,6 @@
 id: m8fzemcz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-28-round-7-feature-match-ebb-and-flow-and-a-little-bashing-too
 title: 'Round 7 Feature Match: Ebb and Flow (and a Little Bashing too)'
 published: '2006-07-28'
 column_slug: event-coverage

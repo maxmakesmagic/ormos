@@ -2,7 +2,6 @@
 id: 9j5r0ffs
 kind: event
 lang: it
-path: /it/events/2015/gppar15/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-05-09'
 column_slug: null

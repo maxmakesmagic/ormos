@@ -2,7 +2,6 @@
 id: zef1a2jf
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/07-29-round-1-standings
 title: Round 1 Standings
 published: '2007-07-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mh8xqdfr
 kind: event
 lang: es
-path: /es/events/2008/gpman08/results-round-1
 title: Results Round 1
 published: '2008-08-29'
 column_slug: null

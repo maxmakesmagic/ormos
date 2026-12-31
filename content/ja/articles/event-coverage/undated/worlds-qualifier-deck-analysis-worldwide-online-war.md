@@ -2,7 +2,6 @@
 id: w2tte2g8
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/worlds-qualifier-deck-analysis-worldwide-online-war
 title: Worlds Qualifier Deck Analysis - Worldwide Online War
 published: null
 column_slug: event-coverage

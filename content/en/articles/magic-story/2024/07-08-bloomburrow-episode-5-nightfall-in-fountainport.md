@@ -2,7 +2,6 @@
 id: nq766pvy
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/07-08-bloomburrow-episode-5-nightfall-in-fountainport
 title: 'Bloomburrow | Episode 5: Nightfall in Fountainport'
 published: '2024-07-08'
 column_slug: magic-story

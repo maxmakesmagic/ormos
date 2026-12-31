@@ -2,7 +2,6 @@
 id: 4jsxhkam
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/03-10-were-hiring
 title: We're Hiring!
 published: '2014-03-10'
 column_slug: magiconline

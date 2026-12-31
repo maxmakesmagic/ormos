@@ -2,7 +2,6 @@
 id: 2wbtt06b
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/05-07-magic-online-championship-series-2009-season-1-championship
 title: Magic Online Championship Series - 2009 Season 1 Championship
 published: '2009-05-07'
 column_slug: magic-online-results

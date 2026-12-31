@@ -2,7 +2,6 @@
 id: rq2jgbda
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/07-12-gunsling-red
 title: Gunsling Red
 published: '2010-07-12'
 column_slug: daily-deck

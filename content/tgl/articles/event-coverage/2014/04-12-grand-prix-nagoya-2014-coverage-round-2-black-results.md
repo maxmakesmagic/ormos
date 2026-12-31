@@ -2,7 +2,6 @@
 id: g7spw3ph
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2014/04-12-grand-prix-nagoya-2014-coverage-round-2-black-results
 title: Grand Prix Nagoya 2014 Coverage Round 2 Black Results
 published: '2014-04-12'
 column_slug: event-coverage

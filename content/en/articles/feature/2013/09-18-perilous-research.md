@@ -2,7 +2,6 @@
 id: ratd04q3
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-perilous-research
 title: PERILOUS RESEARCH
 published: '2013-09-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: t0t9734z
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/04-11-my-private-top8top8
 title: My Private TOP8「これが見たいTOP8世界編」
 published: '2003-04-11'
 column_slug: event-coverage

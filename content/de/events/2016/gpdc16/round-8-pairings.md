@@ -2,7 +2,6 @@
 id: nbhqfsq9
 kind: event
 lang: de
-path: /de/events/2016/gpdc16/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-03-13'
 column_slug: null

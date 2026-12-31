@@ -2,7 +2,6 @@
 id: yfm28kcy
 kind: article
 lang: en
-path: /en/articles/feature/2016/02-11-wayne-england
 title: Wayne England
 published: '2016-02-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: d3ksh9tb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-09-the-top-dogs-of-dark-ascension
 title: The Top Dogs of Dark Ascension
 published: '2012-02-09'
 column_slug: event-coverage

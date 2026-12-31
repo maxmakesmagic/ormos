@@ -2,7 +2,6 @@
 id: ft5h8j3h
 kind: event
 lang: nob
-path: /nob/events/2020/gpsto18/round-15-standings
 title: Round 15 Standings
 published: '2018-09-11'
 column_slug: null

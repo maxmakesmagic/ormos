@@ -2,7 +2,6 @@
 id: rkv8hyc4
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/semifinals-andrew-wagoner-affinity-vs-wesley-see-blue-red-twin
 title: 'Semifinals: Andrew Wagoner (Affinity) vs. Wesley See (Blue-Red Twin)'
 published: '2015-06-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1mndpb0w
 kind: event
 lang: nl
-path: /nl/events/2012/gpsea12/grand-prix-seattle-round-2-results
 title: Grand Prix Seattle Round 2 Results
 published: '2012-03-03'
 column_slug: null

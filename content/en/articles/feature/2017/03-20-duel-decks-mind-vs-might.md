@@ -2,7 +2,6 @@
 id: 3q7xsv7z
 kind: article
 lang: en
-path: /en/articles/feature/2017/03-20-duel-decks-mind-vs-might
 title: 'Duel Decks: Mind vs. Might'
 published: '2017-03-20'
 column_slug: feature

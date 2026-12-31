@@ -2,7 +2,6 @@
 id: 2q48xpfm
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-8-william-jensen-vs-wolfgang-eder
 title: 'Round 8: William Jensen vs. Wolfgang Eder'
 published: null
 column_slug: null

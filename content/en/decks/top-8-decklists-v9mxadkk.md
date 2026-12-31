@@ -2,7 +2,6 @@
 id: v9mxadkk
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-v9mxadkk
 title: Top 8 Decklists
 published: 2017-12-17
 event_code: null

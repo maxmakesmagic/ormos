@@ -2,7 +2,6 @@
 id: z8x53abm
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/09-14-game-renders
 title: Game Renders
 published: '2010-09-14'
 column_slug: limitedinformation

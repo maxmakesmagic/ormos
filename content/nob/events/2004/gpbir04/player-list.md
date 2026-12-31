@@ -2,7 +2,6 @@
 id: 0g9xmq2s
 kind: event
 lang: nob
-path: /nob/events/2004/gpbir04/player-list
 title: Player List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vy84dejz
 kind: event
 lang: en
-path: /en/events/2019/modern-mocs-2019-04-22/modern-mocs
 title: Modern MOCS
 published: '2019-04-22'
 column_slug: null

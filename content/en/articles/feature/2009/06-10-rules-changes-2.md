@@ -2,7 +2,6 @@
 id: azj7mhvm
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-10-rules-changes-2
 title: Rules Changes
 published: '2009-06-10'
 column_slug: feature

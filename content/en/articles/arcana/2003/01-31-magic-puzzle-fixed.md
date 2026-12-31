@@ -2,7 +2,6 @@
 id: r24erans
 kind: article
 lang: en
-path: /en/articles/arcana/2003/01-31-magic-puzzle-fixed
 title: Magic Puzzle (Fixed!)
 published: '2003-01-31'
 column_slug: arcana

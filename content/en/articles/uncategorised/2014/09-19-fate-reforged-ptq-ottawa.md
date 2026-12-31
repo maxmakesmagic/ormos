@@ -2,7 +2,6 @@
 id: dd6yj8q8
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/09-19-fate-reforged-ptq-ottawa
 title: Fate Reforged PTQ Ottawa
 published: '2014-09-19'
 column_slug: uncategorised

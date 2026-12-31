@@ -2,7 +2,6 @@
 id: 55g0dkda
 kind: event
 lang: de
-path: /de/events/2020/gpcol18/round-8-standings
 title: Round 8 Standings
 published: '2018-04-24'
 column_slug: null

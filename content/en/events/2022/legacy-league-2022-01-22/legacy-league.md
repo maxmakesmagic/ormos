@@ -2,7 +2,6 @@
 id: 8nea3e84
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2022-01-22/legacy-league
 title: Legacy League
 published: '2022-01-22'
 column_slug: null

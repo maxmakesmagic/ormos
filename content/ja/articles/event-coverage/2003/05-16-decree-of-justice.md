@@ -2,7 +2,6 @@
 id: wmdbp46m
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-16-decree-of-justice
 title: スカージカードプレヴュー：《正義の命令/Decree of Justice》
 published: '2003-05-16'
 column_slug: event-coverage

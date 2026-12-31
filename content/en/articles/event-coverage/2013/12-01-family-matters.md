@@ -2,7 +2,6 @@
 id: 0x5eat4v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-family-matters
 title: Family Matters
 published: '2013-12-01'
 column_slug: event-coverage

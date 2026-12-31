@@ -2,7 +2,6 @@
 id: 0x9rr2bh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/08-13-odds-ends-core-set-2019-strikes-again
 title: 'Odds & Ends: Core Set 2019 Strikes Again'
 published: '2018-08-13'
 column_slug: makingmagic

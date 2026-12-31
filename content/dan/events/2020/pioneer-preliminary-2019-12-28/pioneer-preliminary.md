@@ -2,7 +2,6 @@
 id: ffh2jfx9
 kind: event
 lang: dan
-path: /dan/events/2020/pioneer-preliminary-2019-12-28/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2019-12-28'
 column_slug: null

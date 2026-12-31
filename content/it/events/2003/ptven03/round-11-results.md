@@ -2,7 +2,6 @@
 id: dexgm8s2
 kind: event
 lang: it
-path: /it/events/2003/ptven03/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

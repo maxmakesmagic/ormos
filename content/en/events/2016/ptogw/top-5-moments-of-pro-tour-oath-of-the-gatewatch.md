@@ -2,7 +2,6 @@
 id: gd0zec5s
 kind: event
 lang: en
-path: /en/events/2016/ptogw/top-5-moments-of-pro-tour-oath-of-the-gatewatch
 title: Top 5 Moments of Pro Tour Oath of the Gatewatch
 published: '2016-02-07'
 column_slug: null

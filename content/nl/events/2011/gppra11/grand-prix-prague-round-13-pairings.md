@@ -2,7 +2,6 @@
 id: apv77y7j
 kind: event
 lang: nl
-path: /nl/events/2011/gppra11/grand-prix-prague-round-13-pairings
 title: Grand Prix Prague Round 13 Pairings
 published: '2011-05-22'
 column_slug: null

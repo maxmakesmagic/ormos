@@ -2,7 +2,6 @@
 id: 7vdwgsw5
 kind: article
 lang: en
-path: /en/articles/arcana/2003/10-27-mirrodin-playtest-cards
 title: Mirrodin playtest cards
 published: '2003-10-27'
 column_slug: arcana

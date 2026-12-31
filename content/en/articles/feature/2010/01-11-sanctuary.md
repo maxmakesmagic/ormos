@@ -2,7 +2,6 @@
 id: bjb5yvav
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-11-sanctuary
 title: Sanctuary!
 published: '2010-01-11'
 column_slug: feature

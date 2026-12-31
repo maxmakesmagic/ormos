@@ -2,7 +2,6 @@
 id: 14naes12
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2023/08-24-wilds-of-eldraine-art-cards
 title: Wilds of Eldraine Art Cards
 published: '2023-08-24'
 column_slug: card-image-gallery

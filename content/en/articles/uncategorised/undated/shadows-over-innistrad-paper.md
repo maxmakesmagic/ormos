@@ -2,7 +2,6 @@
 id: nyetfc06
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/shadows-over-innistrad-paper
 title: Shadows over Innistrad Paper
 published: null
 column_slug: uncategorised

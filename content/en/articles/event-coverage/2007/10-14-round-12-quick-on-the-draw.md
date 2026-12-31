@@ -2,7 +2,6 @@
 id: 8gg6ta3k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-14-round-12-quick-on-the-draw
 title: 'Round 12: Quick on the Draw'
 published: '2007-10-14'
 column_slug: event-coverage

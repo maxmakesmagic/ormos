@@ -2,7 +2,6 @@
 id: 5y96jj78
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-05-29'
 column_slug: null

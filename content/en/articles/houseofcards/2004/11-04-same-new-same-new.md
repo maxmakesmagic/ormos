@@ -2,7 +2,6 @@
 id: x9dwppd5
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/11-04-same-new-same-new
 title: Same New, Same New
 published: '2004-11-04'
 column_slug: houseofcards

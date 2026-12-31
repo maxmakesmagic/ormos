@@ -2,7 +2,6 @@
 id: gpwq1cfa
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-11-nemesis
 title: Nemesis
 published: '2008-08-11'
 column_slug: feature

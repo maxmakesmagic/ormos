@@ -2,7 +2,6 @@
 id: cqb2szeh
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-05-31'
 column_slug: null

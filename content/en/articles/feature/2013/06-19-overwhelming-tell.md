@@ -2,7 +2,6 @@
 id: fr52e59n
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-19-overwhelming-tell
 title: Overwhelming Tell
 published: '2013-06-19'
 column_slug: feature

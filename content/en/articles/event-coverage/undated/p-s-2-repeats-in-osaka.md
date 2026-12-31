@@ -2,7 +2,6 @@
 id: 3mg651ag
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/p-s-2-repeats-in-osaka
 title: P.S. 2 Repeats in Osaka!
 published: null
 column_slug: event-coverage

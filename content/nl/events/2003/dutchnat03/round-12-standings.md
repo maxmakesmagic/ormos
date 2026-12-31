@@ -2,7 +2,6 @@
 id: 17fcv5w5
 kind: event
 lang: nl
-path: /nl/events/2003/dutchnat03/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

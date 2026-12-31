@@ -2,7 +2,6 @@
 id: vym7f4pz
 kind: article
 lang: en
-path: /en/articles/feature/2002/12-30-drafting-white-in-onslaught
 title: Drafting White In Onslaught
 published: '2002-12-30'
 column_slug: feature

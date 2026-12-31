@@ -2,7 +2,6 @@
 id: abf9hg0a
 kind: event
 lang: en
-path: /en/events/2015/gpnag16/the-wholesome-japanese-experience
 title: The Wholesome Japanese Experience
 published: '2016-01-30'
 column_slug: null

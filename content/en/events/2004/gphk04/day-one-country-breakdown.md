@@ -2,7 +2,6 @@
 id: g7mh8v8q
 kind: event
 lang: en
-path: /en/events/2004/gphk04/day-one-country-breakdown
 title: Day One Country Breakdown
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zry305tv
 kind: event
 lang: de
-path: /de/events/2002/gprei02/zry305tv
 title: Untitled document
 published: null
 column_slug: null

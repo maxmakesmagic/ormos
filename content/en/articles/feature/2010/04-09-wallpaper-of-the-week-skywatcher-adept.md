@@ -2,7 +2,6 @@
 id: p8h88qmq
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-09-wallpaper-of-the-week-skywatcher-adept
 title: 'Wallpaper of the Week: Skywatcher Adept'
 published: '2010-04-09'
 column_slug: feature

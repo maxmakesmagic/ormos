@@ -2,7 +2,6 @@
 id: cw3thk6f
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-01-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n5m4775y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-06-round-12-tilt-takes-a-terrible-toll
 title: 'Round 12: Tilt Takes a Terrible Toll'
 published: '2006-05-06'
 column_slug: event-coverage

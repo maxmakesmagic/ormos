@@ -2,7 +2,6 @@
 id: q2m9ewp2
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/deck-tech-green-black-devotion-with-michael-bonde
 title: 'DECK TECH: GREEN-BLACK DEVOTION WITH MICHAEL BONDE'
 published: '2014-10-25'
 column_slug: null

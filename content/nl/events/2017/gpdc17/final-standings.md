@@ -2,7 +2,6 @@
 id: w6ynpjpg
 kind: event
 lang: nl
-path: /nl/events/2017/gpdc17/final-standings
 title: Final Standings
 published: '2017-09-05'
 column_slug: null

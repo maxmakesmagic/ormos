@@ -2,7 +2,6 @@
 id: 7tp5azgk
 kind: event
 lang: en
-path: /en/events/2006/gpbarc06/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

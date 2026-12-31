@@ -2,7 +2,6 @@
 id: a7ak7t57
 kind: event
 lang: de
-path: /de/events/2013/gpden13/grand-prix-denver-round-13-pairings
 title: Grand Prix Denver Round 13 Pairings
 published: '2013-01-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sm21t4j2
 kind: event
 lang: jav
-path: /jav/events/2016/gptai16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-06-26'
 column_slug: null

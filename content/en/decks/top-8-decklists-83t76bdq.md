@@ -2,7 +2,6 @@
 id: 83t76bdq
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-83t76bdq
 title: Top 8 Decklists
 published: 2015-10-11
 event_code: null

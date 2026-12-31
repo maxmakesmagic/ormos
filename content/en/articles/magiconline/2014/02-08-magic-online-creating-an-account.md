@@ -2,7 +2,6 @@
 id: zce77t9b
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/02-08-magic-online-creating-an-account
 title: 'Magic Online: Creating An Account'
 published: '2014-02-08'
 column_slug: magiconline

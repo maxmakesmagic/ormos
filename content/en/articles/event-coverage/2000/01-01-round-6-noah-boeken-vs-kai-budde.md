@@ -2,7 +2,6 @@
 id: z8n94pq4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-noah-boeken-vs-kai-budde
 title: 'Round 6: Noah Boeken vs. Kai Budde'
 published: '2000-01-01'
 column_slug: event-coverage

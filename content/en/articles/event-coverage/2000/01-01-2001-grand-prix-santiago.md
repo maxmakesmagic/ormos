@@ -2,7 +2,6 @@
 id: 52eb589n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-grand-prix-santiago
 title: 2001 Grand Prix Santiago
 published: '2000-01-01'
 column_slug: event-coverage

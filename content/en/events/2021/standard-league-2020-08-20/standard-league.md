@@ -2,7 +2,6 @@
 id: zqqtb778
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2020-08-20/standard-league
 title: Standard League
 published: '2020-08-20'
 column_slug: null

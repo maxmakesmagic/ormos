@@ -2,7 +2,6 @@
 id: ynzdwdkb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-feature-match-round-11-antonino-de-rosa-vs-sam-gomersall
 title: 'Feature Match Round 11: Antonino de Rosa vs. Sam Gomersall'
 published: '2003-08-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: t9jder8j
 kind: event
 lang: nl
-path: /nl/events/2007/gprich06/round-5-results
 title: 'Round 5: Results'
 published: null
 column_slug: null

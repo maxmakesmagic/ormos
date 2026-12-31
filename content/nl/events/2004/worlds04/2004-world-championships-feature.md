@@ -2,7 +2,6 @@
 id: b26hkepg
 kind: event
 lang: nl
-path: /nl/events/2004/worlds04/2004-world-championships-feature
 title: 2004 World Championships Feature
 published: null
 column_slug: null

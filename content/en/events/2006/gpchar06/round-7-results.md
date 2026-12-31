@@ -2,7 +2,6 @@
 id: psx7n018
 kind: event
 lang: en
-path: /en/events/2006/gpchar06/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

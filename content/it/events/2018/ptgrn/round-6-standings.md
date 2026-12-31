@@ -2,7 +2,6 @@
 id: j70ngews
 kind: event
 lang: it
-path: /it/events/2018/ptgrn/round-6-standings
 title: Round 6 Standings
 published: '2018-11-07'
 column_slug: null

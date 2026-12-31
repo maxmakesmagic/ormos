@@ -2,7 +2,6 @@
 id: 1b6d1jea
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinals-eivind-nitter-vs-nicolai-herzog
 title: 'Semifinals: Eivind Nitter vs. Nicolai Herzog'
 published: null
 column_slug: event-coverage

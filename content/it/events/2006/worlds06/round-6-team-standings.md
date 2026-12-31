@@ -2,7 +2,6 @@
 id: 3c0cncqd
 kind: event
 lang: it
-path: /it/events/2006/worlds06/round-6-team-standings
 title: Round 6 Team Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vrbpd269
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-21-round-6-pairings
 title: Round 6 Pairings
 published: '2007-07-21'
 column_slug: event-coverage

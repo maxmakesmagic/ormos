@@ -2,7 +2,6 @@
 id: qjbabj96
 kind: event
 lang: en
-path: /en/events/2020/vintage-challenge-2020-11-29/vintage-challenge
 title: Vintage Challenge
 published: '2020-11-29'
 column_slug: null

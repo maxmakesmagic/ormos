@@ -2,7 +2,6 @@
 id: g7kkwv43
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-27-deck-spotlight-john-torrezs-mazes-end
 title: 'Deck Spotlight: John Torrez''s Maze''s End'
 published: '2014-01-27'
 column_slug: event-coverage

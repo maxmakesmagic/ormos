@@ -2,7 +2,6 @@
 id: hb9ad6v2
 kind: deck
 lang: en
-path: /en/decks/gp-santiago-2016-top-8-decklists-hb9ad6v2
 title: GP Santiago 2016 - Top 8 Decklists
 published: 2016-10-30
 event_code: null

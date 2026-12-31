@@ -2,7 +2,6 @@
 id: 905qnn8c
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-3-andrea-dato-vs-alex-shvartsman
 title: 'Round 3: Andrea Dato vs. Alex Shvartsman'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dxfrqqam
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-12-pro-tour-honolulu-2009-qualifiers-2
 title: Pro Tour Honolulu 2009 - Qualifiers
 published: '2009-01-12'
 column_slug: feature

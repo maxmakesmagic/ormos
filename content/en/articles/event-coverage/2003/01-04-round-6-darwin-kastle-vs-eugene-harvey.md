@@ -2,7 +2,6 @@
 id: pt7c52rc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-round-6-darwin-kastle-vs-eugene-harvey
 title: 'Round 6: Darwin Kastle vs. Eugene Harvey'
 published: '2003-01-04'
 column_slug: event-coverage

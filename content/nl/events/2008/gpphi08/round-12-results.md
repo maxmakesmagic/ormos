@@ -2,7 +2,6 @@
 id: t2b99c5p
 kind: event
 lang: nl
-path: /nl/events/2008/gpphi08/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

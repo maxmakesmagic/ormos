@@ -2,7 +2,6 @@
 id: m5v4zf2m
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/02-06-mountain-racing
 title: Mountain Racing
 published: '2013-02-06'
 column_slug: daily-deck

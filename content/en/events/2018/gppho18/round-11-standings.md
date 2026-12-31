@@ -2,7 +2,6 @@
 id: nf7cy2zw
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-11-standings
 title: Round 11 Standings
 published: '2018-03-15'
 column_slug: null

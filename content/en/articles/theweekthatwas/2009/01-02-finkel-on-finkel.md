@@ -2,7 +2,6 @@
 id: ndxnp87m
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/01-02-finkel-on-finkel
 title: Finkel on Finkel
 published: '2009-01-02'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 3rrrx2cj
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-30-standard-super-league-finals-and-the-return-of-vintage
 title: Standard Super League Finals and the Return of Vintage
 published: '2015-06-30'
 column_slug: magiconline

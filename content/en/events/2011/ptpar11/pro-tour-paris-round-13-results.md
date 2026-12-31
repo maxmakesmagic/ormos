@@ -2,7 +2,6 @@
 id: gfabvzyc
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/pro-tour-paris-round-13-results
 title: Pro Tour Paris Round 13 Results
 published: '2011-02-11'
 column_slug: null

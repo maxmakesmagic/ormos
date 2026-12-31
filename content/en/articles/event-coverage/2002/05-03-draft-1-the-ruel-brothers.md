@@ -2,7 +2,6 @@
 id: nhsr4vdf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-draft-1-the-ruel-brothers
 title: 'Draft 1: The Ruel Brothers'
 published: '2002-05-03'
 column_slug: event-coverage

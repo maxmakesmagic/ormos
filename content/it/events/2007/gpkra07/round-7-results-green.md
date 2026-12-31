@@ -2,7 +2,6 @@
 id: c8jt6kw5
 kind: event
 lang: it
-path: /it/events/2007/gpkra07/round-7-results-green
 title: Round 7 Results (Green)
 published: null
 column_slug: null

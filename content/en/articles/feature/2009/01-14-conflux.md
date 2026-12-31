@@ -2,7 +2,6 @@
 id: h7c1p4pv
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-14-conflux
 title: Conflux
 published: '2009-01-14'
 column_slug: feature

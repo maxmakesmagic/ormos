@@ -2,7 +2,6 @@
 id: 55djjn9n
 kind: event
 lang: en
-path: /en/events/2012/anaheim12/grand-prix-anaheim-event-information
 title: Grand Prix Anaheim Event Information
 published: null
 column_slug: null

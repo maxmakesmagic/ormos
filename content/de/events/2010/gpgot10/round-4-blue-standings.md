@@ -2,7 +2,6 @@
 id: 9yrx1j81
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-4-blue-standings
 title: Round 4 Blue Standings
 published: '2010-08-28'
 column_slug: null

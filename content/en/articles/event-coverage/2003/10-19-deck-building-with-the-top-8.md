@@ -2,7 +2,6 @@
 id: k33fp7ht
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-19-deck-building-with-the-top-8
 title: Deck Building with the Top 8
 published: '2003-10-19'
 column_slug: event-coverage

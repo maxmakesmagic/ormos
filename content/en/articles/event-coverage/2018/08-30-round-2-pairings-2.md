@@ -2,7 +2,6 @@
 id: 6d4knszm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/08-30-round-2-pairings-2
 title: Round 2 Pairings
 published: '2018-08-30'
 column_slug: event-coverage

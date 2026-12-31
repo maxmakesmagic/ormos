@@ -2,7 +2,6 @@
 id: b5s6bvwr
 kind: article
 lang: en
-path: /en/articles/arcana/2004/03-03-wizards-com-through-the-years
 title: Wizards.com through the years
 published: '2004-03-03'
 column_slug: arcana

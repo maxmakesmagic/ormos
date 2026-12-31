@@ -2,7 +2,6 @@
 id: x6b0wn70
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2012/06-23-grand-prix-yokohamaround-5-standings
 title: Grand Prix YokohamaRound 5 Standings
 published: '2012-06-23'
 column_slug: event-coverage

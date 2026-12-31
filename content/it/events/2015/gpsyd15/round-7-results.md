@@ -2,7 +2,6 @@
 id: qcwn641h
 kind: event
 lang: it
-path: /it/events/2015/gpsyd15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-10-10'
 column_slug: null

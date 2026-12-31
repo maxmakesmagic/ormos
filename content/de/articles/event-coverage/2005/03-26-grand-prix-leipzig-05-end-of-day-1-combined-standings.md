@@ -2,7 +2,6 @@
 id: xemf0ks4
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/03-26-grand-prix-leipzig-05-end-of-day-1-combined-standings
 title: Grand Prix Leipzig 05 - End of Day 1 Combined Standings
 published: '2005-03-26'
 column_slug: event-coverage

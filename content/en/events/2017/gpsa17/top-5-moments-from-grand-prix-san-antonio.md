@@ -2,7 +2,6 @@
 id: am1w0phv
 kind: event
 lang: en
-path: /en/events/2017/gpsa17/top-5-moments-from-grand-prix-san-antonio
 title: Top 5 Moments from Grand Prix San Antonio
 published: '2017-04-02'
 column_slug: null

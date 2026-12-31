@@ -2,7 +2,6 @@
 id: ftgrbxya
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/11-08-round-7-standings
 title: Round 7 Standings
 published: '2002-11-08'
 column_slug: event-coverage

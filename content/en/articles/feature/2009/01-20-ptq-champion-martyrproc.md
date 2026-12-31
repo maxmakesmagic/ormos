@@ -2,7 +2,6 @@
 id: zjfy54hx
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-20-ptq-champion-martyrproc
 title: PTQ Champion MartyrProc
 published: '2009-01-20'
 column_slug: feature

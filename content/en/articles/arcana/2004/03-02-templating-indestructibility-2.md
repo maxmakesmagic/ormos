@@ -2,7 +2,6 @@
 id: ys8v0ry9
 kind: article
 lang: en
-path: /en/articles/arcana/2004/03-02-templating-indestructibility-2
 title: Templating indestructibility
 published: '2004-03-02'
 column_slug: arcana

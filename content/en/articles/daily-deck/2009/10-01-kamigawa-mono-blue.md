@@ -2,7 +2,6 @@
 id: g66zshz3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/10-01-kamigawa-mono-blue
 title: Kamigawa Mono-Blue
 published: '2009-10-01'
 column_slug: daily-deck

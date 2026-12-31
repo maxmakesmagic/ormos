@@ -2,7 +2,6 @@
 id: k3dsbem1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/darwin-kastle-hall-of-fame-top-players
 title: DARWIN KASTLE - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

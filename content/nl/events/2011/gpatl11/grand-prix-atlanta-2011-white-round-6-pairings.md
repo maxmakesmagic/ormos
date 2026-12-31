@@ -2,7 +2,6 @@
 id: tkr2pmdf
 kind: event
 lang: nl
-path: /nl/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-6-pairings
 title: Grand Prix Atlanta 2011 White Round 6 Pairings
 published: '2011-01-22'
 column_slug: null

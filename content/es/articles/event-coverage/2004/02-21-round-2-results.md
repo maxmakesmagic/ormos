@@ -2,7 +2,6 @@
 id: fppkqb97
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/02-21-round-2-results
 title: Round 2 Results
 published: '2004-02-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d8g81wej
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-23-commander-2017-edition-design-handoff
 title: Commander (2017 Edition) Design Handoff
 published: '2017-08-23'
 column_slug: feature

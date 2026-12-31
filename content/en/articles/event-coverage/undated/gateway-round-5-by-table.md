@@ -2,7 +2,6 @@
 id: wtrkg936
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-5-by-table
 title: Gateway Round 5 (By Table)
 published: null
 column_slug: event-coverage

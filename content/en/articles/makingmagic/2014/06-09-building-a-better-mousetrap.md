@@ -2,7 +2,6 @@
 id: 5r0a754t
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/06-09-building-a-better-mousetrap
 title: Building a Better Mousetrap
 published: '2014-06-09'
 column_slug: makingmagic

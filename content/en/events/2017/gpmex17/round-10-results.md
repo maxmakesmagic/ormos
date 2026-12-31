@@ -2,7 +2,6 @@
 id: sqts0sm5
 kind: event
 lang: en
-path: /en/events/2017/gpmex17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-04-08'
 column_slug: null

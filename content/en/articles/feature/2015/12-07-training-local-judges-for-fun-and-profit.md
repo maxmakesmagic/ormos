@@ -2,7 +2,6 @@
 id: nt138dde
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-training-local-judges-for-fun-and-profit
 title: Training local judges for fun and profit
 published: '2015-12-07'
 column_slug: feature

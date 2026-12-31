@@ -2,7 +2,6 @@
 id: np5w2xf3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-26-pro-tourhollywood-qualifying-season-top-8-decklists-11
 title: 'Pro Tour–Hollywood Qualifying Season: Top 8 Decklists'
 published: '2008-03-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g3rt0ydz
 kind: deck
 lang: en
-path: /en/decks/tournament-results-decklists-g3rt0ydz
 title: Grand Prix Toronto Top 8 Decklists
 published: 2018-02-11
 event_code: null

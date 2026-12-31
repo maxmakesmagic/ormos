@@ -2,7 +2,6 @@
 id: 42w4sffy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-24-round-12-pairings
 title: Round 12 Pairings
 published: '2008-08-24'
 column_slug: event-coverage

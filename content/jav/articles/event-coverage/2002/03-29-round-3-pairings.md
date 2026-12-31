@@ -2,7 +2,6 @@
 id: 1rzevehc
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2002/03-29-round-3-pairings
 title: Round 3 Pairings
 published: '2002-03-29'
 column_slug: event-coverage

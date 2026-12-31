@@ -2,7 +2,6 @@
 id: ds4njwkc
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/draft-picks-kai-budde
 title: 決勝 Draft Picks:Kai Budde
 published: null
 column_slug: null

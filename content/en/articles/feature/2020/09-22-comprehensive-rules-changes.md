@@ -2,7 +2,6 @@
 id: pbrjvtwy
 kind: article
 lang: en
-path: /en/articles/feature/2020/09-22-comprehensive-rules-changes
 title: Comprehensive Rules Changes
 published: '2020-09-22'
 column_slug: feature

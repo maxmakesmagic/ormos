@@ -2,7 +2,6 @@
 id: ctqt9qvn
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/my-pro-tour-dallas-2
 title: MY PRO TOUR -Dallas-
 published: null
 column_slug: event-coverage

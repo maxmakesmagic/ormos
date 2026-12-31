@@ -2,7 +2,6 @@
 id: 5qb091kh
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/02-09-pro-tour-aether-revolt-aftermath-and-the-pro-shop
 title: Pro Tour Aether Revolt Aftermath and the Pro Shop
 published: '2017-02-09'
 column_slug: organized-play

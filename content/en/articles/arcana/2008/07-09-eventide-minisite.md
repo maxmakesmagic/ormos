@@ -2,7 +2,6 @@
 id: as27t5gm
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-09-eventide-minisite
 title: Eventide Minisite
 published: '2008-07-09'
 column_slug: arcana

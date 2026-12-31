@@ -2,7 +2,6 @@
 id: 6mff2d59
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/feature-evaluating-evaluation
 title: 'Feature: Evaluating Evaluation'
 published: '2011-02-10'
 column_slug: null

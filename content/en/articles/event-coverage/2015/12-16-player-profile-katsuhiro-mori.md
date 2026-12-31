@@ -2,7 +2,6 @@
 id: ya1v7e95
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-player-profile-katsuhiro-mori
 title: 'Player Profile: Katsuhiro Mori'
 published: '2015-12-16'
 column_slug: event-coverage

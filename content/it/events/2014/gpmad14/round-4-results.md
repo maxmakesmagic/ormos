@@ -2,7 +2,6 @@
 id: 1cfnenec
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-4-results
 title: ROUND 4 RESULTS
 published: '2014-11-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e6z2ghg2
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-12-magic-products
 title: Magic Products
 published: '2008-08-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7ep7d9rj
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

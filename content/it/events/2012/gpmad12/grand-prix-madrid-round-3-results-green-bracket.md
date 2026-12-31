@@ -2,7 +2,6 @@
 id: 2fy8jv0n
 kind: event
 lang: it
-path: /it/events/2012/gpmad12/grand-prix-madrid-round-3-results-green-bracket
 title: Grand Prix Madrid Round 3 Results Green Bracket
 published: '2012-02-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 90g05q76
 kind: event
 lang: nl
-path: /nl/events/2014/gpla14/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2014-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 17wks27g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-1-pairings
 title: Grand Prix Philadelphia Round 1 Pairings
 published: '2012-10-27'
 column_slug: event-coverage

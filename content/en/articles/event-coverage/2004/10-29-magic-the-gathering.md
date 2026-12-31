@@ -2,7 +2,6 @@
 id: t1a12tpw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-29-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2004-10-29'
 column_slug: event-coverage

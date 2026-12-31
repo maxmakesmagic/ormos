@@ -2,7 +2,6 @@
 id: gqwtsdcv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/09-25-m-files-part-one
 title: M-Files, Part One
 published: '2015-09-25'
 column_slug: latestdevelopments

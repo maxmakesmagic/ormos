@@ -2,7 +2,6 @@
 id: fepdjpz4
 kind: event
 lang: en
-path: /en/events/2009/usnat09/gindy-gets-us-lead
 title: Gindy Gets US Lead!
 published: '2009-07-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a0a4j255
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/catching-up-with-olivier-ruel
 title: Catching Up with Olivier Ruel
 published: '2015-04-18'
 column_slug: null

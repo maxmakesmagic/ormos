@@ -2,7 +2,6 @@
 id: 4b2twzyh
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/08-02-round-14-pairings
 title: Round 14 Pairings
 published: '2008-08-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vqfasqkd
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-01-card-of-the-day-september-2011
 title: Card of the Day - September, 2011
 published: '2011-09-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: wfp1y8vv
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-15-standings-4
 title: Round 15 Standings
 published: null
 column_slug: null

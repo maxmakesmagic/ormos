@@ -2,7 +2,6 @@
 id: p3f8jb6m
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-08-grand-prix-richmond-coverage-round-6-white-standings
 title: Grand Prix Richmond Coverage Round 6 White Standings
 published: '2014-03-08'
 column_slug: daily-deck

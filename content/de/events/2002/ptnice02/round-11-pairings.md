@@ -2,7 +2,6 @@
 id: cxbe0mzg
 kind: event
 lang: de
-path: /de/events/2002/ptnice02/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

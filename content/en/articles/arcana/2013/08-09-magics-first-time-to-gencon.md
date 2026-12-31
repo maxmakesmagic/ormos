@@ -2,7 +2,6 @@
 id: qz2dce34
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-09-magics-first-time-to-gencon
 title: Magic's First Time to GenCon
 published: '2013-08-09'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: d9a3dbck
 kind: event
 lang: en
-path: /en/events/2003/engnat03/round-8-chris-stocking-vs-dan-jenkins
 title: 'Round 8: Chris Stocking vs Dan Jenkins'
 published: null
 column_slug: null

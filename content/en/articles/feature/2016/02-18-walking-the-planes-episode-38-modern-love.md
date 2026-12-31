@@ -2,7 +2,6 @@
 id: ebkh5n0h
 kind: article
 lang: en
-path: /en/articles/feature/2016/02-18-walking-the-planes-episode-38-modern-love
 title: 'Walking the Planes, Episode 38: "Modern Love"'
 published: '2016-02-18'
 column_slug: feature

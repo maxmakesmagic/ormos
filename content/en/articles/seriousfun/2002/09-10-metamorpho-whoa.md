@@ -2,7 +2,6 @@
 id: 7j4836v9
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/09-10-metamorpho-whoa
 title: Metamorpho...Whoa
 published: '2002-09-10'
 column_slug: seriousfun

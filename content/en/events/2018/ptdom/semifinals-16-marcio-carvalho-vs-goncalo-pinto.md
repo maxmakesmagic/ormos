@@ -2,7 +2,6 @@
 id: n6wbabgq
 kind: event
 lang: en
-path: /en/events/2018/ptdom/semifinals-16-marcio-carvalho-vs-goncalo-pinto
 title: 'Semifinals: (16) Márcio Carvalho vs. Gonçalo Pinto'
 published: '2018-06-03'
 column_slug: null

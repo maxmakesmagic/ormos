@@ -2,7 +2,6 @@
 id: 20060a80
 kind: article
 lang: en
-path: /en/articles/arcana/2012/07-02-wheres-that-goat
 title: Where's That Goat?
 published: '2012-07-02'
 column_slug: arcana

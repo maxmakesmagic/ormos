@@ -2,7 +2,6 @@
 id: 8mv5vp3y
 kind: event
 lang: en
-path: /en/events/2007/aunat06/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jnn8ypv4
 kind: event
 lang: en
-path: /en/events/2014/gputr14/round-11-feature-match
 title: ROUND 11 FEATURE MATCH
 published: '2014-08-10'
 column_slug: null

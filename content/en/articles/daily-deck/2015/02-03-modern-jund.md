@@ -2,7 +2,6 @@
 id: gge821js
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/02-03-modern-jund
 title: Modern Jund
 published: '2015-02-03'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: ypja1dk0
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-australian-captial-territory
 title: '2004 Champs: Australian Captial Territory'
 published: null
 column_slug: null

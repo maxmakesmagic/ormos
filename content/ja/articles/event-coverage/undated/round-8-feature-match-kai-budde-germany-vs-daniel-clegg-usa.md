@@ -2,7 +2,6 @@
 id: zjsmb7z1
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/undated/round-8-feature-match-kai-budde-germany-vs-daniel-clegg-usa
 title: 'Round 8 Feature Match: Kai Budde (Germany) vs Daniel Clegg (USA)'
 published: null
 column_slug: event-coverage

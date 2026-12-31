@@ -2,7 +2,6 @@
 id: ktrscfwh
 kind: event
 lang: en
-path: /en/events/2017/gpric17/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-05-06'
 column_slug: null

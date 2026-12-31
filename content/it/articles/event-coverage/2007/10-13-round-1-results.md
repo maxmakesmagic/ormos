@@ -2,7 +2,6 @@
 id: spmcg872
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/10-13-round-1-results
 title: Round 1 Results
 published: '2007-10-13'
 column_slug: event-coverage

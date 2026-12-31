@@ -2,7 +2,6 @@
 id: n2a4n8ex
 kind: event
 lang: it
-path: /it/events/2014/gpbar14/grand-prix-barcelona-coverage-round-2-standings
 title: Grand Prix Barcelona Coverage Round 2 Standings
 published: '2014-03-01'
 column_slug: null

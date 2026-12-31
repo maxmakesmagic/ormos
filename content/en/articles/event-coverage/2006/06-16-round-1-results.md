@@ -2,7 +2,6 @@
 id: m6mp3yy2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-16-round-1-results
 title: Round 1 Results
 published: '2006-06-16'
 column_slug: event-coverage

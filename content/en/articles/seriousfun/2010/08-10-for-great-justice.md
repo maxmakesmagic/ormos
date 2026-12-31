@@ -2,7 +2,6 @@
 id: 853w9c37
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/08-10-for-great-justice
 title: For Great Justice!
 published: '2010-08-10'
 column_slug: seriousfun

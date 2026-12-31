@@ -2,7 +2,6 @@
 id: 726v8tb7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-3-standings-green
 title: Round 3 Standings (Green)
 published: '2007-11-03'
 column_slug: event-coverage

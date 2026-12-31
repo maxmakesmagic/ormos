@@ -2,7 +2,6 @@
 id: xxtm3t59
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-08-magic-viewing-guide-august-8-9-2014
 title: Magic Viewing Guide August 8-9, 2014
 published: '2014-08-08'
 column_slug: feature

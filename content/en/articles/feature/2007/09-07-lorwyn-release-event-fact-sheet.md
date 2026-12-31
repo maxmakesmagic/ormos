@@ -2,7 +2,6 @@
 id: c09q1n4h
 kind: article
 lang: en
-path: /en/articles/feature/2007/09-07-lorwyn-release-event-fact-sheet
 title: Lorwyn Release Event Fact Sheet
 published: '2007-09-07'
 column_slug: feature

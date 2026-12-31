@@ -2,7 +2,6 @@
 id: zqx5c8qd
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/09-07-special-event-limited-time-full-innistrad-sealed-league
 title: 'Special Event: Limited Time Full Innistrad Sealed League'
 published: '2016-09-07'
 column_slug: magiconline

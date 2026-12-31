@@ -2,7 +2,6 @@
 id: fyrzje00
 kind: event
 lang: en
-path: /en/events/2004/mi04/day-3-introduction
 title: Day 3 Introduction
 published: null
 column_slug: null

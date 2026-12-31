@@ -2,7 +2,6 @@
 id: d1e69x2t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/legions-card-preview-root-sliver
 title: 'Legions Card Preview: Root Sliver'
 published: null
 column_slug: event-coverage

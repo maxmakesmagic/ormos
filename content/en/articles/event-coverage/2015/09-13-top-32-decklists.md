@@ -2,7 +2,6 @@
 id: c7mv6j5t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-top-32-decklists
 title: Top 32 Decklists
 published: '2015-09-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fpyx2bqc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/lis-stars-shine-in-kuala-lumpur
 title: Li's Stars Shine in Kuala Lumpur
 published: null
 column_slug: event-coverage

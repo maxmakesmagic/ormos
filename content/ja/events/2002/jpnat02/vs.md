@@ -2,7 +2,6 @@
 id: 68qsa6f3
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/vs
 title: 準決勝 三津家和彦 vs. 村上裕樹
 published: '2002-06-02'
 column_slug: null

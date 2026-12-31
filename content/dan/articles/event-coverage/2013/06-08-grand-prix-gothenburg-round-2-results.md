@@ -2,7 +2,6 @@
 id: 7z1pkvqb
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2013/06-08-grand-prix-gothenburg-round-2-results
 title: Grand Prix Gothenburg Round 2 Results
 published: '2013-06-08'
 column_slug: event-coverage

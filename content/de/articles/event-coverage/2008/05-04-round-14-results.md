@@ -2,7 +2,6 @@
 id: k08z0sd6
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/05-04-round-14-results
 title: Round 14 Results
 published: '2008-05-04'
 column_slug: event-coverage

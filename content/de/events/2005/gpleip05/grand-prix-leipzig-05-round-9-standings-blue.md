@@ -2,7 +2,6 @@
 id: b37ptzm0
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-9-standings-blue
 title: Grand Prix Leipzig 05 - Round 9 Standings (Blue)
 published: null
 column_slug: null

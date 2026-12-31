@@ -2,7 +2,6 @@
 id: d0kmmxxm
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2009/04-18-grand-prix-kobe-day-2-archive
 title: 'Grand-Prix Kobe: Day 2 Archive'
 published: '2009-04-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jhdqdk81
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-03-05'
 column_slug: null

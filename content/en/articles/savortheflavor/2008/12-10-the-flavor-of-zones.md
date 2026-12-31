@@ -2,7 +2,6 @@
 id: yf5c4d34
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/12-10-the-flavor-of-zones
 title: The Flavor of Zones
 published: '2008-12-10'
 column_slug: savortheflavor

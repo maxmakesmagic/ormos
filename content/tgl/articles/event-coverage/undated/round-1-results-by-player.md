@@ -2,7 +2,6 @@
 id: a04xhyyf
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-1-results-by-player
 title: Round 1 Results (by Player)
 published: null
 column_slug: event-coverage

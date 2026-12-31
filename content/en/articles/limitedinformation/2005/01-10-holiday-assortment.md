@@ -2,7 +2,6 @@
 id: 280sstqm
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/01-10-holiday-assortment
 title: Holiday Assortment
 published: '2005-01-10'
 column_slug: limitedinformation

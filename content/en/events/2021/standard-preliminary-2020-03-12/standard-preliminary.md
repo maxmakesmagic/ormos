@@ -2,7 +2,6 @@
 id: xngnf8y7
 kind: event
 lang: en
-path: /en/events/2021/standard-preliminary-2020-03-12/standard-preliminary
 title: Standard Preliminary
 published: '2020-03-12'
 column_slug: null

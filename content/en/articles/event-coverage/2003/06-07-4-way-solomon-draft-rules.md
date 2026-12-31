@@ -2,7 +2,6 @@
 id: zek8h9s8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-4-way-solomon-draft-rules
 title: 4-way Solomon Draft Rules
 published: '2003-06-07'
 column_slug: event-coverage

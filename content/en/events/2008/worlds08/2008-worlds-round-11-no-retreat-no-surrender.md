@@ -2,7 +2,6 @@
 id: 54gd9mkw
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-round-11-no-retreat-no-surrender
 title: '2008 Worlds Round 11: No Retreat, No Surrender'
 published: null
 column_slug: null

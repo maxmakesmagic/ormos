@@ -2,7 +2,6 @@
 id: wz6392nx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/07-29-pro-tour-born-of-the-gods-matc
 title: Pro Tour Born of the Gods Matc
 published: '2008-07-29'
 column_slug: daily-deck

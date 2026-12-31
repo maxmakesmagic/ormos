@@ -2,7 +2,6 @@
 id: 8hc4gntc
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-4-results-green-bracket
 title: Round 4 Results (Green Bracket)
 published: null
 column_slug: null

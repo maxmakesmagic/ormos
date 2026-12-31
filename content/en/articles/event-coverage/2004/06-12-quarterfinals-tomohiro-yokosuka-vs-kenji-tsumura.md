@@ -2,7 +2,6 @@
 id: 30rs3rwe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-12-quarterfinals-tomohiro-yokosuka-vs-kenji-tsumura
 title: 'Quarterfinals: Tomohiro Yokosuka vs. Kenji Tsumura'
 published: '2004-06-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n9zktras
 kind: event
 lang: en
-path: /en/events/2021/modern-league-2021-04-02/modern-league
 title: Modern League
 published: '2021-04-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xcvhxm6m
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/11-24-the-great-designer-search-2-finalists-8
 title: The Great Designer Search 2 Finalists
 published: '2010-11-24'
 column_slug: greatdesignersearch2

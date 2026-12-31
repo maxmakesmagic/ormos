@@ -2,7 +2,6 @@
 id: qxcjm4kz
 kind: event
 lang: en
-path: /en/events/2002/mastershou02/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

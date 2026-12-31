@@ -2,7 +2,6 @@
 id: t8n5j9p2
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-17-video-feature-marshall-law-drafting-return-to-ravnica-block
 title: 'Video Feature: Marshall Law - Drafting Return to Ravnica Block'
 published: '2013-05-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9b6kqm84
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-13-round-14-pairings
 title: Round 14 Pairings
 published: '2005-11-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: f4ea8m2h
 kind: event
 lang: en
-path: /en/events/2016/sealed-m14-block-mocs-2014-12-28/sealed-m14-block-mocs
 title: Sealed M14 Block MOCS
 published: '2014-12-28'
 column_slug: null

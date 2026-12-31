@@ -2,7 +2,6 @@
 id: gpcja9rp
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpkob08/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

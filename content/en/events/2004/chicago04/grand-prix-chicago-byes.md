@@ -2,7 +2,6 @@
 id: zqfn8cdg
 kind: event
 lang: en
-path: /en/events/2004/chicago04/grand-prix-chicago-byes
 title: Grand Prix Chicago Byes
 published: null
 column_slug: null

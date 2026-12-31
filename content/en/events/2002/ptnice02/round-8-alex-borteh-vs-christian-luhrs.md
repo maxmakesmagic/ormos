@@ -2,7 +2,6 @@
 id: qrf3pe7d
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-8-alex-borteh-vs-christian-luhrs
 title: 'Round 8: Alex Borteh vs. Christian Lührs'
 published: null
 column_slug: null

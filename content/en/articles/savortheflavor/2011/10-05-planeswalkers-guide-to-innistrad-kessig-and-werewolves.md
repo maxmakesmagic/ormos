@@ -2,7 +2,6 @@
 id: n76mtgq3
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/10-05-planeswalkers-guide-to-innistrad-kessig-and-werewolves
 title: 'Planeswalker''s Guide to Innistrad: Kessig and Werewolves'
 published: '2011-10-05'
 column_slug: savortheflavor

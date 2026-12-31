@@ -2,7 +2,6 @@
 id: xpmxeymy
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-16-standings
 title: ROUND 16 STANDINGS
 published: '2016-04-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1j36b4td
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-world-magic-championships-feature-photo-essay-a-game-in-he-life-of-shards
 title: '2008 WORLD MAGIC CHAMPIONSHIPS FEATURE: PHOTO ESSAY - A GAME IN HE LIFE OF
   SHARDS LIMITED'
 published: '2008-12-13'

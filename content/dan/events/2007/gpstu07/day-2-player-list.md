@@ -2,7 +2,6 @@
 id: b0jrehed
 kind: event
 lang: dan
-path: /dan/events/2007/gpstu07/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

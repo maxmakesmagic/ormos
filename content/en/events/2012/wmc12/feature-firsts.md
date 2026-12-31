@@ -2,7 +2,6 @@
 id: kpd97m02
 kind: event
 lang: en
-path: /en/events/2012/wmc12/feature-firsts
 title: 'Feature: Firsts'
 published: '2012-08-18'
 column_slug: null

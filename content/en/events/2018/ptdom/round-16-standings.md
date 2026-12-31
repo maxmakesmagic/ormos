@@ -2,7 +2,6 @@
 id: 8jtfbnm4
 kind: event
 lang: en
-path: /en/events/2018/ptdom/round-16-standings
 title: Round 16 Standings
 published: '2018-05-30'
 column_slug: null

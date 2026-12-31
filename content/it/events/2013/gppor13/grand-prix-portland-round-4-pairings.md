@@ -2,7 +2,6 @@
 id: hk2s3tnx
 kind: event
 lang: it
-path: /it/events/2013/gppor13/grand-prix-portland-round-4-pairings
 title: Grand Prix Portland Round 4 Pairings
 published: '2013-05-11'
 column_slug: null

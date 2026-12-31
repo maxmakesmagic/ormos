@@ -2,7 +2,6 @@
 id: gdv58jp5
 kind: event
 lang: de
-path: /de/events/2007/gpsto07/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

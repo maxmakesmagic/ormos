@@ -2,7 +2,6 @@
 id: 8y2ym47p
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/03-21-round-3-pairings
 title: Round 3 Pairings
 published: '2003-03-21'
 column_slug: event-coverage

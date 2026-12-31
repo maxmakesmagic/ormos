@@ -2,7 +2,6 @@
 id: a7qe95q9
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/feature-match-6
 title: FEATURE MATCH 6
 published: '2014-10-04'
 column_slug: null

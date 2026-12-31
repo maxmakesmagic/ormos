@@ -2,7 +2,6 @@
 id: esb5sycv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-your-move-games-vs-godzilla
 title: 'Round 1: Your Move Games vs. Godzilla'
 published: '2000-01-01'
 column_slug: event-coverage

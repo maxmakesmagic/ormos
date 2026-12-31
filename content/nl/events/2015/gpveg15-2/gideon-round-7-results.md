@@ -2,7 +2,6 @@
 id: jnrxb0gs
 kind: event
 lang: nl
-path: /nl/events/2015/gpveg15-2/gideon-round-7-results
 title: GIDEON ROUND 7 RESULTS
 published: '2015-05-30'
 column_slug: null

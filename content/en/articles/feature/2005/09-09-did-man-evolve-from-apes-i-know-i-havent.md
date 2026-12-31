@@ -2,7 +2,6 @@
 id: 7a56pwst
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-09-did-man-evolve-from-apes-i-know-i-havent
 title: Did Man Evolve From Apes? I Know I Haven’t
 published: '2005-09-09'
 column_slug: feature

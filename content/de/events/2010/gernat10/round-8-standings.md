@@ -2,7 +2,6 @@
 id: m7tsymqe
 kind: event
 lang: de
-path: /de/events/2010/gernat10/round-8-standings
 title: Round 8 Standings
 published: '2010-08-21'
 column_slug: null

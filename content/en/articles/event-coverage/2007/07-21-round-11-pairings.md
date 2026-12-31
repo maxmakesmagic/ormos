@@ -2,7 +2,6 @@
 id: y2p3jbee
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-21-round-11-pairings
 title: Round 11 Pairings
 published: '2007-07-21'
 column_slug: event-coverage

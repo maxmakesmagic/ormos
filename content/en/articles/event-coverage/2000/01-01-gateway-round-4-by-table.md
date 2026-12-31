@@ -2,7 +2,6 @@
 id: 83rf6s6q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-4-by-table
 title: Gateway Round 4 (By Table)
 published: '2000-01-01'
 column_slug: event-coverage

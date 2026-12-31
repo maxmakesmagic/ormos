@@ -2,7 +2,6 @@
 id: p42tc6vb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-8-brian-davis-vs-terry-tsang
 title: 'Round 8: Brian Davis vs. Terry Tsang'
 published: '2002-05-04'
 column_slug: event-coverage

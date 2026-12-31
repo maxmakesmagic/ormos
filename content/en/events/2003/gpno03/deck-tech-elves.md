@@ -2,7 +2,6 @@
 id: k7yz23cr
 kind: event
 lang: en
-path: /en/events/2003/gpno03/deck-tech-elves
 title: 'Deck Tech: Elves!'
 published: null
 column_slug: null

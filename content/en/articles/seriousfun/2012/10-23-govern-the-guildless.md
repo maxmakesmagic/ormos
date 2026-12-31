@@ -2,7 +2,6 @@
 id: 33705zys
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/10-23-govern-the-guildless
 title: Govern the Guildless
 published: '2012-10-23'
 column_slug: seriousfun

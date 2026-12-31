@@ -2,7 +2,6 @@
 id: g2adnbw3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-grand-prix-nashville-round-12-results
 title: Grand Prix-Nashville Round 12 Results
 published: '2010-11-20'
 column_slug: event-coverage

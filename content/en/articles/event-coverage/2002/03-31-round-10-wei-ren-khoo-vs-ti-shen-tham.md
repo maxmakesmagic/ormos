@@ -2,7 +2,6 @@
 id: b1b7xc7h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-31-round-10-wei-ren-khoo-vs-ti-shen-tham
 title: 'Round 10: Wei Ren Khoo vs. Ti Shen Tham'
 published: '2002-03-31'
 column_slug: event-coverage

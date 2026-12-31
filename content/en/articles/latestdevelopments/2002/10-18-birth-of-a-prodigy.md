@@ -2,7 +2,6 @@
 id: xta04h06
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/10-18-birth-of-a-prodigy
 title: Birth of a Prodigy
 published: '2002-10-18'
 column_slug: latestdevelopments

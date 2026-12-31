@@ -2,7 +2,6 @@
 id: 60ja2hmc
 kind: article
 lang: en
-path: /en/articles/arcana/2015/03-11-silumgars-fancy-jewelry
 title: Silumgar's Fancy Jewelry
 published: '2015-03-11'
 column_slug: arcana

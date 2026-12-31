@@ -2,7 +2,6 @@
 id: dy38vj0h
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-19-pro-tour-born-of-the-gods-statistics-lifetime-vs-pro-tour-field
 title: 'Pro Tour Born of the Gods Statistics: Lifetime vs. Pro Tour Field'
 published: '2014-02-19'
 column_slug: daily-deck

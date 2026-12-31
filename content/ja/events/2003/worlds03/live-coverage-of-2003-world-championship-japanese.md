@@ -2,7 +2,6 @@
 id: 8b3bcp81
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/live-coverage-of-2003-world-championship-japanese
 title: Live Coverage of 2003 World Championship Japanese
 published: '2003-08-06'
 column_slug: null

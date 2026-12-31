@@ -2,7 +2,6 @@
 id: f6cwbd4c
 kind: event
 lang: it
-path: /it/events/2003/ptyok03/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

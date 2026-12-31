@@ -2,7 +2,6 @@
 id: kw18r9y2
 kind: event
 lang: it
-path: /it/events/2006/gpbeij05/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

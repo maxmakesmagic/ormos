@@ -2,7 +2,6 @@
 id: czak0zmk
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/06-30-a-case-for-combo
 title: A Case for Combo
 published: '2010-06-30'
 column_slug: buildingonabudget

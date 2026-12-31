@@ -2,7 +2,6 @@
 id: tbctxk5z
 kind: event
 lang: en
-path: /en/events/2002/gpla02/round-12-chris-benafel-versus-peter-ptr-szigeti
 title: 'Round 12: Chris Benafel versus Peter (PTR) Szigeti'
 published: null
 column_slug: null

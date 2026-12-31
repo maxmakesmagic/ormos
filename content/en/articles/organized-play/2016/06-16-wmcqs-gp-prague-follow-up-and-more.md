@@ -2,7 +2,6 @@
 id: z47b0jtd
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/06-16-wmcqs-gp-prague-follow-up-and-more
 title: WMCQs, GP Prague Follow-Up, and More
 published: '2016-06-16'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: mcb1ar1d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-pang-ming-wee-vs-michael-mercer
 title: 'Round 12 Feature Match: Pang Ming Wee vs. Michael Mercer'
 published: '2000-01-01'
 column_slug: event-coverage

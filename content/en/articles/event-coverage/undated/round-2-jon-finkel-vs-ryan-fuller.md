@@ -2,7 +2,6 @@
 id: q69xt3wf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-jon-finkel-vs-ryan-fuller
 title: 'Round 2: Jon Finkel vs. Ryan Fuller'
 published: null
 column_slug: event-coverage

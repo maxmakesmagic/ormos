@@ -2,7 +2,6 @@
 id: 7kpzy0sh
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/05-22-making-the-metagame
 title: Making the Metagame
 published: '2008-05-22'
 column_slug: swimmingwithsharks

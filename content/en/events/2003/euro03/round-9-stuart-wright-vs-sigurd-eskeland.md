@@ -2,7 +2,6 @@
 id: ngkc34y9
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-9-stuart-wright-vs-sigurd-eskeland
 title: 'Round 9: Stuart Wright vs. Sigurd Eskeland'
 published: null
 column_slug: null

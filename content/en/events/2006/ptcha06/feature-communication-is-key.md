@@ -2,7 +2,6 @@
 id: f69j0e01
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/feature-communication-is-key
 title: 'Feature: Communication Is Key'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4mety5ry
 kind: deck
 lang: en
-path: /en/decks/mol425363-4mety5ry
 title: Magic Online Premier Event Top 8 Decklists (mol425363)
 published: null
 event_code: null

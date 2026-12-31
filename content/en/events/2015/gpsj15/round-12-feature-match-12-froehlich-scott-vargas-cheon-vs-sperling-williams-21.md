@@ -2,7 +2,6 @@
 id: ggn8fzaj
 kind: event
 lang: en
-path: /en/events/2015/gpsj15/round-12-feature-match-12-froehlich-scott-vargas-cheon-vs-sperling-williams-21
 title: 'ROUND 12 FEATURE MATCH: (12)Froehlich/Scott-Vargas/Cheon vs. Sperling/Williams/(21)Rietzl'
 published: '2015-02-01'
 column_slug: null

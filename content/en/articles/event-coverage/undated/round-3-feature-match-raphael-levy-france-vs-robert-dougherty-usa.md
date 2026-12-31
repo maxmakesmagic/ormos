@@ -2,7 +2,6 @@
 id: 25krxnkq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-feature-match-raphael-levy-france-vs-robert-dougherty-usa
 title: 'Round 3 Feature Match: Raphael Levy (France) vs. Robert Dougherty (USA)'
 published: null
 column_slug: event-coverage

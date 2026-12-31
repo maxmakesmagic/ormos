@@ -2,7 +2,6 @@
 id: 29q6gyvt
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/09-12-huntin-heads-and-takin-names
 title: Huntin' Heads and Takin' Names
 published: '2002-09-12'
 column_slug: houseofcards

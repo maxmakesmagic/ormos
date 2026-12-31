@@ -2,7 +2,6 @@
 id: f8md1g1b
 kind: event
 lang: en
-path: /en/events/2021/vintage-daily-2014-07-05/vintage-daily
 title: Vintage Daily
 published: '2014-07-05'
 column_slug: null

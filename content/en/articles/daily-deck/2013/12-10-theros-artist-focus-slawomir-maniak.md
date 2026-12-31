@@ -2,7 +2,6 @@
 id: 6c9f9m6c
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-10-theros-artist-focus-slawomir-maniak
 title: 'Theros Artist Focus: Slawomir Maniak'
 published: '2013-12-10'
 column_slug: daily-deck

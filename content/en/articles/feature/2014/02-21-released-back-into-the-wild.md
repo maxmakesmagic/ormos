@@ -2,7 +2,6 @@
 id: j7kne5qv
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-21-released-back-into-the-wild
 title: RELEASED BACK INTO THE WILD
 published: '2014-02-21'
 column_slug: feature

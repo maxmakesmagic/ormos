@@ -2,7 +2,6 @@
 id: rdv8r1rq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mackintosh-makes-it
 title: Mackintosh Makes It
 published: null
 column_slug: event-coverage

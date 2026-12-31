@@ -2,7 +2,6 @@
 id: snqzhwmt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-feature-match-sturla-bingen-norway-vs-eivind-nitter-norway
 title: 'Round 11 Feature Match: Sturla Bingen (Norway) vs. Eivind Nitter (Norway)'
 published: null
 column_slug: event-coverage

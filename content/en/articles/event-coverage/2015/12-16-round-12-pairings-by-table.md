@@ -2,7 +2,6 @@
 id: 39c1h800
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-12-pairings-by-table
 title: Round 12 Pairings By Table
 published: '2015-12-16'
 column_slug: event-coverage

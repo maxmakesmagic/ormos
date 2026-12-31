@@ -2,7 +2,6 @@
 id: c85had2w
 kind: article
 lang: en
-path: /en/articles/announcements/2023/10-27-watch-wizards-raise-donations-with-our-extra-life-2023-streams
 title: Watch Wizards Raise Donations with our Extra Life 2023 Streams
 published: '2023-10-27'
 column_slug: announcements

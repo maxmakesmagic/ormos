@@ -2,7 +2,6 @@
 id: xxs018gr
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/10-28-round-2-pairings
 title: Round 2 Pairings
 published: '2005-10-28'
 column_slug: event-coverage

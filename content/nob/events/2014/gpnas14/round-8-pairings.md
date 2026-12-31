@@ -2,7 +2,6 @@
 id: xse6bvfr
 kind: event
 lang: nob
-path: /nob/events/2014/gpnas14/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2014-11-01'
 column_slug: null

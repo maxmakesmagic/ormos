@@ -2,7 +2,6 @@
 id: 5k0s0wfj
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2009/02-28-friday-side-events-winning-decks-ipod-standard-legacy-open-ptq-honolulu
 title: Friday Side Events Winning Decks – iPod Standard, Legacy Open, PTQ Honolulu
 published: '2009-02-28'
 column_slug: event-coverage

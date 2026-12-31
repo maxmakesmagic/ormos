@@ -2,7 +2,6 @@
 id: tdetap2r
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-2-misspelled
 title: 'Round 2: Misspelled'
 published: null
 column_slug: null

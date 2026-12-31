@@ -2,7 +2,6 @@
 id: 1w58560d
 kind: event
 lang: nl
-path: /nl/events/2016/gprot16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-11-13'
 column_slug: null

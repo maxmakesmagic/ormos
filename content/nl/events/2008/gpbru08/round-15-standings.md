@@ -2,7 +2,6 @@
 id: bbk2qftv
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

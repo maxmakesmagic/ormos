@@ -2,7 +2,6 @@
 id: 3j0cr9ze
 kind: event
 lang: en
-path: /en/events/2005/jpnat05/feature-the-top-8-player-profiles
 title: 'Feature: The Top 8 Player Profiles'
 published: '2005-09-02'
 column_slug: null

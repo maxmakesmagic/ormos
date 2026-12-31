@@ -2,7 +2,6 @@
 id: zq9dcef5
 kind: event
 lang: nl
-path: /nl/events/2010/gptor10/round-14-results
 title: Round 14 Results
 published: '2010-10-23'
 column_slug: null

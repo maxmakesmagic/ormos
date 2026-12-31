@@ -2,7 +2,6 @@
 id: 7vs0by0s
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/12-01-following-your-heart
 title: Following Your Heart
 published: '2008-12-01'
 column_slug: makingmagic

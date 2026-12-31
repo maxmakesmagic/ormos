@@ -2,7 +2,6 @@
 id: 50h8ajyg
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/09-20-mtg-arena-state-of-the-game-september-2019
 title: 'MTG Arena: State of the Game – September 2019'
 published: '2019-09-20'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: 668r4esy
 kind: event
 lang: sna
-path: /sna/events/2006/gpkita05/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

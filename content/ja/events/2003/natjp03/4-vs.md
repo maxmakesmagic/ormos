@@ -2,7 +2,6 @@
 id: 76d7hx7v
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/4-vs
 title: 'ラウンド4: 藤田 憲一 vs 石原 準'
 published: null
 column_slug: null

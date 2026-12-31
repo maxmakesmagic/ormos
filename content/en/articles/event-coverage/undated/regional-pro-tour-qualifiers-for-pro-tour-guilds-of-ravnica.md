@@ -2,7 +2,6 @@
 id: yc5bzr0z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/regional-pro-tour-qualifiers-for-pro-tour-guilds-of-ravnica
 title: Regional Pro Tour Qualifiers for Pro Tour Guilds of Ravnica
 published: null
 column_slug: event-coverage

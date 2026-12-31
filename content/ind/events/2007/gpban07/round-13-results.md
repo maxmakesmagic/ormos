@@ -2,7 +2,6 @@
 id: 8n5jswkf
 kind: event
 lang: ind
-path: /ind/events/2007/gpban07/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

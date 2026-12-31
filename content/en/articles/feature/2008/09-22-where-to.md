@@ -2,7 +2,6 @@
 id: 2x82e5fh
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-22-where-to
 title: Where to?
 published: '2008-09-22'
 column_slug: feature

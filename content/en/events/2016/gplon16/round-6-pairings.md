@@ -2,7 +2,6 @@
 id: d1zcnswa
 kind: event
 lang: en
-path: /en/events/2016/gplon16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-10-08'
 column_slug: null

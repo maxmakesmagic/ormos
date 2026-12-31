@@ -2,7 +2,6 @@
 id: e9qqcyak
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-24-top-5-cards-of-grand-prix-kyoto-2013
 title: Top 5 Cards of Grand Prix Kyoto 2013
 published: '2013-11-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: t3qkmk84
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/round-14-feature-match-kai-budde-vs-bernardo-da-costa-cabral
 title: 'Round 14 Feature Match: Kai Budde vs. Bernardo Da Costa Cabral'
 published: null
 column_slug: null

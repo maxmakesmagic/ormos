@@ -2,7 +2,6 @@
 id: spdgdwng
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-16-round-5-pairings
 title: Round 5 Pairings
 published: '2005-07-16'
 column_slug: event-coverage

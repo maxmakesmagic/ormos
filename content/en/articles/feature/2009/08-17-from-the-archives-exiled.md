@@ -2,7 +2,6 @@
 id: xzc6jj3g
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-17-from-the-archives-exiled
 title: 'From the Archives: Exiled'
 published: '2009-08-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4v7y43r8
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/03-26-grand-prix-leipzig-05-round-3-pairings-green
 title: Grand Prix Leipzig 05 - Round 3 Pairings (Green)
 published: '2005-03-26'
 column_slug: event-coverage

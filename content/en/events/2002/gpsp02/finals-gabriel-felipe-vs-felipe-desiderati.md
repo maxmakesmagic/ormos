@@ -2,7 +2,6 @@
 id: 81mdvq4g
 kind: event
 lang: en
-path: /en/events/2002/gpsp02/finals-gabriel-felipe-vs-felipe-desiderati
 title: 'Finals: Gabriel Felipe vs. Felipe Desiderati'
 published: null
 column_slug: null

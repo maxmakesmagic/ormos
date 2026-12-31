@@ -2,7 +2,6 @@
 id: ec54s9hn
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-12-magic-2014-update-bulletin-2
 title: Magic 2014 Update Bulletin
 published: '2013-07-12'
 column_slug: feature

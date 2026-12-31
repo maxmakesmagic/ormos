@@ -2,7 +2,6 @@
 id: nyqps5fw
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-14-eivind-nitter-vs-ed-fear
 title: 'Round 14: Eivind Nitter vs. Ed Fear'
 published: null
 column_slug: null

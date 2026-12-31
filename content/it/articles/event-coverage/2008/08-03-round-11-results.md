@@ -2,7 +2,6 @@
 id: z30a82py
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-03-round-11-results
 title: Round 11 Results
 published: '2008-08-03'
 column_slug: event-coverage

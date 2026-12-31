@@ -2,7 +2,6 @@
 id: jerwc27k
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-19-legacy-infect
 title: Legacy Infect
 published: '2014-09-19'
 column_slug: daily-deck

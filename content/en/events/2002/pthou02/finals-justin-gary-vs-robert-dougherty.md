@@ -2,7 +2,6 @@
 id: s2z6wta0
 kind: event
 lang: en
-path: /en/events/2002/pthou02/finals-justin-gary-vs-robert-dougherty
 title: 'Finals: Justin Gary vs. Robert Dougherty'
 published: null
 column_slug: null

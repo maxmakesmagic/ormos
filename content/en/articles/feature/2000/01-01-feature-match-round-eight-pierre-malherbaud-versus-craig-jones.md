@@ -2,7 +2,6 @@
 id: 5a1dxpx1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-feature-match-round-eight-pierre-malherbaud-versus-craig-jones
 title: Feature Match Round Eight - Pierre Malherbaud versus Craig Jones
 published: '2000-01-01'
 column_slug: feature

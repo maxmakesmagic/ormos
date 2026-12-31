@@ -2,7 +2,6 @@
 id: nw378277
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-round-11-jeff-garza-vs-paul-russell
 title: 'Round 11: Jeff Garza vs. Paul Russell'
 published: '2004-08-15'
 column_slug: event-coverage

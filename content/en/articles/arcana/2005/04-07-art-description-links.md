@@ -2,7 +2,6 @@
 id: 8h02fdwj
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-07-art-description-links
 title: Art Description Links
 published: '2005-04-07'
 column_slug: arcana

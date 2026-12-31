@@ -2,7 +2,6 @@
 id: d1sbrynk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-ben-rubin-vs-gerard-godinez-estrada
 title: 'Round 5 Feature Match: Ben Rubin vs. Gerard Godinez Estrada'
 published: '2000-01-01'
 column_slug: event-coverage

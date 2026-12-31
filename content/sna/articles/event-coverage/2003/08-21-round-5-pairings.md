@@ -2,7 +2,6 @@
 id: pdf6gfw7
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/08-21-round-5-pairings
 title: Round 5 Pairings
 published: '2003-08-21'
 column_slug: event-coverage

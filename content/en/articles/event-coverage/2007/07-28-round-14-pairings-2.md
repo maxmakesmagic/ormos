@@ -2,7 +2,6 @@
 id: 76a5xy1v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-round-14-pairings-2
 title: Round 14 Pairings
 published: '2007-07-28'
 column_slug: event-coverage

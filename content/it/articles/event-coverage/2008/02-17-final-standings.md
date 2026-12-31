@@ -2,7 +2,6 @@
 id: 3yherhbc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/02-17-final-standings
 title: Final Standings
 published: '2008-02-17'
 column_slug: event-coverage

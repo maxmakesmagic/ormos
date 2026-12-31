@@ -2,7 +2,6 @@
 id: w8atvecp
 kind: event
 lang: en
-path: /en/events/2016/gppro16/final-standings
 title: Final Standings
 published: '2016-10-24'
 column_slug: null

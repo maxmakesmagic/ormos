@@ -2,7 +2,6 @@
 id: cxj813t4
 kind: deck
 lang: en
-path: /en/decks/pro-tour-25th-anniversary-modern-decklists-cxj813t4
 title: Pro Tour 25th Anniversary Modern Decklists
 published: 2018-08-05
 event_code: null

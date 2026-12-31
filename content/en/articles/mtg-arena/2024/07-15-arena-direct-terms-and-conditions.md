@@ -2,7 +2,6 @@
 id: fh07d2hq
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/07-15-arena-direct-terms-and-conditions
 title: Arena Direct – Terms and Conditions
 published: '2024-07-15'
 column_slug: mtg-arena

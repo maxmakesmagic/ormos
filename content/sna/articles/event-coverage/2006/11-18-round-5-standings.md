@@ -2,7 +2,6 @@
 id: xbv8jp1a
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/11-18-round-5-standings
 title: Round 5 Standings
 published: '2006-11-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 68jytpfv
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-24-give-him-a-hand
 title: Give Him a Hand
 published: '2008-07-24'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: y1newaty
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-feature-the-fix-vs-potato-nation
 title: 'Draft 1 Feature: The Fix vs. Potato Nation'
 published: '2000-01-01'
 column_slug: event-coverage

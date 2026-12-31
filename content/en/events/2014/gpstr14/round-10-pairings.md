@@ -2,7 +2,6 @@
 id: yw4dnf2j
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2014-11-30'
 column_slug: null

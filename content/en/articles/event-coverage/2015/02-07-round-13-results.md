@@ -2,7 +2,6 @@
 id: sfe198c5
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/02-07-round-13-results
 title: ROUND 13 RESULTS
 published: '2015-02-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bnyc2k8x
 kind: deck
 lang: en
-path: /en/decks/mol138889-bnyc2k8x
 title: Magic Online Premier Event Top 8 Decklists (mol138889)
 published: null
 event_code: null

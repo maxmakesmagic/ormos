@@ -2,7 +2,6 @@
 id: pqw4cyjc
 kind: event
 lang: en
-path: /en/events/2016/gppra16/top-8-player-profiles
 title: TOP 8 PLAYER PROFILES
 published: '2016-06-12'
 column_slug: null

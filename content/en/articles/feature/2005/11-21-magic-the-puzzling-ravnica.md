@@ -2,7 +2,6 @@
 id: 5v0mktkj
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-21-magic-the-puzzling-ravnica
 title: 'Magic: the Puzzling – Ravnica'
 published: '2005-11-21'
 column_slug: feature

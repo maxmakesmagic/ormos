@@ -2,7 +2,6 @@
 id: gae04qac
 kind: event
 lang: it
-path: /it/events/2017/ptakh/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-05-13'
 column_slug: null

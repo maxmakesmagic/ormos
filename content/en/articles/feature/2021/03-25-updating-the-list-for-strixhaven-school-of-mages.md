@@ -2,7 +2,6 @@
 id: 0jnax47e
 kind: article
 lang: en
-path: /en/articles/feature/2021/03-25-updating-the-list-for-strixhaven-school-of-mages
 title: 'Updating The List for Strixhaven: School of Mages'
 published: '2021-03-25'
 column_slug: feature

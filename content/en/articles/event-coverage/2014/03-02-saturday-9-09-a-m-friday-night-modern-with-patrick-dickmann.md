@@ -2,7 +2,6 @@
 id: f5303nkp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-02-saturday-9-09-a-m-friday-night-modern-with-patrick-dickmann
 title: Saturday, 9:09 a.m. – Friday Night Modern with Patrick Dickmann
 published: '2014-03-02'
 column_slug: event-coverage

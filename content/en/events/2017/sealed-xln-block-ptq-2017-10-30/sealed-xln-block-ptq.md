@@ -2,7 +2,6 @@
 id: fhkavfrv
 kind: event
 lang: en
-path: /en/events/2017/sealed-xln-block-ptq-2017-10-30/sealed-xln-block-ptq
 title: Sealed XLN Block PTQ
 published: '2017-10-30'
 column_slug: null

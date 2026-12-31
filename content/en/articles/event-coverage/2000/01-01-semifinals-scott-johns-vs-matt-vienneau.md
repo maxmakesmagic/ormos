@@ -2,7 +2,6 @@
 id: 9954j3pq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-scott-johns-vs-matt-vienneau
 title: 'Semifinals: Scott Johns vs. Matt Vienneau'
 published: '2000-01-01'
 column_slug: event-coverage

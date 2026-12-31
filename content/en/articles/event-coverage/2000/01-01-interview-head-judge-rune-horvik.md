@@ -2,7 +2,6 @@
 id: ymg1qvan
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-interview-head-judge-rune-horvik
 title: 'Interview: Head Judge Rune Horvik'
 published: '2000-01-01'
 column_slug: event-coverage

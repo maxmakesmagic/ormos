@@ -2,7 +2,6 @@
 id: 6fqaswjv
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-11-05'
 column_slug: null

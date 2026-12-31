@@ -2,7 +2,6 @@
 id: 12at3rq0
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/08-01-pro-tour-eldritch-moon-preview-part-1
 title: Pro Tour Eldritch Moon Preview, Part 1
 published: '2016-08-01'
 column_slug: organized-play

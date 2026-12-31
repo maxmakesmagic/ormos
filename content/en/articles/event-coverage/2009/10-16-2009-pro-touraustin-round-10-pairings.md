@@ -2,7 +2,6 @@
 id: yr4f20cz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-16-2009-pro-touraustin-round-10-pairings
 title: '2009 Pro Tour–Austin: Round 10 Pairings'
 published: '2009-10-16'
 column_slug: event-coverage

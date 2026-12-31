@@ -2,7 +2,6 @@
 id: pqbbe77x
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/09-24-magic-online-announcements-september-24-2019
 title: Magic Online Announcements, September 24, 2019
 published: '2019-09-24'
 column_slug: magiconline

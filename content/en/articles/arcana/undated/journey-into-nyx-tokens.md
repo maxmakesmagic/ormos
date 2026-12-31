@@ -2,7 +2,6 @@
 id: q98758hq
 kind: article
 lang: en
-path: /en/articles/arcana/undated/journey-into-nyx-tokens
 title: Journey into Nyx Tokens
 published: null
 column_slug: arcana

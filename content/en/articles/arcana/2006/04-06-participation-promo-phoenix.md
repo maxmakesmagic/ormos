@@ -2,7 +2,6 @@
 id: my0qt8v4
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-06-participation-promo-phoenix
 title: Participation = Promo Phoenix
 published: '2006-04-06'
 column_slug: arcana

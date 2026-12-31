@@ -2,7 +2,6 @@
 id: 62acr702
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-ghentgreen-bracket-round-3-results
 title: Grand Prix GhentGreen Bracket Round 3 Results
 published: '2012-07-21'
 column_slug: event-coverage

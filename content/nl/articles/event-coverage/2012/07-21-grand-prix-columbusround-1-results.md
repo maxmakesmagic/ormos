@@ -2,7 +2,6 @@
 id: 7tqwq7q5
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-columbusround-1-results
 title: Grand Prix ColumbusRound 1 Results
 published: '2012-07-21'
 column_slug: event-coverage

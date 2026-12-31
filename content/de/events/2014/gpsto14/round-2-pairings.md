@@ -2,7 +2,6 @@
 id: 667ezd65
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2014-10-25'
 column_slug: null

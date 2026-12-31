@@ -2,7 +2,6 @@
 id: frpvzc2y
 kind: event
 lang: ind
-path: /ind/events/2016/gpbei16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-04-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5tk3bwak
 kind: article
 lang: en
-path: /en/articles/feature/2020/04-17-playing-magic-with-friends-when-you-cant-gather
 title: Playing Magic with Friends When You Can't Gather
 published: '2020-04-17'
 column_slug: feature

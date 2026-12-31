@@ -2,7 +2,6 @@
 id: e0qjyhts
 kind: event
 lang: es
-path: /es/events/2012/gpcr12/grand-prix-costa-rica-round-2-standings
 title: Grand Prix Costa Rica Round 2 Standings
 published: '2012-09-15'
 column_slug: null

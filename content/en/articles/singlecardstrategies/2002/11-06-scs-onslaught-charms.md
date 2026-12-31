@@ -2,7 +2,6 @@
 id: 9w67knz1
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2002/11-06-scs-onslaught-charms
 title: 'SCS: Onslaught Charms'
 published: '2002-11-06'
 column_slug: singlecardstrategies

@@ -2,7 +2,6 @@
 id: 3a33vhse
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-new-york-2000-round-11-feature-match
 title: Pro Tour-New York 2000 Round 11 Feature Match
 published: '2000-01-01'
 column_slug: feature

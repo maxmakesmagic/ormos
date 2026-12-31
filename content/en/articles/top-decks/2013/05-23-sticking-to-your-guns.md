@@ -2,7 +2,6 @@
 id: 83p4zbqq
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/05-23-sticking-to-your-guns
 title: Sticking to Your Guns
 published: '2013-05-23'
 column_slug: top-decks

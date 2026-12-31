@@ -2,7 +2,6 @@
 id: 9xa23t94
 kind: event
 lang: de
-path: /de/events/2003/gpdet03/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

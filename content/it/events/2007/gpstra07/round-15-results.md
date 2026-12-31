@@ -2,7 +2,6 @@
 id: 4ecxvqfh
 kind: event
 lang: it
-path: /it/events/2007/gpstra07/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ps59r2em
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-round-5-tony-tsai-vs-brian-kibler
 title: 'Round 5: Tony Tsai vs. Brian Kibler'
 published: '2003-01-04'
 column_slug: event-coverage

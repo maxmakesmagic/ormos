@@ -2,7 +2,6 @@
 id: nv21ym8w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-feature-match-kai-budde-germany-vs-brian-kibler-usa
 title: 'Semifinal Feature Match: Kai Budde (Germany) vs. Brian Kibler (USA)'
 published: null
 column_slug: event-coverage

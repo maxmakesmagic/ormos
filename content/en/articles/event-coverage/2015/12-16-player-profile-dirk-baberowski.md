@@ -2,7 +2,6 @@
 id: f38d9cwd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-player-profile-dirk-baberowski
 title: 'Player Profile: Dirk Baberowski'
 published: '2015-12-16'
 column_slug: event-coverage

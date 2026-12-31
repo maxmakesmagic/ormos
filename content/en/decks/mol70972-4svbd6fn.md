@@ -2,7 +2,6 @@
 id: 4svbd6fn
 kind: deck
 lang: en
-path: /en/decks/mol70972-4svbd6fn
 title: Magic Online Premiere Event Top 8 Decklists (mol70972)
 published: null
 event_code: null

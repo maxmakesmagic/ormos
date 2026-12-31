@@ -2,7 +2,6 @@
 id: m4q758xv
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2021-02-10/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-02-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2v1s8m28
 kind: event
 lang: es
-path: /es/events/2011/gpbar11/grand-prix-barcelona-round-7-green-results
 title: Grand Prix Barcelona Round 7 Green Results
 published: '2011-03-26'
 column_slug: null

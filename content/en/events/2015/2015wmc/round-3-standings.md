@@ -2,7 +2,6 @@
 id: k7ke0psc
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-12-12'
 column_slug: null

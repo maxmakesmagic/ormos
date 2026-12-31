@@ -2,7 +2,6 @@
 id: w5c758st
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/08-21-round-2-results
 title: Round 2 Results
 published: '2003-08-21'
 column_slug: event-coverage

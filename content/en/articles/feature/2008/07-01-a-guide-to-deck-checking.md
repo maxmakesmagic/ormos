@@ -2,7 +2,6 @@
 id: 3094r4kc
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-01-a-guide-to-deck-checking
 title: A Guide to Deck-checking
 published: '2008-07-01'
 column_slug: feature

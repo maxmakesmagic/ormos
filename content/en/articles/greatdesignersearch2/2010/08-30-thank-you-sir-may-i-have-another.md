@@ -2,7 +2,6 @@
 id: cqmrq7n8
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/08-30-thank-you-sir-may-i-have-another
 title: Thank You Sir, May I Have Another
 published: '2010-08-30'
 column_slug: greatdesignersearch2

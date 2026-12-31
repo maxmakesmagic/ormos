@@ -2,7 +2,6 @@
 id: r4k0ztn4
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

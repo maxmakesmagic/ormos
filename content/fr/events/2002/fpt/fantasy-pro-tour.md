@@ -2,7 +2,6 @@
 id: kg30d0ez
 kind: event
 lang: fr
-path: /fr/events/2002/fpt/fantasy-pro-tour
 title: Fantasy Pro Tour
 published: null
 column_slug: null

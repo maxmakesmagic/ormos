@@ -2,7 +2,6 @@
 id: ajd3gc2y
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/09-11-sketchy-scenarios
 title: Sketchy Scenarios
 published: '2007-09-11'
 column_slug: limitedinformation

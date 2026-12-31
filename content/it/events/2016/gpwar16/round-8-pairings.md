@@ -2,7 +2,6 @@
 id: jhkzvn4a
 kind: event
 lang: it
-path: /it/events/2016/gpwar16/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-10-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q6qfwvwg
 kind: event
 lang: en
-path: /en/events/2006/charleston06/2006-pro-tourcharleston-artists
 title: 2006 Pro Tour–Charleston Artists
 published: null
 column_slug: null

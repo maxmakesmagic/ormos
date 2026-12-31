@@ -2,7 +2,6 @@
 id: h62yc8er
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/10-29-top-10-cards-from-development
 title: Top 10 Cards from Development
 published: '2004-10-29'
 column_slug: latestdevelopments

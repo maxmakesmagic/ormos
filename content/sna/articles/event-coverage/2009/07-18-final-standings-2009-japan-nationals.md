@@ -2,7 +2,6 @@
 id: s6h1dfca
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/07-18-final-standings-2009-japan-nationals
 title: 'Final Standings: 2009 Japan Nationals'
 published: '2009-07-18'
 column_slug: event-coverage

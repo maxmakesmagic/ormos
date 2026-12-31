@@ -2,7 +2,6 @@
 id: wnf346cx
 kind: event
 lang: en
-path: /en/events/2016/gplou17/top-8-profiles
 title: TOP 8 PROFILES
 published: '2017-01-08'
 column_slug: null

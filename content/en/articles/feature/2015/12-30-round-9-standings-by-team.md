@@ -2,7 +2,6 @@
 id: whveha8r
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-9-standings-by-team
 title: Round 9 Standings (by Team)
 published: '2015-12-30'
 column_slug: feature

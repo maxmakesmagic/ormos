@@ -2,7 +2,6 @@
 id: hfknnsg2
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/finals-dan-lanthier-splinter-twin-vs-robbie-schmidt-affinity
 title: Finals Dan Lanthier (Splinter Twin) vs. Robbie Schmidt (Affinity)
 published: '2015-02-22'
 column_slug: null

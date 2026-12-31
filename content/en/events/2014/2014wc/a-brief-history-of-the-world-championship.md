@@ -2,7 +2,6 @@
 id: 9y5fb4r9
 kind: event
 lang: en
-path: /en/events/2014/2014wc/a-brief-history-of-the-world-championship
 title: A BRIEF HISTORY OF THE WORLD CHAMPIONSHIP
 published: '2014-12-03'
 column_slug: null

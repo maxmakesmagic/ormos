@@ -2,7 +2,6 @@
 id: ydx82g3d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-09-round-19-team-results
 title: Round 19 Team Results
 published: '2003-08-09'
 column_slug: event-coverage

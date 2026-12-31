@@ -2,7 +2,6 @@
 id: eqct6334
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-semifinals-jakub-slemr-cze-versus-craig-stevenson-eng
 title: 'Semifinals: Jakub Slemr (CZE) versus Craig Stevenson (ENG)'
 published: '2002-09-01'
 column_slug: event-coverage

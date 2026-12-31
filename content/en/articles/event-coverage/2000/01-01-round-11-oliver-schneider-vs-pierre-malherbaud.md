@@ -2,7 +2,6 @@
 id: hxywgkz4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-oliver-schneider-vs-pierre-malherbaud
 title: 'Round 11: Oliver Schneider vs. Pierre Malherbaud'
 published: '2000-01-01'
 column_slug: event-coverage

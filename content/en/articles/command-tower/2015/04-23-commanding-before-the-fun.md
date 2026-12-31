@@ -2,7 +2,6 @@
 id: w1v2jzg5
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/04-23-commanding-before-the-fun
 title: Commanding Before the Fun
 published: '2015-04-23'
 column_slug: command-tower

@@ -2,7 +2,6 @@
 id: pmc3670a
 kind: event
 lang: en
-path: /en/events/2003/oakland04/grand-prix-oakland-trial-byes
 title: Grand Prix - Oakland Trial Byes
 published: null
 column_slug: null

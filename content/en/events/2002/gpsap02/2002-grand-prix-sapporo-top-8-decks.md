@@ -2,7 +2,6 @@
 id: 9nya2b75
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/2002-grand-prix-sapporo-top-8-decks
 title: 2002 Grand Prix Sapporo Top 8 Decks
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dbzamn2c
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-15-results
 title: Grand Prix-Florence Round 15 Results
 published: '2010-11-28'
 column_slug: null

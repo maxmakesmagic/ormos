@@ -2,7 +2,6 @@
 id: vmbt5mc8
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-01-25/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-01-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fx33164e
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-18-round-3-standings-green-bracket
 title: 'Round 3: Standings (Green Bracket)'
 published: '2006-02-18'
 column_slug: event-coverage

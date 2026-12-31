@@ -2,7 +2,6 @@
 id: msdk24s4
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-11-standings
 title: 'Grand-Prix Kobe: Round 11 Standings'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hd16r980
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-09-setting-the-standard
 title: Setting the Standard
 published: '2005-08-09'
 column_slug: feature

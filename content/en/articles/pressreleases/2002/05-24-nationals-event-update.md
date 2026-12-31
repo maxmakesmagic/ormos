@@ -2,7 +2,6 @@
 id: h4han9cz
 kind: article
 lang: en
-path: /en/articles/pressreleases/2002/05-24-nationals-event-update
 title: Nationals Event Update
 published: '2002-05-24'
 column_slug: pressreleases

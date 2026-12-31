@@ -2,7 +2,6 @@
 id: fy2ne6db
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/08-19-crazy-unglue
 title: Crazy Unglue
 published: '2004-08-19'
 column_slug: houseofcards

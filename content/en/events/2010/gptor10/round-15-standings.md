@@ -2,7 +2,6 @@
 id: rcyyk6jf
 kind: event
 lang: en
-path: /en/events/2010/gptor10/round-15-standings
 title: Round 15 Standings
 published: '2010-10-23'
 column_slug: null

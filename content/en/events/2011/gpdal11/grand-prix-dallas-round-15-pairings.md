@@ -2,7 +2,6 @@
 id: pcb42ed5
 kind: event
 lang: en
-path: /en/events/2011/gpdal11/grand-prix-dallas-round-15-pairings
 title: Grand Prix Dallas Round 15 Pairings
 published: '2011-04-10'
 column_slug: null

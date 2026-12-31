@@ -2,7 +2,6 @@
 id: v3r56fsy
 kind: event
 lang: en
-path: /en/events/2015/gpflo15/finals-amit-cohen-vs-rosario-maij
 title: 'Finals: Amit Cohen vs. Rosario Maij'
 published: '2015-05-17'
 column_slug: null

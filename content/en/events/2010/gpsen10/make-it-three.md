@@ -2,7 +2,6 @@
 id: v6cq3bkc
 kind: event
 lang: en
-path: /en/events/2010/gpsen10/make-it-three
 title: Make it Three!
 published: '2010-06-04'
 column_slug: null

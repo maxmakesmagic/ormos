@@ -2,7 +2,6 @@
 id: 056ytgv7
 kind: event
 lang: it
-path: /it/events/2004/worlds04/2004-world-championships
 title: 2004 World Championships
 published: null
 column_slug: null

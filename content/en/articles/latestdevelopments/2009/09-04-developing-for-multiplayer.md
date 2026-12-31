@@ -2,7 +2,6 @@
 id: gsfew6j0
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/09-04-developing-for-multiplayer
 title: Developing for Multiplayer
 published: '2009-09-04'
 column_slug: latestdevelopments

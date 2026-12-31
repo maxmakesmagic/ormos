@@ -2,7 +2,6 @@
 id: yav0kms6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-03-round-11-pairings
 title: Round 11 Pairings
 published: '2002-03-03'
 column_slug: event-coverage

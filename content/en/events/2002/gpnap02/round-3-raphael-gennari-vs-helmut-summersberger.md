@@ -2,7 +2,6 @@
 id: qp5pnm9p
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/round-3-raphael-gennari-vs-helmut-summersberger
 title: 'Round 3: Raphael Gennari vs. Helmut Summersberger'
 published: null
 column_slug: null

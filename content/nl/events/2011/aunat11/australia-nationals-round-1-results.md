@@ -2,7 +2,6 @@
 id: cq5w0m61
 kind: event
 lang: nl
-path: /nl/events/2011/aunat11/australia-nationals-round-1-results
 title: 'Australia Nationals: Round 1 Results'
 published: '2011-07-22'
 column_slug: null

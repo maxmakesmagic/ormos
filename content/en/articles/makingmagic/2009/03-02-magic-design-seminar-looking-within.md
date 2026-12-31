@@ -2,7 +2,6 @@
 id: dgrch1a0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/03-02-magic-design-seminar-looking-within
 title: 'Magic Design Seminar: Looking Within'
 published: '2009-03-02'
 column_slug: makingmagic

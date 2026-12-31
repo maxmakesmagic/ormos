@@ -2,7 +2,6 @@
 id: mm122gn9
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/07-28-decklists-the-top-8-decks
 title: 'Decklists: The Top 8 Decks'
 published: '2007-07-28'
 column_slug: event-coverage

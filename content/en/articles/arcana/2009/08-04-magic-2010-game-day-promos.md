@@ -2,7 +2,6 @@
 id: 00rc2htf
 kind: article
 lang: en
-path: /en/articles/arcana/2009/08-04-magic-2010-game-day-promos
 title: Magic 2010 Game Day Promos
 published: '2009-08-04'
 column_slug: arcana

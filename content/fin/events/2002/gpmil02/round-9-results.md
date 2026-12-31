@@ -2,7 +2,6 @@
 id: nja92fsq
 kind: event
 lang: fin
-path: /fin/events/2002/gpmil02/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

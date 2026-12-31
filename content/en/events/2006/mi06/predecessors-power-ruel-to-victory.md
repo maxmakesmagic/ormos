@@ -2,7 +2,6 @@
 id: vxw1yt7n
 kind: event
 lang: en
-path: /en/events/2006/mi06/predecessors-power-ruel-to-victory
 title: Predecessors Power Ruel to Victory
 published: null
 column_slug: null

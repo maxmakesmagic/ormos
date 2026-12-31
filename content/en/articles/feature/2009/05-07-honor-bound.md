@@ -2,7 +2,6 @@
 id: vw7d5hpp
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-07-honor-bound
 title: Honor Bound
 published: '2009-05-07'
 column_slug: feature

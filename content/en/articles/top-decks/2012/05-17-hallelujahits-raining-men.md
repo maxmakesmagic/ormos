@@ -2,7 +2,6 @@
 id: 58h5egfs
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/05-17-hallelujahits-raining-men
 title: Hallelujah—It's Raining Men
 published: '2012-05-17'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: g8pzs8cw
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-13-semifinal-lucas-mercader-splinter-twin-vs-gorka-fernandez-steel-artifact
 title: Semifinal - Lucas Mercader ( Splinter Twin) vs. Gorka Fernández (Steel Artifact)
 published: '2011-08-13'
 column_slug: event-coverage

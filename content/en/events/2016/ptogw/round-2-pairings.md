@@ -2,7 +2,6 @@
 id: hgg6qg0p
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-02-05'
 column_slug: null

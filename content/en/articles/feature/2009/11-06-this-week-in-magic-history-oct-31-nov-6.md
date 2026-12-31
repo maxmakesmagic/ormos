@@ -2,7 +2,6 @@
 id: cmm78407
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-06-this-week-in-magic-history-oct-31-nov-6
 title: 'This Week in Magic History: Oct 31-Nov 6'
 published: '2009-11-06'
 column_slug: feature

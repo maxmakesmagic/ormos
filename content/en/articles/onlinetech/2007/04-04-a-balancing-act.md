@@ -2,7 +2,6 @@
 id: 0nhr4pd9
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/04-04-a-balancing-act
 title: A Balancing Act
 published: '2007-04-04'
 column_slug: onlinetech

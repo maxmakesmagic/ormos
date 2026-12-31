@@ -2,7 +2,6 @@
 id: c6r909b7
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/08-11-destructive-tendencies
 title: Destructive Tendencies
 published: '2014-08-11'
 column_slug: from-the-lab

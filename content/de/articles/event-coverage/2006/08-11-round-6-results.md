@@ -2,7 +2,6 @@
 id: 2rtbvaye
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-11-round-6-results
 title: Round 6 Results
 published: '2006-08-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ezpx5j2n
 kind: article
 lang: en
-path: /en/articles/feature/undated/il-mazzo-di-andrea-vitali-e-il-seguente
 title: 'Il Mazzo di Andrea Vitali e il seguente:'
 published: null
 column_slug: feature

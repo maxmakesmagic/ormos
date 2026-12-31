@@ -2,7 +2,6 @@
 id: s1g41xy0
 kind: event
 lang: de
-path: /de/events/2010/usnat10/round-9-pairings
 title: Round 9 Pairings
 published: '2010-08-21'
 column_slug: null

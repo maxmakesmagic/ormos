@@ -2,7 +2,6 @@
 id: 0te0q41c
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/09-12-fate-reforged-ptq-maitland
 title: Fate Reforged PTQ Maitland
 published: '2014-09-12'
 column_slug: uncategorised

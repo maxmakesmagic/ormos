@@ -2,7 +2,6 @@
 id: m1a9wy5x
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-18-wallpaper-of-the-week-aerie-ouphes
 title: 'Wallpaper of the Week: Aerie Ouphes'
 published: '2008-07-18'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: v1szxp8f
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/12-15-phooey
 title: Phooey
 published: '2015-12-15'
 column_slug: makingmagic

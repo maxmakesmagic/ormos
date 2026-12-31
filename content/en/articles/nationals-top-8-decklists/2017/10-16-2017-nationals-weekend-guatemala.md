@@ -2,7 +2,6 @@
 id: sqkabckv
 kind: article
 lang: en
-path: /en/articles/nationals-top-8-decklists/2017/10-16-2017-nationals-weekend-guatemala
 title: 2017 Nationals Weekend Guatemala
 published: '2017-10-16'
 column_slug: nationals-top-8-decklists

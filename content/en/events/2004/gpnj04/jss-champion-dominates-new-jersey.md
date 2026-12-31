@@ -2,7 +2,6 @@
 id: pz7pvq70
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/jss-champion-dominates-new-jersey
 title: JSS Champion Dominates New Jersey
 published: null
 column_slug: null

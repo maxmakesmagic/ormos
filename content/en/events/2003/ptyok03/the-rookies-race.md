@@ -2,7 +2,6 @@
 id: wjr8kw2n
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/the-rookies-race
 title: The Rookies' Race
 published: null
 column_slug: null

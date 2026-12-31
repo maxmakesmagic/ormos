@@ -2,7 +2,6 @@
 id: rfe9c7nd
 kind: event
 lang: es
-path: /es/events/2012/gpmex12/grand-prix-mexico-city-round-13-standings
 title: Grand Prix Mexico City Round 13 Standings
 published: '2012-03-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pgd73sxj
 kind: event
 lang: pt
-path: /pt/events/2006/gpbilb05/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

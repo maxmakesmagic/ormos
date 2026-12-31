@@ -2,7 +2,6 @@
 id: 5fwbvdmd
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2002/07-13-round-2-standings
 title: Round 2 Standings
 published: '2002-07-13'
 column_slug: event-coverage

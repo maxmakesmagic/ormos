@@ -2,7 +2,6 @@
 id: bkmh6n1a
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-7-vs-andre-coimbra
 title: 'Round 7: 斉藤 友晴(東京) vs. Andre Coimbra(ポルトガル)'
 published: null
 column_slug: null

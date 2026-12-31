@@ -2,7 +2,6 @@
 id: g65r2gjs
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2006/03-21-winning-the-information-war
 title: Winning the Information War
 published: '2006-03-21'
 column_slug: theplaysthething

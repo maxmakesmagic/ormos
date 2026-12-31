@@ -2,7 +2,6 @@
 id: 3m5n1yq3
 kind: event
 lang: en
-path: /en/events/2010/m11gameday/magic-2011-game-day-white-dragon-linda-a-velha-portugal
 title: 'Magic 2011 Game Day: White Dragon, Linda a Velha, Portugal'
 published: null
 column_slug: null

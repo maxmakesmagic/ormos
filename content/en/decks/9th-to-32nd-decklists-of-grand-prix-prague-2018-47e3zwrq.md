@@ -2,7 +2,6 @@
 id: 47e3zwrq
 kind: deck
 lang: en
-path: /en/decks/9th-to-32nd-decklists-of-grand-prix-prague-2018-47e3zwrq
 title: 9th to 32nd Decklists of Grand Prix Prague 2018
 published: 2018-08-26
 event_code: null

@@ -2,7 +2,6 @@
 id: 1n9y441c
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/04-01-from-brimaz-to-blitz
 title: From Brimaz to Blitz
 published: '2014-04-01'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: a8j4xw2a
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/mtgo-payments
 title: 'MTGO: Payments'
 published: null
 column_slug: magiconline

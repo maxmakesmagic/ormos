@@ -2,7 +2,6 @@
 id: nk7tybwf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-07-grand-prix-copenhagen-1997
 title: Grand Prix Copenhagen 1997
 published: '2015-09-07'
 column_slug: event-coverage

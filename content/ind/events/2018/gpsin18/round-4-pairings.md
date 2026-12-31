@@ -2,7 +2,6 @@
 id: m8qdjy65
 kind: event
 lang: ind
-path: /ind/events/2018/gpsin18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-06-21'
 column_slug: null

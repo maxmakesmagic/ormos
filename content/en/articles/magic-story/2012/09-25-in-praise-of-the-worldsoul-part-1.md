@@ -2,7 +2,6 @@
 id: b9g8tytg
 kind: article
 lang: en
-path: /en/articles/magic-story/2012/09-25-in-praise-of-the-worldsoul-part-1
 title: In Praise of the Worldsoul, Part 1
 published: '2012-09-25'
 column_slug: magic-story

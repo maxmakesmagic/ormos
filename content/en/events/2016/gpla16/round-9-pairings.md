@@ -2,7 +2,6 @@
 id: tzf3x5pp
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-05-21'
 column_slug: null

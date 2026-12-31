@@ -2,7 +2,6 @@
 id: 577bbbcx
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/07-30-top-8-player-profiles
 title: Top 8 – Player Profiles
 published: '2011-07-30'
 column_slug: event-coverage

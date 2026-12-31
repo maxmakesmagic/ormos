@@ -2,7 +2,6 @@
 id: wz8nwtd9
 kind: event
 lang: nl
-path: /nl/events/2006/pthon06/round-15-standings
 title: 'Round 15: Standings'
 published: null
 column_slug: null

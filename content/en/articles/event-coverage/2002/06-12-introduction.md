@@ -2,7 +2,6 @@
 id: 69p2bjrs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-12-introduction
 title: Introduction
 published: '2002-06-12'
 column_slug: event-coverage

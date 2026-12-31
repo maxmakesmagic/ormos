@@ -2,7 +2,6 @@
 id: be5vczss
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-13-grand-prix-paris-round-16-standings
 title: Grand Prix Paris Round 16 Standings
 published: '2011-02-13'
 column_slug: event-coverage

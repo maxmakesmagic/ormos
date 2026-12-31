@@ -2,7 +2,6 @@
 id: 36qfk12q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-round-11-akihiro-kashima-vs-tarou-kageyama
 title: 'Round 11: Akihiro Kashima vs. Tarou Kageyama'
 published: '2003-03-29'
 column_slug: event-coverage

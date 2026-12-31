@@ -2,7 +2,6 @@
 id: na2s8gqd
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/04-10-honored-hydra
 title: Honored Hydra
 published: '2017-04-10'
 column_slug: card-preview

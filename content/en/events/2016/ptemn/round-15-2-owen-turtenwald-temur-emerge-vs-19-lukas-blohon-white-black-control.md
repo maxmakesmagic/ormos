@@ -2,7 +2,6 @@
 id: 4b2ns4bp
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-15-2-owen-turtenwald-temur-emerge-vs-19-lukas-blohon-white-black-control
 title: 'Round 15: (2) Owen Turtenwald (Temur Emerge) vs. (19) Lukas Blohon (White-Black
   Control)'
 published: '2016-08-06'

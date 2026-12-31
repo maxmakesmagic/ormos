@@ -2,7 +2,6 @@
 id: m2szekfn
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/quarterfinals-kai-budde-vs-bram-snepvangers
 title: 'Quarterfinals: Kai Budde vs. Bram Snepvangers'
 published: null
 column_slug: null

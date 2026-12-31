@@ -2,7 +2,6 @@
 id: br524an1
 kind: article
 lang: en
-path: /en/articles/event-coverage/undated/2001-tokyo-masters
 title: 2001 Tokyo Masters
 published: null
 column_slug: event-coverage

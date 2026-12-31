@@ -2,7 +2,6 @@
 id: m75n5f5t
 kind: event
 lang: de
-path: /de/events/2012/gpmal12/grand-prix-malmo-round-4-standings-green-bracket
 title: Grand Prix Malmo Round 4 Standings Green Bracket
 published: '2012-05-19'
 column_slug: null

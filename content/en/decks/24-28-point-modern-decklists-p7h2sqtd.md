@@ -2,7 +2,6 @@
 id: p7h2sqtd
 kind: deck
 lang: en
-path: /en/decks/24-28-point-modern-decklists-p7h2sqtd
 title: 24-28 Point Modern Decklists
 published: 2016-02-07
 event_code: null

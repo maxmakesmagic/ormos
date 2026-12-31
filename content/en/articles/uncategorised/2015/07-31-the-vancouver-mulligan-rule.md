@@ -2,7 +2,6 @@
 id: 2sst6gmk
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/07-31-the-vancouver-mulligan-rule
 title: The Vancouver Mulligan Rule
 published: '2015-07-31'
 column_slug: uncategorised

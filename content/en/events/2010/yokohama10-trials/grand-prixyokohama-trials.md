@@ -2,7 +2,6 @@
 id: j4anv0wd
 kind: event
 lang: en
-path: /en/events/2010/yokohama10-trials/grand-prixyokohama-trials
 title: Grand Prix–Yokohama Trials
 published: '2010-01-13'
 column_slug: null

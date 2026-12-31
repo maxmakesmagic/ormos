@@ -2,7 +2,6 @@
 id: 7z96932f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-25-semifinals-bob-maher-jr-vs-brian-hegstad
 title: 'Semifinals: Bob Maher, Jr. vs. Brian Hegstad'
 published: '2002-11-25'
 column_slug: event-coverage

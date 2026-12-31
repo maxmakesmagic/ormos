@@ -2,7 +2,6 @@
 id: 8nj25dgw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-26-2003-grand-prix-kyoto-photo-coverage
 title: 2003 Grand Prix Kyoto Photo Coverage
 published: '2003-03-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rdnkpvky
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/01-10-magic-online-bug-blog-january-9-2020
 title: Magic Online Bug Blog January 9, 2020
 published: '2020-01-10'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: pkhnkaww
 kind: deck
 lang: en
-path: /en/decks/mol438646-pkhnkaww
 title: Magic Online Premier Event Top 8 Decklists (mol438646)
 published: null
 event_code: null

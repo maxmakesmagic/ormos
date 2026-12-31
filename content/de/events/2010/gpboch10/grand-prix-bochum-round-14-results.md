@@ -2,7 +2,6 @@
 id: 8t47dn6w
 kind: event
 lang: de
-path: /de/events/2010/gpboch10/grand-prix-bochum-round-14-results
 title: 'Grand-Prix Bochum: Round 14 Results'
 published: '2010-10-31'
 column_slug: null

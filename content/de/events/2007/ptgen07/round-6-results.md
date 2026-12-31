@@ -2,7 +2,6 @@
 id: hva44dt5
 kind: event
 lang: de
-path: /de/events/2007/ptgen07/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

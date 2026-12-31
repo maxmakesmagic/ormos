@@ -2,7 +2,6 @@
 id: sbdsbxy6
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/05-20-a-story-of-standard
 title: A Story of Standard
 published: '2010-05-20'
 column_slug: top-decks

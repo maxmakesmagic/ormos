@@ -2,7 +2,6 @@
 id: 2k936fmb
 kind: event
 lang: nl
-path: /nl/events/2003/gppra03/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

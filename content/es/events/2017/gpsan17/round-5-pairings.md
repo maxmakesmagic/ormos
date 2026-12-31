@@ -2,7 +2,6 @@
 id: 1he5x4e2
 kind: event
 lang: es
-path: /es/events/2017/gpsan17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-05-20'
 column_slug: null

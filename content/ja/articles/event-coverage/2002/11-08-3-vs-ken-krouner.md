@@ -2,7 +2,6 @@
 id: 5n1cj6vw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-08-3-vs-ken-krouner
 title: 'ラウンド 3 : 石田格 vs. Ken Krouner'
 published: '2002-11-08'
 column_slug: event-coverage

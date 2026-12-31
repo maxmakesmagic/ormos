@@ -2,7 +2,6 @@
 id: 5faaq5bm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/sharfman-triumphs-in-paris
 title: Sharfman Triumphs in Paris
 published: null
 column_slug: event-coverage

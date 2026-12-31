@@ -2,7 +2,6 @@
 id: ybsqsmxa
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-atlanta-2018-2
 title: Grand Prix Atlanta 2018
 published: null
 column_slug: event-coverage

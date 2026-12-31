@@ -2,7 +2,6 @@
 id: 4an1hstt
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/day-one-summary
 title: Day One Summary
 published: '2017-03-03'
 column_slug: null

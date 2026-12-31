@@ -2,7 +2,6 @@
 id: pv10xwvb
 kind: article
 lang: en
-path: /en/articles/feature/2002/10-29-2003-pro-tourvenice
 title: 2003 Pro Tour–Venice
 published: '2002-10-29'
 column_slug: feature

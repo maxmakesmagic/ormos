@@ -2,7 +2,6 @@
 id: px65krtw
 kind: article
 lang: en
-path: /en/articles/feature/2004/12-02-grand-prix-singapore
 title: Grand Prix - Singapore
 published: '2004-12-02'
 column_slug: feature

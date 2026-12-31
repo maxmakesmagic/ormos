@@ -2,7 +2,6 @@
 id: qfstvry5
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/07-31-worlds-week
 title: Worlds Week
 published: '2013-07-31'
 column_slug: limitedinformation

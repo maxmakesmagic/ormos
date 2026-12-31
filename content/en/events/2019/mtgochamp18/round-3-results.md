@@ -2,7 +2,6 @@
 id: q1vmztfc
 kind: event
 lang: en
-path: /en/events/2019/mtgochamp18/round-3-results
 title: Round 3 Results
 published: '2019-05-17'
 column_slug: null

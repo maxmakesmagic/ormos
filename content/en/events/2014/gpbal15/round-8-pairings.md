@@ -2,7 +2,6 @@
 id: v001mtw4
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2014-12-14'
 column_slug: null

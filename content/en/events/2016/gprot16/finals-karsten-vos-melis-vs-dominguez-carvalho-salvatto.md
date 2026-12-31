@@ -2,7 +2,6 @@
 id: m9hbv2rm
 kind: event
 lang: en
-path: /en/events/2016/gprot16/finals-karsten-vos-melis-vs-dominguez-carvalho-salvatto
 title: 'Finals: Karsten / Vos / Melis vs. Dominguez / Carvalho / Salvatto'
 published: '2016-11-13'
 column_slug: null

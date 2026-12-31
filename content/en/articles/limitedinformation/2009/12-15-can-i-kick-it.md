@@ -2,7 +2,6 @@
 id: hwjgmtwa
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/12-15-can-i-kick-it
 title: Can I Kick It?
 published: '2009-12-15'
 column_slug: limitedinformation

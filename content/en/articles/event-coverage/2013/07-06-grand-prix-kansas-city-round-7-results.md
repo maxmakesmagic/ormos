@@ -2,7 +2,6 @@
 id: 42bp6nea
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-06-grand-prix-kansas-city-round-7-results
 title: Grand Prix Kansas City Round 7 Results
 published: '2013-07-06'
 column_slug: event-coverage

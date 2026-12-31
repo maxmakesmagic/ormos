@@ -2,7 +2,6 @@
 id: 0a8wdc8b
 kind: event
 lang: nl
-path: /nl/events/2013/gpque13/grand-prix-quebec-city-round-6-results
 title: Grand Prix Quebec City Round 6 Results
 published: '2013-02-23'
 column_slug: null

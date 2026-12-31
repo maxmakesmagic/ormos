@@ -2,7 +2,6 @@
 id: 4zhm170h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-18-2007-regionals
 title: 2007 Regionals
 published: '2007-06-18'
 column_slug: event-coverage

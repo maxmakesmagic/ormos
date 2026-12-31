@@ -2,7 +2,6 @@
 id: 926ckrp1
 kind: event
 lang: ja
-path: /ja/events/2002/gpnagoya02/whos-who
 title: Who's Who
 published: null
 column_slug: null

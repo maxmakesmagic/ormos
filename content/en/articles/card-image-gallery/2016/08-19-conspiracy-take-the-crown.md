@@ -2,7 +2,6 @@
 id: e8vh66m5
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2016/08-19-conspiracy-take-the-crown
 title: 'Conspiracy: Take the Crown'
 published: '2016-08-19'
 column_slug: card-image-gallery

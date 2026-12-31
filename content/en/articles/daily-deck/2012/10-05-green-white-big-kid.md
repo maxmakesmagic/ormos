@@ -2,7 +2,6 @@
 id: ftmrn6cq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/10-05-green-white-big-kid
 title: Green-White Big Kid
 published: '2012-10-05'
 column_slug: daily-deck

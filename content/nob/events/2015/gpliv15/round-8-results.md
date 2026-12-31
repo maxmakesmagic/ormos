@@ -2,7 +2,6 @@
 id: dg121tfs
 kind: event
 lang: nob
-path: /nob/events/2015/gpliv15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-03-07'
 column_slug: null

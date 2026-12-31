@@ -2,7 +2,6 @@
 id: hv9dy2aw
 kind: event
 lang: en
-path: /en/events/2017/gppit17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-02-12'
 column_slug: null

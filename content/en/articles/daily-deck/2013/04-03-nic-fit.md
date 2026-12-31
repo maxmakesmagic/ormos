@@ -2,7 +2,6 @@
 id: 68p57csr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-03-nic-fit
 title: Nic Fit
 published: '2013-04-03'
 column_slug: daily-deck

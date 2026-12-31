@@ -2,7 +2,6 @@
 id: vqbkkfpq
 kind: article
 lang: en
-path: /en/articles/feature/2003/04-23-doctorjay-presents-the-marksman
 title: doctorjay Presents . . . The Marksman
 published: '2003-04-23'
 column_slug: feature

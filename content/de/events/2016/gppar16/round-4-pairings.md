@@ -2,7 +2,6 @@
 id: 247cyhct
 kind: event
 lang: de
-path: /de/events/2016/gppar16/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-03-19'
 column_slug: null

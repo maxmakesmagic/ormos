@@ -2,7 +2,6 @@
 id: 8xc4rf6x
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/06-26-come-at-me-bro
 title: COME AT ME BRO
 published: '2012-06-26'
 column_slug: seriousfun

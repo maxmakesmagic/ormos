@@ -2,7 +2,6 @@
 id: jmgfmz5p
 kind: event
 lang: ja
-path: /ja/events/2004/yokohama04/grand-prix-yokohama-artist-ittoku
 title: Grand Prix Yokohama Artist - Ittoku
 published: null
 column_slug: null

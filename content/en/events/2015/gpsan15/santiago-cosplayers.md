@@ -2,7 +2,6 @@
 id: rm96rtvh
 kind: event
 lang: en
-path: /en/events/2015/gpsan15/santiago-cosplayers
 title: Santiago Cosplayers
 published: '2015-08-29'
 column_slug: null

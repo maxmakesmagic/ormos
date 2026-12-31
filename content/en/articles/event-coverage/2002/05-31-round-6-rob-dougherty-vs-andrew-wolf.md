@@ -2,7 +2,6 @@
 id: y2r2rc9q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-6-rob-dougherty-vs-andrew-wolf
 title: 'Round 6: Rob Dougherty vs. Andrew Wolf'
 published: '2002-05-31'
 column_slug: event-coverage

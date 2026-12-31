@@ -2,7 +2,6 @@
 id: tmvcvcsq
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2015/01-15-dragons-of-tarkir-ptq-calgary
 title: Dragons of Tarkir PTQ Calgary
 published: '2015-01-15'
 column_slug: ptq-top-8-decklists

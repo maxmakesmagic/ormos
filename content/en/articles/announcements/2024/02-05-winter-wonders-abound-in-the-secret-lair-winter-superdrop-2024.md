@@ -2,7 +2,6 @@
 id: mvy8e6rq
 kind: article
 lang: en
-path: /en/articles/announcements/2024/02-05-winter-wonders-abound-in-the-secret-lair-winter-superdrop-2024
 title: Winter Wonders Abound in the Secret Lair Winter Superdrop 2024
 published: '2024-02-05'
 column_slug: announcements

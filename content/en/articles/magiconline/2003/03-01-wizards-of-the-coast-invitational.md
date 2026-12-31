@@ -2,7 +2,6 @@
 id: zzyh97a4
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/03-01-wizards-of-the-coast-invitational
 title: Wizards of the Coast Invitational
 published: '2003-03-01'
 column_slug: magiconline

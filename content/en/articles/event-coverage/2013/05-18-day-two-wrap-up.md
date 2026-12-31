@@ -2,7 +2,6 @@
 id: ecy0yc4y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-18-day-two-wrap-up
 title: Day Two Wrap-Up
 published: '2013-05-18'
 column_slug: event-coverage

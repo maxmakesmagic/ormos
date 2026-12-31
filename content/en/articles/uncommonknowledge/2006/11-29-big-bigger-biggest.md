@@ -2,7 +2,6 @@
 id: yn4zj5ph
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2006/11-29-big-bigger-biggest
 title: Big, Bigger, Biggest!
 published: '2006-11-29'
 column_slug: uncommonknowledge

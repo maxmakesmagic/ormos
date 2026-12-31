@@ -2,7 +2,6 @@
 id: hkc893bt
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-30-wallpaper-of-the-week-cover-of-winter
 title: 'Wallpaper of the Week: Cover of Winter'
 published: '2006-06-30'
 column_slug: arcana

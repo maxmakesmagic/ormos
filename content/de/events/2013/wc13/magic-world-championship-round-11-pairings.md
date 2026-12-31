@@ -2,7 +2,6 @@
 id: f36ft8hg
 kind: event
 lang: de
-path: /de/events/2013/wc13/magic-world-championship-round-11-pairings
 title: Magic World Championship Round 11 Pairings
 published: '2013-08-01'
 column_slug: null

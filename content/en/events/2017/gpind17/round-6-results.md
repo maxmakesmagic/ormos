@@ -2,7 +2,6 @@
 id: ncjvfh69
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-08-26'
 column_slug: null

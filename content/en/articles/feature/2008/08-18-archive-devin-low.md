@@ -2,7 +2,6 @@
 id: 0eaa046k
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-archive-devin-low
 title: 'Archive: Devin Low'
 published: '2008-08-18'
 column_slug: feature

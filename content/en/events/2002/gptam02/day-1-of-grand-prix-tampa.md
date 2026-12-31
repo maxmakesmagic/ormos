@@ -2,7 +2,6 @@
 id: qahv3p1y
 kind: event
 lang: en
-path: /en/events/2002/gptam02/day-1-of-grand-prix-tampa
 title: Day 1 of Grand Prix Tampa
 published: null
 column_slug: null

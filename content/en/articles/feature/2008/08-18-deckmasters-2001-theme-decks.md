@@ -2,7 +2,6 @@
 id: 18d3g5b6
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-deckmasters-2001-theme-decks
 title: Deckmasters 2001 Theme Decks
 published: '2008-08-18'
 column_slug: feature

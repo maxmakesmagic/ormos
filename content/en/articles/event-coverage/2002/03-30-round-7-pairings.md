@@ -2,7 +2,6 @@
 id: kxve0m9t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-30-round-7-pairings
 title: Round 7 Pairings
 published: '2002-03-30'
 column_slug: event-coverage

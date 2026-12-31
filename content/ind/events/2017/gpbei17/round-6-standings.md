@@ -2,7 +2,6 @@
 id: w4w49p34
 kind: event
 lang: ind
-path: /ind/events/2017/gpbei17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-05-06'
 column_slug: null

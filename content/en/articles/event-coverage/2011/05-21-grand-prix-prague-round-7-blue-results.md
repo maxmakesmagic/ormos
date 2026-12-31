@@ -2,7 +2,6 @@
 id: mgczfsmz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-21-grand-prix-prague-round-7-blue-results
 title: Grand Prix Prague Round 7 Blue Results
 published: '2011-05-21'
 column_slug: event-coverage

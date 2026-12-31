@@ -2,7 +2,6 @@
 id: brmz3txn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/top-legacy-decks-2
 title: Top Legacy Decks
 published: null
 column_slug: event-coverage

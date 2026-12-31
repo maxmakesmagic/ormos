@@ -2,7 +2,6 @@
 id: rz909njp
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/01-31-magic-online-bug-blog-january-31-2019
 title: Magic Online Bug Blog January 31, 2019
 published: '2019-01-31'
 column_slug: magiconline

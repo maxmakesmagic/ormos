@@ -2,7 +2,6 @@
 id: 44j1026z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-8-feature-match-david-humphreys-vs-trevor-blackwell
 title: 'Round 8 Feature Match: David Humphreys vs. Trevor Blackwell'
 published: '2015-12-18'
 column_slug: event-coverage

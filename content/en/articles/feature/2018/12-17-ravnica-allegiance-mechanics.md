@@ -2,7 +2,6 @@
 id: bbq9bkg3
 kind: article
 lang: en
-path: /en/articles/feature/2018/12-17-ravnica-allegiance-mechanics
 title: Ravnica Allegiance Mechanics
 published: '2018-12-17'
 column_slug: feature

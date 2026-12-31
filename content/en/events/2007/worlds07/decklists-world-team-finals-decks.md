@@ -2,7 +2,6 @@
 id: xkws7knp
 kind: event
 lang: en
-path: /en/events/2007/worlds07/decklists-world-team-finals-decks
 title: 'Decklists: World Team Finals Decks'
 published: null
 column_slug: null

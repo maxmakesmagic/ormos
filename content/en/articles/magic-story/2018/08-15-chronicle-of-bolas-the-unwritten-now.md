@@ -2,7 +2,6 @@
 id: rcyb7e21
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/08-15-chronicle-of-bolas-the-unwritten-now
 title: 'Chronicle of Bolas: The Unwritten Now'
 published: '2018-08-15'
 column_slug: magic-story

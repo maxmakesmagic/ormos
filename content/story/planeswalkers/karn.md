@@ -2,7 +2,6 @@
 id: 85xgrxys
 kind: story
 lang: en
-path: /story/planeswalkers/karn
 title: KARN
 published: null
 authors: []

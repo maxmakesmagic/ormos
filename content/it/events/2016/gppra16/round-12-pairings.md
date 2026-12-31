@@ -2,7 +2,6 @@
 id: 0ght4ydz
 kind: event
 lang: it
-path: /it/events/2016/gppra16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-06-12'
 column_slug: null

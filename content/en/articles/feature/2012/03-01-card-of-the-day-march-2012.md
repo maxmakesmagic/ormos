@@ -2,7 +2,6 @@
 id: jhp6q20e
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-01-card-of-the-day-march-2012
 title: Card of the Day - March, 2012
 published: '2012-03-01'
 column_slug: feature

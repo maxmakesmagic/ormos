@@ -2,7 +2,6 @@
 id: g8zw248j
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/06-30-some-questions-you-should-be-asking
 title: Some Questions You Should Be Asking
 published: '2009-06-30'
 column_slug: limitedinformation

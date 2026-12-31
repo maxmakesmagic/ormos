@@ -2,7 +2,6 @@
 id: j7zp465g
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-16-a-brewers-paradise
 title: A BREWER'S PARADISE
 published: '2014-05-16'
 column_slug: feature

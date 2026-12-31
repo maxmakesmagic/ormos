@@ -2,7 +2,6 @@
 id: pz230j7x
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/05-14-battle-of-wits-con-planar-chaos
 title: Battle of Wits con Planar Chaos
 published: '2007-05-14'
 column_slug: buildingonabudget

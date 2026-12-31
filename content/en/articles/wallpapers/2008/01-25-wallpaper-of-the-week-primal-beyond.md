@@ -2,7 +2,6 @@
 id: en5gmm34
 kind: article
 lang: en
-path: /en/articles/wallpapers/2008/01-25-wallpaper-of-the-week-primal-beyond
 title: 'Wallpaper of the Week: Primal Beyond'
 published: '2008-01-25'
 column_slug: wallpapers

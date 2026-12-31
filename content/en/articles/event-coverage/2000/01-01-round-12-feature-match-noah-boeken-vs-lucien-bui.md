@@ -2,7 +2,6 @@
 id: kw03m1dn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-noah-boeken-vs-lucien-bui
 title: 'Round 12 Feature Match: Noah Boeken vs. Lucien Bui'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g6t6ryye
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/05-30-whats-in-a-name
 title: What's in a Name?
 published: '2019-05-30'
 column_slug: card-preview

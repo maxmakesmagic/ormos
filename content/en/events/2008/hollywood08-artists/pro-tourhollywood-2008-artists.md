@@ -2,7 +2,6 @@
 id: zq1s8q3b
 kind: event
 lang: en
-path: /en/events/2008/hollywood08-artists/pro-tourhollywood-2008-artists
 title: Pro Tour–Hollywood 2008 Artists
 published: null
 column_slug: null

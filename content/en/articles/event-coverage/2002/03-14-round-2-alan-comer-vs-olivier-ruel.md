@@ -2,7 +2,6 @@
 id: kwts8qmc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-round-2-alan-comer-vs-olivier-ruel
 title: 'Round 2: Alan Comer vs. Olivier Ruel'
 published: '2002-03-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qkq7z3m9
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-07-31'
 column_slug: null

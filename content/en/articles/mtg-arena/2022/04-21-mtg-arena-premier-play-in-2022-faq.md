@@ -2,7 +2,6 @@
 id: 733kfc1j
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/04-21-mtg-arena-premier-play-in-2022-faq
 title: MTG Arena Premier Play in 2022 FAQ
 published: '2022-04-21'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: 8ts351fd
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-13-this-week-in-magic-history-nov-9-13
 title: 'This Week in Magic History: Nov 9-13'
 published: '2009-11-13'
 column_slug: feature

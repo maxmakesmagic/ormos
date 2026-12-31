@@ -128,14 +128,13 @@ def test_media_search_keeps_the_planned_article_index(tmp_path: Path) -> None:
             "id": slug,
             "kind": "article",
             "lang": lang,
-            "path": f"/{lang}/articles/{slug}",
             "title": title,
         }
-        markdown = source / "content" / f"{slug}.md"
+        markdown = source / f"content/{lang}/articles/{slug}.md"
         write_new(
             markdown, f"---\n{json.dumps(metadata)}\n---\nThe archive records {slug}.\n"
         )
-        article = ArticleSource.read(markdown)
+        article = ArticleSource.read(markdown, source / "content")
         write_new(site_file(baseline, article.document.path), article.render())
         articles.append(article.document)
     plan = data / "search-plan.json"

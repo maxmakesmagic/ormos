@@ -2,7 +2,6 @@
 id: 9zb9z0jp
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/feature-four-masters-four-techniques
 title: 'Feature: Four Masters, Four Techniques'
 published: '2009-02-28'
 column_slug: null

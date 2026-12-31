@@ -2,7 +2,6 @@
 id: bem0z1f4
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-11-pairings
 title: Grand Prix-Florence Round 11 Pairings
 published: '2010-11-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gxfcdewn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-18-limited-information-2
 title: Limited Information 2
 published: '2003-03-18'
 column_slug: event-coverage

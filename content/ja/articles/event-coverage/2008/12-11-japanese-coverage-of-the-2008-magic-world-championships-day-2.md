@@ -2,7 +2,6 @@
 id: q0zv1fka
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships-day-2
 title: 'Japanese Coverage of the 2008 Magic World Championships: Day 2'
 published: '2008-12-11'
 column_slug: event-coverage

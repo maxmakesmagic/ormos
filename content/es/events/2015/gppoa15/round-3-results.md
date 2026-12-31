@@ -2,7 +2,6 @@
 id: 29t2p7ax
 kind: event
 lang: es
-path: /es/events/2015/gppoa15/round-3-results
 title: Round 3 Results
 published: '2015-11-01'
 column_slug: null

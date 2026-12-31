@@ -2,7 +2,6 @@
 id: t8yvq06w
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/10-05-weighing-your-options
 title: Weighing Your Options
 published: '2005-10-05'
 column_slug: theplaysthething

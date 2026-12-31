@@ -2,7 +2,6 @@
 id: gnm2xfg7
 kind: event
 lang: en
-path: /en/events/2014/sealed-ktk-block-ptq-2014-11-04/sealed-ktk-block-ptq
 title: Sealed KTK Block PTQ
 published: '2014-11-04'
 column_slug: null

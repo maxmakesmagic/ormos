@@ -2,7 +2,6 @@
 id: 5dp7b0r3
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/12-11-eight-post
 title: Eight-Post
 published: '2006-12-11'
 column_slug: buildingonabudget

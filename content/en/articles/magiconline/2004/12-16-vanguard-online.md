@@ -2,7 +2,6 @@
 id: 71bgywe9
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/12-16-vanguard-online
 title: Vanguard Online
 published: '2004-12-16'
 column_slug: magiconline

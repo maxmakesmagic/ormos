@@ -2,7 +2,6 @@
 id: 5tp8xmf8
 kind: event
 lang: en
-path: /en/events/2003/amsterdam04/2004-pro-touramsterdam-qualifiers
 title: 2004 Pro Tour–Amsterdam Qualifiers
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: penss7e7
 kind: event
 lang: es
-path: /es/events/2012/gpmla12/grand-prix-manila-round-15-standings
 title: Grand Prix Manila Round 15 Standings
 published: '2012-06-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 64y7myt4
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-05-good-stuff-zoo
 title: Good Stuff Zoo
 published: '2010-04-05'
 column_slug: feature

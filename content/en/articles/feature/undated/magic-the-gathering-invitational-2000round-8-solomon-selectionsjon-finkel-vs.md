@@ -2,7 +2,6 @@
 id: b0m1175g
 kind: article
 lang: en
-path: /en/articles/feature/undated/magic-the-gathering-invitational-2000round-8-solomon-selectionsjon-finkel-vs
 title: 'Magic: The Gathering Invitational 2000Round 8 Solomon SelectionsJon Finkel
   vs. Chris Pikula'
 published: null

@@ -2,7 +2,6 @@
 id: jvwvb11b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hometown-hero-takes-the-gold
 title: Hometown Hero Takes the Gold
 published: null
 column_slug: event-coverage

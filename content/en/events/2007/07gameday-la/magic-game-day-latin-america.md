@@ -2,7 +2,6 @@
 id: 0fr6q482
 kind: event
 lang: en
-path: /en/events/2007/07gameday-la/magic-game-day-latin-america
 title: 'Magic Game Day: Latin America'
 published: null
 column_slug: null

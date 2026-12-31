@@ -2,7 +2,6 @@
 id: 2xhtz2bz
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-01-get-myrked
 title: Get Myrked!
 published: '2012-01-01'
 column_slug: arcana

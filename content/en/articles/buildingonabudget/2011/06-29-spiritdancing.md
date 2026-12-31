@@ -2,7 +2,6 @@
 id: t8162jzm
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/06-29-spiritdancing
 title: Spiritdancing
 published: '2011-06-29'
 column_slug: buildingonabudget

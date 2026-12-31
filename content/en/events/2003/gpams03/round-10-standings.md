@@ -2,7 +2,6 @@
 id: 027pk6av
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

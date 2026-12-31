@@ -2,7 +2,6 @@
 id: hgk6fvvf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/02-28-grand-prix-eindhoven-blog-day-2
 title: 'Grand Prix-Eindhoven Blog: Day 2'
 published: '2005-02-28'
 column_slug: event-coverage

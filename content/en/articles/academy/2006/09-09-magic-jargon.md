@@ -2,7 +2,6 @@
 id: nvw1kzbk
 kind: article
 lang: en
-path: /en/articles/academy/2006/09-09-magic-jargon
 title: Magic Jargon
 published: '2006-09-09'
 column_slug: academy

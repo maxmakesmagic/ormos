@@ -2,7 +2,6 @@
 id: pdss2wv5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-12-first-impressions-of-battle-for-zendikar
 title: First Impressions of Battle for Zendikar
 published: '2015-09-12'
 column_slug: event-coverage

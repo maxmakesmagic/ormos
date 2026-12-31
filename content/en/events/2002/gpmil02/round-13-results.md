@@ -2,7 +2,6 @@
 id: 00bvv9aw
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

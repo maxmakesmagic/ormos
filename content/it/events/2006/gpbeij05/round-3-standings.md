@@ -2,7 +2,6 @@
 id: nh7yt2bj
 kind: event
 lang: it
-path: /it/events/2006/gpbeij05/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7h6ptgfe
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/08-22-ixalan-rptq-decklists-osaka
 title: Ixalan RPTQ Decklists Osaka
 published: '2017-08-22'
 column_slug: rptq-top-8-decklists

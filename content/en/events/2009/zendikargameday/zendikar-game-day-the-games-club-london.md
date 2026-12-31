@@ -2,7 +2,6 @@
 id: 0vkn7cma
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-the-games-club-london
 title: 'Zendikar Game Day: The Games Club, London'
 published: null
 column_slug: null

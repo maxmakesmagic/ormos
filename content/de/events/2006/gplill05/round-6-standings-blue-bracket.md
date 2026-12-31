@@ -2,7 +2,6 @@
 id: b52by4qv
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-6-standings-blue-bracket
 title: Round 6 Standings (Blue Bracket)
 published: null
 column_slug: null

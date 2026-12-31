@@ -2,7 +2,6 @@
 id: zsy4k6k4
 kind: event
 lang: de
-path: /de/events/2014/gputr14/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2014-08-10'
 column_slug: null

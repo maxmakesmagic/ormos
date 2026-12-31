@@ -2,7 +2,6 @@
 id: jsem6sqe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-team-round-3-a-clean-sweep
 title: 'Team Round 3: A Clean Sweep'
 published: '2011-11-19'
 column_slug: event-coverage

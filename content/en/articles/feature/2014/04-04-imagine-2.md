@@ -2,7 +2,6 @@
 id: dx64ess8
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-04-imagine-2
 title: Imagine
 published: '2014-04-04'
 column_slug: feature

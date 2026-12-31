@@ -2,7 +2,6 @@
 id: mfv18h5q
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/05-15-mailbag
 title: Mailbag!
 published: '2015-05-15'
 column_slug: latestdevelopments

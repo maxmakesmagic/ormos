@@ -2,7 +2,6 @@
 id: zfqcks32
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2010/02-14-grand-prixoakland-round-13-standings
 title: 'Grand Prix–Oakland: Round 13 Standings'
 published: '2010-02-14'
 column_slug: event-coverage

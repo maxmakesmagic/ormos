@@ -2,7 +2,6 @@
 id: qpxe00w5
 kind: event
 lang: jav
-path: /jav/events/2010/gpkl10/grand-prixkuala-lumpur-round-9-results
 title: 'Grand Prix–Kuala Lumpur: Round 9 Results'
 published: '2010-03-14'
 column_slug: null

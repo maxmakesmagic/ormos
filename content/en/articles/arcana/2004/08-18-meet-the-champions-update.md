@@ -2,7 +2,6 @@
 id: hc6mwvaf
 kind: article
 lang: en
-path: /en/articles/arcana/2004/08-18-meet-the-champions-update
 title: Meet the Champions Update
 published: '2004-08-18'
 column_slug: arcana

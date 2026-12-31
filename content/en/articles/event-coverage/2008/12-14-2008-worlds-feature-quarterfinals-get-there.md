@@ -2,7 +2,6 @@
 id: cv3hwzvf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-14-2008-worlds-feature-quarterfinals-get-there
 title: '2008 Worlds Feature - Quarterfinals: “Get There!”'
 published: '2008-12-14'
 column_slug: event-coverage

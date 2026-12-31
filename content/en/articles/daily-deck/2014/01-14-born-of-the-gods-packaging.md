@@ -2,7 +2,6 @@
 id: pn3px9vb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-14-born-of-the-gods-packaging
 title: Born of the Gods Packaging
 published: '2014-01-14'
 column_slug: daily-deck

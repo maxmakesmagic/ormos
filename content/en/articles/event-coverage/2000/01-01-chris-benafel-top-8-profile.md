@@ -2,7 +2,6 @@
 id: g5c6sg1h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-chris-benafel-top-8-profile
 title: Chris Benafel Top 8 Profile
 published: '2000-01-01'
 column_slug: event-coverage

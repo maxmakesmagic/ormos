@@ -2,7 +2,6 @@
 id: e4twthhp
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-round-8-the-dragon-slayer
 title: '2010 Magic: The Gathering World Championships Round 8: The Dragon ... Slayer?'
 published: '2010-12-10'
 column_slug: null

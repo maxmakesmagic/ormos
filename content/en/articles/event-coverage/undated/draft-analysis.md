@@ -2,7 +2,6 @@
 id: mes05dhn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-analysis
 title: Draft Analysis
 published: null
 column_slug: event-coverage

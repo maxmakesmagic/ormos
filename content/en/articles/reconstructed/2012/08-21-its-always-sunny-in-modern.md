@@ -2,7 +2,6 @@
 id: dhf8v1fe
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/08-21-its-always-sunny-in-modern
 title: It's Always Sunny in Modern
 published: '2012-08-21'
 column_slug: reconstructed

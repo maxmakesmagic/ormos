@@ -2,7 +2,6 @@
 id: f4x0jw8c
 kind: event
 lang: sna
-path: /sna/events/2006/gpbeij05/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

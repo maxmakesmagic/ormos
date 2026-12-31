@@ -2,7 +2,6 @@
 id: q69vhbcq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-12-grand-prix-paris-round-9-green-pairings
 title: Grand Prix Paris Round 9 Green Pairings
 published: '2011-02-12'
 column_slug: event-coverage

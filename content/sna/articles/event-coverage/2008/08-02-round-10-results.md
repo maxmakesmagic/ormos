@@ -2,7 +2,6 @@
 id: 0h59pyzv
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/08-02-round-10-results
 title: Round 10 Results
 published: '2008-08-02'
 column_slug: event-coverage

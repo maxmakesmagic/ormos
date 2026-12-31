@@ -2,7 +2,6 @@
 id: 7ks26x4d
 kind: event
 lang: en
-path: /en/events/2005/usnat05/round-1-the-couple-that-plays-together-kate-stavola-vs-david-williams-pat
 title: 'Round 1: The Couple That Plays Together: Kate Stavola vs. David Williams /
   Pat Sullivan vs. Eugene Harvey'
 published: null

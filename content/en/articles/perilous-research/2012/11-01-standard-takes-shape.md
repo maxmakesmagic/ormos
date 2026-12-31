@@ -2,7 +2,6 @@
 id: vgb7mcpz
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/11-01-standard-takes-shape
 title: Standard Takes Shape
 published: '2012-11-01'
 column_slug: perilous-research

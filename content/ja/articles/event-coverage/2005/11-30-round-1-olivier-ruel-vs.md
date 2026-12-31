@@ -2,7 +2,6 @@
 id: 8q9bsfdr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-30-round-1-olivier-ruel-vs
 title: 'Round 1: Olivier Ruel（フランス） vs. 志村 一郎（茨城）'
 published: '2005-11-30'
 column_slug: event-coverage

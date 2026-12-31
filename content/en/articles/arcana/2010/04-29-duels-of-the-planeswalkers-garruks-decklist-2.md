@@ -2,7 +2,6 @@
 id: efhjccc9
 kind: article
 lang: en
-path: /en/articles/arcana/2010/04-29-duels-of-the-planeswalkers-garruks-decklist-2
 title: 'Duels of the Planeswalkers: Garruk''s Decklist'
 published: '2010-04-29'
 column_slug: arcana

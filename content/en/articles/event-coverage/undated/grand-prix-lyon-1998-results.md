@@ -2,7 +2,6 @@
 id: hcbbppnq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-lyon-1998-results
 title: Grand Prix Lyon 1998 Results
 published: null
 column_slug: event-coverage

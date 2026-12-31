@@ -2,7 +2,6 @@
 id: xdjv8ayx
 kind: event
 lang: de
-path: /de/events/2008/gpvie08/round-4-results-blue
 title: Round 4 Results (Blue)
 published: null
 column_slug: null

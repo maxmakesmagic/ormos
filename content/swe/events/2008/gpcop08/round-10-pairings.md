@@ -2,7 +2,6 @@
 id: ncrj2vse
 kind: event
 lang: swe
-path: /swe/events/2008/gpcop08/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6spj94cz
 kind: article
 lang: en
-path: /en/articles/feature/2016/03-10-question-marksepisode-3-shadows-over-wotc-over-innistrad
 title: 'Question Marks—Episode 3: Shadows over WOTC over Innistrad!'
 published: '2016-03-10'
 column_slug: feature

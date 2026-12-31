@@ -2,7 +2,6 @@
 id: 3192y1a6
 kind: article
 lang: en
-path: /en/articles/columns/undated/magic-story-archive
 title: Magic Story Archive
 published: null
 column_slug: columns

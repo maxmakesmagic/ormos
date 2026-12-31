@@ -2,7 +2,6 @@
 id: zjcz3fga
 kind: event
 lang: en
-path: /en/events/2013/gpkc13/grand-prix-kansas-city-round-11-results
 title: Grand Prix Kansas City Round 11 Results
 published: '2013-07-07'
 column_slug: null

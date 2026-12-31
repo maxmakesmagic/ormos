@@ -2,7 +2,6 @@
 id: 33ba1x73
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/06-13-the-birds-and-the-trees
 title: The Birds and the Trees
 published: '2007-06-13'
 column_slug: houseofcards

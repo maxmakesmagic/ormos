@@ -2,7 +2,6 @@
 id: 02ch7ycm
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-10-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s6nz09rk
 kind: event
 lang: jav
-path: /jav/events/2015/gpsha15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-05-17'
 column_slug: null

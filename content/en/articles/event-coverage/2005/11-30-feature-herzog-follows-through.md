@@ -2,7 +2,6 @@
 id: fmb2kwgr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-30-feature-herzog-follows-through
 title: 'Feature: Herzog Follows Through'
 published: '2005-11-30'
 column_slug: event-coverage

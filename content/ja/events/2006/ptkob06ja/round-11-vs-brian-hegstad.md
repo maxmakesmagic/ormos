@@ -2,7 +2,6 @@
 id: zm17n3gt
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-11-vs-brian-hegstad
 title: 'Round 11: 八十岡 翔太(神奈川) vs. Brian Hegstad(アメリカ)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: f51qj3yx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-10-12-ben-seck-vs-raffaele-lo-moro
 title: 'ラウンド 12: Ben Seck vs. Raffaele Lo Moro'
 published: '2003-05-10'
 column_slug: event-coverage

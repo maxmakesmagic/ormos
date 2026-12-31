@@ -2,7 +2,6 @@
 id: 6eannpw5
 kind: event
 lang: nl
-path: /nl/events/2015/gpcha15/final-standings
 title: FINAL STANDINGS
 published: '2015-06-16'
 column_slug: null

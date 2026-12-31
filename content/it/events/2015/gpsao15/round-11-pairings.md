@@ -2,7 +2,6 @@
 id: jt1tqzaa
 kind: event
 lang: it
-path: /it/events/2015/gpsao15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-05-03'
 column_slug: null

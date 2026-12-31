@@ -2,7 +2,6 @@
 id: p44yzbw3
 kind: event
 lang: nob
-path: /nob/events/2008/gpden08/2008-grand-prixdenver-round-2-standings
 title: 2008 Grand Prix–Denver Round 2 Standings
 published: null
 column_slug: null

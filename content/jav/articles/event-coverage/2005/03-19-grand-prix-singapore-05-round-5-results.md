@@ -2,7 +2,6 @@
 id: 2hv2xj0a
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2005/03-19-grand-prix-singapore-05-round-5-results
 title: Grand Prix Singapore 05 - Round 5 Results
 published: '2005-03-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 974j7ft0
 kind: event
 lang: en
-path: /en/events/2003/gpno03/round-9-eric-froehlich-vs-osyp-lebedowicz
 title: 'Round 9: Eric Froehlich vs. Osyp Lebedowicz'
 published: null
 column_slug: null

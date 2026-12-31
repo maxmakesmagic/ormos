@@ -2,7 +2,6 @@
 id: qfqjmkyk
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-11-bob-maher-vs-gabriel-nassif
 title: '決勝: Bob Maher vs Gabriel Nassif'
 published: '2003-05-11'
 column_slug: event-coverage

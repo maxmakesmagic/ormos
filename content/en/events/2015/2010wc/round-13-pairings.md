@@ -2,7 +2,6 @@
 id: a4yjxxx1
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-13-pairings
 title: Round 13 Pairings
 published: '2010-12-11'
 column_slug: null

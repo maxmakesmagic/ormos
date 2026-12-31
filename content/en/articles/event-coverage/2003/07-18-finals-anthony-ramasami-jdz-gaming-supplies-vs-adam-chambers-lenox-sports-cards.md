@@ -2,7 +2,6 @@
 id: 21w6adad
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-18-finals-anthony-ramasami-jdz-gaming-supplies-vs-adam-chambers-lenox-sports-cards
 title: 'Finals: Anthony Ramasami (JD’z Gaming Supplies) vs. Adam Chambers (Lenox Sports
   Cards)'
 published: '2003-07-18'

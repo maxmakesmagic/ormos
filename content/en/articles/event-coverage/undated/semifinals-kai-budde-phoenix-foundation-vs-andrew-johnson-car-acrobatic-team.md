@@ -2,7 +2,6 @@
 id: 7nha6ajk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinals-kai-budde-phoenix-foundation-vs-andrew-johnson-car-acrobatic-team
 title: 'Semifinals: Kai Budde (Phoenix Foundation) vs. Andrew Johnson (Car Acrobatic
   Team)'
 published: null

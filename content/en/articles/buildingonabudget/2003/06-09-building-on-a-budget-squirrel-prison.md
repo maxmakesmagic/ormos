@@ -2,7 +2,6 @@
 id: 45yychvc
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/06-09-building-on-a-budget-squirrel-prison
 title: Building On A Budget - Squirrel Prison
 published: '2003-06-09'
 column_slug: buildingonabudget

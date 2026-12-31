@@ -2,7 +2,6 @@
 id: mpjw7t7r
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-07-draft-viewer-4-7-2010
 title: 'Draft Viewer: 4/7/2010'
 published: '2010-04-07'
 column_slug: feature

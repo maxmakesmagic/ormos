@@ -2,7 +2,6 @@
 id: d6shbpne
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/02-04-round-2-results
 title: 'Round 2: Results'
 published: '2006-02-04'
 column_slug: event-coverage

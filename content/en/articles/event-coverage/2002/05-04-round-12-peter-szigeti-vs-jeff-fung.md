@@ -2,7 +2,6 @@
 id: vxht0ej0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-12-peter-szigeti-vs-jeff-fung
 title: 'Round 12: Peter Szigeti vs. Jeff Fung'
 published: '2002-05-04'
 column_slug: event-coverage

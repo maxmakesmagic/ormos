@@ -2,7 +2,6 @@
 id: gkq2k235
 kind: event
 lang: nob
-path: /nob/events/2013/wc13/magic-world-championship-round-5-results
 title: Magic World Championship Round 5 Results
 published: '2013-07-31'
 column_slug: null

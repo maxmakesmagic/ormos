@@ -2,7 +2,6 @@
 id: 01pwn5ww
 kind: event
 lang: it
-path: /it/events/2010/gpmad10/grand-prixmadrid-round-6-blue-results
 title: 'Grand Prix–Madrid: Round 6 Blue Results'
 published: '2010-02-27'
 column_slug: null

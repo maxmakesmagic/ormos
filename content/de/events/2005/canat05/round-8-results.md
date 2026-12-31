@@ -2,7 +2,6 @@
 id: nxyk5jsn
 kind: event
 lang: de
-path: /de/events/2005/canat05/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

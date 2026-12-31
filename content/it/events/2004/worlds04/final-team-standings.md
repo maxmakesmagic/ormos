@@ -2,7 +2,6 @@
 id: es21s055
 kind: event
 lang: it
-path: /it/events/2004/worlds04/final-team-standings
 title: Final Team Standings
 published: null
 column_slug: null

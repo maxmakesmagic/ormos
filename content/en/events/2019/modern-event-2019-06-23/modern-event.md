@@ -2,7 +2,6 @@
 id: tm5770mv
 kind: event
 lang: en
-path: /en/events/2019/modern-event-2019-06-23/modern-event
 title: Modern Event
 published: '2019-06-23'
 column_slug: null

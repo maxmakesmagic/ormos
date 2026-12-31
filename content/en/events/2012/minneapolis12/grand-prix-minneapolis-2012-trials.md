@@ -2,7 +2,6 @@
 id: 6c02rhzj
 kind: event
 lang: en
-path: /en/events/2012/minneapolis12/grand-prix-minneapolis-2012-trials
 title: Grand Prix Minneapolis 2012 Trials
 published: null
 column_slug: null

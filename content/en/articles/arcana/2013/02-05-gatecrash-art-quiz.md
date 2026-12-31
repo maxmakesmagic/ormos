@@ -2,7 +2,6 @@
 id: 0xy492cz
 kind: article
 lang: en
-path: /en/articles/arcana/2013/02-05-gatecrash-art-quiz
 title: Gatecrash Art Quiz
 published: '2013-02-05'
 column_slug: arcana

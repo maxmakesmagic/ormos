@@ -2,7 +2,6 @@
 id: 8qhm7h7z
 kind: event
 lang: nob
-path: /nob/events/2004/gpsen04/decks
 title: 'Decks:'
 published: null
 column_slug: null

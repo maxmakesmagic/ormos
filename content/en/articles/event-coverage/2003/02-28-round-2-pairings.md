@@ -2,7 +2,6 @@
 id: dn6hpwqa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-28-round-2-pairings
 title: Round 2 Pairings
 published: '2003-02-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vgs3jysw
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/07-06-theoretically-gaming
 title: Theoretically Gaming
 published: '2005-07-06'
 column_slug: seriousfun

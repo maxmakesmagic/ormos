@@ -2,7 +2,6 @@
 id: ym083hhq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/07-20-double-deal
 title: Double Deal
 published: '2020-07-20'
 column_slug: makingmagic

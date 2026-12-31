@@ -2,7 +2,6 @@
 id: e9s3wj4g
 kind: event
 lang: en
-path: /en/events/2019/gpvan18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-12-28'
 column_slug: null

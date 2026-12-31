@@ -2,7 +2,6 @@
 id: 1hkqyxa6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-round-10-results
 title: Round 10 Results
 published: '2005-03-12'
 column_slug: event-coverage

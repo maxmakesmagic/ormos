@@ -2,7 +2,6 @@
 id: 0djz28rm
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-7-raphael-levy-vs-jin-okamoto
 title: 'Round 7: Raphael Levy vs. Jin Okamoto'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: r55ky4sz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/11-11-food-for-thought
 title: Food for Thought
 published: '2008-11-11'
 column_slug: seriousfun

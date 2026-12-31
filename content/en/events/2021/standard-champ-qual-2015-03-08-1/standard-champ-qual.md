@@ -2,7 +2,6 @@
 id: 1egs7540
 kind: event
 lang: en
-path: /en/events/2021/standard-champ-qual-2015-03-08-1/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-03-08'
 column_slug: null

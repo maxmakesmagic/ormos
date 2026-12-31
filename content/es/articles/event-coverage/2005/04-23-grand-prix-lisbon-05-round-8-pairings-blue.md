@@ -2,7 +2,6 @@
 id: cexpnyj9
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/04-23-grand-prix-lisbon-05-round-8-pairings-blue
 title: Grand Prix Lisbon 05 - Round 8 Pairings (Blue)
 published: '2005-04-23'
 column_slug: event-coverage

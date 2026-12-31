@@ -2,7 +2,6 @@
 id: 9jharvw3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-22-grand-prix-copenhagen-winning-decklist
 title: Grand Prix Copenhagen Winning Decklist
 published: '2015-06-22'
 column_slug: daily-deck

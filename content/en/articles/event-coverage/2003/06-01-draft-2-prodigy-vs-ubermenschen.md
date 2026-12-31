@@ -2,7 +2,6 @@
 id: bjyh5n6m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-01-draft-2-prodigy-vs-ubermenschen
 title: 'Draft 2: Prodigy vs. Ubermenschen'
 published: '2003-06-01'
 column_slug: event-coverage

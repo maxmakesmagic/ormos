@@ -2,7 +2,6 @@
 id: p6bv1nvm
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-18-mono-white-quest
 title: Mono-White Quest
 published: '2011-02-18'
 column_slug: feature

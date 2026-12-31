@@ -2,7 +2,6 @@
 id: s4r26dct
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/05-15-arena-open-march-of-the-machine-limited-may-2021
 title: 'Arena Open: March of the Machine Limited, May 20–21'
 published: '2023-05-15'
 column_slug: mtg-arena

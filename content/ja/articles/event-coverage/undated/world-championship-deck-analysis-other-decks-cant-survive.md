@@ -2,7 +2,6 @@
 id: sx7f36e5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/world-championship-deck-analysis-other-decks-cant-survive
 title: World Championship Deck Analysis - Other Decks can't Survive?
 published: null
 column_slug: event-coverage

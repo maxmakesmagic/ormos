@@ -2,7 +2,6 @@
 id: tsdj3kt8
 kind: article
 lang: en
-path: /en/articles/feature/2002/03-22-flavoracle-submission-step-2
 title: FlavOracle Submission - Step 2
 published: '2002-03-22'
 column_slug: feature

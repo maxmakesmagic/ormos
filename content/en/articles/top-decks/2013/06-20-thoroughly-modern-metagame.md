@@ -2,7 +2,6 @@
 id: hsf75n6k
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/06-20-thoroughly-modern-metagame
 title: Thoroughly Modern Metagame
 published: '2013-06-20'
 column_slug: top-decks

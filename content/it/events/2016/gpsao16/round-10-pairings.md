@@ -2,7 +2,6 @@
 id: nm6as7f5
 kind: event
 lang: it
-path: /it/events/2016/gpsao16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-07-03'
 column_slug: null

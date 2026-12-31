@@ -2,7 +2,6 @@
 id: bmxbwmm3
 kind: article
 lang: en
-path: /en/articles/feature/2007/09-13-factsheet-tournament-information
 title: Factsheet Tournament Information
 published: '2007-09-13'
 column_slug: feature

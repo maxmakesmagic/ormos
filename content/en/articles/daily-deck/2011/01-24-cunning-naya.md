@@ -2,7 +2,6 @@
 id: q5pwxh66
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/01-24-cunning-naya
 title: Cunning Naya
 published: '2011-01-24'
 column_slug: daily-deck

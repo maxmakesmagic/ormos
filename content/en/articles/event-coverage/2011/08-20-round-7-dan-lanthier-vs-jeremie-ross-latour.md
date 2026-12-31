@@ -2,7 +2,6 @@
 id: qcdaws63
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-round-7-dan-lanthier-vs-jeremie-ross-latour
 title: Round 7 - Dan Lanthier vs Jeremie Ross-Latour
 published: '2011-08-20'
 column_slug: event-coverage

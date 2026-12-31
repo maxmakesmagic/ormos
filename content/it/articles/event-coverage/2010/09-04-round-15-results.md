@@ -2,7 +2,6 @@
 id: 0nc8dbwn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/09-04-round-15-results
 title: Round 15 Results
 published: '2010-09-04'
 column_slug: event-coverage

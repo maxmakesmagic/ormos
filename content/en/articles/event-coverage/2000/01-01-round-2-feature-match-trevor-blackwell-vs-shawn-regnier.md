@@ -2,7 +2,6 @@
 id: jjeefvt8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-trevor-blackwell-vs-shawn-regnier
 title: 'Round 2 Feature Match: Trevor Blackwell vs. Shawn Regnier'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bqm7s9y1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-30-grand-prix-miami-round-14-results
 title: Grand Prix Miami Round 14 Results
 published: '2013-06-30'
 column_slug: event-coverage

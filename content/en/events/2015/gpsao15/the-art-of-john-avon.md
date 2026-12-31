@@ -2,7 +2,6 @@
 id: 3zxjrerz
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/the-art-of-john-avon
 title: The Art of John Avon
 published: '2015-05-02'
 column_slug: null

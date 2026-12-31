@@ -2,7 +2,6 @@
 id: mna1732q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2004-grand-prix-brussels
 title: Live Coverage of 2004 Grand Prix Brussels
 published: null
 column_slug: event-coverage

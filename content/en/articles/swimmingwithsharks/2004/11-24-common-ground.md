@@ -2,7 +2,6 @@
 id: 2sg9vsgh
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/11-24-common-ground
 title: Common Ground
 published: '2004-11-24'
 column_slug: swimmingwithsharks

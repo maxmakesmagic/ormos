@@ -2,7 +2,6 @@
 id: tjr14nw3
 kind: event
 lang: nl
-path: /nl/events/2007/gpmelb05/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

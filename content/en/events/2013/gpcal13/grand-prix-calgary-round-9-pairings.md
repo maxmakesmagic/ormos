@@ -2,7 +2,6 @@
 id: d81kka0x
 kind: event
 lang: en
-path: /en/events/2013/gpcal13/grand-prix-calgary-round-9-pairings
 title: Grand Prix Calgary Round 9 Pairings
 published: '2013-07-28'
 column_slug: null

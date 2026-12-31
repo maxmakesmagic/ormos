@@ -2,7 +2,6 @@
 id: aejqd7aj
 kind: article
 lang: en
-path: /en/articles/arcana/2007/08-02-ichor-eyes-and-the-mask-of-yawgmoth
 title: Ichor Eyes and the Mask of Yawgmoth
 published: '2007-08-02'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: hehrec9z
 kind: event
 lang: en
-path: /en/events/2015/gppra15/covering-the-coverage-reporters-in-prague
 title: Covering the Coverage Reporters in Prague
 published: '2015-08-29'
 column_slug: null

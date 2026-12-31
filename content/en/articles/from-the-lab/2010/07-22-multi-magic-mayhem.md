@@ -2,7 +2,6 @@
 id: 16fscnbm
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/07-22-multi-magic-mayhem
 title: Multi-Magic Mayhem
 published: '2010-07-22'
 column_slug: from-the-lab

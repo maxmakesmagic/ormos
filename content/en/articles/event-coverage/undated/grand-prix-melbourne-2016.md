@@ -2,7 +2,6 @@
 id: v1pnpnhs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-melbourne-2016
 title: GRAND PRIX MELBOURNE 2016
 published: null
 column_slug: event-coverage

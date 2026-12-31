@@ -2,7 +2,6 @@
 id: 5wh4qac4
 kind: article
 lang: en
-path: /en/articles/organized-play/2018/07-19-team-series-championship-format
 title: Team Series Championship Format
 published: '2018-07-19'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: 3fd4vwtb
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-17-round-16-results
 title: ROUND 16 RESULTS
 published: '2014-05-17'
 column_slug: feature

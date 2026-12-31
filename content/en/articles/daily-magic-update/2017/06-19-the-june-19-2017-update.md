@@ -2,7 +2,6 @@
 id: bjyqhrye
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/06-19-the-june-19-2017-update
 title: The June 19, 2017 Update
 published: '2017-06-19'
 column_slug: daily-magic-update

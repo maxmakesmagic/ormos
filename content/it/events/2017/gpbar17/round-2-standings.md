@@ -2,7 +2,6 @@
 id: j2nj9m5f
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-03-11'
 column_slug: null

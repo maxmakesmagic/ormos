@@ -2,7 +2,6 @@
 id: 1x76enyp
 kind: event
 lang: en
-path: /en/events/2015/gpsan15/quick-questions-1-when-you-open-your-magic-origins-pool-what-do-hope-to-see
 title: 'Quick Questions #1: When you open your Magic Origins Pool, what do hope to
   see first?'
 published: '2015-08-29'

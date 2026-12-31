@@ -2,7 +2,6 @@
 id: v0sg36bk
 kind: event
 lang: nl
-path: /nl/events/2013/gpoak13/grand-prix-oakland-round-15-standings
 title: Grand Prix Oakland Round 15 Standings
 published: '2013-08-25'
 column_slug: null

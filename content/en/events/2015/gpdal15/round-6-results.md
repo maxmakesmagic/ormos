@@ -2,7 +2,6 @@
 id: yf93cke8
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-07-25'
 column_slug: null

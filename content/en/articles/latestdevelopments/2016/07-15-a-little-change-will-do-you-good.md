@@ -2,7 +2,6 @@
 id: 6vhdyvww
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/07-15-a-little-change-will-do-you-good
 title: A Little Change Will Do You Good
 published: '2016-07-15'
 column_slug: latestdevelopments

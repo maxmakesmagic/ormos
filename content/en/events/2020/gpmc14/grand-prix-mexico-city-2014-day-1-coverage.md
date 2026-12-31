@@ -2,7 +2,6 @@
 id: 6s9f9n4y
 kind: event
 lang: en
-path: /en/events/2020/gpmc14/grand-prix-mexico-city-2014-day-1-coverage
 title: Grand Prix Mexico City 2014 Day 1 Coverage
 published: '2014-02-15'
 column_slug: null

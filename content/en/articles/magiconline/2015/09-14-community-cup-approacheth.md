@@ -2,7 +2,6 @@
 id: r3q9ahny
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/09-14-community-cup-approacheth
 title: Community Cup Approacheth!
 published: '2015-09-14'
 column_slug: magiconline

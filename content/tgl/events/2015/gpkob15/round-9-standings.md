@@ -2,7 +2,6 @@
 id: e86crp1v
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkob15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-11-21'
 column_slug: null

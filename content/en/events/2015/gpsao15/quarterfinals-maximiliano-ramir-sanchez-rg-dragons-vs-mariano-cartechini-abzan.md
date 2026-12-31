@@ -2,7 +2,6 @@
 id: 19vdfg1s
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/quarterfinals-maximiliano-ramir-sanchez-rg-dragons-vs-mariano-cartechini-abzan
 title: 'Quarterfinals: Maximiliano Ramir Sanchez (RG Dragons) vs. Mariano Cartechini
   (Abzan)'
 published: '2015-05-03'

@@ -2,7 +2,6 @@
 id: anycbvpq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-09-round-19-team-pairings
 title: Round 19 Team Pairings
 published: '2003-08-09'
 column_slug: event-coverage

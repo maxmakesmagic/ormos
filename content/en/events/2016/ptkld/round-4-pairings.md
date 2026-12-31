@@ -2,7 +2,6 @@
 id: 8dtfm2q1
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-10-14'
 column_slug: null

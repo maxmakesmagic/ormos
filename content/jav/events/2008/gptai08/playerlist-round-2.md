@@ -2,7 +2,6 @@
 id: em4xv0j4
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/playerlist-round-2
 title: Playerlist Round 2
 published: '2008-11-27'
 column_slug: null

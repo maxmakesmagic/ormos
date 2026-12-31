@@ -2,7 +2,6 @@
 id: 27p4pdpw
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-21-wallpaper-of-the-week-iwamori-of-the-open-fist
 title: 'Wallpaper of the Week: Iwamori of the Open Fist'
 published: '2005-01-21'
 column_slug: arcana

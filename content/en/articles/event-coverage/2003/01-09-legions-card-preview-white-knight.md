@@ -2,7 +2,6 @@
 id: nc314va2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-09-legions-card-preview-white-knight
 title: 'Legions Card Preview: White Knight'
 published: '2003-01-09'
 column_slug: event-coverage

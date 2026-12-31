@@ -2,7 +2,6 @@
 id: 4nvr03s7
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-round-11-feature-match-greg-ogreenc-vs-brock-parker
 title: ROUND 11 FEATURE MATCH - GREG OGREENC VS. BROCK PARKER
 published: '2014-03-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: tpy103jh
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2007/03-18-round-15-standings
 title: Round 15 Standings
 published: '2007-03-18'
 column_slug: event-coverage

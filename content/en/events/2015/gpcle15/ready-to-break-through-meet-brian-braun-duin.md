@@ -2,7 +2,6 @@
 id: czp3zt3w
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/ready-to-break-through-meet-brian-braun-duin
 title: READY TO BREAK THROUGH - MEET BRIAN BRAUN-DUIN
 published: '2015-03-15'
 column_slug: null

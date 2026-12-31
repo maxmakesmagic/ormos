@@ -2,7 +2,6 @@
 id: n6cfshnp
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/07-08-mtg-arena-announcements-july-8-2024
 title: MTG Arena Announcements – July 8, 2024
 published: '2024-07-08'
 column_slug: mtg-arena

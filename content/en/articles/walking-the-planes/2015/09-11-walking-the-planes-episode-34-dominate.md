@@ -2,7 +2,6 @@
 id: 8ykzqsnm
 kind: article
 lang: en
-path: /en/articles/walking-the-planes/2015/09-11-walking-the-planes-episode-34-dominate
 title: 'Walking the Planes, Episode 34: "Dominate"'
 published: '2015-09-11'
 column_slug: walking-the-planes

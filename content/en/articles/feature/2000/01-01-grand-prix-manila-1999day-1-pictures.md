@@ -2,7 +2,6 @@
 id: rb9h66cd
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-manila-1999day-1-pictures
 title: Grand Prix-Manila 1999Day 1 Pictures
 published: '2000-01-01'
 column_slug: feature

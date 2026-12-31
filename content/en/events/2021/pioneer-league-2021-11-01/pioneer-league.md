@@ -2,7 +2,6 @@
 id: vetrjg2m
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2021-11-01/pioneer-league
 title: Pioneer League
 published: '2021-11-01'
 column_slug: null

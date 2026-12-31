@@ -2,7 +2,6 @@
 id: xwj5nt9c
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/xwj5nt9c
 title: レギオン・リミテッドレビュー：青
 published: null
 column_slug: event-coverage

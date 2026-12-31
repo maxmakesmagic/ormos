@@ -2,7 +2,6 @@
 id: fdf7r5xx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/fdf7r5xx
 title: レギオン対応スタンダード：エルフ単
 published: null
 column_slug: event-coverage

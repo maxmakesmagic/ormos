@@ -2,7 +2,6 @@
 id: 0ns7kqt4
 kind: event
 lang: ind
-path: /ind/events/2002/gpkl02/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 252v49yd
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/07-09-demonic-hordes
 title: Demonic Hordes
 published: '2004-07-09'
 column_slug: buildingonabudget

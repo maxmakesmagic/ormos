@@ -2,7 +2,6 @@
 id: 672vw8qk
 kind: event
 lang: en
-path: /en/events/2015/gpmia15/quarterfinals-daniel-cecchetti-vs-brian-lee
 title: 'Quarterfinals: Daniel Cecchetti vs. Brian Lee'
 published: '2015-03-08'
 column_slug: null

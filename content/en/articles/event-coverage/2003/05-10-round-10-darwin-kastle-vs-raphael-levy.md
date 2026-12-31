@@ -2,7 +2,6 @@
 id: p14smxzj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-10-round-10-darwin-kastle-vs-raphael-levy
 title: 'Round 10: Darwin Kastle vs. Raphael Levy'
 published: '2003-05-10'
 column_slug: event-coverage

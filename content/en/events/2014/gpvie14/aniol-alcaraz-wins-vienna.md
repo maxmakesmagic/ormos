@@ -2,7 +2,6 @@
 id: e01e0av5
 kind: event
 lang: en
-path: /en/events/2014/gpvie14/aniol-alcaraz-wins-vienna
 title: Aniol Alcaraz Wins Vienna
 published: '2014-03-23'
 column_slug: null

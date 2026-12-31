@@ -2,7 +2,6 @@
 id: m89hxkah
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-18-katsuhiro-mori-vs-frank-karsten
 title: 'Round 18: Katsuhiro Mori vs. Frank Karsten'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g9jc8w1t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-28-the-modern-aftermath
 title: The Modern Aftermath
 published: '2014-03-28'
 column_slug: event-coverage

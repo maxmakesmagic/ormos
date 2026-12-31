@@ -2,7 +2,6 @@
 id: 8gmx5czy
 kind: event
 lang: en
-path: /en/events/2013/gpcha13/grand-prix-charlotte-green-round-5-results
 title: Grand Prix Charlotte Green Round 5 Results
 published: '2013-02-23'
 column_slug: null

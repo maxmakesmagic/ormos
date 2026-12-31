@@ -2,7 +2,6 @@
 id: gywvgzdk
 kind: event
 lang: de
-path: /de/events/2008/gernat08/results-round-5
 title: Results Round 5
 published: '2008-08-29'
 column_slug: null

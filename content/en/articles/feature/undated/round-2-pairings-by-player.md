@@ -2,7 +2,6 @@
 id: wsxw76zn
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-2-pairings-by-player
 title: Round 2 Pairings by Player
 published: null
 column_slug: feature

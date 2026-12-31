@@ -2,7 +2,6 @@
 id: kmh7kp8t
 kind: event
 lang: es
-path: /es/events/2007/ptval07/ronda-12-emilio-lopez-esp-vs-gabriel-schwartz-usa
 title: 'Ronda 12: Emilio López (ESP) vs Gabriel Schwartz (USA)'
 published: null
 column_slug: null

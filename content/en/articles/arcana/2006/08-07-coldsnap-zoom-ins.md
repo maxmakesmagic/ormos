@@ -2,7 +2,6 @@
 id: 15h38gj3
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-07-coldsnap-zoom-ins
 title: Coldsnap Zoom-Ins
 published: '2006-08-07'
 column_slug: arcana

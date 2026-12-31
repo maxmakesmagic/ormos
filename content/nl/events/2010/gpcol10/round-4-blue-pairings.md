@@ -2,7 +2,6 @@
 id: nkhvjgq3
 kind: event
 lang: nl
-path: /nl/events/2010/gpcol10/round-4-blue-pairings
 title: Round 4 Blue Pairings
 published: '2010-07-31'
 column_slug: null

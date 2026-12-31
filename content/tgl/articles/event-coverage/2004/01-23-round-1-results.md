@@ -2,7 +2,6 @@
 id: hwxpkhbv
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/01-23-round-1-results
 title: Round 1 Results
 published: '2004-01-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 86x9qsjd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-round-13-dan-clegg-vs-jeff-fung
 title: 'Round 13: Dan Clegg vs. Jeff Fung'
 published: '2002-02-24'
 column_slug: event-coverage

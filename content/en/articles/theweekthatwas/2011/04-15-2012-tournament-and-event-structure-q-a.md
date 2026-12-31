@@ -2,7 +2,6 @@
 id: 9t8apvn6
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/04-15-2012-tournament-and-event-structure-q-a
 title: "2012 Tournament and Event Structure Q \x1A A"
 published: '2011-04-15'
 column_slug: theweekthatwas

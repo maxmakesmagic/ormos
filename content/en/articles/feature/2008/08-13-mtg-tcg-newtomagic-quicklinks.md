@@ -2,7 +2,6 @@
 id: fn2kewd6
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-13-mtg-tcg-newtomagic-quicklinks
 title: mtg_tcg_newtomagic_quicklinks
 published: '2008-08-13'
 column_slug: feature

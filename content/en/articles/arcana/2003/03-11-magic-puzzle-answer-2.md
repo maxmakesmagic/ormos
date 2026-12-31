@@ -2,7 +2,6 @@
 id: 63g6ajch
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-11-magic-puzzle-answer-2
 title: 'Magic puzzle answer #2'
 published: '2003-03-11'
 column_slug: arcana

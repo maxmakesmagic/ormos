@@ -2,7 +2,6 @@
 id: eg7bskxb
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2014-10-12'
 column_slug: null

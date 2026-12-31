@@ -2,7 +2,6 @@
 id: 2r831jj6
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/01-25-alchemy-rebalancing-for-january-27-2022
 title: Alchemy Rebalancing for January 27, 2022
 published: '2022-01-25'
 column_slug: mtg-arena

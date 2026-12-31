@@ -2,7 +2,6 @@
 id: deqdhbcn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-19-pro-tour-born-of-the-gods-statistics-lifetime-by-format
 title: 'Pro Tour Born of the Gods Statistics: Lifetime by Format'
 published: '2014-02-19'
 column_slug: daily-deck

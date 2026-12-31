@@ -2,7 +2,6 @@
 id: efzf47w9
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/08-10-the-way-of-the-melee
 title: The Way of the Melee
 published: '2007-08-10'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: k2zyxw0a
 kind: event
 lang: nob
-path: /nob/events/2007/gpmas07/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

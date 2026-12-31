@@ -2,7 +2,6 @@
 id: ffmqxra6
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/the-last-chance-qualifier
 title: The Last Chance Qualifier
 published: null
 column_slug: null

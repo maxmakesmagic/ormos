@@ -2,7 +2,6 @@
 id: 7nw3jtsj
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/3-vs
 title: ラウンド 3 深田崇聖vs. 池田剛
 published: '2002-05-31'
 column_slug: null

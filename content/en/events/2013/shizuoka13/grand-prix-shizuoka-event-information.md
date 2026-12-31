@@ -2,7 +2,6 @@
 id: 4t099fjk
 kind: event
 lang: en
-path: /en/events/2013/shizuoka13/grand-prix-shizuoka-event-information
 title: Grand Prix Shizuoka Event Information
 published: null
 column_slug: null

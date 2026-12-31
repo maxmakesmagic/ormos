@@ -2,7 +2,6 @@
 id: 5enqprd4
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/07-28-magic-online-announcements-july-28-2015
 title: Magic Online Announcements July 28, 2015
 published: '2015-07-28'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: y03h56qy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-feature-match-tom-guevin-usa-vs-igor-frayman-usa
 title: 'Round 6 Feature Match: Tom Guevin (USA) vs. Igor Frayman (USA)'
 published: '2000-01-01'
 column_slug: event-coverage

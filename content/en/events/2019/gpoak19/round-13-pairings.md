@@ -2,7 +2,6 @@
 id: 4hvszckp
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-13-pairings
 title: Round 13 Pairings
 published: '2019-01-03'
 column_slug: null

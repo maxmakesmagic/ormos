@@ -2,7 +2,6 @@
 id: g9apj0nd
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-4-blink-and-youll-miss-it
 title: 'Round 4: Blink and You''ll Miss It'
 published: null
 column_slug: null

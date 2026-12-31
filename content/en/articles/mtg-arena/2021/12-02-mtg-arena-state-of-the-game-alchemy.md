@@ -2,7 +2,6 @@
 id: t71jdwzp
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/12-02-mtg-arena-state-of-the-game-alchemy
 title: 'MTG Arena: State of the Game – Alchemy'
 published: '2021-12-02'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: haanqhgt
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/03-31-draft-gtc-gtc-gtc-mocs-523051813
 title: 'Draft GTC GTC GTC MOCS #523051813'
 published: '2013-03-31'
 column_slug: magic-online-results

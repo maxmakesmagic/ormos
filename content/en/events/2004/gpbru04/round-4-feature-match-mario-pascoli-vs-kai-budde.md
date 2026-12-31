@@ -2,7 +2,6 @@
 id: g2wr0q81
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/round-4-feature-match-mario-pascoli-vs-kai-budde
 title: 'Round 4 Feature Match: Mario Pascoli vs. Kai Budde'
 published: null
 column_slug: null

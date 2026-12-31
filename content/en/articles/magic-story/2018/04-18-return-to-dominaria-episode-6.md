@@ -2,7 +2,6 @@
 id: a0712an2
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/04-18-return-to-dominaria-episode-6
 title: 'Return to Dominaria: Episode 6'
 published: '2018-04-18'
 column_slug: magic-story

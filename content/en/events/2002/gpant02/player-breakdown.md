@@ -2,7 +2,6 @@
 id: w27cprdm
 kind: event
 lang: en
-path: /en/events/2002/gpant02/player-breakdown
 title: Player Breakdown
 published: null
 column_slug: null

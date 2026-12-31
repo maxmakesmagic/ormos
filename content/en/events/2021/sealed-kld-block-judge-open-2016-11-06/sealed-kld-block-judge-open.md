@@ -2,7 +2,6 @@
 id: zzagvmmp
 kind: event
 lang: en
-path: /en/events/2021/sealed-kld-block-judge-open-2016-11-06/sealed-kld-block-judge-open
 title: Sealed KLD Block Judge Open
 published: '2016-11-06'
 column_slug: null

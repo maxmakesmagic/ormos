@@ -2,7 +2,6 @@
 id: sr2qtezj
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-29-the-growth-mindset
 title: The Growth Mindset
 published: '2008-07-29'
 column_slug: feature

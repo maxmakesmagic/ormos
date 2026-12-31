@@ -2,7 +2,6 @@
 id: f8ejpsdm
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-09-wallpaper-of-the-week-endless-ranks-of-the-dead
 title: 'Wallpaper of the Week: Endless Ranks of the Dead'
 published: '2011-09-09'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: g5efszgv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-jeff-cunningham
 title: 'Top 8: Jeff Cunningham'
 published: '2000-01-01'
 column_slug: event-coverage

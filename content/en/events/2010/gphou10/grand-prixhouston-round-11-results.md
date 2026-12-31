@@ -2,7 +2,6 @@
 id: 1ztx0xng
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-11-results
 title: 'Grand Prix–Houston: Round 11 Results'
 published: '2010-04-03'
 column_slug: null

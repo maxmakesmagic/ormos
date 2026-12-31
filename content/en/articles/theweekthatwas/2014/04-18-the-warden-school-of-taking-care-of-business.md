@@ -2,7 +2,6 @@
 id: 578ka5me
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/04-18-the-warden-school-of-taking-care-of-business
 title: The Warden School of Taking Care of Business
 published: '2014-04-18'
 column_slug: theweekthatwas

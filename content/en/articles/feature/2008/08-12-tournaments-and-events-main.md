@@ -2,7 +2,6 @@
 id: sj5ft1h7
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-12-tournaments-and-events-main
 title: Tournaments and Events Main
 published: '2008-08-12'
 column_slug: feature

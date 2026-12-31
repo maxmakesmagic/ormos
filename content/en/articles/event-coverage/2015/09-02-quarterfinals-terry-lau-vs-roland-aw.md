@@ -2,7 +2,6 @@
 id: nd1v5dea
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinals-terry-lau-vs-roland-aw
 title: 'Quarterfinals: Terry Lau vs. Roland Aw'
 published: '2015-09-02'
 column_slug: event-coverage

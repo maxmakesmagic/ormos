@@ -2,7 +2,6 @@
 id: anxxpwaf
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/12-11-an-open-letter-to-spike
 title: An Open Letter to Spike
 published: '2009-12-11'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: h3e1w3vw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-29-grand-prix-beijing-2014-coverage-round-12-results
 title: Grand Prix Beijing 2014 Coverage Round 12 Results
 published: '2014-03-29'
 column_slug: event-coverage

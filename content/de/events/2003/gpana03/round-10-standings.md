@@ -2,7 +2,6 @@
 id: jj8x5r2j
 kind: event
 lang: de
-path: /de/events/2003/gpana03/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

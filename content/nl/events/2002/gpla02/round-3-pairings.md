@@ -2,7 +2,6 @@
 id: 67y40gth
 kind: event
 lang: nl
-path: /nl/events/2002/gpla02/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: e6dd19e4
 kind: article
 lang: en
-path: /en/articles/duelist-picks-and-tricks/1999/36-picks-tricks
 title: Picks & Tricks
 published: '1999'
 column_slug: duelist-picks-and-tricks

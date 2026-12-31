@@ -2,7 +2,6 @@
 id: zeqkrdtj
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/11-14-title
 title: Extended Thoughts
 published: '2003-11-14'
 column_slug: latestdevelopments

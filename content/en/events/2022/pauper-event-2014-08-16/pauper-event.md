@@ -2,7 +2,6 @@
 id: 9za6wvc3
 kind: event
 lang: en
-path: /en/events/2022/pauper-event-2014-08-16/pauper-event
 title: Pauper Event
 published: '2014-08-16'
 column_slug: null

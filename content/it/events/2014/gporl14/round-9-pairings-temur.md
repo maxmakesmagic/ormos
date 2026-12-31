@@ -2,7 +2,6 @@
 id: 3n25n0eq
 kind: event
 lang: it
-path: /it/events/2014/gporl14/round-9-pairings-temur
 title: ROUND 9 PAIRINGS - TEMUR
 published: '2014-10-05'
 column_slug: null

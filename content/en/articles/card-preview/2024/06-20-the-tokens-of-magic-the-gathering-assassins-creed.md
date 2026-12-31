@@ -2,7 +2,6 @@
 id: pr2x5dpw
 kind: article
 lang: en
-path: /en/articles/card-preview/2024/06-20-the-tokens-of-magic-the-gathering-assassins-creed
 title: 'The Tokens of Magic: The Gathering® – Assassin''s Creed®'
 published: '2024-06-20'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: x5sfckyt
 kind: event
 lang: dan
-path: /dan/events/2020/competitive-modern-constructed-league-2019-04-12/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2019-04-12'
 column_slug: null

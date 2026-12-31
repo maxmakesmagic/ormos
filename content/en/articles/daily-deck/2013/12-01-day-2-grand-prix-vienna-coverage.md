@@ -2,7 +2,6 @@
 id: wt7ek2ab
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-01-day-2-grand-prix-vienna-coverage
 title: Day 2 Grand Prix Vienna Coverage
 published: '2013-12-01'
 column_slug: daily-deck

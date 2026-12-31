@@ -2,7 +2,6 @@
 id: 4tegsza6
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/the-undefeated-of-day-1
 title: THE UNDEFEATED OF DAY 1
 published: '2014-11-01'
 column_slug: null

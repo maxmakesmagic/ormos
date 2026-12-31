@@ -2,7 +2,6 @@
 id: csq47x4s
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/08-02-round-13-results
 title: Round 13 Results
 published: '2008-08-02'
 column_slug: event-coverage

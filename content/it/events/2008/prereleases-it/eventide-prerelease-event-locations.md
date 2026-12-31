@@ -2,7 +2,6 @@
 id: 3w5aw807
 kind: event
 lang: it
-path: /it/events/2008/prereleases-it/eventide-prerelease-event-locations
 title: Eventide Prerelease Event Locations
 published: null
 column_slug: null

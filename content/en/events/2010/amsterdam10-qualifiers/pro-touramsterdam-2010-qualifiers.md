@@ -2,7 +2,6 @@
 id: yszez8g4
 kind: event
 lang: en
-path: /en/events/2010/amsterdam10-qualifiers/pro-touramsterdam-2010-qualifiers
 title: Pro Tour–Amsterdam 2010 Qualifiers
 published: null
 column_slug: null

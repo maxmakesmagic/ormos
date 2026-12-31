@@ -2,7 +2,6 @@
 id: b32nb9fw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-23-birthing-a-new-archetype
 title: Birthing a New Archetype
 published: '2014-01-23'
 column_slug: daily-deck

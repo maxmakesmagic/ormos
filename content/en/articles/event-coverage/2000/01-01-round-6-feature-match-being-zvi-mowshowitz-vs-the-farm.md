@@ -2,7 +2,6 @@
 id: 4j1qkdzd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-feature-match-being-zvi-mowshowitz-vs-the-farm
 title: 'Round 6 Feature Match: Being Zvi Mowshowitz vs. The Farm'
 published: '2000-01-01'
 column_slug: event-coverage

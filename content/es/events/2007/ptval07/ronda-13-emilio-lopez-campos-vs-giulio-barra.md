@@ -2,7 +2,6 @@
 id: 0hfe3ky1
 kind: event
 lang: es
-path: /es/events/2007/ptval07/ronda-13-emilio-lopez-campos-vs-giulio-barra
 title: 'Ronda 13: Emilio Lopez Campos vs. Giulio Barra'
 published: null
 column_slug: null

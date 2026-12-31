@@ -2,7 +2,6 @@
 id: t1cbw7df
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

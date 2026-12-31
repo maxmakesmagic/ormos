@@ -2,7 +2,6 @@
 id: a16xa8vp
 kind: event
 lang: en
-path: /en/events/2015/gpatc15/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-05-09'
 column_slug: null

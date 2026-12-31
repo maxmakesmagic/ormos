@@ -2,7 +2,6 @@
 id: p8yvzx20
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2015-02-22'
 column_slug: null

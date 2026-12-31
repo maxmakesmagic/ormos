@@ -2,7 +2,6 @@
 id: c9c9cb5z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-03-round-22-team-pairings
 title: Round 22 (Team) Pairings
 published: '2005-12-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5m1vrsta
 kind: event
 lang: en
-path: /en/events/2014/gpmad14/bringing-magic-to-life
 title: BRINGING MAGIC TO LIFE
 published: '2014-11-15'
 column_slug: null

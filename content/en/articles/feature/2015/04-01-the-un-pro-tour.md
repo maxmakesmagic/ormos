@@ -2,7 +2,6 @@
 id: c1bgajg9
 kind: article
 lang: en
-path: /en/articles/feature/2015/04-01-the-un-pro-tour
 title: The Un-Pro Tour!
 published: '2015-04-01'
 column_slug: feature

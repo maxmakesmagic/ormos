@@ -2,7 +2,6 @@
 id: sca2q74y
 kind: event
 lang: es
-path: /es/events/2009/spnat09/round-7-results
 title: Round 7 Results
 published: '2009-07-18'
 column_slug: null

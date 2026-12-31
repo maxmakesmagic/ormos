@@ -2,7 +2,6 @@
 id: bdrgvm9k
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-26-round-7-results
 title: Round 7 Results
 published: '2008-07-26'
 column_slug: event-coverage

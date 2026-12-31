@@ -2,7 +2,6 @@
 id: c3d1s9gg
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-11-kenichi-fujita-vs-makihito-mihara
 title: 'Round 11: Ken''ichi Fujita vs. Makihito Mihara'
 published: null
 column_slug: null

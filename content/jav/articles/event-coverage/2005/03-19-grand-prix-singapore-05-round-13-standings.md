@@ -2,7 +2,6 @@
 id: n2gvhght
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2005/03-19-grand-prix-singapore-05-round-13-standings
 title: Grand Prix Singapore 05 - Round 13 Standings
 published: '2005-03-19'
 column_slug: event-coverage

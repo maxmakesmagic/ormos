@@ -2,7 +2,6 @@
 id: 2gqc5x7a
 kind: event
 lang: cat
-path: /cat/events/2014/sss14/super-sunday-series-championship-round-7-pairings
 title: Super Sunday Series Championship Round 7 Pairings
 published: '2014-02-09'
 column_slug: null

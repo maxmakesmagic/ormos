@@ -2,7 +2,6 @@
 id: agfsc4ts
 kind: event
 lang: en
-path: /en/events/2005/canat05/jason-olynyk-leads-canadian-rat-pack-to-worlds
 title: Jason Olynyk Leads Canadian Rat Pack to Worlds!
 published: '2005-08-12'
 column_slug: null

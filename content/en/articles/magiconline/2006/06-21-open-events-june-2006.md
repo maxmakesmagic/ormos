@@ -2,7 +2,6 @@
 id: er579dpn
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/06-21-open-events-june-2006
 title: Open Events – June 2006
 published: '2006-06-21'
 column_slug: magiconline

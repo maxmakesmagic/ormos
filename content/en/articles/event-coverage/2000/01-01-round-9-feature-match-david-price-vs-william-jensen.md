@@ -2,7 +2,6 @@
 id: 61my02zy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-david-price-vs-william-jensen
 title: 'Round 9 Feature Match: David Price vs. William Jensen'
 published: '2000-01-01'
 column_slug: event-coverage

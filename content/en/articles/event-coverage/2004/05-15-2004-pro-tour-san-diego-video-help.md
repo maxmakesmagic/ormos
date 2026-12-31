@@ -2,7 +2,6 @@
 id: m5k0vdfk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-15-2004-pro-tour-san-diego-video-help
 title: 2004 Pro Tour San Diego Video Help
 published: '2004-05-15'
 column_slug: event-coverage

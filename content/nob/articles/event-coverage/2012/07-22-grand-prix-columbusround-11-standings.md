@@ -2,7 +2,6 @@
 id: 8bknaxac
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/07-22-grand-prix-columbusround-11-standings
 title: Grand Prix ColumbusRound 11 Standings
 published: '2012-07-22'
 column_slug: event-coverage

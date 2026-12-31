@@ -2,7 +2,6 @@
 id: yek5q1b8
 kind: article
 lang: en
-path: /en/articles/inside-magic-online/2004/02-10-back-in-the-fold-2
 title: Back In The Fold
 published: '2004-02-10'
 column_slug: inside-magic-online

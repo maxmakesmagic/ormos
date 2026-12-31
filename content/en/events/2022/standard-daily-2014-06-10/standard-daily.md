@@ -2,7 +2,6 @@
 id: z49e5zzj
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2014-06-10/standard-daily
 title: Standard Daily
 published: '2014-06-10'
 column_slug: null

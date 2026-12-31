@@ -2,7 +2,6 @@
 id: 5ssrs579
 kind: event
 lang: en
-path: /en/events/2016/gpsao16/grand-prix-sao-paulo-2016-timeline
 title: Grand Prix São Paulo 2016 Timeline
 published: '2016-07-04'
 column_slug: null

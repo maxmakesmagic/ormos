@@ -2,7 +2,6 @@
 id: hvsfqjrm
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/round-7-hold-me-close-electromancer
 title: 'Round 7: Hold Me Close, Electromancer'
 published: '2012-10-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xw30fk9j
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-aether-revolt-player-invitation-list
 title: Pro Tour Aether Revolt Player Invitation List
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mxtmvm2j
 kind: event
 lang: en
-path: /en/events/2012/gpvan12/grand-prix-vancouver-round-10-pairings
 title: Grand Prix Vancouver Round 10 Pairings
 published: '2012-06-24'
 column_slug: null

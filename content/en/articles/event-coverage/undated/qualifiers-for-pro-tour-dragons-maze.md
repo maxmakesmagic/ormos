@@ -2,7 +2,6 @@
 id: 958hm6q2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/qualifiers-for-pro-tour-dragons-maze
 title: Qualifiers for Pro Tour Dragon's Maze
 published: null
 column_slug: event-coverage

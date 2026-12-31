@@ -2,7 +2,6 @@
 id: 0p7qnfj8
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/2003-2004-player-of-the-year-race
 title: 2003-2004 Player of the Year Race
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yetdnzbd
 kind: event
 lang: en
-path: /en/events/2015/gpsev15/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2015-02-15'
 column_slug: null

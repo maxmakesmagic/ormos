@@ -2,7 +2,6 @@
 id: r7esr966
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-23-core-set-changes-begin-summer-2009
 title: Core Set Changes Begin Summer 2009
 published: '2009-02-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: t3mybh0m
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-12-17-steve-rubin-vs-6-jacob-wilson
 title: 'Round 12: (17) Steve Rubin vs. (6) Jacob Wilson'
 published: '2015-08-29'
 column_slug: null

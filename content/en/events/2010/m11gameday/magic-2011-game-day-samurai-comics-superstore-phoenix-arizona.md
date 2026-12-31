@@ -2,7 +2,6 @@
 id: bfacywpc
 kind: event
 lang: en
-path: /en/events/2010/m11gameday/magic-2011-game-day-samurai-comics-superstore-phoenix-arizona
 title: 'Magic 2011 Game Day: Samurai Comics Superstore, Phoenix, Arizona'
 published: null
 column_slug: null

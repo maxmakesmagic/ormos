@@ -2,7 +2,6 @@
 id: 3prwsxmg
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-01-mechanically-inclined
 title: Mechanically Inclined
 published: '2009-06-01'
 column_slug: feature

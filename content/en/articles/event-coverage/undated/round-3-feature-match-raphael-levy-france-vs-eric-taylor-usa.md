@@ -2,7 +2,6 @@
 id: v5ghaasa
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-feature-match-raphael-levy-france-vs-eric-taylor-usa
 title: 'Round 3 Feature Match: Raphael Levy (France) vs. Eric Taylor (USA)'
 published: null
 column_slug: event-coverage

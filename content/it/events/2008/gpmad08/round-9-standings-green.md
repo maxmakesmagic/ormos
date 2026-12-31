@@ -2,7 +2,6 @@
 id: t039fws1
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-9-standings-green
 title: Round 9 Standings (Green)
 published: null
 column_slug: null

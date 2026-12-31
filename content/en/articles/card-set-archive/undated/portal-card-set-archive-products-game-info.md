@@ -2,7 +2,6 @@
 id: xf3sxpqb
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/portal-card-set-archive-products-game-info
 title: PORTAL - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

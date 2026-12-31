@@ -2,7 +2,6 @@
 id: 04wdaw6d
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

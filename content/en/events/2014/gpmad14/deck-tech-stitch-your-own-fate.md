@@ -2,7 +2,6 @@
 id: 62vmwe3j
 kind: event
 lang: en
-path: /en/events/2014/gpmad14/deck-tech-stitch-your-own-fate
 title: 'DECK TECH: STITCH YOUR OWN FATE'
 published: '2014-11-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hjhh4p0j
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/08-19-circle-of-protection-magic-online
 title: 'Circle of Protection: Magic Online'
 published: '2002-08-19'
 column_slug: magiconline

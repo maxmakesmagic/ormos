@@ -2,7 +2,6 @@
 id: b6w1hwfn
 kind: event
 lang: nl
-path: /nl/events/2010/usnat10/round-14-standings
 title: Round 14 Standings
 published: '2010-08-20'
 column_slug: null

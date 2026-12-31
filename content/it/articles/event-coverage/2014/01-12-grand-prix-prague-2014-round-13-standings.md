@@ -2,7 +2,6 @@
 id: rbab8epb
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/01-12-grand-prix-prague-2014-round-13-standings
 title: Grand Prix Prague 2014 Round 13 Standings
 published: '2014-01-12'
 column_slug: event-coverage

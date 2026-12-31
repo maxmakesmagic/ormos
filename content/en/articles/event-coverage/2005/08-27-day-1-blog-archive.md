@@ -2,7 +2,6 @@
 id: 22xkfwvc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-27-day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2005-08-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tnc04a6a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-03-2004-champs-ehime-ken
 title: '2004 Champs: Ehime-ken'
 published: '2004-11-03'
 column_slug: event-coverage

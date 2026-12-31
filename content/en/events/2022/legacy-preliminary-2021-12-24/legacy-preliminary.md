@@ -2,7 +2,6 @@
 id: 3x9p0haa
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2021-12-24/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-12-24'
 column_slug: null

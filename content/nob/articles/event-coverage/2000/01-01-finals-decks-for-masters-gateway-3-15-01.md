@@ -2,7 +2,6 @@
 id: x9ap73x2
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2000/01-01-finals-decks-for-masters-gateway-3-15-01
 title: Finals Decks for Masters Gateway, 3/15/01
 published: '2000-01-01'
 column_slug: event-coverage

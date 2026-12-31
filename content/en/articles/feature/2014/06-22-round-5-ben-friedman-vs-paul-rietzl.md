@@ -2,7 +2,6 @@
 id: fvcea0bh
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-22-round-5-ben-friedman-vs-paul-rietzl
 title: 'Round 5: Ben Friedman vs. Paul Rietzl'
 published: '2014-06-22'
 column_slug: feature

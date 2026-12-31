@@ -2,7 +2,6 @@
 id: 2njj0wxg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-round-1-anton-jonsson-vs-tomi-walamies
 title: 'Round 1: Anton Jonsson vs. Tomi Walamies'
 published: '2003-05-08'
 column_slug: event-coverage

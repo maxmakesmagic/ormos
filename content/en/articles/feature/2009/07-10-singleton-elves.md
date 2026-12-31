@@ -2,7 +2,6 @@
 id: zgwtcxq5
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-10-singleton-elves
 title: Singleton Elves
 published: '2009-07-10'
 column_slug: feature

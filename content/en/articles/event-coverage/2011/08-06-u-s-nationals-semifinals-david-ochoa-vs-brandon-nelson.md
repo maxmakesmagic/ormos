@@ -2,7 +2,6 @@
 id: 0amaftvj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-u-s-nationals-semifinals-david-ochoa-vs-brandon-nelson
 title: U.S. Nationals Semifinals – David Ochoa vs. Brandon Nelson
 published: '2011-08-06'
 column_slug: event-coverage

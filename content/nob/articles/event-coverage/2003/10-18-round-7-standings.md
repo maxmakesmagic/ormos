@@ -2,7 +2,6 @@
 id: 5528mgs3
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/10-18-round-7-standings
 title: Round 7 Standings
 published: '2003-10-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: chpegv2y
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

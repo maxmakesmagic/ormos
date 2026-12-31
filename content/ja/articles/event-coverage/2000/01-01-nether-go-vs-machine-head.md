@@ -2,7 +2,6 @@
 id: rpnsravq
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-nether-go-vs-machine-head
 title: 宇佐美 幸弘（Nether Go） ｖｓ 金民守（Machine Head）
 published: '2000-01-01'
 column_slug: event-coverage

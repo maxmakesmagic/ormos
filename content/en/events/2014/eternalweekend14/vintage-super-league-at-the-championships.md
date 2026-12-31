@@ -2,7 +2,6 @@
 id: d06p5c89
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/vintage-super-league-at-the-championships
 title: VINTAGE SUPER LEAGUE AT THE CHAMPIONSHIPS
 published: '2014-10-26'
 column_slug: null

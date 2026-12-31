@@ -2,7 +2,6 @@
 id: vhe242a9
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-02-decks-of-the-week-6-2-2011
 title: 'Decks of the Week: 6/2/2011'
 published: '2011-06-02'
 column_slug: feature

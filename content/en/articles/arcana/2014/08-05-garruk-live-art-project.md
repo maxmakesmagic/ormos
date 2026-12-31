@@ -2,7 +2,6 @@
 id: thdvh77t
 kind: article
 lang: en
-path: /en/articles/arcana/2014/08-05-garruk-live-art-project
 title: Garruk Live-Art Project
 published: '2014-08-05'
 column_slug: arcana

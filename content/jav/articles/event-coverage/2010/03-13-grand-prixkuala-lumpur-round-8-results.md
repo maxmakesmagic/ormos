@@ -2,7 +2,6 @@
 id: qbhgj2wq
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2010/03-13-grand-prixkuala-lumpur-round-8-results
 title: 'Grand Prix–Kuala Lumpur: Round 8 Results'
 published: '2010-03-13'
 column_slug: event-coverage

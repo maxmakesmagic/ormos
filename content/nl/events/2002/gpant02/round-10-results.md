@@ -2,7 +2,6 @@
 id: yzeahh9c
 kind: event
 lang: nl
-path: /nl/events/2002/gpant02/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

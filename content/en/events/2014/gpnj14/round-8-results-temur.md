@@ -2,7 +2,6 @@
 id: 6sztzh1p
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-8-results-temur
 title: ROUND 8 RESULTS - TEMUR
 published: '2014-11-16'
 column_slug: null

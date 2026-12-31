@@ -2,7 +2,6 @@
 id: y2dy2781
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/vendilion-clique-round-1-pairings
 title: VENDILION CLIQUE ROUND 1 PAIRINGS
 published: '2015-05-30'
 column_slug: null

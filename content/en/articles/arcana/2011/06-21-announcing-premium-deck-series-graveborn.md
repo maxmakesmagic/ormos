@@ -2,7 +2,6 @@
 id: gx4aq2rx
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-21-announcing-premium-deck-series-graveborn
 title: 'Announcing Premium Deck Series: Graveborn'
 published: '2011-06-21'
 column_slug: arcana

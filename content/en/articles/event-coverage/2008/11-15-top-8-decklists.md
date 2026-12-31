@@ -2,7 +2,6 @@
 id: qccrbx9q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-15-top-8-decklists
 title: Top 8 Decklists
 published: '2008-11-15'
 column_slug: event-coverage

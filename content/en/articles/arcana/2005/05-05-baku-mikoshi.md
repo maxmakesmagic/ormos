@@ -2,7 +2,6 @@
 id: 0j4cz42j
 kind: article
 lang: en
-path: /en/articles/arcana/2005/05-05-baku-mikoshi
 title: Baku Mikoshi
 published: '2005-05-05'
 column_slug: arcana

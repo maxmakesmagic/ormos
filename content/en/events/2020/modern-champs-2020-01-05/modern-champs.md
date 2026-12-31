@@ -2,7 +2,6 @@
 id: ye5mh0jm
 kind: event
 lang: en
-path: /en/events/2020/modern-champs-2020-01-05/modern-champs
 title: Modern Champs
 published: '2020-01-05'
 column_slug: null

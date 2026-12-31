@@ -2,7 +2,6 @@
 id: bbq97kg2
 kind: event
 lang: en
-path: /en/events/2021/legacy-challenge-2021-05-30/legacy-challenge
 title: Legacy Challenge
 published: '2021-05-30'
 column_slug: null

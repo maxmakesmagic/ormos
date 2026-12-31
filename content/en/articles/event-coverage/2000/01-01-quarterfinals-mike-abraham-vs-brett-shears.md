@@ -2,7 +2,6 @@
 id: 90gekz8d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-mike-abraham-vs-brett-shears
 title: 'Quarterfinals: Mike Abraham vs. Brett Shears'
 published: '2000-01-01'
 column_slug: event-coverage

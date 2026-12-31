@@ -2,7 +2,6 @@
 id: j3gj8ts8
 kind: event
 lang: en
-path: /en/events/2015/2010wc/teams-round-2-landslide
 title: 'Teams Round 2: Landslide'
 published: '2010-12-09'
 column_slug: null

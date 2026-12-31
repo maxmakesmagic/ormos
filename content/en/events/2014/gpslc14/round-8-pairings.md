@@ -2,7 +2,6 @@
 id: npdg5wkg
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2014-09-07'
 column_slug: null

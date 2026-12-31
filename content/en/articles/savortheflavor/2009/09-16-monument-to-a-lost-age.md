@@ -2,7 +2,6 @@
 id: zb8x68rh
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/09-16-monument-to-a-lost-age
 title: Monument to a Lost Age
 published: '2009-09-16'
 column_slug: savortheflavor

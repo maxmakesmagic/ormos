@@ -2,7 +2,6 @@
 id: 1csnv2sk
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2010/02-01-card-of-the-day-february-2010
 title: Card of the Day - February, 2010
 published: '2010-02-01'
 column_slug: cardoftheday

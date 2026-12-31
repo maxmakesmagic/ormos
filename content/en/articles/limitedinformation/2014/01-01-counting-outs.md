@@ -2,7 +2,6 @@
 id: pm30z3n9
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/01-01-counting-outs
 title: Counting Outs
 published: '2014-01-01'
 column_slug: limitedinformation

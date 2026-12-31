@@ -2,7 +2,6 @@
 id: deb8r649
 kind: event
 lang: en
-path: /en/events/2021/modern-showcase-challenge-2021-03-07/modern-showcase-challenge
 title: Modern Showcase Challenge
 published: '2021-03-07'
 column_slug: null

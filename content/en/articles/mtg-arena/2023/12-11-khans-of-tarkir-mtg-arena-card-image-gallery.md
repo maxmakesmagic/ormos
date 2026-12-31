@@ -2,7 +2,6 @@
 id: kcgx1hgf
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/12-11-khans-of-tarkir-mtg-arena-card-image-gallery
 title: Khans of Tarkir MTG Arena Card Image Gallery
 published: '2023-12-11'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: edjnrz6n
 kind: event
 lang: nob
-path: /nob/events/2016/gprot16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-11-13'
 column_slug: null

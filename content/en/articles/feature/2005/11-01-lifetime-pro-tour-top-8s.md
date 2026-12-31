@@ -2,7 +2,6 @@
 id: f93vjjeb
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-01-lifetime-pro-tour-top-8s
 title: Lifetime Pro Tour Top 8s
 published: '2005-11-01'
 column_slug: feature

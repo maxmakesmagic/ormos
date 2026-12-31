@@ -2,7 +2,6 @@
 id: 6xyymmh1
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-9-bubble-match-roundup
 title: ROUND 9 BUBBLE MATCH ROUNDUP
 published: '2014-12-14'
 column_slug: null

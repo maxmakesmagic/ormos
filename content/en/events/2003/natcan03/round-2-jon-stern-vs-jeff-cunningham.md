@@ -2,7 +2,6 @@
 id: hd6t1tjr
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-2-jon-stern-vs-jeff-cunningham
 title: 'Round 2: Jon Stern vs. Jeff Cunningham'
 published: null
 column_slug: null

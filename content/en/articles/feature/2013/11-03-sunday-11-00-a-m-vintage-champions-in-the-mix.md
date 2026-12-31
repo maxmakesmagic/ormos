@@ -2,7 +2,6 @@
 id: 425m19ya
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-sunday-11-00-a-m-vintage-champions-in-the-mix
 title: Sunday, 11:00 a.m. – Vintage Champions in the Mix
 published: '2013-11-03'
 column_slug: feature

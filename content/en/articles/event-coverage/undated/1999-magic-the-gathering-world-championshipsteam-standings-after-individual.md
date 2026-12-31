@@ -2,7 +2,6 @@
 id: p40tdgn3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsteam-standings-after-individual
 title: '1999 Magic: The Gathering World ChampionshipsTeam Standings After Individual
   Competition'
 published: null

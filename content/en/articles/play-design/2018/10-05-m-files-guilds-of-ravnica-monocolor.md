@@ -2,7 +2,6 @@
 id: 22dpqm5p
 kind: article
 lang: en
-path: /en/articles/play-design/2018/10-05-m-files-guilds-of-ravnica-monocolor
 title: 'M-Files: Guilds of Ravnica – Monocolor'
 published: '2018-10-05'
 column_slug: play-design

@@ -2,7 +2,6 @@
 id: njvawfx4
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-15-fiends-and-behemoths
 title: Fiends and Behemoths
 published: '2008-09-15'
 column_slug: feature

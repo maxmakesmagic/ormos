@@ -2,7 +2,6 @@
 id: k78y3tzn
 kind: event
 lang: it
-path: /it/events/2012/gplil12/grand-prix-lille-round-6-pairings-blue-bracket
 title: Grand Prix Lille Round 6 Pairings Blue Bracket
 published: '2012-03-03'
 column_slug: null

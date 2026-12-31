@@ -2,7 +2,6 @@
 id: say8dnkv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-22-magic-pro-tour-hall-of-fame-profiles
 title: Magic Pro Tour Hall of Fame Profiles
 published: '2005-11-22'
 column_slug: event-coverage

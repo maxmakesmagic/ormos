@@ -2,7 +2,6 @@
 id: yd7vma12
 kind: event
 lang: it
-path: /it/events/2011/itnat11/2011-italy-national-championship-round-5-pairings
 title: 2011 Italy National Championship - Round 5 Pairings
 published: '2011-07-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yyh6z6z1
 kind: event
 lang: en
-path: /en/events/2013/gpvie13/day-1-grand-prix-vienna-coverage
 title: Day 1 Grand Prix Vienna Coverage
 published: '2013-11-30'
 column_slug: null

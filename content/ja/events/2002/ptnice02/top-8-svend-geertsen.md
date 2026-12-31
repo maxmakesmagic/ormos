@@ -2,7 +2,6 @@
 id: afs3n3m7
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/top-8-svend-geertsen
 title: Top 8:Svend Geertsen
 published: null
 column_slug: null

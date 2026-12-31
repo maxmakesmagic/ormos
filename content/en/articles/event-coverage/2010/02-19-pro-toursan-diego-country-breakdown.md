@@ -2,7 +2,6 @@
 id: ds2xamq8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-19-pro-toursan-diego-country-breakdown
 title: Pro Tour–San Diego Country Breakdown
 published: '2010-02-19'
 column_slug: event-coverage

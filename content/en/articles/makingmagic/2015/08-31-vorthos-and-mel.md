@@ -2,7 +2,6 @@
 id: x4gxq5ta
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/08-31-vorthos-and-mel
 title: Vorthos and Mel
 published: '2015-08-31'
 column_slug: makingmagic

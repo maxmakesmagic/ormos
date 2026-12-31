@@ -2,7 +2,6 @@
 id: az4ktyys
 kind: event
 lang: en
-path: /en/events/2017/ptaer/statement-on-the-round-8-feature-match-ruling
 title: Statement on the Round 8 Feature Match Ruling
 published: '2017-02-04'
 column_slug: null

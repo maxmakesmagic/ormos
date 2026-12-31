@@ -2,7 +2,6 @@
 id: 22wf3ndz
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/09-13-round-2-standings
 title: Round 2 Standings
 published: '2003-09-13'
 column_slug: event-coverage

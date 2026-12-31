@@ -2,7 +2,6 @@
 id: da65kpvw
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/07-09-core-design-part-1
 title: Core Design, Part 1
 published: '2012-07-09'
 column_slug: makingmagic

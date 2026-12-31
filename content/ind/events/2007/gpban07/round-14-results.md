@@ -2,7 +2,6 @@
 id: c06gbzbn
 kind: event
 lang: ind
-path: /ind/events/2007/gpban07/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

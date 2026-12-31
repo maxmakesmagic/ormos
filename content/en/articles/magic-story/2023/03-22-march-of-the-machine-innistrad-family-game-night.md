@@ -2,7 +2,6 @@
 id: 895s6yf0
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/03-22-march-of-the-machine-innistrad-family-game-night
 title: 'March of the Machine | Innistrad: Family Game Night'
 published: '2023-03-22'
 column_slug: magic-story

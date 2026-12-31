@@ -2,7 +2,6 @@
 id: 20nr93m1
 kind: article
 lang: en
-path: /en/articles/viewers-guide/2014/09-26-the-new-world-of-tarkir
 title: The New World of Tarkir
 published: '2014-09-26'
 column_slug: viewers-guide

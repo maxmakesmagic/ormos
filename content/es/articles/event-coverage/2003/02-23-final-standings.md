@@ -2,7 +2,6 @@
 id: sdgvkad1
 kind: event
 lang: es
-path: /es/articles/event-coverage/2003/02-23-final-standings
 title: Final Standings
 published: '2003-02-23'
 column_slug: event-coverage

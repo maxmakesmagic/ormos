@@ -2,7 +2,6 @@
 id: t1k5xaff
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

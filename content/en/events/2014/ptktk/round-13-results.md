@@ -2,7 +2,6 @@
 id: dsvzf39a
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-13-results
 title: ROUND 13 RESULTS
 published: '2014-10-12'
 column_slug: null

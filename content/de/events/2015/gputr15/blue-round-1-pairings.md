@@ -2,7 +2,6 @@
 id: x07w5pdk
 kind: event
 lang: de
-path: /de/events/2015/gputr15/blue-round-1-pairings
 title: BLUE ROUND 1 PAIRINGS
 published: '2015-05-30'
 column_slug: null

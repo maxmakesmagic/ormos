@@ -2,7 +2,6 @@
 id: 6w1hnjzp
 kind: event
 lang: en
-path: /en/events/2017/gpcop/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-05-28'
 column_slug: null

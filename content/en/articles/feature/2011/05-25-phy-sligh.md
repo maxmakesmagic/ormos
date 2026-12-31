@@ -2,7 +2,6 @@
 id: f3nzcfhn
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-25-phy-sligh
 title: Phy Sligh
 published: '2011-05-25'
 column_slug: feature

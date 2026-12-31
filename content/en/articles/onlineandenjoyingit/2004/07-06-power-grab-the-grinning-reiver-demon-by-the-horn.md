@@ -2,7 +2,6 @@
 id: stk20j55
 kind: article
 lang: en
-path: /en/articles/onlineandenjoyingit/2004/07-06-power-grab-the-grinning-reiver-demon-by-the-horn
 title: Power Grab the Grinning Reiver Demon by the Horn!
 published: '2004-07-06'
 column_slug: onlineandenjoyingit

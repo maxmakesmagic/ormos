@@ -2,7 +2,6 @@
 id: s6p00ck2
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-s6p00ck2
 title: Day 1 Undefeated Decklists
 published: 2015-08-16
 event_code: null

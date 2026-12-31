@@ -2,7 +2,6 @@
 id: 15vy9bx7
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-401-games-toronto-ontario
 title: 'Zendikar Game Day: 401 Games, Toronto, Ontario'
 published: null
 column_slug: null

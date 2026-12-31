@@ -2,7 +2,6 @@
 id: btjhzagf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-23-round-3-results
 title: Round 3 Results
 published: '2010-07-23'
 column_slug: event-coverage

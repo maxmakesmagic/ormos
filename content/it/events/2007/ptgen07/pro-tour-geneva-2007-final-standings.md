@@ -2,7 +2,6 @@
 id: 13snmygw
 kind: event
 lang: it
-path: /it/events/2007/ptgen07/pro-tour-geneva-2007-final-standings
 title: PRO TOUR GENEVA 2007 FINAL STANDINGS
 published: '2007-02-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: keb351hv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-5-color-decks
 title: 5-Color Decks
 published: '2015-09-02'
 column_slug: event-coverage

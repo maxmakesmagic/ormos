@@ -2,7 +2,6 @@
 id: 2bvs4e8k
 kind: event
 lang: es
-path: /es/events/2007/gpcol07/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

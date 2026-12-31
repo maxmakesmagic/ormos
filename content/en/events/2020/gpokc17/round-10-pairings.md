@@ -2,7 +2,6 @@
 id: egbh7e95
 kind: event
 lang: en
-path: /en/events/2020/gpokc17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-12-10'
 column_slug: null

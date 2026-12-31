@@ -2,7 +2,6 @@
 id: j8e6hecv
 kind: event
 lang: en
-path: /en/events/2005/rusinv05/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

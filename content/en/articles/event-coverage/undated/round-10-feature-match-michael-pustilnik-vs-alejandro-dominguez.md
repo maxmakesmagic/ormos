@@ -2,7 +2,6 @@
 id: 4nshwq98
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-feature-match-michael-pustilnik-vs-alejandro-dominguez
 title: 'Round 10 Feature Match: Michael Pustilnik vs. Alejandro Dominguez'
 published: null
 column_slug: event-coverage

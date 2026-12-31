@@ -2,7 +2,6 @@
 id: eyfqjdt5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-1-pairings
 title: Gateway Round 1 Pairings
 published: null
 column_slug: event-coverage

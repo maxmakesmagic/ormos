@@ -2,7 +2,6 @@
 id: 03g85sd7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-round-9-standings
 title: Round 9 Standings
 published: '2002-08-14'
 column_slug: event-coverage

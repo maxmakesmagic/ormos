@@ -2,7 +2,6 @@
 id: qww4jetv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/06-13-round-12-results
 title: Round 12 Results
 published: '2004-06-13'
 column_slug: event-coverage

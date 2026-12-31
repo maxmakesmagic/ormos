@@ -2,7 +2,6 @@
 id: xh48xfcv
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-14-results
 title: '2008 World Championships: Round 14 Results'
 published: null
 column_slug: null

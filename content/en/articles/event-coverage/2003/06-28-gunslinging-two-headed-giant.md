@@ -2,7 +2,6 @@
 id: jn1xnhb2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-gunslinging-two-headed-giant
 title: Gunslinging – Two-Headed Giant
 published: '2003-06-28'
 column_slug: event-coverage

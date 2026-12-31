@@ -2,7 +2,6 @@
 id: 9dnv8qfb
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-27-grand-prixbarcelona-event-information
 title: Grand Prix–Barcelona Event Information
 published: '2009-03-27'
 column_slug: feature

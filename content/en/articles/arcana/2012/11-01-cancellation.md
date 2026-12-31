@@ -2,7 +2,6 @@
 id: 68kkpja8
 kind: article
 lang: en
-path: /en/articles/arcana/2012/11-01-cancellation
 title: Cancellation
 published: '2012-11-01'
 column_slug: arcana

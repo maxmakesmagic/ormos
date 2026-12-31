@@ -2,7 +2,6 @@
 id: 45qatzn3
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-13-feature-match-bff-but-somebodys-gotta-go-down
 title: 'Round 13 Feature Match: BFF, but Somebody''s Gotta Go Down'
 published: null
 column_slug: null

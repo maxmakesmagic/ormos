@@ -2,7 +2,6 @@
 id: cd0hc2k7
 kind: event
 lang: en
-path: /en/events/2014/ptjou14/pro-tour-journey-into-nyx-statistics-by-format
 title: 'Pro Tour Journey into Nyx Statistics: By Format'
 published: null
 column_slug: null

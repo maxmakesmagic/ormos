@@ -2,7 +2,6 @@
 id: sn17xjjc
 kind: article
 lang: en
-path: /en/articles/feature/2006/03-07-worldwide-prerelease-fact-sheet
 title: Worldwide Prerelease Fact Sheet
 published: '2006-03-07'
 column_slug: feature

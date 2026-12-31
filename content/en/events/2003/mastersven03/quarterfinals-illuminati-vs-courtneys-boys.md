@@ -2,7 +2,6 @@
 id: xsks163z
 kind: event
 lang: en
-path: /en/events/2003/mastersven03/quarterfinals-illuminati-vs-courtneys-boys
 title: 'Quarterfinals: Illuminati vs. Courtney''s Boys'
 published: null
 column_slug: null

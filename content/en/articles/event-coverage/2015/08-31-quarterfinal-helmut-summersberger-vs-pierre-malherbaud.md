@@ -2,7 +2,6 @@
 id: q03pza3z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/08-31-quarterfinal-helmut-summersberger-vs-pierre-malherbaud
 title: 'Quarterfinal: Helmut Summersberger vs. Pierre Malherbaud'
 published: '2015-08-31'
 column_slug: event-coverage

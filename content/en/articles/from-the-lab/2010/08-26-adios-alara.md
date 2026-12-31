@@ -2,7 +2,6 @@
 id: k1g3jrvw
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/08-26-adios-alara
 title: Adios, Alara
 published: '2010-08-26'
 column_slug: from-the-lab

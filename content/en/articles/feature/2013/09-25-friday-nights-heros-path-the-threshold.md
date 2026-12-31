@@ -2,7 +2,6 @@
 id: 9frxj2md
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-25-friday-nights-heros-path-the-threshold
 title: 'Friday Nights: Hero’s Path – The Threshold'
 published: '2013-09-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7kqhdp7s
 kind: event
 lang: en
-path: /en/events/2002/gpla02/the-3-0s-speak
 title: The 3-0's Speak
 published: null
 column_slug: null

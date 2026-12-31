@@ -2,7 +2,6 @@
 id: hxrw9631
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/2009-pro-tourkyoto-day-one-country-breakdown
 title: '2009 Pro Tour–Kyoto: Day One Country Breakdown'
 published: '2009-02-27'
 column_slug: null

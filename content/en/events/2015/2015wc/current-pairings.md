@@ -2,7 +2,6 @@
 id: 8r23db3b
 kind: event
 lang: en
-path: /en/events/2015/2015wc/current-pairings
 title: CURRENT PAIRINGS
 published: '2015-08-27'
 column_slug: null

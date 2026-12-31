@@ -2,7 +2,6 @@
 id: ff428832
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/06-28-life-is-not-for-everyone
 title: Life Is Not For Everyone
 published: '2002-06-28'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: a3kgjy65
 kind: event
 lang: en
-path: /en/events/2012/gpbal12/grand-prix-baltimore-round-15-pairings
 title: Grand Prix Baltimore Round 15 Pairings
 published: '2012-02-26'
 column_slug: null

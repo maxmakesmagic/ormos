@@ -2,7 +2,6 @@
 id: 5wxx2j4p
 kind: event
 lang: en
-path: /en/events/2003/natus03/regionals-team-standings
 title: Regionals Team Standings
 published: null
 column_slug: null

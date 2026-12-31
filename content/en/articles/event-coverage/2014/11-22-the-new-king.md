@@ -2,7 +2,6 @@
 id: 9t9b87rc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-22-the-new-king
 title: THE NEW KING
 published: '2014-11-22'
 column_slug: event-coverage

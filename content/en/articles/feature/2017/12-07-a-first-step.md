@@ -2,7 +2,6 @@
 id: 5vkv0znj
 kind: article
 lang: en
-path: /en/articles/feature/2017/12-07-a-first-step
 title: A First Step
 published: '2017-12-07'
 column_slug: feature

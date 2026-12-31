@@ -2,7 +2,6 @@
 id: 2110h7az
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-3-by-player
 title: Gateway Round 3 (By Player)
 published: '2000-01-01'
 column_slug: event-coverage

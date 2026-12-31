@@ -2,7 +2,6 @@
 id: p8hqaw7c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-29-grand-prix-miami-round-2-standings
 title: Grand Prix Miami Round 2 Standings
 published: '2013-06-29'
 column_slug: event-coverage

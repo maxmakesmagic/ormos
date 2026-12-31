@@ -2,7 +2,6 @@
 id: dzwmd5rt
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2020-02-19/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-02-19'
 column_slug: null

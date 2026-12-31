@@ -2,7 +2,6 @@
 id: 9gvvpzpy
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-08-26'
 column_slug: null

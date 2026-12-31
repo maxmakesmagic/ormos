@@ -2,7 +2,6 @@
 id: 4m56035h
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-17-mazes-end-a-pro-tour-dragons-maze-preview
 title: Maze's End - A Pro Tour Dragon's Maze Preview
 published: '2013-05-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1k334qd7
 kind: article
 lang: en
-path: /en/articles/feature/2006/01-30-thank-your-lucky-all-stars
 title: Thank Your Lucky All-Stars
 published: '2006-01-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: bw0v8kxa
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-09-20'
 column_slug: null

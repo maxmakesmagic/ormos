@@ -2,7 +2,6 @@
 id: j1rdj2mn
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/07-22-round-3-pairings-2
 title: Round 3 Pairings
 published: '2006-07-22'
 column_slug: event-coverage

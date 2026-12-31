@@ -2,7 +2,6 @@
 id: 90h7wajg
 kind: event
 lang: dan
-path: /dan/events/2003/gpatl03/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

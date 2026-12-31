@@ -2,7 +2,6 @@
 id: 9s2t5m91
 kind: event
 lang: en
-path: /en/events/2003/sydney03/grand-prix-sydney
 title: Grand Prix - Sydney
 published: null
 column_slug: null

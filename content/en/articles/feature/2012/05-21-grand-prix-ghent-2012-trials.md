@@ -2,7 +2,6 @@
 id: rvhtap3g
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-21-grand-prix-ghent-2012-trials
 title: Grand Prix Ghent 2012 Trials
 published: '2012-05-21'
 column_slug: feature

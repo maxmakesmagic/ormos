@@ -2,7 +2,6 @@
 id: kyjn7m22
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-29-friday-nights-the-road
 title: 'Friday Nights: “The Road”'
 published: '2014-01-29'
 column_slug: feature

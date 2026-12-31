@@ -2,7 +2,6 @@
 id: nxacrv96
 kind: event
 lang: en
-path: /en/events/2002/gplon02/quarterfinals-cristoph-holzl-vs-gerard-garcia
 title: 'Quarterfinals: Cristoph Hölzl vs Gerard Garcia'
 published: null
 column_slug: null

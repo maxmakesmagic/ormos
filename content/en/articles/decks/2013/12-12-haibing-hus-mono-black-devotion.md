@@ -2,7 +2,6 @@
 id: ahnz5r4k
 kind: article
 lang: en
-path: /en/articles/decks/2013/12-12-haibing-hus-mono-black-devotion
 title: Haibing Hu's Mono-Black Devotion
 published: '2013-12-12'
 column_slug: decks

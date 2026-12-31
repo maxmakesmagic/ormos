@@ -2,7 +2,6 @@
 id: dgxvt0v6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-2003-us-national-championship-photo-coverage
 title: 2003 US National Championship Photo Coverage
 published: '2003-06-27'
 column_slug: event-coverage

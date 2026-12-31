@@ -2,7 +2,6 @@
 id: 89j1hbnr
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/round-2-results-green
 title: Round 2 Results (Green)
 published: null
 column_slug: null

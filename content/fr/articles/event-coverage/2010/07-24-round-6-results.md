@@ -2,7 +2,6 @@
 id: 570mgk0v
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2010/07-24-round-6-results
 title: Round 6 Results
 published: '2010-07-24'
 column_slug: event-coverage

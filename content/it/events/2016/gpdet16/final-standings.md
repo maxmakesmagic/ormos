@@ -2,7 +2,6 @@
 id: 5h3k0v5d
 kind: event
 lang: it
-path: /it/events/2016/gpdet16/final-standings
 title: FINAL STANDINGS
 published: '2016-03-07'
 column_slug: null

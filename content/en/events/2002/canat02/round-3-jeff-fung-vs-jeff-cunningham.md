@@ -2,7 +2,6 @@
 id: dswmb7ew
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-3-jeff-fung-vs-jeff-cunningham
 title: 'Round 3: Jeff Fung vs. Jeff Cunningham'
 published: null
 column_slug: null

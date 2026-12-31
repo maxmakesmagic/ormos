@@ -2,7 +2,6 @@
 id: bmz1qkb3
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/11-06-the-november-6-2017-update
 title: The November 6, 2017 Update
 published: '2017-11-06'
 column_slug: daily-magic-update

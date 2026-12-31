@@ -2,7 +2,6 @@
 id: q400zsrk
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-4-vs
 title: 'Feature Match Round 4: 小野田倫久 vs. 藤田剛史'
 published: null
 column_slug: null

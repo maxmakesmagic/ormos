@@ -2,7 +2,6 @@
 id: wm3ftqad
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-23-round-4-standings
 title: Round 4 Standings
 published: '2010-07-23'
 column_slug: event-coverage

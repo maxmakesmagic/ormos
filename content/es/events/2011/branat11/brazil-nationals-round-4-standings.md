@@ -2,7 +2,6 @@
 id: 503fgd2r
 kind: event
 lang: es
-path: /es/events/2011/branat11/brazil-nationals-round-4-standings
 title: Brazil Nationals Round 4 Standings
 published: '2011-09-17'
 column_slug: null

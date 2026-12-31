@@ -2,7 +2,6 @@
 id: kb83erfc
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpgua16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-08-22'
 column_slug: null

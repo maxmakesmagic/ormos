@@ -2,7 +2,6 @@
 id: 2cys6avb
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-01-the-ravens-eye
 title: The Raven's Eye
 published: '2010-07-01'
 column_slug: feature

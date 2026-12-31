@@ -2,7 +2,6 @@
 id: 4m2n0m2y
 kind: event
 lang: en
-path: /en/events/2006/pthon06/semifinals-warning-flammable-owls
 title: 'Semifinals: Warning: Flammable Owls'
 published: null
 column_slug: null

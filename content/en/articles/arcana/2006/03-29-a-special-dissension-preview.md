@@ -2,7 +2,6 @@
 id: hkk45vse
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-29-a-special-dissension-preview
 title: A Special Dissension Preview
 published: '2006-03-29'
 column_slug: arcana

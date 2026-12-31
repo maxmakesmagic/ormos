@@ -2,7 +2,6 @@
 id: bdm40dr5
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-16-cruel-control
 title: Cruel Control
 published: '2010-12-16'
 column_slug: feature

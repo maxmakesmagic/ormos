@@ -2,7 +2,6 @@
 id: zk4gx3wv
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2020-04-03/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-04-03'
 column_slug: null

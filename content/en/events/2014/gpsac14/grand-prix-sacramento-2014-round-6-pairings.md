@@ -2,7 +2,6 @@
 id: 0aee3j47
 kind: event
 lang: en
-path: /en/events/2014/gpsac14/grand-prix-sacramento-2014-round-6-pairings
 title: Grand Prix Sacramento 2014 Round 6 Pairings
 published: '2014-01-18'
 column_slug: null

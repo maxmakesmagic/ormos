@@ -2,7 +2,6 @@
 id: 3qrv7sv5
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-10-results-2
 title: Round 10 Results
 published: null
 column_slug: null

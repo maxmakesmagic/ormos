@@ -2,7 +2,6 @@
 id: pxck9csn
 kind: event
 lang: en
-path: /en/events/2022/commander-1-v-1-challenge-2018-03-04/commander-1-v-1-challenge
 title: Commander (1 v 1) Challenge
 published: '2018-03-04'
 column_slug: null

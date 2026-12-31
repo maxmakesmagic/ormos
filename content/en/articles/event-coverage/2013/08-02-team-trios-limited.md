@@ -2,7 +2,6 @@
 id: 53qrf3bv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-team-trios-limited
 title: Team Trios Limited
 published: '2013-08-02'
 column_slug: event-coverage

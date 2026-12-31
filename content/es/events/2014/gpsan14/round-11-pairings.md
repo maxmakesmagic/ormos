@@ -2,7 +2,6 @@
 id: g8txh7qx
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2014-11-02'
 column_slug: null

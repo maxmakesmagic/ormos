@@ -2,7 +2,6 @@
 id: qff04d76
 kind: event
 lang: en
-path: /en/events/2004/gphk04/round-3-feature-match
 title: 'Round 3 Feature Match:'
 published: null
 column_slug: null

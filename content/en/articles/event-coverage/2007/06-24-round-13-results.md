@@ -2,7 +2,6 @@
 id: 7s4jvjnv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-24-round-13-results
 title: Round 13 Results
 published: '2007-06-24'
 column_slug: event-coverage

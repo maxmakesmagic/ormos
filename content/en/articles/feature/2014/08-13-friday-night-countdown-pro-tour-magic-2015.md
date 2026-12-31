@@ -2,7 +2,6 @@
 id: nzmde2nz
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-13-friday-night-countdown-pro-tour-magic-2015
 title: 'Friday Night Countdown: Pro Tour Magic 2015'
 published: '2014-08-13'
 column_slug: feature

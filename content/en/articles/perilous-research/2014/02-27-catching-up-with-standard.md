@@ -2,7 +2,6 @@
 id: 88sehcyr
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/02-27-catching-up-with-standard
 title: Catching up with Standard
 published: '2014-02-27'
 column_slug: perilous-research

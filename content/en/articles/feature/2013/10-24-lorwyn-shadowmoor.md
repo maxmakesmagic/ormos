@@ -2,7 +2,6 @@
 id: 7nzh6g0f
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-24-lorwyn-shadowmoor
 title: LORWYN/SHADOWMOOR
 published: '2013-10-24'
 column_slug: feature

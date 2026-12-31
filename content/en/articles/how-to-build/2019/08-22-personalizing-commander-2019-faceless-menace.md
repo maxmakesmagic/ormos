@@ -2,7 +2,6 @@
 id: htzqaang
 kind: article
 lang: en
-path: /en/articles/how-to-build/2019/08-22-personalizing-commander-2019-faceless-menace
 title: 'Personalizing Commander 2019: Faceless Menace'
 published: '2019-08-22'
 column_slug: how-to-build

@@ -2,7 +2,6 @@
 id: 1w3m8jvf
 kind: event
 lang: en
-path: /en/events/2010/m11gameday/magic-2011-game-day-dima-games-buenos-aires-argentina
 title: 'Magic 2011 Game Day: Dima Games, Buenos Aires, Argentina'
 published: null
 column_slug: null

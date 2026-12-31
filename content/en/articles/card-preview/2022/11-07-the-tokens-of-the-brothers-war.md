@@ -2,7 +2,6 @@
 id: eka92r9q
 kind: article
 lang: en
-path: /en/articles/card-preview/2022/11-07-the-tokens-of-the-brothers-war
 title: The Tokens of The Brothers' War
 published: '2022-11-07'
 column_slug: card-preview

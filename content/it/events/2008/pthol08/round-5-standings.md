@@ -2,7 +2,6 @@
 id: wcfe8e6a
 kind: event
 lang: it
-path: /it/events/2008/pthol08/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

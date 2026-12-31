@@ -2,7 +2,6 @@
 id: 6m7jhx40
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-09-sunday-1-00-p-m
 title: Sunday, 1:00 p.m.
 published: '2014-02-09'
 column_slug: feature

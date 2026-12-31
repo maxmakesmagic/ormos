@@ -2,7 +2,6 @@
 id: 3m8c88ve
 kind: event
 lang: en
-path: /en/events/2016/gpbei16/quick-questions-1-what-is-the-best-uncommon-in-sealed
 title: 'Quick Questions #1: What is the best uncommon in sealed?'
 published: '2016-04-16'
 column_slug: null

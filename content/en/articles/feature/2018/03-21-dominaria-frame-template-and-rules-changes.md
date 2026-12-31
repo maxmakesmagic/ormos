@@ -2,7 +2,6 @@
 id: jxmr12pq
 kind: article
 lang: en
-path: /en/articles/feature/2018/03-21-dominaria-frame-template-and-rules-changes
 title: Dominaria Frame, Template, and Rules Changes
 published: '2018-03-21'
 column_slug: feature

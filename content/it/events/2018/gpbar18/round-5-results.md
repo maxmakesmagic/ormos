@@ -2,7 +2,6 @@
 id: wpnpaxx2
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-5-results
 title: Round 5 Results
 published: '2018-06-29'
 column_slug: null

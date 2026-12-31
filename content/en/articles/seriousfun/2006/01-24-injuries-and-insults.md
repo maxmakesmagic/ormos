@@ -2,7 +2,6 @@
 id: e1jt1qj6
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/01-24-injuries-and-insults
 title: Injuries And Insults
 published: '2006-01-24'
 column_slug: seriousfun

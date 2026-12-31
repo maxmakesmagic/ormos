@@ -2,7 +2,6 @@
 id: t8ezbzr0
 kind: event
 lang: it
-path: /it/events/2008/itnat08/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

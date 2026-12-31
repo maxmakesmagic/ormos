@@ -2,7 +2,6 @@
 id: tmpw4dam
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-19-friday-3-14-p-m-last-chance-standing
 title: 'Friday, 3:14 p.m.: Last Chance Standing'
 published: '2011-08-19'
 column_slug: event-coverage

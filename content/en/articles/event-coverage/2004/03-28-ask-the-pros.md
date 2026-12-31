@@ -2,7 +2,6 @@
 id: pbdgz6ss
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-ask-the-pros
 title: 'Ask the Pros:'
 published: '2004-03-28'
 column_slug: event-coverage

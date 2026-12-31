@@ -2,7 +2,6 @@
 id: 7gfery0g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-barcelona-judges
 title: Pro Tour Barcelona Judges
 published: '2000-01-01'
 column_slug: event-coverage

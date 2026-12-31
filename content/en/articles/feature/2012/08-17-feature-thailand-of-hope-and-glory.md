@@ -2,7 +2,6 @@
 id: wsbhjbka
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-17-feature-thailand-of-hope-and-glory
 title: 'Feature: Thailand of Hope and Glory'
 published: '2012-08-17'
 column_slug: feature

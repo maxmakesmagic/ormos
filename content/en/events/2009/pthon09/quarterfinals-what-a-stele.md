@@ -2,7 +2,6 @@
 id: mw8148kx
 kind: event
 lang: en
-path: /en/events/2009/pthon09/quarterfinals-what-a-stele
 title: 'Quarterfinals: What a Stele'
 published: '2009-06-07'
 column_slug: null

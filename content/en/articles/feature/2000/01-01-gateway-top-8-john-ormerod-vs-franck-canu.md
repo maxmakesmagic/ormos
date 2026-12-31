@@ -2,7 +2,6 @@
 id: 873eqjmy
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-gateway-top-8-john-ormerod-vs-franck-canu
 title: 'Gateway Top 8: John Ormerod vs. Franck Canu'
 published: '2000-01-01'
 column_slug: feature

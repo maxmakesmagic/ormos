@@ -2,7 +2,6 @@
 id: k1g4p262
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/group-2-round-1-pairings
 title: GROUP 2, ROUND 1 PAIRINGS
 published: '2014-12-13'
 column_slug: null

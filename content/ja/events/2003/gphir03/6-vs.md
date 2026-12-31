@@ -2,7 +2,6 @@
 id: sztty2n5
 kind: event
 lang: ja
-path: /ja/events/2003/gphir03/6-vs
 title: 'ラウンド 6: 木下淳一 vs. 森田雅彦'
 published: null
 column_slug: null

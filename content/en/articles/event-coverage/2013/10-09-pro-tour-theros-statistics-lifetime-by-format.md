@@ -2,7 +2,6 @@
 id: 9a20kn88
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-09-pro-tour-theros-statistics-lifetime-by-format
 title: 'Pro Tour Theros Statistics: Lifetime by Format'
 published: '2013-10-09'
 column_slug: event-coverage

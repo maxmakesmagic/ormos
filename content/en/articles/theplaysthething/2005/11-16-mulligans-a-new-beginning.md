@@ -2,7 +2,6 @@
 id: dakdmthb
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/11-16-mulligans-a-new-beginning
 title: 'Mulligans: A New Beginning'
 published: '2005-11-16'
 column_slug: theplaysthething

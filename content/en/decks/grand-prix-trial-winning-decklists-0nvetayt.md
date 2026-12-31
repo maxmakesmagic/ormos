@@ -2,7 +2,6 @@
 id: 0nvetayt
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-0nvetayt
 title: Grand Prix Trial Winning Decklists
 published: 2016-05-28
 event_code: null

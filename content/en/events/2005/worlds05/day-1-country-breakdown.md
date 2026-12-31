@@ -2,7 +2,6 @@
 id: wk36mc5e
 kind: event
 lang: en
-path: /en/events/2005/worlds05/day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 51xmjpbj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-quarterfinals-panzer-hunters-vs-phoenix-foundation
 title: 'Quarterfinals: Panzer Hunters vs. Phoenix Foundation'
 published: '2003-03-21'
 column_slug: event-coverage

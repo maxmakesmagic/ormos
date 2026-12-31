@@ -2,7 +2,6 @@
 id: kgwkq58h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-rob-dougherty-vs-chris-benafel
 title: 'Round 8: Rob Dougherty vs. Chris Benafel'
 published: '2000-01-01'
 column_slug: event-coverage

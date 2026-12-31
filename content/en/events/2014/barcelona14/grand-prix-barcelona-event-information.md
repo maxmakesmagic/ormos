@@ -2,7 +2,6 @@
 id: aaqbv45p
 kind: event
 lang: en
-path: /en/events/2014/barcelona14/grand-prix-barcelona-event-information
 title: Grand Prix Barcelona Event Information
 published: null
 column_slug: null

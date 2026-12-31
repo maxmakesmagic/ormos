@@ -2,7 +2,6 @@
 id: vj2jhjnc
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-07-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3czt5m3y
 kind: event
 lang: it
-path: /it/events/2018/gpsan18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-03-08'
 column_slug: null

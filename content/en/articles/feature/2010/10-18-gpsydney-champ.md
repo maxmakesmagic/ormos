@@ -2,7 +2,6 @@
 id: 1ybzbm1g
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-18-gpsydney-champ
 title: GP–Sydney Champ
 published: '2010-10-18'
 column_slug: feature

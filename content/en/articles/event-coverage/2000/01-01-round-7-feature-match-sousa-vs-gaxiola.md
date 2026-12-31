@@ -2,7 +2,6 @@
 id: bxty7s0z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-feature-match-sousa-vs-gaxiola
 title: Round 7 Feature Match - Sousa vs. Gaxiola
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ztvycwpb
 kind: event
 lang: zh
-path: /zh/events/2002/gputs02/ztvycwpb
 title: Untitled document
 published: null
 column_slug: null

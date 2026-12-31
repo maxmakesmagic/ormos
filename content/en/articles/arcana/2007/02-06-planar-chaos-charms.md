@@ -2,7 +2,6 @@
 id: 4jwrbhe1
 kind: article
 lang: en
-path: /en/articles/arcana/2007/02-06-planar-chaos-charms
 title: Planar Chaos Charms
 published: '2007-02-06'
 column_slug: arcana

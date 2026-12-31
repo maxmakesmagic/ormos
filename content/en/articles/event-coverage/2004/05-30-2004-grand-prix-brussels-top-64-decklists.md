@@ -2,7 +2,6 @@
 id: a11a16kb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-30-2004-grand-prix-brussels-top-64-decklists
 title: 2004 Grand Prix Brussels Top 64 Decklists
 published: '2004-05-30'
 column_slug: event-coverage

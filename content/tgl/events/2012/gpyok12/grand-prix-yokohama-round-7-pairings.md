@@ -2,7 +2,6 @@
 id: q21jgrqz
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpyok12/grand-prix-yokohama-round-7-pairings
 title: Grand Prix Yokohama Round 7 Pairings
 published: '2012-06-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 410p0scb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-draft-feature-car-acrobatic-team-vs-rolled-up-aces
 title: 'Semifinal Draft Feature: Car Acrobatic Team vs. Rolled-up Aces'
 published: '2000-01-01'
 column_slug: event-coverage

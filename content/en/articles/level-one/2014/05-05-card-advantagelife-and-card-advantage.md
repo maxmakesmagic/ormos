@@ -2,7 +2,6 @@
 id: j3eq8zmq
 kind: article
 lang: en
-path: /en/articles/level-one/2014/05-05-card-advantagelife-and-card-advantage
 title: Card Advantage—Life and Card Advantage
 published: '2014-05-05'
 column_slug: level-one

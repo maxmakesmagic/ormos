@@ -2,7 +2,6 @@
 id: xwrys5d5
 kind: event
 lang: en
-path: /en/events/2004/ptams04/round-9-feature-match-3
 title: 'Round 9 Feature Match:'
 published: null
 column_slug: null

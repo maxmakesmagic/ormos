@@ -2,7 +2,6 @@
 id: wyyb0kp7
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/10-02-fresh-cardboard-in-the-morning
 title: Fresh Cardboard in the Morning
 published: '2007-10-02'
 column_slug: limitedinformation

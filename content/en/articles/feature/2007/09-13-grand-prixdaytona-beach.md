@@ -2,7 +2,6 @@
 id: qj9a7mbp
 kind: article
 lang: en
-path: /en/articles/feature/2007/09-13-grand-prixdaytona-beach
 title: Grand Prix–Daytona Beach
 published: '2007-09-13'
 column_slug: feature

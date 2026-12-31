@@ -2,7 +2,6 @@
 id: 3cjexvpe
 kind: event
 lang: en
-path: /en/events/2021/legacy-daily-2016-01-05/legacy-daily
 title: Legacy Daily
 published: '2016-01-05'
 column_slug: null

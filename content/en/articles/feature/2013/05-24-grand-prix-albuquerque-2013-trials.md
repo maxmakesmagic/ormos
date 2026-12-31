@@ -2,7 +2,6 @@
 id: 9b58t1fs
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-24-grand-prix-albuquerque-2013-trials
 title: Grand Prix Albuquerque 2013 Trials
 published: '2013-05-24'
 column_slug: feature

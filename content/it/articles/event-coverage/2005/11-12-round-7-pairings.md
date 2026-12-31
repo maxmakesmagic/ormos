@@ -2,7 +2,6 @@
 id: zet64b8h
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/11-12-round-7-pairings
 title: Round 7 Pairings
 published: '2005-11-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s3bq0qqr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-03-round-7-explosive-endings
 title: 'Round 7: Explosive Endings'
 published: '2006-03-03'
 column_slug: event-coverage

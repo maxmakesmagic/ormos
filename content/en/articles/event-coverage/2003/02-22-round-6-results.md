@@ -2,7 +2,6 @@
 id: x6r4af6s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-6-results
 title: Round 6 Results
 published: '2003-02-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4sfjpa7g
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-12-standings
 title: Round 12 Standings
 published: '2018-02-03'
 column_slug: null

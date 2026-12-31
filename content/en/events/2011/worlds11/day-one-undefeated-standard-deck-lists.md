@@ -2,7 +2,6 @@
 id: x4wy28nm
 kind: event
 lang: en
-path: /en/events/2011/worlds11/day-one-undefeated-standard-deck-lists
 title: Day One Undefeated Standard Deck Lists
 published: '2011-11-17'
 column_slug: null

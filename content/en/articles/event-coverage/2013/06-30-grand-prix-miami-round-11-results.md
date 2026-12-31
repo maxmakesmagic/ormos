@@ -2,7 +2,6 @@
 id: p6mnqznm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-30-grand-prix-miami-round-11-results
 title: Grand Prix Miami Round 11 Results
 published: '2013-06-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 68hs0qrz
 kind: event
 lang: de
-path: /de/events/2008/gernat08/results-round-1
 title: Results Round 1
 published: '2008-08-29'
 column_slug: null

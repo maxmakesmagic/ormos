@@ -2,7 +2,6 @@
 id: 3ymg1rwd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-sealed-deck-gary-wise
 title: 'Sealed Deck: Gary Wise'
 published: '2015-12-18'
 column_slug: event-coverage

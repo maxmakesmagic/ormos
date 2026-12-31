@@ -2,7 +2,6 @@
 id: a3mr0rbp
 kind: event
 lang: de
-path: /de/events/2004/detroit05/grand-prix-detroit-trial-winners
 title: Grand Prix - Detroit Trial Winners
 published: null
 column_slug: null

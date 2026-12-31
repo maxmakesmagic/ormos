@@ -2,7 +2,6 @@
 id: 5c0yjw8k
 kind: article
 lang: en
-path: /en/articles/feature/2002/09-19-grand-prix-los-angeles-trial-schedule
 title: Grand Prix - Los Angeles Trial Schedule
 published: '2002-09-19'
 column_slug: feature

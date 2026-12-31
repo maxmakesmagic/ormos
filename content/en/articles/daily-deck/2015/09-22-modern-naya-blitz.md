@@ -2,7 +2,6 @@
 id: kccz4ysn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/09-22-modern-naya-blitz
 title: Modern Naya Blitz
 published: '2015-09-22'
 column_slug: daily-deck

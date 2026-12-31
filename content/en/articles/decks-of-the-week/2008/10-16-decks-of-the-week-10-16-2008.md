@@ -2,7 +2,6 @@
 id: 531sxe3h
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2008/10-16-decks-of-the-week-10-16-2008
 title: 'Decks of the Week: 10/16/2008'
 published: '2008-10-16'
 column_slug: decks-of-the-week

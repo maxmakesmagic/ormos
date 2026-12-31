@@ -2,7 +2,6 @@
 id: 9qfas3ha
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/05-14-a-tasty-buffet-of-1-1-counters
 title: A Tasty Buffet of -1/-1 Counters
 published: '2008-05-14'
 column_slug: savortheflavor

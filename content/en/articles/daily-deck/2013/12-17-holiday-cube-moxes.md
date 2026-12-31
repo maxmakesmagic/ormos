@@ -2,7 +2,6 @@
 id: qjm556qj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-17-holiday-cube-moxes
 title: Holiday Cube Moxes
 published: '2013-12-17'
 column_slug: daily-deck

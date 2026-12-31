@@ -2,7 +2,6 @@
 id: fym0v153
 kind: article
 lang: en
-path: /en/articles/feature/2002/05-01-ask-wizards-may-2002
 title: Ask Wizards - May, 2002
 published: '2002-05-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: h67z36e1
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/round-5-fumihiko-sano-vs-tsuyoshi-ikeda
 title: 'Round 5: Fumihiko Sano vs. Tsuyoshi Ikeda'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4fg0nxyx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-27-theme-deck-decklists
 title: Theme Deck Decklists
 published: '2003-02-27'
 column_slug: event-coverage

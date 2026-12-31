@@ -2,7 +2,6 @@
 id: sp4mq1s3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-12-results-by-table-7
 title: Round 12 Results By Table
 published: '2015-12-16'
 column_slug: event-coverage

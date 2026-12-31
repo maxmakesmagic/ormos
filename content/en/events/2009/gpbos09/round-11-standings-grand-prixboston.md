@@ -2,7 +2,6 @@
 id: rw4s02kz
 kind: event
 lang: en
-path: /en/events/2009/gpbos09/round-11-standings-grand-prixboston
 title: Round 11 Standings - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

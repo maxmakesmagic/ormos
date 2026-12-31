@@ -2,7 +2,6 @@
 id: 4wespj8m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-john-ormerod-vs-nicolai-herzog
 title: 'Round 1: John Ormerod vs. Nicolai Herzog'
 published: '2000-01-01'
 column_slug: event-coverage

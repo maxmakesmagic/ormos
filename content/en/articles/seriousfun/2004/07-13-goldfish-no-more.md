@@ -2,7 +2,6 @@
 id: f04fzp2h
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/07-13-goldfish-no-more
 title: Goldfish No More
 published: '2004-07-13'
 column_slug: seriousfun

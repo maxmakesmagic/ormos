@@ -2,7 +2,6 @@
 id: e6bqragm
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/round-8-stephan-meyer-vs-anton-jonsson
 title: 'Round 8: Stephan Meyer vs. Anton Jonsson'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wc7p4yrw
 kind: event
 lang: it
-path: /it/events/2004/gppari04/live-coverage-of-2004-grand-prix-paris-137
 title: Live Coverage of 2004 Grand Prix Paris
 published: null
 column_slug: null

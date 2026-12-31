@@ -2,7 +2,6 @@
 id: 9pgwpk3r
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpoka04/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

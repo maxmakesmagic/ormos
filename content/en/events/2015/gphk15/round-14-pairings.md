@@ -2,7 +2,6 @@
 id: 7fq5th08
 kind: event
 lang: en
-path: /en/events/2015/gphk15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-08-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h5vbcwsp
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-20-grand-prix-yokohama-trials
 title: Grand Prix - Yokohama Trials
 published: '2004-08-20'
 column_slug: feature

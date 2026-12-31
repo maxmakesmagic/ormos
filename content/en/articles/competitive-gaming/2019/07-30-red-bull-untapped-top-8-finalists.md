@@ -2,7 +2,6 @@
 id: 4wwmtwaa
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/07-30-red-bull-untapped-top-8-finalists
 title: Red Bull Untapped Top 8 Finalists
 published: '2019-07-30'
 column_slug: competitive-gaming

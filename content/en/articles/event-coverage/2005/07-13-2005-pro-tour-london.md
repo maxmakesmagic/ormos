@@ -2,7 +2,6 @@
 id: cxh09xx1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-13-2005-pro-tour-london
 title: 2005 Pro Tour London
 published: '2005-07-13'
 column_slug: event-coverage

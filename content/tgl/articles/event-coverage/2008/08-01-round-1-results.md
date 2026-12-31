@@ -2,7 +2,6 @@
 id: xncybp0n
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/08-01-round-1-results
 title: Round 1 Results
 published: '2008-08-01'
 column_slug: event-coverage

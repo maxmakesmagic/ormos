@@ -2,7 +2,6 @@
 id: hn7wskw2
 kind: event
 lang: en
-path: /en/events/2004/ptams04/ask-the-pros-4
 title: 'Ask The Pros:'
 published: null
 column_slug: null

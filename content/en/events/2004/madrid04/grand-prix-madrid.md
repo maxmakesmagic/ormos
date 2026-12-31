@@ -2,7 +2,6 @@
 id: 8hy9t9q0
 kind: event
 lang: en
-path: /en/events/2004/madrid04/grand-prix-madrid
 title: Grand Prix - Madrid
 published: null
 column_slug: null

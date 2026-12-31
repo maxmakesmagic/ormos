@@ -2,7 +2,6 @@
 id: xcb458he
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/top-8-team-profiles
 title: Top 8 Team Profiles
 published: '2016-11-19'
 column_slug: null

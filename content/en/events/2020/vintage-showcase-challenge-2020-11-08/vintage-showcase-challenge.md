@@ -2,7 +2,6 @@
 id: zwsq87zm
 kind: event
 lang: en
-path: /en/events/2020/vintage-showcase-challenge-2020-11-08/vintage-showcase-challenge
 title: Vintage Showcase Challenge
 published: '2020-11-08'
 column_slug: null

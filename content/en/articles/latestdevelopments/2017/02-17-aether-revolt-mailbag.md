@@ -2,7 +2,6 @@
 id: s2bgk0az
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/02-17-aether-revolt-mailbag
 title: Aether Revolt Mailbag
 published: '2017-02-17'
 column_slug: latestdevelopments

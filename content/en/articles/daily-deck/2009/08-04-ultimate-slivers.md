@@ -2,7 +2,6 @@
 id: mq72jdwg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/08-04-ultimate-slivers
 title: Ultimate Slivers
 published: '2009-08-04'
 column_slug: daily-deck

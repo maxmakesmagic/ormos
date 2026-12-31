@@ -2,7 +2,6 @@
 id: njjvn6k8
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-13-results
 title: 'Grand Prix–Houston: Round 13 Results'
 published: '2010-04-03'
 column_slug: null

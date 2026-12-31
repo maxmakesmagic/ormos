@@ -2,7 +2,6 @@
 id: g6x6kbqx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/06-09-hive-mind
 title: Hive Mind
 published: '2011-06-09'
 column_slug: daily-deck

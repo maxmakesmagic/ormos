@@ -2,7 +2,6 @@
 id: 1g4jzp2n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-cleveland-2017
 title: Grand Prix Cleveland 2017
 published: null
 column_slug: event-coverage

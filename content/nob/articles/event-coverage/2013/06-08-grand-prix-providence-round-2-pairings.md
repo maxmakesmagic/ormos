@@ -2,7 +2,6 @@
 id: e155rzkp
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-08-grand-prix-providence-round-2-pairings
 title: Grand Prix Providence Round 2 Pairings
 published: '2013-06-08'
 column_slug: event-coverage

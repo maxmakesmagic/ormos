@@ -2,7 +2,6 @@
 id: eyxc1wbx
 kind: event
 lang: nl
-path: /nl/events/2006/gpsyd06/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

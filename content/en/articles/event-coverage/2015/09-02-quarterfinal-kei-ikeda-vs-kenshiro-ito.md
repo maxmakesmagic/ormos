@@ -2,7 +2,6 @@
 id: 604z7s16
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinal-kei-ikeda-vs-kenshiro-ito
 title: 'Quarterfinal: Kei Ikeda vs. Kenshiro Ito'
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bm5n7cjr
 kind: event
 lang: en
-path: /en/events/2006/pthon06/decklists-complete-decklists-l-s
 title: 'Decklists: Complete Decklists L-S'
 published: null
 column_slug: null

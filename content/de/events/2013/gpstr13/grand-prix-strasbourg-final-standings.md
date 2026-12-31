@@ -2,7 +2,6 @@
 id: 8qaerqz2
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-final-standings
 title: Grand Prix Strasbourg Final Standings
 published: '2013-04-14'
 column_slug: null

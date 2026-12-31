@@ -2,7 +2,6 @@
 id: 17854xc0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-4-way-solomon-draft-recap
 title: 4-way Solomon Draft Recap
 published: '2003-06-07'
 column_slug: event-coverage

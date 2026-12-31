@@ -2,7 +2,6 @@
 id: abpx497h
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-09-9-jon-finkel-vs-frank-krasten
 title: 'ラウンド 9: Jon Finkel vs. Frank Krasten'
 published: '2003-05-09'
 column_slug: event-coverage

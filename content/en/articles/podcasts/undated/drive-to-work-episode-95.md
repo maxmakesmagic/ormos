@@ -2,7 +2,6 @@
 id: qvh706w0
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-95
 title: 'Drive to Work: Episode 95'
 published: null
 column_slug: podcasts

@@ -2,7 +2,6 @@
 id: 2mqffn6r
 kind: event
 lang: de
-path: /de/events/2010/gernat10/final-standings
 title: Final Standings
 published: '2010-08-22'
 column_slug: null

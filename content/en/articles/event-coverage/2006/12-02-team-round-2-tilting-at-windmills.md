@@ -2,7 +2,6 @@
 id: 3rzcbtg8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-02-team-round-2-tilting-at-windmills
 title: 'Team Round 2: Tilting at Windmills'
 published: '2006-12-02'
 column_slug: event-coverage

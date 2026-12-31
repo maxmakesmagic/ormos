@@ -2,7 +2,6 @@
 id: aw1wv9t6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-23-round-15-pairings
 title: Round 15 Pairings
 published: '2010-10-23'
 column_slug: event-coverage

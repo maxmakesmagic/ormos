@@ -2,7 +2,6 @@
 id: jx5qs21b
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/11-oliver-ruel-vs-carlos-romao
 title: 'ラウンド 11: Oliver Ruel vs Carlos Romao'
 published: null
 column_slug: null

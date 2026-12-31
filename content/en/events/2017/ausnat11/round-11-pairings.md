@@ -2,7 +2,6 @@
 id: cqj6v15n
 kind: event
 lang: en
-path: /en/events/2017/ausnat11/round-11-pairings
 title: Round 11 Pairings
 published: '2011-07-23'
 column_slug: null

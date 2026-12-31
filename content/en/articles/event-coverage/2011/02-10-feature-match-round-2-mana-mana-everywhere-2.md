@@ -2,7 +2,6 @@
 id: kvry4zwp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-10-feature-match-round-2-mana-mana-everywhere-2
 title: 'Feature Match Round 2: Mana, Mana Everywhere'
 published: '2011-02-10'
 column_slug: event-coverage

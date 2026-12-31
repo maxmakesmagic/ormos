@@ -2,7 +2,6 @@
 id: w8257xf5
 kind: event
 lang: de
-path: /de/events/2011/gppit11/grand-prix-pittsburgh-2011-round-12-results
 title: Grand Prix Pittsburgh 2011 - Round 12 Results
 published: '2011-08-28'
 column_slug: null

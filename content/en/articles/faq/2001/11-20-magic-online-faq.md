@@ -2,7 +2,6 @@
 id: hsvgcnzj
 kind: article
 lang: en
-path: /en/articles/faq/2001/11-20-magic-online-faq
 title: Magic Online FAQ
 published: '2001-11-20'
 column_slug: faq

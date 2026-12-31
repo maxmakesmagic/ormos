@@ -2,7 +2,6 @@
 id: z73nmqgd
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-13-standings-by-player
 title: Round 13 Standings (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

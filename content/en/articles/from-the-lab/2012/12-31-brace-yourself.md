@@ -2,7 +2,6 @@
 id: 1nnjn1r2
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/12-31-brace-yourself
 title: Brace Yourself
 published: '2012-12-31'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: hjerhnvc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/06-12-grand-prix-manila-round-8-pairings
 title: Grand Prix-Manila Round 8 Pairings
 published: '2010-06-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kvk5d6aj
 kind: event
 lang: nl
-path: /nl/events/2014/gpstr14/round-8-white-pairings
 title: ROUND 8 WHITE PAIRINGS
 published: '2014-11-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bngf3d51
 kind: article
 lang: en
-path: /en/articles/feature/2015/05-22-be-a-friday-night-magic-modern-master
 title: Be a Friday Night Magic Modern Master
 published: '2015-05-22'
 column_slug: feature

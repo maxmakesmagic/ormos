@@ -2,7 +2,6 @@
 id: z9mcncaj
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/10-12-open-events-october-2006
 title: Open Events – October 2006
 published: '2006-10-12'
 column_slug: magiconline

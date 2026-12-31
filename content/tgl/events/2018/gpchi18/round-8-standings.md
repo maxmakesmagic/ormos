@@ -2,7 +2,6 @@
 id: 1kaencxf
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-8-standings
 title: Round 8 Standings
 published: '2018-07-18'
 column_slug: null

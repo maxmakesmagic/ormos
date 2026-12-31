@@ -2,7 +2,6 @@
 id: y0m9dhfz
 kind: event
 lang: en
-path: /en/events/2003/natjp03/the-new-metagame
 title: The New Metagame
 published: null
 column_slug: null

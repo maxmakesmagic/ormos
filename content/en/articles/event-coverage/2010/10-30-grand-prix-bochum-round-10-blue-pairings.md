@@ -2,7 +2,6 @@
 id: 75fa5vcf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-30-grand-prix-bochum-round-10-blue-pairings
 title: 'Grand-Prix Bochum: Round 10 Blue Pairings'
 published: '2010-10-30'
 column_slug: event-coverage

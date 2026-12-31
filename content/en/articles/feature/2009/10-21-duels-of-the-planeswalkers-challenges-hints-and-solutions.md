@@ -2,7 +2,6 @@
 id: fv93hbar
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-21-duels-of-the-planeswalkers-challenges-hints-and-solutions
 title: 'Duels of the Planeswalkers Challenges: Hints and Solutions'
 published: '2009-10-21'
 column_slug: feature

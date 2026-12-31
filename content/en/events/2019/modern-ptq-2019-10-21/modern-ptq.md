@@ -2,7 +2,6 @@
 id: qe714bdm
 kind: event
 lang: en
-path: /en/events/2019/modern-ptq-2019-10-21/modern-ptq
 title: Modern PTQ
 published: '2019-10-21'
 column_slug: null

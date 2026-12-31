@@ -2,7 +2,6 @@
 id: 6sexzg40
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-gateway-round-1-patrick-mello-vs-mike-long
 title: 'Gateway Round 1: Patrick Mello vs. Mike Long'
 published: '2000-01-01'
 column_slug: feature

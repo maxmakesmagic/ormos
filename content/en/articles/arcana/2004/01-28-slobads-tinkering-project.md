@@ -2,7 +2,6 @@
 id: 28pe4hsw
 kind: article
 lang: en
-path: /en/articles/arcana/2004/01-28-slobads-tinkering-project
 title: Slobad's tinkering project
 published: '2004-01-28'
 column_slug: arcana

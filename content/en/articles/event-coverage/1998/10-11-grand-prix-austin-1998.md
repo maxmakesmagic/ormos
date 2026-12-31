@@ -2,7 +2,6 @@
 id: x1tx4hxy
 kind: event
 lang: en
-path: /en/articles/event-coverage/1998/10-11-grand-prix-austin-1998
 title: Grand Prix Austin 1998
 published: '1998-10-11'
 column_slug: event-coverage

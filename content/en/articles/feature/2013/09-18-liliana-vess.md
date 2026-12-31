@@ -2,7 +2,6 @@
 id: rqwjh04s
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-liliana-vess
 title: LILIANA VESS
 published: '2013-09-18'
 column_slug: feature

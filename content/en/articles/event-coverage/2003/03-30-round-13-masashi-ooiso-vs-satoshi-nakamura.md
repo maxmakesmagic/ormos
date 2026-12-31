@@ -2,7 +2,6 @@
 id: 6kj3tsvd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-30-round-13-masashi-ooiso-vs-satoshi-nakamura
 title: 'Round 13: Masashi Ooiso vs. Satoshi Nakamura'
 published: '2003-03-30'
 column_slug: event-coverage

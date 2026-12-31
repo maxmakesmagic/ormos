@@ -2,7 +2,6 @@
 id: ddkehkaw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-2002-pro-tour-houston-top-8-decks
 title: 2002 Pro Tour Houston Top 8 Decks
 published: '2002-11-09'
 column_slug: event-coverage

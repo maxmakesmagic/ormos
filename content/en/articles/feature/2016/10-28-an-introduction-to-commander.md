@@ -2,7 +2,6 @@
 id: vh0h8ezq
 kind: article
 lang: en
-path: /en/articles/feature/2016/10-28-an-introduction-to-commander
 title: An Introduction to Commander
 published: '2016-10-28'
 column_slug: feature

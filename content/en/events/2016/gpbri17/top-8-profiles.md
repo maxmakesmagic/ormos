@@ -2,7 +2,6 @@
 id: 9pe5vh7z
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/top-8-profiles
 title: Top 8 Profiles
 published: '2017-02-19'
 column_slug: null

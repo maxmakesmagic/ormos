@@ -2,7 +2,6 @@
 id: 5gp048bc
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-10-15'
 column_slug: null

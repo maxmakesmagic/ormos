@@ -2,7 +2,6 @@
 id: vjhymhjx
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-pittsburgh
 title: 'Wise Words: Pittsburgh'
 published: '2003-07-18'
 column_slug: null

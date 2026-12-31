@@ -2,7 +2,6 @@
 id: 98nf1s8d
 kind: event
 lang: en
-path: /en/events/2017/ptxln/standings-by-format
 title: Standings by Format
 published: '2017-11-04'
 column_slug: null

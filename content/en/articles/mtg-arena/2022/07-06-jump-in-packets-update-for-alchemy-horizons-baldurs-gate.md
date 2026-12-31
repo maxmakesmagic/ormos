@@ -2,7 +2,6 @@
 id: qy4qtf0s
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/07-06-jump-in-packets-update-for-alchemy-horizons-baldurs-gate
 title: 'Jump In! Packets Update for Alchemy Horizons: Baldur''s Gate'
 published: '2022-07-06'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: 4dwrbaam
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/12-15-round-3-standings-blue
 title: Round 3 Standings (Blue)
 published: '2007-12-15'
 column_slug: event-coverage

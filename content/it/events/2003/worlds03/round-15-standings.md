@@ -2,7 +2,6 @@
 id: tbqv5tbc
 kind: event
 lang: it
-path: /it/events/2003/worlds03/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

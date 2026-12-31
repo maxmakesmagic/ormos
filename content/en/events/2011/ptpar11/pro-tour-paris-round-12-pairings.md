@@ -2,7 +2,6 @@
 id: qn20etq9
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/pro-tour-paris-round-12-pairings
 title: Pro Tour Paris Round 12 Pairings
 published: '2011-02-11'
 column_slug: null

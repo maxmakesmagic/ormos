@@ -2,7 +2,6 @@
 id: cnwzaafp
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/2015-world-magic-cup-and-world-championship-updates
 title: 2015 World Magic Cup and World Championship Updates
 published: '2015-02-07'
 column_slug: null

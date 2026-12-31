@@ -2,7 +2,6 @@
 id: zp5j3xwn
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-02-round-18-vs-javier-domingues
 title: 'Round 18: 津村 健志(広島) vs. Javier Domingues(スペイン)'
 published: '2005-12-02'
 column_slug: event-coverage

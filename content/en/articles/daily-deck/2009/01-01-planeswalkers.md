@@ -2,7 +2,6 @@
 id: j1s73rhd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/01-01-planeswalkers
 title: Planeswalkers!
 published: '2009-01-01'
 column_slug: daily-deck

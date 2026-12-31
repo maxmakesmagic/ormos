@@ -2,7 +2,6 @@
 id: 405xt15w
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/02-23-have-deck-will-travel
 title: Have Deck, Will Travel
 published: '2007-02-23'
 column_slug: theweekthatwas

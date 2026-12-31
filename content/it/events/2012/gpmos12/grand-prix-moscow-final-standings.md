@@ -2,7 +2,6 @@
 id: q5e5rxft
 kind: event
 lang: it
-path: /it/events/2012/gpmos12/grand-prix-moscow-final-standings
 title: Grand Prix Moscow Final Standings
 published: '2012-09-16'
 column_slug: null

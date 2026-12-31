@@ -2,7 +2,6 @@
 id: wzfv6v4b
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/08-22-round-14-pairings
 title: Round 14 Pairings
 published: '2003-08-22'
 column_slug: event-coverage

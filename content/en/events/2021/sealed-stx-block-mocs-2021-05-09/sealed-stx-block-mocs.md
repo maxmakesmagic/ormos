@@ -2,7 +2,6 @@
 id: 1y6fftgc
 kind: event
 lang: en
-path: /en/events/2021/sealed-stx-block-mocs-2021-05-09/sealed-stx-block-mocs
 title: Sealed STX Block MOCS
 published: '2021-05-09'
 column_slug: null

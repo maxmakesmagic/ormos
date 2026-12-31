@@ -2,7 +2,6 @@
 id: ycn5ashb
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/03-27-standard-premier-220277211
 title: 'Standard Premier #220277211'
 published: '2011-03-27'
 column_slug: magic-online-results

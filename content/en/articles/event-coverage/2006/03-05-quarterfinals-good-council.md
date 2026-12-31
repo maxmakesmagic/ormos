@@ -2,7 +2,6 @@
 id: tazzmt1c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-05-quarterfinals-good-council
 title: 'Quarterfinals: Good Council'
 published: '2006-03-05'
 column_slug: event-coverage

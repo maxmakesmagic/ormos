@@ -2,7 +2,6 @@
 id: v3az1zw8
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-1-results
 title: Round 1 Results
 published: '2018-02-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: spe7fa06
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/gateway-round-6-ben-stark-vs-mark-zeigner
 title: 'Gateway Round 6: Ben Stark vs. Mark Zeigner'
 published: null
 column_slug: null

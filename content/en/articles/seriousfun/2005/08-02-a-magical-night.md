@@ -2,7 +2,6 @@
 id: psf6n3ft
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/08-02-a-magical-night
 title: A Magical Night
 published: '2005-08-02'
 column_slug: seriousfun

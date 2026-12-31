@@ -2,7 +2,6 @@
 id: g11hkwc8
 kind: event
 lang: de
-path: /de/events/2020/gplyo17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-11-25'
 column_slug: null

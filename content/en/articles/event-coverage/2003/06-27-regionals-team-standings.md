@@ -2,7 +2,6 @@
 id: tean8mj8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-regionals-team-standings
 title: Regionals Team Standings
 published: '2003-06-27'
 column_slug: event-coverage

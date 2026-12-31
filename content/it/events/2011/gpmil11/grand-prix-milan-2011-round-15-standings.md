@@ -2,7 +2,6 @@
 id: gyq2m1an
 kind: event
 lang: it
-path: /it/events/2011/gpmil11/grand-prix-milan-2011-round-15-standings
 title: Grand Prix Milan 2011 Round 15 Standings
 published: '2011-10-09'
 column_slug: null

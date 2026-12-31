@@ -2,7 +2,6 @@
 id: 4v3pxzth
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/08-11-magic-online-bug-blog-august-11-2016
 title: Magic Online Bug Blog August 11, 2016
 published: '2016-08-11'
 column_slug: magiconline

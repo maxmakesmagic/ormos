@@ -2,7 +2,6 @@
 id: t4gg4qp0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/06-30-days-of-core-part-2
 title: Days of Core, Part 2
 published: '2014-06-30'
 column_slug: makingmagic

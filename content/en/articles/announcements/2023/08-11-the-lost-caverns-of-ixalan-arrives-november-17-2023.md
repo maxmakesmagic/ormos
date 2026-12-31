@@ -2,7 +2,6 @@
 id: njd99ams
 kind: article
 lang: en
-path: /en/articles/announcements/2023/08-11-the-lost-caverns-of-ixalan-arrives-november-17-2023
 title: The Lost Caverns of Ixalan Arrives November 17, 2023
 published: '2023-08-11'
 column_slug: announcements

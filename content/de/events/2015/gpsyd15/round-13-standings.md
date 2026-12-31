@@ -2,7 +2,6 @@
 id: c4n6810n
 kind: event
 lang: de
-path: /de/events/2015/gpsyd15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-10-11'
 column_slug: null

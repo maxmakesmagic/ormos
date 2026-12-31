@@ -2,7 +2,6 @@
 id: vt87j1w1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-23-final-vengeance
 title: 'Final: Vengeance'
 published: '2014-02-23'
 column_slug: daily-deck

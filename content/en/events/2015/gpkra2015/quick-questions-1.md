@@ -2,7 +2,6 @@
 id: 738h1g8a
 kind: event
 lang: en
-path: /en/events/2015/gpkra2015/quick-questions-1
 title: 'QUICK QUESTIONS #1'
 published: '2015-04-18'
 column_slug: null

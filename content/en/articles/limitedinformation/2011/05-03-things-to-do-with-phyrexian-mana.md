@@ -2,7 +2,6 @@
 id: n0n6qkkc
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/05-03-things-to-do-with-phyrexian-mana
 title: Things to Do with Phyrexian Mana
 published: '2011-05-03'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 07fn9jqw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-25-live-coverage-of-2003-grand-prix-lyon
 title: Live Coverage of 2003 Grand Prix Lyon
 published: '2003-10-25'
 column_slug: event-coverage

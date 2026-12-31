@@ -2,7 +2,6 @@
 id: ej5pns9g
 kind: event
 lang: en
-path: /en/events/2008/usnat08/feature-draft-1-report
 title: 'Feature: Draft 1 Report'
 published: null
 column_slug: null

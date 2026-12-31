@@ -2,7 +2,6 @@
 id: rpj9wqe4
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/11-01-modern-trapping-for-classic-style
 title: Modern Trapping for Classic Style
 published: '2011-11-01'
 column_slug: seriousfun

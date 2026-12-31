@@ -2,7 +2,6 @@
 id: dbc3ycxz
 kind: event
 lang: de
-path: /de/events/2010/gpcol10/round-13-standings
 title: Round 13 Standings
 published: '2010-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t4erkskz
 kind: event
 lang: en
-path: /en/events/2009/montana/state-championships-2008-top-8-decklists
 title: 'State Championships 2008: Top 8 Decklists'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0p2d69mn
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/top-5-cards
 title: TOP 5 CARDS
 published: '2014-10-05'
 column_slug: null

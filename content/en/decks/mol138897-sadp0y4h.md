@@ -2,7 +2,6 @@
 id: sadp0y4h
 kind: deck
 lang: en
-path: /en/decks/mol138897-sadp0y4h
 title: Magic Online Premier Event Top 8 Decklists (mol138897)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: d01kwccn
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/running-back-the-super-sunday-series-joy
 title: Running Back the Super Sunday Series Joy
 published: '2015-01-31'
 column_slug: null

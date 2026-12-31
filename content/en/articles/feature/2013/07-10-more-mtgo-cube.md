@@ -2,7 +2,6 @@
 id: 19q6nb35
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-10-more-mtgo-cube
 title: More MTGO Cube
 published: '2013-07-10'
 column_slug: feature

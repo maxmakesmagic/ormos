@@ -2,7 +2,6 @@
 id: fxssxpff
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/9-vs
 title: 'ラウンド 9: 野中 健太郎 vs. 志村 一郎'
 published: '2005-09-02'
 column_slug: null

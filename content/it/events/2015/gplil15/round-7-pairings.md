@@ -2,7 +2,6 @@
 id: nv414fzr
 kind: event
 lang: it
-path: /it/events/2015/gplil15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-07-04'
 column_slug: null

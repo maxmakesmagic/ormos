@@ -2,7 +2,6 @@
 id: 71fqa34n
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/legacy-finals-kevin-jones-vs-john-grudzina
 title: 'LEGACY FINALS: KEVIN JONES VS. JOHN GRUDZINA'
 published: '2014-10-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0h49cjhv
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-12-04'
 column_slug: null

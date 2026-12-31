@@ -2,7 +2,6 @@
 id: aerea5wd
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-27-worldwake-product-section
 title: Worldwake Product Section
 published: '2010-01-27'
 column_slug: feature

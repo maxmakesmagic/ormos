@@ -2,7 +2,6 @@
 id: 5k0cng7d
 kind: event
 lang: it
-path: /it/events/2002/pthou02/round-10-standings-3
 title: Round 10 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vjfjmfs1
 kind: article
 lang: en
-path: /en/articles/wallpapers/2005/03-11-hearth-kami
 title: Hearth Kami
 published: '2005-03-11'
 column_slug: wallpapers

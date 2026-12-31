@@ -2,7 +2,6 @@
 id: mt7ehmbm
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/08-22-a-matter-of-course
 title: A Matter of Course
 published: '2014-08-22'
 column_slug: top-decks

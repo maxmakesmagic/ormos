@@ -2,7 +2,6 @@
 id: jakgz0tp
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-28-vindicated-genesis
 title: Vindicated Genesis
 published: '2013-08-28'
 column_slug: arcana

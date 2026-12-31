@@ -2,7 +2,6 @@
 id: fjkx0k53
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-19-sketches-search-for-tomorrow
 title: 'Sketches: Search for Tomorrow'
 published: '2006-10-19'
 column_slug: arcana

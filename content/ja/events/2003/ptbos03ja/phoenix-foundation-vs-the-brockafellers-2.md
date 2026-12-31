@@ -2,7 +2,6 @@
 id: r8f6tz0g
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/phoenix-foundation-vs-the-brockafellers-2
 title: '準決勝 チームロチェスター: Phoenix Foundation vs. The Brockafellers'
 published: null
 column_slug: null

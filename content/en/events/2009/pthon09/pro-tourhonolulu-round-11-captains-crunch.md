@@ -2,7 +2,6 @@
 id: qykppm5y
 kind: event
 lang: en
-path: /en/events/2009/pthon09/pro-tourhonolulu-round-11-captains-crunch
 title: 'Pro Tour–Honolulu Round 11: Captains Crunch'
 published: '2009-06-06'
 column_slug: null

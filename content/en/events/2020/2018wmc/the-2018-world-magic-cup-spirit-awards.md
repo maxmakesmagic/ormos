@@ -2,7 +2,6 @@
 id: 5wg3539s
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/the-2018-world-magic-cup-spirit-awards
 title: The 2018 World Magic Cup Spirit Awards
 published: '2018-12-14'
 column_slug: null

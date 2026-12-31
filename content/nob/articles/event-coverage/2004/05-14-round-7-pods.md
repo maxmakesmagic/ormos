@@ -2,7 +2,6 @@
 id: 8w6nr1kr
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2004/05-14-round-7-pods
 title: Round 7 Pods
 published: '2004-05-14'
 column_slug: event-coverage

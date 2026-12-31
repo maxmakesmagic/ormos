@@ -2,7 +2,6 @@
 id: 7ma6331r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-22-magic-online-championship-round-4-results
 title: Magic Online Championship Round 4 Results
 published: '2013-02-22'
 column_slug: event-coverage

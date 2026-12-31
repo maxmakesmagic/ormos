@@ -2,7 +2,6 @@
 id: dv2c1wag
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-11-pairings
 title: Round 11 Pairings
 published: '2010-12-10'
 column_slug: null

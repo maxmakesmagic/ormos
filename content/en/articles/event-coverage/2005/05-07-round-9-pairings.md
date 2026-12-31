@@ -2,7 +2,6 @@
 id: pnhns5hj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-07-round-9-pairings
 title: Round 9 Pairings
 published: '2005-05-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dz9m4xe7
 kind: event
 lang: en
-path: /en/events/2014/sss14/day-1-coverage-of-super-sunday-series-championship
 title: Day 1 Coverage of Super Sunday Series Championship
 published: '2014-02-08'
 column_slug: null

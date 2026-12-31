@@ -2,7 +2,6 @@
 id: 1hhbqth4
 kind: event
 lang: en
-path: /en/events/2009/gpnii09/ikeda-sacks-niigata
 title: Ikeda Sacks Niigata!
 published: '2009-08-28'
 column_slug: null

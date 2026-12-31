@@ -2,7 +2,6 @@
 id: 4z2zah7x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-20-round-5-feature-match-patrick-dickmann-vs-mikael-rabie
 title: Round 5 Feature Match - Patrick Dickmann vs. Mikaël Rabie
 published: '2014-01-20'
 column_slug: event-coverage

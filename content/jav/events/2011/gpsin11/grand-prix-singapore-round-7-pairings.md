@@ -2,7 +2,6 @@
 id: w1bmdfew
 kind: event
 lang: jav
-path: /jav/events/2011/gpsin11/grand-prix-singapore-round-7-pairings
 title: Grand Prix Singapore Round 7 Pairings
 published: '2011-06-04'
 column_slug: null

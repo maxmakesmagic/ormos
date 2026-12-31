@@ -2,7 +2,6 @@
 id: dm9wfnrf
 kind: event
 lang: en
-path: /en/events/2011/gpsd11/2011-grand-prix-san-diego-round-15-results
 title: 2011 Grand Prix San Diego Round 15 Results
 published: '2011-11-13'
 column_slug: null

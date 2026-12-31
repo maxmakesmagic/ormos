@@ -2,7 +2,6 @@
 id: q9r7989w
 kind: event
 lang: ja
-path: /ja/events/2002/gpnagoya02/10-pi-taso-vs-n-g-o-k
 title: 'ラウンド 10: Pi-taso vs N.G.O.K'
 published: null
 column_slug: null

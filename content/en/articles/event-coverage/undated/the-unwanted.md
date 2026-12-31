@@ -2,7 +2,6 @@
 id: sdbr063e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-unwanted
 title: The Unwanted
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vjmz2bst
 kind: event
 lang: en
-path: /en/events/2015/gppit15/modern-blooms
 title: Modern Blooms
 published: '2015-11-21'
 column_slug: null

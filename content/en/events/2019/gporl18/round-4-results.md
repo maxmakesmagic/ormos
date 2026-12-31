@@ -2,7 +2,6 @@
 id: 8052r26j
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-4-results
 title: Round 4 Results
 published: '2018-08-10'
 column_slug: null

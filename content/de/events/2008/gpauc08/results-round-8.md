@@ -2,7 +2,6 @@
 id: 91h96py4
 kind: event
 lang: de
-path: /de/events/2008/gpauc08/results-round-8
 title: Results Round 8
 published: '2008-11-21'
 column_slug: null

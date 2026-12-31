@@ -2,7 +2,6 @@
 id: 87b6kp12
 kind: article
 lang: en
-path: /en/articles/arcana/2009/12-15-worldwake-intro-packs
 title: Worldwake Intro Packs
 published: '2009-12-15'
 column_slug: arcana

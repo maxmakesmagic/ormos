@@ -2,7 +2,6 @@
 id: dj5wqkr0
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-round-10-results
 title: Grand Prix Bochum Round 10 Results
 published: '2012-11-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mbkss70e
 kind: event
 lang: de
-path: /de/events/2012/ptavr12/pro-tour-avacyn-restored-barcelona-round-3-results
 title: Pro Tour Avacyn Restored Barcelona Round 3 Results
 published: '2012-05-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 02005gv6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal
 title: Semifinal
 published: null
 column_slug: event-coverage

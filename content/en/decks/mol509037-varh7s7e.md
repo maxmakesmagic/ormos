@@ -2,7 +2,6 @@
 id: varh7s7e
 kind: deck
 lang: en
-path: /en/decks/mol509037-varh7s7e
 title: Magic Online Premier Event Top 8 Decklists (mol509037)
 published: null
 event_code: null

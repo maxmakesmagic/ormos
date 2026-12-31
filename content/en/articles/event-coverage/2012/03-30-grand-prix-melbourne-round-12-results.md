@@ -2,7 +2,6 @@
 id: snha7y0j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-30-grand-prix-melbourne-round-12-results
 title: Grand Prix Melbourne Round 12 Results
 published: '2012-03-30'
 column_slug: event-coverage

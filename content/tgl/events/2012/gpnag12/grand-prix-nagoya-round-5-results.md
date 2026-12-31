@@ -2,7 +2,6 @@
 id: dx8sdchr
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpnag12/grand-prix-nagoya-round-5-results
 title: Grand Prix Nagoya Round 5 Results
 published: '2012-12-08'
 column_slug: null

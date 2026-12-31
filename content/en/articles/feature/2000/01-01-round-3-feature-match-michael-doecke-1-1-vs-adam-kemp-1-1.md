@@ -2,7 +2,6 @@
 id: v16c2wpc
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-3-feature-match-michael-doecke-1-1-vs-adam-kemp-1-1
 title: Round 3 Feature Match - Michael Doecke (1-1) vs. Adam Kemp (1-1)
 published: '2000-01-01'
 column_slug: feature

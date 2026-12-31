@@ -2,7 +2,6 @@
 id: 6ty2svxp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/12-16-round-11-results
 title: Round 11 Results
 published: '2007-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0txe9qh9
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-24-hidden-morph-spiders
 title: Hidden “Morph Spiders”
 published: '2006-10-24'
 column_slug: arcana

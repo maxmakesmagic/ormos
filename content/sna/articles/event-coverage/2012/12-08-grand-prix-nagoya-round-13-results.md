@@ -2,7 +2,6 @@
 id: fhfwq6x1
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2012/12-08-grand-prix-nagoya-round-13-results
 title: Grand Prix Nagoya Round 13 Results
 published: '2012-12-08'
 column_slug: event-coverage

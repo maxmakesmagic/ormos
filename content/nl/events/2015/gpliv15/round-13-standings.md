@@ -2,7 +2,6 @@
 id: eygthsh1
 kind: event
 lang: nl
-path: /nl/events/2015/gpliv15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-03-08'
 column_slug: null

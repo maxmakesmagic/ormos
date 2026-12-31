@@ -2,7 +2,6 @@
 id: t9egt1w7
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-08-30'
 column_slug: null

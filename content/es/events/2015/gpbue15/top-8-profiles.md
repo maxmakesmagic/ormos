@@ -2,7 +2,6 @@
 id: c1tz5ks5
 kind: event
 lang: es
-path: /es/events/2015/gpbue15/top-8-profiles
 title: TOP 8 PROFILES
 published: '2015-06-28'
 column_slug: null

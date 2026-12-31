@@ -2,7 +2,6 @@
 id: 0spkfyge
 kind: event
 lang: en
-path: /en/events/2020/gpams18/day-1-highlights-of-grand-prix-amsterdam-2018
 title: Day 1 Highlights of Grand Prix Amsterdam 2018
 published: '2018-03-31'
 column_slug: null

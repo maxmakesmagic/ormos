@@ -2,7 +2,6 @@
 id: ebzx708w
 kind: event
 lang: en
-path: /en/events/2015/gpsan15/quick-questions-4
 title: 'Quick Questions #4'
 published: '2015-08-30'
 column_slug: null

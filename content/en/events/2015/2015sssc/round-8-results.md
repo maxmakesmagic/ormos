@@ -2,7 +2,6 @@
 id: njpad2v1
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-01-25'
 column_slug: null

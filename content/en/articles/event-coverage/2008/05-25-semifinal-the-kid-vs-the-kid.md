@@ -2,7 +2,6 @@
 id: pwxha7mz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-25-semifinal-the-kid-vs-the-kid
 title: 'Semifinal: “The Kid” vs. The Kid'
 published: '2008-05-25'
 column_slug: event-coverage

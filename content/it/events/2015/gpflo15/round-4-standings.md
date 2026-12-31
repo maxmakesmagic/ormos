@@ -2,7 +2,6 @@
 id: ydr6j008
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-05-16'
 column_slug: null

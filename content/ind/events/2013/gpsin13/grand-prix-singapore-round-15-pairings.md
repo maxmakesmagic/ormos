@@ -2,7 +2,6 @@
 id: mhgg479a
 kind: event
 lang: ind
-path: /ind/events/2013/gpsin13/grand-prix-singapore-round-15-pairings
 title: Grand Prix Singapore Round 15 Pairings
 published: '2013-01-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pzrnk2y8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/07-26-set-boosters
 title: Set Boosters
 published: '2020-07-26'
 column_slug: makingmagic

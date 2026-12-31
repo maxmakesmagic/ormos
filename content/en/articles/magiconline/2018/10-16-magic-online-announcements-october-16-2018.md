@@ -2,7 +2,6 @@
 id: kh10nmv8
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/10-16-magic-online-announcements-october-16-2018
 title: Magic Online Announcements, October 16, 2018
 published: '2018-10-16'
 column_slug: magiconline

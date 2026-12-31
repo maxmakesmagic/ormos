@@ -2,7 +2,6 @@
 id: 2zzh55cd
 kind: article
 lang: en
-path: /en/articles/arcana/2010/07-14-three
 title: Three
 published: '2010-07-14'
 column_slug: arcana

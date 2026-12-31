@@ -2,7 +2,6 @@
 id: 108742ae
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-sideboard-team-challenge-recap
 title: Sideboard Team Challenge Recap
 published: '2015-12-16'
 column_slug: event-coverage

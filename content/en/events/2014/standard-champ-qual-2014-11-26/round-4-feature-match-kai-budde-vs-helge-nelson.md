@@ -2,7 +2,6 @@
 id: 73h1pm33
 kind: event
 lang: en
-path: /en/events/2014/standard-champ-qual-2014-11-26/round-4-feature-match-kai-budde-vs-helge-nelson
 title: 'Round 4: Feature Match – Kai Budde vs. Helge Nelson'
 published: '2011-08-12'
 column_slug: null

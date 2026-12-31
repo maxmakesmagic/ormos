@@ -2,7 +2,6 @@
 id: vkxe8zgx
 kind: article
 lang: en
-path: /en/articles/arcana/2005/02-07-kamigawa-figures
 title: Kamigawa Figures
 published: '2005-02-07'
 column_slug: arcana

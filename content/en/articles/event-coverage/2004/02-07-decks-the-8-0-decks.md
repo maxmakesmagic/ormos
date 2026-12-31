@@ -2,7 +2,6 @@
 id: rp6ezbdc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-07-decks-the-8-0-decks
 title: 'Decks: The 8-0 Decks'
 published: '2004-02-07'
 column_slug: event-coverage

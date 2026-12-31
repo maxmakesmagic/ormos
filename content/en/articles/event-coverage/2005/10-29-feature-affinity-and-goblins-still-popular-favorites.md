@@ -2,7 +2,6 @@
 id: r5ffk0ja
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-feature-affinity-and-goblins-still-popular-favorites
 title: 'Feature: Affinity and Goblins Still Popular Favorites'
 published: '2005-10-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5rsez2x4
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-17-slaughter-games
 title: Slaughter Games
 published: '2012-10-17'
 column_slug: feature

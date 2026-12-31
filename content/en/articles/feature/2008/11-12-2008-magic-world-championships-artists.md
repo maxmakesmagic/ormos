@@ -2,7 +2,6 @@
 id: hhvwtd00
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-12-2008-magic-world-championships-artists
 title: 2008 Magic World Championships Artists
 published: '2008-11-12'
 column_slug: feature

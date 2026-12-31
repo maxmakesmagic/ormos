@@ -2,7 +2,6 @@
 id: tpfn9wq0
 kind: event
 lang: en
-path: /en/events/2015/2010wc/teams-legacy-metagame-breakdown
 title: Teams Legacy Metagame Breakdown
 published: '2010-12-10'
 column_slug: null

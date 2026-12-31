@@ -2,7 +2,6 @@
 id: vv3cnmt0
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-4-pairings
 title: Round 4 Pairings
 published: '2010-09-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 79d6gfwe
 kind: article
 lang: en
-path: /en/articles/arcana/2007/10-03-lorwyn-tribe-posters-2-of-2
 title: Lorwyn Tribe Posters 2 of 2
 published: '2007-10-03'
 column_slug: arcana

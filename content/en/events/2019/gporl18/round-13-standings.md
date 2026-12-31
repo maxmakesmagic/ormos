@@ -2,7 +2,6 @@
 id: e1mfmpcr
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-13-standings
 title: Round 13 Standings
 published: '2018-08-10'
 column_slug: null

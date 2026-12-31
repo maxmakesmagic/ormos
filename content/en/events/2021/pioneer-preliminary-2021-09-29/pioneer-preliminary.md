@@ -2,7 +2,6 @@
 id: crg26z14
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2021-09-29/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-09-29'
 column_slug: null

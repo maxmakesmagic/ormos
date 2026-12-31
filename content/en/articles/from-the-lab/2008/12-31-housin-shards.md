@@ -2,7 +2,6 @@
 id: eb7vv3qh
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2008/12-31-housin-shards
 title: Housin' Shards
 published: '2008-12-31'
 column_slug: from-the-lab

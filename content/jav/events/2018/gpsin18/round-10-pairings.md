@@ -2,7 +2,6 @@
 id: p6s3et0a
 kind: event
 lang: jav
-path: /jav/events/2018/gpsin18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-06-21'
 column_slug: null

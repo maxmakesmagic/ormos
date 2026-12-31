@@ -2,7 +2,6 @@
 id: wnwkpbxm
 kind: event
 lang: en
-path: /en/events/2012/gpnag12/grand-prix-nagoya-day-1-coverage-2
 title: Grand Prix Nagoya Day 1 Coverage
 published: '2012-12-08'
 column_slug: null

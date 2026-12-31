@@ -2,7 +2,6 @@
 id: p0yba563
 kind: article
 lang: en
-path: /en/articles/arcana/2014/02-03-entombed-for-karador-2
 title: Entombed for Karador
 published: '2014-02-03'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: wy6c9vs5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-round-17-dutchies-battle-with-top-8-in-sight
 title: 'Round 17: Dutchies Battle with Top 8 in Sight'
 published: '2005-12-02'
 column_slug: event-coverage

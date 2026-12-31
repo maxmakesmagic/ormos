@@ -2,7 +2,6 @@
 id: 67z0rjq6
 kind: event
 lang: en
-path: /en/events/2014/pauper-daily-2014-11-09/pauper-daily
 title: Pauper Daily
 published: '2014-11-09'
 column_slug: null

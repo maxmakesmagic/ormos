@@ -2,7 +2,6 @@
 id: jdk1014a
 kind: event
 lang: en
-path: /en/events/2016/ptemn/top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-08-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yn4rbf7j
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-17-quarterfinals-serenity-supreme
 title: 'Quarterfinals: Serenity Supreme'
 published: '2013-02-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8p92qapy
 kind: event
 lang: nob
-path: /nob/events/2008/gpatl08/pairings-round-3
 title: Pairings Round 3
 published: '2008-10-18'
 column_slug: null

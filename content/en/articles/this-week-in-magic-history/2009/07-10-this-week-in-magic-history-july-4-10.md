@@ -2,7 +2,6 @@
 id: nfr29p48
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2009/07-10-this-week-in-magic-history-july-4-10
 title: 'This Week in Magic History: July 4-10'
 published: '2009-07-10'
 column_slug: this-week-in-magic-history

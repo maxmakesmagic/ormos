@@ -2,7 +2,6 @@
 id: rpkq82sk
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-28-elves
 title: Elves
 published: '2010-10-28'
 column_slug: feature

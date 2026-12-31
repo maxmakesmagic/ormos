@@ -2,7 +2,6 @@
 id: 7fn6f73d
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/11-17-round-4-results
 title: Round 4 Results
 published: '2006-11-17'
 column_slug: event-coverage

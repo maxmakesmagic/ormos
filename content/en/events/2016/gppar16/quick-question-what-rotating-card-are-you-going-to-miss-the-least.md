@@ -2,7 +2,6 @@
 id: vwneh7kn
 kind: event
 lang: en
-path: /en/events/2016/gppar16/quick-question-what-rotating-card-are-you-going-to-miss-the-least
 title: 'Quick Question: What Rotating Card Are You Going to Miss the Least?'
 published: '2016-03-19'
 column_slug: null

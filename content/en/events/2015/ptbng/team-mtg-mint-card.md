@@ -2,7 +2,6 @@
 id: xcxbmk8d
 kind: event
 lang: en
-path: /en/events/2015/ptbng/team-mtg-mint-card
 title: Team MTG Mint Card
 published: '2014-02-22'
 column_slug: null

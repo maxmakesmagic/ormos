@@ -2,7 +2,6 @@
 id: 96w7c3ke
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-semifinals-raphael-levy-vs-rickard-osterberg
 title: 'Semifinals: Raphael Levy vs. Rickard Osterberg'
 published: '2015-12-16'
 column_slug: event-coverage

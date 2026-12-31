@@ -2,7 +2,6 @@
 id: 4dtn21ck
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-first-impressions
 title: First Impressions
 published: '2015-09-02'
 column_slug: event-coverage

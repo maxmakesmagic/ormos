@@ -2,7 +2,6 @@
 id: 4nx8hx8h
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/pro-tour-guilds-of-ravnica-metagame-breakdown-day-two
 title: Pro Tour Guilds of Ravnica Metagame Breakdown - Day Two
 published: '2018-11-10'
 column_slug: null

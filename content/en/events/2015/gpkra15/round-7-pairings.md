@@ -2,7 +2,6 @@
 id: 08258z2z
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-04-19'
 column_slug: null

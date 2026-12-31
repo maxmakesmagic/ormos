@@ -2,7 +2,6 @@
 id: et8d3btq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/07-18-desirable-effects-prohibitive-costs
 title: Desirable Effects, Prohibitive Costs
 published: '2012-07-18'
 column_slug: limitedinformation

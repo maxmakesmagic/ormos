@@ -2,7 +2,6 @@
 id: g4deqf2t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-rob-dougherty-vs-andrew-wolf
 title: 'Round 12: Rob Dougherty vs. Andrew Wolf'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7ywztzah
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/05-08-modus-operandi
 title: Modus Operandi
 published: '2013-05-08'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 4zy78kt9
 kind: article
 lang: en
-path: /en/articles/feature/2017/04-13-doing-the-aftermath
 title: Doing the Aftermath
 published: '2017-04-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9h1n4bkk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-29-semifinals-hes-got-the-touch
 title: 'Semifinals: He''s Got the Touch'
 published: '2007-07-29'
 column_slug: event-coverage

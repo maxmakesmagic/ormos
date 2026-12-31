@@ -2,7 +2,6 @@
 id: dv3jbf3j
 kind: event
 lang: en
-path: /en/events/2005/mi05/auction-of-the-people-deck-submission-2
 title: Auction of the People Deck Submission
 published: null
 column_slug: null

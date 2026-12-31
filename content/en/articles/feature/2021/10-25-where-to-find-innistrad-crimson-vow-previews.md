@@ -2,7 +2,6 @@
 id: 66pd9194
 kind: article
 lang: en
-path: /en/articles/feature/2021/10-25-where-to-find-innistrad-crimson-vow-previews
 title: 'Where to Find Innistrad: Crimson Vow Previews'
 published: '2021-10-25'
 column_slug: feature

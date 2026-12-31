@@ -2,7 +2,6 @@
 id: jyspjdkj
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2004/01-16-day-one-draft-picks-table-one
 title: Day One - Draft Picks - Table One
 published: '2004-01-16'
 column_slug: event-coverage

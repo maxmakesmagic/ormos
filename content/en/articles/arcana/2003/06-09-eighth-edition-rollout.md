@@ -2,7 +2,6 @@
 id: 66hnpg4p
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-09-eighth-edition-rollout
 title: Eighth Edition Rollout
 published: '2003-06-09'
 column_slug: arcana

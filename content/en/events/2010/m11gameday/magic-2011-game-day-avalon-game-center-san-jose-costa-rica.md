@@ -2,7 +2,6 @@
 id: th2tav4n
 kind: event
 lang: en
-path: /en/events/2010/m11gameday/magic-2011-game-day-avalon-game-center-san-jose-costa-rica
 title: 'Magic 2011 Game Day: Avalon Game Center, San Jose, Costa Rica'
 published: null
 column_slug: null

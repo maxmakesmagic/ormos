@@ -2,7 +2,6 @@
 id: 6zc9tr7m
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/03-22-unlikely-flavorful-inspiration
 title: Unlikely Flavorful Inspiration
 published: '2002-03-22'
 column_slug: latestdevelopments

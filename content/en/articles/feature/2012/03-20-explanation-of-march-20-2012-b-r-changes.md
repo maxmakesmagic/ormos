@@ -2,7 +2,6 @@
 id: 5hgxqp73
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-20-explanation-of-march-20-2012-b-r-changes
 title: Explanation of March 20, 2012, B&R Changes
 published: '2012-03-20'
 column_slug: feature

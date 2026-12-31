@@ -2,7 +2,6 @@
 id: qk8j3vs3
 kind: event
 lang: en
-path: /en/events/2009/gpbos09/round-13-pairings-grand-prixboston
 title: Round 13 Pairings - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

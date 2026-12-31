@@ -2,7 +2,6 @@
 id: 3km7yc9r
 kind: event
 lang: en
-path: /en/events/2010/ptams10/extended-metagame-breakdown
 title: Extended Metagame Breakdown
 published: '2010-09-03'
 column_slug: null

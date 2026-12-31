@@ -2,7 +2,6 @@
 id: a6vtnqzz
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-01-28'
 column_slug: null

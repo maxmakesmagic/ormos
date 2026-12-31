@@ -2,7 +2,6 @@
 id: e98n3w5x
 kind: article
 lang: en
-path: /en/articles/feature/2003/06-24-grand-prix-atlanta-byes
 title: Grand Prix Atlanta Byes
 published: '2003-06-24'
 column_slug: feature

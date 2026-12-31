@@ -2,7 +2,6 @@
 id: f1w363wn
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/deck-tech-next-level-blue-with-brad-sheppard
 title: 'Deck Tech: Next Level Blue with Brad Sheppard'
 published: '2011-09-03'
 column_slug: null

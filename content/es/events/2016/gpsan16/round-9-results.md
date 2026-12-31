@@ -2,7 +2,6 @@
 id: tge34tzb
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-10-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1ns1b6ng
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/02-06-tales-of-future-future-past
 title: Tales of Future Future Past
 published: '2009-02-06'
 column_slug: latestdevelopments

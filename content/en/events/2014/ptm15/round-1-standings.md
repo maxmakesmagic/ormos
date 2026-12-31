@@ -2,7 +2,6 @@
 id: cbk15yvm
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2014-08-01'
 column_slug: null

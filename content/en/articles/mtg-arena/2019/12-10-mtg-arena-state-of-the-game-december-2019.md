@@ -2,7 +2,6 @@
 id: 7ph7e43s
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/12-10-mtg-arena-state-of-the-game-december-2019
 title: 'MTG Arena: State of the Game – December 2019'
 published: '2019-12-10'
 column_slug: mtg-arena

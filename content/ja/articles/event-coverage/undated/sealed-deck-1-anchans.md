@@ -2,7 +2,6 @@
 id: xsb8va8c
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/sealed-deck-1-anchans
 title: 'Sealed Deck #1: Anchans'
 published: null
 column_slug: event-coverage

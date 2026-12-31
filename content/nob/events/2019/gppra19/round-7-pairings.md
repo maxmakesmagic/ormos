@@ -2,7 +2,6 @@
 id: rwt9wgtm
 kind: event
 lang: nob
-path: /nob/events/2019/gppra19/round-7-pairings
 title: Round 7 Pairings
 published: '2019-01-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5tf2aztb
 kind: deck
 lang: en
-path: /en/decks/mol357305-5tf2aztb
 title: Magic Online Premier Event Top 8 Decklists (mol357305)
 published: null
 event_code: null

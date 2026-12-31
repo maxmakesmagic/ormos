@@ -2,7 +2,6 @@
 id: d62hbh3r
 kind: event
 lang: de
-path: /de/events/2012/ptdka12/video-feature-drafting-with-reid-duke
 title: 'Video Feature: Drafting with Reid Duke'
 published: '2012-02-10'
 column_slug: null

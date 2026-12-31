@@ -2,7 +2,6 @@
 id: z1fhmjsp
 kind: event
 lang: en
-path: /en/events/2022/pioneer-challenge-2022-01-31/pioneer-challenge
 title: Pioneer Challenge
 published: '2022-01-31'
 column_slug: null

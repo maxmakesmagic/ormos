@@ -2,7 +2,6 @@
 id: 15nnsjkm
 kind: event
 lang: de
-path: /de/events/2003/gpana03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

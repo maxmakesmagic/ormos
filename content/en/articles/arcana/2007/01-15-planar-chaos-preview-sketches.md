@@ -2,7 +2,6 @@
 id: 51y31e4g
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-15-planar-chaos-preview-sketches
 title: Planar Chaos Preview Sketches
 published: '2007-01-15'
 column_slug: arcana

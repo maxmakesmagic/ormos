@@ -2,7 +2,6 @@
 id: 8fp6jrf2
 kind: article
 lang: en
-path: /en/articles/decks/2013/11-21-justin-mccombs-elite-arcanist-combo
 title: Justin McComb's Elite Arcanist Combo
 published: '2013-11-21'
 column_slug: decks

@@ -2,7 +2,6 @@
 id: 9ykhyfxj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/05-01-a-walk-on-the-wild-side
 title: A Walk on the Wild Side
 published: '2014-05-01'
 column_slug: daily-deck

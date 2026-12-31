@@ -2,7 +2,6 @@
 id: 4hq2zfsq
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-grand-prix-melbourne-2014-round-1-pairings
 title: GRAND PRIX MELBOURNE 2014 ROUND 1 PAIRINGS
 published: '2014-03-02'
 column_slug: feature

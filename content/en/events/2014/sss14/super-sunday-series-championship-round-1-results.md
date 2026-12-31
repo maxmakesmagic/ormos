@@ -2,7 +2,6 @@
 id: k2rhyhp8
 kind: event
 lang: en
-path: /en/events/2014/sss14/super-sunday-series-championship-round-1-results
 title: Super Sunday Series Championship Round 1 Results
 published: '2014-02-08'
 column_slug: null

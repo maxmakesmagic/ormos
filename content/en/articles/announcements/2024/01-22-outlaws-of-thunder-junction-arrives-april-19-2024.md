@@ -2,7 +2,6 @@
 id: 8bmy4pyz
 kind: article
 lang: en
-path: /en/articles/announcements/2024/01-22-outlaws-of-thunder-junction-arrives-april-19-2024
 title: Outlaws of Thunder Junction Arrives April 19, 2024
 published: '2024-01-22'
 column_slug: announcements

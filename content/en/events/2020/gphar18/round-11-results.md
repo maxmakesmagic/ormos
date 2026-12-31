@@ -2,7 +2,6 @@
 id: wkv8z9tt
 kind: event
 lang: en
-path: /en/events/2020/gphar18/round-11-results
 title: Round 11 Results
 published: '2018-04-13'
 column_slug: null

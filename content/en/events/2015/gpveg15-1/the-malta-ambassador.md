@@ -2,7 +2,6 @@
 id: ekaxnj6m
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/the-malta-ambassador
 title: The Malta Ambassador
 published: '2015-05-30'
 column_slug: null

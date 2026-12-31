@@ -2,7 +2,6 @@
 id: zqth2spv
 kind: article
 lang: en
-path: /en/articles/arcana/2015/04-16-inside-r-d-dragons-of-tarkir
 title: 'Inside R&D: Dragons of Tarkir'
 published: '2015-04-16'
 column_slug: arcana

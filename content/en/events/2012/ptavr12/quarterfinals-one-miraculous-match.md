@@ -2,7 +2,6 @@
 id: r7g5mynd
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/quarterfinals-one-miraculous-match
 title: 'Quarterfinals: One Miraculous Match'
 published: '2012-05-13'
 column_slug: null

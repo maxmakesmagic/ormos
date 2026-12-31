@@ -2,7 +2,6 @@
 id: q0qh0nfv
 kind: event
 lang: nob
-path: /nob/events/2006/gpchar06/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

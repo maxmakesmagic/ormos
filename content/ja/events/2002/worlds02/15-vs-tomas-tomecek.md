@@ -2,7 +2,6 @@
 id: qb9gstc5
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/15-vs-tomas-tomecek
 title: 'ラウンド 15: 池田剛 vs. Tomas Tomecek'
 published: null
 column_slug: null

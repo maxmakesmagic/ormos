@@ -2,7 +2,6 @@
 id: 4pef9ycf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-01-info-national-team-members
 title: 'Info: National Team Members'
 published: '2006-12-01'
 column_slug: event-coverage

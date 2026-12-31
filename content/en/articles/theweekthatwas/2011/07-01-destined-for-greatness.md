@@ -2,7 +2,6 @@
 id: 5jsvehnp
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/07-01-destined-for-greatness
 title: Destined for Greatness
 published: '2011-07-01'
 column_slug: theweekthatwas

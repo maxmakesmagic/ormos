@@ -2,7 +2,6 @@
 id: nsznqjgh
 kind: event
 lang: en
-path: /en/events/2015/gplyo15/quick-question-1-your-favorite-archetype-or-color-combination
 title: 'Quick Question #1: Your Favorite Archetype or Color Combination?'
 published: '2015-10-31'
 column_slug: null

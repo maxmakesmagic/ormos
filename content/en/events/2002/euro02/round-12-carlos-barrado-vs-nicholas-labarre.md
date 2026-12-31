@@ -2,7 +2,6 @@
 id: 9jfpyhm9
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-12-carlos-barrado-vs-nicholas-labarre
 title: 'Round 12: Carlos Barrado vs. Nicholas Labarre'
 published: null
 column_slug: null

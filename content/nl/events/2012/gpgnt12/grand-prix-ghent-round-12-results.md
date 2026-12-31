@@ -2,7 +2,6 @@
 id: kan48xxg
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-round-12-results
 title: Grand Prix Ghent Round 12 Results
 published: '2012-07-22'
 column_slug: null

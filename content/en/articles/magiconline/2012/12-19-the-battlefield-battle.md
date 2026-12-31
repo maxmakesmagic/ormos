@@ -2,7 +2,6 @@
 id: 21pbad4v
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/12-19-the-battlefield-battle
 title: The Battlefield Battle
 published: '2012-12-19'
 column_slug: magiconline

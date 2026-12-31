@@ -2,7 +2,6 @@
 id: w21jy8sp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-day-1-undefeated-decks-2
 title: Day 1 Undefeated Decks
 published: '2003-03-29'
 column_slug: event-coverage

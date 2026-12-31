@@ -2,7 +2,6 @@
 id: 8pw6ygj1
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/04-07-the-tale-of-tuktuk
 title: The Tale of Tuktuk
 published: '2010-04-07'
 column_slug: savortheflavor

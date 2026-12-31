@@ -2,7 +2,6 @@
 id: 55mc27ve
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/04-24-grand-prix-lisbon-05-final-standings
 title: Grand Prix Lisbon 05 - Final Standings
 published: '2005-04-24'
 column_slug: event-coverage

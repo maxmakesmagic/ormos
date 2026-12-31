@@ -2,7 +2,6 @@
 id: esz53zfc
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/undated/the-great-designer-search
 title: The Great Designer Search
 published: null
 column_slug: greatdesignersearch

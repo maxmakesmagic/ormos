@@ -2,7 +2,6 @@
 id: s7rgwycg
 kind: article
 lang: en
-path: /en/articles/feature/2021/09-09-updating-the-list-for-innistrad-midnight-hunt
 title: 'Updating The List for Innistrad: Midnight Hunt'
 published: '2021-09-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1s788jmv
 kind: event
 lang: en
-path: /en/events/2006/gpmadi06/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

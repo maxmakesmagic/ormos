@@ -2,7 +2,6 @@
 id: abk72r3w
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/08-21-round-9-pairings
 title: Round 9 Pairings
 published: '2010-08-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: f06g374j
 kind: event
 lang: en
-path: /en/events/2002/euro02/the-battle-of-europe
 title: The Battle of Europe
 published: null
 column_slug: null

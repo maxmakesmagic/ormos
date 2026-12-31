@@ -2,7 +2,6 @@
 id: pfzesrk9
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/11-02-a-planeswalkers-guide-to-innistrad
 title: A Planeswalker's Guide to Innistrad
 published: '2011-11-02'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: c4waaf6s
 kind: event
 lang: es
-path: /es/events/2006/ptpra06/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

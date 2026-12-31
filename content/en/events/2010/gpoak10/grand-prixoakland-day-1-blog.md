@@ -2,7 +2,6 @@
 id: qqy0qwt8
 kind: event
 lang: en
-path: /en/events/2010/gpoak10/grand-prixoakland-day-1-blog
 title: 'Grand Prix–Oakland: Day 1 Blog'
 published: '2010-02-13'
 column_slug: null

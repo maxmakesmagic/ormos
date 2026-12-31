@@ -2,7 +2,6 @@
 id: 6snvnbcq
 kind: event
 lang: it
-path: /it/events/2015/gpman15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-01-04'
 column_slug: null

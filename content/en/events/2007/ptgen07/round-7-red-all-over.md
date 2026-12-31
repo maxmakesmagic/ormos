@@ -2,7 +2,6 @@
 id: bsc7tz8j
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/round-7-red-all-over
 title: 'Round 7: Red All Over'
 published: null
 column_slug: null

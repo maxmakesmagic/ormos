@@ -2,7 +2,6 @@
 id: c8v3cp61
 kind: event
 lang: en
-path: /en/events/2015/gppit15/modern-on-the-edge
 title: Modern on the Edge
 published: '2015-11-21'
 column_slug: null

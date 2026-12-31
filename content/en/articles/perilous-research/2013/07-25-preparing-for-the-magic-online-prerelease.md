@@ -2,7 +2,6 @@
 id: sycghqmn
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/07-25-preparing-for-the-magic-online-prerelease
 title: Preparing for the Magic Online Prerelease
 published: '2013-07-25'
 column_slug: perilous-research

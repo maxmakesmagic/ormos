@@ -2,7 +2,6 @@
 id: kag0ng1t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-round-10-standings
 title: Round 10 Standings
 published: '2003-06-21'
 column_slug: event-coverage

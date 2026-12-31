@@ -2,7 +2,6 @@
 id: bdhqnpjb
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-12-red-deck-wins
 title: Red Deck Wins
 published: '2010-05-12'
 column_slug: feature

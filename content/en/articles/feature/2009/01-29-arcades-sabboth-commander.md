@@ -2,7 +2,6 @@
 id: 40nbeh7z
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-29-arcades-sabboth-commander
 title: Arcades Sabboth Commander
 published: '2009-01-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qakzrswv
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-11-05'
 column_slug: null

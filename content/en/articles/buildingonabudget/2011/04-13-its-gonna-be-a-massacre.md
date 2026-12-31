@@ -2,7 +2,6 @@
 id: 3m71x9s7
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/04-13-its-gonna-be-a-massacre
 title: It's Gonna Be a Massacre
 published: '2011-04-13'
 column_slug: buildingonabudget

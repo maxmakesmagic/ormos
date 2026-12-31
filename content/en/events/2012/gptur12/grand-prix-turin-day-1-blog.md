@@ -2,7 +2,6 @@
 id: 6zpkhsmw
 kind: event
 lang: en
-path: /en/events/2012/gptur12/grand-prix-turin-day-1-blog
 title: Grand Prix Turin Day 1 Blog
 published: '2012-03-31'
 column_slug: null

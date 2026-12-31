@@ -2,7 +2,6 @@
 id: 51k6g134
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/10-16-between-a-grok-and-a-hard-place
 title: Between a Grok and a Hard Place
 published: '2006-10-16'
 column_slug: makingmagic

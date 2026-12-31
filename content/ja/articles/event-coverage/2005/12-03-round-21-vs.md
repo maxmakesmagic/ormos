@@ -2,7 +2,6 @@
 id: n3hkzshp
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-03-round-21-vs
 title: 'Round 21: 日本代表 vs. アメリカ代表'
 published: '2005-12-03'
 column_slug: event-coverage

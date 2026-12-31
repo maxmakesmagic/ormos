@@ -2,7 +2,6 @@
 id: betg0jhp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-13-paul-rietzl-hall-of-famer
 title: Paul Rietzl, Hall of Famer
 published: '2014-08-13'
 column_slug: daily-deck

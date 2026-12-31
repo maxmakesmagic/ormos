@@ -2,7 +2,6 @@
 id: fxbsxrxx
 kind: event
 lang: en
-path: /en/events/2016/gplon16/the-final-of-grand-prix-london-2016-marcio-carvalho-vs-gabor-kocsis
 title: 'The Final of Grand Prix London 2016: Márcio Carvalho vs Gabor Kocsis'
 published: '2016-10-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: v9dtkens
 kind: article
 lang: en
-path: /en/articles/player-rewards/2024/02-27-player-rewards
 title: 'Magic Online Player Rewards: February 27, 2024'
 column_slug: player-rewards
 column: Player Rewards

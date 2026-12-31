@@ -2,7 +2,6 @@
 id: asq1at1w
 kind: event
 lang: en
-path: /en/events/2015/gpsj15/listening-and-learning
 title: Listening and Learning
 published: '2015-02-01'
 column_slug: null

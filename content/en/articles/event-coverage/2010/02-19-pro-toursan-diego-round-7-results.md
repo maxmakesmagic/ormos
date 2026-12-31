@@ -2,7 +2,6 @@
 id: 6ekm9wtt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-19-pro-toursan-diego-round-7-results
 title: Pro Tour–San Diego Round 7 Results
 published: '2010-02-19'
 column_slug: event-coverage

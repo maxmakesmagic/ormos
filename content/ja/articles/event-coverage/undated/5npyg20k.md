@@ -2,7 +2,6 @@
 id: 5npyg20k
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/5npyg20k
 title: ドラフトの窓際「弱弱カード特集」
 published: null
 column_slug: event-coverage

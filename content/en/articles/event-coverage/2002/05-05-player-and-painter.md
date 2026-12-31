@@ -2,7 +2,6 @@
 id: 858z56hn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-05-player-and-painter
 title: Player and Painter
 published: '2002-05-05'
 column_slug: event-coverage

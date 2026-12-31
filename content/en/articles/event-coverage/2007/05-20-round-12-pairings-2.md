@@ -2,7 +2,6 @@
 id: 7z33sajn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/05-20-round-12-pairings-2
 title: Round 12 Pairings
 published: '2007-05-20'
 column_slug: event-coverage

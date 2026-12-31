@@ -2,7 +2,6 @@
 id: 3tm0b3qb
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-09-wallpaper-of-the-week-vorosh-the-hunter
 title: 'Wallpaper of the Week: Vorosh, the Hunter'
 published: '2007-03-09'
 column_slug: arcana

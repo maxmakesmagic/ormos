@@ -2,7 +2,6 @@
 id: 5dzwdx0j
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-05-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 882nwsje
 kind: event
 lang: uzb
-path: /uzb/articles/event-coverage/2014/06-14-grand-prix-moscow-2014-coverage-round-5-pairings
 title: Grand Prix Moscow 2014 Coverage Round 5 Pairings
 published: '2014-06-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zax4k44p
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/07-14-standard-premier-568628913
 title: 'Standard Premier #568628913'
 published: '2013-07-14'
 column_slug: magic-online-results

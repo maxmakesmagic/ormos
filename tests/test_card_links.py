@@ -19,7 +19,7 @@ def test_archive_build_links_to_card_previews(tmp_path: Path) -> None:
     """Forward named card links, and retain links to specific printings."""
     source = tmp_path / "source"
     content = source / "content"
-    content.mkdir(parents=True)
+    (content / "en/articles").mkdir(parents=True)
     data = tmp_path / "data"
     data.mkdir()
     (data / "scryfall-cards.jsonl").write_text(
@@ -29,8 +29,8 @@ def test_archive_build_links_to_card_previews(tmp_path: Path) -> None:
         + "\n",
         encoding="utf-8",
     )
-    (content / "review.md").write_text(
-        "---\nid: review\nkind: article\npath: /en/articles/review\ntitle: Review\n---\n"
+    (content / "en/articles/review.md").write_text(
+        "---\nid: review\nkind: article\ntitle: Review\n---\n"
         f"[Original label]({REPLAY}{DETAILS}?name={KNOWN})\n\n"
         "[Old card](http://gatherer.wizards.com/gathererlookup.asp?name=City_in_a_Bottle)\n\n"
         f"[Unknown]({DETAILS}?NaMe=Some+Unlisted+Card)\n\n"

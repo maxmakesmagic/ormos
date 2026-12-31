@@ -2,7 +2,6 @@
 id: z4df87jy
 kind: article
 lang: en
-path: /en/articles/arcana/2015/09-07-the-promos-of-battle-for-zendikar
 title: The Promos of Battle for Zendikar
 published: '2015-09-07'
 column_slug: arcana

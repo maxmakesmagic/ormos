@@ -2,7 +2,6 @@
 id: nzn31xh2
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/01-16-skulls-and-crossbones
 title: Skulls and Crossbones
 published: '2002-01-16'
 column_slug: uncommonknowledge

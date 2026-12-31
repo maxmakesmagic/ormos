@@ -2,7 +2,6 @@
 id: wtfrd0pj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-11-standings
 title: Round 11 Standings
 published: '2003-02-23'
 column_slug: event-coverage

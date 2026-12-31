@@ -2,7 +2,6 @@
 id: dsedrr3n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/09-18-round-9-pairings
 title: Round 9 Pairings
 published: '2005-09-18'
 column_slug: event-coverage

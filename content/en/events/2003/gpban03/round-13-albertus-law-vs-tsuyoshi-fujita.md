@@ -2,7 +2,6 @@
 id: 4kvn5pbp
 kind: event
 lang: en
-path: /en/events/2003/gpban03/round-13-albertus-law-vs-tsuyoshi-fujita
 title: 'Round 13: Albertus Law vs. Tsuyoshi Fujita'
 published: null
 column_slug: null

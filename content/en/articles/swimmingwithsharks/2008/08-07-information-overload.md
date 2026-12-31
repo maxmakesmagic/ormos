@@ -2,7 +2,6 @@
 id: fv6x1s48
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/08-07-information-overload
 title: Information Overload
 published: '2008-08-07'
 column_slug: swimmingwithsharks

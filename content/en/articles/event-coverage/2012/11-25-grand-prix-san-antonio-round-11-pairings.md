@@ -2,7 +2,6 @@
 id: 7c2nkyz8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-25-grand-prix-san-antonio-round-11-pairings
 title: Grand Prix San Antonio Round 11 Pairings
 published: '2012-11-25'
 column_slug: event-coverage

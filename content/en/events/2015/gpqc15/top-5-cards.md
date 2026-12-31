@@ -2,7 +2,6 @@
 id: n3renzhs
 kind: event
 lang: en
-path: /en/events/2015/gpqc15/top-5-cards
 title: Top 5 Cards
 published: '2015-10-25'
 column_slug: null

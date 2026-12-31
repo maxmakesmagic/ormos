@@ -2,7 +2,6 @@
 id: 26gdcsfb
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2010/04-12-draft-simulator-4-12-2010
 title: 'Draft Simulator: 4/12/2010'
 published: '2010-04-12'
 column_slug: draft-simulator

@@ -2,7 +2,6 @@
 id: j635d1m0
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-01-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vfe9xqar
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/07-23-round-8-results
 title: Round 8 Results
 published: '2005-07-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gy51fky2
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/03-10-round-3-pairings
 title: Round 3 Pairings
 published: '2007-03-10'
 column_slug: event-coverage

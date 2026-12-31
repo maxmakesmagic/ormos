@@ -2,7 +2,6 @@
 id: ap9b4gqr
 kind: event
 lang: en
-path: /en/events/2005/usnat05/feature-archetype-breakdown
 title: 'Feature: Archetype Breakdown'
 published: null
 column_slug: null

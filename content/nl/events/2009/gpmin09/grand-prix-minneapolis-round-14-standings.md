@@ -2,7 +2,6 @@
 id: x2rcrvbw
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-14-standings
 title: 'Grand Prix Minneapolis: Round 14 Standings'
 published: '2009-11-15'
 column_slug: null

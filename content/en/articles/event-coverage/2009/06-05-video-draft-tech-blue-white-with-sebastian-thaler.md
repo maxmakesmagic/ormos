@@ -2,7 +2,6 @@
 id: k9qeb94n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-05-video-draft-tech-blue-white-with-sebastian-thaler
 title: 'Video Draft Tech: Blue-white with Sebastian Thaler'
 published: '2009-06-05'
 column_slug: event-coverage

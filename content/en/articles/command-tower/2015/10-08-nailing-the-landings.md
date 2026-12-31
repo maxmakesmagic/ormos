@@ -2,7 +2,6 @@
 id: t3yec157
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/10-08-nailing-the-landings
 title: Nailing the Landings
 published: '2015-10-08'
 column_slug: command-tower

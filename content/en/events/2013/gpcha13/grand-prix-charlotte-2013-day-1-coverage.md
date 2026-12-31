@@ -2,7 +2,6 @@
 id: 4kfbbp90
 kind: event
 lang: en
-path: /en/events/2013/gpcha13/grand-prix-charlotte-2013-day-1-coverage
 title: Grand Prix Charlotte 2013 Day 1 Coverage
 published: '2013-02-23'
 column_slug: null

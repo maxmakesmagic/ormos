@@ -2,7 +2,6 @@
 id: h3yaz3em
 kind: deck
 lang: en
-path: /en/decks/mol313850-h3yaz3em
 title: Magic Online Premier Event Top 8 Decklists (mol313850)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: c169zkt3
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-06-a-planeswalkers-guide-to-new-phyrexia-the-machine-orthodoxy
 title: 'A Planeswalker''s Guide to New Phyrexia: The Machine Orthodoxy'
 published: '2011-04-06'
 column_slug: feature

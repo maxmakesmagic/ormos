@@ -2,7 +2,6 @@
 id: ewxnt98e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-30-round-5-results
 title: Round 5 Results
 published: '2002-03-30'
 column_slug: event-coverage

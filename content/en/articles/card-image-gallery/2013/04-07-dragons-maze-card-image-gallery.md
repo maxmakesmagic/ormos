@@ -2,7 +2,6 @@
 id: d7bp877f
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2013/04-07-dragons-maze-card-image-gallery
 title: Dragon's Maze Card Image Gallery
 published: '2013-04-07'
 column_slug: card-image-gallery

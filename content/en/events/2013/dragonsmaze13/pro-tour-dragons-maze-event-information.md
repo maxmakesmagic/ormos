@@ -2,7 +2,6 @@
 id: mxtgv967
 kind: event
 lang: en
-path: /en/events/2013/dragonsmaze13/pro-tour-dragons-maze-event-information
 title: Pro Tour Dragon's Maze Event Information
 published: null
 column_slug: null

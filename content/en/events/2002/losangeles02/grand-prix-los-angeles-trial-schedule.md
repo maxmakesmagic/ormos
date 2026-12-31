@@ -2,7 +2,6 @@
 id: p6da62y0
 kind: event
 lang: en
-path: /en/events/2002/losangeles02/grand-prix-los-angeles-trial-schedule
 title: Grand Prix - Los Angeles Trial Schedule
 published: null
 column_slug: null

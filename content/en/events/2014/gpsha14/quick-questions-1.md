@@ -2,7 +2,6 @@
 id: p3ykpcyr
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/quick-questions-1
 title: 'QUICK QUESTIONS #1'
 published: '2014-10-04'
 column_slug: null

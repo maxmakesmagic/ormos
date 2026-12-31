@@ -2,7 +2,6 @@
 id: cz10ezkm
 kind: article
 lang: en
-path: /en/articles/arcana/2012/04-11-avacyn-restored-booster-packs
 title: Avacyn Restored Booster Packs
 published: '2012-04-11'
 column_slug: arcana

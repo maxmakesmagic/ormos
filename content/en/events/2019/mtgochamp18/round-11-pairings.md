@@ -2,7 +2,6 @@
 id: f5arj79k
 kind: event
 lang: en
-path: /en/events/2019/mtgochamp18/round-11-pairings
 title: Round 11 Pairings
 published: '2019-05-17'
 column_slug: null

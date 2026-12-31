@@ -2,7 +2,6 @@
 id: 67z1rqqr
 kind: event
 lang: en
-path: /en/events/2014/ptktk/friday-night-magic-changes
 title: FRIDAY NIGHT MAGIC CHANGES
 published: '2014-10-14'
 column_slug: null

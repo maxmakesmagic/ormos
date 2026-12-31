@@ -2,7 +2,6 @@
 id: ekx1d4t9
 kind: event
 lang: en
-path: /en/events/2020/standard-mocs-2018-03-31/standard-mocs
 title: Standard MOCS
 published: '2018-03-31'
 column_slug: null

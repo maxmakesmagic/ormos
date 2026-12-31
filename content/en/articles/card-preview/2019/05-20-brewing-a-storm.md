@@ -2,7 +2,6 @@
 id: vde1jtwx
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/05-20-brewing-a-storm
 title: Brewing a Storm
 published: '2019-05-20'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: vvfmkv7b
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/09-23-ravnica-review-and-preview
 title: 'Ravnica: Review and Preview'
 published: '2005-09-23'
 column_slug: latestdevelopments

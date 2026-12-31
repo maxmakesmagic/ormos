@@ -2,7 +2,6 @@
 id: t2qajyvb
 kind: article
 lang: en
-path: /en/articles/wallpapers/2004/12-03-pegasus-stampede
 title: Pegasus Stampede
 published: '2004-12-03'
 column_slug: wallpapers

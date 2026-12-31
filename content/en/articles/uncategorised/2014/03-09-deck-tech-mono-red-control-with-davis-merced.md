@@ -2,7 +2,6 @@
 id: 2ankmyzq
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/03-09-deck-tech-mono-red-control-with-davis-merced
 title: 'DECK TECH: MONO-RED CONTROL WITH DAVIS MERCED'
 published: '2014-03-09'
 column_slug: uncategorised

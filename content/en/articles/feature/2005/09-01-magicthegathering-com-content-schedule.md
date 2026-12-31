@@ -2,7 +2,6 @@
 id: zez3135h
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-01-magicthegathering-com-content-schedule
 title: magicthegathering.com content schedule
 published: '2005-09-01'
 column_slug: feature

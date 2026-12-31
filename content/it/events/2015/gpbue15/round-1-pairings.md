@@ -2,7 +2,6 @@
 id: dy85pytm
 kind: event
 lang: it
-path: /it/events/2015/gpbue15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-06-27'
 column_slug: null

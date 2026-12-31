@@ -2,7 +2,6 @@
 id: 6ytqngch
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/01-04-the-better-part-of-a-decade
 title: The Better Part of a Decade
 published: '2008-01-04'
 column_slug: theweekthatwas

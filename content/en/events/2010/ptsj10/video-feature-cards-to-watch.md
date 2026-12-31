@@ -2,7 +2,6 @@
 id: gpq1zeng
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/video-feature-cards-to-watch
 title: 'Video Feature: Cards to Watch'
 published: '2010-05-28'
 column_slug: null

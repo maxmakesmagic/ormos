@@ -2,7 +2,6 @@
 id: qqj3jc82
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/wise-words-changing-archetypes
 title: 'Wise Words: Changing Archetypes'
 published: null
 column_slug: event-coverage

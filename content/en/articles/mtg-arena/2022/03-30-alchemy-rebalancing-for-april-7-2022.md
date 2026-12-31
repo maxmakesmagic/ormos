@@ -2,7 +2,6 @@
 id: j53t3g1r
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/03-30-alchemy-rebalancing-for-april-7-2022
 title: Alchemy Rebalancing for April 7, 2022
 published: '2022-03-30'
 column_slug: mtg-arena

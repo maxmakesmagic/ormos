@@ -2,7 +2,6 @@
 id: 9bmcxe8e
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/06-16-a-touch-of-magic
 title: A Touch of Magic
 published: '2014-06-16'
 column_slug: makingmagic

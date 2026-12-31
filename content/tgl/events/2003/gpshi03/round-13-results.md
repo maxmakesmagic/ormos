@@ -2,7 +2,6 @@
 id: 07xk40ts
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpshi03/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

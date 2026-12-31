@@ -2,7 +2,6 @@
 id: w29trsn3
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/08-14-wilds-of-eldraine-episode-5-broken-oaths
 title: 'Wilds of Eldraine | Episode 5: Broken Oaths'
 published: '2023-08-14'
 column_slug: magic-story

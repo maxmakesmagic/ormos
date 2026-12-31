@@ -2,7 +2,6 @@
 id: k4brrnyy
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/11-25-graveyard-shifts
 title: Graveyard Shifts
 published: '2011-11-25'
 column_slug: latestdevelopments

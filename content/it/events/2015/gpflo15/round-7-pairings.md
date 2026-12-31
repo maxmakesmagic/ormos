@@ -2,7 +2,6 @@
 id: p2bgem3f
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-05-16'
 column_slug: null

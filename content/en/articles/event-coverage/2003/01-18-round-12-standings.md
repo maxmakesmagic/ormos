@@ -2,7 +2,6 @@
 id: 8jch2g7t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-12-standings
 title: Round 12 Standings
 published: '2003-01-18'
 column_slug: event-coverage

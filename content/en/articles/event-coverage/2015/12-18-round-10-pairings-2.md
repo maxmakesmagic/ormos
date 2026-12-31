@@ -2,7 +2,6 @@
 id: s2bnwj0e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-10-pairings-2
 title: Round 10 Pairings
 published: '2015-12-18'
 column_slug: event-coverage

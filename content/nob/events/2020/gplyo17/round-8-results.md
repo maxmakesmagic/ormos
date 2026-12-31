@@ -2,7 +2,6 @@
 id: 9txkq418
 kind: event
 lang: nob
-path: /nob/events/2020/gplyo17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-11-25'
 column_slug: null

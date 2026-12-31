@@ -2,7 +2,6 @@
 id: ndtkvvxp
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/12-22-ending-block-on-block-violence
 title: Ending Block-on-Block Violence
 published: '2006-12-22'
 column_slug: latestdevelopments

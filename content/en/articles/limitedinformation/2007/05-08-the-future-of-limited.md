@@ -2,7 +2,6 @@
 id: bmzvr1rq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/05-08-the-future-of-limited
 title: The Future of Limited
 published: '2007-05-08'
 column_slug: limitedinformation

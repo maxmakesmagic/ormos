@@ -2,7 +2,6 @@
 id: dascvwft
 kind: article
 lang: en
-path: /en/articles/arcana/2009/03-11-cleaning-day
 title: Cleaning Day
 published: '2009-03-11'
 column_slug: arcana

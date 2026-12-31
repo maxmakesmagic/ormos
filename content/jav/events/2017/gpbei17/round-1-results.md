@@ -2,7 +2,6 @@
 id: pagz47yy
 kind: event
 lang: jav
-path: /jav/events/2017/gpbei17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-05-06'
 column_slug: null

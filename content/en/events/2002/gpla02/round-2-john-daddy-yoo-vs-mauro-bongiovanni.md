@@ -2,7 +2,6 @@
 id: 2tmajtrp
 kind: event
 lang: en
-path: /en/events/2002/gpla02/round-2-john-daddy-yoo-vs-mauro-bongiovanni
 title: 'Round 2: John "Daddy" Yoo vs. Mauro Bongiovanni'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: aegdpjyf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-18-round-13-feature-match-jun-nobushita-v-tadashi-yokoyama
 title: 'Round 13 Feature Match: Jun Nobushita v. Tadashi Yokoyama'
 published: '2002-02-18'
 column_slug: event-coverage

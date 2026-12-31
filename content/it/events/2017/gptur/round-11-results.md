@@ -2,7 +2,6 @@
 id: 2c8manbp
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-09-03'
 column_slug: null

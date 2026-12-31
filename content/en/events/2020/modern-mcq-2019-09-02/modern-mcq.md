@@ -2,7 +2,6 @@
 id: kytt2gn5
 kind: event
 lang: en
-path: /en/events/2020/modern-mcq-2019-09-02/modern-mcq
 title: Modern MCQ
 published: '2019-09-02'
 column_slug: null

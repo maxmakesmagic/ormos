@@ -2,7 +2,6 @@
 id: 834y0qhq
 kind: event
 lang: en
-path: /en/events/2005/gpmin05/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

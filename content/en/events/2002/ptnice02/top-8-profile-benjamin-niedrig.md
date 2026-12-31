@@ -2,7 +2,6 @@
 id: a8t5gmf8
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/top-8-profile-benjamin-niedrig
 title: 'Top 8 Profile: Benjamin Niedrig'
 published: null
 column_slug: null

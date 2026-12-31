@@ -2,7 +2,6 @@
 id: 30a39fc7
 kind: article
 lang: en
-path: /en/articles/duelist-picks-and-tricks/1997/17-wizards-picks
 title: Wizards Picks
 published: '1997'
 column_slug: duelist-picks-and-tricks

@@ -2,7 +2,6 @@
 id: z8r8p90w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/09-02-top-8-profiles-of-grand-prix-richmond-2018-standard
 title: Top 8 Profiles of Grand Prix Richmond 2018 (Standard)
 published: '2018-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6jwj888m
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-23-wallpapers-of-wonder-winners
 title: Wallpapers of Wonder Winners
 published: '2004-04-23'
 column_slug: arcana

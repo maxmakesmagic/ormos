@@ -2,7 +2,6 @@
 id: 98ac2f11
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/05-23-a-magic-set-about-magic-the-gathering
 title: 'A Magic Set about Magic: The Gathering'
 published: '2019-05-23'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: rg46kbbs
 kind: article
 lang: en
-path: /en/articles/feature/2019/11-18-play-design-lessons-learned
 title: Play Design Lessons Learned
 published: '2019-11-18'
 column_slug: feature

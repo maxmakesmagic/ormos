@@ -2,7 +2,6 @@
 id: 1kcvk0sj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-round-5-results
 title: Round 5 Results
 published: '2003-06-27'
 column_slug: event-coverage

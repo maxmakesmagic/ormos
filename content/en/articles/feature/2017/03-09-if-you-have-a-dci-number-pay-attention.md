@@ -2,7 +2,6 @@
 id: g1tvpntk
 kind: article
 lang: en
-path: /en/articles/feature/2017/03-09-if-you-have-a-dci-number-pay-attention
 title: 'If You Have a DCI Number: Pay Attention'
 published: '2017-03-09'
 column_slug: feature

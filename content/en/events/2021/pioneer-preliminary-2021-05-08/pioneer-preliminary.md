@@ -2,7 +2,6 @@
 id: g0ff813e
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2021-05-08/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-05-08'
 column_slug: null

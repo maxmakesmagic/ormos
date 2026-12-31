@@ -2,7 +2,6 @@
 id: 3s1akvpr
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/05-29-opening-moves
 title: Opening Moves
 published: '2014-05-29'
 column_slug: command-tower

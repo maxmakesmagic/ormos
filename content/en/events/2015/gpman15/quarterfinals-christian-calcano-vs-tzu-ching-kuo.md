@@ -2,7 +2,6 @@
 id: r186jx8n
 kind: event
 lang: en
-path: /en/events/2015/gpman15/quarterfinals-christian-calcano-vs-tzu-ching-kuo
 title: 'QUARTERFINALS: CHRISTIAN CALCANO VS. TZU CHING KUO'
 published: '2015-01-04'
 column_slug: null

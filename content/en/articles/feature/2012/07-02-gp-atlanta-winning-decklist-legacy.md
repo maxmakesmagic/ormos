@@ -2,7 +2,6 @@
 id: 7d1kk4wq
 kind: article
 lang: en
-path: /en/articles/feature/2012/07-02-gp-atlanta-winning-decklist-legacy
 title: GP Atlanta Winning Decklist (Legacy)
 published: '2012-07-02'
 column_slug: feature

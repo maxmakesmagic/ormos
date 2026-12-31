@@ -2,7 +2,6 @@
 id: 322gwr9t
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-5-blue-results
 title: ROUND 5 BLUE RESULTS
 published: '2015-04-18'
 column_slug: null

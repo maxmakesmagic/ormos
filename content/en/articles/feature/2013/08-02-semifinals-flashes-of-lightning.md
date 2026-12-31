@@ -2,7 +2,6 @@
 id: 92qa9tqy
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-02-semifinals-flashes-of-lightning
 title: 'Semifinals: Flashes of Lightning'
 published: '2013-08-02'
 column_slug: feature

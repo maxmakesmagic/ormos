@@ -2,7 +2,6 @@
 id: 19n6gdms
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-round-12-one-match-at-a-time
 title: 'Round 12: One Match at a Time'
 published: '2011-09-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c4jmc8d0
 kind: event
 lang: de
-path: /de/events/2015/gpdet15/round-5-white-pairings
 title: ROUND 5 WHITE PAIRINGS
 published: '2015-08-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gxnh7eh9
 kind: event
 lang: nl
-path: /nl/events/2014/gpman14/grand-prix-manchester-2014-coverage-round-1-results
 title: Grand Prix Manchester 2014 Coverage Round 1 Results
 published: '2014-05-31'
 column_slug: null

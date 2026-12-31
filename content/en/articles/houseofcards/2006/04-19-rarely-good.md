@@ -2,7 +2,6 @@
 id: tvz3kmwy
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/04-19-rarely-good
 title: Rarely Good
 published: '2006-04-19'
 column_slug: houseofcards

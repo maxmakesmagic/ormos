@@ -2,7 +2,6 @@
 id: 5afgxpva
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/10-21-boros-bushwhacker
 title: Boros Bushwhacker
 published: '2009-10-21'
 column_slug: daily-deck

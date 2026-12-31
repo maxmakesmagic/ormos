@@ -2,7 +2,6 @@
 id: mer176nh
 kind: article
 lang: en
-path: /en/articles/feature/2016/12-30-four-of-a-kind
 title: Four of a Kind
 published: '2016-12-30'
 column_slug: feature

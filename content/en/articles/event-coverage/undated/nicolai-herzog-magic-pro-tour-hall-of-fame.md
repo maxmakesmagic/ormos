@@ -2,7 +2,6 @@
 id: 8z96k64t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/nicolai-herzog-magic-pro-tour-hall-of-fame
 title: 'Nicolai Herzog : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

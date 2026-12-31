@@ -2,7 +2,6 @@
 id: 0t3byh8a
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/03-23-vs-steven-wolfman
 title: '決勝: 森勝洋 vs. Steven Wolfman'
 published: '2003-03-23'
 column_slug: event-coverage

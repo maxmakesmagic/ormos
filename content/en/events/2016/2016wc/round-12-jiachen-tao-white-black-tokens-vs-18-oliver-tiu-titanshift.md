@@ -2,7 +2,6 @@
 id: 0zc2sdbe
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-12-jiachen-tao-white-black-tokens-vs-18-oliver-tiu-titanshift
 title: 'Round 12: Jiachen Tao (White-Black Tokens) vs. (18) Oliver Tiu (TitanShift)'
 published: '2016-09-03'
 column_slug: null

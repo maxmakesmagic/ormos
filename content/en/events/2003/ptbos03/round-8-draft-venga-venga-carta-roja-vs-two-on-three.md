@@ -2,7 +2,6 @@
 id: 9ktzaz5k
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/round-8-draft-venga-venga-carta-roja-vs-two-on-three
 title: 'Round 8 Draft: Venga Venga Carta Roja vs. Two on Three'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3bgawgjm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-round-13-pairings
 title: Round 13 Pairings
 published: '2007-02-10'
 column_slug: event-coverage

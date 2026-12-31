@@ -2,7 +2,6 @@
 id: 97z92hbv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-gp-trial-decks-12pm
 title: GP Trial Decks - 12pm
 published: '2003-12-13'
 column_slug: event-coverage

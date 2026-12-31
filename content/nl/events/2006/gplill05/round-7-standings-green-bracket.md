@@ -2,7 +2,6 @@
 id: hd32hmrm
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-7-standings-green-bracket
 title: Round 7 Standings (Green Bracket)
 published: null
 column_slug: null

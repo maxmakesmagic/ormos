@@ -2,7 +2,6 @@
 id: 3wqw418c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-23-round-11-pairings-2
 title: Round 11 Pairings
 published: '2006-07-23'
 column_slug: event-coverage

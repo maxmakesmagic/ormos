@@ -2,7 +2,6 @@
 id: hqnsg06z
 kind: event
 lang: dan
-path: /dan/events/2017/gpcle17/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-06-24'
 column_slug: null

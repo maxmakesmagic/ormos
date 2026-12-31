@@ -2,7 +2,6 @@
 id: mrv63rgf
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/feature-match-round-six-shun-jiang-vs-ben-seck
 title: 'Feature Match Round Six: Shun Jiang vs Ben Seck'
 published: null
 column_slug: null

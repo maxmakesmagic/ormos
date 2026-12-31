@@ -2,7 +2,6 @@
 id: atyy1bmz
 kind: article
 lang: en
-path: /en/articles/organized-play/2018/01-11-q1-2018-coverage-eternal-weekends-and-more
 title: Q1 2018 Coverage, Eternal Weekends, and More
 published: '2018-01-11'
 column_slug: organized-play

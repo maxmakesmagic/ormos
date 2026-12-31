@@ -2,7 +2,6 @@
 id: 6wvh221k
 kind: event
 lang: en
-path: /en/events/2017/gpoma17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-06-03'
 column_slug: null

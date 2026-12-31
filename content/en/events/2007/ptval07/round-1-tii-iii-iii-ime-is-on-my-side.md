@@ -2,7 +2,6 @@
 id: ge3scjz6
 kind: event
 lang: en
-path: /en/events/2007/ptval07/round-1-tii-iii-iii-ime-is-on-my-side
 title: 'Round 1: Tii-iii-iii-ime... Is on my Side...'
 published: null
 column_slug: null

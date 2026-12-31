@@ -2,7 +2,6 @@
 id: 3bhvyv0j
 kind: event
 lang: nl
-path: /nl/events/2012/gpaus12/grand-prix-austin-round-4-results
 title: Grand Prix Austin Round 4 Results
 published: '2012-01-07'
 column_slug: null

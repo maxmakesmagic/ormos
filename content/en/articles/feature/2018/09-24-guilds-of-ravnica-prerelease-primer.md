@@ -2,7 +2,6 @@
 id: a9tm39e9
 kind: article
 lang: en
-path: /en/articles/feature/2018/09-24-guilds-of-ravnica-prerelease-primer
 title: Guilds of Ravnica Prerelease Primer
 published: '2018-09-24'
 column_slug: feature

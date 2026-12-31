@@ -2,7 +2,6 @@
 id: 9fm4xw6n
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/07-02-every-adventurer-needs-a-class
 title: Every Adventurer Needs a Class
 published: '2021-07-02'
 column_slug: card-preview

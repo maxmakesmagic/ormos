@@ -2,7 +2,6 @@
 id: 6vx1vw16
 kind: event
 lang: en
-path: /en/events/2013/houston13/grand-prix-houston-2013-trials
 title: Grand Prix Houston 2013 Trials
 published: null
 column_slug: null

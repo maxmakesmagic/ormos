@@ -2,7 +2,6 @@
 id: g4wsn91z
 kind: article
 lang: en
-path: /en/articles/arcana/2007/05-14-the-ferocious-vorrac
 title: The Ferocious Vorrac
 published: '2007-05-14'
 column_slug: arcana

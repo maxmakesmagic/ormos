@@ -2,7 +2,6 @@
 id: 7t3pyh4r
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-8-brian-kibler-vs-david-humpherys
 title: 'Round 8: Brian Kibler vs. David Humpherys'
 published: null
 column_slug: null

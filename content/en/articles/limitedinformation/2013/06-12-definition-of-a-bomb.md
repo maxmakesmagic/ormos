@@ -2,7 +2,6 @@
 id: yv4ctkvk
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/06-12-definition-of-a-bomb
 title: Definition of a Bomb
 published: '2013-06-12'
 column_slug: limitedinformation

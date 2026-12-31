@@ -2,7 +2,6 @@
 id: 0x3bs7r3
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-08-white-blue-control
 title: White-Blue Control
 published: '2010-10-08'
 column_slug: feature

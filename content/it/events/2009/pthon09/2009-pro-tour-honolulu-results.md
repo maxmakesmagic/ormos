@@ -2,7 +2,6 @@
 id: tfjwr0ph
 kind: event
 lang: it
-path: /it/events/2009/pthon09/2009-pro-tour-honolulu-results
 title: '2009 Pro Tour Honolulu: Results'
 published: '2009-06-06'
 column_slug: null

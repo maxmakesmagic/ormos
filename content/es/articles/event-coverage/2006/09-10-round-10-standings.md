@@ -2,7 +2,6 @@
 id: 9bd7etpz
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/09-10-round-10-standings
 title: Round 10 Standings
 published: '2006-09-10'
 column_slug: event-coverage

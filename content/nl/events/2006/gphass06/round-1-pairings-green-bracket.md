@@ -2,7 +2,6 @@
 id: edppk2j1
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-1-pairings-green-bracket
 title: 'Round 1: Pairings (Green Bracket)'
 published: null
 column_slug: null

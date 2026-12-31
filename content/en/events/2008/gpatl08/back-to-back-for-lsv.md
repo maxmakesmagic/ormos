@@ -2,7 +2,6 @@
 id: 94b1xnrj
 kind: event
 lang: en
-path: /en/events/2008/gpatl08/back-to-back-for-lsv
 title: Back to Back for LSV
 published: '2008-11-15'
 column_slug: null

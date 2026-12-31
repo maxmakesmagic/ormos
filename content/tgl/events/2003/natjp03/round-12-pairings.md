@@ -2,7 +2,6 @@
 id: qxmjd71b
 kind: event
 lang: tgl
-path: /tgl/events/2003/natjp03/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mb95a3d6
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2014-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mesbjxz9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-10-quarterfinals-peter-myrvig-vs-john-larkin
 title: 'Quarterfinals: Peter Myrvig vs. John Larkin'
 published: '2002-11-10'
 column_slug: event-coverage

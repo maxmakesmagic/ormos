@@ -2,7 +2,6 @@
 id: xsxcbs0c
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/03-20-march-of-the-machine-arcavios-a-radiant-heart
 title: 'March of the Machine | Arcavios: A Radiant Heart'
 published: '2023-03-20'
 column_slug: magic-story

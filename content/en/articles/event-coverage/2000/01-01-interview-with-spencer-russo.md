@@ -2,7 +2,6 @@
 id: pewmc3gb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-interview-with-spencer-russo
 title: Interview with Spencer Russo
 published: '2000-01-01'
 column_slug: event-coverage

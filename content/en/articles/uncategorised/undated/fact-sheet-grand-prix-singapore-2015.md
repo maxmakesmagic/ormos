@@ -2,7 +2,6 @@
 id: x74z89p2
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/fact-sheet-grand-prix-singapore-2015
 title: FACT SHEET GRAND PRIX SINGAPORE 2015
 published: null
 column_slug: uncategorised

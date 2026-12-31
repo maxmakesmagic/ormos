@@ -2,7 +2,6 @@
 id: 0mzhdyzr
 kind: article
 lang: en
-path: /en/articles/arcana/2010/09-22-the-fifth-tower
 title: The Fifth Tower
 published: '2010-09-22'
 column_slug: arcana

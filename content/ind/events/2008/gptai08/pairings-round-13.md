@@ -2,7 +2,6 @@
 id: 739vn8e2
 kind: event
 lang: ind
-path: /ind/events/2008/gptai08/pairings-round-13
 title: Pairings Round 13
 published: '2008-11-27'
 column_slug: null

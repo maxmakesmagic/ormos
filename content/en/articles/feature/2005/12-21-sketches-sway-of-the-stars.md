@@ -2,7 +2,6 @@
 id: 2x73vtxd
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-21-sketches-sway-of-the-stars
 title: 'Sketches: Sway of the Stars'
 published: '2005-12-21'
 column_slug: feature

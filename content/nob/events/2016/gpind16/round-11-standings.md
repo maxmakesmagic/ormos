@@ -2,7 +2,6 @@
 id: cgdp3hyk
 kind: event
 lang: nob
-path: /nob/events/2016/gpind16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-08-28'
 column_slug: null

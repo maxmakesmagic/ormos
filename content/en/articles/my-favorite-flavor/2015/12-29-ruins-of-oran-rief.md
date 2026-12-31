@@ -2,7 +2,6 @@
 id: 7t3nnbp4
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/12-29-ruins-of-oran-rief
 title: Ruins of Oran-Rief
 published: '2015-12-29'
 column_slug: my-favorite-flavor

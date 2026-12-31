@@ -2,7 +2,6 @@
 id: n7b5dh4k
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-2-results
 title: ROUND 2 RESULTS
 published: '2014-08-01'
 column_slug: null

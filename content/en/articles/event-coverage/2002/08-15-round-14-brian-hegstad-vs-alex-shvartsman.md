@@ -2,7 +2,6 @@
 id: zqj608b8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-14-brian-hegstad-vs-alex-shvartsman
 title: 'Round 14: Brian Hegstad vs. Alex Shvartsman'
 published: '2002-08-15'
 column_slug: event-coverage

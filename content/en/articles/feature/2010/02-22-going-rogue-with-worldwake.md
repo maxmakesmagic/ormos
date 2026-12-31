@@ -2,7 +2,6 @@
 id: rq4xv7bw
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-22-going-rogue-with-worldwake
 title: Going Rogue with Worldwake
 published: '2010-02-22'
 column_slug: feature

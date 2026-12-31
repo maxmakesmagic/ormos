@@ -2,7 +2,6 @@
 id: x4jah85q
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-16-ob-obv-warp-world
 title: '"Ob Obv" Warp World'
 published: '2009-10-16'
 column_slug: feature

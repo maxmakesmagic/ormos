@@ -2,7 +2,6 @@
 id: yayxytkh
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-16-magic-the-gathering-battlegrounds
 title: 'Magic: The Gathering - Battlegrounds'
 published: '2003-05-16'
 column_slug: arcana

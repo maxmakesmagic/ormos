@@ -2,7 +2,6 @@
 id: wqy32v9j
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-11-feature-match-don-van-ravenzwaaij-vs-jelger-wiegersma
 title: 'Round 11 Feature Match: Don Van Ravenzwaaij vs. Jelger Wiegersma'
 published: '2015-04-11'
 column_slug: null

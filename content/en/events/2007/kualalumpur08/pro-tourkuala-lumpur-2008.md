@@ -2,7 +2,6 @@
 id: h0hyfwdm
 kind: event
 lang: en
-path: /en/events/2007/kualalumpur08/pro-tourkuala-lumpur-2008
 title: Pro Tour–Kuala Lumpur 2008
 published: null
 column_slug: null

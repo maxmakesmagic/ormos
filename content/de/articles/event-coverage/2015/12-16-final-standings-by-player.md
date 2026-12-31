@@ -2,7 +2,6 @@
 id: 3srh0f1b
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/12-16-final-standings-by-player
 title: Final Standings (by Player)
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1jpy40xc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-grand-prix-moscow-day-2-attendance
 title: Grand Prix Moscow Day 2 Attendance
 published: '2000-01-01'
 column_slug: event-coverage

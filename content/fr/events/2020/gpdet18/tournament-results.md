@@ -2,7 +2,6 @@
 id: c985mh9x
 kind: event
 lang: fr
-path: /fr/events/2020/gpdet18/tournament-results
 title: Tournament Results
 published: null
 column_slug: null

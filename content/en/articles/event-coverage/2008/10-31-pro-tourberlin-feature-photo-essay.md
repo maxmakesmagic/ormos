@@ -2,7 +2,6 @@
 id: nnrnqrd7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-31-pro-tourberlin-feature-photo-essay
 title: 'Pro Tour–Berlin Feature: Photo Essay'
 published: '2008-10-31'
 column_slug: event-coverage

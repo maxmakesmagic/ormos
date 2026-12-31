@@ -2,7 +2,6 @@
 id: ta7yb8wh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-round-7-jon-finkel-vs-andrea-santin
 title: 'Round 7: Jon Finkel vs. Andrea Santin'
 published: '2003-03-21'
 column_slug: event-coverage

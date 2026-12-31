@@ -2,7 +2,6 @@
 id: 3mp11bxf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-2002-us-national-championship-coverage
 title: 2002 US National Championship Coverage
 published: '2002-05-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bvwhwqxp
 kind: deck
 lang: en
-path: /en/decks/mol589982-bvwhwqxp
 title: Magic Online Premier Event Top 8 Decklists (mol589982)
 published: null
 event_code: null

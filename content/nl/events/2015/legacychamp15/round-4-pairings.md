@@ -2,7 +2,6 @@
 id: gc5j6kjx
 kind: event
 lang: nl
-path: /nl/events/2015/legacychamp15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-08-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8xc8k45x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-8-bram-snepvangers-belgium-vs-trey-van-cleave-denmark
 title: 'Round 8: Bram Snepvangers (Belgium) vs. Trey Van Cleave (Denmark)'
 published: '2015-12-16'
 column_slug: event-coverage

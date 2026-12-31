@@ -2,7 +2,6 @@
 id: 16m7j21g
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/05-19-fixing-a-hole
 title: Fixing a Hole
 published: '2009-05-19'
 column_slug: limitedinformation

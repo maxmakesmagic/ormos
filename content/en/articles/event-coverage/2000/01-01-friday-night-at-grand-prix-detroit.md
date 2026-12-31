@@ -2,7 +2,6 @@
 id: nfy37ec1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-friday-night-at-grand-prix-detroit
 title: Friday Night at Grand Prix Detroit
 published: '2000-01-01'
 column_slug: event-coverage

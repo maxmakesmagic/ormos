@@ -2,7 +2,6 @@
 id: 3pkcd89a
 kind: event
 lang: nl
-path: /nl/events/2017/ausnat11/final-standings
 title: FINAL STANDINGS
 published: '2011-07-24'
 column_slug: null

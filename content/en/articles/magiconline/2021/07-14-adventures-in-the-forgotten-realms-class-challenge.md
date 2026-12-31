@@ -2,7 +2,6 @@
 id: 5yjsny6c
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/07-14-adventures-in-the-forgotten-realms-class-challenge
 title: Adventures in the Forgotten Realms Class Challenge
 published: '2021-07-14'
 column_slug: magiconline

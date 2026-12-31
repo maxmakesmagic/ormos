@@ -2,7 +2,6 @@
 id: rkcc6y39
 kind: article
 lang: en
-path: /en/articles/announcements/2024/01-02-speeding-up-secret-lair-shipping
 title: Speeding Up Secret Lair Shipping
 published: '2024-01-02'
 column_slug: announcements

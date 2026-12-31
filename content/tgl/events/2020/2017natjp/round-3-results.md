@@ -2,7 +2,6 @@
 id: tggyj0hh
 kind: event
 lang: tgl
-path: /tgl/events/2020/2017natjp/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-09-07'
 column_slug: null

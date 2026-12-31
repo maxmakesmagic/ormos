@@ -2,7 +2,6 @@
 id: farahd67
 kind: article
 lang: en
-path: /en/articles/arcana/2013/07-24-magic-2014-event-deck-decklist
 title: Magic 2014 Event Deck Decklist
 published: '2013-07-24'
 column_slug: arcana

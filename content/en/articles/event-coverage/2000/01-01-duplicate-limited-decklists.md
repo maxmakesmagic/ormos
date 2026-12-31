@@ -2,7 +2,6 @@
 id: wyg4p5qs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-duplicate-limited-decklists
 title: Duplicate Limited Decklists
 published: '2000-01-01'
 column_slug: event-coverage

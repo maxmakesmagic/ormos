@@ -2,7 +2,6 @@
 id: hccebkgp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-16-round-7-standings
 title: Round 7 Standings
 published: '2006-06-16'
 column_slug: event-coverage

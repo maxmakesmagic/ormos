@@ -2,7 +2,6 @@
 id: 2eexrd0j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/08-30-round-12-standings
 title: Round 12 Standings
 published: '2018-08-30'
 column_slug: event-coverage

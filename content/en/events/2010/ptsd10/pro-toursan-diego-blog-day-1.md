@@ -2,7 +2,6 @@
 id: 8y8gsghw
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-blog-day-1
 title: 'Pro Tour–San Diego Blog: Day 1'
 published: '2010-02-19'
 column_slug: null

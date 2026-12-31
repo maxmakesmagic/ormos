@@ -2,7 +2,6 @@
 id: 04s3b8b8
 kind: event
 lang: en
-path: /en/events/2017/gpric17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-05-07'
 column_slug: null

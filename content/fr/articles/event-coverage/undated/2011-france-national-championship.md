@@ -2,7 +2,6 @@
 id: 1g0m3vf2
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/2011-france-national-championship
 title: 2011 France National Championship
 published: null
 column_slug: event-coverage

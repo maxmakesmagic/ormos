@@ -2,7 +2,6 @@
 id: 9a42jbje
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/06-30-venture-into-the-dungeon-of-design
 title: Venture into the Dungeon (Of Design)
 published: '2021-06-30'
 column_slug: card-preview

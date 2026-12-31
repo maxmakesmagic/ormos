@@ -2,7 +2,6 @@
 id: nxqqe9kb
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/11-01-pro-tourberlin-round-12-pairings
 title: Pro Tour–Berlin Round 12 Pairings
 published: '2008-11-01'
 column_slug: event-coverage

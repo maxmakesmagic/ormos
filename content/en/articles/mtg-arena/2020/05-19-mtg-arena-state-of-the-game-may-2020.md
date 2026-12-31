@@ -2,7 +2,6 @@
 id: w0wvsxpq
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/05-19-mtg-arena-state-of-the-game-may-2020
 title: 'MTG Arena: State of the Game – May 2020'
 published: '2020-05-19'
 column_slug: mtg-arena

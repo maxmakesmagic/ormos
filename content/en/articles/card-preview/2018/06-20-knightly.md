@@ -2,7 +2,6 @@
 id: pzhvbh5f
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/06-20-knightly
 title: Knightly
 published: '2018-06-20'
 column_slug: card-preview

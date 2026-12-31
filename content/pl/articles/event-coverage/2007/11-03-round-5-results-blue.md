@@ -2,7 +2,6 @@
 id: zs61v2ne
 kind: event
 lang: pl
-path: /pl/articles/event-coverage/2007/11-03-round-5-results-blue
 title: Round 5 Results (Blue)
 published: '2007-11-03'
 column_slug: event-coverage

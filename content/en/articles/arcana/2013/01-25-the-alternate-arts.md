@@ -2,7 +2,6 @@
 id: 9knx6nrs
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-25-the-alternate-arts
 title: The Alternate Arts
 published: '2013-01-25'
 column_slug: arcana

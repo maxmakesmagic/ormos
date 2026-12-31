@@ -2,7 +2,6 @@
 id: pbvw0s1v
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-06-04/standard-daily
 title: Standard Daily
 published: '2015-06-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 65fm8kqc
 kind: event
 lang: en
-path: /en/events/2007/ennat06/quarterfinals-stuart-wright-vs-calum-stephenson
 title: 'Quarterfinals: Stuart Wright vs. Calum Stephenson'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5hq5g5ed
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-15-round-4-playerlist
 title: Round 4 Playerlist
 published: '2008-08-15'
 column_slug: event-coverage

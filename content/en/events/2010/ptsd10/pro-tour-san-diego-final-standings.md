@@ -2,7 +2,6 @@
 id: bs93myth
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-tour-san-diego-final-standings
 title: Pro Tour San Diego Final Standings
 published: '2010-02-21'
 column_slug: null

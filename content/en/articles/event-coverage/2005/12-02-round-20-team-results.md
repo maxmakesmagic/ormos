@@ -2,7 +2,6 @@
 id: m7nyrcvj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-round-20-team-results
 title: Round 20 (Team) Results
 published: '2005-12-02'
 column_slug: event-coverage

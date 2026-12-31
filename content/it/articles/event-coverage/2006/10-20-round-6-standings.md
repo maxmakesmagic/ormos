@@ -2,7 +2,6 @@
 id: 2m120hbd
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/10-20-round-6-standings
 title: Round 6 Standings
 published: '2006-10-20'
 column_slug: event-coverage

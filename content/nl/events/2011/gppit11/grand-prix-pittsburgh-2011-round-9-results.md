@@ -2,7 +2,6 @@
 id: kfssc0rd
 kind: event
 lang: nl
-path: /nl/events/2011/gppit11/grand-prix-pittsburgh-2011-round-9-results
 title: Grand Prix Pittsburgh 2011 - Round 9 Results
 published: '2011-08-27'
 column_slug: null

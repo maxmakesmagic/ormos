@@ -2,7 +2,6 @@
 id: zykrx6rs
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-29-2011-macedonia-national-championship
 title: 2011 Macedonia National Championship
 published: '2009-06-29'
 column_slug: feature

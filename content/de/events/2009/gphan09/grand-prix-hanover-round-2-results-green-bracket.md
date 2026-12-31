@@ -2,7 +2,6 @@
 id: 0dqjz4z2
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hanover-round-2-results-green-bracket
 title: 'Grand-Prix Hanover: Round 2 Results (Green Bracket)'
 published: '2009-02-21'
 column_slug: null

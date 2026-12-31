@@ -2,7 +2,6 @@
 id: pmbsj1kh
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-15-revenge-of-ask-wizards
 title: Revenge of Ask Wizards
 published: '2011-08-15'
 column_slug: feature

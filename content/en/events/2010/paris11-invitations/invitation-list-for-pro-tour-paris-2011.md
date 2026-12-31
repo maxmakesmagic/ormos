@@ -2,7 +2,6 @@
 id: 6p40nba6
 kind: event
 lang: en
-path: /en/events/2010/paris11-invitations/invitation-list-for-pro-tour-paris-2011
 title: Invitation List for Pro Tour Paris 2011
 published: null
 column_slug: null

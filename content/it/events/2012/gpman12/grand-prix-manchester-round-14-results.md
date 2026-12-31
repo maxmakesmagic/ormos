@@ -2,7 +2,6 @@
 id: wd4nq40r
 kind: event
 lang: it
-path: /it/events/2012/gpman12/grand-prix-manchester-round-14-results
 title: Grand Prix Manchester Round 14 Results
 published: '2012-04-22'
 column_slug: null

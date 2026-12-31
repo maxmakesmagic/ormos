@@ -2,7 +2,6 @@
 id: e42p585y
 kind: event
 lang: de
-path: /de/events/2012/gpmal12/grand-prix-malmo-round-2-pairings-green-bracket
 title: Grand Prix Malmo Round 2 Pairings Green Bracket
 published: '2012-05-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m2a7r0s0
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-10-standings-by-player
 title: Round 10 Standings (by Player)
 published: '2000-01-01'
 column_slug: feature

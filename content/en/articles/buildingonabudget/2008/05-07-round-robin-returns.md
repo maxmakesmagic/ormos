@@ -2,7 +2,6 @@
 id: v3j38f4f
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/05-07-round-robin-returns
 title: Round Robin Returns!
 published: '2008-05-07'
 column_slug: buildingonabudget

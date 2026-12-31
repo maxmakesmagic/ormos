@@ -2,7 +2,6 @@
 id: n3yrgr04
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-24-pro-tour-paris-2011-event-information
 title: Pro Tour Paris 2011 Event Information
 published: '2010-11-24'
 column_slug: feature

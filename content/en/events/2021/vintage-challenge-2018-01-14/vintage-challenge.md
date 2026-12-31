@@ -2,7 +2,6 @@
 id: kn2805jp
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2018-01-14/vintage-challenge
 title: Vintage Challenge
 published: '2018-01-14'
 column_slug: null

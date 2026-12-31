@@ -2,7 +2,6 @@
 id: 4kyba4z1
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2021-08-30/pioneer-challenge
 title: Pioneer Challenge
 published: '2021-08-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 35aphsnz
 kind: event
 lang: en
-path: /en/events/2022/pauper-preliminary-2020-03-20/pauper-preliminary
 title: Pauper Preliminary
 published: '2020-03-20'
 column_slug: null

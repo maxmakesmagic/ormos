@@ -2,7 +2,6 @@
 id: 9btdakcg
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/dustin-wade-roberson-pro-tour-competitor
 title: 'Dustin Wade Roberson: Pro Tour Competitor'
 published: '2018-11-10'
 column_slug: null

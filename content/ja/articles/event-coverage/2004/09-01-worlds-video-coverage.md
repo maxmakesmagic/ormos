@@ -2,7 +2,6 @@
 id: d37n21ed
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2004/09-01-worlds-video-coverage
 title: WORLDS VIDEO COVERAGE
 published: '2004-09-01'
 column_slug: event-coverage

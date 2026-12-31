@@ -2,7 +2,6 @@
 id: nteq8s3q
 kind: event
 lang: nob
-path: /nob/events/2003/masterschi03/round-5-pairings-4
 title: Round 5 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: b30y7sck
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-15-round-12-standings
 title: Round 12 Standings
 published: '2002-03-15'
 column_slug: event-coverage

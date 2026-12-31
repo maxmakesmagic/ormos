@@ -2,7 +2,6 @@
 id: jq1kgxew
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/06-07-saviors-first-look-part-ii
 title: 'Saviors: First Look Part II'
 published: '2005-06-07'
 column_slug: limitedinformation

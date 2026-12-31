@@ -2,7 +2,6 @@
 id: tmfp83t3
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/stage-one-round-3-results
 title: STAGE ONE ROUND 3 RESULTS
 published: '2017-12-02'
 column_slug: null

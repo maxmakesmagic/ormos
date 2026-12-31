@@ -2,7 +2,6 @@
 id: 1cx5z0kd
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-08-01'
 column_slug: null

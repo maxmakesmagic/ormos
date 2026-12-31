@@ -2,7 +2,6 @@
 id: 37jw3dav
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-2-alan-comer-vs-olivier-ruel
 title: 'Round 2: Alan Comer vs. Olivier Ruel'
 published: null
 column_slug: null

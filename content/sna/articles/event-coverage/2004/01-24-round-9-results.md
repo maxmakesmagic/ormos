@@ -2,7 +2,6 @@
 id: z77p1wc0
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/01-24-round-9-results
 title: Round 9 Results
 published: '2004-01-24'
 column_slug: event-coverage

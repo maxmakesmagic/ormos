@@ -2,7 +2,6 @@
 id: 01kt2jva
 kind: event
 lang: it
-path: /it/events/2007/worlds07/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

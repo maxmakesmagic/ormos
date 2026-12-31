@@ -2,7 +2,6 @@
 id: 5d704acm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/preliminary-ptqs-for-pro-tour-honolulu-2016-schedule
 title: Preliminary PTQs for Pro Tour Honolulu 2016 Schedule
 published: null
 column_slug: event-coverage

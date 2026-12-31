@@ -2,7 +2,6 @@
 id: jhf12mhq
 kind: event
 lang: en
-path: /en/events/2003/gpana03/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

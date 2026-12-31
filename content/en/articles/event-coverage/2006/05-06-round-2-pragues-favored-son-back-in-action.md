@@ -2,7 +2,6 @@
 id: 1jcy1fmc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-06-round-2-pragues-favored-son-back-in-action
 title: 'Round 2: Prague''s Favored Son Back in Action'
 published: '2006-05-06'
 column_slug: event-coverage

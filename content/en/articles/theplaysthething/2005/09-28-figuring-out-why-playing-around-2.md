@@ -2,7 +2,6 @@
 id: jegt10s5
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/09-28-figuring-out-why-playing-around-2
 title: Figuring Out Why (Playing Around 2)
 published: '2005-09-28'
 column_slug: theplaysthething

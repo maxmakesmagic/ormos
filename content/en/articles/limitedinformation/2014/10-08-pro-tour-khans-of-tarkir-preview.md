@@ -2,7 +2,6 @@
 id: mcsjeth1
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/10-08-pro-tour-khans-of-tarkir-preview
 title: Pro Tour Khans of Tarkir Preview
 published: '2014-10-08'
 column_slug: limitedinformation

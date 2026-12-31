@@ -2,7 +2,6 @@
 id: 90ksnpfv
 kind: event
 lang: swe
-path: /swe/events/2008/gpcop08/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

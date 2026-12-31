@@ -2,7 +2,6 @@
 id: 848znefa
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/07-24-near-the-seasons-end
 title: Near the Season's End
 published: '2015-07-24'
 column_slug: organized-play

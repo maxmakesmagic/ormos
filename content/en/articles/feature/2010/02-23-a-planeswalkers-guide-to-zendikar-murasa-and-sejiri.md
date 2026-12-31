@@ -2,7 +2,6 @@
 id: hfm2rbbf
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-23-a-planeswalkers-guide-to-zendikar-murasa-and-sejiri
 title: 'A Planeswalker''s Guide to Zendikar: Murasa and Sejiri'
 published: '2010-02-23'
 column_slug: feature

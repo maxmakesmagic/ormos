@@ -2,7 +2,6 @@
 id: hg5tztfn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-player-profile-trey-van-cleave
 title: 'Player Profile: Trey Van Cleave'
 published: '2015-12-18'
 column_slug: event-coverage

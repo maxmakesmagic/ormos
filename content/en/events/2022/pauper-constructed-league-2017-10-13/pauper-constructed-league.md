@@ -2,7 +2,6 @@
 id: esynnwh5
 kind: event
 lang: en
-path: /en/events/2022/pauper-constructed-league-2017-10-13/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-10-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vaevkkfq
 kind: article
 lang: en
-path: /en/articles/feature/2018/01-04-the-tokens-of-rivals-of-ixalan
 title: The Tokens of Rivals of Ixalan
 published: '2018-01-04'
 column_slug: feature

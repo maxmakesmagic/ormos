@@ -2,7 +2,6 @@
 id: kx35x94g
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2014/06-01-grand-prix-sao-paulo-2014-coverage-round-10-pairings
 title: Grand Prix São Paulo 2014 Coverage Round 10 Pairings
 published: '2014-06-01'
 column_slug: event-coverage

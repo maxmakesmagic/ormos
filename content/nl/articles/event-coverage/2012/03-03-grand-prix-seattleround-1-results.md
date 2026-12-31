@@ -2,7 +2,6 @@
 id: whbefxxy
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/03-03-grand-prix-seattleround-1-results
 title: Grand Prix SeattleRound 1 Results
 published: '2012-03-03'
 column_slug: event-coverage

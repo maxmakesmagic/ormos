@@ -2,7 +2,6 @@
 id: wr14re6t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-11-quarterfinals-down-with-the-sickness
 title: 'Quarterfinals: Down With the Sickness'
 published: '2007-02-11'
 column_slug: event-coverage

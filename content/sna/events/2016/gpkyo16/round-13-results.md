@@ -2,7 +2,6 @@
 id: c3t1pb9m
 kind: event
 lang: sna
-path: /sna/events/2016/gpkyo16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-09-11'
 column_slug: null

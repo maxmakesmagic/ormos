@@ -2,7 +2,6 @@
 id: 6bm1dsrn
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/10-07-khans-pictorial-prerelease
 title: 'Khans: Pictorial Prerelease'
 published: '2014-10-07'
 column_slug: seriousfun

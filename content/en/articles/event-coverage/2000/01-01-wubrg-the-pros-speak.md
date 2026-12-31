@@ -2,7 +2,6 @@
 id: y8hwtn3v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-wubrg-the-pros-speak
 title: WUBRG? The Pros Speak.
 published: '2000-01-01'
 column_slug: event-coverage

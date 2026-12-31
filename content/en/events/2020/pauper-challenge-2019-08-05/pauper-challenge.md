@@ -2,7 +2,6 @@
 id: pb5h17jb
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2019-08-05/pauper-challenge
 title: Pauper Challenge
 published: '2019-08-05'
 column_slug: null

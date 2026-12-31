@@ -2,7 +2,6 @@
 id: mskwm7ph
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/06-18-commander-origins
 title: Commander Origins
 published: '2015-06-18'
 column_slug: command-tower

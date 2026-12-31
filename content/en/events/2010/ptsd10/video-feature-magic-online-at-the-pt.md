@@ -2,7 +2,6 @@
 id: a9s3hg22
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/video-feature-magic-online-at-the-pt
 title: 'Video Feature: Magic Online at the PT'
 published: '2010-02-20'
 column_slug: null

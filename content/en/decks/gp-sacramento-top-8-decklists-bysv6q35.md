@@ -2,7 +2,6 @@
 id: bysv6q35
 kind: deck
 lang: en
-path: /en/decks/gp-sacramento-top-8-decklists-bysv6q35
 title: GP Sacramento Top 8 Decklists
 published: 2018-07-23
 event_code: null

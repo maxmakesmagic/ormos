@@ -2,7 +2,6 @@
 id: 83cmnqmj
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-11-2014-magic-online-player-of-the-year-standings
 title: 2014 Magic Online Player of the Year Standings
 published: '2014-06-11'
 column_slug: feature

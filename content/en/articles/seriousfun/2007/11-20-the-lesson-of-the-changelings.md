@@ -2,7 +2,6 @@
 id: 2w25ps0p
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/11-20-the-lesson-of-the-changelings
 title: The Lesson of the Changelings
 published: '2007-11-20'
 column_slug: seriousfun

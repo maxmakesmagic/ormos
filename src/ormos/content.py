@@ -431,7 +431,7 @@ class Document:
 
     @classmethod
     def read(cls, metadata: dict[str, Any]) -> Document:
-        """Read page metadata from the article header."""
+        """Read page metadata with its resolved public route."""
         column_slug = metadata.get("column_slug")
         exclusion = metadata.get("search_exclusion", "")
         if "search_exclusion" in metadata and (
@@ -667,8 +667,8 @@ class ArticleSource:
     supplemental_captures: tuple[str, ...] = ()
 
     @classmethod
-    def read(cls, source: Path) -> ArticleSource:
-        """Read an archived article and its YAML header."""
+    def read(cls, source: Path, content: Path) -> ArticleSource:
+        """Read an archive page and derive its route relative to the content root."""
         text = source.read_text(encoding="utf-8")
         if not text.startswith(_FRONT_MATTER_START):
             raise ValueError(f"Missing YAML front matter in {source}")
@@ -686,6 +686,9 @@ class ArticleSource:
             raise ValueError(  # noqa: TRY004
                 f"Expected YAML front matter to be a mapping in {source}"
             )
+        if "path" in metadata:
+            raise ValueError(f"Remove the top-level path from {source}")
+        metadata["path"] = "/" + source.relative_to(content).with_suffix("").as_posix()
         archive_source = metadata.get("source") or metadata.get("archive_source") or {}
         if not isinstance(archive_source, dict):
             raise ValueError(  # noqa: TRY004
@@ -763,7 +766,9 @@ class ArticleSource:
 
 
 def render_document(
-    job: tuple[Path, Path],
+    source: Path,
+    content: Path,
+    output: Path,
     *,
     flash: FlashReferences | None = None,
     media_links: MediaLinks | None = None,
@@ -771,8 +776,7 @@ def render_document(
     sealed_pools: dict[str, dict] | None = None,
 ) -> tuple[Document, FileDigest]:
     """Write the rendered page and return its metadata and HTML digest."""
-    source, output = job
-    article = ArticleSource.read(source)
+    article = ArticleSource.read(source, content)
     document = article.document
     body = render_body(article.markdown)
     embeds: tuple[FlashItem, ...] = ()

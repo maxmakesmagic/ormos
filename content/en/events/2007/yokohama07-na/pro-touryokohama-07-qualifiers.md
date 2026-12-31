@@ -2,7 +2,6 @@
 id: ejeyqyrd
 kind: event
 lang: en
-path: /en/events/2007/yokohama07-na/pro-touryokohama-07-qualifiers
 title: Pro Tour–Yokohama 07 Qualifiers
 published: null
 column_slug: null

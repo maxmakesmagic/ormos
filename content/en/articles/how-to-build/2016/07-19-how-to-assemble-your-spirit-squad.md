@@ -2,7 +2,6 @@
 id: ymtd1s7x
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/07-19-how-to-assemble-your-spirit-squad
 title: How to Assemble Your Spirit Squad
 published: '2016-07-19'
 column_slug: how-to-build

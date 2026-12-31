@@ -2,7 +2,6 @@
 id: ektna8f0
 kind: deck
 lang: en
-path: /en/decks/mol520021-ektna8f0
 title: Magic Online Premier Event Top 8 Decklists (mol520021)
 published: null
 event_code: null

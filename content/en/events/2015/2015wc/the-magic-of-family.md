@@ -2,7 +2,6 @@
 id: 9mk96f1r
 kind: event
 lang: en
-path: /en/events/2015/2015wc/the-magic-of-family
 title: The Magic of Family
 published: '2015-08-28'
 column_slug: null

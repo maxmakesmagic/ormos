@@ -2,7 +2,6 @@
 id: 6n82dx3p
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-feature-the-state-of-the-art-at
 title: '2010 Magic: The Gathering World Championships Feature: The State of the Art
   at Worlds'
 published: '2010-12-11'

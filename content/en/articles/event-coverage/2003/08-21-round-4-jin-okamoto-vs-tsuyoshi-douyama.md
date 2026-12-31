@@ -2,7 +2,6 @@
 id: 6zy81gfa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-21-round-4-jin-okamoto-vs-tsuyoshi-douyama
 title: 'Round 4: Jin Okamoto vs. Tsuyoshi Douyama'
 published: '2003-08-21'
 column_slug: event-coverage

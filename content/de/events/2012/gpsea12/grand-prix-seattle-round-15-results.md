@@ -2,7 +2,6 @@
 id: xee2acrd
 kind: event
 lang: de
-path: /de/events/2012/gpsea12/grand-prix-seattle-round-15-results
 title: Grand Prix Seattle Round 15 Results
 published: '2012-03-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: br74nd27
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphiro06/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

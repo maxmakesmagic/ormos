@@ -2,7 +2,6 @@
 id: nernzn9s
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/11-19-magic-online-announcements-november-19-2019
 title: Magic Online Announcements, November 19, 2019
 published: '2019-11-19'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 725v9j41
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-comic-chest-virginia-beach-virginia
 title: 'Worldwake Game Day: Comic Chest, Virginia Beach, Virginia'
 published: null
 column_slug: null

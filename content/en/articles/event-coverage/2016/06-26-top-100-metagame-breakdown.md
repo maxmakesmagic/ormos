@@ -2,7 +2,6 @@
 id: g9tgwh8b
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-26-top-100-metagame-breakdown
 title: Top 100 Metagame Breakdown
 published: '2016-06-26'
 column_slug: event-coverage

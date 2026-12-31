@@ -2,7 +2,6 @@
 id: v9dsvvzr
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/drafting-with-michael-hetrick
 title: Drafting with Michael Hetrick
 published: '2014-02-22'
 column_slug: null

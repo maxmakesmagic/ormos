@@ -2,7 +2,6 @@
 id: 9pxtzw82
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/01-16-the-ultimate-octopus-2
 title: The Ultimate Octopus
 published: '2003-01-16'
 column_slug: houseofcards

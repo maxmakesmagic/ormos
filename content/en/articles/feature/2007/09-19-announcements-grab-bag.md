@@ -2,7 +2,6 @@
 id: 2enpc4hr
 kind: article
 lang: en
-path: /en/articles/feature/2007/09-19-announcements-grab-bag
 title: Announcements Grab Bag
 published: '2007-09-19'
 column_slug: feature

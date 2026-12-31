@@ -2,7 +2,6 @@
 id: s79h8fmd
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2012/06-23-grand-prix-yokohamaround-8-standings
 title: Grand Prix YokohamaRound 8 Standings
 published: '2012-06-23'
 column_slug: event-coverage

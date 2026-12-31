@@ -2,7 +2,6 @@
 id: 0b5s201m
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/02-24-rootin-for-the-home-team
 title: Rootin' for the Home Team
 published: '2011-02-24'
 column_slug: from-the-lab

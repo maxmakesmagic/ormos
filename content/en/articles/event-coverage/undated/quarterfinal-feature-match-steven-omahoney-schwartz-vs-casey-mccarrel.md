@@ -2,7 +2,6 @@
 id: 0gh2ytwx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-steven-omahoney-schwartz-vs-casey-mccarrel
 title: 'Quarterfinal Feature Match: Steven O''Mahoney-Schwartz vs. Casey McCarrel'
 published: null
 column_slug: event-coverage

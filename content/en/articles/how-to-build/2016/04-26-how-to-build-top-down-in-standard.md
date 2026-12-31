@@ -2,7 +2,6 @@
 id: 1pvf4bx6
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/04-26-how-to-build-top-down-in-standard
 title: How to Build Top-Down in Standard
 published: '2016-04-26'
 column_slug: how-to-build

@@ -2,7 +2,6 @@
 id: a71a4qvd
 kind: event
 lang: en
-path: /en/events/2005/usnat05/round-7-an-undefeated-day-on-the-line-gerard-fabiano-vs-mike-patnik
 title: 'Round 7: An Undefeated Day on the Line: Gerard Fabiano vs. Mike Patnik'
 published: null
 column_slug: null

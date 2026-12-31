@@ -2,7 +2,6 @@
 id: ng454vc2
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-22-protecting-you-from-counterfeits
 title: Protecting You from Counterfeits
 published: '2014-07-22'
 column_slug: feature

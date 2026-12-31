@@ -2,7 +2,6 @@
 id: 23xfmt4f
 kind: event
 lang: de
-path: /de/events/2016/gpmil16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-12-11'
 column_slug: null

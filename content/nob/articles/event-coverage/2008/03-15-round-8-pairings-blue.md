@@ -2,7 +2,6 @@
 id: wndh4v81
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/03-15-round-8-pairings-blue
 title: Round 8 Pairings (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

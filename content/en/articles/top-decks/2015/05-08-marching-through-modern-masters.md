@@ -2,7 +2,6 @@
 id: 571j9y3s
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/05-08-marching-through-modern-masters
 title: Marching Through Modern Masters
 published: '2015-05-08'
 column_slug: top-decks

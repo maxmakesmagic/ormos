@@ -2,7 +2,6 @@
 id: gfqcf39n
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-08-27'
 column_slug: null

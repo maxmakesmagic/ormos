@@ -2,7 +2,6 @@
 id: 81hw62h3
 kind: event
 lang: en
-path: /en/events/2007/states07/2007-states-champs-standard-33
 title: '2007 States / Champs: Standard'
 published: null
 column_slug: null

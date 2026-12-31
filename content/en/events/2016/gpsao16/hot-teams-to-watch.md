@@ -2,7 +2,6 @@
 id: xm1cvfyk
 kind: event
 lang: en
-path: /en/events/2016/gpsao16/hot-teams-to-watch
 title: Hot Teams To Watch
 published: '2016-07-02'
 column_slug: null

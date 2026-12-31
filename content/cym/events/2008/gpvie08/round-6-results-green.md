@@ -2,7 +2,6 @@
 id: 2cggefqz
 kind: event
 lang: cym
-path: /cym/events/2008/gpvie08/round-6-results-green
 title: Round 6 Results (Green)
 published: null
 column_slug: null

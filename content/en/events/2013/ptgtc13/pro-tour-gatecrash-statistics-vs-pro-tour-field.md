@@ -2,7 +2,6 @@
 id: 97vwd18w
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/pro-tour-gatecrash-statistics-vs-pro-tour-field
 title: 'Pro Tour Gatecrash Statistics: Vs. Pro Tour Field'
 published: null
 column_slug: null

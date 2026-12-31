@@ -2,7 +2,6 @@
 id: dsgaj6nz
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/2003-grand-prix-sevilla-player-list
 title: 2003 Grand Prix Sevilla Player List
 published: null
 column_slug: null

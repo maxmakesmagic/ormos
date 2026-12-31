@@ -2,7 +2,6 @@
 id: dy9mrkyz
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/07-07-budget-lark-in-extended
 title: Budget Lark in Extended
 published: '2010-07-07'
 column_slug: buildingonabudget

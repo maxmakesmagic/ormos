@@ -2,7 +2,6 @@
 id: ybg8twjd
 kind: deck
 lang: en
-path: /en/decks/mol438677-ybg8twjd
 title: Magic Online Premier Event Top 8 Decklists (mol438677)
 published: null
 event_code: null

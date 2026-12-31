@@ -2,7 +2,6 @@
 id: nfm8zv42
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-23-round-11-feature-match-no-11-alexander-hayne-vs-nick-seifert
 title: ROUND 11 FEATURE MATCH - NO. 11 ALEXANDER HAYNE VS. NICK SEIFERT
 published: '2014-03-23'
 column_slug: feature

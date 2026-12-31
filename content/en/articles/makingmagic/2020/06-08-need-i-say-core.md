@@ -2,7 +2,6 @@
 id: eqd24etb
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/06-08-need-i-say-core
 title: Need I Say Core?
 published: '2020-06-08'
 column_slug: makingmagic

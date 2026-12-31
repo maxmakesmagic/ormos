@@ -2,7 +2,6 @@
 id: j3gq18cv
 kind: event
 lang: en
-path: /en/events/2021/standard-preliminary-2020-03-18/standard-preliminary
 title: Standard Preliminary
 published: '2020-03-18'
 column_slug: null

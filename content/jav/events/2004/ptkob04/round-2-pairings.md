@@ -2,7 +2,6 @@
 id: vjj16pra
 kind: event
 lang: jav
-path: /jav/events/2004/ptkob04/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

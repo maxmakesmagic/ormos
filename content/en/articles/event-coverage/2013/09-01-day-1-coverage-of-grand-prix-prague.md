@@ -2,7 +2,6 @@
 id: k4z648q9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/09-01-day-1-coverage-of-grand-prix-prague
 title: Day 1 Coverage of Grand Prix Prague
 published: '2013-09-01'
 column_slug: event-coverage

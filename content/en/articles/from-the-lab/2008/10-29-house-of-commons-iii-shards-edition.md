@@ -2,7 +2,6 @@
 id: 2q4sfe6k
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2008/10-29-house-of-commons-iii-shards-edition
 title: 'House of Commons III: Shards Edition!'
 published: '2008-10-29'
 column_slug: from-the-lab

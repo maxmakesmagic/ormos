@@ -2,7 +2,6 @@
 id: r4ev301x
 kind: event
 lang: en
-path: /en/events/2007/gpmas07/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

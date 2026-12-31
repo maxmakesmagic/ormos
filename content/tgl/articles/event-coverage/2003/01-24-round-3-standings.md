@@ -2,7 +2,6 @@
 id: kr842j5s
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/01-24-round-3-standings
 title: Round 3 Standings
 published: '2003-01-24'
 column_slug: event-coverage

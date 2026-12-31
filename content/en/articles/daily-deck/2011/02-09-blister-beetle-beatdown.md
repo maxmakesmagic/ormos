@@ -2,7 +2,6 @@
 id: e470822h
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/02-09-blister-beetle-beatdown
 title: Blister Beetle Beatdown
 published: '2011-02-09'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: vcdsp4s3
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-10-planar-chaos-minisite-update
 title: Planar Chaos Minisite Update
 published: '2007-01-10'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: vskmt8mw
 kind: event
 lang: nl
-path: /nl/events/2012/gplil12/grand-prix-lille-round-11-results
 title: Grand Prix Lille Round 11 Results
 published: '2012-03-04'
 column_slug: null

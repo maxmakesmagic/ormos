@@ -2,7 +2,6 @@
 id: c1gygxyz
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-03-sliver-me-timbers
 title: Sliver Me Timbers!
 published: '2008-10-03'
 column_slug: feature

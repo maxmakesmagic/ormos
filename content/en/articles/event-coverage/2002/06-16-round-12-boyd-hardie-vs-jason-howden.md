@@ -2,7 +2,6 @@
 id: yg3eh0tr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-16-round-12-boyd-hardie-vs-jason-howden
 title: 'Round 12: Boyd Hardie vs. Jason Howden'
 published: '2002-06-16'
 column_slug: event-coverage

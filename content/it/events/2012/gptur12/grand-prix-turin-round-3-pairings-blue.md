@@ -2,7 +2,6 @@
 id: h010pccm
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-3-pairings-blue
 title: Grand Prix Turin Round 3 Pairings (Blue)
 published: '2012-03-31'
 column_slug: null

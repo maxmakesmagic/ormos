@@ -2,7 +2,6 @@
 id: 9z88evjd
 kind: event
 lang: pt
-path: /pt/events/2003/gpsev03/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8pp99v33
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-30-feature-dealer-talk
 title: 'Feature: Dealer Talk'
 published: '2006-11-30'
 column_slug: event-coverage

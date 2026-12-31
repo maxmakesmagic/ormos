@@ -2,7 +2,6 @@
 id: x5m7p5e2
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/gateway-player-list-4
 title: Gateway Player List
 published: null
 column_slug: null

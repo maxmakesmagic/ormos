@@ -2,7 +2,6 @@
 id: zzyas11x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-u-s-nationals-1999-reports
 title: U.S. Nationals 1999 Reports
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5ycy6v39
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-17-wallpaper-of-the-week-snow-mercy
 title: 'Wallpaper of the Week: Snow Mercy'
 published: '2010-12-17'
 column_slug: arcana

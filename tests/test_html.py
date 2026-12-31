@@ -143,14 +143,14 @@ def test_page_template_renders_shared_metadata() -> None:
 
 def test_article_template_renders_metadata_and_clean_body(tmp_path: Path) -> None:
     """Use article metadata for previews and keep the body markup and search hooks."""
-    source = tmp_path / "article.md"
+    source = tmp_path / "fr/articles/feature/2024/example.md"
+    source.parent.mkdir(parents=True)
     source.write_text(
         dedent("""\
         ---
         id: example
         kind: article
         lang: fr
-        path: /fr/articles/feature/2024/example
         title: 'Teferi "quoted" & <cards>'
         published: '2024-07-17'
         column_slug: feature
@@ -180,7 +180,7 @@ def test_article_template_renders_metadata_and_clean_body(tmp_path: Path) -> Non
         """),
         encoding="utf-8",
     )
-    page = ArticleSource.read(source).render()
+    page = ArticleSource.read(source, tmp_path).render()
     head = page.split("</head>", 1)[0]
     url = PUBLIC_ARCHIVE_ORIGIN + "/fr/articles/feature/2024/example"
 

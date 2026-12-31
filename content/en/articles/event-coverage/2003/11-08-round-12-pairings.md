@@ -2,7 +2,6 @@
 id: z9h56ctx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-08-round-12-pairings
 title: Round 12 Pairings
 published: '2003-11-08'
 column_slug: event-coverage

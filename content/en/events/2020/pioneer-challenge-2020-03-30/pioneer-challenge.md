@@ -2,7 +2,6 @@
 id: tj25bjxa
 kind: event
 lang: en
-path: /en/events/2020/pioneer-challenge-2020-03-30/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-03-30'
 column_slug: null

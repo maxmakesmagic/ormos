@@ -2,7 +2,6 @@
 id: 8xaqa044
 kind: event
 lang: it
-path: /it/events/2007/itnat06/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

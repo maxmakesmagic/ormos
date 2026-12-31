@@ -2,7 +2,6 @@
 id: b4yjt9qq
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-27-grand-prix-minneapolis-event-information
 title: Grand Prix Minneapolis Event Information
 published: '2014-02-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: njp9k2jh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-standings-by-player-7
 title: Round 4 Standings (by Player)
 published: null
 column_slug: event-coverage

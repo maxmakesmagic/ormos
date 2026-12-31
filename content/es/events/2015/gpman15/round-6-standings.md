@@ -2,7 +2,6 @@
 id: f15y0nwm
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-01-03'
 column_slug: null

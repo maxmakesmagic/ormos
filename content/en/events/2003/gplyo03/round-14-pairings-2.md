@@ -2,7 +2,6 @@
 id: v4w88d8q
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-14-pairings-2
 title: Round 14 Pairings
 published: null
 column_slug: null

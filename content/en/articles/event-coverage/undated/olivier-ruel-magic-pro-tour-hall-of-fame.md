@@ -2,7 +2,6 @@
 id: rsbcb3eg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/olivier-ruel-magic-pro-tour-hall-of-fame
 title: 'Olivier Ruel : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

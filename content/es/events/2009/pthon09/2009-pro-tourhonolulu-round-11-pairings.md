@@ -2,7 +2,6 @@
 id: p0x2z957
 kind: event
 lang: es
-path: /es/events/2009/pthon09/2009-pro-tourhonolulu-round-11-pairings
 title: '2009 Pro Tour–Honolulu: Round 11 Pairings'
 published: '2009-06-06'
 column_slug: null

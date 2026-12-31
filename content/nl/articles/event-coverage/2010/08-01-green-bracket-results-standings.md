@@ -2,7 +2,6 @@
 id: 70zeczem
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/08-01-green-bracket-results-standings
 title: Green Bracket - Results & Standings
 published: '2010-08-01'
 column_slug: event-coverage

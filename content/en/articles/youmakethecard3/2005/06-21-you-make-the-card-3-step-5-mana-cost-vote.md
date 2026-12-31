@@ -2,7 +2,6 @@
 id: 1w7bssb0
 kind: article
 lang: en
-path: /en/articles/youmakethecard3/2005/06-21-you-make-the-card-3-step-5-mana-cost-vote
 title: You Make the Card 3 Step 5 - Mana Cost Vote
 published: '2005-06-21'
 column_slug: youmakethecard3

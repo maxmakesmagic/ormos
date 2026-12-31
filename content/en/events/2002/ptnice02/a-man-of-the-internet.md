@@ -2,7 +2,6 @@
 id: cw9g9csx
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/a-man-of-the-internet
 title: A Man of the Internet
 published: null
 column_slug: null

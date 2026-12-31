@@ -2,7 +2,6 @@
 id: 2h1rfwny
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-03-12'
 column_slug: null

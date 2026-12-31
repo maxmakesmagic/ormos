@@ -2,7 +2,6 @@
 id: srws91fd
 kind: event
 lang: en
-path: /en/events/2007/ptval07/round-11-elephants-ante-portas
 title: 'Round 11: Elephants Ante Portas'
 published: null
 column_slug: null

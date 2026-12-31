@@ -2,7 +2,6 @@
 id: k7b877y6
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/top-8-players
 title: TOP 8 PLAYERS
 published: '2015-03-15'
 column_slug: null

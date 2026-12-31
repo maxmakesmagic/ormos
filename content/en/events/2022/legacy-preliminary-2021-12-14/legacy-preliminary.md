@@ -2,7 +2,6 @@
 id: 3fmkcrdn
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2021-12-14/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-12-14'
 column_slug: null

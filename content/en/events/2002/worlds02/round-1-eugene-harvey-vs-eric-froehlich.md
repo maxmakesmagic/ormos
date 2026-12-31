@@ -2,7 +2,6 @@
 id: rxfxwjq8
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-1-eugene-harvey-vs-eric-froehlich
 title: 'Round 1: Eugene Harvey vs. Eric Froehlich'
 published: null
 column_slug: null

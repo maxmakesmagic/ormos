@@ -2,7 +2,6 @@
 id: fvdpbxkc
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2009/07-01-card-of-the-day-july-2009
 title: Card of the Day - July, 2009
 published: '2009-07-01'
 column_slug: cardoftheday

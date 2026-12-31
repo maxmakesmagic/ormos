@@ -2,7 +2,6 @@
 id: wb2bj599
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/nissa-round-9-results
 title: NISSA ROUND 9 RESULTS
 published: '2015-05-30'
 column_slug: null

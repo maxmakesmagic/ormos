@@ -2,7 +2,6 @@
 id: f8tcxqrk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/08-04-standard-sultai-control
 title: Standard Sultai Control
 published: '2015-08-04'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 53aeh466
 kind: article
 lang: en
-path: /en/articles/feature/2020/09-14-magic-minigames
 title: Magic Minigames
 published: '2020-09-14'
 column_slug: feature

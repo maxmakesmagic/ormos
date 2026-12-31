@@ -2,7 +2,6 @@
 id: 9r0t39dh
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-30-round-7-darwin-kastle-vs
 title: 'Round 7: Darwin Kastle(アメリカ) vs. 森田 雅彦(大阪)'
 published: '2005-11-30'
 column_slug: event-coverage

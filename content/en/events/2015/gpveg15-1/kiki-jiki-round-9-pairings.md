@@ -2,7 +2,6 @@
 id: ft13qfqf
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/kiki-jiki-round-9-pairings
 title: KIKI-JIKI ROUND 9 PAIRINGS
 published: '2015-05-30'
 column_slug: null

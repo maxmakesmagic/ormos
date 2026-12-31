@@ -2,7 +2,6 @@
 id: 6c2acvbs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/09-14-grand-prix-detroit-round-2-results
 title: Grand Prix Detroit Round 2 Results
 published: '2013-09-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 68v8db7k
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-27-dealing-with-disabled-players
 title: Dealing with Disabled Players
 published: '2009-04-27'
 column_slug: feature

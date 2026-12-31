@@ -2,7 +2,6 @@
 id: va6y2p3j
 kind: event
 lang: it
-path: /it/events/2009/worlds09/2009-world-championships-round-13-team-standings
 title: '2009 World Championships: Round 13 Team Standings'
 published: null
 column_slug: null

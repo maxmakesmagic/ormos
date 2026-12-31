@@ -2,7 +2,6 @@
 id: k86r50bg
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-11-planeswalkers-guide-to-avacyn-restored-part-1
 title: 'Planeswalker''s Guide to Avacyn Restored: Part 1'
 published: '2012-04-11'
 column_slug: feature

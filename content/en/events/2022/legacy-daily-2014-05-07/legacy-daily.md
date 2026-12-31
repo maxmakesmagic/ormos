@@ -2,7 +2,6 @@
 id: gk4cfs1p
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2014-05-07/legacy-daily
 title: Legacy Daily
 published: '2014-05-07'
 column_slug: null

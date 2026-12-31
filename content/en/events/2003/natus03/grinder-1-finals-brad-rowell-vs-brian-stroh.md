@@ -2,7 +2,6 @@
 id: 4xm97600
 kind: event
 lang: en
-path: /en/events/2003/natus03/grinder-1-finals-brad-rowell-vs-brian-stroh
 title: 'Grinder 1 Finals: Brad Rowell vs. Brian Stroh'
 published: null
 column_slug: null

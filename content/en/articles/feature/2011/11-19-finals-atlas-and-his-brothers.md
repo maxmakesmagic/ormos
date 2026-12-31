@@ -2,7 +2,6 @@
 id: 6ztmtdt9
 kind: article
 lang: en
-path: /en/articles/feature/2011/11-19-finals-atlas-and-his-brothers
 title: 'Finals: Atlas and His Brothers'
 published: '2011-11-19'
 column_slug: feature

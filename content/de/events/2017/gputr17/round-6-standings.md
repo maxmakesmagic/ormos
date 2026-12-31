@@ -2,7 +2,6 @@
 id: 7v19hgqh
 kind: event
 lang: de
-path: /de/events/2017/gputr17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-02-25'
 column_slug: null

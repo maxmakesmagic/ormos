@@ -2,7 +2,6 @@
 id: j5h6cms2
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/quarterfinals-roundup
 title: Quarterfinals Roundup
 published: '2018-12-16'
 column_slug: null

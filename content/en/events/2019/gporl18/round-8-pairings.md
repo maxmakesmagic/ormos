@@ -2,7 +2,6 @@
 id: 4q25chzs
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-08-10'
 column_slug: null

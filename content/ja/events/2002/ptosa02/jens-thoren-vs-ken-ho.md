@@ -2,7 +2,6 @@
 id: axxx15ae
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/jens-thoren-vs-ken-ho
 title: '準決勝: Jens Thoren vs. Ken Ho'
 published: null
 column_slug: null

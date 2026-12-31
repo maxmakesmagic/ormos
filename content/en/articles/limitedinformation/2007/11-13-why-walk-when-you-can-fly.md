@@ -2,7 +2,6 @@
 id: 20dff5kd
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/11-13-why-walk-when-you-can-fly
 title: Why Walk When You Can Fly?
 published: '2007-11-13'
 column_slug: limitedinformation

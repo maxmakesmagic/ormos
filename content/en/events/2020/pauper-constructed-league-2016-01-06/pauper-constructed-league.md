@@ -2,7 +2,6 @@
 id: kbdkwgze
 kind: event
 lang: en
-path: /en/events/2020/pauper-constructed-league-2016-01-06/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-01-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: epbpgkrc
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/13-anton-jonsson-vs-jens-thoren
 title: 'ラウンド 13: Anton Jonsson vs. Jens Thoren'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dh4wcavj
 kind: event
 lang: nl
-path: /nl/events/2011/gpden11/grand-prix-denver-round-1-mirran-pairings
 title: Grand Prix Denver Round 1 Mirran Pairings
 published: '2011-02-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: aw9c9xkq
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/01-01-evil-never-dies
 title: Evil Never Dies
 published: '2013-01-01'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: 0p8ktgzw
 kind: event
 lang: nl
-path: /nl/events/2002/euro02/eerste-draft-tafel-5-pepijn-van-abbe
 title: Eerste Draft tafel 5 Pepijn van Abbe
 published: null
 column_slug: null

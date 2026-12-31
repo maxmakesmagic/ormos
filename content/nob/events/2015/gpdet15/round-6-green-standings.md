@@ -2,7 +2,6 @@
 id: 33sp085a
 kind: event
 lang: nob
-path: /nob/events/2015/gpdet15/round-6-green-standings
 title: ROUND 6 GREEN STANDINGS
 published: '2015-08-15'
 column_slug: null

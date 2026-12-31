@@ -2,7 +2,6 @@
 id: qryvaj8m
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/07-08-adventures-in-the-forgotten-realms-magic-online-edition
 title: 'Adventures in the Forgotten Realms: Magic Online Edition'
 published: '2021-07-08'
 column_slug: magiconline

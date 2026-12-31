@@ -2,7 +2,6 @@
 id: egk91yqa
 kind: event
 lang: de
-path: /de/events/2014/gpbal15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2014-12-13'
 column_slug: null

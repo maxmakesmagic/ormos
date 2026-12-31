@@ -2,7 +2,6 @@
 id: azzx81xy
 kind: event
 lang: en
-path: /en/events/2003/natus03/2003-us-national-championship-top-8-decks
 title: 2003 US National Championship Top 8 Decks
 published: null
 column_slug: null

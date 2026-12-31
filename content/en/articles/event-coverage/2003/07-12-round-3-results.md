@@ -2,7 +2,6 @@
 id: xn3tv9ps
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-3-results
 title: Round 3 Results
 published: '2003-07-12'
 column_slug: event-coverage

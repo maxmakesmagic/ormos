@@ -2,7 +2,6 @@
 id: knnk5b4z
 kind: article
 lang: en
-path: /en/articles/feature/2018/07-02-july-2-2018-banned-and-restricted-update
 title: July 2, 2018 Banned and Restricted Update
 published: '2018-07-02'
 column_slug: feature

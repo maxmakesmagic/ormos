@@ -2,7 +2,6 @@
 id: ctns3z8h
 kind: event
 lang: en
-path: /en/events/2020/gpnj18/round-14-standings
 title: Round 14 Standings
 published: '2018-10-25'
 column_slug: null

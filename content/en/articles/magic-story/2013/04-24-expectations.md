@@ -2,7 +2,6 @@
 id: b22m4jaa
 kind: article
 lang: en
-path: /en/articles/magic-story/2013/04-24-expectations
 title: Expectations
 published: '2013-04-24'
 column_slug: magic-story

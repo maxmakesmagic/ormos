@@ -2,7 +2,6 @@
 id: h243e87n
 kind: event
 lang: en
-path: /en/events/2008/gpind08/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

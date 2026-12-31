@@ -2,7 +2,6 @@
 id: hre1w8yr
 kind: event
 lang: tgl
-path: /tgl/events/2020/2017natjp/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-09-10'
 column_slug: null

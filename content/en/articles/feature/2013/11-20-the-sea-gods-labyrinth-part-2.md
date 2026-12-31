@@ -2,7 +2,6 @@
 id: c5qdmx3v
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-20-the-sea-gods-labyrinth-part-2
 title: The Sea God's Labyrinth, Part 2
 published: '2013-11-20'
 column_slug: feature

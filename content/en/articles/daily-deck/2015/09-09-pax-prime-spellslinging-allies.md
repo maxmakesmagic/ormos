@@ -2,7 +2,6 @@
 id: zfmrcdn6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/09-09-pax-prime-spellslinging-allies
 title: PAX Prime Spellslinging Allies
 published: '2015-09-09'
 column_slug: daily-deck

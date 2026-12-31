@@ -2,7 +2,6 @@
 id: dbczs0dh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-10-onslaught-preview-dwarven-blastminer
 title: Onslaught Preview - Dwarven Blastminer
 published: '2002-09-10'
 column_slug: event-coverage

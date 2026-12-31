@@ -2,7 +2,6 @@
 id: z6w9tff1
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/05-09-eight-trials-color-pie-in-the-courtroom-part-2
 title: 'Eight Trials: Color Pie in the Courtroom, Part 2'
 published: '2008-05-09'
 column_slug: latestdevelopments

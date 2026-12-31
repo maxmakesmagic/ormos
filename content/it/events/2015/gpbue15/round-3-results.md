@@ -2,7 +2,6 @@
 id: 3ewywd20
 kind: event
 lang: it
-path: /it/events/2015/gpbue15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-06-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s4vcq3pd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/10-28-grand-prix-antwerp-winning-deck
 title: Grand Prix Antwerp Winning Deck
 published: '2013-10-28'
 column_slug: daily-deck

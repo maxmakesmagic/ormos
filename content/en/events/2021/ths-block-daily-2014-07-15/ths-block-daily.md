@@ -2,7 +2,6 @@
 id: x997ynrv
 kind: event
 lang: en
-path: /en/events/2021/ths-block-daily-2014-07-15/ths-block-daily
 title: THS Block Daily
 published: '2014-07-15'
 column_slug: null

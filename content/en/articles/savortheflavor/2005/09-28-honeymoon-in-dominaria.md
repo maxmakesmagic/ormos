@@ -2,7 +2,6 @@
 id: sh6kb0q3
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2005/09-28-honeymoon-in-dominaria
 title: Honeymoon in Dominaria
 published: '2005-09-28'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: jjzbe8yw
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-08-24'
 column_slug: null

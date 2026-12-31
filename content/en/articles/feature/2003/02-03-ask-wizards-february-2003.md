@@ -2,7 +2,6 @@
 id: 17ccwemm
 kind: article
 lang: en
-path: /en/articles/feature/2003/02-03-ask-wizards-february-2003
 title: Ask Wizards - February, 2003
 published: '2003-02-03'
 column_slug: feature

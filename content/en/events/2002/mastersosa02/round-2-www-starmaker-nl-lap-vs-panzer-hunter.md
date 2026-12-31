@@ -2,7 +2,6 @@
 id: ezf7908f
 kind: event
 lang: en
-path: /en/events/2002/mastersosa02/round-2-www-starmaker-nl-lap-vs-panzer-hunter
 title: 'Round 2: www.starmaker.nl/lap vs. Panzer Hunter'
 published: null
 column_slug: null

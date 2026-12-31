@@ -2,7 +2,6 @@
 id: sb8kyvbs
 kind: event
 lang: de
-path: /de/events/2017/gputr17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-02-25'
 column_slug: null

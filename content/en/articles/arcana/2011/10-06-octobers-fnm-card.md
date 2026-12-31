@@ -2,7 +2,6 @@
 id: 0375kr70
 kind: article
 lang: en
-path: /en/articles/arcana/2011/10-06-octobers-fnm-card
 title: October's FNM Card
 published: '2011-10-06'
 column_slug: arcana

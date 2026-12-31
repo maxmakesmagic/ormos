@@ -2,7 +2,6 @@
 id: rn36bz2m
 kind: event
 lang: en
-path: /en/events/2005/worlds05/day-3-country-breakdown
 title: Day 3 Country Breakdown
 published: null
 column_slug: null

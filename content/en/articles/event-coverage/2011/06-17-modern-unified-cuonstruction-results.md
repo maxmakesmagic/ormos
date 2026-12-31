@@ -2,7 +2,6 @@
 id: cmz5mf49
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-17-modern-unified-cuonstruction-results
 title: Modern Unified Cuonstruction Results
 published: '2011-06-17'
 column_slug: event-coverage

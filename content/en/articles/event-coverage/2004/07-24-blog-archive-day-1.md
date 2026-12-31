@@ -2,7 +2,6 @@
 id: v8jjx30k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-24-blog-archive-day-1
 title: 'Blog Archive: Day 1'
 published: '2004-07-24'
 column_slug: event-coverage

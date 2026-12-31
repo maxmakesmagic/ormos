@@ -2,7 +2,6 @@
 id: 0t6ytasp
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/07-02-counterintelligence
 title: Counterintelligence
 published: '2008-07-02'
 column_slug: buildingonabudget

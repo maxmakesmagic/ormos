@@ -2,7 +2,6 @@
 id: 6gahhyvd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-whos-who
 title: Who's Who?
 published: '2002-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mc4fwmmy
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-08-05'
 column_slug: null

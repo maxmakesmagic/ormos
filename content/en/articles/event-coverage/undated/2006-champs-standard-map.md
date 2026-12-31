@@ -2,7 +2,6 @@
 id: 0bbjv2q4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2006-champs-standard-map
 title: '2006 Champs: Standard Map'
 published: null
 column_slug: event-coverage

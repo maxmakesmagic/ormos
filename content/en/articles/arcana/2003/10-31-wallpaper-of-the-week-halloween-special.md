@@ -2,7 +2,6 @@
 id: 2nmw9e6z
 kind: article
 lang: en
-path: /en/articles/arcana/2003/10-31-wallpaper-of-the-week-halloween-special
 title: 'Wallpaper of the Week: Halloween Special'
 published: '2003-10-31'
 column_slug: arcana

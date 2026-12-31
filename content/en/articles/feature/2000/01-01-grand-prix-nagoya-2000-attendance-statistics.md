@@ -2,7 +2,6 @@
 id: 7vw73b1q
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-nagoya-2000-attendance-statistics
 title: Grand Prix-Nagoya 2000 Attendance Statistics
 published: '2000-01-01'
 column_slug: feature

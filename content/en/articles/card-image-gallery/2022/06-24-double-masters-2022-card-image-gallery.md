@@ -2,7 +2,6 @@
 id: dayte4sf
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/06-24-double-masters-2022-card-image-gallery
 title: Double Masters 2022 Card Image Gallery
 published: '2022-06-24'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: fc84nkbc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-10-steve-omahoney-schwartz-vs-mike-long
 title: 'Round 10: Steve O''Mahoney-Schwartz vs. Mike Long'
 published: '2002-06-01'
 column_slug: event-coverage

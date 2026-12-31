@@ -2,7 +2,6 @@
 id: j6r80k4x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-video-deck-tech-blue-white-control-with-andrew-cuneo
 title: 'Video Deck Tech: Blue-white Control with Andrew Cuneo'
 published: '2011-11-17'
 column_slug: event-coverage

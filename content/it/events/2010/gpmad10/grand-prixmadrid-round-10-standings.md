@@ -2,7 +2,6 @@
 id: 5jvcs0fy
 kind: event
 lang: it
-path: /it/events/2010/gpmad10/grand-prixmadrid-round-10-standings
 title: 'Grand Prix–Madrid: Round 10 Standings'
 published: '2010-02-28'
 column_slug: null

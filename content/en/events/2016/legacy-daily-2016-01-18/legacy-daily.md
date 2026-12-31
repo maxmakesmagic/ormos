@@ -2,7 +2,6 @@
 id: ejm24ppj
 kind: event
 lang: en
-path: /en/events/2016/legacy-daily-2016-01-18/legacy-daily
 title: Legacy Daily
 published: '2016-01-18'
 column_slug: null

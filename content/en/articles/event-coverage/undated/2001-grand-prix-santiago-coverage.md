@@ -2,7 +2,6 @@
 id: 02n458sy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-grand-prix-santiago-coverage
 title: 2001 Grand Prix Santiago Coverage
 published: null
 column_slug: event-coverage

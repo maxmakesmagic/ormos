@@ -2,7 +2,6 @@
 id: qesgmvfp
 kind: event
 lang: en
-path: /en/events/2008/kyoto09ptq/pro-tourkyoto-qualifying-season-top-8-decklists-40
 title: 'Pro Tour–Kyoto Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: null

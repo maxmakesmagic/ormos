@@ -2,7 +2,6 @@
 id: 8rg9tt0a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-10-scars-of-mirrodin-game-day-game-zone-lima-peru
 title: 'Scars of Mirrodin Game Day: Game Zone, Lima, Peru'
 published: '2010-11-10'
 column_slug: event-coverage

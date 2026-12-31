@@ -2,7 +2,6 @@
 id: 6sk534kd
 kind: article
 lang: en
-path: /en/articles/arcana/2013/02-25-inside-r-d-gatecrash
 title: 'Inside R&D: Gatecrash'
 published: '2013-02-25'
 column_slug: arcana

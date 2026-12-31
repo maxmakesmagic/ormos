@@ -2,7 +2,6 @@
 id: xnnnch8g
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/10-14-round-13-results
 title: Round 13 Results
 published: '2007-10-14'
 column_slug: event-coverage

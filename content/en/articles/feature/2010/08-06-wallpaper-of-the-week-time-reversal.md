@@ -2,7 +2,6 @@
 id: x5zeey1h
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-06-wallpaper-of-the-week-time-reversal
 title: 'Wallpaper of the Week: Time Reversal'
 published: '2010-08-06'
 column_slug: feature

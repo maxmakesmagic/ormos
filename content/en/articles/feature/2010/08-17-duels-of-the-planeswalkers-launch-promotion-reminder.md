@@ -2,7 +2,6 @@
 id: 6tzb990a
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-17-duels-of-the-planeswalkers-launch-promotion-reminder
 title: Duels of the Planeswalkers Launch Promotion Reminder
 published: '2010-08-17'
 column_slug: feature

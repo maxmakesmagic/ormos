@@ -2,7 +2,6 @@
 id: h0tefe0c
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/07-08-july-2013-dci-banned-restricted-list-announcement
 title: July, 2013, DCI Banned & Restricted List Announcement
 published: '2013-07-08'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 9dyrtzvd
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/jace-round-2-pairings
 title: JACE ROUND 2 PAIRINGS
 published: '2015-05-31'
 column_slug: null

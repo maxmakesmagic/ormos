@@ -2,7 +2,6 @@
 id: fpn3514j
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-29-kikus-shadow-magic-2
 title: Kiku's Shadow Magic
 published: '2005-06-29'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: w599zh1g
 kind: event
 lang: en
-path: /en/events/2002/gpant02/semifinals-kai-budde-vs-wolfgang-eder
 title: 'Semifinals: Kai Budde vs. Wolfgang Eder'
 published: null
 column_slug: null

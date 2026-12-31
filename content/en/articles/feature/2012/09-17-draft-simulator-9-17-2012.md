@@ -2,7 +2,6 @@
 id: pqvxxs1a
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-17-draft-simulator-9-17-2012
 title: 'Draft Simulator: 9/17/2012'
 published: '2012-09-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: t8rn4c8t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-12-2008-magic-world-championships-feature-photo-essay-a-game-in-the-life-of-shards
 title: '2008 Magic World Championships Feature: Photo Essay - A Game in the Life of
   Shards Limited'
 published: '2008-12-12'

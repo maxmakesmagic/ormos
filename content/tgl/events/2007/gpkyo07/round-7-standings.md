@@ -2,7 +2,6 @@
 id: q4959nsv
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkyo07/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

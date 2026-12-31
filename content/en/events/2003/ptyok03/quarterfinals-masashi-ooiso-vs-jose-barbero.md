@@ -2,7 +2,6 @@
 id: ca8jm3rq
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/quarterfinals-masashi-ooiso-vs-jose-barbero
 title: 'Quarterfinals: Masashi Ooiso vs. Jose Barbero'
 published: null
 column_slug: null

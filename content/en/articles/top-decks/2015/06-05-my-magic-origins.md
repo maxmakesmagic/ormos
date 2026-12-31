@@ -2,7 +2,6 @@
 id: xfwfccw2
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/06-05-my-magic-origins
 title: My Magic Origins
 published: '2015-06-05'
 column_slug: top-decks

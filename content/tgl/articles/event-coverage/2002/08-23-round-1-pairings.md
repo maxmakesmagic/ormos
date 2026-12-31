@@ -2,7 +2,6 @@
 id: 4gmayxkt
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-23-round-1-pairings
 title: Round 1 Pairings
 published: '2002-08-23'
 column_slug: event-coverage

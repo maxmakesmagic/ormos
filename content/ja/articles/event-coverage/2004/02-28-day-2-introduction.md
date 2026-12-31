@@ -2,7 +2,6 @@
 id: d2zykaga
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/02-28-day-2-introduction
 title: Day 2 Introduction
 published: '2004-02-28'
 column_slug: event-coverage

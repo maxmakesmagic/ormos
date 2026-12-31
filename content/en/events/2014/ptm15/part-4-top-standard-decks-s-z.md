@@ -2,7 +2,6 @@
 id: 74skgw59
 kind: event
 lang: en
-path: /en/events/2014/ptm15/part-4-top-standard-decks-s-z
 title: PART 4 - TOP STANDARD DECKS S-Z
 published: '2014-08-03'
 column_slug: null

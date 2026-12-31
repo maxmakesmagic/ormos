@@ -2,7 +2,6 @@
 id: 9zykb6jr
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-31-the-basics-of-the-setting-part-ii
 title: The Basics of the Setting, Part II
 published: '2005-08-31'
 column_slug: arcana

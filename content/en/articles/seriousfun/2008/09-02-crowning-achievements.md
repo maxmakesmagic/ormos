@@ -2,7 +2,6 @@
 id: bzmq938r
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/09-02-crowning-achievements
 title: Crowning Achievements
 published: '2008-09-02'
 column_slug: seriousfun

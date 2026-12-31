@@ -2,7 +2,6 @@
 id: vkhj7n22
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-4-matt-linde-vs-brian-davis
 title: 'Gateway Round 4: Matt Linde vs. Brian Davis'
 published: '2000-01-01'
 column_slug: event-coverage

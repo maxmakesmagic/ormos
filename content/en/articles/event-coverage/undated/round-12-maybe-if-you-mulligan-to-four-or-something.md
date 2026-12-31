@@ -2,7 +2,6 @@
 id: a0ph74w4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-maybe-if-you-mulligan-to-four-or-something
 title: 'Round 12: "Maybe if You Mulligan to Four or Something..."'
 published: null
 column_slug: event-coverage

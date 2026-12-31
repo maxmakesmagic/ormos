@@ -2,7 +2,6 @@
 id: kctwtmn6
 kind: event
 lang: en
-path: /en/events/2006/worlds06/draft-report-setting-up-the-christmas-season-for-willy-edel
 title: 'Draft Report: Setting Up the Christmas Season for Willy Edel'
 published: null
 column_slug: null

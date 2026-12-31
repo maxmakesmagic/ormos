@@ -2,7 +2,6 @@
 id: wh3avgka
 kind: deck
 lang: en
-path: /en/decks/mol176879-wh3avgka
 title: Magic Online Premier Event Top 8 Decklists (mol176879)
 published: null
 event_code: null

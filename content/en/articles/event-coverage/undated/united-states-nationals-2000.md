@@ -2,7 +2,6 @@
 id: tqfsqdb2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/united-states-nationals-2000
 title: United States Nationals 2000
 published: null
 column_slug: event-coverage

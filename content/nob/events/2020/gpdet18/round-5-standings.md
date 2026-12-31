@@ -2,7 +2,6 @@
 id: w2q0704h
 kind: event
 lang: nob
-path: /nob/events/2020/gpdet18/round-5-standings
 title: Round 5 Standings
 published: '2018-09-07'
 column_slug: null

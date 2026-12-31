@@ -2,7 +2,6 @@
 id: 7mbyj2t7
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/07-21-grand-prix-columbusround-6-standings
 title: Grand Prix ColumbusRound 6 Standings
 published: '2012-07-21'
 column_slug: event-coverage

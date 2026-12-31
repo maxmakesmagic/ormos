@@ -2,7 +2,6 @@
 id: 28wa02pk
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-22-revisionist-history
 title: Revisionist history
 published: '2002-03-22'
 column_slug: arcana

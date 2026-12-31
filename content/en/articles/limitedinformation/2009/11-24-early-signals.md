@@ -2,7 +2,6 @@
 id: 7y8kww8e
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/11-24-early-signals
 title: Early Signals
 published: '2009-11-24'
 column_slug: limitedinformation

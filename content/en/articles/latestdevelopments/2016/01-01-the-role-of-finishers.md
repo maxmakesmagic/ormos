@@ -2,7 +2,6 @@
 id: tvq2qcfq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/01-01-the-role-of-finishers
 title: The Role of Finishers
 published: '2016-01-01'
 column_slug: latestdevelopments

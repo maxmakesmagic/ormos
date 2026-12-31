@@ -2,7 +2,6 @@
 id: wpzg3en5
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/06-04-magic-online-faq-for-connection
 title: 'MAGIC ONLINE: FAQ FOR CONNECTION'
 published: '2014-06-04'
 column_slug: magiconline

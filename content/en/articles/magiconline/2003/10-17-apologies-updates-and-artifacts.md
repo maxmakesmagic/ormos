@@ -2,7 +2,6 @@
 id: 4yhana1c
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/10-17-apologies-updates-and-artifacts
 title: Apologies, Updates, And Artifacts
 published: '2003-10-17'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: t5qsff8s
 kind: event
 lang: en
-path: /en/events/2003/gpmun03/round-6-feature-match
 title: 'Round 6 Feature Match:'
 published: null
 column_slug: null

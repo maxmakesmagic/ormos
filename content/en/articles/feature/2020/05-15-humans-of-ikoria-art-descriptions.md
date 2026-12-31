@@ -2,7 +2,6 @@
 id: 4s0pw10p
 kind: article
 lang: en
-path: /en/articles/feature/2020/05-15-humans-of-ikoria-art-descriptions
 title: Humans of Ikoria Art Descriptions
 published: '2020-05-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8b06f00f
 kind: story
 lang: en
-path: /story/planeswalkers/narset
 title: Narset
 published: null
 authors: []

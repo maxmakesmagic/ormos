@@ -2,7 +2,6 @@
 id: jb24y584
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-22-final
 title: 'Final:'
 published: '2004-02-22'
 column_slug: event-coverage

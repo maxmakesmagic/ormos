@@ -2,7 +2,6 @@
 id: 48pr4jcv
 kind: event
 lang: nob
-path: /nob/events/2018/gpcop18/round-8-standings
 title: Round 8 Standings
 published: '2018-06-07'
 column_slug: null

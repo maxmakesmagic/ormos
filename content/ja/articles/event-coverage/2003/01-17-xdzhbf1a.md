@@ -2,7 +2,6 @@
 id: xdzhbf1a
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-17-xdzhbf1a
 title: ファーストロチェスター：真木孝一郎
 published: '2003-01-17'
 column_slug: event-coverage

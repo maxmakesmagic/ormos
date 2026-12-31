@@ -2,7 +2,6 @@
 id: qtvz9z94
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-8-alex-shvartsman-vs-osyp-lebedowicz
 title: 'Round 8: Alex Shvartsman vs. Osyp Lebedowicz'
 published: '2002-06-01'
 column_slug: event-coverage

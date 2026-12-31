@@ -2,7 +2,6 @@
 id: ppr4dyh3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/06-14-round-9-standings
 title: Round 9 Standings
 published: '2018-06-14'
 column_slug: event-coverage

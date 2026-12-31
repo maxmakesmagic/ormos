@@ -2,7 +2,6 @@
 id: d49amcb4
 kind: event
 lang: en
-path: /en/events/2021/pioneer-showcase-challenge-2020-08-10/pioneer-showcase-challenge
 title: Pioneer Showcase Challenge
 published: '2020-08-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dey3e4rh
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-22-grand-prix-shizuoka-2013-day-2-metagame-breakdown
 title: GRAND PRIX SHIZUOKA 2013 - DAY 2 METAGAME BREAKDOWN
 published: '2013-12-22'
 column_slug: feature

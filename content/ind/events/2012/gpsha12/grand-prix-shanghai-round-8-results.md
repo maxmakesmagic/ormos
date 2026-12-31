@@ -2,7 +2,6 @@
 id: hqpzej2t
 kind: event
 lang: ind
-path: /ind/events/2012/gpsha12/grand-prix-shanghai-round-8-results
 title: Grand Prix Shanghai Round 8 Results
 published: '2012-07-28'
 column_slug: null

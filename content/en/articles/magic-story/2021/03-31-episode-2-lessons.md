@@ -2,7 +2,6 @@
 id: yhd5kt8a
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/03-31-episode-2-lessons
 title: 'Episode 2: Lessons'
 published: '2021-03-31'
 column_slug: magic-story

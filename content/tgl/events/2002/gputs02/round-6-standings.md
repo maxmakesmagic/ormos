@@ -2,7 +2,6 @@
 id: 1f1rxb4q
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

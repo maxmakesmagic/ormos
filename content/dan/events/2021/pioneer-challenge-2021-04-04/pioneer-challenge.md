@@ -2,7 +2,6 @@
 id: vq3nmafh
 kind: event
 lang: dan
-path: /dan/events/2021/pioneer-challenge-2021-04-04/pioneer-challenge
 title: Pioneer Challenge
 published: '2021-04-04'
 column_slug: null

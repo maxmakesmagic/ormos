@@ -2,7 +2,6 @@
 id: yz1mkqx0
 kind: event
 lang: ja
-path: /ja/events/2004/gpsen04ja/yz1mkqx0
 title: 準々決勝
 published: null
 column_slug: null

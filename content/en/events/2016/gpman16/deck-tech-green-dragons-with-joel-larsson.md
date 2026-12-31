@@ -2,7 +2,6 @@
 id: bs5eh63m
 kind: event
 lang: en
-path: /en/events/2016/gpman16/deck-tech-green-dragons-with-joel-larsson
 title: 'Deck Tech: Green Dragons with Joel Larsson'
 published: '2016-05-28'
 column_slug: null

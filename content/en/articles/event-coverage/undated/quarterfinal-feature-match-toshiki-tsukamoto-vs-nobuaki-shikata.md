@@ -2,7 +2,6 @@
 id: d209ydng
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-toshiki-tsukamoto-vs-nobuaki-shikata
 title: 'Quarterfinal Feature Match: Toshiki Tsukamoto vs. Nobuaki Shikata'
 published: null
 column_slug: event-coverage

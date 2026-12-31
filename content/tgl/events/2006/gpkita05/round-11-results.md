@@ -2,7 +2,6 @@
 id: f9v7r9km
 kind: event
 lang: tgl
-path: /tgl/events/2006/gpkita05/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

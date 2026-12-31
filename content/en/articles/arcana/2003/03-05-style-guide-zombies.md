@@ -2,7 +2,6 @@
 id: bq10tsjb
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-05-style-guide-zombies
 title: Style Guide - Zombies
 published: '2003-03-05'
 column_slug: arcana

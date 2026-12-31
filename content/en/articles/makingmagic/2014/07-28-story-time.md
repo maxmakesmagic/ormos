@@ -2,7 +2,6 @@
 id: pn6m6010
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/07-28-story-time
 title: Story Time
 published: '2014-07-28'
 column_slug: makingmagic

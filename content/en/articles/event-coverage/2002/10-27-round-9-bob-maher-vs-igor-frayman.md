@@ -2,7 +2,6 @@
 id: nezy4z16
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-9-bob-maher-vs-igor-frayman
 title: 'Round 9: Bob Maher vs. Igor Frayman'
 published: '2002-10-27'
 column_slug: event-coverage

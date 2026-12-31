@@ -2,7 +2,6 @@
 id: 9mnzc6mx
 kind: event
 lang: jav
-path: /jav/events/2005/worlds05/round-16-results
 title: Round 16 Results
 published: null
 column_slug: null

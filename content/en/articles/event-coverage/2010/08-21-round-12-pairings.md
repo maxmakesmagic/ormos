@@ -2,7 +2,6 @@
 id: km7vrgx3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-21-round-12-pairings
 title: Round 12 Pairings
 published: '2010-08-21'
 column_slug: event-coverage

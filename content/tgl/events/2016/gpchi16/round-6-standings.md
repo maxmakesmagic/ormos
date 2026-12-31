@@ -2,7 +2,6 @@
 id: rg803p61
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpchi16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-11-26'
 column_slug: null

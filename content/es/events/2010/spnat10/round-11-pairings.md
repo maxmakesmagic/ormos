@@ -2,7 +2,6 @@
 id: bkej21g4
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-11-pairings
 title: Round 11 Pairings
 published: '2010-08-07'
 column_slug: null

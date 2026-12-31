@@ -2,7 +2,6 @@
 id: 644n5dr3
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/my-pro-tour-dallas
 title: MY PRO TOUR -Dallas-
 published: null
 column_slug: event-coverage

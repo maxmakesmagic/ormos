@@ -2,7 +2,6 @@
 id: ry1tbzst
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-19-building-tariel
 title: Building Tariel
 published: '2011-12-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: g6px1ahh
 kind: event
 lang: nob
-path: /nob/events/2013/gpcha13/grand-prix-charlotte-green-round-6-standings
 title: Grand Prix Charlotte Green Round 6 Standings
 published: '2013-02-23'
 column_slug: null

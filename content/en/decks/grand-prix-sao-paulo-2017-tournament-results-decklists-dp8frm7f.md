@@ -2,7 +2,6 @@
 id: dp8frm7f
 kind: deck
 lang: en
-path: /en/decks/grand-prix-sao-paulo-2017-tournament-results-decklists-dp8frm7f
 title: Top 8 Decklists
 published: 2017-08-13
 event_code: null

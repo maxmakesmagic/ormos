@@ -2,7 +2,6 @@
 id: xs5ydsp4
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

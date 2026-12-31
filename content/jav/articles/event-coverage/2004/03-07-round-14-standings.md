@@ -2,7 +2,6 @@
 id: 58bv8aq7
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2004/03-07-round-14-standings
 title: Round 14 Standings
 published: '2004-03-07'
 column_slug: event-coverage

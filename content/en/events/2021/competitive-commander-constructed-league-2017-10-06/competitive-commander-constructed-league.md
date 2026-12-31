@@ -2,7 +2,6 @@
 id: hf62cnhx
 kind: event
 lang: en
-path: /en/events/2021/competitive-commander-constructed-league-2017-10-06/competitive-commander-constructed-league
 title: Competitive Commander Constructed League
 published: '2017-10-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hqma0st7
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-7-results
 title: Round 7 Results
 published: '2018-07-18'
 column_slug: null

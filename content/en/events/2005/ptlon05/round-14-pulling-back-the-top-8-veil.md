@@ -2,7 +2,6 @@
 id: dpp6rxqh
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/round-14-pulling-back-the-top-8-veil
 title: 'Round 14: Pulling Back the Top 8 Veil'
 published: null
 column_slug: null

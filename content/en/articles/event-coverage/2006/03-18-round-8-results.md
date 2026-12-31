@@ -2,7 +2,6 @@
 id: e6m8rw3z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-18-round-8-results
 title: Round 8 Results
 published: '2006-03-18'
 column_slug: event-coverage

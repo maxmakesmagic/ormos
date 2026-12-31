@@ -2,7 +2,6 @@
 id: 752d9x5g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-25-judgment-limited-review-red
 title: 'Judgment Limited Review: Red'
 published: '2002-05-25'
 column_slug: event-coverage

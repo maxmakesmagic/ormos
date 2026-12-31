@@ -2,7 +2,6 @@
 id: 1eq0tarv
 kind: event
 lang: en
-path: /en/events/2002/usnat02/undefeated-standard-decks
 title: Undefeated Standard Decks
 published: null
 column_slug: null

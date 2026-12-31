@@ -2,7 +2,6 @@
 id: 450eqknp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-video-feature-magic-online-world-championship-update
 title: 'Video Feature: Magic Online World Championship Update'
 published: '2009-11-21'
 column_slug: event-coverage

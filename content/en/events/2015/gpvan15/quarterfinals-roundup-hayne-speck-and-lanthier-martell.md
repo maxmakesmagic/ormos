@@ -2,7 +2,6 @@
 id: gj2yghfk
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/quarterfinals-roundup-hayne-speck-and-lanthier-martell
 title: 'Quarterfinals Roundup: Hayne/Speck and Lanthier/Martell'
 published: '2015-02-22'
 column_slug: null

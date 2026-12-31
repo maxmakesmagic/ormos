@@ -2,7 +2,6 @@
 id: gyzgzn6g
 kind: event
 lang: en
-path: /en/events/2007/kualalumpur08-format/pro-tourkuala-lumpur-2008-format-schedule-and-prizes
 title: Pro Tour–Kuala Lumpur 2008 Format, Schedule, and Prizes
 published: null
 column_slug: null

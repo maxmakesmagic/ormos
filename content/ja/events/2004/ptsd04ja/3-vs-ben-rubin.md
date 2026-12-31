@@ -2,7 +2,6 @@
 id: ygw85s26
 kind: event
 lang: ja
-path: /ja/events/2004/ptsd04ja/3-vs-ben-rubin
 title: ラウンド 3：大礒 正嗣 vs. Ben Rubin
 published: null
 column_slug: null

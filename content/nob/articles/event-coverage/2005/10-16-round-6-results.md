@@ -2,7 +2,6 @@
 id: 9tjmz4tc
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2005/10-16-round-6-results
 title: Round 6 Results
 published: '2005-10-16'
 column_slug: event-coverage

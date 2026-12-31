@@ -2,7 +2,6 @@
 id: 6bsh0ddt
 kind: event
 lang: es
-path: /es/events/2002/gpbar02/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

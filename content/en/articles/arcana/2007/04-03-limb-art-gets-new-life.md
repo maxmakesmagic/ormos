@@ -2,7 +2,6 @@
 id: 5p08hpst
 kind: article
 lang: en
-path: /en/articles/arcana/2007/04-03-limb-art-gets-new-life
 title: Limb Art Gets New Life
 published: '2007-04-03'
 column_slug: arcana

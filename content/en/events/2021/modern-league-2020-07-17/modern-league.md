@@ -2,7 +2,6 @@
 id: hav9mdbr
 kind: event
 lang: en
-path: /en/events/2021/modern-league-2020-07-17/modern-league
 title: Modern League
 published: '2020-07-17'
 column_slug: null

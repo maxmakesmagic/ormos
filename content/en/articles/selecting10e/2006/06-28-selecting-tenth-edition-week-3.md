@@ -2,7 +2,6 @@
 id: rsg4t5eq
 kind: article
 lang: en
-path: /en/articles/selecting10e/2006/06-28-selecting-tenth-edition-week-3
 title: Selecting Tenth Edition Week 3
 published: '2006-06-28'
 column_slug: selecting10e

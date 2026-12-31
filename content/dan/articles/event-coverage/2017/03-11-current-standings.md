@@ -2,7 +2,6 @@
 id: ray8enag
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2017/03-11-current-standings
 title: Current Standings
 published: '2017-03-11'
 column_slug: event-coverage

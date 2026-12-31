@@ -2,7 +2,6 @@
 id: ks8gwg42
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/02-03-forging-ahead
 title: Forging Ahead
 published: '2009-02-03'
 column_slug: limitedinformation

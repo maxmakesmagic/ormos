@@ -2,7 +2,6 @@
 id: zsk9d58v
 kind: deck
 lang: en
-path: /en/decks/mythic-championship-vi-21-22-standard-match-point-decklists-zsk9d58v
 title: Mythic Championship VI 21-22 Standard Match Point Decklists
 published: null
 event_code: null

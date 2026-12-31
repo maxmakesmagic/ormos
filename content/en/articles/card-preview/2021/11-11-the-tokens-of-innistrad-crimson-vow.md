@@ -2,7 +2,6 @@
 id: d05j5abj
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/11-11-the-tokens-of-innistrad-crimson-vow
 title: 'The Tokens of Innistrad: Crimson Vow'
 published: '2021-11-11'
 column_slug: card-preview

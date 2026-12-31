@@ -2,7 +2,6 @@
 id: pkhh9ydj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/09-08-2004-world-championships-feature-match
 title: 2004 World Championships Feature Match
 published: '2004-09-08'
 column_slug: event-coverage

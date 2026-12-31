@@ -2,7 +2,6 @@
 id: gxve19wx
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/11-29-standard-premier-180671010
 title: 'Standard Premier #180671010'
 published: '2010-11-29'
 column_slug: magic-online-results

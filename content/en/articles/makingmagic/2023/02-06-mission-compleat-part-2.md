@@ -2,7 +2,6 @@
 id: ardh11jg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/02-06-mission-compleat-part-2
 title: Mission Compleat, Part 2
 published: '2023-02-06'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 3bgm90r7
 kind: event
 lang: es
-path: /es/events/2008/gpatl08/results-round-14
 title: Results Round 14
 published: '2008-10-18'
 column_slug: null

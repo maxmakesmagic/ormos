@@ -2,7 +2,6 @@
 id: apnbvn1p
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-18-grand-prix-sacramento-2014-round-10-results
 title: Grand Prix Sacramento 2014 Round 10 Results
 published: '2014-01-18'
 column_slug: daily-deck

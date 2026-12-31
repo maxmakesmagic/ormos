@@ -2,7 +2,6 @@
 id: he4579mn
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

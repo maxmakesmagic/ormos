@@ -2,7 +2,6 @@
 id: 39dmvhcp
 kind: event
 lang: en
-path: /en/events/2021/pauper-daily-2015-03-02/pauper-daily
 title: Pauper Daily
 published: '2015-03-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tepvv7nn
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/03-23-grand-prix-vienna-coverage-round-11-standings
 title: Grand Prix Vienna Coverage Round 11 Standings
 published: '2014-03-23'
 column_slug: event-coverage

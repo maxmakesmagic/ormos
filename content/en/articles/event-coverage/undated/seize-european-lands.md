@@ -2,7 +2,6 @@
 id: kh7ewwzk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/seize-european-lands
 title: Seize European Lands!
 published: null
 column_slug: event-coverage

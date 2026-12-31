@@ -2,7 +2,6 @@
 id: 75b20adn
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/03-15-round-8-standings-blue
 title: Round 8 Standings (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

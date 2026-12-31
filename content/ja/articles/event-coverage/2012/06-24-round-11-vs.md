@@ -2,7 +2,6 @@
 id: rkxvtr85
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/06-24-round-11-vs
 title: 'Round 11: 角岡 利幸(東京) vs. 長岡 崇之(東京)'
 published: '2012-06-24'
 column_slug: event-coverage

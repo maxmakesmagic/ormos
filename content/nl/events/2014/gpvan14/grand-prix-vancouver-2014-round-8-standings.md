@@ -2,7 +2,6 @@
 id: ygam08h3
 kind: event
 lang: nl
-path: /nl/events/2014/gpvan14/grand-prix-vancouver-2014-round-8-standings
 title: Grand Prix Vancouver 2014 Round 8 Standings
 published: '2014-01-25'
 column_slug: null

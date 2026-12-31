@@ -2,7 +2,6 @@
 id: pdh969jh
 kind: event
 lang: nob
-path: /nob/events/2018/gpind18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-01-17'
 column_slug: null

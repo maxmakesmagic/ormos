@@ -2,7 +2,6 @@
 id: rq15vc7h
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/11-19-something-old-something-new
 title: Something Old Something New
 published: '2013-11-19'
 column_slug: seriousfun

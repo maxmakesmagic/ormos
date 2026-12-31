@@ -2,7 +2,6 @@
 id: ecjvbma0
 kind: article
 lang: en
-path: /en/articles/feature/2021/10-28-sink-your-teeth-into-the-booster-fun-of-innistrad-crimson-vow
 title: 'Sink Your Teeth into the Booster Fun of Innistrad: Crimson Vow'
 published: '2021-10-28'
 column_slug: feature

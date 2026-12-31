@@ -2,7 +2,6 @@
 id: vby9ny6n
 kind: article
 lang: en
-path: /en/articles/academy/2006/10-21-anatomy-of-a-magic-card
 title: Anatomy of a Magic Card
 published: '2006-10-21'
 column_slug: academy

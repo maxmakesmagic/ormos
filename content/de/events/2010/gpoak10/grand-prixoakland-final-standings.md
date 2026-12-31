@@ -2,7 +2,6 @@
 id: xn9t861y
 kind: event
 lang: de
-path: /de/events/2010/gpoak10/grand-prixoakland-final-standings
 title: 'Grand Prix–Oakland: Final Standings'
 published: '2010-02-14'
 column_slug: null

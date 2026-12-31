@@ -2,7 +2,6 @@
 id: wgqhtbzf
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2020-08-30/standard-challenge
 title: Standard Challenge
 published: '2020-08-30'
 column_slug: null

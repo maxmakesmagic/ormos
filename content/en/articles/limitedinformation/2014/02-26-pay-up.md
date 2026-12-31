@@ -2,7 +2,6 @@
 id: g927pnkk
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/02-26-pay-up
 title: Pay Up
 published: '2014-02-26'
 column_slug: limitedinformation

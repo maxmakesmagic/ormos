@@ -2,7 +2,6 @@
 id: zy5yyvvw
 kind: event
 lang: nob
-path: /nob/events/2020/gppra18/round-8-standings
 title: Round 8 Standings
 published: '2018-08-24'
 column_slug: null

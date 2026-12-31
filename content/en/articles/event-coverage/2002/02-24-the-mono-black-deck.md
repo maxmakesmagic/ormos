@@ -2,7 +2,6 @@
 id: s0cqxmen
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-the-mono-black-deck
 title: The Mono-Black Deck
 published: '2002-02-24'
 column_slug: event-coverage

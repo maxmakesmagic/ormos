@@ -2,7 +2,6 @@
 id: 2cmtvg0m
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/grand-prix-boston-round-13-results
 title: Grand Prix Boston Round 13 Results
 published: '2012-08-26'
 column_slug: null

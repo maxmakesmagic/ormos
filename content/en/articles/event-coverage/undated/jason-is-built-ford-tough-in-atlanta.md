@@ -2,7 +2,6 @@
 id: e6zz49vb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/jason-is-built-ford-tough-in-atlanta
 title: Jason is Built Ford Tough in Atlanta
 published: null
 column_slug: event-coverage

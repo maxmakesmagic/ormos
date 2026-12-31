@@ -2,7 +2,6 @@
 id: s2jgb1qz
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/banners-up
 title: BANNERS UP!
 published: '2014-10-05'
 column_slug: null

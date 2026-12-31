@@ -2,7 +2,6 @@
 id: g3brj05c
 kind: deck
 lang: en
-path: /en/decks/vintage-decklists-g3brj05c
 title: Vintage Decklists
 published: 2015-05-15
 event_code: null

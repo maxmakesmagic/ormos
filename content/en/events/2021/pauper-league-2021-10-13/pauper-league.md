@@ -2,7 +2,6 @@
 id: 15d21cbn
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2021-10-13/pauper-league
 title: Pauper League
 published: '2021-10-13'
 column_slug: null

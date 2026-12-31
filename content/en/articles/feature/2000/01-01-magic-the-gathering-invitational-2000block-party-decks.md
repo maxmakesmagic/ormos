@@ -2,7 +2,6 @@
 id: n10k72zk
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-magic-the-gathering-invitational-2000block-party-decks
 title: 'Magic: The Gathering Invitational 2000Block Party Decks'
 published: '2000-01-01'
 column_slug: feature

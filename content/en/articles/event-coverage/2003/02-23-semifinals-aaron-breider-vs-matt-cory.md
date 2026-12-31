@@ -2,7 +2,6 @@
 id: rqmaw36j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-semifinals-aaron-breider-vs-matt-cory
 title: 'Semifinals: Aaron Breider vs. Matt Cory'
 published: '2003-02-23'
 column_slug: event-coverage

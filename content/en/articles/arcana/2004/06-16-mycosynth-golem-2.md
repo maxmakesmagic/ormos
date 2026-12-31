@@ -2,7 +2,6 @@
 id: g8zawhbw
 kind: article
 lang: en
-path: /en/articles/arcana/2004/06-16-mycosynth-golem-2
 title: Mycosynth Golem
 published: '2004-06-16'
 column_slug: arcana

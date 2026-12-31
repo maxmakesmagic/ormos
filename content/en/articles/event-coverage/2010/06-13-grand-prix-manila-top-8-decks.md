@@ -2,7 +2,6 @@
 id: a3se93mk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-13-grand-prix-manila-top-8-decks
 title: Grand Prix-Manila Top 8 Decks
 published: '2010-06-13'
 column_slug: event-coverage

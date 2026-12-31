@@ -2,7 +2,6 @@
 id: 4eg8j7pn
 kind: article
 lang: en
-path: /en/articles/arcana/2011/02-17-unnaturally-predated
 title: Unnaturally Predated
 published: '2011-02-17'
 column_slug: arcana

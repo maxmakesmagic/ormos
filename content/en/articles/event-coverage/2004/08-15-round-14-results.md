@@ -2,7 +2,6 @@
 id: tsg01215
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-round-14-results
 title: Round 14 Results
 published: '2004-08-15'
 column_slug: event-coverage
