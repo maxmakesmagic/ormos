@@ -2,7 +2,6 @@
 id: g9h5kf6f
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/11-23-merely-myr
 title: Merely Myr
 published: '2010-11-23'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: cw9a3sgz
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/quarterfinal-vs-3
 title: 'Quarterfinal: 森田雅彦 vs. 加藤英宝'
 published: null
 column_slug: event-coverage

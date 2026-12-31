@@ -2,7 +2,6 @@
 id: p3k4bzd3
 kind: article
 lang: en
-path: /en/articles/youmakethecard2/2003/06-23-you-make-the-card-2-step-5
 title: You Make The Card 2 - Step 5
 published: '2003-06-23'
 column_slug: youmakethecard2

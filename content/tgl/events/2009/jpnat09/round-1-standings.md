@@ -2,7 +2,6 @@
 id: n5qbgxec
 kind: event
 lang: tgl
-path: /tgl/events/2009/jpnat09/round-1-standings
 title: Round 1 Standings
 published: '2009-07-17'
 column_slug: null

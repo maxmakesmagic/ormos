@@ -2,7 +2,6 @@
 id: yg2c52rm
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2014-09-23/standard-daily
 title: Standard Daily
 published: '2014-09-23'
 column_slug: null

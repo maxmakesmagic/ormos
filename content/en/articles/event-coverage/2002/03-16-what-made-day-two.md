@@ -2,7 +2,6 @@
 id: smm61d0r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-16-what-made-day-two
 title: What Made Day Two?
 published: '2002-03-16'
 column_slug: event-coverage

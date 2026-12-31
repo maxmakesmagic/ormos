@@ -2,7 +2,6 @@
 id: rjet6bvf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-20-video-thursday-at-worlds
 title: 'Video: Thursday at Worlds'
 published: '2009-11-20'
 column_slug: event-coverage

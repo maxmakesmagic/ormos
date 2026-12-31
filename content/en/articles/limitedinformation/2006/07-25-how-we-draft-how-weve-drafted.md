@@ -2,7 +2,6 @@
 id: atg9dhg3
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/07-25-how-we-draft-how-weve-drafted
 title: How We Draft, How We’ve Drafted
 published: '2006-07-25'
 column_slug: limitedinformation

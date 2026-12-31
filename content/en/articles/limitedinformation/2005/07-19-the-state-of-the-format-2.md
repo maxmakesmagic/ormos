@@ -2,7 +2,6 @@
 id: 70herkvt
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/07-19-the-state-of-the-format-2
 title: The State of the Format
 published: '2005-07-19'
 column_slug: limitedinformation

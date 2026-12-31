@@ -2,7 +2,6 @@
 id: 1sjq09b1
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpnag18/round-2-standings
 title: Round 2 Standings
 published: '2018-10-11'
 column_slug: null

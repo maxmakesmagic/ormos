@@ -2,7 +2,6 @@
 id: 947b9gat
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-07-quarterfinals-that-darn-cat
 title: 'Quarterfinals: That Darn Cat'
 published: '2009-06-07'
 column_slug: event-coverage

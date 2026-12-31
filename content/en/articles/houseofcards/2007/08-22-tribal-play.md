@@ -2,7 +2,6 @@
 id: 5ak0qjm8
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/08-22-tribal-play
 title: Tribal Play
 published: '2007-08-22'
 column_slug: houseofcards

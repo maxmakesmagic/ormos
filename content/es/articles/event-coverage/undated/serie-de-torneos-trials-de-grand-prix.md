@@ -2,7 +2,6 @@
 id: qryk9xf6
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/serie-de-torneos-trials-de-grand-prix
 title: Serie de Torneos Trials de Grand Prix
 published: null
 column_slug: event-coverage

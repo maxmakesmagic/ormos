@@ -2,7 +2,6 @@
 id: 6akj1kbc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-08-round-14-jordan-berkowitz-vs-peer-kroger
 title: 'Round 14: Jordan Berkowitz vs. Peer Kröger'
 published: '2003-08-08'
 column_slug: event-coverage

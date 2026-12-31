@@ -2,7 +2,6 @@
 id: 7phet4fa
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/05-07-you-dont-know-jack
 title: You Don't Know 'Jack
 published: '2002-05-07'
 column_slug: seriousfun

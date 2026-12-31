@@ -2,7 +2,6 @@
 id: 75ykwp36
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/grand-prix-san-jose-day-1-highlights
 title: Grand Prix San Jose Day 1 Highlights
 published: '2017-01-28'
 column_slug: null

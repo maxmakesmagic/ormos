@@ -2,7 +2,6 @@
 id: 1cm2bfck
 kind: event
 lang: en
-path: /en/events/2007/usnat07/magic-weekend-blog
 title: Magic Weekend Blog
 published: null
 column_slug: null

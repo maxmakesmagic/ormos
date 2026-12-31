@@ -2,7 +2,6 @@
 id: rfdx57cm
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/semifinals-brian-kibler-vs-eugene-harvey
 title: 'Semifinals: Brian Kibler vs. Eugene Harvey'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0me059ts
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/02-17-equip-and-swing
 title: Equip and Swing!
 published: '2010-02-17'
 column_slug: buildingonabudget

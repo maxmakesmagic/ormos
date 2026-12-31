@@ -2,7 +2,6 @@
 id: c4mh0jfe
 kind: article
 lang: en
-path: /en/articles/feature/2020/04-06-symbiotic-swarm
 title: Symbiotic Swarm
 published: '2020-04-06'
 column_slug: feature

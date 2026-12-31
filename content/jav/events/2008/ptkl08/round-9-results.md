@@ -2,7 +2,6 @@
 id: ydvcnxrn
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

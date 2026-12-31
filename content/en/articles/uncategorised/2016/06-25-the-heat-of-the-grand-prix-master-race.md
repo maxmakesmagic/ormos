@@ -2,7 +2,6 @@
 id: 8w5dzf87
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/06-25-the-heat-of-the-grand-prix-master-race
 title: The Heat of the Grand Prix Master Race
 published: '2016-06-25'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 0p851ctn
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-15-beware-the-aftershocks
 title: Beware the Aftershocks
 published: '2010-02-15'
 column_slug: feature

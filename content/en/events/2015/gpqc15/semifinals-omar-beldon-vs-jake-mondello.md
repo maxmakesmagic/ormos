@@ -2,7 +2,6 @@
 id: 2mqkpjb9
 kind: event
 lang: en
-path: /en/events/2015/gpqc15/semifinals-omar-beldon-vs-jake-mondello
 title: 'Semifinals: Omar Beldon vs Jake Mondello'
 published: '2015-10-25'
 column_slug: null

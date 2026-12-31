@@ -2,7 +2,6 @@
 id: 4t3m46mv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/daniel-royde-crowned-king-of-great-britain
 title: Daniel Royde Crowned King of Great Britain
 published: null
 column_slug: event-coverage

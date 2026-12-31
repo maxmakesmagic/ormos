@@ -2,7 +2,6 @@
 id: dvpfypq0
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-6-mirran-pairings
 title: Grand Prix Denver Round 6 Mirran Pairings
 published: '2011-02-19'
 column_slug: null

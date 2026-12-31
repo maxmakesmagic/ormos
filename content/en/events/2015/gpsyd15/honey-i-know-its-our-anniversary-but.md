@@ -2,7 +2,6 @@
 id: er6qefpd
 kind: event
 lang: en
-path: /en/events/2015/gpsyd15/honey-i-know-its-our-anniversary-but
 title: '"Honey, I know it’s our anniversary, but...?"'
 published: '2015-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: djjkd8m0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/yurchick-first-at-last
 title: Yurchick First at Last!
 published: null
 column_slug: event-coverage

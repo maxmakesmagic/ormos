@@ -2,7 +2,6 @@
 id: 4qb7cbe3
 kind: event
 lang: en
-path: /en/events/2016/ptogw/evolving-oath-of-the-gatewatch-draft
 title: Evolving Oath of the Gatewatch Draft
 published: '2016-02-06'
 column_slug: null

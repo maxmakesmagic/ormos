@@ -2,7 +2,6 @@
 id: m728q6ab
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: event-coverage

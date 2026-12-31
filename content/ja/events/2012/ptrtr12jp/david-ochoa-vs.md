@@ -2,7 +2,6 @@
 id: p18dp8dx
 kind: event
 lang: ja
-path: /ja/events/2012/ptrtr12jp/david-ochoa-vs
 title: 準決勝：鏡なんて壊すほど David Ochoa(アメリカ) vs. 渡辺 雄也(日本)
 published: '2012-10-21'
 column_slug: null

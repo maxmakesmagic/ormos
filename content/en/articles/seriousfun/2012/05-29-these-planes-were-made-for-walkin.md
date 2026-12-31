@@ -2,7 +2,6 @@
 id: q52cc63r
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/05-29-these-planes-were-made-for-walkin
 title: These Planes Were Made for Walkin'
 published: '2012-05-29'
 column_slug: seriousfun

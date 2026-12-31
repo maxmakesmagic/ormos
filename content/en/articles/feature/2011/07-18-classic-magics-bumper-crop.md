@@ -2,7 +2,6 @@
 id: ngd7sc0c
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-18-classic-magics-bumper-crop
 title: 'Classic: Magic''s Bumper Crop'
 published: '2011-07-18'
 column_slug: feature

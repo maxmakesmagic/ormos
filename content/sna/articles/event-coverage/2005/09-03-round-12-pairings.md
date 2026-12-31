@@ -2,7 +2,6 @@
 id: 7qy3dm7h
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/09-03-round-12-pairings
 title: Round 12 Pairings
 published: '2005-09-03'
 column_slug: event-coverage

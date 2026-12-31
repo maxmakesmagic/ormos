@@ -2,7 +2,6 @@
 id: ak2ygdg9
 kind: event
 lang: en
-path: /en/events/2003/gpmun03/round-9-feature-match
 title: 'Round 9 Feature Match:'
 published: null
 column_slug: null

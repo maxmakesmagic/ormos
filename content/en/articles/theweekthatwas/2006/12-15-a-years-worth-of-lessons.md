@@ -2,7 +2,6 @@
 id: dg1mmmsy
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/12-15-a-years-worth-of-lessons
 title: A Year’s Worth of Lessons
 published: '2006-12-15'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: rxczc84e
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-1-results
 title: Round 1 Results
 published: null
 column_slug: event-coverage

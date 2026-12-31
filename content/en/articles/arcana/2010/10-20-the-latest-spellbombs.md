@@ -2,7 +2,6 @@
 id: 8w42mww0
 kind: article
 lang: en
-path: /en/articles/arcana/2010/10-20-the-latest-spellbombs
 title: The Latest Spellbombs
 published: '2010-10-20'
 column_slug: arcana

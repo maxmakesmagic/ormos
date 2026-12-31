@@ -2,7 +2,6 @@
 id: ptxm7b74
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2009/03-20-2009-grand-prix-singapore-round-6-pairings
 title: '2009 Grand Prix Singapore: Round 6 Pairings'
 published: '2009-03-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1x0qkzp8
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpyok13/grand-prix-yokohama-round-15-results
 title: Grand Prix Yokohama Round 15 Results
 published: '2013-03-03'
 column_slug: null

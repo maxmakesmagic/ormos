@@ -2,7 +2,6 @@
 id: rptbxc2c
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-25-grand-prix-denver-2013-trials
 title: Grand Prix Denver 2013 Trials
 published: '2012-09-25'
 column_slug: feature

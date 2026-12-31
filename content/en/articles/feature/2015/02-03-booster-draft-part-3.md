@@ -2,7 +2,6 @@
 id: 2js7s36s
 kind: article
 lang: en
-path: /en/articles/feature/2015/02-03-booster-draft-part-3
 title: Booster Draft, Part 3
 published: '2015-02-03'
 column_slug: feature

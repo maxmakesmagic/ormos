@@ -2,7 +2,6 @@
 id: jt745t6b
 kind: event
 lang: nl
-path: /nl/events/2014/gpsyd14/round-5-results
 title: ROUND 5 RESULTS
 published: '2014-08-23'
 column_slug: null

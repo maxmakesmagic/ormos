@@ -2,7 +2,6 @@
 id: be7z0cvf
 kind: article
 lang: en
-path: /en/articles/arcana/2012/12-12-rakdos-then-and-now
 title: Rakdos, Then and Now
 published: '2012-12-12'
 column_slug: arcana

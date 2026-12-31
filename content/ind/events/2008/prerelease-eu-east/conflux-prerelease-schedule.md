@@ -2,7 +2,6 @@
 id: jcxtppsf
 kind: event
 lang: ind
-path: /ind/events/2008/prerelease-eu-east/conflux-prerelease-schedule
 title: Conflux Prerelease Schedule
 published: null
 column_slug: null

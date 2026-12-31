@@ -2,7 +2,6 @@
 id: 9v8ghhmz
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/11-01-pro-tourberlin-round-9-standings
 title: Pro Tour–Berlin Round 9 Standings
 published: '2008-11-01'
 column_slug: event-coverage

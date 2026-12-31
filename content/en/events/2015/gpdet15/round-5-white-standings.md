@@ -2,7 +2,6 @@
 id: kqrcevrg
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-5-white-standings
 title: ROUND 5 WHITE STANDINGS
 published: '2015-08-15'
 column_slug: null

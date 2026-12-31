@@ -2,7 +2,6 @@
 id: 1xaytkx2
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/08-28-2015-world-championship-faq
 title: 2015 World Championship FAQ
 published: '2015-08-28'
 column_slug: organized-play

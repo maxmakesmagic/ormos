@@ -2,7 +2,6 @@
 id: 6trsyycp
 kind: event
 lang: es
-path: /es/events/2007/07gameday/magic-the-gathering-worldwide-game-day
 title: 'El Game Day de Magic: The Gathering'
 published: null
 column_slug: null

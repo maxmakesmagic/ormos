@@ -2,7 +2,6 @@
 id: erx7j483
 kind: event
 lang: ja
-path: /ja/events/2008/worlds08/japanese-coverage-of-the-2008-magic-world-championships-day-2
 title: 'Japanese Coverage of the 2008 Magic World Championships: Day 2'
 published: '2008-12-11'
 column_slug: null

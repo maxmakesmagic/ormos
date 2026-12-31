@@ -2,7 +2,6 @@
 id: 8mzfjev5
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-18-dailymtg-com-2013-q1-editorial-calendar
 title: DailyMTG.com 2013 Q1 Editorial Calendar
 published: '2013-01-18'
 column_slug: feature

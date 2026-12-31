@@ -2,7 +2,6 @@
 id: ngr6davr
 kind: article
 lang: en
-path: /en/articles/arcana/2010/05-13-soul-nets
 title: Soul Nets
 published: '2010-05-13'
 column_slug: arcana

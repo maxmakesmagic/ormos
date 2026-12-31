@@ -2,7 +2,6 @@
 id: sj47ff7y
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/05-20-developing-conspiracy
 title: Developing Conspiracy
 published: '2014-05-20'
 column_slug: makingmagic

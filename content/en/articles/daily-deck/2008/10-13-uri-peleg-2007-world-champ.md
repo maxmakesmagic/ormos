@@ -2,7 +2,6 @@
 id: wt6jw5sx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/10-13-uri-peleg-2007-world-champ
 title: Uri Peleg, 2007 World Champ
 published: '2008-10-13'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: dyr5mhnj
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-30-wallpaper-of-the-week-drogskol-captain
 title: 'Wallpaper of the Week: Drogskol Captain'
 published: '2012-03-30'
 column_slug: arcana

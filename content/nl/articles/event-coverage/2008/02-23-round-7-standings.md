@@ -2,7 +2,6 @@
 id: aycr612h
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/02-23-round-7-standings
 title: Round 7 Standings
 published: '2008-02-23'
 column_slug: event-coverage

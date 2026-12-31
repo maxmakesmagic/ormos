@@ -2,7 +2,6 @@
 id: tvr7desn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-day-two-recap
 title: Day Two Recap
 published: '2015-12-16'
 column_slug: event-coverage

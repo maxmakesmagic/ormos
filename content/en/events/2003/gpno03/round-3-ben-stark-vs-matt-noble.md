@@ -2,7 +2,6 @@
 id: vsab1e6k
 kind: event
 lang: en
-path: /en/events/2003/gpno03/round-3-ben-stark-vs-matt-noble
 title: 'Round 3: Ben Stark vs. Matt Noble'
 published: null
 column_slug: null

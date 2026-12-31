@@ -2,7 +2,6 @@
 id: 4bftqqbg
 kind: article
 lang: en
-path: /en/articles/faq/2004/05-19-fifth-dawn-frequently-asked-questions
 title: Fifth Dawn Frequently Asked Questions
 published: '2004-05-19'
 column_slug: faq

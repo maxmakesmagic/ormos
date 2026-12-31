@@ -2,7 +2,6 @@
 id: b37jxtad
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/01-13-pants-optionalprerelease-from-home-with-magic-online
 title: Pants Optional—Prerelease from Home with Magic Online
 published: '2016-01-13'
 column_slug: magiconline

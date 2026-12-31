@@ -2,7 +2,6 @@
 id: qxp3v5hb
 kind: event
 lang: en
-path: /en/events/2004/nac04/top-10-teams-for-2004-north-american-challenge
 title: Top 10 Teams For 2004 North American Challenge
 published: null
 column_slug: null

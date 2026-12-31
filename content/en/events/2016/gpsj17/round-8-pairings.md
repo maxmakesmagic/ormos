@@ -2,7 +2,6 @@
 id: wef31e1h
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-01-28'
 column_slug: null

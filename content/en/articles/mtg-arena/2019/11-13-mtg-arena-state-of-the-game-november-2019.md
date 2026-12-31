@@ -2,7 +2,6 @@
 id: z5sh6nza
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/11-13-mtg-arena-state-of-the-game-november-2019
 title: 'MTG Arena: State of the Game – November 2019'
 published: '2019-11-13'
 column_slug: mtg-arena

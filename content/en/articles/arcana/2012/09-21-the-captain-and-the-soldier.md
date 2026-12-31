@@ -2,7 +2,6 @@
 id: cta8fyga
 kind: article
 lang: en
-path: /en/articles/arcana/2012/09-21-the-captain-and-the-soldier
 title: The Captain and the Soldier
 published: '2012-09-21'
 column_slug: arcana

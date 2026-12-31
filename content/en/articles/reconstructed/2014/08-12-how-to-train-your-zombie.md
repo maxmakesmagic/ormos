@@ -2,7 +2,6 @@
 id: qx3djdxz
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/08-12-how-to-train-your-zombie
 title: How to Train Your Zombie
 published: '2014-08-12'
 column_slug: reconstructed

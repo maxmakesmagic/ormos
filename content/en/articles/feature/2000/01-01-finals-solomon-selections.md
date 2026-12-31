@@ -2,7 +2,6 @@
 id: tec7ft2c
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-finals-solomon-selections
 title: Finals Solomon Selections
 published: '2000-01-01'
 column_slug: feature

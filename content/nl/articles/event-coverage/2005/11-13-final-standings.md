@@ -2,7 +2,6 @@
 id: xfn2x45b
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/11-13-final-standings
 title: Final Standings
 published: '2005-11-13'
 column_slug: event-coverage

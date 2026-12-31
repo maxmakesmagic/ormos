@@ -2,7 +2,6 @@
 id: 07bf4e8r
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-9-pairings-by-table
 title: Round 9 Pairings (by Table)
 published: '2000-01-01'
 column_slug: feature

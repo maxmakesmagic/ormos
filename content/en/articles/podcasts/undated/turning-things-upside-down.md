@@ -2,7 +2,6 @@
 id: d266knwd
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/turning-things-upside-down
 title: Turning Things Upside Down
 published: null
 column_slug: podcasts

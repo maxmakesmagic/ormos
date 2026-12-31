@@ -2,7 +2,6 @@
 id: 3f3gkvy2
 kind: event
 lang: en
-path: /en/events/2021/legacy-daily-2015-11-23/legacy-daily
 title: Legacy Daily
 published: '2015-11-23'
 column_slug: null

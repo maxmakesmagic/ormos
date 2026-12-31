@@ -2,7 +2,6 @@
 id: yf8cy9fj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-24-round-9-pairings
 title: Round 9 Pairings
 published: '2006-06-24'
 column_slug: event-coverage

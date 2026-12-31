@@ -2,7 +2,6 @@
 id: 6jzhcav3
 kind: event
 lang: en
-path: /en/events/2019/modern-mcq-2019-06-03/modern-mcq
 title: Modern MCQ
 published: '2019-06-03'
 column_slug: null

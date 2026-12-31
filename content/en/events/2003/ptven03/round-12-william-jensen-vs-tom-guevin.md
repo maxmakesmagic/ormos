@@ -2,7 +2,6 @@
 id: tf60n5p1
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-12-william-jensen-vs-tom-guevin
 title: 'Round 12: William Jensen vs. Tom Guevin'
 published: null
 column_slug: null

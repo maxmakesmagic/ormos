@@ -2,7 +2,6 @@
 id: m2xzmkjn
 kind: event
 lang: it
-path: /it/events/2017/gpsao17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-08-12'
 column_slug: null

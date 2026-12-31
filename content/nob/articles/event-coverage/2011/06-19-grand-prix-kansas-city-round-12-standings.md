@@ -2,7 +2,6 @@
 id: p745km9g
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2011/06-19-grand-prix-kansas-city-round-12-standings
 title: Grand Prix Kansas City Round 12 Standings
 published: '2011-06-19'
 column_slug: event-coverage

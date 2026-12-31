@@ -2,7 +2,6 @@
 id: 80e64qrw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-turkey-national-championship
 title: 2011 Turkey National Championship
 published: null
 column_slug: event-coverage

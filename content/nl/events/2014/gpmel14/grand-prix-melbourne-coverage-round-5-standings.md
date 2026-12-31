@@ -2,7 +2,6 @@
 id: wnq8d5fc
 kind: event
 lang: nl
-path: /nl/events/2014/gpmel14/grand-prix-melbourne-coverage-round-5-standings
 title: Grand Prix Melbourne Coverage Round 5 Standings
 published: '2014-03-01'
 column_slug: null

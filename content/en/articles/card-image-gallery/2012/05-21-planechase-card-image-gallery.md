@@ -2,7 +2,6 @@
 id: czv6t8yp
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2012/05-21-planechase-card-image-gallery
 title: Planechase Card Image Gallery
 published: '2012-05-21'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: 3s8yys3y
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpmats05/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

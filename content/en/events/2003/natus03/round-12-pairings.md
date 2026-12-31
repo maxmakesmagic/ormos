@@ -2,7 +2,6 @@
 id: de5nhm5t
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

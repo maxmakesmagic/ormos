@@ -2,7 +2,6 @@
 id: wqn8wkhg
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/video-deck-tech-boros-with-vincent-lemoine
 title: 'Video Deck Tech: Boros with Vincent Lemoine'
 published: '2011-02-11'
 column_slug: null

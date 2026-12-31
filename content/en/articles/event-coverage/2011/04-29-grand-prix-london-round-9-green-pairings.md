@@ -2,7 +2,6 @@
 id: zy5f5hne
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-29-grand-prix-london-round-9-green-pairings
 title: Grand Prix London Round 9 Green Pairings
 published: '2011-04-29'
 column_slug: event-coverage

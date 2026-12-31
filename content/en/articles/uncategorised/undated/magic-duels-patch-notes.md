@@ -2,7 +2,6 @@
 id: jtx8ntr1
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/magic-duels-patch-notes
 title: Magic Duels Patch Notes
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: vxnzzeag
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-13-quarterfinals-round-up
 title: QUARTERFINALS ROUND-UP
 published: '2014-04-13'
 column_slug: feature

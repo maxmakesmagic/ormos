@@ -2,7 +2,6 @@
 id: 9w0tj53m
 kind: event
 lang: en
-path: /en/events/2003/natus03/quarterfinals-jon-finkel-vs-justin-gary
 title: 'Quarterfinals: Jon Finkel vs. Justin Gary'
 published: null
 column_slug: null

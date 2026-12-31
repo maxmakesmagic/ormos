@@ -2,7 +2,6 @@
 id: e4xp43x8
 kind: event
 lang: ja
-path: /ja/events/2002/gpsap02/vs-3
 title: '準決勝: 石田格 vs 森田雅彦'
 published: null
 column_slug: null

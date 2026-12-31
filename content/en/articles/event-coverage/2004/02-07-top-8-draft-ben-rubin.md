@@ -2,7 +2,6 @@
 id: wmye6hzw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-07-top-8-draft-ben-rubin
 title: 'Top 8 Draft: Ben Rubin'
 published: '2004-02-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: swe0k93e
 kind: event
 lang: de
-path: /de/events/2002/gpant02/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

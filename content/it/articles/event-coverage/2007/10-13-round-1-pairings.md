@@ -2,7 +2,6 @@
 id: cmjnep0f
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/10-13-round-1-pairings
 title: Round 1 Pairings
 published: '2007-10-13'
 column_slug: event-coverage

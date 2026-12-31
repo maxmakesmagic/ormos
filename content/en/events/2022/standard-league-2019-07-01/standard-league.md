@@ -2,7 +2,6 @@
 id: h42jn8zv
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2019-07-01/standard-league
 title: Standard League
 published: '2019-07-01'
 column_slug: null

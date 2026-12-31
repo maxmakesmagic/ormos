@@ -2,7 +2,6 @@
 id: 0a8pq338
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-20-grand-prix-manila-event-information
 title: Grand Prix Manila Event Information
 published: '2012-04-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 580z6v1p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-04-quarterfinals-brian-kibler-next-level-bant-vs-ryou-tasaki-uw-control
 title: Quarterfinals - Brian Kibler (Next Level Bant) vs Ryou Tasaki (UW Control)
 published: '2010-06-04'
 column_slug: event-coverage

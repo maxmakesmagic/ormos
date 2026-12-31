@@ -2,7 +2,6 @@
 id: zvtwfqfx
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/06-03-modern-horizons-2-art-cards
 title: Modern Horizons 2 Art Cards
 published: '2021-06-03'
 column_slug: card-image-gallery

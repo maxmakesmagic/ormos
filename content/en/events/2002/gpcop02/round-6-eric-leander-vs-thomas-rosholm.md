@@ -2,7 +2,6 @@
 id: r78wc3sc
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/round-6-eric-leander-vs-thomas-rosholm
 title: 'Round 6: Eric Leander vs. Thomas Rosholm'
 published: null
 column_slug: null

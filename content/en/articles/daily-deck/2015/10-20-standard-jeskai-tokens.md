@@ -2,7 +2,6 @@
 id: 178mf21s
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/10-20-standard-jeskai-tokens
 title: Standard Jeskai Tokens
 published: '2015-10-20'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: ayjyv3qy
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/07-15-a-fresh-coat-of-magic-paint
 title: A Fresh Coat of Magic Paint
 published: '2009-07-15'
 column_slug: savortheflavor

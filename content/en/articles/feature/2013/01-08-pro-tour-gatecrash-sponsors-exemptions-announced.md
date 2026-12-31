@@ -2,7 +2,6 @@
 id: dfpn3cj0
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-08-pro-tour-gatecrash-sponsors-exemptions-announced
 title: Pro Tour Gatecrash Sponsor's Exemptions Announced
 published: '2013-01-08'
 column_slug: feature

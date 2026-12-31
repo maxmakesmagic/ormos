@@ -2,7 +2,6 @@
 id: et21fqwn
 kind: event
 lang: en
-path: /en/events/2018/gplon18/round-4-standings
 title: Round 4 Standings
 published: '2018-01-25'
 column_slug: null

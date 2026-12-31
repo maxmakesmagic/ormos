@@ -2,7 +2,6 @@
 id: a7rye363
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-18-magic-2011-game-day-guardian-games-portland-oregon
 title: 'Magic 2011 Game Day: Guardian Games, Portland, Oregon'
 published: '2010-08-18'
 column_slug: event-coverage

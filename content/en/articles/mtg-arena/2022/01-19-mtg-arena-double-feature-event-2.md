@@ -2,7 +2,6 @@
 id: vfxyd8cz
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/01-19-mtg-arena-double-feature-event-2
 title: MTG Arena Double Feature Event
 published: '2022-01-19'
 column_slug: mtg-arena

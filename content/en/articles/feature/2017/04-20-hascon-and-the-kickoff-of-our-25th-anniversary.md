@@ -2,7 +2,6 @@
 id: q4r2nzhs
 kind: article
 lang: en
-path: /en/articles/feature/2017/04-20-hascon-and-the-kickoff-of-our-25th-anniversary
 title: HASCON and the Kickoff of our 25th Anniversary
 published: '2017-04-20'
 column_slug: feature

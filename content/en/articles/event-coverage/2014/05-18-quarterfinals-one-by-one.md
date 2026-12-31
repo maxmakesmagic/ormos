@@ -2,7 +2,6 @@
 id: 7c9d2f22
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-18-quarterfinals-one-by-one
 title: 'Quarterfinals: One by One'
 published: '2014-05-18'
 column_slug: event-coverage

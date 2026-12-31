@@ -2,7 +2,6 @@
 id: xwpvchrw
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-01-card-of-the-day-july-2011
 title: Card of the Day - July, 2011
 published: '2011-07-01'
 column_slug: feature

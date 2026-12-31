@@ -2,7 +2,6 @@
 id: y52fz6m8
 kind: event
 lang: en
-path: /en/events/2010/sandiego10-challenge/pro-toursan-diego-champions-challenge
 title: Pro Tour–San Diego Champions Challenge
 published: null
 column_slug: null

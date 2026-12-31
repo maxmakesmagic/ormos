@@ -2,7 +2,6 @@
 id: 7d233cs4
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/07-30-willbreaking-the-format
 title: Willbreaking the Format
 published: '2015-07-30'
 column_slug: command-tower

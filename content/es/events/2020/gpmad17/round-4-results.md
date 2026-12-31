@@ -2,7 +2,6 @@
 id: nx9f72bz
 kind: event
 lang: es
-path: /es/events/2020/gpmad17/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-12-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f7zj5q0n
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/04-09-day-2-player-list
 title: Day 2 Player List
 published: '2006-04-09'
 column_slug: event-coverage

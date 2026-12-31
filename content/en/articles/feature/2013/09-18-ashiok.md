@@ -2,7 +2,6 @@
 id: w64srjms
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-ashiok
 title: ASHIOK
 published: '2013-09-18'
 column_slug: feature

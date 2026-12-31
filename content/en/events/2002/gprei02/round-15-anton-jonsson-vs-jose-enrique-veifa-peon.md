@@ -2,7 +2,6 @@
 id: he7tsjvb
 kind: event
 lang: en
-path: /en/events/2002/gprei02/round-15-anton-jonsson-vs-jose-enrique-veifa-peon
 title: 'Round 15: Anton Jonsson vs. Jose Enrique Veifa Peon'
 published: null
 column_slug: null

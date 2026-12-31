@@ -2,7 +2,6 @@
 id: vg9qbyzp
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-23-grand-prix-bangkok-event-information
 title: Grand Prix Bangkok Event Information
 published: '2013-05-23'
 column_slug: feature

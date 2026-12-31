@@ -2,7 +2,6 @@
 id: 5rkj5crj
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2017/06-18-round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-06-18'
 column_slug: event-coverage

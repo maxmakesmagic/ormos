@@ -2,7 +2,6 @@
 id: 2r11atq8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-the-field-enters-round-10
 title: The Field Enters Round 10
 published: '2000-01-01'
 column_slug: event-coverage

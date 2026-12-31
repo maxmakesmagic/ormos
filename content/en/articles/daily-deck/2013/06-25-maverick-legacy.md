@@ -2,7 +2,6 @@
 id: cfa6gg57
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/06-25-maverick-legacy
 title: Maverick Legacy
 published: '2013-06-25'
 column_slug: daily-deck

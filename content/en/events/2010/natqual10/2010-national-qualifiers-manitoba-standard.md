@@ -2,7 +2,6 @@
 id: kx7nt2kc
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-manitoba-standard
 title: '2010 National Qualifiers: Manitoba, Standard'
 published: null
 column_slug: null

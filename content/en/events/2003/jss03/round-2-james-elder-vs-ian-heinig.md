@@ -2,7 +2,6 @@
 id: deb0jpxx
 kind: event
 lang: en
-path: /en/events/2003/jss03/round-2-james-elder-vs-ian-heinig
 title: 'Round 2: James Elder vs. Ian Heinig'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3m3xs7c6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-16-grand-prix-houston-round-10-pairings
 title: Grand Prix Houston Round 10 Pairings
 published: '2013-06-16'
 column_slug: event-coverage

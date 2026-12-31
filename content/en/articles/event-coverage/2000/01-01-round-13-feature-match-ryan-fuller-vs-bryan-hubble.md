@@ -2,7 +2,6 @@
 id: y303veeg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-feature-match-ryan-fuller-vs-bryan-hubble
 title: 'Round 13 Feature Match: Ryan Fuller vs. Bryan Hubble'
 published: '2000-01-01'
 column_slug: event-coverage

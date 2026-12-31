@@ -2,7 +2,6 @@
 id: 8skc2cyw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-semifinal-richard-kraupa-vs-greg-ogreenc
 title: Semifinal - Richard Kraupa vs. Greg Ogreenc
 published: '2013-12-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hecbv2pn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/03-22-round-14-standings
 title: Round 14 Standings
 published: '2003-03-22'
 column_slug: event-coverage

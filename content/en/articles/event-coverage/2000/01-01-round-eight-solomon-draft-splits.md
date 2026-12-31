@@ -2,7 +2,6 @@
 id: k9t9wr71
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-eight-solomon-draft-splits
 title: Round Eight Solomon Draft Splits
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 808ytgva
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-12-round-2-feature-match-merle-barkowski-vs-thomas-steeger
 title: 'Round 2: Feature Match – Merle Barkowski vs. Thomas Steeger'
 published: '2011-08-12'
 column_slug: event-coverage

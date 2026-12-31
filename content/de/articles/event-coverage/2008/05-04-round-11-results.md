@@ -2,7 +2,6 @@
 id: w2t2wkmw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/05-04-round-11-results
 title: Round 11 Results
 published: '2008-05-04'
 column_slug: event-coverage

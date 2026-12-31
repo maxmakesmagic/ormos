@@ -2,7 +2,6 @@
 id: kdh0w9sx
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/2003-australia-nationals-photo-coverage
 title: 2003 Australia Nationals Photo Coverage
 published: null
 column_slug: null

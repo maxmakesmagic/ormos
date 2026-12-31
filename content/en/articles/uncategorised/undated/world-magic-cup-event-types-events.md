@@ -2,7 +2,6 @@
 id: 04athmwz
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/world-magic-cup-event-types-events
 title: WORLD MAGIC CUP - EVENT TYPES - EVENTS
 published: null
 column_slug: uncategorised

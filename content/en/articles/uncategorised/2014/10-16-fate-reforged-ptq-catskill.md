@@ -2,7 +2,6 @@
 id: eve9m565
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-16-fate-reforged-ptq-catskill
 title: Fate Reforged PTQ Catskill
 published: '2014-10-16'
 column_slug: uncategorised

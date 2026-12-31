@@ -2,7 +2,6 @@
 id: 4r7gj3k6
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-14-wallpaper-of-the-week-nirkana-cutthroat
 title: 'Wallpaper of the Week: Nirkana Cutthroat'
 published: '2010-05-14'
 column_slug: feature

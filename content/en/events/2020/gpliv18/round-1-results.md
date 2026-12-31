@@ -2,7 +2,6 @@
 id: s7dmmcgq
 kind: event
 lang: en
-path: /en/events/2020/gpliv18/round-1-results
 title: Round 1 Results
 published: '2018-12-06'
 column_slug: null

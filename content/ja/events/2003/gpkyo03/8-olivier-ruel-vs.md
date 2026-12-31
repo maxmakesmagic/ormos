@@ -2,7 +2,6 @@
 id: 6142m9c7
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/8-olivier-ruel-vs
 title: 'ラウンド 8: Olivier Ruel vs. 田村 亮'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: c0kxete3
 kind: event
 lang: en
-path: /en/events/2013/gputr13/grand-prix-utrecht-round-5-green-pairings
 title: Grand Prix Utrecht Round 5 Green Pairings
 published: '2013-03-16'
 column_slug: null

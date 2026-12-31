@@ -2,7 +2,6 @@
 id: gt4xhzs9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-video-deck-tech-grixis-control-with-patrick-chapin
 title: 'Video Deck Tech: Grixis Control with Patrick Chapin'
 published: '2011-11-17'
 column_slug: event-coverage

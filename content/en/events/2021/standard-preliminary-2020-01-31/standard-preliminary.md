@@ -2,7 +2,6 @@
 id: ep70gsnf
 kind: event
 lang: en
-path: /en/events/2021/standard-preliminary-2020-01-31/standard-preliminary
 title: Standard Preliminary
 published: '2020-01-31'
 column_slug: null

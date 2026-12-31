@@ -2,7 +2,6 @@
 id: 1gyx65qq
 kind: event
 lang: en
-path: /en/events/2015/gphk15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-08-09'
 column_slug: null

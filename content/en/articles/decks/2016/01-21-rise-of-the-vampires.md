@@ -2,7 +2,6 @@
 id: nrvf50nc
 kind: article
 lang: en
-path: /en/articles/decks/2016/01-21-rise-of-the-vampires
 title: Rise of the Vampires
 published: '2016-01-21'
 column_slug: decks

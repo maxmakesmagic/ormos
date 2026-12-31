@@ -2,7 +2,6 @@
 id: 3r3kee6e
 kind: event
 lang: nl
-path: /nl/events/2003/gplyo03/3r3kee6e
 title: Untitled document
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cshesxk1
 kind: event
 lang: ja
-path: /ja/events/2003/gphir03/cshesxk1
 title: ヒューストンから広島へ
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4rna9j7z
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/01-22-brokenbrow
 title: Brokenbrow
 published: '2021-01-22'
 column_slug: magic-story

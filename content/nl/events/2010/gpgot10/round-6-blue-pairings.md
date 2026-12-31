@@ -2,7 +2,6 @@
 id: m1z2v7dv
 kind: event
 lang: nl
-path: /nl/events/2010/gpgot10/round-6-blue-pairings
 title: Round 6 Blue Pairings
 published: '2010-08-28'
 column_slug: null

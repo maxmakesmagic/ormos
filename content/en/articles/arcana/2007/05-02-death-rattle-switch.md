@@ -2,7 +2,6 @@
 id: 1r8ff9r0
 kind: article
 lang: en
-path: /en/articles/arcana/2007/05-02-death-rattle-switch
 title: Death Rattle Switch
 published: '2007-05-02'
 column_slug: arcana

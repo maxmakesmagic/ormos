@@ -2,7 +2,6 @@
 id: 46tzqma2
 kind: article
 lang: en
-path: /en/articles/feature/2002/12-23-product-information
 title: Product information
 published: '2002-12-23'
 column_slug: feature

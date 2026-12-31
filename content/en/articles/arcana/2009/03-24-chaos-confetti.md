@@ -2,7 +2,6 @@
 id: a0xgvdzv
 kind: article
 lang: en
-path: /en/articles/arcana/2009/03-24-chaos-confetti
 title: Chaos Confetti!
 published: '2009-03-24'
 column_slug: arcana

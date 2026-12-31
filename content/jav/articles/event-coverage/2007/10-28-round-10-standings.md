@@ -2,7 +2,6 @@
 id: qs4s1ej4
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/10-28-round-10-standings
 title: Round 10 Standings
 published: '2007-10-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e32bype0
 kind: event
 lang: es
-path: /es/events/2010/branat10/round-7-results
 title: Round 7 Results
 published: '2010-09-18'
 column_slug: null

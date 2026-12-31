@@ -2,7 +2,6 @@
 id: tj5z2p7h
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/finals-yuuki-ichikawa-abzan-control-vs-devsharan-singh-green-red-dragons
 title: 'Finals: Yuuki Ichikawa (Abzan Control) vs. Devsharan Singh (Green Red Dragons)'
 published: '2015-05-17'
 column_slug: null

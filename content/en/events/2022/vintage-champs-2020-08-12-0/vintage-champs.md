@@ -2,7 +2,6 @@
 id: dc7gqtg9
 kind: event
 lang: en
-path: /en/events/2022/vintage-champs-2020-08-12-0/vintage-champs
 title: Vintage Champs
 published: '2020-08-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cxvndahc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-18-grand-prix-lincoln-2012-round-8-results
 title: Grand Prix Lincoln 2012 - Round 8 Results
 published: '2012-02-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ypm4dptz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/planeswalker-points-grand-prix-byes-2013
 title: Planeswalker Points Grand Prix Byes 2013
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9pywwqb8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/08-16-gimme-a-hand
 title: Gimme a Hand
 published: '2010-08-16'
 column_slug: makingmagic

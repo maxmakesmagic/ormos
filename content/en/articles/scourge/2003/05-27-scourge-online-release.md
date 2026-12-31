@@ -2,7 +2,6 @@
 id: 6a3rgmb3
 kind: article
 lang: en
-path: /en/articles/scourge/2003/05-27-scourge-online-release
 title: Scourge Online Release
 published: '2003-05-27'
 column_slug: scourge

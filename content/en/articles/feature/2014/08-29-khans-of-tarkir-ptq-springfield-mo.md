@@ -2,7 +2,6 @@
 id: aqyxwfsh
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-29-khans-of-tarkir-ptq-springfield-mo
 title: Khans of Tarkir PTQ Springfield, MO
 published: '2014-08-29'
 column_slug: feature

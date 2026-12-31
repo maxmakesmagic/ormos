@@ -2,7 +2,6 @@
 id: nsqg6604
 kind: event
 lang: en
-path: /en/events/2004/gpcol04/2004-grand-prix-columbus-top-8-decklists
 title: 2004 Grand Prix Columbus Top 8 Decklists
 published: null
 column_slug: null

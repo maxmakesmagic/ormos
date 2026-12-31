@@ -2,7 +2,6 @@
 id: 8y9ce9h3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-16-yasuhiro-doiuchi-vs-itaru-ishida
 title: 'Round 16: Yasuhiro Doiuchi vs. Itaru Ishida'
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3s8382pb
 kind: event
 lang: de
-path: /de/events/2008/gpden08/2008-grand-prixdenver-round-10-pairings
 title: 2008 Grand Prix–Denver Round 10 Pairings
 published: null
 column_slug: null

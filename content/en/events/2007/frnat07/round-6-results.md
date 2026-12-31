@@ -2,7 +2,6 @@
 id: d7860edj
 kind: event
 lang: en
-path: /en/events/2007/frnat07/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

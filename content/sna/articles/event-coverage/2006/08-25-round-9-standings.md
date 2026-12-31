@@ -2,7 +2,6 @@
 id: gx5tjdtr
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-25-round-9-standings
 title: Round 9 Standings
 published: '2006-08-25'
 column_slug: event-coverage

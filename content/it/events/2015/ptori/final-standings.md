@@ -2,7 +2,6 @@
 id: 00b7ma5m
 kind: event
 lang: it
-path: /it/events/2015/ptori/final-standings
 title: FINAL STANDINGS
 published: '2015-08-02'
 column_slug: null

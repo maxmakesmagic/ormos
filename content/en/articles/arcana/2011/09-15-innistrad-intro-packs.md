@@ -2,7 +2,6 @@
 id: k6bw2rwd
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-15-innistrad-intro-packs
 title: Innistrad Intro Packs
 published: '2011-09-15'
 column_slug: arcana

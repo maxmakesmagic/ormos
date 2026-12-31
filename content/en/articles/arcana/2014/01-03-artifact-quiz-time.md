@@ -2,7 +2,6 @@
 id: a56tmwk9
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-03-artifact-quiz-time
 title: Artifact Quiz Time!
 published: '2014-01-03'
 column_slug: arcana

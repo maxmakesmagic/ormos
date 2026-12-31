@@ -2,7 +2,6 @@
 id: 36zkd7x5
 kind: event
 lang: ind
-path: /ind/events/2016/gpbei16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-04-16'
 column_slug: null

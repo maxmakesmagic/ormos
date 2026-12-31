@@ -2,7 +2,6 @@
 id: y5rjp8ch
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2023/07-11-commander-masters-variant-card-image-gallery
 title: Commander Masters Variant Card Image Gallery
 published: '2023-07-11'
 column_slug: card-image-gallery

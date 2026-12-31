@@ -2,7 +2,6 @@
 id: 2xn6zbbb
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-25-judge-bingo-what-is-it-why-is-it
 title: 'Judge Bingo: What is It? Why is It?'
 published: '2010-02-25'
 column_slug: feature

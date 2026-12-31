@@ -2,7 +2,6 @@
 id: rbh1s3r2
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2021-04-26/vintage-challenge
 title: Vintage Challenge
 published: '2021-04-26'
 column_slug: null

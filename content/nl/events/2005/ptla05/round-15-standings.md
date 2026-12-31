@@ -2,7 +2,6 @@
 id: z88ncr5b
 kind: event
 lang: nl
-path: /nl/events/2005/ptla05/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

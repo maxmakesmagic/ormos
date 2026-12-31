@@ -2,7 +2,6 @@
 id: 9k4m9vkh
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/03-02-its-time-to-grin-and-bear-it
 title: It's Time to Grin and Bear It
 published: '2021-03-02'
 column_slug: card-preview

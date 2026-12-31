@@ -2,7 +2,6 @@
 id: rcwr1t42
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/deck-tech-ricardo-camargos-temur-aggro
 title: 'Deck Tech: Ricardo Camargo''s Temur Aggro'
 published: '2015-05-03'
 column_slug: null

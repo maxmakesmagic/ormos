@@ -2,7 +2,6 @@
 id: xqejq0vb
 kind: event
 lang: nl
-path: /nl/events/2003/gpbos03/2003-grand-prix-boston-player-list
 title: 2003 Grand Prix Boston Player List
 published: null
 column_slug: null

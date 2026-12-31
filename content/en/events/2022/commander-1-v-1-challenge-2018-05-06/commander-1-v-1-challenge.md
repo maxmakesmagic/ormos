@@ -2,7 +2,6 @@
 id: j98n6adc
 kind: event
 lang: en
-path: /en/events/2022/commander-1-v-1-challenge-2018-05-06/commander-1-v-1-challenge
 title: Commander (1 v 1) Challenge
 published: '2018-05-06'
 column_slug: null

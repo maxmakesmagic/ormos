@@ -2,7 +2,6 @@
 id: aj76g9qy
 kind: event
 lang: en
-path: /en/events/2010/gpyok10/grand-prixyokohama-top-8-decklists
 title: 'Grand Prix–Yokohama: Top 8 Decklists'
 published: '2010-03-21'
 column_slug: null

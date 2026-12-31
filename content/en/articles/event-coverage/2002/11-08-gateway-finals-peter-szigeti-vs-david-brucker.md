@@ -2,7 +2,6 @@
 id: 0xhyyv00
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-gateway-finals-peter-szigeti-vs-david-brucker
 title: 'Gateway Finals: Peter Szigeti vs. David Brucker'
 published: '2002-11-08'
 column_slug: event-coverage

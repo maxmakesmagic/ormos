@@ -2,7 +2,6 @@
 id: tm4934s6
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2017/05-26-trials
 title: Trials
 published: '2017-05-26'
 column_slug: the-inkwell

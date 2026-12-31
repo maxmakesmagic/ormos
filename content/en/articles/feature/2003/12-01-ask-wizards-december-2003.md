@@ -2,7 +2,6 @@
 id: cxczbsby
 kind: article
 lang: en
-path: /en/articles/feature/2003/12-01-ask-wizards-december-2003
 title: Ask Wizards - December, 2003
 published: '2003-12-01'
 column_slug: feature

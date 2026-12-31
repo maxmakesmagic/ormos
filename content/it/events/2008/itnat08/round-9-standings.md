@@ -2,7 +2,6 @@
 id: v8zrhg8y
 kind: event
 lang: it
-path: /it/events/2008/itnat08/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

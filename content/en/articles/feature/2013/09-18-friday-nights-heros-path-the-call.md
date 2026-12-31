@@ -2,7 +2,6 @@
 id: thahem2v
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-friday-nights-heros-path-the-call
 title: 'Friday Nights: Hero''s Path—"The Call"'
 published: '2013-09-18'
 column_slug: feature

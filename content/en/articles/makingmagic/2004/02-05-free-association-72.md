@@ -2,7 +2,6 @@
 id: ztc9f8zq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-05-free-association-72
 title: "Free Association: Stand-up"
 published: '2004-02-05'
 column_slug: makingmagic

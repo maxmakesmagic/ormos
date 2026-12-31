@@ -2,7 +2,6 @@
 id: 5cxp78w2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/team-finals-1-sure-as-the-sunrise
 title: 'Team Finals 1: Sure as the Sunrise'
 published: null
 column_slug: event-coverage

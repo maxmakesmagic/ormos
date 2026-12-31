@@ -2,7 +2,6 @@
 id: c3y7rxcr
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-round-11-results
 title: ROUND 11 RESULTS
 published: '2014-06-29'
 column_slug: feature

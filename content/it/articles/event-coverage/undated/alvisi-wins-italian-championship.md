@@ -2,7 +2,6 @@
 id: aqky8877
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/alvisi-wins-italian-championship
 title: Alvisi Wins Italian Championship
 published: null
 column_slug: event-coverage

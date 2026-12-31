@@ -2,7 +2,6 @@
 id: 29jewjze
 kind: event
 lang: en
-path: /en/events/2017/gpden17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-08-19'
 column_slug: null

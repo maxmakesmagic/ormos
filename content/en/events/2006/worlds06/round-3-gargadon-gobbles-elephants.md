@@ -2,7 +2,6 @@
 id: hyxfpyyw
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-3-gargadon-gobbles-elephants
 title: 'Round 3: Gargadon Gobbles Elephants'
 published: null
 column_slug: null

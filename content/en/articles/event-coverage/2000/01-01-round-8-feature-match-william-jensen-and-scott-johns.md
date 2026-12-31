@@ -2,7 +2,6 @@
 id: k9ddpeeb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-william-jensen-and-scott-johns
 title: 'Round 8 Feature Match: William Jensen and Scott Johns'
 published: '2000-01-01'
 column_slug: event-coverage

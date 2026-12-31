@@ -2,7 +2,6 @@
 id: j9y52bn3
 kind: deck
 lang: en
-path: /en/decks/top-4-decklists-j9y52bn3
 title: Top 4 Decklists
 published: 2017-04-02
 event_code: null

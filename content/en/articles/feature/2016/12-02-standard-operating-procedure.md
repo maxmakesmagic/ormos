@@ -2,7 +2,6 @@
 id: cqhd03dn
 kind: article
 lang: en
-path: /en/articles/feature/2016/12-02-standard-operating-procedure
 title: Standard Operating Procedure
 published: '2016-12-02'
 column_slug: feature

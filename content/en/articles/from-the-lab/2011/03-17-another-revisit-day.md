@@ -2,7 +2,6 @@
 id: h4rer2jb
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/03-17-another-revisit-day
 title: Another Revisit Day
 published: '2011-03-17'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: hjr88qp3
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-03-on-the-mirrodin-site-november-27-december-3
 title: 'On the Mirrodin Site: November 27-December 3'
 published: '2010-12-03'
 column_slug: feature

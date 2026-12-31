@@ -2,7 +2,6 @@
 id: a7r1r98c
 kind: event
 lang: sna
-path: /sna/events/2004/gpyok04/live-coverage-of-2004-grand-prix-yokohama-3
 title: Live Coverage of 2004 Grand Prix Yokohama
 published: null
 column_slug: null

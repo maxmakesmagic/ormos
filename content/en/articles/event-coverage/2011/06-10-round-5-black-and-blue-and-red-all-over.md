@@ -2,7 +2,6 @@
 id: 3t7x5r4n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-round-5-black-and-blue-and-red-all-over
 title: 'Round 5: Black and Blue and Red All Over'
 published: '2011-06-10'
 column_slug: event-coverage

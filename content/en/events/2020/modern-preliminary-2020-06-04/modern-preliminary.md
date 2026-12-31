@@ -2,7 +2,6 @@
 id: nh10r0vf
 kind: event
 lang: en
-path: /en/events/2020/modern-preliminary-2020-06-04/modern-preliminary
 title: Modern Preliminary
 published: '2020-06-04'
 column_slug: null

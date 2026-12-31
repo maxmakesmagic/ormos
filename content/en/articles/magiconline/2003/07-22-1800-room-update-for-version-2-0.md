@@ -2,7 +2,6 @@
 id: 3kde8wwj
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/07-22-1800-room-update-for-version-2-0
 title: 1800 Room Update for Version 2.0
 published: '2003-07-22'
 column_slug: magiconline

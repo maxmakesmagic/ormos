@@ -2,7 +2,6 @@
 id: 8yrrgztm
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-20-duels-of-the-planeswalker-2013s-expansionravnica-decks
 title: Duels of the Planeswalker 2013's Expansion—Ravnica Decks!
 published: '2012-09-20'
 column_slug: feature

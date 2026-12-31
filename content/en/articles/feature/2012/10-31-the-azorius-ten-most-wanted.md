@@ -2,7 +2,6 @@
 id: 917zqs5n
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-31-the-azorius-ten-most-wanted
 title: The Azorius Ten Most Wanted
 published: '2012-10-31'
 column_slug: feature

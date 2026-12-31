@@ -2,7 +2,6 @@
 id: nfn88c9v
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/semifinals-round-up
 title: SEMIFINALS ROUND-UP
 published: '2015-01-26'
 column_slug: null

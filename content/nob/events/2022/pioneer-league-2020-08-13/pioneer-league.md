@@ -2,7 +2,6 @@
 id: gbfd02x6
 kind: event
 lang: nob
-path: /nob/events/2022/pioneer-league-2020-08-13/pioneer-league
 title: Pioneer League
 published: '2020-08-13'
 column_slug: null

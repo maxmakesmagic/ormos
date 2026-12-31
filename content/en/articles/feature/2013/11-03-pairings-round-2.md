@@ -2,7 +2,6 @@
 id: sj51ah8c
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-pairings-round-2
 title: Pairings Round 2
 published: '2013-11-03'
 column_slug: feature

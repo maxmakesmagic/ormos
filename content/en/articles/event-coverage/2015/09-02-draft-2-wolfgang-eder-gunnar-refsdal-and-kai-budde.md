@@ -2,7 +2,6 @@
 id: 10chep1z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-draft-2-wolfgang-eder-gunnar-refsdal-and-kai-budde
 title: 'Draft 2: Wolfgang Eder, Gunnar Refsdal, and Kai Budde'
 published: '2015-09-02'
 column_slug: event-coverage

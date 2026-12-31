@@ -2,7 +2,6 @@
 id: 1x2xydm1
 kind: event
 lang: de
-path: /de/events/2013/gputr13/grand-prix-utrecht-round-8-blue-standings
 title: Grand Prix Utrecht Round 8 Blue Standings
 published: '2013-03-16'
 column_slug: null

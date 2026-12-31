@@ -2,7 +2,6 @@
 id: pygt6rsx
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/05-06-like-father-like-son
 title: Like Father, Like Son
 published: '2024-05-06'
 column_slug: makingmagic

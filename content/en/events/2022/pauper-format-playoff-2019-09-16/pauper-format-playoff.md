@@ -2,7 +2,6 @@
 id: md48cntk
 kind: event
 lang: en
-path: /en/events/2022/pauper-format-playoff-2019-09-16/pauper-format-playoff
 title: Pauper Format Playoff
 published: '2019-09-16'
 column_slug: null

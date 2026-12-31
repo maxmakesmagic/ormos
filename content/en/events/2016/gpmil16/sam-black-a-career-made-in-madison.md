@@ -2,7 +2,6 @@
 id: hxkk7xvh
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/sam-black-a-career-made-in-madison
 title: 'Sam Black: A Career Made in Madison'
 published: '2016-12-11'
 column_slug: null

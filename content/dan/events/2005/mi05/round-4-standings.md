@@ -2,7 +2,6 @@
 id: j020ykrh
 kind: event
 lang: dan
-path: /dan/events/2005/mi05/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

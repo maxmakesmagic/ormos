@@ -2,7 +2,6 @@
 id: vs9274ha
 kind: article
 lang: en
-path: /en/articles/sealed-deck-builder/2013/02-07-sealed-deck-builder-2-7-2013-2
 title: 'Sealed Deck Builder: 2/7/2013'
 published: '2013-02-07'
 column_slug: sealed-deck-builder

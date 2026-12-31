@@ -2,7 +2,6 @@
 id: k660b31x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-five-pairings-bring-your-own-block
 title: Round Five Pairings (Bring Your Own Block)
 published: '2000-01-01'
 column_slug: event-coverage

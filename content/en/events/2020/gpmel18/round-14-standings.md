@@ -2,7 +2,6 @@
 id: v41vdqdh
 kind: event
 lang: en
-path: /en/events/2020/gpmel18/round-14-standings
 title: Round 14 Standings
 published: '2018-11-15'
 column_slug: null

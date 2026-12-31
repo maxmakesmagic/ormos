@@ -2,7 +2,6 @@
 id: rvkcm27b
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-12-kyle-boggemes-bant-company-vs-steve-rubin-g-w-tokens
 title: 'Round 12: Kyle Boggemes (Bant Company) vs. Steve Rubin (G/W Tokens)'
 published: '2016-04-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qyvk235h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-20-round-6-ah-ah-ah-you-didnt-say-the-magic-word
 title: 'Round 6: Ah, Ah, Ah… You Didn''t Say the Magic Word'
 published: '2007-04-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tez91b9g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-13-feature-killer-combos
 title: 'Feature: Killer Combos'
 published: '2007-10-13'
 column_slug: event-coverage

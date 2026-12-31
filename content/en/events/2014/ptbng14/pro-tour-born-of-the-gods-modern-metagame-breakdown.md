@@ -2,7 +2,6 @@
 id: pq3sphz1
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/pro-tour-born-of-the-gods-modern-metagame-breakdown
 title: Pro Tour Born of the Gods Modern Metagame Breakdown
 published: '2014-02-21'
 column_slug: null

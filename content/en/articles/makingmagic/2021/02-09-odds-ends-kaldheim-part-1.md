@@ -2,7 +2,6 @@
 id: w41gyp5n
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/02-09-odds-ends-kaldheim-part-1
 title: Odds & Ends Kaldheim, Part 1
 published: '2021-02-09'
 column_slug: makingmagic

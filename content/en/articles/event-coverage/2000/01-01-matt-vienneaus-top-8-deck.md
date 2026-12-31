@@ -2,7 +2,6 @@
 id: eq10zj3x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-matt-vienneaus-top-8-deck
 title: Matt Vienneau's Top 8 Deck
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9xckq4qw
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/gateway-round-4-jeff-cunningham-vs-nicolai-herzog
 title: 'Gateway Round 4: Jeff Cunningham vs. Nicolai Herzog'
 published: null
 column_slug: null

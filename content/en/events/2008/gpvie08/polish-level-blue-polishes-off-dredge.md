@@ -2,7 +2,6 @@
 id: 0bzp2ach
 kind: event
 lang: en
-path: /en/events/2008/gpvie08/polish-level-blue-polishes-off-dredge
 title: Polish Level Blue Polishes Off Dredge
 published: null
 column_slug: null

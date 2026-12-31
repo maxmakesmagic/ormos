@@ -2,7 +2,6 @@
 id: dr026bg7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-8-feature-match-sigurd-eskeland-vs-nicolai-herzog
 title: 'Round 8 Feature Match: Sigurd Eskeland vs. Nicolaï Herzog'
 published: '2015-09-02'
 column_slug: event-coverage

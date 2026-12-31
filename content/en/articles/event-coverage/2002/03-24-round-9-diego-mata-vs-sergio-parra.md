@@ -2,7 +2,6 @@
 id: 3n8nvhxk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-round-9-diego-mata-vs-sergio-parra
 title: 'Round 9: Diego Mata vs. Sergio Parra'
 published: '2002-03-24'
 column_slug: event-coverage

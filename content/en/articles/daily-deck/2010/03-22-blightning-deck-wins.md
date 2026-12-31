@@ -2,7 +2,6 @@
 id: 5kzzsc2j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/03-22-blightning-deck-wins
 title: Blightning Deck Wins
 published: '2010-03-22'
 column_slug: daily-deck

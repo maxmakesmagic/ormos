@@ -2,7 +2,6 @@
 id: j123csjf
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/08-15-by-the-letter
 title: By The Letter
 published: '2005-08-15'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: y524g58t
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-22-ask-wizards
 title: Ask Wizards
 published: '2014-04-22'
 column_slug: feature

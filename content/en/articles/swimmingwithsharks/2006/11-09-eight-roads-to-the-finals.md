@@ -2,7 +2,6 @@
 id: 17ma06ta
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/11-09-eight-roads-to-the-finals
 title: Eight Roads to The Finals
 published: '2006-11-09'
 column_slug: swimmingwithsharks

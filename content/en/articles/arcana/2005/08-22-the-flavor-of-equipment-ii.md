@@ -2,7 +2,6 @@
 id: 0a259b61
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-22-the-flavor-of-equipment-ii
 title: The Flavor of Equipment II
 published: '2005-08-22'
 column_slug: arcana

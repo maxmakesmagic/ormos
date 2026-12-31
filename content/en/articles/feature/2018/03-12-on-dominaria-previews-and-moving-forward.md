@@ -2,7 +2,6 @@
 id: 9wfp8rvz
 kind: article
 lang: en
-path: /en/articles/feature/2018/03-12-on-dominaria-previews-and-moving-forward
 title: On Dominaria Previews and Moving Forward
 published: '2018-03-12'
 column_slug: feature

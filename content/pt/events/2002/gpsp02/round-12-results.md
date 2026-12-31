@@ -2,7 +2,6 @@
 id: 59pzb8j5
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

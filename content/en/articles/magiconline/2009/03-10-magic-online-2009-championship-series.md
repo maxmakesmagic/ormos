@@ -2,7 +2,6 @@
 id: p3yvzqe6
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/03-10-magic-online-2009-championship-series
 title: Magic Online 2009 Championship Series
 published: '2009-03-10'
 column_slug: magiconline

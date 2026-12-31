@@ -2,7 +2,6 @@
 id: 97vddeba
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-round-12-feature-match-arndt-meier-vs-dennis-schmitz
 title: 'Round 12 Feature Match: Arndt Meier vs Dennis Schmitz'
 published: '2002-09-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mwagt1eg
 kind: event
 lang: en
-path: /en/events/2003/gppit03/round-7-slay-pillage-gerard-vs-brock-bottom
 title: 'Round 7: Slay Pillage Gerard vs. Brock Bottom'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7bx4ycwn
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/top-8-profile-3
 title: Top 8 Profile：中野圭貴
 published: '2002-06-02'
 column_slug: null

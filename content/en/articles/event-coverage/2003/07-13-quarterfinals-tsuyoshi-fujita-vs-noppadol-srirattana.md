@@ -2,7 +2,6 @@
 id: t6hcgdvs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-quarterfinals-tsuyoshi-fujita-vs-noppadol-srirattana
 title: 'Quarterfinals: Tsuyoshi Fujita vs. Noppadol Srirattana'
 published: '2003-07-13'
 column_slug: event-coverage

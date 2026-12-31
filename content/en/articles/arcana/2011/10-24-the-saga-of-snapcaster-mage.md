@@ -2,7 +2,6 @@
 id: fr40s7bc
 kind: article
 lang: en
-path: /en/articles/arcana/2011/10-24-the-saga-of-snapcaster-mage
 title: The Saga of Snapcaster Mage
 published: '2011-10-24'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 66ewnb1n
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1
 title: Planeswalker's Guide to Theros, Part 1
 published: '2013-08-21'
 column_slug: makingmagic

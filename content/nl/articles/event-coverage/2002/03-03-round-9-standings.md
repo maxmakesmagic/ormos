@@ -2,7 +2,6 @@
 id: 28zt39ws
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/03-03-round-9-standings
 title: Round 9 Standings
 published: '2002-03-03'
 column_slug: event-coverage

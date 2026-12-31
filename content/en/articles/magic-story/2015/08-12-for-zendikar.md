@@ -2,7 +2,6 @@
 id: rm259kt8
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/08-12-for-zendikar
 title: For Zendikar
 published: '2015-08-12'
 column_slug: magic-story

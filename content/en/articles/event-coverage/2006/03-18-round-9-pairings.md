@@ -2,7 +2,6 @@
 id: edqz1h5e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-18-round-9-pairings
 title: Round 9 Pairings
 published: '2006-03-18'
 column_slug: event-coverage

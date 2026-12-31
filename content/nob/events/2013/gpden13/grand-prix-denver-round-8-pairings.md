@@ -2,7 +2,6 @@
 id: cerq9ypq
 kind: event
 lang: nob
-path: /nob/events/2013/gpden13/grand-prix-denver-round-8-pairings
 title: Grand Prix Denver Round 8 Pairings
 published: '2013-01-05'
 column_slug: null

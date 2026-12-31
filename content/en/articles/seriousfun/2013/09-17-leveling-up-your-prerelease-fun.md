@@ -2,7 +2,6 @@
 id: 8nk9ajk9
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/09-17-leveling-up-your-prerelease-fun
 title: Leveling Up Your Prerelease Fun
 published: '2013-09-17'
 column_slug: seriousfun

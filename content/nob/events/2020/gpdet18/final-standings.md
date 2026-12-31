@@ -2,7 +2,6 @@
 id: 5p0ptt2c
 kind: event
 lang: nob
-path: /nob/events/2020/gpdet18/final-standings
 title: Final Standings
 published: '2018-09-10'
 column_slug: null

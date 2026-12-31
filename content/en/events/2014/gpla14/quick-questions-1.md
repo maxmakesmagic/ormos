@@ -2,7 +2,6 @@
 id: 8ar60a9n
 kind: event
 lang: en
-path: /en/events/2014/gpla14/quick-questions-1
 title: 'QUICK QUESTIONS #1'
 published: '2014-10-18'
 column_slug: null

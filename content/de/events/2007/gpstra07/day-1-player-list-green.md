@@ -2,7 +2,6 @@
 id: 55pha0r3
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/day-1-player-list-green
 title: Day 1 Player List (Green)
 published: null
 column_slug: null

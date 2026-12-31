@@ -2,7 +2,6 @@
 id: gw58wj41
 kind: event
 lang: en
-path: /en/events/2002/gputs02/draft-2-pods-4
 title: Draft 2 Pods
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wjqhy88q
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-11-11'
 column_slug: null

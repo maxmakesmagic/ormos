@@ -2,7 +2,6 @@
 id: wg3wxhzp
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-5-eric-taylor-vs-alan-comer
 title: 'Round 5: Eric Taylor vs. Alan Comer'
 published: '2016-01-04'
 column_slug: feature

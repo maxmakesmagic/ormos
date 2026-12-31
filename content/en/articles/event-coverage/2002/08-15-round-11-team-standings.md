@@ -2,7 +2,6 @@
 id: h1816st3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-11-team-standings
 title: Round 11 Team Standings
 published: '2002-08-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n9m64shk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-17-top-8-profile-sylvain-lauriol
 title: 'Top 8 Profile: Sylvain Lauriol'
 published: '2002-03-17'
 column_slug: event-coverage

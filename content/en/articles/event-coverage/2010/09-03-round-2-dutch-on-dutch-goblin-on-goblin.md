@@ -2,7 +2,6 @@
 id: zkq82hff
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-round-2-dutch-on-dutch-goblin-on-goblin
 title: 'Round 2: Dutch-on-Dutch, Goblin-on-Goblin'
 published: '2010-09-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0yv4zb96
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

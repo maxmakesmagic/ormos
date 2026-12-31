@@ -2,7 +2,6 @@
 id: pz7ag4nn
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/stage-1-round-1-austria-vs-slovakia
 title: 'Stage 1, Round 1: Austria vs. Slovakia'
 published: '2016-11-19'
 column_slug: null

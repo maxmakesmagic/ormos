@@ -2,7 +2,6 @@
 id: 2evyxy6d
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/round-14-results
 title: ROUND 14 RESULTS
 published: '2018-02-28'
 column_slug: null

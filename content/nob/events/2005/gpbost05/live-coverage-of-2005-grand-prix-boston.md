@@ -2,7 +2,6 @@
 id: ad2npbs5
 kind: event
 lang: nob
-path: /nob/events/2005/gpbost05/live-coverage-of-2005-grand-prix-boston
 title: Live Coverage of 2005 Grand Prix Boston
 published: null
 column_slug: null

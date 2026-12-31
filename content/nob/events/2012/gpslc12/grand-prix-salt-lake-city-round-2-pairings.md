@@ -2,7 +2,6 @@
 id: mj6g1m1b
 kind: event
 lang: nob
-path: /nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-2-pairings
 title: Grand Prix Salt Lake City Round 2 Pairings
 published: '2012-03-31'
 column_slug: null

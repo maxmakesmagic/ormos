@@ -2,7 +2,6 @@
 id: 9t002at3
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-14-on-proxies-policy-and-communication
 title: On Proxies, Policy, and Communication
 published: '2016-01-14'
 column_slug: feature

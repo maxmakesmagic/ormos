@@ -2,7 +2,6 @@
 id: w1802x7j
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-06-2011-czech-republic-national-championship
 title: 2011 Czech Republic National Championship
 published: '2009-05-06'
 column_slug: feature

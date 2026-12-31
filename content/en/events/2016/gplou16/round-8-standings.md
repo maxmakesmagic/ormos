@@ -2,7 +2,6 @@
 id: mmaajgsd
 kind: event
 lang: en
-path: /en/events/2016/gplou16/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2016-09-11'
 column_slug: null

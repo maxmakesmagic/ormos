@@ -2,7 +2,6 @@
 id: sp9mtgt8
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/feature-day-two-3-0-decks-7
 title: 'Feature: Day Two 3-0 Decks'
 published: null
 column_slug: null

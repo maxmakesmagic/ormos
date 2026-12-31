@@ -2,7 +2,6 @@
 id: t4dhs1bf
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/6-0-drafters-at-mythic-championship-ii
 title: 6-0 Drafters at Mythic Championship II
 published: '2019-04-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vhef5j1p
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-04-10'
 column_slug: null

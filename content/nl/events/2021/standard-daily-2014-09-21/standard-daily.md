@@ -2,7 +2,6 @@
 id: c1pdm9a4
 kind: event
 lang: nl
-path: /nl/events/2021/standard-daily-2014-09-21/standard-daily
 title: Standard Daily
 published: '2014-09-21'
 column_slug: null

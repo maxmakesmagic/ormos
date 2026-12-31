@@ -2,7 +2,6 @@
 id: rntfys21
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/06-20-round-9-results
 title: Round 9 Results
 published: '2003-06-20'
 column_slug: event-coverage

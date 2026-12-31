@@ -2,7 +2,6 @@
 id: xbpb3bh2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-09-free-association-3
 title: "Free Association: Mind"
 published: '2004-02-09'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 9f56b80q
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/10-26-lorwyn-release-events
 title: Lorwyn Release Events
 published: '2007-10-26'
 column_slug: magiconline

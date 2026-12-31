@@ -2,7 +2,6 @@
 id: gjr11087
 kind: article
 lang: en
-path: /en/articles/columns/undated/uncharted-realms-archive-articles
 title: UNCHARTED REALMS - ARCHIVE - ARTICLES
 published: null
 column_slug: columns

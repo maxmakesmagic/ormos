@@ -2,7 +2,6 @@
 id: h9w2dakd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-12-talrands-haunting
 title: Talrand's Haunting
 published: '2013-07-12'
 column_slug: daily-deck

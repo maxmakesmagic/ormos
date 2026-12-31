@@ -2,7 +2,6 @@
 id: 55qqe98x
 kind: event
 lang: dan
-path: /dan/events/2020/pauper-challenge-2019-05-22/pauper-challenge
 title: Pauper Challenge
 published: '2019-05-22'
 column_slug: null

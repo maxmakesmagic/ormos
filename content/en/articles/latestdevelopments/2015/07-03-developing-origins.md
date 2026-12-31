@@ -2,7 +2,6 @@
 id: sx5neeq3
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/07-03-developing-origins
 title: Developing Origins
 published: '2015-07-03'
 column_slug: latestdevelopments

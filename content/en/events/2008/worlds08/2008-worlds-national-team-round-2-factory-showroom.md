@@ -2,7 +2,6 @@
 id: sgfxwkkc
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-national-team-round-2-factory-showroom
 title: '2008 Worlds National Team Round 2: Factory Showroom'
 published: null
 column_slug: null

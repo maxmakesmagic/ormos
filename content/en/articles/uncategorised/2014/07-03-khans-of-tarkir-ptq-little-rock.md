@@ -2,7 +2,6 @@
 id: hr9ssw6m
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/07-03-khans-of-tarkir-ptq-little-rock
 title: Khans of Tarkir PTQ Little Rock
 published: '2014-07-03'
 column_slug: uncategorised

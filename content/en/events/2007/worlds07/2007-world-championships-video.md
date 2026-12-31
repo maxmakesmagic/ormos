@@ -2,7 +2,6 @@
 id: 2fxtetvv
 kind: event
 lang: en
-path: /en/events/2007/worlds07/2007-world-championships-video
 title: 2007 World Championships Video
 published: '2007-12-06'
 column_slug: null

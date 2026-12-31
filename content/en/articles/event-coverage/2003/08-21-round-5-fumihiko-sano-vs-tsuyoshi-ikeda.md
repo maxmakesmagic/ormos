@@ -2,7 +2,6 @@
 id: n6dwpjrx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-21-round-5-fumihiko-sano-vs-tsuyoshi-ikeda
 title: 'Round 5: Fumihiko Sano vs. Tsuyoshi Ikeda'
 published: '2003-08-21'
 column_slug: event-coverage

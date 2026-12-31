@@ -2,7 +2,6 @@
 id: r726gqeq
 kind: event
 lang: it
-path: /it/events/2013/ptthe/pro-tour-theros-round-5-pairings
 title: Pro Tour Theros Round 5 Pairings
 published: '2013-10-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: brhb3qdn
 kind: deck
 lang: en
-path: /en/decks/top-16-decklists-brhb3qdn
 title: Top 16 Decklists
 published: 2015-06-21
 event_code: null

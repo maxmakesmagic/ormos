@@ -2,7 +2,6 @@
 id: dyr0s335
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/08-12-extra-pulp
 title: Extra Pulp
 published: '2004-08-12'
 column_slug: houseofcards

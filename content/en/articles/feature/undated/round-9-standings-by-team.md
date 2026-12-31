@@ -2,7 +2,6 @@
 id: vhcn17w5
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-9-standings-by-team
 title: Round 9 Standings (by Team)
 published: null
 column_slug: feature

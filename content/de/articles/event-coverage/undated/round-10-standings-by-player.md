@@ -2,7 +2,6 @@
 id: 1g8ma72e
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-10-standings-by-player
 title: Round 10 Standings (by Player)
 published: null
 column_slug: event-coverage

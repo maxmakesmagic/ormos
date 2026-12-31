@@ -2,7 +2,6 @@
 id: 2sdwva18
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/04-06-round-14-results
 title: ROUND 14 RESULTS
 published: '2014-04-06'
 column_slug: uncategorised

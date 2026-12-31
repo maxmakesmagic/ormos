@@ -2,7 +2,6 @@
 id: 246n82jq
 kind: event
 lang: en
-path: /en/events/2016/gpden16/top-5-moments-of-grand-prix-denver-2016
 title: Top 5 Moments of Grand Prix Denver 2016
 published: '2016-12-04'
 column_slug: null

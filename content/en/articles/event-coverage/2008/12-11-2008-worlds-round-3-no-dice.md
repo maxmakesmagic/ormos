@@ -2,7 +2,6 @@
 id: dfv0c4ym
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-11-2008-worlds-round-3-no-dice
 title: '2008 Worlds Round 3: No Dice'
 published: '2008-12-11'
 column_slug: event-coverage

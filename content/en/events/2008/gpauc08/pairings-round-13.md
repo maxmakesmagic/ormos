@@ -2,7 +2,6 @@
 id: rdsvbvaz
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/pairings-round-13
 title: Pairings Round 13
 published: '2008-11-21'
 column_slug: null

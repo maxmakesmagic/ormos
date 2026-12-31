@@ -2,7 +2,6 @@
 id: z4gpf5gt
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-round-7-boat-vs-les-baltringues-de-ludipia
 title: 'Pro Tour Atlanta Round 7: Boat vs. Les Baltringues de Ludipia'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: j3rad5s0
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/05-30-finals-shota-takao-bant-humans-vs-alexander-johnson-green-white-tokens
 title: 'Finals: Shota Takao ( Bant Humans) vs. Alexander Johnson (Green-White Tokens)'
 published: '2016-05-30'
 column_slug: event-coverage

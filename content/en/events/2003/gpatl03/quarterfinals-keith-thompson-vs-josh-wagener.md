@@ -2,7 +2,6 @@
 id: 818ye76y
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/quarterfinals-keith-thompson-vs-josh-wagener
 title: 'Quarterfinals: Keith Thompson vs. Josh Wagener'
 published: null
 column_slug: null

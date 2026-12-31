@@ -2,7 +2,6 @@
 id: k03qsb7g
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-pairings-by-player-6
 title: Round 8 Pairings (by Player)
 published: null
 column_slug: event-coverage

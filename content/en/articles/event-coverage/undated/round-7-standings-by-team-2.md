@@ -2,7 +2,6 @@
 id: ty6p33tf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-standings-by-team-2
 title: Round 7 Standings (by Team)
 published: null
 column_slug: event-coverage

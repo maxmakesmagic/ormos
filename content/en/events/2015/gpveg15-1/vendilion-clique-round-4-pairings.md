@@ -2,7 +2,6 @@
 id: ha7cfp06
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/vendilion-clique-round-4-pairings
 title: VENDILION CLIQUE ROUND 4 PAIRINGS
 published: '2015-05-31'
 column_slug: null

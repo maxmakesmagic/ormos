@@ -2,7 +2,6 @@
 id: zz5jq8t6
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-magic-online-faq-for-connection
 title: 'Magic Online: FAQ for Connection'
 published: '2013-12-08'
 column_slug: feature

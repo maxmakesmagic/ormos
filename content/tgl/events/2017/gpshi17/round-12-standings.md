@@ -2,7 +2,6 @@
 id: 6xecfy34
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-03-19'
 column_slug: null

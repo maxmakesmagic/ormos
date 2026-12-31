@@ -2,7 +2,6 @@
 id: 522egrz5
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/01-11-how-to-keep-me-busy
 title: How to Keep Me Busy
 published: '2013-01-11'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 33646vxa
 kind: event
 lang: en
-path: /en/events/2018/gpind18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-01-17'
 column_slug: null

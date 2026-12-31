@@ -2,7 +2,6 @@
 id: m0r60583
 kind: event
 lang: en
-path: /en/events/2004/zurich04/grand-prix-zurich-byes
 title: Grand Prix Zurich Byes
 published: null
 column_slug: null

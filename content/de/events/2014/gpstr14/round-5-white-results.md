@@ -2,7 +2,6 @@
 id: qghav715
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-5-white-results
 title: ROUND 5 WHITE RESULTS
 published: '2014-11-29'
 column_slug: null

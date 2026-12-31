@@ -2,7 +2,6 @@
 id: vk5swkwy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-19-grand-prix-kansas-city-round-15-results
 title: Grand Prix Kansas City Round 15 Results
 published: '2011-06-19'
 column_slug: event-coverage

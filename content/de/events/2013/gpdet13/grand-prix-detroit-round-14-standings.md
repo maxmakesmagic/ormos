@@ -2,7 +2,6 @@
 id: 1sk6x5n2
 kind: event
 lang: de
-path: /de/events/2013/gpdet13/grand-prix-detroit-round-14-standings
 title: Grand Prix Detroit Round 14 Standings
 published: '2013-09-15'
 column_slug: null

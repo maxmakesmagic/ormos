@@ -2,7 +2,6 @@
 id: 0kedwknm
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/deck-construction-bergerons
 title: 'Deck Construction: Bergerons'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ee99456p
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-25-round-3-pairings
 title: Round 3 Pairings
 published: '2003-10-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: emg1yy39
 kind: event
 lang: es
-path: /es/events/2017/gpsao17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-08-12'
 column_slug: null

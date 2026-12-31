@@ -2,7 +2,6 @@
 id: eb7mfctp
 kind: event
 lang: en
-path: /en/events/2008/pthol08/quarterfinals-not-again
 title: 'Quarterfinals: "Not Again"'
 published: null
 column_slug: null

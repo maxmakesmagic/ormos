@@ -2,7 +2,6 @@
 id: jb2qr5hb
 kind: event
 lang: en
-path: /en/events/2017/gppho17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-10-28'
 column_slug: null

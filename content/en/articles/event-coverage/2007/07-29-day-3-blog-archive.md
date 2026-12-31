@@ -2,7 +2,6 @@
 id: e9wpfsn0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-29-day-3-blog-archive
 title: Day 3 Blog Archive
 published: '2007-07-29'
 column_slug: event-coverage

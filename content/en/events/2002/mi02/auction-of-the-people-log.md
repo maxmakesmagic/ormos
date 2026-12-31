@@ -2,7 +2,6 @@
 id: q7f4st25
 kind: event
 lang: en
-path: /en/events/2002/mi02/auction-of-the-people-log
 title: Auction of the People Log
 published: null
 column_slug: null

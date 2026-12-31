@@ -2,7 +2,6 @@
 id: wrbptekt
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/11-25-top-8-decks
 title: Top 8 Decks
 published: '2002-11-25'
 column_slug: event-coverage

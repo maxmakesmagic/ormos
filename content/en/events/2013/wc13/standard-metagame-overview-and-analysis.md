@@ -2,7 +2,6 @@
 id: yd10ghen
 kind: event
 lang: en
-path: /en/events/2013/wc13/standard-metagame-overview-and-analysis
 title: Standard Metagame Overview and Analysis
 published: '2013-07-31'
 column_slug: null

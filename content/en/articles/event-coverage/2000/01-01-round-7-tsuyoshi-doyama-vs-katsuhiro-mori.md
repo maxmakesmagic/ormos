@@ -2,7 +2,6 @@
 id: aht3aypc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-tsuyoshi-doyama-vs-katsuhiro-mori
 title: 'Round 7: Tsuyoshi Doyama vs. Katsuhiro Mori'
 published: '2000-01-01'
 column_slug: event-coverage

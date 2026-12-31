@@ -2,7 +2,6 @@
 id: fvfw4xa7
 kind: event
 lang: es
-path: /es/articles/event-coverage/2009/11-21-2009-world-championships-round-18-results
 title: '2009 World Championships: Round 18 Results'
 published: '2009-11-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 31vnxvn8
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-round-5-standings-green-bracket
 title: Round 5 Standings (Green Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

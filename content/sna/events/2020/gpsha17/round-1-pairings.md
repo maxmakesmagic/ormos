@@ -2,7 +2,6 @@
 id: 6sye6xvd
 kind: event
 lang: sna
-path: /sna/events/2020/gpsha17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-11-11'
 column_slug: null

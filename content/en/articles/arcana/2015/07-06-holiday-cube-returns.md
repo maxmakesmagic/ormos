@@ -2,7 +2,6 @@
 id: nzy3kmy3
 kind: article
 lang: en
-path: /en/articles/arcana/2015/07-06-holiday-cube-returns
 title: Holiday Cube Returns
 published: '2015-07-06'
 column_slug: arcana

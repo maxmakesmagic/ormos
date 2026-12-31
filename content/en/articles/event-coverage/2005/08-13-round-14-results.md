@@ -2,7 +2,6 @@
 id: abt3x75w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-13-round-14-results
 title: Round 14 Results
 published: '2005-08-13'
 column_slug: event-coverage

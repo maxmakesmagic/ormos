@@ -2,7 +2,6 @@
 id: tx84te8f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-04-magic-world-championship-final-standings
 title: Magic World Championship Final Standings
 published: '2013-08-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s798rmt1
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-11-15'
 column_slug: null

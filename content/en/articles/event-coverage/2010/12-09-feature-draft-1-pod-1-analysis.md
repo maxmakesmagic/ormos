@@ -2,7 +2,6 @@
 id: qa00dd07
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-09-feature-draft-1-pod-1-analysis
 title: 'Feature: Draft 1, Pod 1 Analysis'
 published: '2010-12-09'
 column_slug: event-coverage

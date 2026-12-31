@@ -2,7 +2,6 @@
 id: 6kbdeeet
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/01-26-2003-grand-prix-hiroshima-final-standings
 title: 2003 Grand Prix Hiroshima Final Standings
 published: '2003-01-26'
 column_slug: event-coverage

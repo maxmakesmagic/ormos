@@ -2,7 +2,6 @@
 id: 2s8yvzcq
 kind: event
 lang: es
-path: /es/events/2010/gpmad10/grand-prixmadrid-round-5-green-results
 title: 'Grand Prix–Madrid: Round 5 Green Results'
 published: '2010-02-27'
 column_slug: null

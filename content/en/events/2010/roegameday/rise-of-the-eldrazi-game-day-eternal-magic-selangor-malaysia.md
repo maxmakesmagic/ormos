@@ -2,7 +2,6 @@
 id: xwj7xaez
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-eternal-magic-selangor-malaysia
 title: 'Rise of the Eldrazi Game Day: Eternal Magic, Selangor, Malaysia'
 published: null
 column_slug: null

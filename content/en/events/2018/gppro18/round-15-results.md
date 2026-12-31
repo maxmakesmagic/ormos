@@ -2,7 +2,6 @@
 id: 3sgjjw9e
 kind: event
 lang: en
-path: /en/events/2018/gppro18/round-15-results
 title: Round 15 Results
 published: '2018-08-17'
 column_slug: null

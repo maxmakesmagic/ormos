@@ -2,7 +2,6 @@
 id: xnpf8rqb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-15-day-1-coverage-of-grand-prix-montreal-2014
 title: Day 1 Coverage of Grand Prix Montreal 2014
 published: '2014-03-15'
 column_slug: event-coverage

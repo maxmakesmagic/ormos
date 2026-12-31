@@ -2,7 +2,6 @@
 id: xxw9t44a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-12-2010-magic-the-gathering-world-championships-public-events-pro-tour-qualifier
 title: '2010 Magic: The Gathering World Championships Public Events: Pro Tour Qualifier
   (Standard)'
 published: '2010-12-12'

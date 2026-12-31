@@ -2,7 +2,6 @@
 id: 9s8fvfj4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-29-video-feature-a-festival-of-magic
 title: 'Video Feature: A Festival of Magic'
 published: '2010-05-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bat1g1rj
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-green-round-9-pairings
 title: Grand Prix Bochum Green Round 9 Pairings
 published: '2012-11-17'
 column_slug: null

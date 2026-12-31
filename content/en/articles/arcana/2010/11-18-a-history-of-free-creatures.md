@@ -2,7 +2,6 @@
 id: wja3tsxz
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-18-a-history-of-free-creatures
 title: A History of Free Creatures
 published: '2010-11-18'
 column_slug: arcana

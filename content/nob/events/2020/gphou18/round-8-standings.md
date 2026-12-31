@@ -2,7 +2,6 @@
 id: 65wf47gd
 kind: event
 lang: nob
-path: /nob/events/2020/gphou18/round-8-standings
 title: Round 8 Standings
 published: '2018-01-25'
 column_slug: null

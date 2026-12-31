@@ -2,7 +2,6 @@
 id: 3wp9chrs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-22-round-10-dirk-baberowski-vs-andrea-santin
 title: 'Round 10: Dirk Baberowski vs. Andrea Santin'
 published: '2003-03-22'
 column_slug: event-coverage

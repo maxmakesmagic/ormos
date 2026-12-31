@@ -2,7 +2,6 @@
 id: 5k67kn1v
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/11-24-gds2-episode-1-design-challenge-elimination
 title: GDS2, Episode 1 Design Challenge Elimination
 published: '2010-11-24'
 column_slug: greatdesignersearch2

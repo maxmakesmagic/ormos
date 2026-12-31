@@ -2,7 +2,6 @@
 id: 2524keyc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/event-recap
 title: Event Recap
 published: null
 column_slug: event-coverage

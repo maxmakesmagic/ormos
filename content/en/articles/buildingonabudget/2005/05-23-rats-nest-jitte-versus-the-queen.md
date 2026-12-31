@@ -2,7 +2,6 @@
 id: 1j86859g
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/05-23-rats-nest-jitte-versus-the-queen
 title: 'Rat’s Nest: Jitte Versus The Queen'
 published: '2005-05-23'
 column_slug: buildingonabudget

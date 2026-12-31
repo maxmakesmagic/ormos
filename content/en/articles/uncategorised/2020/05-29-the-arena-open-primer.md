@@ -2,7 +2,6 @@
 id: ykqyvbnd
 kind: article
 lang: en
-path: /en/articles/uncategorised/2020/05-29-the-arena-open-primer
 title: The Arena Open Primer
 published: '2020-05-29'
 column_slug: uncategorised

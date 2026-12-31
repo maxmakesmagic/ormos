@@ -2,7 +2,6 @@
 id: f24k8qxe
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-01-summoning-trap
 title: Summoning Trap
 published: '2010-03-01'
 column_slug: feature

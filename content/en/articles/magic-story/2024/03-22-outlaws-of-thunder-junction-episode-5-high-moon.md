@@ -2,7 +2,6 @@
 id: 85vzbfcg
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/03-22-outlaws-of-thunder-junction-episode-5-high-moon
 title: 'Outlaws of Thunder Junction | Episode 5: High Moon'
 published: '2024-03-22'
 column_slug: magic-story

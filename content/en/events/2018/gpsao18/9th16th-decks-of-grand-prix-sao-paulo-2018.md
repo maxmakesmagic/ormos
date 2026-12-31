@@ -2,7 +2,6 @@
 id: 0s5c8nmy
 kind: event
 lang: en
-path: /en/events/2018/gpsao18/9th16th-decks-of-grand-prix-sao-paulo-2018
 title: 9th–16th Decks of Grand Prix São Paulo 2018
 published: '2018-07-08'
 column_slug: null

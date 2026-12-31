@@ -2,7 +2,6 @@
 id: wrdxstt8
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-14-lost-in-the-shuffle-the-grand-melee
 title: 'Lost in the Shuffle: The Grand Melee'
 published: '2011-03-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rbccqx11
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/05-13-round-3-standings
 title: Round 3 Standings
 published: '2005-05-13'
 column_slug: event-coverage

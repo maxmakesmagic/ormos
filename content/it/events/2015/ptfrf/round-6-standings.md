@@ -2,7 +2,6 @@
 id: cfjc62wc
 kind: event
 lang: it
-path: /it/events/2015/ptfrf/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-02-06'
 column_slug: null

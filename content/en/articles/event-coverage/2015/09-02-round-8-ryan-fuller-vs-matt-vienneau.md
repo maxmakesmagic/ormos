@@ -2,7 +2,6 @@
 id: rjnskwfa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-8-ryan-fuller-vs-matt-vienneau
 title: 'Round 8: Ryan Fuller vs. Matt Vienneau'
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 56tr5vk4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-dallas-fort-worth-2018
 title: Grand Prix Dallas-Fort Worth 2018
 published: null
 column_slug: event-coverage

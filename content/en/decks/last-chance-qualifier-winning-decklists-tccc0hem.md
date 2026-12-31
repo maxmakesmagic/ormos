@@ -2,7 +2,6 @@
 id: tccc0hem
 kind: deck
 lang: en
-path: /en/decks/last-chance-qualifier-winning-decklists-tccc0hem
 title: Last Chance Qualifier Winning Decklists
 published: 2016-03-05
 event_code: null

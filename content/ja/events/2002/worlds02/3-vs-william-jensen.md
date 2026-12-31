@@ -2,7 +2,6 @@
 id: 468218sm
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/3-vs-william-jensen
 title: 'ラウンド 3: 岡本尋 vs. William Jensen'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: y4sf9tgs
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-16-results
 title: ROUND 16 RESULTS
 published: '2015-10-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: eqv780n3
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/03-06-mtg-arena-state-of-the-game-march-2020
 title: 'MTG Arena: State of the Game – March 2020'
 published: '2020-03-06'
 column_slug: mtg-arena

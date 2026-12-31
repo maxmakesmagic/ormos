@@ -2,7 +2,6 @@
 id: 4tysz1a3
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-7-blue-standings
 title: Grand Prix-Florence Round 7 Blue Standings
 published: '2010-11-27'
 column_slug: null

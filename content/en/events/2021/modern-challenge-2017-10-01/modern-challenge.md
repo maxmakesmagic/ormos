@@ -2,7 +2,6 @@
 id: hymywk29
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2017-10-01/modern-challenge
 title: Modern Challenge
 published: '2017-10-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xmethfz3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-29-world-magic-cup-captain-world-traveler
 title: World Magic Cup Captain & World Traveler
 published: '2014-11-29'
 column_slug: event-coverage

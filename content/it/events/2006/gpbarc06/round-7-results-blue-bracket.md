@@ -2,7 +2,6 @@
 id: 9x1xkg2j
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-7-results-blue-bracket
 title: Round 7 Results (Blue Bracket)
 published: null
 column_slug: null

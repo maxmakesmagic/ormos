@@ -2,7 +2,6 @@
 id: a55ycrgq
 kind: event
 lang: en
-path: /en/events/2014/gpott14/pro-tour-nagoya-round-15-results
 title: Pro Tour Nagoya Round 15 Results
 published: '2011-06-11'
 column_slug: null

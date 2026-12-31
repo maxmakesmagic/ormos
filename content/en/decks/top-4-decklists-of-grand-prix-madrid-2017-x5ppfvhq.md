@@ -2,7 +2,6 @@
 id: x5ppfvhq
 kind: deck
 lang: en
-path: /en/decks/top-4-decklists-of-grand-prix-madrid-2017-x5ppfvhq
 title: Top 4 Decklists of Grand Prix Madrid 2017
 published: 2017-12-10
 event_code: null

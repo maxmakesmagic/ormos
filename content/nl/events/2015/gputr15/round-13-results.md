@@ -2,7 +2,6 @@
 id: cs7fcyeh
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-06-01'
 column_slug: null

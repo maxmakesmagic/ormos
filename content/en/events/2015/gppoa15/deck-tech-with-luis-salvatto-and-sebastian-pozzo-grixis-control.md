@@ -2,7 +2,6 @@
 id: 877d9ph1
 kind: event
 lang: en
-path: /en/events/2015/gppoa15/deck-tech-with-luis-salvatto-and-sebastian-pozzo-grixis-control
 title: 'Deck Tech with Luis Salvatto and Sebastian Pozzo: Grixis Control'
 published: '2015-10-31'
 column_slug: null

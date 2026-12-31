@@ -2,7 +2,6 @@
 id: frfr8zyb
 kind: event
 lang: en
-path: /en/events/2017/gpric17/final-standings
 title: Final Standings
 published: '2017-05-07'
 column_slug: null

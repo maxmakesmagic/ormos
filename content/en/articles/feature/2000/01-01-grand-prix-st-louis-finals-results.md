@@ -2,7 +2,6 @@
 id: 53w1ybkb
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-st-louis-finals-results
 title: Grand Prix St. Louis Finals Results
 published: '2000-01-01'
 column_slug: feature

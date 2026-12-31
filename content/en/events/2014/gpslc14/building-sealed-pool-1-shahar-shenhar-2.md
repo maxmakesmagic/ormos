@@ -2,7 +2,6 @@
 id: ksjha8mr
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/building-sealed-pool-1-shahar-shenhar-2
 title: 'BUILDING SEALED POOL #1: SHAHAR SHENHAR'
 published: '2014-09-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 120j8b43
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2022-03-04/modern-preliminary
 title: Modern Preliminary
 published: '2022-03-04'
 column_slug: null

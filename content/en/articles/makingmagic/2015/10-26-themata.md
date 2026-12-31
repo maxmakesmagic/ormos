@@ -2,7 +2,6 @@
 id: rz4wga72
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/10-26-themata
 title: Themata
 published: '2015-10-26'
 column_slug: makingmagic

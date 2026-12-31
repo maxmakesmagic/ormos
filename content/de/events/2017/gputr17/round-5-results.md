@@ -2,7 +2,6 @@
 id: 6n02p8vt
 kind: event
 lang: de
-path: /de/events/2017/gputr17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-02-25'
 column_slug: null

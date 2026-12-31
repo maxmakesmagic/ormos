@@ -2,7 +2,6 @@
 id: b1v55w7r
 kind: event
 lang: en
-path: /en/events/2012/gpmla12/grand-prix-manila-round-13-pairings
 title: Grand Prix Manila Round 13 Pairings
 published: '2012-06-17'
 column_slug: null

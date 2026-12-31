@@ -2,7 +2,6 @@
 id: h6s46jdw
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/04-14-magic-online-announcements-april-14-2015
 title: Magic Online Announcements April 14, 2015
 published: '2015-04-14'
 column_slug: magiconline

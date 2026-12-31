@@ -2,7 +2,6 @@
 id: b25x6xm9
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/05-22-the-hot-list
 title: The Hot List
 published: '2009-05-22'
 column_slug: theweekthatwas

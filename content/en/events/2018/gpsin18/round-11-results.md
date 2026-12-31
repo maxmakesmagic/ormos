@@ -2,7 +2,6 @@
 id: xn13v43g
 kind: event
 lang: en
-path: /en/events/2018/gpsin18/round-11-results
 title: Round 11 Results
 published: '2018-06-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hbdhxhaz
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-04-finding-your-way-in-standard
 title: Finding Your Way In Standard
 published: '2014-04-04'
 column_slug: feature

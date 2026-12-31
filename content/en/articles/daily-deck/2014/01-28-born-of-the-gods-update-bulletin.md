@@ -2,7 +2,6 @@
 id: gqfxe1mt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-28-born-of-the-gods-update-bulletin
 title: Born of the Gods Update Bulletin
 published: '2014-01-28'
 column_slug: daily-deck

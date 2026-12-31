@@ -2,7 +2,6 @@
 id: hhjwjxn1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/06-03-grand-prix-costa-rica
 title: Grand Prix Costa Rica
 published: '2016-06-03'
 column_slug: event-coverage

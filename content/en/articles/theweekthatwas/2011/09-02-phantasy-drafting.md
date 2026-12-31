@@ -2,7 +2,6 @@
 id: 66tj9we3
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/09-02-phantasy-drafting
 title: Phantasy Drafting
 published: '2011-09-02'
 column_slug: theweekthatwas

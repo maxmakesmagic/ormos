@@ -2,7 +2,6 @@
 id: 60d3aa5d
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/a-faes-life
 title: A Fae's Life
 published: '2014-02-22'
 column_slug: null

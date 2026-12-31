@@ -2,7 +2,6 @@
 id: w1ny7kn0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-7-results-by-table-3
 title: Round 7 Results by Table
 published: '2015-09-02'
 column_slug: event-coverage

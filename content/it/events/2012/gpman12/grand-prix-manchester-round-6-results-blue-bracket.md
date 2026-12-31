@@ -2,7 +2,6 @@
 id: 85tnrxgz
 kind: event
 lang: it
-path: /it/events/2012/gpman12/grand-prix-manchester-round-6-results-blue-bracket
 title: Grand Prix Manchester Round 6 Results Blue Bracket
 published: '2012-04-21'
 column_slug: null

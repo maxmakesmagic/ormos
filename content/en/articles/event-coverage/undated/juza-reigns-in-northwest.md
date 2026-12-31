@@ -2,7 +2,6 @@
 id: zbnhj4p0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/juza-reigns-in-northwest
 title: Juza Reigns in Northwest
 published: null
 column_slug: event-coverage

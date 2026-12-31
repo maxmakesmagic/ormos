@@ -2,7 +2,6 @@
 id: fj33qegk
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-02-feature-day-3-extended-deck-breakdown
 title: 'Feature: Day 3 Extended Deck Breakdown'
 published: '2005-12-02'
 column_slug: event-coverage

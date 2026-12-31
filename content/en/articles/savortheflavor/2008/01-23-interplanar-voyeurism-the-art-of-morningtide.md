@@ -2,7 +2,6 @@
 id: 8s89hfhp
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/01-23-interplanar-voyeurism-the-art-of-morningtide
 title: 'Interplanar Voyeurism: The Art of Morningtide'
 published: '2008-01-23'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: 8dfqbcmr
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/1st-rochester-analysis-pod1
 title: 1st Rochester Analysis:Pod1
 published: null
 column_slug: null

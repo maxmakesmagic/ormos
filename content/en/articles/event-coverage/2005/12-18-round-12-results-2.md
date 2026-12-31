@@ -2,7 +2,6 @@
 id: x9rgbfze
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-18-round-12-results-2
 title: Round 12 Results
 published: '2005-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x6wgwev4
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-09-08'
 column_slug: null

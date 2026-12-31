@@ -2,7 +2,6 @@
 id: czj00z9b
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-16-pairings
 title: Round 16 Pairings
 published: '2010-12-11'
 column_slug: null

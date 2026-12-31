@@ -2,7 +2,6 @@
 id: vtttfvns
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-27-shuffling-investigation-for-the-world-magic-cup
 title: Shuffling Investigation For The World Magic Cup
 published: '2012-08-27'
 column_slug: feature

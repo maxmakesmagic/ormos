@@ -2,7 +2,6 @@
 id: m8q41xmk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-olivier-ruels-sealed-deck
 title: Olivier Ruel's Sealed Deck
 published: '2000-01-01'
 column_slug: event-coverage

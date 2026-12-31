@@ -2,7 +2,6 @@
 id: 49js2cff
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2013/12-21-deck-tech
 title: Deck Tech：高尾 翔太の「エスパー人間」
 published: '2013-12-21'
 column_slug: event-coverage

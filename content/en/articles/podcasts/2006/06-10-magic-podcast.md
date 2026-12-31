@@ -2,7 +2,6 @@
 id: 5npxy3mk
 kind: article
 lang: en
-path: /en/articles/podcasts/2006/06-10-magic-podcast
 title: Magic Podcast
 published: '2006-06-10'
 column_slug: podcasts

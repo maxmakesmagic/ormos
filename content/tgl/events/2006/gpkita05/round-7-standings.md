@@ -2,7 +2,6 @@
 id: 522g58g1
 kind: event
 lang: tgl
-path: /tgl/events/2006/gpkita05/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

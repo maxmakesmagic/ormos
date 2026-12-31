@@ -2,7 +2,6 @@
 id: t4npg9cw
 kind: event
 lang: nl
-path: /nl/events/2014/gpnj14/round-5-results-jeskai
 title: ROUND 5 RESULTS - JESKAI
 published: '2014-11-16'
 column_slug: null

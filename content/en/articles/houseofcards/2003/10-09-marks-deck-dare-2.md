@@ -2,7 +2,6 @@
 id: 6rww9sab
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/10-09-marks-deck-dare-2
 title: Mark's Deck Dare 2
 published: '2003-10-09'
 column_slug: houseofcards

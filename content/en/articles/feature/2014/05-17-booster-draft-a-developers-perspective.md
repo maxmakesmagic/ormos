@@ -2,7 +2,6 @@
 id: 0ym2rdrz
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-17-booster-draft-a-developers-perspective
 title: BOOSTER DRAFT - A DEVELOPERS PERSPECTIVE
 published: '2014-05-17'
 column_slug: feature

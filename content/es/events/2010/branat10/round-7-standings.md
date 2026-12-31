@@ -2,7 +2,6 @@
 id: a1ygz3s4
 kind: event
 lang: es
-path: /es/events/2010/branat10/round-7-standings
 title: Round 7 Standings
 published: '2010-09-18'
 column_slug: null

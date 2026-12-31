@@ -2,7 +2,6 @@
 id: 1850s3a6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/05-08-pro-tour-dragons-maze-statistics-vs-pro-tour-field
 title: 'Pro Tour Dragon''s Maze Statistics: Vs. Pro Tour Field'
 published: '2013-05-08'
 column_slug: event-coverage

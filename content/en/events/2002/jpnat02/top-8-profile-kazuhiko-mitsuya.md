@@ -2,7 +2,6 @@
 id: qr1avjjf
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/top-8-profile-kazuhiko-mitsuya
 title: Top 8 Profile：Kazuhiko Mitsuya
 published: '2002-06-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a5rw5krk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-draft-coverage-illuminati-vs-your-move-games
 title: Draft Coverage - Illuminati vs. Your Move Games
 published: '2002-06-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9kajb6xz
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: null
 column_slug: null

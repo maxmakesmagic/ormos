@@ -2,7 +2,6 @@
 id: fhkdvyn5
 kind: event
 lang: de
-path: /de/events/2013/gppit13/grand-prix-pittsburgh-round-11-results
 title: Grand Prix Pittsburgh Round 11 Results
 published: '2013-03-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vwyv8sda
 kind: event
 lang: en
-path: /en/events/2018/2018natus/us-nationals-tournament-highlights
 title: US Nationals Tournament Highlights
 published: '2018-07-02'
 column_slug: null

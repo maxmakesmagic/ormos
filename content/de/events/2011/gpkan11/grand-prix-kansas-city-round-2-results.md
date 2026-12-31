@@ -2,7 +2,6 @@
 id: yx79akx9
 kind: event
 lang: de
-path: /de/events/2011/gpkan11/grand-prix-kansas-city-round-2-results
 title: Grand Prix Kansas City Round 2 Results
 published: '2011-06-18'
 column_slug: null

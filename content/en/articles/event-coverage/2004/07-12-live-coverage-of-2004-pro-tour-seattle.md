@@ -2,7 +2,6 @@
 id: ree64e09
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-12-live-coverage-of-2004-pro-tour-seattle
 title: Live Coverage of 2004 Pro Tour Seattle
 published: '2004-07-12'
 column_slug: event-coverage

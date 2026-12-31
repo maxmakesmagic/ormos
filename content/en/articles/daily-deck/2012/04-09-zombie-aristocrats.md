@@ -2,7 +2,6 @@
 id: j8hph3q0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/04-09-zombie-aristocrats
 title: Zombie Aristocrats
 published: '2012-04-09'
 column_slug: daily-deck

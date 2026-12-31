@@ -2,7 +2,6 @@
 id: c343brvk
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/11-02-yay-snakes
 title: Yay Snakes!
 published: '2004-11-02'
 column_slug: seriousfun

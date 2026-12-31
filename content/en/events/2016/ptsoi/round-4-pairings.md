@@ -2,7 +2,6 @@
 id: ajey5w5j
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-04-22'
 column_slug: null

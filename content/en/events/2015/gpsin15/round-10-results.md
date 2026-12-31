@@ -2,7 +2,6 @@
 id: 5mnh9txd
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-06-29'
 column_slug: null

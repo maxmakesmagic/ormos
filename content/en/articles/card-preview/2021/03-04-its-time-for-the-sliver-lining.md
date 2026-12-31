@@ -2,7 +2,6 @@
 id: 0xgzr1st
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/03-04-its-time-for-the-sliver-lining
 title: It's Time for the Sliver Lining
 published: '2021-03-04'
 column_slug: card-preview

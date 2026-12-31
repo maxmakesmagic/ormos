@@ -2,7 +2,6 @@
 id: kvk3t8yk
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-25-round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2014-05-25'
 column_slug: feature

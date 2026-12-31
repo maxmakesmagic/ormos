@@ -2,7 +2,6 @@
 id: jmkampc9
 kind: event
 lang: en
-path: /en/events/2012/lyon12/grand-prix-lyon-2012-trials
 title: Grand Prix Lyon 2012 Trials
 published: null
 column_slug: null

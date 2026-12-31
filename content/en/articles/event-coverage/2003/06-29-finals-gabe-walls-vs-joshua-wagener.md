@@ -2,7 +2,6 @@
 id: 6447qjds
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-29-finals-gabe-walls-vs-joshua-wagener
 title: 'Finals: Gabe Walls vs. Joshua Wagener'
 published: '2003-06-29'
 column_slug: event-coverage

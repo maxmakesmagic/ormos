@@ -2,7 +2,6 @@
 id: t0fff6b3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-noah-boeken-vs-johan-sadeghpour
 title: 'Round 3: Noah Boeken vs. Johan Sadeghpour'
 published: '2000-01-01'
 column_slug: event-coverage

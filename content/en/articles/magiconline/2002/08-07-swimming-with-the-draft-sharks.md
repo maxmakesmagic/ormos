@@ -2,7 +2,6 @@
 id: v7f6hbw5
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/08-07-swimming-with-the-draft-sharks
 title: Swimming With the Draft Sharks
 published: '2002-08-07'
 column_slug: magiconline

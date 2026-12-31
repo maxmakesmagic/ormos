@@ -2,7 +2,6 @@
 id: ryg4p6gt
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/05-19-round-2-pairings-green
 title: Round 2 Pairings (Green)
 published: '2007-05-19'
 column_slug: event-coverage

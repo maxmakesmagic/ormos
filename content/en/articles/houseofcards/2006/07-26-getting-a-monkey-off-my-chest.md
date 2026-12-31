@@ -2,7 +2,6 @@
 id: zy3e14p4
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/07-26-getting-a-monkey-off-my-chest
 title: Getting a Monkey Off My Chest
 published: '2006-07-26'
 column_slug: houseofcards

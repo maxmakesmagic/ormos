@@ -2,7 +2,6 @@
 id: 294r3bnd
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-decktech-elfen-aber-wie-denn-genau
 title: 'Pro Tour–Berlin Decktech: Elfen! Aber wie denn genau?'
 published: null
 column_slug: null

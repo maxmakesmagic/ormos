@@ -2,7 +2,6 @@
 id: 79x145vf
 kind: event
 lang: en
-path: /en/events/2016/gpvan17/top-8-profiles
 title: TOP 8 PROFILES
 published: '2017-02-20'
 column_slug: null

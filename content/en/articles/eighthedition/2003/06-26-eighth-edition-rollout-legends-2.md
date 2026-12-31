@@ -2,7 +2,6 @@
 id: bbgce9xg
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-26-eighth-edition-rollout-legends-2
 title: Eighth Edition Rollout - Legends
 published: '2003-06-26'
 column_slug: eighthedition

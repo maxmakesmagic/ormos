@@ -2,7 +2,6 @@
 id: 3ndv2j0h
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/04-27-must-see-tv
 title: Must See TV!
 published: '2012-04-27'
 column_slug: theweekthatwas

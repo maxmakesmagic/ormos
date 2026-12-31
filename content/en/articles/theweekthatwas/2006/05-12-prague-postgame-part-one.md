@@ -2,7 +2,6 @@
 id: qm3cff2q
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/05-12-prague-postgame-part-one
 title: 'Prague Postgame: Part One'
 published: '2006-05-12'
 column_slug: theweekthatwas

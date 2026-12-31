@@ -2,7 +2,6 @@
 id: s6detfve
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

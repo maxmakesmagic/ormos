@@ -2,7 +2,6 @@
 id: snw49mss
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/round-11-toernooicentrum-nl-faal-vs-schietkoe
 title: 'Round 11: Toernooicentrum.nl/faal vs. Schietkoe'
 published: null
 column_slug: null

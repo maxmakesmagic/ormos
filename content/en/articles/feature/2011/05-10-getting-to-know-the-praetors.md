@@ -2,7 +2,6 @@
 id: ymjcvcg3
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-10-getting-to-know-the-praetors
 title: Getting to Know the Praetors
 published: '2011-05-10'
 column_slug: feature

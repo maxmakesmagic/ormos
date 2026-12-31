@@ -2,7 +2,6 @@
 id: hqq03qgd
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/12-16-grand-prix-sapporo-bye-list
 title: Grand Prix Sapporo Bye List
 published: '2015-12-16'
 column_slug: event-coverage

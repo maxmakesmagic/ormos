@@ -2,7 +2,6 @@
 id: kbnsk1tc
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-14-results
 title: ROUND 14 RESULTS
 published: '2014-10-12'
 column_slug: null

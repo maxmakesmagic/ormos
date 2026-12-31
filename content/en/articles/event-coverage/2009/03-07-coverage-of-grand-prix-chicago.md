@@ -2,7 +2,6 @@
 id: r1h8sek6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/03-07-coverage-of-grand-prix-chicago
 title: Coverage of Grand Prix-Chicago
 published: '2009-03-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fynp1xze
 kind: event
 lang: it
-path: /it/events/2007/itnat06/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

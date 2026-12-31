@@ -2,7 +2,6 @@
 id: j7s3zq6f
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/10-23-vision-design-set-design-and-play-design
 title: Vision Design, Set Design, and Play Design
 published: '2017-10-23'
 column_slug: makingmagic

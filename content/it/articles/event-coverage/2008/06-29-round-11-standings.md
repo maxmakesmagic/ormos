@@ -2,7 +2,6 @@
 id: wnsy4k0n
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/06-29-round-11-standings
 title: Round 11 Standings
 published: '2008-06-29'
 column_slug: event-coverage

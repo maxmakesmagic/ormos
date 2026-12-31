@@ -2,7 +2,6 @@
 id: qntfj8re
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-13-feature-match-high-fives-all-around
 title: 'Round 13 Feature Match: High Fives All Around'
 published: '2006-07-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tpea5exf
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/01-25-rtr-block-constructed-premier-494034113
 title: 'RTR Block Constructed Premier #494034113'
 published: '2013-01-25'
 column_slug: magic-online-results

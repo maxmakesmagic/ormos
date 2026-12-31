@@ -2,7 +2,6 @@
 id: p8dwxk29
 kind: event
 lang: de
-path: /de/events/2018/gpden18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-10-11'
 column_slug: null

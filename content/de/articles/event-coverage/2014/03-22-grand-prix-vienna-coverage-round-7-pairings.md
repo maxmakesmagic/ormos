@@ -2,7 +2,6 @@
 id: jxymky77
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/03-22-grand-prix-vienna-coverage-round-7-pairings
 title: Grand Prix Vienna Coverage Round 7 Pairings
 published: '2014-03-22'
 column_slug: event-coverage

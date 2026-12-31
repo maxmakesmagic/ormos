@@ -2,7 +2,6 @@
 id: qsem88hg
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/10-04-color-pairs-in-limited-part-2
 title: Color Pairs in Limited, Part 2
 published: '2013-10-04'
 column_slug: latestdevelopments

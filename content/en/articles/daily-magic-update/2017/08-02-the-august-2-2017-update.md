@@ -2,7 +2,6 @@
 id: xet4byn1
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/08-02-the-august-2-2017-update
 title: The August 2, 2017 Update
 published: '2017-08-02'
 column_slug: daily-magic-update

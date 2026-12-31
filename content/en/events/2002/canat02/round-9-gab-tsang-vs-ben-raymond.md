@@ -2,7 +2,6 @@
 id: qvzmkeh3
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-9-gab-tsang-vs-ben-raymond
 title: 'Round 9: Gab Tsang vs. Ben Raymond'
 published: null
 column_slug: null

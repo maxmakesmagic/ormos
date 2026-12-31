@@ -2,7 +2,6 @@
 id: qrg7tqaz
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/01-30-the-warrior-esthetic
 title: The Warrior Esthetic
 published: '2008-01-30'
 column_slug: savortheflavor

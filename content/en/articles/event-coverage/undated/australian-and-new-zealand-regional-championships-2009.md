@@ -2,7 +2,6 @@
 id: 91cpa9mm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/australian-and-new-zealand-regional-championships-2009
 title: Australian and New Zealand Regional Championships 2009
 published: null
 column_slug: event-coverage

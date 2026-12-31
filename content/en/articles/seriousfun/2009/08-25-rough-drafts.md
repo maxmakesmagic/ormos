@@ -2,7 +2,6 @@
 id: 1bnenj4v
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/08-25-rough-drafts
 title: Rough Drafts
 published: '2009-08-25'
 column_slug: seriousfun

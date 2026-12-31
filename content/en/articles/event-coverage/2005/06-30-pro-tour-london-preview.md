@@ -2,7 +2,6 @@
 id: a50w0xd2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/06-30-pro-tour-london-preview
 title: Pro Tour-London Preview
 published: '2005-06-30'
 column_slug: event-coverage

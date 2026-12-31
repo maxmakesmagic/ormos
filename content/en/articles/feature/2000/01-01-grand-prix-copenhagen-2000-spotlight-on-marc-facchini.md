@@ -2,7 +2,6 @@
 id: 8d44eghr
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-copenhagen-2000-spotlight-on-marc-facchini
 title: 'Grand Prix Copenhagen 2000 - Spotlight On: Marc Facchini'
 published: '2000-01-01'
 column_slug: feature

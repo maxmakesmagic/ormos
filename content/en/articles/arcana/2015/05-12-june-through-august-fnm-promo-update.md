@@ -2,7 +2,6 @@
 id: htawb28e
 kind: article
 lang: en
-path: /en/articles/arcana/2015/05-12-june-through-august-fnm-promo-update
 title: June Through August FNM Promo Update
 published: '2015-05-12'
 column_slug: arcana

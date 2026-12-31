@@ -2,7 +2,6 @@
 id: wbpbb1ee
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/01-10-shatter-again
 title: Shatter Again
 published: '2008-01-10'
 column_slug: swimmingwithsharks

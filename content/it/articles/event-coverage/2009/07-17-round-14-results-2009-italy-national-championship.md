@@ -2,7 +2,6 @@
 id: 9b3fdrss
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/07-17-round-14-results-2009-italy-national-championship
 title: Round 14 Results 2009 Italy National Championship
 published: '2009-07-17'
 column_slug: event-coverage

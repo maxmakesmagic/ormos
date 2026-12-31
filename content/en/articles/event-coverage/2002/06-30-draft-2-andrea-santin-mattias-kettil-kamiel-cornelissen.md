@@ -2,7 +2,6 @@
 id: 2nzq79vt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-draft-2-andrea-santin-mattias-kettil-kamiel-cornelissen
 title: 'Draft 2: Andrea Santin, Mattias Kettil, Kamiel Cornelissen'
 published: '2002-06-30'
 column_slug: event-coverage

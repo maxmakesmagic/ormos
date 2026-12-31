@@ -2,7 +2,6 @@
 id: skvnx8tg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-video-deck-tech-runner-runner-dredge-with-ben-lundquist
 title: 'Video Deck Tech: Runner Runner Dredge with Ben Lundquist'
 published: '2010-09-03'
 column_slug: event-coverage

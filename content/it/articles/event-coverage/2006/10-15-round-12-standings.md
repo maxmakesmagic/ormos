@@ -2,7 +2,6 @@
 id: xa2m9qw3
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/10-15-round-12-standings
 title: Round 12 Standings
 published: '2006-10-15'
 column_slug: event-coverage

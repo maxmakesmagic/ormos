@@ -2,7 +2,6 @@
 id: 16821z1h
 kind: article
 lang: en
-path: /en/articles/feature/2004/01-29-grand-prix-sendai
 title: Grand Prix - Sendai
 published: '2004-01-29'
 column_slug: feature

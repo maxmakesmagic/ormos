@@ -2,7 +2,6 @@
 id: 6bg8z7ae
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/01-02-interlude-investing-in-real-estate
 title: 'Interlude: Investing in Real Estate'
 published: '2006-01-02'
 column_slug: buildingonabudget

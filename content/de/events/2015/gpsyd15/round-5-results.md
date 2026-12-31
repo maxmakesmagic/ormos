@@ -2,7 +2,6 @@
 id: fzt11va0
 kind: event
 lang: de
-path: /de/events/2015/gpsyd15/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-10-10'
 column_slug: null

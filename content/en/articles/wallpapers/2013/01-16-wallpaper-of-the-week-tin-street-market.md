@@ -2,7 +2,6 @@
 id: 3xk1y2fp
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/01-16-wallpaper-of-the-week-tin-street-market
 title: 'Wallpaper of the Week: Tin Street Market'
 published: '2013-01-16'
 column_slug: wallpapers

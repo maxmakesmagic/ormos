@@ -2,7 +2,6 @@
 id: 6x3nzw48
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-19-community-team-crushes-wizards
 title: Community Team Crushes Wizards!
 published: '2013-09-19'
 column_slug: feature

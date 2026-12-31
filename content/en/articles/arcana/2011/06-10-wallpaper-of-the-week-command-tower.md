@@ -2,7 +2,6 @@
 id: h8hrypac
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-10-wallpaper-of-the-week-command-tower
 title: 'Wallpaper of the Week: Command Tower'
 published: '2011-06-10'
 column_slug: arcana

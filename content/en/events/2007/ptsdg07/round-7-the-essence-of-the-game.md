@@ -2,7 +2,6 @@
 id: a5dyw6g5
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/round-7-the-essence-of-the-game
 title: 'Round 7: The Essence of the Game'
 published: null
 column_slug: null

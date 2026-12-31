@@ -2,7 +2,6 @@
 id: c3tfgv7q
 kind: event
 lang: en
-path: /en/events/2015/gpatc15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-05-09'
 column_slug: null

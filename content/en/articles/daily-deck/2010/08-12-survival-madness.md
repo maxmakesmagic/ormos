@@ -2,7 +2,6 @@
 id: r4k40k8r
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/08-12-survival-madness
 title: Survival Madness
 published: '2010-08-12'
 column_slug: daily-deck

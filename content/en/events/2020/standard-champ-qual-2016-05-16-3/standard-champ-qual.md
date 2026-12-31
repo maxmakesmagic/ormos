@@ -2,7 +2,6 @@
 id: p1vtfjey
 kind: event
 lang: en
-path: /en/events/2020/standard-champ-qual-2016-05-16-3/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-05-16'
 column_slug: null

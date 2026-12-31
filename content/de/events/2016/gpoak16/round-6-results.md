@@ -2,7 +2,6 @@
 id: 7ct1qd0t
 kind: event
 lang: de
-path: /de/events/2016/gpoak16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-01-09'
 column_slug: null

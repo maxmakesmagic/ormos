@@ -2,7 +2,6 @@
 id: hxrbvw3g
 kind: event
 lang: de
-path: /de/events/2016/gprot16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-11-13'
 column_slug: null

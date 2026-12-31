@@ -2,7 +2,6 @@
 id: 8r7yyt65
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-15-grand-prix-montreal-2014-round-1-standings
 title: GRAND PRIX MONTREAL 2014 ROUND 1 STANDINGS
 published: '2014-03-15'
 column_slug: feature

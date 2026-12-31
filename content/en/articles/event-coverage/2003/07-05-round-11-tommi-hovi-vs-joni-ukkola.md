@@ -2,7 +2,6 @@
 id: t0sx6xgp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-05-round-11-tommi-hovi-vs-joni-ukkola
 title: 'Round 11: Tommi Hovi vs. Joni Ukkola'
 published: '2003-07-05'
 column_slug: event-coverage

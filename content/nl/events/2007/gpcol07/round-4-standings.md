@@ -2,7 +2,6 @@
 id: n95fxag6
 kind: event
 lang: nl
-path: /nl/events/2007/gpcol07/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 17s7jww9
 kind: event
 lang: nob
-path: /nob/events/2019/gppor18/round-4-results
 title: Round 4 Results
 published: '2018-12-06'
 column_slug: null

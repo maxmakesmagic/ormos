@@ -2,7 +2,6 @@
 id: 2wf1jsd2
 kind: event
 lang: en
-path: /en/events/2002/gplon02/2002-grand-prix-london-photo-coverage
 title: 2002 Grand Prix London Photo Coverage
 published: null
 column_slug: null

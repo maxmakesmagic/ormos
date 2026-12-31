@@ -2,7 +2,6 @@
 id: nys4f5g8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-six-eric-taylor-vs-craig-wescoe
 title: Feature Match Round Six - Eric Taylor vs Craig Wescoe
 published: null
 column_slug: event-coverage

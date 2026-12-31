@@ -2,7 +2,6 @@
 id: rg41xr3t
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-delaware
 title: '2005 Champs Decklists: Delaware'
 published: null
 column_slug: null

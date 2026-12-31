@@ -2,7 +2,6 @@
 id: b693424c
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/10-24-from-theros-with-love
 title: From Theros, With Love
 published: '2013-10-24'
 column_slug: top-decks

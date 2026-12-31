@@ -2,7 +2,6 @@
 id: ywd4f478
 kind: article
 lang: en
-path: /en/articles/feature/2004/11-10-worldwide-release-tournament
 title: Worldwide Release Tournament
 published: '2004-11-10'
 column_slug: feature

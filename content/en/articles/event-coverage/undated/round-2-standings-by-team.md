@@ -2,7 +2,6 @@
 id: ftj6ac8q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-standings-by-team
 title: Round 2 Standings (by Team)
 published: null
 column_slug: event-coverage

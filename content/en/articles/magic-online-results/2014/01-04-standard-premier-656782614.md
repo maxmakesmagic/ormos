@@ -2,7 +2,6 @@
 id: ngvn1kjs
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/01-04-standard-premier-656782614
 title: 'Standard Premier #656782614'
 published: '2014-01-04'
 column_slug: magic-online-results

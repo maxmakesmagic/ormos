@@ -2,7 +2,6 @@
 id: zkw7ffep
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/11-30-round-7-pairings
 title: Round 7 Pairings
 published: '2013-11-30'
 column_slug: event-coverage

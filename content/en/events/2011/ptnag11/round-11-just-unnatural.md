@@ -2,7 +2,6 @@
 id: vvsg50c1
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/round-11-just-unnatural
 title: 'Round 11: Just Unnatural'
 published: '2011-06-12'
 column_slug: null

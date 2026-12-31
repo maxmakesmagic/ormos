@@ -2,7 +2,6 @@
 id: vesb4qsb
 kind: event
 lang: es
-path: /es/events/2010/branat10/round-12-standings
 title: Round 12 Standings
 published: '2010-09-19'
 column_slug: null

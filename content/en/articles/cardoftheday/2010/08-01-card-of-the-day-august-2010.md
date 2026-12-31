@@ -2,7 +2,6 @@
 id: dwygewd2
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2010/08-01-card-of-the-day-august-2010
 title: Card of the Day - August, 2010
 published: '2010-08-01'
 column_slug: cardoftheday

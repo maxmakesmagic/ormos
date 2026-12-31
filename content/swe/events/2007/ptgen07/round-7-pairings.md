@@ -2,7 +2,6 @@
 id: ycv7c55j
 kind: event
 lang: swe
-path: /swe/events/2007/ptgen07/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

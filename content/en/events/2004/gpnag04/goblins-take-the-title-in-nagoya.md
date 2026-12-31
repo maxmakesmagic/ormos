@@ -2,7 +2,6 @@
 id: btfspnvj
 kind: event
 lang: en
-path: /en/events/2004/gpnag04/goblins-take-the-title-in-nagoya
 title: Goblins Take the Title in Nagoya
 published: null
 column_slug: null

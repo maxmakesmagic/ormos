@@ -2,7 +2,6 @@
 id: hd4ff5hz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-24-2005-champs-decklists-florida
 title: '2005 Champs Decklists: Florida'
 published: '2005-10-24'
 column_slug: event-coverage

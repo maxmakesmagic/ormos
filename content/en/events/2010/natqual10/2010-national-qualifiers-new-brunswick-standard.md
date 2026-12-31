@@ -2,7 +2,6 @@
 id: 9byth1nn
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-new-brunswick-standard
 title: '2010 National Qualifiers: New Brunswick, Standard'
 published: null
 column_slug: null

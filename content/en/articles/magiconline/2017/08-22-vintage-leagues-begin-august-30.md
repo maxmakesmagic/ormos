@@ -2,7 +2,6 @@
 id: 3v5kxe1f
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/08-22-vintage-leagues-begin-august-30
 title: Vintage Leagues Begin August 30!
 published: '2017-08-22'
 column_slug: magiconline

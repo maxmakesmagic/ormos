@@ -2,7 +2,6 @@
 id: fa848jej
 kind: event
 lang: en
-path: /en/events/2022/pauper-super-qualifier-2022-10-02/pauper-super-qualifier
 title: Pauper Super Qualifier
 published: '2022-10-02'
 column_slug: null

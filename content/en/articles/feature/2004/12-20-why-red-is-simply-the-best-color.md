@@ -2,7 +2,6 @@
 id: 4mkfmxwj
 kind: article
 lang: en
-path: /en/articles/feature/2004/12-20-why-red-is-simply-the-best-color
 title: Why Red is Simply the Best Color
 published: '2004-12-20'
 column_slug: feature

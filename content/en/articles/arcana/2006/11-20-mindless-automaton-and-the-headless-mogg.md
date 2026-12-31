@@ -2,7 +2,6 @@
 id: bm8jckxs
 kind: article
 lang: en
-path: /en/articles/arcana/2006/11-20-mindless-automaton-and-the-headless-mogg
 title: Mindless Automaton and the Headless Mogg
 published: '2006-11-20'
 column_slug: arcana

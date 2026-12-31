@@ -2,7 +2,6 @@
 id: fa12smvz
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/04-28-grand-prix-toronto-and-game-day
 title: Grand Prix Toronto and Game Day
 published: '2016-04-28'
 column_slug: organized-play

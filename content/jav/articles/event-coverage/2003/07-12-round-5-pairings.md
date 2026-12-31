@@ -2,7 +2,6 @@
 id: r8wga4jv
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2003/07-12-round-5-pairings
 title: Round 5 Pairings
 published: '2003-07-12'
 column_slug: event-coverage

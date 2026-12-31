@@ -2,7 +2,6 @@
 id: 06zn0c2v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-4-kyle-rose-vs-alexander-witt
 title: 'Gateway Round 4: Kyle Rose vs. Alexander Witt'
 published: null
 column_slug: event-coverage

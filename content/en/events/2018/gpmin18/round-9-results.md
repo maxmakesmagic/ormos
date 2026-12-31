@@ -2,7 +2,6 @@
 id: wem0weh5
 kind: event
 lang: en
-path: /en/events/2018/gpmin18/round-9-results
 title: Round 9 Results
 published: '2018-07-26'
 column_slug: null

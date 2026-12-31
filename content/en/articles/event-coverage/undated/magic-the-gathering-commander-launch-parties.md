@@ -2,7 +2,6 @@
 id: 1gmgbfdp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-the-gathering-commander-launch-parties
 title: 'Magic: The Gathering - Commander Launch Parties'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2zyvpv5d
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/03-11-standard-premier-215217511
 title: 'Standard Premier #215217511'
 published: '2011-03-11'
 column_slug: magic-online-results

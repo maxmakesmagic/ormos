@@ -2,7 +2,6 @@
 id: 75jec951
 kind: event
 lang: en
-path: /en/events/2011/kansascity11/grand-prix-kansas-city-event-information
 title: Grand Prix Kansas City Event Information
 published: '2011-04-20'
 column_slug: null

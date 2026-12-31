@@ -2,7 +2,6 @@
 id: gvyhksxe
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/round-11-feature-match-eric-taylor-vs-dave-williams
 title: 'Round 11 Feature Match: Eric Taylor vs. Dave Williams'
 published: null
 column_slug: null

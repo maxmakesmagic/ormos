@@ -2,7 +2,6 @@
 id: a196vdy5
 kind: event
 lang: de
-path: /de/events/2003/gppra03/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

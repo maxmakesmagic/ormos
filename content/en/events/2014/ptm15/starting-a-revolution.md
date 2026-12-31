@@ -2,7 +2,6 @@
 id: m55hy0yc
 kind: event
 lang: en
-path: /en/events/2014/ptm15/starting-a-revolution
 title: STARTING A REVOLUTION
 published: '2014-08-03'
 column_slug: null

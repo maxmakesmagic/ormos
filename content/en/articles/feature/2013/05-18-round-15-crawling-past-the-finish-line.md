@@ -2,7 +2,6 @@
 id: dw8dek71
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-18-round-15-crawling-past-the-finish-line
 title: 'Round 15: Crawling Past the Finish Line'
 published: '2013-05-18'
 column_slug: feature

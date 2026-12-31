@@ -2,7 +2,6 @@
 id: pcw5sksn
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-teams-round-4-france-vs-spain
 title: 'Teams Round 4: France vs. Spain'
 published: '2000-01-01'
 column_slug: feature

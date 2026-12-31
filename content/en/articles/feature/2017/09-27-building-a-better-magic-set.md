@@ -2,7 +2,6 @@
 id: a7wqb611
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-27-building-a-better-magic-set
 title: Building a Better Magic Set
 published: '2017-09-27'
 column_slug: feature

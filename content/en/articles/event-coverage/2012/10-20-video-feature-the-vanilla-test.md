@@ -2,7 +2,6 @@
 id: jvmg04t1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-20-video-feature-the-vanilla-test
 title: 'Video Feature: The Vanilla Test'
 published: '2012-10-20'
 column_slug: event-coverage

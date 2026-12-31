@@ -2,7 +2,6 @@
 id: zw4wmrmy
 kind: event
 lang: ind
-path: /ind/events/2007/gpsin07/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rj2cy2tq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/06-27-for-every-color-there-is-a-creature
 title: For Every Color There is a Creature
 published: '2012-06-27'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: rsxrc53t
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/round-8-pairing
 title: round 8 pairing
 published: '2016-10-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3nq72vnj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/11-04-blue-red-green-control
 title: Blue-Red-Green Control
 published: '2010-11-04'
 column_slug: daily-deck

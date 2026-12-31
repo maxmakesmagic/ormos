@@ -2,7 +2,6 @@
 id: vwqrwzt5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-12-feature-aggression-masters-the-meatgrinders
 title: 'Feature: Aggression Masters the Meatgrinders'
 published: '2005-08-12'
 column_slug: event-coverage

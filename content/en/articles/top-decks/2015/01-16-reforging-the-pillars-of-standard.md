@@ -2,7 +2,6 @@
 id: a3t9n7ey
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/01-16-reforging-the-pillars-of-standard
 title: Reforging the Pillars of Standard
 published: '2015-01-16'
 column_slug: top-decks

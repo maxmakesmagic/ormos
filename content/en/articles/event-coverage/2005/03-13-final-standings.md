@@ -2,7 +2,6 @@
 id: 59t3n5vp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-13-final-standings
 title: Final Standings
 published: '2005-03-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 75621er8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2017-18-premier-play-leaderboard
 title: 2017-18 Premier Play Leaderboard
 published: null
 column_slug: event-coverage

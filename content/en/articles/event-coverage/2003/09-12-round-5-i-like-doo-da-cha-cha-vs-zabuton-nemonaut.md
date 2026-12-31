@@ -2,7 +2,6 @@
 id: 2bcp2a8x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-12-round-5-i-like-doo-da-cha-cha-vs-zabuton-nemonaut
 title: 'Round 5: I Like Doo Da Cha Cha vs. Zabuton Nemonaut'
 published: '2003-09-12'
 column_slug: event-coverage

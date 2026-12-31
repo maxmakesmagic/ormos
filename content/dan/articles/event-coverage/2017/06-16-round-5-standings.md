@@ -2,7 +2,6 @@
 id: mttvnw0d
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2017/06-16-round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-06-16'
 column_slug: event-coverage

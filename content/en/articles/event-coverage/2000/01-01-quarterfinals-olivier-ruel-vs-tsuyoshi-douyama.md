@@ -2,7 +2,6 @@
 id: 4w9455nt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-olivier-ruel-vs-tsuyoshi-douyama
 title: 'Quarterfinals: Olivier Ruel vs. Tsuyoshi Douyama'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c7wy7qb6
 kind: event
 lang: en
-path: /en/events/2010/worlds10/video-deck-tech-caw-go-with-brian-kibler
 title: 'Video Deck Tech: Caw-Go with Brian Kibler'
 published: '2010-12-09'
 column_slug: null

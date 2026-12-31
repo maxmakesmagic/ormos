@@ -2,7 +2,6 @@
 id: 7charmp0
 kind: event
 lang: en
-path: /en/events/2003/gpams03/semifinal-draft-object-of-affection-vs-ace-ten-off
 title: 'Semifinal Draft: Object of Affection vs. Ace Ten Off'
 published: null
 column_slug: null

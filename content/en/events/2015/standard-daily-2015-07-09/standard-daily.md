@@ -2,7 +2,6 @@
 id: ke42tfmy
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-07-09/standard-daily
 title: Standard Daily
 published: '2015-07-09'
 column_slug: null

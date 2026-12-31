@@ -2,7 +2,6 @@
 id: jjcnjxv3
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

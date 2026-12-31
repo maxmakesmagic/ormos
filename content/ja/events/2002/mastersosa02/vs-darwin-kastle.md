@@ -2,7 +2,6 @@
 id: 9v96hrkb
 kind: event
 lang: ja
-path: /ja/events/2002/mastersosa02/vs-darwin-kastle
 title: '準々決勝: 安藤玲二 vs. Darwin Kastle'
 published: null
 column_slug: null

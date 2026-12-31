@@ -2,7 +2,6 @@
 id: jhkdx8q0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-david-price-vs-darwin-kastle
 title: 'Round 12: David Price vs. Darwin Kastle'
 published: '2000-01-01'
 column_slug: event-coverage

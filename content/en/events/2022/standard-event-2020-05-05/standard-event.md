@@ -2,7 +2,6 @@
 id: gsdkk46a
 kind: event
 lang: en
-path: /en/events/2022/standard-event-2020-05-05/standard-event
 title: Standard Event
 published: '2020-05-05'
 column_slug: null

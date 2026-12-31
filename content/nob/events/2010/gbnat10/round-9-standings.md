@@ -2,7 +2,6 @@
 id: vn4mp36g
 kind: event
 lang: nob
-path: /nob/events/2010/gbnat10/round-9-standings
 title: Round 9 Standings
 published: '2010-08-21'
 column_slug: null

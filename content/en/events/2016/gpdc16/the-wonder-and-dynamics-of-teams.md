@@ -2,7 +2,6 @@
 id: y66s92ee
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/the-wonder-and-dynamics-of-teams
 title: The Wonder and Dynamics of Teams
 published: '2016-03-12'
 column_slug: null

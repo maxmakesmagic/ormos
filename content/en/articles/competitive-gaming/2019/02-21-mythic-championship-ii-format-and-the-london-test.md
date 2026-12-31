@@ -2,7 +2,6 @@
 id: ntzw1j6s
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/02-21-mythic-championship-ii-format-and-the-london-test
 title: Mythic Championship II Format and the London Test
 published: '2019-02-21'
 column_slug: competitive-gaming

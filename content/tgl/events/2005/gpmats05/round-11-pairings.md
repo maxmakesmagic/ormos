@@ -2,7 +2,6 @@
 id: rbe0zscx
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpmats05/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

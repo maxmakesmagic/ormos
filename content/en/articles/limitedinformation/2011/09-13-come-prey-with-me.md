@@ -2,7 +2,6 @@
 id: gz5nryvr
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/09-13-come-prey-with-me
 title: Come Prey With Me
 published: '2011-09-13'
 column_slug: limitedinformation

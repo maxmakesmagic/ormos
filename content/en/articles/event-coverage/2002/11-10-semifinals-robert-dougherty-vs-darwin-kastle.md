@@ -2,7 +2,6 @@
 id: k3drz12p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-10-semifinals-robert-dougherty-vs-darwin-kastle
 title: 'Semifinals: Robert Dougherty vs. Darwin Kastle'
 published: '2002-11-10'
 column_slug: event-coverage

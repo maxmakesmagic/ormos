@@ -2,7 +2,6 @@
 id: fp0m488r
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/02-05-a-standard-power-level
 title: A Standard Power Level
 published: '2016-02-05'
 column_slug: latestdevelopments

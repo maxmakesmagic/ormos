@@ -2,7 +2,6 @@
 id: zw0rpmq7
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-08-magic-2012-sketch-quickies-2
 title: Magic 2012 Sketch Quickies
 published: '2011-08-08'
 column_slug: arcana

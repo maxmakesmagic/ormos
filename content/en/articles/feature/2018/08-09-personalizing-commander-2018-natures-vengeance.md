@@ -2,7 +2,6 @@
 id: z4hnp37a
 kind: article
 lang: en
-path: /en/articles/feature/2018/08-09-personalizing-commander-2018-natures-vengeance
 title: 'Personalizing Commander 2018: Nature''s Vengeance'
 published: '2018-08-09'
 column_slug: feature

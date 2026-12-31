@@ -2,7 +2,6 @@
 id: mky9r56t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/11-25-hall-of-fame-jund
 title: Hall of Fame Jund
 published: '2009-11-25'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: dxc89fwz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-11-video-deck-tech-green-red-midrange-with-oscar-jones
 title: 'Video Deck Tech: Green Red Midrange with Oscar Jones'
 published: '2013-10-11'
 column_slug: event-coverage

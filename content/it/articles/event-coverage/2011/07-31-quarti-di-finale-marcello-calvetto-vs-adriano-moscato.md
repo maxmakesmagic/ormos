@@ -2,7 +2,6 @@
 id: xkbprnzf
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/07-31-quarti-di-finale-marcello-calvetto-vs-adriano-moscato
 title: Quarti di Finale – Marcello Calvetto vs. Adriano Moscato
 published: '2011-07-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: td5w644r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-21-what-we-get-legions-red
 title: 'What We Get: Legions Red'
 published: '2003-02-21'
 column_slug: event-coverage

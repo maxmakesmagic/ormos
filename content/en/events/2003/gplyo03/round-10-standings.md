@@ -2,7 +2,6 @@
 id: 5ggbthnc
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

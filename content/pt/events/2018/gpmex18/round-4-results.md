@@ -2,7 +2,6 @@
 id: 26nncpv0
 kind: event
 lang: pt
-path: /pt/events/2018/gpmex18/round-4-results
 title: Round 4 Results
 published: '2018-10-04'
 column_slug: null

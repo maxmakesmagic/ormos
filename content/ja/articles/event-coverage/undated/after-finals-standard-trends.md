@@ -2,7 +2,6 @@
 id: h01m58yf
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/after-finals-standard-trends
 title: After Finals ～Standard Trends～
 published: null
 column_slug: event-coverage

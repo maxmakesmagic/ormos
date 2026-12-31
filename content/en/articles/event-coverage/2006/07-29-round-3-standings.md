@@ -2,7 +2,6 @@
 id: wzpkm3mq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-3-standings
 title: Round 3 Standings
 published: '2006-07-29'
 column_slug: event-coverage

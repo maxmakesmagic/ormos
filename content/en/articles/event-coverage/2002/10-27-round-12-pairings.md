@@ -2,7 +2,6 @@
 id: m7p72xw8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-12-pairings
 title: Round 12 Pairings
 published: '2002-10-27'
 column_slug: event-coverage

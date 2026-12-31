@@ -2,7 +2,6 @@
 id: rnhea0dw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-draft-1-feature-john-ormerod-england-david-price-united-states-steven-omahoney
 title: 'Draft 1 Feature: John Ormerod (England), David Price (United States), Steven
   O''Mahoney-Schwartz (United States)'
 published: '2015-12-16'

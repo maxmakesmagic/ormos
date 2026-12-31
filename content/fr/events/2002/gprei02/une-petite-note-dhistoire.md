@@ -2,7 +2,6 @@
 id: she7q43x
 kind: event
 lang: fr
-path: /fr/events/2002/gprei02/une-petite-note-dhistoire
 title: Une petite note d'histoire
 published: null
 column_slug: null

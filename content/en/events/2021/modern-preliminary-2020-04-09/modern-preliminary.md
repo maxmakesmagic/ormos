@@ -2,7 +2,6 @@
 id: fte2r5pg
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2020-04-09/modern-preliminary
 title: Modern Preliminary
 published: '2020-04-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5rth2xrq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsteam-finals-pictures
 title: '1999 Magic: The Gathering World ChampionshipsTeam Finals Pictures'
 published: null
 column_slug: event-coverage

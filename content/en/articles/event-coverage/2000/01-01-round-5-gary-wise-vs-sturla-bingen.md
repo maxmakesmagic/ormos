@@ -2,7 +2,6 @@
 id: kpr77p42
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-gary-wise-vs-sturla-bingen
 title: 'Round 5: Gary Wise vs. Sturla Bingen'
 published: '2000-01-01'
 column_slug: event-coverage

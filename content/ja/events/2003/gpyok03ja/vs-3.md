@@ -2,7 +2,6 @@
 id: 8gqhzakr
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03ja/vs-3
 title: '高校選手権決勝: 布施 豪嗣（開成） vs. 丸井 俊典（鶴崎工業）'
 published: null
 column_slug: null

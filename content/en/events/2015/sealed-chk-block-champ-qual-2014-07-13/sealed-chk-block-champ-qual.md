@@ -2,7 +2,6 @@
 id: 3hrnmskz
 kind: event
 lang: en
-path: /en/events/2015/sealed-chk-block-champ-qual-2014-07-13/sealed-chk-block-champ-qual
 title: Sealed CHK Block Champ Qual
 published: '2014-07-13'
 column_slug: null

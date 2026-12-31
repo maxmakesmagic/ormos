@@ -2,7 +2,6 @@
 id: 6bce93w2
 kind: event
 lang: en
-path: /en/events/2002/gptam02/round-13-adam-prokopin-vs-nick-eisel
 title: 'Round 13: Adam Prokopin vs. Nick Eisel'
 published: null
 column_slug: null

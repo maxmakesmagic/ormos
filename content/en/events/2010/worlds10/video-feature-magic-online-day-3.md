@@ -2,7 +2,6 @@
 id: 4sfnqmby
 kind: event
 lang: en
-path: /en/events/2010/worlds10/video-feature-magic-online-day-3
 title: 'Video Feature: Magic Online Day 3'
 published: '2010-12-11'
 column_slug: null

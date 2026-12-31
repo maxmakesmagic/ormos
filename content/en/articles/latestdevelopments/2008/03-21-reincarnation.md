@@ -2,7 +2,6 @@
 id: jw6ky1th
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/03-21-reincarnation
 title: Reincarnation
 published: '2008-03-21'
 column_slug: latestdevelopments

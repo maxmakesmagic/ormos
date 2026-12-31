@@ -2,7 +2,6 @@
 id: bpgvsw95
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-11-pro-tour-atlanta-round-1-rock-paper-scissors-vs-the-max-fischer-players
 title: 'Pro Tour Atlanta Round 1: Rock Paper Scissors vs. The Max Fischer Players'
 published: '2005-03-11'
 column_slug: event-coverage

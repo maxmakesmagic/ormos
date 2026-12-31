@@ -2,7 +2,6 @@
 id: 48qncyzj
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/03-05-transmute-this-artifact
 title: Transmute This Artifact
 published: '2009-03-05'
 column_slug: buildingonabudget

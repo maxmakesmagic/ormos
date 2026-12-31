@@ -2,7 +2,6 @@
 id: q9we1q7d
 kind: event
 lang: de
-path: /de/events/2010/gernat10/round-12-results
 title: Round 12 Results
 published: '2010-08-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4kbxwpxv
 kind: event
 lang: en
-path: /en/events/2002/2002regionals-s/south-regionals
 title: South Regionals
 published: null
 column_slug: null

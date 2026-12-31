@@ -2,7 +2,6 @@
 id: 0d4m3d0g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-20-semifinals-carlos-moral-vs-marcel-kachapow
 title: Semifinals - Carlos Moral vs. Marcel Kachapow
 published: '2014-01-20'
 column_slug: event-coverage

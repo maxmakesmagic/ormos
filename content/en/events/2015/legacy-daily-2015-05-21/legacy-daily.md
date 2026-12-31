@@ -2,7 +2,6 @@
 id: bj325p2x
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-05-21/legacy-daily
 title: Legacy Daily
 published: '2015-05-21'
 column_slug: null

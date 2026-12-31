@@ -2,7 +2,6 @@
 id: p7wf39ey
 kind: event
 lang: dan
-path: /dan/events/2015/gpcop15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-06-20'
 column_slug: null

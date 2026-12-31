@@ -2,7 +2,6 @@
 id: jdes2ynf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-16-video-deck-tech-white-blue-red-control-standard-with-corey-lege
 title: 'Video Deck Tech: White-blue-red Control (Standard) with Corey Lege'
 published: '2009-10-16'
 column_slug: event-coverage

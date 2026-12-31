@@ -2,7 +2,6 @@
 id: j6xpy96k
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpshi08/round-16-pairings
 title: Round 16 Pairings
 published: null
 column_slug: null

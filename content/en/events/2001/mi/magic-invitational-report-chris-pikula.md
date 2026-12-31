@@ -2,7 +2,6 @@
 id: y7askzdq
 kind: event
 lang: en
-path: /en/events/2001/mi/magic-invitational-report-chris-pikula
 title: 'Magic Invitational Report: Chris Pikula'
 published: null
 column_slug: null

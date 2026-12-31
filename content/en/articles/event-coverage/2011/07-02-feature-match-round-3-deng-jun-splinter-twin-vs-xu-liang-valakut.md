@@ -2,7 +2,6 @@
 id: aa5q1apb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-02-feature-match-round-3-deng-jun-splinter-twin-vs-xu-liang-valakut
 title: 'Feature Match: Round 3 – Deng Jun (Splinter Twin) vs. Xu Liang (Valakut)'
 published: '2011-07-02'
 column_slug: event-coverage

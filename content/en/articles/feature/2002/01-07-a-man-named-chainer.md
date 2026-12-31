@@ -2,7 +2,6 @@
 id: c4j41wj9
 kind: article
 lang: en
-path: /en/articles/feature/2002/01-07-a-man-named-chainer
 title: A Man Named Chainer
 published: '2002-01-07'
 column_slug: feature

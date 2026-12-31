@@ -2,7 +2,6 @@
 id: 5wh87124
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/preliminary-pro-tour-qualifiers-for-pro-tour-albuquerque
 title: Preliminary Pro Tour Qualifiers for Pro Tour Albuquerque
 published: null
 column_slug: event-coverage

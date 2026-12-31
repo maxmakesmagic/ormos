@@ -2,7 +2,6 @@
 id: 5wn849wd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-feature-match-round-10
 title: 'Feature Match - Round 10:'
 published: '2003-11-01'
 column_slug: event-coverage

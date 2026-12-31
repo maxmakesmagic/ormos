@@ -2,7 +2,6 @@
 id: r5h3kpzr
 kind: event
 lang: de
-path: /de/events/2003/gppra03/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

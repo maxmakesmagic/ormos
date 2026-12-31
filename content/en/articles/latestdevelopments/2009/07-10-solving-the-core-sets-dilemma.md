@@ -2,7 +2,6 @@
 id: bh4rxfnt
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/07-10-solving-the-core-sets-dilemma
 title: Solving the Core Set's Dilemma
 published: '2009-07-10'
 column_slug: latestdevelopments

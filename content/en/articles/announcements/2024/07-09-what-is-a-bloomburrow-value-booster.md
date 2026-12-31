@@ -2,7 +2,6 @@
 id: r4n6z3s5
 kind: article
 lang: en
-path: /en/articles/announcements/2024/07-09-what-is-a-bloomburrow-value-booster
 title: What Is a Bloomburrow Value Booster?
 published: '2024-07-09'
 column_slug: announcements

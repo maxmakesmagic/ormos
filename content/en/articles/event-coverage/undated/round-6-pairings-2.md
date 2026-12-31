@@ -2,7 +2,6 @@
 id: fvaen10e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-pairings-2
 title: Round 6 Pairings
 published: null
 column_slug: event-coverage

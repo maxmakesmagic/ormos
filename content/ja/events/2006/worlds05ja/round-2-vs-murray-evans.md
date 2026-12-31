@@ -2,7 +2,6 @@
 id: x78fq7x7
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-2-vs-murray-evans
 title: 'Round 2: 津村 健志（広島）vs. Murray Evans（カナダ）'
 published: null
 column_slug: null

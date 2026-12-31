@@ -2,7 +2,6 @@
 id: cv0arhr5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-10-feature-day-1-standard-metagame-breakdown
 title: 'Feature: Day 1 Standard Metagame Breakdown'
 published: '2011-02-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3645684v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-31-round-3-results
 title: Round 3 Results
 published: '2003-10-31'
 column_slug: event-coverage

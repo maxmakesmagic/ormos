@@ -2,7 +2,6 @@
 id: 8t5fbkpq
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-12-vs
 title: 'Round 12: 森田 雅彦（大阪） vs. 山口 祐一（埼玉）'
 published: null
 column_slug: null

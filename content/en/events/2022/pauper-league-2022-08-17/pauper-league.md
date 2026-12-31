@@ -2,7 +2,6 @@
 id: n1t74zmv
 kind: event
 lang: en
-path: /en/events/2022/pauper-league-2022-08-17/pauper-league
 title: Pauper League
 published: '2022-08-17'
 column_slug: null

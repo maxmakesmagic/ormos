@@ -2,7 +2,6 @@
 id: c3g7sb1j
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/04-29-a-top-8-for-the-ages
 title: A Top 8 for the Ages
 published: '2005-04-29'
 column_slug: theweekthatwas

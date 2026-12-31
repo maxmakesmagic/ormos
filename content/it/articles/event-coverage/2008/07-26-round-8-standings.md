@@ -2,7 +2,6 @@
 id: msrs675e
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-26-round-8-standings
 title: Round 8 Standings
 published: '2008-07-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ts2bg1bv
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2021-11-22/pioneer-league
 title: Pioneer League
 published: '2021-11-22'
 column_slug: null

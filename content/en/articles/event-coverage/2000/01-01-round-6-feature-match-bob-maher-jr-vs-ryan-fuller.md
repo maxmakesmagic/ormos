@@ -2,7 +2,6 @@
 id: qrgm5h3t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-feature-match-bob-maher-jr-vs-ryan-fuller
 title: 'Round 6 Feature Match: Bob Maher, Jr. vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

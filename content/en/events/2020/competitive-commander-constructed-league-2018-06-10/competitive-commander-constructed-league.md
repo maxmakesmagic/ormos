@@ -2,7 +2,6 @@
 id: 051yzd8c
 kind: event
 lang: en
-path: /en/events/2020/competitive-commander-constructed-league-2018-06-10/competitive-commander-constructed-league
 title: Competitive Commander Constructed League
 published: '2018-06-10'
 column_slug: null

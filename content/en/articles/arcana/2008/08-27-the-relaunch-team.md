@@ -2,7 +2,6 @@
 id: x0ttjc3w
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-27-the-relaunch-team
 title: The Relaunch Team
 published: '2008-08-27'
 column_slug: arcana

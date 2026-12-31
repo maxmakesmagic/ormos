@@ -2,7 +2,6 @@
 id: pzbs6asn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-eric-taylor-vs-chris-benafel
 title: 'Round 2: Eric Taylor vs. Chris Benafel'
 published: '2000-01-01'
 column_slug: event-coverage

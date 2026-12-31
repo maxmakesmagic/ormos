@@ -2,7 +2,6 @@
 id: 5rjbmgdw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/06-28-round-5-pairings
 title: Round 5 Pairings
 published: '2002-06-28'
 column_slug: event-coverage

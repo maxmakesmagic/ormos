@@ -2,7 +2,6 @@
 id: 15sww6jf
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-22-core-set-2021-prerelease-primer
 title: Core Set 2021 Prerelease Primer
 published: '2020-06-22'
 column_slug: feature

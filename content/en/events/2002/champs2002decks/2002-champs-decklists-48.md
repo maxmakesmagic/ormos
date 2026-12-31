@@ -2,7 +2,6 @@
 id: d16w4sj2
 kind: event
 lang: en
-path: /en/events/2002/champs2002decks/2002-champs-decklists-48
 title: 2002 Champs Decklists
 published: null
 column_slug: null

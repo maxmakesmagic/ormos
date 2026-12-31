@@ -2,7 +2,6 @@
 id: gxv36x3e
 kind: event
 lang: nob
-path: /nob/events/2003/gpgot03/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

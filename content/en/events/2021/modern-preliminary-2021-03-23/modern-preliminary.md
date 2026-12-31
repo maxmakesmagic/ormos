@@ -2,7 +2,6 @@
 id: 7c5mnwt4
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2021-03-23/modern-preliminary
 title: Modern Preliminary
 published: '2021-03-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 04n9rmba
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2022-01-24/pioneer-league
 title: Pioneer League
 published: '2022-01-24'
 column_slug: null

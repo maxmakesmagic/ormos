@@ -2,7 +2,6 @@
 id: d2cm8h6h
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/09-30-zendikar-on-a-budget
 title: Zendikar on a Budget
 published: '2009-09-30'
 column_slug: buildingonabudget

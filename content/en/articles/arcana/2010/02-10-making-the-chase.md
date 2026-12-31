@@ -2,7 +2,6 @@
 id: 8z3sdmmj
 kind: article
 lang: en
-path: /en/articles/arcana/2010/02-10-making-the-chase
 title: Making the Chase
 published: '2010-02-10'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: evdb6xnk
 kind: event
 lang: de
-path: /de/events/2011/gplon11/grand-prix-london-round-10-pairings
 title: Grand Prix London Round 10 Pairings
 published: '2011-05-01'
 column_slug: null

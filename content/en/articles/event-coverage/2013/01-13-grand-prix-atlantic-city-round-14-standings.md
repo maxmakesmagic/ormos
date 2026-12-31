@@ -2,7 +2,6 @@
 id: 7exmpdwt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-13-grand-prix-atlantic-city-round-14-standings
 title: Grand Prix Atlantic City Round 14 Standings
 published: '2013-01-13'
 column_slug: event-coverage

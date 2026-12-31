@@ -2,7 +2,6 @@
 id: rms4xmnf
 kind: event
 lang: en
-path: /en/events/2011/orlando12/grand-prix-orlando-2012-trials
 title: Grand Prix Orlando 2012 Trials
 published: null
 column_slug: null

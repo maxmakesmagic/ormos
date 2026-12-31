@@ -2,7 +2,6 @@
 id: a6q3bta3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-feature-match-gary-wise-canada-vs-kai-budde-germany
 title: 'Round 10 Feature Match: Gary Wise (Canada) vs. Kai Budde (Germany)'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2b9amk6d
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-12-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bjex7ypn
 kind: event
 lang: ja
-path: /ja/events/2003/ptven03/top-8-profile
 title: Top 8 Profile：鹿島彰浩
 published: null
 column_slug: null

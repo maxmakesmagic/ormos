@@ -2,7 +2,6 @@
 id: ag1mx52a
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

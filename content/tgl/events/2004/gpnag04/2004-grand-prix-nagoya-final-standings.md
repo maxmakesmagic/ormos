@@ -2,7 +2,6 @@
 id: 01asgjhm
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpnag04/2004-grand-prix-nagoya-final-standings
 title: 2004 Grand Prix Nagoya Final Standings
 published: null
 column_slug: null

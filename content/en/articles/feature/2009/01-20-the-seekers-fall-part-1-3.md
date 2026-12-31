@@ -2,7 +2,6 @@
 id: yf6kr10h
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-20-the-seekers-fall-part-1-3
 title: The Seeker's Fall, Part 1
 published: '2009-01-20'
 column_slug: feature

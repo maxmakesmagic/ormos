@@ -2,7 +2,6 @@
 id: kzcwdczv
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-17-archenemy-innistrad-highlight-duels-of-the-planeswalkers-2012-expansion
 title: Archenemy, Innistrad Highlight Duels of the Planeswalkers 2012 Expansion
 published: '2011-08-17'
 column_slug: feature

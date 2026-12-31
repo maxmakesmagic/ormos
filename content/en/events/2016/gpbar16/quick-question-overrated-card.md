@@ -2,7 +2,6 @@
 id: 2n03eage
 kind: event
 lang: en
-path: /en/events/2016/gpbar16/quick-question-overrated-card
 title: 'Quick Question: Overrated Card?'
 published: '2016-04-16'
 column_slug: null

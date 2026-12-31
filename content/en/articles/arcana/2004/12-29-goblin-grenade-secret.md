@@ -2,7 +2,6 @@
 id: xkp8rmw9
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-29-goblin-grenade-secret
 title: Goblin Grenade Secret
 published: '2004-12-29'
 column_slug: arcana

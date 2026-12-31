@@ -2,7 +2,6 @@
 id: xf9a0y4z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/city-championships-fact-sheet
 title: City Championships Fact Sheet
 published: null
 column_slug: event-coverage

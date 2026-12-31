@@ -2,7 +2,6 @@
 id: jmer6s8q
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-1-results-by-player
 title: Round 1 Results by Player
 published: '2015-12-16'
 column_slug: event-coverage

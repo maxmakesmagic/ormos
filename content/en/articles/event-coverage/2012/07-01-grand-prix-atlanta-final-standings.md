@@ -2,7 +2,6 @@
 id: 5xrk6s6v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-01-grand-prix-atlanta-final-standings
 title: Grand Prix Atlanta Final Standings
 published: '2012-07-01'
 column_slug: event-coverage

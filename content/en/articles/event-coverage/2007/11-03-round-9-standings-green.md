@@ -2,7 +2,6 @@
 id: ehp01kjs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-9-standings-green
 title: Round 9 Standings (Green)
 published: '2007-11-03'
 column_slug: event-coverage

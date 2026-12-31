@@ -2,7 +2,6 @@
 id: 9hf6vxy9
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/semifinal-antonio-del-moral-leon-blue-red-twin-vs-jelger-wiegersma-blue-red-twin
 title: 'Semifinal: Antonio Del Moral León (Blue-Red Twin) vs. Jelger Wiegersma (Blue-Red
   Twin)'
 published: '2015-02-08'

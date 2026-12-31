@@ -2,7 +2,6 @@
 id: v96va5pk
 kind: event
 lang: en
-path: /en/events/2006/playersclub/2012-pro-tour-players-club-benefits-and-limitations
 title: 2012 Pro Tour Players Club Benefits and Limitations
 published: null
 column_slug: null

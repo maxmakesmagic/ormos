@@ -2,7 +2,6 @@
 id: 7j2k0sw8
 kind: event
 lang: de
-path: /de/events/2010/gpoak10/grand-prixoakland-round-3-pairings
 title: 'Grand Prix–Oakland: Round 3 Pairings'
 published: '2010-02-13'
 column_slug: null

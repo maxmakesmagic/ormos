@@ -2,7 +2,6 @@
 id: 1wdgntrz
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/04-03-wild-cards
 title: Wild Cards
 published: '2009-04-03'
 column_slug: theweekthatwas

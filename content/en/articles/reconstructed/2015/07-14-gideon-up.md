@@ -2,7 +2,6 @@
 id: s1jh0y4v
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/07-14-gideon-up
 title: Gideon Up
 published: '2015-07-14'
 column_slug: reconstructed

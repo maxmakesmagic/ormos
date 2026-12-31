@@ -2,7 +2,6 @@
 id: 2rjm2x6e
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-san-diego-1999photo-coverage
 title: Grand Prix-San Diego 1999Photo Coverage
 published: '2000-01-01'
 column_slug: feature

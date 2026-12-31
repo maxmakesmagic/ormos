@@ -2,7 +2,6 @@
 id: tf2pbrbx
 kind: article
 lang: en
-path: /en/articles/feature/2017/07-03-hour-of-devastation-prerelease-primer
 title: Hour of Devastation Prerelease Primer
 published: '2017-07-03'
 column_slug: feature

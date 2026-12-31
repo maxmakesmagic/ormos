@@ -2,7 +2,6 @@
 id: y25gz3nk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-round-5-team-standings
 title: Round 5 Team Standings
 published: '2002-08-14'
 column_slug: event-coverage

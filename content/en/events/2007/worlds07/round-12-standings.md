@@ -2,7 +2,6 @@
 id: 1w019c9q
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

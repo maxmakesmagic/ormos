@@ -2,7 +2,6 @@
 id: f54690gv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-sideboard-team-challenge
 title: 2001 Sideboard Team Challenge
 published: '2000-01-01'
 column_slug: event-coverage

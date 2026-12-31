@@ -2,7 +2,6 @@
 id: 68knjwce
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/09-03-horobis-army
 title: Horobi’s Army
 published: '2004-09-03'
 column_slug: buildingonabudget

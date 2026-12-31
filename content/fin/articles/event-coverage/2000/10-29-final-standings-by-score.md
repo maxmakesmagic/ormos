@@ -2,7 +2,6 @@
 id: dvjh2y63
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-final-standings-by-score
 title: Final Standings (By Score)
 published: '2000-10-29'
 column_slug: event-coverage

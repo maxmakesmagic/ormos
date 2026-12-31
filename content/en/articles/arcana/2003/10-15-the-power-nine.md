@@ -2,7 +2,6 @@
 id: 1brsrwb2
 kind: article
 lang: en
-path: /en/articles/arcana/2003/10-15-the-power-nine
 title: The Power Nine
 published: '2003-10-15'
 column_slug: arcana

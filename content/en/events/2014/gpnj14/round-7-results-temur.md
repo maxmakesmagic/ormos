@@ -2,7 +2,6 @@
 id: xcse4hf4
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-7-results-temur
 title: ROUND 7 RESULTS - TEMUR
 published: '2014-11-16'
 column_slug: null

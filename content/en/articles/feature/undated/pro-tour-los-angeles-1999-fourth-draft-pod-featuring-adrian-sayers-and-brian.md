@@ -2,7 +2,6 @@
 id: 61r89q5w
 kind: article
 lang: en
-path: /en/articles/feature/undated/pro-tour-los-angeles-1999-fourth-draft-pod-featuring-adrian-sayers-and-brian
 title: 'Pro Tour-Los Angeles 1999 Fourth Draft Pod: Featuring Adrian Sayers and Brian
   Hacker'
 published: null

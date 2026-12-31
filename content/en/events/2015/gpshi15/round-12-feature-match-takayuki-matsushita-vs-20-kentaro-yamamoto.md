@@ -2,7 +2,6 @@
 id: 02gqxvhx
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/round-12-feature-match-takayuki-matsushita-vs-20-kentaro-yamamoto
 title: 'ROUND 12 FEATURE MATCH: TAKAYUKI MATSUSHITA VS. (20) KENTARO YAMAMOTO'
 published: '2015-01-11'
 column_slug: null

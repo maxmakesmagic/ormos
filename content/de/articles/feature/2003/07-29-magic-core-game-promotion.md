@@ -2,7 +2,6 @@
 id: cadh42mp
 kind: article
 lang: de
-path: /de/articles/feature/2003/07-29-magic-core-game-promotion
 title: Die Promotion zum Magic Hauptspiel!
 published: '2003-07-29'
 column_slug: feature

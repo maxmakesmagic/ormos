@@ -2,7 +2,6 @@
 id: he3rs71h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-07-round-6-results
 title: Round 6 Results
 published: '2002-09-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zmhj0ts5
 kind: article
 lang: en
-path: /en/articles/feature/1999/07-20-how-to-be-a-better-judge
 title: How to Be a Better Judge
 published: '1999-07-20'
 column_slug: feature

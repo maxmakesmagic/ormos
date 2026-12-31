@@ -2,7 +2,6 @@
 id: 4dkbr8pj
 kind: article
 lang: en
-path: /en/articles/announcements/2023/08-07-august-7-2023-banned-and-restricted-announcement
 title: August 7, 2023 Banned and Restricted Announcement
 published: '2023-08-07'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: mykrrggn
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2016/01-09-oath-of-the-gatewatch
 title: Oath of the Gatewatch
 published: '2016-01-09'
 column_slug: card-image-gallery

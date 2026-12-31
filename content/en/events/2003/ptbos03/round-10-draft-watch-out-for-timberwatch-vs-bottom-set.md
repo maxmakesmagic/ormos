@@ -2,7 +2,6 @@
 id: kgha9cw8
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/round-10-draft-watch-out-for-timberwatch-vs-bottom-set
 title: 'Round 10 Draft: Watch Out for Timberwatch vs. Bottom Set'
 published: null
 column_slug: null

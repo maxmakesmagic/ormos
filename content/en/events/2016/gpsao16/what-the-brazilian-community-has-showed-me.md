@@ -2,7 +2,6 @@
 id: ctnqhcbg
 kind: event
 lang: en
-path: /en/events/2016/gpsao16/what-the-brazilian-community-has-showed-me
 title: What the Brazilian Community Has Showed Me
 published: '2016-07-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rf0e2hw2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-20-finals-champions-betrayers-sealed-decks-with-vanguard
 title: 'Finals: Champions-Betrayers Sealed Decks with Vanguard'
 published: '2005-05-20'
 column_slug: event-coverage

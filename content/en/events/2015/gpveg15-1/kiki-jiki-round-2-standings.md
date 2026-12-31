@@ -2,7 +2,6 @@
 id: ga3g5d68
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/kiki-jiki-round-2-standings
 title: KIKI-JIKI ROUND 2 STANDINGS
 published: '2015-05-30'
 column_slug: null

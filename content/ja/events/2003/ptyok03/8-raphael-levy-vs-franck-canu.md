@@ -2,7 +2,6 @@
 id: fhnbmh57
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/8-raphael-levy-vs-franck-canu
 title: 'ラウンド 8: Raphael Levy vs. Franck Canu'
 published: null
 column_slug: null

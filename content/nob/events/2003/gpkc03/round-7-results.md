@@ -2,7 +2,6 @@
 id: rbv5k7rw
 kind: event
 lang: nob
-path: /nob/events/2003/gpkc03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

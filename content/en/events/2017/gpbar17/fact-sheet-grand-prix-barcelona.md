@@ -2,7 +2,6 @@
 id: 6d0x99q4
 kind: event
 lang: en
-path: /en/events/2017/gpbar17/fact-sheet-grand-prix-barcelona
 title: FACT SHEET GRAND PRIX BARCELONA
 published: null
 column_slug: null

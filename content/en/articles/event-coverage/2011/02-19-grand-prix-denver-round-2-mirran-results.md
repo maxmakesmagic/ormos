@@ -2,7 +2,6 @@
 id: pqc6jebf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-19-grand-prix-denver-round-2-mirran-results
 title: Grand Prix Denver Round 2 Mirran Results
 published: '2011-02-19'
 column_slug: event-coverage

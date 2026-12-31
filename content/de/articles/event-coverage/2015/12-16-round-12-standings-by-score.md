@@ -2,7 +2,6 @@
 id: 7mg478ee
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/12-16-round-12-standings-by-score
 title: Round 12 Standings (by Score)
 published: '2015-12-16'
 column_slug: event-coverage

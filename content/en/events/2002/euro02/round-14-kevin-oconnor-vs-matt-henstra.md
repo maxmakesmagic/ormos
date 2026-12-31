@@ -2,7 +2,6 @@
 id: xghpernc
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-14-kevin-oconnor-vs-matt-henstra
 title: 'Round 14: Kevin O''Connor vs. Matt Henstra'
 published: null
 column_slug: null

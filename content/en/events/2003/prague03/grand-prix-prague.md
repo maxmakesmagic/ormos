@@ -2,7 +2,6 @@
 id: 7k4wtg9f
 kind: event
 lang: en
-path: /en/events/2003/prague03/grand-prix-prague
 title: Grand Prix - Prague
 published: '2003-03-10'
 column_slug: null

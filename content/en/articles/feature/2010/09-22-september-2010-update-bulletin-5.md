@@ -2,7 +2,6 @@
 id: pn3tc38c
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-22-september-2010-update-bulletin-5
 title: September 2010 Update Bulletin
 published: '2010-09-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4m92e52r
 kind: event
 lang: en
-path: /en/events/2012/tpc12/feature-coveritlive-chat-with-luis-scott-vargas
 title: 'Feature: CoverItLive Chat with Luis-Scott Vargas'
 published: '2012-08-31'
 column_slug: null

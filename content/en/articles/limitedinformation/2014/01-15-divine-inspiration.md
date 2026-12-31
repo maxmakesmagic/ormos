@@ -2,7 +2,6 @@
 id: gq9cwwsf
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/01-15-divine-inspiration
 title: Divine Inspiration
 published: '2014-01-15'
 column_slug: limitedinformation

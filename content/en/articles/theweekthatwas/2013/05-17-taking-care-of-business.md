@@ -2,7 +2,6 @@
 id: fqstcy41
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/05-17-taking-care-of-business
 title: Taking Care of Business
 published: '2013-05-17'
 column_slug: theweekthatwas

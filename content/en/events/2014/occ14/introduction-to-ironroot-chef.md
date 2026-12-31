@@ -2,7 +2,6 @@
 id: 7yz01xty
 kind: event
 lang: en
-path: /en/events/2014/occ14/introduction-to-ironroot-chef
 title: INTRODUCTION TO IRONROOT CHEF
 published: '2014-09-13'
 column_slug: null

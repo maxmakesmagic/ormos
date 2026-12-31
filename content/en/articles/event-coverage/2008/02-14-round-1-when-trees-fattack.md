@@ -2,7 +2,6 @@
 id: fvm2ww0n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-14-round-1-when-trees-fattack
 title: 'Round 1: When Trees Fattack'
 published: '2008-02-14'
 column_slug: event-coverage

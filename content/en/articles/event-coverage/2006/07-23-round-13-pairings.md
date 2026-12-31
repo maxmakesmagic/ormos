@@ -2,7 +2,6 @@
 id: 124p4gmf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-23-round-13-pairings
 title: Round 13 Pairings
 published: '2006-07-23'
 column_slug: event-coverage

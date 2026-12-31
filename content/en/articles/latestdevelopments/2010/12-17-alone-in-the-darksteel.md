@@ -2,7 +2,6 @@
 id: 0pvbb3r5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/12-17-alone-in-the-darksteel
 title: Alone in the Darksteel
 published: '2010-12-17'
 column_slug: latestdevelopments

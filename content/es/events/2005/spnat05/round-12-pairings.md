@@ -2,7 +2,6 @@
 id: dysswz5s
 kind: event
 lang: es
-path: /es/events/2005/spnat05/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

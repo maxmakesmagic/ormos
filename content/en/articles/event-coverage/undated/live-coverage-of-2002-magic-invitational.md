@@ -2,7 +2,6 @@
 id: aw4a2yg0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2002-magic-invitational
 title: Live Coverage of 2002 Magic Invitational
 published: null
 column_slug: event-coverage

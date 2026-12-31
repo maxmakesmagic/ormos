@@ -2,7 +2,6 @@
 id: g6v46p6f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/lifetime-pro-points
 title: Lifetime Pro Points
 published: null
 column_slug: event-coverage

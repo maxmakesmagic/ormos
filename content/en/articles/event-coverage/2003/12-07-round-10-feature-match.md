@@ -2,7 +2,6 @@
 id: y4e7axqw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-round-10-feature-match
 title: 'Round 10 Feature Match:'
 published: '2003-12-07'
 column_slug: event-coverage

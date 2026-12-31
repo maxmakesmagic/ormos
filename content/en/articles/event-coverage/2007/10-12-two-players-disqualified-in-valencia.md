@@ -2,7 +2,6 @@
 id: tsmf0eqf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-12-two-players-disqualified-in-valencia
 title: Two Players Disqualified in Valencia
 published: '2007-10-12'
 column_slug: event-coverage

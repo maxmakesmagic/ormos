@@ -2,7 +2,6 @@
 id: c8h2qekz
 kind: event
 lang: en
-path: /en/events/2014/manchester14/grand-prix-manchester-event-information
 title: Grand Prix Manchester Event Information
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3r1kdba5
 kind: event
 lang: de
-path: /de/events/2013/gputr13/grand-prix-utrecht-round-5-blue-results
 title: Grand Prix Utrecht Round 5 Blue Results
 published: '2013-03-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rac2j3rg
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-5-standings-5
 title: Round 5 Standings
 published: null
 column_slug: null

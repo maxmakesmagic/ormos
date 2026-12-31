@@ -2,7 +2,6 @@
 id: h68zyyk6
 kind: event
 lang: en
-path: /en/events/2010/m11gameday/magic-2011-game-day-ongkecos-hobby-shoppe-manila-philippines
 title: 'Magic 2011 Game Day: Ongkeco''s Hobby Shoppe, Manila, Philippines'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: n2dj4xdq
 kind: event
 lang: en
-path: /en/events/2016/gppor16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-08-09'
 column_slug: null

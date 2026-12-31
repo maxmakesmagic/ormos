@@ -2,7 +2,6 @@
 id: a088y2a5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-30-grand-prix-melbourne-round-4-standings
 title: Grand Prix Melbourne Round 4 Standings
 published: '2012-03-30'
 column_slug: event-coverage

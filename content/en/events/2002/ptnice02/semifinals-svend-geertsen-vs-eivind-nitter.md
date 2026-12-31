@@ -2,7 +2,6 @@
 id: xwmpfjke
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/semifinals-svend-geertsen-vs-eivind-nitter
 title: 'Semifinals: Svend Geertsen vs. Eivind Nitter'
 published: null
 column_slug: null

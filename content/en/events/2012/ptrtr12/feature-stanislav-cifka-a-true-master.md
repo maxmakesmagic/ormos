@@ -2,7 +2,6 @@
 id: zsb94z82
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/feature-stanislav-cifka-a-true-master
 title: 'Feature: Stanislav Cifka, A True Master'
 published: '2012-10-20'
 column_slug: null

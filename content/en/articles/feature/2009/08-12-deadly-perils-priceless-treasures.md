@@ -2,7 +2,6 @@
 id: jyh1qjqb
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-12-deadly-perils-priceless-treasures
 title: Deadly Perils, Priceless Treasures
 published: '2009-08-12'
 column_slug: feature

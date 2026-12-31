@@ -2,7 +2,6 @@
 id: r617nw3k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-8-pairings-by-player
 title: Round 8 Pairings (By Player)
 published: '2015-09-02'
 column_slug: event-coverage

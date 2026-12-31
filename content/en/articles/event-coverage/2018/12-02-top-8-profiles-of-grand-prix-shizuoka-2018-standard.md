@@ -2,7 +2,6 @@
 id: bgxz3vrb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/12-02-top-8-profiles-of-grand-prix-shizuoka-2018-standard
 title: Top 8 Profiles of Grand Prix Shizuoka 2018 (Standard)
 published: '2018-12-02'
 column_slug: event-coverage

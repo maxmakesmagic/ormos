@@ -2,7 +2,6 @@
 id: g42e8p7h
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-05-the-returned
 title: The Returned
 published: '2013-12-05'
 column_slug: daily-deck

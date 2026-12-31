@@ -2,7 +2,6 @@
 id: kb79f6ft
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/05-15-round-10-standings
 title: Round 10 Standings
 published: '2004-05-15'
 column_slug: event-coverage

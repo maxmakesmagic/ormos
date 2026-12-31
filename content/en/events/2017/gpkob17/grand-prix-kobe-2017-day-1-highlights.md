@@ -2,7 +2,6 @@
 id: asx9ab3a
 kind: event
 lang: en
-path: /en/events/2017/gpkob17/grand-prix-kobe-2017-day-1-highlights
 title: Grand Prix Kobe 2017 Day 1 Highlights
 published: '2017-05-27'
 column_slug: null

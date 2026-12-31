@@ -2,7 +2,6 @@
 id: c7hwt8vd
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2019/05-02-war-of-the-spark-draft-first-picks
 title: War of the Spark Draft First Picks
 published: '2019-05-02'
 column_slug: how-to-play-limited

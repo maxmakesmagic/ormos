@@ -2,7 +2,6 @@
 id: qq4gdze3
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-5-pairings-by-team
 title: Round 5 Pairings (by Team)
 published: '2015-12-30'
 column_slug: feature

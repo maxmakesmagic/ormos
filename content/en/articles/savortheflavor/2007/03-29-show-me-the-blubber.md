@@ -2,7 +2,6 @@
 id: 8meaax72
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/03-29-show-me-the-blubber
 title: Show me the Blubber
 published: '2007-03-29'
 column_slug: savortheflavor

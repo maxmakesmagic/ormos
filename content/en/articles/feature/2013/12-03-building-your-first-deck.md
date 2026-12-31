@@ -2,7 +2,6 @@
 id: 04aa3w8k
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-03-building-your-first-deck
 title: Building Your First Deck
 published: '2013-12-03'
 column_slug: feature

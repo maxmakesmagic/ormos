@@ -2,7 +2,6 @@
 id: rgv617ey
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/04-03-grand-prixhouston-round-2-results
 title: 'Grand Prix–Houston: Round 2 Results'
 published: '2010-04-03'
 column_slug: event-coverage

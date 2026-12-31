@@ -2,7 +2,6 @@
 id: tnvjqqr5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-round-1-nicolai-herzog-vs-diego-ostrovich
 title: 'Round 1: Nicolai Herzog vs. Diego Ostrovich'
 published: '2003-03-21'
 column_slug: event-coverage

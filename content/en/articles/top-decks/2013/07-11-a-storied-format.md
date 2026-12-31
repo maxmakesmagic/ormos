@@ -2,7 +2,6 @@
 id: cxns27ta
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/07-11-a-storied-format
 title: A Storied Format
 published: '2013-07-11'
 column_slug: top-decks

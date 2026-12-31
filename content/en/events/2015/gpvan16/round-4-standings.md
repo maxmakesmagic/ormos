@@ -2,7 +2,6 @@
 id: rsvy1s51
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-01-30'
 column_slug: null

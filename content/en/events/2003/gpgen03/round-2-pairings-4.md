@@ -2,7 +2,6 @@
 id: nedj4w32
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/round-2-pairings-4
 title: Round 2 Pairings
 published: null
 column_slug: null

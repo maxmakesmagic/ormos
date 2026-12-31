@@ -2,7 +2,6 @@
 id: t4na5nxz
 kind: event
 lang: en
-path: /en/events/2005/honolulu06/2006-pro-tourhonolulu-side-events
 title: 2006 Pro Tour–Honolulu Side Events
 published: null
 column_slug: null

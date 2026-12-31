@@ -2,7 +2,6 @@
 id: xds7tt0k
 kind: event
 lang: en
-path: /en/events/2020/modern-super-qualifier-2020-06-02/modern-super-qualifier
 title: Modern Super Qualifier
 published: '2020-06-02'
 column_slug: null

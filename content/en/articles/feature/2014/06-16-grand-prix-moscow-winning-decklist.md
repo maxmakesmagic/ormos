@@ -2,7 +2,6 @@
 id: p52d38se
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-16-grand-prix-moscow-winning-decklist
 title: Grand Prix Moscow Winning Decklist
 published: '2014-06-16'
 column_slug: feature

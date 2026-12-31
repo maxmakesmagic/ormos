@@ -2,7 +2,6 @@
 id: 7jj082mg
 kind: article
 lang: en
-path: /en/articles/arcana/2006/01-06-wallpaper-of-the-week-hunted-troll
 title: 'Wallpaper of the Week: Hunted Troll'
 published: '2006-01-06'
 column_slug: arcana

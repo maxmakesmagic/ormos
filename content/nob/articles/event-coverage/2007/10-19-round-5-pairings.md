@@ -2,7 +2,6 @@
 id: bd33raew
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/10-19-round-5-pairings
 title: Round 5 Pairings
 published: '2007-10-19'
 column_slug: event-coverage

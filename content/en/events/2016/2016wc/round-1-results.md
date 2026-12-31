@@ -2,7 +2,6 @@
 id: b59jc3cd
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-09-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: prsdp3vh
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/03-10-round-2-pairings
 title: Round 2 Pairings
 published: '2007-03-10'
 column_slug: event-coverage

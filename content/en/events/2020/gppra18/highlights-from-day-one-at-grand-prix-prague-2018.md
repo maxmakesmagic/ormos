@@ -2,7 +2,6 @@
 id: jhv8kdsw
 kind: event
 lang: en
-path: /en/events/2020/gppra18/highlights-from-day-one-at-grand-prix-prague-2018
 title: Highlights from Day One at Grand Prix Prague 2018
 published: '2018-08-25'
 column_slug: null

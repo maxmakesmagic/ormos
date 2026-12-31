@@ -2,7 +2,6 @@
 id: 4j99d9je
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-15-fantasy-pro-tour-avacyn-restored-results
 title: Fantasy Pro Tour Avacyn Restored Results
 published: '2012-05-15'
 column_slug: arcana

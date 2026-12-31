@@ -2,7 +2,6 @@
 id: 4r8kcq40
 kind: event
 lang: en
-path: /en/events/2011/gpmon11/grand-prix-montreal-round-3-sorin-results
 title: Grand Prix Montreal Round 3 "Sorin" Results
 published: '2011-09-17'
 column_slug: null

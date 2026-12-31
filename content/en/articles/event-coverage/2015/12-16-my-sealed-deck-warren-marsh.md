@@ -2,7 +2,6 @@
 id: 23q228em
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-my-sealed-deck-warren-marsh
 title: My Sealed Deck - Warren Marsh
 published: '2015-12-16'
 column_slug: event-coverage

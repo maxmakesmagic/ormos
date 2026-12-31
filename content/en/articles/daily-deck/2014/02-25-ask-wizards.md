@@ -2,7 +2,6 @@
 id: q6c1q4rb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-25-ask-wizards
 title: Ask Wizards
 published: '2014-02-25'
 column_slug: daily-deck

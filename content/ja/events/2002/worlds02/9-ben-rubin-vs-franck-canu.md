@@ -2,7 +2,6 @@
 id: z2gt26a8
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/9-ben-rubin-vs-franck-canu
 title: 'ラウンド 9: Ben Rubin vs Franck Canu'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9f033v2w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/12-08-grand-prix-toronto-round-10-pairings
 title: Grand Prix Toronto Round 10 Pairings
 published: '2012-12-08'
 column_slug: event-coverage

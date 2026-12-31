@@ -2,7 +2,6 @@
 id: qpbz94x5
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/top-8-players-of-protour-dragons-maze
 title: Top 8 Players of ProTour Dragon's Maze
 published: '2013-05-18'
 column_slug: null

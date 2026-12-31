@@ -2,7 +2,6 @@
 id: jvcw9bwg
 kind: event
 lang: en
-path: /en/events/2010/gppor10/juza-reigns-in-northwest
 title: Juza Reigns in Northwest
 published: '2010-09-12'
 column_slug: null

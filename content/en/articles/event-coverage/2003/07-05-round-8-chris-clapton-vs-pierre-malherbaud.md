@@ -2,7 +2,6 @@
 id: 72rqsngj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-05-round-8-chris-clapton-vs-pierre-malherbaud
 title: 'Round 8: Chris Clapton vs. Pierre Malherbaud'
 published: '2003-07-05'
 column_slug: event-coverage

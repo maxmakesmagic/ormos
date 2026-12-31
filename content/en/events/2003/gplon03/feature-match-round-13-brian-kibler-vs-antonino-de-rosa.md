@@ -2,7 +2,6 @@
 id: yn6qtmsw
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-13-brian-kibler-vs-antonino-de-rosa
 title: 'Feature Match Round 13: Brian Kibler vs. Antonino De Rosa'
 published: null
 column_slug: null

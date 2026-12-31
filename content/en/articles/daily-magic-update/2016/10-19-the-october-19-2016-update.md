@@ -2,7 +2,6 @@
 id: qv65y8t7
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/10-19-the-october-19-2016-update
 title: The October 19, 2016 Update
 published: '2016-10-19'
 column_slug: daily-magic-update

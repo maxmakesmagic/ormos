@@ -2,7 +2,6 @@
 id: dt7pcxrj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-ben-seck-vs-ryan-fuller
 title: 'Round 8: Ben Seck vs. Ryan Fuller'
 published: null
 column_slug: event-coverage

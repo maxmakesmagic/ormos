@@ -2,7 +2,6 @@
 id: fjft8h5b
 kind: event
 lang: en
-path: /en/events/2003/pittsburgh03/grand-prix-pittsburgh-trial-schedule
 title: Grand Prix - Pittsburgh Trial Schedule
 published: null
 column_slug: null

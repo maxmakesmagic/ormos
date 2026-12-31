@@ -2,7 +2,6 @@
 id: vwe9619m
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/03-25-singapore-swing
 title: Singapore Swing
 published: '2005-03-25'
 column_slug: theweekthatwas

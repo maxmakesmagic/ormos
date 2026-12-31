@@ -2,7 +2,6 @@
 id: d1jkc3z3
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-20-vs
 title: 'Round 20: 日本代表 vs. ポルトガル代表'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: scq6758h
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-04-11'
 column_slug: null

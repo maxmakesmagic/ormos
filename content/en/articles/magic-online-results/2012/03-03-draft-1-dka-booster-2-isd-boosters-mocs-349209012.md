@@ -2,7 +2,6 @@
 id: 8n5v4wyt
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/03-03-draft-1-dka-booster-2-isd-boosters-mocs-349209012
 title: 'Draft 1 DKA booster, 2 ISD boosters MOCS #349209012'
 published: '2012-03-03'
 column_slug: magic-online-results

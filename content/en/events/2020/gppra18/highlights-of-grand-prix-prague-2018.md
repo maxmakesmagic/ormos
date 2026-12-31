@@ -2,7 +2,6 @@
 id: pvvmv6m0
 kind: event
 lang: en
-path: /en/events/2020/gppra18/highlights-of-grand-prix-prague-2018
 title: Highlights of Grand Prix Prague 2018
 published: '2018-08-26'
 column_slug: null

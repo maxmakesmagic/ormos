@@ -2,7 +2,6 @@
 id: r6j4gg38
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-31-what-to-watch-for
 title: What to Watch For
 published: '2003-10-31'
 column_slug: event-coverage

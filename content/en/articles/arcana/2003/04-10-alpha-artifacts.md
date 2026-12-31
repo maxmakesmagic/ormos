@@ -2,7 +2,6 @@
 id: nn0kwc3p
 kind: article
 lang: en
-path: /en/articles/arcana/2003/04-10-alpha-artifacts
 title: Alpha artifacts
 published: '2003-04-10'
 column_slug: arcana

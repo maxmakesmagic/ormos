@@ -2,7 +2,6 @@
 id: tef1wzhe
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-1-standings
 title: Japan National Championship Round 1 Standings
 published: '2011-07-16'
 column_slug: null

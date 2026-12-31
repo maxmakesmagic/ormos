@@ -2,7 +2,6 @@
 id: ggjg9ypa
 kind: event
 lang: nob
-path: /nob/events/2016/gpman16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-05-28'
 column_slug: null

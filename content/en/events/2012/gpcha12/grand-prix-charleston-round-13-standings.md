@@ -2,7 +2,6 @@
 id: 9msk81wv
 kind: event
 lang: en
-path: /en/events/2012/gpcha12/grand-prix-charleston-round-13-standings
 title: Grand Prix Charleston Round 13 Standings
 published: '2012-11-17'
 column_slug: null

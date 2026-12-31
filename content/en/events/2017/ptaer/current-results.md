@@ -2,7 +2,6 @@
 id: y1dcft38
 kind: event
 lang: en
-path: /en/events/2017/ptaer/current-results
 title: Current Results
 published: '2017-02-03'
 column_slug: null

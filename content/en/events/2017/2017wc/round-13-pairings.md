@@ -2,7 +2,6 @@
 id: 07ss62yh
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-10-07'
 column_slug: null

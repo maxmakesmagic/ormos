@@ -2,7 +2,6 @@
 id: r4503qcy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-12-day-2-country-breakdown
 title: Day 2 Country Breakdown
 published: '2006-11-12'
 column_slug: event-coverage

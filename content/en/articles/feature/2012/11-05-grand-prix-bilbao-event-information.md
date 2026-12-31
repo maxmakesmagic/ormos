@@ -2,7 +2,6 @@
 id: 75wddhha
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-05-grand-prix-bilbao-event-information
 title: Grand Prix Bilbao Event Information
 published: '2012-11-05'
 column_slug: feature

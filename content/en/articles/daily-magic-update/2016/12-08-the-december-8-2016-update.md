@@ -2,7 +2,6 @@
 id: 4g637cve
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/12-08-the-december-8-2016-update
 title: The December 8, 2016 Update
 published: '2016-12-08'
 column_slug: daily-magic-update

@@ -2,7 +2,6 @@
 id: 8hd8vn2b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-feature-match-pat-chapin-vs-dave-williams
 title: 'Round 3 Feature Match: Pat Chapin vs. Dave Williams'
 published: '2000-01-01'
 column_slug: event-coverage

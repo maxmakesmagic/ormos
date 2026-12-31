@@ -2,7 +2,6 @@
 id: 4pbwe1ms
 kind: event
 lang: sna
-path: /sna/events/2020/gpsha17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-11-12'
 column_slug: null

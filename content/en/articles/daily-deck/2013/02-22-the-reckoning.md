@@ -2,7 +2,6 @@
 id: 6jn2xwvx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/02-22-the-reckoning
 title: The Reckoning
 published: '2013-02-22'
 column_slug: daily-deck

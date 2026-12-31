@@ -2,7 +2,6 @@
 id: j30mc1ts
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

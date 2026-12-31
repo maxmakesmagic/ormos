@@ -2,7 +2,6 @@
 id: n4szsgq2
 kind: event
 lang: en
-path: /en/events/2021/sealed-m15-block-ptq-2014-09-22/sealed-m15-block-ptq
 title: Sealed M15 Block PTQ
 published: '2014-09-22'
 column_slug: null

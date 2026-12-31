@@ -2,7 +2,6 @@
 id: k7mybmwy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-13-results-by-table-7
 title: Round 13 Results (by Table)
 published: '2015-12-16'
 column_slug: event-coverage

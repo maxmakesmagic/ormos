@@ -2,7 +2,6 @@
 id: vxxe2pd1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-02-grand-prix-auckland-2012-round-4-pairings
 title: Grand Prix Auckland 2012 Round 4 Pairings
 published: '2012-11-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 72y32cfn
 kind: event
 lang: jav
-path: /jav/events/2016/gptai16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-06-25'
 column_slug: null

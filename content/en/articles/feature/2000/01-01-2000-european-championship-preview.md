@@ -2,7 +2,6 @@
 id: sz55gjsg
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-2000-european-championship-preview
 title: 2000 European Championship Preview
 published: '2000-01-01'
 column_slug: feature

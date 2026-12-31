@@ -2,7 +2,6 @@
 id: yhen25vb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-deck-tech-red-zone-2k2
 title: 'Deck Tech: Red Zone 2K2'
 published: '2002-08-14'
 column_slug: event-coverage

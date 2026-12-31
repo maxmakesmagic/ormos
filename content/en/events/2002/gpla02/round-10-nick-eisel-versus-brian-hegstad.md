@@ -2,7 +2,6 @@
 id: j9ajsev8
 kind: event
 lang: en
-path: /en/events/2002/gpla02/round-10-nick-eisel-versus-brian-hegstad
 title: 'Round 10: Nick Eisel versus Brian Hegstad'
 published: null
 column_slug: null

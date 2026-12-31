@@ -2,7 +2,6 @@
 id: mcj1bq9j
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2014-12-02'
 column_slug: null

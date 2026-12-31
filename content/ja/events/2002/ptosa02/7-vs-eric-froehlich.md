@@ -2,7 +2,6 @@
 id: rdms9wyp
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/7-vs-eric-froehlich
 title: 'ラウンド 7: 藤田剛史vs. Eric Froehlich'
 published: null
 column_slug: null

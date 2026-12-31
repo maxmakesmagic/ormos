@@ -2,7 +2,6 @@
 id: 6nvs6atn
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-15-khans-of-tarkir-ptq-glen-burnie-md
 title: Khans of Tarkir PTQ Glen Burnie, MD
 published: '2014-08-15'
 column_slug: feature

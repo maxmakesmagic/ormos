@@ -2,7 +2,6 @@
 id: j9w9hnkr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/player-and-rookie-of-the-year-winners-2
 title: PLAYER AND ROOKIE OF THE YEAR WINNERS
 published: null
 column_slug: event-coverage

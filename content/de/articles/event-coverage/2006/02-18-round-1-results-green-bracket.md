@@ -2,7 +2,6 @@
 id: r1aagtj0
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-18-round-1-results-green-bracket
 title: 'Round 1: Results (Green Bracket)'
 published: '2006-02-18'
 column_slug: event-coverage

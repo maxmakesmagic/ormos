@@ -2,7 +2,6 @@
 id: skz606n9
 kind: event
 lang: es
-path: /es/events/2017/gppoa17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-03-19'
 column_slug: null

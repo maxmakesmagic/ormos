@@ -2,7 +2,6 @@
 id: 59fzxedd
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/08-15-round-1-standings
 title: Round 1 Standings
 published: '2008-08-15'
 column_slug: event-coverage

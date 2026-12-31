@@ -2,7 +2,6 @@
 id: bk9p0s1t
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/07-12-meet-the-new-magic-online
 title: Meet the New Magic Online
 published: '2012-07-12'
 column_slug: magiconline

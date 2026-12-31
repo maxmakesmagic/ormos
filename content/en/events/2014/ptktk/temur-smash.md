@@ -2,7 +2,6 @@
 id: 4pdtpxag
 kind: event
 lang: en
-path: /en/events/2014/ptktk/temur-smash
 title: TEMUR – SMASH!
 published: '2014-10-11'
 column_slug: null

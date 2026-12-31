@@ -2,7 +2,6 @@
 id: 3bm0583b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-round-four-feature-match-mario-pascoli-ita-vs-guy-joulin-fra
 title: 'Round Four Feature Match: Mario Pascoli (ITA) vs.Guy Joulin (FRA)'
 published: '2003-09-13'
 column_slug: event-coverage

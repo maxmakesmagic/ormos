@@ -2,7 +2,6 @@
 id: jhys2zmk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-15-week-in-review-november-10-16
 title: 'Week in Review: November 10-16'
 published: '2002-11-15'
 column_slug: event-coverage

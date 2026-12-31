@@ -2,7 +2,6 @@
 id: c46f1dyj
 kind: article
 lang: en
-path: /en/articles/arcana/2007/02-20-extirpate-sketches
 title: Extirpate Sketches
 published: '2007-02-20'
 column_slug: arcana

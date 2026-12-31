@@ -2,7 +2,6 @@
 id: s2w2zc3h
 kind: article
 lang: en
-path: /en/articles/feature/undated/selecting-eighth-edition
 title: Selecting Eighth Edition
 published: null
 column_slug: feature

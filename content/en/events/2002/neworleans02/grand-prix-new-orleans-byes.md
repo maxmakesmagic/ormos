@@ -2,7 +2,6 @@
 id: 9b6ydhx8
 kind: event
 lang: en
-path: /en/events/2002/neworleans02/grand-prix-new-orleans-byes
 title: Grand Prix New Orleans Byes
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wwkc1p68
 kind: article
 lang: en
-path: /en/articles/2015-wmcq-top-8-decklists/2015/08-23-spring-hill-australia
 title: Spring Hill, Australia
 published: '2015-08-23'
 column_slug: 2015-wmcq-top-8-decklists

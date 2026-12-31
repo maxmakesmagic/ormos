@@ -2,7 +2,6 @@
 id: qcaj43t5
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/8-christophe-haim-vs-pierre-malherbaud
 title: 'ラウンド 8: Christophe Haim vs. Pierre Malherbaud'
 published: null
 column_slug: null

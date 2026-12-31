@@ -2,7 +2,6 @@
 id: 30rcycha
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2004/03-07-round-12-standings
 title: Round 12 Standings
 published: '2004-03-07'
 column_slug: event-coverage

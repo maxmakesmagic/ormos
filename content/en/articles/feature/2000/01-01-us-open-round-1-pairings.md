@@ -2,7 +2,6 @@
 id: zjwf1x6g
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-us-open-round-1-pairings
 title: US Open Round 1 Pairings
 published: '2000-01-01'
 column_slug: feature

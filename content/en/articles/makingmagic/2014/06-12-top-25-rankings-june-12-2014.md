@@ -2,7 +2,6 @@
 id: jkdwwrhd
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/06-12-top-25-rankings-june-12-2014
 title: 'Top 25 Rankings: June 12, 2014'
 published: '2014-06-12'
 column_slug: makingmagic

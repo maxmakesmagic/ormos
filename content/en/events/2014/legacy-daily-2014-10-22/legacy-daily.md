@@ -2,7 +2,6 @@
 id: 436vrwnt
 kind: event
 lang: en
-path: /en/events/2014/legacy-daily-2014-10-22/legacy-daily
 title: Legacy Daily
 published: '2014-10-22'
 column_slug: null

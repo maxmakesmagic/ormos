@@ -2,7 +2,6 @@
 id: wbpn2tqg
 kind: event
 lang: en
-path: /en/events/2013/ptthe/top-5-cards-of-pro-tour-theros
 title: Top 5 Cards of Pro Tour Theros
 published: '2013-10-13'
 column_slug: null

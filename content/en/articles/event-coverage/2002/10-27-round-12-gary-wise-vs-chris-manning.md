@@ -2,7 +2,6 @@
 id: ccz4vd1j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-12-gary-wise-vs-chris-manning
 title: 'Round 12: Gary Wise vs. Chris Manning'
 published: '2002-10-27'
 column_slug: event-coverage

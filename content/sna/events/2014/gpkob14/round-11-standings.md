@@ -2,7 +2,6 @@
 id: 3j5rsad3
 kind: event
 lang: sna
-path: /sna/events/2014/gpkob14/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2014-08-24'
 column_slug: null

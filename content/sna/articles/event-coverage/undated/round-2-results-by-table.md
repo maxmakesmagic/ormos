@@ -2,7 +2,6 @@
 id: g65bakzb
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-2-results-by-table
 title: Round 2 Results (by Table)
 published: null
 column_slug: event-coverage

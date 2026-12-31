@@ -2,7 +2,6 @@
 id: 6b06ns5f
 kind: event
 lang: jav
-path: /jav/events/2012/gpkl12/grand-prix-kuala-lumpur-round-3-results
 title: Grand Prix Kuala Lumpur Round 3 Results
 published: '2012-03-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jzfqjfa6
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-27-quarterfinals-cheng-tung-yi-vs-steven-dirga-setya
 title: 'Quarterfinals: Cheng Tung-Yi vs. Steven Dirga Setya'
 published: '2014-07-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8vgxg6q3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-09-decklists-the-top-4-team-decks
 title: 'Decklists: The Top 4 Team Decks'
 published: '2006-04-09'
 column_slug: event-coverage

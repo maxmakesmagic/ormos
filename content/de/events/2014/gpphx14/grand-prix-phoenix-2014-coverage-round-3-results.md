@@ -2,7 +2,6 @@
 id: wg055mrm
 kind: event
 lang: de
-path: /de/events/2014/gpphx14/grand-prix-phoenix-2014-coverage-round-3-results
 title: Grand Prix Phoenix 2014 Coverage Round 3 Results
 published: '2014-04-05'
 column_slug: null

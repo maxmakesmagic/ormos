@@ -2,7 +2,6 @@
 id: h2dmnc9f
 kind: event
 lang: en
-path: /en/events/2016/2016wc/standings-by-format
 title: Standings By Format
 published: '2016-09-04'
 column_slug: null

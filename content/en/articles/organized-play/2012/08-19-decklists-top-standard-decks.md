@@ -2,7 +2,6 @@
 id: w23qd6hf
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-19-decklists-top-standard-decks
 title: 'Decklists: Top Standard Decks'
 published: '2012-08-19'
 column_slug: organized-play

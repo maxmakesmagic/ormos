@@ -2,7 +2,6 @@
 id: srmpfpwa
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/draft-report-re-elect-gore-vs-aquamoebas-anonymous
 title: 'Draft Report: Re-Elect Gore vs. Aquamoebas Anonymous'
 published: null
 column_slug: null

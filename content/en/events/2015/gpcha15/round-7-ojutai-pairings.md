@@ -2,7 +2,6 @@
 id: rtt9fa8w
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-7-ojutai-pairings
 title: ROUND 7 OJUTAI PAIRINGS
 published: '2015-06-13'
 column_slug: null

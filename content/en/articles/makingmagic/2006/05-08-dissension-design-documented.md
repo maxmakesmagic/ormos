@@ -2,7 +2,6 @@
 id: kwa1b26p
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/05-08-dissension-design-documented
 title: Dissension Design Documented
 published: '2006-05-08'
 column_slug: makingmagic

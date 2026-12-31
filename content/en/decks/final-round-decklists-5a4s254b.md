@@ -2,7 +2,6 @@
 id: 5a4s254b
 kind: deck
 lang: en
-path: /en/decks/final-round-decklists-5a4s254b
 title: Final Round Decklists
 published: 2015-02-02
 event_code: null

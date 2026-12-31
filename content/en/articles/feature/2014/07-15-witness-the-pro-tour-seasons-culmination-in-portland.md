@@ -2,7 +2,6 @@
 id: ymc2j5sk
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-15-witness-the-pro-tour-seasons-culmination-in-portland
 title: Witness the Pro Tour Season's Culmination in Portland
 published: '2014-07-15'
 column_slug: feature

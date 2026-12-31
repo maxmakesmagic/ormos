@@ -2,7 +2,6 @@
 id: tnqrmfpt
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-6-feature-match-simic-mirror-hurts-the-brain
 title: 'Round 6 Feature Match: Simic Mirror Hurts the Brain'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rk9z08f5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/a-legacy-is-established
 title: A Legacy is Established!
 published: null
 column_slug: event-coverage

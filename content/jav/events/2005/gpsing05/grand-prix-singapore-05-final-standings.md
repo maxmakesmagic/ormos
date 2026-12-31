@@ -2,7 +2,6 @@
 id: pcpq5t9b
 kind: event
 lang: jav
-path: /jav/events/2005/gpsing05/grand-prix-singapore-05-final-standings
 title: Grand Prix Singapore 05 - Final Standings
 published: null
 column_slug: null

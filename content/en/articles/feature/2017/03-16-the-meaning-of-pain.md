@@ -2,7 +2,6 @@
 id: 9zp1xvms
 kind: article
 lang: en
-path: /en/articles/feature/2017/03-16-the-meaning-of-pain
 title: The Meaning of Pain
 published: '2017-03-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: cbm9fyb0
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/06-29-hour-of-devastation-comes-to-magic-online-july-10
 title: Hour of Devastation comes to Magic Online July 10!
 published: '2017-06-29'
 column_slug: magiconline

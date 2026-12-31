@@ -2,7 +2,6 @@
 id: r2fpceny
 kind: event
 lang: en
-path: /en/events/2019/2019mc4/all-mythic-championship-iv-modern-decklists
 title: All Mythic Championship IV Modern Decklists
 published: '2019-07-26'
 column_slug: null

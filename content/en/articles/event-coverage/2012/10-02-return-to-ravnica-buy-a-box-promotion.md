@@ -2,7 +2,6 @@
 id: f4ng37eh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-02-return-to-ravnica-buy-a-box-promotion
 title: Return to Ravnica Buy a Box Promotion
 published: '2012-10-02'
 column_slug: event-coverage

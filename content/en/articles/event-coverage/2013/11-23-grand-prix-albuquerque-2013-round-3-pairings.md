@@ -2,7 +2,6 @@
 id: 6j75mr9s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-23-grand-prix-albuquerque-2013-round-3-pairings
 title: Grand Prix Albuquerque 2013 Round 3 Pairings
 published: '2013-11-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ktn0ta1b
 kind: event
 lang: en
-path: /en/events/2004/gpsen04/deck-tech
 title: 'Deck Tech:'
 published: null
 column_slug: null

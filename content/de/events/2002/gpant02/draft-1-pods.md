@@ -2,7 +2,6 @@
 id: cj8jrfq5
 kind: event
 lang: de
-path: /de/events/2002/gpant02/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

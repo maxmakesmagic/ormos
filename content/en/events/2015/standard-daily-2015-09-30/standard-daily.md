@@ -2,7 +2,6 @@
 id: 0tgmk92r
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-09-30/standard-daily
 title: Standard Daily
 published: '2015-09-30'
 column_slug: null

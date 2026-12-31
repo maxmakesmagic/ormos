@@ -2,7 +2,6 @@
 id: 28a4gw5s
 kind: event
 lang: en
-path: /en/events/2007/ptval07/pro-tourvalencia-blog
 title: Pro Tour–Valencia Blog
 published: null
 column_slug: null

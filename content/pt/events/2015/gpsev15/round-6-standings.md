@@ -2,7 +2,6 @@
 id: 3wv6n36q
 kind: event
 lang: pt
-path: /pt/events/2015/gpsev15/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-02-14'
 column_slug: null

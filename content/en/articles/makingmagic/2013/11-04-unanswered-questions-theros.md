@@ -2,7 +2,6 @@
 id: j67tp9wc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/11-04-unanswered-questions-theros
 title: 'Unanswered Questions: Theros'
 published: '2013-11-04'
 column_slug: makingmagic

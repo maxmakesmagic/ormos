@@ -2,7 +2,6 @@
 id: gy7qfyc7
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/10-28-round-3-standings
 title: Round 3 Standings
 published: '2005-10-28'
 column_slug: event-coverage

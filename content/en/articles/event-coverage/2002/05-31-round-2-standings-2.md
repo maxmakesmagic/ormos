@@ -2,7 +2,6 @@
 id: gfncxw6c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-2-standings-2
 title: Round 2 Standings
 published: '2002-05-31'
 column_slug: event-coverage

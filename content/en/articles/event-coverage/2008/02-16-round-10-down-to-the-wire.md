@@ -2,7 +2,6 @@
 id: cp7v4gxc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-16-round-10-down-to-the-wire
 title: 'Round 10: Down to the Wire'
 published: '2008-02-16'
 column_slug: event-coverage

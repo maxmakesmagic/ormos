@@ -2,7 +2,6 @@
 id: x5agmfrv
 kind: article
 lang: en
-path: /en/articles/arcana/2008/12-08-storing-in-style
 title: Storing in Style
 published: '2008-12-08'
 column_slug: arcana

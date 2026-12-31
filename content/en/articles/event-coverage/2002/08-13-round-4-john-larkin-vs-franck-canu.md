@@ -2,7 +2,6 @@
 id: jew3zwdd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-round-4-john-larkin-vs-franck-canu
 title: 'Round 4: John Larkin vs. Franck Canu'
 published: '2002-08-13'
 column_slug: event-coverage

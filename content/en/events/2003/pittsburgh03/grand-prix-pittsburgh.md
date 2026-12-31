@@ -2,7 +2,6 @@
 id: wgwxs2x0
 kind: event
 lang: en
-path: /en/events/2003/pittsburgh03/grand-prix-pittsburgh
 title: Grand Prix - Pittsburgh
 published: null
 column_slug: null

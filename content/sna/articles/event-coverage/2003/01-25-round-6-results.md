@@ -2,7 +2,6 @@
 id: ken0tmqj
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/01-25-round-6-results
 title: Round 6 Results
 published: '2003-01-25'
 column_slug: event-coverage

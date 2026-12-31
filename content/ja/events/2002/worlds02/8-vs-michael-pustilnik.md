@@ -2,7 +2,6 @@
 id: 3gkrbke9
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/8-vs-michael-pustilnik
 title: 'ラウンド 8: 石田格 vs. Michael Pustilnik'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dfj443gp
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-01-mtg-daily-feature-180a
 title: mtg_daily_feature_180a
 published: '2012-02-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4m20wb3q
 kind: event
 lang: it
-path: /it/events/2017/gpbol17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-05-07'
 column_slug: null

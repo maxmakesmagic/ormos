@@ -2,7 +2,6 @@
 id: kq69pqkv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-15-video-feature-day-one-wrap-up
 title: 'Video Feature: Day One Wrap-Up'
 published: '2013-02-15'
 column_slug: event-coverage

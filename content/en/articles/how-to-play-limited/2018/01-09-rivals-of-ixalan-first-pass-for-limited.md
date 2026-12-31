@@ -2,7 +2,6 @@
 id: v4x2vwsp
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2018/01-09-rivals-of-ixalan-first-pass-for-limited
 title: Rivals of Ixalan First Pass for Limited
 published: '2018-01-09'
 column_slug: how-to-play-limited

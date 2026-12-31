@@ -2,7 +2,6 @@
 id: 4558y1b5
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2015/12-16-grand-prix-singapore-player-list
 title: Grand Prix Singapore Player List
 published: '2015-12-16'
 column_slug: event-coverage

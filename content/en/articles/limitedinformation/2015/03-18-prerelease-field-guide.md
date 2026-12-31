@@ -2,7 +2,6 @@
 id: yxvsxcma
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/03-18-prerelease-field-guide
 title: Prerelease Field Guide
 published: '2015-03-18'
 column_slug: limitedinformation

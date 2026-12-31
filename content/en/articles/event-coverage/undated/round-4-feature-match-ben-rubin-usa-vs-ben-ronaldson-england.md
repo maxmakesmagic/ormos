@@ -2,7 +2,6 @@
 id: kameghns
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-feature-match-ben-rubin-usa-vs-ben-ronaldson-england
 title: 'Round 4 Feature Match: Ben Rubin (USA) vs. Ben Ronaldson (England)'
 published: null
 column_slug: event-coverage

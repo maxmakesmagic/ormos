@@ -2,7 +2,6 @@
 id: c24qgesg
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-29-faces-of-juggernaut
 title: Faces of Juggernaut
 published: '2010-06-29'
 column_slug: arcana

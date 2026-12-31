@@ -2,7 +2,6 @@
 id: 83dfj139
 kind: event
 lang: en
-path: /en/events/2011/worlds11/player-of-the-year-owen-turtenwald
 title: 'Player of the Year: Owen Turtenwald'
 published: '2011-11-20'
 column_slug: null

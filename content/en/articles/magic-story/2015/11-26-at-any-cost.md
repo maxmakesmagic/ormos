@@ -2,7 +2,6 @@
 id: pfpqjr0x
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/11-26-at-any-cost
 title: At Any Cost
 published: '2015-11-26'
 column_slug: magic-story

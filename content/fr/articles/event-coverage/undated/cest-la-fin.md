@@ -2,7 +2,6 @@
 id: hs51524k
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/cest-la-fin
 title: C'est la fin
 published: null
 column_slug: event-coverage

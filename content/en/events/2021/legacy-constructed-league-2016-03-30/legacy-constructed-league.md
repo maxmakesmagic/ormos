@@ -2,7 +2,6 @@
 id: ykvt9vzm
 kind: event
 lang: en
-path: /en/events/2021/legacy-constructed-league-2016-03-30/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-03-30'
 column_slug: null

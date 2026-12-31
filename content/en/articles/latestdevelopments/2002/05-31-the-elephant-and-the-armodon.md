@@ -2,7 +2,6 @@
 id: 8afy9qh4
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/05-31-the-elephant-and-the-armodon
 title: The Elephant and the Armodon
 published: '2002-05-31'
 column_slug: latestdevelopments

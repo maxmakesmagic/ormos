@@ -2,7 +2,6 @@
 id: jtrqrtp6
 kind: event
 lang: en
-path: /en/events/2004/gpoka04/round-five-feature-match
 title: 'Round Five Feature Match:'
 published: null
 column_slug: null

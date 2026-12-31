@@ -2,7 +2,6 @@
 id: n53qtbpj
 kind: event
 lang: de
-path: /de/events/2007/gpmas07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pn9f7e6r
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-05-grand-prix-dallas-2014-trials
 title: Grand Prix Dallas 2014 Trials
 published: '2013-09-05'
 column_slug: feature

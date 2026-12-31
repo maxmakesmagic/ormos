@@ -2,7 +2,6 @@
 id: cg7j7hax
 kind: event
 lang: en
-path: /en/events/2015/gppit15/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-11-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: awwabxm9
 kind: event
 lang: de
-path: /de/events/2012/gpnas12/grand-prix-nashville-round-13-standings
 title: Grand Prix Nashville Round 13 Standings
 published: '2012-03-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n6yfc3p5
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/planar-chaos-card-set-archive-products-game-info
 title: PLANAR CHAOS - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

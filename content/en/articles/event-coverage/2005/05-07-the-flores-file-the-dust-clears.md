@@ -2,7 +2,6 @@
 id: dpeghq3w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-07-the-flores-file-the-dust-clears
 title: 'The Flores File: "The Dust Clears"'
 published: '2005-05-07'
 column_slug: event-coverage

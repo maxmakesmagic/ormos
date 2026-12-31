@@ -2,7 +2,6 @@
 id: g3ramwvw
 kind: article
 lang: en
-path: /en/articles/arcana/2013/12-06-a-visit-from-the-holiday-promo
 title: A Visit from the Holiday Promo
 published: '2013-12-06'
 column_slug: arcana

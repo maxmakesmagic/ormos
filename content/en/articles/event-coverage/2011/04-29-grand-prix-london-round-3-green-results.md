@@ -2,7 +2,6 @@
 id: 1352j4yt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-29-grand-prix-london-round-3-green-results
 title: Grand Prix London Round 3 Green Results
 published: '2011-04-29'
 column_slug: event-coverage

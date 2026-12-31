@@ -2,7 +2,6 @@
 id: nr99q64p
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/round-12-pierre-malherbaud-vs-arjan-van-leeuwen
 title: 'Round 12: Pierre Malherbaud vs. Arjan van Leeuwen'
 published: null
 column_slug: null

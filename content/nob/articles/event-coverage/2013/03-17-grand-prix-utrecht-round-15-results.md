@@ -2,7 +2,6 @@
 id: 9dxdn108
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/03-17-grand-prix-utrecht-round-15-results
 title: Grand Prix Utrecht Round 15 Results
 published: '2013-03-17'
 column_slug: event-coverage

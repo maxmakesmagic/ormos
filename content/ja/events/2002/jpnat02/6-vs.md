@@ -2,7 +2,6 @@
 id: v4kcsjnd
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/6-vs
 title: ラウンド 6 森雅也 vs. 塚本俊樹
 published: '2002-05-31'
 column_slug: null

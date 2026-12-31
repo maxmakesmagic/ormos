@@ -2,7 +2,6 @@
 id: aa0hbtqd
 kind: event
 lang: de
-path: /de/events/2011/gpams11/grand-prix-amsterdam-2011-green-bracker-round-1-standings
 title: Grand Prix Amsterdam 2011 Green Bracker Round 1 Standings
 published: '2011-10-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d5ysc77g
 kind: event
 lang: fr
-path: /fr/events/2002/gpant02/trois-francais-contre-le-monde-draft-1
 title: Trois français contre le monde (draft 1)
 published: null
 column_slug: null

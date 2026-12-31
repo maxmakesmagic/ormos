@@ -2,7 +2,6 @@
 id: rg1tw9ab
 kind: event
 lang: en
-path: /en/events/2018/gpmin18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-07-26'
 column_slug: null

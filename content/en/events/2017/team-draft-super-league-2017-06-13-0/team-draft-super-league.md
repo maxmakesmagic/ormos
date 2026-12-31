@@ -2,7 +2,6 @@
 id: qtva7t80
 kind: event
 lang: en
-path: /en/events/2017/team-draft-super-league-2017-06-13-0/team-draft-super-league
 title: Team Draft Super League
 published: '2017-06-13'
 column_slug: null

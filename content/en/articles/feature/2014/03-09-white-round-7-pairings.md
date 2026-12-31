@@ -2,7 +2,6 @@
 id: pexjsgvc
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-white-round-7-pairings
 title: WHITE ROUND 7 PAIRINGS
 published: '2014-03-09'
 column_slug: feature

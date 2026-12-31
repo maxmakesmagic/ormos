@@ -2,7 +2,6 @@
 id: rf4dcr3x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-29-playerlist-round-9
 title: Playerlist Round 9
 published: '2008-08-29'
 column_slug: event-coverage

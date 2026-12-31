@@ -2,7 +2,6 @@
 id: gw6bgqj2
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2018-03-25/vintage-challenge
 title: Vintage Challenge
 published: '2018-03-25'
 column_slug: null

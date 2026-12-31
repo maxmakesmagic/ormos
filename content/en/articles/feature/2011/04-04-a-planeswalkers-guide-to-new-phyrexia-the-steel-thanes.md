@@ -2,7 +2,6 @@
 id: 3xbcq061
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-04-a-planeswalkers-guide-to-new-phyrexia-the-steel-thanes
 title: 'A Planeswalker''s Guide to New Phyrexia: The Steel Thanes'
 published: '2011-04-04'
 column_slug: feature

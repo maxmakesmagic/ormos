@@ -2,7 +2,6 @@
 id: pdmgvyjd
 kind: event
 lang: en
-path: /en/events/2015/legacychamp15/expecting-unexpected-thats-legacy
 title: 'Expecting Unexpected: That''s Legacy'
 published: '2015-08-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: b3da3wht
 kind: article
 lang: en
-path: /en/articles/uncategorised/2005/06-30-pro-players-club-guidelines-and-procedures
 title: Pro Players Club Guidelines and Procedures
 published: '2005-06-30'
 column_slug: uncategorised

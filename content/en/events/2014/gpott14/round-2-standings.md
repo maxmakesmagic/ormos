@@ -2,7 +2,6 @@
 id: 8tq9b54a
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2014-11-23'
 column_slug: null

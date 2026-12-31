@@ -2,7 +2,6 @@
 id: 7abdbpn0
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-13-standings-by-score-2
 title: Round 13 Standings (by Score)
 published: null
 column_slug: event-coverage

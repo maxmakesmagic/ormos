@@ -2,7 +2,6 @@
 id: zkgnhq5v
 kind: deck
 lang: en
-path: /en/decks/finals-decklists-zkgnhq5v
 title: Finals Decklists
 published: 2017-10-01
 event_code: null

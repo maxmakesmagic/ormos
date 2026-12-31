@@ -2,7 +2,6 @@
 id: cvj5qsma
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-29-grand-prix-providence-round-10-pairings
 title: Grand Prix Providence Round 10 Pairings
 published: '2011-05-29'
 column_slug: event-coverage

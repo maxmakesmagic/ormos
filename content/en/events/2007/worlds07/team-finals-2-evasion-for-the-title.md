@@ -2,7 +2,6 @@
 id: nhs3rmx0
 kind: event
 lang: en
-path: /en/events/2007/worlds07/team-finals-2-evasion-for-the-title
 title: 'Team Finals 2: Evasion for the Title'
 published: null
 column_slug: null

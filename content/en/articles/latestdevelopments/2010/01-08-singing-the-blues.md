@@ -2,7 +2,6 @@
 id: 3v9k66pe
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/01-08-singing-the-blues
 title: Singing the Blues
 published: '2010-01-08'
 column_slug: latestdevelopments

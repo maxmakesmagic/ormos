@@ -2,7 +2,6 @@
 id: s9bnkve2
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-17-2011-national-championship-invitations
 title: 2011 National Championship Invitations
 published: '2010-06-17'
 column_slug: feature

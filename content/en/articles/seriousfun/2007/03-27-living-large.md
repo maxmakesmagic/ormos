@@ -2,7 +2,6 @@
 id: dag7y8vx
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/03-27-living-large
 title: Living Large
 published: '2007-03-27'
 column_slug: seriousfun

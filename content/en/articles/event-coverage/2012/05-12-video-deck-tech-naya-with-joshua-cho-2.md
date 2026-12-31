@@ -2,7 +2,6 @@
 id: xhsrx97d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-12-video-deck-tech-naya-with-joshua-cho-2
 title: 'Video Deck Tech: Naya with Joshua Cho'
 published: '2012-05-12'
 column_slug: event-coverage

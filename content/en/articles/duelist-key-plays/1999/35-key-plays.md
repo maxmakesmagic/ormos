@@ -2,7 +2,6 @@
 id: 5ee56450
 kind: article
 lang: en
-path: /en/articles/duelist-key-plays/1999/35-key-plays
 title: Key Plays
 published: '1999'
 column_slug: duelist-key-plays

@@ -2,7 +2,6 @@
 id: 6p630j55
 kind: event
 lang: en
-path: /en/events/2021/sealed-soi-block-ptq-2016-08-07/sealed-soi-block-ptq
 title: Sealed SOI Block PTQ
 published: '2016-08-07'
 column_slug: null

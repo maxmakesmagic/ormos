@@ -2,7 +2,6 @@
 id: g609k5y8
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-07-30'
 column_slug: null

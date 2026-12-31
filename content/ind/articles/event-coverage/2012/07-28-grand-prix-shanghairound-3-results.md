@@ -2,7 +2,6 @@
 id: 92smshgz
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2012/07-28-grand-prix-shanghairound-3-results
 title: Grand Prix ShanghaiRound 3 Results
 published: '2012-07-28'
 column_slug: event-coverage

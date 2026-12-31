@@ -2,7 +2,6 @@
 id: g3p3mt8e
 kind: article
 lang: en
-path: /en/articles/feature/2004/11-22-unhinged-sortable-spoiler
 title: Unhinged Sortable Spoiler
 published: '2004-11-22'
 column_slug: feature

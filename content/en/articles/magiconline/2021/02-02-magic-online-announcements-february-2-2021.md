@@ -2,7 +2,6 @@
 id: 125wwggz
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/02-02-magic-online-announcements-february-2-2021
 title: Magic Online Announcements, February 2, 2021
 published: '2021-02-02'
 column_slug: magiconline

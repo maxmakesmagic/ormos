@@ -2,7 +2,6 @@
 id: 6cpp0z0m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-top-8-profile-gary-talim
 title: 'Top 8 Profile: Gary Talim'
 published: '2002-05-04'
 column_slug: event-coverage

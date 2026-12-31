@@ -2,7 +2,6 @@
 id: c5ek2srt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-29-grand-prix-miami-round-9-results
 title: Grand Prix Miami Round 9 Results
 published: '2013-06-29'
 column_slug: event-coverage

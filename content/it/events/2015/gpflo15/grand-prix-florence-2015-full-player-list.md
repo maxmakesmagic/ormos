@@ -2,7 +2,6 @@
 id: rydk3nht
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/grand-prix-florence-2015-full-player-list
 title: Grand Prix Florence 2015 Full Player List
 published: '2015-05-16'
 column_slug: null

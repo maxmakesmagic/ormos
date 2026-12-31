@@ -2,7 +2,6 @@
 id: a88px3y1
 kind: event
 lang: en
-path: /en/events/2020/modern-ptq-2017-12-11/modern-ptq
 title: Modern PTQ
 published: '2017-12-11'
 column_slug: null

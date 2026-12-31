@@ -2,7 +2,6 @@
 id: wghrzxsy
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/07-09-week-in-review-611-17
 title: Week in Review：６月11日～17日
 published: '2003-07-09'
 column_slug: event-coverage

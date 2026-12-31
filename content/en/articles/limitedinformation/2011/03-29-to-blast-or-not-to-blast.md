@@ -2,7 +2,6 @@
 id: 4p9fn4w9
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/03-29-to-blast-or-not-to-blast
 title: To Blast, or Not to Blast?
 published: '2011-03-29'
 column_slug: limitedinformation

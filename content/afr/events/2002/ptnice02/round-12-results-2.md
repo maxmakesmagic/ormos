@@ -2,7 +2,6 @@
 id: f7mtkcjz
 kind: event
 lang: afr
-path: /afr/events/2002/ptnice02/round-12-results-2
 title: Round 12 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: kjrmmv0d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-feature-match-roc-herms-pont-vs-sergi-vericat-vidal
 title: 'Round 7 Feature Match: Roc Herms Pont vs. Sergi Vericat Vidal'
 published: null
 column_slug: event-coverage

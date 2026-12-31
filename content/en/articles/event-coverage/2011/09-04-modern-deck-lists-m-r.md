@@ -2,7 +2,6 @@
 id: aawh4683
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-04-modern-deck-lists-m-r
 title: Modern Deck Lists, M-R
 published: '2011-09-04'
 column_slug: event-coverage

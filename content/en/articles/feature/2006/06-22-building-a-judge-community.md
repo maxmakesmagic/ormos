@@ -2,7 +2,6 @@
 id: tap1fg4q
 kind: article
 lang: en
-path: /en/articles/feature/2006/06-22-building-a-judge-community
 title: Building a Judge Community
 published: '2006-06-22'
 column_slug: feature

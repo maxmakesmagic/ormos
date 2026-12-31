@@ -2,7 +2,6 @@
 id: ws15wfbj
 kind: event
 lang: en
-path: /en/events/2011/gpsan11/grand-prix-santiago-2011-day-2-blog
 title: Grand Prix Santiago 2011 Day 2 Blog
 published: '2011-10-23'
 column_slug: null

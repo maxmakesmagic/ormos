@@ -2,7 +2,6 @@
 id: jnav9qhf
 kind: event
 lang: en
-path: /en/events/2017/gpliv17/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-10-29'
 column_slug: null

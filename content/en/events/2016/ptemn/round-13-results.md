@@ -2,7 +2,6 @@
 id: r5ty4xjh
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-08-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rfe6wxpb
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2021-04-15/pioneer-league
 title: Pioneer League
 published: '2021-04-15'
 column_slug: null

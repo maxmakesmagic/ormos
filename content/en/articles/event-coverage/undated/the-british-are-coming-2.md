@@ -2,7 +2,6 @@
 id: bvrmmbps
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-british-are-coming-2
 title: The British are Coming!
 published: null
 column_slug: event-coverage

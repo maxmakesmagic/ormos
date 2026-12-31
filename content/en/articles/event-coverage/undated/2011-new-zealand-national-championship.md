@@ -2,7 +2,6 @@
 id: f11cq8d6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-new-zealand-national-championship
 title: 2011 New Zealand National Championship
 published: null
 column_slug: event-coverage

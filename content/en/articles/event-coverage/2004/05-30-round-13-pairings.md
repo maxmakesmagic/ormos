@@ -2,7 +2,6 @@
 id: 37w96g9c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-30-round-13-pairings
 title: Round 13 Pairings
 published: '2004-05-30'
 column_slug: event-coverage

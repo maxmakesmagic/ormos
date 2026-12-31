@@ -2,7 +2,6 @@
 id: d8j8hhq1
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-16-innistrad-frequently-asked-questions
 title: Innistrad Frequently Asked Questions
 published: '2011-09-16'
 column_slug: feature

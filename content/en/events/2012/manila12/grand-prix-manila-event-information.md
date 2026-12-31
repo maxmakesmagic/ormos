@@ -2,7 +2,6 @@
 id: kgh0cmtx
 kind: event
 lang: en
-path: /en/events/2012/manila12/grand-prix-manila-event-information
 title: Grand Prix Manila Event Information
 published: null
 column_slug: null

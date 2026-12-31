@@ -2,7 +2,6 @@
 id: jkvg74ys
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/01-06-making-a-defector-a-patriot
 title: Making a Defector a Patriot
 published: '2015-01-06'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: bvvvfmk3
 kind: deck
 lang: en
-path: /en/decks/18-20-point-standard-decklists-bvvvfmk3
 title: 18-20 Point Standard Decklists
 published: 2015-10-18
 event_code: null

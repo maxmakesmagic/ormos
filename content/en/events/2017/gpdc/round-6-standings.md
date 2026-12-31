@@ -2,7 +2,6 @@
 id: nzc5tqjt
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-08-01'
 column_slug: null

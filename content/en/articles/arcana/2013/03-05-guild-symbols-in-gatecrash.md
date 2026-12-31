@@ -2,7 +2,6 @@
 id: 8668c58t
 kind: article
 lang: en
-path: /en/articles/arcana/2013/03-05-guild-symbols-in-gatecrash
 title: Guild Symbols in Gatecrash
 published: '2013-03-05'
 column_slug: arcana

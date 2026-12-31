@@ -2,7 +2,6 @@
 id: tbzkh0xe
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2014-10-12'
 column_slug: null

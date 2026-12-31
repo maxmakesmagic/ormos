@@ -2,7 +2,6 @@
 id: 26jypt59
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-feature-magic-online-championship-day-one-standard
 title: 'Feature: Magic Online Championship Day One – Standard'
 published: '2011-11-17'
 column_slug: event-coverage

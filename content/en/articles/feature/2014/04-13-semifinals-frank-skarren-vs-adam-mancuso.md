@@ -2,7 +2,6 @@
 id: qz6sm1sg
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-13-semifinals-frank-skarren-vs-adam-mancuso
 title: 'SEMIFINALS: FRANK SKARREN VS. ADAM MANCUSO'
 published: '2014-04-13'
 column_slug: feature

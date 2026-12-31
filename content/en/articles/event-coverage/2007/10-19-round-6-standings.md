@@ -2,7 +2,6 @@
 id: 5mp8kddf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-19-round-6-standings
 title: Round 6 Standings
 published: '2007-10-19'
 column_slug: event-coverage

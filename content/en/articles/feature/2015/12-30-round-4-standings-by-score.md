@@ -2,7 +2,6 @@
 id: 0bwsp6e4
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-4-standings-by-score
 title: Round 4 Standings (by Score)
 published: '2015-12-30'
 column_slug: feature

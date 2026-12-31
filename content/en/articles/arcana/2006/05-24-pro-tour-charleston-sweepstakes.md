@@ -2,7 +2,6 @@
 id: 7320h955
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-24-pro-tour-charleston-sweepstakes
 title: Pro Tour Charleston Sweepstakes
 published: '2006-05-24'
 column_slug: arcana

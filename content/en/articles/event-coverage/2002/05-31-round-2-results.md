@@ -2,7 +2,6 @@
 id: vzr28cxt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-2-results
 title: Round 2 Results
 published: '2002-05-31'
 column_slug: event-coverage

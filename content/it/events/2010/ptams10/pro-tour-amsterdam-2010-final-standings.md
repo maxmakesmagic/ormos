@@ -2,7 +2,6 @@
 id: c2t17hqn
 kind: event
 lang: it
-path: /it/events/2010/ptams10/pro-tour-amsterdam-2010-final-standings
 title: PRO TOUR AMSTERDAM 2010 FINAL STANDINGS
 published: '2010-09-05'
 column_slug: null

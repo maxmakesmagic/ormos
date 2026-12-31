@@ -2,7 +2,6 @@
 id: w57mhhbw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/09-11-get-a-unique-promo-card
 title: Get a UNIQUE promo card!
 published: '2009-09-11'
 column_slug: event-coverage

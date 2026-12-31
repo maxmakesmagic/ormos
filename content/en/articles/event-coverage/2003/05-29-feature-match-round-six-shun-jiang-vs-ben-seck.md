@@ -2,7 +2,6 @@
 id: 4s0fdfyw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-feature-match-round-six-shun-jiang-vs-ben-seck
 title: 'Feature Match Round Six: Shun Jiang vs Ben Seck'
 published: '2003-05-29'
 column_slug: event-coverage

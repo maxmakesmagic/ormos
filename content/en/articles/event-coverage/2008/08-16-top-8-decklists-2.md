@@ -2,7 +2,6 @@
 id: dcbsnq8r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-16-top-8-decklists-2
 title: Top 8 Decklists
 published: '2008-08-16'
 column_slug: event-coverage

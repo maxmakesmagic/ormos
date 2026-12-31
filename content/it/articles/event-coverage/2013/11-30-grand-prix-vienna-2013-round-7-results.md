@@ -2,7 +2,6 @@
 id: 72912bm1
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/11-30-grand-prix-vienna-2013-round-7-results
 title: Grand Prix Vienna 2013 Round 7 Results
 published: '2013-11-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yj3qyds4
 kind: event
 lang: en
-path: /en/events/2002/jss02/round-2-brian-phillips-vs-bryn-kenney
 title: 'Round 2: Brian Phillips vs. Bryn Kenney'
 published: null
 column_slug: null

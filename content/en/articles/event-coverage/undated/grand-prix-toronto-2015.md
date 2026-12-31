@@ -2,7 +2,6 @@
 id: 29sw2z98
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-toronto-2015
 title: GRAND PRIX TORONTO 2015
 published: null
 column_slug: event-coverage

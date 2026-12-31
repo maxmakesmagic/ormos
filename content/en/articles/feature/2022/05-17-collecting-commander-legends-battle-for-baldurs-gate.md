@@ -2,7 +2,6 @@
 id: z6mge4k0
 kind: article
 lang: en
-path: /en/articles/feature/2022/05-17-collecting-commander-legends-battle-for-baldurs-gate
 title: 'Collecting Commander Legends: Battle for Baldur''s Gate'
 published: '2022-05-17'
 column_slug: feature

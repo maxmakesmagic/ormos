@@ -2,7 +2,6 @@
 id: pb3eexe6
 kind: event
 lang: jav
-path: /jav/events/2010/gpman10/grand-prix-manila-round-11-pairings
 title: Grand Prix-Manila Round 11 Pairings
 published: '2010-06-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: js8ajqqy
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2020-02-24/standard-league
 title: Standard League
 published: '2020-02-24'
 column_slug: null

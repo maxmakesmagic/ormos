@@ -2,7 +2,6 @@
 id: v96mfvws
 kind: article
 lang: en
-path: /en/articles/draft-viewer/2009/04-08-draft-viewer-4-8-2009
 title: 'Draft Viewer: 4/8/2009'
 published: '2009-04-08'
 column_slug: draft-viewer

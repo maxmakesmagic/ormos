@@ -2,7 +2,6 @@
 id: zfswdxnz
 kind: event
 lang: it
-path: /it/events/2011/ptnag11/pro-tour-nagoya-round-3-pairings
 title: Pro Tour Nagoya Round 3 Pairings
 published: '2011-06-10'
 column_slug: null

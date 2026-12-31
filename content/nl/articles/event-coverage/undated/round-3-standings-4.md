@@ -2,7 +2,6 @@
 id: y6hmvpct
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-3-standings-4
 title: Round 3 Standings
 published: null
 column_slug: event-coverage

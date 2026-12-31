@@ -2,7 +2,6 @@
 id: a61yfbyq
 kind: event
 lang: es
-path: /es/articles/event-coverage/2002/07-14-round-12-results
 title: Round 12 Results
 published: '2002-07-14'
 column_slug: event-coverage

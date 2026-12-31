@@ -2,7 +2,6 @@
 id: c4mws59t
 kind: event
 lang: en
-path: /en/events/2006/gplill05/decklists-the-top-8-decks
 title: 'Decklists: The Top 8 Decks'
 published: null
 column_slug: null

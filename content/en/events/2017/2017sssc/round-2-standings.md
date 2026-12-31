@@ -2,7 +2,6 @@
 id: rweqhdgv
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-01-07'
 column_slug: null

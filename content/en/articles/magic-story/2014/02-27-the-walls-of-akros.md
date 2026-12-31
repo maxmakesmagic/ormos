@@ -2,7 +2,6 @@
 id: s6bkye9d
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/02-27-the-walls-of-akros
 title: The Walls of Akros
 published: '2014-02-27'
 column_slug: magic-story

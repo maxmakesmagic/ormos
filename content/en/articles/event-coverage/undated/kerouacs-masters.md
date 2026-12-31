@@ -2,7 +2,6 @@
 id: 6x93ypsk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/kerouacs-masters
 title: Kerouac's Masters
 published: null
 column_slug: event-coverage

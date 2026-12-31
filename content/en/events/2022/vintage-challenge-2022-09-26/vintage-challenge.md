@@ -2,7 +2,6 @@
 id: v91pnsnp
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2022-09-26/vintage-challenge
 title: Vintage Challenge
 published: '2022-09-26'
 column_slug: null

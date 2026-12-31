@@ -2,7 +2,6 @@
 id: z4t7qm8y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-11-pairings-by-table-4
 title: Round 11 Pairings by Table
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g1ndmwba
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-22-australia-nationals-round-7-pairings
 title: 'Australia Nationals: Round 7 Pairings'
 published: '2011-07-22'
 column_slug: event-coverage

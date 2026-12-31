@@ -2,7 +2,6 @@
 id: w14xvref
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/12-06-up-and-down
 title: Up and Down
 published: '2004-12-06'
 column_slug: makingmagic

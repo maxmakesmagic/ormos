@@ -2,7 +2,6 @@
 id: hqv6rf02
 kind: event
 lang: en
-path: /en/events/2015/gpmex15/semifinals-mario-flores-vs-andreas-canavati
 title: 'Semifinals: Mario Flores vs Andreas Canavati'
 published: '2015-02-01'
 column_slug: null

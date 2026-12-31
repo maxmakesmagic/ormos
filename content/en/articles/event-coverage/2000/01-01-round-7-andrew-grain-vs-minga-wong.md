@@ -2,7 +2,6 @@
 id: 0jkevcm9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-andrew-grain-vs-minga-wong
 title: 'Round 7: Andrew Grain vs. Minga Wong'
 published: '2000-01-01'
 column_slug: event-coverage

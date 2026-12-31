@@ -2,7 +2,6 @@
 id: 0pnsgnwb
 kind: event
 lang: en
-path: /en/events/2015/gplon15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-08-16'
 column_slug: null

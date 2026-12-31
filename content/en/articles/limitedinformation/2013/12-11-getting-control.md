@@ -2,7 +2,6 @@
 id: 3yd6zjd7
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/12-11-getting-control
 title: Getting Control
 published: '2013-12-11'
 column_slug: limitedinformation

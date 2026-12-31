@@ -2,7 +2,6 @@
 id: gscznm4e
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/quarterfinals-shota-yasooka-omni-tell-vs-kenta-harane-omni-tell
 title: 'Quarterfinals: Shota Yasooka (Omni Tell) vs. Kenta Harane (Omni Tell)'
 published: '2015-04-19'
 column_slug: null

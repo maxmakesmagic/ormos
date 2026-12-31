@@ -2,7 +2,6 @@
 id: tnta44cx
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2021-01-24/modern-challenge
 title: Modern Challenge
 published: '2021-01-24'
 column_slug: null

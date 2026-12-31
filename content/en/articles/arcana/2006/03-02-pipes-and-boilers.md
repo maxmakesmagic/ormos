@@ -2,7 +2,6 @@
 id: 9ak9cvwh
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-02-pipes-and-boilers
 title: Pipes and Boilers
 published: '2006-03-02'
 column_slug: arcana

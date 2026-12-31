@@ -2,7 +2,6 @@
 id: 82nfwj73
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2002-masters-series-san-diego-coverage
 title: 2002 Masters Series San Diego Coverage
 published: null
 column_slug: event-coverage

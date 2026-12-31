@@ -2,7 +2,6 @@
 id: ctqzrvdr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/ctqzrvdr
 title: オンスロートリミテッド攻略 青のススメ
 published: null
 column_slug: event-coverage

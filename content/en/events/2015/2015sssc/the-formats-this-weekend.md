@@ -2,7 +2,6 @@
 id: pkmq06e0
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/the-formats-this-weekend
 title: THE FORMATS THIS WEEKEND
 published: '2015-01-24'
 column_slug: null

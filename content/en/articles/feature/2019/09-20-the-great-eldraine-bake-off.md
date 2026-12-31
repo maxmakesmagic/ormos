@@ -2,7 +2,6 @@
 id: 6v7798gq
 kind: article
 lang: en
-path: /en/articles/feature/2019/09-20-the-great-eldraine-bake-off
 title: The Great Eldraine Bake-Off
 published: '2019-09-20'
 column_slug: feature

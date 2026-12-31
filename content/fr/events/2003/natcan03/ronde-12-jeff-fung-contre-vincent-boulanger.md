@@ -2,7 +2,6 @@
 id: r66tkhhm
 kind: event
 lang: fr
-path: /fr/events/2003/natcan03/ronde-12-jeff-fung-contre-vincent-boulanger
 title: 'Ronde 12: Jeff Fung contre Vincent Boulanger'
 published: null
 column_slug: null

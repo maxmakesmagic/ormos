@@ -2,7 +2,6 @@
 id: 72rvak22
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/10-30-all-standard-all-the-time
 title: All Standard, All the Time
 published: '2004-10-30'
 column_slug: saturdayschool

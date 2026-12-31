@@ -2,7 +2,6 @@
 id: 6fgs7fg4
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2018/05-13-final-standings
 title: Final Standings
 published: '2018-05-13'
 column_slug: event-coverage

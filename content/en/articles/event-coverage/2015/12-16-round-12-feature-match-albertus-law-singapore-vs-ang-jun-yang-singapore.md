@@ -2,7 +2,6 @@
 id: qhxsfqk6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-12-feature-match-albertus-law-singapore-vs-ang-jun-yang-singapore
 title: 'Round 12 Feature Match: Albertus Law (Singapore) vs. Ang Jun Yang (Singapore)'
 published: '2015-12-16'
 column_slug: event-coverage

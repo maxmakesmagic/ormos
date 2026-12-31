@@ -2,7 +2,6 @@
 id: s3p7rmh8
 kind: event
 lang: en
-path: /en/events/2016/gpmad16/finals-carmine-daniello-red-green-aetherworks-marvel-vs-nicolas-legendre-black
 title: 'Finals: Carmine D''Aniello (Red-Green Aetherworks Marvel) vs. Nicolas Legendre
   (Black-Red Aggro)'
 published: '2016-12-04'

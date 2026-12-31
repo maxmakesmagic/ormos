@@ -2,7 +2,6 @@
 id: ack8brn6
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/09-09-round-1-pairings
 title: Round 1 Pairings
 published: '2005-09-09'
 column_slug: event-coverage

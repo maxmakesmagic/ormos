@@ -2,7 +2,6 @@
 id: 927xsrhm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-results-4
 title: Round 13 Results
 published: null
 column_slug: event-coverage

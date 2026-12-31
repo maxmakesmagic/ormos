@@ -2,7 +2,6 @@
 id: e1axf511
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/08-07-meet-the-exiled
 title: Meet the Exiled
 published: '2009-08-07'
 column_slug: latestdevelopments

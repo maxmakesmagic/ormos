@@ -2,7 +2,6 @@
 id: 13q413d9
 kind: event
 lang: de
-path: /de/events/2014/gpsyd14/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2014-08-24'
 column_slug: null

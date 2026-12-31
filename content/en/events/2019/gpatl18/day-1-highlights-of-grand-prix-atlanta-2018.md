@@ -2,7 +2,6 @@
 id: 8zzd8dnx
 kind: event
 lang: en
-path: /en/events/2019/gpatl18/day-1-highlights-of-grand-prix-atlanta-2018
 title: Day 1 Highlights of Grand Prix Atlanta 2018
 published: '2018-11-03'
 column_slug: null

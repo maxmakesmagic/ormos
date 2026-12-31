@@ -2,7 +2,6 @@
 id: ynpfxxcq
 kind: article
 lang: en
-path: /en/articles/arcana/2004/08-02-duelist-flashback-in-control-by-jim-lin-2
 title: 'Duelist Flashback: "In Control" by Jim Lin'
 published: '2004-08-02'
 column_slug: arcana

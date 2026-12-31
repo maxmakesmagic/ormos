@@ -2,7 +2,6 @@
 id: 4dm5b77x
 kind: event
 lang: en
-path: /en/events/2015/gpqc15/round-8-results
 title: Round 8 Results
 published: '2015-10-24'
 column_slug: null

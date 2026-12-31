@@ -2,7 +2,6 @@
 id: 2hvb5pdm
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/08-18-keeping-up
 title: Keeping Up
 published: '2014-08-18'
 column_slug: from-the-lab

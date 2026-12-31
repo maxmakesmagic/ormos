@@ -2,7 +2,6 @@
 id: btx4ypws
 kind: event
 lang: en
-path: /en/events/2012/yokohama13/grand-prix-yokohama-2013-trials
 title: Grand Prix Yokohama 2013 Trials
 published: null
 column_slug: null

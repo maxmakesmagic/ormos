@@ -2,7 +2,6 @@
 id: q210zg2e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-27-decklists-the-top-8-decks
 title: 'Decklists: The Top 8 Decks'
 published: '2004-06-27'
 column_slug: event-coverage

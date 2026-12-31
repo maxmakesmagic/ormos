@@ -2,7 +2,6 @@
 id: 4e0cnx10
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-23-grand-prix-las-vegas-round-11-standings
 title: Grand Prix Las Vegas Round 11 Standings
 published: '2013-06-23'
 column_slug: event-coverage

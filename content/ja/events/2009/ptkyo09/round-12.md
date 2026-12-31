@@ -2,7 +2,6 @@
 id: 130vv0jw
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/round-12
 title: Round 12
 published: '2009-02-28'
 column_slug: null

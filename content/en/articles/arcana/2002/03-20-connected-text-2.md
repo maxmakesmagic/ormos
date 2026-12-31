@@ -2,7 +2,6 @@
 id: f8xx45zb
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-20-connected-text-2
 title: Connected text
 published: '2002-03-20'
 column_slug: arcana

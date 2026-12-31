@@ -2,7 +2,6 @@
 id: pra8g9h8
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

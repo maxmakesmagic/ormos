@@ -2,7 +2,6 @@
 id: 4v409hcs
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-28-real-estate-management-101
 title: Real Estate Management 101
 published: '2017-09-28'
 column_slug: feature

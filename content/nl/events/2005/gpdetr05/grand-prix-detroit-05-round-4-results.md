@@ -2,7 +2,6 @@
 id: vazsd25k
 kind: event
 lang: nl
-path: /nl/events/2005/gpdetr05/grand-prix-detroit-05-round-4-results
 title: Grand Prix Detroit 05 - Round 4 Results
 published: null
 column_slug: null

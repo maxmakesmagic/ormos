@@ -2,7 +2,6 @@
 id: bgg75c5a
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-03-07'
 column_slug: null

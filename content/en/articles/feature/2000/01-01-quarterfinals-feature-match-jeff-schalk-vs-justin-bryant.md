@@ -2,7 +2,6 @@
 id: qm9jhtgr
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-quarterfinals-feature-match-jeff-schalk-vs-justin-bryant
 title: Quarterfinals Feature Match - Jeff Schalk vs Justin Bryant
 published: '2000-01-01'
 column_slug: feature

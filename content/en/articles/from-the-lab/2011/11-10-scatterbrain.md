@@ -2,7 +2,6 @@
 id: 00jzjs8w
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/11-10-scatterbrain
 title: Scatterbrain
 published: '2011-11-10'
 column_slug: from-the-lab

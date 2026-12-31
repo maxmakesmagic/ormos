@@ -2,7 +2,6 @@
 id: 6cbe3qgf
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/12-15-round-6-standings-blue
 title: Round 6 Standings (Blue)
 published: '2007-12-15'
 column_slug: event-coverage

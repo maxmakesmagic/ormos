@@ -2,7 +2,6 @@
 id: c2zfh1gq
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/legacy-with-a-twist
 title: LEGACY, WITH A TWIST
 published: '2014-11-15'
 column_slug: null

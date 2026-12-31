@@ -2,7 +2,6 @@
 id: bzcjxvvx
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/08-03-the-bloodthirsty-chef
 title: The Bloodthirsty Chef
 published: '2011-08-03'
 column_slug: savortheflavor

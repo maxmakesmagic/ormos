@@ -2,7 +2,6 @@
 id: 2yqk7t67
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/12-20-magic-online-announcements-december-20-2016
 title: Magic Online Announcements December 20, 2016
 published: '2016-12-20'
 column_slug: magiconline

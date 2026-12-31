@@ -2,7 +2,6 @@
 id: zwamp3e8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-25-grand-prix-baltimore-round-5-standings
 title: Grand Prix Baltimore Round 5 Standings
 published: '2012-02-25'
 column_slug: event-coverage

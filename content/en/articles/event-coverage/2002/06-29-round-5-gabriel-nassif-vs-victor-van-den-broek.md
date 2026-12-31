@@ -2,7 +2,6 @@
 id: d97hf8m7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-5-gabriel-nassif-vs-victor-van-den-broek
 title: 'Round 5: Gabriel Nassif vs. Victor van Den Broek'
 published: '2002-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 18ce9z6y
 kind: event
 lang: sna
-path: /sna/events/2007/gpkit07/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

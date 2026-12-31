@@ -2,7 +2,6 @@
 id: vffcacxr
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/03-26-grand-prix-leipzig-05-day-2-player-list
 title: Grand Prix Leipzig 05 - Day 2 Player List
 published: '2005-03-26'
 column_slug: event-coverage

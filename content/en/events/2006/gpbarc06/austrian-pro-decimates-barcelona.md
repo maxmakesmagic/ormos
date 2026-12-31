@@ -2,7 +2,6 @@
 id: j7nxr9fq
 kind: event
 lang: en
-path: /en/events/2006/gpbarc06/austrian-pro-decimates-barcelona
 title: Austrian Pro Decimates Barcelona!
 published: null
 column_slug: null

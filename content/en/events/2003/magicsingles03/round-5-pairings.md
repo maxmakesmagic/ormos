@@ -2,7 +2,6 @@
 id: 96c77gba
 kind: event
 lang: en
-path: /en/events/2003/magicsingles03/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

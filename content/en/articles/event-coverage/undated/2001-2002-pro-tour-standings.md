@@ -2,7 +2,6 @@
 id: 82jvgbab
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-2002-pro-tour-standings
 title: 2001-2002 Pro Tour Standings
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fy3c36jz
 kind: event
 lang: de
-path: /de/events/2008/usnat08/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

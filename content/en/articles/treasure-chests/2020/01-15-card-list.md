@@ -2,7 +2,6 @@
 id: y9059gp3
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2020/01-15-card-list
 title: 'Magic Online Treasure Chests: January 15, 2020'
 column_slug: treasure-chests
 column: Treasure Chests

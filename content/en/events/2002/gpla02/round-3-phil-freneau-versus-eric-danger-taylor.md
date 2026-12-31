@@ -2,7 +2,6 @@
 id: 7stgdk4d
 kind: event
 lang: en
-path: /en/events/2002/gpla02/round-3-phil-freneau-versus-eric-danger-taylor
 title: 'Round 3: Phil Freneau versus Eric "Danger" Taylor'
 published: null
 column_slug: null

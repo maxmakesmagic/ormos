@@ -2,7 +2,6 @@
 id: 268sgpw2
 kind: event
 lang: de
-path: /de/events/2002/pthou02/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

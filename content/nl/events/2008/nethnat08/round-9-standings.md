@@ -2,7 +2,6 @@
 id: j8v9zhn3
 kind: event
 lang: nl
-path: /nl/events/2008/nethnat08/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

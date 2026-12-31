@@ -2,7 +2,6 @@
 id: mfqvtczg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-08-round-5-standings
 title: Round 5 Standings
 published: '2006-04-08'
 column_slug: event-coverage

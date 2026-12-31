@@ -2,7 +2,6 @@
 id: yvb1dft2
 kind: event
 lang: es
-path: /es/events/2013/gpbil13/grand-prix-bilbao-round-1-results
 title: Grand Prix Bilbao Round 1 Results
 published: '2013-01-19'
 column_slug: null

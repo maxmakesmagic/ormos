@@ -2,7 +2,6 @@
 id: fsadm40m
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/05-14-round-6-pairings
 title: Round 6 Pairings
 published: '2004-05-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2x2mh2qj
 kind: event
 lang: nl
-path: /nl/events/2003/ptchi03/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

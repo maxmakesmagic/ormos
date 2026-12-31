@@ -2,7 +2,6 @@
 id: qwpqtj1v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-team-round-1-standings
 title: Team Round 1 Standings
 published: '2002-08-16'
 column_slug: event-coverage

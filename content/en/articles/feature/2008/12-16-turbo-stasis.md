@@ -2,7 +2,6 @@
 id: zh3mx4n0
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-16-turbo-stasis
 title: Turbo Stasis
 published: '2008-12-16'
 column_slug: feature

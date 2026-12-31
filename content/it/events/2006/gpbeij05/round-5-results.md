@@ -2,7 +2,6 @@
 id: chp4rdx8
 kind: event
 lang: it
-path: /it/events/2006/gpbeij05/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

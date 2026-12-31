@@ -2,7 +2,6 @@
 id: fjy4qrtw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/best-top-8-ever-kitakyuushuu-on-display
 title: Best Top 8 Ever? Kitakyuushuu on Display
 published: null
 column_slug: event-coverage

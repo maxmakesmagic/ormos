@@ -2,7 +2,6 @@
 id: vwadghn0
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/10-11-digging-deeper-into-hareruya-pros
 title: Digging Deeper into Hareruya Pros
 published: '2016-10-11'
 column_slug: organized-play

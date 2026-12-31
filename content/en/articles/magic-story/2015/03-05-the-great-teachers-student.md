@@ -2,7 +2,6 @@
 id: 40gmznbm
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/03-05-the-great-teachers-student
 title: The Great Teacher's Student
 published: '2015-03-05'
 column_slug: magic-story

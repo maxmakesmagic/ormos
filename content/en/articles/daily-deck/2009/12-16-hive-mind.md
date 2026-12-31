@@ -2,7 +2,6 @@
 id: 2cjdh3dr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/12-16-hive-mind
 title: Hive Mind
 published: '2009-12-16'
 column_slug: daily-deck

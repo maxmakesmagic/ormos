@@ -2,7 +2,6 @@
 id: bc622wb0
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/12-22-dueling-around-with-the-brothers-war
 title: Dueling Around with the Brothers' War
 published: '2015-12-22'
 column_slug: my-favorite-flavor

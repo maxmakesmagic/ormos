@@ -2,7 +2,6 @@
 id: 6sm162gx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-16-round-9-pairings
 title: Round 9 Pairings
 published: '2005-10-16'
 column_slug: event-coverage

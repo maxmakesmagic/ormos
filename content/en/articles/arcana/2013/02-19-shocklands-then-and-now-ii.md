@@ -2,7 +2,6 @@
 id: 168151gx
 kind: article
 lang: en
-path: /en/articles/arcana/2013/02-19-shocklands-then-and-now-ii
 title: 'Shocklands: Then and Now II'
 published: '2013-02-19'
 column_slug: arcana

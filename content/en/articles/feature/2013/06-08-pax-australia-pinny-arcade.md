@@ -2,7 +2,6 @@
 id: jzhm303w
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-08-pax-australia-pinny-arcade
 title: PAX Australia Pinny Arcade
 published: '2013-06-08'
 column_slug: feature

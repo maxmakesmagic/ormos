@@ -2,7 +2,6 @@
 id: gn0nx5fm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/01-09-modern-wombat
 title: Modern Wombat
 published: '2013-01-09'
 column_slug: daily-deck

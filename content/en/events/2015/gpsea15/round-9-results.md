@@ -2,7 +2,6 @@
 id: 4e8ddcdb
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-11-07'
 column_slug: null

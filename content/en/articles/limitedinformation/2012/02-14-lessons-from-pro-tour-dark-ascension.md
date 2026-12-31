@@ -2,7 +2,6 @@
 id: 51c6arxk
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/02-14-lessons-from-pro-tour-dark-ascension
 title: Lessons from Pro Tour Dark Ascension
 published: '2012-02-14'
 column_slug: limitedinformation

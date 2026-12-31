@@ -2,7 +2,6 @@
 id: r523amsh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/04-11-odds-ends-shadows-over-innistrad-part-1
 title: 'Odds & Ends: Shadows over Innistrad, Part 1'
 published: '2016-04-11'
 column_slug: makingmagic

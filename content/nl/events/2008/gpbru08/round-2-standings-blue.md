@@ -2,7 +2,6 @@
 id: cqkmwdms
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-2-standings-blue
 title: Round 2 Standings (Blue)
 published: null
 column_slug: null

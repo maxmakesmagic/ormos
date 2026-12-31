@@ -2,7 +2,6 @@
 id: py2bwv21
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/12-14-last-regrets-2
 title: Last Regrets
 published: '2005-12-14'
 column_slug: theplaysthething

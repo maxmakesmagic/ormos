@@ -2,7 +2,6 @@
 id: pc1btqm9
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-17-drafting-with-gabriel-nassif
 title: Drafting with Gabriel Nassif
 published: '2013-05-17'
 column_slug: feature

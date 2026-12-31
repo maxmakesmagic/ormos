@@ -2,7 +2,6 @@
 id: t84w68rw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/06-13-round-7-standings
 title: Round 7 Standings
 published: '2004-06-13'
 column_slug: event-coverage

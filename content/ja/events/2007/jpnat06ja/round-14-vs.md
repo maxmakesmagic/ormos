@@ -2,7 +2,6 @@
 id: vcw1h13g
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-14-vs
 title: 'Round 14 : 森 勝洋（東京） vs. 青木 良輔（東京）'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9ew9q0pj
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/06-17-the-cost-of-arcane
 title: The Cost of Arcane
 published: '2005-06-17'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: zyy9pfz1
 kind: event
 lang: it
-path: /it/events/2012/ptavr12/pro-tour-avacyn-restored-barcelona-round-11-results
 title: Pro Tour Avacyn Restored Barcelona Round 11 Results
 published: '2012-05-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: frxs02qb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-feature-match-alan-comer-vs-eric-taylor
 title: 'Round 3 Feature Match: Alan Comer vs. Eric Taylor'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: axd2grnx
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-12-04'
 column_slug: null

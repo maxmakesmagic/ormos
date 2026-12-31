@@ -2,7 +2,6 @@
 id: 8tsvw2g5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-result-13
 title: Finals Result
 published: null
 column_slug: event-coverage

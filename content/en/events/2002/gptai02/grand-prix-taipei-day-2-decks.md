@@ -2,7 +2,6 @@
 id: gntp03fd
 kind: event
 lang: en
-path: /en/events/2002/gptai02/grand-prix-taipei-day-2-decks
 title: Grand Prix Taipei Day 2 Decks
 published: null
 column_slug: null

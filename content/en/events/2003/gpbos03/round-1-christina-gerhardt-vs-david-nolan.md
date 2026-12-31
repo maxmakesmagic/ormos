@@ -2,7 +2,6 @@
 id: gst0yb9y
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-1-christina-gerhardt-vs-david-nolan
 title: 'Round 1: Christina Gerhardt vs. David Nolan'
 published: null
 column_slug: null

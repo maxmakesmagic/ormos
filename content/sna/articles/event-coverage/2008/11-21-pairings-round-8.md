@@ -2,7 +2,6 @@
 id: rjq805q2
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/11-21-pairings-round-8
 title: Pairings Round 8
 published: '2008-11-21'
 column_slug: event-coverage

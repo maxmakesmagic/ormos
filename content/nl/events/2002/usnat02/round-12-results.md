@@ -2,7 +2,6 @@
 id: my3d6h9g
 kind: event
 lang: nl
-path: /nl/events/2002/usnat02/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

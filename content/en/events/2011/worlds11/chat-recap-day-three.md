@@ -2,7 +2,6 @@
 id: 4v4scja9
 kind: event
 lang: en
-path: /en/events/2011/worlds11/chat-recap-day-three
 title: 'Chat Recap: Day Three'
 published: '2011-11-19'
 column_slug: null

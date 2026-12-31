@@ -2,7 +2,6 @@
 id: p03784xh
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-24-stronghold-biomachine-2
 title: Stronghold BioMachine
 published: '2002-04-24'
 column_slug: arcana

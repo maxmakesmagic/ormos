@@ -2,7 +2,6 @@
 id: 4g511t3e
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/round-1-neil-reeves-vs-rob-dougherty
 title: 'Round 1: Neil Reeves vs. Rob Dougherty'
 published: null
 column_slug: null

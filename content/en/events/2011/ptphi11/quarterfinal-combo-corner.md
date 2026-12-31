@@ -2,7 +2,6 @@
 id: 9z08b4za
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/quarterfinal-combo-corner
 title: 'Quarterfinal: Combo Corner'
 published: '2011-09-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rtq8fs50
 kind: event
 lang: es
-path: /es/events/2012/gpmex12/grand-prix-mexico-city-round-1-pairings
 title: Grand Prix Mexico City Round 1 Pairings
 published: '2012-03-24'
 column_slug: null

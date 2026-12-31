@@ -2,7 +2,6 @@
 id: h587kbnf
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2009/02-23-draft-simulator-2-16-2009
 title: 'Draft Simulator: 2/16/2009'
 published: '2009-02-23'
 column_slug: draft-simulator

@@ -2,7 +2,6 @@
 id: s879f1th
 kind: event
 lang: en
-path: /en/events/2015/gpmia15/semifinals-ralph-betesh-vs-daniel-cecchetti
 title: 'Semifinals: Ralph Betesh vs. Daniel Cecchetti'
 published: '2015-03-08'
 column_slug: null

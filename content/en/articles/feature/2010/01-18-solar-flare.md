@@ -2,7 +2,6 @@
 id: dgpjt1yy
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-18-solar-flare
 title: Solar Flare
 published: '2010-01-18'
 column_slug: feature

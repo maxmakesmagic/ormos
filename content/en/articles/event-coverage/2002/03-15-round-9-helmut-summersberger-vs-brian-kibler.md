@@ -2,7 +2,6 @@
 id: b18me2cf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-15-round-9-helmut-summersberger-vs-brian-kibler
 title: 'Round 9: Helmut Summersberger vs. Brian Kibler'
 published: '2002-03-15'
 column_slug: event-coverage

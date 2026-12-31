@@ -2,7 +2,6 @@
 id: 557r8gg7
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/8-vs
 title: 'ラウンド 8: 森 勝洋 vs. 津村 健志'
 published: '2005-09-02'
 column_slug: null

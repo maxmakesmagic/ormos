@@ -2,7 +2,6 @@
 id: 7fx3k39z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-saturday-2-30-p-m-deck-tech-how-many-cards-would-a-conley-woods-mill
 title: 'Saturday, 2:30 p.m.: Deck Tech – How Many Cards Would a Conley Woods...Mill?'
 published: '2011-08-06'
 column_slug: event-coverage

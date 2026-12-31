@@ -2,7 +2,6 @@
 id: 92hwjefg
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/individual-standings-by-format
 title: Individual Standings by Format
 published: null
 column_slug: event-coverage

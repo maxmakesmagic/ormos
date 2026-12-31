@@ -2,7 +2,6 @@
 id: r486m2nc
 kind: event
 lang: en
-path: /en/events/2010/gbnat10/great-scot-jackson-wins-great-britain-nationals
 title: Great Scot! Jackson wins Great Britain Nationals
 published: '2010-08-22'
 column_slug: null

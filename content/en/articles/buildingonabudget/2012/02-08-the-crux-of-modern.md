@@ -2,7 +2,6 @@
 id: ehskvc0b
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/02-08-the-crux-of-modern
 title: The 'Crux of Modern
 published: '2012-02-08'
 column_slug: buildingonabudget

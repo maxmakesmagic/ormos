@@ -2,7 +2,6 @@
 id: pt5v8cpd
 kind: article
 lang: en
-path: /en/articles/arcana/2006/11-08-tenth-edition-vampire-bats
 title: Tenth Edition Vampire Bats
 published: '2006-11-08'
 column_slug: arcana

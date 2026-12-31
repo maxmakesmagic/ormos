@@ -2,7 +2,6 @@
 id: c0s5b9s7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-gateway-round-5-pete-guevin-vs-jeff-cunningham
 title: 'Gateway Round 5: Pete Guevin vs. Jeff Cunningham'
 published: '2003-05-08'
 column_slug: event-coverage

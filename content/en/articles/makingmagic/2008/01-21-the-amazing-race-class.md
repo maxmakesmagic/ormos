@@ -2,7 +2,6 @@
 id: f7jhqcv2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/01-21-the-amazing-race-class
 title: The Amazing Race/Class
 published: '2008-01-21'
 column_slug: makingmagic

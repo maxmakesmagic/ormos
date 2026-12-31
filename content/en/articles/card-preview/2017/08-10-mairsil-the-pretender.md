@@ -2,7 +2,6 @@
 id: 3hq20xdb
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/08-10-mairsil-the-pretender
 title: Mairsil, the Pretender
 published: '2017-08-10'
 column_slug: card-preview

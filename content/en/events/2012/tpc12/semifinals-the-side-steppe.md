@@ -2,7 +2,6 @@
 id: 3hatvc07
 kind: event
 lang: en
-path: /en/events/2012/tpc12/semifinals-the-side-steppe
 title: 'Semifinals: The Side-Steppe'
 published: '2012-08-29'
 column_slug: null

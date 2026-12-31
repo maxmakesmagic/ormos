@@ -2,7 +2,6 @@
 id: hcpcycs5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-09-day-2-player-list
 title: Day 2 Player List
 published: '2005-07-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fbw6zfh9
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-19-timmy-johnny-and-spike
 title: Timmy, Johnny, and Spike
 published: '2013-09-19'
 column_slug: feature

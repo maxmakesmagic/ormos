@@ -2,7 +2,6 @@
 id: kzdwppe5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-feature-no-rough-drafts-here
 title: 'Feature: No Rough Drafts Here!'
 published: '2011-11-19'
 column_slug: event-coverage

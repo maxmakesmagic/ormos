@@ -2,7 +2,6 @@
 id: 2qm93qwq
 kind: deck
 lang: en
-path: /en/decks/21-23-modern-match-point-decklists-2qm93qwq
 title: 21-23 Modern Match Point Decklists
 published: 2019-04-28
 event_code: null

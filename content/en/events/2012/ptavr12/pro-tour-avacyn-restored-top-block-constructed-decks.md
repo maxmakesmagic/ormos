@@ -2,7 +2,6 @@
 id: 608jaqpk
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/pro-tour-avacyn-restored-top-block-constructed-decks
 title: Pro Tour Avacyn Restored Top Block Constructed Decks
 published: '2012-05-13'
 column_slug: null

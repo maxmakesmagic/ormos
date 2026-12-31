@@ -2,7 +2,6 @@
 id: mtj206ad
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-21-round-11-results
 title: Round 11 Results
 published: '2007-07-21'
 column_slug: event-coverage

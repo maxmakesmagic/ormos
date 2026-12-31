@@ -2,7 +2,6 @@
 id: 7sd5jxad
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-8-standings-by-score-2
 title: Round 8 Standings (by Score)
 published: null
 column_slug: feature

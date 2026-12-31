@@ -2,7 +2,6 @@
 id: 2hn2fdwv
 kind: event
 lang: en
-path: /en/events/2011/worlds11/round-6-relentless-beatings
 title: 'Round 6: Relentless Beatings'
 published: '2011-11-17'
 column_slug: null

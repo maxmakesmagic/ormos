@@ -2,7 +2,6 @@
 id: bed9gjf6
 kind: event
 lang: en
-path: /en/events/2014/ptjou14/chapins-journey-takes-him-to-pro-tour-title
 title: Chapin's Journey Takes Him to Pro Tour Title
 published: '2014-05-18'
 column_slug: null

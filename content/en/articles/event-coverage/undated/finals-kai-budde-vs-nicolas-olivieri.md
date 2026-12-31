@@ -2,7 +2,6 @@
 id: ygr3ekf1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-kai-budde-vs-nicolas-olivieri
 title: 'Finals: Kai Budde vs. Nicolas Olivieri'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n2mz793f
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/round-12-pods
 title: Round 12 Pods
 published: null
 column_slug: null

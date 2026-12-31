@@ -2,7 +2,6 @@
 id: 7q5z2s3z
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/02-15-megrim-panacea-gurzigost
 title: me·grim, pan·a·cea, Gur·zi·gost
 published: '2002-02-15'
 column_slug: thelexicon

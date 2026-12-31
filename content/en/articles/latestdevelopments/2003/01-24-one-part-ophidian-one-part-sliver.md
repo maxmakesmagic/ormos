@@ -2,7 +2,6 @@
 id: 00m0pjyf
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/01-24-one-part-ophidian-one-part-sliver
 title: One Part Ophidian, One Part Sliver
 published: '2003-01-24'
 column_slug: latestdevelopments

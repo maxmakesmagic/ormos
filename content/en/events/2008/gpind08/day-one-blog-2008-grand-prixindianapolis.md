@@ -2,7 +2,6 @@
 id: nywvvp5z
 kind: event
 lang: en
-path: /en/events/2008/gpind08/day-one-blog-2008-grand-prixindianapolis
 title: Day One Blog - 2008 Grand Prix–Indianapolis!
 published: null
 column_slug: null

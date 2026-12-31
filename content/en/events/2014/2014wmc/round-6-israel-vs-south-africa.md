@@ -2,7 +2,6 @@
 id: dp10pcdd
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/round-6-israel-vs-south-africa
 title: 'ROUND 6: ISRAEL VS. SOUTH AFRICA'
 published: '2014-12-05'
 column_slug: null

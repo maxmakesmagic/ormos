@@ -2,7 +2,6 @@
 id: mp6fn5qy
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/03-25-outlaws-of-thunder-junction-mastery-details
 title: Outlaws of Thunder Junction Mastery Details
 published: '2024-03-25'
 column_slug: mtg-arena

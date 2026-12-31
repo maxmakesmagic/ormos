@@ -2,7 +2,6 @@
 id: m6ppknwn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-itaru-ishida-vs-satoshi-nakamura
 title: 'Round 10: Itaru Ishida vs. Satoshi Nakamura'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dbyj8bs2
 kind: article
 lang: en
-path: /en/articles/announcements/2024/02-23-a-first-look-at-bloomburrow
 title: A First Look at Bloomburrow
 published: '2024-02-23'
 column_slug: announcements

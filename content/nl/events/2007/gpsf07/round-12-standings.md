@@ -2,7 +2,6 @@
 id: 8vaf8r63
 kind: event
 lang: nl
-path: /nl/events/2007/gpsf07/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cphwbdv7
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-27-guildpact-style-guide-orzhov
 title: 'Guildpact style guide: Orzhov'
 published: '2006-03-27'
 column_slug: arcana

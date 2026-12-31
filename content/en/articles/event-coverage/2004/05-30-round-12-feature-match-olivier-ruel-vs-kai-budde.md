@@ -2,7 +2,6 @@
 id: xqw5sd4r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-30-round-12-feature-match-olivier-ruel-vs-kai-budde
 title: 'Round 12 Feature Match: Olivier Ruel vs. Kai Budde'
 published: '2004-05-30'
 column_slug: event-coverage

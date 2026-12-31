@@ -2,7 +2,6 @@
 id: pfjs31es
 kind: article
 lang: en
-path: /en/articles/announcements/2023/02-01-phyrexia-all-will-be-one-jumpstart-booster-themes-and-card-lists
 title: 'Phyrexia: All Will Be One Jumpstart Booster Themes and Card Lists'
 published: '2023-02-01'
 column_slug: announcements

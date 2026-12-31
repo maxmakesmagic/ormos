@@ -2,7 +2,6 @@
 id: 3v08x4nz
 kind: event
 lang: en
-path: /en/events/2021/standard-champ-qual-2015-11-10-3/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-11-10'
 column_slug: null

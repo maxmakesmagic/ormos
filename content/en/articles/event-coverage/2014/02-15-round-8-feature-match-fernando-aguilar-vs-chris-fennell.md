@@ -2,7 +2,6 @@
 id: ks854tbe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-round-8-feature-match-fernando-aguilar-vs-chris-fennell
 title: Round 8 Feature Match – Fernando Aguilar vs. Chris Fennell
 published: '2014-02-15'
 column_slug: event-coverage

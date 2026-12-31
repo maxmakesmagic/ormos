@@ -2,7 +2,6 @@
 id: da2xgws4
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-9-blue-pairings
 title: Grand Prix Paris Round 9 Blue Pairings
 published: '2011-02-12'
 column_slug: null

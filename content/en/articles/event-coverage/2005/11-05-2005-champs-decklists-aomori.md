@@ -2,7 +2,6 @@
 id: etvp8m6x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-05-2005-champs-decklists-aomori
 title: '2005 Champs Decklists: Aomori'
 published: '2005-11-05'
 column_slug: event-coverage

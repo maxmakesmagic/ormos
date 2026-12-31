@@ -2,7 +2,6 @@
 id: n594mcnm
 kind: event
 lang: est
-path: /est/events/2002/jpwelcome/sideboard-online-japanese-welcome
 title: Sideboard Online Japanese Welcome
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1mkhtb3j
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/03-10-they-might-be-giants
 title: They Might Be Giants
 published: '2008-03-10'
 column_slug: makingmagic

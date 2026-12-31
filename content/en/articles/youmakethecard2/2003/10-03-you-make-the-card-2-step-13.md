@@ -2,7 +2,6 @@
 id: bxqwnask
 kind: article
 lang: en
-path: /en/articles/youmakethecard2/2003/10-03-you-make-the-card-2-step-13
 title: You Make the Card 2 - Step 13
 published: '2003-10-03'
 column_slug: youmakethecard2

@@ -2,7 +2,6 @@
 id: bts3xyd7
 kind: event
 lang: jav
-path: /jav/events/2015/gpbej15/round-12-standings
 title: Round 12 Standings
 published: '2015-10-25'
 column_slug: null

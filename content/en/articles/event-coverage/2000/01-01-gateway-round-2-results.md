@@ -2,7 +2,6 @@
 id: m2pysckr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-2-results
 title: Gateway Round 2 Results
 published: '2000-01-01'
 column_slug: event-coverage

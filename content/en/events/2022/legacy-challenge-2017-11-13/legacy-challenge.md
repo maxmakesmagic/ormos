@@ -2,7 +2,6 @@
 id: vhmx1w7f
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2017-11-13/legacy-challenge
 title: Legacy Challenge
 published: '2017-11-13'
 column_slug: null

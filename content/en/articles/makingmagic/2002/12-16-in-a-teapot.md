@@ -2,7 +2,6 @@
 id: g7pbd48x
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/12-16-in-a-teapot
 title: In a Teapot
 published: '2002-12-16'
 column_slug: makingmagic

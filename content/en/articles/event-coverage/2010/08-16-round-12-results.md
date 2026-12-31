@@ -2,7 +2,6 @@
 id: ak8rsbgf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-16-round-12-results
 title: Round 12 Results
 published: '2010-08-16'
 column_slug: event-coverage

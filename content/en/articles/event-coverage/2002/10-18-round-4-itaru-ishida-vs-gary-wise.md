@@ -2,7 +2,6 @@
 id: wzyg4jca
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-18-round-4-itaru-ishida-vs-gary-wise
 title: 'Round 4: Itaru Ishida vs. Gary Wise'
 published: '2002-10-18'
 column_slug: event-coverage

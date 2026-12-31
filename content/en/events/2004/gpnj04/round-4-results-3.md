@@ -2,7 +2,6 @@
 id: kcasr5nv
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/round-4-results-3
 title: Round 4 Results
 published: null
 column_slug: null

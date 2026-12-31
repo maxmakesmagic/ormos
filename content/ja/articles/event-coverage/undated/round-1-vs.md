@@ -2,7 +2,6 @@
 id: j578bz0r
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-1-vs
 title: 'Round 1: 井村和夫 vs. 野瀬正博'
 published: null
 column_slug: event-coverage

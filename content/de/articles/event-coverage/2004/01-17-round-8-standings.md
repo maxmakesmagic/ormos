@@ -2,7 +2,6 @@
 id: vh0cm0tw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/01-17-round-8-standings
 title: Round 8 Standings
 published: '2004-01-17'
 column_slug: event-coverage

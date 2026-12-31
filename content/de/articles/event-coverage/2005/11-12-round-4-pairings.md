@@ -2,7 +2,6 @@
 id: zvm3kg80
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/11-12-round-4-pairings
 title: Round 4 Pairings
 published: '2005-11-12'
 column_slug: event-coverage

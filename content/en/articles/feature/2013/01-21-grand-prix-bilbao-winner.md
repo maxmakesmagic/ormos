@@ -2,7 +2,6 @@
 id: y320eb4x
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-21-grand-prix-bilbao-winner
 title: Grand Prix Bilbao Winner
 published: '2013-01-21'
 column_slug: feature

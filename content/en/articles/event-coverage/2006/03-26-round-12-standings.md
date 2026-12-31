@@ -2,7 +2,6 @@
 id: dffnbj3m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-26-round-12-standings
 title: Round 12 Standings
 published: '2006-03-26'
 column_slug: event-coverage

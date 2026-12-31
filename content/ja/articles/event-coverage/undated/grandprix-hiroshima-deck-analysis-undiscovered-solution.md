@@ -2,7 +2,6 @@
 id: m4g0b2mp
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/grandprix-hiroshima-deck-analysis-undiscovered-solution
 title: GrandPrix Hiroshima Deck Analysis - Undiscovered Solution
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rt87k77s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/02-24-sealed-deck-building-trey-van-cleave
 title: Sealed Deck Building - Trey Van Cleave
 published: '2001-02-24'
 column_slug: event-coverage

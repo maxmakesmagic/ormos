@@ -2,7 +2,6 @@
 id: g951z5x6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-16-round-9-standings
 title: Round 9 Standings
 published: '2010-08-16'
 column_slug: event-coverage

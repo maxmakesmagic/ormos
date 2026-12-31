@@ -2,7 +2,6 @@
 id: 51q3j7ss
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-26-wallpaper-of-the-week-volcano-hellion
 title: 'Wallpaper of the Week: Volcano Hellion'
 published: '2007-01-26'
 column_slug: arcana

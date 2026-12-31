@@ -2,7 +2,6 @@
 id: 4jw1c1j4
 kind: event
 lang: de
-path: /de/events/2003/mastersyok03/2003-yokohama-masters-bracket
 title: 2003 Yokohama Masters Bracket
 published: null
 column_slug: null

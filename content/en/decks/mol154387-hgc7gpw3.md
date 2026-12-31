@@ -2,7 +2,6 @@
 id: hgc7gpw3
 kind: deck
 lang: en
-path: /en/decks/mol154387-hgc7gpw3
 title: Magic Online Premier Event Top 8 Decklists (mol154387)
 published: null
 event_code: null

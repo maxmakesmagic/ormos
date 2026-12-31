@@ -2,7 +2,6 @@
 id: pf5f68y5
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/06-25-100-card-singleton-challenge-135116310
 title: '100 Card Singleton Challenge #135116310'
 published: '2010-06-25'
 column_slug: magic-online-results

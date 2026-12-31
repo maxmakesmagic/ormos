@@ -2,7 +2,6 @@
 id: jcag67ny
 kind: event
 lang: en
-path: /en/events/2002/champs2002decks/2002-champs-decklists-69
 title: 2002 Champs Decklists
 published: null
 column_slug: null

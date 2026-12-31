@@ -2,7 +2,6 @@
 id: pent6p3f
 kind: event
 lang: de
-path: /de/events/2007/gpstl06/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

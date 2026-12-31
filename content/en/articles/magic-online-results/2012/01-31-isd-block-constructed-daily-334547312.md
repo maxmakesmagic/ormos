@@ -2,7 +2,6 @@
 id: hy2a0tek
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/01-31-isd-block-constructed-daily-334547312
 title: 'ISD Block Constructed Daily #334547312'
 published: '2012-01-31'
 column_slug: magic-online-results

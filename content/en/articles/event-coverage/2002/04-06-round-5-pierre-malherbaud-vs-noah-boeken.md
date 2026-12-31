@@ -2,7 +2,6 @@
 id: 5cgrfszj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-06-round-5-pierre-malherbaud-vs-noah-boeken
 title: 'Round 5: Pierre Malherbaud vs. Noah Boeken'
 published: '2002-04-06'
 column_slug: event-coverage

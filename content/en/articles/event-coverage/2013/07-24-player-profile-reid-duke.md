@@ -2,7 +2,6 @@
 id: fxr5de2v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-24-player-profile-reid-duke
 title: 'Player Profile: Reid Duke'
 published: '2013-07-24'
 column_slug: event-coverage

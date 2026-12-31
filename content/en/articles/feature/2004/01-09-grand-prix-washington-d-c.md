@@ -2,7 +2,6 @@
 id: pcqjtdss
 kind: article
 lang: en
-path: /en/articles/feature/2004/01-09-grand-prix-washington-d-c
 title: Grand Prix - Washington, D.C.
 published: '2004-01-09'
 column_slug: feature

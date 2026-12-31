@@ -2,7 +2,6 @@
 id: btw5gegn
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-12-round-8-results
 title: Round 8 Results
 published: '2006-08-12'
 column_slug: event-coverage

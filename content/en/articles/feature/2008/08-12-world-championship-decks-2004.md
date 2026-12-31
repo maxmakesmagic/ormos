@@ -2,7 +2,6 @@
 id: v11115g7
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-12-world-championship-decks-2004
 title: World Championship Decks 2004
 published: '2008-08-12'
 column_slug: feature

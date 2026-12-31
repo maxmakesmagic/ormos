@@ -2,7 +2,6 @@
 id: 1gzymh50
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-draft-2-wales-vs-denmark
 title: 'Team Draft 2: Wales vs. Denmark'
 published: '2000-01-01'
 column_slug: event-coverage

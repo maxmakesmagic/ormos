@@ -2,7 +2,6 @@
 id: 8r0pnfsv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-11-video-feature-day-4-wrap-up
 title: 'Video Feature: Day 4 Wrap-up'
 published: '2010-12-11'
 column_slug: event-coverage

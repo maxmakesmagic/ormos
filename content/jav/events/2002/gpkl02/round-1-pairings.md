@@ -2,7 +2,6 @@
 id: yx0cefvb
 kind: event
 lang: jav
-path: /jav/events/2002/gpkl02/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

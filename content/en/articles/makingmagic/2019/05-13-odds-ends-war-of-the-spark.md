@@ -2,7 +2,6 @@
 id: 2t10z331
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/05-13-odds-ends-war-of-the-spark
 title: 'Odds & Ends: War of the Spark'
 published: '2019-05-13'
 column_slug: makingmagic

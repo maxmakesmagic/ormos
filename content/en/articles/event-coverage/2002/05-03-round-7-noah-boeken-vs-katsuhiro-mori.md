@@ -2,7 +2,6 @@
 id: cjyfhfqj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-7-noah-boeken-vs-katsuhiro-mori
 title: 'Round 7: Noah Boeken vs. Katsuhiro Mori'
 published: '2002-05-03'
 column_slug: event-coverage

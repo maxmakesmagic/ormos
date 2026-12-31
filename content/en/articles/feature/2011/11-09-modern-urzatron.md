@@ -2,7 +2,6 @@
 id: d1fjkdxw
 kind: article
 lang: en
-path: /en/articles/feature/2011/11-09-modern-urzatron
 title: Modern Urzatron
 published: '2011-11-09'
 column_slug: feature

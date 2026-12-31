@@ -2,7 +2,6 @@
 id: jksbpnn6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-29-a-look-back-at-block-constructed
 title: A Look Back at Block Constructed
 published: '2010-05-29'
 column_slug: event-coverage

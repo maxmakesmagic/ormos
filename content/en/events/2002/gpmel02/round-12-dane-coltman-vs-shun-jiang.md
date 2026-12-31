@@ -2,7 +2,6 @@
 id: x755n0s4
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/round-12-dane-coltman-vs-shun-jiang
 title: 'Round 12: Dane Coltman vs. Shun Jiang'
 published: null
 column_slug: null

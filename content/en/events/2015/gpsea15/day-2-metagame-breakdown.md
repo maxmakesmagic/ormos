@@ -2,7 +2,6 @@
 id: wjrcttsj
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2015-11-08'
 column_slug: null

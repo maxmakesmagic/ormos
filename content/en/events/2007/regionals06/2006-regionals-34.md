@@ -2,7 +2,6 @@
 id: xg2vfaq5
 kind: event
 lang: en
-path: /en/events/2007/regionals06/2006-regionals-34
 title: 2006 Regionals
 published: null
 column_slug: null

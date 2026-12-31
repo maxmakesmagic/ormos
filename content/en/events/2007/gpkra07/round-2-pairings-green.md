@@ -2,7 +2,6 @@
 id: 6z13nqzy
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/round-2-pairings-green
 title: Round 2 Pairings (Green)
 published: null
 column_slug: null

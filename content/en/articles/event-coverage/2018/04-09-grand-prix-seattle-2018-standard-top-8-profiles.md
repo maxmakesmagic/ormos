@@ -2,7 +2,6 @@
 id: tc3p70r1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-09-grand-prix-seattle-2018-standard-top-8-profiles
 title: Grand Prix Seattle 2018 (Standard) Top 8 Profiles
 published: '2018-04-09'
 column_slug: event-coverage

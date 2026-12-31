@@ -2,7 +2,6 @@
 id: 8e1293jw
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/12-08-list-o-mania
 title: List-o-Mania
 published: '2011-12-08'
 column_slug: from-the-lab

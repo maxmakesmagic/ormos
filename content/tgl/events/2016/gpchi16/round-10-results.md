@@ -2,7 +2,6 @@
 id: 74z9ymd5
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpchi16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-11-27'
 column_slug: null

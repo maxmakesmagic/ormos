@@ -2,7 +2,6 @@
 id: h9c3ncta
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/05-14-wallpaper-of-the-week-selvala-explorer-returned-3
 title: Wallpaper of the Week:Selvala, Explorer Returned
 published: '2014-05-14'
 column_slug: wallpapers

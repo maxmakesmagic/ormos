@@ -2,7 +2,6 @@
 id: vx3jty7h
 kind: article
 lang: en
-path: /en/articles/arcana/2014/06-03-journeys-end
 title: Journey's End?
 published: '2014-06-03'
 column_slug: arcana

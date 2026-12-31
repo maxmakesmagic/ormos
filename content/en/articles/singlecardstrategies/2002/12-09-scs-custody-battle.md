@@ -2,7 +2,6 @@
 id: y469es9j
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2002/12-09-scs-custody-battle
 title: 'SCS: Custody Battle'
 published: '2002-12-09'
 column_slug: singlecardstrategies

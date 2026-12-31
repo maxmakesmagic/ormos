@@ -2,7 +2,6 @@
 id: c0bc8vxk
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/12-15-round-5-results-blue
 title: Round 5 Results (Blue)
 published: '2007-12-15'
 column_slug: event-coverage

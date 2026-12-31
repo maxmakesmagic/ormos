@@ -2,7 +2,6 @@
 id: jk2jbtqj
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/02-08-meet-the-pro-tour-aether-revolt-9th16th-finishers
 title: Meet the Pro Tour Aether Revolt 9th–16th Finishers
 published: '2017-02-08'
 column_slug: organized-play

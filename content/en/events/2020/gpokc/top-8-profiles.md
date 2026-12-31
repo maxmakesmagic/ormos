@@ -2,7 +2,6 @@
 id: 6em4n0sw
 kind: event
 lang: en
-path: /en/events/2020/gpokc/top-8-profiles
 title: Top 8 Profiles
 published: '2017-12-10'
 column_slug: null

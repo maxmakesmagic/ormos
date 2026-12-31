@@ -2,7 +2,6 @@
 id: k80c762m
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/01-21-how-could-you
 title: How Could You?
 published: '2011-01-21'
 column_slug: theweekthatwas

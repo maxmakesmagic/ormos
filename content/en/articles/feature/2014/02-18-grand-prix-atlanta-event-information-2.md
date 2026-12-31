@@ -2,7 +2,6 @@
 id: shmj0gk6
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-18-grand-prix-atlanta-event-information-2
 title: Grand Prix Atlanta Event Information
 published: '2014-02-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: d0p6r60j
 kind: event
 lang: es
-path: /es/events/2011/spnat11/coverage-of-spain-national-championship
 title: Coverage of Spain National Championship
 published: '2011-08-14'
 column_slug: null

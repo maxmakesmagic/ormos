@@ -2,7 +2,6 @@
 id: k10asesh
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/10-05-magic-online-scars-of-mirrodin-release-events
 title: Magic Online Scars of Mirrodin Release Events
 published: '2010-10-05'
 column_slug: magiconline

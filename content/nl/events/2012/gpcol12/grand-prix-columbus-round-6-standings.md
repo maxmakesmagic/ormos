@@ -2,7 +2,6 @@
 id: 9mwhfaxs
 kind: event
 lang: nl
-path: /nl/events/2012/gpcol12/grand-prix-columbus-round-6-standings
 title: Grand Prix Columbus Round 6 Standings
 published: '2012-07-21'
 column_slug: null

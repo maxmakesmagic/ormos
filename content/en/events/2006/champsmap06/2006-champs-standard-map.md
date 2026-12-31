@@ -2,7 +2,6 @@
 id: d4hhtqx0
 kind: event
 lang: en
-path: /en/events/2006/champsmap06/2006-champs-standard-map
 title: '2006 Champs: Standard Map'
 published: null
 column_slug: null

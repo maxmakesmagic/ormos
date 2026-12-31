@@ -2,7 +2,6 @@
 id: p977jdse
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/07-30-fabiano-flies-to-victory-in-mo
 title: Fabiano Flies to Victory in Mo
 published: '2008-07-30'
 column_slug: daily-deck

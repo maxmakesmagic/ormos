@@ -2,7 +2,6 @@
 id: 932bcfw5
 kind: event
 lang: en
-path: /en/events/2014/gptai14/semifinals-tung-yi-cheng-vs-li-ciang-lyu
 title: 'Semifinals: Tung Yi Cheng vs. Li Ciang Lyu'
 published: '2014-07-27'
 column_slug: null

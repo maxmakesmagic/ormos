@@ -2,7 +2,6 @@
 id: x4k3ekqt
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-22-ask-wizards-archive
 title: Ask Wizards Archive
 published: '2008-08-22'
 column_slug: feature

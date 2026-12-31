@@ -2,7 +2,6 @@
 id: pv6gejrf
 kind: event
 lang: en
-path: /en/events/2003/gppra03/round-12-allan-christensen-vs-jiri-lebeda
 title: 'Round 12: Allan Christensen vs. Jiri Lebeda'
 published: null
 column_slug: null

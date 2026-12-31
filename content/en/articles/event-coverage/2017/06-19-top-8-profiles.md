@@ -2,7 +2,6 @@
 id: trvf7w53
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-19-top-8-profiles
 title: Top 8 Profiles
 published: '2017-06-19'
 column_slug: event-coverage

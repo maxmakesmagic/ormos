@@ -2,7 +2,6 @@
 id: 9cr558p8
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

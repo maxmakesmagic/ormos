@@ -2,7 +2,6 @@
 id: bcc1br69
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-indonesia-national-championship
 title: 2011 Indonesia National Championship
 published: null
 column_slug: event-coverage

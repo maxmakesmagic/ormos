@@ -2,7 +2,6 @@
 id: yma1brh2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-decks-potato-nation
 title: 'Finals decks: Potato Nation'
 published: '2000-01-01'
 column_slug: event-coverage

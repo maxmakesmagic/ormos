@@ -2,7 +2,6 @@
 id: 36rg4q8w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-5
 title: Gateway Round 5
 published: '2000-01-01'
 column_slug: event-coverage

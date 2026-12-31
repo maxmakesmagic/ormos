@@ -2,7 +2,6 @@
 id: j4gnr8x0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-six-eric-taylor-vs-craig-wescoe
 title: Feature Match Round Six - Eric Taylor vs Craig Wescoe
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b545kpsw
 kind: article
 lang: ja
-path: /ja/articles/feature/2015/12-29-1st-draft-round-7-wrath-of-god-vs-fire-beat
 title: '1st Draft (Round 7): Wrath of God VS Fire Beat'
 published: '2015-12-29'
 column_slug: feature

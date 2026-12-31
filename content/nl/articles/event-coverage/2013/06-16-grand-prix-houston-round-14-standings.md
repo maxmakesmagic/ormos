@@ -2,7 +2,6 @@
 id: rcf94a5k
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/06-16-grand-prix-houston-round-14-standings
 title: Grand Prix Houston Round 14 Standings
 published: '2013-06-16'
 column_slug: event-coverage

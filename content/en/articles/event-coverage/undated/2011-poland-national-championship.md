@@ -2,7 +2,6 @@
 id: 72fm997n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-poland-national-championship
 title: 2011 Poland National Championship
 published: null
 column_slug: event-coverage

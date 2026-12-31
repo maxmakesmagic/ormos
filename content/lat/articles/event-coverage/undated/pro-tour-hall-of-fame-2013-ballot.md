@@ -2,7 +2,6 @@
 id: afmbnf87
 kind: event
 lang: lat
-path: /lat/articles/event-coverage/undated/pro-tour-hall-of-fame-2013-ballot
 title: PRO TOUR HALL OF FAME 2013 BALLOT
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kdtm74fj
 kind: deck
 lang: en
-path: /en/decks/finals-decklists-kdtm74fj
 title: FINALS DECKLISTS
 published: 2014-08-11
 event_code: null

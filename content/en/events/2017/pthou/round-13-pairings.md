@@ -2,7 +2,6 @@
 id: ncpwff1h
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-07-29'
 column_slug: null

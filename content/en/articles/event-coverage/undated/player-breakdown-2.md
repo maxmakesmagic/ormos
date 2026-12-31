@@ -2,7 +2,6 @@
 id: 55akkm9w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/player-breakdown-2
 title: Player Breakdown
 published: null
 column_slug: event-coverage

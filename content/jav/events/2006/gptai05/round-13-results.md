@@ -2,7 +2,6 @@
 id: akk9j46p
 kind: event
 lang: jav
-path: /jav/events/2006/gptai05/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6rt0mzpb
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-7-frank-karsten-vs-rogier-maaten
 title: 'Round 7 : Frank Karsten（オランダ） vs. Rogier Maaten（オランダ）'
 published: null
 column_slug: null

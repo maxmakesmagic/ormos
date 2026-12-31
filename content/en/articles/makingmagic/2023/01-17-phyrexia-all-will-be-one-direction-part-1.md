@@ -2,7 +2,6 @@
 id: vqcndh7v
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/01-17-phyrexia-all-will-be-one-direction-part-1
 title: 'Phyrexia: All Will Be One Direction, Part 1'
 published: '2023-01-17'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: s9ymq0xh
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-super-series-championship-2000-fact-sheet
 title: Super Series Championship 2000 Fact Sheet
 published: '2000-01-01'
 column_slug: feature

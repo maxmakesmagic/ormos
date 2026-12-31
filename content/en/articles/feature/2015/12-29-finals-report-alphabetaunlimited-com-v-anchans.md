@@ -2,7 +2,6 @@
 id: wncvkvs9
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-29-finals-report-alphabetaunlimited-com-v-anchans
 title: 'Finals Report: AlphaBetaUnlimited.com v. Anchans'
 published: '2015-12-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: vtk70vay
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-26-magic-tournament-rules-release-notes
 title: MAGIC TOURNAMENT RULES RELEASE NOTES
 published: '2016-09-26'
 column_slug: feature

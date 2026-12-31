@@ -2,7 +2,6 @@
 id: njnbcmj9
 kind: article
 lang: en
-path: /en/articles/arcana/2009/11-12-sketches-goblin-bushwhacker
 title: 'Sketches: Goblin Bushwhacker'
 published: '2009-11-12'
 column_slug: arcana

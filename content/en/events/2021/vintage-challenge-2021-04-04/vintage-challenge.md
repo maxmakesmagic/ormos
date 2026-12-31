@@ -2,7 +2,6 @@
 id: gea4cy96
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2021-04-04/vintage-challenge
 title: Vintage Challenge
 published: '2021-04-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 43efe4vk
 kind: event
 lang: nl
-path: /nl/events/2002/gpmel02/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

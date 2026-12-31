@@ -2,7 +2,6 @@
 id: tps0egq2
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/05-25-qualify-for-pro-tour-kaladesh-on-magic-online
 title: Qualify for Pro Tour Kaladesh on Magic Online
 published: '2016-05-25'
 column_slug: magiconline

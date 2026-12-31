@@ -2,7 +2,6 @@
 id: az18pr08
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/11-04-ub-control-at-pro-tour-khans-of-tarkir
 title: UB Control at Pro Tour Khans of Tarkir
 published: '2014-11-04'
 column_slug: daily-deck

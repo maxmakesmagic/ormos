@@ -2,7 +2,6 @@
 id: gsfcx366
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/quarterfinals-dig-those-fancy-suspenders
 title: 'Quarterfinals: Dig Those Fancy Suspenders'
 published: null
 column_slug: null

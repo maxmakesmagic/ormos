@@ -2,7 +2,6 @@
 id: dgtfkn0v
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/03-07-the-polluter-and-his-pals
 title: The Polluter and His Pals
 published: '2003-03-07'
 column_slug: latestdevelopments

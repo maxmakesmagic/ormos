@@ -2,7 +2,6 @@
 id: rveb5s58
 kind: event
 lang: nob
-path: /nob/events/2011/gpdal11/grand-prix-dallas-round-8-standings
 title: Grand Prix Dallas Round 8 Standings
 published: '2011-04-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vgjgfn2x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-15-magic-online-community-cup-wednesday
 title: 'Magic Online Community Cup: Wednesday'
 published: '2011-06-15'
 column_slug: event-coverage

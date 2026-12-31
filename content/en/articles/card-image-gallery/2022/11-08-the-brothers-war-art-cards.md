@@ -2,7 +2,6 @@
 id: h4dx89q6
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/11-08-the-brothers-war-art-cards
 title: The Brothers' War Art Cards
 published: '2022-11-08'
 column_slug: card-image-gallery

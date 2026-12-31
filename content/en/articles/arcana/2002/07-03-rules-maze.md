@@ -2,7 +2,6 @@
 id: b88jaxj1
 kind: article
 lang: en
-path: /en/articles/arcana/2002/07-03-rules-maze
 title: Rules maze
 published: '2002-07-03'
 column_slug: arcana

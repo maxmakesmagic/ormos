@@ -2,7 +2,6 @@
 id: 85g664h2
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/09-12-round-6-results
 title: ROUND 6 RESULTS
 published: '2015-09-12'
 column_slug: event-coverage

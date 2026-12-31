@@ -2,7 +2,6 @@
 id: y4v2dcg5
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/05-21-evil-phytohydras
 title: Evil Phytohydras!
 published: '2008-05-21'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: 5sk397rk
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-01-10'
 column_slug: null

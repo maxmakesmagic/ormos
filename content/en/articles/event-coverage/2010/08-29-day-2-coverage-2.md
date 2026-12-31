@@ -2,7 +2,6 @@
 id: gx84veyv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-29-day-2-coverage-2
 title: Day 2 Coverage
 published: '2010-08-29'
 column_slug: event-coverage

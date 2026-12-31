@@ -2,7 +2,6 @@
 id: x63ycar3
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/09-08-episode-2-the-motives-of-the-wolf
 title: 'Episode 2: The Motives of the Wolf'
 published: '2021-09-08'
 column_slug: magic-story

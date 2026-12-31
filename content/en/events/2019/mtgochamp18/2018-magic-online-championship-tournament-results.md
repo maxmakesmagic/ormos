@@ -2,7 +2,6 @@
 id: q6ydhdgs
 kind: event
 lang: en
-path: /en/events/2019/mtgochamp18/2018-magic-online-championship-tournament-results
 title: 2018 Magic Online Championship Tournament Results
 published: null
 column_slug: null

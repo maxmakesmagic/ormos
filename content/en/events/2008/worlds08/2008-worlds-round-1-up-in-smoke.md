@@ -2,7 +2,6 @@
 id: mwcvt8vm
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-round-1-up-in-smoke
 title: '2008 Worlds Round 1: Up in Smoke'
 published: null
 column_slug: null

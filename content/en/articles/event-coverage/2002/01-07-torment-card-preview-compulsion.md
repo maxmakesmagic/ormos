@@ -2,7 +2,6 @@
 id: kmsa66vm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/01-07-torment-card-preview-compulsion
 title: 'Torment Card Preview: Compulsion'
 published: '2002-01-07'
 column_slug: event-coverage

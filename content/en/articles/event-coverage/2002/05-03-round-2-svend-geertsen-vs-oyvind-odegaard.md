@@ -2,7 +2,6 @@
 id: n9mp749h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-2-svend-geertsen-vs-oyvind-odegaard
 title: 'Round 2: Svend Geertsen vs. Oyvind Odegaard'
 published: '2002-05-03'
 column_slug: event-coverage

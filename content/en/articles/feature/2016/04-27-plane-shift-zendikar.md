@@ -2,7 +2,6 @@
 id: z8sffd0e
 kind: article
 lang: en
-path: /en/articles/feature/2016/04-27-plane-shift-zendikar
 title: 'Plane Shift: Zendikar'
 published: '2016-04-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3zv915tf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-26-round-15-results
 title: Round 15 Results
 published: '2003-10-26'
 column_slug: event-coverage

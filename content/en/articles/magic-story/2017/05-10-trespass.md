@@ -2,7 +2,6 @@
 id: s6vdzb50
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/05-10-trespass
 title: Trespass
 published: '2017-05-10'
 column_slug: magic-story

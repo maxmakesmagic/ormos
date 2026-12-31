@@ -2,7 +2,6 @@
 id: ffj5pe7a
 kind: event
 lang: en
-path: /en/events/2021/sealed-soi-block-champ-qual-2016-08-22-5/sealed-soi-block-champ-qual
 title: Sealed SOI Block Champ Qual
 published: '2016-08-22'
 column_slug: null

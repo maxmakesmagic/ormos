@@ -2,7 +2,6 @@
 id: gf5es5jq
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-7-feature-match-mike-long-vs-bob-maher
 title: Round 7 Feature Match - Mike Long vs. Bob Maher
 published: '2000-01-01'
 column_slug: feature

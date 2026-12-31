@@ -2,7 +2,6 @@
 id: 4x24fvs1
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/12-12-a-card-for-doctorjay
 title: A Card for doctorjay
 published: '2002-12-12'
 column_slug: houseofcards

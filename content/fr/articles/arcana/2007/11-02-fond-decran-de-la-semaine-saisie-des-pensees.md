@@ -2,7 +2,6 @@
 id: ea5jyf5n
 kind: article
 lang: fr
-path: /fr/articles/arcana/2007/11-02-fond-decran-de-la-semaine-saisie-des-pensees
 title: 'Fond d''écran de la semaine : Saisie des pensées'
 published: '2007-11-02'
 column_slug: arcana

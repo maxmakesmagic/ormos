@@ -2,7 +2,6 @@
 id: wzkpp6qn
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/08-21-round-1-results
 title: Round 1 Results
 published: '2003-08-21'
 column_slug: event-coverage

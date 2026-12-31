@@ -2,7 +2,6 @@
 id: cxbem5qr
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-12-round-9-standings
 title: Round 9 Standings
 published: '2006-08-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z9gmvxm9
 kind: event
 lang: en
-path: /en/events/2020/pauper-constructed-league-2018-10-03/pauper-constructed-league
 title: Pauper Constructed League
 published: '2018-10-03'
 column_slug: null

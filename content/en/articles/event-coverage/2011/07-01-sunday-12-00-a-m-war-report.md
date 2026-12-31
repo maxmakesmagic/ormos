@@ -2,7 +2,6 @@
 id: bejex758
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-01-sunday-12-00-a-m-war-report
 title: Sunday, 12:00 a.m. - War Report
 published: '2011-07-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vt8fbtw3
 kind: event
 lang: cym
-path: /cym/events/2006/gptoro06/live-coverage-of-2006-grand-prix-toronto
 title: Live Coverage of 2006 Grand Prix-Toronto
 published: null
 column_slug: null

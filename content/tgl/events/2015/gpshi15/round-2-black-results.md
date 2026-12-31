@@ -2,7 +2,6 @@
 id: 4z6ahsqn
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-2-black-results
 title: ROUND 2 BLACK RESULTS
 published: '2015-01-10'
 column_slug: null

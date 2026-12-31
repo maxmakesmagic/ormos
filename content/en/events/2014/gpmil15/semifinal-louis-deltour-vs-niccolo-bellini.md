@@ -2,7 +2,6 @@
 id: 0zrw9334
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/semifinal-louis-deltour-vs-niccolo-bellini
 title: 'SEMIFINAL: LOUIS DELTOUR VS. NICCOLO BELLINI'
 published: '2014-12-14'
 column_slug: null

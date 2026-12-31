@@ -2,7 +2,6 @@
 id: 8amnpent
 kind: event
 lang: en
-path: /en/events/2003/engnat03/quarterfinals-will-turner-vs-mike-major
 title: 'Quarterfinals: Will Turner vs Mike Major'
 published: null
 column_slug: null

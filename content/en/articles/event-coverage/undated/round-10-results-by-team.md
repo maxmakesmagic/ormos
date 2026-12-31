@@ -2,7 +2,6 @@
 id: 4m9a1edw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-results-by-team
 title: Round 10 Results (by Team)
 published: null
 column_slug: event-coverage

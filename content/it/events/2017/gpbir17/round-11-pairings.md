@@ -2,7 +2,6 @@
 id: zxc4fwnr
 kind: event
 lang: it
-path: /it/events/2017/gpbir17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-08-13'
 column_slug: null

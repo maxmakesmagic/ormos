@@ -2,7 +2,6 @@
 id: 45r796z9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-13-round-4-pairings-gateway
 title: Round 4 Pairings - Gateway
 published: '2002-03-13'
 column_slug: event-coverage

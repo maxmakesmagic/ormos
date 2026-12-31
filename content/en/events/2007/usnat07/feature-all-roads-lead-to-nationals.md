@@ -2,7 +2,6 @@
 id: 8xjtb423
 kind: event
 lang: en
-path: /en/events/2007/usnat07/feature-all-roads-lead-to-nationals
 title: 'Feature: All Roads Lead to Nationals'
 published: null
 column_slug: null

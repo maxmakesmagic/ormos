@@ -2,7 +2,6 @@
 id: rzbatkfh
 kind: event
 lang: de
-path: /de/events/2020/gpokc17/final-standings
 title: Final Standings
 published: '2017-12-11'
 column_slug: null

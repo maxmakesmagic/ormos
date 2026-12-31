@@ -2,7 +2,6 @@
 id: vx8s75wh
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2002/03-29-round-2-standings
 title: Round 2 Standings
 published: '2002-03-29'
 column_slug: event-coverage

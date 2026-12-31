@@ -2,7 +2,6 @@
 id: 04j38zmx
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-5-black-pairings
 title: ROUND 5 BLACK PAIRINGS
 published: '2014-08-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qv0qq0gk
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-6-standings-5
 title: Round 6 Standings
 published: null
 column_slug: null

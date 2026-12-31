@@ -2,7 +2,6 @@
 id: haxwrbsv
 kind: event
 lang: en
-path: /en/events/2009/aunat09/round-4-results
 title: Round 4 Results
 published: '2009-07-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2yhrqp6d
 kind: deck
 lang: en
-path: /en/decks/mol496238-2yhrqp6d
 title: Magic Online Premier Event Top 8 Decklists (mol496238)
 published: null
 event_code: null

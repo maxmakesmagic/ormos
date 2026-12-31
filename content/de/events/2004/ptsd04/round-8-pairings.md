@@ -2,7 +2,6 @@
 id: 7v41sn75
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

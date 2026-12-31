@@ -2,7 +2,6 @@
 id: 2pas90me
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/05-23-the-land-of-enchantment
 title: The Land of Enchantment
 published: '2014-05-23'
 column_slug: top-decks

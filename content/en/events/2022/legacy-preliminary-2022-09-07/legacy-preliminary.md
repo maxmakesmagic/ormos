@@ -2,7 +2,6 @@
 id: sp79817f
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-09-07/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-09-07'
 column_slug: null

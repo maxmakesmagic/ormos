@@ -2,7 +2,6 @@
 id: r4hz0tes
 kind: article
 lang: en
-path: /en/articles/feature/2022/04-20-oracle-changes
 title: Oracle Changes
 published: '2022-04-20'
 column_slug: feature

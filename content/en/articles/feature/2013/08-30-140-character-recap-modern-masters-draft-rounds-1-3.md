@@ -2,7 +2,6 @@
 id: rsdf8pkm
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-30-140-character-recap-modern-masters-draft-rounds-1-3
 title: '140 Character Recap: Modern Masters Draft Rounds 1-3'
 published: '2013-08-30'
 column_slug: feature

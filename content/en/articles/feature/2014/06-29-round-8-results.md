@@ -2,7 +2,6 @@
 id: 11ymehtv
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-round-8-results
 title: ROUND 8 RESULTS
 published: '2014-06-29'
 column_slug: feature

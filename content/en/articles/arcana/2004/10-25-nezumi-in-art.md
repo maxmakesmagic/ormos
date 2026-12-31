@@ -2,7 +2,6 @@
 id: fzqar9n6
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-25-nezumi-in-art
 title: Nezumi in Art
 published: '2004-10-25'
 column_slug: arcana

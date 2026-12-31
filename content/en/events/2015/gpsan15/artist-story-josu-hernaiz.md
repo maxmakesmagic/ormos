@@ -2,7 +2,6 @@
 id: nk9m3cc9
 kind: event
 lang: en
-path: /en/events/2015/gpsan15/artist-story-josu-hernaiz
 title: Artist Story - Josu Hernaiz
 published: '2015-08-29'
 column_slug: null

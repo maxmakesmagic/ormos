@@ -2,7 +2,6 @@
 id: 1rk4emdt
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/04-20-gonna-hate
 title: Gonna Hate
 published: '2012-04-20'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: m3pm02x4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/10-17-adam-yurchick-state-champ
 title: Adam Yurchick, State Champ
 published: '2008-10-17'
 column_slug: daily-deck

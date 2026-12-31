@@ -2,7 +2,6 @@
 id: k7h3swen
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/09-13-results-round-9
 title: Results Round 9
 published: '2008-09-13'
 column_slug: event-coverage

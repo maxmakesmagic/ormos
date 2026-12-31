@@ -2,7 +2,6 @@
 id: 2pgemkez
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-6-chris-benafel-vs-ben-rubin
 title: 'Round 6: Chris Benafel vs. Ben Rubin'
 published: null
 column_slug: null

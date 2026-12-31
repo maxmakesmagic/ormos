@@ -2,7 +2,6 @@
 id: szcc47qb
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/11-17-round-9-standings
 title: Round 9 Standings
 published: '2007-11-17'
 column_slug: event-coverage

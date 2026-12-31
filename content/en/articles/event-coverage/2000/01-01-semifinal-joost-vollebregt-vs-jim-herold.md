@@ -2,7 +2,6 @@
 id: 0a3sje7b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-joost-vollebregt-vs-jim-herold
 title: Semifinal Joost Vollebregt vs. Jim Herold
 published: '2000-01-01'
 column_slug: event-coverage

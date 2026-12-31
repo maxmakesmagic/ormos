@@ -2,7 +2,6 @@
 id: mjwqf4x9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-feature-match-round-10-brian-kibler-vs-dan-paskins
 title: 'Feature Match Round 10: Brian Kibler vs. Dan Paskins'
 published: '2003-08-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0dghtqrz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/09-08-round-2-pairings
 title: Round 2 Pairings
 published: '2007-09-08'
 column_slug: event-coverage

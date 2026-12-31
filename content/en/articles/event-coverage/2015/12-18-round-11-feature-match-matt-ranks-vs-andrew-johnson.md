@@ -2,7 +2,6 @@
 id: 55nk0d4e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-11-feature-match-matt-ranks-vs-andrew-johnson
 title: 'Round 11 Feature Match: Matt Ranks vs. Andrew Johnson'
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cq5z4bb8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-15-grand-prix-montreal-coverage-round-2-results
 title: Grand Prix Montreal Coverage Round 2 Results
 published: '2014-03-15'
 column_slug: daily-deck

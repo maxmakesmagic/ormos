@@ -2,7 +2,6 @@
 id: dpxwk46s
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2008/11-21-grand-prixokayama-coverage
 title: Grand Prix–Okayama Coverage
 published: '2008-11-21'
 column_slug: event-coverage

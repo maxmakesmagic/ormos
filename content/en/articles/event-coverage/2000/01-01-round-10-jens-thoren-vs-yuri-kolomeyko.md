@@ -2,7 +2,6 @@
 id: 1hf9pqdw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-jens-thoren-vs-yuri-kolomeyko
 title: 'Round 10: Jens Thorén vs. Yuri Kolomeyko'
 published: '2000-01-01'
 column_slug: event-coverage

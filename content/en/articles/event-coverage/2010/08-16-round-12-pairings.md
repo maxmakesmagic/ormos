@@ -2,7 +2,6 @@
 id: ty79zky3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-16-round-12-pairings
 title: Round 12 Pairings
 published: '2010-08-16'
 column_slug: event-coverage

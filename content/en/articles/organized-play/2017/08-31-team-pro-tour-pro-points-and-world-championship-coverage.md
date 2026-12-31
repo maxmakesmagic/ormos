@@ -2,7 +2,6 @@
 id: 28gfqmnq
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/08-31-team-pro-tour-pro-points-and-world-championship-coverage
 title: Team Pro Tour Pro Points and World Championship Coverage
 published: '2017-08-31'
 column_slug: organized-play

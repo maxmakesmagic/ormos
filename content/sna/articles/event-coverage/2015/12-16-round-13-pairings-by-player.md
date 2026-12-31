@@ -2,7 +2,6 @@
 id: xr4p8jrn
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-13-pairings-by-player
 title: Round 13 Pairings (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

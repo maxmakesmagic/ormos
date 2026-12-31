@@ -2,7 +2,6 @@
 id: cbc6k9n1
 kind: event
 lang: en
-path: /en/events/2006/canat06/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

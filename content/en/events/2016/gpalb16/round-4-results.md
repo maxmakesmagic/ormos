@@ -2,7 +2,6 @@
 id: 2j5mzb7y
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-04-16'
 column_slug: null

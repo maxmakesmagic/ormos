@@ -2,7 +2,6 @@
 id: pdhxydy1
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2019/07-02-card-list
 title: 'Magic Online Treasure Chests: July 2, 2019'
 column_slug: treasure-chests
 column: Treasure Chests

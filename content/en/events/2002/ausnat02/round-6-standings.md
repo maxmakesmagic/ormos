@@ -2,7 +2,6 @@
 id: mw40cdec
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

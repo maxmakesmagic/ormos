@@ -2,7 +2,6 @@
 id: xfry59h6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-30-round-9-standings
 title: Round 9 Standings
 published: '2006-07-30'
 column_slug: event-coverage

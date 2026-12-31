@@ -2,7 +2,6 @@
 id: 2m901mzp
 kind: event
 lang: en
-path: /en/events/2015/gplyo15/spotlight-on-promising-wmc-teams
 title: Spotlight on Promising WMC Teams
 published: '2015-11-01'
 column_slug: null

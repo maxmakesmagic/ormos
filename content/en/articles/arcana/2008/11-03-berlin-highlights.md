@@ -2,7 +2,6 @@
 id: gdccx6r2
 kind: article
 lang: en
-path: /en/articles/arcana/2008/11-03-berlin-highlights
 title: Berlin Highlights
 published: '2008-11-03'
 column_slug: arcana

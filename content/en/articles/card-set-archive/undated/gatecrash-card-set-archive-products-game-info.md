@@ -2,7 +2,6 @@
 id: q4j2gq0h
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/gatecrash-card-set-archive-products-game-info
 title: GATECRASH - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

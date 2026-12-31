@@ -2,7 +2,6 @@
 id: 4kbw0tc8
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/09-13-saturday-school-43
 title: 'Saturday School #43'
 published: '2003-09-13'
 column_slug: saturdayschool

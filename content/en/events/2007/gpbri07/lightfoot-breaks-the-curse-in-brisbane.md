@@ -2,7 +2,6 @@
 id: jyxsjbye
 kind: event
 lang: en
-path: /en/events/2007/gpbri07/lightfoot-breaks-the-curse-in-brisbane
 title: Lightfoot Breaks the Curse in Brisbane!
 published: null
 column_slug: null

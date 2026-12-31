@@ -2,7 +2,6 @@
 id: ah4q4n5x
 kind: event
 lang: nl
-path: /nl/events/2002/gpant02/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

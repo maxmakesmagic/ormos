@@ -2,7 +2,6 @@
 id: 2evck3q9
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/12-05-foundations-part-1-drafting-and-building
 title: 'Foundations, Part 1: Drafting and Building'
 published: '2012-12-05'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: e1fydbtj
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

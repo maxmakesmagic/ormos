@@ -2,7 +2,6 @@
 id: bwzmq8b0
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/green-round-5-standings
 title: GREEN ROUND 5 STANDINGS
 published: '2015-05-30'
 column_slug: null

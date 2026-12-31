@@ -2,7 +2,6 @@
 id: c3zfhqc7
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-05-29'
 column_slug: null

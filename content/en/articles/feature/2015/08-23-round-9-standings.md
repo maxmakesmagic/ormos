@@ -2,7 +2,6 @@
 id: 649432pk
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-23-round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-08-23'
 column_slug: feature

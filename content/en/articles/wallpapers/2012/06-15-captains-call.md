@@ -2,7 +2,6 @@
 id: rmyqzb7h
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/06-15-captains-call
 title: Captain's Call
 published: '2012-06-15'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: etfq7sxk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-feature-match-andrew-cuneo-usa-vs-andre-konstanczer-germany
 title: 'Gateway Feature Match: Andrew Cuneo (USA) vs. Andre Konstanczer (Germany)'
 published: null
 column_slug: event-coverage

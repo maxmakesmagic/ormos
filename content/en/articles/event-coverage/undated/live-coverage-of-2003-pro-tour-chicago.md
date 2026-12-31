@@ -2,7 +2,6 @@
 id: t47akak0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2003-pro-tour-chicago
 title: Live Coverage of 2003 Pro Tour Chicago
 published: null
 column_slug: event-coverage

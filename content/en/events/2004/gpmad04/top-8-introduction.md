@@ -2,7 +2,6 @@
 id: t5t5t4mt
 kind: event
 lang: en
-path: /en/events/2004/gpmad04/top-8-introduction
 title: 'Top 8: Introduction'
 published: null
 column_slug: null

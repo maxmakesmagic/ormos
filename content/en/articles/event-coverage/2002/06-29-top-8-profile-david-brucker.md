@@ -2,7 +2,6 @@
 id: r0nc571n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-top-8-profile-david-brucker
 title: 'Top 8 Profile: David Brucker'
 published: '2002-06-29'
 column_slug: event-coverage

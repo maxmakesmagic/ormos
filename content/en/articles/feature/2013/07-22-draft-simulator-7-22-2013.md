@@ -2,7 +2,6 @@
 id: asrd2bty
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-22-draft-simulator-7-22-2013
 title: 'Draft Simulator: 7/22/2013'
 published: '2013-07-22'
 column_slug: feature

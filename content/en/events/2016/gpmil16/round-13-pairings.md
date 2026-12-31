@@ -2,7 +2,6 @@
 id: z7qhcg3q
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-12-11'
 column_slug: null

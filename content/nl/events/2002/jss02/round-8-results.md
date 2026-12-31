@@ -2,7 +2,6 @@
 id: zmm8tf59
 kind: event
 lang: nl
-path: /nl/events/2002/jss02/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

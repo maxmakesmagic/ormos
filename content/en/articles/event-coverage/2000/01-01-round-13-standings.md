@@ -2,7 +2,6 @@
 id: byn7m7qx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-standings
 title: Round 13 Standings
 published: '2000-01-01'
 column_slug: event-coverage

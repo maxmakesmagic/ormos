@@ -2,7 +2,6 @@
 id: 4jcq3e2a
 kind: event
 lang: dan
-path: /dan/events/2012/gpcol12/grand-prix-columbus-round-6-pairings
 title: Grand Prix Columbus Round 6 Pairings
 published: '2012-07-21'
 column_slug: null

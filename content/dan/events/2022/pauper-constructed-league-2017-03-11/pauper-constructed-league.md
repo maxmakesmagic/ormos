@@ -2,7 +2,6 @@
 id: 8babebyt
 kind: event
 lang: dan
-path: /dan/events/2022/pauper-constructed-league-2017-03-11/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-03-11'
 column_slug: null

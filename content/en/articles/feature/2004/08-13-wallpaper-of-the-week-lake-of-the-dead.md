@@ -2,7 +2,6 @@
 id: pdm5apvm
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-13-wallpaper-of-the-week-lake-of-the-dead
 title: 'Wallpaper of the Week: Lake of the Dead'
 published: '2004-08-13'
 column_slug: feature

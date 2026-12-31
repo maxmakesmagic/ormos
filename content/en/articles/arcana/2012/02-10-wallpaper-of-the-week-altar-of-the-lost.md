@@ -2,7 +2,6 @@
 id: 2nc3ky2r
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-10-wallpaper-of-the-week-altar-of-the-lost
 title: 'Wallpaper of the Week: Altar of the Lost'
 published: '2012-02-10'
 column_slug: arcana

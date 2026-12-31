@@ -2,7 +2,6 @@
 id: arhma0w4
 kind: event
 lang: nl
-path: /nl/events/2007/gprich06/round-8-standings
 title: 'Round 8: Standings'
 published: null
 column_slug: null

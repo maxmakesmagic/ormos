@@ -2,7 +2,6 @@
 id: z2xd68ze
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-round-9-jon-finkel-vs-frank-karsten
 title: 'Round 9: Jon Finkel vs. Frank Karsten'
 published: '2003-05-09'
 column_slug: event-coverage

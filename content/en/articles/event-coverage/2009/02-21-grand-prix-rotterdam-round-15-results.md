@@ -2,7 +2,6 @@
 id: 4gcpwd5c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-21-grand-prix-rotterdam-round-15-results
 title: 'Grand-Prix Rotterdam: Round 15 Results'
 published: '2009-02-21'
 column_slug: event-coverage

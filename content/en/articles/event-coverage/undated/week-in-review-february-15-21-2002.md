@@ -2,7 +2,6 @@
 id: d725rzaa
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/week-in-review-february-15-21-2002
 title: 'Week in Review: February 15 - 21, 2002'
 published: null
 column_slug: event-coverage

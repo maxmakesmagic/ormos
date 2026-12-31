@@ -2,7 +2,6 @@
 id: 7273bfg7
 kind: event
 lang: en
-path: /en/events/2012/wmc12/video-feature-day-two-wrap-up
 title: 'Video Feature: Day Two Wrap-up'
 published: '2012-08-18'
 column_slug: null

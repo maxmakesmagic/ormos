@@ -2,7 +2,6 @@
 id: 5ty4r3ta
 kind: event
 lang: sna
-path: /sna/events/2020/gpkyo18/final-standings
 title: FINAL STANDINGS
 published: '2018-03-26'
 column_slug: null

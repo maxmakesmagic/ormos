@@ -2,7 +2,6 @@
 id: h88a7d72
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/07-05-plug-into-the-matrix
 title: Plug into the Matrix
 published: '2016-07-05'
 column_slug: card-preview

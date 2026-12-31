@@ -2,7 +2,6 @@
 id: 24ehwqyf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-2-pairings-by-table
 title: Round 2 Pairings by Table
 published: '2015-09-02'
 column_slug: event-coverage

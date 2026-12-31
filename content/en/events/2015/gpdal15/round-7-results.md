@@ -2,7 +2,6 @@
 id: m3557hk1
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-07-25'
 column_slug: null

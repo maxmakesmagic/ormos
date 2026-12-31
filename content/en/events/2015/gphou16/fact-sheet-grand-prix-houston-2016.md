@@ -2,7 +2,6 @@
 id: 7xpjkjvp
 kind: event
 lang: en
-path: /en/events/2015/gphou16/fact-sheet-grand-prix-houston-2016
 title: FACT SHEET GRAND PRIX HOUSTON 2016
 published: null
 column_slug: null

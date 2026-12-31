@@ -2,7 +2,6 @@
 id: x6g0rsr9
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-2-standings-by-score
 title: Round 2 Standings (by Score)
 published: '2015-12-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: y7fcs60z
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2020-03-14/vintage-preliminary
 title: Vintage Preliminary
 published: '2020-03-14'
 column_slug: null

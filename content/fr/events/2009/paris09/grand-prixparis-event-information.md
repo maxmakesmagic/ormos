@@ -2,7 +2,6 @@
 id: 456enr00
 kind: event
 lang: fr
-path: /fr/events/2009/paris09/grand-prixparis-event-information
 title: Grand Prix–Paris Event Information
 published: null
 column_slug: null

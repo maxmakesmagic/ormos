@@ -2,7 +2,6 @@
 id: 32bdv2db
 kind: event
 lang: en
-path: /en/events/2013/wmc13/day-two-stage-2-pools
 title: Day Two Stage 2 Pools
 published: '2013-08-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fknryea6
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-12-kyle-rose-vs-robert-dougherty
 title: 'Round 12: Kyle Rose vs. Robert Dougherty'
 published: null
 column_slug: null

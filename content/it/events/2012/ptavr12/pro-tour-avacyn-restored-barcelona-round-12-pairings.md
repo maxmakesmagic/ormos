@@ -2,7 +2,6 @@
 id: afgth7qk
 kind: event
 lang: it
-path: /it/events/2012/ptavr12/pro-tour-avacyn-restored-barcelona-round-12-pairings
 title: Pro Tour Avacyn Restored Barcelona Round 12 Pairings
 published: '2012-05-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: afmyn8km
 kind: event
 lang: jav
-path: /jav/events/2016/gpbei16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-04-16'
 column_slug: null

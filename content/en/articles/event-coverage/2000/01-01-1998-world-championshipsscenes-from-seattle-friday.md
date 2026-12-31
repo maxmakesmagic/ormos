@@ -2,7 +2,6 @@
 id: 0bgrdqk8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-1998-world-championshipsscenes-from-seattle-friday
 title: 1998 World ChampionshipsScenes from Seattle, Friday
 published: '2000-01-01'
 column_slug: event-coverage

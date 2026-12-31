@@ -2,7 +2,6 @@
 id: e375sxax
 kind: event
 lang: nl
-path: /nl/events/2013/gpoak13/grand-prix-oakland-round-13-standings
 title: Grand Prix Oakland Round 13 Standings
 published: '2013-08-25'
 column_slug: null

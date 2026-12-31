@@ -2,7 +2,6 @@
 id: g692mm1c
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/04-15-palm-tree-tag
 title: Palm Tree Tag
 published: '2003-04-15'
 column_slug: seriousfun

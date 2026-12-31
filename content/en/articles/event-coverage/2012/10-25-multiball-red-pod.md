@@ -2,7 +2,6 @@
 id: krrv9nqp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-25-multiball-red-pod
 title: Multiball Red Pod
 published: '2012-10-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0gx8fxdd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-andrew-diaz-matos-vs-brian-hegstad
 title: 'Round 12 Feature Match: Andrew Diaz-Matos vs. Brian Hegstad'
 published: '2000-01-01'
 column_slug: event-coverage

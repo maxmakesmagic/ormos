@@ -2,7 +2,6 @@
 id: 63dx7phd
 kind: event
 lang: nl
-path: /nl/events/2004/gpbru04/round-5-results-4
 title: Round 5 Results
 published: null
 column_slug: null

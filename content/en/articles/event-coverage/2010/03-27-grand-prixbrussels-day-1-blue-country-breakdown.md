@@ -2,7 +2,6 @@
 id: 5jj7razh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-27-grand-prixbrussels-day-1-blue-country-breakdown
 title: 'Grand Prix–Brussels: Day 1 Blue Country Breakdown'
 published: '2010-03-27'
 column_slug: event-coverage

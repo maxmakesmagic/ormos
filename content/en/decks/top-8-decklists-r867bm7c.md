@@ -2,7 +2,6 @@
 id: r867bm7c
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-r867bm7c
 title: TOP 8 DECKLISTS
 published: 2016-05-29
 event_code: null

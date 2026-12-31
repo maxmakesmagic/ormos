@@ -2,7 +2,6 @@
 id: kav3nb95
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/05-05-reprise-of-the-eldrazi
 title: Reprise of the Eldrazi
 published: '2015-05-05'
 column_slug: reconstructed

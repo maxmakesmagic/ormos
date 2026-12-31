@@ -2,7 +2,6 @@
 id: wb5565tk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/12-02-grand-prix-denver
 title: Grand Prix Denver
 published: '2016-12-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8jsym5e7
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-03-party-party-party
 title: Party! Party! Party!
 published: '2010-09-03'
 column_slug: feature

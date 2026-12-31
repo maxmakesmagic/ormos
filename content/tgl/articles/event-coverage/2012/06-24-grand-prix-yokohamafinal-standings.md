@@ -2,7 +2,6 @@
 id: 8tz0y7g4
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2012/06-24-grand-prix-yokohamafinal-standings
 title: Grand Prix YokohamaFinal Standings
 published: '2012-06-24'
 column_slug: event-coverage

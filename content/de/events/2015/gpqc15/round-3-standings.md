@@ -2,7 +2,6 @@
 id: 1vb5sfk0
 kind: event
 lang: de
-path: /de/events/2015/gpqc15/round-3-standings
 title: Round 3 Standings
 published: '2015-10-25'
 column_slug: null

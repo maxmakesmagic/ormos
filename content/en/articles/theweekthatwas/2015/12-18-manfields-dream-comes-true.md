@@ -2,7 +2,6 @@
 id: 6r69hsj0
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/12-18-manfields-dream-comes-true
 title: Manfield's Dream Comes True
 published: '2015-12-18'
 column_slug: theweekthatwas

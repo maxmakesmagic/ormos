@@ -2,7 +2,6 @@
 id: g0pcgg84
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-dan-clegg-vs-lawrence-creech
 title: 'Round 8 Feature Match: Dan Clegg vs. Lawrence Creech'
 published: '2000-01-01'
 column_slug: event-coverage

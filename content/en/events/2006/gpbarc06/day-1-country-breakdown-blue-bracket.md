@@ -2,7 +2,6 @@
 id: zkb65f42
 kind: event
 lang: en
-path: /en/events/2006/gpbarc06/day-1-country-breakdown-blue-bracket
 title: Day 1 Country Breakdown (Blue Bracket)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: m3cv695g
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-04-missed-trigger-update
 title: Missed Trigger Update
 published: '2013-02-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1016f2yq
 kind: event
 lang: en
-path: /en/events/2018/ptdom/round-13-standings
 title: Round 13 Standings
 published: '2018-05-30'
 column_slug: null

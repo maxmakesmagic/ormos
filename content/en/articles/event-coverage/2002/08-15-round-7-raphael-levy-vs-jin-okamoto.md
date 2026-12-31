@@ -2,7 +2,6 @@
 id: 5jbhjc29
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-7-raphael-levy-vs-jin-okamoto
 title: 'Round 7: Raphael Levy vs. Jin Okamoto'
 published: '2002-08-15'
 column_slug: event-coverage

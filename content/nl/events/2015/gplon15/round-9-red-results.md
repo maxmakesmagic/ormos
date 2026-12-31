@@ -2,7 +2,6 @@
 id: hhphzpg0
 kind: event
 lang: nl
-path: /nl/events/2015/gplon15/round-9-red-results
 title: ROUND 9 RED RESULTS
 published: '2015-08-15'
 column_slug: null

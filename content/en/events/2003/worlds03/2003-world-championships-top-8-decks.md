@@ -2,7 +2,6 @@
 id: ws3t5cv3
 kind: event
 lang: en
-path: /en/events/2003/worlds03/2003-world-championships-top-8-decks
 title: 2003 World Championships Top 8 Decks
 published: null
 column_slug: null

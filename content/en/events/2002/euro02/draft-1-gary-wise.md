@@ -2,7 +2,6 @@
 id: yhsbhdc3
 kind: event
 lang: en
-path: /en/events/2002/euro02/draft-1-gary-wise
 title: 'Draft 1: Gary Wise'
 published: null
 column_slug: null

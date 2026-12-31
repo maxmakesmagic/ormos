@@ -2,7 +2,6 @@
 id: mrk7aks2
 kind: event
 lang: en
-path: /en/events/2002/gptai02/2002-grand-prix-taipei-photo-coverage
 title: 2002 Grand Prix Taipei Photo Coverage
 published: null
 column_slug: null

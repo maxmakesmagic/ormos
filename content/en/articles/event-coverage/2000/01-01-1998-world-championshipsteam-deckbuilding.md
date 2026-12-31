@@ -2,7 +2,6 @@
 id: dz0j9h07
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-1998-world-championshipsteam-deckbuilding
 title: 1998 World ChampionshipsTeam Deckbuilding
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nyrdgs2n
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/10-30-days-of-future-future-battle-for-zendikar
 title: 'Days of Future Future: Battle for Zendikar'
 published: '2015-10-30'
 column_slug: latestdevelopments

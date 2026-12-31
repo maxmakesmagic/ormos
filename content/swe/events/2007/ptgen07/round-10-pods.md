@@ -2,7 +2,6 @@
 id: 7yeb3wvf
 kind: event
 lang: swe
-path: /swe/events/2007/ptgen07/round-10-pods
 title: Round 10 Pods
 published: null
 column_slug: null

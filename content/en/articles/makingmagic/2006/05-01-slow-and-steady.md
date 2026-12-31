@@ -2,7 +2,6 @@
 id: 78fksxeg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/05-01-slow-and-steady
 title: Slow and Steady
 published: '2006-05-01'
 column_slug: makingmagic

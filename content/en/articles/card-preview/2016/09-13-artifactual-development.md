@@ -2,7 +2,6 @@
 id: kq6wyy6z
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/09-13-artifactual-development
 title: Artifactual Development
 published: '2016-09-13'
 column_slug: card-preview

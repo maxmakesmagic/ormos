@@ -2,7 +2,6 @@
 id: pxgqtcqm
 kind: event
 lang: nl
-path: /nl/events/2002/jss02/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

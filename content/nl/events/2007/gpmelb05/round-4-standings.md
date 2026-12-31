@@ -2,7 +2,6 @@
 id: 74y3tphy
 kind: event
 lang: nl
-path: /nl/events/2007/gpmelb05/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

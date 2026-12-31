@@ -2,7 +2,6 @@
 id: ywbq75kp
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/12-01-round-14-pairings
 title: Round 14 Pairings
 published: '2006-12-01'
 column_slug: event-coverage

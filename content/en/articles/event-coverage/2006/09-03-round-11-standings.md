@@ -2,7 +2,6 @@
 id: c5nvdjat
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/09-03-round-11-standings
 title: Round 11 Standings
 published: '2006-09-03'
 column_slug: event-coverage

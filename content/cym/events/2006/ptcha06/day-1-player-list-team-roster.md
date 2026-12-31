@@ -2,7 +2,6 @@
 id: 6gzavf0f
 kind: event
 lang: cym
-path: /cym/events/2006/ptcha06/day-1-player-list-team-roster
 title: Day 1 Player List / Team Roster
 published: null
 column_slug: null

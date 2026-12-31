@@ -2,7 +2,6 @@
 id: fjw0p85s
 kind: event
 lang: nob
-path: /nob/events/2015/gphou16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-02-27'
 column_slug: null

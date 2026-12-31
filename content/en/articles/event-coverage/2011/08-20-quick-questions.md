@@ -2,7 +2,6 @@
 id: 1kcp0bbw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-quick-questions
 title: Quick Questions
 published: '2011-08-20'
 column_slug: event-coverage

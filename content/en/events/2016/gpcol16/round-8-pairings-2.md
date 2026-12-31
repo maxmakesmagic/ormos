@@ -2,7 +2,6 @@
 id: zmzazypk
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/round-8-pairings-2
 title: ROUND 8 PAIRINGS
 published: '2016-06-11'
 column_slug: null

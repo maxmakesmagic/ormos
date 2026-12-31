@@ -2,7 +2,6 @@
 id: s8nft3mv
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/04-16-lands-are-a-blast
 title: Lands Are a Blast
 published: '2019-04-16'
 column_slug: card-preview

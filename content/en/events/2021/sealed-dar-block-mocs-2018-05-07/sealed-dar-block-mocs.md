@@ -2,7 +2,6 @@
 id: kg50daha
 kind: event
 lang: en
-path: /en/events/2021/sealed-dar-block-mocs-2018-05-07/sealed-dar-block-mocs
 title: Sealed DAR Block MOCS
 published: '2018-05-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: c03y0hgk
 kind: event
 lang: en
-path: /en/events/2016/gpman16/quick-question-favorite-eternal-masters-cards
 title: 'Quick Question: Favorite Eternal Masters Cards'
 published: '2016-05-28'
 column_slug: null

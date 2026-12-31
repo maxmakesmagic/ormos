@@ -2,7 +2,6 @@
 id: ekatx7t2
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/grand-prix-kobe-round-14-standings
 title: 'Grand-Prix Kobe: Round 14 Standings'
 published: null
 column_slug: event-coverage

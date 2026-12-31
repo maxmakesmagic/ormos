@@ -2,7 +2,6 @@
 id: 8mwwms1t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-round-13-results
 title: 'Round 13: Results'
 published: '2006-03-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vy87ct30
 kind: event
 lang: nl
-path: /nl/events/2011/gpams11/grand-prix-amsterdam-2011-blue-bracket-round-7-pairings
 title: Grand Prix Amsterdam 2011 Blue Bracket Round 7 Pairings
 published: '2011-10-15'
 column_slug: null

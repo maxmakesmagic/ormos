@@ -2,7 +2,6 @@
 id: rekzqtzk
 kind: event
 lang: de
-path: /de/events/2016/gplou17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-01-08'
 column_slug: null

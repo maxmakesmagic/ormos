@@ -2,7 +2,6 @@
 id: xgmkqq1g
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/11-01-drafting-then-and-now
 title: Drafting, Then and Now
 published: '2011-11-01'
 column_slug: limitedinformation

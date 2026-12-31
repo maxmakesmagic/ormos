@@ -2,7 +2,6 @@
 id: q2rp059z
 kind: article
 lang: en
-path: /en/articles/feature/2015/04-01-the-maros
 title: The Maros
 published: '2015-04-01'
 column_slug: feature

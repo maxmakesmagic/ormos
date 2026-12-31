@@ -2,7 +2,6 @@
 id: 84328yjv
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/03-27-grand-prixbrussels-round-5-green-standings
 title: 'Grand Prix–Brussels: Round 5 Green Standings'
 published: '2010-03-27'
 column_slug: event-coverage

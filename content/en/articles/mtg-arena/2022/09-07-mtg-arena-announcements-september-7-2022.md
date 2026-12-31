@@ -2,7 +2,6 @@
 id: jd8pmfv1
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/09-07-mtg-arena-announcements-september-7-2022
 title: MTG Arena Announcements, September 7, 2022
 published: '2022-09-07'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: nx4b63d1
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-08-a-versus-b
 title: (a) versus (b)
 published: '2002-08-08'
 column_slug: arcana

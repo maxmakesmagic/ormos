@@ -2,7 +2,6 @@
 id: n48g2x7v
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/11-vs-olivier-ruel
 title: 'ラウンド 11: 林 眞右 vs. Olivier Ruel'
 published: null
 column_slug: null

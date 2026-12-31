@@ -2,7 +2,6 @@
 id: v74paxtv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/11-08-round-4-pairings
 title: Round 4 Pairings
 published: '2002-11-08'
 column_slug: event-coverage

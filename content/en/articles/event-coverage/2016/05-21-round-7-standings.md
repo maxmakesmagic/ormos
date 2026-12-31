@@ -2,7 +2,6 @@
 id: qc4fc4s2
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/05-21-round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-05-21'
 column_slug: event-coverage

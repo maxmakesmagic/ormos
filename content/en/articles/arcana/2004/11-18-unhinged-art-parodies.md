@@ -2,7 +2,6 @@
 id: nff7cnxj
 kind: article
 lang: en
-path: /en/articles/arcana/2004/11-18-unhinged-art-parodies
 title: Unhinged Art Parodies
 published: '2004-11-18'
 column_slug: arcana

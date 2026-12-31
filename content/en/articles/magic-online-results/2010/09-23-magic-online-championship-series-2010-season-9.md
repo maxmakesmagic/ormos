@@ -2,7 +2,6 @@
 id: hwrb68tg
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/09-23-magic-online-championship-series-2010-season-9
 title: Magic Online Championship Series - 2010 Season 9
 published: '2010-09-23'
 column_slug: magic-online-results

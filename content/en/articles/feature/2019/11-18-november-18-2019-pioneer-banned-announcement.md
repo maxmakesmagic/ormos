@@ -2,7 +2,6 @@
 id: zed8e788
 kind: article
 lang: en
-path: /en/articles/feature/2019/11-18-november-18-2019-pioneer-banned-announcement
 title: November 18, 2019 Pioneer Banned Announcement
 published: '2019-11-18'
 column_slug: feature

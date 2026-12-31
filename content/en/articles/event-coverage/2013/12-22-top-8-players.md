@@ -2,7 +2,6 @@
 id: wp27cxs4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-22-top-8-players
 title: Top 8 Players
 published: '2013-12-22'
 column_slug: event-coverage

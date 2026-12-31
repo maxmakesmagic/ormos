@@ -2,7 +2,6 @@
 id: 3zhhqvmj
 kind: event
 lang: en
-path: /en/events/2021/legacy-champs-2020-08-12-0/legacy-champs
 title: Legacy Champs
 published: '2020-08-12'
 column_slug: null

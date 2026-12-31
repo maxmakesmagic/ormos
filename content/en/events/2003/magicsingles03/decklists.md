@@ -2,7 +2,6 @@
 id: wgkgaek1
 kind: event
 lang: en
-path: /en/events/2003/magicsingles03/decklists
 title: Decklists
 published: null
 column_slug: null

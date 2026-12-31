@@ -2,7 +2,6 @@
 id: 4ywvck14
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-04-16'
 column_slug: null

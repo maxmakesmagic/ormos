@@ -2,7 +2,6 @@
 id: jy8ndtmc
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-jy8ndtmc
 title: Top 8 Decklists
 published: 2015-08-09
 event_code: null

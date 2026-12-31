@@ -2,7 +2,6 @@
 id: m2nbk300
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2006/08-21-state-of-design-2006
 title: State of Design - 2006
 published: '2006-08-21'
 column_slug: greatdesignersearch

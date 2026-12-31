@@ -2,7 +2,6 @@
 id: 6k7p2kkx
 kind: article
 lang: en
-path: /en/articles/uncategorised/2017/02-17-what-i-love-about-magic-the-creativity
 title: 'What I Love About Magic: The Creativity'
 published: '2017-02-17'
 column_slug: uncategorised

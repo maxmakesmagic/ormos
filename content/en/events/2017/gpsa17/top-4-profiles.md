@@ -2,7 +2,6 @@
 id: 4tzqn3vc
 kind: event
 lang: en
-path: /en/events/2017/gpsa17/top-4-profiles
 title: Top 4 Profiles
 published: '2017-04-02'
 column_slug: null

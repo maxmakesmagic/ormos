@@ -2,7 +2,6 @@
 id: 4n3y12f1
 kind: event
 lang: en
-path: /en/events/2012/gpana12/x-marcs-the-spot
 title: X Marc's the Spot!
 published: '2012-05-27'
 column_slug: null

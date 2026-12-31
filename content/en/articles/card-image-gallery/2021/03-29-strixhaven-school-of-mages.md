@@ -2,7 +2,6 @@
 id: zx38x3by
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/03-29-strixhaven-school-of-mages
 title: 'Strixhaven: School of Mages'
 published: '2021-03-29'
 column_slug: card-image-gallery

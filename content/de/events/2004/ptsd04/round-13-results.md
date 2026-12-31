@@ -2,7 +2,6 @@
 id: x62exv3p
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

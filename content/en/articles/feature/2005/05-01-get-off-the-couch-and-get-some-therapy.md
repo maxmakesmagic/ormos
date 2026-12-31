@@ -2,7 +2,6 @@
 id: rx51ha6m
 kind: article
 lang: en
-path: /en/articles/feature/2005/05-01-get-off-the-couch-and-get-some-therapy
 title: Get off the couch and get some Therapy
 published: '2005-05-01'
 column_slug: feature

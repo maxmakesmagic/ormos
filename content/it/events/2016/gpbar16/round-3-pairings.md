@@ -2,7 +2,6 @@
 id: zjatxtfa
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-04-16'
 column_slug: null

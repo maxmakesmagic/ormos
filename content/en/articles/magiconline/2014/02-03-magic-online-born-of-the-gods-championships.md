@@ -2,7 +2,6 @@
 id: tdyrfypt
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/02-03-magic-online-born-of-the-gods-championships
 title: Magic Online Born of the Gods Championships
 published: '2014-02-03'
 column_slug: magiconline

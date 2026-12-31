@@ -2,7 +2,6 @@
 id: akn6vqed
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-29-rise-to-your-responsibility-2011
 title: Rise to Your Responsibility 2011
 published: '2010-11-29'
 column_slug: feature

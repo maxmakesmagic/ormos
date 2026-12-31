@@ -2,7 +2,6 @@
 id: 33yz99s3
 kind: event
 lang: nob
-path: /nob/events/2016/gppro16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-10-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 614232e2
 kind: event
 lang: nl
-path: /nl/events/2005/gpdetr05/grand-prix-detroit-05-round-13-standings
 title: Grand Prix Detroit 05 - Round 13 Standings
 published: null
 column_slug: null

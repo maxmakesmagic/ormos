@@ -2,7 +2,6 @@
 id: 1sx9hgve
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/2003-grand-prix-sevilla-photo-coverage
 title: 2003 Grand Prix Sevilla Photo Coverage
 published: null
 column_slug: null

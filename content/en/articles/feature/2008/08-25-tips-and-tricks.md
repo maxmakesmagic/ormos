@@ -2,7 +2,6 @@
 id: rfqyrdj4
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-25-tips-and-tricks
 title: Tips and Tricks
 published: '2008-08-25'
 column_slug: feature

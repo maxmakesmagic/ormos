@@ -2,7 +2,6 @@
 id: 13m3fcdd
 kind: article
 lang: fr
-path: /fr/articles/feature/2002/12-23-legions-game-features
 title: Légions Game Features
 published: '2002-12-23'
 column_slug: feature

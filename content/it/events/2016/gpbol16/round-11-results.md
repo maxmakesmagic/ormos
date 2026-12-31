@@ -2,7 +2,6 @@
 id: 2rawhdc7
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-03-06'
 column_slug: null

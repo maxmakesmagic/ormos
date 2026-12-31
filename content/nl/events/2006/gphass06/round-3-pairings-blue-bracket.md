@@ -2,7 +2,6 @@
 id: e1rcp72s
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-3-pairings-blue-bracket
 title: 'Round 3: Pairings (Blue Bracket)'
 published: null
 column_slug: null

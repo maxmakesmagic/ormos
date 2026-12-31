@@ -2,7 +2,6 @@
 id: 4rzz1rej
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/04-10-you-do-my-job
 title: You Do My Job
 published: '2003-04-10'
 column_slug: houseofcards

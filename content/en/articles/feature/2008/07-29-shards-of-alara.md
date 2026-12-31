@@ -2,7 +2,6 @@
 id: kxkx2q13
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-29-shards-of-alara
 title: Shards of Alara
 published: '2008-07-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: j3f1t2mt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-17-grand-prix-washington-d-c-2013-round-13-pairings
 title: Grand Prix Washington D.C. 2013 Round 13 Pairings
 published: '2013-11-17'
 column_slug: event-coverage

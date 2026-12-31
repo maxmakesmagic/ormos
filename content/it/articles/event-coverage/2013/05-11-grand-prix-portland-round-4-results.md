@@ -2,7 +2,6 @@
 id: wmpxjn11
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/05-11-grand-prix-portland-round-4-results
 title: Grand Prix Portland Round 4 Results
 published: '2013-05-11'
 column_slug: event-coverage

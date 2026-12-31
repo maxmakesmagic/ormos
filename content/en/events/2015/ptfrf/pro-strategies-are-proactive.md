@@ -2,7 +2,6 @@
 id: ca9w9g8f
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/pro-strategies-are-proactive
 title: Pro Strategies are Proactive
 published: '2015-02-06'
 column_slug: null

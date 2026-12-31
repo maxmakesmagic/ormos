@@ -2,7 +2,6 @@
 id: h7p25de4
 kind: article
 lang: en
-path: /en/articles/feature/2019/09-26-throne-of-eldraine-mastery-system
 title: Throne of Eldraine Mastery System
 published: '2019-09-26'
 column_slug: feature

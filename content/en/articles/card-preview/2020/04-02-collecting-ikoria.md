@@ -2,7 +2,6 @@
 id: dhvnyscj
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/04-02-collecting-ikoria
 title: Collecting Ikoria
 published: '2020-04-02'
 column_slug: card-preview

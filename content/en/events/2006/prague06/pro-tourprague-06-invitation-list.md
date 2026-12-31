@@ -2,7 +2,6 @@
 id: fbtcr3hb
 kind: event
 lang: en
-path: /en/events/2006/prague06/pro-tourprague-06-invitation-list
 title: Pro Tour–Prague 06 Invitation List
 published: null
 column_slug: null

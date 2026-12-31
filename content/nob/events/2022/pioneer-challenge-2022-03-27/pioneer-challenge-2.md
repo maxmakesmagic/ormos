@@ -2,7 +2,6 @@
 id: k240zdhw
 kind: event
 lang: nob
-path: /nob/events/2022/pioneer-challenge-2022-03-27/pioneer-challenge-2
 title: Pioneer Challenge
 published: '2022-03-27'
 column_slug: null

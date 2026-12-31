@@ -2,7 +2,6 @@
 id: mgvqpyjf
 kind: event
 lang: en
-path: /en/events/2016/ptkld/single-card-spotlight-electrostatic-pummeler
 title: 'Single Card Spotlight: Electrostatic Pummeler'
 published: '2016-10-15'
 column_slug: null

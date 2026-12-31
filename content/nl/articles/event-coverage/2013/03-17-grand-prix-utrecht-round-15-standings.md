@@ -2,7 +2,6 @@
 id: 7gh5d7ft
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/03-17-grand-prix-utrecht-round-15-standings
 title: Grand Prix Utrecht Round 15 Standings
 published: '2013-03-17'
 column_slug: event-coverage

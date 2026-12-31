@@ -2,7 +2,6 @@
 id: pb7bnbzp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/03-03-playing-with-jace-vraska
 title: Playing with Jace & Vraska
 published: '2014-03-03'
 column_slug: makingmagic

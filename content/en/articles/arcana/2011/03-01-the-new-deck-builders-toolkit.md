@@ -2,7 +2,6 @@
 id: p1qj6s26
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-01-the-new-deck-builders-toolkit
 title: The New Deck Builder's Toolkit
 published: '2011-03-01'
 column_slug: arcana

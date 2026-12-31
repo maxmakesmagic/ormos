@@ -2,7 +2,6 @@
 id: r01188g6
 kind: article
 lang: en
-path: /en/articles/feature/undated/pro-tour-los-angeles-1999-second-draft-pod-featuring-nate-clarke-and-erik-lauer
 title: 'Pro Tour-Los Angeles 1999 Second Draft Pod: Featuring Nate Clarke and Erik
   Lauer'
 published: null

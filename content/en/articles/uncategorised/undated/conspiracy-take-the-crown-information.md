@@ -2,7 +2,6 @@
 id: s5ye0wvw
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/conspiracy-take-the-crown-information
 title: 'Conspiracy: Take the Crown Information'
 published: null
 column_slug: uncategorised

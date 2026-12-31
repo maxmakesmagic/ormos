@@ -2,7 +2,6 @@
 id: gn3t0pjm
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-93
 title: 'Drive to Work: Episode 93'
 published: null
 column_slug: podcasts

@@ -2,7 +2,6 @@
 id: pc9a5wf9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-05-wallpaper-of-the-week-drown-in-sorrow
 title: 'Wallpaper of the Week: Drown in Sorrow'
 published: '2014-03-05'
 column_slug: daily-deck

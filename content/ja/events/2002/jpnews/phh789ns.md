@@ -2,7 +2,6 @@
 id: phh789ns
 kind: event
 lang: ja
-path: /ja/events/2002/jpnews/phh789ns
 title: 「招待権獲得ラストチャンス・トーナメント」
 published: null
 column_slug: null

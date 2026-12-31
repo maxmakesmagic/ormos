@@ -2,7 +2,6 @@
 id: datnd1zt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-providence-2018
 title: Grand Prix Providence 2018
 published: null
 column_slug: event-coverage

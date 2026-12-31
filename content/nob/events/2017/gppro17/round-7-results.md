@@ -2,7 +2,6 @@
 id: 0100qgm9
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-09-30'
 column_slug: null

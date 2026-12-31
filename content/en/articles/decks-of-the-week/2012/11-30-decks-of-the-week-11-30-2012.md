@@ -2,7 +2,6 @@
 id: t3z5vgsz
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2012/11-30-decks-of-the-week-11-30-2012
 title: 'Decks of the Week: 11/30/2012'
 published: '2012-11-30'
 column_slug: decks-of-the-week

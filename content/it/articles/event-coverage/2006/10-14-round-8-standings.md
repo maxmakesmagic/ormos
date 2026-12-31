@@ -2,7 +2,6 @@
 id: 7mbj0ajk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/10-14-round-8-standings
 title: Round 8 Standings
 published: '2006-10-14'
 column_slug: event-coverage

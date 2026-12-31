@@ -2,7 +2,6 @@
 id: 7ft383ks
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-david-price-usa-vs-xavier-curto-vives-spain
 title: 'Quarterfinal Feature Match: David Price (USA) vs. Xavier Curto Vives (Spain)'
 published: null
 column_slug: event-coverage

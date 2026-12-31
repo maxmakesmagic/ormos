@@ -2,7 +2,6 @@
 id: 1z6hegx7
 kind: article
 lang: en
-path: /en/articles/feature/2020/01-11-mtg-arena-state-of-the-game-january-2020
 title: 'MTG Arena: State of the Game – January 2020'
 published: '2020-01-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ecv76vzg
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-2-pairings-green-bracket
 title: 'Round 2: Pairings (Green Bracket)'
 published: null
 column_slug: null

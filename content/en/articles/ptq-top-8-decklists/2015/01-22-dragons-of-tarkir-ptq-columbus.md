@@ -2,7 +2,6 @@
 id: 5vqcrwfc
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2015/01-22-dragons-of-tarkir-ptq-columbus
 title: Dragons of Tarkir PTQ Columbus
 published: '2015-01-22'
 column_slug: ptq-top-8-decklists

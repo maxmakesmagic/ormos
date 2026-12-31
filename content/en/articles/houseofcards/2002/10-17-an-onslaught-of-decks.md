@@ -2,7 +2,6 @@
 id: 867hmvpp
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/10-17-an-onslaught-of-decks
 title: An Onslaught of Decks
 published: '2002-10-17'
 column_slug: houseofcards

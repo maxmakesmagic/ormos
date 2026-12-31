@@ -2,7 +2,6 @@
 id: hghnfetw
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/11-02-put-your-hands-together-for
 title: Put Your Hands Together For ...
 published: '2010-11-02'
 column_slug: limitedinformation

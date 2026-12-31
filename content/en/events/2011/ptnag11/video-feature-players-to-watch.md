@@ -2,7 +2,6 @@
 id: 576kj5jm
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/video-feature-players-to-watch
 title: 'Video Feature: Players to Watch'
 published: '2011-06-09'
 column_slug: null

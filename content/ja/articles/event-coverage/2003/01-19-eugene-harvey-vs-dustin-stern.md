@@ -2,7 +2,6 @@
 id: d0x04w41
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-19-eugene-harvey-vs-dustin-stern
 title: '準々決勝: Eugene Harvey vs. Dustin Stern'
 published: '2003-01-19'
 column_slug: event-coverage

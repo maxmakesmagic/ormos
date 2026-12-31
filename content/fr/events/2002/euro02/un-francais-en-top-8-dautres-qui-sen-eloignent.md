@@ -2,7 +2,6 @@
 id: kfn4efxb
 kind: event
 lang: fr
-path: /fr/events/2002/euro02/un-francais-en-top-8-dautres-qui-sen-eloignent
 title: Un Français en Top 8, d’autres qui s’en éloignent
 published: null
 column_slug: null

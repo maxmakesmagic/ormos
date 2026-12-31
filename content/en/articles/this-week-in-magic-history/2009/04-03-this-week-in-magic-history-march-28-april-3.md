@@ -2,7 +2,6 @@
 id: anzbm21p
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2009/04-03-this-week-in-magic-history-march-28-april-3
 title: 'This Week in Magic History: March 28-April 3'
 published: '2009-04-03'
 column_slug: this-week-in-magic-history

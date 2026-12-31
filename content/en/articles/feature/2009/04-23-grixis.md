@@ -2,7 +2,6 @@
 id: 5devw148
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-23-grixis
 title: Grixis
 published: '2009-04-23'
 column_slug: feature

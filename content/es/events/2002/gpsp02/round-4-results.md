@@ -2,7 +2,6 @@
 id: hvz1876v
 kind: event
 lang: es
-path: /es/events/2002/gpsp02/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

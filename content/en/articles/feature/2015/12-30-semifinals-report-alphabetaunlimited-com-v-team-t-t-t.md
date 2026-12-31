@@ -2,7 +2,6 @@
 id: bt2j69p0
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-semifinals-report-alphabetaunlimited-com-v-team-t-t-t
 title: 'Semifinals Report: AlphaBetaUnlimited.com v. Team T.T.T'
 published: '2015-12-30'
 column_slug: feature

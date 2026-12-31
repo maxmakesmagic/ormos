@@ -2,7 +2,6 @@
 id: a790yvse
 kind: event
 lang: it
-path: /it/events/2013/gprio13/grand-prix-rio-de-janeiro-round-10-standings
 title: Grand Prix Rio De Janeiro Round 10 Standings
 published: '2013-03-10'
 column_slug: null

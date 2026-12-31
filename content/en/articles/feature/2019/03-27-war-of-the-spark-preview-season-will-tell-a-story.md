@@ -2,7 +2,6 @@
 id: 8hmwghxh
 kind: article
 lang: en
-path: /en/articles/feature/2019/03-27-war-of-the-spark-preview-season-will-tell-a-story
 title: War of the Spark Preview Season Will Tell a Story
 published: '2019-03-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: n5nntt4g
 kind: article
 lang: en
-path: /en/articles/arcana/2006/01-30-building-on-rumbling-slum
 title: Building on Rumbling Slum
 published: '2006-01-30'
 column_slug: arcana

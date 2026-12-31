@@ -2,7 +2,6 @@
 id: yyn582yx
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/03-28-grand-prixbrussels-round-14-standings
 title: 'Grand Prix–Brussels: Round 14 Standings'
 published: '2010-03-28'
 column_slug: event-coverage

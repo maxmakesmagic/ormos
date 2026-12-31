@@ -2,7 +2,6 @@
 id: 27gnj6bt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/05-23-the-absence-of-color
 title: The Absence of Color
 published: '2014-05-23'
 column_slug: daily-deck

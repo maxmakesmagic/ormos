@@ -2,7 +2,6 @@
 id: kncdqtdh
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/sealed-deck-ken-krouner
 title: 'Sealed Deck: Ken Krouner'
 published: null
 column_slug: null

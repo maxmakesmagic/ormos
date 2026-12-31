@@ -2,7 +2,6 @@
 id: ea93yxff
 kind: event
 lang: en
-path: /en/events/2015/gppoa15/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2015-11-01'
 column_slug: null

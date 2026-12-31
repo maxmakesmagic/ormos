@@ -2,7 +2,6 @@
 id: 3xdf4gnt
 kind: event
 lang: en
-path: /en/events/2002/canat02/canada-nationals-all-standard-decklists
 title: Canada Nationals All Standard Decklists
 published: null
 column_slug: null

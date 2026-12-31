@@ -2,7 +2,6 @@
 id: a5ns4v62
 kind: event
 lang: de
-path: /de/events/2002/jss02/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

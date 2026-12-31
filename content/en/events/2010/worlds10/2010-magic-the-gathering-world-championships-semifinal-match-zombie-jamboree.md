@@ -2,7 +2,6 @@
 id: pxjxc3kk
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-semifinal-match-zombie-jamboree
 title: '2010 Magic: The Gathering World Championships Semifinal Match: Zombie Jamboree'
 published: '2010-12-12'
 column_slug: null

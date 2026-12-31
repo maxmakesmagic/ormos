@@ -2,7 +2,6 @@
 id: 79q4zz2q
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/05-05-training-sages
 title: Training Sages
 published: '2010-05-05'
 column_slug: buildingonabudget

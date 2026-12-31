@@ -2,7 +2,6 @@
 id: xqhd4d0e
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/09-07-final-standings
 title: Final Standings
 published: '2004-09-07'
 column_slug: event-coverage

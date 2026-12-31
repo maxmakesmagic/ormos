@@ -2,7 +2,6 @@
 id: 154vyc5s
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-marco-blume-vs-amiel-tenenbaum
 title: '決勝: Marco Blume vs. Amiel Tenenbaum'
 published: '2000-01-01'
 column_slug: event-coverage

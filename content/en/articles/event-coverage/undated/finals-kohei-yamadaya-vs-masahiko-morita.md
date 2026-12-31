@@ -2,7 +2,6 @@
 id: 78z2ggft
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-kohei-yamadaya-vs-masahiko-morita
 title: 'Finals: Kohei Yamadaya vs. Masahiko Morita'
 published: null
 column_slug: event-coverage

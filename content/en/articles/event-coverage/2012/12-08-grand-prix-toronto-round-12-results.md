@@ -2,7 +2,6 @@
 id: er60tssx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/12-08-grand-prix-toronto-round-12-results
 title: Grand Prix Toronto Round 12 Results
 published: '2012-12-08'
 column_slug: event-coverage

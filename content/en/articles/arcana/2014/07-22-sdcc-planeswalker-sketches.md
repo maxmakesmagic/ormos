@@ -2,7 +2,6 @@
 id: kgwgp6rt
 kind: article
 lang: en
-path: /en/articles/arcana/2014/07-22-sdcc-planeswalker-sketches
 title: SDCC Planeswalker Sketches
 published: '2014-07-22'
 column_slug: arcana

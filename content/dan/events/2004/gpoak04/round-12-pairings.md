@@ -2,7 +2,6 @@
 id: def2tpwq
 kind: event
 lang: dan
-path: /dan/events/2004/gpoak04/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

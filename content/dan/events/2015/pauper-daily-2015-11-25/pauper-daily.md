@@ -2,7 +2,6 @@
 id: xe4kwmyt
 kind: event
 lang: dan
-path: /dan/events/2015/pauper-daily-2015-11-25/pauper-daily
 title: Pauper Daily
 published: '2015-11-25'
 column_slug: null

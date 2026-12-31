@@ -2,7 +2,6 @@
 id: 221yp54s
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpkyo16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-09-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mvw47p62
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-03-18'
 column_slug: null

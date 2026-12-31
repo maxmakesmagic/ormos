@@ -2,7 +2,6 @@
 id: wvd7v800
 kind: event
 lang: en
-path: /en/events/2011/gpmon11/grand-prix-montreal-round-12-standings
 title: Grand Prix Montreal Round 12 Standings
 published: '2011-09-18'
 column_slug: null

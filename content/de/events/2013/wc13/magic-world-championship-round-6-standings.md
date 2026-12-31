@@ -2,7 +2,6 @@
 id: zzzj18g8
 kind: event
 lang: de
-path: /de/events/2013/wc13/magic-world-championship-round-6-standings
 title: Magic World Championship Round 6 Standings
 published: '2013-07-31'
 column_slug: null

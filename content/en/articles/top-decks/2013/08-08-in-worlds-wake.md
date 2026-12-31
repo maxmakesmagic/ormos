@@ -2,7 +2,6 @@
 id: r8mwj7ca
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/08-08-in-worlds-wake
 title: In World's Wake
 published: '2013-08-08'
 column_slug: top-decks

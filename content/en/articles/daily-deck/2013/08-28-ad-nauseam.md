@@ -2,7 +2,6 @@
 id: yq3d4pgm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/08-28-ad-nauseam
 title: Ad Nauseam
 published: '2013-08-28'
 column_slug: daily-deck

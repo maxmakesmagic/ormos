@@ -2,7 +2,6 @@
 id: evmr1r9q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-new-york-1999top-8-semifinals
 title: Pro Tour-New York 1999Top 8 - Semifinals
 published: null
 column_slug: event-coverage

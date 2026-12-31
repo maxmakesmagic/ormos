@@ -2,7 +2,6 @@
 id: dg57tb2z
 kind: article
 lang: en
-path: /en/articles/feature/2006/07-24-the-italicized-world-of-coldsnap-interviewing-cavotta-and-a-continent-2
 title: 'The Italicized World of Coldsnap: Interviewing Cavotta and a Continent'
 published: '2006-07-24'
 column_slug: feature

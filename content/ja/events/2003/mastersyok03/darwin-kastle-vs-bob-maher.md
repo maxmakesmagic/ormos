@@ -2,7 +2,6 @@
 id: y8mf5s4c
 kind: event
 lang: ja
-path: /ja/events/2003/mastersyok03/darwin-kastle-vs-bob-maher
 title: '準決勝: Darwin Kastle vs. Bob Maher'
 published: null
 column_slug: null

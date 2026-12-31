@@ -2,7 +2,6 @@
 id: 8gnt99x8
 kind: article
 lang: en
-path: /en/articles/feature/undated/2004-magic-invitational
 title: 2004 Magic Invitational
 published: null
 column_slug: feature

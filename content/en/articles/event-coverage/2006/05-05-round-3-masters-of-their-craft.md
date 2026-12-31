@@ -2,7 +2,6 @@
 id: 2w8wmgyp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-05-round-3-masters-of-their-craft
 title: 'Round 3: Masters of their Craft'
 published: '2006-05-05'
 column_slug: event-coverage

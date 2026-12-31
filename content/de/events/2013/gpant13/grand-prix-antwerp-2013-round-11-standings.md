@@ -2,7 +2,6 @@
 id: f9aj33p9
 kind: event
 lang: de
-path: /de/events/2013/gpant13/grand-prix-antwerp-2013-round-11-standings
 title: Grand Prix Antwerp 2013 Round 11 Standings
 published: '2013-10-27'
 column_slug: null

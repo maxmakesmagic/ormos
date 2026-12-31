@@ -2,7 +2,6 @@
 id: 07j5th97
 kind: event
 lang: en
-path: /en/events/2012/gpbal12/grand-prix-baltimore-round-10-pairings
 title: Grand Prix Baltimore Round 10 Pairings
 published: '2012-02-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tn4mfw4e
 kind: event
 lang: it
-path: /it/events/2007/gpnott05/round-9-pods
 title: Round 9 Pods
 published: null
 column_slug: null

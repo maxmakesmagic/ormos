@@ -2,7 +2,6 @@
 id: avha20kw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/10-12-karns-legacy
 title: Karn's Legacy
 published: '2012-10-12'
 column_slug: daily-deck

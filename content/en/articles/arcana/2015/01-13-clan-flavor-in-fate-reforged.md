@@ -2,7 +2,6 @@
 id: 9zc5289g
 kind: article
 lang: en
-path: /en/articles/arcana/2015/01-13-clan-flavor-in-fate-reforged
 title: Clan Flavor in Fate Reforged
 published: '2015-01-13'
 column_slug: arcana

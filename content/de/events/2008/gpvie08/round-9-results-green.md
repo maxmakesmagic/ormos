@@ -2,7 +2,6 @@
 id: snqy3m02
 kind: event
 lang: de
-path: /de/events/2008/gpvie08/round-9-results-green
 title: Round 9 Results (Green)
 published: null
 column_slug: null

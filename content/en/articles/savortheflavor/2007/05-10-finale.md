@@ -2,7 +2,6 @@
 id: 98n0t9kz
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/05-10-finale
 title: Finale!
 published: '2007-05-10'
 column_slug: savortheflavor

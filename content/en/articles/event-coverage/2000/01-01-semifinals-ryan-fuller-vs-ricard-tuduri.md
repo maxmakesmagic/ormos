@@ -2,7 +2,6 @@
 id: mq1569jw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-ryan-fuller-vs-ricard-tuduri
 title: 'Semifinals: Ryan Fuller vs. Ricard Tuduri'
 published: '2000-01-01'
 column_slug: event-coverage

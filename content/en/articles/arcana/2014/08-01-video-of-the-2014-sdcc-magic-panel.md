@@ -2,7 +2,6 @@
 id: q6q4yeea
 kind: article
 lang: en
-path: /en/articles/arcana/2014/08-01-video-of-the-2014-sdcc-magic-panel
 title: Video of the 2014 SDCC Magic Panel
 published: '2014-08-01'
 column_slug: arcana

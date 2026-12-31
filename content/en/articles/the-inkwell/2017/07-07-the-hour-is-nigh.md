@@ -2,7 +2,6 @@
 id: 5qa7f2hp
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2017/07-07-the-hour-is-nigh
 title: The Hour Is Nigh
 published: '2017-07-07'
 column_slug: the-inkwell

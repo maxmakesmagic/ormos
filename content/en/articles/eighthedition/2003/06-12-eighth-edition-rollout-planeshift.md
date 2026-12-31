@@ -2,7 +2,6 @@
 id: 7bjdf7ew
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-12-eighth-edition-rollout-planeshift
 title: Eighth Edition Rollout - Planeshift
 published: '2003-06-12'
 column_slug: eighthedition

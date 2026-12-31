@@ -2,7 +2,6 @@
 id: 4jk3wh6t
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/08-27-with-apologies-to-kelly-digges
 title: With Apologies to Kelly Digges
 published: '2010-08-27'
 column_slug: theweekthatwas

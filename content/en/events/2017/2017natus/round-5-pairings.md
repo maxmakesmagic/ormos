@@ -2,7 +2,6 @@
 id: 6594bjda
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-10-14'
 column_slug: null

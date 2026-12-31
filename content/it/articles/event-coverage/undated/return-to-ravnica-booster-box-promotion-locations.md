@@ -2,7 +2,6 @@
 id: s3kbg8v6
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/return-to-ravnica-booster-box-promotion-locations
 title: Return to Ravnica Booster Box Promotion Locations
 published: null
 column_slug: event-coverage

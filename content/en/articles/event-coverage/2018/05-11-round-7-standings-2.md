@@ -2,7 +2,6 @@
 id: qvc0s065
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-11-round-7-standings-2
 title: Round 7 Standings
 published: '2018-05-11'
 column_slug: event-coverage

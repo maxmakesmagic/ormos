@@ -2,7 +2,6 @@
 id: c3mn2h6r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-round-9-kai-budde-vs-mark-antoine-hernandez
 title: 'Round 9: Kai Budde vs. Mark Antoine Hernandez'
 published: '2002-12-01'
 column_slug: event-coverage

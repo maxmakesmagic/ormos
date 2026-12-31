@@ -2,7 +2,6 @@
 id: wg4c956j
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/fans-of-the-menno
 title: Fans of the Menno
 published: null
 column_slug: null

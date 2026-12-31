@@ -2,7 +2,6 @@
 id: ss1w3g9c
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-3-pairings-jeskai
 title: ROUND 3 PAIRINGS - JESKAI
 published: '2014-10-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: afxgsmcr
 kind: event
 lang: en
-path: /en/events/2016/gpden16/day-2-archetypes-7-2-and-above
 title: 'Day 2 Archetypes: 7-2 and Above'
 published: '2016-12-04'
 column_slug: null

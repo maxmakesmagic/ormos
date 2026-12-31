@@ -2,7 +2,6 @@
 id: 7ffea2kb
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-9-results
 title: ROUND 9 RESULTS
 published: '2008-12-12'
 column_slug: null

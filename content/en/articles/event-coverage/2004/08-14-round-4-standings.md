@@ -2,7 +2,6 @@
 id: w01kqmsg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-14-round-4-standings
 title: Round 4 Standings
 published: '2004-08-14'
 column_slug: event-coverage

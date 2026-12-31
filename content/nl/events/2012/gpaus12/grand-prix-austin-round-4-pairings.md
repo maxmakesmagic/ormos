@@ -2,7 +2,6 @@
 id: 3yt9k3cm
 kind: event
 lang: nl
-path: /nl/events/2012/gpaus12/grand-prix-austin-round-4-pairings
 title: Grand Prix Austin Round 4 Pairings
 published: '2012-01-07'
 column_slug: null

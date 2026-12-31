@@ -2,7 +2,6 @@
 id: 0jmm75mz
 kind: article
 lang: en
-path: /en/articles/arcana/2009/02-03-about-that-fifth-ultimatum
 title: About That Fifth Ultimatum...
 published: '2009-02-03'
 column_slug: arcana

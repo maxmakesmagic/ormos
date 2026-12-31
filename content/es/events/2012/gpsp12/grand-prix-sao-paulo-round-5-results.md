@@ -2,7 +2,6 @@
 id: ehw5s8vf
 kind: event
 lang: es
-path: /es/events/2012/gpsp12/grand-prix-sao-paulo-round-5-results
 title: Grand Prix São Paulo Round 5 Results
 published: '2012-07-21'
 column_slug: null

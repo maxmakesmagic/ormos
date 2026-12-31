@@ -2,7 +2,6 @@
 id: b2jhkawz
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/01-31-in-with-the-new
 title: In with the New!
 published: '2013-01-31'
 column_slug: perilous-research

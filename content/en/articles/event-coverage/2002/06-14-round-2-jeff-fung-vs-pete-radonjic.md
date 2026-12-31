@@ -2,7 +2,6 @@
 id: 4qbhdhkm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-round-2-jeff-fung-vs-pete-radonjic
 title: 'Round 2: Jeff Fung vs. Pete Radonjic'
 published: '2002-06-14'
 column_slug: event-coverage

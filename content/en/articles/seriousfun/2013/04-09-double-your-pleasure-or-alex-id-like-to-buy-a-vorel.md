@@ -2,7 +2,6 @@
 id: 2xjc95vx
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/04-09-double-your-pleasure-or-alex-id-like-to-buy-a-vorel
 title: Double Your Pleasure; or, "Alex, I'd like to buy a Vorel."
 published: '2013-04-09'
 column_slug: seriousfun

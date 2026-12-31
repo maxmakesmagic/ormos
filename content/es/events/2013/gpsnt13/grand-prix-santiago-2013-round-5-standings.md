@@ -2,7 +2,6 @@
 id: 6ts0memq
 kind: event
 lang: es
-path: /es/events/2013/gpsnt13/grand-prix-santiago-2013-round-5-standings
 title: Grand Prix Santiago 2013 Round 5 Standings
 published: '2013-11-02'
 column_slug: null

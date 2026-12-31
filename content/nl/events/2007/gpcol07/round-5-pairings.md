@@ -2,7 +2,6 @@
 id: 1xbqe3e0
 kind: event
 lang: nl
-path: /nl/events/2007/gpcol07/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

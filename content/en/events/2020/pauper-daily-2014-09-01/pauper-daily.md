@@ -2,7 +2,6 @@
 id: pay6x6y3
 kind: event
 lang: en
-path: /en/events/2020/pauper-daily-2014-09-01/pauper-daily
 title: Pauper Daily
 published: '2014-09-01'
 column_slug: null

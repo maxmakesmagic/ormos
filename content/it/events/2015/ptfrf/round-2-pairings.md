@@ -2,7 +2,6 @@
 id: yxkn0nfm
 kind: event
 lang: it
-path: /it/events/2015/ptfrf/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-02-06'
 column_slug: null

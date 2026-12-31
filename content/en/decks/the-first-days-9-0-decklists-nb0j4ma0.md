@@ -2,7 +2,6 @@
 id: nb0j4ma0
 kind: deck
 lang: en
-path: /en/decks/the-first-days-9-0-decklists-nb0j4ma0
 title: The First Day's 9-0 Decklists
 published: 2017-11-12
 event_code: null

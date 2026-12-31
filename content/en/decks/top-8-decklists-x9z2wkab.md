@@ -2,7 +2,6 @@
 id: x9z2wkab
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-x9z2wkab
 title: Top 8 Decklists
 published: 2018-12-01
 event_code: null

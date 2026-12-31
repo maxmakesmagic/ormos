@@ -2,7 +2,6 @@
 id: e598xp25
 kind: event
 lang: nl
-path: /nl/events/2007/gpcol07/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

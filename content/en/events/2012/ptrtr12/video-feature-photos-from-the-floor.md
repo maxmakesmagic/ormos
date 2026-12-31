@@ -2,7 +2,6 @@
 id: t915jg3g
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/video-feature-photos-from-the-floor
 title: 'Video Feature: Photos from the Floor'
 published: '2012-10-20'
 column_slug: null

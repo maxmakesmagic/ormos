@@ -2,7 +2,6 @@
 id: 0av66nq6
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-07-25'
 column_slug: null

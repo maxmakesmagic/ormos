@@ -2,7 +2,6 @@
 id: b0pppyzn
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/10-23-vampire-weekend
 title: Vampire Weekend
 published: '2009-10-23'
 column_slug: latestdevelopments

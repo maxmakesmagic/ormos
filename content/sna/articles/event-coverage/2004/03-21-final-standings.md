@@ -2,7 +2,6 @@
 id: v3gmj7y6
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-21-final-standings
 title: Final Standings
 published: '2004-03-21'
 column_slug: event-coverage

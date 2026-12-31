@@ -2,7 +2,6 @@
 id: xdpf0req
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-top-8-profile-stan-van-der-velden
 title: 'Top 8 Profile: Stan van der Velden'
 published: '2002-03-24'
 column_slug: event-coverage

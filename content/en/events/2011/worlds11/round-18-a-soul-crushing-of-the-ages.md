@@ -2,7 +2,6 @@
 id: ys6edrpp
 kind: event
 lang: en
-path: /en/events/2011/worlds11/round-18-a-soul-crushing-of-the-ages
 title: 'Round 18: A Soul Crushing Of The Ages'
 published: '2011-11-18'
 column_slug: null

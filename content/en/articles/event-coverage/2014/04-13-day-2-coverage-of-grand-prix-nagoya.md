@@ -2,7 +2,6 @@
 id: 0ewams5r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/04-13-day-2-coverage-of-grand-prix-nagoya
 title: Day 2 Coverage of Grand Prix Nagoya
 published: '2014-04-13'
 column_slug: event-coverage

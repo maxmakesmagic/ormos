@@ -2,7 +2,6 @@
 id: ce6bfwgc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-28-round-11-pairings
 title: Round 11 Pairings
 published: '2003-02-28'
 column_slug: event-coverage

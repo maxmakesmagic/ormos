@@ -2,7 +2,6 @@
 id: 91p4xmg2
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/06-19-judges-roundtable
 title: Judges Roundtable
 published: '2009-06-19'
 column_slug: theweekthatwas

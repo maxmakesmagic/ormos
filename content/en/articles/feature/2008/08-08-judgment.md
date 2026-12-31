@@ -2,7 +2,6 @@
 id: 4pj87pma
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-08-judgment
 title: Judgment
 published: '2008-08-08'
 column_slug: feature

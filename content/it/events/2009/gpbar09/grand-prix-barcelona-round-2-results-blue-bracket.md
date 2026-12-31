@@ -2,7 +2,6 @@
 id: a43jevpd
 kind: event
 lang: it
-path: /it/events/2009/gpbar09/grand-prix-barcelona-round-2-results-blue-bracket
 title: 'Grand-Prix Barcelona: Round 2 Results (Blue Bracket)'
 published: '2009-05-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jgj7mfzf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-round-12-standings
 title: Round 12 Standings
 published: '2003-05-29'
 column_slug: event-coverage

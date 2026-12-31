@@ -2,7 +2,6 @@
 id: fmk0dszx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-5-stan-van-der-velden-vs-fiore-stefano
 title: 'Round 5: Stan van der Velden vs. Fiore Stefano'
 published: '2002-06-29'
 column_slug: event-coverage

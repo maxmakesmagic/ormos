@@ -2,7 +2,6 @@
 id: zwx5xw3n
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/semifinals-england-vs-denmark
 title: 'SEMIFINALS: ENGLAND VS. DENMARK'
 published: '2014-12-07'
 column_slug: null

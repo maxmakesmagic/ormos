@@ -2,7 +2,6 @@
 id: b94pts0y
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

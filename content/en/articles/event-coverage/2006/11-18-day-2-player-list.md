@@ -2,7 +2,6 @@
 id: 13k484wc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-18-day-2-player-list
 title: Day 2 Player List
 published: '2006-11-18'
 column_slug: event-coverage

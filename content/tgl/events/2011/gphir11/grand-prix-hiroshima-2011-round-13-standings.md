@@ -2,7 +2,6 @@
 id: 84wtcx6t
 kind: event
 lang: tgl
-path: /tgl/events/2011/gphir11/grand-prix-hiroshima-2011-round-13-standings
 title: Grand Prix Hiroshima 2011 Round 13 Standings
 published: '2011-10-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bj9s7tzs
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-09-02'
 column_slug: null

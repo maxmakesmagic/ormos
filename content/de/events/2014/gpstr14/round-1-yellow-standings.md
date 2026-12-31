@@ -2,7 +2,6 @@
 id: vyswzcq7
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-1-yellow-standings
 title: ROUND 1 YELLOW STANDINGS
 published: '2014-11-29'
 column_slug: null

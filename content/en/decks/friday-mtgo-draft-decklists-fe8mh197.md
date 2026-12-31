@@ -2,7 +2,6 @@
 id: fe8mh197
 kind: deck
 lang: en
-path: /en/decks/friday-mtgo-draft-decklists-fe8mh197
 title: FRIDAY MTGO DRAFT DECKLISTS
 published: 2017-03-03
 event_code: null

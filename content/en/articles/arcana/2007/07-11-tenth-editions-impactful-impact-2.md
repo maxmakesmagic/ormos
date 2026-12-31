@@ -2,7 +2,6 @@
 id: zw244kfa
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-11-tenth-editions-impactful-impact-2
 title: Tenth Edition's Impactful Impact
 published: '2007-07-11'
 column_slug: arcana

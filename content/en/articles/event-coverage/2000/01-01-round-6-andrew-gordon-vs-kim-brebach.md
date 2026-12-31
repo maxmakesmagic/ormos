@@ -2,7 +2,6 @@
 id: 6and7nk0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-andrew-gordon-vs-kim-brebach
 title: 'Round 6: Andrew Gordon vs. Kim Brebach'
 published: '2000-01-01'
 column_slug: event-coverage

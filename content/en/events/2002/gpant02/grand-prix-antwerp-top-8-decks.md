@@ -2,7 +2,6 @@
 id: hg73v8yc
 kind: event
 lang: en
-path: /en/events/2002/gpant02/grand-prix-antwerp-top-8-decks
 title: Grand Prix Antwerp Top 8 Decks
 published: null
 column_slug: null

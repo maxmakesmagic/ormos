@@ -2,7 +2,6 @@
 id: nx33m323
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/the-limits-2010-season-gateway-2-winners
 title: The Limits 2010 Season Gateway 2 Winners
 published: null
 column_slug: event-coverage

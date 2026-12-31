@@ -2,7 +2,6 @@
 id: hyhr5ftc
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/11-02-standard-premier-621074813
 title: 'Standard Premier #621074813'
 published: '2013-11-02'
 column_slug: magic-online-results

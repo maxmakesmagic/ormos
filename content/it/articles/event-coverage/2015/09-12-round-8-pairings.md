@@ -2,7 +2,6 @@
 id: t7k880mn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/09-12-round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-09-12'
 column_slug: event-coverage

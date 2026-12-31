@@ -2,7 +2,6 @@
 id: krn38k0s
 kind: article
 lang: en
-path: /en/articles/play-design/2019/07-19-the-m-files-core-set-2020-red-green-gold-and-more
 title: 'The M-Files: Core Set 2020 – Red, Green, Gold, and More'
 published: '2019-07-19'
 column_slug: play-design

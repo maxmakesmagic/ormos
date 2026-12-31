@@ -2,7 +2,6 @@
 id: 1p2ehakr
 kind: event
 lang: nob
-path: /nob/events/2019/gppor18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-12-06'
 column_slug: null

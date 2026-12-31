@@ -2,7 +2,6 @@
 id: pck8r8qv
 kind: event
 lang: de
-path: /de/events/2007/gpphx06/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

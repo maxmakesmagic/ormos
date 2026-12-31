@@ -2,7 +2,6 @@
 id: 37kf39c1
 kind: article
 lang: en
-path: /en/articles/academy/2006/09-30-introduction-to-tempo
 title: Introduction to Tempo
 published: '2006-09-30'
 column_slug: academy

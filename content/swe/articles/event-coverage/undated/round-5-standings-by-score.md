@@ -2,7 +2,6 @@
 id: 1fq3gpss
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/undated/round-5-standings-by-score
 title: Round 5 Standings (by Score)
 published: null
 column_slug: event-coverage

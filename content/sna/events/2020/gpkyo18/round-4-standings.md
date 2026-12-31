@@ -2,7 +2,6 @@
 id: z0mp41bb
 kind: event
 lang: sna
-path: /sna/events/2020/gpkyo18/round-4-standings
 title: Round 4 Standings
 published: '2018-03-15'
 column_slug: null

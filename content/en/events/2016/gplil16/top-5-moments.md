@@ -2,7 +2,6 @@
 id: dtsb8ve2
 kind: event
 lang: en
-path: /en/events/2016/gplil16/top-5-moments
 title: TOP 5 MOMENTS
 published: '2016-08-28'
 column_slug: null

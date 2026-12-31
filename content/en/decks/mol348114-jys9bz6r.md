@@ -2,7 +2,6 @@
 id: jys9bz6r
 kind: deck
 lang: en
-path: /en/decks/mol348114-jys9bz6r
 title: Magic Online Premier Event Top 8 Decklists (mol348114)
 published: null
 event_code: null

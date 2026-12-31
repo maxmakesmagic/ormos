@@ -2,7 +2,6 @@
 id: g709eaew
 kind: event
 lang: en
-path: /en/events/2018/pt25a/silver-showcase-semifinals-recap
 title: Silver Showcase Semifinals Recap
 published: '2018-08-05'
 column_slug: null

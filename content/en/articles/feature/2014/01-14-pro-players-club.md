@@ -2,7 +2,6 @@
 id: qv0ak12g
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-14-pro-players-club
 title: Pro Players Club
 published: '2014-01-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: peb3b9qe
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/deck-tech-deckbuilding-with-von-dutch
 title: 'Deck Tech: Deckbuilding With Von Dutch'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wrptftnd
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/2004-grand-prix-bochum-county-breakdown
 title: 2004 Grand Prix Bochum County Breakdown
 published: null
 column_slug: null

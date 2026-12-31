@@ -2,7 +2,6 @@
 id: cjf7dhnx
 kind: article
 lang: en
-path: /en/articles/arcana/2004/01-13-chimera-lore
 title: Chimera lore
 published: '2004-01-13'
 column_slug: arcana

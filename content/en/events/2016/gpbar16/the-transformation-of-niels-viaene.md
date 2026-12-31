@@ -2,7 +2,6 @@
 id: tx0g99m8
 kind: event
 lang: en
-path: /en/events/2016/gpbar16/the-transformation-of-niels-viaene
 title: The Transformation of Niels Viaene
 published: '2016-04-16'
 column_slug: null

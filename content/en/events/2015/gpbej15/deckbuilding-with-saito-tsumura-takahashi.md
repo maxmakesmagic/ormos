@@ -2,7 +2,6 @@
 id: p7vpszr8
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/deckbuilding-with-saito-tsumura-takahashi
 title: Deckbuilding with Saito/Tsumura/Takahashi
 published: '2015-10-25'
 column_slug: null

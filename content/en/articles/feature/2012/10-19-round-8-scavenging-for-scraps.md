@@ -2,7 +2,6 @@
 id: djhnqab7
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-round-8-scavenging-for-scraps
 title: 'Round 8: Scavenging for Scraps'
 published: '2012-10-19'
 column_slug: feature

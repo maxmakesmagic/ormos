@@ -2,7 +2,6 @@
 id: 2crxbqtw
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-06-planeswalkers
 title: Planeswalkers!
 published: '2009-03-06'
 column_slug: feature

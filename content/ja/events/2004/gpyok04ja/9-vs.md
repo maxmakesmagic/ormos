@@ -2,7 +2,6 @@
 id: ecabb8rq
 kind: event
 lang: ja
-path: /ja/events/2004/gpyok04ja/9-vs
 title: 'ラウンド 9 : 橋本 玲 vs. 伊藤 渉吾'
 published: null
 column_slug: null

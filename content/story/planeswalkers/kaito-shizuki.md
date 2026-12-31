@@ -2,7 +2,6 @@
 id: be47b327
 kind: story
 lang: en
-path: /story/planeswalkers/kaito-shizuki
 title: Kaito Shizuki
 published: null
 authors: []

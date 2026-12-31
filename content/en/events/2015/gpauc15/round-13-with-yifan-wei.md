@@ -2,7 +2,6 @@
 id: ckmdgbmr
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-13-with-yifan-wei
 title: Round 13 With Yifan Wei
 published: '2015-03-14'
 column_slug: null

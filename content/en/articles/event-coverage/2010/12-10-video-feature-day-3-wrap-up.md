@@ -2,7 +2,6 @@
 id: gab0k3ba
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-10-video-feature-day-3-wrap-up
 title: 'Video Feature: Day 3 Wrap-up'
 published: '2010-12-10'
 column_slug: event-coverage

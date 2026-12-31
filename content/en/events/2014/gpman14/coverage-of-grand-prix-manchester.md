@@ -2,7 +2,6 @@
 id: f92fn780
 kind: event
 lang: en
-path: /en/events/2014/gpman14/coverage-of-grand-prix-manchester
 title: Coverage of Grand Prix Manchester
 published: '2014-05-31'
 column_slug: null

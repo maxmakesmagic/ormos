@@ -2,7 +2,6 @@
 id: 2fveb892
 kind: event
 lang: en
-path: /en/events/2014/ptjou14/top-8-decklists
 title: Top 8 Decklists
 published: '2014-05-17'
 column_slug: null

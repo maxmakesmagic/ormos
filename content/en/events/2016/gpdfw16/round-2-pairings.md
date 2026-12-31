@@ -2,7 +2,6 @@
 id: r1mv06h1
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-11-05'
 column_slug: null

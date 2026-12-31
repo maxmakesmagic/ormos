@@ -2,7 +2,6 @@
 id: 9xwakgeg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/rookie-on-a-run-interview-with-shawn-e-kammerzelt
 title: Rookie on a Run - Interview with Shawn E. Kammerzelt
 published: null
 column_slug: event-coverage

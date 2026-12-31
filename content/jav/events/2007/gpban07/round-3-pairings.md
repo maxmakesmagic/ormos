@@ -2,7 +2,6 @@
 id: pbk87x75
 kind: event
 lang: jav
-path: /jav/events/2007/gpban07/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

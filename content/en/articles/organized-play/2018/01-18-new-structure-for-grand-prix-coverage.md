@@ -2,7 +2,6 @@
 id: 8qh5jq2b
 kind: article
 lang: en
-path: /en/articles/organized-play/2018/01-18-new-structure-for-grand-prix-coverage
 title: New Structure for Grand Prix Coverage
 published: '2018-01-18'
 column_slug: organized-play

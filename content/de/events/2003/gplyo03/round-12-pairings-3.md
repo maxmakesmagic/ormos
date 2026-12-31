@@ -2,7 +2,6 @@
 id: g9zw3gdb
 kind: event
 lang: de
-path: /de/events/2003/gplyo03/round-12-pairings-3
 title: Round 12 Pairings
 published: null
 column_slug: null

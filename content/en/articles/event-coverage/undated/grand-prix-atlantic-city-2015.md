@@ -2,7 +2,6 @@
 id: bj37mp4c
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-atlantic-city-2015
 title: GRAND PRIX ATLANTIC CITY 2015
 published: null
 column_slug: event-coverage

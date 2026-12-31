@@ -2,7 +2,6 @@
 id: hhscs634
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-draft-5-courtneys-boys-vs-www-star-maker-nl-lap
 title: 'Draft 5: Courtney''s Boys vs. www.star-maker.nl/lap'
 published: '2002-09-28'
 column_slug: event-coverage

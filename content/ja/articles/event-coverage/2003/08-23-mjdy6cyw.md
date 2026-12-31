@@ -2,7 +2,6 @@
 id: mjdy6cyw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-23-mjdy6cyw
 title: ジュニア・トーナメント予選ラウンド総括
 published: '2003-08-23'
 column_slug: event-coverage

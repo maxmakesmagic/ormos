@@ -2,7 +2,6 @@
 id: p75qhz7g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-stewart-shinkins-vs-jelger-wiegersma
 title: 'Round 10: Stewart Shinkins vs. Jelger Wiegersma'
 published: '2000-01-01'
 column_slug: event-coverage

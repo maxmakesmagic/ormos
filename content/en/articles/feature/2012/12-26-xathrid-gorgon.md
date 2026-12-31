@@ -2,7 +2,6 @@
 id: ttbz2ttn
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-26-xathrid-gorgon
 title: Xathrid Gorgon
 published: '2012-12-26'
 column_slug: feature

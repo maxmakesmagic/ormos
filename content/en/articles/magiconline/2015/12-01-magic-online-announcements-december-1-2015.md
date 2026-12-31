@@ -2,7 +2,6 @@
 id: dvwdwzpq
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/12-01-magic-online-announcements-december-1-2015
 title: Magic Online Announcements December 1, 2015
 published: '2015-12-01'
 column_slug: magiconline

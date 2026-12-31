@@ -2,7 +2,6 @@
 id: h31sppjn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-17-round-11-results
 title: ROUND 11 RESULTS
 published: '2017-06-17'
 column_slug: event-coverage

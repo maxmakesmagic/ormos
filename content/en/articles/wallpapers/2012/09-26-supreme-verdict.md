@@ -2,7 +2,6 @@
 id: 9rssfeze
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/09-26-supreme-verdict
 title: Supreme Verdict
 published: '2012-09-26'
 column_slug: wallpapers

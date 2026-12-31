@@ -2,7 +2,6 @@
 id: 7gaj6rz9
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-09-the-return-of-alpha-playtest-art
 title: The Return of Alpha Playtest Art
 published: '2011-03-09'
 column_slug: arcana

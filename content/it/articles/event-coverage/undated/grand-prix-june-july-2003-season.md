@@ -2,7 +2,6 @@
 id: wmv2e9zt
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/grand-prix-june-july-2003-season
 title: Grand Prix June-July 2003 Season
 published: null
 column_slug: event-coverage

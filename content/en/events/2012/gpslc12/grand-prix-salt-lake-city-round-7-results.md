@@ -2,7 +2,6 @@
 id: 62ne2w6w
 kind: event
 lang: en
-path: /en/events/2012/gpslc12/grand-prix-salt-lake-city-round-7-results
 title: Grand Prix Salt Lake City Round 7 Results
 published: '2012-03-31'
 column_slug: null

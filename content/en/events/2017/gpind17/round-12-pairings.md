@@ -2,7 +2,6 @@
 id: 6rrfqyx3
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-08-27'
 column_slug: null

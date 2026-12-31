@@ -2,7 +2,6 @@
 id: pjax937t
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/02-24-vintage-super-league-episode-4
 title: Vintage Super League Episode 4
 published: '2015-02-24'
 column_slug: magiconline

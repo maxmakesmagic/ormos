@@ -2,7 +2,6 @@
 id: ev7g8fay
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/02-26-magic-online-announcements-february-26-2019
 title: Magic Online Announcements, February 26, 2019
 published: '2019-02-26'
 column_slug: magiconline

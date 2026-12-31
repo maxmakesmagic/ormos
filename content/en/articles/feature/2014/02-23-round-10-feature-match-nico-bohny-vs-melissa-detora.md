@@ -2,7 +2,6 @@
 id: ragmdebx
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-23-round-10-feature-match-nico-bohny-vs-melissa-detora
 title: 'ROUND 10 FEATURE MATCH: NICO BOHNY VS. MELISSA DETORA'
 published: '2014-02-23'
 column_slug: feature

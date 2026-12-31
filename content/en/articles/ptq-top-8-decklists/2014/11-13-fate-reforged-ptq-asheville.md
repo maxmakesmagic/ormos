@@ -2,7 +2,6 @@
 id: k9bxycdx
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2014/11-13-fate-reforged-ptq-asheville
 title: Fate Reforged PTQ Asheville
 published: '2014-11-13'
 column_slug: ptq-top-8-decklists

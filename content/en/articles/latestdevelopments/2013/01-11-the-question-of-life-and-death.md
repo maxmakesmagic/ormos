@@ -2,7 +2,6 @@
 id: 45aacfn4
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/01-11-the-question-of-life-and-death
 title: The Question of Life and Death
 published: '2013-01-11'
 column_slug: latestdevelopments

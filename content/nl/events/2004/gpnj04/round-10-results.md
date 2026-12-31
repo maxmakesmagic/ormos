@@ -2,7 +2,6 @@
 id: xy4jyw7z
 kind: event
 lang: nl
-path: /nl/events/2004/gpnj04/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

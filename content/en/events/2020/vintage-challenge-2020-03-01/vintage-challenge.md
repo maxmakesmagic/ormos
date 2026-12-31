@@ -2,7 +2,6 @@
 id: 42p0na3s
 kind: event
 lang: en
-path: /en/events/2020/vintage-challenge-2020-03-01/vintage-challenge
 title: Vintage Challenge
 published: '2020-03-01'
 column_slug: null

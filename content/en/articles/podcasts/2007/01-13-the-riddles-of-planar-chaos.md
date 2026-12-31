@@ -2,7 +2,6 @@
 id: deecj8ex
 kind: article
 lang: en
-path: /en/articles/podcasts/2007/01-13-the-riddles-of-planar-chaos
 title: The Riddles of Planar Chaos
 published: '2007-01-13'
 column_slug: podcasts

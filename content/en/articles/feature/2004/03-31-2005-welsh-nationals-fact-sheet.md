@@ -2,7 +2,6 @@
 id: pmsqg1nj
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-31-2005-welsh-nationals-fact-sheet
 title: 2005 Welsh Nationals Fact Sheet
 published: '2004-03-31'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xcagn6ww
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2005/07-22-round-1-results
 title: Round 1 Results
 published: '2005-07-22'
 column_slug: event-coverage

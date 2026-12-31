@@ -2,7 +2,6 @@
 id: p9e8xh1x
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/10-29-designing-for-azorius
 title: Designing for Azorius
 published: '2012-10-29'
 column_slug: makingmagic

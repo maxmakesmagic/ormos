@@ -2,7 +2,6 @@
 id: q750r1hm
 kind: event
 lang: nl
-path: /nl/events/2004/gpcol04/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

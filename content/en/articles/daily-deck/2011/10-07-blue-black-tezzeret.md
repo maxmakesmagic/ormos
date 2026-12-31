@@ -2,7 +2,6 @@
 id: 1zkscd4v
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/10-07-blue-black-tezzeret
 title: Blue-Black Tezzeret
 published: '2011-10-07'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: gc6dc1x3
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/11-05-the-key-to-my-spellheart
 title: The Key to My Spellheart
 published: '2013-11-05'
 column_slug: reconstructed

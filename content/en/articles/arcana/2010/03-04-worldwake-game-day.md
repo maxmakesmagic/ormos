@@ -2,7 +2,6 @@
 id: ve2a1e0k
 kind: article
 lang: en
-path: /en/articles/arcana/2010/03-04-worldwake-game-day
 title: Worldwake Game Day
 published: '2010-03-04'
 column_slug: arcana

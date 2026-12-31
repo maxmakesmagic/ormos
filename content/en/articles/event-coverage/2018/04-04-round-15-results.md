@@ -2,7 +2,6 @@
 id: 82c0nntn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-04-round-15-results
 title: Round 15 Results
 published: '2018-04-04'
 column_slug: event-coverage

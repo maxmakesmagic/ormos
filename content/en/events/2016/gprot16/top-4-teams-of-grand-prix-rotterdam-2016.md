@@ -2,7 +2,6 @@
 id: v6hg0zwp
 kind: event
 lang: en
-path: /en/events/2016/gprot16/top-4-teams-of-grand-prix-rotterdam-2016
 title: Top 4 Teams of Grand Prix Rotterdam 2016
 published: '2016-11-13'
 column_slug: null

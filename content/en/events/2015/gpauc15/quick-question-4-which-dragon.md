@@ -2,7 +2,6 @@
 id: psz0c8nq
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/quick-question-4-which-dragon
 title: 'Quick Question #4: Which Dragon?'
 published: '2015-03-13'
 column_slug: null

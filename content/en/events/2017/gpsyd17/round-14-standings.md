@@ -2,7 +2,6 @@
 id: 8wprtqe8
 kind: event
 lang: en
-path: /en/events/2017/gpsyd17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-06-25'
 column_slug: null

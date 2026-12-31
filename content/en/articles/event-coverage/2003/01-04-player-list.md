@@ -2,7 +2,6 @@
 id: 71bztmxg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-player-list
 title: Player List
 published: '2003-01-04'
 column_slug: event-coverage

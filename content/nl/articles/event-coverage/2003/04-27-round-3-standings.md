@@ -2,7 +2,6 @@
 id: tsajkf54
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/04-27-round-3-standings
 title: Round 3 Standings
 published: '2003-04-27'
 column_slug: event-coverage

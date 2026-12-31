@@ -2,7 +2,6 @@
 id: 7g15eprh
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/09-01-round-9-pairings
 title: Round 9 Pairings
 published: '2007-09-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3fwc9atb
 kind: article
 lang: es
-path: /es/articles/feature/2002/09-05-embestida-extra-features
 title: Embestida Extra Features
 published: '2002-09-05'
 column_slug: feature

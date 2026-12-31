@@ -2,7 +2,6 @@
 id: 3etnvb1e
 kind: event
 lang: ja
-path: /ja/events/2002/bigcup02/feature-match-2-vs
 title: 'Feature Match ラウンド 2: 長岡崇之 vs. 片井敦大'
 published: null
 column_slug: null

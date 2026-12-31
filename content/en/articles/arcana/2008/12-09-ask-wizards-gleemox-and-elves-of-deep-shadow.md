@@ -2,7 +2,6 @@
 id: 5xn4vtke
 kind: article
 lang: en
-path: /en/articles/arcana/2008/12-09-ask-wizards-gleemox-and-elves-of-deep-shadow
 title: 'Ask Wizards: Gleemox and Elves of Deep Shadow'
 published: '2008-12-09'
 column_slug: arcana

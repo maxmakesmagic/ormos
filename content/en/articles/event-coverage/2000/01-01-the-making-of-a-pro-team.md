@@ -2,7 +2,6 @@
 id: b546w8sz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-the-making-of-a-pro-team
 title: The Making of a Pro Team
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xrm26x1h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-15-round-7-results
 title: Round 7 Results
 published: '2008-08-15'
 column_slug: event-coverage

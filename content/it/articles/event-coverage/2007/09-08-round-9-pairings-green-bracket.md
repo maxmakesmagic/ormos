@@ -2,7 +2,6 @@
 id: h5jx7c9t
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-round-9-pairings-green-bracket
 title: Round 9 Pairings (Green Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

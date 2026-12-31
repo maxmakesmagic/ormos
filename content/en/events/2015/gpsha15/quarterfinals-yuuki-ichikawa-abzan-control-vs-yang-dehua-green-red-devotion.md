@@ -2,7 +2,6 @@
 id: zrt53x2b
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/quarterfinals-yuuki-ichikawa-abzan-control-vs-yang-dehua-green-red-devotion
 title: 'Quarterfinals: Yuuki Ichikawa (Abzan Control) vs. Yang Dehua (Green Red Devotion)'
 published: '2015-05-17'
 column_slug: null

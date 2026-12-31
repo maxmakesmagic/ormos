@@ -2,7 +2,6 @@
 id: 3rwbky3k
 kind: event
 lang: en
-path: /en/events/2017/gpkob17/8-decks-with-amonkhet-goodness
 title: 8 Decks with Amonkhet Goodness
 published: '2017-05-28'
 column_slug: null

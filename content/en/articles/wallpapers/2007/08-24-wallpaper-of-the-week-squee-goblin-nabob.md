@@ -2,7 +2,6 @@
 id: v9hnzz69
 kind: article
 lang: en
-path: /en/articles/wallpapers/2007/08-24-wallpaper-of-the-week-squee-goblin-nabob
 title: 'Wallpaper of the Week: Squee, Goblin Nabob'
 published: '2007-08-24'
 column_slug: wallpapers

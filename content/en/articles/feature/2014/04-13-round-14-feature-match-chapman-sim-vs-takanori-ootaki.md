@@ -2,7 +2,6 @@
 id: feap7n6z
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-13-round-14-feature-match-chapman-sim-vs-takanori-ootaki
 title: ROUND 14 FEATURE MATCH - CHAPMAN SIM VS. TAKANORI OOTAKI
 published: '2014-04-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: w6wq91mj
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-06-wallpaper-of-the-week-miraris-wake
 title: 'Wallpaper of the Week: Mirari''s Wake'
 published: '2004-08-06'
 column_slug: feature

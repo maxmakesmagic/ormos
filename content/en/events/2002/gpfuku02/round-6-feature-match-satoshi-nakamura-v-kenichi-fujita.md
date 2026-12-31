@@ -2,7 +2,6 @@
 id: w7z7k9j6
 kind: event
 lang: en
-path: /en/events/2002/gpfuku02/round-6-feature-match-satoshi-nakamura-v-kenichi-fujita
 title: 'Round 6 Feature Match: Satoshi Nakamura v. Kenichi Fujita'
 published: null
 column_slug: null

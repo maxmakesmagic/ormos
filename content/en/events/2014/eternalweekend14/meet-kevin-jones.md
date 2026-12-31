@@ -2,7 +2,6 @@
 id: 6ap0smmh
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/meet-kevin-jones
 title: MEET KEVIN JONES
 published: '2014-10-25'
 column_slug: null

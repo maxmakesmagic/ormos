@@ -2,7 +2,6 @@
 id: g5xjyc9f
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-10-hideaway
 title: Hideaway
 published: '2011-01-10'
 column_slug: feature

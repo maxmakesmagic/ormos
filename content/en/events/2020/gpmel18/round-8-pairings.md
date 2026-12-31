@@ -2,7 +2,6 @@
 id: xma98f76
 kind: event
 lang: en
-path: /en/events/2020/gpmel18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-11-15'
 column_slug: null

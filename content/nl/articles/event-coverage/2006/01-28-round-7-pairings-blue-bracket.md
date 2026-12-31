@@ -2,7 +2,6 @@
 id: 92v4899c
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-28-round-7-pairings-blue-bracket
 title: 'Round 7: Pairings (Blue Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

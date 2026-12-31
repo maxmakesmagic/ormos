@@ -2,7 +2,6 @@
 id: 4f7m75hj
 kind: event
 lang: it
-path: /it/events/2015/ptbfz/current-standings
 title: CURRENT STANDINGS
 published: '2015-10-15'
 column_slug: null

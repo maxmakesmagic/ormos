@@ -2,7 +2,6 @@
 id: js8fttfb
 kind: event
 lang: en
-path: /en/events/2013/mocs12/magic-online-championship-round-9-pairings
 title: Magic Online Championship Round 9 Pairings
 published: '2013-02-23'
 column_slug: null

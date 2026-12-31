@@ -2,7 +2,6 @@
 id: 4rmyfcd6
 kind: event
 lang: nob
-path: /nob/events/2008/gpatl08/standings-round-11
 title: Standings Round 11
 published: '2008-10-18'
 column_slug: null

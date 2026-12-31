@@ -2,7 +2,6 @@
 id: pjwhpmpn
 kind: event
 lang: de
-path: /de/events/2008/gpind08/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nnrbn810
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-11-11'
 column_slug: null

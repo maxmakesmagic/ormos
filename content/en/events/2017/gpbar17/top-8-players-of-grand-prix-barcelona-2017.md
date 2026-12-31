@@ -2,7 +2,6 @@
 id: 3eev44d6
 kind: event
 lang: en
-path: /en/events/2017/gpbar17/top-8-players-of-grand-prix-barcelona-2017
 title: Top 8 Players of Grand Prix Barcelona 2017
 published: '2017-03-12'
 column_slug: null

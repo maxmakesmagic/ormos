@@ -2,7 +2,6 @@
 id: d88vbppv
 kind: event
 lang: en
-path: /en/events/2009/gpban09/day-2-coverage-of-grand-prixbangkok
 title: Day 2 Coverage of Grand Prix–Bangkok
 published: '2009-08-21'
 column_slug: null

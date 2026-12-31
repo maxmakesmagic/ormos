@@ -2,7 +2,6 @@
 id: k083s5cm
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/11-02-article-i-fun-see-also-subsections-f-j-and-v-14-k
 title: 'Article I: Fun (see also Subsections F, J, and V.14.k)'
 published: '2012-11-02'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: k34jtf1s
 kind: article
 lang: en
-path: /en/articles/player-rewards/2024/08-01-player-rewards
 title: 'Magic Online Player Rewards: August 1, 2024'
 column_slug: player-rewards
 column: Player Rewards

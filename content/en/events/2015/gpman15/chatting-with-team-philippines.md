@@ -2,7 +2,6 @@
 id: n8jvcxpe
 kind: event
 lang: en
-path: /en/events/2015/gpman15/chatting-with-team-philippines
 title: CHATTING WITH TEAM PHILIPPINES!
 published: '2015-01-03'
 column_slug: null

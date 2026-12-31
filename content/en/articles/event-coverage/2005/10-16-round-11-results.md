@@ -2,7 +2,6 @@
 id: vja0at2e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-16-round-11-results
 title: Round 11 Results
 published: '2005-10-16'
 column_slug: event-coverage

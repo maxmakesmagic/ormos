@@ -2,7 +2,6 @@
 id: 3gn1b2wb
 kind: event
 lang: en
-path: /en/events/2005/worlds05/draft-card-list-final-team-draft
 title: 'Draft Card List: Final Team Draft'
 published: null
 column_slug: null

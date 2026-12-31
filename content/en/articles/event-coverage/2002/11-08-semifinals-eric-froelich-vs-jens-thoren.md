@@ -2,7 +2,6 @@
 id: n9zbw0mq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-semifinals-eric-froelich-vs-jens-thoren
 title: 'Semifinals: Eric Froelich vs. Jens Thoren'
 published: '2002-11-08'
 column_slug: event-coverage

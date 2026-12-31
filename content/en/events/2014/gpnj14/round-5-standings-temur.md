@@ -2,7 +2,6 @@
 id: kg2vem2x
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-5-standings-temur
 title: ROUND 5 STANDINGS - TEMUR
 published: '2014-11-16'
 column_slug: null

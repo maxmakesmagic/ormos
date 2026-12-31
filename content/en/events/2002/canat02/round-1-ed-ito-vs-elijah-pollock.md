@@ -2,7 +2,6 @@
 id: tswfhd79
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-1-ed-ito-vs-elijah-pollock
 title: 'Round 1: Ed Ito vs. Elijah Pollock'
 published: null
 column_slug: null

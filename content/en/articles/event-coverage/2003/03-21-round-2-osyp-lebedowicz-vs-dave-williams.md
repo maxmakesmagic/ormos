@@ -2,7 +2,6 @@
 id: gpvrqwwx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-round-2-osyp-lebedowicz-vs-dave-williams
 title: 'Round 2: Osyp Lebedowicz vs. Dave Williams'
 published: '2003-03-21'
 column_slug: event-coverage

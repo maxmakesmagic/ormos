@@ -2,7 +2,6 @@
 id: 1qcaxdmv
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-08-16'
 column_slug: null

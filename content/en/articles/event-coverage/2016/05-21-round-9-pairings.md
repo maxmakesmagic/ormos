@@ -2,7 +2,6 @@
 id: nm2y0n6s
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/05-21-round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-05-21'
 column_slug: event-coverage

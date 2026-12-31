@@ -2,7 +2,6 @@
 id: 1ntc19th
 kind: event
 lang: it
-path: /it/events/2018/gppro18/round-14-standings
 title: Round 14 Standings
 published: '2018-08-17'
 column_slug: null

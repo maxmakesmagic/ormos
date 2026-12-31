@@ -2,7 +2,6 @@
 id: t7526d84
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/09-02-final-standings
 title: Final Standings
 published: '2007-09-02'
 column_slug: event-coverage

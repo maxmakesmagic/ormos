@@ -2,7 +2,6 @@
 id: c2wqnk7y
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-11-round-6-pairings
 title: Round 6 Pairings
 published: '2006-08-11'
 column_slug: event-coverage

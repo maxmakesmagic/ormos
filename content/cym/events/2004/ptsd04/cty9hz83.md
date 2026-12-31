@@ -2,7 +2,6 @@
 id: cty9hz83
 kind: event
 lang: cym
-path: /cym/events/2004/ptsd04/cty9hz83
 title: Untitled document
 published: null
 column_slug: null

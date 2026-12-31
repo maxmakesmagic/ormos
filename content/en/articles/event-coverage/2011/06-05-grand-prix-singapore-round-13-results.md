@@ -2,7 +2,6 @@
 id: z5y2314j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-05-grand-prix-singapore-round-13-results
 title: Grand Prix Singapore Round 13 Results
 published: '2011-06-05'
 column_slug: event-coverage

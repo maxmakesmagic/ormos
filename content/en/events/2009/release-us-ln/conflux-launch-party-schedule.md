@@ -2,7 +2,6 @@
 id: 406fakba
 kind: event
 lang: en
-path: /en/events/2009/release-us-ln/conflux-launch-party-schedule
 title: Conflux Launch Party Schedule
 published: null
 column_slug: null

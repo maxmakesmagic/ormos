@@ -2,7 +2,6 @@
 id: s2xbbytc
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/06-27-the-june-27-2017-update
 title: The June 27, 2017 Update
 published: '2017-06-27'
 column_slug: daily-magic-update

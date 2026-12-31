@@ -2,7 +2,6 @@
 id: s60dq050
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-06-swimming-to-venice-weeks-three-and-four
 title: 'Swimming to Venice: Weeks Three and Four'
 published: '2003-01-06'
 column_slug: event-coverage

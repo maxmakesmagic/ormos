@@ -2,7 +2,6 @@
 id: z67zd82p
 kind: event
 lang: en
-path: /en/events/2004/mi04/round-12-feature-match-nicolai-herzog-vs-gary-wise
 title: 'Round 12 Feature Match: Nicolai Herzog vs. Gary Wise'
 published: null
 column_slug: null

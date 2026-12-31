@@ -2,7 +2,6 @@
 id: 878z1mpd
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-08-30'
 column_slug: null

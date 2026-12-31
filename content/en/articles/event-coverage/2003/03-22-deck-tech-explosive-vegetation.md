@@ -2,7 +2,6 @@
 id: 7sdw3h36
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-22-deck-tech-explosive-vegetation
 title: 'Deck Tech: Explosive Vegetation'
 published: '2003-03-22'
 column_slug: event-coverage

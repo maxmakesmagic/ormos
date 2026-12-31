@@ -2,7 +2,6 @@
 id: 3g8qre6f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2003-grand-prix-kansas-city
 title: Live Coverage of 2003 Grand Prix Kansas City
 published: null
 column_slug: event-coverage

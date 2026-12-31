@@ -2,7 +2,6 @@
 id: cx962cch
 kind: event
 lang: jav
-path: /jav/events/2014/gpsha14/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2014-10-05'
 column_slug: null

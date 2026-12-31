@@ -2,7 +2,6 @@
 id: 55ntqmyp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-round-3-pairings
 title: Round 3 Pairings
 published: '2002-08-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7ng4p1ze
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/04-07-clue-grids-and-crazy-toads
 title: Clue Grids and Crazy Toads
 published: '2016-04-07'
 column_slug: how-to-build

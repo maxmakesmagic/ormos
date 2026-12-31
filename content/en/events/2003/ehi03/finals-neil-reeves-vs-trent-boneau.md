@@ -2,7 +2,6 @@
 id: 8kq8phce
 kind: event
 lang: en
-path: /en/events/2003/ehi03/finals-neil-reeves-vs-trent-boneau
 title: 'Finals: Neil Reeves vs. Trent Boneau'
 published: null
 column_slug: null

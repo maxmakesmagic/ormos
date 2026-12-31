@@ -2,7 +2,6 @@
 id: 2p2mn0vw
 kind: event
 lang: en
-path: /en/events/2016/gpmad16/grand-prix-madrid-2016-fact-sheet
 title: GRAND PRIX MADRID 2016 FACT SHEET
 published: null
 column_slug: null

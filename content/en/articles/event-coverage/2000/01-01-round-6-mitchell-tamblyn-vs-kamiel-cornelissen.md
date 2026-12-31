@@ -2,7 +2,6 @@
 id: qem3q1c4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-mitchell-tamblyn-vs-kamiel-cornelissen
 title: 'Round 6: Mitchell Tamblyn vs. Kamiel Cornelissen'
 published: '2000-01-01'
 column_slug: event-coverage

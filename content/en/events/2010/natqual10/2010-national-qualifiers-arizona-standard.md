@@ -2,7 +2,6 @@
 id: 1811b5jm
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-arizona-standard
 title: '2010 National Qualifiers: Arizona, Standard'
 published: null
 column_slug: null

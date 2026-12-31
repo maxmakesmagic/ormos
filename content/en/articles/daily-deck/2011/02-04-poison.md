@@ -2,7 +2,6 @@
 id: w1qrww28
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/02-04-poison
 title: Poison
 published: '2011-02-04'
 column_slug: daily-deck

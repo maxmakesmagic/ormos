@@ -2,7 +2,6 @@
 id: 9sdvh8b7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-01-round-6-feature-match
 title: Round 6 Feature Match
 published: '2014-03-01'
 column_slug: event-coverage

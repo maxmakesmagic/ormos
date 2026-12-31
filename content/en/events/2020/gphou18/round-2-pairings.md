@@ -2,7 +2,6 @@
 id: 544p80yg
 kind: event
 lang: en
-path: /en/events/2020/gphou18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-01-25'
 column_slug: null

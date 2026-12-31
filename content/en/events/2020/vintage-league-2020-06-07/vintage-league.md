@@ -2,7 +2,6 @@
 id: 4ntqjy24
 kind: event
 lang: en
-path: /en/events/2020/vintage-league-2020-06-07/vintage-league
 title: Vintage League
 published: '2020-06-07'
 column_slug: null

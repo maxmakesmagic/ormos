@@ -2,7 +2,6 @@
 id: zr4gq5s4
 kind: article
 lang: en
-path: /en/articles/feature/2007/01-18-team-leading
 title: Team Leading
 published: '2007-01-18'
 column_slug: feature

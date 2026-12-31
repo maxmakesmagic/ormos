@@ -2,7 +2,6 @@
 id: 38406n1p
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2008/03-09-top-8-profiles
 title: Top 8 Profiles
 published: '2008-03-09'
 column_slug: event-coverage

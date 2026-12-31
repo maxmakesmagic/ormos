@@ -2,7 +2,6 @@
 id: 7neahxft
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-10-perplexing-sketches
 title: Perplexing Sketches
 published: '2005-11-10'
 column_slug: feature

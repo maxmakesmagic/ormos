@@ -25,7 +25,7 @@ def test_weekly_builders_in_search() -> None:
     pools = SealedDecks.read(_ROOT / "data").by_article()
     indexed = set()
     for path in (_ROOT / "content/en/articles").glob("*/*/*-sealed-deck-builder-*.md"):
-        article = ArticleSource.read(path).document
+        article = ArticleSource.read(path, _ROOT / "content").document
         if article.title.startswith("Sealed Deck Builder:"):
             assert article.column_slug == "sealed-deck-builder"
             assert article.column == "Sealed Deck Builder"
@@ -157,7 +157,7 @@ def test_sealed_deck_page(tmp_path: Path) -> None:
     path = "/sealed-deck-builder/2013-12-05"
     write_new(
         source / f"content{article}.md",
-        f"---\nid: 5r2j1qc7\nkind: article\npath: {article}\npublished: '2013-12-05'\n"
+        f"---\nid: 5r2j1qc7\nkind: article\npublished: '2013-12-05'\n"
         "title: Sealed Deck Builder\n---\n"
         f"[![Open the Theros Sealed Deck Builder](/preview.jpg)]({path})\n\n"
         f"[![Build Your Deck](/button.jpg)]({path})\n",

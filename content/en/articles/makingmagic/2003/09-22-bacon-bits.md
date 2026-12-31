@@ -2,7 +2,6 @@
 id: bx413zf1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/09-22-bacon-bits
 title: Bacon Bits
 published: '2003-09-22'
 column_slug: makingmagic

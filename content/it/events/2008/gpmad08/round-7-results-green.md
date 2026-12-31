@@ -2,7 +2,6 @@
 id: 3p65rtfw
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-7-results-green
 title: Round 7 Results (Green)
 published: null
 column_slug: null

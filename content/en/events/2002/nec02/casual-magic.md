@@ -2,7 +2,6 @@
 id: 3bremmyd
 kind: event
 lang: en
-path: /en/events/2002/nec02/casual-magic
 title: Casual Magic
 published: null
 column_slug: null

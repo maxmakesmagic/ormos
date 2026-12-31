@@ -2,7 +2,6 @@
 id: 32y0tjz6
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-31-wallpapers
 title: Wallpapers
 published: '2012-05-31'
 column_slug: feature

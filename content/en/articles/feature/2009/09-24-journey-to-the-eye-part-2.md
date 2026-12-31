@@ -2,7 +2,6 @@
 id: fvcpgpp5
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-24-journey-to-the-eye-part-2
 title: Journey to the Eye, Part 2
 published: '2009-09-24'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4tyh2zjc
 kind: event
 lang: de
-path: /de/events/2007/gpsto07/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

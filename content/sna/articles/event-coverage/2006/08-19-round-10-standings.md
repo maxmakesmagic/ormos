@@ -2,7 +2,6 @@
 id: 018qcg76
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-19-round-10-standings
 title: Round 10 Standings
 published: '2006-08-19'
 column_slug: event-coverage

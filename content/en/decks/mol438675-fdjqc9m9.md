@@ -2,7 +2,6 @@
 id: fdjqc9m9
 kind: deck
 lang: en
-path: /en/decks/mol438675-fdjqc9m9
 title: Magic Online Premier Event Top 8 Decklists (mol438675)
 published: null
 event_code: null

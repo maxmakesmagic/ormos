@@ -2,7 +2,6 @@
 id: 35bzx2pn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/12-02-grand-prix-lisbon-round-12-results
 title: Grand Prix Lisbon Round 12 Results
 published: '2012-12-02'
 column_slug: event-coverage

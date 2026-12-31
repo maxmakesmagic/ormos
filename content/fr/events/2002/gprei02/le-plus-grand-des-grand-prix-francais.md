@@ -2,7 +2,6 @@
 id: yz8dp2dv
 kind: event
 lang: fr
-path: /fr/events/2002/gprei02/le-plus-grand-des-grand-prix-francais
 title: Le plus grand des Grand Prix français
 published: null
 column_slug: null

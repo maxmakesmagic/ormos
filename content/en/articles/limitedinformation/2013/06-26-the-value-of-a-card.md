@@ -2,7 +2,6 @@
 id: 7w4zh3va
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/06-26-the-value-of-a-card
 title: The Value of a Card
 published: '2013-06-26'
 column_slug: limitedinformation

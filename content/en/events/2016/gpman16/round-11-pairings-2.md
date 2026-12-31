@@ -2,7 +2,6 @@
 id: xp5e1yw6
 kind: event
 lang: en
-path: /en/events/2016/gpman16/round-11-pairings-2
 title: ROUND 11 PAIRINGS
 published: '2016-05-29'
 column_slug: null

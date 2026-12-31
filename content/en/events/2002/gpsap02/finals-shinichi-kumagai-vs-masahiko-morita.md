@@ -2,7 +2,6 @@
 id: bnrnyxd2
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/finals-shinichi-kumagai-vs-masahiko-morita
 title: 'Finals: Shinichi Kumagai vs. Masahiko Morita'
 published: null
 column_slug: null

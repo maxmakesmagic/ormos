@@ -2,7 +2,6 @@
 id: aka050x7
 kind: article
 lang: en
-path: /en/articles/selecting9e/2004/08-02-selecting-ninth-edition-week-8
 title: Selecting Ninth Edition Week 8
 published: '2004-08-02'
 column_slug: selecting9e

@@ -2,7 +2,6 @@
 id: pc2q32ck
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/10-13-the-wave
 title: The Wave
 published: '2010-10-13'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: z0d3mdsp
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-18-sketches-cunning-bandit-2
 title: 'Sketches: Cunning Bandit'
 published: '2005-01-18'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: xj768zzn
 kind: event
 lang: en
-path: /en/events/2021/modern-premier-2014-07-06/modern-premier
 title: Modern Premier
 published: '2014-07-06'
 column_slug: null

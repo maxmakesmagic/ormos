@@ -2,7 +2,6 @@
 id: sj0xk7h7
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/decklists-r-z
 title: 'Decklists: R-Z'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wf6q922j
 kind: article
 lang: en
-path: /en/articles/feature/2016/11-22-exploring-standard-showdown-videos
 title: Exploring Standard Showdown (Videos)
 published: '2016-11-22'
 column_slug: feature

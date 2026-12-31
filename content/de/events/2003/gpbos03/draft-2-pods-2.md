@@ -2,7 +2,6 @@
 id: gqm7mh6r
 kind: event
 lang: de
-path: /de/events/2003/gpbos03/draft-2-pods-2
 title: Draft 2 Pods
 published: null
 column_slug: null

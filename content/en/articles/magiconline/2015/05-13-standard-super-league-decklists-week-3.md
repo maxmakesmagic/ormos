@@ -2,7 +2,6 @@
 id: v1r9t7f5
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/05-13-standard-super-league-decklists-week-3
 title: 'Standard Super League Decklists: Week 3'
 published: '2015-05-13'
 column_slug: magiconline

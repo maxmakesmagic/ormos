@@ -2,7 +2,6 @@
 id: 83hwt3fd
 kind: event
 lang: pt
-path: /pt/events/2018/gpsao18/round-13-standings
 title: Round 13 Standings
 published: '2018-07-05'
 column_slug: null

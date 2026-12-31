@@ -2,7 +2,6 @@
 id: 73js5qjm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/05-19-round-2-standings
 title: Round 2 Standings
 published: '2007-05-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: esxyz7ak
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-10-dissension-in-the-ranks
 title: Dissension in the Ranks
 published: '2006-04-10'
 column_slug: feature

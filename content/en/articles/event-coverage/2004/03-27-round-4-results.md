@@ -2,7 +2,6 @@
 id: wv9rkkwh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-27-round-4-results
 title: Round 4 Results
 published: '2004-03-27'
 column_slug: event-coverage

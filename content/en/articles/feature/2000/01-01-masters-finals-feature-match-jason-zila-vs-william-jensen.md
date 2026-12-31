@@ -2,7 +2,6 @@
 id: 46jzscg3
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-masters-finals-feature-match-jason-zila-vs-william-jensen
 title: 'Masters Finals Feature Match: Jason Zila vs. William Jensen'
 published: '2000-01-01'
 column_slug: feature

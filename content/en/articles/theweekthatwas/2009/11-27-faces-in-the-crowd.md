@@ -2,7 +2,6 @@
 id: 7qrw6dg6
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/11-27-faces-in-the-crowd
 title: Faces in the Crowd
 published: '2009-11-27'
 column_slug: theweekthatwas

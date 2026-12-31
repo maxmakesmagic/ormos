@@ -2,7 +2,6 @@
 id: dwddc7er
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-21-modern-masters-mondays-on-magic-online-2
 title: Modern Masters Mondays on Magic Online
 published: '2013-08-21'
 column_slug: arcana

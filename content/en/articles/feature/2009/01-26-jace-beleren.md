@@ -2,7 +2,6 @@
 id: mrhbd2rz
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-26-jace-beleren
 title: Jace Beleren
 published: '2009-01-26'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3t8cjhnt
 kind: event
 lang: en
-path: /en/events/2010/m11gameday/magic-2011-game-day-evolution-store-madrid-spain
 title: 'Magic 2011 Game Day: Evolution Store, Madrid, Spain'
 published: null
 column_slug: null

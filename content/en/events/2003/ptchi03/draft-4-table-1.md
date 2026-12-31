@@ -2,7 +2,6 @@
 id: qhj67gpd
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/draft-4-table-1
 title: 'Draft 4: Table 1'
 published: null
 column_slug: null

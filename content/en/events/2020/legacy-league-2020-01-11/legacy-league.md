@@ -2,7 +2,6 @@
 id: w347gpc8
 kind: event
 lang: en
-path: /en/events/2020/legacy-league-2020-01-11/legacy-league
 title: Legacy League
 published: '2020-01-11'
 column_slug: null

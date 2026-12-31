@@ -2,7 +2,6 @@
 id: w1vrbk37
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-24-round-1-pairings
 title: Round 1 Pairings
 published: '2006-08-24'
 column_slug: event-coverage

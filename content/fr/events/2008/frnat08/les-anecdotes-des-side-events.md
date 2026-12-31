@@ -2,7 +2,6 @@
 id: ecxazn2y
 kind: event
 lang: fr
-path: /fr/events/2008/frnat08/les-anecdotes-des-side-events
 title: Les anecdotes des side events
 published: null
 column_slug: null

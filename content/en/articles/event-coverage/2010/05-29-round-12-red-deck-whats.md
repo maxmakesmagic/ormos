@@ -2,7 +2,6 @@
 id: 868krqse
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-29-round-12-red-deck-whats
 title: 'Round 12: Red Deck Whats?'
 published: '2010-05-29'
 column_slug: event-coverage

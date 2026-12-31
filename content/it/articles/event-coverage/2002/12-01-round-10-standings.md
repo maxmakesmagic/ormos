@@ -2,7 +2,6 @@
 id: bez9qehz
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/12-01-round-10-standings
 title: Round 10 Standings
 published: '2002-12-01'
 column_slug: event-coverage

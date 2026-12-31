@@ -2,7 +2,6 @@
 id: m6m34fra
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-feature-match-steve-omahoney-schwartz-vs-frank-adler
 title: 'Round 3 Feature Match: Steve O''Mahoney-Schwartz vs. Frank Adler'
 published: null
 column_slug: event-coverage

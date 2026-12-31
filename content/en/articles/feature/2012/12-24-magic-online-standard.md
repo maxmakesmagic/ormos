@@ -2,7 +2,6 @@
 id: f83nwxdf
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-24-magic-online-standard
 title: Magic Online Standard
 published: '2012-12-24'
 column_slug: feature

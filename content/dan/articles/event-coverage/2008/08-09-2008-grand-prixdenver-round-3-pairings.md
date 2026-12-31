@@ -2,7 +2,6 @@
 id: sfrn0rwp
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2008/08-09-2008-grand-prixdenver-round-3-pairings
 title: 2008 Grand Prix–Denver Round 3 Pairings
 published: '2008-08-09'
 column_slug: event-coverage

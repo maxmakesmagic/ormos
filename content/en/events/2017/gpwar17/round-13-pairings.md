@@ -2,7 +2,6 @@
 id: 42zvxz8e
 kind: event
 lang: en
-path: /en/events/2017/gpwar17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-11-12'
 column_slug: null

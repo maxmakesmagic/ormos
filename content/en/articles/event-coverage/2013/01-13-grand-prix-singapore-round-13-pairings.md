@@ -2,7 +2,6 @@
 id: zrkzxpd4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-13-grand-prix-singapore-round-13-pairings
 title: Grand Prix Singapore Round 13 Pairings
 published: '2013-01-13'
 column_slug: event-coverage

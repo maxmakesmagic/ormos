@@ -2,7 +2,6 @@
 id: eha16069
 kind: event
 lang: en
-path: /en/events/2021/modern-daily-2015-02-08-2/modern-daily
 title: Modern Daily
 published: '2015-02-08'
 column_slug: null

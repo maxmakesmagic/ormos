@@ -2,7 +2,6 @@
 id: jatxdse9
 kind: event
 lang: de
-path: /de/events/2011/ptpar11/pro-tour-paris-round-6-pairings
 title: Pro Tour Paris Round 6 Pairings
 published: '2011-02-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: emgfn5xj
 kind: event
 lang: ja
-path: /ja/events/2002/bigcup02/feature-match-2-vs-2
 title: 'Feature Match ラウンド 2: 黒田正城 vs. 東野将幸'
 published: null
 column_slug: null

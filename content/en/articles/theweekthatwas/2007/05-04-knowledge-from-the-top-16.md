@@ -2,7 +2,6 @@
 id: nwj9wjzd
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/05-04-knowledge-from-the-top-16
 title: Knowledge from the Top 16
 published: '2007-05-04'
 column_slug: theweekthatwas

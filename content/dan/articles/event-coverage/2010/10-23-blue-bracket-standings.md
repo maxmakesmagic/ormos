@@ -2,7 +2,6 @@
 id: 1mm96mkc
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2010/10-23-blue-bracket-standings
 title: Blue Bracket - Standings
 published: '2010-10-23'
 column_slug: event-coverage

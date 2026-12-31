@@ -2,7 +2,6 @@
 id: c4fn21zt
 kind: event
 lang: dan
-path: /dan/events/2022/legacy-preliminary-2020-02-14/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-02-14'
 column_slug: null

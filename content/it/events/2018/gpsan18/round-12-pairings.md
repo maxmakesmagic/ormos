@@ -2,7 +2,6 @@
 id: ds0spvv9
 kind: event
 lang: it
-path: /it/events/2018/gpsan18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-03-08'
 column_slug: null

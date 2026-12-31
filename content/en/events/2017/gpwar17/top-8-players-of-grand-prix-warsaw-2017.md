@@ -2,7 +2,6 @@
 id: 99xt6y47
 kind: event
 lang: en
-path: /en/events/2017/gpwar17/top-8-players-of-grand-prix-warsaw-2017
 title: Top 8 Players of Grand Prix Warsaw 2017
 published: '2017-11-12'
 column_slug: null

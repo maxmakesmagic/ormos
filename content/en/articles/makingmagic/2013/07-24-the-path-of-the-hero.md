@@ -2,7 +2,6 @@
 id: 8vfwcx4w
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/07-24-the-path-of-the-hero
 title: The Path of the Hero
 published: '2013-07-24'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 6q7rzyjz
 kind: article
 lang: en
-path: /en/articles/event-coverage/undated/1998-world-championshipsfriday-coverage
 title: 1998 World ChampionshipsFriday Coverage
 published: null
 column_slug: event-coverage

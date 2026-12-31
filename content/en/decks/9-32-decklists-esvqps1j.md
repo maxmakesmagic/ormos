@@ -2,7 +2,6 @@
 id: esvqps1j
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-esvqps1j
 title: 9-32 Decklists
 published: 2017-05-21
 event_code: null

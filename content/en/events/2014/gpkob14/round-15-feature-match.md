@@ -2,7 +2,6 @@
 id: j6jeehke
 kind: event
 lang: en
-path: /en/events/2014/gpkob14/round-15-feature-match
 title: ROUND 15 FEATURE MATCH
 published: '2014-08-24'
 column_slug: null

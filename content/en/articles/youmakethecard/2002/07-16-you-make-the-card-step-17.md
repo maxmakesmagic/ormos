@@ -2,7 +2,6 @@
 id: kmd7xp31
 kind: article
 lang: en
-path: /en/articles/youmakethecard/2002/07-16-you-make-the-card-step-17
 title: You Make The Card - Step 17
 published: '2002-07-16'
 column_slug: youmakethecard

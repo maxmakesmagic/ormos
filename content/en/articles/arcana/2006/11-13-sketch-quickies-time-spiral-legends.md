@@ -2,7 +2,6 @@
 id: w4y6bcse
 kind: article
 lang: en
-path: /en/articles/arcana/2006/11-13-sketch-quickies-time-spiral-legends
 title: 'Sketch Quickies: Time Spiral Legends'
 published: '2006-11-13'
 column_slug: arcana

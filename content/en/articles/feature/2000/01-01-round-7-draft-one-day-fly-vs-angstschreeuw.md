@@ -2,7 +2,6 @@
 id: zr63sys2
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-7-draft-one-day-fly-vs-angstschreeuw
 title: 'Round 7 Draft: One Day Fly vs. Angstschreeuw'
 published: '2000-01-01'
 column_slug: feature

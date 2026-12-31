@@ -2,7 +2,6 @@
 id: a5e56a4b
 kind: article
 lang: en
-path: /en/articles/duelist-lost-in-the-shuffle/1995/05-games-within-games
 title: Games within Games
 published: '1995'
 column_slug: duelist-lost-in-the-shuffle

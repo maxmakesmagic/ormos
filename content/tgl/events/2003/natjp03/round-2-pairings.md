@@ -2,7 +2,6 @@
 id: 1166fmjj
 kind: event
 lang: tgl
-path: /tgl/events/2003/natjp03/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

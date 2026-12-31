@@ -2,7 +2,6 @@
 id: ddd0f6at
 kind: event
 lang: tgl
-path: /tgl/events/2003/gphir03/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

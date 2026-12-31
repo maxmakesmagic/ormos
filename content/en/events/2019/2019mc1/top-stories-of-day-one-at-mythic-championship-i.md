@@ -2,7 +2,6 @@
 id: 5b4fqdga
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/top-stories-of-day-one-at-mythic-championship-i
 title: Top Stories of Day One at Mythic Championship I
 published: '2019-02-23'
 column_slug: null

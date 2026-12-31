@@ -2,7 +2,6 @@
 id: rdp6vjj5
 kind: event
 lang: nl
-path: /nl/events/2011/ptnag11/pro-tour-nagoya-round-14-pairings
 title: Pro Tour Nagoya Round 14 Pairings
 published: '2011-06-11'
 column_slug: null

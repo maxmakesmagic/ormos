@@ -2,7 +2,6 @@
 id: 78z0tvs7
 kind: event
 lang: nl
-path: /nl/events/2003/gpdet03/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

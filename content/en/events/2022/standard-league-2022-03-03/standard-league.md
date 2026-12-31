@@ -2,7 +2,6 @@
 id: dcgcqhzq
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2022-03-03/standard-league
 title: Standard League
 published: '2022-03-03'
 column_slug: null

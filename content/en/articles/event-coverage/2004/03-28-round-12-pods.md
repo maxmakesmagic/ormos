@@ -2,7 +2,6 @@
 id: 6qa54y2p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-round-12-pods
 title: Round 12 Pods
 published: '2004-03-28'
 column_slug: event-coverage

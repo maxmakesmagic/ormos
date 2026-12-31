@@ -2,7 +2,6 @@
 id: g89yz1af
 kind: event
 lang: en
-path: /en/events/2006/gphass06/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

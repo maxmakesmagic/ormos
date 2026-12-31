@@ -2,7 +2,6 @@
 id: cws2xp6h
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/12-09-drifting-into-december
 title: Drifting into December
 published: '2010-12-09'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: 2x71989s
 kind: article
 lang: en
-path: /en/articles/decks/2015/01-16-power
 title: POWER
 published: '2015-01-16'
 column_slug: decks

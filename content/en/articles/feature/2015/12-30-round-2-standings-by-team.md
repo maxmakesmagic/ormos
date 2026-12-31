@@ -2,7 +2,6 @@
 id: qbq6tqvb
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-2-standings-by-team
 title: Round 2 Standings (by Team)
 published: '2015-12-30'
 column_slug: feature

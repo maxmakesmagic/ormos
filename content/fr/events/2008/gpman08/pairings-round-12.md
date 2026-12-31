@@ -2,7 +2,6 @@
 id: gvk27s96
 kind: event
 lang: fr
-path: /fr/events/2008/gpman08/pairings-round-12
 title: Pairings Round 12
 published: '2008-08-29'
 column_slug: null

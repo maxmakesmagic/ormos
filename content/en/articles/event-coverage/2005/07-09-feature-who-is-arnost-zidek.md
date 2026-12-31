@@ -2,7 +2,6 @@
 id: 2v37pdv9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-09-feature-who-is-arnost-zidek
 title: 'Feature: Who is Arnost Zidek?'
 published: '2005-07-09'
 column_slug: event-coverage

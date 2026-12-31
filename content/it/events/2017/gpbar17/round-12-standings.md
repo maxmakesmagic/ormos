@@ -2,7 +2,6 @@
 id: 33ezang5
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-03-12'
 column_slug: null

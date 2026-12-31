@@ -2,7 +2,6 @@
 id: 7mqqajc6
 kind: event
 lang: en
-path: /en/events/2021/legacy-champ-qual-2021-02-14/legacy-champ-qual
 title: Legacy Champ Qual
 published: '2021-02-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 88yg33xg
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-8-standings
 title: Japan National Championship Round 8 Standings
 published: '2011-07-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vz29ehe7
 kind: event
 lang: nl
-path: /nl/events/2003/dutchnat03/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

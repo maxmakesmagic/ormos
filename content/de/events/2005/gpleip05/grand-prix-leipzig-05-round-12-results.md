@@ -2,7 +2,6 @@
 id: h73nwv1b
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-12-results
 title: Grand Prix Leipzig 05 - Round 12 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: py4vh5eh
 kind: deck
 lang: en
-path: /en/decks/top-32-decklists-py4vh5eh
 title: Top 32 Decklists
 published: 2015-08-23
 event_code: null

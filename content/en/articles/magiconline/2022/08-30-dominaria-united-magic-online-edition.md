@@ -2,7 +2,6 @@
 id: c3g0pmsr
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/08-30-dominaria-united-magic-online-edition
 title: 'Dominaria United: Magic Online Edition'
 published: '2022-08-30'
 column_slug: magiconline

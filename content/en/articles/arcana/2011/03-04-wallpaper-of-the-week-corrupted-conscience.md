@@ -2,7 +2,6 @@
 id: nvsn325b
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-04-wallpaper-of-the-week-corrupted-conscience
 title: 'Wallpaper of the Week: Corrupted Conscience'
 published: '2011-03-04'
 column_slug: arcana

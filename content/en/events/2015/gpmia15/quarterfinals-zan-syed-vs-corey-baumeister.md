@@ -2,7 +2,6 @@
 id: 62efp0dn
 kind: event
 lang: en
-path: /en/events/2015/gpmia15/quarterfinals-zan-syed-vs-corey-baumeister
 title: 'Quarterfinals: Zan Syed vs. Corey Baumeister'
 published: '2015-03-08'
 column_slug: null

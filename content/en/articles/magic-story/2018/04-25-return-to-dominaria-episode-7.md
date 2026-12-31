@@ -2,7 +2,6 @@
 id: fxz4kz8n
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/04-25-return-to-dominaria-episode-7
 title: 'Return to Dominaria: Episode 7'
 published: '2018-04-25'
 column_slug: magic-story

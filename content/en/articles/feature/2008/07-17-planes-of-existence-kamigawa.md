@@ -2,7 +2,6 @@
 id: v17vh73y
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-17-planes-of-existence-kamigawa
 title: 'Planes of Existence: Kamigawa'
 published: '2008-07-17'
 column_slug: feature

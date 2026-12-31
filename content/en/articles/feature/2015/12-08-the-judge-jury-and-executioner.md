@@ -2,7 +2,6 @@
 id: t90byc42
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-08-the-judge-jury-and-executioner
 title: The Judge, Jury and Executioner
 published: '2015-12-08'
 column_slug: feature

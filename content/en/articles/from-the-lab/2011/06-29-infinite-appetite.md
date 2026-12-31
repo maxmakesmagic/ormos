@@ -2,7 +2,6 @@
 id: vbgvmqv1
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/06-29-infinite-appetite
 title: Infinite Appetite
 published: '2011-06-29'
 column_slug: from-the-lab

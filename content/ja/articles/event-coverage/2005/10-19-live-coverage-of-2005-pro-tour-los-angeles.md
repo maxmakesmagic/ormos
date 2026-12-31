@@ -2,7 +2,6 @@
 id: 74j4qnbx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/10-19-live-coverage-of-2005-pro-tour-los-angeles
 title: Live Coverage of 2005 Pro Tour Los Angeles
 published: '2005-10-19'
 column_slug: event-coverage

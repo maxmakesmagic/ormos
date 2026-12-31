@@ -2,7 +2,6 @@
 id: caxwf0xf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-4-feature-match-igor-frayman-vs-chris-pikula
 title: 'Round 4 Feature Match: Igor Frayman vs. Chris Pikula'
 published: '2015-09-02'
 column_slug: event-coverage

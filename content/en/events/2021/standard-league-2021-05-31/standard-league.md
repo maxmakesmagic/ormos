@@ -2,7 +2,6 @@
 id: vm11vbzc
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2021-05-31/standard-league
 title: Standard League
 published: '2021-05-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fjnv61sc
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/02-21-round-6-pairings
 title: Round 6 Pairings
 published: '2004-02-21'
 column_slug: event-coverage

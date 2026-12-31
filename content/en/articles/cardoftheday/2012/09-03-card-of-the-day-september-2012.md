@@ -2,7 +2,6 @@
 id: 3sbcp48h
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2012/09-03-card-of-the-day-september-2012
 title: Card of the Day - September, 2012
 published: '2012-09-03'
 column_slug: cardoftheday

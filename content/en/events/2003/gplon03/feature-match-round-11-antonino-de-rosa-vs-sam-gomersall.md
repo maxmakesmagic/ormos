@@ -2,7 +2,6 @@
 id: 0gntky26
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-11-antonino-de-rosa-vs-sam-gomersall
 title: 'Feature Match Round 11: Antonino de Rosa vs. Sam Gomersall'
 published: null
 column_slug: null

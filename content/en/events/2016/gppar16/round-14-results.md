@@ -2,7 +2,6 @@
 id: hw4m1qja
 kind: event
 lang: en
-path: /en/events/2016/gppar16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-03-20'
 column_slug: null

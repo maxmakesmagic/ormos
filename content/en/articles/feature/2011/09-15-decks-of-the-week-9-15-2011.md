@@ -2,7 +2,6 @@
 id: j5e4w4nb
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-15-decks-of-the-week-9-15-2011
 title: 'Decks of the Week: 9/15/2011'
 published: '2011-09-15'
 column_slug: feature

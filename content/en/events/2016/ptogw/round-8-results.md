@@ -2,7 +2,6 @@
 id: 2tfcxc5c
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-02-05'
 column_slug: null

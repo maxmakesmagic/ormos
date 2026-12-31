@@ -2,7 +2,6 @@
 id: w106vwp1
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2017/09-11-iconic-masters
 title: Iconic Masters
 published: '2017-09-11'
 column_slug: card-image-gallery

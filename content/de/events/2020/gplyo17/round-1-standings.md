@@ -2,7 +2,6 @@
 id: yd7wa0q5
 kind: event
 lang: de
-path: /de/events/2020/gplyo17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-11-25'
 column_slug: null

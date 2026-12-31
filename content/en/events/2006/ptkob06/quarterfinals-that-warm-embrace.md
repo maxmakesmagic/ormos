@@ -2,7 +2,6 @@
 id: jc3ht36r
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/quarterfinals-that-warm-embrace
 title: 'Quarterfinals: That Warm Embrace'
 published: null
 column_slug: null

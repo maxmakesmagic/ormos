@@ -2,7 +2,6 @@
 id: fy40zset
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/09-04-tax-rack-returns
 title: Tax-Rack Returns
 published: '2013-09-04'
 column_slug: daily-deck

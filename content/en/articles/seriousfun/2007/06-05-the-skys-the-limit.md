@@ -2,7 +2,6 @@
 id: nysmaavy
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/06-05-the-skys-the-limit
 title: The Sky's the Limit
 published: '2007-06-05'
 column_slug: seriousfun

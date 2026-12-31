@@ -2,7 +2,6 @@
 id: bce4xma3
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-9-feature-match-jesse-hampton-vs-15-jacob-wilson
 title: 'Round 9 Feature Match: Jesse Hampton vs. (15) Jacob Wilson'
 published: '2015-02-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 45bs2fz3
 kind: article
 lang: en
-path: /en/articles/feature/2022/04-20-streets-of-new-capenna-update-bulletin
 title: Streets of New Capenna Update Bulletin
 published: '2022-04-20'
 column_slug: feature

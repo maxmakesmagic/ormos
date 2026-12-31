@@ -2,7 +2,6 @@
 id: h6sf14y9
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/10-12-original-zendikar-design-handoff-document-part-1
 title: Original Zendikar Design Handoff Document, Part 1
 published: '2020-10-12'
 column_slug: makingmagic

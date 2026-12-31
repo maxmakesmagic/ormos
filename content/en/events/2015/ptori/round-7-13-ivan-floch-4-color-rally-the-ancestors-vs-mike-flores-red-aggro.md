@@ -2,7 +2,6 @@
 id: fj56d04x
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-7-13-ivan-floch-4-color-rally-the-ancestors-vs-mike-flores-red-aggro
 title: 'Round 7: (13) Ivan Floch (4-Color Rally the Ancestors) vs Mike Flores (Red
   Aggro)'
 published: '2015-07-31'

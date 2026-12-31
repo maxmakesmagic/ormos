@@ -2,7 +2,6 @@
 id: n3mnwhhg
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-15-results
 title: Grand Prix Denver Round 15 Results
 published: '2011-02-20'
 column_slug: null

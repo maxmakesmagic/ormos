@@ -2,7 +2,6 @@
 id: rc2epd2n
 kind: event
 lang: nob
-path: /nob/events/2015/gpcop15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-06-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9mjphp6r
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/10-20-karadors-angels
 title: Karador's Angels
 published: '2011-10-20'
 column_slug: daily-deck

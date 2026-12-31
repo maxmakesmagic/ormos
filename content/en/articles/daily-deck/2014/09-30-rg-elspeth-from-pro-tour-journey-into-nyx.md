@@ -2,7 +2,6 @@
 id: 0nrq3z63
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-30-rg-elspeth-from-pro-tour-journey-into-nyx
 title: RG Elspeth from Pro Tour Journey into Nyx
 published: '2014-09-30'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: j5bgc95a
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2007/04-21-round-13-standings
 title: Round 13 Standings
 published: '2007-04-21'
 column_slug: event-coverage

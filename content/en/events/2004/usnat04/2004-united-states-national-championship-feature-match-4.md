@@ -2,7 +2,6 @@
 id: 3z2h99ty
 kind: event
 lang: en
-path: /en/events/2004/usnat04/2004-united-states-national-championship-feature-match-4
 title: 2004 United States National Championship Feature Match
 published: null
 column_slug: null

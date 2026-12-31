@@ -2,7 +2,6 @@
 id: frva3ytz
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/03-30-one-step-forward
 title: One Step Forward
 published: '2004-03-30'
 column_slug: magiconline

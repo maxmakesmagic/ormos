@@ -2,7 +2,6 @@
 id: 0hfgz2g4
 kind: event
 lang: en
-path: /en/events/2014/gppor14/enjoying-the-ride
 title: ENJOYING THE RIDE
 published: '2014-08-10'
 column_slug: null

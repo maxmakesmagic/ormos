@@ -2,7 +2,6 @@
 id: cwv95vd6
 kind: event
 lang: en
-path: /en/events/2002/chicago02/2002-pro-tourchicago-qualifiers-6
 title: 2002 Pro Tour–Chicago Qualifiers
 published: null
 column_slug: null

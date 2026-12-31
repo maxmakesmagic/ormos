@@ -2,7 +2,6 @@
 id: rcwe7mfb
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/04-10-developing-dragons
 title: Developing Dragons
 published: '2015-04-10'
 column_slug: latestdevelopments

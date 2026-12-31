@@ -2,7 +2,6 @@
 id: bz9qh2e4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-feature-kenji-tsumura-player-of-the-year
 title: 'Feature: Kenji Tsumura, Player of the Year'
 published: '2005-12-02'
 column_slug: event-coverage

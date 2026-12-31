@@ -2,7 +2,6 @@
 id: e1whfp77
 kind: event
 lang: en
-path: /en/events/2005/ptla05/decklists-complete-decklists-g-l
 title: 'Decklists: Complete Decklists G-L'
 published: null
 column_slug: null

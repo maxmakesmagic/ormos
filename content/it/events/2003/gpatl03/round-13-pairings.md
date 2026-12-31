@@ -2,7 +2,6 @@
 id: 0a2e3vky
 kind: event
 lang: it
-path: /it/events/2003/gpatl03/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

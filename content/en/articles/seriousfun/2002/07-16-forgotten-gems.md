@@ -2,7 +2,6 @@
 id: 5txq0we3
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/07-16-forgotten-gems
 title: Forgotten Gems
 published: '2002-07-16'
 column_slug: seriousfun

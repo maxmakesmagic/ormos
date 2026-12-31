@@ -2,7 +2,6 @@
 id: hfja3030
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-grand-prix-prague
 title: 2001 Grand Prix Prague
 published: '2000-01-01'
 column_slug: event-coverage

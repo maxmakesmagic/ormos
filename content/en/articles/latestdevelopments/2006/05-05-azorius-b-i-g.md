@@ -2,7 +2,6 @@
 id: 0htdsbnc
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/05-05-azorius-b-i-g
 title: Azorius B.I.G.
 published: '2006-05-05'
 column_slug: latestdevelopments

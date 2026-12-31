@@ -2,7 +2,6 @@
 id: q7q7gmnd
 kind: article
 lang: en
-path: /en/articles/feature/2000/05-26-treating-players-equally
 title: Treating Players Equally
 published: '2000-05-26'
 column_slug: feature

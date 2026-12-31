@@ -2,7 +2,6 @@
 id: q0b4s6s6
 kind: event
 lang: de
-path: /de/events/2013/gppit13/grand-prix-pittsburgh-round-13-pairings
 title: Grand Prix Pittsburgh Round 13 Pairings
 published: '2013-03-24'
 column_slug: null

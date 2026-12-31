@@ -2,7 +2,6 @@
 id: b67qbyfc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-what-the-playtest-teams-chose
 title: What the Playtest Teams Chose
 published: '2002-11-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ngkvbpzz
 kind: event
 lang: en
-path: /en/events/2008/gpcop08/larsson-chews-up-competition
 title: Larsson Chews Up Competition!
 published: '2008-08-23'
 column_slug: null

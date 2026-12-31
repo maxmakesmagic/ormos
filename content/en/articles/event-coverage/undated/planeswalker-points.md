@@ -2,7 +2,6 @@
 id: zvxn2rng
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/planeswalker-points
 title: PLANESWALKER POINTS
 published: null
 column_slug: event-coverage

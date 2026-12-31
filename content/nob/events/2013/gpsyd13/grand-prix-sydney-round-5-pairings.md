@@ -2,7 +2,6 @@
 id: skgfswtb
 kind: event
 lang: nob
-path: /nob/events/2013/gpsyd13/grand-prix-sydney-round-5-pairings
 title: Grand Prix Sydney Round 5 Pairings
 published: '2013-01-19'
 column_slug: null

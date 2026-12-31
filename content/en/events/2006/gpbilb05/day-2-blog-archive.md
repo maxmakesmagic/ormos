@@ -2,7 +2,6 @@
 id: m6668h81
 kind: event
 lang: en
-path: /en/events/2006/gpbilb05/day-2-blog-archive
 title: Day 2 Blog Archive
 published: null
 column_slug: null

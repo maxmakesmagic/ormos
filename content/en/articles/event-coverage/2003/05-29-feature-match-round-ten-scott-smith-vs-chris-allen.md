@@ -2,7 +2,6 @@
 id: 2snwqeqe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-feature-match-round-ten-scott-smith-vs-chris-allen
 title: 'Feature Match Round Ten: Scott Smith vs Chris Allen'
 published: '2003-05-29'
 column_slug: event-coverage

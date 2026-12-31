@@ -2,7 +2,6 @@
 id: 6ht32v19
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-16-top-8-profile-jens-thoren
 title: 'Top 8 Profile: Jens Thoren'
 published: '2002-03-16'
 column_slug: event-coverage

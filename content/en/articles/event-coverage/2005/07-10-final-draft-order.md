@@ -2,7 +2,6 @@
 id: ppv58x57
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-10-final-draft-order
 title: Final Draft Order
 published: '2005-07-10'
 column_slug: event-coverage

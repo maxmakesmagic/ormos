@@ -2,7 +2,6 @@
 id: 118xf0zh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-mike-pustilnik-vs-ryan-fuller
 title: 'Quarterfinals: Mike Pustilnik vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6y2xsamn
 kind: event
 lang: en
-path: /en/events/2015/gpmia15/additional-gp-miami-day-2-exemplars
 title: Additional GP Miami Day 2 Exemplars
 published: '2015-03-08'
 column_slug: null

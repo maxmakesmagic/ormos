@@ -2,7 +2,6 @@
 id: vyzky5r5
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-07-05'
 column_slug: null

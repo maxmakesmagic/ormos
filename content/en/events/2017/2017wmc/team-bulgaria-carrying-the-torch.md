@@ -2,7 +2,6 @@
 id: 081j3ysg
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/team-bulgaria-carrying-the-torch
 title: Team Bulgaria Carrying the Torch
 published: '2017-12-02'
 column_slug: null

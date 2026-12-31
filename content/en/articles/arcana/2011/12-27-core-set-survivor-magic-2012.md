@@ -2,7 +2,6 @@
 id: 6yv0j9ym
 kind: article
 lang: en
-path: /en/articles/arcana/2011/12-27-core-set-survivor-magic-2012
 title: 'Core Set Survivor: Magic 2012'
 published: '2011-12-27'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: nqnszrpv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-osamu-fujita-vs-jin-okamoto
 title: 'Round 14: Osamu Fujita vs. Jin Okamoto'
 published: '2000-01-01'
 column_slug: event-coverage

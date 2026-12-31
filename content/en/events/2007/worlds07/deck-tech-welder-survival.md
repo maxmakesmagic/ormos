@@ -2,7 +2,6 @@
 id: jq85z9mk
 kind: event
 lang: en
-path: /en/events/2007/worlds07/deck-tech-welder-survival
 title: Deck Tech – Welder Survival
 published: null
 column_slug: null

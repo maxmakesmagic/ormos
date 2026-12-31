@@ -2,7 +2,6 @@
 id: 3c0k2s5w
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/video-draft-tech-with-paul-rietzl
 title: Video Draft Tech with Paul Rietzl
 published: '2012-05-11'
 column_slug: null

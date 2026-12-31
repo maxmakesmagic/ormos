@@ -2,7 +2,6 @@
 id: 2y39ntc5
 kind: event
 lang: en
-path: /en/events/2021/legacy-constructed-league-2016-05-28/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-05-28'
 column_slug: null

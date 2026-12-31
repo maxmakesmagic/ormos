@@ -2,7 +2,6 @@
 id: yebpqdz7
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-team-day-round-three-standings
 title: 'Team Day: Round Three Standings'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qkk054w7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-16-round-8-feature-match-masashiro-kuroda-v-takao-higaki
 title: 'Round 8 Feature Match: Masashiro Kuroda v. Takao Higaki'
 published: '2002-02-16'
 column_slug: event-coverage

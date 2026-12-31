@@ -2,7 +2,6 @@
 id: 0wt22thh
 kind: article
 lang: en
-path: /en/articles/feature/2018/06-07-global-series-jiangg-yanggu-mu-yanling-deck-lists
 title: 'Global Series: Jiangg Yanggu & Mu Yanling Deck Lists'
 published: '2018-06-07'
 column_slug: feature

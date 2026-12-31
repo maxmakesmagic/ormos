@@ -2,7 +2,6 @@
 id: jxjaswmq
 kind: event
 lang: en
-path: /en/events/2022/pauper-preliminary-2022-01-26/pauper-preliminary
 title: Pauper Preliminary
 published: '2022-01-26'
 column_slug: null

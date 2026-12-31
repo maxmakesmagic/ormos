@@ -2,7 +2,6 @@
 id: rnp1wz0y
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/09-28-zendikar-rising-vision-design-handoff-document
 title: Zendikar Rising Vision Design Handoff Document
 published: '2020-09-28'
 column_slug: makingmagic

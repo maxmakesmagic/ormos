@@ -2,7 +2,6 @@
 id: k4vvxthk
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2012/06-23-grand-prix-yokohamaround-5-pairings
 title: Grand Prix YokohamaRound 5 Pairings
 published: '2012-06-23'
 column_slug: event-coverage

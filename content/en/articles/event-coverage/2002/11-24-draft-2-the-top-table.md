@@ -2,7 +2,6 @@
 id: 6kh3h3qe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-24-draft-2-the-top-table
 title: 'Draft 2: The Top Table'
 published: '2002-11-24'
 column_slug: event-coverage

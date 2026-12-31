@@ -2,7 +2,6 @@
 id: wbebaknr
 kind: event
 lang: en
-path: /en/events/2004/ptams04/day-two-wrap-up
 title: 'Day Two: Wrap-up'
 published: null
 column_slug: null

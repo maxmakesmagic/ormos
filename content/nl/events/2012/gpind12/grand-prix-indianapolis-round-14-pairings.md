@@ -2,7 +2,6 @@
 id: 5s23xr5g
 kind: event
 lang: nl
-path: /nl/events/2012/gpind12/grand-prix-indianapolis-round-14-pairings
 title: Grand Prix Indianapolis Round 14 Pairings
 published: '2012-03-11'
 column_slug: null

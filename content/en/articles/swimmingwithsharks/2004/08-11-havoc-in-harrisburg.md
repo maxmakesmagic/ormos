@@ -2,7 +2,6 @@
 id: 1s6y22zk
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/08-11-havoc-in-harrisburg
 title: Havoc in Harrisburg
 published: '2004-08-11'
 column_slug: swimmingwithsharks

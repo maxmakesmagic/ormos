@@ -2,7 +2,6 @@
 id: 294w5acc
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/11-06-nekusar-the-mindrazer
 title: Nekusar, the Mindrazer
 published: '2013-11-06'
 column_slug: wallpapers

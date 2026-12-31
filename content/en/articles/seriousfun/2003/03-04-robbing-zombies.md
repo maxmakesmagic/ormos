@@ -2,7 +2,6 @@
 id: cnesaqxn
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/03-04-robbing-zombies
 title: Robbing Zombies
 published: '2003-03-04'
 column_slug: seriousfun

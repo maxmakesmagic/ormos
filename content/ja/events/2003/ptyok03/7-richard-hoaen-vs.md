@@ -2,7 +2,6 @@
 id: 4xv5g8c5
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/7-richard-hoaen-vs
 title: 'ラウンド 7: Richard Hoaen vs. 池田 剛'
 published: null
 column_slug: null

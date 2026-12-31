@@ -2,7 +2,6 @@
 id: g3w7zymp
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-9-ojutai-pairings
 title: ROUND 9 OJUTAI PAIRINGS
 published: '2015-06-13'
 column_slug: null

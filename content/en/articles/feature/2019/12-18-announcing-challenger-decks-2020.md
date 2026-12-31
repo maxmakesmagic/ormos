@@ -2,7 +2,6 @@
 id: mnzarprn
 kind: article
 lang: en
-path: /en/articles/feature/2019/12-18-announcing-challenger-decks-2020
 title: Announcing Challenger Decks 2020
 published: '2019-12-18'
 column_slug: feature

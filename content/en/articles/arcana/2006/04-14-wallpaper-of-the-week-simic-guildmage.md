@@ -2,7 +2,6 @@
 id: 81t6gnv3
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-14-wallpaper-of-the-week-simic-guildmage
 title: 'Wallpaper of the Week: Simic Guildmage'
 published: '2006-04-14'
 column_slug: arcana

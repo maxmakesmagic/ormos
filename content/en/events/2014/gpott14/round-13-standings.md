@@ -2,7 +2,6 @@
 id: 1vpp8805
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2014-11-24'
 column_slug: null

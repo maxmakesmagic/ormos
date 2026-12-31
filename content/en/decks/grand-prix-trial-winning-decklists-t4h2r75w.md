@@ -2,7 +2,6 @@
 id: t4h2r75w
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-t4h2r75w
 title: Grand Prix Trial Winning Decklists
 published: 2016-10-29
 event_code: null

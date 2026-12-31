@@ -2,7 +2,6 @@
 id: t3btbyg5
 kind: event
 lang: nl
-path: /nl/events/2013/gptor13/grand-prix-toronto-2013-round-1-pairings
 title: Grand Prix Toronto 2013 Round 1 Pairings
 published: '2013-11-30'
 column_slug: null

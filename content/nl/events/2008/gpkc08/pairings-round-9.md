@@ -2,7 +2,6 @@
 id: y5nkdbfs
 kind: event
 lang: nl
-path: /nl/events/2008/gpkc08/pairings-round-9
 title: Pairings Round 9
 published: '2008-10-18'
 column_slug: null

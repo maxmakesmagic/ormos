@@ -2,7 +2,6 @@
 id: 9rb9zarn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-16-round-14-results-2
 title: Round 14 Results
 published: '2008-03-16'
 column_slug: event-coverage

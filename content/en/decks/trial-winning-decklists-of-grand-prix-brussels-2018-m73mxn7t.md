@@ -2,7 +2,6 @@
 id: m73mxn7t
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-of-grand-prix-brussels-2018-m73mxn7t
 title: Trial Winning Decklists of Grand Prix Brussels 2018
 published: 2018-08-11
 event_code: null

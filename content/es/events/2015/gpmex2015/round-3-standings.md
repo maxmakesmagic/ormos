@@ -2,7 +2,6 @@
 id: 4gygn8gy
 kind: event
 lang: es
-path: /es/events/2015/gpmex2015/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-01-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0nzdtj8n
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/06-23-round-3-vs
 title: 'Round 3: 大塚 高太郎(東京) vs. 森 勝洋(東京)'
 published: '2012-06-23'
 column_slug: event-coverage

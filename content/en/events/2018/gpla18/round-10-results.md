@@ -2,7 +2,6 @@
 id: n2jgw3s4
 kind: event
 lang: en
-path: /en/events/2018/gpla18/round-10-results
 title: Round 10 Results
 published: '2018-08-17'
 column_slug: null

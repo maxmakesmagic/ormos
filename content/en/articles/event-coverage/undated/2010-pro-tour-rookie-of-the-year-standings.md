@@ -2,7 +2,6 @@
 id: r3sbb791
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2010-pro-tour-rookie-of-the-year-standings
 title: 2010 Pro Tour Rookie of the Year Standings
 published: null
 column_slug: event-coverage

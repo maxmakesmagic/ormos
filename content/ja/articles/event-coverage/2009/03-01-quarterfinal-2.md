@@ -2,7 +2,6 @@
 id: e8q5bgeh
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2009/03-01-quarterfinal-2
 title: Quarterfinal
 published: '2009-03-01'
 column_slug: event-coverage

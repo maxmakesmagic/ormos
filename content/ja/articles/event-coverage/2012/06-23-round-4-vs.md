@@ -2,7 +2,6 @@
 id: h2def1z5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/06-23-round-4-vs
 title: 'Round 4: 中村 修平(東京) vs. 長谷川 裕(新潟)'
 published: '2012-06-23'
 column_slug: event-coverage

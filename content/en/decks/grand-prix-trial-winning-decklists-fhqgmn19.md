@@ -2,7 +2,6 @@
 id: fhqgmn19
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-fhqgmn19
 title: Grand Prix Trial Winning Decklists
 published: 2016-10-08
 event_code: null

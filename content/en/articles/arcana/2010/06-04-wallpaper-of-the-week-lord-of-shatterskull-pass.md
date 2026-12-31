@@ -2,7 +2,6 @@
 id: 1ptw1xb1
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-04-wallpaper-of-the-week-lord-of-shatterskull-pass
 title: 'Wallpaper of the Week: Lord of Shatterskull Pass'
 published: '2010-06-04'
 column_slug: arcana

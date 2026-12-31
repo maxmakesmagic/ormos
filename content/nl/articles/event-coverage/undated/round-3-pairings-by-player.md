@@ -2,7 +2,6 @@
 id: aqmv3wmh
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-3-pairings-by-player
 title: Round 3 Pairings (by Player)
 published: null
 column_slug: event-coverage

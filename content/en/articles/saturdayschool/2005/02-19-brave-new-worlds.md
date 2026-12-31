@@ -2,7 +2,6 @@
 id: 79ryjg2s
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/02-19-brave-new-worlds
 title: Brave New Worlds
 published: '2005-02-19'
 column_slug: saturdayschool

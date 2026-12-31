@@ -2,7 +2,6 @@
 id: e7h0r446
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/12-12-world-magic-cup-winning-decklists
 title: World Magic Cup Winning Decklists
 published: '2014-12-12'
 column_slug: daily-deck

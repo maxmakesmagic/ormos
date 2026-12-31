@@ -2,7 +2,6 @@
 id: grbxpbsf
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/01-09-know-which-way-the-wind-is-blowing
 title: Know Which Way the Wind Is Blowing
 published: '2021-01-09'
 column_slug: magic-story

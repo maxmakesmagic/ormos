@@ -2,7 +2,6 @@
 id: w14f1q81
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2010/03-08-worldwake-game-day-trollune-lyon-france
 title: 'Worldwake Game Day: Trollune, Lyon, France'
 published: '2010-03-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pch36e4q
 kind: event
 lang: de
-path: /de/events/2013/gpkc13/grand-prix-kansas-city-round-7-pairings
 title: Grand Prix Kansas City Round 7 Pairings
 published: '2013-07-06'
 column_slug: null

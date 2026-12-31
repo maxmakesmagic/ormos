@@ -2,7 +2,6 @@
 id: e6n149rv
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

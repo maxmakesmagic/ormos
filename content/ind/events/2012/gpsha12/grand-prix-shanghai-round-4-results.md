@@ -2,7 +2,6 @@
 id: 52n5bds6
 kind: event
 lang: ind
-path: /ind/events/2012/gpsha12/grand-prix-shanghai-round-4-results
 title: Grand Prix Shanghai Round 4 Results
 published: '2012-07-28'
 column_slug: null

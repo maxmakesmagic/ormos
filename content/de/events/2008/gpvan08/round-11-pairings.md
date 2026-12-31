@@ -2,7 +2,6 @@
 id: xp3rn7k5
 kind: event
 lang: de
-path: /de/events/2008/gpvan08/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

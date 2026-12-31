@@ -2,7 +2,6 @@
 id: gj5vf15e
 kind: event
 lang: ind
-path: /ind/events/2002/gpkl02/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

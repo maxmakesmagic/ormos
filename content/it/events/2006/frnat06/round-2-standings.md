@@ -2,7 +2,6 @@
 id: vwrxy1gt
 kind: event
 lang: it
-path: /it/events/2006/frnat06/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hsfbdev5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/04-28-the-truth-about-split-cards
 title: The Truth about Split Cards
 published: '2006-04-28'
 column_slug: latestdevelopments

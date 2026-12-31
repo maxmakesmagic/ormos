@@ -2,7 +2,6 @@
 id: fssx4174
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-battlezone-games-hiawatha-iowa
 title: 'Zendikar Game Day: Battlezone Games, Hiawatha, Iowa'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: yvcx6t6z
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/07-02-renewal-for-mtg-arenas-2021-standard-rotation
 title: Renewal for MTG Arena's 2021 Standard Rotation
 published: '2021-07-02'
 column_slug: mtg-arena

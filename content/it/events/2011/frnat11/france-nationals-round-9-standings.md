@@ -2,7 +2,6 @@
 id: 0y0yhdvn
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-9-standings
 title: 'France Nationals: Round 9 Standings'
 published: '2011-07-23'
 column_slug: null

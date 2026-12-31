@@ -2,7 +2,6 @@
 id: 3jvccp9r
 kind: article
 lang: en
-path: /en/articles/decks/2014/06-11-randy-buehler-tax-mox
 title: Randy Buehler – Tax-Mox
 published: '2014-06-11'
 column_slug: decks

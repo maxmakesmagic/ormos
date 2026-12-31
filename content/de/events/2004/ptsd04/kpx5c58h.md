@@ -2,7 +2,6 @@
 id: kpx5c58h
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/kpx5c58h
 title: Untitled document
 published: null
 column_slug: null

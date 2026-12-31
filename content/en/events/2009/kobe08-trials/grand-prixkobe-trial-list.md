@@ -2,7 +2,6 @@
 id: w4mv4n0b
 kind: event
 lang: en
-path: /en/events/2009/kobe08-trials/grand-prixkobe-trial-list
 title: Grand Prix–Kobe Trial List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1kmzfa9z
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-14-chronicles-renaissance
 title: Chronicles / Renaissance
 published: '2008-08-14'
 column_slug: feature

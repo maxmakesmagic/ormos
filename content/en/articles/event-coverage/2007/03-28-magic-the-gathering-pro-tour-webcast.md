@@ -2,7 +2,6 @@
 id: b1k0czt3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-28-magic-the-gathering-pro-tour-webcast
 title: 'Magic: The Gathering Pro Tour Webcast'
 published: '2007-03-28'
 column_slug: event-coverage

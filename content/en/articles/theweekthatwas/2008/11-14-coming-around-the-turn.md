@@ -2,7 +2,6 @@
 id: 7pbngd9f
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/11-14-coming-around-the-turn
 title: Coming Around the Turn
 published: '2008-11-14'
 column_slug: theweekthatwas

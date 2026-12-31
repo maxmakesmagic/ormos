@@ -2,7 +2,6 @@
 id: k79n4jc8
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/02-02-almost-there-journey-to-eternity
 title: 'Almost There: Journey to Eternity'
 published: '2018-02-02'
 column_slug: how-to-build

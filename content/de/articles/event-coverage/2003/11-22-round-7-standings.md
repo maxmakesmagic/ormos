@@ -2,7 +2,6 @@
 id: g5zs01r3
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/11-22-round-7-standings
 title: Round 7 Standings
 published: '2003-11-22'
 column_slug: event-coverage

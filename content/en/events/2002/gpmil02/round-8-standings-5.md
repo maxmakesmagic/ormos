@@ -2,7 +2,6 @@
 id: km5p8gn3
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-8-standings-5
 title: Round 8 Standings
 published: null
 column_slug: null

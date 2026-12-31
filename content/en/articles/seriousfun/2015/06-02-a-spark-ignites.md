@@ -2,7 +2,6 @@
 id: sv8z4q04
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/06-02-a-spark-ignites
 title: A Spark Ignites!
 published: '2015-06-02'
 column_slug: seriousfun

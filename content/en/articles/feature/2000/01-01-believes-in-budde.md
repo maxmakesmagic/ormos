@@ -2,7 +2,6 @@
 id: ecxvhnyj
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-believes-in-budde
 title: Believes in Budde
 published: '2000-01-01'
 column_slug: feature

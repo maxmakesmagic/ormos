@@ -2,7 +2,6 @@
 id: bzrsp2pw
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-7-eugene-harvey-vs-tom-van-de-logt
 title: 'Round 7: Eugene Harvey vs. Tom van de Logt'
 published: null
 column_slug: null

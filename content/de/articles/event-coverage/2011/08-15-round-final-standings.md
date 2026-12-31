@@ -2,7 +2,6 @@
 id: at0sdspm
 kind: event
 lang: de
-path: /de/articles/event-coverage/2011/08-15-round-final-standings
 title: Round Final Standings
 published: '2011-08-15'
 column_slug: event-coverage

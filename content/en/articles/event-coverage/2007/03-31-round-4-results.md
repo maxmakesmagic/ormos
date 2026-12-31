@@ -2,7 +2,6 @@
 id: gkg59t6t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-31-round-4-results
 title: Round 4 Results
 published: '2007-03-31'
 column_slug: event-coverage

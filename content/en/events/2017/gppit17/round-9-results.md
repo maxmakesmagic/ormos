@@ -2,7 +2,6 @@
 id: z44jm7n9
 kind: event
 lang: en
-path: /en/events/2017/gppit17/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-02-11'
 column_slug: null

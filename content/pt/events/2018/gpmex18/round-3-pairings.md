@@ -2,7 +2,6 @@
 id: ff0ct4d3
 kind: event
 lang: pt
-path: /pt/events/2018/gpmex18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-10-04'
 column_slug: null

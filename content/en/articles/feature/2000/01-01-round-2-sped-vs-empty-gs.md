@@ -2,7 +2,6 @@
 id: x2pkpttg
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-2-sped-vs-empty-gs
 title: 'Round 2: Sped vs. Empty G''s'
 published: '2000-01-01'
 column_slug: feature

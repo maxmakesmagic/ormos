@@ -2,7 +2,6 @@
 id: ma8ha747
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-semifinal-results-5
 title: Semifinal Results
 published: '2015-12-16'
 column_slug: event-coverage

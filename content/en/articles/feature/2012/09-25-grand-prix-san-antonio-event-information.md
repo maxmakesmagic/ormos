@@ -2,7 +2,6 @@
 id: zykjwmxb
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-25-grand-prix-san-antonio-event-information
 title: Grand Prix San Antonio Event Information
 published: '2012-09-25'
 column_slug: feature

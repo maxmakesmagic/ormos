@@ -2,7 +2,6 @@
 id: pr33bes2
 kind: event
 lang: en
-path: /en/events/2012/pax12/magic-panel-at-pax-prime
 title: Magic Panel at PAX Prime
 published: '2012-09-02'
 column_slug: null

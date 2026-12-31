@@ -2,7 +2,6 @@
 id: 6e2sqwyt
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/11-09-magic-online-announcements-november-9-2021
 title: Magic Online Announcements, November 9, 2021
 published: '2021-11-09'
 column_slug: magiconline

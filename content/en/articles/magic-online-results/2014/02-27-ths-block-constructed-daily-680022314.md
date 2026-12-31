@@ -2,7 +2,6 @@
 id: xcnqw6b7
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/02-27-ths-block-constructed-daily-680022314
 title: 'THS Block Constructed Daily #680022314'
 published: '2014-02-27'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: rpemrnp5
 kind: event
 lang: en
-path: /en/events/2002/usnat02/us-national-championship-photo-coverage
 title: US National Championship Photo Coverage
 published: null
 column_slug: null

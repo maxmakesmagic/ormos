@@ -2,7 +2,6 @@
 id: 78g4avka
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-team-final-standings
 title: Team Final Standings
 published: '2000-01-01'
 column_slug: feature

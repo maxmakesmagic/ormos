@@ -2,7 +2,6 @@
 id: z8jvxgty
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/04-23-magic-online-bug-blog-april-23-2015
 title: Magic Online Bug Blog April 23, 2015
 published: '2015-04-23'
 column_slug: magiconline

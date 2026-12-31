@@ -2,7 +2,6 @@
 id: 9f9pe87r
 kind: event
 lang: en
-path: /en/events/2018/gppit18/round-14-results
 title: Round 14 Results
 published: '2018-06-21'
 column_slug: null

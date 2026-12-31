@@ -2,7 +2,6 @@
 id: 2spzmprw
 kind: event
 lang: nl
-path: /nl/events/2006/pthon06/round-7-standings
 title: 'Round 7: Standings'
 published: null
 column_slug: null

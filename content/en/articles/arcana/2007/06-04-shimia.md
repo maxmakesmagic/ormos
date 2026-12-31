@@ -2,7 +2,6 @@
 id: 47d76j38
 kind: article
 lang: en
-path: /en/articles/arcana/2007/06-04-shimia
 title: Shimia
 published: '2007-06-04'
 column_slug: arcana

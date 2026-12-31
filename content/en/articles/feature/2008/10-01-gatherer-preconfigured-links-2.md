@@ -2,7 +2,6 @@
 id: weddfqxs
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-01-gatherer-preconfigured-links-2
 title: Gatherer Preconfigured Links
 published: '2008-10-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3ept5y1b
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/01-07-back-in-session-for-2006
 title: Back in Session for 2006
 published: '2006-01-07'
 column_slug: saturdayschool

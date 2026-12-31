@@ -2,7 +2,6 @@
 id: wtafnf16
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-2008-world-championships-round-15-team-standings
 title: '2008 World Championships: Round 15 Team Standings'
 published: '2008-12-13'
 column_slug: event-coverage

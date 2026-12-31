@@ -2,7 +2,6 @@
 id: t1xr7b27
 kind: event
 lang: pt
-path: /pt/events/2015/gppoa15/round-8-results
 title: Round 8 Results
 published: '2015-11-01'
 column_slug: null

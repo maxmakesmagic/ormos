@@ -2,7 +2,6 @@
 id: 8q8gr7vk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-23-round-9-pairings-2
 title: Round 9 Pairings
 published: '2006-07-23'
 column_slug: event-coverage

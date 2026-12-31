@@ -2,7 +2,6 @@
 id: 3xve0a32
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-12-grand-prix-atlantic-city-round-1-pairings
 title: Grand Prix Atlantic City Round 1 Pairings
 published: '2013-01-12'
 column_slug: event-coverage

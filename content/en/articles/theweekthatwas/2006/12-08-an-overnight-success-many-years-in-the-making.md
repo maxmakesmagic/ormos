@@ -2,7 +2,6 @@
 id: 09k4ybky
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/12-08-an-overnight-success-many-years-in-the-making
 title: An Overnight Success (Many Years in the Making)
 published: '2006-12-08'
 column_slug: theweekthatwas

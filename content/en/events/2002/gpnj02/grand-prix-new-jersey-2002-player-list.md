@@ -2,7 +2,6 @@
 id: d1xyh5bt
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-2002-player-list
 title: Grand Prix New Jersey 2002 Player List
 published: null
 column_slug: null

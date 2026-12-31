@@ -2,7 +2,6 @@
 id: 1jcv3v2m
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-tokyo
 title: '2005 Champs Decklists: Tokyo'
 published: null
 column_slug: null

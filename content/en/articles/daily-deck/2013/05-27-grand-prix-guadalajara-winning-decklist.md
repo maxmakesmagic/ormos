@@ -2,7 +2,6 @@
 id: 8phfa90k
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/05-27-grand-prix-guadalajara-winning-decklist
 title: Grand Prix Guadalajara Winning Decklist
 published: '2013-05-27'
 column_slug: daily-deck

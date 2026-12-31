@@ -2,7 +2,6 @@
 id: k82ng3ra
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-the-road-to-level-3
 title: The Road to Level 3
 published: '2015-12-07'
 column_slug: feature

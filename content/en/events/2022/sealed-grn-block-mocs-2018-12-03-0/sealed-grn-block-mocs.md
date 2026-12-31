@@ -2,7 +2,6 @@
 id: x3fj42dv
 kind: event
 lang: en
-path: /en/events/2022/sealed-grn-block-mocs-2018-12-03-0/sealed-grn-block-mocs
 title: Sealed GRN Block MOCS
 published: '2018-12-03'
 column_slug: null

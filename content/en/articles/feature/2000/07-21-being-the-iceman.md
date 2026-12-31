@@ -2,7 +2,6 @@
 id: 1ea6tnx2
 kind: article
 lang: en
-path: /en/articles/feature/2000/07-21-being-the-iceman
 title: Being the Iceman
 published: '2000-07-21'
 column_slug: feature

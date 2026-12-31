@@ -2,7 +2,6 @@
 id: 5yc82vze
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-hiveworld-koln-germany
 title: 'Scars of Mirrodin Game Day: Hiveworld, Köln, Germany'
 published: '2010-11-03'
 column_slug: event-coverage

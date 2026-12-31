@@ -2,7 +2,6 @@
 id: 35xffzgk
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/35xffzgk
 title: オンスロート談義 第三回 黒
 published: null
 column_slug: event-coverage

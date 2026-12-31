@@ -2,7 +2,6 @@
 id: fr20ydf8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-13-ensnaring-agent
 title: Ensnaring Agent
 published: '2014-03-13'
 column_slug: daily-deck

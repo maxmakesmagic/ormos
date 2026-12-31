@@ -2,7 +2,6 @@
 id: 13hfpht3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-play
 title: Pro Play
 published: null
 column_slug: event-coverage

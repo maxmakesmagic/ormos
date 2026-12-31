@@ -2,7 +2,6 @@
 id: yjzyxd3e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-19-round-nine-feature-match-joshua-wagener-vs-nate-heiss
 title: 'Round Nine Feature Match: Joshua Wagener vs. Nate Heiss'
 published: '2003-10-19'
 column_slug: event-coverage

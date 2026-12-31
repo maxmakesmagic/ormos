@@ -2,7 +2,6 @@
 id: wh93kywg
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/round-12-kenji-tsumura-vs-shuhei-nakamura-1500-one-spot-up-for-grabs
 title: 'Round 12: Kenji Tsumura vs. Shuhei Nakamura ($1500): One Spot Up For Grabs'
 published: null
 column_slug: null

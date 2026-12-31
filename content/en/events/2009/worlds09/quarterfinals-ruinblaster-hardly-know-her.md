@@ -2,7 +2,6 @@
 id: j39saswy
 kind: event
 lang: en
-path: /en/events/2009/worlds09/quarterfinals-ruinblaster-hardly-know-her
 title: 'Quarterfinals: Ruinblaster? Hardly Know Her'
 published: '2009-11-22'
 column_slug: null

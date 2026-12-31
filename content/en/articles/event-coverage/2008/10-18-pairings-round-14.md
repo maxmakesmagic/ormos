@@ -2,7 +2,6 @@
 id: eaw934ay
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-pairings-round-14
 title: Pairings Round 14
 published: '2008-10-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 174jamdh
 kind: article
 lang: en
-path: /en/articles/arcana/2010/03-24-seven-sketches
 title: Seven Sketches
 published: '2010-03-24'
 column_slug: arcana

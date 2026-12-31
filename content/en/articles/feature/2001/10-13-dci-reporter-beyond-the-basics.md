@@ -2,7 +2,6 @@
 id: dyjr564h
 kind: article
 lang: en
-path: /en/articles/feature/2001/10-13-dci-reporter-beyond-the-basics
 title: 'DCI Reporter: Beyond the Basics'
 published: '2001-10-13'
 column_slug: feature

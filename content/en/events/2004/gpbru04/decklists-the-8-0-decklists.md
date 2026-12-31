@@ -2,7 +2,6 @@
 id: 8g620n9y
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/decklists-the-8-0-decklists
 title: 'Decklists: The 8-0 Decklists'
 published: null
 column_slug: null

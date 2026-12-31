@@ -2,7 +2,6 @@
 id: ngegd6p4
 kind: event
 lang: en
-path: /en/events/2018/2018wc/finals-javier-dominguez-red-black-aggro-vs-grzegorz-kowalski-red-black-aggro
 title: 'Finals: Javier Dominguez (Red-black Aggro) vs. Grzegorz Kowalski (Red-black
   Aggro)'
 published: '2018-09-24'

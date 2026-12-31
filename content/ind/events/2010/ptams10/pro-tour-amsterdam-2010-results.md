@@ -2,7 +2,6 @@
 id: jh76t3rp
 kind: event
 lang: ind
-path: /ind/events/2010/ptams10/pro-tour-amsterdam-2010-results
 title: PRO TOUR AMSTERDAM 2010 RESULTS
 published: '2010-09-04'
 column_slug: null

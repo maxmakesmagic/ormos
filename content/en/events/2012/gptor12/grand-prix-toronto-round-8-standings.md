@@ -2,7 +2,6 @@
 id: rkxk1qcv
 kind: event
 lang: en
-path: /en/events/2012/gptor12/grand-prix-toronto-round-8-standings
 title: Grand Prix Toronto Round 8 Standings
 published: '2012-12-08'
 column_slug: null

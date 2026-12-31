@@ -2,7 +2,6 @@
 id: 63985j0e
 kind: article
 lang: en
-path: /en/articles/announcements/2016/10-28-commander-2016-edition-decklists
 title: Commander (2016 Edition) Decklists
 published: '2016-10-28'
 column_slug: announcements

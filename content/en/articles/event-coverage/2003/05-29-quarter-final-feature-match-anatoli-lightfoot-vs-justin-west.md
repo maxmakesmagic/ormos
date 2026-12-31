@@ -2,7 +2,6 @@
 id: 0wbz09yx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-quarter-final-feature-match-anatoli-lightfoot-vs-justin-west
 title: 'Quarter Final Feature Match: Anatoli Lightfoot vs Justin West'
 published: '2003-05-29'
 column_slug: event-coverage

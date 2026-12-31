@@ -2,7 +2,6 @@
 id: mg7hwdsm
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-quarterfinals-antoine-ruel-vs-jose-mangueira
 title: 'Quarterfinals: Antoine Ruel vs. José Mangueira'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 649vhhzx
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-11-commander-2017-edition-decklists
 title: Commander (2017 Edition) Decklists
 published: '2017-08-11'
 column_slug: feature

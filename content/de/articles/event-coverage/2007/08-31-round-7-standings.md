@@ -2,7 +2,6 @@
 id: 9bpt6n70
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/08-31-round-7-standings
 title: Round 7 Standings
 published: '2007-08-31'
 column_slug: event-coverage

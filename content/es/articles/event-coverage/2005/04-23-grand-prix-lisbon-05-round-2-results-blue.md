@@ -2,7 +2,6 @@
 id: 2j9h6wd0
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/04-23-grand-prix-lisbon-05-round-2-results-blue
 title: Grand Prix Lisbon 05 - Round 2 Results (Blue)
 published: '2005-04-23'
 column_slug: event-coverage

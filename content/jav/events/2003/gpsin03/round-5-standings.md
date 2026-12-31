@@ -2,7 +2,6 @@
 id: raqkwpc0
 kind: event
 lang: jav
-path: /jav/events/2003/gpsin03/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

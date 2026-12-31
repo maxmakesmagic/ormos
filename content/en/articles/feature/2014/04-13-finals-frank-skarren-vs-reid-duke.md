@@ -2,7 +2,6 @@
 id: 1w6fdfzj
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-13-finals-frank-skarren-vs-reid-duke
 title: 'FINALS: FRANK SKARREN VS. REID DUKE'
 published: '2014-04-13'
 column_slug: feature

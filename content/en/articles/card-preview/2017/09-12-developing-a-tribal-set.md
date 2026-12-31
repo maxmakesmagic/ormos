@@ -2,7 +2,6 @@
 id: 9qv4387j
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/09-12-developing-a-tribal-set
 title: Developing a Tribal Set
 published: '2017-09-12'
 column_slug: card-preview

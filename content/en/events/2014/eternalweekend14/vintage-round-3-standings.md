@@ -2,7 +2,6 @@
 id: aeabc2nw
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/vintage-round-3-standings
 title: VINTAGE ROUND 3 STANDINGS
 published: '2014-10-26'
 column_slug: null

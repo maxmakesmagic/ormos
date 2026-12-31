@@ -2,7 +2,6 @@
 id: 5kn0z3mn
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/03-23-magic-online-announcements-march-23-2021
 title: Magic Online Announcements, March 23, 2021
 published: '2021-03-23'
 column_slug: magiconline

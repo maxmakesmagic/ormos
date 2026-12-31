@@ -2,7 +2,6 @@
 id: s77dbz0k
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpkit13/grand-prix-kitakyushu-round-11-standings
 title: Grand Prix Kitakyushu Round 11 Standings
 published: '2013-08-25'
 column_slug: null

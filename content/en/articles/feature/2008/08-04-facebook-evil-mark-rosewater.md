@@ -2,7 +2,6 @@
 id: 30ccgv7b
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-04-facebook-evil-mark-rosewater
 title: '"Facebook" | Evil Mark Rosewater'
 published: '2008-08-04'
 column_slug: feature

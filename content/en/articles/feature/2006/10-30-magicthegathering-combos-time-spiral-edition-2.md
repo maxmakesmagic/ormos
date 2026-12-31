@@ -2,7 +2,6 @@
 id: 7tszeh0a
 kind: article
 lang: en
-path: /en/articles/feature/2006/10-30-magicthegathering-combos-time-spiral-edition-2
 title: Magicthegathering.Combos – Time Spiral Edition
 published: '2006-10-30'
 column_slug: feature

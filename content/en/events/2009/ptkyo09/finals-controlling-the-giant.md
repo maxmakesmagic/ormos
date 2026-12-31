@@ -2,7 +2,6 @@
 id: g34jjx8p
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/finals-controlling-the-giant
 title: 'Finals: Controlling the Giant'
 published: '2015-03-23'
 column_slug: null

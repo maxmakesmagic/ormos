@@ -2,7 +2,6 @@
 id: gj4rqa2a
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2007/11-11-day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2007-11-11'
 column_slug: event-coverage

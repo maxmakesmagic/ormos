@@ -2,7 +2,6 @@
 id: 6h65z096
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-9-eugene-harvey-vs-jens-thoren
 title: 'Round 9: Eugene Harvey vs. Jens Thoren'
 published: '2002-05-04'
 column_slug: event-coverage

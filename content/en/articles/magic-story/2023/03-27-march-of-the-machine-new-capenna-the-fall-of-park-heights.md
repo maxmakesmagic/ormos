@@ -2,7 +2,6 @@
 id: mtsnhva0
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/03-27-march-of-the-machine-new-capenna-the-fall-of-park-heights
 title: 'March of the Machine | New Capenna: The Fall of Park Heights'
 published: '2023-03-27'
 column_slug: magic-story

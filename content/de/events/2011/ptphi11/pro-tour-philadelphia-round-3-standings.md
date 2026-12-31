@@ -2,7 +2,6 @@
 id: mmz88zr7
 kind: event
 lang: de
-path: /de/events/2011/ptphi11/pro-tour-philadelphia-round-3-standings
 title: Pro Tour Philadelphia Round 3 Standings
 published: '2011-09-02'
 column_slug: null

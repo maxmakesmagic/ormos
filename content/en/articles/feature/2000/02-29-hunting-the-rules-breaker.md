@@ -2,7 +2,6 @@
 id: a1mtfjp5
 kind: article
 lang: en
-path: /en/articles/feature/2000/02-29-hunting-the-rules-breaker
 title: Hunting the Rules Breaker
 published: '2000-02-29'
 column_slug: feature

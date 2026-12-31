@@ -2,7 +2,6 @@
 id: tzp9n78t
 kind: article
 lang: en
-path: /en/articles/announcements/2023/12-05-a-first-look-at-murders-at-karlov-manor
 title: A First Look at Murders at Karlov Manor
 published: '2023-12-05'
 column_slug: announcements

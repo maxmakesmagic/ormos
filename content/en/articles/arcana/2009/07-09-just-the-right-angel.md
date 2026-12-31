@@ -2,7 +2,6 @@
 id: 0hc84yg3
 kind: article
 lang: en
-path: /en/articles/arcana/2009/07-09-just-the-right-angel
 title: Just the Right Angel
 published: '2009-07-09'
 column_slug: arcana

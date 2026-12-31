@@ -2,7 +2,6 @@
 id: gfmc5257
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/04-14-standard-premier-529410213
 title: 'Standard Premier #529410213'
 published: '2013-04-14'
 column_slug: magic-online-results

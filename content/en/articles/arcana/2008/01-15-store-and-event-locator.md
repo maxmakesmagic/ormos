@@ -2,7 +2,6 @@
 id: 4cd99sjy
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-15-store-and-event-locator
 title: Store and Event Locator
 published: '2008-01-15'
 column_slug: arcana

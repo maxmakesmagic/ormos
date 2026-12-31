@@ -2,7 +2,6 @@
 id: yx390j0g
 kind: article
 lang: en
-path: /en/articles/feature/undated/magic-the-gathering-invitational-2000round-7-solomon-selectionsjakub-slemr-vs
 title: 'Magic: The Gathering Invitational 2000Round 7 Solomon SelectionsJakub Slemr
   vs. Darwin Kastle'
 published: null

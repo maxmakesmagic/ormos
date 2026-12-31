@@ -2,7 +2,6 @@
 id: 175j32nk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-03-seeing-red
 title: Seeing Red
 published: '2013-12-03'
 column_slug: makingmagic

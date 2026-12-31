@@ -2,7 +2,6 @@
 id: n33nq21r
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/09-12-on-speed-mass-and-force
 title: On Speed, Mass, And Force
 published: '2006-09-12'
 column_slug: seriousfun

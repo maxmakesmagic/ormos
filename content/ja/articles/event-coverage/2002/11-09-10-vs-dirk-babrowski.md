@@ -2,7 +2,6 @@
 id: 0xbv9e20
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-09-10-vs-dirk-babrowski
 title: 'ラウンド 10: 石田格 vs. Dirk Babrowski'
 published: '2002-11-09'
 column_slug: event-coverage

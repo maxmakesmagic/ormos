@@ -2,7 +2,6 @@
 id: g9v40112
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-17-round-two-adam-prosak-vs-will-lutes
 title: 'Round Two: Adam Prosak vs Will Lutes'
 published: '2003-08-17'
 column_slug: event-coverage

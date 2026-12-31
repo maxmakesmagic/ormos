@@ -2,7 +2,6 @@
 id: 5tact7gz
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-14-feature-match-maitland-cameron-vs-paul-jackson
 title: 'Round 14 Feature Match: Maitland Cameron vs. Paul Jackson'
 published: '2015-03-14'
 column_slug: null

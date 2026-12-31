@@ -2,7 +2,6 @@
 id: 99h0rb8a
 kind: event
 lang: nob
-path: /nob/events/2007/gpsto07/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

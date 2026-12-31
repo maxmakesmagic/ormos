@@ -2,7 +2,6 @@
 id: j2ahgatk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/06-09-magic-pro-tour-hall-of-fame-rules
 title: Magic Pro Tour Hall of Fame Rules
 published: '2005-06-09'
 column_slug: event-coverage

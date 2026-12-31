@@ -2,7 +2,6 @@
 id: 4q97c8yk
 kind: event
 lang: pt
-path: /pt/events/2018/gpind18/videos
 title: Videos
 published: null
 column_slug: null

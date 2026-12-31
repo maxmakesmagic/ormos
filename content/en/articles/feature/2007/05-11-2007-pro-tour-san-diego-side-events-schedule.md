@@ -2,7 +2,6 @@
 id: w5zf6wfe
 kind: article
 lang: en
-path: /en/articles/feature/2007/05-11-2007-pro-tour-san-diego-side-events-schedule
 title: 2007 Pro Tour-San Diego Side Events Schedule
 published: '2007-05-11'
 column_slug: feature

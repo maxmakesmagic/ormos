@@ -2,7 +2,6 @@
 id: y40wybdy
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/08-17-tzu-ching-kuo-vs-jorge-iramain
 title: 決勝・モダン:Tzu Ching Kuo(台湾) vs. Jorge Iramain(プエルトリコ)
 published: '2012-08-17'
 column_slug: event-coverage

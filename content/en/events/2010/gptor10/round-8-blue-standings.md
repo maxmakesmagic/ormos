@@ -2,7 +2,6 @@
 id: w8qe30nf
 kind: event
 lang: en
-path: /en/events/2010/gptor10/round-8-blue-standings
 title: Round 8 Blue Standings
 published: '2010-10-23'
 column_slug: null

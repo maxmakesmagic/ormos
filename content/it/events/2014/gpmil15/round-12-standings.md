@@ -2,7 +2,6 @@
 id: 7jn1k6v1
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2014-12-14'
 column_slug: null

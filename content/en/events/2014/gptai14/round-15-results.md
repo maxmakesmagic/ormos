@@ -2,7 +2,6 @@
 id: 5zcwz4k3
 kind: event
 lang: en
-path: /en/events/2014/gptai14/round-15-results
 title: ROUND 15 RESULTS
 published: '2014-07-27'
 column_slug: null

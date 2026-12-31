@@ -2,7 +2,6 @@
 id: p94j3taq
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/from-the-pt-krakow-and-the-rptqs-to-sao-paulo-what-to-play-in-standard-now
 title: 'From the PT, Krakow, and the RPTQs to Sao Paulo: What to play in Standard
   now?'
 published: '2015-05-02'

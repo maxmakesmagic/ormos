@@ -2,7 +2,6 @@
 id: yyybddfc
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/12-15-aether-revolt-rptq-decklists-santiago
 title: Aether Revolt RPTQ Decklists Santiago
 published: '2016-12-15'
 column_slug: rptq-top-8-decklists

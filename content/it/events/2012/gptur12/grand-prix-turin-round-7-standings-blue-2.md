@@ -2,7 +2,6 @@
 id: gvep7j71
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-7-standings-blue-2
 title: Grand Prix Turin Round 7 Standings (Blue)
 published: '2012-03-31'
 column_slug: null

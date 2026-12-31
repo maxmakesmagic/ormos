@@ -2,7 +2,6 @@
 id: d38qz9m2
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-09-the-world-magic-cup
 title: The World Magic Cup
 published: '2012-02-09'
 column_slug: organized-play

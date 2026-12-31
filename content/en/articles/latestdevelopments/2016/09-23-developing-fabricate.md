@@ -2,7 +2,6 @@
 id: amrm6b7r
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/09-23-developing-fabricate
 title: Developing Fabricate
 published: '2016-09-23'
 column_slug: latestdevelopments

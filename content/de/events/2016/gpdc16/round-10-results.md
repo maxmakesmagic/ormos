@@ -2,7 +2,6 @@
 id: vv1d6dnv
 kind: event
 lang: de
-path: /de/events/2016/gpdc16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-03-14'
 column_slug: null

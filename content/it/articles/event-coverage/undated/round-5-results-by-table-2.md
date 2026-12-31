@@ -2,7 +2,6 @@
 id: e57x6xvm
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-5-results-by-table-2
 title: Round 5 Results (by Table)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: v8bn6j5k
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/10-06-standard-abzan-aggro
 title: Standard Abzan Aggro
 published: '2015-10-06'
 column_slug: daily-deck

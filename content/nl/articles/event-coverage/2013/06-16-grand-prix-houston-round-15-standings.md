@@ -2,7 +2,6 @@
 id: c4hyk5z3
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/06-16-grand-prix-houston-round-15-standings
 title: Grand Prix Houston Round 15 Standings
 published: '2013-06-16'
 column_slug: event-coverage

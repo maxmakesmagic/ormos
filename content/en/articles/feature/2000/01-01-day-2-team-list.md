@@ -2,7 +2,6 @@
 id: eennvjgs
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-day-2-team-list
 title: Day 2 Team List
 published: '2000-01-01'
 column_slug: feature

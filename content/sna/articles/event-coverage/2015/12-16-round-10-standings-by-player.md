@@ -2,7 +2,6 @@
 id: kd9qxgv8
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-10-standings-by-player
 title: Round 10 Standings by Player
 published: '2015-12-16'
 column_slug: event-coverage

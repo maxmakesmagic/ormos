@@ -2,7 +2,6 @@
 id: 9833d25e
 kind: event
 lang: en
-path: /en/events/2016/sealed-soi-block-ptq-2016-07-04/sealed-soi-block-ptq
 title: Sealed SOI Block PTQ
 published: '2016-07-04'
 column_slug: null

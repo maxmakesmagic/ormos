@@ -2,7 +2,6 @@
 id: cjesfb2w
 kind: article
 lang: en
-path: /en/articles/arcana/2015/07-29-duel-decks-zendikar-vs-eldrazi-packaging
 title: 'Duel Decks: Zendikar vs. Eldrazi Packaging'
 published: '2015-07-29'
 column_slug: arcana

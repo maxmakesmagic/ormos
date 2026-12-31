@@ -2,7 +2,6 @@
 id: e99tsycg
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-14-affinity
 title: Affinity
 published: '2009-01-14'
 column_slug: feature

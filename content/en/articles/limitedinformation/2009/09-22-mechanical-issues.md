@@ -2,7 +2,6 @@
 id: ckreaddk
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/09-22-mechanical-issues
 title: Mechanical Issues
 published: '2009-09-22'
 column_slug: limitedinformation

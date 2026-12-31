@@ -2,7 +2,6 @@
 id: 9ttrrvqw
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/05-20-you-make-the-card-4-top-4
 title: You Make the Card 4 – Top 4
 published: '2013-05-20'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: bad3gxty
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/03-06-magic-online-development-update
 title: Magic Online Development Update
 published: '2012-03-06'
 column_slug: magiconline

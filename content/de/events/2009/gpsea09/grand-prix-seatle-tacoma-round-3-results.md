@@ -2,7 +2,6 @@
 id: waf18r6g
 kind: event
 lang: de
-path: /de/events/2009/gpsea09/grand-prix-seatle-tacoma-round-3-results
 title: 'Grand-Prix Seatle-Tacoma: Round 3 Results'
 published: '2009-05-30'
 column_slug: null

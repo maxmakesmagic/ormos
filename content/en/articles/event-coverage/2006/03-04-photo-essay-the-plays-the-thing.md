@@ -2,7 +2,6 @@
 id: pjzgwwtn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-photo-essay-the-plays-the-thing
 title: 'Photo Essay: The Play''s the Thing'
 published: '2006-03-04'
 column_slug: event-coverage

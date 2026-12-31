@@ -2,7 +2,6 @@
 id: dfv5z530
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-05-round-12-borut-todorovic-vs-wolfgang-eder
 title: 'Round 12: Borut Todorovic vs. Wolfgang Eder'
 published: '2003-07-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0wh2w9m7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-pairings-by-team
 title: Round 1 Pairings (by Team)
 published: '2000-01-01'
 column_slug: event-coverage

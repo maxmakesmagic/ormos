@@ -2,7 +2,6 @@
 id: h72y6jy2
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-23-round-10-feature-match-jeffrey-pyka-vs-stu-somers
 title: ROUND 10 FEATURE MATCH - JEFFREY PYKA VS. STU SOMERS
 published: '2014-03-23'
 column_slug: feature

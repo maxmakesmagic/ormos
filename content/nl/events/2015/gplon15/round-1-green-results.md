@@ -2,7 +2,6 @@
 id: erp73nep
 kind: event
 lang: nl
-path: /nl/events/2015/gplon15/round-1-green-results
 title: ROUND 1 GREEN RESULTS
 published: '2015-08-15'
 column_slug: null

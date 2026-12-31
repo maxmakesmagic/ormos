@@ -2,7 +2,6 @@
 id: kjs0j007
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/09-15-grand-prix-moscow-day-1-coverage
 title: Grand Prix Moscow Day 1 Coverage
 published: '2012-09-15'
 column_slug: event-coverage

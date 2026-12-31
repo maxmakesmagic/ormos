@@ -2,7 +2,6 @@
 id: ef7af9z0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-round-13-pairings
 title: Round 13 Pairings
 published: '2002-04-07'
 column_slug: event-coverage

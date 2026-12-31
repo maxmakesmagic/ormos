@@ -2,7 +2,6 @@
 id: 4dpesmr5
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-sunday-at-worlds
 title: 'Video: Sunday at Worlds'
 published: '2009-11-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rqa7n29y
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2017/11-21-mtg-arena-closed-beta-starts-december-4
 title: MTG Arena Closed Beta Starts December 4
 published: '2017-11-21'
 column_slug: mtg-arena

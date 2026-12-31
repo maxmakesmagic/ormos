@@ -2,7 +2,6 @@
 id: fydsa0e3
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-greater-london-middlesex
 title: '2004 Champs: Greater London/Middlesex'
 published: null
 column_slug: null

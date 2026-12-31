@@ -2,7 +2,6 @@
 id: gxmb98mn
 kind: event
 lang: cat
-path: /cat/articles/event-coverage/undated/pro-tour-gatecrash-qualifier-season-top-8-standard-decklists
 title: 'Pro Tour Gatecrash Qualifier Season: Top 8 Standard Decklists'
 published: null
 column_slug: event-coverage

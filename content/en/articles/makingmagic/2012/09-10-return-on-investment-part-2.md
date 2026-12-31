@@ -2,7 +2,6 @@
 id: s2fp710a
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/09-10-return-on-investment-part-2
 title: Return on Investment, Part 2
 published: '2012-09-10'
 column_slug: makingmagic

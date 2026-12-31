@@ -2,7 +2,6 @@
 id: b69adp0x
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/05-12-pro-tour-journey-into-nyx-preview
 title: Pro Tour Journey into Nyx Preview
 published: '2014-05-12'
 column_slug: makingmagic

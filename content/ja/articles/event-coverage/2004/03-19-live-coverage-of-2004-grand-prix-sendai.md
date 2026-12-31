@@ -2,7 +2,6 @@
 id: 8ek3xgvt
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/03-19-live-coverage-of-2004-grand-prix-sendai
 title: Live Coverage of 2004 Grand Prix Sendai
 published: '2004-03-19'
 column_slug: event-coverage

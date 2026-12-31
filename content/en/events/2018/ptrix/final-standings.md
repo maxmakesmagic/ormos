@@ -2,7 +2,6 @@
 id: c0ys66gb
 kind: event
 lang: en
-path: /en/events/2018/ptrix/final-standings
 title: Final Standings
 published: '2018-02-04'
 column_slug: null

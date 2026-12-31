@@ -2,7 +2,6 @@
 id: 06dy0jyp
 kind: article
 lang: en
-path: /en/articles/feature/2019/02-14-mtg-arena-banned-and-restricted-announcement
 title: MTG Arena Banned and Restricted Announcement
 published: '2019-02-14'
 column_slug: feature

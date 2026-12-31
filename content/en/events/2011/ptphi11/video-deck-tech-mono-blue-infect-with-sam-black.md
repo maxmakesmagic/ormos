@@ -2,7 +2,6 @@
 id: h2ewry4k
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/video-deck-tech-mono-blue-infect-with-sam-black
 title: 'Video Deck Tech: Mono-Blue Infect with Sam Black'
 published: '2011-09-03'
 column_slug: null

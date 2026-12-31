@@ -2,7 +2,6 @@
 id: teedj6zf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-final-standings-by-player
 title: Final Standings (By Player)
 published: '2000-01-01'
 column_slug: event-coverage

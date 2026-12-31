@@ -2,7 +2,6 @@
 id: 9m3esjy2
 kind: article
 lang: en
-path: /en/articles/feature/2016/10-20-november-through-january-fnm-promo-update
 title: November through January FNM Promo Update
 published: '2016-10-20'
 column_slug: feature

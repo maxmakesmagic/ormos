@@ -2,7 +2,6 @@
 id: fn1mqabx
 kind: event
 lang: en
-path: /en/events/2005/gpleip05/grand-prix-leipzig-05-day-2-blog-archive
 title: Grand Prix Leipzig 05 - Day 2 Blog Archive
 published: null
 column_slug: null

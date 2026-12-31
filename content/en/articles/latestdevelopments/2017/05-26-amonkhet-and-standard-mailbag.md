@@ -2,7 +2,6 @@
 id: fdqkjdep
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/05-26-amonkhet-and-standard-mailbag
 title: Amonkhet and Standard Mailbag
 published: '2017-05-26'
 column_slug: latestdevelopments

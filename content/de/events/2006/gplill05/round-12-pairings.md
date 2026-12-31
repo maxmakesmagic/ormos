@@ -2,7 +2,6 @@
 id: 9s0bw62c
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

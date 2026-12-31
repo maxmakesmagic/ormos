@@ -2,7 +2,6 @@
 id: enedktrn
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-10-02/legacy-league
 title: Legacy League
 published: '2021-10-02'
 column_slug: null

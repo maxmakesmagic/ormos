@@ -2,7 +2,6 @@
 id: k1cwhw58
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-21-pro-tourkyoto-qualifying-season-top-8-decklists-4
 title: 'Pro Tour–Kyoto Qualifying Season: Top 8 Decklists'
 published: '2008-10-21'
 column_slug: feature

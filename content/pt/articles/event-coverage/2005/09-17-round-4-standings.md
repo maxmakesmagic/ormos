@@ -2,7 +2,6 @@
 id: dphj1sr7
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2005/09-17-round-4-standings
 title: Round 4 Standings
 published: '2005-09-17'
 column_slug: event-coverage

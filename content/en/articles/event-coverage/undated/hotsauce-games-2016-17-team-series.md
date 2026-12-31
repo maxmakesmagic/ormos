@@ -2,7 +2,6 @@
 id: zecxyemk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hotsauce-games-2016-17-team-series
 title: Hotsauce Games | 2016-17 Team Series
 published: null
 column_slug: event-coverage

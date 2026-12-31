@@ -2,7 +2,6 @@
 id: shb2cqtd
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2012/12-09-grand-prix-nagoya-round-12-results
 title: Grand Prix Nagoya Round 12 Results
 published: '2012-12-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wjbb0ywj
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/wjbb0ywj
 title: ファイナル予選に向けて 第一回
 published: null
 column_slug: event-coverage

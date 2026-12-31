@@ -2,7 +2,6 @@
 id: z2wft2eh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-5-william-jensen-vs-itaru-ishida
 title: 'Gateway Round 5: William Jensen vs. Itaru Ishida'
 published: '2000-01-01'
 column_slug: event-coverage

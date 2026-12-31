@@ -2,7 +2,6 @@
 id: r08wkqbt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-5-andrew-bonham-vs-robert-pittman
 title: 'Round 5: Andrew Bonham vs. Robert Pittman'
 published: '2015-12-16'
 column_slug: event-coverage

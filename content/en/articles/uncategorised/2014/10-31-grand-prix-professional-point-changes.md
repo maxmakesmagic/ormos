@@ -2,7 +2,6 @@
 id: ad86xhr3
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-31-grand-prix-professional-point-changes
 title: Grand Prix Professional Point Changes
 published: '2014-10-31'
 column_slug: uncategorised

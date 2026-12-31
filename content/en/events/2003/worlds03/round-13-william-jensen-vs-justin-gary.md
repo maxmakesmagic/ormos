@@ -2,7 +2,6 @@
 id: pparqz8e
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-13-william-jensen-vs-justin-gary
 title: 'Round 13: William Jensen vs. Justin Gary'
 published: null
 column_slug: null

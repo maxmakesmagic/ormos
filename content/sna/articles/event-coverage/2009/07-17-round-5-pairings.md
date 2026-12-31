@@ -2,7 +2,6 @@
 id: vjt45tfr
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/07-17-round-5-pairings
 title: Round 5 Pairings
 published: '2009-07-17'
 column_slug: event-coverage

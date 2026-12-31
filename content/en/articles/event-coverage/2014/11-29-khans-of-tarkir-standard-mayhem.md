@@ -2,7 +2,6 @@
 id: c5jqwbdd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-29-khans-of-tarkir-standard-mayhem
 title: Khans of Tarkir Standard Mayhem
 published: '2014-11-29'
 column_slug: event-coverage

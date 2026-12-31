@@ -2,7 +2,6 @@
 id: prv25z2v
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-2-black-results
 title: ROUND 2 BLACK RESULTS
 published: '2014-08-23'
 column_slug: null

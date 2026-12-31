@@ -2,7 +2,6 @@
 id: 40nk4ak5
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/undated/round-3-pairings-by-table
 title: Round 3 Pairings (by Table)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2y601c5z
 kind: event
 lang: en
-path: /en/events/2012/minneapolis12/grand-prix-minneapolis-event-information
 title: Grand Prix Minneapolis Event Information
 published: null
 column_slug: null

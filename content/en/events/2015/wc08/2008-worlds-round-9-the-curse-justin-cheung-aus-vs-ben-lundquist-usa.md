@@ -2,7 +2,6 @@
 id: v91ybbe9
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-worlds-round-9-the-curse-justin-cheung-aus-vs-ben-lundquist-usa
 title: '2008 WORLDS ROUND 9: THE CURSE - JUSTIN CHEUNG (AUS) VS BEN LUNDQUIST (USA)'
 published: '2008-12-12'
 column_slug: null

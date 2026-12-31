@@ -2,7 +2,6 @@
 id: yzvzbysw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-20-round-13-brian-kibler-vs-itaru-ishida
 title: 'Round 13: Brian Kibler vs. Itaru Ishida'
 published: '2002-10-20'
 column_slug: event-coverage

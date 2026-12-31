@@ -2,7 +2,6 @@
 id: fv3xrk17
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2020-12-27/pauper-challenge
 title: Pauper Challenge
 published: '2020-12-27'
 column_slug: null

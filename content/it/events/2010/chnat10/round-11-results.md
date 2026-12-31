@@ -2,7 +2,6 @@
 id: y4aa5jjw
 kind: event
 lang: it
-path: /it/events/2010/chnat10/round-11-results
 title: Round 11 Results
 published: '2010-08-16'
 column_slug: null

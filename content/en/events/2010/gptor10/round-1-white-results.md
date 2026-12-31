@@ -2,7 +2,6 @@
 id: b9rx4pqd
 kind: event
 lang: en
-path: /en/events/2010/gptor10/round-1-white-results
 title: Round 1 White Results
 published: '2010-10-23'
 column_slug: null

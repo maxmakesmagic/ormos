@@ -2,7 +2,6 @@
 id: xw6201cp
 kind: event
 lang: en
-path: /en/events/2017/pthou/quarterfinals-yam-wing-chun-vs-shintaro-kurata
 title: 'Quarterfinals: Yam Wing Chun vs. Shintaro Kurata'
 published: '2017-07-30'
 column_slug: null

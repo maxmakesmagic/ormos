@@ -2,7 +2,6 @@
 id: nc0w4f37
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2004/05-14-draft-report
 title: Draft Report：志村 一郎
 published: '2004-05-14'
 column_slug: event-coverage

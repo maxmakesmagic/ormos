@@ -2,7 +2,6 @@
 id: chw4ary7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-21-grand-prix-hanover-round-13-pairings
 title: 'Grand-Prix Hanover: Round 13 Pairings'
 published: '2009-02-21'
 column_slug: event-coverage

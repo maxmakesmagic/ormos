@@ -2,7 +2,6 @@
 id: h2z4tnyv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-22-top-8-decks
 title: Top 8 Decks
 published: '2014-02-22'
 column_slug: daily-deck

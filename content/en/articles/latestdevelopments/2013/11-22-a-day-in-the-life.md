@@ -2,7 +2,6 @@
 id: mj0x49qz
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/11-22-a-day-in-the-life
 title: A Day in the Life
 published: '2013-11-22'
 column_slug: latestdevelopments

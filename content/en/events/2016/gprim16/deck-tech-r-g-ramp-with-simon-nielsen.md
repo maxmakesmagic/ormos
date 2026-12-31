@@ -2,7 +2,6 @@
 id: h2m134dn
 kind: event
 lang: en
-path: /en/events/2016/gprim16/deck-tech-r-g-ramp-with-simon-nielsen
 title: 'Deck Tech: R/G Ramp with Simon Nielsen'
 published: '2016-08-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rv9bgvtc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-31-round-2-pairings
 title: Round 2 Pairings
 published: '2003-05-31'
 column_slug: event-coverage

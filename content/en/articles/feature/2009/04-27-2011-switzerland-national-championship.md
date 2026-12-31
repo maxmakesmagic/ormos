@@ -2,7 +2,6 @@
 id: x22b8an3
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-27-2011-switzerland-national-championship
 title: 2011 Switzerland National Championship
 published: '2009-04-27'
 column_slug: feature

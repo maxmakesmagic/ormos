@@ -2,7 +2,6 @@
 id: yfnejn6v
 kind: event
 lang: en
-path: /en/events/2018/ptrix/day-one-metagame-breakdown
 title: Day One Metagame Breakdown
 published: '2018-02-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fss3et1r
 kind: event
 lang: nl
-path: /nl/events/2002/jss02/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

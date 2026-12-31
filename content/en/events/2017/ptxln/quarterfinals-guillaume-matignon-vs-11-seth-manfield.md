@@ -2,7 +2,6 @@
 id: t3dp3mf5
 kind: event
 lang: en
-path: /en/events/2017/ptxln/quarterfinals-guillaume-matignon-vs-11-seth-manfield
 title: 'Quarterfinals: Guillaume Matignon vs. (11) Seth Manfield'
 published: '2017-11-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qwka8nwq
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/deutsche-magicmeisterrschaft-2008
 title: Deutsche Magicmeisterrschaft 2008
 published: null
 column_slug: event-coverage

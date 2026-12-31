@@ -2,7 +2,6 @@
 id: afsp5fe8
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/01-15-developing-for-friends
 title: Developing for Friends
 published: '2016-01-15'
 column_slug: latestdevelopments

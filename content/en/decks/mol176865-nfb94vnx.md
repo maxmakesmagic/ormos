@@ -2,7 +2,6 @@
 id: nfb94vnx
 kind: deck
 lang: en
-path: /en/decks/mol176865-nfb94vnx
 title: Magic Online Premier Event Top 8 Decklists (mol176865)
 published: null
 event_code: null

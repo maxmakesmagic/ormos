@@ -2,7 +2,6 @@
 id: dgthf7f8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-netherlands-drafts-into-contention
 title: Netherlands Drafts into Contention
 published: '2002-08-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rjkm534p
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-chicago-1999scenes-from-registration
 title: Pro Tour-Chicago 1999Scenes from Registration
 published: '2000-01-01'
 column_slug: feature

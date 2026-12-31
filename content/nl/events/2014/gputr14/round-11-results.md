@@ -2,7 +2,6 @@
 id: 92bgw46g
 kind: event
 lang: nl
-path: /nl/events/2014/gputr14/round-11-results
 title: ROUND 11 RESULTS
 published: '2014-08-10'
 column_slug: null

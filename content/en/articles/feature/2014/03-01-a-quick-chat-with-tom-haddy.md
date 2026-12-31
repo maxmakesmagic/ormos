@@ -2,7 +2,6 @@
 id: gbna5f2q
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-01-a-quick-chat-with-tom-haddy
 title: A QUICK CHAT WITH TOM HADDY
 published: '2014-03-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: bpqaycad
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-10-standings-by-score
 title: Round 10 Standings (by Score)
 published: null
 column_slug: event-coverage

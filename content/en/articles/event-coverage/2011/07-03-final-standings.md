@@ -2,7 +2,6 @@
 id: wgtg5hmt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-03-final-standings
 title: Final Standings
 published: '2011-07-03'
 column_slug: event-coverage

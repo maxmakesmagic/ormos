@@ -2,7 +2,6 @@
 id: xz5yejak
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-15-results
 title: Round 15 Results
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 03t2wa5t
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-19-round-5-pairings-blue-bracket
 title: Round 5 Pairings (Blue Bracket)
 published: '2005-11-19'
 column_slug: event-coverage

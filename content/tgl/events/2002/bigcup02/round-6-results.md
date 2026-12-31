@@ -2,7 +2,6 @@
 id: b4ps6hpp
 kind: event
 lang: tgl
-path: /tgl/events/2002/bigcup02/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

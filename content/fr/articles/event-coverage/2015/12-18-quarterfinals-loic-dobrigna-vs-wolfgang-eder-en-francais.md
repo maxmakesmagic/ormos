@@ -2,7 +2,6 @@
 id: cafkcq7r
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2015/12-18-quarterfinals-loic-dobrigna-vs-wolfgang-eder-en-francais
 title: 'Quarterfinals: Loic Dobrigna vs. Wolfgang Eder (en Francais)'
 published: '2015-12-18'
 column_slug: event-coverage

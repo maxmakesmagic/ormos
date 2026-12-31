@@ -2,7 +2,6 @@
 id: 6924dc66
 kind: event
 lang: de
-path: /de/events/2003/natus03/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

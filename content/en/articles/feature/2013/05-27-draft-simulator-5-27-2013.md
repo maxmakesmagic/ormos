@@ -2,7 +2,6 @@
 id: qs64578q
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-27-draft-simulator-5-27-2013
 title: 'Draft Simulator: 5/27/2013'
 published: '2013-05-27'
 column_slug: feature

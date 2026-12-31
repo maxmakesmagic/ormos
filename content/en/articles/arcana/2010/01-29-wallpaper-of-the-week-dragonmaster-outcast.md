@@ -2,7 +2,6 @@
 id: st45mms5
 kind: article
 lang: en
-path: /en/articles/arcana/2010/01-29-wallpaper-of-the-week-dragonmaster-outcast
 title: 'Wallpaper of the Week: Dragonmaster Outcast'
 published: '2010-01-29'
 column_slug: arcana

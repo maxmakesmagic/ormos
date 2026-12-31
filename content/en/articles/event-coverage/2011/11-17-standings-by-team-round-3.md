@@ -2,7 +2,6 @@
 id: frsvqarm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-standings-by-team-round-3
 title: 'Standings by Team: Round 3'
 published: '2011-11-17'
 column_slug: event-coverage

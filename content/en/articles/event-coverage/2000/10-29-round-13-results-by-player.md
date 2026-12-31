@@ -2,7 +2,6 @@
 id: cjm0x3bn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/10-29-round-13-results-by-player
 title: Round 13 Results (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

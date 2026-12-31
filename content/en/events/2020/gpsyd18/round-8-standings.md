@@ -2,7 +2,6 @@
 id: v4ykea9c
 kind: event
 lang: en
-path: /en/events/2020/gpsyd18/round-8-standings
 title: Round 8 Standings
 published: '2018-04-13'
 column_slug: null

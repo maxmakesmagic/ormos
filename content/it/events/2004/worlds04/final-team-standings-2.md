@@ -2,7 +2,6 @@
 id: s77nyzrt
 kind: event
 lang: it
-path: /it/events/2004/worlds04/final-team-standings-2
 title: Final Team Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qykhb8ej
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/06-17-common-pitfalls-in-shadowmoor-booster-draft
 title: Common Pitfalls in Shadowmoor Booster Draft
 published: '2008-06-17'
 column_slug: limitedinformation

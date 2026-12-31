@@ -2,7 +2,6 @@
 id: pzk1z5cd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pzk1z5cd
 title: Untitled document
 published: null
 column_slug: event-coverage

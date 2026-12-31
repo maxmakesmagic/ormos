@@ -2,7 +2,6 @@
 id: g5hgazbn
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-08-23/standard-challenge
 title: Standard Challenge
 published: '2021-08-23'
 column_slug: null

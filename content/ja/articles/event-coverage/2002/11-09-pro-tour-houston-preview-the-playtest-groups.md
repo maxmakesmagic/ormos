@@ -2,7 +2,6 @@
 id: r1ac5y0j
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-09-pro-tour-houston-preview-the-playtest-groups
 title: 'Pro Tour-Houston Preview: The Playtest Groups'
 published: '2002-11-09'
 column_slug: event-coverage

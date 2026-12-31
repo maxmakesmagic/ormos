@@ -2,7 +2,6 @@
 id: z236r9hz
 kind: event
 lang: sna
-path: /sna/events/2015/gpchi15/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-05-31'
 column_slug: null

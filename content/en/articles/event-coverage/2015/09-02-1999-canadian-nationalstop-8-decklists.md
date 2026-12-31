@@ -2,7 +2,6 @@
 id: 89p5p25y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-1999-canadian-nationalstop-8-decklists
 title: 1999 Canadian NationalsTop 8 Decklists
 published: '2015-09-02'
 column_slug: event-coverage

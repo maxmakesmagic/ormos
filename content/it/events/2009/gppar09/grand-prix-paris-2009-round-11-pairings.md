@@ -2,7 +2,6 @@
 id: gp4qfz58
 kind: event
 lang: it
-path: /it/events/2009/gppar09/grand-prix-paris-2009-round-11-pairings
 title: 'Grand Prix Paris 2009: Round 11 Pairings'
 published: '2009-11-08'
 column_slug: null

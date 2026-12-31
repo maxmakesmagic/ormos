@@ -2,7 +2,6 @@
 id: s8nhqp19
 kind: event
 lang: nl
-path: /nl/events/2008/gpatl08/results-round-4
 title: Results Round 4
 published: '2008-10-18'
 column_slug: null

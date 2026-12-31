@@ -2,7 +2,6 @@
 id: tgnr0r9y
 kind: event
 lang: en
-path: /en/events/2015/gptor15/top-8-players
 title: TOP 8 PLAYERS
 published: '2015-05-03'
 column_slug: null

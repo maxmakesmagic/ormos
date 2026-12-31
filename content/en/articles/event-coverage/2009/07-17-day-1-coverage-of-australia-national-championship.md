@@ -2,7 +2,6 @@
 id: etnyapwv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-17-day-1-coverage-of-australia-national-championship
 title: Day 1 Coverage of Australia National Championship
 published: '2009-07-17'
 column_slug: event-coverage

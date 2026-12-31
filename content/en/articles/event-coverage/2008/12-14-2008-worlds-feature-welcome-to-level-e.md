@@ -2,7 +2,6 @@
 id: 48spdrje
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-14-2008-worlds-feature-welcome-to-level-e
 title: '2008 Worlds Feature: Welcome to Level E'
 published: '2008-12-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w9fmhajj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-08-round-13-team-standings
 title: Round 13 Team Standings
 published: '2003-08-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jzfy5aw1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-05-round-13-pairings
 title: Round 13 Pairings
 published: '2003-10-05'
 column_slug: event-coverage

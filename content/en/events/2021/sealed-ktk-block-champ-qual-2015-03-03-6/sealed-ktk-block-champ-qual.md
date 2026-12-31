@@ -2,7 +2,6 @@
 id: g8tz7m5x
 kind: event
 lang: en
-path: /en/events/2021/sealed-ktk-block-champ-qual-2015-03-03-6/sealed-ktk-block-champ-qual
 title: Sealed KTK Block Champ Qual
 published: '2015-03-03'
 column_slug: null

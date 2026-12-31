@@ -2,7 +2,6 @@
 id: f0esw00w
 kind: event
 lang: de
-path: /de/events/2002/gpant02/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

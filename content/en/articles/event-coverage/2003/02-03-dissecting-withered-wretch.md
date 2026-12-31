@@ -2,7 +2,6 @@
 id: sym2qzrn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-03-dissecting-withered-wretch
 title: Dissecting Withered Wretch
 published: '2003-02-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4pew1kph
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-team-standings
 title: Round 11 Team Standings
 published: null
 column_slug: event-coverage

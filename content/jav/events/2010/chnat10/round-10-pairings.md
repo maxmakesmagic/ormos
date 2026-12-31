@@ -2,7 +2,6 @@
 id: p626g1yz
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-10-pairings
 title: Round 10 Pairings
 published: '2010-08-16'
 column_slug: null

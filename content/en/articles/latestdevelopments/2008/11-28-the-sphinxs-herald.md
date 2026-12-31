@@ -2,7 +2,6 @@
 id: hvkfhmxf
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/11-28-the-sphinxs-herald
 title: The Sphinx's Herald
 published: '2008-11-28'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: wmhbt8v7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-alphabetaunlimited-breaks-format
 title: AlphaBetaUnlimited Breaks Format
 published: '2000-01-01'
 column_slug: event-coverage

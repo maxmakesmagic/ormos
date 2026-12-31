@@ -2,7 +2,6 @@
 id: yj8b5rkx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/shuhei-takes-early-lead-2
 title: Shuhei Takes Early Lead
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nc4tmppa
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-22-limited-information
 title: Limited Information
 published: '2008-08-22'
 column_slug: feature

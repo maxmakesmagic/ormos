@@ -2,7 +2,6 @@
 id: tj1esa7m
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2018/04-05-round-13-pairings
 title: Round 13 Pairings
 published: '2018-04-05'
 column_slug: event-coverage

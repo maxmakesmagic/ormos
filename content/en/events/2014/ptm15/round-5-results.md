@@ -2,7 +2,6 @@
 id: hrnb651n
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-5-results
 title: ROUND 5 RESULTS
 published: '2014-08-02'
 column_slug: null

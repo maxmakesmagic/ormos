@@ -2,7 +2,6 @@
 id: kk18wymx
 kind: event
 lang: pt
-path: /pt/events/2017/gpsao17/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-08-12'
 column_slug: null

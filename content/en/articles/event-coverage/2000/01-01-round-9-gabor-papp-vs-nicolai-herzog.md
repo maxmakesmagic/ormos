@@ -2,7 +2,6 @@
 id: pf6yrppa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-gabor-papp-vs-nicolai-herzog
 title: 'Round 9: Gabor Papp vs. Nicolaï Herzog'
 published: '2000-01-01'
 column_slug: event-coverage

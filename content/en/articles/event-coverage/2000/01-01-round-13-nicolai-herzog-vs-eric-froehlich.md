@@ -2,7 +2,6 @@
 id: gj9s7tn5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-nicolai-herzog-vs-eric-froehlich
 title: 'Round 13: Nicolai Herzog vs. Eric Froehlich'
 published: '2000-01-01'
 column_slug: event-coverage

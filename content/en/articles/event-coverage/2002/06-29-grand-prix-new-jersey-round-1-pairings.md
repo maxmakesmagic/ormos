@@ -2,7 +2,6 @@
 id: 3c0hpxdf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-grand-prix-new-jersey-round-1-pairings
 title: Grand Prix New Jersey Round 1 Pairings
 published: '2002-06-29'
 column_slug: event-coverage

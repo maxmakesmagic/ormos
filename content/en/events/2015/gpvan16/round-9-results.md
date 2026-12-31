@@ -2,7 +2,6 @@
 id: 1ak7zwzh
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-01-30'
 column_slug: null

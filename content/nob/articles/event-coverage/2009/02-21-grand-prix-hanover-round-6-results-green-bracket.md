@@ -2,7 +2,6 @@
 id: e9npf95j
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2009/02-21-grand-prix-hanover-round-6-results-green-bracket
 title: 'Grand-Prix Hanover: Round 6 Results (Green Bracket)'
 published: '2009-02-21'
 column_slug: event-coverage

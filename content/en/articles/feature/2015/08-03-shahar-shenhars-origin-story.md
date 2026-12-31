@@ -2,7 +2,6 @@
 id: pz63dd5n
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-03-shahar-shenhars-origin-story
 title: Shahar Shenhar's Origin Story
 published: '2015-08-03'
 column_slug: feature

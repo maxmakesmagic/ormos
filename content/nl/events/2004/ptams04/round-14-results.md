@@ -2,7 +2,6 @@
 id: 608jthpe
 kind: event
 lang: nl
-path: /nl/events/2004/ptams04/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

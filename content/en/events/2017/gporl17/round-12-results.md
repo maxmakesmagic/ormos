@@ -2,7 +2,6 @@
 id: 0vv60rx9
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-03-26'
 column_slug: null

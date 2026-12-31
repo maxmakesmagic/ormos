@@ -2,7 +2,6 @@
 id: 7yfkg1sc
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2013/03-02-grand-prix-yokohama-blue-round-9-results
 title: Grand Prix Yokohama Blue Round 9 Results
 published: '2013-03-02'
 column_slug: event-coverage

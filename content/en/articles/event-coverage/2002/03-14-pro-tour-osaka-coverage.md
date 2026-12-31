@@ -2,7 +2,6 @@
 id: ft6p3gh4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-pro-tour-osaka-coverage
 title: Pro Tour Osaka Coverage
 published: '2002-03-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hkwrge1x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-round-9-results
 title: Round 9 Results
 published: '2002-08-14'
 column_slug: event-coverage

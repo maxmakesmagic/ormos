@@ -2,7 +2,6 @@
 id: hfx5g6pv
 kind: event
 lang: en
-path: /en/events/2007/gpphx06/dont-call-it-a-comeback
 title: Don't Call it a Comeback!
 published: null
 column_slug: null

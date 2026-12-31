@@ -2,7 +2,6 @@
 id: bb2ngj23
 kind: event
 lang: cym
-path: /cym/events/2008/gpvie08/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: w4e8xefa
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-3-pairings-by-player
 title: Round 3 Pairings by Player
 published: null
 column_slug: feature

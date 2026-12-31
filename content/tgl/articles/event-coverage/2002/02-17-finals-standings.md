@@ -2,7 +2,6 @@
 id: 52ra85rq
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/02-17-finals-standings
 title: Finals Standings
 published: '2002-02-17'
 column_slug: event-coverage

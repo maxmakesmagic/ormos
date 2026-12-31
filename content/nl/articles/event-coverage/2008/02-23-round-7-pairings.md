@@ -2,7 +2,6 @@
 id: zwaryz34
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/02-23-round-7-pairings
 title: Round 7 Pairings
 published: '2008-02-23'
 column_slug: event-coverage

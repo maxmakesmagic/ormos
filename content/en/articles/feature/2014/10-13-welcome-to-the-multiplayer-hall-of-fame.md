@@ -2,7 +2,6 @@
 id: 2bdnd0t2
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-13-welcome-to-the-multiplayer-hall-of-fame
 title: Welcome to the Multiplayer Hall of Fame!
 published: '2014-10-13'
 column_slug: feature

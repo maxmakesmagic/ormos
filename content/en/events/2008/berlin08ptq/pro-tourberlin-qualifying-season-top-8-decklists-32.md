@@ -2,7 +2,6 @@
 id: frjyx2t6
 kind: event
 lang: en
-path: /en/events/2008/berlin08ptq/pro-tourberlin-qualifying-season-top-8-decklists-32
 title: 'Pro Tour–Berlin Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: null

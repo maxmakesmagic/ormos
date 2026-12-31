@@ -2,7 +2,6 @@
 id: 9099s34j
 kind: event
 lang: en
-path: /en/events/2017/2017wc/the-worlds-standard-compendium
 title: The Worlds Standard Compendium
 published: '2017-10-07'
 column_slug: null

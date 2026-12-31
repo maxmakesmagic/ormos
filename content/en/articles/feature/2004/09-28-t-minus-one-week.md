@@ -2,7 +2,6 @@
 id: y9gxqct8
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-28-t-minus-one-week
 title: T-Minus One Week
 published: '2004-09-28'
 column_slug: feature

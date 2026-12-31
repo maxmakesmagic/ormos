@@ -2,7 +2,6 @@
 id: 8aj4a20v
 kind: event
 lang: en
-path: /en/events/2009/gppar09/grand-prix-paris-2009-day-1-coverage-archive
 title: 'Grand Prix Paris 2009: Day 1 Coverage Archive'
 published: '2009-11-07'
 column_slug: null

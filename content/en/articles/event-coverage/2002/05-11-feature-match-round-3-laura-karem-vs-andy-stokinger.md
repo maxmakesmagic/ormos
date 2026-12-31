@@ -2,7 +2,6 @@
 id: 7skh6ach
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-feature-match-round-3-laura-karem-vs-andy-stokinger
 title: Feature Match Round 3 - Laura Karem vs. Andy Stokinger
 published: '2002-05-11'
 column_slug: event-coverage

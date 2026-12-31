@@ -2,7 +2,6 @@
 id: 46yjfvtp
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/pro-tour-gatecrash-round-5-standings
 title: Pro Tour Gatecrash Round 5 Standings
 published: '2013-02-15'
 column_slug: null

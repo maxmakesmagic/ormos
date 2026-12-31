@@ -2,7 +2,6 @@
 id: 05mnsfb4
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/09-01-drafting-with-giants
 title: Drafting with Giants
 published: '2006-09-01'
 column_slug: theweekthatwas

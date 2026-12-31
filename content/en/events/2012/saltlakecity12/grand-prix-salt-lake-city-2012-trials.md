@@ -2,7 +2,6 @@
 id: 2cb1n0fk
 kind: event
 lang: en
-path: /en/events/2012/saltlakecity12/grand-prix-salt-lake-city-2012-trials
 title: Grand Prix Salt Lake City 2012 Trials
 published: null
 column_slug: null

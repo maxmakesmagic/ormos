@@ -2,7 +2,6 @@
 id: bsf4zw20
 kind: event
 lang: nl
-path: /nl/events/2016/gprot16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-11-13'
 column_slug: null

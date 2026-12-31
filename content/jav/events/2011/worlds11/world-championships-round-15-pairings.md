@@ -2,7 +2,6 @@
 id: jx6dp4te
 kind: event
 lang: jav
-path: /jav/events/2011/worlds11/world-championships-round-15-pairings
 title: World Championships Round 15 Pairings
 published: '2011-11-19'
 column_slug: null

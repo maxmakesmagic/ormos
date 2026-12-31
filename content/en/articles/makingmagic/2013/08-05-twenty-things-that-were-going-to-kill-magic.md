@@ -2,7 +2,6 @@
 id: hqg36fy8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/08-05-twenty-things-that-were-going-to-kill-magic
 title: Twenty Things That Were Going To Kill Magic
 published: '2013-08-05'
 column_slug: makingmagic

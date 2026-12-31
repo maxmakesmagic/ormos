@@ -2,7 +2,6 @@
 id: 7keds9wg
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2004/07-01-card-of-the-day-july-2004
 title: Card of the Day - July, 2004
 published: '2004-07-01'
 column_slug: cardoftheday

@@ -2,7 +2,6 @@
 id: 7p5scnmj
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-11-feature-match-battle-of-the-legends
 title: 'Round 11 Feature Match: Battle of the Legends'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rdk5417s
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/04-06-judge-list
 title: Judge List
 published: '2002-04-06'
 column_slug: event-coverage

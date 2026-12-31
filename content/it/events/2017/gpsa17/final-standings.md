@@ -2,7 +2,6 @@
 id: c0j68jf8
 kind: event
 lang: it
-path: /it/events/2017/gpsa17/final-standings
 title: FINAL STANDINGS
 published: '2017-04-02'
 column_slug: null

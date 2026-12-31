@@ -2,7 +2,6 @@
 id: hezx15t4
 kind: event
 lang: en
-path: /en/events/2015/gpkob15/quarterfinals-roundup
 title: Quarterfinals Roundup
 published: '2015-11-22'
 column_slug: null

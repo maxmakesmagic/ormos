@@ -2,7 +2,6 @@
 id: 3gjvjyd3
 kind: event
 lang: en
-path: /en/events/2018/gpla18/round-12-results
 title: Round 12 Results
 published: '2018-08-17'
 column_slug: null

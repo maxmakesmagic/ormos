@@ -2,7 +2,6 @@
 id: 19kcpx3g
 kind: article
 lang: en
-path: /en/articles/youmakethecard/undated/you-make-the-card-poll-idea-submission-agreement
 title: You Make The Card Poll - Idea Submission Agreement
 published: null
 column_slug: youmakethecard

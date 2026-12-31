@@ -2,7 +2,6 @@
 id: hcvhebkc
 kind: event
 lang: ja
-path: /ja/events/2003/gphir03/7-vs
 title: 'ラウンド ７: 藤田剛史 vs. 廣澤遊太'
 published: null
 column_slug: null

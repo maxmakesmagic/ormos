@@ -2,7 +2,6 @@
 id: p3wvbajh
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/04-09-commonly-large
 title: Commonly Large
 published: '2010-04-09'
 column_slug: latestdevelopments

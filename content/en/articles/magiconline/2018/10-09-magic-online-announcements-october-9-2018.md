@@ -2,7 +2,6 @@
 id: 8v1jfy7y
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/10-09-magic-online-announcements-october-9-2018
 title: Magic Online Announcements, October 9, 2018
 published: '2018-10-09'
 column_slug: magiconline

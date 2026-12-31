@@ -2,7 +2,6 @@
 id: 5fv0skjj
 kind: article
 lang: en
-path: /en/articles/arcana/2009/05-22-wallpaper-of-the-week-filigree-angel
 title: 'Wallpaper of the Week: Filigree Angel'
 published: '2009-05-22'
 column_slug: arcana

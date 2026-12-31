@@ -2,7 +2,6 @@
 id: a826695y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/01-14-white-weenie
 title: White Weenie
 published: '2011-01-14'
 column_slug: daily-deck

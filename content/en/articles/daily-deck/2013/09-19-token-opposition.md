@@ -2,7 +2,6 @@
 id: 7tp1rvt4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/09-19-token-opposition
 title: Token Opposition
 published: '2013-09-19'
 column_slug: daily-deck

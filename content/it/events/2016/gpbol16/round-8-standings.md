@@ -2,7 +2,6 @@
 id: bze8adyv
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2016-03-05'
 column_slug: null

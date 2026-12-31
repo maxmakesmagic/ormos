@@ -2,7 +2,6 @@
 id: c8p7bw1b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-standings-round-1
 title: Standings Round 1
 published: '2008-10-18'
 column_slug: event-coverage

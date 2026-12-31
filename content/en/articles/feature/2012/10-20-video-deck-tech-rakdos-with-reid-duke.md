@@ -2,7 +2,6 @@
 id: qk1n5nab
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-20-video-deck-tech-rakdos-with-reid-duke
 title: 'Video Deck Tech: Rakdos with Reid Duke'
 published: '2012-10-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: e36bkzr5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/04-18-dawn-of-development
 title: Dawn of Development
 published: '2003-04-18'
 column_slug: latestdevelopments

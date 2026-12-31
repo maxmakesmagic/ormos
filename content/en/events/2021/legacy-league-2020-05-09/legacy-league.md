@@ -2,7 +2,6 @@
 id: ekbcw4q5
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2020-05-09/legacy-league
 title: Legacy League
 published: '2020-05-09'
 column_slug: null

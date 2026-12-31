@@ -2,7 +2,6 @@
 id: 0m3bpreg
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-03-06'
 column_slug: null

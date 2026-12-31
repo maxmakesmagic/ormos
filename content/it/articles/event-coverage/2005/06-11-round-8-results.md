@@ -2,7 +2,6 @@
 id: md8tvxvk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/06-11-round-8-results
 title: Round 8 Results
 published: '2005-06-11'
 column_slug: event-coverage

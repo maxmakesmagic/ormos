@@ -2,7 +2,6 @@
 id: hx7ddyeh
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-14-magic-fun-in-the-san-juan-sun
 title: Magic Fun in the San Juan Sun
 published: '2010-04-14'
 column_slug: feature

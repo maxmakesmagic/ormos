@@ -2,7 +2,6 @@
 id: 1qknrww3
 kind: article
 lang: en
-path: /en/articles/arcana/2008/03-24-shpot-the-shaman
 title: Shpot the Shaman!
 published: '2008-03-24'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: scrzemdd
 kind: event
 lang: en
-path: /en/events/2009/gpbos09/final-standings-grand-prixboston
 title: Final Standings - Grand Prix–Boston
 published: '2009-08-02'
 column_slug: null

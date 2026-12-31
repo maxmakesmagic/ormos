@@ -2,7 +2,6 @@
 id: 083sxr5f
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/08-15-round-7-white-pairings
 title: ROUND 7 WHITE PAIRINGS
 published: '2015-08-15'
 column_slug: event-coverage

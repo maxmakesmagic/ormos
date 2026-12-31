@@ -2,7 +2,6 @@
 id: q288447t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-draft-bryan-hubble
 title: 'Gateway Draft: Bryan Hubble'
 published: '2000-01-01'
 column_slug: event-coverage

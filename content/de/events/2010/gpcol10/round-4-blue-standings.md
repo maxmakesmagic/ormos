@@ -2,7 +2,6 @@
 id: q85h32xa
 kind: event
 lang: de
-path: /de/events/2010/gpcol10/round-4-blue-standings
 title: Round 4 Blue Standings
 published: '2010-07-31'
 column_slug: null

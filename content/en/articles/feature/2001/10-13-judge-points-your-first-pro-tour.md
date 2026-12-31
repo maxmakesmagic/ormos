@@ -2,7 +2,6 @@
 id: 53e88kd3
 kind: article
 lang: en
-path: /en/articles/feature/2001/10-13-judge-points-your-first-pro-tour
 title: 'JUDGE POINTS: Your First Pro Tour'
 published: '2001-10-13'
 column_slug: feature

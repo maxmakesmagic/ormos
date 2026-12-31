@@ -2,7 +2,6 @@
 id: thyfs4d9
 kind: event
 lang: nl
-path: /nl/events/2012/gptor12/grand-prix-toronto-round-1-results
 title: Grand Prix Toronto Round 1 Results
 published: '2012-12-08'
 column_slug: null

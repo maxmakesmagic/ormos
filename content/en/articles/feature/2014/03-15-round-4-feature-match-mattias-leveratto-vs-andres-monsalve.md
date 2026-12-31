@@ -2,7 +2,6 @@
 id: a6tq84dz
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-15-round-4-feature-match-mattias-leveratto-vs-andres-monsalve
 title: 'ROUND 4 FEATURE MATCH: MATTIAS LEVERATTO VS. ANDRES MONSALVE'
 published: '2014-03-15'
 column_slug: feature

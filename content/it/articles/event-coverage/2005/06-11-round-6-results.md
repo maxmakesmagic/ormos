@@ -2,7 +2,6 @@
 id: cv64ywpg
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/06-11-round-6-results
 title: Round 6 Results
 published: '2005-06-11'
 column_slug: event-coverage

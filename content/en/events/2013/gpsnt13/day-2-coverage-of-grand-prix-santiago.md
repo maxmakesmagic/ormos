@@ -2,7 +2,6 @@
 id: f45j4ebw
 kind: event
 lang: en
-path: /en/events/2013/gpsnt13/day-2-coverage-of-grand-prix-santiago
 title: Day 2 Coverage of Grand Prix Santiago
 published: '2013-11-03'
 column_slug: null

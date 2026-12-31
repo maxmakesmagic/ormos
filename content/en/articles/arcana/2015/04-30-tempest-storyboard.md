@@ -2,7 +2,6 @@
 id: xjnz128x
 kind: article
 lang: en
-path: /en/articles/arcana/2015/04-30-tempest-storyboard
 title: Tempest Storyboard
 published: '2015-04-30'
 column_slug: arcana

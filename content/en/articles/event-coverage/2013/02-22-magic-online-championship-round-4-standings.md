@@ -2,7 +2,6 @@
 id: fbjb22ag
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-22-magic-online-championship-round-4-standings
 title: Magic Online Championship Round 4 Standings
 published: '2013-02-22'
 column_slug: event-coverage

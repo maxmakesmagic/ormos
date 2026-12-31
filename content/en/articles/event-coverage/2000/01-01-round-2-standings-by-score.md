@@ -2,7 +2,6 @@
 id: 4xtyfqay
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-standings-by-score
 title: Round 2 Standings (by Score)
 published: '2000-01-01'
 column_slug: event-coverage

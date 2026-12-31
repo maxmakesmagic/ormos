@@ -2,7 +2,6 @@
 id: 7pnntexa
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/feature-limited-instructions
 title: 'Feature: Limited Instructions'
 published: '2011-02-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: npynsqqt
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/top-stories-of-the-2017-world-magic-cup
 title: Top Stories of the 2017 World Magic Cup
 published: '2017-12-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zrg05yj5
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/01-27-magic-online-announcements-january-27-2015
 title: Magic Online Announcements January 27, 2015
 published: '2015-01-27'
 column_slug: magiconline

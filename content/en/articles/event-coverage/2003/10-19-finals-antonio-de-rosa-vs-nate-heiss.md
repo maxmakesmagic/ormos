@@ -2,7 +2,6 @@
 id: 36gbhqxc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-19-finals-antonio-de-rosa-vs-nate-heiss
 title: 'Finals: Antonio De Rosa vs. Nate Heiss'
 published: '2003-10-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xks1k6gj
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-13-results
 title: Round 13 Results
 published: '2018-02-03'
 column_slug: null

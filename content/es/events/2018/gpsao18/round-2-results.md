@@ -2,7 +2,6 @@
 id: ps6sjqtk
 kind: event
 lang: es
-path: /es/events/2018/gpsao18/round-2-results
 title: Round 2 Results
 published: '2018-07-05'
 column_slug: null

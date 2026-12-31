@@ -2,7 +2,6 @@
 id: vxqmj5ta
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-28-2002-european-championship-photo-coverage
 title: 2002 European Championship Photo Coverage
 published: '2002-06-28'
 column_slug: event-coverage

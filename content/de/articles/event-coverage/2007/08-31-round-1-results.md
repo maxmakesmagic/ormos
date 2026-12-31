@@ -2,7 +2,6 @@
 id: da653cfe
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/08-31-round-1-results
 title: Round 1 Results
 published: '2007-08-31'
 column_slug: event-coverage

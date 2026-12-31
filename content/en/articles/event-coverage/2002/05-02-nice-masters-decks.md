@@ -2,7 +2,6 @@
 id: r15zegz3
 kind: article
 lang: en
-path: /en/articles/event-coverage/2002/05-02-nice-masters-decks
 title: Nice Masters Decks
 published: '2002-05-02'
 column_slug: event-coverage

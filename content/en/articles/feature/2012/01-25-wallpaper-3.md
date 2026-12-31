@@ -2,7 +2,6 @@
 id: nzt5aqtr
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-25-wallpaper-3
 title: Wallpaper 3
 published: '2012-01-25'
 column_slug: feature

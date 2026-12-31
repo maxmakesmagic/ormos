@@ -2,7 +2,6 @@
 id: 3y68tb7w
 kind: event
 lang: jav
-path: /jav/events/2011/gpsin11/grand-prix-singapore-round-4-results
 title: Grand Prix Singapore Round 4 Results
 published: '2011-06-04'
 column_slug: null

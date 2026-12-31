@@ -2,7 +2,6 @@
 id: bhh38x9s
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/11-29-thinking-about-transformations
 title: Thinking about Transformations
 published: '2011-11-29'
 column_slug: limitedinformation

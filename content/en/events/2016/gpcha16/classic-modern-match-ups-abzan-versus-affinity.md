@@ -2,7 +2,6 @@
 id: cd3tw12h
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/classic-modern-match-ups-abzan-versus-affinity
 title: 'Classic Modern Match-Ups: Abzan versus Affinity'
 published: '2016-05-22'
 column_slug: null

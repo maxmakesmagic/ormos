@@ -2,7 +2,6 @@
 id: jb8hmxjt
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/08-09-right-in-the-gut
 title: Right in the Gut
 published: '2012-08-09'
 column_slug: perilous-research

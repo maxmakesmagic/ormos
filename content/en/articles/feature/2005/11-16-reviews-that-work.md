@@ -2,7 +2,6 @@
 id: tpj3kjt5
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-16-reviews-that-work
 title: Reviews that Work
 published: '2005-11-16'
 column_slug: feature

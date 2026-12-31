@@ -2,7 +2,6 @@
 id: 1wcbwy92
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/05-02-touch-of-evil
 title: Touch of Evil
 published: '2011-05-02'
 column_slug: makingmagic

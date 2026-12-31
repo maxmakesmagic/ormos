@@ -2,7 +2,6 @@
 id: t3ej2m9t
 kind: event
 lang: en
-path: /en/events/2007/gpath06/rookie-sensation-shakes-athens
 title: Rookie Sensation Shakes Athens!
 published: null
 column_slug: null

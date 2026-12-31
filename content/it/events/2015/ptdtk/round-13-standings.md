@@ -2,7 +2,6 @@
 id: 7yymsazk
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-04-11'
 column_slug: null

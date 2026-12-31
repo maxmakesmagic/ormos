@@ -2,7 +2,6 @@
 id: 9w9g9d5f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2014-world-magic-cup
 title: 2014 WORLD MAGIC CUP
 published: null
 column_slug: event-coverage

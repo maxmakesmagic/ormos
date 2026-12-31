@@ -2,7 +2,6 @@
 id: cqmg59k4
 kind: event
 lang: en
-path: /en/events/2016/ptkld/pro-tour-kaladesh-deck-tech-with-zac-elsik-jeskai-control
 title: 'Pro Tour Kaladesh Deck Tech with Zac Elsik: Jeskai Control'
 published: '2016-10-15'
 column_slug: null

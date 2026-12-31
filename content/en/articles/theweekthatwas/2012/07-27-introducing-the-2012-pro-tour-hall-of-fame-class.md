@@ -2,7 +2,6 @@
 id: gbma7a0z
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/07-27-introducing-the-2012-pro-tour-hall-of-fame-class
 title: Introducing the 2012 Pro Tour Hall of Fame Class
 published: '2012-07-27'
 column_slug: theweekthatwas

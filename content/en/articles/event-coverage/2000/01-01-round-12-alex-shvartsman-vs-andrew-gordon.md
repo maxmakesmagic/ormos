@@ -2,7 +2,6 @@
 id: wm4wfnqt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-alex-shvartsman-vs-andrew-gordon
 title: 'Round 12: Alex Shvartsman vs. Andrew Gordon'
 published: '2000-01-01'
 column_slug: event-coverage

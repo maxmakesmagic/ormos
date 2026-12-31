@@ -2,7 +2,6 @@
 id: 0s41rgvy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-giant-monsters-storm-venice
 title: Giant Monsters Storm Venice
 published: '2003-03-21'
 column_slug: event-coverage

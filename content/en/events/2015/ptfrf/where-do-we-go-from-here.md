@@ -2,7 +2,6 @@
 id: rqemtj9x
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/where-do-we-go-from-here
 title: Where Do We Go From Here?
 published: '2015-02-08'
 column_slug: null

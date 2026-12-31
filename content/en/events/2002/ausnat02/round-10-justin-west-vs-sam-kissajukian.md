@@ -2,7 +2,6 @@
 id: v64yrtzk
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/round-10-justin-west-vs-sam-kissajukian
 title: 'Round 10: Justin West vs. Sam Kissajukian'
 published: null
 column_slug: null

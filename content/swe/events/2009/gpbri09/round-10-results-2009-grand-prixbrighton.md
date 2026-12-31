@@ -2,7 +2,6 @@
 id: cek6pezx
 kind: event
 lang: swe
-path: /swe/events/2009/gpbri09/round-10-results-2009-grand-prixbrighton
 title: 'Round 10 Results: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: null

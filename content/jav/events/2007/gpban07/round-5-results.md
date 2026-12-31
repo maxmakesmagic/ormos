@@ -2,7 +2,6 @@
 id: hb0k726v
 kind: event
 lang: jav
-path: /jav/events/2007/gpban07/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

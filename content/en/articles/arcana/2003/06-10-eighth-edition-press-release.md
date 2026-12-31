@@ -2,7 +2,6 @@
 id: 707fccdd
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-10-eighth-edition-press-release
 title: Eighth Edition Press Release
 published: '2003-06-10'
 column_slug: arcana

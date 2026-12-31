@@ -2,7 +2,6 @@
 id: nneqmnzz
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/01-10-son-of-house-of-cards
 title: Son of House of Cards
 published: '2006-01-10'
 column_slug: houseofcards

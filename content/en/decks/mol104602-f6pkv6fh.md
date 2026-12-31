@@ -2,7 +2,6 @@
 id: f6pkv6fh
 kind: deck
 lang: en
-path: /en/decks/mol104602-f6pkv6fh
 title: Magic Online Premier Event Top 8 Decklists (mol104602)
 published: null
 event_code: null

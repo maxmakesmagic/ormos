@@ -2,7 +2,6 @@
 id: k5x0nttp
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-08-01'
 column_slug: null

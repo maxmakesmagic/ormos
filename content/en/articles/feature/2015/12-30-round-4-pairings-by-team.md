@@ -2,7 +2,6 @@
 id: tgvkf95p
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-4-pairings-by-team
 title: Round 4 Pairings (by Team)
 published: '2015-12-30'
 column_slug: feature

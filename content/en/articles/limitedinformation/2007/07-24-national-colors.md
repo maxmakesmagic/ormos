@@ -2,7 +2,6 @@
 id: 81hpdwfs
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/07-24-national-colors
 title: National Colors
 published: '2007-07-24'
 column_slug: limitedinformation

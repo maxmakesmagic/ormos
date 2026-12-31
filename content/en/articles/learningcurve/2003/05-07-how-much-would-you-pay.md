@@ -2,7 +2,6 @@
 id: amv1ab5x
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/05-07-how-much-would-you-pay
 title: How Much Would You Pay?
 published: '2003-05-07'
 column_slug: learningcurve

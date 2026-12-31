@@ -2,7 +2,6 @@
 id: se57jyx4
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/08-29-rise-of-the-machines
 title: Rise of the Machines
 published: '2014-08-29'
 column_slug: top-decks

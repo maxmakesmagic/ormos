@@ -2,7 +2,6 @@
 id: fek1v8pv
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-27-magic-online-update
 title: Magic Online Update
 published: '2013-11-27'
 column_slug: feature

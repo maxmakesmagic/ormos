@@ -2,7 +2,6 @@
 id: zjehpven
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-28-double-faced-card-rules-2
 title: Double-Faced Card Rules
 published: '2011-08-28'
 column_slug: feature

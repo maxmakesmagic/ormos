@@ -2,7 +2,6 @@
 id: mczc4fg7
 kind: article
 lang: it
-path: /it/articles/uncategorised/2003/10-09-regole-per-lequipaggiamento
 title: Regole per l’Equipaggiamento
 published: '2003-10-09'
 column_slug: uncategorised

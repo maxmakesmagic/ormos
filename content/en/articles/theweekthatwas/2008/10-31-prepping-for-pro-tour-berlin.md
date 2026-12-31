@@ -2,7 +2,6 @@
 id: 87wjxkpj
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/10-31-prepping-for-pro-tour-berlin
 title: Prepping for Pro Tour-Berlin
 published: '2008-10-31'
 column_slug: theweekthatwas

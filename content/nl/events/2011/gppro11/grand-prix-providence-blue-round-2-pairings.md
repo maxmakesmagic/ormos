@@ -2,7 +2,6 @@
 id: yxa1qdw0
 kind: event
 lang: nl
-path: /nl/events/2011/gppro11/grand-prix-providence-blue-round-2-pairings
 title: Grand Prix Providence Blue Round 2 Pairings
 published: '2011-05-28'
 column_slug: null

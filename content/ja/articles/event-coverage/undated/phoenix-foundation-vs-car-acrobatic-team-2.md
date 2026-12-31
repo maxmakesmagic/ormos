@@ -2,7 +2,6 @@
 id: npxtqje5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/phoenix-foundation-vs-car-acrobatic-team-2
 title: '準決勝ロチェスタードラフト: Phoenix Foundation vs. Car Acrobatic Team'
 published: null
 column_slug: event-coverage

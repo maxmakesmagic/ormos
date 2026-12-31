@@ -2,7 +2,6 @@
 id: 9yejyzj2
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/09-16-reanimation-domination
 title: Reanimation Domination
 published: '2011-09-16'
 column_slug: theweekthatwas

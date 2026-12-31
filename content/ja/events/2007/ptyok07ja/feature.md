@@ -2,7 +2,6 @@
 id: b284n6jt
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/feature
 title: 'Feature: ブロック構築戦回顧録'
 published: null
 column_slug: null

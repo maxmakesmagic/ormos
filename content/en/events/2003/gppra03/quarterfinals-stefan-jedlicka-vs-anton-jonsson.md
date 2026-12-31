@@ -2,7 +2,6 @@
 id: 0hhb72y5
 kind: event
 lang: en
-path: /en/events/2003/gppra03/quarterfinals-stefan-jedlicka-vs-anton-jonsson
 title: 'Quarterfinals: Stefan Jedlicka vs. Anton Jonsson'
 published: null
 column_slug: null

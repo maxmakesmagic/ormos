@@ -2,7 +2,6 @@
 id: rxverkfs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-11-results
 title: Round 11 Results
 published: '2015-09-02'
 column_slug: event-coverage

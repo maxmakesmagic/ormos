@@ -2,7 +2,6 @@
 id: k9wzf8f9
 kind: article
 lang: en
-path: /en/articles/feature/2007/07-11-tenth-edition-update-bulletin
 title: Tenth Edition Update Bulletin
 published: '2007-07-11'
 column_slug: feature

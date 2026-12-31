@@ -2,7 +2,6 @@
 id: 3sxyya2e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/player-of-the-month-top-players-coverage-events
 title: PLAYER OF THE MONTH - TOP PLAYERS - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

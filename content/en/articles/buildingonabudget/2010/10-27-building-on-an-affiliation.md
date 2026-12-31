@@ -2,7 +2,6 @@
 id: 4gsw187m
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/10-27-building-on-an-affiliation
 title: Building on an Affiliation
 published: '2010-10-27'
 column_slug: buildingonabudget

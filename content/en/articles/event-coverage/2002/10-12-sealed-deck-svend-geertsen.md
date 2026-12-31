@@ -2,7 +2,6 @@
 id: hts9kme8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-sealed-deck-svend-geertsen
 title: 'Sealed Deck: Svend Geertsen'
 published: '2002-10-12'
 column_slug: event-coverage

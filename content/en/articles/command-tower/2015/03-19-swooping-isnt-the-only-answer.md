@@ -2,7 +2,6 @@
 id: 76vpm3nm
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/03-19-swooping-isnt-the-only-answer
 title: Swooping Isn't the Only Answer
 published: '2015-03-19'
 column_slug: command-tower

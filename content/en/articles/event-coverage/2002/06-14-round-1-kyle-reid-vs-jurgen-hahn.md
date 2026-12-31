@@ -2,7 +2,6 @@
 id: 1z6swa7y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-round-1-kyle-reid-vs-jurgen-hahn
 title: 'Round 1: Kyle Reid vs. Jurgen Hahn'
 published: '2002-06-14'
 column_slug: event-coverage

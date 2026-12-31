@@ -2,7 +2,6 @@
 id: 8r1e7y1m
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-28-the-magic-cruise-3
 title: The Magic Cruise 3
 published: '2011-02-28'
 column_slug: feature

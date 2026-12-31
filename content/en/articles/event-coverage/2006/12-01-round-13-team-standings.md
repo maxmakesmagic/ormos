@@ -2,7 +2,6 @@
 id: pygjhptm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-01-round-13-team-standings
 title: Round 13 Team Standings
 published: '2006-12-01'
 column_slug: event-coverage

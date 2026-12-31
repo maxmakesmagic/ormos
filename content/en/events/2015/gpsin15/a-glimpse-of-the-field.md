@@ -2,7 +2,6 @@
 id: 8d4kn6fg
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/a-glimpse-of-the-field
 title: A Glimpse of the Field
 published: '2015-06-27'
 column_slug: null

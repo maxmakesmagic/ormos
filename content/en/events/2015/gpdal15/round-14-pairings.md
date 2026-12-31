@@ -2,7 +2,6 @@
 id: khzxs11g
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-07-26'
 column_slug: null

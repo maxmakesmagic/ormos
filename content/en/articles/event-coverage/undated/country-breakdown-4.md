@@ -2,7 +2,6 @@
 id: mekkfhb1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/country-breakdown-4
 title: Country Breakdown
 published: null
 column_slug: event-coverage

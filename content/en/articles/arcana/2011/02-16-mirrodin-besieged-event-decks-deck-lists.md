@@ -2,7 +2,6 @@
 id: 8065n2fb
 kind: article
 lang: en
-path: /en/articles/arcana/2011/02-16-mirrodin-besieged-event-decks-deck-lists
 title: 'Mirrodin Besieged Event Decks: Deck Lists'
 published: '2011-02-16'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: wcx57eya
 kind: event
 lang: en
-path: /en/events/2002/gpfuku02/pros-in-brief
 title: Pros in Brief
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: kdc1658e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-saturday-2-19-p-m-new-gods-on-the-block
 title: Saturday, 2:19 p.m. – New Gods on the Block
 published: '2014-02-15'
 column_slug: event-coverage

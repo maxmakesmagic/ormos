@@ -2,7 +2,6 @@
 id: 9yzcfa4p
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-11-quarterfinal-geists-of-past-and-present
 title: 'Quarterfinal: Geists of Past and Present'
 published: '2012-02-11'
 column_slug: organized-play

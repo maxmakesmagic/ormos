@@ -2,7 +2,6 @@
 id: 89s19nyn
 kind: event
 lang: en
-path: /en/events/2020/modern-showcase-challenge-2020-11-08/modern-showcase-challenge
 title: Modern Showcase Challenge
 published: '2020-11-08'
 column_slug: null

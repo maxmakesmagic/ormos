@@ -2,7 +2,6 @@
 id: 542b98bp
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/04-28-mtg-arena-announcements-april-28-2021
 title: MTG Arena Announcements, April 28, 2021
 published: '2021-04-28'
 column_slug: mtg-arena

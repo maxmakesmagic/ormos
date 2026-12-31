@@ -2,7 +2,6 @@
 id: 5sx88jcw
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-04-16'
 column_slug: null

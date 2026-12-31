@@ -2,7 +2,6 @@
 id: tx7j0dq9
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/02-19-head-trip
 title: Head Trip
 published: '2004-02-19'
 column_slug: houseofcards

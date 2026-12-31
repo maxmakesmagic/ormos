@@ -2,7 +2,6 @@
 id: 4grt9ck8
 kind: event
 lang: en
-path: /en/events/2021/legacy-event-2019-03-29/legacy-event
 title: Legacy Event
 published: '2019-03-29'
 column_slug: null

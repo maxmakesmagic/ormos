@@ -2,7 +2,6 @@
 id: v1pkhv28
 kind: event
 lang: sna
-path: /sna/events/2015/gpkyo15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-04-18'
 column_slug: null

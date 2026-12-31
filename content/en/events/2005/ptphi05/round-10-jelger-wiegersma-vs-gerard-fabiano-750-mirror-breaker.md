@@ -2,7 +2,6 @@
 id: 433n95fy
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/round-10-jelger-wiegersma-vs-gerard-fabiano-750-mirror-breaker
 title: 'Round 10: Jelger Wiegersma vs. Gerard Fabiano ($750): Mirror Breaker'
 published: null
 column_slug: null

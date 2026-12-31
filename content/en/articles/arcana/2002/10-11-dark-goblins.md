@@ -2,7 +2,6 @@
 id: 7q8tkvt1
 kind: article
 lang: en
-path: /en/articles/arcana/2002/10-11-dark-goblins
 title: Dark Goblins
 published: '2002-10-11'
 column_slug: arcana

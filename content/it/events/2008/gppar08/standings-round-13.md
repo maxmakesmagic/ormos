@@ -2,7 +2,6 @@
 id: 89111r5b
 kind: event
 lang: it
-path: /it/events/2008/gppar08/standings-round-13
 title: Standings Round 13
 published: '2008-10-18'
 column_slug: null

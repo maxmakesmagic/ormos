@@ -2,7 +2,6 @@
 id: m8ne0qbp
 kind: event
 lang: en
-path: /en/events/2019/gpnj19/round-10-pairings
 title: Round 10 Pairings
 published: '2019-01-24'
 column_slug: null

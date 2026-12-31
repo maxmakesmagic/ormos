@@ -2,7 +2,6 @@
 id: 1zqvh573
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-7-pairings-by-table
 title: Round 7 Pairings (by Table)
 published: null
 column_slug: feature

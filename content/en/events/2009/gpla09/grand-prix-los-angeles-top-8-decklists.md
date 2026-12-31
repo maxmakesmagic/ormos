@@ -2,7 +2,6 @@
 id: be3mct0r
 kind: event
 lang: en
-path: /en/events/2009/gpla09/grand-prix-los-angeles-top-8-decklists
 title: 'Grand-Prix Los Angeles: Top 8 Decklists'
 published: '2008-10-18'
 column_slug: null

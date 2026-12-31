@@ -2,7 +2,6 @@
 id: 6em8r2gr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-photo-coverage-of-2000-grand-prix-porto
 title: Photo Coverage of 2000 Grand Prix Porto
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 78tbm64t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-canadian-nationals-2000-invitations
 title: Canadian Nationals 2000 Invitations
 published: '2015-09-02'
 column_slug: event-coverage

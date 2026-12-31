@@ -2,7 +2,6 @@
 id: 84p17veb
 kind: event
 lang: de
-path: /de/events/2012/gpsea12/grand-prix-seattle-round-14-results
 title: Grand Prix Seattle Round 14 Results
 published: '2012-03-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: arhnp1kx
 kind: article
 lang: en
-path: /en/articles/top-decks/2008/09-04-the-great-white-hope
 title: The Great White Hope
 published: '2008-09-04'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: wcn0ahe5
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-02-scars-of-mirrodin
 title: Scars of Mirrodin
 published: '2010-08-02'
 column_slug: feature

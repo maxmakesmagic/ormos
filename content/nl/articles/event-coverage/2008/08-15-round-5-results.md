@@ -2,7 +2,6 @@
 id: dsk3txzp
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/08-15-round-5-results
 title: Round 5 Results
 published: '2008-08-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5v46z933
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-13-impressions-from-around-the-room-draft-1
 title: IMPRESSIONS FROM AROUND THE ROOM - DRAFT 1
 published: '2014-04-13'
 column_slug: feature

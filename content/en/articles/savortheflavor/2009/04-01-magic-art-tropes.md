@@ -2,7 +2,6 @@
 id: 1bkrxwpt
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/04-01-magic-art-tropes
 title: Magic Art Tropes
 published: '2009-04-01'
 column_slug: savortheflavor

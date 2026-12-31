@@ -2,7 +2,6 @@
 id: fben79ns
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/06-30-round-11-standings
 title: Round 11 Standings
 published: '2007-06-30'
 column_slug: event-coverage

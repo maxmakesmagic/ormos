@@ -2,7 +2,6 @@
 id: 788vx94q
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/07-26-remembering-glen-angus
 title: Remembering Glen Angus
 published: '2007-07-26'
 column_slug: savortheflavor

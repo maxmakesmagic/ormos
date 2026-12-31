@@ -2,7 +2,6 @@
 id: c40aed5s
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-08-exploring-ixalan-dowsing-dagger
 title: Exploring Ixalan – Dowsing Dagger
 published: '2017-09-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: pg82xvwm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-pairings-9
 title: Round 9 Pairings
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: exgb2dae
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/06-22-what-you-havent-heard-on-high
 title: What You Haven't Heard on High
 published: '2004-06-22'
 column_slug: seriousfun

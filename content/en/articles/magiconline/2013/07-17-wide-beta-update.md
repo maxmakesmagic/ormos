@@ -2,7 +2,6 @@
 id: fed8e7s3
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/07-17-wide-beta-update
 title: Wide Beta Update
 published: '2013-07-17'
 column_slug: magiconline

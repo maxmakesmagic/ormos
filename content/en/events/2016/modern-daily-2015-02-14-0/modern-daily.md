@@ -2,7 +2,6 @@
 id: s656feh4
 kind: event
 lang: en
-path: /en/events/2016/modern-daily-2015-02-14-0/modern-daily
 title: Modern Daily
 published: '2015-02-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qy1h4f0m
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-manitoba
 title: '2005 Champs Decklists: Manitoba'
 published: null
 column_slug: null

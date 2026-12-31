@@ -2,7 +2,6 @@
 id: w4yz0bje
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/iona-round-9-standings
 title: IONA ROUND 9 STANDINGS
 published: '2015-05-30'
 column_slug: null

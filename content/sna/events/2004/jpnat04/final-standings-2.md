@@ -2,7 +2,6 @@
 id: dw565y3s
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/final-standings-2
 title: Final Standings
 published: null
 column_slug: null

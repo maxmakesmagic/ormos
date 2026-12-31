@@ -2,7 +2,6 @@
 id: d04srzgg
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/important-changes-to-rules-and-penalties
 title: Important Changes to Rules and Penalties
 published: null
 column_slug: null

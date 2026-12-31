@@ -2,7 +2,6 @@
 id: dmkxh914
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-02-round-3-twenty-four-goblins-two-turns-2
 title: 'Round 3: Twenty-Four Goblins, Two Turns'
 published: '2011-09-02'
 column_slug: event-coverage

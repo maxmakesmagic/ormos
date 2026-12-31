@@ -2,7 +2,6 @@
 id: d6yqb1tt
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/09-30-rise-of-the-colorful-machines-2
 title: Rise of the Colorful Machines
 published: '2003-09-30'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: be72njte
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/08-23-select-standard-standouts
 title: Select Standard Standouts
 published: '2012-08-23'
 column_slug: top-decks

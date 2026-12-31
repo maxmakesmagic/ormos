@@ -2,7 +2,6 @@
 id: fffga0q4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-18-day-1-country-breakdown-green-bracket
 title: Day 1 Country Breakdown (Green Bracket)
 published: '2006-02-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h5xa6yn7
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-07-round-3-pairings
 title: Round 3 Pairings
 published: '2008-03-07'
 column_slug: event-coverage

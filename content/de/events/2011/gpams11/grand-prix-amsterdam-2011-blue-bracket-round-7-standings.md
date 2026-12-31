@@ -2,7 +2,6 @@
 id: jp1y11tb
 kind: event
 lang: de
-path: /de/events/2011/gpams11/grand-prix-amsterdam-2011-blue-bracket-round-7-standings
 title: Grand Prix Amsterdam 2011 Blue Bracket Round 7 Standings
 published: '2011-10-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4syezrzf
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-4syezrzf
 title: Top 8 Decklists
 published: 2015-06-01
 event_code: null

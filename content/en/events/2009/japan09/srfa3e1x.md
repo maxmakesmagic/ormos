@@ -2,7 +2,6 @@
 id: srfa3e1x
 kind: event
 lang: en
-path: /en/events/2009/japan09/srfa3e1x
 title: マジックイベント 開催情報
 published: '2009-01-09'
 column_slug: null

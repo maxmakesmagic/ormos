@@ -2,7 +2,6 @@
 id: vgv362gt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-feature-magic-online-championship-day-one-standard-2
 title: 'Feature: Magic Online Championship Day One – Standard'
 published: '2011-11-17'
 column_slug: event-coverage

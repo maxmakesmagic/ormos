@@ -2,7 +2,6 @@
 id: g6zy4w1c
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-08-27'
 column_slug: null

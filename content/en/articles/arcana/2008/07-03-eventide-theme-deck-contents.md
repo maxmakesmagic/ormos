@@ -2,7 +2,6 @@
 id: 7wvr1760
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-03-eventide-theme-deck-contents
 title: Eventide Theme Deck Contents
 published: '2008-07-03'
 column_slug: arcana

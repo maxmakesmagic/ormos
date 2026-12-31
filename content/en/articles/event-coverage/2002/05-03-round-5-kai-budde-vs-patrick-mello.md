@@ -2,7 +2,6 @@
 id: aj1zp8cg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-5-kai-budde-vs-patrick-mello
 title: 'Round 5: Kai Budde vs. Patrick Mello'
 published: '2002-05-03'
 column_slug: event-coverage

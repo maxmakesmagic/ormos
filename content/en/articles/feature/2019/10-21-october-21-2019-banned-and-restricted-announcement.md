@@ -2,7 +2,6 @@
 id: 0k0k0cny
 kind: article
 lang: en
-path: /en/articles/feature/2019/10-21-october-21-2019-banned-and-restricted-announcement
 title: October 21, 2019 Banned and Restricted Announcement
 published: '2019-10-21'
 column_slug: feature

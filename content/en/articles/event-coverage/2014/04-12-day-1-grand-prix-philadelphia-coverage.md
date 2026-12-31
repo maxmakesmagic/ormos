@@ -2,7 +2,6 @@
 id: nk2t6qvh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/04-12-day-1-grand-prix-philadelphia-coverage
 title: Day 1 Grand Prix Philadelphia Coverage
 published: '2014-04-12'
 column_slug: event-coverage

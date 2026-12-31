@@ -2,7 +2,6 @@
 id: xe0avbsk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-14-finals-epic
 title: 'Finals: Epic'
 published: '2007-10-14'
 column_slug: event-coverage

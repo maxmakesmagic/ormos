@@ -2,7 +2,6 @@
 id: bwmgy63z
 kind: event
 lang: en
-path: /en/events/2014/legacy-daily-2014-11-13/legacy-daily
 title: Legacy Daily
 published: '2014-11-13'
 column_slug: null

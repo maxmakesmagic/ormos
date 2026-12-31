@@ -2,7 +2,6 @@
 id: g33ebjq9
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-03-magic-invitational-whos-the-constructed-master
 title: 'Magic Invitational: Who''s the Constructed Master?'
 published: '2007-07-03'
 column_slug: arcana

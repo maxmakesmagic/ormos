@@ -2,7 +2,6 @@
 id: zkj46v25
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-18-pro-tour-osaka-2
 title: Pro Tour - Osaka
 published: '2002-03-18'
 column_slug: arcana

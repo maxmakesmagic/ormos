@@ -2,7 +2,6 @@
 id: gm49mtj2
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/09-11-shuffle-i-dare-you
 title: Shuffle! I Dare You!
 published: '2003-09-11'
 column_slug: houseofcards

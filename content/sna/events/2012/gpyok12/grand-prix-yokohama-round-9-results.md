@@ -2,7 +2,6 @@
 id: 806kwggw
 kind: event
 lang: sna
-path: /sna/events/2012/gpyok12/grand-prix-yokohama-round-9-results
 title: Grand Prix Yokohama Round 9 Results
 published: '2012-06-23'
 column_slug: null

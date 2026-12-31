@@ -2,7 +2,6 @@
 id: 39cd0tj1
 kind: event
 lang: es
-path: /es/events/2005/worlds05/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

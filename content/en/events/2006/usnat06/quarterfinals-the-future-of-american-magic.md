@@ -2,7 +2,6 @@
 id: a3wgy2xy
 kind: event
 lang: en
-path: /en/events/2006/usnat06/quarterfinals-the-future-of-american-magic
 title: Quarterfinals:The Future of American Magic
 published: null
 column_slug: null

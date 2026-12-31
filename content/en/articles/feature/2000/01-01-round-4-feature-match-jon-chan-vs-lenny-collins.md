@@ -2,7 +2,6 @@
 id: g94q72a8
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-4-feature-match-jon-chan-vs-lenny-collins
 title: Round 4 Feature Match - Jon Chan vs. Lenny Collins
 published: '2000-01-01'
 column_slug: feature

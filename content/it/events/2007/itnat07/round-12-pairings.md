@@ -2,7 +2,6 @@
 id: x1a3y7p1
 kind: event
 lang: it
-path: /it/events/2007/itnat07/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

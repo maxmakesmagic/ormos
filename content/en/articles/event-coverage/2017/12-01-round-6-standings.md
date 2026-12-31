@@ -2,7 +2,6 @@
 id: pk6tpv9p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/12-01-round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-12-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9vctbhbe
 kind: event
 lang: swe
-path: /swe/events/2016/gpsyd16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-07-30'
 column_slug: null

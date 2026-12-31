@@ -2,7 +2,6 @@
 id: 07d0hgwg
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-10-22'
 column_slug: null

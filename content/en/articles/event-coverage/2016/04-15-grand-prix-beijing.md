@@ -2,7 +2,6 @@
 id: 950ny8qa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/04-15-grand-prix-beijing
 title: Grand Prix Beijing
 published: '2016-04-15'
 column_slug: event-coverage

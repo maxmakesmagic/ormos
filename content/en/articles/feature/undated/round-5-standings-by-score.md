@@ -2,7 +2,6 @@
 id: 7v5er6ns
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-5-standings-by-score
 title: Round 5 Standings (by Score)
 published: null
 column_slug: feature

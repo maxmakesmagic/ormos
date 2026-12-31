@@ -2,7 +2,6 @@
 id: 176x6427
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-01-10'
 column_slug: null

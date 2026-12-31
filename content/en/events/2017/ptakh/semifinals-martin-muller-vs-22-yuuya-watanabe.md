@@ -2,7 +2,6 @@
 id: 62sm0rq5
 kind: event
 lang: en
-path: /en/events/2017/ptakh/semifinals-martin-muller-vs-22-yuuya-watanabe
 title: 'Semifinals: Martin Müller vs. (22) Yuuya Watanabe'
 published: '2017-05-14'
 column_slug: null

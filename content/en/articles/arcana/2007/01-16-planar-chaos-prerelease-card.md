@@ -2,7 +2,6 @@
 id: 8d5f08gq
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-16-planar-chaos-prerelease-card
 title: Planar Chaos Prerelease Card
 published: '2007-01-16'
 column_slug: arcana

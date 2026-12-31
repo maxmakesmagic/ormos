@@ -2,7 +2,6 @@
 id: t2tsx70s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-28-top-8-draft-your-top-8-contenders-line-up
 title: Top 8 Draft – Your Top 8 Contenders Line Up!
 published: '2010-11-28'
 column_slug: event-coverage

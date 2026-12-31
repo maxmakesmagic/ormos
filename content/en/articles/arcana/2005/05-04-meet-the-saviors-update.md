@@ -2,7 +2,6 @@
 id: zzbx6gnz
 kind: article
 lang: en
-path: /en/articles/arcana/2005/05-04-meet-the-saviors-update
 title: Meet the Saviors Update
 published: '2005-05-04'
 column_slug: arcana

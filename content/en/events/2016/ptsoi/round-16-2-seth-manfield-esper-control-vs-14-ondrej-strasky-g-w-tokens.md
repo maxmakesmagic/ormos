@@ -2,7 +2,6 @@
 id: 3c3g12f1
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-16-2-seth-manfield-esper-control-vs-14-ondrej-strasky-g-w-tokens
 title: 'Round 16: (2) Seth Manfield (Esper Control) vs. (14) Ondřej Stráský (G/W Tokens)'
 published: '2016-04-23'
 column_slug: null

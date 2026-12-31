@@ -2,7 +2,6 @@
 id: hg4gzcqp
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-8-patrick-mello-vs-endre-skjetne
 title: 'Round 8: Patrick Mello vs. Endre Skjetne'
 published: null
 column_slug: null

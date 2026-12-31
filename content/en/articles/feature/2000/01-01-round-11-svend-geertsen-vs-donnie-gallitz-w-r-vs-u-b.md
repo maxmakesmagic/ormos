@@ -2,7 +2,6 @@
 id: cr7hrkeb
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-11-svend-geertsen-vs-donnie-gallitz-w-r-vs-u-b
 title: 'Round 11: Svend Geertsen vs. Donnie Gallitz W/R vs. U/B'
 published: '2000-01-01'
 column_slug: feature

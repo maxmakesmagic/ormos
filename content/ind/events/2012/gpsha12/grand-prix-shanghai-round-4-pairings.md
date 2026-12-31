@@ -2,7 +2,6 @@
 id: p32kw5t4
 kind: event
 lang: ind
-path: /ind/events/2012/gpsha12/grand-prix-shanghai-round-4-pairings
 title: Grand Prix Shanghai Round 4 Pairings
 published: '2012-07-28'
 column_slug: null

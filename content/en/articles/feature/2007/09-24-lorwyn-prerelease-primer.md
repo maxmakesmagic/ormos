@@ -2,7 +2,6 @@
 id: 3xngq3dq
 kind: article
 lang: en
-path: /en/articles/feature/2007/09-24-lorwyn-prerelease-primer
 title: Lorwyn Prerelease Primer
 published: '2007-09-24'
 column_slug: feature

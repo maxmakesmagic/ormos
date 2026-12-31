@@ -2,7 +2,6 @@
 id: 4wgc09my
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-5-pairings
 title: Grand Prix Prague Round 5 Pairings
 published: '2013-08-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pa7wcpdt
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-04-11'
 column_slug: null

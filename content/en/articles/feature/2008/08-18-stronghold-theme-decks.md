@@ -2,7 +2,6 @@
 id: c8cavy0c
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-stronghold-theme-decks
 title: Stronghold Theme Decks
 published: '2008-08-18'
 column_slug: feature

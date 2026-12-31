@@ -2,7 +2,6 @@
 id: 6g2j50m7
 kind: event
 lang: it
-path: /it/events/2010/gplyon10/grand-prixlyon-round-15-pairings
 title: 'Grand Prix–Lyon: Round 15 Pairings'
 published: '2010-05-09'
 column_slug: null

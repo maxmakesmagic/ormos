@@ -2,7 +2,6 @@
 id: arb8yrn3
 kind: event
 lang: en
-path: /en/events/2002/mastersosa02/draft-2-phoenix-foundation-vs-les-plus-class
 title: 'Draft 2: Phoenix Foundation vs. Les Plus Class'
 published: null
 column_slug: null

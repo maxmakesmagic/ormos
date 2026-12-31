@@ -2,7 +2,6 @@
 id: 5cs8s0ph
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-unknown-veteran
 title: Unknown Veteran
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: aqhpe2ka
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2014/01-25-grand-prix-kuala-lumpur-2014-round-12-pairings
 title: Grand Prix Kuala Lumpur 2014 Round 12 Pairings
 published: '2014-01-25'
 column_slug: event-coverage

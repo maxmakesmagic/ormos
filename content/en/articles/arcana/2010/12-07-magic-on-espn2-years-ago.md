@@ -2,7 +2,6 @@
 id: khe5mhxf
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-07-magic-on-espn2-years-ago
 title: Magic on ESPN2 (Years Ago)
 published: '2010-12-07'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: kwfqjjcj
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-11-beijing-china
 title: Beijing, China
 published: '2015-09-11'
 column_slug: feature

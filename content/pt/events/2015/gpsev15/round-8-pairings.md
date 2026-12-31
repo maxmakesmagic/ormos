@@ -2,7 +2,6 @@
 id: ypr7x6xx
 kind: event
 lang: pt
-path: /pt/events/2015/gpsev15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-02-14'
 column_slug: null

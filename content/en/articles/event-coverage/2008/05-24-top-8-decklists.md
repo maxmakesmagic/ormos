@@ -2,7 +2,6 @@
 id: a1f9rnr0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-top-8-decklists
 title: Top 8 Decklists
 published: '2008-05-24'
 column_slug: event-coverage

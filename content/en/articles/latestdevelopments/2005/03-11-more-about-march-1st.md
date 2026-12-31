@@ -2,7 +2,6 @@
 id: 2xfrtmcp
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/03-11-more-about-march-1st
 title: More About March 1st
 published: '2005-03-11'
 column_slug: latestdevelopments

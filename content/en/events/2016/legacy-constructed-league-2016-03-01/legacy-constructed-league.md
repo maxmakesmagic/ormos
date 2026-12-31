@@ -2,7 +2,6 @@
 id: 7094t7s2
 kind: event
 lang: en
-path: /en/events/2016/legacy-constructed-league-2016-03-01/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-03-01'
 column_slug: null

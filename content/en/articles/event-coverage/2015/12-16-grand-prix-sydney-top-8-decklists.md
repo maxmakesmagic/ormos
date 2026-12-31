@@ -2,7 +2,6 @@
 id: 8yzfd2t0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-grand-prix-sydney-top-8-decklists
 title: Grand Prix Sydney Top 8 Decklists
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 66s9s3ez
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-05-08'
 column_slug: null

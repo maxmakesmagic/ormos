@@ -2,7 +2,6 @@
 id: 6exyjc4a
 kind: event
 lang: en
-path: /en/events/2018/pt25a/round-6-results
 title: Round 6 Results
 published: '2018-08-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mztmyfr6
 kind: event
 lang: en
-path: /en/events/2021/pauper-daily-2014-09-30/pauper-daily
 title: Pauper Daily
 published: '2014-09-30'
 column_slug: null

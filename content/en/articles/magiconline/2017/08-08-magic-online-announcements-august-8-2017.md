@@ -2,7 +2,6 @@
 id: 0bv8wkcp
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/08-08-magic-online-announcements-august-8-2017
 title: Magic Online Announcements August 8, 2017
 published: '2017-08-08'
 column_slug: magiconline

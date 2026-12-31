@@ -2,7 +2,6 @@
 id: aaezz5k3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-grinder-1-finals-brad-rowell-vs-brian-stroh
 title: 'Grinder 1 Finals: Brad Rowell vs. Brian Stroh'
 published: '2003-06-27'
 column_slug: event-coverage

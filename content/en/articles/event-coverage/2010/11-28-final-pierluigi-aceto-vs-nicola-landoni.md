@@ -2,7 +2,6 @@
 id: gnrks4bj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-28-final-pierluigi-aceto-vs-nicola-landoni
 title: Final – Pierluigi Aceto vs. Nicola Landoni
 published: '2010-11-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fj5g830n
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-10-08'
 column_slug: null

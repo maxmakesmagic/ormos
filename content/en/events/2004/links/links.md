@@ -2,7 +2,6 @@
 id: 45rhr517
 kind: event
 lang: en
-path: /en/events/2004/links/links
 title: Links
 published: null
 column_slug: null

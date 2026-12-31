@@ -2,7 +2,6 @@
 id: 7j4bsq8h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-04-round-12-pairings
 title: Round 12 Pairings
 published: '2018-04-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z1x6fk27
 kind: article
 lang: en
-path: /en/articles/feature/2007/06-25-countdown-to-tenth-edition-3-2
 title: Countdown to Tenth Edition 3
 published: '2007-06-25'
 column_slug: feature

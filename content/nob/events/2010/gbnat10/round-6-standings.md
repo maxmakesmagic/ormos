@@ -2,7 +2,6 @@
 id: zavxgber
 kind: event
 lang: nob
-path: /nob/events/2010/gbnat10/round-6-standings
 title: Round 6 Standings
 published: '2010-08-20'
 column_slug: null

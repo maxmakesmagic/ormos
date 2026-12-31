@@ -2,7 +2,6 @@
 id: hpa2pysk
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/09-14-grand-prix-detroit-round-8-standings
 title: Grand Prix Detroit Round 8 Standings
 published: '2013-09-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pczckcg6
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-5-blue-results
 title: ROUND 5 BLUE RESULTS
 published: '2015-01-10'
 column_slug: null

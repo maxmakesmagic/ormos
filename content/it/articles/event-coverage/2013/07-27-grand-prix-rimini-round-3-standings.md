@@ -2,7 +2,6 @@
 id: jxn6tey2
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-27-grand-prix-rimini-round-3-standings
 title: Grand Prix Rimini Round 3 Standings
 published: '2013-07-27'
 column_slug: event-coverage

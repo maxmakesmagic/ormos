@@ -2,7 +2,6 @@
 id: tyw277k5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-1-zvi-mowshowitz-2
 title: 'Draft 1: Zvi Mowshowitz'
 published: null
 column_slug: event-coverage

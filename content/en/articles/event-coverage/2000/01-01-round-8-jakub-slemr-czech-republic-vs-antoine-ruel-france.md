@@ -2,7 +2,6 @@
 id: bkxvvynq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-jakub-slemr-czech-republic-vs-antoine-ruel-france
 title: 'Round 8: Jakub Slemr (Czech Republic) vs. Antoine Ruel (France)'
 published: '2000-01-01'
 column_slug: event-coverage

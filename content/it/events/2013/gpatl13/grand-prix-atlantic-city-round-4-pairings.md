@@ -2,7 +2,6 @@
 id: x3qfedwa
 kind: event
 lang: it
-path: /it/events/2013/gpatl13/grand-prix-atlantic-city-round-4-pairings
 title: Grand Prix Atlantic City Round 4 Pairings
 published: '2013-01-12'
 column_slug: null

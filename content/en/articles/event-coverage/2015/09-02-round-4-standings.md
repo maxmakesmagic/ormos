@@ -2,7 +2,6 @@
 id: 6t0mwt0j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-4-standings
 title: Round 4 Standings
 published: '2015-09-02'
 column_slug: event-coverage

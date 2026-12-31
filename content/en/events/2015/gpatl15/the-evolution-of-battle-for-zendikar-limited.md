@@ -2,7 +2,6 @@
 id: pkvqxv96
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/the-evolution-of-battle-for-zendikar-limited
 title: The Evolution of Battle for Zendikar Limited
 published: '2015-11-15'
 column_slug: null

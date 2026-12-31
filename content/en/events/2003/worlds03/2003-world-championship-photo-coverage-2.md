@@ -2,7 +2,6 @@
 id: ekq4v7cv
 kind: event
 lang: en
-path: /en/events/2003/worlds03/2003-world-championship-photo-coverage-2
 title: 2003 World Championship Photo Coverage
 published: null
 column_slug: null

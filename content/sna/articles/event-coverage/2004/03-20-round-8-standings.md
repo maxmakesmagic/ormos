@@ -2,7 +2,6 @@
 id: ha36rpks
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-20-round-8-standings
 title: Round 8 Standings
 published: '2004-03-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zjgs70g2
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-22-ashling-edh
 title: Ashling EDH
 published: '2009-07-22'
 column_slug: feature

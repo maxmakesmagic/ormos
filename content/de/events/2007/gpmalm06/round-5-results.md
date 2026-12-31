@@ -2,7 +2,6 @@
 id: fxw2ej99
 kind: event
 lang: de
-path: /de/events/2007/gpmalm06/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

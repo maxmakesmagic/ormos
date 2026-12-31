@@ -2,7 +2,6 @@
 id: a7w3d1nd
 kind: event
 lang: en
-path: /en/events/2008/gpvan08/day-one-blog-2008-grand-prixvancouver
 title: Day One Blog - 2008 Grand Prix–Vancouver!
 published: null
 column_slug: null

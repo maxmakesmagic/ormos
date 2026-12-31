@@ -2,7 +2,6 @@
 id: nmxrx0sq
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/round-2-monumental
 title: 'Round 2: Monumental'
 published: '2010-05-28'
 column_slug: null

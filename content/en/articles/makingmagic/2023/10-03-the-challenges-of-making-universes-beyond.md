@@ -2,7 +2,6 @@
 id: qszzr010
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/10-03-the-challenges-of-making-universes-beyond
 title: The Challenges of Making Universes Beyond
 published: '2023-10-03'
 column_slug: makingmagic

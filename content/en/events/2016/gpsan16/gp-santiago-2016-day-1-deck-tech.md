@@ -2,7 +2,6 @@
 id: e2spvj9y
 kind: event
 lang: en
-path: /en/events/2016/gpsan16/gp-santiago-2016-day-1-deck-tech
 title: GP Santiago 2016 - Day 1 - Deck Tech
 published: '2016-10-29'
 column_slug: null

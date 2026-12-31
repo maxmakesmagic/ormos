@@ -2,7 +2,6 @@
 id: 6gxs41jh
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-25-grand-prixnashville-2010-trials
 title: Grand Prix–Nashville 2010 Trials
 published: '2010-08-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: wbwg4n0n
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-top-8-decks
 title: Pro Tour–San Diego Top 8 Decks
 published: '2010-02-20'
 column_slug: null

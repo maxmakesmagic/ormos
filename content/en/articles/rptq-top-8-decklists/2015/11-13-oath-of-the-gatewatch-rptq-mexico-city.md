@@ -2,7 +2,6 @@
 id: 4ywx3grr
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/11-13-oath-of-the-gatewatch-rptq-mexico-city
 title: Oath of the Gatewatch RPTQ Mexico City
 published: '2015-11-13'
 column_slug: rptq-top-8-decklists

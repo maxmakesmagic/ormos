@@ -2,7 +2,6 @@
 id: 3jx86e40
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/08-15-six-and-two-thirds
 title: Six and Two-Thirds
 published: '2006-08-15'
 column_slug: limitedinformation

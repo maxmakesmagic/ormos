@@ -2,7 +2,6 @@
 id: 3fn1f0an
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-18-round-1-standings
 title: Round 1 Standings
 published: '2007-10-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: q9yr8rdh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/11-07-copper-combo
 title: Copper Combo
 published: '2011-11-07'
 column_slug: daily-deck

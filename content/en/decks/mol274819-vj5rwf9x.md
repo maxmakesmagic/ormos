@@ -2,7 +2,6 @@
 id: vj5rwf9x
 kind: deck
 lang: en
-path: /en/decks/mol274819-vj5rwf9x
 title: Magic Online Premier Event Top 8 Decklists (mol274819)
 published: null
 event_code: null

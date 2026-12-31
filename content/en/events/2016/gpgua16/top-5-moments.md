@@ -2,7 +2,6 @@
 id: ta30t564
 kind: event
 lang: en
-path: /en/events/2016/gpgua16/top-5-moments
 title: Top 5 Moments
 published: '2016-08-28'
 column_slug: null

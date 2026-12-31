@@ -2,7 +2,6 @@
 id: 227ft9vm
 kind: event
 lang: en
-path: /en/events/2017/gpoma17/top-8-profiles
 title: Top 8 Profiles
 published: '2017-06-04'
 column_slug: null

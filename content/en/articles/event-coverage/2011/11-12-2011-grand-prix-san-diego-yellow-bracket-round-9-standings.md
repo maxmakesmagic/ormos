@@ -2,7 +2,6 @@
 id: m1yfmjw8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-12-2011-grand-prix-san-diego-yellow-bracket-round-9-standings
 title: 2011 Grand Prix San Diego Yellow Bracket Round 9 Standings
 published: '2011-11-12'
 column_slug: event-coverage

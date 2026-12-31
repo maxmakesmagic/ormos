@@ -2,7 +2,6 @@
 id: se1ppm3m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-30-live-coverage-of-2002-grand-prix-reims
 title: Live Coverage of 2002 Grand Prix Reims
 published: '2002-11-30'
 column_slug: event-coverage

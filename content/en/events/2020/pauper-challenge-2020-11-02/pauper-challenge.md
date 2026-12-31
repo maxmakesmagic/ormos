@@ -2,7 +2,6 @@
 id: 22gr9r6f
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2020-11-02/pauper-challenge
 title: Pauper Challenge
 published: '2020-11-02'
 column_slug: null

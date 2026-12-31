@@ -2,7 +2,6 @@
 id: thw5w3zk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/12-07-quenchable-burn
 title: Quenchable Burn
 published: '2009-12-07'
 column_slug: daily-deck

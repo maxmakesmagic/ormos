@@ -2,7 +2,6 @@
 id: gteab687
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-15-grand-prix-montreal-coverage-round-2-standings
 title: Grand Prix Montreal Coverage Round 2 Standings
 published: '2014-03-15'
 column_slug: event-coverage

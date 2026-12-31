@@ -2,7 +2,6 @@
 id: dy16f4w5
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/11-22-round-8-pairings
 title: Round 8 Pairings
 published: '2003-11-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hbdwqa16
 kind: event
 lang: en
-path: /en/events/2010/gplyon10/grand-prixlyon-day-2-coverage
 title: 'Grand Prix–Lyon: Day 2 Coverage'
 published: '2010-05-09'
 column_slug: null

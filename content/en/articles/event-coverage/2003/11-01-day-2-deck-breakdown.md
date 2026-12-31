@@ -2,7 +2,6 @@
 id: ctkjx8t0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-day-2-deck-breakdown
 title: Day 2 - Deck Breakdown
 published: '2003-11-01'
 column_slug: event-coverage

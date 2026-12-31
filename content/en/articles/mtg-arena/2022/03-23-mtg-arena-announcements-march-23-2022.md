@@ -2,7 +2,6 @@
 id: x400jrrh
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/03-23-mtg-arena-announcements-march-23-2022
 title: MTG Arena Announcements, March 23, 2022
 published: '2022-03-23'
 column_slug: mtg-arena

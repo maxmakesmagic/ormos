@@ -2,7 +2,6 @@
 id: b6ka0pfy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-17-masters-finals-draft-analysis
 title: Masters Finals Draft Analysis
 published: '2002-03-17'
 column_slug: event-coverage

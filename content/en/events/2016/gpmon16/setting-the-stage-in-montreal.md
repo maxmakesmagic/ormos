@@ -2,7 +2,6 @@
 id: 7x3khm1z
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/setting-the-stage-in-montreal
 title: Setting the stage in Montreal
 published: '2016-07-30'
 column_slug: null

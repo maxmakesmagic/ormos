@@ -2,7 +2,6 @@
 id: ry3ebs3a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-23-2002-grand-prix-los-angeles-photo-coverage
 title: 2002 Grand Prix Los Angeles Photo Coverage
 published: '2002-11-23'
 column_slug: event-coverage

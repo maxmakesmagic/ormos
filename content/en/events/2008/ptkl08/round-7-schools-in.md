@@ -2,7 +2,6 @@
 id: fqzfbyh4
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/round-7-schools-in
 title: 'Round 7: School''s In'
 published: null
 column_slug: null

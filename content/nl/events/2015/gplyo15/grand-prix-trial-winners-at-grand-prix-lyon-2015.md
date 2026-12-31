@@ -2,7 +2,6 @@
 id: qa1hvdz7
 kind: event
 lang: nl
-path: /nl/events/2015/gplyo15/grand-prix-trial-winners-at-grand-prix-lyon-2015
 title: Grand Prix Trial Winners at Grand Prix Lyon 2015
 published: '2015-10-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m9pqyc54
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-09-magma-jet
 title: Magma Jet
 published: '2013-09-09'
 column_slug: arcana

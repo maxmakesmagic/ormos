@@ -2,7 +2,6 @@
 id: ya06ss83
 kind: event
 lang: nob
-path: /nob/events/2013/wc13/magic-world-championship-round-3-results
 title: Magic World Championship Round 3 Results
 published: '2013-07-31'
 column_slug: null

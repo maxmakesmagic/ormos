@@ -2,7 +2,6 @@
 id: vbv9efbw
 kind: event
 lang: en
-path: /en/events/2013/wc13/youth-served-in-a-flash
 title: Youth Served in a Flash
 published: '2013-08-04'
 column_slug: null

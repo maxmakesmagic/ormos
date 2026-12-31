@@ -2,7 +2,6 @@
 id: 26cepggp
 kind: event
 lang: en
-path: /en/events/2015/gppit15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-11-23'
 column_slug: null

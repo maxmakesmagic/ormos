@@ -2,7 +2,6 @@
 id: jtcve2ws
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-lorwyn-shadowmoor
 title: LORWYN & SHADOWMOOR
 published: '2013-09-18'
 column_slug: feature

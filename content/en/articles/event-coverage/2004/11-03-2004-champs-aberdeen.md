@@ -2,7 +2,6 @@
 id: ksc0q3er
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-03-2004-champs-aberdeen
 title: '2004 Champs: Aberdeen'
 published: '2004-11-03'
 column_slug: event-coverage

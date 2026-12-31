@@ -2,7 +2,6 @@
 id: 880y3bde
 kind: event
 lang: en
-path: /en/events/2015/vintage-premier-2015-10-25/vintage-premier
 title: Vintage Premier
 published: '2015-10-25'
 column_slug: null

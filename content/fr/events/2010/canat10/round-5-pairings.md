@@ -2,7 +2,6 @@
 id: e0f5fjfc
 kind: event
 lang: fr
-path: /fr/events/2010/canat10/round-5-pairings
 title: Round 5 Pairings
 published: '2010-07-24'
 column_slug: null

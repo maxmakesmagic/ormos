@@ -2,7 +2,6 @@
 id: xjmed58c
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-18-nicolas-labarre-vs-edward-fear-aggro-blue-vs-monoblack
 title: 'Round 18: Nicolas Labarre vs. Edward Fear Aggro Blue vs. Monoblack'
 published: '2000-01-01'
 column_slug: feature

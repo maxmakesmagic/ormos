@@ -2,7 +2,6 @@
 id: xq4t5mea
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/round-1-hood-rich-vs-evil-inc
 title: 'Round 1: Hood Rich vs. Evil Inc.'
 published: null
 column_slug: null

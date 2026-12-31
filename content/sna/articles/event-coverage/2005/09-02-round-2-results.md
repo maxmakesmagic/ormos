@@ -2,7 +2,6 @@
 id: xzvcgsdh
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/09-02-round-2-results
 title: Round 2 Results
 published: '2005-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 27qmzw45
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-16-decks-of-the-week-6-16-2011
 title: 'Decks of the Week: 6/16/2011'
 published: '2011-06-16'
 column_slug: feature

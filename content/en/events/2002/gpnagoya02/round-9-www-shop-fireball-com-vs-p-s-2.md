@@ -2,7 +2,6 @@
 id: kje55vqd
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/round-9-www-shop-fireball-com-vs-p-s-2
 title: 'Round 9: www.shop-fireball.com vs. P.S.2'
 published: null
 column_slug: null

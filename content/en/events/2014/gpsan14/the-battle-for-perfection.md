@@ -2,7 +2,6 @@
 id: 046ta7ve
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/the-battle-for-perfection
 title: THE BATTLE FOR PERFECTION
 published: '2014-11-01'
 column_slug: null

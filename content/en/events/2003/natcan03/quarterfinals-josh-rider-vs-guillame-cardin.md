@@ -2,7 +2,6 @@
 id: gxhp1gm6
 kind: event
 lang: en
-path: /en/events/2003/natcan03/quarterfinals-josh-rider-vs-guillame-cardin
 title: 'Quarterfinals: Josh Rider vs. Guillame Cardin'
 published: null
 column_slug: null

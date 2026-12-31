@@ -2,7 +2,6 @@
 id: gyxkdswc
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-22-magic-viewing-guide-august-22-and-beyond
 title: Magic Viewing Guide, August 22 and Beyond
 published: '2014-08-22'
 column_slug: feature

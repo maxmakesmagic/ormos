@@ -2,7 +2,6 @@
 id: 4qg71t81
 kind: event
 lang: it
-path: /it/events/2015/ptfrf/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-02-06'
 column_slug: null

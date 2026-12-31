@@ -2,7 +2,6 @@
 id: tfhaj1a4
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/finkels-phantom-eldritch-deckbuilding
 title: Finkel’s Phantom Eldritch Deckbuilding
 published: '2016-07-30'
 column_slug: null

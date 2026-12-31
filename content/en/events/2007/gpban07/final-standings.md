@@ -2,7 +2,6 @@
 id: 1nvmq1rk
 kind: event
 lang: en
-path: /en/events/2007/gpban07/final-standings
 title: Final Standings
 published: null
 column_slug: null

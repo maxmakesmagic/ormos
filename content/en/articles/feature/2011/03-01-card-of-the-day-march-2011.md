@@ -2,7 +2,6 @@
 id: bcvs2vdg
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-01-card-of-the-day-march-2011
 title: Card of the Day - March, 2011
 published: '2011-03-01'
 column_slug: feature

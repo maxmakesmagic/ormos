@@ -2,7 +2,6 @@
 id: sszzwmzm
 kind: event
 lang: nl
-path: /nl/events/2021/gpric14/grand-prix-richmond-coverage-round-4-white-results
 title: Grand Prix Richmond Coverage Round 4 White Results
 published: '2014-03-08'
 column_slug: null

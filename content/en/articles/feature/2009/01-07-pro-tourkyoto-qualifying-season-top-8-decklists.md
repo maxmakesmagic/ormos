@@ -2,7 +2,6 @@
 id: s1fcpe34
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-07-pro-tourkyoto-qualifying-season-top-8-decklists
 title: 'Pro Tour–Kyoto Qualifying Season: Top 8 Decklists'
 published: '2009-01-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: j06nazxn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-quarterfinals-eivind-nitter-vs-gary-wise
 title: 'Quarterfinals: Eivind Nitter vs. Gary Wise'
 published: '2002-11-09'
 column_slug: event-coverage

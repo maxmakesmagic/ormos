@@ -2,7 +2,6 @@
 id: 54badh8m
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/09-10-round-6-standings
 title: Round 6 Standings
 published: '2005-09-10'
 column_slug: event-coverage

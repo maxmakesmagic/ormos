@@ -2,7 +2,6 @@
 id: cz4sw87e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/sterns-bant-auras-take-atlantic-city
 title: Stern’s Bant Auras Take Atlantic City
 published: null
 column_slug: event-coverage

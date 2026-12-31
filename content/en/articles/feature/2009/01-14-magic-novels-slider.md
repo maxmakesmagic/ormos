@@ -2,7 +2,6 @@
 id: 720hgf9h
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-14-magic-novels-slider
 title: Magic Novels Slider
 published: '2009-01-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: f0jhry2s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/wafo-tapa-tops-them-all-2
 title: Wafo-Tapa Tops Them All!
 published: null
 column_slug: event-coverage

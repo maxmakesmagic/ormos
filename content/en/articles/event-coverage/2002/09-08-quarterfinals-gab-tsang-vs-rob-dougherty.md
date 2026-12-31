@@ -2,7 +2,6 @@
 id: avqh5wyt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-quarterfinals-gab-tsang-vs-rob-dougherty
 title: 'Quarterfinals: Gab Tsang vs. Rob Dougherty'
 published: '2002-09-08'
 column_slug: event-coverage

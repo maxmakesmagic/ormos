@@ -2,7 +2,6 @@
 id: nss0xzzd
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-29-the-eldrazi-arisen
 title: The Eldrazi Arisen
 published: '2010-03-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: mrmb85q4
 kind: event
 lang: de
-path: /de/events/2016/gpmon16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-07-30'
 column_slug: null

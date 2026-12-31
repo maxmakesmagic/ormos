@@ -2,7 +2,6 @@
 id: ygrry95w
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-09-01'
 column_slug: null

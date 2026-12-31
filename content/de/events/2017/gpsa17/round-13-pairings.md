@@ -2,7 +2,6 @@
 id: g098wmpv
 kind: event
 lang: de
-path: /de/events/2017/gpsa17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-04-02'
 column_slug: null

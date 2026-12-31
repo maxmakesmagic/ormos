@@ -2,7 +2,6 @@
 id: x8t07c3k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-15-grand-prix-houston-round-3-standings
 title: Grand Prix Houston Round 3 Standings
 published: '2013-06-15'
 column_slug: event-coverage

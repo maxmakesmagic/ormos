@@ -2,7 +2,6 @@
 id: d55hbsvf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-16-results
 title: Grand Prix Philadelphia Round 16 Results
 published: '2012-10-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b5byxcb8
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-11-11'
 column_slug: null

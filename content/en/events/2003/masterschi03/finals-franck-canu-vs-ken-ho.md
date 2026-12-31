@@ -2,7 +2,6 @@
 id: y640cdv4
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/finals-franck-canu-vs-ken-ho
 title: 'Finals: Franck Canu vs. Ken Ho'
 published: null
 column_slug: null

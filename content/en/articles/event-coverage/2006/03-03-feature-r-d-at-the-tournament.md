@@ -2,7 +2,6 @@
 id: n5efecxm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-03-feature-r-d-at-the-tournament
 title: 'Feature: R&D at the Tournament'
 published: '2006-03-03'
 column_slug: event-coverage

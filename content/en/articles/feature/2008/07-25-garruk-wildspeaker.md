@@ -2,7 +2,6 @@
 id: jqtqp9bn
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-25-garruk-wildspeaker
 title: Garruk Wildspeaker
 published: '2008-07-25'
 column_slug: feature

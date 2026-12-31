@@ -2,7 +2,6 @@
 id: ay75cc22
 kind: deck
 lang: en
-path: /en/decks/players-tour-phoenix-2020-decklists-a-d-ay75cc22
 title: Players Tour Phoenix 2020 Decklists A-D
 published: null
 event_code: null

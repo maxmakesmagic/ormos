@@ -2,7 +2,6 @@
 id: psz5tvgn
 kind: event
 lang: en
-path: /en/events/2004/nagoya05/pro-tournagoya-05-qualifiers-4
 title: Pro Tour–Nagoya 05 Qualifiers
 published: null
 column_slug: null

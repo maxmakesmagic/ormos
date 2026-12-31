@@ -2,7 +2,6 @@
 id: ysxv5fph
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-17-wallpaper-of-the-week-sphere-of-reason
 title: 'Wallpaper of the Week: Sphere of Reason'
 published: '2004-12-17'
 column_slug: arcana

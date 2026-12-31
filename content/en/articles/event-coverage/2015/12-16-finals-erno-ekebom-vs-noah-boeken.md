@@ -2,7 +2,6 @@
 id: yke52v53
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-finals-erno-ekebom-vs-noah-boeken
 title: 'Finals: Erno Ekebom vs. Noah Boeken'
 published: '2015-12-16'
 column_slug: event-coverage

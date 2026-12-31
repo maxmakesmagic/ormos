@@ -2,7 +2,6 @@
 id: 83kvwt4r
 kind: event
 lang: en
-path: /en/events/2016/gppro16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-10-22'
 column_slug: null

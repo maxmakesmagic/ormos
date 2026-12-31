@@ -2,7 +2,6 @@
 id: gbyh0eww
 kind: deck
 lang: en
-path: /en/decks/mol313861-gbyh0eww
 title: Magic Online Premier Event Top 8 Decklists (mol313861)
 published: null
 event_code: null

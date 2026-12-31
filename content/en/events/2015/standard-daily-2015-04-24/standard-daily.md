@@ -2,7 +2,6 @@
 id: mb4hg0yn
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-04-24/standard-daily
 title: Standard Daily
 published: '2015-04-24'
 column_slug: null

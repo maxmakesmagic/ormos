@@ -2,7 +2,6 @@
 id: d5431tn4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-11-video-deck-tech-raisin-brand-with-pat-cox
 title: 'Video Deck Tech: Raisin'' Brand with Pat Cox'
 published: '2012-05-11'
 column_slug: event-coverage

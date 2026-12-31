@@ -2,7 +2,6 @@
 id: xfb861nz
 kind: article
 lang: en
-path: /en/articles/feature/2001/08-15-judging-at-the-professional-level
 title: Judging at the Professional Level
 published: '2001-08-15'
 column_slug: feature

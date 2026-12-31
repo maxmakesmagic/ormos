@@ -2,7 +2,6 @@
 id: xmyd778p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-26-grand-prix-guadalajara-round-13-results
 title: Grand Prix Guadalajara Round 13 Results
 published: '2013-05-26'
 column_slug: event-coverage

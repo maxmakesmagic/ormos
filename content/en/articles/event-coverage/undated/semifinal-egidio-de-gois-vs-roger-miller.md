@@ -2,7 +2,6 @@
 id: 5sa6wejn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-egidio-de-gois-vs-roger-miller
 title: 'Semifinal: Egidio De Gois vs. Roger Miller'
 published: null
 column_slug: event-coverage

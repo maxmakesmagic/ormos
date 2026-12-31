@@ -2,7 +2,6 @@
 id: jcygaq3e
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/3rd-4th-place-playoff-maarten-ferguson-vs-frank-van-den-hanenberg
 title: '3rd/4th-Place Playoff: Maarten Ferguson vs Frank van den Hanenberg'
 published: null
 column_slug: null

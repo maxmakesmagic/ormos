@@ -2,7 +2,6 @@
 id: 2zzxf24f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-magic-players-championship-2012-round-7-standings
 title: Magic Players Championship 2012 Round 7 Standings
 published: '2012-08-29'
 column_slug: event-coverage

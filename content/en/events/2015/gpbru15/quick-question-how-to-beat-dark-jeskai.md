@@ -2,7 +2,6 @@
 id: zzzz19tz
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/quick-question-how-to-beat-dark-jeskai
 title: 'Quick Question: How to Beat Dark Jeskai?'
 published: '2015-11-14'
 column_slug: null

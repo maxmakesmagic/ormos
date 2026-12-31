@@ -2,7 +2,6 @@
 id: dd5e26qv
 kind: article
 lang: en
-path: /en/articles/arcana/2007/05-03-rigger-xs-and-rigger-os
 title: Rigger Xs and Rigger Os
 published: '2007-05-03'
 column_slug: arcana

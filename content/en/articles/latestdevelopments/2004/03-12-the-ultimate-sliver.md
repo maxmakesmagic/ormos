@@ -2,7 +2,6 @@
 id: 331mz1fm
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/03-12-the-ultimate-sliver
 title: The Ultimate Sliver
 published: '2004-03-12'
 column_slug: latestdevelopments

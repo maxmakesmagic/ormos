@@ -2,7 +2,6 @@
 id: 89j3sx6f
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/09-18-brazil-nationals-round-final-standings
 title: Brazil Nationals Round Final Standings
 published: '2011-09-18'
 column_slug: event-coverage

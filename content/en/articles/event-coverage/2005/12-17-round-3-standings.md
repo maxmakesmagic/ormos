@@ -2,7 +2,6 @@
 id: y0npqmfr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-17-round-3-standings
 title: Round 3 Standings
 published: '2005-12-17'
 column_slug: event-coverage

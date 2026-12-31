@@ -2,7 +2,6 @@
 id: n8btxmy0
 kind: event
 lang: en
-path: /en/events/2009/hanover09/important-notice-about-prizes-at-grand-prixhanover
 title: Important Notice About Prizes at Grand Prix–Hanover
 published: '2009-03-13'
 column_slug: null

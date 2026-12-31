@@ -2,7 +2,6 @@
 id: sx40ggsq
 kind: event
 lang: en
-path: /en/events/2017/competitive-legacy-constructed-league-2017-05-26/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2017-05-26'
 column_slug: null

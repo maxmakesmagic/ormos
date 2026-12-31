@@ -2,7 +2,6 @@
 id: v8w3s988
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-04-20'
 column_slug: null

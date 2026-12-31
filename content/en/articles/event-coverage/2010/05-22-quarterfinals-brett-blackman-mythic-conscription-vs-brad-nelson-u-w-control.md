@@ -2,7 +2,6 @@
 id: zkerhkwr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-quarterfinals-brett-blackman-mythic-conscription-vs-brad-nelson-u-w-control
 title: 'Quarterfinals: Brett Blackman (Mythic Conscription) vs. Brad Nelson (U/W Control)'
 published: '2010-05-22'
 column_slug: event-coverage

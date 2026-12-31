@@ -2,7 +2,6 @@
 id: 47q0p6mf
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-super-series-championship-round-8-pairings
 title: Super Series Championship Round 8 Pairings
 published: '2000-01-01'
 column_slug: feature

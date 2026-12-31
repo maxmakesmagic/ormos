@@ -2,7 +2,6 @@
 id: fea0vbk0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/07-16-slovakian-nationals
 title: Slovakian Nationals
 published: '2009-07-16'
 column_slug: daily-deck

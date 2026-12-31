@@ -2,7 +2,6 @@
 id: bcywpb3x
 kind: article
 lang: en
-path: /en/articles/academy/2007/07-07-introduction-to-efficiency
 title: Introduction to Efficiency
 published: '2007-07-07'
 column_slug: academy

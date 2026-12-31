@@ -2,7 +2,6 @@
 id: 026et7yt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/09-16-a-token-finish
 title: A Token Finish
 published: '2008-09-16'
 column_slug: daily-deck

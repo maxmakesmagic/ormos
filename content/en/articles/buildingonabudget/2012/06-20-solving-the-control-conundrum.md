@@ -2,7 +2,6 @@
 id: bvzjavmf
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/06-20-solving-the-control-conundrum
 title: Solving the Control Conundrum
 published: '2012-06-20'
 column_slug: buildingonabudget

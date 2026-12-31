@@ -2,7 +2,6 @@
 id: yyswq8m2
 kind: event
 lang: en
-path: /en/events/2021/pauper-preliminary-2021-04-07/pauper-preliminary
 title: Pauper Preliminary
 published: '2021-04-07'
 column_slug: null

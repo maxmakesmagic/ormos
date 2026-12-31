@@ -2,7 +2,6 @@
 id: 5270r7y6
 kind: article
 lang: fr
-path: /fr/articles/latestdevelopments/2003/02-28-online-tournament-changes
 title: Online Tournament Changes
 published: '2003-02-28'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: yrvhgqnt
 kind: article
 lang: en
-path: /en/articles/wallpapers/2010/09-17-ancient-hellkite
 title: Ancient Hellkite
 published: '2010-09-17'
 column_slug: wallpapers

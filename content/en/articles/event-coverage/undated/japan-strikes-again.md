@@ -2,7 +2,6 @@
 id: 0cx647za
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/japan-strikes-again
 title: Japan Strikes Again!
 published: null
 column_slug: event-coverage

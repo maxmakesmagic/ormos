@@ -2,7 +2,6 @@
 id: xc160n5v
 kind: event
 lang: en
-path: /en/events/2006/pthon06/the-flores-file-the-field-narrows-the-noose-tightens
 title: 'The Flores File: The Field Narrows, the Noose Tightens'
 published: null
 column_slug: null

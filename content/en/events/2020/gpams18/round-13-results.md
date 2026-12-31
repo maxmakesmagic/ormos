@@ -2,7 +2,6 @@
 id: 33hb21cr
 kind: event
 lang: en
-path: /en/events/2020/gpams18/round-13-results
 title: Round 13 Results
 published: '2018-03-30'
 column_slug: null

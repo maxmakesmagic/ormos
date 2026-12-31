@@ -2,7 +2,6 @@
 id: mxbvjptz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-bob-maher-vs-thomas-andersson
 title: 'Round 11 Feature Match: Bob Maher vs. Thomas Andersson'
 published: '2000-01-01'
 column_slug: event-coverage

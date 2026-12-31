@@ -2,7 +2,6 @@
 id: c67erx3y
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/duel-decks-phyrexia-vs-the-coalition-card-set-archive-products-game-info
 title: 'DUEL DECKS: PHYREXIA VS. THE COALITION - CARD SET ARCHIVE - PRODUCTS - GAME
   INFO'
 published: null

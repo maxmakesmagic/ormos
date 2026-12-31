@@ -2,7 +2,6 @@
 id: yr2d5f4z
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/02-25-have-bear-will-punch
 title: Have Bear, Will Punch
 published: '2015-02-25'
 column_slug: limitedinformation

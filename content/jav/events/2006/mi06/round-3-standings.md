@@ -2,7 +2,6 @@
 id: 25tppehp
 kind: event
 lang: jav
-path: /jav/events/2006/mi06/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

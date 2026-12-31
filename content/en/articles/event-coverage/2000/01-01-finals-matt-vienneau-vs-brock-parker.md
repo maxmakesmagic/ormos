@@ -2,7 +2,6 @@
 id: r3vqx0mv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-matt-vienneau-vs-brock-parker
 title: 'Finals: Matt Vienneau vs. Brock Parker'
 published: '2000-01-01'
 column_slug: event-coverage

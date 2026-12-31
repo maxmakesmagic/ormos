@@ -2,7 +2,6 @@
 id: p63sx68x
 kind: event
 lang: en
-path: /en/events/2014/legacy-daily-2014-12-23/legacy-daily
 title: Legacy Daily
 published: '2014-12-23'
 column_slug: null

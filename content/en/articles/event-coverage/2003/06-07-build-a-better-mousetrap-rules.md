@@ -2,7 +2,6 @@
 id: b4g4g36m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-build-a-better-mousetrap-rules
 title: Build a Better Mousetrap Rules
 published: '2003-06-07'
 column_slug: event-coverage

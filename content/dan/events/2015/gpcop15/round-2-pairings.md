@@ -2,7 +2,6 @@
 id: seeetykr
 kind: event
 lang: dan
-path: /dan/events/2015/gpcop15/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-06-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mxm65vd3
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2006/08-19-round-9-pods
 title: Round 9 Pods
 published: '2006-08-19'
 column_slug: event-coverage

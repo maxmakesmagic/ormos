@@ -2,7 +2,6 @@
 id: ctaffg5c
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/03-19-five-color-good-stuff
 title: Five-Color Good Stuff
 published: '2010-03-19'
 column_slug: daily-deck

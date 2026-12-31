@@ -2,7 +2,6 @@
 id: 4a7gpy8w
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2014-09-07'
 column_slug: null

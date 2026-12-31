@@ -2,7 +2,6 @@
 id: 1m8kfnw7
 kind: event
 lang: de
-path: /de/events/2011/gernat11/2011-germany-national-championship-round-5-pairings
 title: 2011 Germany National Championship - Round 5 Pairings
 published: '2011-08-12'
 column_slug: null

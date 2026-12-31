@@ -2,7 +2,6 @@
 id: qrx7w6fk
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-15-sample-sealed-pool-2-building-with-david-ochoa
 title: 'SAMPLE SEALED POOL #2 - BUILDING WITH DAVID OCHOA'
 published: '2014-03-15'
 column_slug: feature

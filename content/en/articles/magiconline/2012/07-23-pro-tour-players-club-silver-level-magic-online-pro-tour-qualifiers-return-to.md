@@ -2,7 +2,6 @@
 id: 3bwmxgjc
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/07-23-pro-tour-players-club-silver-level-magic-online-pro-tour-qualifiers-return-to
 title: 'Pro Tour Players Club – Silver Level Magic Online Pro Tour Qualifiers: Return
   to Ravnica in Seattle'
 published: '2012-07-23'

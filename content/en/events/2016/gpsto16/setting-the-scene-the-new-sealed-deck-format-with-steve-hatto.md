@@ -2,7 +2,6 @@
 id: 31dwy8k0
 kind: event
 lang: en
-path: /en/events/2016/gpsto16/setting-the-scene-the-new-sealed-deck-format-with-steve-hatto
 title: Setting the Scene – The new Sealed Deck Format with Steve Hatto
 published: '2016-07-30'
 column_slug: null

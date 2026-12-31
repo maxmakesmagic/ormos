@@ -2,7 +2,6 @@
 id: x8q5j3j3
 kind: event
 lang: en
-path: /en/events/2007/usnat07/semifinals-mulligan-to-what
 title: 'Semifinals: Mulligan to What?'
 published: null
 column_slug: null

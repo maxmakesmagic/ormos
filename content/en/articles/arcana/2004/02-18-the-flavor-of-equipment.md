@@ -2,7 +2,6 @@
 id: 4aqm3vg4
 kind: article
 lang: en
-path: /en/articles/arcana/2004/02-18-the-flavor-of-equipment
 title: The flavor of equipment
 published: '2004-02-18'
 column_slug: arcana

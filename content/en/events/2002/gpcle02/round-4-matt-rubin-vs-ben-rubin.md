@@ -2,7 +2,6 @@
 id: gepjqx1d
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-4-matt-rubin-vs-ben-rubin
 title: 'Round 4: Matt Rubin vs. Ben Rubin'
 published: null
 column_slug: null

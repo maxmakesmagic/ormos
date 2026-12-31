@@ -2,7 +2,6 @@
 id: j428cmmg
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/03-26-multiplayer-from-the-masses
 title: Multiplayer from the Masses
 published: '2002-03-26'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: qhc89jd8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-utrecht-2015
 title: GRAND PRIX UTRECHT 2015
 published: null
 column_slug: event-coverage

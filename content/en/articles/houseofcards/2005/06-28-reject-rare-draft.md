@@ -2,7 +2,6 @@
 id: ke0jx3h0
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/06-28-reject-rare-draft
 title: Reject Rare Draft
 published: '2005-06-28'
 column_slug: houseofcards

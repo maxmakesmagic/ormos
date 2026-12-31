@@ -2,7 +2,6 @@
 id: a69a3hj4
 kind: article
 lang: fr
-path: /fr/articles/theplaysthething/2006/04-12-dun-toucher-habile
 title: D'un toucher habile
 published: '2006-04-12'
 column_slug: theplaysthething

@@ -2,7 +2,6 @@
 id: w4ea5ndp
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-07-11-vs-gustavo-chapela
 title: 'ラウンド11: 石田格 vs. Gustavo Chapela'
 published: '2003-08-07'
 column_slug: event-coverage

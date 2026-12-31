@@ -2,7 +2,6 @@
 id: ta86j42j
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/10-21-modern-spotlight-445317712
 title: 'Modern Spotlight #445317712'
 published: '2012-10-21'
 column_slug: magic-online-results

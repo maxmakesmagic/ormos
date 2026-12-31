@@ -2,7 +2,6 @@
 id: wgqvs7qr
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-05-03'
 column_slug: null

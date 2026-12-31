@@ -2,7 +2,6 @@
 id: 6tknjspk
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/09-27-elementalism
 title: Elementalism
 published: '2007-09-27'
 column_slug: savortheflavor

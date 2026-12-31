@@ -2,7 +2,6 @@
 id: 5ce3tfsa
 kind: event
 lang: en
-path: /en/events/2010/gpwas10/round-9-blue-pairings
 title: Round 9 Blue Pairings
 published: '2010-05-22'
 column_slug: null

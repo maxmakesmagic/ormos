@@ -2,7 +2,6 @@
 id: wxat35pa
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/07-23-australia-nationals-final-standings
 title: 'Australia Nationals: Final Standings'
 published: '2011-07-23'
 column_slug: event-coverage

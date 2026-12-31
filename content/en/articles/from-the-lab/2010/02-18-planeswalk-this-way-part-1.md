@@ -2,7 +2,6 @@
 id: 4m2nxnas
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/02-18-planeswalk-this-way-part-1
 title: Planeswalk This Way, Part 1
 published: '2010-02-18'
 column_slug: from-the-lab

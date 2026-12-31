@@ -2,7 +2,6 @@
 id: 6g56vp82
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/07-17-modern-innovations
 title: Modern Innovations
 published: '2014-07-17'
 column_slug: perilous-research

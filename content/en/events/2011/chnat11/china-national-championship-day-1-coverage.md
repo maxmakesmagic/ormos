@@ -2,7 +2,6 @@
 id: kmjhm20r
 kind: event
 lang: en
-path: /en/events/2011/chnat11/china-national-championship-day-1-coverage
 title: China National Championship Day 1 Coverage
 published: '2011-07-02'
 column_slug: null

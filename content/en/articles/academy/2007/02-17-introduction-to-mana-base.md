@@ -2,7 +2,6 @@
 id: 03q95rg4
 kind: article
 lang: en
-path: /en/articles/academy/2007/02-17-introduction-to-mana-base
 title: Introduction to Mana base
 published: '2007-02-17'
 column_slug: academy

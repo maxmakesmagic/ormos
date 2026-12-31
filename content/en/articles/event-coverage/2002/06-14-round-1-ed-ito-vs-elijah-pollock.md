@@ -2,7 +2,6 @@
 id: 95n2k2db
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-round-1-ed-ito-vs-elijah-pollock
 title: 'Round 1: Ed Ito vs. Elijah Pollock'
 published: '2002-06-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 78w084c2
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/02-13-interlude-spare-time-decks
 title: 'Interlude: Spare-Time Decks'
 published: '2006-02-13'
 column_slug: buildingonabudget

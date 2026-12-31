@@ -2,7 +2,6 @@
 id: 5k9hs27w
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-23-birthing-a-new-archetype
 title: Birthing a New Archetype
 published: '2014-01-23'
 column_slug: feature

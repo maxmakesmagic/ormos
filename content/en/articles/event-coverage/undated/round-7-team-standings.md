@@ -2,7 +2,6 @@
 id: 6q49es80
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-team-standings
 title: Round 7 Team Standings
 published: null
 column_slug: event-coverage

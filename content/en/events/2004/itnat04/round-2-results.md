@@ -2,7 +2,6 @@
 id: 89rmf01r
 kind: event
 lang: en
-path: /en/events/2004/itnat04/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

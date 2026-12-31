@@ -2,7 +2,6 @@
 id: t8y0em3a
 kind: event
 lang: en
-path: /en/events/2010/canat10/round-9-pairings
 title: Round 9 Pairings
 published: '2010-07-24'
 column_slug: null

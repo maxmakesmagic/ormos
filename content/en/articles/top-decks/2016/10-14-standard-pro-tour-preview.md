@@ -2,7 +2,6 @@
 id: c40eef4k
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/10-14-standard-pro-tour-preview
 title: Standard Pro Tour Preview
 published: '2016-10-14'
 column_slug: top-decks

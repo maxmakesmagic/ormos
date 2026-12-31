@@ -2,7 +2,6 @@
 id: ztp5rync
 kind: event
 lang: en
-path: /en/events/2017/gputr17/fact-sheet-grand-prix-utrecht-2017-fact-sheet
 title: FACT SHEET GRAND PRIX UTRECHT 2017 FACT SHEET
 published: null
 column_slug: null

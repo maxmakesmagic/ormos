@@ -2,7 +2,6 @@
 id: g629wgmc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/08-30-round-11-pairings-2
 title: Round 11 Pairings
 published: '2018-08-30'
 column_slug: event-coverage

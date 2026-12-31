@@ -2,7 +2,6 @@
 id: 9tywnbxd
 kind: event
 lang: nl
-path: /nl/events/2012/gpana12/grand-prix-anaheim-round-7-results
 title: Grand Prix Anaheim Round 7 Results
 published: '2012-05-26'
 column_slug: null

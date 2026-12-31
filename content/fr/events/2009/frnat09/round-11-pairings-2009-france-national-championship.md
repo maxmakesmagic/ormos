@@ -2,7 +2,6 @@
 id: 76vk2w8v
 kind: event
 lang: fr
-path: /fr/events/2009/frnat09/round-11-pairings-2009-france-national-championship
 title: Round 11 Pairings 2009 France National Championship
 published: '2009-07-25'
 column_slug: null

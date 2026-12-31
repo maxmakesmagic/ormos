@@ -2,7 +2,6 @@
 id: pq8yghya
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-video-preview-fantasy-pro-tour
 title: 'Video Preview: Fantasy Pro Tour'
 published: '2012-10-19'
 column_slug: feature

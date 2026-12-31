@@ -2,7 +2,6 @@
 id: 3rwfdj7g
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-30-saito-naya
 title: Saito Naya
 published: '2009-03-30'
 column_slug: feature

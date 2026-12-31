@@ -2,7 +2,6 @@
 id: agpna915
 kind: event
 lang: en
-path: /en/events/2022/sealed-grn-block-finals-2018-12-24/sealed-grn-block-finals
 title: Sealed GRN Block Finals
 published: '2018-12-24'
 column_slug: null

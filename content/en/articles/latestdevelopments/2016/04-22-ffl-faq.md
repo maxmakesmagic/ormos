@@ -2,7 +2,6 @@
 id: sprthbfs
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/04-22-ffl-faq
 title: FFL FAQ
 published: '2016-04-22'
 column_slug: latestdevelopments

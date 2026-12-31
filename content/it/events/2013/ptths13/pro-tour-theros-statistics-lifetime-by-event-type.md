@@ -2,7 +2,6 @@
 id: p180rp96
 kind: event
 lang: it
-path: /it/events/2013/ptths13/pro-tour-theros-statistics-lifetime-by-event-type
 title: 'Pro Tour Theros Statistics: Lifetime by Event Type'
 published: null
 column_slug: null

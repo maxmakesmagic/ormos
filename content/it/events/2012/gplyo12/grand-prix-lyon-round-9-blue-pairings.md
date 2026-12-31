@@ -2,7 +2,6 @@
 id: g8bsve5m
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-9-blue-pairings
 title: Grand Prix Lyon Round 9 Blue Pairings
 published: '2012-11-03'
 column_slug: null

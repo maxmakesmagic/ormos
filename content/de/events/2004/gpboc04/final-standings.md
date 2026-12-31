@@ -2,7 +2,6 @@
 id: 7ycdpbx0
 kind: event
 lang: de
-path: /de/events/2004/gpboc04/final-standings
 title: Final Standings
 published: null
 column_slug: null

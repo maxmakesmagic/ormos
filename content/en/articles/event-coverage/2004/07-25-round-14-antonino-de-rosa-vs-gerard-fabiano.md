@@ -2,7 +2,6 @@
 id: rn1aas6c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-25-round-14-antonino-de-rosa-vs-gerard-fabiano
 title: 'Round 14: Antonino De Rosa vs. Gerard Fabiano'
 published: '2004-07-25'
 column_slug: event-coverage

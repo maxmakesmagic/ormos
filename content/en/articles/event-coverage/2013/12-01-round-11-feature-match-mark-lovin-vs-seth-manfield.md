@@ -2,7 +2,6 @@
 id: 453s71fm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-round-11-feature-match-mark-lovin-vs-seth-manfield
 title: Round 11 Feature Match - Mark Lovin vs. Seth Manfield
 published: '2013-12-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e4qk7hyf
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/06-27-insert-fun-pun-fun-here
 title: Insert Fun Pun Fun Here
 published: '2013-06-27'
 column_slug: command-tower

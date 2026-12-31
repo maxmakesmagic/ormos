@@ -2,7 +2,6 @@
 id: pge4h3p1
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/08-22-round-11-standings
 title: Round 11 Standings
 published: '2003-08-22'
 column_slug: event-coverage

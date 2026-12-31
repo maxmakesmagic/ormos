@@ -2,7 +2,6 @@
 id: 3fzqm2mm
 kind: event
 lang: sna
-path: /sna/events/2003/natjp03/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

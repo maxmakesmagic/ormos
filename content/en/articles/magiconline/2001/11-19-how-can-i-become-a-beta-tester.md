@@ -2,7 +2,6 @@
 id: t0bk6ct2
 kind: article
 lang: en
-path: /en/articles/magiconline/2001/11-19-how-can-i-become-a-beta-tester
 title: How can I become a beta tester?
 published: '2001-11-19'
 column_slug: magiconline

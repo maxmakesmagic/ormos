@@ -2,7 +2,6 @@
 id: 51qb15nn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/08-02-ice-guys-finish-first
 title: Ice Guys Finish First
 published: '2004-08-02'
 column_slug: makingmagic

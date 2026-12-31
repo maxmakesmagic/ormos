@@ -2,7 +2,6 @@
 id: 3vee7apq
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/06-21-round-14-results
 title: ROUND 14 RESULTS
 published: '2015-06-21'
 column_slug: event-coverage

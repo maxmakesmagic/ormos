@@ -2,7 +2,6 @@
 id: a0b5c528
 kind: article
 lang: en
-path: /en/articles/duelist-features/1996/13-the-impact-of-alliances
 title: The Impact of Alliances
 published: '1996'
 column_slug: duelist-features

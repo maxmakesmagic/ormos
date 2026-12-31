@@ -2,7 +2,6 @@
 id: bpdbqtw7
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/09-13-round-4-pairings
 title: Round 4 Pairings
 published: '2003-09-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tmy6rwm8
 kind: article
 lang: en
-path: /en/articles/arcana/2010/07-08-magic-2011-intro-pack-decklists-2
 title: Magic 2011 Intro Pack Decklists
 published: '2010-07-08'
 column_slug: arcana

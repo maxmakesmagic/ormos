@@ -2,7 +2,6 @@
 id: z2estk2z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-19-day-1-highlights-of-grand-prix-toronto-2018-teams
 title: Day 1 Highlights of Grand Prix Toronto 2018 (Teams)
 published: '2018-05-19'
 column_slug: event-coverage

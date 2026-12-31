@@ -2,7 +2,6 @@
 id: yvr2b0t8
 kind: deck
 lang: en
-path: /en/decks/2018-us-nationals-top-8-decklists-yvr2b0t8
 title: 2018 US Nationals Top 8 Decklists
 published: 2018-07-01
 event_code: null

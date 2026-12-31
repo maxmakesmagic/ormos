@@ -2,7 +2,6 @@
 id: 3325mhz7
 kind: event
 lang: en
-path: /en/events/2016/legacy-champs-2016-07-25/legacy-champs
 title: Legacy Champs
 published: '2016-07-25'
 column_slug: null

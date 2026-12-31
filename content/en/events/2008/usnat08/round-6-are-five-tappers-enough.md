@@ -2,7 +2,6 @@
 id: mbzxnhgs
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-6-are-five-tappers-enough
 title: 'Round 6: Are Five Tappers Enough?'
 published: null
 column_slug: null

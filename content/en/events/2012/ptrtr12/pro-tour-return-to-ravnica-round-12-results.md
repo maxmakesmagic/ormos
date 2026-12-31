@@ -2,7 +2,6 @@
 id: xyvw0tmt
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/pro-tour-return-to-ravnica-round-12-results
 title: Pro Tour Return to Ravnica Round 12 Results
 published: '2012-10-20'
 column_slug: null

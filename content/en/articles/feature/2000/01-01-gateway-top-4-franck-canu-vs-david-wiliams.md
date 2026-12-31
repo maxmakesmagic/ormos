@@ -2,7 +2,6 @@
 id: 4f8220hz
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-gateway-top-4-franck-canu-vs-david-wiliams
 title: 'Gateway Top 4: Franck Canu vs. David Wiliams'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: b44wwncr
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-25-grand-prix-quebec-city-winning-decklist
 title: Grand Prix Quebec City Winning Decklist
 published: '2013-02-25'
 column_slug: feature

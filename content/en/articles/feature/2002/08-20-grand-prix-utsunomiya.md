@@ -2,7 +2,6 @@
 id: 95eqc1xz
 kind: article
 lang: en
-path: /en/articles/feature/2002/08-20-grand-prix-utsunomiya
 title: Grand Prix - Utsunomiya
 published: '2002-08-20'
 column_slug: feature

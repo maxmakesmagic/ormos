@@ -2,7 +2,6 @@
 id: 9jkn4wmv
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/blue-round-7-results
 title: BLUE ROUND 7 RESULTS
 published: '2015-05-30'
 column_slug: null

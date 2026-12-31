@@ -2,7 +2,6 @@
 id: c8n762ap
 kind: event
 lang: en
-path: /en/events/2019/modern-mcq-2019-07-29/modern-mcq
 title: Modern MCQ
 published: '2019-07-29'
 column_slug: null

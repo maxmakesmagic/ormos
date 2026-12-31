@@ -2,7 +2,6 @@
 id: v6x4qcwp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mythic-championship-iv-invitations
 title: Mythic Championship IV Invitations
 published: null
 column_slug: event-coverage

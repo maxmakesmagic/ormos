@@ -2,7 +2,6 @@
 id: 89cfr8j3
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-24-mtgrelaunch-webcomics-home
 title: mtgrelaunch_webcomics_home
 published: '2008-07-24'
 column_slug: feature

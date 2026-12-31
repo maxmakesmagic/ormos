@@ -2,7 +2,6 @@
 id: 83re3nb0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-11-2008-worlds-round-4-is-that-in-the-format
 title: '2008 Worlds Round 4: “Is That in the Format?”'
 published: '2008-12-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 07kt1azy
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-3-feature-match-david-humpherys-vs-jens-thoren
 title: 'Round 3 Feature Match: David Humpherys vs. Jens Thoren'
 published: null
 column_slug: null

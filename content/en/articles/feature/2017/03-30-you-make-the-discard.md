@@ -2,7 +2,6 @@
 id: 6y6ggzmp
 kind: article
 lang: en
-path: /en/articles/feature/2017/03-30-you-make-the-discard
 title: You Make the Discard
 published: '2017-03-30'
 column_slug: feature

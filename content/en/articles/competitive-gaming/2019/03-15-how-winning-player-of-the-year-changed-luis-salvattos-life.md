@@ -2,7 +2,6 @@
 id: ht675xn6
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/03-15-how-winning-player-of-the-year-changed-luis-salvattos-life
 title: How Winning Player of the Year Changed Luis Salvatto's Life
 published: '2019-03-15'
 column_slug: competitive-gaming

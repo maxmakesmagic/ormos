@@ -2,7 +2,6 @@
 id: t97sqe7y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-16-round-1-results
 title: Round 1 Results
 published: '2005-07-16'
 column_slug: event-coverage

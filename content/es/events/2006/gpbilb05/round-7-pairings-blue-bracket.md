@@ -2,7 +2,6 @@
 id: rp7qnaay
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-7-pairings-blue-bracket
 title: Round 7 Pairings (Blue Bracket)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vethcm0h
 kind: event
 lang: ind
-path: /ind/events/2015/gpbej15/round-7-results
 title: Round 7 Results
 published: '2015-10-24'
 column_slug: null

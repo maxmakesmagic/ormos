@@ -2,7 +2,6 @@
 id: ay85t7x0
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/11-14-drakes-and-dragons-wurms-and-worms
 title: Drakes and Dragons, Wurms and Worms
 published: '2007-11-14'
 column_slug: savortheflavor

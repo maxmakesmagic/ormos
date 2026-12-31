@@ -2,7 +2,6 @@
 id: hxb9hz3p
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-28-shadowing-legacy
 title: Shadowing Legacy
 published: '2013-11-28'
 column_slug: feature

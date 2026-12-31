@@ -2,7 +2,6 @@
 id: rmdye1y7
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/09-19-classic-challenge-160415810
 title: 'Classic Challenge #160415810'
 published: '2010-09-19'
 column_slug: magic-online-results

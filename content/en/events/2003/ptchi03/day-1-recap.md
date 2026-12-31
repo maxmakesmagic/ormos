@@ -2,7 +2,6 @@
 id: 4da46zkw
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/day-1-recap
 title: Day 1 Recap
 published: null
 column_slug: null

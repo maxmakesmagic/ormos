@@ -2,7 +2,6 @@
 id: d49ebd2w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-01-china-national-championship-round-9-results
 title: China National Championship Round 9 Results
 published: '2011-07-01'
 column_slug: event-coverage

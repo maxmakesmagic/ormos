@@ -2,7 +2,6 @@
 id: x3z6svvq
 kind: event
 lang: en
-path: /en/events/2005/usnat05/feature-jss-wrap-up
 title: 'Feature: JSS Wrap-Up'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rjz5gwc1
 kind: event
 lang: en
-path: /en/events/2005/mi05/auction-of-the-people-decklists
 title: Auction of the People Decklists
 published: null
 column_slug: null

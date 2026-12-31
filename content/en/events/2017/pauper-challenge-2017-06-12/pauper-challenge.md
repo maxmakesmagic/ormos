@@ -2,7 +2,6 @@
 id: 98411sna
 kind: event
 lang: en
-path: /en/events/2017/pauper-challenge-2017-06-12/pauper-challenge
 title: Pauper Challenge
 published: '2017-06-12'
 column_slug: null

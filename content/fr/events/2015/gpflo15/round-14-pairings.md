@@ -2,7 +2,6 @@
 id: 2srzev3v
 kind: event
 lang: fr
-path: /fr/events/2015/gpflo15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-05-17'
 column_slug: null

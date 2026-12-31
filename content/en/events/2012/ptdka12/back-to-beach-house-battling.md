@@ -2,7 +2,6 @@
 id: pbxc0hj3
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/back-to-beach-house-battling
 title: Back to Beach House Battling
 published: '2012-02-10'
 column_slug: null

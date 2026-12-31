@@ -2,7 +2,6 @@
 id: r6n07j86
 kind: event
 lang: sna
-path: /sna/events/2015/gpshi15/round-7-blue-pairings
 title: ROUND 7 BLUE PAIRINGS
 published: '2015-01-10'
 column_slug: null

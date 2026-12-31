@@ -2,7 +2,6 @@
 id: s4xx0s83
 kind: event
 lang: en
-path: /en/events/2012/gpmla12/grand-prix-manila-round-14-pairings
 title: Grand Prix Manila Round 14 Pairings
 published: '2012-06-17'
 column_slug: null

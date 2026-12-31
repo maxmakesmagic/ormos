@@ -2,7 +2,6 @@
 id: dz00bzs8
 kind: article
 lang: en
-path: /en/articles/feature/2007/04-12-canada-regional-championships-2009
 title: Canada Regional Championships 2009
 published: '2007-04-12'
 column_slug: feature

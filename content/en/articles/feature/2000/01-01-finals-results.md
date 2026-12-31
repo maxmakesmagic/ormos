@@ -2,7 +2,6 @@
 id: 08144w8j
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-finals-results
 title: Finals Results
 published: '2000-01-01'
 column_slug: feature

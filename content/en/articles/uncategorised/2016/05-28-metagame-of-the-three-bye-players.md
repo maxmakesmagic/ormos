@@ -2,7 +2,6 @@
 id: ng4gv53j
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/05-28-metagame-of-the-three-bye-players
 title: Metagame of the Three-Bye Players
 published: '2016-05-28'
 column_slug: uncategorised

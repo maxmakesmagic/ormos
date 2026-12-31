@@ -2,7 +2,6 @@
 id: 23fgf00x
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/pro-tour-kyoto-video-deck-tech-blightning-beatdown-with-mark-herberholz
 title: 'Pro Tour-Kyoto Video Deck Tech: Blightning Beatdown with Mark Herberholz'
 published: '2009-02-27'
 column_slug: null

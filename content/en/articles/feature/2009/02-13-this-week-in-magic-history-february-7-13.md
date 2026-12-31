@@ -2,7 +2,6 @@
 id: 34qr5drn
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-13-this-week-in-magic-history-february-7-13
 title: 'This Week in Magic History: February 7-13'
 published: '2009-02-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: n21gcbmg
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/07-27-championship-weekend-to-championship-weekend-france-to-u-s
 title: 'Championship Weekend to Championship Weekend: France to U.S.'
 published: '2006-07-27'
 column_slug: swimmingwithsharks

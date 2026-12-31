@@ -2,7 +2,6 @@
 id: j7x15cat
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-23-day-1-blog-archive-2
 title: Day 1 Blog Archive
 published: '2006-07-23'
 column_slug: event-coverage

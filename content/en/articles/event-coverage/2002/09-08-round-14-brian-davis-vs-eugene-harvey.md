@@ -2,7 +2,6 @@
 id: ckfd9t1s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-round-14-brian-davis-vs-eugene-harvey
 title: 'Round 14: Brian Davis vs. Eugene Harvey'
 published: '2002-09-08'
 column_slug: event-coverage

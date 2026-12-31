@@ -2,7 +2,6 @@
 id: n8ps4z24
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/09-28-round-1-results
 title: Round 1 Results
 published: '2002-09-28'
 column_slug: event-coverage

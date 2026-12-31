@@ -2,7 +2,6 @@
 id: w6bgb7qh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-20-video-draft-tech-luis-scott-vargas
 title: 'Video Draft Tech: Luis Scott-Vargas'
 published: '2010-02-20'
 column_slug: event-coverage

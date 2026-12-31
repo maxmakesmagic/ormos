@@ -2,7 +2,6 @@
 id: 1t3w6zg9
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/02-27-grand-prixmadrid-round-9-green-standings
 title: 'Grand Prix–Madrid: Round 9 Green Standings'
 published: '2010-02-27'
 column_slug: event-coverage

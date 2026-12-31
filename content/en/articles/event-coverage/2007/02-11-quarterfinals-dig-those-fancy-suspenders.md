@@ -2,7 +2,6 @@
 id: 59bzyrwy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-11-quarterfinals-dig-those-fancy-suspenders
 title: 'Quarterfinals: Dig Those Fancy Suspenders'
 published: '2007-02-11'
 column_slug: event-coverage

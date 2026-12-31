@@ -2,7 +2,6 @@
 id: 1knxbps6
 kind: article
 lang: en
-path: /en/articles/feature/2016/11-16-pro-tour-team-series-soft-launch-opens
 title: Pro Tour Team Series Soft Launch Opens
 published: '2016-11-16'
 column_slug: feature

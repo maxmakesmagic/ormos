@@ -2,7 +2,6 @@
 id: 5vk2q3en
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/standings-round-12
 title: Standings Round 12
 published: '2008-11-21'
 column_slug: null

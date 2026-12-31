@@ -2,7 +2,6 @@
 id: a0j50ywq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/07-26-combat-bluffing-fundamentals
 title: Combat Bluffing Fundamentals
 published: '2011-07-26'
 column_slug: limitedinformation

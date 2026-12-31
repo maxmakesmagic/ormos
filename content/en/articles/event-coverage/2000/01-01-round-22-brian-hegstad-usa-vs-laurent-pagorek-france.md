@@ -2,7 +2,6 @@
 id: 7217f1y0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-22-brian-hegstad-usa-vs-laurent-pagorek-france
 title: 'Round 22: Brian Hegstad (USA) vs. Laurent Pagorek (France)'
 published: '2000-01-01'
 column_slug: event-coverage

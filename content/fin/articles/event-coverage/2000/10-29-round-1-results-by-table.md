@@ -2,7 +2,6 @@
 id: gws0688n
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-1-results-by-table
 title: Round 1 Results (By Table)
 published: '2000-10-29'
 column_slug: event-coverage

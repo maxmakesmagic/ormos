@@ -2,7 +2,6 @@
 id: 6enbw85q
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/04-14-the-mother-of-all-dragons
 title: The Mother of All Dragons
 published: '2009-04-14'
 column_slug: seriousfun

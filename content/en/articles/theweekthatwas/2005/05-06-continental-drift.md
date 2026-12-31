@@ -2,7 +2,6 @@
 id: eyvztywp
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/05-06-continental-drift
 title: Continental Drift
 published: '2005-05-06'
 column_slug: theweekthatwas

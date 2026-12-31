@@ -2,7 +2,6 @@
 id: fqz2n7ct
 kind: article
 lang: en
-path: /en/articles/level-one/2015/04-27-an-introduction-to-the-popular-constructed-formats
 title: An Introduction to the Popular Constructed Formats
 published: '2015-04-27'
 column_slug: level-one

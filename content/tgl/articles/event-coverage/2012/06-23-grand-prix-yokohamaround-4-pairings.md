@@ -2,7 +2,6 @@
 id: strtkhw0
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2012/06-23-grand-prix-yokohamaround-4-pairings
 title: Grand Prix YokohamaRound 4 Pairings
 published: '2012-06-23'
 column_slug: event-coverage

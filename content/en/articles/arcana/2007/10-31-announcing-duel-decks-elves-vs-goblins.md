@@ -2,7 +2,6 @@
 id: rapkddt8
 kind: article
 lang: en
-path: /en/articles/arcana/2007/10-31-announcing-duel-decks-elves-vs-goblins
 title: 'Announcing Duel Decks: Elves vs. Goblins'
 published: '2007-10-31'
 column_slug: arcana

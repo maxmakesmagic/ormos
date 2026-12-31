@@ -2,7 +2,6 @@
 id: q90cx8z5
 kind: event
 lang: it
-path: /it/events/2014/ptktk/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2014-10-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rf6f8ewj
 kind: article
 lang: en
-path: /en/articles/decks/2015/05-08-enlightened-mastery
 title: Enlightened Mastery
 published: '2015-05-08'
 column_slug: decks

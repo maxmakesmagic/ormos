@@ -2,7 +2,6 @@
 id: z2dr0ykp
 kind: event
 lang: en
-path: /en/events/2002/worlds02/2002-world-championships-standard-decks-g-m
 title: 2002 World Championships Standard Decks (G-M)
 published: null
 column_slug: null

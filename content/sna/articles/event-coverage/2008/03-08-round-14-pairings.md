@@ -2,7 +2,6 @@
 id: 8dfw5859
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/03-08-round-14-pairings
 title: Round 14 Pairings
 published: '2008-03-08'
 column_slug: event-coverage

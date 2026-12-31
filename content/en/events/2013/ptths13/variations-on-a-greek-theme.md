@@ -2,7 +2,6 @@
 id: 4pvtznqc
 kind: event
 lang: en
-path: /en/events/2013/ptths13/variations-on-a-greek-theme
 title: Variations on a Greek Theme
 published: '2013-10-12'
 column_slug: null

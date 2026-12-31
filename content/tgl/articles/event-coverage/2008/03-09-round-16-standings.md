@@ -2,7 +2,6 @@
 id: pzyjs6sn
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-09-round-16-standings
 title: Round 16 Standings
 published: '2008-03-09'
 column_slug: event-coverage

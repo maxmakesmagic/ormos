@@ -2,7 +2,6 @@
 id: 4k67etdh
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-south-carolina
 title: '2004 Champs: South Carolina'
 published: null
 column_slug: null

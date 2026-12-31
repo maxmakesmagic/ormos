@@ -2,7 +2,6 @@
 id: aybnkpx5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-12-round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-09-12'
 column_slug: event-coverage

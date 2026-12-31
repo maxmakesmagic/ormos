@@ -2,7 +2,6 @@
 id: dx72j6db
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-feature-match-round-4-brain-davis-vs-zev-gurwitz
 title: Feature Match Round 4 - Brain Davis vs. Zev Gurwitz
 published: '2002-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tqhh48mk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/09-14-zendikar-rising-stars
 title: Zendikar Rising Stars
 published: '2020-09-14'
 column_slug: makingmagic

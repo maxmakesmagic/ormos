@@ -2,7 +2,6 @@
 id: f941fhev
 kind: deck
 lang: en
-path: /en/decks/18-20-point-standard-decklists-f941fhev
 title: 18-20 Point Standard Decklists
 published: 2017-05-14
 event_code: null

@@ -2,7 +2,6 @@
 id: pdq3rsfe
 kind: event
 lang: it
-path: /it/events/2016/gpcos16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-06-06'
 column_slug: null

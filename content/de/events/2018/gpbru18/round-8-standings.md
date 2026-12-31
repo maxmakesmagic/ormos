@@ -2,7 +2,6 @@
 id: nk02d0ja
 kind: event
 lang: de
-path: /de/events/2018/gpbru18/round-8-standings
 title: Round 8 Standings
 published: '2018-08-10'
 column_slug: null

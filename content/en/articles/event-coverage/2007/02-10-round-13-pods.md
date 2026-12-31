@@ -2,7 +2,6 @@
 id: qmzh0nr7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-round-13-pods
 title: Round 13 Pods
 published: '2007-02-10'
 column_slug: event-coverage

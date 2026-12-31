@@ -2,7 +2,6 @@
 id: 5fdxqq6y
 kind: event
 lang: en
-path: /en/events/2009/gptam09/grand-prix-tampa-2009-round-13-pairings
 title: 'Grand Prix Tampa 2009: Round 13 Pairings'
 published: '2009-10-25'
 column_slug: null

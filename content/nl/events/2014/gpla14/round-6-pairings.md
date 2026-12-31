@@ -2,7 +2,6 @@
 id: fkcnmc93
 kind: event
 lang: nl
-path: /nl/events/2014/gpla14/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2014-10-18'
 column_slug: null

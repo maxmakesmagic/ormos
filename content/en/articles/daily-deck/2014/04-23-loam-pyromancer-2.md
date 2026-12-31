@@ -2,7 +2,6 @@
 id: mf09de34
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/04-23-loam-pyromancer-2
 title: Loam Pyromancer
 published: '2014-04-23'
 column_slug: daily-deck

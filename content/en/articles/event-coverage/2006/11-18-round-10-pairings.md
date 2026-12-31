@@ -2,7 +2,6 @@
 id: x7ztqrkd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-18-round-10-pairings
 title: Round 10 Pairings
 published: '2006-11-18'
 column_slug: event-coverage

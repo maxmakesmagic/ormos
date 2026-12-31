@@ -2,7 +2,6 @@
 id: ysh45h88
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/03-15-the-continuing-story-of-prime-speaker-zegana
 title: The Continuing Story of Prime Speaker Zegana
 published: '2013-03-15'
 column_slug: daily-deck

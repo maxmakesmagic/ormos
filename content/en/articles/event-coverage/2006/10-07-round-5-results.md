@@ -2,7 +2,6 @@
 id: at6yjtnz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-07-round-5-results
 title: Round 5 Results
 published: '2006-10-07'
 column_slug: event-coverage

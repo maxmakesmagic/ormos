@@ -2,7 +2,6 @@
 id: kmpkytd5
 kind: event
 lang: it
-path: /it/events/2003/natfra03/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

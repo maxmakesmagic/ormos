@@ -2,7 +2,6 @@
 id: t3xtnjn9
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-07-18'
 column_slug: null

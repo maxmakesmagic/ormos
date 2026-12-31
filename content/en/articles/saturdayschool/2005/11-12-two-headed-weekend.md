@@ -2,7 +2,6 @@
 id: q1r5yh0m
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/11-12-two-headed-weekend
 title: Two-Headed Weekend
 published: '2005-11-12'
 column_slug: saturdayschool

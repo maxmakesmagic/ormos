@@ -2,7 +2,6 @@
 id: 6pcq0rra
 kind: event
 lang: it
-path: /it/events/2009/itnat09/round-2-results-2009-italy-national-championship
 title: Round 2 Results 2009 Italy National Championship
 published: '2009-07-17'
 column_slug: null

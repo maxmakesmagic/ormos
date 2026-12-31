@@ -2,7 +2,6 @@
 id: wcw2vthc
 kind: deck
 lang: en
-path: /en/decks/9-0-decklists-wcw2vthc
 title: 9-0 Decklists
 published: 2015-03-07
 event_code: null

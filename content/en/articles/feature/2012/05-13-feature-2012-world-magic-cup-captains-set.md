@@ -2,7 +2,6 @@
 id: 0z5wz52j
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-13-feature-2012-world-magic-cup-captains-set
 title: 'Feature: 2012 World Magic Cup Captains Set!'
 published: '2012-05-13'
 column_slug: feature

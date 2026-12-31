@@ -2,7 +2,6 @@
 id: 7nqb3x07
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-13-bram-snepvangers-vs-chris-benafel
 title: 'Round 13: Bram Snepvangers vs. Chris Benafel'
 published: null
 column_slug: null

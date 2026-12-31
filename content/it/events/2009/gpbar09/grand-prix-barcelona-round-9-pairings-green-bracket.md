@@ -2,7 +2,6 @@
 id: 11t10835
 kind: event
 lang: it
-path: /it/events/2009/gpbar09/grand-prix-barcelona-round-9-pairings-green-bracket
 title: 'Grand-Prix Barcelona: Round 9 Pairings (Green Bracket)'
 published: '2009-05-23'
 column_slug: null

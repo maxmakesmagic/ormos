@@ -2,7 +2,6 @@
 id: cfkm4tn1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/09-16-grand-prix-moscow-round-10-results
 title: Grand Prix Moscow Round 10 Results
 published: '2012-09-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gvpgrves
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/02-12-standard-premier-206437811
 title: 'Standard Premier #206437811'
 published: '2011-02-12'
 column_slug: magic-online-results

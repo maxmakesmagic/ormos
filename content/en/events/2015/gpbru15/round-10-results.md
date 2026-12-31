@@ -2,7 +2,6 @@
 id: hjz4qqq5
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-11-15'
 column_slug: null

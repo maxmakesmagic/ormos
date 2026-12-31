@@ -2,7 +2,6 @@
 id: 418texe5
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/12-24-magic-online-announcements-december-24-2019
 title: Magic Online Announcements, December 24, 2019
 published: '2019-12-24'
 column_slug: magiconline

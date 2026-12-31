@@ -2,7 +2,6 @@
 id: 7bq2jb1s
 kind: article
 lang: en
-path: /en/articles/arcana/2003/10-14-the-dawn-of-sanctioned-magic
 title: The Dawn of Sanctioned Magic
 published: '2003-10-14'
 column_slug: arcana

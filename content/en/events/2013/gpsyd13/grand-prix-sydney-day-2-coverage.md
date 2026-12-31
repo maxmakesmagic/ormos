@@ -2,7 +2,6 @@
 id: 75wd7jf1
 kind: event
 lang: en
-path: /en/events/2013/gpsyd13/grand-prix-sydney-day-2-coverage
 title: Grand Prix Sydney Day 2 Coverage
 published: '2013-01-20'
 column_slug: null

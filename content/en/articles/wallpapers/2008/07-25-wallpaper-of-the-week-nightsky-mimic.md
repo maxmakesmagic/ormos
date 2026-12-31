@@ -2,7 +2,6 @@
 id: daf0zhra
 kind: article
 lang: en
-path: /en/articles/wallpapers/2008/07-25-wallpaper-of-the-week-nightsky-mimic
 title: 'Wallpaper of the Week: Nightsky Mimic'
 published: '2008-07-25'
 column_slug: wallpapers

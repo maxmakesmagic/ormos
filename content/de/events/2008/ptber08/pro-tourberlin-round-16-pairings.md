@@ -2,7 +2,6 @@
 id: m6rhhj8e
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-round-16-pairings
 title: Pro Tour–Berlin Round 16 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xf3w4q8z
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/05-12-in-my-day
 title: In My Day…
 published: '2014-05-12'
 column_slug: makingmagic

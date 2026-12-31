@@ -2,7 +2,6 @@
 id: 5xkevfkf
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-8-standings
 title: Round 8 Standings
 published: '2018-06-29'
 column_slug: null

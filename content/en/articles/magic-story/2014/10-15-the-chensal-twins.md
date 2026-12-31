@@ -2,7 +2,6 @@
 id: zqwcx275
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/10-15-the-chensal-twins
 title: The Chensal Twins
 published: '2014-10-15'
 column_slug: magic-story

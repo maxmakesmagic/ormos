@@ -2,7 +2,6 @@
 id: t0be1xnr
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/05-23-building-flavorfully-with-amonkhet
 title: Building Flavorfully with Amonkhet
 published: '2017-05-23'
 column_slug: how-to-build

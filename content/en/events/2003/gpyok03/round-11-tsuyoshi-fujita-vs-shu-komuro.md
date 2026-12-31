@@ -2,7 +2,6 @@
 id: n1qq4790
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/round-11-tsuyoshi-fujita-vs-shu-komuro
 title: 'Round 11: Tsuyoshi Fujita vs. Shu Komuro'
 published: null
 column_slug: null

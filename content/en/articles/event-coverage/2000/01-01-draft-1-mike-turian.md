@@ -2,7 +2,6 @@
 id: 8kp88z3j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-mike-turian
 title: 'Draft 1: Mike Turian'
 published: '2000-01-01'
 column_slug: event-coverage

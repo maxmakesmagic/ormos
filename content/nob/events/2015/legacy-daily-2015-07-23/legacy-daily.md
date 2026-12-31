@@ -2,7 +2,6 @@
 id: p6cawmpf
 kind: event
 lang: nob
-path: /nob/events/2015/legacy-daily-2015-07-23/legacy-daily
 title: Legacy Daily
 published: '2015-07-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4n6eeg0h
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/group-1-round-4-standings
 title: GROUP 1, ROUND 4 STANDINGS
 published: '2014-12-13'
 column_slug: null

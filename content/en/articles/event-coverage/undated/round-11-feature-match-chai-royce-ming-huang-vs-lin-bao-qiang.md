@@ -2,7 +2,6 @@
 id: 83rvtvqc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-feature-match-chai-royce-ming-huang-vs-lin-bao-qiang
 title: 'Round 11 Feature Match: Chai, Royce Ming Huang vs. Lin, Bao Qiang'
 published: null
 column_slug: event-coverage

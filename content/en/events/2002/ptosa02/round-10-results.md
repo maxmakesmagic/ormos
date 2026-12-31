@@ -2,7 +2,6 @@
 id: fyx77dw5
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: eja3ng7h
 kind: event
 lang: pt
-path: /pt/events/2011/branat11/brazil-nationals-round-7-standings
 title: Brazil Nationals Round 7 Standings
 published: '2011-09-17'
 column_slug: null

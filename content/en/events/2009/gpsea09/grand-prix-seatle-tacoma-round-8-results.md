@@ -2,7 +2,6 @@
 id: np7ynvxd
 kind: event
 lang: en
-path: /en/events/2009/gpsea09/grand-prix-seatle-tacoma-round-8-results
 title: 'Grand-Prix Seatle-Tacoma: Round 8 Results'
 published: '2009-05-30'
 column_slug: null

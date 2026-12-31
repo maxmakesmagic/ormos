@@ -2,7 +2,6 @@
 id: 06gcrxb5
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/07-11-spirit-flames-of-kannushi-and-garami
 title: 'Spirit Flames: Of Kannushi and Garami'
 published: '2005-07-11'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: jp3r61yj
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/10-16-seeing-red-again
 title: Seeing Red Again
 published: '2014-10-16'
 column_slug: command-tower

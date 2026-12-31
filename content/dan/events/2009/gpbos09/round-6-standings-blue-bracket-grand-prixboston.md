@@ -2,7 +2,6 @@
 id: jwmzz76p
 kind: event
 lang: dan
-path: /dan/events/2009/gpbos09/round-6-standings-blue-bracket-grand-prixboston
 title: Round 6 Standings - Blue Bracket - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

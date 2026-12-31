@@ -2,7 +2,6 @@
 id: rh4z10fs
 kind: event
 lang: de
-path: /de/events/2015/gpqc15/round-4-pairings
 title: Round 4 Pairings
 published: '2015-10-24'
 column_slug: null

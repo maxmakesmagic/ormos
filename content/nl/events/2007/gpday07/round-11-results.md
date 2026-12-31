@@ -2,7 +2,6 @@
 id: rnmb1zw2
 kind: event
 lang: nl
-path: /nl/events/2007/gpday07/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dk0k7bcn
 kind: event
 lang: en
-path: /en/events/2014/ptm15/quarterfinals-william-jensen-vs-pierre-mondon
 title: 'QUARTERFINALS: WILLIAM JENSEN VS. PIERRE MONDON'
 published: '2014-08-03'
 column_slug: null

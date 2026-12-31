@@ -2,7 +2,6 @@
 id: epmrvrj8
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2004/09-23-champions-and-near-champions
 title: Champions and Near-Champions
 published: '2004-09-23'
 column_slug: theweekthatwas

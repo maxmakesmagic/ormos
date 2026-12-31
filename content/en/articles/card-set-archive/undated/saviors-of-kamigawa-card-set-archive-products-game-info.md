@@ -2,7 +2,6 @@
 id: 2sfq84f5
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/saviors-of-kamigawa-card-set-archive-products-game-info
 title: SAVIORS OF KAMIGAWA - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

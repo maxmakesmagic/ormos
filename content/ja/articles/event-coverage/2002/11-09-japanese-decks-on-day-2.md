@@ -2,7 +2,6 @@
 id: 0f31yzx0
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-09-japanese-decks-on-day-2
 title: Japanese Decks on Day 2
 published: '2002-11-09'
 column_slug: event-coverage

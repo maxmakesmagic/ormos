@@ -2,7 +2,6 @@
 id: hczrv3c5
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-2-results-by-table
 title: Round 2 Results (By Table)
 published: '2000-10-29'
 column_slug: event-coverage

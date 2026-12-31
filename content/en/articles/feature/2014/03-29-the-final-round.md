@@ -2,7 +2,6 @@
 id: 2vsb0q37
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-29-the-final-round
 title: THE FINAL ROUND
 published: '2014-03-29'
 column_slug: feature

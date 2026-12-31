@@ -2,7 +2,6 @@
 id: b425bast
 kind: event
 lang: jav
-path: /jav/events/2004/ptkob04/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 71a66mf0
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-19-mike-long
 title: Mike Long
 published: '2013-09-19'
 column_slug: feature

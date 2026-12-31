@@ -2,7 +2,6 @@
 id: ddmfe6nv
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/10-19-meet-the-pro-tour-kaladesh-9th16th-finishers
 title: Meet the Pro Tour Kaladesh 9th–16th Finishers
 published: '2016-10-19'
 column_slug: organized-play

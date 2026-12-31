@@ -2,7 +2,6 @@
 id: me9an3es
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-25-finals-ben-seck-vs-tristan-gall
 title: 'Finals: Ben Seck vs. Tristan Gall'
 published: '2002-11-25'
 column_slug: event-coverage

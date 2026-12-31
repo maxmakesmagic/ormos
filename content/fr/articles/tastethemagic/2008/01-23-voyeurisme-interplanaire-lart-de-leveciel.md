@@ -2,7 +2,6 @@
 id: w1sg0ed7
 kind: article
 lang: fr
-path: /fr/articles/tastethemagic/2008/01-23-voyeurisme-interplanaire-lart-de-leveciel
 title: 'Voyeurisme interplanaire : L’Art de Lèveciel'
 published: '2008-01-23'
 column_slug: tastethemagic

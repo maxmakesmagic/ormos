@@ -2,7 +2,6 @@
 id: t3ytr8a6
 kind: deck
 lang: en
-path: /en/decks/standard-decklists-t3ytr8a6
 title: Standard Decklists
 published: 2015-05-16
 event_code: null

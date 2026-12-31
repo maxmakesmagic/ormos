@@ -2,7 +2,6 @@
 id: 7231ckk1
 kind: event
 lang: en
-path: /en/events/2005/philadelphia05/pro-tour-tm-philadelphia-05-qualifiers
 title: Pro Tour TM –Philadelphia 05 Qualifiers
 published: null
 column_slug: null

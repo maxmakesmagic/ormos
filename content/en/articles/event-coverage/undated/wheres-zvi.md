@@ -2,7 +2,6 @@
 id: avxh67va
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/wheres-zvi
 title: Where's Zvi?
 published: null
 column_slug: event-coverage

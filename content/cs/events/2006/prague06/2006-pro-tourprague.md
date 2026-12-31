@@ -2,7 +2,6 @@
 id: ecvyhwet
 kind: event
 lang: cs
-path: /cs/events/2006/prague06/2006-pro-tourprague
 title: 2006 Pro Tour–Prague
 published: null
 column_slug: null

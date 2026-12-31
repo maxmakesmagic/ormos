@@ -2,7 +2,6 @@
 id: tq4fbzcp
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/live-coverage-of-2004-grand-prix-birmingham
 title: Live Coverage of 2004 Grand Prix Birmingham
 published: null
 column_slug: null

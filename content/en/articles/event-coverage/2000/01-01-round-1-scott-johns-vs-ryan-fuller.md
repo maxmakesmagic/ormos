@@ -2,7 +2,6 @@
 id: k6njrwqd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-scott-johns-vs-ryan-fuller
 title: 'Round 1: Scott Johns vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 401cee16
 kind: article
 lang: en
-path: /en/articles/duelist-features/1994/02-the-prodigal-sorcerer
 title: The Prodigal Sorcerer
 published: '1994'
 column_slug: duelist-features

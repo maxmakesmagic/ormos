@@ -2,7 +2,6 @@
 id: 5dwz8bgy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-11-grand-prix-indianapolis-round-12-pairings
 title: Grand Prix Indianapolis Round 12 Pairings
 published: '2012-03-11'
 column_slug: event-coverage

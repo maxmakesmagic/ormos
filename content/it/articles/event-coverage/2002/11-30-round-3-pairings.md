@@ -2,7 +2,6 @@
 id: 49wxc244
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/11-30-round-3-pairings
 title: Round 3 Pairings
 published: '2002-11-30'
 column_slug: event-coverage

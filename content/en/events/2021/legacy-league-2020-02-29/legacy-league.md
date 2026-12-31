@@ -2,7 +2,6 @@
 id: kng7e11t
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2020-02-29/legacy-league
 title: Legacy League
 published: '2020-02-29'
 column_slug: null

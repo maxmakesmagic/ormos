@@ -2,7 +2,6 @@
 id: tz40a8rc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-23-grand-prix-detroit-05-round-3-results
 title: Grand Prix Detroit 05 - Round 3 Results
 published: '2005-04-23'
 column_slug: event-coverage

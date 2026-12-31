@@ -2,7 +2,6 @@
 id: 5p4xm2hk
 kind: event
 lang: swe
-path: /swe/events/2013/gpdfw13/grand-prix-dallas-fort-worth-2013-round-9-pairings
 title: Grand Prix Dallas-Fort Worth 2013 Round 9 Pairings
 published: '2013-12-07'
 column_slug: null

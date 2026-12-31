@@ -2,7 +2,6 @@
 id: kdv0dz6b
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-13-standard-singleton-challenge-94709510
 title: 'Standard Singleton Challenge #94709510'
 published: '2010-02-13'
 column_slug: magic-online-results

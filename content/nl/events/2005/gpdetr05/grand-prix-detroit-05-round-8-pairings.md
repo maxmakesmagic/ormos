@@ -2,7 +2,6 @@
 id: 7f7pem9v
 kind: event
 lang: nl
-path: /nl/events/2005/gpdetr05/grand-prix-detroit-05-round-8-pairings
 title: Grand Prix Detroit 05 - Round 8 Pairings
 published: null
 column_slug: null

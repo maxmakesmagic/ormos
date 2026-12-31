@@ -2,7 +2,6 @@
 id: yhyky48k
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/09-11-santa-clara-united-states
 title: Santa Clara, United States
 published: '2015-09-11'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: m9kq6wcb
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-copenhagen-2000-pictures-by-day
 title: Grand Prix Copenhagen 2000 - Pictures by Day
 published: '2000-01-01'
 column_slug: feature

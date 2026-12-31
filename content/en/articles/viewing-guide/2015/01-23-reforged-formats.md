@@ -2,7 +2,6 @@
 id: ak3vvj4t
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/01-23-reforged-formats
 title: Reforged Formats
 published: '2015-01-23'
 column_slug: viewing-guide

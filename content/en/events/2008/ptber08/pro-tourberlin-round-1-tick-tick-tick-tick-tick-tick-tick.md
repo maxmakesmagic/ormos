@@ -2,7 +2,6 @@
 id: t60gwqm9
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-round-1-tick-tick-tick-tick-tick-tick-tick
 title: 'Pro Tour–Berlin Round 1: Tick Tick Tick Tick Tick Tick Tick....'
 published: null
 column_slug: null

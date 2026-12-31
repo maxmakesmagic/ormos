@@ -2,7 +2,6 @@
 id: ae45gxwp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/12-09-monoblue-merfolk
 title: Monoblue Merfolk
 published: '2008-12-09'
 column_slug: daily-deck

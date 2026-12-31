@@ -2,7 +2,6 @@
 id: r550ztxn
 kind: event
 lang: nl
-path: /nl/events/2005/frnat05/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

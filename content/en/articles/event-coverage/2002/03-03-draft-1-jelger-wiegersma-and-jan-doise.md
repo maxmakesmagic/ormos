@@ -2,7 +2,6 @@
 id: fm7g19c0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-03-draft-1-jelger-wiegersma-and-jan-doise
 title: 'Draft 1: Jelger Wiegersma and Jan Doise'
 published: '2002-03-03'
 column_slug: event-coverage

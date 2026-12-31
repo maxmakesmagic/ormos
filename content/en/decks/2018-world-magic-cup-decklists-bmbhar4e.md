@@ -2,7 +2,6 @@
 id: bmbhar4e
 kind: deck
 lang: en
-path: /en/decks/2018-world-magic-cup-decklists-bmbhar4e
 title: 2018 World Magic Cup Decklists
 published: 2018-12-16
 event_code: null

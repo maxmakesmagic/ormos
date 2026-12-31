@@ -2,7 +2,6 @@
 id: 5md6jrbc
 kind: deck
 lang: en
-path: /en/decks/mol325298-5md6jrbc
 title: Magic Online Premier Event Top 8 Decklists (mol325298)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: wvgpdm6g
 kind: event
 lang: nl
-path: /nl/events/2005/ptla05/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

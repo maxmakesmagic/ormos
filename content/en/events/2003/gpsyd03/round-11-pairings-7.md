@@ -2,7 +2,6 @@
 id: hqbc72r7
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-11-pairings-7
 title: Round 11 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: eqygjedb
 kind: event
 lang: en
-path: /en/events/2021/modern-league-2021-05-11/modern-league
 title: Modern League
 published: '2021-05-11'
 column_slug: null

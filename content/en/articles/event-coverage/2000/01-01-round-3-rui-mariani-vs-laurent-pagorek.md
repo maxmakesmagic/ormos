@@ -2,7 +2,6 @@
 id: hbpzrvhx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-rui-mariani-vs-laurent-pagorek
 title: 'Round 3: Rui Mariani vs. Laurent Pagorek'
 published: '2000-01-01'
 column_slug: event-coverage

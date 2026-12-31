@@ -2,7 +2,6 @@
 id: kmj2gn70
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/04-30-avacyn-gle-ladies-part-2
 title: Avacyn-gle Ladies, Part 2
 published: '2012-04-30'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: x5razzyg
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/04-09-back-to-the-real-world
 title: Back to the Real World
 published: '2005-04-09'
 column_slug: saturdayschool

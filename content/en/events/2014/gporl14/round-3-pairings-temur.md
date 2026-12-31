@@ -2,7 +2,6 @@
 id: bwqn7r8h
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-3-pairings-temur
 title: ROUND 3 PAIRINGS - TEMUR
 published: '2014-10-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: x4bjctby
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-7-feature-match-stewart-shinkins-vs-jeff-cunningham
 title: 'Round 7 Feature Match: Stewart Shinkins vs Jeff Cunningham'
 published: null
 column_slug: null

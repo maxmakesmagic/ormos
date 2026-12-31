@@ -2,7 +2,6 @@
 id: 8nk94kkw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hall-of-fame-2006-voting-results
 title: PRO TOUR HALL OF FAME 2006 VOTING RESULTS
 published: null
 column_slug: event-coverage

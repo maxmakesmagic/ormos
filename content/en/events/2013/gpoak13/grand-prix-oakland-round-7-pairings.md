@@ -2,7 +2,6 @@
 id: ehap1e3x
 kind: event
 lang: en
-path: /en/events/2013/gpoak13/grand-prix-oakland-round-7-pairings
 title: Grand Prix Oakland Round 7 Pairings
 published: '2013-08-24'
 column_slug: null

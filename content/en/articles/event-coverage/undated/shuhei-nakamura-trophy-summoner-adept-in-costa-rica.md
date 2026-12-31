@@ -2,7 +2,6 @@
 id: g4xvssky
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/shuhei-nakamura-trophy-summoner-adept-in-costa-rica
 title: Shuhei Nakamura, Trophy Summoner, Adept in Costa Rica!
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7gen7njj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-11-round-7-results
 title: Round 7 Results
 published: '2006-11-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 51k171v5
 kind: article
 lang: en
-path: /en/articles/lost-in-the-shuffle/2006/11-27-removing-busywork
 title: Removing Busywork
 published: '2006-11-27'
 column_slug: lost-in-the-shuffle

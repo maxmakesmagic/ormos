@@ -2,7 +2,6 @@
 id: w4wp7kym
 kind: event
 lang: en
-path: /en/events/2002/qmark/w4wp7kym
 title: Untitled document
 published: null
 column_slug: null

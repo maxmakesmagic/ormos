@@ -2,7 +2,6 @@
 id: t7vc2b7p
 kind: article
 lang: en
-path: /en/articles/youmakethecard/2002/05-09-you-make-the-card-step-9
 title: You Make The Card - Step 9
 published: '2002-05-09'
 column_slug: youmakethecard

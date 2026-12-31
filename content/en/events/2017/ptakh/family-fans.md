@@ -2,7 +2,6 @@
 id: 6nq6az86
 kind: event
 lang: en
-path: /en/events/2017/ptakh/family-fans
 title: Family Fans
 published: '2017-05-12'
 column_slug: null

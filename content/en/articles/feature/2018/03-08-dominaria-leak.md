@@ -2,7 +2,6 @@
 id: rthjnpv2
 kind: article
 lang: en
-path: /en/articles/feature/2018/03-08-dominaria-leak
 title: Dominaria Leak
 published: '2018-03-08'
 column_slug: feature

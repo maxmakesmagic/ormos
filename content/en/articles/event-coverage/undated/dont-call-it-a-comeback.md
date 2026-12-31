@@ -2,7 +2,6 @@
 id: dre8w7ab
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dont-call-it-a-comeback
 title: Don't Call it a Comeback!
 published: null
 column_slug: event-coverage

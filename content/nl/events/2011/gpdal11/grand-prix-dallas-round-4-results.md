@@ -2,7 +2,6 @@
 id: zqfh4wx5
 kind: event
 lang: nl
-path: /nl/events/2011/gpdal11/grand-prix-dallas-round-4-results
 title: Grand Prix Dallas Round 4 Results
 published: '2011-04-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bm8srs62
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-09-22/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-09-22'
 column_slug: null

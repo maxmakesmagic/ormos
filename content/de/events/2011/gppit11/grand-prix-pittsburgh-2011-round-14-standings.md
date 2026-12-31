@@ -2,7 +2,6 @@
 id: w5s9p7y1
 kind: event
 lang: de
-path: /de/events/2011/gppit11/grand-prix-pittsburgh-2011-round-14-standings
 title: Grand Prix Pittsburgh 2011 - Round 14 Standings
 published: '2011-08-28'
 column_slug: null

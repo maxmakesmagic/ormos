@@ -2,7 +2,6 @@
 id: 377v1v09
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-15-the-tokens-of-kaladesh
 title: The Tokens of Kaladesh
 published: '2016-09-15'
 column_slug: feature

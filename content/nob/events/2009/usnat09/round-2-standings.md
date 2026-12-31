@@ -2,7 +2,6 @@
 id: vvhgyne8
 kind: event
 lang: nob
-path: /nob/events/2009/usnat09/round-2-standings
 title: Round 2 Standings
 published: '2009-07-17'
 column_slug: null

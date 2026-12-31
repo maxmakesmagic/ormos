@@ -2,7 +2,6 @@
 id: kzckajza
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-06-29'
 column_slug: null

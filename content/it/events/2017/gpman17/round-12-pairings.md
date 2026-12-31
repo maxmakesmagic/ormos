@@ -2,7 +2,6 @@
 id: 4g5kf85g
 kind: event
 lang: it
-path: /it/events/2017/gpman17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-06-04'
 column_slug: null

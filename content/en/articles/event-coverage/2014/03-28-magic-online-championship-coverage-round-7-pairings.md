@@ -2,7 +2,6 @@
 id: 2y57y66g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-28-magic-online-championship-coverage-round-7-pairings
 title: Magic Online Championship Coverage Round 7 Pairings
 published: '2014-03-28'
 column_slug: event-coverage

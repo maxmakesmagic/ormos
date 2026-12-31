@@ -2,7 +2,6 @@
 id: y0nxw9st
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-21-feature-the-top-8-player-profiles
 title: 'Feature: The Top 8 Player Profiles'
 published: '2006-10-21'
 column_slug: event-coverage

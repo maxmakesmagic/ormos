@@ -2,7 +2,6 @@
 id: 0frsapvd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/04-19-roe-white-weenie
 title: ROE White Weenie
 published: '2010-04-19'
 column_slug: daily-deck

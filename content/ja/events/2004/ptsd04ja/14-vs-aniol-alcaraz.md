@@ -2,7 +2,6 @@
 id: dvrcb7ar
 kind: event
 lang: ja
-path: /ja/events/2004/ptsd04ja/14-vs-aniol-alcaraz
 title: ラウンド 14：平林 和哉 vs. Aniol Alcaraz
 published: null
 column_slug: null

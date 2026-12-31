@@ -2,7 +2,6 @@
 id: 9kegeac0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/12-27-special-delivery
 title: Special Delivery
 published: '2004-12-27'
 column_slug: makingmagic

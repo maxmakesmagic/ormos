@@ -2,7 +2,6 @@
 id: ged7fxq4
 kind: event
 lang: pt
-path: /pt/events/2002/gpbar02/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

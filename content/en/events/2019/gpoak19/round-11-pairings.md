@@ -2,7 +2,6 @@
 id: k33x40ew
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-11-pairings
 title: Round 11 Pairings
 published: '2019-01-03'
 column_slug: null

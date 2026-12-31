@@ -2,7 +2,6 @@
 id: 3e0my4fx
 kind: event
 lang: en
-path: /en/events/2008/nethnat08/top-8-decklists
 title: Top 8 Decklists
 published: null
 column_slug: null

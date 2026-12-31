@@ -2,7 +2,6 @@
 id: mtrgazzg
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/video-feature-a-festival-of-magic
 title: 'Video Feature: A Festival of Magic'
 published: '2010-05-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8v6rcvd5
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-01-gpbangkok-champ
 title: GP–Bangkok Champ
 published: '2009-09-01'
 column_slug: feature

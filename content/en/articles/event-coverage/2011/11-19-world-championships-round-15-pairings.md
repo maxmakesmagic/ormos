@@ -2,7 +2,6 @@
 id: 7fvg7f7s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-world-championships-round-15-pairings
 title: World Championships Round 15 Pairings
 published: '2011-11-19'
 column_slug: event-coverage

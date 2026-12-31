@@ -2,7 +2,6 @@
 id: 0njc3vf3
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-20-round-15-the-cascade-shopping-network
 title: 'Round 15: The Cascade Shopping Network'
 published: '2012-10-20'
 column_slug: feature

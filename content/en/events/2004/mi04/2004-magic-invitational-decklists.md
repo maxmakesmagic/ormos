@@ -2,7 +2,6 @@
 id: wyw1fk84
 kind: event
 lang: en
-path: /en/events/2004/mi04/2004-magic-invitational-decklists
 title: 2004 Magic Invitational Decklists
 published: null
 column_slug: null

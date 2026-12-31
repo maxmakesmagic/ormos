@@ -2,7 +2,6 @@
 id: njcwzetk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/02-27-one-thousand-one-hundred-and-counting
 title: One Thousand One Hundred and Counting
 published: '2023-02-27'
 column_slug: makingmagic

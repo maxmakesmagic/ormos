@@ -2,7 +2,6 @@
 id: bqqazfss
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-07-round-11-gary-wise-vs-ben-rubin
 title: 'Round 11: Gary Wise vs. Ben Rubin'
 published: '2003-08-07'
 column_slug: event-coverage

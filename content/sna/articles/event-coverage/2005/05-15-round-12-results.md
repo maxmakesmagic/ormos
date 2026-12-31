@@ -2,7 +2,6 @@
 id: 9jzesrvd
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/05-15-round-12-results
 title: Round 12 Results
 published: '2005-05-15'
 column_slug: event-coverage

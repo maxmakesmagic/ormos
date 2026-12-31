@@ -2,7 +2,6 @@
 id: 59bnpcgn
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-29-planar-chaos-sliver-sketches
 title: Planar Chaos Sliver Sketches
 published: '2007-01-29'
 column_slug: arcana

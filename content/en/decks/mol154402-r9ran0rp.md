@@ -2,7 +2,6 @@
 id: r9ran0rp
 kind: deck
 lang: en
-path: /en/decks/mol154402-r9ran0rp
 title: Magic Online Premier Event Top 8 Decklists (mol154402)
 published: null
 event_code: null

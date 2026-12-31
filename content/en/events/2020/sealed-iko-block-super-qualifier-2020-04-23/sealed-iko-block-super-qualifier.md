@@ -2,7 +2,6 @@
 id: n8mw2p4h
 kind: event
 lang: en
-path: /en/events/2020/sealed-iko-block-super-qualifier-2020-04-23/sealed-iko-block-super-qualifier
 title: Sealed IKO Block Super Qualifier
 published: '2020-04-23'
 column_slug: null

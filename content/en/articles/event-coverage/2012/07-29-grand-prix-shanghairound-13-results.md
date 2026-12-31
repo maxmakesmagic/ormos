@@ -2,7 +2,6 @@
 id: ghbkdfhf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-29-grand-prix-shanghairound-13-results
 title: Grand Prix ShanghaiRound 13 Results
 published: '2012-07-29'
 column_slug: event-coverage

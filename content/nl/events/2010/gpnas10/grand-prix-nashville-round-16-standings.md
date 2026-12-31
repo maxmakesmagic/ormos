@@ -2,7 +2,6 @@
 id: z5h9kzg1
 kind: event
 lang: nl
-path: /nl/events/2010/gpnas10/grand-prix-nashville-round-16-standings
 title: Grand Prix-Nashville Round 16 Standings
 published: '2010-11-20'
 column_slug: null

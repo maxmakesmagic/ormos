@@ -2,7 +2,6 @@
 id: trmx26jh
 kind: event
 lang: nob
-path: /nob/events/2012/gpcol12/grand-prix-columbus-round-14-pairings
 title: Grand Prix Columbus Round 14 Pairings
 published: '2012-07-22'
 column_slug: null

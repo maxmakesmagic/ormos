@@ -2,7 +2,6 @@
 id: h8v9rhva
 kind: article
 lang: en
-path: /en/articles/adeptarticles/2003/05-14-the-silver-lining
 title: The Silver Lining
 published: '2003-05-14'
 column_slug: adeptarticles

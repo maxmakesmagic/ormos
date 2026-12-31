@@ -2,7 +2,6 @@
 id: 7tmdns3a
 kind: article
 lang: en
-path: /en/articles/arcana/2015/02-02-magic-stat-guy-prepares-for-ptfrf
 title: 'Magic Stat Guy Prepares for #PTFRF'
 published: '2015-02-02'
 column_slug: arcana

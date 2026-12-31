@@ -2,7 +2,6 @@
 id: 8xqm13ne
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/09-04-the-white-wolf-run
 title: The White Wolf-(run)
 published: '2012-09-04'
 column_slug: daily-deck

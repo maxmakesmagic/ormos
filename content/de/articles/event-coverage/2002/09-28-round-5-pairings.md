@@ -2,7 +2,6 @@
 id: ttk18dw5
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/09-28-round-5-pairings
 title: Round 5 Pairings
 published: '2002-09-28'
 column_slug: event-coverage

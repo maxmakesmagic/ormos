@@ -2,7 +2,6 @@
 id: zgq54dx6
 kind: event
 lang: en
-path: /en/events/2018/ptrix/standings-by-format
 title: Standings by Format
 published: '2018-02-03'
 column_slug: null

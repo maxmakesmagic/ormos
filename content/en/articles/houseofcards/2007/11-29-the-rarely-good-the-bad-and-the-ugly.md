@@ -2,7 +2,6 @@
 id: ha7abs5w
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/11-29-the-rarely-good-the-bad-and-the-ugly
 title: The Rarely Good, the Bad and the Ugly
 published: '2007-11-29'
 column_slug: houseofcards

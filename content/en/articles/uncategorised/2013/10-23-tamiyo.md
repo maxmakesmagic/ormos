@@ -2,7 +2,6 @@
 id: cm782fqm
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/10-23-tamiyo
 title: TAMIYO
 published: '2013-10-23'
 column_slug: uncategorised

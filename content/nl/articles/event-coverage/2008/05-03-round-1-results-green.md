@@ -2,7 +2,6 @@
 id: mz9v0pxf
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-1-results-green
 title: Round 1 Results (Green)
 published: '2008-05-03'
 column_slug: event-coverage

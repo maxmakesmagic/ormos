@@ -2,7 +2,6 @@
 id: 3y41wbr7
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/02-12-the-fallout-of-conflux
 title: The Fallout of Conflux
 published: '2009-02-12'
 column_slug: buildingonabudget

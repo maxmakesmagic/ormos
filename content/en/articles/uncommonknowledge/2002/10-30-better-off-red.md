@@ -2,7 +2,6 @@
 id: g2zvkdyq
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/10-30-better-off-red
 title: Better Off Red?
 published: '2002-10-30'
 column_slug: uncommonknowledge

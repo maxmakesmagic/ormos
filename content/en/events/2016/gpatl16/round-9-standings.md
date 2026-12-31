@@ -2,7 +2,6 @@
 id: ecdp1fhd
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-10-08'
 column_slug: null

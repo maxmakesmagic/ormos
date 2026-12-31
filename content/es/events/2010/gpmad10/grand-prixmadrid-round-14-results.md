@@ -2,7 +2,6 @@
 id: 0fjscp3s
 kind: event
 lang: es
-path: /es/events/2010/gpmad10/grand-prixmadrid-round-14-results
 title: 'Grand Prix–Madrid: Round 14 Results'
 published: '2010-02-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: awsb037k
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-20-chaining-through-legacy
 title: Chaining Through Legacy
 published: '2014-03-20'
 column_slug: feature

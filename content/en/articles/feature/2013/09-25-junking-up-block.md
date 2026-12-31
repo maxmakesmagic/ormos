@@ -2,7 +2,6 @@
 id: wt6sn19h
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-25-junking-up-block
 title: Junking Up Block
 published: '2013-09-25'
 column_slug: feature

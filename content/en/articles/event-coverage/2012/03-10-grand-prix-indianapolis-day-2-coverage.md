@@ -2,7 +2,6 @@
 id: p7pftkvv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-10-grand-prix-indianapolis-day-2-coverage
 title: Grand Prix Indianapolis Day 2 Coverage
 published: '2012-03-10'
 column_slug: event-coverage

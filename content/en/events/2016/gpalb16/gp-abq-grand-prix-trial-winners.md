@@ -2,7 +2,6 @@
 id: m08x5kaw
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/gp-abq-grand-prix-trial-winners
 title: GP ABQ – Grand Prix Trial Winners
 published: '2016-04-16'
 column_slug: null

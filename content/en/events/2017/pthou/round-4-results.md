@@ -2,7 +2,6 @@
 id: ja2cs5zf
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-07-28'
 column_slug: null

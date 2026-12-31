@@ -2,7 +2,6 @@
 id: ygen5jzg
 kind: event
 lang: nob
-path: /nob/events/2022/standard-daily-2016-03-08/standard-daily
 title: Standard Daily
 published: '2016-03-08'
 column_slug: null

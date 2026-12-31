@@ -2,7 +2,6 @@
 id: 8e86a9f0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/05-14-blue-white-miracles
 title: Blue-White Miracles
 published: '2012-05-14'
 column_slug: daily-deck

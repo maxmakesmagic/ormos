@@ -2,7 +2,6 @@
 id: nnh5zt9t
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2006/03-28-more-on-information-wars
 title: More on Information Wars
 published: '2006-03-28'
 column_slug: theplaysthething

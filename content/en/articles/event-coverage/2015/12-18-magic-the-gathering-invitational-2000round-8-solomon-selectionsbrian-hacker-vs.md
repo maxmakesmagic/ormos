@@ -2,7 +2,6 @@
 id: 0ze1ydrf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-magic-the-gathering-invitational-2000round-8-solomon-selectionsbrian-hacker-vs
 title: 'Magic: The Gathering Invitational 2000Round 8 Solomon SelectionsBrian Hacker
   vs. Steven O''Mahoney-Schwartz'
 published: '2015-12-18'

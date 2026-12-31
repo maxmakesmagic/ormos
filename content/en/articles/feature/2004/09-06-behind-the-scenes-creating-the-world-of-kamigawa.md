@@ -2,7 +2,6 @@
 id: j10n7t6v
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-06-behind-the-scenes-creating-the-world-of-kamigawa
 title: 'Behind the Scenes: Creating the World of Kamigawa'
 published: '2004-09-06'
 column_slug: feature

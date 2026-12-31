@@ -2,7 +2,6 @@
 id: gnsq9t47
 kind: event
 lang: en
-path: /en/events/2012/gpind13/grand-prix-indianapolis-coverage-day-1
 title: Grand Prix Indianapolis Coverage Day 1
 published: '2012-12-22'
 column_slug: null

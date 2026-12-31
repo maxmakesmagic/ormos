@@ -2,7 +2,6 @@
 id: qzdsq4w2
 kind: event
 lang: lat
-path: /lat/events/2007/valencia07-aunz/pro-tour-valencia-07-qualifiers
 title: Pro Tour Valencia '07 - Qualifiers
 published: null
 column_slug: null

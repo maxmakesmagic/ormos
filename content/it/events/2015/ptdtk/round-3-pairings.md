@@ -2,7 +2,6 @@
 id: 0zyv36c2
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-04-10'
 column_slug: null

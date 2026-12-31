@@ -2,7 +2,6 @@
 id: xqwp5654
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/quick-question-whats-your-favorite-inclusion-in-eternal-masters
 title: 'Quick Question: What’s your favorite inclusion in Eternal Masters?'
 published: '2016-06-11'
 column_slug: null

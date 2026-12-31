@@ -2,7 +2,6 @@
 id: qq84g3jv
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-05-02'
 column_slug: null

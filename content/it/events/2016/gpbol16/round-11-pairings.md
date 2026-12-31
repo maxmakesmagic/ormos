@@ -2,7 +2,6 @@
 id: ks0ks985
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-03-06'
 column_slug: null

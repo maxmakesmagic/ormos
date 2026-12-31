@@ -2,7 +2,6 @@
 id: d1m06jtq
 kind: article
 lang: en
-path: /en/articles/feature/2021/06-10-the-returning-legends-of-modern-horizons-2
 title: The Returning Legends of Modern Horizons 2
 published: '2021-06-10'
 column_slug: feature

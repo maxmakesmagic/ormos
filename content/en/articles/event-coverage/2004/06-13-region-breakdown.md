@@ -2,7 +2,6 @@
 id: j1q0af05
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-13-region-breakdown
 title: Region Breakdown
 published: '2004-06-13'
 column_slug: event-coverage

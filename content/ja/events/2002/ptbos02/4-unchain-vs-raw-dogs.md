@@ -2,7 +2,6 @@
 id: zy88z39t
 kind: event
 lang: ja
-path: /ja/events/2002/ptbos02/4-unchain-vs-raw-dogs
 title: 'ラウンド 4: Unchain vs. Raw Dogs'
 published: null
 column_slug: null

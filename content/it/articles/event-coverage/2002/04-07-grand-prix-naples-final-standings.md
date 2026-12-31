@@ -2,7 +2,6 @@
 id: djx28hgk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/04-07-grand-prix-naples-final-standings
 title: Grand Prix Naples Final Standings
 published: '2002-04-07'
 column_slug: event-coverage

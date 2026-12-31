@@ -2,7 +2,6 @@
 id: exwgf6kp
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/02-28-grand-prixmadrid-round-17-results
 title: 'Grand Prix–Madrid: Round 17 Results'
 published: '2010-02-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c8bfkvh3
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/top-moments-of-grand-prix-melbourne-bologna-and-detroit-2016
 title: Top Moments of Grand Prix Melbourne, Bologna, and Detroit 2016
 published: '2016-03-06'
 column_slug: null

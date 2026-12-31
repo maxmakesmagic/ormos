@@ -2,7 +2,6 @@
 id: ppchm6tq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/10-03-modern-belcher
 title: Modern Belcher
 published: '2011-10-03'
 column_slug: daily-deck

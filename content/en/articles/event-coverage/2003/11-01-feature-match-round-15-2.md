@@ -2,7 +2,6 @@
 id: herz8bwy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-feature-match-round-15-2
 title: 'Feature Match - Round 15:'
 published: '2003-11-01'
 column_slug: event-coverage

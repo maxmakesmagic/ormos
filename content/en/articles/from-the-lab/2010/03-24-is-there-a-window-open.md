@@ -2,7 +2,6 @@
 id: n7m3jcyh
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/03-24-is-there-a-window-open
 title: Is There A Window Open?
 published: '2010-03-24'
 column_slug: from-the-lab

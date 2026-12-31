@@ -2,7 +2,6 @@
 id: 27ddwrtj
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat07ja/feature-legends-of-five-japanese
 title: 'Feature : Legends of Five Japanese'
 published: null
 column_slug: null

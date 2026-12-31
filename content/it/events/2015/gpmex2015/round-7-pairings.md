@@ -2,7 +2,6 @@
 id: zev4qvzr
 kind: event
 lang: it
-path: /it/events/2015/gpmex2015/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-01-31'
 column_slug: null

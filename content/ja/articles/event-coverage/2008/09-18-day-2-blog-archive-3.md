@@ -2,7 +2,6 @@
 id: xx4y5gq4
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2008/09-18-day-2-blog-archive-3
 title: Day 2 Blog Archive
 published: '2008-09-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rjd1r8cz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-27-2013-world-championship-statistics-vs-field
 title: '2013 World Championship Statistics: Vs. Field'
 published: '2013-07-27'
 column_slug: event-coverage

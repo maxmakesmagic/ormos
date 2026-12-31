@@ -2,7 +2,6 @@
 id: b6cj9znh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-feature-match-kamiel-cornelissen-vs-scott-johns
 title: 'Round 13 Feature Match: Kamiel Cornelissen vs. Scott Johns'
 published: '2000-01-01'
 column_slug: event-coverage

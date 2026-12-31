@@ -2,7 +2,6 @@
 id: 9vpzenag
 kind: event
 lang: it
-path: /it/events/2011/ptnag11/pro-tour-nagoya-round-1-pairings
 title: Pro Tour Nagoya Round 1 Pairings
 published: '2011-06-10'
 column_slug: null

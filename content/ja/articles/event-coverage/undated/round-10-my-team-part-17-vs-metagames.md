@@ -2,7 +2,6 @@
 id: nrkkxsxb
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-10-my-team-part-17-vs-metagames
 title: 'Round 10: My Team Part 17 vs. Metagames'
 published: null
 column_slug: event-coverage

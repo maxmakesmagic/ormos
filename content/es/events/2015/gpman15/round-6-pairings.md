@@ -2,7 +2,6 @@
 id: b2ccjz2v
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-01-03'
 column_slug: null

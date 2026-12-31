@@ -2,7 +2,6 @@
 id: pg284bhw
 kind: event
 lang: nob
-path: /nob/events/2002/usnat02/round-8-standings-5
 title: Round 8 Standings
 published: null
 column_slug: null

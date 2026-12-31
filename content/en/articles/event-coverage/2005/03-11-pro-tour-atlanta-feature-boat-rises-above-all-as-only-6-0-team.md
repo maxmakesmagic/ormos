@@ -2,7 +2,6 @@
 id: ayxtv4ap
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-11-pro-tour-atlanta-feature-boat-rises-above-all-as-only-6-0-team
 title: 'Pro Tour Atlanta Feature: Boat Rises Above All as Only 6-0 Team'
 published: '2005-03-11'
 column_slug: event-coverage

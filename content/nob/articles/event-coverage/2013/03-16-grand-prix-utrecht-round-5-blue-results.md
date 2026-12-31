@@ -2,7 +2,6 @@
 id: 9hy5w4ks
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/03-16-grand-prix-utrecht-round-5-blue-results
 title: Grand Prix Utrecht Round 5 Blue Results
 published: '2013-03-16'
 column_slug: event-coverage

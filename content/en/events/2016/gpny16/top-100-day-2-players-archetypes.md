@@ -2,7 +2,6 @@
 id: dhd31kv7
 kind: event
 lang: en
-path: /en/events/2016/gpny16/top-100-day-2-players-archetypes
 title: Top 100 Day 2 Players' Archetypes
 published: '2016-05-08'
 column_slug: null

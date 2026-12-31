@@ -2,7 +2,6 @@
 id: 69ere860
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/final-standings
 title: Final Standings
 published: null
 column_slug: null

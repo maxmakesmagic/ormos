@@ -2,7 +2,6 @@
 id: 9dn4brd1
 kind: article
 lang: en
-path: /en/articles/askwizards/2014/08-19-ask-wizards-tuesday-august-19
 title: 'Ask Wizards: Tuesday, August 19'
 published: '2014-08-19'
 column_slug: askwizards

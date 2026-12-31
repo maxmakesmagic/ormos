@@ -2,7 +2,6 @@
 id: fty2x1kd
 kind: event
 lang: en
-path: /en/events/2011/gpsd11/2011-grand-prix-san-diego-day-two-coverage
 title: 2011 Grand Prix San Diego Day Two Coverage
 published: '2011-11-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1kg0fjw3
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/02-19-ive-got-mail
 title: I've Got Mail
 published: '2014-02-19'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: vc0nwfsf
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-10-results
 title: Round 10 Results
 published: '2018-03-15'
 column_slug: null

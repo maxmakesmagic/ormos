@@ -2,7 +2,6 @@
 id: xcyb2jd3
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/06-28-round-2-standings
 title: Round 2 Standings
 published: '2008-06-28'
 column_slug: event-coverage

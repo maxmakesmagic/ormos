@@ -2,7 +2,6 @@
 id: 0b74cyyx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-7-feature-match-magic-aint-fair
 title: 'Round 7 Feature Match: Magic Aint Fair'
 published: '2006-07-29'
 column_slug: event-coverage

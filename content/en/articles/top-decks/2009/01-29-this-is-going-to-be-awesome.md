@@ -2,7 +2,6 @@
 id: t7a4adg5
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/01-29-this-is-going-to-be-awesome
 title: This Is Going to Be Awesome
 published: '2009-01-29'
 column_slug: top-decks

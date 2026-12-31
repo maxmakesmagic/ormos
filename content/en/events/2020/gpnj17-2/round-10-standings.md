@@ -2,7 +2,6 @@
 id: 0xn8w5c5
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-12-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pdgkpwkc
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/01-31-friend-gatecrash-enemy-gatecrash
 title: 'Friend: Gatecrash. Enemy... Gatecrash?'
 published: '2013-01-31'
 column_slug: top-decks

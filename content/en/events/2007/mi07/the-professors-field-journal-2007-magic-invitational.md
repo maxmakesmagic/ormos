@@ -2,7 +2,6 @@
 id: x3bksdcw
 kind: event
 lang: en
-path: /en/events/2007/mi07/the-professors-field-journal-2007-magic-invitational
 title: 'The Professor''s Field Journal: 2007 Magic Invitational'
 published: null
 column_slug: null

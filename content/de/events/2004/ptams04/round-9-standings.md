@@ -2,7 +2,6 @@
 id: 7g7jbrtb
 kind: event
 lang: de
-path: /de/events/2004/ptams04/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

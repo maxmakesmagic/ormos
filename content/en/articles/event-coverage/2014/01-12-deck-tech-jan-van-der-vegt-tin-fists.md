@@ -2,7 +2,6 @@
 id: 4z2bx8fp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-12-deck-tech-jan-van-der-vegt-tin-fists
 title: 'Deck tech: Jan van der Vegt, Tin Fists'
 published: '2014-01-12'
 column_slug: event-coverage

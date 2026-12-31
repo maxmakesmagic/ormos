@@ -2,7 +2,6 @@
 id: ttwdx8p3
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/undated/redcaps-and-recaps
 title: Redcaps and Recaps
 published: null
 column_slug: swimmingwithsharks

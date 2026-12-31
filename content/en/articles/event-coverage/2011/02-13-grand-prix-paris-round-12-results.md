@@ -2,7 +2,6 @@
 id: 5mzgymb1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-13-grand-prix-paris-round-12-results
 title: Grand Prix Paris Round 12 Results
 published: '2011-02-13'
 column_slug: event-coverage

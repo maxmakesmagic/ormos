@@ -2,7 +2,6 @@
 id: dzfetbyk
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-10-pro-tour-hawaii-sweepstakes
 title: Pro Tour Hawaii Sweepstakes
 published: '2006-02-10'
 column_slug: arcana

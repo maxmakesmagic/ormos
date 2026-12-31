@@ -2,7 +2,6 @@
 id: kdq6v1z5
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-round-11-standings
 title: Pro Tour–Berlin Round 11 Standings
 published: null
 column_slug: null

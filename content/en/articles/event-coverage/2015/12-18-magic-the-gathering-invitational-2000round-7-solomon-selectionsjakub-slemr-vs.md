@@ -2,7 +2,6 @@
 id: zzsrfkza
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-magic-the-gathering-invitational-2000round-7-solomon-selectionsjakub-slemr-vs
 title: 'Magic: The Gathering Invitational 2000Round 7 Solomon SelectionsJakub Slemr
   vs. Darwin Kastle'
 published: '2015-12-18'

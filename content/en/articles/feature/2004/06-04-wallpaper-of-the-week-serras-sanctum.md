@@ -2,7 +2,6 @@
 id: zs4tnazt
 kind: article
 lang: en
-path: /en/articles/feature/2004/06-04-wallpaper-of-the-week-serras-sanctum
 title: 'Wallpaper of the Week: Serra''s Sanctum'
 published: '2004-06-04'
 column_slug: feature

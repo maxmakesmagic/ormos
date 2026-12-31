@@ -2,7 +2,6 @@
 id: a22j895v
 kind: event
 lang: nob
-path: /nob/events/2004/gpcol04/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

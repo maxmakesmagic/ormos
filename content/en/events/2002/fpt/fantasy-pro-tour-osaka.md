@@ -2,7 +2,6 @@
 id: tmdmqb2e
 kind: event
 lang: en
-path: /en/events/2002/fpt/fantasy-pro-tour-osaka
 title: Fantasy Pro Tour - Osaka.
 published: '2002-03-14'
 column_slug: null

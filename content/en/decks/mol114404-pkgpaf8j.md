@@ -2,7 +2,6 @@
 id: pkgpaf8j
 kind: deck
 lang: en
-path: /en/decks/mol114404-pkgpaf8j
 title: Magic Online Premier Event Top 8 Decklists (mol114404)
 published: null
 event_code: null

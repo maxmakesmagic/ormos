@@ -2,7 +2,6 @@
 id: z3ajhsk5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-20-pro-tour-return-to-ravnica-top-8-modern
 title: Pro Tour Return to Ravnica Top 8 Modern
 published: '2012-10-20'
 column_slug: event-coverage

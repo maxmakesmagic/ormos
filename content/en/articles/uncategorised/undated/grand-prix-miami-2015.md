@@ -2,7 +2,6 @@
 id: rs3t5k5m
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/grand-prix-miami-2015
 title: GRAND PRIX MIAMI 2015
 published: null
 column_slug: uncategorised

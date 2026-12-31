@@ -2,7 +2,6 @@
 id: yr2fnn3x
 kind: article
 lang: en
-path: /en/articles/arcana/2005/09-30-wallpaper-of-the-week-oath-of-druids
 title: 'Wallpaper of the Week: Oath of Druids'
 published: '2005-09-30'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 65dhzjfb
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-06-14'
 column_slug: null

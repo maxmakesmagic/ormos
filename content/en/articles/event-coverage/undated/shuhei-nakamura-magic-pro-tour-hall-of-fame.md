@@ -2,7 +2,6 @@
 id: pb43prxz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/shuhei-nakamura-magic-pro-tour-hall-of-fame
 title: 'Shuhei Nakamura : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6a207agk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-30-round-12-burned-by-misfortune
 title: 'Round 12: Burned by Misfortune'
 published: '2012-08-30'
 column_slug: event-coverage

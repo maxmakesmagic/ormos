@@ -2,7 +2,6 @@
 id: r181rr1e
 kind: article
 lang: en
-path: /en/articles/feature/2007/02-26-space-academy-lesson-one
 title: 'Space Academy: Lesson One'
 published: '2007-02-26'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: e3n91a57
 kind: event
 lang: fr
-path: /fr/events/2014/gpbar14/grand-prix-barcelona-coverage-round-9-pairings
 title: Grand Prix Barcelona Coverage Round 9 Pairings
 published: '2014-03-01'
 column_slug: null

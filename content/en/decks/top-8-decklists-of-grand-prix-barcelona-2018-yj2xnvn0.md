@@ -2,7 +2,6 @@
 id: yj2xnvn0
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-barcelona-2018-yj2xnvn0
 title: Top 8 Decklists of Grand Prix Barcelona 2018
 published: 2018-07-01
 event_code: null

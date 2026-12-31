@@ -2,7 +2,6 @@
 id: wwy3481b
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/02-28-the-february-28-2017-update
 title: The February 28, 2017 Update
 published: '2017-02-28'
 column_slug: daily-magic-update

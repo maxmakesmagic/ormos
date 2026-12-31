@@ -2,7 +2,6 @@
 id: czqmna0f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-round-7-eugene-harvey-vs-tom-van-de-logt
 title: 'Round 7: Eugene Harvey vs. Tom van de Logt'
 published: '2002-08-14'
 column_slug: event-coverage

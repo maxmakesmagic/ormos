@@ -2,7 +2,6 @@
 id: 5bxygvn5
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-05-02'
 column_slug: null

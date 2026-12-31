@@ -2,7 +2,6 @@
 id: pq9nrk9j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-28-cube-draft-2-packs
 title: 'Cube Draft 2: Packs'
 published: '2012-08-28'
 column_slug: event-coverage

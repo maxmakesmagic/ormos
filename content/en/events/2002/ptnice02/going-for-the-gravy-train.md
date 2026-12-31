@@ -2,7 +2,6 @@
 id: v4rbhk91
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/going-for-the-gravy-train
 title: Going for the Gravy Train
 published: null
 column_slug: null

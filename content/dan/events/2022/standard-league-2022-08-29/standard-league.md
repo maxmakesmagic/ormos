@@ -2,7 +2,6 @@
 id: krx5pqrj
 kind: event
 lang: dan
-path: /dan/events/2022/standard-league-2022-08-29/standard-league
 title: Standard League
 published: '2022-08-29'
 column_slug: null

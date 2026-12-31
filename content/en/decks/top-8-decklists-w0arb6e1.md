@@ -2,7 +2,6 @@
 id: w0arb6e1
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-w0arb6e1
 title: Top 8 Decklists
 published: 2017-06-04
 event_code: null

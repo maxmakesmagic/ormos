@@ -2,7 +2,6 @@
 id: rzjq02rq
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-23-quarterfinals-adrian-sullivan-vs-steve-wise
 title: 'Quarterfinals: Adrian Sullivan vs. Steve Wise'
 published: '2014-06-23'
 column_slug: feature

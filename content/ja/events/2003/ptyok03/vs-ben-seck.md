@@ -2,7 +2,6 @@
 id: zpt0nd0z
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/vs-ben-seck
 title: '準々決勝: 池田剛 vs. Ben Seck'
 published: null
 column_slug: null

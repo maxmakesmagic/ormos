@@ -2,7 +2,6 @@
 id: ymqz02gr
 kind: article
 lang: en
-path: /en/articles/arcana/2003/02-17-10th-anniversary-press-release
 title: 10th Anniversary Press Release
 published: '2003-02-17'
 column_slug: arcana

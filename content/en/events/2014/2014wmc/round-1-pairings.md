@@ -2,7 +2,6 @@
 id: y17snrez
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2014-12-05'
 column_slug: null

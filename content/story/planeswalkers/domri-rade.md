@@ -2,7 +2,6 @@
 id: ggwgf245
 kind: story
 lang: en
-path: /story/planeswalkers/domri-rade
 title: DOMRI RADE
 published: null
 authors: []

@@ -2,7 +2,6 @@
 id: mgyrv0hb
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/01-16-round-1-standings
 title: Round 1 Standings
 published: '2004-01-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cgnejg20
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/05-13-arena-open-outlaws-of-thunder-junction-may-2526
 title: 'Arena Open: Outlaws of Thunder Junction, May 25–26'
 published: '2024-05-13'
 column_slug: mtg-arena

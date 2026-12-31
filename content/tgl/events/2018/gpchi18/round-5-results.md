@@ -2,7 +2,6 @@
 id: wqwhtyfb
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-5-results
 title: Round 5 Results
 published: '2018-07-18'
 column_slug: null

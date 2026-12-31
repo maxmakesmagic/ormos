@@ -2,7 +2,6 @@
 id: 67mmg39c
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2021-08-07/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-08-07'
 column_slug: null

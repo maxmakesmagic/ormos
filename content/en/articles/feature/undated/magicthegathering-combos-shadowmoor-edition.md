@@ -2,7 +2,6 @@
 id: 2gwcsgky
 kind: article
 lang: en
-path: /en/articles/feature/undated/magicthegathering-combos-shadowmoor-edition
 title: Magicthegathering.Combos — Shadowmoor Edition
 published: null
 column_slug: feature

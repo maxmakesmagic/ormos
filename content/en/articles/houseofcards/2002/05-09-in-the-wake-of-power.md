@@ -2,7 +2,6 @@
 id: y050d7ch
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/05-09-in-the-wake-of-power
 title: In the Wake of Power
 published: '2002-05-09'
 column_slug: houseofcards

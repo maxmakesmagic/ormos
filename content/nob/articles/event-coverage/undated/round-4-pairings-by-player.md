@@ -2,7 +2,6 @@
 id: g04fp2bm
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/round-4-pairings-by-player
 title: Round 4 Pairings (by Player)
 published: null
 column_slug: event-coverage

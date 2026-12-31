@@ -2,7 +2,6 @@
 id: fq25c589
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/my-private-top8-3
 title: 'My Private TOP8 : ドラフトでのレギオン・レア'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2g23r2fh
 kind: article
 lang: en
-path: /en/articles/arcana/2010/03-29-rise-of-the-eldrazi-swamps
 title: Rise of the Eldrazi Swamps
 published: '2010-03-29'
 column_slug: arcana

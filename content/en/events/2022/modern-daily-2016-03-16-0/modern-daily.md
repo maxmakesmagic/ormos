@@ -2,7 +2,6 @@
 id: afkkdxwd
 kind: event
 lang: en
-path: /en/events/2022/modern-daily-2016-03-16-0/modern-daily
 title: Modern Daily
 published: '2016-03-16'
 column_slug: null

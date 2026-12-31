@@ -2,7 +2,6 @@
 id: 8h038d8p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-chris-benafel
 title: 'Top 8: Chris Benafel'
 published: '2000-01-01'
 column_slug: event-coverage

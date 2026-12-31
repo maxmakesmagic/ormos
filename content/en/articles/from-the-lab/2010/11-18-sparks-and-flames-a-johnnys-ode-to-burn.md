@@ -2,7 +2,6 @@
 id: 8qgsf77t
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/11-18-sparks-and-flames-a-johnnys-ode-to-burn
 title: 'Sparks and Flames: A Johnny''s Ode to Burn'
 published: '2010-11-18'
 column_slug: from-the-lab

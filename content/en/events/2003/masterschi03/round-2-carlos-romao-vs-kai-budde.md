@@ -2,7 +2,6 @@
 id: hvgnj8sh
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/round-2-carlos-romao-vs-kai-budde
 title: 'Round 2: Carlos Romao vs. Kai Budde'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6my8tpdv
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-6my8tpdv
 title: Grand Prix Trial Winning Decklists
 published: 2016-08-27
 event_code: null

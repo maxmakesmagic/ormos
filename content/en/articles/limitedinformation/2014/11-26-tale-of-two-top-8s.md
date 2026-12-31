@@ -2,7 +2,6 @@
 id: zf6j8b1h
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/11-26-tale-of-two-top-8s
 title: Tale of Two Top 8s
 published: '2014-11-26'
 column_slug: limitedinformation

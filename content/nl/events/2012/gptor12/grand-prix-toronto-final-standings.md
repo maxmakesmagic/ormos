@@ -2,7 +2,6 @@
 id: 480vhyf3
 kind: event
 lang: nl
-path: /nl/events/2012/gptor12/grand-prix-toronto-final-standings
 title: Grand Prix Toronto Final Standings
 published: '2012-12-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n2penyar
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/07-12-prereleases-tournaments-or-experiences
 title: 'Prereleases: Tournaments or Experiences?'
 published: '2016-07-12'
 column_slug: magic-lifestyle

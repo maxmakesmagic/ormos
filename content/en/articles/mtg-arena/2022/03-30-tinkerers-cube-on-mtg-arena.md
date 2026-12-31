@@ -2,7 +2,6 @@
 id: 9sj6r7xx
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/03-30-tinkerers-cube-on-mtg-arena
 title: Tinkerer's Cube on MTG Arena
 published: '2022-03-30'
 column_slug: mtg-arena

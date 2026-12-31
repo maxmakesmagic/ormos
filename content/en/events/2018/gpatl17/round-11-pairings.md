@@ -2,7 +2,6 @@
 id: zcxry4yr
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-11-13'
 column_slug: null

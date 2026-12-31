@@ -2,7 +2,6 @@
 id: b9kj8s1k
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-feature-match-bob-maher-jr-usa-vs-arto-hiltunen-finland
 title: 'Round 10 Feature Match: Bob Maher, Jr. (USA) vs. Arto Hiltunen (Finland)'
 published: null
 column_slug: event-coverage

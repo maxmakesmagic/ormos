@@ -2,7 +2,6 @@
 id: c8bvqaet
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-25-semifinals-taylor-parnell-vs-mike-kuhman
 title: 'Semifinals: Taylor Parnell vs. Mike Kuhman'
 published: '2004-07-25'
 column_slug: event-coverage

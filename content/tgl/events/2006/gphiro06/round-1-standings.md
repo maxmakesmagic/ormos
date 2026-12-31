@@ -2,7 +2,6 @@
 id: 4rfjmacr
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphiro06/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

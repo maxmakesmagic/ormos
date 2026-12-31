@@ -2,7 +2,6 @@
 id: ewg522y1
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/sealed-deck-1-wise-harvey-and-turian-zabuton-nemonaut
 title: 'Sealed Deck 1: Wise, Harvey, and Turian (Zabuton Nemonaut)'
 published: null
 column_slug: null

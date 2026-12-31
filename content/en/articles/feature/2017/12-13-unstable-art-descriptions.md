@@ -2,7 +2,6 @@
 id: jenj2mth
 kind: article
 lang: en
-path: /en/articles/feature/2017/12-13-unstable-art-descriptions
 title: Unstable Art Descriptions
 published: '2017-12-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: dph5r0me
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/07-07-something-fishy
 title: Something Fishy
 published: '2015-07-07'
 column_slug: my-favorite-flavor

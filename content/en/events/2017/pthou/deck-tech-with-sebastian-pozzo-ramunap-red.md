@@ -2,7 +2,6 @@
 id: r5x3nd8a
 kind: event
 lang: en
-path: /en/events/2017/pthou/deck-tech-with-sebastian-pozzo-ramunap-red
 title: 'Deck Tech with Sebastian Pozzo: Ramunap Red'
 published: '2017-07-29'
 column_slug: null

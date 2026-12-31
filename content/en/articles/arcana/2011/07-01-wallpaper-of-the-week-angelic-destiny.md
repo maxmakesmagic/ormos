@@ -2,7 +2,6 @@
 id: 6a76s5rj
 kind: article
 lang: en
-path: /en/articles/arcana/2011/07-01-wallpaper-of-the-week-angelic-destiny
 title: 'Wallpaper of the Week: Angelic Destiny'
 published: '2011-07-01'
 column_slug: arcana

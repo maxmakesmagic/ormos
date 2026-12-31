@@ -2,7 +2,6 @@
 id: tjsm9ee4
 kind: event
 lang: es
-path: /es/events/2005/worlds05/round-7-pods
 title: Round 7 Pods
 published: null
 column_slug: null

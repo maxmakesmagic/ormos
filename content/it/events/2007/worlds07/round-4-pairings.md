@@ -2,7 +2,6 @@
 id: f1baw60k
 kind: event
 lang: it
-path: /it/events/2007/worlds07/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

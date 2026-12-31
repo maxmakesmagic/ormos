@@ -2,7 +2,6 @@
 id: ky3xbxp1
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-22-2011-grand-prix-schedule-announced
 title: 2011 Grand Prix Schedule Announced
 published: '2010-10-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: wcjgn0vw
 kind: article
 lang: en
-path: /en/articles/feature/2006/03-23-from-l2-to-l3
 title: From L2 to L3
 published: '2006-03-23'
 column_slug: feature

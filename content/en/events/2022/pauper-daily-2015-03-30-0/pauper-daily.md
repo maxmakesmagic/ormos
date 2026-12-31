@@ -2,7 +2,6 @@
 id: t8yjx3xb
 kind: event
 lang: en
-path: /en/events/2022/pauper-daily-2015-03-30-0/pauper-daily
 title: Pauper Daily
 published: '2015-03-30'
 column_slug: null

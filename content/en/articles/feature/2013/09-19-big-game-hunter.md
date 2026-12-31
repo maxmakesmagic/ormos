@@ -2,7 +2,6 @@
 id: wqssn3gc
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-19-big-game-hunter
 title: Big Game Hunter
 published: '2013-09-19'
 column_slug: feature

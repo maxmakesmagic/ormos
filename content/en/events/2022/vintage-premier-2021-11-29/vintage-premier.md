@@ -2,7 +2,6 @@
 id: n1zqt1rx
 kind: event
 lang: en
-path: /en/events/2022/vintage-premier-2021-11-29/vintage-premier
 title: Vintage Premier
 published: '2021-11-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 226597b2
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2015/03-16-twos-company
 title: Two's Company
 published: '2015-03-16'
 column_slug: from-the-lab

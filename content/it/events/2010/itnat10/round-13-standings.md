@@ -2,7 +2,6 @@
 id: w9jqtq8k
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-13-standings
 title: Round 13 Standings
 published: '2010-08-01'
 column_slug: null

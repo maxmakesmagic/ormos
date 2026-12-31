@@ -2,7 +2,6 @@
 id: hmzdbpyx
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/quarterfinals-jelger-wiegersma-vs-alexander-witt
 title: 'Quarterfinals: Jelger Wiegersma vs Alexander Witt'
 published: null
 column_slug: null

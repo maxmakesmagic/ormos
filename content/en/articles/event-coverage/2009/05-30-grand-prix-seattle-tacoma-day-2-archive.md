@@ -2,7 +2,6 @@
 id: yr849yqn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/05-30-grand-prix-seattle-tacoma-day-2-archive
 title: 'Grand-Prix Seattle-Tacoma: Day 2 Archive'
 published: '2009-05-30'
 column_slug: event-coverage

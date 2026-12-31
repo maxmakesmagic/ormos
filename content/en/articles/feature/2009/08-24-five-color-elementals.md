@@ -2,7 +2,6 @@
 id: dtv15vvn
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-24-five-color-elementals
 title: Five-Color Elementals
 published: '2009-08-24'
 column_slug: feature

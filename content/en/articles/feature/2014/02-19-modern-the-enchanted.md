@@ -2,7 +2,6 @@
 id: bs03hj2v
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-19-modern-the-enchanted
 title: Modern, the Enchanted
 published: '2014-02-19'
 column_slug: feature

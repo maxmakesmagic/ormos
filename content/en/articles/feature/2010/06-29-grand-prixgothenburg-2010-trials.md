@@ -2,7 +2,6 @@
 id: gq82kt5j
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-29-grand-prixgothenburg-2010-trials
 title: Grand Prix–Gothenburg 2010 Trials
 published: '2010-06-29'
 column_slug: feature

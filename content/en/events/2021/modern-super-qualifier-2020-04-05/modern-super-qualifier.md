@@ -2,7 +2,6 @@
 id: h4cj55wd
 kind: event
 lang: en
-path: /en/events/2021/modern-super-qualifier-2020-04-05/modern-super-qualifier
 title: Modern Super Qualifier
 published: '2020-04-05'
 column_slug: null

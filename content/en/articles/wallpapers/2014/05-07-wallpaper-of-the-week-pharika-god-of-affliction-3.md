@@ -2,7 +2,6 @@
 id: qty4cnqn
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/05-07-wallpaper-of-the-week-pharika-god-of-affliction-3
 title: 'Wallpaper of the Week: Pharika, God of Affliction'
 published: '2014-05-07'
 column_slug: wallpapers

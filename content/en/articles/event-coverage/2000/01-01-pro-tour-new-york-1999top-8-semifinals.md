@@ -2,7 +2,6 @@
 id: qd0971t7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-new-york-1999top-8-semifinals
 title: Pro Tour-New York 1999Top 8 - Semifinals
 published: '2000-01-01'
 column_slug: event-coverage

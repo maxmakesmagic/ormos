@@ -2,7 +2,6 @@
 id: mph5pvs5
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-19-dance-of-the-flitterstep
 title: Dance of the Flitterstep
 published: '2014-02-19'
 column_slug: feature

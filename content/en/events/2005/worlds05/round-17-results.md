@@ -2,7 +2,6 @@
 id: 4msd59kg
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-17-results
 title: Round 17 Results
 published: null
 column_slug: null

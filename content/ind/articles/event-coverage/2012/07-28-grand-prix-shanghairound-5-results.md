@@ -2,7 +2,6 @@
 id: trk9e2nb
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2012/07-28-grand-prix-shanghairound-5-results
 title: Grand Prix ShanghaiRound 5 Results
 published: '2012-07-28'
 column_slug: event-coverage

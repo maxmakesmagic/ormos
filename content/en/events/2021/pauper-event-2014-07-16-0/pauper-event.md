@@ -2,7 +2,6 @@
 id: zxf4xycn
 kind: event
 lang: en
-path: /en/events/2021/pauper-event-2014-07-16-0/pauper-event
 title: Pauper Event
 published: '2014-07-16'
 column_slug: null

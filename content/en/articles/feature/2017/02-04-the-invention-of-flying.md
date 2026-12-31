@@ -2,7 +2,6 @@
 id: vjt1vvk5
 kind: article
 lang: en
-path: /en/articles/feature/2017/02-04-the-invention-of-flying
 title: The Invention of Flying
 published: '2017-02-04'
 column_slug: feature

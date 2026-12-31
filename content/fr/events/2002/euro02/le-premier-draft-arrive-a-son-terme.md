@@ -2,7 +2,6 @@
 id: 0vw9q10a
 kind: event
 lang: fr
-path: /fr/events/2002/euro02/le-premier-draft-arrive-a-son-terme
 title: Le premier draft arrive à son terme
 published: null
 column_slug: null

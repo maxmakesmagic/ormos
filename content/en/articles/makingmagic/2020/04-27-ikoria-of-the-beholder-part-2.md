@@ -2,7 +2,6 @@
 id: rdvz1bw2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/04-27-ikoria-of-the-beholder-part-2
 title: Ikoria of the Beholder, Part 2
 published: '2020-04-27'
 column_slug: makingmagic

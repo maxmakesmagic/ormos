@@ -2,7 +2,6 @@
 id: 2q2pd0h0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-27-round-1-pairings
 title: Round 1 Pairings
 published: '2004-03-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wttce1v3
 kind: event
 lang: en
-path: /en/events/2017/ptakh/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-05-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1dm9f4p9
 kind: event
 lang: es
-path: /es/events/2005/gpmex05/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

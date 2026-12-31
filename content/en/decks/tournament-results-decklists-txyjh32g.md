@@ -2,7 +2,6 @@
 id: txyjh32g
 kind: deck
 lang: en
-path: /en/decks/tournament-results-decklists-txyjh32g
 title: Tournament Results & Decklists
 published: null
 event_code: null

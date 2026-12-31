@@ -2,7 +2,6 @@
 id: wshtsrq3
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-photo-coverage-of-grand-prix-nagoya-2000
 title: Photo Coverage of Grand Prix-Nagoya 2000
 published: '2000-01-01'
 column_slug: feature

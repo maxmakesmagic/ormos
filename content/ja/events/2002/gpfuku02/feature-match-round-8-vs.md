@@ -2,7 +2,6 @@
 id: jgk94ckv
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-8-vs
 title: 'Feature Match Round 8: 黒田正城 vs. 桧垣貴生'
 published: null
 column_slug: null

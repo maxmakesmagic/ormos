@@ -2,7 +2,6 @@
 id: cw1b1c3s
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-05-wallpaper-of-the-week-mungha-wurm
 title: 'Wallpaper of the Week: Mungha Wurm'
 published: '2004-03-05'
 column_slug: feature

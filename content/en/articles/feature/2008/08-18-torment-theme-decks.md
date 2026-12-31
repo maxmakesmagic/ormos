@@ -2,7 +2,6 @@
 id: gnrvq8q6
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-torment-theme-decks
 title: Torment Theme Decks
 published: '2008-08-18'
 column_slug: feature

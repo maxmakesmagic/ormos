@@ -2,7 +2,6 @@
 id: ccw2r3ak
 kind: article
 lang: en
-path: /en/articles/arcana/2004/02-24-greens-uncounterable-creatures
 title: Green's uncounterable creatures
 published: '2004-02-24'
 column_slug: arcana

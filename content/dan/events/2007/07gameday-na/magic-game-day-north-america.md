@@ -2,7 +2,6 @@
 id: yxetj8c5
 kind: event
 lang: dan
-path: /dan/events/2007/07gameday-na/magic-game-day-north-america
 title: 'Magic Game Day: North America'
 published: null
 column_slug: null

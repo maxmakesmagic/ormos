@@ -2,7 +2,6 @@
 id: pcyc3jmj
 kind: event
 lang: en
-path: /en/events/2021/modern-ptq-2018-07-02/modern-ptq
 title: Modern PTQ
 published: '2018-07-02'
 column_slug: null

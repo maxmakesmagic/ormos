@@ -2,7 +2,6 @@
 id: n69s9bfb
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/day-two-constructed-metagame-breakdown
 title: Day Two Constructed Metagame Breakdown
 published: '2013-05-18'
 column_slug: null

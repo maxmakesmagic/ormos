@@ -2,7 +2,6 @@
 id: 52p0m4b2
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/06-21-fifth-dawn-conclusions
 title: 'Fifth Dawn: Conclusions'
 published: '2004-06-21'
 column_slug: limitedinformation

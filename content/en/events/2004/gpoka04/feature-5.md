@@ -2,7 +2,6 @@
 id: x5k8acfj
 kind: event
 lang: en
-path: /en/events/2004/gpoka04/feature-5
 title: 'Feature:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: tgmh0j96
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/evolution-of-kaladesh-draft
 title: Evolution of Kaladesh Draft
 published: '2016-12-11'
 column_slug: null

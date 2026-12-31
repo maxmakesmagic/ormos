@@ -2,7 +2,6 @@
 id: w555x42b
 kind: event
 lang: en
-path: /en/events/2013/ptths13/round-11-feature-match
 title: Round 11 Feature Match
 published: '2013-10-12'
 column_slug: null

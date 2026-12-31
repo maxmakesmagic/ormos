@@ -2,7 +2,6 @@
 id: ed36ct6n
 kind: event
 lang: nl
-path: /nl/events/2015/gplil15/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-07-05'
 column_slug: null

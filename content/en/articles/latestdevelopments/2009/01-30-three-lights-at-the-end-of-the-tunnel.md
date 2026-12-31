@@ -2,7 +2,6 @@
 id: daaxcsp9
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/01-30-three-lights-at-the-end-of-the-tunnel
 title: Three Lights at the End of the Tunnel
 published: '2009-01-30'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: jcp9reap
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-top-8-profile-youhei-yamamoto
 title: Top 8 Profile：Youhei Yamamoto
 published: '2003-06-21'
 column_slug: event-coverage

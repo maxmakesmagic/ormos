@@ -2,7 +2,6 @@
 id: 9wgnqp8s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-eleven-lee-curtis-vs-brian-hegstad
 title: Feature Match Round Eleven - Lee Curtis vs Brian Hegstad
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9jj3rvb7
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/07-05-i-for-one-welcome-our-new-robot-overlord
 title: I, For One, Welcome Our New Robot Overlord
 published: '2011-07-05'
 column_slug: seriousfun

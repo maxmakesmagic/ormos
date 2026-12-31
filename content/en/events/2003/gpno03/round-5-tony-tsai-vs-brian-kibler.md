@@ -2,7 +2,6 @@
 id: hgqm2g8e
 kind: event
 lang: en
-path: /en/events/2003/gpno03/round-5-tony-tsai-vs-brian-kibler
 title: 'Round 5: Tony Tsai vs. Brian Kibler'
 published: null
 column_slug: null

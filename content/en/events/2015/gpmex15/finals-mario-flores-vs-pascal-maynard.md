@@ -2,7 +2,6 @@
 id: mcm9debz
 kind: event
 lang: en
-path: /en/events/2015/gpmex15/finals-mario-flores-vs-pascal-maynard
 title: 'Finals: Mario Flores vs Pascal Maynard'
 published: '2015-02-01'
 column_slug: null

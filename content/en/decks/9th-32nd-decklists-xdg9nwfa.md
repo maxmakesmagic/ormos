@@ -2,7 +2,6 @@
 id: xdg9nwfa
 kind: deck
 lang: en
-path: /en/decks/9th-32nd-decklists-xdg9nwfa
 title: 9th - 32nd Decklists
 published: 2016-08-28
 event_code: null

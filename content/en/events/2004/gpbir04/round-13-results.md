@@ -2,7 +2,6 @@
 id: 4mb7zww0
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 27qnnrx9
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-02-deck-tech-restore-balance-with-peter-vieren
 title: 'Deck Tech: Restore Balance with Peter Vieren'
 published: '2011-09-02'
 column_slug: feature

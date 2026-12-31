@@ -2,7 +2,6 @@
 id: 2hrtv6f6
 kind: event
 lang: nl
-path: /nl/events/2013/gpsin13/grand-prix-singapore-round-6-standings
 title: Grand Prix Singapore Round 6 Standings
 published: '2013-01-12'
 column_slug: null

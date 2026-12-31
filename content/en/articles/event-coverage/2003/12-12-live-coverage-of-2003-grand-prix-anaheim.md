@@ -2,7 +2,6 @@
 id: eq79ddw8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-12-live-coverage-of-2003-grand-prix-anaheim
 title: Live Coverage of 2003 Grand Prix Anaheim
 published: '2003-12-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5ak5tsd0
 kind: article
 lang: en
-path: /en/articles/arcana/2009/02-16-twittering-and-bookmarking
 title: Twittering! And Bookmarking!
 published: '2009-02-16'
 column_slug: arcana

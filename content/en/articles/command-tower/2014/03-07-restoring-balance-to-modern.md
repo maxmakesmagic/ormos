@@ -2,7 +2,6 @@
 id: v75rmscp
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/03-07-restoring-balance-to-modern
 title: Restoring Balance to Modern
 published: '2014-03-07'
 column_slug: command-tower

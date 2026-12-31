@@ -2,7 +2,6 @@
 id: c74cqtgd
 kind: event
 lang: en
-path: /en/events/2012/tpc12/feature-unorthodox-archetypes-in-cube-with-tom-lapille
 title: 'Feature: Unorthodox Archetypes in Cube with Tom LaPille'
 published: '2012-08-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8jgbbyk1
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/09-13-limited-alternatives
 title: Limited Alternatives
 published: '2004-09-13'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: ceant0ky
 kind: event
 lang: en
-path: /en/events/2013/eternal13/lims-fish-the-reel-deal-in-philly
 title: Lim's Fish the Reel Deal in Philly!
 published: '2013-11-03'
 column_slug: null

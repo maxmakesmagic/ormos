@@ -2,7 +2,6 @@
 id: h8v1pf7m
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-23-grand-prix-kyoto-2013-splitting-it-all-up
 title: Grand Prix Kyoto 2013 - Splitting It All Up
 published: '2013-11-23'
 column_slug: feature

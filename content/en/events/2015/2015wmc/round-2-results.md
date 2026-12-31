@@ -2,7 +2,6 @@
 id: y95dv2gv
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-12-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 963fdd76
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/07-28-caress
 title: Caress
 published: '2010-07-28'
 column_slug: buildingonabudget

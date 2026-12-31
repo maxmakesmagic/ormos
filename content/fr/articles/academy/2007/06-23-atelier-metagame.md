@@ -2,7 +2,6 @@
 id: fjmqqvbv
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/06-23-atelier-metagame
 title: Atelier metagame
 published: '2007-06-23'
 column_slug: academy

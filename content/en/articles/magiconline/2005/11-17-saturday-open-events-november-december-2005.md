@@ -2,7 +2,6 @@
 id: a001ekgw
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/11-17-saturday-open-events-november-december-2005
 title: Saturday Open Events – November-December, 2005
 published: '2005-11-17'
 column_slug: magiconline

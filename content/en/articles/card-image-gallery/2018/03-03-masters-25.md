@@ -2,7 +2,6 @@
 id: a0nskmgr
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2018/03-03-masters-25
 title: Masters 25
 published: '2018-03-03'
 column_slug: card-image-gallery

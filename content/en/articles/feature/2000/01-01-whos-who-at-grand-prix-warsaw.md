@@ -2,7 +2,6 @@
 id: 6qcq4dg2
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-whos-who-at-grand-prix-warsaw
 title: Who's Who at Grand Prix Warsaw
 published: '2000-01-01'
 column_slug: feature

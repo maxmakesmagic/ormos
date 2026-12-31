@@ -2,7 +2,6 @@
 id: aee396my
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/12-16-2000-grand-prix-sydney-player-list
 title: 2000 Grand Prix Sydney Player List
 published: '2015-12-16'
 column_slug: event-coverage

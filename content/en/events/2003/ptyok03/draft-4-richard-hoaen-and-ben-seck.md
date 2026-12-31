@@ -2,7 +2,6 @@
 id: k73bbwhs
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/draft-4-richard-hoaen-and-ben-seck
 title: 'Draft 4: Richard Hoaen and Ben Seck'
 published: null
 column_slug: null

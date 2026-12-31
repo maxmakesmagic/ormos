@@ -2,7 +2,6 @@
 id: 24ga78vd
 kind: event
 lang: en
-path: /en/events/2014/ptktk/top-standard-decks-a-n
 title: TOP STANDARD DECKS A-N
 published: '2014-10-12'
 column_slug: null

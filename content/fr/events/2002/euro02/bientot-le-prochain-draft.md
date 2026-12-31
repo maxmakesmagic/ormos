@@ -2,7 +2,6 @@
 id: gvjgx9r8
 kind: event
 lang: fr
-path: /fr/events/2002/euro02/bientot-le-prochain-draft
 title: Bientot le prochain draft
 published: null
 column_slug: null

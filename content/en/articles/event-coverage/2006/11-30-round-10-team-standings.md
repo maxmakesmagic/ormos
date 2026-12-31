@@ -2,7 +2,6 @@
 id: 77wfm7wc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-30-round-10-team-standings
 title: Round 10 Team Standings
 published: '2006-11-30'
 column_slug: event-coverage

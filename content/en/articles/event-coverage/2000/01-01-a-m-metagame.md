@@ -2,7 +2,6 @@
 id: 7g0p7a8h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-a-m-metagame
 title: A-M Metagame
 published: '2000-01-01'
 column_slug: event-coverage

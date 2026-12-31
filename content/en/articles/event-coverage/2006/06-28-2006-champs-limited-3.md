@@ -2,7 +2,6 @@
 id: 8wrf3gst
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-28-2006-champs-limited-3
 title: '2006 Champs: Limited'
 published: '2006-06-28'
 column_slug: event-coverage

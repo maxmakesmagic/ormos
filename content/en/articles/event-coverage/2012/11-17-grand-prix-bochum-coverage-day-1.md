@@ -2,7 +2,6 @@
 id: tvv0k89c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-17-grand-prix-bochum-coverage-day-1
 title: Grand Prix Bochum Coverage Day 1
 published: '2012-11-17'
 column_slug: event-coverage

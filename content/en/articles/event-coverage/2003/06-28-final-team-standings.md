@@ -2,7 +2,6 @@
 id: w6yjgv6g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-final-team-standings
 title: Final Team Standings
 published: '2003-06-28'
 column_slug: event-coverage

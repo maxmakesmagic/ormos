@@ -2,7 +2,6 @@
 id: kahb9car
 kind: event
 lang: es
-path: /es/events/2010/branat10/round-3-standings
 title: Round 3 Standings
 published: '2010-09-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f4ynyry7
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/11-11-back-to-back-awesome-sauce
 title: Back-to-Back Awesome Sauce
 published: '2010-11-11'
 column_slug: top-decks

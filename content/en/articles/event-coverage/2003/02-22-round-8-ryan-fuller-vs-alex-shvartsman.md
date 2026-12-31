@@ -2,7 +2,6 @@
 id: j82nbwh9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-8-ryan-fuller-vs-alex-shvartsman
 title: 'Round 8: Ryan Fuller vs. Alex Shvartsman'
 published: '2003-02-22'
 column_slug: event-coverage

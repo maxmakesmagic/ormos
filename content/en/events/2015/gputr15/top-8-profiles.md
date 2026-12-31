@@ -2,7 +2,6 @@
 id: geyns8vh
 kind: event
 lang: en
-path: /en/events/2015/gputr15/top-8-profiles
 title: Top 8 Profiles
 published: '2015-05-31'
 column_slug: null

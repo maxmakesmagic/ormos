@@ -2,7 +2,6 @@
 id: fq148xmw
 kind: event
 lang: en
-path: /en/events/2016/competitive-legacy-constructed-league-2016-07-15/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2016-07-15'
 column_slug: null

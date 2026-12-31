@@ -2,7 +2,6 @@
 id: 54d08tw2
 kind: event
 lang: en
-path: /en/events/2006/worlds06/deck-tech-take-a-walk-on-the-sunny-side
 title: 'Deck Tech: Take A Walk On The Sunny Side'
 published: null
 column_slug: null

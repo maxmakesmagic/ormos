@@ -2,7 +2,6 @@
 id: zbsh6syf
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/sealed-deckbuilding-with-14-martin-juza
 title: Sealed Deckbuilding with (14) Martin Jůza
 published: '2018-07-21'
 column_slug: null

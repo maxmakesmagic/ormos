@@ -2,7 +2,6 @@
 id: n5bpmdd1
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2002/07-14-olivier-ruels-report
 title: Olivier Ruel's Report
 published: '2002-07-14'
 column_slug: event-coverage

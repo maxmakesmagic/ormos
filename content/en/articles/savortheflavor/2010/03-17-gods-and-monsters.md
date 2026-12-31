@@ -2,7 +2,6 @@
 id: s2fb3g08
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/03-17-gods-and-monsters
 title: Gods and Monsters
 published: '2010-03-17'
 column_slug: savortheflavor

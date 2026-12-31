@@ -2,7 +2,6 @@
 id: 0kj3zvgr
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/round-5-phoenix-foundation-vs-burkas
 title: 'Round 5: Phoenix Foundation vs. Burkas'
 published: null
 column_slug: null

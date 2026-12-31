@@ -2,7 +2,6 @@
 id: bs4cmbc5
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/01-27-knowledge-pool-the-mailbag
 title: 'Knowledge Pool: The Mailbag'
 published: '2011-01-27'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: ajpy69hp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-12-round-13-tomohiro-yokosuka-vs-yoshitaka-nakano
 title: 'Round 13: Tomohiro Yokosuka vs. Yoshitaka Nakano'
 published: '2004-06-12'
 column_slug: event-coverage

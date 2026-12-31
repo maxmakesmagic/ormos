@@ -2,7 +2,6 @@
 id: 1rgv683x
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-13-arcane-sketches
 title: Arcane Sketches
 published: '2005-04-13'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: jd7b24dt
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-12-results-4
 title: Round 12 Results
 published: null
 column_slug: null

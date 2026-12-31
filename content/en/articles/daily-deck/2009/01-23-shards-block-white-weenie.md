@@ -2,7 +2,6 @@
 id: 54xjbahn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/01-23-shards-block-white-weenie
 title: Shards Block White Weenie
 published: '2009-01-23'
 column_slug: daily-deck

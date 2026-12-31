@@ -2,7 +2,6 @@
 id: 6197venx
 kind: event
 lang: swe
-path: /swe/events/2003/gpgot03/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

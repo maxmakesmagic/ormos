@@ -2,7 +2,6 @@
 id: nsjgr4pt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/05-05-the-professors-field-journal
 title: The Professor's Field Journal
 published: '2007-05-05'
 column_slug: event-coverage

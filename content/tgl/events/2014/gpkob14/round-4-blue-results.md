@@ -2,7 +2,6 @@
 id: ns7mdcb7
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-4-blue-results
 title: ROUND 4 BLUE RESULTS
 published: '2014-08-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ttvr1ncx
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/09-29-elementals-a-field-guide
 title: 'Elementals: A Field Guide'
 published: '2015-09-29'
 column_slug: my-favorite-flavor

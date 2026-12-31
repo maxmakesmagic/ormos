@@ -2,7 +2,6 @@
 id: f79hq7ng
 kind: event
 lang: zh
-path: /zh/articles/event-coverage/2000/01-01-jon-finkel-v-s-brian-hegstad
 title: 第二局焦点对战：Jon Finkel（美国） v.s. Brian Hegstad（美国）
 published: '2000-01-01'
 column_slug: event-coverage

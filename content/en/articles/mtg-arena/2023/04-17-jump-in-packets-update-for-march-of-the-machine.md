@@ -2,7 +2,6 @@
 id: 4bespqrt
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/04-17-jump-in-packets-update-for-march-of-the-machine
 title: Jump In! Packets Update for March of the Machine
 published: '2023-04-17'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: qbst3sr8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-18-top-5-cards-of-pro-tour-journey-into-nyx
 title: Top 5 cards of Pro Tour Journey into Nyx
 published: '2014-05-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g5e6t6zd
 kind: article
 lang: en
-path: /en/articles/feature/2003/05-08-grand-prix-atlanta
 title: Grand Prix - Atlanta
 published: '2003-05-08'
 column_slug: feature

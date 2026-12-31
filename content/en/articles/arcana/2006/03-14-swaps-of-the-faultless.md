@@ -2,7 +2,6 @@
 id: 06ypnq80
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-14-swaps-of-the-faultless
 title: Swaps of the Faultless
 published: '2006-03-14'
 column_slug: arcana

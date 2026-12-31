@@ -2,7 +2,6 @@
 id: 3z6n5dzv
 kind: event
 lang: en
-path: /en/events/2015/gpsev15/quick-question-your-decks-fate-reforged-mvp
 title: 'QUICK QUESTION: Your Deck''s Fate Reforged MVP?'
 published: '2015-02-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fjpmc303
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-07-ravnicas-busy-afterlife
 title: Ravnica's Busy Afterlife
 published: '2006-03-07'
 column_slug: arcana

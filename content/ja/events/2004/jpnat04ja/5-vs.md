@@ -2,7 +2,6 @@
 id: tw3qezkw
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/5-vs
 title: 'ラウンド 5: 藤田 憲一 vs. 森 勝洋'
 published: null
 column_slug: null

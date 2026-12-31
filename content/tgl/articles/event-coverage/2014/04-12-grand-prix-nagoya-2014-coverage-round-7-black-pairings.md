@@ -2,7 +2,6 @@
 id: perr67rc
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2014/04-12-grand-prix-nagoya-2014-coverage-round-7-black-pairings
 title: Grand Prix Nagoya 2014 Coverage Round 7 Black Pairings
 published: '2014-04-12'
 column_slug: event-coverage

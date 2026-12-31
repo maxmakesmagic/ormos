@@ -2,7 +2,6 @@
 id: 934cfx1m
 kind: event
 lang: en
-path: /en/events/2009/gpchi09/2009-grand-prix-chicago-top-8-decks
 title: '2009 Grand Prix Chicago: Top 8 Decks'
 published: '2009-03-07'
 column_slug: null

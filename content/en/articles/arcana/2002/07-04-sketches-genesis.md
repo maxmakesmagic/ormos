@@ -2,7 +2,6 @@
 id: gyazjdan
 kind: article
 lang: en
-path: /en/articles/arcana/2002/07-04-sketches-genesis
 title: 'Sketches: Genesis'
 published: '2002-07-04'
 column_slug: arcana

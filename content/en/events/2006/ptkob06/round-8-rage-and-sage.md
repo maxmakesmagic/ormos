@@ -2,7 +2,6 @@
 id: e0c6becw
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/round-8-rage-and-sage
 title: 'Round 8: Rage and Sage'
 published: null
 column_slug: null

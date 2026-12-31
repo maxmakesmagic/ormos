@@ -2,7 +2,6 @@
 id: abffe3pf
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/10-29-returning-to-returning-veterans
 title: Returning to Returning Veterans
 published: '2002-10-29'
 column_slug: seriousfun

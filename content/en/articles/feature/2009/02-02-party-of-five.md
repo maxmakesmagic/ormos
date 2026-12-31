@@ -2,7 +2,6 @@
 id: vega6yq9
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-02-party-of-five
 title: Party of Five
 published: '2009-02-02'
 column_slug: feature

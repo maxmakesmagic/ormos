@@ -2,7 +2,6 @@
 id: tjnm67t2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-31-round-7-dave-williams-vs-rob-dougherty
 title: 'Round 7: Dave Williams vs. Rob Dougherty'
 published: '2003-10-31'
 column_slug: event-coverage

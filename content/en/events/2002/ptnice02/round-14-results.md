@@ -2,7 +2,6 @@
 id: y61r3v8z
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

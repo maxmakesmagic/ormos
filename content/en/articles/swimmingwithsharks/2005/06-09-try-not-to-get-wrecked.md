@@ -2,7 +2,6 @@
 id: 0gedj1eh
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/06-09-try-not-to-get-wrecked
 title: Try Not to Get Wrecked
 published: '2005-06-09'
 column_slug: swimmingwithsharks

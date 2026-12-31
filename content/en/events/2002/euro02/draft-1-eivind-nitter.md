@@ -2,7 +2,6 @@
 id: vnm6rhkr
 kind: event
 lang: en
-path: /en/events/2002/euro02/draft-1-eivind-nitter
 title: 'Draft 1: Eivind Nitter'
 published: null
 column_slug: null

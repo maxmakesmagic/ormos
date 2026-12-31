@@ -2,7 +2,6 @@
 id: 1qke9dyk
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/03-05-record-breaking-weekend
 title: Record-Breaking Weekend
 published: '2010-03-05'
 column_slug: theweekthatwas

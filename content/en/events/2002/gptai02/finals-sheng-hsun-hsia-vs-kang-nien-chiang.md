@@ -2,7 +2,6 @@
 id: y11kpbs8
 kind: event
 lang: en
-path: /en/events/2002/gptai02/finals-sheng-hsun-hsia-vs-kang-nien-chiang
 title: 'Finals: Sheng Hsun Hsia vs. Kang Nien Chiang'
 published: null
 column_slug: null

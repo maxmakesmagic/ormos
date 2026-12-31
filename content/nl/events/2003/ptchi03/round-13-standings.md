@@ -2,7 +2,6 @@
 id: wpffcs70
 kind: event
 lang: nl
-path: /nl/events/2003/ptchi03/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

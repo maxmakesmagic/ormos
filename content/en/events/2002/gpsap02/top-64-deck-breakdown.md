@@ -2,7 +2,6 @@
 id: a6fg0s31
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/top-64-deck-breakdown
 title: Top 64 Deck Breakdown
 published: null
 column_slug: null

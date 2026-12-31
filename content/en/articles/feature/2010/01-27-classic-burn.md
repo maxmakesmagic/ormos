@@ -2,7 +2,6 @@
 id: 17mqxzx0
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-27-classic-burn
 title: Classic Burn
 published: '2010-01-27'
 column_slug: feature

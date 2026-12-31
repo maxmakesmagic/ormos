@@ -2,7 +2,6 @@
 id: awsaxac4
 kind: event
 lang: en
-path: /en/events/2010/oakland10/grand-prix-oakland-2010-trials
 title: Grand Prix-Oakland 2010 Trials
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 777bb8f3
 kind: article
 lang: en
-path: /en/articles/duelist-deck-deconstruction/1999/33-charge-of-the-white-brigade
 title: 'Charge of the White Brigade: White Weenie-Alive and Kicking'
 published: '1999'
 column_slug: duelist-deck-deconstruction

@@ -2,7 +2,6 @@
 id: x2yrnc9x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-25-the-decks-to-beat-developing-your-playtest-gauntlet-for-regionals
 title: 'The Decks to Beat: Developing Your Playtest Gauntlet for Regionals'
 published: '2002-03-25'
 column_slug: event-coverage

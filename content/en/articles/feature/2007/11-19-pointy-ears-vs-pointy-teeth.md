@@ -2,7 +2,6 @@
 id: 8n7eabes
 kind: article
 lang: en
-path: /en/articles/feature/2007/11-19-pointy-ears-vs-pointy-teeth
 title: Pointy Ears vs. Pointy Teeth
 published: '2007-11-19'
 column_slug: feature

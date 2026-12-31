@@ -2,7 +2,6 @@
 id: c9hfg2wf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-feature-match-occult-system-vs-latin-lovers
 title: 'Round 4 Feature Match: Occult System vs. Latin Lovers'
 published: '2000-01-01'
 column_slug: event-coverage

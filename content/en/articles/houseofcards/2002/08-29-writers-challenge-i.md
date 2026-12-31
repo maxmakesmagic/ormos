@@ -2,7 +2,6 @@
 id: tgpx2ek9
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/08-29-writers-challenge-i
 title: Writer's Challenge I
 published: '2002-08-29'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: 7n1c8xcf
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2014-08-23'
 column_slug: null

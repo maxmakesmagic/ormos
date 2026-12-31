@@ -2,7 +2,6 @@
 id: s5c1z82q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-16-round-8-results
 title: Round 8 Results
 published: '2008-08-16'
 column_slug: event-coverage

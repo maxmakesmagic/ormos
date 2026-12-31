@@ -2,7 +2,6 @@
 id: m2h66gmd
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/4-brian-hegstad-vs-jan-tomcani
 title: 'ラウンド 4: Brian Hegstad vs Jan Tomcani'
 published: null
 column_slug: null

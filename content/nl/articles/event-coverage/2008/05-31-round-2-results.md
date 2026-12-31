@@ -2,7 +2,6 @@
 id: 2g0tpv90
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-31-round-2-results
 title: Round 2 Results
 published: '2008-05-31'
 column_slug: event-coverage

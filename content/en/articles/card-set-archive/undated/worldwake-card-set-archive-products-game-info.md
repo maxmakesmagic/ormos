@@ -2,7 +2,6 @@
 id: 9gy3bcny
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/worldwake-card-set-archive-products-game-info
 title: WORLDWAKE - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

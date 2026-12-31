@@ -2,7 +2,6 @@
 id: v3b6bkgw
 kind: article
 lang: en
-path: /en/articles/announcements/2022/03-08-the-neon-dynasty-championship-alchemy-primer
 title: The Neon Dynasty Championship Alchemy Primer
 published: '2022-03-08'
 column_slug: announcements

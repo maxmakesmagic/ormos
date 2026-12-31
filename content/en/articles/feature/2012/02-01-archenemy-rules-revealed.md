@@ -2,7 +2,6 @@
 id: dc4x3r7v
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-01-archenemy-rules-revealed
 title: Archenemy Rules Revealed
 published: '2012-02-01'
 column_slug: feature

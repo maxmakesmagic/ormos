@@ -2,7 +2,6 @@
 id: h0mwxsd3
 kind: event
 lang: en
-path: /en/events/2014/gporl14/quarterfinals-sol-malka-vs-pierre-mondon
 title: 'QUARTERFINALS: SOL MALKA VS. PIERRE MONDON'
 published: '2014-10-05'
 column_slug: null

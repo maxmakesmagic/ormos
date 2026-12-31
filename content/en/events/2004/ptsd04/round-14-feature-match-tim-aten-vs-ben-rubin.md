@@ -2,7 +2,6 @@
 id: qkmz6yfy
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-14-feature-match-tim-aten-vs-ben-rubin
 title: 'Round 14 Feature Match: Tim Aten vs. Ben Rubin'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: x16e51er
 kind: event
 lang: en
-path: /en/events/2014/gpsac14/grand-prix-sacramento-day-1-coverage-2
 title: Grand Prix Sacramento Day 1 Coverage
 published: '2014-01-18'
 column_slug: null

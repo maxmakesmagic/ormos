@@ -2,7 +2,6 @@
 id: wv60ysg7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-05-round-11-standings
 title: Round 11 Standings
 published: '2005-11-05'
 column_slug: event-coverage

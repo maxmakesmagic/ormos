@@ -2,7 +2,6 @@
 id: xt6jk4xd
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-30-round-4-vs
 title: Round 4:斉藤 友晴（東京）vs. 中村 修平(大阪)
 published: '2005-11-30'
 column_slug: event-coverage

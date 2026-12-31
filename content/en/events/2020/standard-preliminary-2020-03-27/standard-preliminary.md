@@ -2,7 +2,6 @@
 id: wy0r572t
 kind: event
 lang: en
-path: /en/events/2020/standard-preliminary-2020-03-27/standard-preliminary
 title: Standard Preliminary
 published: '2020-03-27'
 column_slug: null

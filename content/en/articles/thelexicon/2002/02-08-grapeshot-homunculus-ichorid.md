@@ -2,7 +2,6 @@
 id: pfrch0pt
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/02-08-grapeshot-homunculus-ichorid
 title: grape·shot, ho·mun·cu·lus, I·chor·id
 published: '2002-02-08'
 column_slug: thelexicon

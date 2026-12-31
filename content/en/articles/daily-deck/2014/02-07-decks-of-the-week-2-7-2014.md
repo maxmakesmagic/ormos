@@ -2,7 +2,6 @@
 id: xmpa9sv3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-07-decks-of-the-week-2-7-2014
 title: 'Decks of the Week: 2/7/2014'
 published: '2014-02-07'
 column_slug: daily-deck

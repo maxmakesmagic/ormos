@@ -2,7 +2,6 @@
 id: a2w8cesv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-07-live-coverage-of-2003-grand-prix-shizuoka
 title: Live Coverage of 2003 Grand Prix Shizuoka
 published: '2003-11-07'
 column_slug: event-coverage

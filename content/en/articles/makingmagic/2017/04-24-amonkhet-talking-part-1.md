@@ -2,7 +2,6 @@
 id: 8vpk4tab
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/04-24-amonkhet-talking-part-1
 title: Amonkhet Talking, Part 1
 published: '2017-04-24'
 column_slug: makingmagic

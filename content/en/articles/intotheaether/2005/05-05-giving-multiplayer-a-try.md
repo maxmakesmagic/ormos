@@ -2,7 +2,6 @@
 id: thvtemtf
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/05-05-giving-multiplayer-a-try
 title: Giving Multiplayer a Try
 published: '2005-05-05'
 column_slug: intotheaether

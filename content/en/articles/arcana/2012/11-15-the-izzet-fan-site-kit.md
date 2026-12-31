@@ -2,7 +2,6 @@
 id: kj6ep3y6
 kind: article
 lang: en
-path: /en/articles/arcana/2012/11-15-the-izzet-fan-site-kit
 title: The Izzet Fan Site Kit
 published: '2012-11-15'
 column_slug: arcana

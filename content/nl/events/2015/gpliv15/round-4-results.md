@@ -2,7 +2,6 @@
 id: nsqbcpwj
 kind: event
 lang: nl
-path: /nl/events/2015/gpliv15/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-03-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rgwrv1hc
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-15-results
 title: ROUND 15 RESULTS
 published: '2014-10-12'
 column_slug: null

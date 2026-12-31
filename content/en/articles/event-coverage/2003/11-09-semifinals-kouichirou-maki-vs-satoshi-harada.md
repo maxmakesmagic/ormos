@@ -2,7 +2,6 @@
 id: y02wfe0w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-09-semifinals-kouichirou-maki-vs-satoshi-harada
 title: 'Semifinals: Kouichirou Maki vs. Satoshi Harada'
 published: '2003-11-09'
 column_slug: event-coverage

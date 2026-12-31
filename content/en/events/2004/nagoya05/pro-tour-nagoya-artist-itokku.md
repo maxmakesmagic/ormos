@@ -2,7 +2,6 @@
 id: 59re0d02
 kind: event
 lang: en
-path: /en/events/2004/nagoya05/pro-tour-nagoya-artist-itokku
 title: Pro Tour Nagoya Artist - Itokku
 published: null
 column_slug: null

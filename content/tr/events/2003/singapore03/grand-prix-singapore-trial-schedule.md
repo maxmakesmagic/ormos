@@ -2,7 +2,6 @@
 id: 41r8ypq0
 kind: event
 lang: tr
-path: /tr/events/2003/singapore03/grand-prix-singapore-trial-schedule
 title: Grand Prix - Singapore Trial Schedule
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vyncsj5y
 kind: event
 lang: jav
-path: /jav/events/2013/gpbei13/grand-prix-beijing-round-6-standings
 title: Grand Prix Beijing Round 6 Standings
 published: '2013-05-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hzpr1nxb
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-you-cant-always-go-hame
 title: You Can’t Always Go Hame
 published: '2016-01-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: q5c9pakw
 kind: event
 lang: pl
-path: /pl/events/2007/gpkra07/round-7-results-blue
 title: Round 7 Results (Blue)
 published: null
 column_slug: null

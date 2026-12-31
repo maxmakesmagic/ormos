@@ -2,7 +2,6 @@
 id: 7x8z2hdw
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-04-top-8-players-profile
 title: Top 8 Players Profile
 published: '2011-09-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 39an7x85
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-01-28'
 column_slug: null

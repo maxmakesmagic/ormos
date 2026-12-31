@@ -2,7 +2,6 @@
 id: cajwaz1d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-18-2010-national-qualifiers-manitoba-standard
 title: '2010 National Qualifiers: Manitoba, Standard'
 published: '2010-05-18'
 column_slug: event-coverage

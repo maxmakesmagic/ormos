@@ -2,7 +2,6 @@
 id: jg4yxdme
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-13-17-javier-dominguez-ramunap-red-vs-josh-utter-leyton-u-b-control
 title: 'Round 13: (17) Javier Dominguez (Ramunap Red) vs. Josh Utter-Leyton (U/B Control)'
 published: '2017-10-07'
 column_slug: null

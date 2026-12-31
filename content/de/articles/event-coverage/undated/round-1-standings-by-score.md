@@ -2,7 +2,6 @@
 id: 7vjt8e6z
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-1-standings-by-score
 title: Round 1 Standings (by Score)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fq8gpwff
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

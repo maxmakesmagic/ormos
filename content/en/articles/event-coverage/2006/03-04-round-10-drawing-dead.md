@@ -2,7 +2,6 @@
 id: j2bw1djp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-round-10-drawing-dead
 title: 'Round 10: Drawing Dead'
 published: '2006-03-04'
 column_slug: event-coverage

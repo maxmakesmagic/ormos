@@ -2,7 +2,6 @@
 id: 75dy8xs6
 kind: article
 lang: en
-path: /en/articles/uncategorised/2020/11-09-commander-legends-and-companion
 title: Commander Legends and Companion
 published: '2020-11-09'
 column_slug: uncategorised

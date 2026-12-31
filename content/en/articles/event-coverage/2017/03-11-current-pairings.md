@@ -2,7 +2,6 @@
 id: vbe2xzt7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/03-11-current-pairings
 title: Current Pairings
 published: '2017-03-11'
 column_slug: event-coverage

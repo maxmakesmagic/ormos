@@ -2,7 +2,6 @@
 id: w8mkaf27
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-2-pairings
 title: Round 2 Pairings
 published: '2015-12-18'
 column_slug: event-coverage

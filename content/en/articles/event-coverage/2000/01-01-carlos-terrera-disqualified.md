@@ -2,7 +2,6 @@
 id: 74xmxw5k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-carlos-terrera-disqualified
 title: Carlos Terrera Disqualified
 published: '2000-01-01'
 column_slug: event-coverage

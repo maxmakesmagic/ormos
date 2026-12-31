@@ -2,7 +2,6 @@
 id: c8wqj3p3
 kind: event
 lang: de
-path: /de/events/2017/gpams17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-06-04'
 column_slug: null

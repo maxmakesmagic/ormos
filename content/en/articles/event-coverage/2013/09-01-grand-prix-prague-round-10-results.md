@@ -2,7 +2,6 @@
 id: ygwzt1q4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/09-01-grand-prix-prague-round-10-results
 title: Grand Prix Prague Round 10 Results
 published: '2013-09-01'
 column_slug: event-coverage

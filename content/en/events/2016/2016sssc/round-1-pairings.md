@@ -2,7 +2,6 @@
 id: gk801v44
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-01-23'
 column_slug: null

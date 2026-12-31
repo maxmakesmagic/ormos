@@ -2,7 +2,6 @@
 id: axwbsen7
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/04-12-niv-mizzet-no-longer-just-izzet
 title: 'Niv-Mizzet: No Longer Just Izzet'
 published: '2019-04-12'
 column_slug: card-preview

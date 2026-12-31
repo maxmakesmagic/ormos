@@ -2,7 +2,6 @@
 id: rm0sm4vb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-quarterfinal-anton-jonsson-vs-david-brucker
 title: 'Quarterfinal: Anton Jonsson vs. David Brucker'
 published: '2002-06-30'
 column_slug: event-coverage

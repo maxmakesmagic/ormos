@@ -2,7 +2,6 @@
 id: cg0k4103
 kind: event
 lang: dan
-path: /dan/events/2021/standard-league-2019-06-13/standard-league
 title: Standard League
 published: '2019-06-13'
 column_slug: null

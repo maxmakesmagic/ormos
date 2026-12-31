@@ -2,7 +2,6 @@
 id: 9v6evscc
 kind: deck
 lang: en
-path: /en/decks/mol375628-9v6evscc
 title: Magic Online Premier Event Top 8 Decklists (mol375628)
 published: null
 event_code: null

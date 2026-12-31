@@ -2,7 +2,6 @@
 id: 8txahwwh
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/05-31-command-tower-eternal-masters
 title: 'Command Tower: Eternal Masters'
 published: '2016-05-31'
 column_slug: uncategorised

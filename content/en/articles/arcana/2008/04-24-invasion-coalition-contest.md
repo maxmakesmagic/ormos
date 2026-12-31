@@ -2,7 +2,6 @@
 id: snfwng8p
 kind: article
 lang: en
-path: /en/articles/arcana/2008/04-24-invasion-coalition-contest
 title: Invasion Coalition Contest
 published: '2008-04-24'
 column_slug: arcana

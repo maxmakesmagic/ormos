@@ -2,7 +2,6 @@
 id: wwm30hjy
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/round-6-2
 title: 'Round 6:'
 published: null
 column_slug: null

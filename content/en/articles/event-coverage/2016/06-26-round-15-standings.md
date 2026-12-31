@@ -2,7 +2,6 @@
 id: cd4g9dca
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-26-round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-06-26'
 column_slug: event-coverage

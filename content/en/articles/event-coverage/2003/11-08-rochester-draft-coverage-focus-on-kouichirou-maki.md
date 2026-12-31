@@ -2,7 +2,6 @@
 id: kawvzbec
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-08-rochester-draft-coverage-focus-on-kouichirou-maki
 title: 'Rochester Draft Coverage: Focus on Kouichirou Maki'
 published: '2003-11-08'
 column_slug: event-coverage

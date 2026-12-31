@@ -2,7 +2,6 @@
 id: p9971n79
 kind: event
 lang: en
-path: /en/events/2008/gpind08/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

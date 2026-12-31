@@ -2,7 +2,6 @@
 id: b9xaetc2
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-1-standings
 title: Round 1 Standings
 published: '2010-07-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nepvyb3j
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/roccos-magic-school-bus
 title: Rocco's Magic School Bus
 published: null
 column_slug: event-coverage

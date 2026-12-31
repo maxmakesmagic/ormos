@@ -2,7 +2,6 @@
 id: 8xfe0meh
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2018/11-28-round-13-results
 title: Round 13 Results
 published: '2018-11-28'
 column_slug: event-coverage

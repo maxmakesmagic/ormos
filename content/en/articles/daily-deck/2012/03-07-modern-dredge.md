@@ -2,7 +2,6 @@
 id: f85g5dsf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/03-07-modern-dredge
 title: Modern Dredge
 published: '2012-03-07'
 column_slug: daily-deck

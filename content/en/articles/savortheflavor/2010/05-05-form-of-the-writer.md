@@ -2,7 +2,6 @@
 id: anh21f0a
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/05-05-form-of-the-writer
 title: Form of the Writer
 published: '2010-05-05'
 column_slug: savortheflavor

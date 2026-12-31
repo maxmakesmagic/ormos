@@ -2,7 +2,6 @@
 id: 08w13v5p
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/08-01-magic-online-championship-series-2011-season-8
 title: Magic Online Championship Series - 2011 Season 8
 published: '2011-08-01'
 column_slug: magic-online-results

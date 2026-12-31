@@ -2,7 +2,6 @@
 id: 3k4p749p
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/02-16-round-8-pairings
 title: Round 8 Pairings
 published: '2002-02-16'
 column_slug: event-coverage

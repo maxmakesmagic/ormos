@@ -2,7 +2,6 @@
 id: p324ksmn
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/10-12-team-names-name-teams
 title: Team Names Name Teams
 published: '2012-10-12'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: kjjemt9b
 kind: event
 lang: es
-path: /es/events/2008/gpmad08/final-standings
 title: Final Standings
 published: null
 column_slug: null

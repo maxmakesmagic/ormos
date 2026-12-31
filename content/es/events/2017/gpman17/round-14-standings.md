@@ -2,7 +2,6 @@
 id: h8y7ka6j
 kind: event
 lang: es
-path: /es/events/2017/gpman17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-06-04'
 column_slug: null

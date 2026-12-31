@@ -2,7 +2,6 @@
 id: ssf7kj5m
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/11-14-top-25-rankings-november-14-2013
 title: 'Top 25 Rankings: November 14, 2013'
 published: '2013-11-14'
 column_slug: makingmagic

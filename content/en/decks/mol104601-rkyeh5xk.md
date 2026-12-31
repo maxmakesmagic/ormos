@@ -2,7 +2,6 @@
 id: rkyeh5xk
 kind: deck
 lang: en
-path: /en/decks/mol104601-rkyeh5xk
 title: Magic Online Premier Event Top 8 Decklists (mol104601)
 published: null
 event_code: null

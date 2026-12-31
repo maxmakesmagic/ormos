@@ -2,7 +2,6 @@
 id: qtwhbk1p
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/11-18-round-6-results
 title: Round 6 Results
 published: '2006-11-18'
 column_slug: event-coverage

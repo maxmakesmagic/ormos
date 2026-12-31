@@ -2,7 +2,6 @@
 id: r0t2swz3
 kind: article
 lang: en
-path: /en/articles/arcana/2003/12-04-100-x-cellent-mana-costs
 title: 100 X-cellent mana costs
 published: '2003-12-04'
 column_slug: arcana

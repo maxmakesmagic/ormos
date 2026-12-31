@@ -2,7 +2,6 @@
 id: np57xf2p
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-14-server-is-unavailable
 title: Server is Unavailable
 published: '2010-04-14'
 column_slug: feature

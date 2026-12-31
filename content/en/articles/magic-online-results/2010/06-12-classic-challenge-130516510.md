@@ -2,7 +2,6 @@
 id: txt8f89y
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/06-12-classic-challenge-130516510
 title: 'Classic Challenge #130516510'
 published: '2010-06-12'
 column_slug: magic-online-results

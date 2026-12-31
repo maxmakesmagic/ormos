@@ -2,7 +2,6 @@
 id: 8t5trjgk
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/01-01-expect-the-unexpected-tomorrow
 title: Expect the Unexpected Tomorrow
 published: '2009-01-01'
 column_slug: top-decks

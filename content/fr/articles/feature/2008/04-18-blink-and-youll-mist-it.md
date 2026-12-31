@@ -2,7 +2,6 @@
 id: p46hkb89
 kind: article
 lang: fr
-path: /fr/articles/feature/2008/04-18-blink-and-youll-mist-it
 title: Clin d’œil dans la brume
 published: '2008-04-18'
 column_slug: feature

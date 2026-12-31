@@ -2,7 +2,6 @@
 id: 1a6k78g6
 kind: article
 lang: en
-path: /en/articles/arcana/2007/09-04-lorwyn-fat-pack
 title: Lorwyn Fat Pack
 published: '2007-09-04'
 column_slug: arcana

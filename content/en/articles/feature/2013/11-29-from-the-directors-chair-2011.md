@@ -2,7 +2,6 @@
 id: atcvgwz1
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-29-from-the-directors-chair-2011
 title: 'From the Director''s Chair: 2011'
 published: '2013-11-29'
 column_slug: feature

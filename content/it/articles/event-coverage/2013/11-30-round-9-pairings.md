@@ -2,7 +2,6 @@
 id: bb1yzs0s
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/11-30-round-9-pairings
 title: Round 9 Pairings
 published: '2013-11-30'
 column_slug: event-coverage

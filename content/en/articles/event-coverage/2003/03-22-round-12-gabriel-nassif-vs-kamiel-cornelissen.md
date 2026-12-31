@@ -2,7 +2,6 @@
 id: 4xhketvw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-22-round-12-gabriel-nassif-vs-kamiel-cornelissen
 title: 'Round 12: Gabriel Nassif vs. Kamiel Cornelissen'
 published: '2003-03-22'
 column_slug: event-coverage

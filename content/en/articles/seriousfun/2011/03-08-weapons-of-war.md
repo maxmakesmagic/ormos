@@ -2,7 +2,6 @@
 id: h54x9cs5
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/03-08-weapons-of-war
 title: Weapons of War
 published: '2011-03-08'
 column_slug: seriousfun

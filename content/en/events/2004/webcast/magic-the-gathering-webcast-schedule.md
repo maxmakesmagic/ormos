@@ -2,7 +2,6 @@
 id: eaz7y4j3
 kind: event
 lang: en
-path: /en/events/2004/webcast/magic-the-gathering-webcast-schedule
 title: 'Magic: The Gathering Webcast Schedule'
 published: null
 column_slug: null

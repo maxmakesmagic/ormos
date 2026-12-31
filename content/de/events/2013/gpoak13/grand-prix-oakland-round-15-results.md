@@ -2,7 +2,6 @@
 id: d7056a9f
 kind: event
 lang: de
-path: /de/events/2013/gpoak13/grand-prix-oakland-round-15-results
 title: Grand Prix Oakland Round 15 Results
 published: '2013-08-25'
 column_slug: null

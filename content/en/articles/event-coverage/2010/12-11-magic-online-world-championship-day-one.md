@@ -2,7 +2,6 @@
 id: v8mea5ey
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-11-magic-online-world-championship-day-one
 title: Magic Online World Championship Day One
 published: '2010-12-11'
 column_slug: event-coverage

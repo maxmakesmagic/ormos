@@ -2,7 +2,6 @@
 id: jc3748t5
 kind: event
 lang: en
-path: /en/events/2012/gpslc12/grand-prix-salt-lake-city-round-4-results
 title: Grand Prix Salt Lake City Round 4 Results
 published: '2012-03-31'
 column_slug: null

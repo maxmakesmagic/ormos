@@ -2,7 +2,6 @@
 id: qfqgy0jq
 kind: event
 lang: it
-path: /it/events/2007/ptval07/pro-tour-valencia-2007-results
 title: PRO TOUR VALENCIA 2007 RESULTS
 published: '2007-10-14'
 column_slug: null

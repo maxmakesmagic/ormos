@@ -2,7 +2,6 @@
 id: fjfd32qd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-6-results
 title: Round 6 Results
 published: '2003-07-12'
 column_slug: event-coverage

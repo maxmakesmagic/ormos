@@ -2,7 +2,6 @@
 id: rjz162ey
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2002/05-31-round-1-standings-2
 title: Round 1 Standings
 published: '2002-05-31'
 column_slug: event-coverage

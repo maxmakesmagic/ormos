@@ -2,7 +2,6 @@
 id: ydypccte
 kind: event
 lang: en
-path: /en/events/2010/ptams10/feature-assault-on-mirrodin-party
 title: 'Feature: Assault on Mirrodin Party'
 published: '2010-09-04'
 column_slug: null

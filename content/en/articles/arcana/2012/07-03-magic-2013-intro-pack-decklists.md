@@ -2,7 +2,6 @@
 id: dznv08r0
 kind: article
 lang: en
-path: /en/articles/arcana/2012/07-03-magic-2013-intro-pack-decklists
 title: Magic 2013 Intro Pack Decklists
 published: '2012-07-03'
 column_slug: arcana

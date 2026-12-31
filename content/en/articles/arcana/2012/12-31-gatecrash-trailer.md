@@ -2,7 +2,6 @@
 id: 0dvt9f0y
 kind: article
 lang: en
-path: /en/articles/arcana/2012/12-31-gatecrash-trailer
 title: Gatecrash Trailer
 published: '2012-12-31'
 column_slug: arcana

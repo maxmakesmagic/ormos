@@ -2,7 +2,6 @@
 id: 1c0wssf6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-25-round-1-results
 title: Round 1 Results
 published: '2006-03-25'
 column_slug: event-coverage

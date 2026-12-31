@@ -2,7 +2,6 @@
 id: apncjfhe
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/10-27-the-ten-scariest-creatures-in-magic
 title: The Ten Scariest Creatures in Magic
 published: '2015-10-27'
 column_slug: my-favorite-flavor

@@ -2,7 +2,6 @@
 id: pd5716t1
 kind: event
 lang: en
-path: /en/events/2020/pioneer-challenge-2020-12-14/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-12-14'
 column_slug: null

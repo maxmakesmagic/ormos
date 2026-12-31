@@ -2,7 +2,6 @@
 id: pw3exa22
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/02-13-magic-online-bug-blog-february-13-2015
 title: Magic Online Bug Blog February 13, 2015
 published: '2015-02-13'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: sh75zt7z
 kind: event
 lang: nob
-path: /nob/events/2009/gpla09/grand-prix-los-angeles-round-5-pairings
 title: 'Grand-Prix Los Angeles: Round 5 Pairings'
 published: '2008-10-18'
 column_slug: null

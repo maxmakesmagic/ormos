@@ -2,7 +2,6 @@
 id: yz9qk4qs
 kind: event
 lang: es
-path: /es/events/2005/gpmex05/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

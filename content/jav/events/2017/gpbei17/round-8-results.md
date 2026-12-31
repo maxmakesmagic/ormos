@@ -2,7 +2,6 @@
 id: v0v6r8fd
 kind: event
 lang: jav
-path: /jav/events/2017/gpbei17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-05-06'
 column_slug: null

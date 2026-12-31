@@ -2,7 +2,6 @@
 id: 8wn6yr54
 kind: deck
 lang: en
-path: /en/decks/9th-32nd-decklists-of-grand-prix-orlando-2018-8wn6yr54
 title: 9th - 32nd Decklists of Grand Prix Orlando 2018
 published: 2018-08-13
 event_code: null

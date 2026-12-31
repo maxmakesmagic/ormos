@@ -2,7 +2,6 @@
 id: 4w32r9g5
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/round-12-results-by-player
 title: Round 12 Results (by Player)
 published: null
 column_slug: event-coverage

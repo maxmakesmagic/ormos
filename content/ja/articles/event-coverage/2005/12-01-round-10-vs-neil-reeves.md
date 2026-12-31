@@ -2,7 +2,6 @@
 id: 3hemjnn4
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-01-round-10-vs-neil-reeves
 title: 'Round 10: 津村 健志(広島) vs. Neil Reeves(アメリカ)'
 published: '2005-12-01'
 column_slug: event-coverage

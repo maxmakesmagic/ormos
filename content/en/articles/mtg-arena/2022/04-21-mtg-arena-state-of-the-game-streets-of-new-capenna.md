@@ -2,7 +2,6 @@
 id: gc380xtg
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/04-21-mtg-arena-state-of-the-game-streets-of-new-capenna
 title: 'MTG Arena: State of the Game – Streets of New Capenna'
 published: '2022-04-21'
 column_slug: mtg-arena

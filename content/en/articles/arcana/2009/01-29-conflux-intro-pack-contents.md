@@ -2,7 +2,6 @@
 id: 4g716931
 kind: article
 lang: en
-path: /en/articles/arcana/2009/01-29-conflux-intro-pack-contents
 title: Conflux Intro Pack Contents
 published: '2009-01-29'
 column_slug: arcana

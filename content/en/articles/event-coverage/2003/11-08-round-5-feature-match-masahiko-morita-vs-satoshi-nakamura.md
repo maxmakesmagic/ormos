@@ -2,7 +2,6 @@
 id: bfeaqh9z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-08-round-5-feature-match-masahiko-morita-vs-satoshi-nakamura
 title: 'Round 5 Feature Match: Masahiko Morita vs. Satoshi Nakamura'
 published: '2003-11-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wktwvamd
 kind: event
 lang: en
-path: /en/events/2019/gppor18/top-8-profiles
 title: Top 8 Profiles
 published: '2018-12-10'
 column_slug: null

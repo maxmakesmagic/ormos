@@ -2,7 +2,6 @@
 id: zwgkfc7h
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/10-30-dev-diaries-what-we-mean-by-basically-no-bans
 title: 'Dev Diaries: What We Mean by "Basically No Bans"'
 published: '2023-10-30'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: 7xfewyx3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-round-8-blue-pairings
 title: Round 8 Blue Pairings
 published: '2010-05-22'
 column_slug: event-coverage

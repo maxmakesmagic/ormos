@@ -2,7 +2,6 @@
 id: ed5afgz2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-27-round-13-pairings
 title: Round 13 Pairings
 published: '2008-07-27'
 column_slug: event-coverage

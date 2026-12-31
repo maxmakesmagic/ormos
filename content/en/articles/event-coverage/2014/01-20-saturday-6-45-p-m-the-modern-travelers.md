@@ -2,7 +2,6 @@
 id: w6ppdb83
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-20-saturday-6-45-p-m-the-modern-travelers
 title: Saturday, 6:45 p.m. – The Modern Travelers
 published: '2014-01-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zhe03jj5
 kind: event
 lang: en
-path: /en/events/2009/gpla09/luis-scott-vargas-conquers-in-la
 title: Luis Scott-Vargas Conquers in LA
 published: '2009-01-17'
 column_slug: null

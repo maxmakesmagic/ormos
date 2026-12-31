@@ -2,7 +2,6 @@
 id: j0db6c0z
 kind: event
 lang: nob
-path: /nob/events/2002/usnat02/round-3-standings-4
 title: Round 3 Standings
 published: null
 column_slug: null

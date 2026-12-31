@@ -2,7 +2,6 @@
 id: aqesbs9s
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-25-round-9-results
 title: Round 9 Results
 published: '2003-10-25'
 column_slug: event-coverage

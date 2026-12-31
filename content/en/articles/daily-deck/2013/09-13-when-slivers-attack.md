@@ -2,7 +2,6 @@
 id: crez6db2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/09-13-when-slivers-attack
 title: When Slivers Attack
 published: '2013-09-13'
 column_slug: daily-deck

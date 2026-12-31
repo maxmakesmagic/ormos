@@ -2,7 +2,6 @@
 id: sq6j499k
 kind: event
 lang: en
-path: /en/events/2017/ptaer/disqualification-in-round-5-of-pro-tour-aether-revolt
 title: Disqualification in Round 5 of Pro Tour Aether Revolt
 published: '2017-02-03'
 column_slug: null

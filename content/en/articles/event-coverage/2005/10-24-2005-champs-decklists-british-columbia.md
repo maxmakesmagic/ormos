@@ -2,7 +2,6 @@
 id: zan1xa03
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-24-2005-champs-decklists-british-columbia
 title: '2005 Champs Decklists: British Columbia'
 published: '2005-10-24'
 column_slug: event-coverage

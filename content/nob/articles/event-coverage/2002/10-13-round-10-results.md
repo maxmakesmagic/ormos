@@ -2,7 +2,6 @@
 id: v4brdshp
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/10-13-round-10-results
 title: Round 10 Results
 published: '2002-10-13'
 column_slug: event-coverage

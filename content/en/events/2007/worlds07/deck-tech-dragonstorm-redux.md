@@ -2,7 +2,6 @@
 id: 07gff4cb
 kind: event
 lang: en
-path: /en/events/2007/worlds07/deck-tech-dragonstorm-redux
 title: Deck Tech – Dragonstorm Redux
 published: null
 column_slug: null

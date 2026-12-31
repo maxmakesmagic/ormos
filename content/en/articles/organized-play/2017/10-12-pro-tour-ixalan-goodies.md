@@ -2,7 +2,6 @@
 id: gxmzmhht
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/10-12-pro-tour-ixalan-goodies
 title: Pro Tour Ixalan Goodies
 published: '2017-10-12'
 column_slug: organized-play

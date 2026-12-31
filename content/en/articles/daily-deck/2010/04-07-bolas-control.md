@@ -2,7 +2,6 @@
 id: 63tcszyn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/04-07-bolas-control
 title: Bolas Control
 published: '2010-04-07'
 column_slug: daily-deck

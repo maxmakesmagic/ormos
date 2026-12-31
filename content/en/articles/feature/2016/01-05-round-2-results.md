@@ -2,7 +2,6 @@
 id: mtfkfp7d
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-05-round-2-results
 title: Round 2 Results
 published: '2016-01-05'
 column_slug: feature

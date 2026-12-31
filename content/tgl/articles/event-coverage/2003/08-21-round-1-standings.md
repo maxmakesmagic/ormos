@@ -2,7 +2,6 @@
 id: jyb5zzfq
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/08-21-round-1-standings
 title: Round 1 Standings
 published: '2003-08-21'
 column_slug: event-coverage

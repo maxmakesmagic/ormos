@@ -2,7 +2,6 @@
 id: ex3grr8c
 kind: event
 lang: nob
-path: /nob/events/2020/gppra18/round-3-standings
 title: Round 3 Standings
 published: '2018-08-24'
 column_slug: null

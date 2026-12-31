@@ -2,7 +2,6 @@
 id: 8199hw4n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-21-grand-prix-columbusround-9-results
 title: Grand Prix ColumbusRound 9 Results
 published: '2012-07-21'
 column_slug: event-coverage

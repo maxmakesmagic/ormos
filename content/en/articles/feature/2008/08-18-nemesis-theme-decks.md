@@ -2,7 +2,6 @@
 id: x7bbe1zx
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-nemesis-theme-decks
 title: Nemesis Theme Decks
 published: '2008-08-18'
 column_slug: feature

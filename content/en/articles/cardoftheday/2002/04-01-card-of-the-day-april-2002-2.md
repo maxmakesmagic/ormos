@@ -2,7 +2,6 @@
 id: hbhdke69
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2002/04-01-card-of-the-day-april-2002-2
 title: Card of the Day - April, 2002
 published: '2002-04-01'
 column_slug: cardoftheday

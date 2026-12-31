@@ -2,7 +2,6 @@
 id: gzan8qtd
 kind: event
 lang: it
-path: /it/events/2010/gpman10/grand-prix-manila-round-2-results
 title: Grand Prix-Manila Round 2 Results
 published: '2010-06-12'
 column_slug: null

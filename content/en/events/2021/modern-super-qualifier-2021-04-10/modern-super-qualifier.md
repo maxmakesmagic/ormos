@@ -2,7 +2,6 @@
 id: 34v87dpb
 kind: event
 lang: en
-path: /en/events/2021/modern-super-qualifier-2021-04-10/modern-super-qualifier
 title: Modern Super Qualifier
 published: '2021-04-10'
 column_slug: null

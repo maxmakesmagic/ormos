@@ -2,7 +2,6 @@
 id: 0nfghp32
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2010/06-28-draft-simulator-6-28-2010
 title: 'Draft Simulator: 6/28/2010'
 published: '2010-06-28'
 column_slug: draft-simulator

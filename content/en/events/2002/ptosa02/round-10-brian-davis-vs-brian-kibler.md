@@ -2,7 +2,6 @@
 id: qss4t7j7
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-10-brian-davis-vs-brian-kibler
 title: 'Round 10: Brian Davis vs. Brian Kibler'
 published: null
 column_slug: null

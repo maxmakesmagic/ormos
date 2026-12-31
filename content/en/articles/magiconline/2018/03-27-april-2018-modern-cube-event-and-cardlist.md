@@ -2,7 +2,6 @@
 id: wt9e04sn
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/03-27-april-2018-modern-cube-event-and-cardlist
 title: April 2018 Modern Cube Event and Cardlist
 published: '2018-03-27'
 column_slug: magiconline

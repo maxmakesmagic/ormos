@@ -2,7 +2,6 @@
 id: makqa20b
 kind: article
 lang: en
-path: /en/articles/arcana/2015/03-16-ask-wizards-dragons-of-tumblr
 title: Ask Wizards— Dragons of Tumblr
 published: '2015-03-16'
 column_slug: arcana

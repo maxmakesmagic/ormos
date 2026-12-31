@@ -2,7 +2,6 @@
 id: f1vfzgp1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/09-29-red-deck-wins
 title: Red Deck Wins
 published: '2011-09-29'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: gdj63t0b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-20-feature-quick-hits-vol-2
 title: 'Feature: Quick Hits, vol. 2'
 published: '2006-10-20'
 column_slug: event-coverage

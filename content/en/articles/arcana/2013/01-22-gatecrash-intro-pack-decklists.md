@@ -2,7 +2,6 @@
 id: adqxaa72
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-22-gatecrash-intro-pack-decklists
 title: Gatecrash Intro Pack Decklists
 published: '2013-01-22'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: zqxvgscz
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/03-10-love-your-judges
 title: Love Your Judges
 published: '2016-03-10'
 column_slug: uncategorised

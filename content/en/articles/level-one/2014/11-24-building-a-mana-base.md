@@ -2,7 +2,6 @@
 id: a2e21d10
 kind: article
 lang: en
-path: /en/articles/level-one/2014/11-24-building-a-mana-base
 title: Building a Mana base
 published: '2014-11-24'
 column_slug: level-one

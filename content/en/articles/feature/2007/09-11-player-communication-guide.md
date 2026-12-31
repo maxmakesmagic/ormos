@@ -2,7 +2,6 @@
 id: vdkbb7ba
 kind: article
 lang: en
-path: /en/articles/feature/2007/09-11-player-communication-guide
 title: Player Communication Guide
 published: '2007-09-11'
 column_slug: feature

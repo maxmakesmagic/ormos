@@ -2,7 +2,6 @@
 id: m2sd01xb
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-01-10'
 column_slug: null

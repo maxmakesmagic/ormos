@@ -2,7 +2,6 @@
 id: 1cax7kkj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/04-09-james-jenkins-red-green-aggro-at-starcitygames-invitational
 title: James Jenkins' Red-Green Aggro at StarCityGames Invitational
 published: '2015-04-09'
 column_slug: daily-deck

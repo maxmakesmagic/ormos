@@ -2,7 +2,6 @@
 id: 2zdmc8js
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/05-03-one-step-at-a-time
 title: One Step at a Time
 published: '2005-05-03'
 column_slug: limitedinformation

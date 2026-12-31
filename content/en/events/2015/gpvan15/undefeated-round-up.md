@@ -2,7 +2,6 @@
 id: rfj6gdhr
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/undefeated-round-up
 title: Undefeated Round-Up
 published: '2015-02-22'
 column_slug: null

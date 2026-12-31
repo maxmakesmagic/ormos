@@ -2,7 +2,6 @@
 id: 58f0b379
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-8-pods-2
 title: Round 8 Pods
 published: null
 column_slug: null

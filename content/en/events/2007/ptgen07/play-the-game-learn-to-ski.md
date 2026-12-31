@@ -2,7 +2,6 @@
 id: jt21ppn9
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/play-the-game-learn-to-ski
 title: Play the Game, Learn to Ski
 published: null
 column_slug: null

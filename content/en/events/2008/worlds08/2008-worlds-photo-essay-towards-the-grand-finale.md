@@ -2,7 +2,6 @@
 id: t60eg141
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-photo-essay-towards-the-grand-finale
 title: '2008 Worlds Photo Essay: Towards the Grand Finale'
 published: null
 column_slug: null

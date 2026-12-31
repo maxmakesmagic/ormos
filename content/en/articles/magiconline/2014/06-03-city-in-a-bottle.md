@@ -2,7 +2,6 @@
 id: c2p5ma4a
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/06-03-city-in-a-bottle
 title: City in a Bottle
 published: '2014-06-03'
 column_slug: magiconline

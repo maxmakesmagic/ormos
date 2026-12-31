@@ -2,7 +2,6 @@
 id: mcm2ndj0
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/09-10-myr-mortals
 title: Myr Mortals
 published: '2010-09-10'
 column_slug: latestdevelopments

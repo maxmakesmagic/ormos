@@ -2,7 +2,6 @@
 id: 4swxh507
 kind: event
 lang: nl
-path: /nl/events/2002/gpmel02/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

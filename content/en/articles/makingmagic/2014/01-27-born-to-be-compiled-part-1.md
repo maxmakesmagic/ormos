@@ -2,7 +2,6 @@
 id: q9fqtr5f
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/01-27-born-to-be-compiled-part-1
 title: Born to be Compiled, Part 1
 published: '2014-01-27'
 column_slug: makingmagic

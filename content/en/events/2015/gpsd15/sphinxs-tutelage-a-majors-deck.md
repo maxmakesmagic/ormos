@@ -2,7 +2,6 @@
 id: 6c69391y
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/sphinxs-tutelage-a-majors-deck
 title: 'Sphinx’s Tutelage: A Majors Deck?'
 published: '2015-08-09'
 column_slug: null

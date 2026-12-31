@@ -2,7 +2,6 @@
 id: rkj555dr
 kind: article
 lang: en
-path: /en/articles/uncategorised/2019/07-02-mastery-system-check-in
 title: Mastery System Check-in
 published: '2019-07-02'
 column_slug: uncategorised

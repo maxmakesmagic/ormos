@@ -2,7 +2,6 @@
 id: bms4fksj
 kind: event
 lang: en
-path: /en/events/2002/hiroshima02/grand-prix-hiroshima-byes
 title: Grand Prix Hiroshima Byes
 published: null
 column_slug: null

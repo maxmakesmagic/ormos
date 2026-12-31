@@ -2,7 +2,6 @@
 id: 2mrqj71q
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/round-16-standings
 title: ROUND 16 STANDINGS
 published: '2015-04-11'
 column_slug: null

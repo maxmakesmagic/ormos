@@ -2,7 +2,6 @@
 id: azm2vdnb
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/12-06-2003-grand-prix-munich-player-list
 title: 2003 Grand Prix Munich Player List
 published: '2003-12-06'
 column_slug: event-coverage

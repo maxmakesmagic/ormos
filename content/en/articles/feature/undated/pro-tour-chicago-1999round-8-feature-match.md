@@ -2,7 +2,6 @@
 id: mf117zng
 kind: article
 lang: en
-path: /en/articles/feature/undated/pro-tour-chicago-1999round-8-feature-match
 title: Pro Tour-Chicago 1999Round 8 Feature Match
 published: null
 column_slug: feature

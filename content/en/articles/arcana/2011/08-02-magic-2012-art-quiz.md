@@ -2,7 +2,6 @@
 id: kc9wb4ec
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-02-magic-2012-art-quiz
 title: Magic 2012 Art Quiz
 published: '2011-08-02'
 column_slug: arcana

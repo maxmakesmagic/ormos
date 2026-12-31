@@ -2,7 +2,6 @@
 id: 60s5f55e
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/03-13-day-2-blog-archive
 title: Day 2 Blog Archive
 published: '2005-03-13'
 column_slug: event-coverage

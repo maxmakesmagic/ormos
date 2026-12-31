@@ -2,7 +2,6 @@
 id: 5p6vhmce
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/mtgo-advanced-client
 title: MTGO Advanced Client
 published: null
 column_slug: magiconline

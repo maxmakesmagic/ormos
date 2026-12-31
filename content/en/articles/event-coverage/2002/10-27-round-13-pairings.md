@@ -2,7 +2,6 @@
 id: 188t2prh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-13-pairings
 title: Round 13 Pairings
 published: '2002-10-27'
 column_slug: event-coverage

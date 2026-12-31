@@ -2,7 +2,6 @@
 id: 40qtwgdr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-finals-pierre-malherbaud-vs-jelger-wiegersma
 title: 'Finals: Pierre Malherbaud vs. Jelger Wiegersma'
 published: '2002-04-07'
 column_slug: event-coverage

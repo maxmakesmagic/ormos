@@ -2,7 +2,6 @@
 id: 8eb0s2xy
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-copenhagen-2000-day-1-pictures-round-1
 title: Grand Prix Copenhagen 2000 - Day 1 Pictures Round 1
 published: '2000-01-01'
 column_slug: feature

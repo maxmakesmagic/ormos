@@ -2,7 +2,6 @@
 id: 9cn945k2
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2014/04-13-grand-prix-philadelphia-2014-coverage-round-14-standings
 title: Grand Prix Philadelphia 2014 Coverage Round 14 Standings
 published: '2014-04-13'
 column_slug: event-coverage

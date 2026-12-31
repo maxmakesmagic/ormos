@@ -2,7 +2,6 @@
 id: bhfs5fs6
 kind: event
 lang: en
-path: /en/events/2014/legacy-daily-2014-06-27/legacy-daily
 title: Legacy Daily
 published: '2014-06-27'
 column_slug: null

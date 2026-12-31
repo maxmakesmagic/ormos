@@ -2,7 +2,6 @@
 id: fem7s5b7
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/04-17-from-the-heart
 title: From the Heart
 published: '2007-04-17'
 column_slug: seriousfun

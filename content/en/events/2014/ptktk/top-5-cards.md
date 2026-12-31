@@ -2,7 +2,6 @@
 id: 0phw2xaa
 kind: event
 lang: en
-path: /en/events/2014/ptktk/top-5-cards
 title: TOP 5 CARDS
 published: '2014-10-12'
 column_slug: null

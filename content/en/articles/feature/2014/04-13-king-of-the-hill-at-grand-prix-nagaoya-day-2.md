@@ -2,7 +2,6 @@
 id: hrx3mp1e
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-13-king-of-the-hill-at-grand-prix-nagaoya-day-2
 title: KING OF THE HILL AT GRAND PRIX NAGAOYA DAY - 2
 published: '2014-04-13'
 column_slug: feature

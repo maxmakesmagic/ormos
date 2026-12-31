@@ -2,7 +2,6 @@
 id: d6vsgk4e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-01-round-14-from-the-shadows
 title: 'Round 14: From the Shadows'
 published: '2007-07-01'
 column_slug: event-coverage

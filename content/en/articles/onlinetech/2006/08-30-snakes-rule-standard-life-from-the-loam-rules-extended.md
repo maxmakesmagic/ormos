@@ -2,7 +2,6 @@
 id: 09pswbmj
 kind: article
 lang: en
-path: /en/articles/onlinetech/2006/08-30-snakes-rule-standard-life-from-the-loam-rules-extended
 title: Snakes rule Standard, Life from the Loam rules Extended
 published: '2006-08-30'
 column_slug: onlinetech

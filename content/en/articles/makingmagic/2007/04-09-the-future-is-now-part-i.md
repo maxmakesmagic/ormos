@@ -2,7 +2,6 @@
 id: f6eh66wy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/04-09-the-future-is-now-part-i
 title: The Future Is Now, Part I
 published: '2007-04-09'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: wzxwcmjg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-17-invasion-planeshift-apocalypse-draft
 title: Invasion-Planeshift-Apocalypse Draft
 published: '2005-05-17'
 column_slug: event-coverage

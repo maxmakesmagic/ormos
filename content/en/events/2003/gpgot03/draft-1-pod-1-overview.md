@@ -2,7 +2,6 @@
 id: m5fv48ny
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/draft-1-pod-1-overview
 title: Draft 1 Pod 1 Overview
 published: null
 column_slug: null

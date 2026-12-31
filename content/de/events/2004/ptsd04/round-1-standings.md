@@ -2,7 +2,6 @@
 id: 23v7v6t8
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

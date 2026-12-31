@@ -2,7 +2,6 @@
 id: byk0d0vw
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/2008-u-s-nationals-standard-decklists-q-z
 title: 2008 U.S. Nationals Standard Decklists (Q-Z)
 published: null
 column_slug: uncategorised

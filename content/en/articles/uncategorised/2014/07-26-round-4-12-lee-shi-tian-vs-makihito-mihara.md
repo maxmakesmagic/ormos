@@ -2,7 +2,6 @@
 id: j1cgepb8
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/07-26-round-4-12-lee-shi-tian-vs-makihito-mihara
 title: 'Round 4: (12) Lee Shi Tian vs. Makihito Mihara'
 published: '2014-07-26'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 81ctp55q
 kind: event
 lang: swe
-path: /swe/events/2017/gpsa17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-04-01'
 column_slug: null

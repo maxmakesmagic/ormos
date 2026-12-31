@@ -2,7 +2,6 @@
 id: nfbwhfac
 kind: event
 lang: en
-path: /en/events/2013/houston13/grand-prix-houston-event-information
 title: Grand Prix Houston Event Information
 published: null
 column_slug: null

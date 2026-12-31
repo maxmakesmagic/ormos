@@ -2,7 +2,6 @@
 id: 2pxrbwhx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-10-grand-prix-sydney-round-13-pairings
 title: 'Grand-Prix Sydney: Round 13 Pairings'
 published: '2010-10-10'
 column_slug: event-coverage

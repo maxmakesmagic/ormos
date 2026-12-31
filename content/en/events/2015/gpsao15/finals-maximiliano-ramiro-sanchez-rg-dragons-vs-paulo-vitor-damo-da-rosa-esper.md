@@ -2,7 +2,6 @@
 id: 1w0me3e0
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/finals-maximiliano-ramiro-sanchez-rg-dragons-vs-paulo-vitor-damo-da-rosa-esper
 title: Finals - Maximiliano Ramiro Sanchez (RG Dragons) vs. Paulo Vitor Damo da Rosa
   (Esper Dragons)
 published: '2015-05-03'

@@ -2,7 +2,6 @@
 id: e72smdah
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/11-25-white-black-aggro-from-gp-stockholm
 title: White-Black Aggro from GP Stockholm
 published: '2014-11-25'
 column_slug: daily-deck

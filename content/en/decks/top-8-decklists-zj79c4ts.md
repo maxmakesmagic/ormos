@@ -2,7 +2,6 @@
 id: zj79c4ts
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-zj79c4ts
 title: Top 8 Decklists
 published: 2019-01-28
 event_code: null

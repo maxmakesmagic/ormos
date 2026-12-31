@@ -2,7 +2,6 @@
 id: s2d3mw3v
 kind: event
 lang: en
-path: /en/events/2010/ptams10/quarterfinals-hopeless
 title: 'Quarterfinals: Hopeless'
 published: '2010-09-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xmkz09c3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-05-day-1-coverage-of-grand-prixauckland-2008
 title: Day 1 Coverage of Grand Prix–Auckland 2008
 published: '2008-12-05'
 column_slug: event-coverage

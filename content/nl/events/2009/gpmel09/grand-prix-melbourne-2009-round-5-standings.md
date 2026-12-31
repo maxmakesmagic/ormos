@@ -2,7 +2,6 @@
 id: j98hr5gc
 kind: event
 lang: nl
-path: /nl/events/2009/gpmel09/grand-prix-melbourne-2009-round-5-standings
 title: 'Grand Prix Melbourne 2009: Round 5 Standings'
 published: '2009-10-10'
 column_slug: null

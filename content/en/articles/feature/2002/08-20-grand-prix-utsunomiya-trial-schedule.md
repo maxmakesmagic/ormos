@@ -2,7 +2,6 @@
 id: h78qc3w3
 kind: article
 lang: en
-path: /en/articles/feature/2002/08-20-grand-prix-utsunomiya-trial-schedule
 title: Grand Prix - Utsunomiya Trial Schedule
 published: '2002-08-20'
 column_slug: feature

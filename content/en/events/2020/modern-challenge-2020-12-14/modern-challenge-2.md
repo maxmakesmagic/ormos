@@ -2,7 +2,6 @@
 id: mqfh47p4
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2020-12-14/modern-challenge-2
 title: Modern Challenge
 published: '2020-12-14'
 column_slug: null

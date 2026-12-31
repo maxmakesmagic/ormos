@@ -2,7 +2,6 @@
 id: 5xy0sg39
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-22-drafting-with-michael-hetrick
 title: DRAFTING WITH MICHAEL HETRICK
 published: '2014-02-22'
 column_slug: feature

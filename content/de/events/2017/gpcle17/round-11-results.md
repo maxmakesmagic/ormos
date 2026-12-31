@@ -2,7 +2,6 @@
 id: q252afvt
 kind: event
 lang: de
-path: /de/events/2017/gpcle17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-06-24'
 column_slug: null

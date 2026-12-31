@@ -2,7 +2,6 @@
 id: jg2abrca
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-quarter-final-round-up
 title: Quarter Final Round-Up
 published: '2011-09-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2p2mnhec
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/01-14-i-roas
 title: I, Roas
 published: '2014-01-14'
 column_slug: reconstructed

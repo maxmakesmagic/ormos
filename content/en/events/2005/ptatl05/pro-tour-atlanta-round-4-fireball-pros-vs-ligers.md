@@ -2,7 +2,6 @@
 id: 9aqxz11j
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-round-4-fireball-pros-vs-ligers
 title: 'Pro Tour Atlanta Round 4: Fireball.Pros vs. Ligers'
 published: null
 column_slug: null

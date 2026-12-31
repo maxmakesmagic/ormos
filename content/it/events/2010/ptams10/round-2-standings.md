@@ -2,7 +2,6 @@
 id: y3v15kz8
 kind: event
 lang: it
-path: /it/events/2010/ptams10/round-2-standings
 title: Round 2 Standings
 published: '2010-09-03'
 column_slug: null

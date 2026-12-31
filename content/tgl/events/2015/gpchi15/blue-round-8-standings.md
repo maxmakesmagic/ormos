@@ -2,7 +2,6 @@
 id: 40qs4tya
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/blue-round-8-standings
 title: BLUE ROUND 8 STANDINGS
 published: '2015-05-30'
 column_slug: null

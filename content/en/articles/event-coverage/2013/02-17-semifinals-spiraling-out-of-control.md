@@ -2,7 +2,6 @@
 id: xdg51e4v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-17-semifinals-spiraling-out-of-control
 title: 'Semifinals: Spiraling Out of Control'
 published: '2013-02-17'
 column_slug: event-coverage

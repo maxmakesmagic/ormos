@@ -2,7 +2,6 @@
 id: c998219h
 kind: event
 lang: en
-path: /en/events/2009/worlds09/team-finals-extended-extending-the-hand
 title: 'Team Finals, Extended: Extending the Hand'
 published: '2009-11-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 43rey3gx
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/vs
 title: '準々決勝: 津村 健志 vs. 横須賀 智裕'
 published: null
 column_slug: null

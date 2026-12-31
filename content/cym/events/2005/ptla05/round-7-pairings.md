@@ -2,7 +2,6 @@
 id: 3max0zzz
 kind: event
 lang: cym
-path: /cym/events/2005/ptla05/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

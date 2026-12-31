@@ -2,7 +2,6 @@
 id: bf7540d3
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/round-7-pairings
 title: Round 7 Pairings
 published: '2018-12-12'
 column_slug: null

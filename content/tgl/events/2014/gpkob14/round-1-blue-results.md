@@ -2,7 +2,6 @@
 id: nyffs9h8
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-1-blue-results
 title: ROUND 1 BLUE RESULTS
 published: '2014-08-22'
 column_slug: null

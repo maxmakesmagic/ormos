@@ -2,7 +2,6 @@
 id: rg1wan1w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-17-brazil-nationals-day-1-blog
 title: Brazil Nationals Day 1 Blog
 published: '2011-09-17'
 column_slug: event-coverage

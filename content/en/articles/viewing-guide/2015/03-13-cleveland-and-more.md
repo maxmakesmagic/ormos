@@ -2,7 +2,6 @@
 id: xwa1fj44
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/03-13-cleveland-and-more
 title: Cleveland and More
 published: '2015-03-13'
 column_slug: viewing-guide

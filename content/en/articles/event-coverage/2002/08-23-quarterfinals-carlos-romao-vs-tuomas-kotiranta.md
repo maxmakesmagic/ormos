@@ -2,7 +2,6 @@
 id: 3fxn71gd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-23-quarterfinals-carlos-romao-vs-tuomas-kotiranta
 title: 'Quarterfinals: Carlos Romao vs. Tuomas Kotiranta'
 published: '2002-08-23'
 column_slug: event-coverage

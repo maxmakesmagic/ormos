@@ -2,7 +2,6 @@
 id: s5q7f360
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2005/03-05-live-coverage-of-2005-grand-prix-seattle-17
 title: Live Coverage of 2005 Grand Prix Seattle
 published: '2005-03-05'
 column_slug: event-coverage

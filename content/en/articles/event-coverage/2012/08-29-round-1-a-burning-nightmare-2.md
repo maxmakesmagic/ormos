@@ -2,7 +2,6 @@
 id: hz6yxgrv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-round-1-a-burning-nightmare-2
 title: 'Round 1: A Burning Nightmare'
 published: '2012-08-29'
 column_slug: event-coverage

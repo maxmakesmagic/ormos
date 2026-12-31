@@ -2,7 +2,6 @@
 id: pqx3rqp7
 kind: event
 lang: en
-path: /en/events/2021/sealed-znr-block-champ-qual-2021-01-10/sealed-znr-block-champ-qual
 title: Sealed ZNR Block Champ Qual
 published: '2021-01-10'
 column_slug: null

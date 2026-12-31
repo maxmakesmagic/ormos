@@ -2,7 +2,6 @@
 id: zn21sc6p
 kind: event
 lang: en
-path: /en/events/2014/modern-daily-2014-12-01/modern-daily
 title: Modern Daily
 published: '2014-12-01'
 column_slug: null

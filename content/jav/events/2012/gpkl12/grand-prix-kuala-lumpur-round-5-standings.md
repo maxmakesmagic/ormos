@@ -2,7 +2,6 @@
 id: 2tbdp3f6
 kind: event
 lang: jav
-path: /jav/events/2012/gpkl12/grand-prix-kuala-lumpur-round-5-standings
 title: Grand Prix Kuala Lumpur Round 5 Standings
 published: '2012-03-24'
 column_slug: null

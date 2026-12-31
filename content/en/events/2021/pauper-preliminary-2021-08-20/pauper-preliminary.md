@@ -2,7 +2,6 @@
 id: m240jcfa
 kind: event
 lang: en
-path: /en/events/2021/pauper-preliminary-2021-08-20/pauper-preliminary
 title: Pauper Preliminary
 published: '2021-08-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2z89ptc4
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-07-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4pn4gjs6
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2016/09-23-how-to-kaladeshin-graphics
 title: How to Kaladesh—in Graphics
 published: '2016-09-23'
 column_slug: how-to-play-limited

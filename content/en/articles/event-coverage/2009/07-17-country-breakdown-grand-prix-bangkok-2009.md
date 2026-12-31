@@ -2,7 +2,6 @@
 id: keyky3dx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-17-country-breakdown-grand-prix-bangkok-2009
 title: 'Country Breakdown: Grand Prix Bangkok 2009'
 published: '2009-07-17'
 column_slug: event-coverage

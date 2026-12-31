@@ -2,7 +2,6 @@
 id: rpb2hn1b
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/12-20-head-games
 title: Head Games
 published: '2004-12-20'
 column_slug: makingmagic

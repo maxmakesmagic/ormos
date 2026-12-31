@@ -2,7 +2,6 @@
 id: q933xyxw
 kind: article
 lang: en
-path: /en/articles/feature/2007/06-04-five-forties
 title: Five Forties
 published: '2007-06-04'
 column_slug: feature

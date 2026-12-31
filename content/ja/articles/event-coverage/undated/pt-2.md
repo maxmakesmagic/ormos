@@ -2,7 +2,6 @@
 id: vfe8ef4v
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/pt-2
 title: PT ヴェニス レポート
 published: null
 column_slug: event-coverage

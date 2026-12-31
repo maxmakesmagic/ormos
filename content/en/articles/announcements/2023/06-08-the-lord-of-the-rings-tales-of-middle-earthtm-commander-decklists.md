@@ -2,7 +2,6 @@
 id: yn08a1pf
 kind: article
 lang: en
-path: /en/articles/announcements/2023/06-08-the-lord-of-the-rings-tales-of-middle-earthtm-commander-decklists
 title: 'The Lord of the Rings: Tales of Middle-earth™ Commander Decklists'
 published: '2023-06-08'
 column_slug: announcements

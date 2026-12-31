@@ -2,7 +2,6 @@
 id: 8d845err
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/02-26-general-pain
 title: General Pain
 published: '2013-02-26'
 column_slug: daily-deck

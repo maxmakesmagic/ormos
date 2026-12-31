@@ -2,7 +2,6 @@
 id: x51txebd
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/04-17-creating-commands
 title: Creating Commands
 published: '2015-04-17'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: srj40h1a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-23-round-11-seth-manfield-vs-david-ochoa
 title: 'ROUND 11: SETH MANFIELD VS. DAVID OCHOA'
 published: '2014-11-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3hwbbqtt
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-15-honolulu-champ
 title: Honolulu Champ
 published: '2009-06-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: f3h94ty8
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/11-30-round-8-results
 title: Round 8 Results
 published: '2002-11-30'
 column_slug: event-coverage

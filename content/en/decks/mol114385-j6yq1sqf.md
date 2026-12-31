@@ -2,7 +2,6 @@
 id: j6yq1sqf
 kind: deck
 lang: en
-path: /en/decks/mol114385-j6yq1sqf
 title: Magic Online Premier Event Top 8 Decklists (mol114385)
 published: null
 event_code: null

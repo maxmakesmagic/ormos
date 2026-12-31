@@ -2,7 +2,6 @@
 id: 8f303sba
 kind: article
 lang: en
-path: /en/articles/arcana/2014/06-10-magic-2015duels-of-the-planeswalkers-gameplay-trailer
 title: Magic 2015—Duels of the Planeswalkers Gameplay Trailer
 published: '2014-06-10'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: q9q44w6f
 kind: article
 lang: it
-path: /it/articles/academy/2007/03-03-seven-steps-to-a-better-mana-base
 title: Sette Passi verso una Migliore Base del Mana
 published: '2007-03-03'
 column_slug: academy

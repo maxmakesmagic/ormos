@@ -2,7 +2,6 @@
 id: j078tgfx
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/08-14-welcome-back-to-saturday-school
 title: Welcome Back to Saturday School
 published: '2004-08-14'
 column_slug: saturdayschool

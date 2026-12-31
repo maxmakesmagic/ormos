@@ -2,7 +2,6 @@
 id: axnrps85
 kind: article
 lang: en
-path: /en/articles/arcana/2006/01-25-magic-arcana-1000
 title: 'Magic Arcana #1000'
 published: '2006-01-25'
 column_slug: arcana

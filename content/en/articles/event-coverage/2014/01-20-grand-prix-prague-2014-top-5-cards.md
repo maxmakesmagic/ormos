@@ -2,7 +2,6 @@
 id: 3mpme3b1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-20-grand-prix-prague-2014-top-5-cards
 title: GRAND PRIX PRAGUE 2014 - TOP 5 CARDS
 published: '2014-01-20'
 column_slug: event-coverage

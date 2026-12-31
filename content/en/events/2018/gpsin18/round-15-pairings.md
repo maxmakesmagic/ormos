@@ -2,7 +2,6 @@
 id: dvdtm6z5
 kind: event
 lang: en
-path: /en/events/2018/gpsin18/round-15-pairings
 title: Round 15 Pairings
 published: '2018-06-21'
 column_slug: null

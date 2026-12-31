@@ -2,7 +2,6 @@
 id: 9k5b7g01
 kind: event
 lang: en
-path: /en/events/2009/usnat09/round-2-pairings
 title: Round 2 Pairings
 published: '2009-07-17'
 column_slug: null

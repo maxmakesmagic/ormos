@@ -2,7 +2,6 @@
 id: 5c4rzcx0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-noah-boeken-vs-olivier-ruel
 title: 'Round 9 Feature Match: Noah Boeken vs. Olivier Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

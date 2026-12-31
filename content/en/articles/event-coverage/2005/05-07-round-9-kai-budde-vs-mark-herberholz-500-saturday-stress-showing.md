@@ -2,7 +2,6 @@
 id: 5e3939jt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-07-round-9-kai-budde-vs-mark-herberholz-500-saturday-stress-showing
 title: 'Round 9: Kai Budde vs. Mark Herberholz ($500): Saturday Stress Showing'
 published: '2005-05-07'
 column_slug: event-coverage

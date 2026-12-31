@@ -2,7 +2,6 @@
 id: xk646c9e
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/09-13-round-4-results
 title: Round 4 Results
 published: '2003-09-13'
 column_slug: event-coverage

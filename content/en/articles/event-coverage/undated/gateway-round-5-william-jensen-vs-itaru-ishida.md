@@ -2,7 +2,6 @@
 id: zy6n84d6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-5-william-jensen-vs-itaru-ishida
 title: 'Gateway Round 5: William Jensen vs. Itaru Ishida'
 published: null
 column_slug: event-coverage

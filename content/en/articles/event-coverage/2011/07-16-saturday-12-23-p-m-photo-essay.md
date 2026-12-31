@@ -2,7 +2,6 @@
 id: q3gc7pxb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-16-saturday-12-23-p-m-photo-essay
 title: Saturday, 12:23 p.m. – Photo Essay
 published: '2011-07-16'
 column_slug: event-coverage

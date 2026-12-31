@@ -2,7 +2,6 @@
 id: g90f1xrw
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/04-15-totally-not-lost
 title: Totally Not Lost
 published: '2013-04-15'
 column_slug: limitedinformation

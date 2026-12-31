@@ -2,7 +2,6 @@
 id: 9wz2cp3d
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-07-04'
 column_slug: null

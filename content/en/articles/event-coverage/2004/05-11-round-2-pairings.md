@@ -2,7 +2,6 @@
 id: jff9ej87
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-11-round-2-pairings
 title: Round 2 Pairings
 published: '2004-05-11'
 column_slug: event-coverage

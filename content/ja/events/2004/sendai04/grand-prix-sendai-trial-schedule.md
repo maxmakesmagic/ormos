@@ -2,7 +2,6 @@
 id: v2gsv4s7
 kind: event
 lang: ja
-path: /ja/events/2004/sendai04/grand-prix-sendai-trial-schedule
 title: Grand Prix - Sendai Trial Schedule
 published: null
 column_slug: null

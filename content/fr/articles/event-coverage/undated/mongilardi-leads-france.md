@@ -2,7 +2,6 @@
 id: yx4jmw5j
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/mongilardi-leads-france
 title: Mongilardi Leads France
 published: null
 column_slug: event-coverage

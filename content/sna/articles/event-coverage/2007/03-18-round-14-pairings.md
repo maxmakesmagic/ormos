@@ -2,7 +2,6 @@
 id: 1b5f0gfb
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/03-18-round-14-pairings
 title: Round 14 Pairings
 published: '2007-03-18'
 column_slug: event-coverage

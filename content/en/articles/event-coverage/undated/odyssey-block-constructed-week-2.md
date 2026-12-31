@@ -2,7 +2,6 @@
 id: grm14zpw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/odyssey-block-constructed-week-2
 title: Odyssey Block Constructed - Week 2
 published: null
 column_slug: event-coverage

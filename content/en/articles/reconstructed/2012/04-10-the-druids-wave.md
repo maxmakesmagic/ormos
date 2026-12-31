@@ -2,7 +2,6 @@
 id: g75ap5ec
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/04-10-the-druids-wave
 title: The Druid's Wave
 published: '2012-04-10'
 column_slug: reconstructed

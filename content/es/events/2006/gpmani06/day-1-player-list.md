@@ -2,7 +2,6 @@
 id: t8693byb
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

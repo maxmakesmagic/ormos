@@ -2,7 +2,6 @@
 id: bqywqqrr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/08-14-the-alliance
 title: The Alliance
 published: '2013-08-14'
 column_slug: daily-deck

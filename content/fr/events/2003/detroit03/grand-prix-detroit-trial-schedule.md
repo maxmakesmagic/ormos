@@ -2,7 +2,6 @@
 id: h6ppbwbv
 kind: event
 lang: fr
-path: /fr/events/2003/detroit03/grand-prix-detroit-trial-schedule
 title: Grand Prix - Detroit Trial Schedule
 published: null
 column_slug: null

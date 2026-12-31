@@ -2,7 +2,6 @@
 id: pp8s3a8h
 kind: article
 lang: en
-path: /en/articles/arcana/2006/07-17-coldsnap-eye-candy
 title: Coldsnap Eye Candy
 published: '2006-07-17'
 column_slug: arcana

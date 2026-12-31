@@ -2,7 +2,6 @@
 id: aq1hqs8j
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/aq1hqs8j
 title: オンスロート談義 第一回 白
 published: null
 column_slug: event-coverage

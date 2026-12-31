@@ -2,7 +2,6 @@
 id: 3v1n39y3
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-03-maniac-chimes
 title: Maniac Chimes
 published: '2014-01-03'
 column_slug: feature

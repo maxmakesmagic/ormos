@@ -2,7 +2,6 @@
 id: 7jr2wsdx
 kind: event
 lang: en
-path: /en/events/2002/gplon02/top-8-profiles
 title: Top 8 Profiles
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: kxshcc6c
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch3/2018/02-06-essay-what-you-will
 title: Essay What You Will
 published: '2018-02-06'
 column_slug: greatdesignersearch3

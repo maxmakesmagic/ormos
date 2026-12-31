@@ -2,7 +2,6 @@
 id: t9g4hsx1
 kind: event
 lang: es
-path: /es/events/2011/spnat11/2011-spain-national-championship-round-9-standings
 title: 2011 Spain National Championship - Round 9 Standings
 published: '2011-08-13'
 column_slug: null

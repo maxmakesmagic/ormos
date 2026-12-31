@@ -2,7 +2,6 @@
 id: h0a66yc5
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-12-feature-match-christophe-haim-fra-versus-gerard-garcia-fra
 title: 'Round 12 Feature Match: Christophe Haim (FRA) versus Gerard Garcia (FRA)'
 published: null
 column_slug: null

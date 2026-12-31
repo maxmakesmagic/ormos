@@ -2,7 +2,6 @@
 id: ajht58ej
 kind: event
 lang: nl
-path: /nl/events/2004/gpbru04/round-5-results-5
 title: Round 5 Results
 published: null
 column_slug: null

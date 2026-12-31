@@ -2,7 +2,6 @@
 id: nsteq6fm
 kind: event
 lang: nl
-path: /nl/events/2015/gpsj2015/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-01-31'
 column_slug: null

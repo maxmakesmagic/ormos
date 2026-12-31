@@ -2,7 +2,6 @@
 id: z439m1y5
 kind: event
 lang: en
-path: /en/events/2014/gptai14/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2014-07-27'
 column_slug: null

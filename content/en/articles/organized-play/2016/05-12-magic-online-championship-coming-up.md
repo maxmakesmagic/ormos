@@ -2,7 +2,6 @@
 id: 3n2tnr9c
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/05-12-magic-online-championship-coming-up
 title: Magic Online Championship Coming Up
 published: '2016-05-12'
 column_slug: organized-play

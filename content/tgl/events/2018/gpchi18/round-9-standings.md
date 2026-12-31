@@ -2,7 +2,6 @@
 id: ca4ndrh2
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-9-standings
 title: Round 9 Standings
 published: '2018-07-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dbcdz2y9
 kind: article
 lang: fr
-path: /fr/articles/tastethemagic/2007/09-20-les-champions-dorprairie
 title: Les Champions d’Orprairie
 published: '2007-09-20'
 column_slug: tastethemagic

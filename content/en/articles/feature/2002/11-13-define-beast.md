@@ -2,7 +2,6 @@
 id: dm3ym55p
 kind: article
 lang: en
-path: /en/articles/feature/2002/11-13-define-beast
 title: Define "Beast"
 published: '2002-11-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: pkmxj7st
 kind: event
 lang: nob
-path: /nob/events/2017/gpsyd17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-06-24'
 column_slug: null

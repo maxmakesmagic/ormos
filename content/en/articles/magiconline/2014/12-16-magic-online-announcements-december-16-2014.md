@@ -2,7 +2,6 @@
 id: haqhjh63
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/12-16-magic-online-announcements-december-16-2014
 title: Magic Online Announcements December 16, 2014
 published: '2014-12-16'
 column_slug: magiconline

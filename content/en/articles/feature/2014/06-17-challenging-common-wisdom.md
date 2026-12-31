@@ -2,7 +2,6 @@
 id: k2zbfqty
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-17-challenging-common-wisdom
 title: Challenging Common Wisdom
 published: '2014-06-17'
 column_slug: feature

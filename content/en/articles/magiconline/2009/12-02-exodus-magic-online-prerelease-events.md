@@ -2,7 +2,6 @@
 id: 0w64rvfb
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/12-02-exodus-magic-online-prerelease-events
 title: Exodus Magic Online Prerelease Events
 published: '2009-12-02'
 column_slug: magiconline

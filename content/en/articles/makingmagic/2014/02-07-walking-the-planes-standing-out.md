@@ -2,7 +2,6 @@
 id: fp62mv4h
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/02-07-walking-the-planes-standing-out
 title: 'Walking the Planes: Standing Out'
 published: '2014-02-07'
 column_slug: makingmagic

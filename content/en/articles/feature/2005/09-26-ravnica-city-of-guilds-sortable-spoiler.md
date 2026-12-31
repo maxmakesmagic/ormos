@@ -2,7 +2,6 @@
 id: bnn1tbzc
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-26-ravnica-city-of-guilds-sortable-spoiler
 title: 'Ravnica: City of Guilds Sortable Spoiler'
 published: '2005-09-26'
 column_slug: feature

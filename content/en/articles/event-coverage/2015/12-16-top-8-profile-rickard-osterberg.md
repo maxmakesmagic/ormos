@@ -2,7 +2,6 @@
 id: a25krh20
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-profile-rickard-osterberg
 title: Top 8 Profile - Rickard Osterberg
 published: '2015-12-16'
 column_slug: event-coverage

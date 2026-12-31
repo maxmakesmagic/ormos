@@ -2,7 +2,6 @@
 id: t5prnwra
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-24-2012-edition-frequently-asked-questions
 title: (2012 Edition) Frequently Asked Questions
 published: '2012-05-24'
 column_slug: feature

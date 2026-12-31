@@ -2,7 +2,6 @@
 id: b3cpn33h
 kind: event
 lang: nl
-path: /nl/events/2004/gpoak04/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jtajajbt
 kind: event
 lang: en
-path: /en/events/2016/gppar16/quick-question-decks-to-beat-in-the-new-standard
 title: 'Quick Question: Decks to Beat in the New Standard?'
 published: '2016-03-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0d2rjs31
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/06-11-storm-scale-mirrodin-and-scars-of-mirrodin-blocks
 title: 'Storm Scale: Mirrodin and Scars of Mirrodin Blocks'
 published: '2018-06-11'
 column_slug: makingmagic

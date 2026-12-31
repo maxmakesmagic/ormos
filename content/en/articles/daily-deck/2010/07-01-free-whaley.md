@@ -2,7 +2,6 @@
 id: 4vzbqebw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/07-01-free-whaley
 title: Free Whaley
 published: '2010-07-01'
 column_slug: daily-deck

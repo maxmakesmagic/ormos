@@ -2,7 +2,6 @@
 id: x7ew0y11
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/10-19-vintage-cube-october-2021-update
 title: Vintage Cube October 2021 Update
 published: '2021-10-19'
 column_slug: magiconline

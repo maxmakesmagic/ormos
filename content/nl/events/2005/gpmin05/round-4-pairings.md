@@ -2,7 +2,6 @@
 id: ypyg8sgv
 kind: event
 lang: nl
-path: /nl/events/2005/gpmin05/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

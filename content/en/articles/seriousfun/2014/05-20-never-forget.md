@@ -2,7 +2,6 @@
 id: 91egm3mg
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/05-20-never-forget
 title: Never Forget
 published: '2014-05-20'
 column_slug: seriousfun

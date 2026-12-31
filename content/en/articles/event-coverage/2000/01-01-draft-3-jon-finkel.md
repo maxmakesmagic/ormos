@@ -2,7 +2,6 @@
 id: 3h9vx28g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-3-jon-finkel
 title: 'Draft 3: Jon Finkel'
 published: '2000-01-01'
 column_slug: event-coverage

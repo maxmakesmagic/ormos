@@ -2,7 +2,6 @@
 id: 9b09pzd8
 kind: article
 lang: en
-path: /en/articles/feature/2006/11-06-endrek-sahr-master-breeder
 title: Endrek Sahr, Master Breeder
 published: '2006-11-06'
 column_slug: feature

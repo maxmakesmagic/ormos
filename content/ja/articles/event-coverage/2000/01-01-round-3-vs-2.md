@@ -2,7 +2,6 @@
 id: 5wpq9gq1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-3-vs-2
 title: 'Round 3: 堂山剛志 vs. 能西圭一郎'
 published: '2000-01-01'
 column_slug: event-coverage

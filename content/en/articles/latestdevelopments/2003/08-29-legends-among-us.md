@@ -2,7 +2,6 @@
 id: epndt2fd
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/08-29-legends-among-us
 title: Legends Among Us
 published: '2003-08-29'
 column_slug: latestdevelopments

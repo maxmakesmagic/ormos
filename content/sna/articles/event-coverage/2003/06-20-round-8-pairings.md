@@ -2,7 +2,6 @@
 id: pwznfqja
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/06-20-round-8-pairings
 title: Round 8 Pairings
 published: '2003-06-20'
 column_slug: event-coverage

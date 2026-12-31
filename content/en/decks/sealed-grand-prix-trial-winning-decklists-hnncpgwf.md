@@ -2,7 +2,6 @@
 id: hnncpgwf
 kind: deck
 lang: en
-path: /en/decks/sealed-grand-prix-trial-winning-decklists-hnncpgwf
 title: Sealed Grand Prix Trial-Winning Decklists
 published: 2017-05-06
 event_code: null

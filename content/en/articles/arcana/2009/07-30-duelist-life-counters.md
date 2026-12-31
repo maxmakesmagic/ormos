@@ -2,7 +2,6 @@
 id: kc19smrb
 kind: article
 lang: en
-path: /en/articles/arcana/2009/07-30-duelist-life-counters
 title: Duelist Life Counters
 published: '2009-07-30'
 column_slug: arcana

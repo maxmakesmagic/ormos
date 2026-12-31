@@ -2,7 +2,6 @@
 id: ke54aeyn
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/09-02-round-2-results-by-table
 title: Round 2 Results (by Table)
 published: '2015-09-02'
 column_slug: event-coverage

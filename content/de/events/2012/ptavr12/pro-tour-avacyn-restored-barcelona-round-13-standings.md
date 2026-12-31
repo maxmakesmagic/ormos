@@ -2,7 +2,6 @@
 id: zdt7h9s2
 kind: event
 lang: de
-path: /de/events/2012/ptavr12/pro-tour-avacyn-restored-barcelona-round-13-standings
 title: Pro Tour Avacyn Restored Barcelona Round 13 Standings
 published: '2012-05-12'
 column_slug: null

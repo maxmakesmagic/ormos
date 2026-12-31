@@ -2,7 +2,6 @@
 id: eksh6etf
 kind: event
 lang: en
-path: /en/events/2013/mocs12/magic-online-championship-round-6-pairings
 title: Magic Online Championship Round 6 Pairings
 published: '2013-02-22'
 column_slug: null

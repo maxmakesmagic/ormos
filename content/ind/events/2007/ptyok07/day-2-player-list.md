@@ -2,7 +2,6 @@
 id: 1zqv0zdr
 kind: event
 lang: ind
-path: /ind/events/2007/ptyok07/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jraqks0d
 kind: event
 lang: en
-path: /en/events/2003/gppit03/teams-that-made-day-2
 title: Teams that Made Day 2
 published: null
 column_slug: null

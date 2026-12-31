@@ -2,7 +2,6 @@
 id: dn1xnxhz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-pro-tour-rookie-of-the-year-standings
 title: 2011 Pro Tour Rookie of the Year Standings
 published: null
 column_slug: event-coverage

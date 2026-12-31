@@ -2,7 +2,6 @@
 id: bz9q76va
 kind: event
 lang: en
-path: /en/events/2009/austin09ptq/pro-touraustin-qualifying-season-top-8-decklists-22
 title: 'Pro Tour–Austin Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: null

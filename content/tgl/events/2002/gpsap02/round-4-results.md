@@ -2,7 +2,6 @@
 id: 8m9kbwak
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpsap02/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

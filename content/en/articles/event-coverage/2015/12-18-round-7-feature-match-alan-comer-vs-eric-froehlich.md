@@ -2,7 +2,6 @@
 id: 5s1639xs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-7-feature-match-alan-comer-vs-eric-froehlich
 title: 'Round 7 Feature Match: Alan Comer vs. Eric Froehlich'
 published: '2015-12-18'
 column_slug: event-coverage

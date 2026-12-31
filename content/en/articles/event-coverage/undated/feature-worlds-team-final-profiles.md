@@ -2,7 +2,6 @@
 id: dhxf4kck
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-worlds-team-final-profiles
 title: 'Feature: Worlds Team Final Profiles'
 published: null
 column_slug: event-coverage

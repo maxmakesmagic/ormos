@@ -2,7 +2,6 @@
 id: ymh1w5av
 kind: event
 lang: nl
-path: /nl/events/2011/aunat11/australia-nationals-round-6-standings
 title: 'Australia Nationals: Round 6 Standings'
 published: '2011-07-22'
 column_slug: null

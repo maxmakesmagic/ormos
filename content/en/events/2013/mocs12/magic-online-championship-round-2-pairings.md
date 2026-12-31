@@ -2,7 +2,6 @@
 id: thxt3m61
 kind: event
 lang: en
-path: /en/events/2013/mocs12/magic-online-championship-round-2-pairings
 title: Magic Online Championship Round 2 Pairings
 published: '2013-02-22'
 column_slug: null

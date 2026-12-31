@@ -2,7 +2,6 @@
 id: 5ys3akjf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-05-round-12-jake-hart-vs-ben-fleming
 title: 'Round 12: Jake Hart vs. Ben Fleming'
 published: '2003-10-05'
 column_slug: event-coverage

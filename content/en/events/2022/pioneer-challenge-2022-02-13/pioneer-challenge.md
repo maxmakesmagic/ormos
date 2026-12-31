@@ -2,7 +2,6 @@
 id: c4bh28pr
 kind: event
 lang: en
-path: /en/events/2022/pioneer-challenge-2022-02-13/pioneer-challenge
 title: Pioneer Challenge
 published: '2022-02-13'
 column_slug: null

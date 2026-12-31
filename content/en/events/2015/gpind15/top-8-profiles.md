@@ -2,7 +2,6 @@
 id: 1vd1vtrz
 kind: event
 lang: en
-path: /en/events/2015/gpind15/top-8-profiles
 title: Top 8 Profiles
 published: '2015-11-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m07eeh1k
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-01-29'
 column_slug: null

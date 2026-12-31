@@ -2,7 +2,6 @@
 id: fb92zsje
 kind: event
 lang: es
-path: /es/events/2010/gpman10/grand-prix-manila-round-11-standings
 title: Grand Prix-Manila Round 11 Standings
 published: '2010-06-12'
 column_slug: null

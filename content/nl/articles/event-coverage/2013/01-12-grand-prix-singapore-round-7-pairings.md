@@ -2,7 +2,6 @@
 id: mkqdzn2h
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/01-12-grand-prix-singapore-round-7-pairings
 title: Grand Prix Singapore Round 7 Pairings
 published: '2013-01-12'
 column_slug: event-coverage

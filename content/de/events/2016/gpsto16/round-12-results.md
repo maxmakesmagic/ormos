@@ -2,7 +2,6 @@
 id: 82588mc5
 kind: event
 lang: de
-path: /de/events/2016/gpsto16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-07-08'
 column_slug: null

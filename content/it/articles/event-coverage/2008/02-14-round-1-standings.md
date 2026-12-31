@@ -2,7 +2,6 @@
 id: cp1ws5xp
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/02-14-round-1-standings
 title: Round 1 Standings
 published: '2008-02-14'
 column_slug: event-coverage

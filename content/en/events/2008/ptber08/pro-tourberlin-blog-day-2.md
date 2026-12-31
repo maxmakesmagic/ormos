@@ -2,7 +2,6 @@
 id: 7keavys9
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-blog-day-2
 title: 'Pro Tour–Berlin Blog: Day 2'
 published: null
 column_slug: null

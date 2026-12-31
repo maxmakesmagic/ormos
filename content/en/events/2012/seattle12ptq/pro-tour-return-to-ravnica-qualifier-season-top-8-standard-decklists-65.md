@@ -2,7 +2,6 @@
 id: yqq68212
 kind: event
 lang: en
-path: /en/events/2012/seattle12ptq/pro-tour-return-to-ravnica-qualifier-season-top-8-standard-decklists-65
 title: 'Pro Tour Return to Ravnica Qualifier Season: Top 8 Standard Decklists'
 published: null
 column_slug: null

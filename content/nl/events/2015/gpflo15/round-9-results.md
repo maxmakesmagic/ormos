@@ -2,7 +2,6 @@
 id: axyh8e0z
 kind: event
 lang: nl
-path: /nl/events/2015/gpflo15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-05-16'
 column_slug: null

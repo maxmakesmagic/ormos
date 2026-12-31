@@ -2,7 +2,6 @@
 id: 8kkj91je
 kind: article
 lang: en
-path: /en/articles/magic-online-results/undated/mtgo-format-championship-invite-list
 title: MTGO Format Championship Invite List
 published: null
 column_slug: magic-online-results

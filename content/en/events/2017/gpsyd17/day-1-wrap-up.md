@@ -2,7 +2,6 @@
 id: t1dj4at3
 kind: event
 lang: en
-path: /en/events/2017/gpsyd17/day-1-wrap-up
 title: Day 1 Wrap Up
 published: '2017-06-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k0g9j487
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/12-15-aether-revolt-rptq-decklists-sandy
 title: Aether Revolt RPTQ Decklists Sandy
 published: '2016-12-15'
 column_slug: rptq-top-8-decklists

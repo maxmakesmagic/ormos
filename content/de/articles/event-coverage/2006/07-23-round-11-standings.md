@@ -2,7 +2,6 @@
 id: annbsfh4
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/07-23-round-11-standings
 title: Round 11 Standings
 published: '2006-07-23'
 column_slug: event-coverage

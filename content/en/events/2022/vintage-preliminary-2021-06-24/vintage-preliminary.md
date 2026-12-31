@@ -2,7 +2,6 @@
 id: 0fy20838
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2021-06-24/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-06-24'
 column_slug: null

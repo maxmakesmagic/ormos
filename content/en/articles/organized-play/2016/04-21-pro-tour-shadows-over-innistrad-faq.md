@@ -2,7 +2,6 @@
 id: cxh9g82c
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/04-21-pro-tour-shadows-over-innistrad-faq
 title: Pro Tour Shadows over Innistrad FAQ
 published: '2016-04-21'
 column_slug: organized-play

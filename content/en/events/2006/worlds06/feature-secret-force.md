@@ -2,7 +2,6 @@
 id: 3xrvxfrh
 kind: event
 lang: en
-path: /en/events/2006/worlds06/feature-secret-force
 title: 'Feature: Secret Force'
 published: null
 column_slug: null

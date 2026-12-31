@@ -2,7 +2,6 @@
 id: vk1gqgwq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-05-grand-prix-singapore-2011-day-2-country-breakdown
 title: 'Grand Prix Singapore 2011: Day 2 Country Breakdown'
 published: '2011-06-05'
 column_slug: event-coverage

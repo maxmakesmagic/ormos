@@ -2,7 +2,6 @@
 id: x2nt9azt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/11-10-quite-some-characters
 title: Quite Some Characters
 published: '2020-11-10'
 column_slug: makingmagic

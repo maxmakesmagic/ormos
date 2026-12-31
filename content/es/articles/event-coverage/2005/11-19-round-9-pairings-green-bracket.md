@@ -2,7 +2,6 @@
 id: 17ptsj40
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-19-round-9-pairings-green-bracket
 title: Round 9 Pairings (Green Bracket)
 published: '2005-11-19'
 column_slug: event-coverage

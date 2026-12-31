@@ -2,7 +2,6 @@
 id: zbw3870c
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/05-27-cascade-swans
 title: Cascade Swans
 published: '2009-05-27'
 column_slug: daily-deck

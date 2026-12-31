@@ -2,7 +2,6 @@
 id: d75e6yg4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-the-unwanted
 title: The Unwanted
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2wc4b6h4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-21-grand-prix-nashville-day-2-complete-coverage
 title: Grand Prix-Nashville Day 2 Complete Coverage
 published: '2010-11-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gh7a2e5d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-04-round-7-pairings
 title: Round 7 Pairings
 published: '2003-05-04'
 column_slug: event-coverage

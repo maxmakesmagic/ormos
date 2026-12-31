@@ -2,7 +2,6 @@
 id: re3s7e42
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/10-04-chess-decks
 title: Chess Decks
 published: '2010-10-04'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 8jtgvfpv
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-12-frank-karsten-affinity-vs-1-owen-turtenwald-infect
 title: 'Round 12: Frank Karsten (Affinity) vs. (1) Owen Turtenwald (Infect)'
 published: '2016-02-06'
 column_slug: null

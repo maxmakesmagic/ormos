@@ -2,7 +2,6 @@
 id: ft55pt17
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/09-12-cmon-innistrad-part-2
 title: C'mon Innistrad, Part 2
 published: '2011-09-12'
 column_slug: makingmagic

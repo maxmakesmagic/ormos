@@ -2,7 +2,6 @@
 id: p9y7svez
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-israel-national-championship
 title: 2011 Israel National Championship
 published: null
 column_slug: event-coverage

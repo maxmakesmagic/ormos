@@ -2,7 +2,6 @@
 id: djd4m83h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/08-30-round-12-results
 title: Round 12 Results
 published: '2018-08-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4xhkjf49
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-07-grand-prix-dallas-fort-worth-2013-round-2-pairings
 title: Grand Prix Dallas-Fort Worth 2013 Round 2 Pairings
 published: '2013-12-07'
 column_slug: event-coverage

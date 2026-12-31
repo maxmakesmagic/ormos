@@ -2,7 +2,6 @@
 id: vqja3bnw
 kind: event
 lang: en
-path: /en/events/2003/ptno03/vqja3bnw
 title: Untitled document
 published: null
 column_slug: null

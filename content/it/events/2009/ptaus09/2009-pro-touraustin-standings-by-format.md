@@ -2,7 +2,6 @@
 id: xyz7ahte
 kind: event
 lang: it
-path: /it/events/2009/ptaus09/2009-pro-touraustin-standings-by-format
 title: '2009 Pro Tour–Austin: Standings by Format'
 published: '2009-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7mt8jx8g
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2012/12-08-deck-tech
 title: 【戦略記事】 Deck Tech:横沢 直哉のラクドスバーン
 published: '2012-12-08'
 column_slug: event-coverage

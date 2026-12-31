@@ -2,7 +2,6 @@
 id: 7z84hrb5
 kind: event
 lang: it
-path: /it/events/2014/gpphi14/grand-prix-philadelphia-2014-coverage-round-10-pairings
 title: Grand Prix Philadelphia 2014 Coverage Round 10 Pairings
 published: '2014-04-13'
 column_slug: null

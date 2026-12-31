@@ -2,7 +2,6 @@
 id: 77ynz86k
 kind: article
 lang: en
-path: /en/articles/arcana/2005/10-06-ravnica-release-event-promo-card
 title: Ravnica Release Event Promo Card
 published: '2005-10-06'
 column_slug: arcana

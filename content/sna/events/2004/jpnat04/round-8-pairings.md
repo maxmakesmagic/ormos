@@ -2,7 +2,6 @@
 id: 63msvta4
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

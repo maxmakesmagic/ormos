@@ -2,7 +2,6 @@
 id: 6h5zz6gg
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/09-05-barbs-extant
 title: '''Barbs Extant'
 published: '2007-09-05'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: bc0ssngr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-japan-continues-to-impress
 title: Japan Continues to Impress
 published: '2003-11-01'
 column_slug: event-coverage

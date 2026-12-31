@@ -2,7 +2,6 @@
 id: b4q5rm59
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-13-standings-2
 title: Round 13 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hk2ddda8
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/11-30-round-2-results
 title: Round 2 Results
 published: '2013-11-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vvee6412
 kind: event
 lang: en
-path: /en/events/2011/gpams11/2011-grand-prix-amsterdam-top-32-decks
 title: 2011 Grand Prix Amsterdam Top 32 Decks
 published: '2011-10-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qz868evz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/10-23-standard-blue-black-aristocrats
 title: Standard Blue-Black Aristocrats
 published: '2015-10-23'
 column_slug: daily-deck

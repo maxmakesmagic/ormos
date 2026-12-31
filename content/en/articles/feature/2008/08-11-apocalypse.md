@@ -2,7 +2,6 @@
 id: vfkm1grf
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-11-apocalypse
 title: Apocalypse
 published: '2008-08-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2qs0eyy3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/antonino-delver-de-rosa-wins-turin
 title: Antonino "Delver" De Rosa Wins Turin
 published: null
 column_slug: event-coverage

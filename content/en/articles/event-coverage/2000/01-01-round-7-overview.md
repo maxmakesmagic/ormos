@@ -2,7 +2,6 @@
 id: 9g84qpdd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-overview
 title: Round 7 Overview
 published: '2000-01-01'
 column_slug: event-coverage

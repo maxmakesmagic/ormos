@@ -2,7 +2,6 @@
 id: 72yes42m
 kind: event
 lang: en
-path: /en/events/2012/tpc12/round-8-fast-and-furious
 title: 'Round 8: Fast and Furious'
 published: '2012-08-30'
 column_slug: null

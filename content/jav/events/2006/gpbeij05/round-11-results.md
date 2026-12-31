@@ -2,7 +2,6 @@
 id: je2nhqtp
 kind: event
 lang: jav
-path: /jav/events/2006/gpbeij05/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

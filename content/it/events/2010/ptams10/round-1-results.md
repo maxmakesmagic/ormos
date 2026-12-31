@@ -2,7 +2,6 @@
 id: g1hdv41k
 kind: event
 lang: it
-path: /it/events/2010/ptams10/round-1-results
 title: Round 1 Results
 published: '2010-09-03'
 column_slug: null

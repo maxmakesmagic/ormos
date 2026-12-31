@@ -2,7 +2,6 @@
 id: 7y17gd3c
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-9-black-pairings
 title: Grand Prix Paris Round 9 Black Pairings
 published: '2011-02-12'
 column_slug: null

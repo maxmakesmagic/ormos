@@ -2,7 +2,6 @@
 id: djynyhqh
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-09-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7fqh7ba8
 kind: article
 lang: en
-path: /en/articles/arcana/2008/05-22-shadowmoor-land-diptychs
 title: Shadowmoor Land Diptychs
 published: '2008-05-22'
 column_slug: arcana

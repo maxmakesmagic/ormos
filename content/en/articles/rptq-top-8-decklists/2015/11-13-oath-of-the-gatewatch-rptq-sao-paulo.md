@@ -2,7 +2,6 @@
 id: y9ctt29t
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/11-13-oath-of-the-gatewatch-rptq-sao-paulo
 title: Oath of the Gatewatch RPTQ Sao Paulo
 published: '2015-11-13'
 column_slug: rptq-top-8-decklists

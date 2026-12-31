@@ -2,7 +2,6 @@
 id: 5zb8gbxb
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/04-03-nonbasic-training
 title: Nonbasic Training
 published: '2003-04-03'
 column_slug: houseofcards

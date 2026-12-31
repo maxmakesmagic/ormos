@@ -2,7 +2,6 @@
 id: 3zm2j1zb
 kind: article
 lang: en
-path: /en/articles/feature/2008/03-15-extended-grand-prix-showcase
 title: Extended Grand Prix Showcase
 published: '2008-03-15'
 column_slug: feature

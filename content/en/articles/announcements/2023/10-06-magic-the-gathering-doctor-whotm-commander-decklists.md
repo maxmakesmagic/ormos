@@ -2,7 +2,6 @@
 id: 3hsk1kz7
 kind: article
 lang: en
-path: /en/articles/announcements/2023/10-06-magic-the-gathering-doctor-whotm-commander-decklists
 title: 'Magic: The Gathering® – Doctor Who™ Commander Decklists'
 published: '2023-10-06'
 column_slug: announcements

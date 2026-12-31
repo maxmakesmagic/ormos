@@ -2,7 +2,6 @@
 id: d10ksgj3
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2009/02-21-grand-prix-hanover-round-15-pairings
 title: 'Grand-Prix Hanover: Round 15 Pairings'
 published: '2009-02-21'
 column_slug: event-coverage

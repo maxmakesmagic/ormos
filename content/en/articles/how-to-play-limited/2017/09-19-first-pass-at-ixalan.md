@@ -2,7 +2,6 @@
 id: 0s0ag81r
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2017/09-19-first-pass-at-ixalan
 title: First Pass at Ixalan
 published: '2017-09-19'
 column_slug: how-to-play-limited

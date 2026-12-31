@@ -2,7 +2,6 @@
 id: rs3pbds2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-08-day-1-country-breakdown-green-bracket
 title: Day 1 Country Breakdown (Green Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 390bxefp
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

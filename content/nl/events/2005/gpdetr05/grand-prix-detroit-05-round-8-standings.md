@@ -2,7 +2,6 @@
 id: 22mffn4k
 kind: event
 lang: nl
-path: /nl/events/2005/gpdetr05/grand-prix-detroit-05-round-8-standings
 title: Grand Prix Detroit 05 - Round 8 Standings
 published: null
 column_slug: null

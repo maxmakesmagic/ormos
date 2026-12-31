@@ -2,7 +2,6 @@
 id: r2q69t61
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/09-28-mtg-arena-anniversary-week-issues
 title: MTG Arena Anniversary Week Issues
 published: '2023-09-28'
 column_slug: mtg-arena

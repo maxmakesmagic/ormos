@@ -2,7 +2,6 @@
 id: 7tp9vg0v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-semifinals-kai-budde-vs-jelger-wiegersma
 title: 'Semifinals: Kai Budde vs. Jelger Wiegersma'
 published: '2003-11-23'
 column_slug: event-coverage

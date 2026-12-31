@@ -2,7 +2,6 @@
 id: vr0mtrt3
 kind: event
 lang: nl
-path: /nl/events/2009/gpsea09/grand-prix-seatle-tacoma-round-9-pairings
 title: 'Grand-Prix Seatle-Tacoma: Round 9 Pairings'
 published: '2009-05-30'
 column_slug: null

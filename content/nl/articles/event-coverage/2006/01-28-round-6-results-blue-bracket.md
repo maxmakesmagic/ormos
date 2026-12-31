@@ -2,7 +2,6 @@
 id: pyjdyxdh
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-28-round-6-results-blue-bracket
 title: 'Round 6: Results (Blue Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

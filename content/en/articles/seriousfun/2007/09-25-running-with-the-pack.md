@@ -2,7 +2,6 @@
 id: kbxa08vv
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/09-25-running-with-the-pack
 title: Running with the Pack
 published: '2007-09-25'
 column_slug: seriousfun

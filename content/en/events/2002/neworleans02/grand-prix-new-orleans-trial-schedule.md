@@ -2,7 +2,6 @@
 id: gdv46egf
 kind: event
 lang: en
-path: /en/events/2002/neworleans02/grand-prix-new-orleans-trial-schedule
 title: Grand Prix - New Orleans Trial Schedule
 published: null
 column_slug: null

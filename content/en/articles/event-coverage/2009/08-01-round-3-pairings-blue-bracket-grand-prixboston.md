@@ -2,7 +2,6 @@
 id: t9fa7ce2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/08-01-round-3-pairings-blue-bracket-grand-prixboston
 title: Round 3 Pairings - Blue Bracket - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mb2dr39n
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2005/11-20-round-15-results
 title: Round 15 Results
 published: '2005-11-20'
 column_slug: event-coverage

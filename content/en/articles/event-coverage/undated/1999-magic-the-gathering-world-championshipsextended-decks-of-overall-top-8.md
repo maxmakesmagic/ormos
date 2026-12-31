@@ -2,7 +2,6 @@
 id: vtpw006p
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsextended-decks-of-overall-top-8
 title: '1999 Magic: The Gathering World ChampionshipsExtended Decks of Overall Top
   8'
 published: null

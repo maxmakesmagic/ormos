@@ -2,7 +2,6 @@
 id: 8h33nge3
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-6-pairings-blue
 title: Round 6 Pairings (Blue)
 published: null
 column_slug: null

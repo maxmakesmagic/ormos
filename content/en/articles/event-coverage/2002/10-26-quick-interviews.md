@@ -2,7 +2,6 @@
 id: 9y3hy1c1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-quick-interviews
 title: Quick Interviews
 published: '2002-10-26'
 column_slug: event-coverage

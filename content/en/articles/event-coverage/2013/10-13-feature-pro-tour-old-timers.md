@@ -2,7 +2,6 @@
 id: gyw5r9vr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-13-feature-pro-tour-old-timers
 title: 'Feature: Pro Tour Old-Timers'
 published: '2013-10-13'
 column_slug: event-coverage

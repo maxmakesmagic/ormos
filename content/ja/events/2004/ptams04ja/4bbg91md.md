@@ -2,7 +2,6 @@
 id: 4bbg91md
 kind: event
 lang: ja
-path: /ja/events/2004/ptams04ja/4bbg91md
 title: 準決勝
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: s8cdpfme
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/standings-round-3
 title: Standings Round 3
 published: '2008-11-21'
 column_slug: null

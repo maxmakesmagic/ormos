@@ -2,7 +2,6 @@
 id: r9wcs0c5
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/draft-2-the-4-0-table
 title: 'Draft 2: The 4-0 Table'
 published: null
 column_slug: null

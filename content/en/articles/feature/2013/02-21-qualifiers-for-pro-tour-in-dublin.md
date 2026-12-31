@@ -2,7 +2,6 @@
 id: q74d550x
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-21-qualifiers-for-pro-tour-in-dublin
 title: Qualifiers for Pro Tour in Dublin
 published: '2013-02-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: z95t1jxf
 kind: event
 lang: en
-path: /en/events/2022/modern-daily-2014-06-29/modern-daily
 title: Modern Daily
 published: '2014-06-29'
 column_slug: null

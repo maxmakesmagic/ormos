@@ -2,7 +2,6 @@
 id: t5jrz370
 kind: event
 lang: pt
-path: /pt/events/2005/gplisb05/grand-prix-lisbon-05-round-9-standings-blue
 title: Grand Prix Lisbon 05 - Round 9 Standings (Blue)
 published: null
 column_slug: null

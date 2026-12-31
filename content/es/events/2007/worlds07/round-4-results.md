@@ -2,7 +2,6 @@
 id: 81h5x7kf
 kind: event
 lang: es
-path: /es/events/2007/worlds07/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

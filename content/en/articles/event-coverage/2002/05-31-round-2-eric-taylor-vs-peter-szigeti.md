@@ -2,7 +2,6 @@
 id: d5sjed09
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-2-eric-taylor-vs-peter-szigeti
 title: 'Round 2: Eric Taylor vs. Peter Szigeti'
 published: '2002-05-31'
 column_slug: event-coverage

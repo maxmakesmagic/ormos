@@ -2,7 +2,6 @@
 id: xchtgkp7
 kind: event
 lang: jav
-path: /jav/events/2010/gpman10/grand-prix-manila-round-15-results
 title: Grand Prix-Manila Round 15 Results
 published: '2010-06-12'
 column_slug: null

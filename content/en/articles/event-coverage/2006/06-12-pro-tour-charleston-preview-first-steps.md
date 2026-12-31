@@ -2,7 +2,6 @@
 id: tm34ngq5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-12-pro-tour-charleston-preview-first-steps
 title: 'Pro Tour-Charleston Preview: First Steps'
 published: '2006-06-12'
 column_slug: event-coverage

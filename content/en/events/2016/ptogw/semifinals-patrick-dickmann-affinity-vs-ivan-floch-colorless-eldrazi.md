@@ -2,7 +2,6 @@
 id: ft1t8heg
 kind: event
 lang: en
-path: /en/events/2016/ptogw/semifinals-patrick-dickmann-affinity-vs-ivan-floch-colorless-eldrazi
 title: 'Semifinals: Patrick Dickmann (Affinity) vs. Ivan Floch (Colorless Eldrazi)'
 published: '2016-02-07'
 column_slug: null

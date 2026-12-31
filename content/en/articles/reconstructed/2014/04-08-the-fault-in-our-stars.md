@@ -2,7 +2,6 @@
 id: 1a3pp692
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/04-08-the-fault-in-our-stars
 title: The Fault in Our Stars
 published: '2014-04-08'
 column_slug: reconstructed

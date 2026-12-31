@@ -2,7 +2,6 @@
 id: cj0c4gnv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-gab-tsang-vs-michael-gurney
 title: 'Round 10: Gab Tsang vs. Michael Gurney'
 published: '2000-01-01'
 column_slug: event-coverage

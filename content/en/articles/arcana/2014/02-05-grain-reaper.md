@@ -2,7 +2,6 @@
 id: 3y3ca45f
 kind: article
 lang: en
-path: /en/articles/arcana/2014/02-05-grain-reaper
 title: Grain Reaper
 published: '2014-02-05'
 column_slug: arcana

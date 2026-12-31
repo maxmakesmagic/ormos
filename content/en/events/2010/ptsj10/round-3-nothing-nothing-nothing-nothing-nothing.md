@@ -2,7 +2,6 @@
 id: sxqjyxff
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/round-3-nothing-nothing-nothing-nothing-nothing
 title: 'Round 3: "Nothing Nothing Nothing Nothing Nothing ...."'
 published: '2010-05-28'
 column_slug: null

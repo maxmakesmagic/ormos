@@ -2,7 +2,6 @@
 id: ww9pa3p4
 kind: event
 lang: en
-path: /en/events/2010/usnat10/round-14-results
 title: Round 14 Results
 published: '2010-08-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2528xkzd
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-27-zero-to-sixty
 title: Zero to Sixty
 published: '2012-03-27'
 column_slug: feature

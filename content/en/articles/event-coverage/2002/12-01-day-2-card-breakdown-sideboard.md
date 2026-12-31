@@ -2,7 +2,6 @@
 id: 347kqvkz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-day-2-card-breakdown-sideboard
 title: Day 2 Card Breakdown (Sideboard)
 published: '2002-12-01'
 column_slug: event-coverage

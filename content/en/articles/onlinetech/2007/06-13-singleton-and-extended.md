@@ -2,7 +2,6 @@
 id: 1xee71k9
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/06-13-singleton-and-extended
 title: Singleton and Extended
 published: '2007-06-13'
 column_slug: onlinetech

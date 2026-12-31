@@ -2,7 +2,6 @@
 id: rjvpk54g
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-16-hive-mind
 title: Hive Mind
 published: '2009-12-16'
 column_slug: feature

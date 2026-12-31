@@ -2,7 +2,6 @@
 id: 32dhp3b8
 kind: article
 lang: en
-path: /en/articles/decks/2016/04-23-luis-scott-vargas-black-green-aristocrats
 title: 'Luis Scott-Vargas: Black-Green Aristocrats'
 published: '2016-04-23'
 column_slug: decks

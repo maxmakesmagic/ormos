@@ -2,7 +2,6 @@
 id: 0qyz56fy
 kind: event
 lang: nl
-path: /nl/events/2014/gpla14/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2014-10-18'
 column_slug: null

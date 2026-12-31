@@ -2,7 +2,6 @@
 id: 8rp60jtf
 kind: article
 lang: en
-path: /en/articles/academy/2006/11-04-the-dynamics-of-a-turn
 title: The Dynamics of a Turn
 published: '2006-11-04'
 column_slug: academy

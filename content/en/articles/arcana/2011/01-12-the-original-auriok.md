@@ -2,7 +2,6 @@
 id: 4n5yx82n
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-12-the-original-auriok
 title: The Original Auriok
 published: '2011-01-12'
 column_slug: arcana

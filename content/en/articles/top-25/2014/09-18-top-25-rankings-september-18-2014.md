@@ -2,7 +2,6 @@
 id: 56zsn83q
 kind: article
 lang: en
-path: /en/articles/top-25/2014/09-18-top-25-rankings-september-18-2014
 title: Top 25 Rankings, September 18, 2014
 published: '2014-09-18'
 column_slug: top-25

@@ -2,7 +2,6 @@
 id: sa11ew7f
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-masters-round-3-feature-match-ben-rubin-vs-jason-zila
 title: 'Masters Round 3 Feature Match: Ben Rubin vs. Jason Zila'
 published: '2000-01-01'
 column_slug: feature

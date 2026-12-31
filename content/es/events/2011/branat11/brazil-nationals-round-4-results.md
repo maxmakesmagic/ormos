@@ -2,7 +2,6 @@
 id: g402jwxh
 kind: event
 lang: es
-path: /es/events/2011/branat11/brazil-nationals-round-4-results
 title: Brazil Nationals Round 4 Results
 published: '2011-09-17'
 column_slug: null

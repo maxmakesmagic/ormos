@@ -2,7 +2,6 @@
 id: tmwd5vr4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-15-round-11-results
 title: Round 11 Results
 published: '2002-03-15'
 column_slug: event-coverage

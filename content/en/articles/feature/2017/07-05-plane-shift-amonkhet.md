@@ -2,7 +2,6 @@
 id: qg29c6ry
 kind: article
 lang: en
-path: /en/articles/feature/2017/07-05-plane-shift-amonkhet
 title: 'Plane Shift: Amonkhet'
 published: '2017-07-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: k4w67nmz
 kind: event
 lang: en
-path: /en/events/2012/gpboc12/grand-prix-bochum-coverage-day-1
 title: Grand Prix Bochum Coverage Day 1
 published: '2012-11-17'
 column_slug: null

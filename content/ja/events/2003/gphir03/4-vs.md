@@ -2,7 +2,6 @@
 id: 1h6c0515
 kind: event
 lang: ja
-path: /ja/events/2003/gphir03/4-vs
 title: 'ラウンド 4: 熊谷真一 vs. 岡本尋'
 published: null
 column_slug: null

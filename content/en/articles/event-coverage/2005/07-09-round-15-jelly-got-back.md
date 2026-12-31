@@ -2,7 +2,6 @@
 id: prrwexw9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-09-round-15-jelly-got-back
 title: 'Round 15: Jelly Got Back'
 published: '2005-07-09'
 column_slug: event-coverage

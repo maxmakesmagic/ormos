@@ -2,7 +2,6 @@
 id: 4cam5e0c
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/12-27-limited-alternatives
 title: Limited Alternatives
 published: '2004-12-27'
 column_slug: limitedinformation

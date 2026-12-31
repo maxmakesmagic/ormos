@@ -2,7 +2,6 @@
 id: ck3c7fq1
 kind: event
 lang: dan
-path: /dan/events/2017/pauper-constructed-league-2017-05-01-1/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-05-01'
 column_slug: null

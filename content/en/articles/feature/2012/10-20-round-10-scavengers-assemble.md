@@ -2,7 +2,6 @@
 id: 82jbh0ex
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-20-round-10-scavengers-assemble
 title: 'Round 10: Scavengers, Assemble!'
 published: '2012-10-20'
 column_slug: feature

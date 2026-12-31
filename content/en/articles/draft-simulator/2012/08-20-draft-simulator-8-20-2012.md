@@ -2,7 +2,6 @@
 id: hfcg5m83
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2012/08-20-draft-simulator-8-20-2012
 title: 'Draft Simulator: 8/20/2012'
 published: '2012-08-20'
 column_slug: draft-simulator

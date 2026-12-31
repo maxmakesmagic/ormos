@@ -2,7 +2,6 @@
 id: fwq43sge
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-round-4-feature-match-geoffrey-siron-vs-georg-sheljasov
 title: 'Round 4 Feature Match: Geoffrey Siron vs Georg Sheljasov'
 published: '2002-09-28'
 column_slug: event-coverage

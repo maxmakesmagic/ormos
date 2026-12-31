@@ -2,7 +2,6 @@
 id: v9rsxsjj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/12-04-saturday-2-00-p-m-drafting-with-yu-chao
 title: Saturday, 2:00 p.m. - Drafting With Yu Chao
 published: '2014-12-04'
 column_slug: event-coverage

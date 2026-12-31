@@ -2,7 +2,6 @@
 id: ry24s0ec
 kind: event
 lang: en
-path: /en/events/2015/2010wc/feature-rookie-of-the-year
 title: 'Feature: Rookie of the Year'
 published: '2010-12-13'
 column_slug: null

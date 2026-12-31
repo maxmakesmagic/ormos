@@ -2,7 +2,6 @@
 id: dyv0dxqn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-round-6-pairings
 title: Round 6 Pairings
 published: '2003-05-09'
 column_slug: event-coverage

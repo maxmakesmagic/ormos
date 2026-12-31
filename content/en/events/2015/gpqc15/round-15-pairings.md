@@ -2,7 +2,6 @@
 id: yk5xv2vx
 kind: event
 lang: en
-path: /en/events/2015/gpqc15/round-15-pairings
 title: Round 15 Pairings
 published: '2015-10-25'
 column_slug: null

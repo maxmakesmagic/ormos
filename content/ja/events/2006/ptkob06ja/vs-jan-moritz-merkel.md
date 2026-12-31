@@ -2,7 +2,6 @@
 id: gv5tscrt
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/vs-jan-moritz-merkel
 title: '準々決勝 : 齋藤 友晴(東京) vs. Jan-Moritz Merkel(ドイツ)'
 published: null
 column_slug: null

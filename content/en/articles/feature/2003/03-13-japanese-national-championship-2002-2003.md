@@ -2,7 +2,6 @@
 id: aernen98
 kind: article
 lang: en
-path: /en/articles/feature/2003/03-13-japanese-national-championship-2002-2003
 title: Japanese National Championship 2002-2003
 published: '2003-03-13'
 column_slug: feature

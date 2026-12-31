@@ -2,7 +2,6 @@
 id: g7ckxpzz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-31-coverage-of-grand-prixkitakyushu-day-2
 title: Coverage of Grand Prix–Kitakyushu, Day 2
 published: '2009-10-31'
 column_slug: event-coverage

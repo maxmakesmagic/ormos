@@ -2,7 +2,6 @@
 id: 2dn0n0p7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/11-26-grand-prix-san-antonio-winner
 title: Grand Prix San Antonio Winner
 published: '2012-11-26'
 column_slug: daily-deck

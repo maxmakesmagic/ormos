@@ -2,7 +2,6 @@
 id: fkj2mqa1
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/11-18-arcanum-infinitium
 title: Arcanum Infinitium
 published: '2013-11-18'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: jdbz2b59
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-white-round-3-results
 title: WHITE ROUND 3 RESULTS
 published: '2014-03-09'
 column_slug: feature

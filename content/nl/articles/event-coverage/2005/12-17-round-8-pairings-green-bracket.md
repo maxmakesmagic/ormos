@@ -2,7 +2,6 @@
 id: 53hcztes
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/12-17-round-8-pairings-green-bracket
 title: Round 8 Pairings (Green Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

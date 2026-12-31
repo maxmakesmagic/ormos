@@ -2,7 +2,6 @@
 id: r6n3ytes
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-02-2012-vintage-championship-event-information
 title: 2012 Vintage Championship Event Information
 published: '2011-06-02'
 column_slug: event-coverage

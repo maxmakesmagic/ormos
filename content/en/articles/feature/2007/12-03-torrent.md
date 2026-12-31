@@ -2,7 +2,6 @@
 id: 61z56x7x
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-03-torrent
 title: Torrent
 published: '2007-12-03'
 column_slug: feature

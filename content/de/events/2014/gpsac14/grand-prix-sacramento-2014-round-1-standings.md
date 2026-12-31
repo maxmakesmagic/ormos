@@ -2,7 +2,6 @@
 id: s0rmqrs1
 kind: event
 lang: de
-path: /de/events/2014/gpsac14/grand-prix-sacramento-2014-round-1-standings
 title: Grand Prix Sacramento 2014 Round 1 Standings
 published: '2014-01-18'
 column_slug: null

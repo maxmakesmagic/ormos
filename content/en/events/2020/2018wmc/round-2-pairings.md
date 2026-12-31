@@ -2,7 +2,6 @@
 id: n2dxsr8r
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/round-2-pairings
 title: Round 2 Pairings
 published: '2018-12-12'
 column_slug: null

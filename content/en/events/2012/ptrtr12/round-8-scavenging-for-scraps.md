@@ -2,7 +2,6 @@
 id: qn33cv03
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/round-8-scavenging-for-scraps
 title: 'Round 8: Scavenging for Scraps'
 published: '2012-10-19'
 column_slug: null

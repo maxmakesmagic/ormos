@@ -2,7 +2,6 @@
 id: ws4zfq2j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-round-10-feature-match-shaun-mclaren-vs-will-bax
 title: 'Round 10: Feature Match - Shaun Mclaren vs. Will Bax'
 published: '2011-08-20'
 column_slug: event-coverage

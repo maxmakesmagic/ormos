@@ -2,7 +2,6 @@
 id: 1v0f6zew
 kind: event
 lang: en
-path: /en/events/2014/ptktk/your-3-0-draft-decks
 title: YOUR 3-0 DRAFT DECKS
 published: '2014-10-10'
 column_slug: null

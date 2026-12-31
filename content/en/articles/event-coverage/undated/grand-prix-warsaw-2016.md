@@ -2,7 +2,6 @@
 id: dmqsjpv2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-warsaw-2016
 title: GRAND PRIX WARSAW 2016
 published: null
 column_slug: event-coverage

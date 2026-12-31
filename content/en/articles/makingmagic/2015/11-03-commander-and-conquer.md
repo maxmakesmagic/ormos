@@ -2,7 +2,6 @@
 id: xz9dbc2r
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/11-03-commander-and-conquer
 title: Commander and Conquer
 published: '2015-11-03'
 column_slug: makingmagic

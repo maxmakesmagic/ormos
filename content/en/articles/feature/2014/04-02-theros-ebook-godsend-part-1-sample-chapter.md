@@ -2,7 +2,6 @@
 id: bxpwdjbt
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-02-theros-ebook-godsend-part-1-sample-chapter
 title: 'Theros eBook Godsend, Part 1: Sample Chapter'
 published: '2014-04-02'
 column_slug: feature

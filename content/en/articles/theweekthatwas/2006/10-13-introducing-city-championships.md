@@ -2,7 +2,6 @@
 id: 1w4yw02w
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/10-13-introducing-city-championships
 title: Introducing City Championships
 published: '2006-10-13'
 column_slug: theweekthatwas

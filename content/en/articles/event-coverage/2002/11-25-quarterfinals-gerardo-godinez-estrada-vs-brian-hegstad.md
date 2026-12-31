@@ -2,7 +2,6 @@
 id: 2awy6ftq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-25-quarterfinals-gerardo-godinez-estrada-vs-brian-hegstad
 title: 'Quarterfinals: Gerardo Godinez Estrada vs. Brian Hegstad'
 published: '2002-11-25'
 column_slug: event-coverage

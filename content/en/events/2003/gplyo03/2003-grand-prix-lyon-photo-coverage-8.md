@@ -2,7 +2,6 @@
 id: xnmqc53c
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/2003-grand-prix-lyon-photo-coverage-8
 title: 2003 Grand Prix Lyon Photo Coverage
 published: null
 column_slug: null

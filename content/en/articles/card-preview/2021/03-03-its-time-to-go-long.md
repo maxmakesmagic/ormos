@@ -2,7 +2,6 @@
 id: nfebj58c
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/03-03-its-time-to-go-long
 title: It's Time to Go Long
 published: '2021-03-03'
 column_slug: card-preview

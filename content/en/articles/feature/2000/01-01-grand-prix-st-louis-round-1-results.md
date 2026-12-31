@@ -2,7 +2,6 @@
 id: cant4jfg
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-st-louis-round-1-results
 title: Grand Prix St. Louis Round 1 Results
 published: '2000-01-01'
 column_slug: feature

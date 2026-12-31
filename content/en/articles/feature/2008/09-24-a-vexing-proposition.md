@@ -2,7 +2,6 @@
 id: 1tjnjtw9
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-24-a-vexing-proposition
 title: A Vexing Proposition
 published: '2008-09-24'
 column_slug: feature

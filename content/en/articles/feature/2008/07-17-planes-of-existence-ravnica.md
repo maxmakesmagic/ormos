@@ -2,7 +2,6 @@
 id: 1ddjj9m8
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-17-planes-of-existence-ravnica
 title: 'Planes of Existence: Ravnica'
 published: '2008-07-17'
 column_slug: feature

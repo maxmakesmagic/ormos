@@ -2,7 +2,6 @@
 id: d5y1p0f9
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-12-pairings-by-player
 title: Round 12 Pairings (by Player)
 published: null
 column_slug: event-coverage

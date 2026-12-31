@@ -2,7 +2,6 @@
 id: vq7abzm5
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-5-yellow-pairings
 title: Grand Prix Philadelphia Round 5 Yellow Pairings
 published: '2012-10-27'
 column_slug: event-coverage

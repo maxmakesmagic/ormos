@@ -2,7 +2,6 @@
 id: jn9y9qfd
 kind: article
 lang: en
-path: /en/articles/arcana/2014/11-20-december-through-february-fnm-promo-update
 title: December through February FNM Promo Update
 published: '2014-11-20'
 column_slug: arcana

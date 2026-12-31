@@ -2,7 +2,6 @@
 id: m9vx22ag
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/08-23-a-different-sort-of-limited-information
 title: A Different Sort of Limited Information
 published: '2004-08-23'
 column_slug: limitedinformation

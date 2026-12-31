@@ -2,7 +2,6 @@
 id: haqn194n
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/haqn194n
 title: ファイナル予選に向けて 第二回
 published: null
 column_slug: event-coverage

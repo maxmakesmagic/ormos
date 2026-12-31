@@ -2,7 +2,6 @@
 id: s8tbatqh
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/09-03-multiverse-meandering
 title: Multiverse Meandering
 published: '2009-09-03'
 column_slug: from-the-lab

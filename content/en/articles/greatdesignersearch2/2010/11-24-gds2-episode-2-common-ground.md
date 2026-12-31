@@ -2,7 +2,6 @@
 id: 97pvw8qv
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/11-24-gds2-episode-2-common-ground
 title: 'GDS2, Episode 2: Common Ground'
 published: '2010-11-24'
 column_slug: greatdesignersearch2

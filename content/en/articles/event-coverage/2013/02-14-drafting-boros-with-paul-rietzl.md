@@ -2,7 +2,6 @@
 id: pyy8rrdy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-14-drafting-boros-with-paul-rietzl
 title: Drafting Boros with Paul Rietzl
 published: '2013-02-14'
 column_slug: event-coverage

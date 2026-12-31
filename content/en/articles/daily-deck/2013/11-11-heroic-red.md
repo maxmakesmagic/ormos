@@ -2,7 +2,6 @@
 id: xmxk0413
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/11-11-heroic-red
 title: Heroic Red
 published: '2013-11-11'
 column_slug: daily-deck

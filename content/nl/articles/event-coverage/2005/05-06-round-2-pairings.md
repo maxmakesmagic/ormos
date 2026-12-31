@@ -2,7 +2,6 @@
 id: 1jdjezqs
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/05-06-round-2-pairings
 title: Round 2 Pairings
 published: '2005-05-06'
 column_slug: event-coverage

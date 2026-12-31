@@ -2,7 +2,6 @@
 id: 3g5gb2cc
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-06-five-color-paupertron
 title: Five-Color PauperTron
 published: '2013-12-06'
 column_slug: feature

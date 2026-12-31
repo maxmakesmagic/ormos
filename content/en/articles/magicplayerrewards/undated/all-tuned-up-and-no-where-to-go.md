@@ -2,7 +2,6 @@
 id: ymkedh2p
 kind: article
 lang: en
-path: /en/articles/magicplayerrewards/undated/all-tuned-up-and-no-where-to-go
 title: All Tuned Up and No Where to Go
 published: null
 column_slug: magicplayerrewards

@@ -2,7 +2,6 @@
 id: mmr935d0
 kind: event
 lang: en
-path: /en/events/2007/worlds07/teams-round-1-flying-blind
 title: 'Teams Round 1: Flying Blind'
 published: null
 column_slug: null

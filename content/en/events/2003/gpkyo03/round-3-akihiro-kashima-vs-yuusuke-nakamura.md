@@ -2,7 +2,6 @@
 id: gd8e87c8
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/round-3-akihiro-kashima-vs-yuusuke-nakamura
 title: 'Round 3: Akihiro Kashima vs. Yuusuke Nakamura'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8fxhf5zt
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/country-breakdown
 title: Country Breakdown
 published: null
 column_slug: null

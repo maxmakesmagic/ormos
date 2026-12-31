@@ -2,7 +2,6 @@
 id: mbzta9a4
 kind: article
 lang: en
-path: /en/articles/feature/2003/10-23-grand-prix-anaheim-at-gen-con-so-cal
 title: Grand Prix - Anaheim at Gen Con So Cal
 published: '2003-10-23'
 column_slug: feature

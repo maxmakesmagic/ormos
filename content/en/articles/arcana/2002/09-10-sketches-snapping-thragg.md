@@ -2,7 +2,6 @@
 id: 2hnhhfby
 kind: article
 lang: en
-path: /en/articles/arcana/2002/09-10-sketches-snapping-thragg
 title: 'Sketches: Snapping Thragg'
 published: '2002-09-10'
 column_slug: arcana

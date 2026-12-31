@@ -2,7 +2,6 @@
 id: kbzb1jrk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/06-21-walking-the-planes-too-old-for-this
 title: 'Walking the Planes: Too Old For This'
 published: '2013-06-21'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 8rdmcng2
 kind: article
 lang: en
-path: /en/articles/feature/2018/07-03-core-set-2019-prerelease-primer
 title: Core Set 2019 Prerelease Primer
 published: '2018-07-03'
 column_slug: feature

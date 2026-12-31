@@ -2,7 +2,6 @@
 id: tjera5wf
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-07-judging-two-headed-giant
 title: Judging Two-Headed Giant
 published: '2005-09-07'
 column_slug: feature

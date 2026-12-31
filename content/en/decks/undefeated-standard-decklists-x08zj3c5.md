@@ -2,7 +2,6 @@
 id: x08zj3c5
 kind: deck
 lang: en
-path: /en/decks/undefeated-standard-decklists-x08zj3c5
 title: UNDEFEATED STANDARD DECKLISTS
 published: 2015-01-25
 event_code: null

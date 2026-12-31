@@ -2,7 +2,6 @@
 id: y86j0amd
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/06-30-mana-ramp-mana-overdrive
 title: Mana Ramp? Mana Overdrive!
 published: '2015-06-30'
 column_slug: seriousfun

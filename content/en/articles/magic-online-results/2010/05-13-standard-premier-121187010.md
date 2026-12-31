@@ -2,7 +2,6 @@
 id: kmvvzm55
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/05-13-standard-premier-121187010
 title: 'Standard Premier #121187010'
 published: '2010-05-13'
 column_slug: magic-online-results

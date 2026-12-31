@@ -2,7 +2,6 @@
 id: xtcqatb9
 kind: event
 lang: de
-path: /de/events/2013/gpant13/grand-prix-antwerp-2013-round-15-pairings
 title: Grand Prix Antwerp 2013 Round 15 Pairings
 published: '2013-10-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: x9mxsk6j
 kind: event
 lang: en
-path: /en/events/2018/pt25a/silver-showcase-finals
 title: Silver Showcase Finals
 published: '2018-08-05'
 column_slug: null

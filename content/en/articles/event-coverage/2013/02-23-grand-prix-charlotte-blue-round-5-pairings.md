@@ -2,7 +2,6 @@
 id: 7n7vnaaz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-23-grand-prix-charlotte-blue-round-5-pairings
 title: Grand Prix Charlotte Blue Round 5 Pairings
 published: '2013-02-23'
 column_slug: event-coverage

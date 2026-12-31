@@ -2,7 +2,6 @@
 id: 37bfetaf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-14-2008-worlds-team-semifinals-no-help-there
 title: '2008 Worlds Team Semifinals: No Help There'
 published: '2008-12-14'
 column_slug: event-coverage

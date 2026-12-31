@@ -2,7 +2,6 @@
 id: f0vkn8w8
 kind: event
 lang: it
-path: /it/events/2017/pthou/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-07-28'
 column_slug: null

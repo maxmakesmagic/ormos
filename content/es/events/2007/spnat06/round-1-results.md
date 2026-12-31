@@ -2,7 +2,6 @@
 id: bs0e47ge
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

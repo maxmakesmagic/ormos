@@ -2,7 +2,6 @@
 id: t686wr0y
 kind: event
 lang: pl
-path: /pl/articles/event-coverage/2007/11-03-round-7-pairings-blue
 title: Round 7 Pairings (Blue)
 published: '2007-11-03'
 column_slug: event-coverage

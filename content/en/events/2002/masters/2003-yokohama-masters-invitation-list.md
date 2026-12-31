@@ -2,7 +2,6 @@
 id: 22q9n7w3
 kind: event
 lang: en
-path: /en/events/2002/masters/2003-yokohama-masters-invitation-list
 title: 2003 Yokohama Masters Invitation List
 published: null
 column_slug: null

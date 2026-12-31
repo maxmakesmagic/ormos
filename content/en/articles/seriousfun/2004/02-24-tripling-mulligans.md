@@ -2,7 +2,6 @@
 id: e38qa9d0
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/02-24-tripling-mulligans
 title: Tripling Mulligans
 published: '2004-02-24'
 column_slug: seriousfun

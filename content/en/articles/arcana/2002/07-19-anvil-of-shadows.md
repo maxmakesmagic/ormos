@@ -2,7 +2,6 @@
 id: bq6bs4t7
 kind: article
 lang: en
-path: /en/articles/arcana/2002/07-19-anvil-of-shadows
 title: Anvil of Shadows
 published: '2002-07-19'
 column_slug: arcana

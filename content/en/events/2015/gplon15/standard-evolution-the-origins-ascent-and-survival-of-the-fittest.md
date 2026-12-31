@@ -2,7 +2,6 @@
 id: tv66d290
 kind: event
 lang: en
-path: /en/events/2015/gplon15/standard-evolution-the-origins-ascent-and-survival-of-the-fittest
 title: 'Standard Evolution: The Origins, Ascent, and Survival of the Fittest'
 published: '2015-08-15'
 column_slug: null

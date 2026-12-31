@@ -2,7 +2,6 @@
 id: n10nhf7y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-29-round-16-on-the-edge
 title: 'Round 16: On the Edge'
 published: '2010-05-29'
 column_slug: event-coverage

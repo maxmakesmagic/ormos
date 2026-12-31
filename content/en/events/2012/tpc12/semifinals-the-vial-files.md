@@ -2,7 +2,6 @@
 id: k2476y4p
 kind: event
 lang: en
-path: /en/events/2012/tpc12/semifinals-the-vial-files
 title: 'Semifinals: The Vial Files'
 published: '2012-08-29'
 column_slug: null

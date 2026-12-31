@@ -2,7 +2,6 @@
 id: 6p5z2hzj
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-round-15-results
 title: Grand Prix Ghent Round 15 Results
 published: '2012-07-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n1vr9vd0
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/08-07-in-garruks-wake-standard-after-pro-tour-magic-2015
 title: In Garruk's Wake (Standard after Pro Tour Magic 2015)
 published: '2014-08-07'
 column_slug: perilous-research

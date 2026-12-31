@@ -2,7 +2,6 @@
 id: c1qvyw8v
 kind: event
 lang: en
-path: /en/events/2017/pthou/deck-tech-with-martin-juza-mono-red-eldrazi
 title: 'Deck Tech with Martin Juza: Mono-Red Eldrazi'
 published: '2017-07-29'
 column_slug: null

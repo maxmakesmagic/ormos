@@ -2,7 +2,6 @@
 id: he88d7nx
 kind: event
 lang: en
-path: /en/events/2020/standard-challenge-2020-08-17/standard-challenge
 title: Standard Challenge
 published: '2020-08-17'
 column_slug: null

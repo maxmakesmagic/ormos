@@ -2,7 +2,6 @@
 id: 1tkbr650
 kind: event
 lang: en
-path: /en/events/2007/mi07/raphael-levy-is-the-2007-road-warrior
 title: Raphaël Lévy is the 2007 Road Warrior!
 published: '2007-06-07'
 column_slug: null

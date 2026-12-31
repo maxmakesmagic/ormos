@@ -2,7 +2,6 @@
 id: ps9dmdhw
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-12-player-rewards-voidmage-prodigy
 title: Player Rewards Voidmage Prodigy
 published: '2003-06-12'
 column_slug: arcana

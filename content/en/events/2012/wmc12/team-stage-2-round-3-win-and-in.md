@@ -2,7 +2,6 @@
 id: s0tf98w7
 kind: event
 lang: en
-path: /en/events/2012/wmc12/team-stage-2-round-3-win-and-in
 title: 'Team Stage 2 Round 3: Win-and-In'
 published: '2012-08-18'
 column_slug: null

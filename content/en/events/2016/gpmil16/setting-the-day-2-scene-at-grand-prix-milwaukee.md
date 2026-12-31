@@ -2,7 +2,6 @@
 id: a96b8fnp
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/setting-the-day-2-scene-at-grand-prix-milwaukee
 title: Setting the Day 2 Scene at Grand Prix Milwaukee
 published: '2016-12-11'
 column_slug: null

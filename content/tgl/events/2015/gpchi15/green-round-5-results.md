@@ -2,7 +2,6 @@
 id: phdryaf5
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/green-round-5-results
 title: GREEN ROUND 5 RESULTS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qq70fdyy
 kind: article
 lang: de
-path: /de/articles/feature/2002/04-09-informationen-uber-die-charaktere
 title: Informationen über die Charaktere
 published: '2002-04-09'
 column_slug: feature

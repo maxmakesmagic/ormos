@@ -2,7 +2,6 @@
 id: m7s2qprg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/09-04-modern-hexproof-auras
 title: Modern Hexproof Auras
 published: '2015-09-04'
 column_slug: daily-deck

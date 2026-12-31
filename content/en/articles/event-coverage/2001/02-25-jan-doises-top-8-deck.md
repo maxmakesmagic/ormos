@@ -2,7 +2,6 @@
 id: 82vkece3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/02-25-jan-doises-top-8-deck
 title: Jan Doise's Top 8 Deck
 published: '2001-02-25'
 column_slug: event-coverage

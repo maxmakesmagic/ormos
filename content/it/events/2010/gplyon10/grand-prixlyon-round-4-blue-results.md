@@ -2,7 +2,6 @@
 id: ap5edf38
 kind: event
 lang: it
-path: /it/events/2010/gplyon10/grand-prixlyon-round-4-blue-results
 title: 'Grand Prix–Lyon: Round 4 Blue Results'
 published: '2010-05-08'
 column_slug: null

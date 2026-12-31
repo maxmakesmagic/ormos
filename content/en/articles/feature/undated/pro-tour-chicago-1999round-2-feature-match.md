@@ -2,7 +2,6 @@
 id: 1qfdmv4j
 kind: article
 lang: en
-path: /en/articles/feature/undated/pro-tour-chicago-1999round-2-feature-match
 title: Pro Tour-Chicago 1999Round 2 Feature Match
 published: null
 column_slug: feature

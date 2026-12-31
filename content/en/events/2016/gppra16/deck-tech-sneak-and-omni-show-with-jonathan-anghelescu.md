@@ -2,7 +2,6 @@
 id: nzx399mf
 kind: event
 lang: en
-path: /en/events/2016/gppra16/deck-tech-sneak-and-omni-show-with-jonathan-anghelescu
 title: 'Deck Tech: Sneak and Omni Show with Jonathan Anghelescu'
 published: '2016-06-11'
 column_slug: null

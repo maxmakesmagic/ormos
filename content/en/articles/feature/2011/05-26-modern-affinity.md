@@ -2,7 +2,6 @@
 id: t127degw
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-26-modern-affinity
 title: Modern Affinity
 published: '2011-05-26'
 column_slug: feature

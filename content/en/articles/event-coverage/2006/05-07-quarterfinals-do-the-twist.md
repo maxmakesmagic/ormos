@@ -2,7 +2,6 @@
 id: b4nnnbk3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-07-quarterfinals-do-the-twist
 title: 'Quarterfinals: Do the Twist'
 published: '2006-05-07'
 column_slug: event-coverage

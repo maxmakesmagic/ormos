@@ -2,7 +2,6 @@
 id: mvbkjt5w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-chad-caudell-vs-brad-cole
 title: 'Quarterfinals: Chad Caudell vs. Brad Cole'
 published: '2000-01-01'
 column_slug: event-coverage

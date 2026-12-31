@@ -2,7 +2,6 @@
 id: zbdnr6x5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/preliminary-ptqs-for-pro-tour-aether-revolt
 title: Preliminary PTQs for Pro Tour Aether Revolt
 published: null
 column_slug: event-coverage

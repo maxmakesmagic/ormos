@@ -2,7 +2,6 @@
 id: htke7ymc
 kind: event
 lang: dan
-path: /dan/events/2016/standard-constructed-league-2016-03-07/standard-constructed-league
 title: Standard Constructed League
 published: '2016-03-07'
 column_slug: null

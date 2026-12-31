@@ -2,7 +2,6 @@
 id: ybstm1zk
 kind: event
 lang: en
-path: /en/events/2012/gpbal12/grand-prix-baltimore-day-2-blog
 title: Grand Prix Baltimore Day 2 Blog
 published: '2012-02-26'
 column_slug: null

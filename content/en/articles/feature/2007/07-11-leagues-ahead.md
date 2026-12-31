@@ -2,7 +2,6 @@
 id: ms3j4va4
 kind: article
 lang: en
-path: /en/articles/feature/2007/07-11-leagues-ahead
 title: Leagues Ahead
 published: '2007-07-11'
 column_slug: feature

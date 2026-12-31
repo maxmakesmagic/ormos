@@ -2,7 +2,6 @@
 id: r10331hb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/05-31-grand-prix-seatle-tacoma-round-15-results
 title: 'Grand-Prix Seatle-Tacoma: Round 15 Results'
 published: '2009-05-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: q7g3pynt
 kind: event
 lang: en
-path: /en/events/2015/gppar15/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-05-10'
 column_slug: null

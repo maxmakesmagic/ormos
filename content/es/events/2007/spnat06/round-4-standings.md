@@ -2,7 +2,6 @@
 id: 7hyqs2g6
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

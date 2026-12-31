@@ -2,7 +2,6 @@
 id: aa0he182
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/10-23-lessons-from-the-planeswalkers
 title: Lessons from the Planeswalkers
 published: '2007-10-23'
 column_slug: seriousfun

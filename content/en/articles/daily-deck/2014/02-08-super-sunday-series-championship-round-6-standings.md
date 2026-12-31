@@ -2,7 +2,6 @@
 id: 0sqp47pw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-08-super-sunday-series-championship-round-6-standings
 title: Super Sunday Series Championship Round 6 Standings
 published: '2014-02-08'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: vb6mrsbm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/06-03-day-of-judgment
 title: Day of Judgment
 published: '2002-06-03'
 column_slug: makingmagic

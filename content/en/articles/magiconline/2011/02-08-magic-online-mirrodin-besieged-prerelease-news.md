@@ -2,7 +2,6 @@
 id: 24qs9f0f
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/02-08-magic-online-mirrodin-besieged-prerelease-news
 title: Magic Online Mirrodin Besieged Prerelease News
 published: '2011-02-08'
 column_slug: magiconline

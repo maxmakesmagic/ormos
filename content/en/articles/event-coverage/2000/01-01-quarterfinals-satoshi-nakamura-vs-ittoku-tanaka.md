@@ -2,7 +2,6 @@
 id: nrse7ftp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-satoshi-nakamura-vs-ittoku-tanaka
 title: 'Quarterfinals: Satoshi Nakamura vs. Ittoku Tanaka'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ghdhqwnx
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/round-7-the-frenchman-and-the-englishman
 title: 'Round 7: The Frenchman and the Englishman'
 published: null
 column_slug: null

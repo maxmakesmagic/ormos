@@ -2,7 +2,6 @@
 id: 3d0wyjqt
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/06-23-chromatic-cube-draft-on-mtg-arena
 title: Chromatic Cube Draft on MTG Arena
 published: '2022-06-23'
 column_slug: mtg-arena

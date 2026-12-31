@@ -2,7 +2,6 @@
 id: rt2jaf9q
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2014-11-23'
 column_slug: null

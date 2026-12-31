@@ -2,7 +2,6 @@
 id: e98r9c5s
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/02-16-wait-for-it
 title: Wait For It
 published: '2007-02-16'
 column_slug: theweekthatwas

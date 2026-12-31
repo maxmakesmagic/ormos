@@ -2,7 +2,6 @@
 id: 22agxsa2
 kind: article
 lang: en
-path: /en/articles/arcana/2004/11-10-when-unglued-2-cards-see-print
 title: When Unglued 2 Cards See Print
 published: '2004-11-10'
 column_slug: arcana

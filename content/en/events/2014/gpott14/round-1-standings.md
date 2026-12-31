@@ -2,7 +2,6 @@
 id: x0jxgjzz
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2014-11-23'
 column_slug: null

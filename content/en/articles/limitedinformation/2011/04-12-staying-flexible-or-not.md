@@ -2,7 +2,6 @@
 id: qnz6r5bq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/04-12-staying-flexible-or-not
 title: Staying Flexible (Or Not)
 published: '2011-04-12'
 column_slug: limitedinformation

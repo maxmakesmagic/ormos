@@ -2,7 +2,6 @@
 id: kwe5f3bz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-17-magic-2011-game-day-game-empire-san-diego-california
 title: 'Magic 2011 Game Day: Game Empire, San Diego, California'
 published: '2010-08-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: basjpw34
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/11-13-standard-daily-68748709
 title: 'Standard Daily #68748709'
 published: '2009-11-13'
 column_slug: magic-online-results

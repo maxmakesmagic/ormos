@@ -2,7 +2,6 @@
 id: m15tnsrx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-23-magic-online-championship-round-10-pairings
 title: Magic Online Championship Round 10 Pairings
 published: '2013-02-23'
 column_slug: event-coverage

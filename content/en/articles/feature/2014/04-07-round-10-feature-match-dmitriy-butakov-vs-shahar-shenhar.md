@@ -2,7 +2,6 @@
 id: cryatgbz
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-07-round-10-feature-match-dmitriy-butakov-vs-shahar-shenhar
 title: 'ROUND 10 FEATURE MATCH: DMITRIY BUTAKOV VS. SHAHAR SHENHAR'
 published: '2014-04-07'
 column_slug: feature

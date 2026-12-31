@@ -2,7 +2,6 @@
 id: mp5gkesp
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/quarterfinals-landfall
 title: 'Quarterfinals: Landfall'
 published: '2013-05-19'
 column_slug: null

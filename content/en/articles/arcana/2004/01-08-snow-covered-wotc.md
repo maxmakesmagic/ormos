@@ -2,7 +2,6 @@
 id: 6spmf305
 kind: article
 lang: en
-path: /en/articles/arcana/2004/01-08-snow-covered-wotc
 title: Snow-Covered WotC
 published: '2004-01-08'
 column_slug: arcana

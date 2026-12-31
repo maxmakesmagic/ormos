@@ -2,7 +2,6 @@
 id: 1phhj6b3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2021/12-04-innistrad-championship-top-8-decklists
 title: Innistrad Championship Top 8 Decklists
 published: '2021-12-04'
 column_slug: event-coverage

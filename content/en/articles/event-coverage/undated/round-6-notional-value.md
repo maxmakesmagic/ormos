@@ -2,7 +2,6 @@
 id: kd8g3neq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-notional-value
 title: 'Round 6: Notional Value'
 published: null
 column_slug: event-coverage

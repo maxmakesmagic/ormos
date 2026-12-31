@@ -2,7 +2,6 @@
 id: jnhzhd36
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/07-26-round-10-results
 title: ROUND 10 RESULTS
 published: '2015-07-26'
 column_slug: event-coverage

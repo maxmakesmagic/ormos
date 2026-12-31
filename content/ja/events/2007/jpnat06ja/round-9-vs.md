@@ -2,7 +2,6 @@
 id: aym8cbqr
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-9-vs
 title: 'Round 9: 石丸 健（熊本） vs. 金 民守（神奈川）'
 published: null
 column_slug: null

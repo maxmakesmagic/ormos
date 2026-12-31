@@ -2,7 +2,6 @@
 id: b7v302z1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-21-top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2011-08-21'
 column_slug: event-coverage

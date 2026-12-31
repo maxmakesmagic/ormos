@@ -2,7 +2,6 @@
 id: 2nnb957x
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpnag18/round-7-results
 title: Round 7 Results
 published: '2018-10-11'
 column_slug: null

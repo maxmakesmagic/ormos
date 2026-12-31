@@ -2,7 +2,6 @@
 id: kyw816df
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-5-pairings-2
 title: Round 5 Pairings
 published: null
 column_slug: null

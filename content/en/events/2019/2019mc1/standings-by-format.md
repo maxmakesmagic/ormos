@@ -2,7 +2,6 @@
 id: 6re1jk7p
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/standings-by-format
 title: Standings by Format
 published: '2019-02-24'
 column_slug: null

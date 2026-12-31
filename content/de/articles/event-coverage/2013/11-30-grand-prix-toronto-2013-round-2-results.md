@@ -2,7 +2,6 @@
 id: w9jxpsw5
 kind: event
 lang: de
-path: /de/articles/event-coverage/2013/11-30-grand-prix-toronto-2013-round-2-results
 title: Grand Prix Toronto 2013 Round 2 Results
 published: '2013-11-30'
 column_slug: event-coverage

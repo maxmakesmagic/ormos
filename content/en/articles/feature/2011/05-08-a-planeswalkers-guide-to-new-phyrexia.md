@@ -2,7 +2,6 @@
 id: py0ksebn
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-08-a-planeswalkers-guide-to-new-phyrexia
 title: A Planeswalker's Guide to New Phyrexia
 published: '2011-05-08'
 column_slug: feature

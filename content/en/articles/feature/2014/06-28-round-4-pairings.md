@@ -2,7 +2,6 @@
 id: 4sfz8bmv
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2014-06-28'
 column_slug: feature

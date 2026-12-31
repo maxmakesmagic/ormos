@@ -2,7 +2,6 @@
 id: 6rm5nrcr
 kind: event
 lang: es
-path: /es/events/2006/ptkob06/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

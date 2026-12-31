@@ -2,7 +2,6 @@
 id: 91txjmks
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2020-07-20/standard-league
 title: Standard League
 published: '2020-07-20'
 column_slug: null

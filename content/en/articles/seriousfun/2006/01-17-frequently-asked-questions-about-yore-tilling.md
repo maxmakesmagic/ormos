@@ -2,7 +2,6 @@
 id: chb64geb
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/01-17-frequently-asked-questions-about-yore-tilling
 title: Frequently Asked Questions About Yore-Tilling
 published: '2006-01-17'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: rd9984vr
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/01-08-everything-you-know-is-wrong
 title: Everything You Know Is Wrong
 published: '2008-01-08'
 column_slug: seriousfun

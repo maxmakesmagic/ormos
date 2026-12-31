@@ -2,7 +2,6 @@
 id: yraeg2fa
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/09-20-ironroot-chef-ingredients
 title: Ironroot Chef Ingredients
 published: '2015-09-20'
 column_slug: magiconline

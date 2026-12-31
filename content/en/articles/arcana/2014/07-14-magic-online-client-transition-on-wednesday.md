@@ -2,7 +2,6 @@
 id: mbk3j47y
 kind: article
 lang: en
-path: /en/articles/arcana/2014/07-14-magic-online-client-transition-on-wednesday
 title: Magic Online Client Transition on Wednesday
 published: '2014-07-14'
 column_slug: arcana

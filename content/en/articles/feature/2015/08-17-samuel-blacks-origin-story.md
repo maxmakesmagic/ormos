@@ -2,7 +2,6 @@
 id: a1xz9s4q
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-17-samuel-blacks-origin-story
 title: Samuel Black's Origin Story
 published: '2015-08-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: mf69ak8b
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-feature-life-in-3-d
 title: '2010 Magic: The Gathering World Championships - Feature: Life in 3-D'
 published: '2010-12-12'
 column_slug: null

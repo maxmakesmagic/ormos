@@ -2,7 +2,6 @@
 id: da545ptg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-13-round-10-results
 title: Round 10 Results
 published: '2005-08-13'
 column_slug: event-coverage

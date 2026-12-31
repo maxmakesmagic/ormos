@@ -2,7 +2,6 @@
 id: q9k423b3
 kind: event
 lang: en
-path: /en/events/2008/prereleases-uk/eventide-pre-release-event-locations
 title: Eventide Pre-release Event Locations
 published: null
 column_slug: null

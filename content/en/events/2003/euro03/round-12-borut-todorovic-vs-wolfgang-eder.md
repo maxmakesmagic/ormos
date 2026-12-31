@@ -2,7 +2,6 @@
 id: 6k34k5hm
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-12-borut-todorovic-vs-wolfgang-eder
 title: 'Round 12: Borut Todorovic vs. Wolfgang Eder'
 published: null
 column_slug: null

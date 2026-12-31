@@ -2,7 +2,6 @@
 id: t0ac8d9q
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/06-18-one-week-to-regionals
 title: One Week to Regionals
 published: '2005-06-18'
 column_slug: saturdayschool

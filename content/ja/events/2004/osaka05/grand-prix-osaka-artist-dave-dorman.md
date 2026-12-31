@@ -2,7 +2,6 @@
 id: x2by1e4a
 kind: event
 lang: ja
-path: /ja/events/2004/osaka05/grand-prix-osaka-artist-dave-dorman
 title: Grand Prix Osaka Artist - Nottsuo （ノッツオ）
 published: null
 column_slug: null

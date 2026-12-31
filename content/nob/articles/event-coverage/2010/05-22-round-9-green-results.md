@@ -2,7 +2,6 @@
 id: e8gtfrv9
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/05-22-round-9-green-results
 title: Round 9 Green Results
 published: '2010-05-22'
 column_slug: event-coverage

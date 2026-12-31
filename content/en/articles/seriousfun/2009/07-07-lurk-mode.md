@@ -2,7 +2,6 @@
 id: 7adkvtd4
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/07-07-lurk-mode
 title: Lurk Mode
 published: '2009-07-07'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: s00ksqfm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-18-grand-prix-sacramento-day-2-coverage
 title: Grand Prix Sacramento Day 2 Coverage
 published: '2014-01-18'
 column_slug: daily-deck

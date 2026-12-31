@@ -2,7 +2,6 @@
 id: 6qpd254m
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-top-8-player-profiles
 title: Pro Tour–Austin Top 8 Player Profiles
 published: '2009-10-17'
 column_slug: null

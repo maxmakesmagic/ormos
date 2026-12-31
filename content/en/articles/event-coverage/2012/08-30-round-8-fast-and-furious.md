@@ -2,7 +2,6 @@
 id: 1ecmpk4p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-30-round-8-fast-and-furious
 title: 'Round 8: Fast and Furious'
 published: '2012-08-30'
 column_slug: event-coverage

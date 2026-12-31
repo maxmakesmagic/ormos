@@ -2,7 +2,6 @@
 id: 8sznfhk4
 kind: event
 lang: en
-path: /en/events/2015/gplyo15/sealed-deck-building-with-martin-juza
 title: Sealed Deck Building With Martin Jůza
 published: '2015-10-31'
 column_slug: null

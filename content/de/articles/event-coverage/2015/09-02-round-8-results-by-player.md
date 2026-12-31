@@ -2,7 +2,6 @@
 id: 7n6bs7fh
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-round-8-results-by-player
 title: Round 8 Results by Player
 published: '2015-09-02'
 column_slug: event-coverage

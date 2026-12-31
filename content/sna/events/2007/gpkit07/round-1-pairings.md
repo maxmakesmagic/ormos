@@ -2,7 +2,6 @@
 id: 8nr6zge4
 kind: event
 lang: sna
-path: /sna/events/2007/gpkit07/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

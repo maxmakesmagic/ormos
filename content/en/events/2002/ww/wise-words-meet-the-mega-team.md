@@ -2,7 +2,6 @@
 id: bkzs4vjf
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-meet-the-mega-team
 title: 'Wise Words: Meet the Mega Team'
 published: '2003-04-11'
 column_slug: null

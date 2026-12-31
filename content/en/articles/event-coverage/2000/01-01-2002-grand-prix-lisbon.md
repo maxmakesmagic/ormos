@@ -2,7 +2,6 @@
 id: r6c5n52h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2002-grand-prix-lisbon
 title: 2002 Grand Prix Lisbon
 published: '2000-01-01'
 column_slug: event-coverage

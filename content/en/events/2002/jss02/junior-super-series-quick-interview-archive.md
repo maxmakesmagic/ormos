@@ -2,7 +2,6 @@
 id: 6qkthc3n
 kind: event
 lang: en
-path: /en/events/2002/jss02/junior-super-series-quick-interview-archive
 title: Junior Super Series Quick Interview Archive
 published: null
 column_slug: null

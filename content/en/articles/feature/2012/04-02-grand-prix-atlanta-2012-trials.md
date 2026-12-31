@@ -2,7 +2,6 @@
 id: nm7wgztw
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-02-grand-prix-atlanta-2012-trials
 title: Grand Prix Atlanta 2012 Trials
 published: '2012-04-02'
 column_slug: feature

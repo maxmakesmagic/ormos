@@ -2,7 +2,6 @@
 id: 3xer8msn
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/06-11-magic-online-gold-bordered-deck-packs
 title: 'Magic Online: Gold Bordered Deck Packs'
 published: '2014-06-11'
 column_slug: magiconline

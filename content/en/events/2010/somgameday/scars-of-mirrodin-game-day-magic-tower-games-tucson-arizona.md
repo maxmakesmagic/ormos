@@ -2,7 +2,6 @@
 id: gxs67sn6
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-magic-tower-games-tucson-arizona
 title: 'Scars of Mirrodin Game Day: Magic Tower Games, Tucson, Arizona'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: t6ed6s8f
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-23-grand-prix-cincinnati-2014-final-standings
 title: GRAND PRIX CINCINNATI 2014 FINAL STANDINGS
 published: '2014-03-23'
 column_slug: feature

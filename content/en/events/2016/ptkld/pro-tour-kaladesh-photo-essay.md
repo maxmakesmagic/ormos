@@ -2,7 +2,6 @@
 id: rvwd95e7
 kind: event
 lang: en
-path: /en/events/2016/ptkld/pro-tour-kaladesh-photo-essay
 title: Pro Tour Kaladesh Photo Essay
 published: '2016-10-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: aewn4z06
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/12-22-understanding-reach
 title: Understanding Reach
 published: '2005-12-22'
 column_slug: swimmingwithsharks

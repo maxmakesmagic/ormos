@@ -2,7 +2,6 @@
 id: e5knc87n
 kind: article
 lang: en
-path: /en/articles/feature/2003/05-23-mental-magic-proactive-flashback
 title: 'Mental Magic: Proactive Flashback'
 published: '2003-05-23'
 column_slug: feature

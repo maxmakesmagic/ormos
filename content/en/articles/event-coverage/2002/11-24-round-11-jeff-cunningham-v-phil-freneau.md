@@ -2,7 +2,6 @@
 id: 0t0q14xn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-24-round-11-jeff-cunningham-v-phil-freneau
 title: 'Round 11: Jeff Cunningham v. Phil Freneau'
 published: '2002-11-24'
 column_slug: event-coverage

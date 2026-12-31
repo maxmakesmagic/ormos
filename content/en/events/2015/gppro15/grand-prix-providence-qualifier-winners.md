@@ -2,7 +2,6 @@
 id: 2mgavb2t
 kind: event
 lang: en
-path: /en/events/2015/gppro15/grand-prix-providence-qualifier-winners
 title: Grand Prix Providence Qualifier Winners
 published: '2015-06-20'
 column_slug: null

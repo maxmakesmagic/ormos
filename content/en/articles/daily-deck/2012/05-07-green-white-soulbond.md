@@ -2,7 +2,6 @@
 id: qzdpxwhh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/05-07-green-white-soulbond
 title: Green-White Soulbond
 published: '2012-05-07'
 column_slug: daily-deck

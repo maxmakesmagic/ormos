@@ -2,7 +2,6 @@
 id: xkqw925y
 kind: event
 lang: en
-path: /en/events/2016/gpcos16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-06-05'
 column_slug: null

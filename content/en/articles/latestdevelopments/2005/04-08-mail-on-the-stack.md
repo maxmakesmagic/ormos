@@ -2,7 +2,6 @@
 id: 4994zwk5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/04-08-mail-on-the-stack
 title: Mail on the Stack
 published: '2005-04-08'
 column_slug: latestdevelopments

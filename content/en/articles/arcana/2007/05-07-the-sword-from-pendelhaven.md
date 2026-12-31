@@ -2,7 +2,6 @@
 id: 4wc0nxww
 kind: article
 lang: en
-path: /en/articles/arcana/2007/05-07-the-sword-from-pendelhaven
 title: The Sword from Pendelhaven
 published: '2007-05-07'
 column_slug: arcana

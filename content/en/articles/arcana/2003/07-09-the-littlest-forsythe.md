@@ -2,7 +2,6 @@
 id: j5ybcyw7
 kind: article
 lang: en
-path: /en/articles/arcana/2003/07-09-the-littlest-forsythe
 title: The Littlest Forsythe
 published: '2003-07-09'
 column_slug: arcana

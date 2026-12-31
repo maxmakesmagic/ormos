@@ -2,7 +2,6 @@
 id: 61txfmzv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-final-pairings
 title: Final Pairings
 published: '2015-09-02'
 column_slug: event-coverage

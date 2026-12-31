@@ -2,7 +2,6 @@
 id: jf7beym8
 kind: event
 lang: nl
-path: /nl/events/2014/gputr14/round-8-results
 title: ROUND 8 RESULTS
 published: '2014-08-09'
 column_slug: null

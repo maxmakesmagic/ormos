@@ -2,7 +2,6 @@
 id: v7b10txw
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-2-pairings-by-table-2
 title: Round 2 Pairings (by Table)
 published: null
 column_slug: event-coverage

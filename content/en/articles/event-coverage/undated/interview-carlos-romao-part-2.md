@@ -2,7 +2,6 @@
 id: 1pfpgv0x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/interview-carlos-romao-part-2
 title: 'Interview: Carlos Romao - Part 2'
 published: null
 column_slug: event-coverage

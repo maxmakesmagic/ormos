@@ -2,7 +2,6 @@
 id: fpk4gnjq
 kind: event
 lang: en
-path: /en/events/2018/pt25a/round-3-pairings
 title: Round 3 Pairings
 published: '2018-08-02'
 column_slug: null

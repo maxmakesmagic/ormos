@@ -2,7 +2,6 @@
 id: 4wey65q4
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-9-pairings-blue
 title: Round 9 Pairings (Blue)
 published: null
 column_slug: null

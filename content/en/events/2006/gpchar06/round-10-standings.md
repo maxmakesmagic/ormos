@@ -2,7 +2,6 @@
 id: gszqw221
 kind: event
 lang: en
-path: /en/events/2006/gpchar06/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

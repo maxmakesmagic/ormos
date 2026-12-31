@@ -2,7 +2,6 @@
 id: 0zmgew8r
 kind: event
 lang: en
-path: /en/events/2017/gpmin17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-08-06'
 column_slug: null

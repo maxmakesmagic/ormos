@@ -2,7 +2,6 @@
 id: tz05wqng
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-07-31'
 column_slug: null

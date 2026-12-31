@@ -2,7 +2,6 @@
 id: y3npw80w
 kind: article
 lang: en
-path: /en/articles/announcements/2023/07-18-celebrate-30-years-and-beyond-of-magic-at-gen-con
 title: Celebrate 30 Years (and Beyond) of Magic at Gen Con!
 published: '2023-07-18'
 column_slug: announcements

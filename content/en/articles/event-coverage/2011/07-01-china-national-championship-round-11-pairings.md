@@ -2,7 +2,6 @@
 id: nqwpx3vc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-01-china-national-championship-round-11-pairings
 title: China National Championship Round 11 Pairings
 published: '2011-07-01'
 column_slug: event-coverage

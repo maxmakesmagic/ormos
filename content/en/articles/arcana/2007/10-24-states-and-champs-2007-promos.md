@@ -2,7 +2,6 @@
 id: 2jep00rf
 kind: article
 lang: en
-path: /en/articles/arcana/2007/10-24-states-and-champs-2007-promos
 title: States and Champs 2007 Promos
 published: '2007-10-24'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: d91d2mva
 kind: event
 lang: en
-path: /en/events/2016/gpny16/the-evolution-of-green-white-tokens-with-christian-calcano
 title: The Evolution of Green-White Tokens with Christian Calcano
 published: '2016-05-07'
 column_slug: null

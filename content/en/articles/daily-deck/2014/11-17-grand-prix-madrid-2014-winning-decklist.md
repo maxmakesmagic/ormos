@@ -2,7 +2,6 @@
 id: dn1vvq5m
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/11-17-grand-prix-madrid-2014-winning-decklist
 title: GRAND PRIX MADRID 2014 WINNING DECKLIST
 published: '2014-11-17'
 column_slug: daily-deck

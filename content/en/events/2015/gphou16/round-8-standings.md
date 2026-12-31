@@ -2,7 +2,6 @@
 id: kbk9ctcr
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2016-02-27'
 column_slug: null

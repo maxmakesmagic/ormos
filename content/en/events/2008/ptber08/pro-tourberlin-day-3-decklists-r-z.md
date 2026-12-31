@@ -2,7 +2,6 @@
 id: et2z78d6
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-day-3-decklists-r-z
 title: 'Pro Tour–Berlin Day 3 Decklists: R-Z'
 published: null
 column_slug: null

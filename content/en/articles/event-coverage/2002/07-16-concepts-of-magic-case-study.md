@@ -2,7 +2,6 @@
 id: ev60j6zv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-16-concepts-of-magic-case-study
 title: 'Concepts of Magic: Case Study'
 published: '2002-07-16'
 column_slug: event-coverage

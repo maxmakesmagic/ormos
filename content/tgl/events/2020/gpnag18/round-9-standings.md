@@ -2,7 +2,6 @@
 id: txwzayhw
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpnag18/round-9-standings
 title: Round 9 Standings
 published: '2018-10-11'
 column_slug: null

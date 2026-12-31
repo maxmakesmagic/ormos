@@ -2,7 +2,6 @@
 id: e36akgma
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-10-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mh77ta96
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-05-round-8-standings
 title: Round 8 Standings
 published: '2006-08-05'
 column_slug: event-coverage

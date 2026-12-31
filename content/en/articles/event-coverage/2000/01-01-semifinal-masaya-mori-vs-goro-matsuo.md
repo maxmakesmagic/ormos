@@ -2,7 +2,6 @@
 id: xdns9wb5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-masaya-mori-vs-goro-matsuo
 title: 'Semifinal: Masaya Mori vs. Goro Matsuo'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: smg7tyzd
 kind: event
 lang: it
-path: /it/events/2015/ptfrf/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-02-06'
 column_slug: null

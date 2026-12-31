@@ -2,7 +2,6 @@
 id: 82q80w06
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-finals-raphael-levy-vs-stefan-jedlicka
 title: 'Finals: Raphael Levy vs. Stefan Jedlicka'
 published: '2003-04-13'
 column_slug: event-coverage

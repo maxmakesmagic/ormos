@@ -2,7 +2,6 @@
 id: 8wkvxcnn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-draft-2-anton-jonsson-and-john-larkin
 title: 'Draft 2: Anton Jonsson and John Larkin'
 published: '2002-08-15'
 column_slug: event-coverage

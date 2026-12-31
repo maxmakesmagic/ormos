@@ -2,7 +2,6 @@
 id: st777ysm
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-19-plots-that-span-centuries
 title: Plots That Span Centuries
 published: '2010-08-19'
 column_slug: feature

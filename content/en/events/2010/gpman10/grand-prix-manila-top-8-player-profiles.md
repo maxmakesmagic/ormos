@@ -2,7 +2,6 @@
 id: vpe64h5h
 kind: event
 lang: en
-path: /en/events/2010/gpman10/grand-prix-manila-top-8-player-profiles
 title: Grand Prix-Manila Top 8 Player Profiles
 published: '2010-06-13'
 column_slug: null

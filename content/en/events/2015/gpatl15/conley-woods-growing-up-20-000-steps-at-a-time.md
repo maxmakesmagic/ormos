@@ -2,7 +2,6 @@
 id: vyqyp2aj
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/conley-woods-growing-up-20-000-steps-at-a-time
 title: Conley Woods – Growing Up 20,000 Steps at a Time
 published: '2015-11-14'
 column_slug: null

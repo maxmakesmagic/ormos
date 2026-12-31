@@ -2,7 +2,6 @@
 id: 0ssap3mn
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

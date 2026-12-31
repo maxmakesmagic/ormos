@@ -2,7 +2,6 @@
 id: 4v58rgcp
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2012/07-29-grand-prix-shanghairound-11-standings
 title: Grand Prix ShanghaiRound 11 Standings
 published: '2012-07-29'
 column_slug: event-coverage

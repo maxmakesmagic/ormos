@@ -2,7 +2,6 @@
 id: e494gmmr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-round-8-pairings
 title: Round 8 Pairings
 published: '2003-06-21'
 column_slug: event-coverage

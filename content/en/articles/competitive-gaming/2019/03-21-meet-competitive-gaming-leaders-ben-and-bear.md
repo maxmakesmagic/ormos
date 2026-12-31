@@ -2,7 +2,6 @@
 id: ymffxdm9
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/03-21-meet-competitive-gaming-leaders-ben-and-bear
 title: 'Meet Competitive Gaming Leaders: Ben and Bear'
 published: '2019-03-21'
 column_slug: competitive-gaming

@@ -2,7 +2,6 @@
 id: 2dwsxayg
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/01-22-zero-to-sixty-gatecrash-ing-into-standard
 title: 'Zero to Sixty: Gatecrash ing into Standard'
 published: '2013-01-22'
 column_slug: reconstructed

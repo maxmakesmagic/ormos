@@ -2,7 +2,6 @@
 id: qx5dc3a7
 kind: event
 lang: it
-path: /it/events/2015/ptfrf/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-02-06'
 column_slug: null

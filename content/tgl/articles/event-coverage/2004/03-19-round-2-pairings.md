@@ -2,7 +2,6 @@
 id: kwb92wxb
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/03-19-round-2-pairings
 title: Round 2 Pairings
 published: '2004-03-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4a19j68q
 kind: event
 lang: en
-path: /en/events/2017/ptxln/semifinals-john-rolf-vs-pascal-maynard
 title: 'Semifinals: John Rolf vs. Pascal Maynard'
 published: '2017-11-05'
 column_slug: null

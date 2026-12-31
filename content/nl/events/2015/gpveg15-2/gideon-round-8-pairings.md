@@ -2,7 +2,6 @@
 id: xhct65n6
 kind: event
 lang: nl
-path: /nl/events/2015/gpveg15-2/gideon-round-8-pairings
 title: GIDEON ROUND 8 PAIRINGS
 published: '2015-05-30'
 column_slug: null

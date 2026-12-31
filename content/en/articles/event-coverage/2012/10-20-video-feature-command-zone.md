@@ -2,7 +2,6 @@
 id: 1ar3qezm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-20-video-feature-command-zone
 title: 'Video Feature: Command Zone'
 published: '2012-10-20'
 column_slug: event-coverage

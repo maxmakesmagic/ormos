@@ -2,7 +2,6 @@
 id: 8ess670d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-02-labarre-forfeits
 title: Labarre Forfeits
 published: '2003-11-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gay7b4vm
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-12-16'
 column_slug: null

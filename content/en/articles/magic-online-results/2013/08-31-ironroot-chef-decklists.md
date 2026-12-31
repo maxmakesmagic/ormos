@@ -2,7 +2,6 @@
 id: jswv48q8
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/08-31-ironroot-chef-decklists
 title: '"Ironroot" Chef Decklists'
 published: '2013-08-31'
 column_slug: magic-online-results

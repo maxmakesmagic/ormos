@@ -2,7 +2,6 @@
 id: bjxypfy1
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/02-01-saturday-school-13
 title: 'Saturday School #13'
 published: '2003-02-01'
 column_slug: saturdayschool

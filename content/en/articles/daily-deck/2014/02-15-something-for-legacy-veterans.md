@@ -2,7 +2,6 @@
 id: vyg0d16x
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-15-something-for-legacy-veterans
 title: Something for Legacy Veterans
 published: '2014-02-15'
 column_slug: daily-deck

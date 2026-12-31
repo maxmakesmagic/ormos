@@ -2,7 +2,6 @@
 id: 9ergnj6v
 kind: event
 lang: en
-path: /en/events/2009/austin09-invitations/pro-touraustin-2009
 title: Pro Tour–Austin 2009
 published: null
 column_slug: null

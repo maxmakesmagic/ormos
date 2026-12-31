@@ -2,7 +2,6 @@
 id: 85sdja9j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-16-round-9-results
 title: Round 9 Results
 published: '2008-08-16'
 column_slug: event-coverage

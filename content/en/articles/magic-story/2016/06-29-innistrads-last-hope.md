@@ -2,7 +2,6 @@
 id: m99tj1zf
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/06-29-innistrads-last-hope
 title: Innistrad's Last Hope
 published: '2016-06-29'
 column_slug: magic-story

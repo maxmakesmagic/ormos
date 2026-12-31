@@ -2,7 +2,6 @@
 id: p3t4amdq
 kind: article
 lang: en
-path: /en/articles/arcana/2013/11-11-announcing-journey-into-nyx
 title: Announcing Journey into Nyx
 published: '2013-11-11'
 column_slug: arcana

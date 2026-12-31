@@ -2,7 +2,6 @@
 id: ed0zzg3m
 kind: event
 lang: en
-path: /en/events/2016/gpchi16/infect-with-oliver-polak-rottmann
 title: Infect with Oliver Polak-Rottmann
 published: '2016-11-26'
 column_slug: null

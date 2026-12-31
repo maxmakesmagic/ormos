@@ -2,7 +2,6 @@
 id: 2makkq7h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-round-14-standings
 title: Round 14 Standings
 published: '2002-09-01'
 column_slug: event-coverage

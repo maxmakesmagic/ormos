@@ -2,7 +2,6 @@
 id: y564hwz2
 kind: event
 lang: en
-path: /en/events/2003/puzzling1/magic-the-puzzling-answer
 title: Magic the Puzzling Answer
 published: null
 column_slug: null

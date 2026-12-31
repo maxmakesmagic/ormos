@@ -2,7 +2,6 @@
 id: deabme4d
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2002/07-14-round-13-standings
 title: Round 13 Standings
 published: '2002-07-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cwwgz9zd
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-4-results
 title: Round 4 Results
 published: '2015-10-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: px7tg6rs
 kind: event
 lang: en
-path: /en/events/2015/gpind15/deck-tech-white-black-control-with-paul-rietzl
 title: 'Deck Tech: White-Black Control with Paul Rietzl'
 published: '2015-11-01'
 column_slug: null

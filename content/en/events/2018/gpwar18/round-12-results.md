@@ -2,7 +2,6 @@
 id: 87ddhxg2
 kind: event
 lang: en
-path: /en/events/2018/gpwar18/round-12-results
 title: Round 12 Results
 published: '2018-11-21'
 column_slug: null

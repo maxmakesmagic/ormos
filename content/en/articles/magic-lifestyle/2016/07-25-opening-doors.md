@@ -2,7 +2,6 @@
 id: 3sscvcm8
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/07-25-opening-doors
 title: Opening Doors
 published: '2016-07-25'
 column_slug: magic-lifestyle

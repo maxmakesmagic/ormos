@@ -2,7 +2,6 @@
 id: 6wrj2tpx
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-02-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y0y06np2
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2017/04-25-drafting-amonkhet
 title: Drafting Amonkhet
 published: '2017-04-25'
 column_slug: how-to-play-limited

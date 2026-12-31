@@ -2,7 +2,6 @@
 id: 617s01av
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/01-21-super-sunday-series-championship-and-pro-tour-approaching
 title: Super Sunday Series Championship and Pro Tour Approaching
 published: '2016-01-21'
 column_slug: organized-play

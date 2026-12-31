@@ -2,7 +2,6 @@
 id: aajzaswk
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-01-hall-of-fame-class-of-2005
 title: Hall of Fame Class of 2005
 published: '2005-08-01'
 column_slug: feature

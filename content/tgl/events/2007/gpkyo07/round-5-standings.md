@@ -2,7 +2,6 @@
 id: jx3251bz
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkyo07/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

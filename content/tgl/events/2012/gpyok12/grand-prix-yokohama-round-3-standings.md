@@ -2,7 +2,6 @@
 id: v112533h
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpyok12/grand-prix-yokohama-round-3-standings
 title: Grand Prix Yokohama Round 3 Standings
 published: '2012-06-23'
 column_slug: null

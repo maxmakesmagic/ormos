@@ -2,7 +2,6 @@
 id: x8wa4pdg
 kind: event
 lang: en
-path: /en/events/2009/niigata09/grand-prixniigata-event-information
 title: Grand Prix–Niigata Event Information
 published: '2009-07-20'
 column_slug: null

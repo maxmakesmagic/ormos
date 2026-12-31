@@ -2,7 +2,6 @@
 id: 6krsg7e6
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/08-07-u-s-nationals-draft-viewers
 title: U.S. Nationals Draft Viewers
 published: '2007-08-07'
 column_slug: limitedinformation

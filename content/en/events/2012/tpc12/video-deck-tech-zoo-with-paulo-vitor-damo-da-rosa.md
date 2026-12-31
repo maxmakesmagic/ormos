@@ -2,7 +2,6 @@
 id: j1m2jvdj
 kind: event
 lang: en
-path: /en/events/2012/tpc12/video-deck-tech-zoo-with-paulo-vitor-damo-da-rosa
 title: 'Video Deck Tech: Zoo with Paulo Vitor Damo da Rosa'
 published: '2012-08-29'
 column_slug: null

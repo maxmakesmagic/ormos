@@ -2,7 +2,6 @@
 id: thna4rbg
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/super-sunday-series-championship-standard-metagame-breakdown
 title: Super Sunday Series Championship Standard Metagame Breakdown
 published: '2016-01-23'
 column_slug: null

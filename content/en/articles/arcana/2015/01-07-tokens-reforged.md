@@ -2,7 +2,6 @@
 id: mv7y06z9
 kind: article
 lang: en
-path: /en/articles/arcana/2015/01-07-tokens-reforged
 title: Tokens Reforged
 published: '2015-01-07'
 column_slug: arcana

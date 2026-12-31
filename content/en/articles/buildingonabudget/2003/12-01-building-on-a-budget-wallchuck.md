@@ -2,7 +2,6 @@
 id: 0ahtc2jf
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/12-01-building-on-a-budget-wallchuck
 title: Building On A Budget - Wallchuck
 published: '2003-12-01'
 column_slug: buildingonabudget

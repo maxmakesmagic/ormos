@@ -2,7 +2,6 @@
 id: m6c44wqz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-round-4-results
 title: Round 4 Results
 published: '2003-12-13'
 column_slug: event-coverage

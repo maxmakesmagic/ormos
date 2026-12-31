@@ -2,7 +2,6 @@
 id: t00jaq5t
 kind: event
 lang: nob
-path: /nob/events/2004/gporl04/live-coverage-of-2004-grand-prix-orlando-5
 title: Live Coverage of 2004 Grand Prix Orlando
 published: null
 column_slug: null

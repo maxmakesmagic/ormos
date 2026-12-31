@@ -2,7 +2,6 @@
 id: 391rpyt6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-the-gathering-prereleases
 title: 'Magic: The Gathering Prereleases'
 published: null
 column_slug: event-coverage

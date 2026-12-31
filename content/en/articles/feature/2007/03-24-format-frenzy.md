@@ -2,7 +2,6 @@
 id: h8wtsftn
 kind: article
 lang: en
-path: /en/articles/feature/2007/03-24-format-frenzy
 title: Format Frenzy
 published: '2007-03-24'
 column_slug: feature

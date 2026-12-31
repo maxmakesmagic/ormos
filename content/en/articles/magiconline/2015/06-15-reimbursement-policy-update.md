@@ -2,7 +2,6 @@
 id: djy90s2v
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-15-reimbursement-policy-update
 title: Reimbursement Policy Update
 published: '2015-06-15'
 column_slug: magiconline

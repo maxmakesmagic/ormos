@@ -2,7 +2,6 @@
 id: 77cec7fe
 kind: article
 lang: en
-path: /en/articles/feature/2015/02-17-sequencing
 title: Sequencing
 published: '2015-02-17'
 column_slug: feature

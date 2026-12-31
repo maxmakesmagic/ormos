@@ -2,7 +2,6 @@
 id: dpdq6bye
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/01-31-chaos-on-a-plane
 title: Chaos on a Plane
 published: '2007-01-31'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: s6gs5v4q
 kind: event
 lang: swe
-path: /swe/events/2007/gpams07/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4p13kmga
 kind: article
 lang: en
-path: /en/articles/arcana/2008/10-01-more-shards-of-alara-tokens
 title: More Shards of Alara Tokens
 published: '2008-10-01'
 column_slug: arcana

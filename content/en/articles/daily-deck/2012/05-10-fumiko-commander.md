@@ -2,7 +2,6 @@
 id: yv35yxze
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/05-10-fumiko-commander
 title: Fumiko Commander
 published: '2012-05-10'
 column_slug: daily-deck

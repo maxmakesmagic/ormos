@@ -2,7 +2,6 @@
 id: t6v6na5d
 kind: event
 lang: en
-path: /en/events/2003/gpmun03/semifinals-match-2
 title: 'Semifinals Match:'
 published: null
 column_slug: null

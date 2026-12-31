@@ -2,7 +2,6 @@
 id: 3n141sm2
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-27-wallpaper-of-the-week-divine
 title: 'Wallpaper of the Week: Divine'
 published: '2009-02-27'
 column_slug: feature

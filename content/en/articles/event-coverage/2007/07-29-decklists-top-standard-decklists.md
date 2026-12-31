@@ -2,7 +2,6 @@
 id: c9gdsfwx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-29-decklists-top-standard-decklists
 title: 'Decklists: Top Standard Decklists'
 published: '2007-07-29'
 column_slug: event-coverage

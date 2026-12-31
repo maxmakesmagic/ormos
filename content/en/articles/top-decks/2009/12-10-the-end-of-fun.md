@@ -2,7 +2,6 @@
 id: assf7q3f
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/12-10-the-end-of-fun
 title: The End of Fun
 published: '2009-12-10'
 column_slug: top-decks

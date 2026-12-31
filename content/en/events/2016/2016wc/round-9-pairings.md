@@ -2,7 +2,6 @@
 id: sgvbzv6j
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-08-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 606xc83f
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

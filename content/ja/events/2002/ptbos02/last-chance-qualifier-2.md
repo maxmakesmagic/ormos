@@ -2,7 +2,6 @@
 id: wwtrybgb
 kind: event
 lang: ja
-path: /ja/events/2002/ptbos02/last-chance-qualifier-2
 title: Last Chance Qualifier
 published: null
 column_slug: null

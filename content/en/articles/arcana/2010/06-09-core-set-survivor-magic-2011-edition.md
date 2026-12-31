@@ -2,7 +2,6 @@
 id: nh965db0
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-09-core-set-survivor-magic-2011-edition
 title: 'Core Set Survivor: Magic 2011 Edition'
 published: '2010-06-09'
 column_slug: arcana

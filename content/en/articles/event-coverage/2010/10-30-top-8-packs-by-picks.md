@@ -2,7 +2,6 @@
 id: 8pnyd7cd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-30-top-8-packs-by-picks
 title: Top 8 – Packs by Picks
 published: '2010-10-30'
 column_slug: event-coverage

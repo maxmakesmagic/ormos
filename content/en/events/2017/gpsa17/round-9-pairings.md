@@ -2,7 +2,6 @@
 id: nmn5ey71
 kind: event
 lang: en
-path: /en/events/2017/gpsa17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-04-01'
 column_slug: null

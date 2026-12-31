@@ -2,7 +2,6 @@
 id: dfsq6fcw
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/10-16-mtg-arena-announcements-october-16-2023
 title: MTG Arena Announcements – October 16, 2023
 published: '2023-10-16'
 column_slug: mtg-arena

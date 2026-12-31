@@ -2,7 +2,6 @@
 id: h7nyc3qs
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-feature-massive-magic-mayhem
 title: '2010 Magic: The Gathering World Championships Feature: Massive Magic Mayhem'
 published: '2010-12-12'
 column_slug: null

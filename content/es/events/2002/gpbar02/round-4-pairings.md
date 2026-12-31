@@ -2,7 +2,6 @@
 id: g2vabsn8
 kind: event
 lang: es
-path: /es/events/2002/gpbar02/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

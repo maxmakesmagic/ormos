@@ -2,7 +2,6 @@
 id: wajs1q6c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-2-feature-match-taco-fresca-vs-ccghouse-com
 title: 'Round 2 Feature Match: Taco Fresca vs. CCGHouse.com'
 published: '2002-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nvpqsabv
 kind: event
 lang: en
-path: /en/events/2003/gplon03/semifinals-yann-hamon-vs-eivind-nitter
 title: 'Semifinals: Yann Hamon vs. Eivind Nitter'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 76drz410
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/01-21-up-in-flames
 title: Up in Flames
 published: '2016-01-21'
 column_slug: magic-story

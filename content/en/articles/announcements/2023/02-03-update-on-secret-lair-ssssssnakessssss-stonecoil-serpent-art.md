@@ -2,7 +2,6 @@
 id: j0n4w8rc
 kind: article
 lang: en
-path: /en/articles/announcements/2023/02-03-update-on-secret-lair-ssssssnakessssss-stonecoil-serpent-art
 title: Update on Secret Lair Ssssssnakessssss Stonecoil Serpent Art
 published: '2023-02-03'
 column_slug: announcements

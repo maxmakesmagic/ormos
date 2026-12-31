@@ -2,7 +2,6 @@
 id: sbz6b1xd
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-04-22'
 column_slug: null

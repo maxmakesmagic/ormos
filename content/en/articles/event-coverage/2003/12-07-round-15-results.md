@@ -2,7 +2,6 @@
 id: fc85ck2d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-round-15-results
 title: Round 15 Results
 published: '2003-12-07'
 column_slug: event-coverage

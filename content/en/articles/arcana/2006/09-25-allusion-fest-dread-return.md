@@ -2,7 +2,6 @@
 id: 91aej69y
 kind: article
 lang: en
-path: /en/articles/arcana/2006/09-25-allusion-fest-dread-return
 title: 'Allusion-Fest: Dread Return'
 published: '2006-09-25'
 column_slug: arcana

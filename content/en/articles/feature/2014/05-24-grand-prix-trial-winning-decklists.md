@@ -2,7 +2,6 @@
 id: b0365x2f
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-24-grand-prix-trial-winning-decklists
 title: GRAND PRIX TRIAL WINNING DECKLISTS
 published: '2014-05-24'
 column_slug: feature

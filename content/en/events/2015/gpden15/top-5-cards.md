@@ -2,7 +2,6 @@
 id: t3bm0g9s
 kind: event
 lang: en
-path: /en/events/2015/gpden15/top-5-cards
 title: TOP 5 CARDS
 published: '2015-01-04'
 column_slug: null

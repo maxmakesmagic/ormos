@@ -2,7 +2,6 @@
 id: c6ca3j8a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-13-round-10-complete-awkwardness
 title: 'Round 10: Complete Awkwardness'
 published: '2007-10-13'
 column_slug: event-coverage

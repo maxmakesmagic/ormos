@@ -2,7 +2,6 @@
 id: g0dh8ezp
 kind: article
 lang: en
-path: /en/articles/tastethemagic/2005/12-07-holy-war-the-boros-legion
 title: Holy War, The Boros Legion
 published: '2005-12-07'
 column_slug: tastethemagic

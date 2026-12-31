@@ -2,7 +2,6 @@
 id: qdrm9g48
 kind: event
 lang: es
-path: /es/events/2008/gpman08/pairings-round-3
 title: Pairings Round 3
 published: '2008-08-29'
 column_slug: null

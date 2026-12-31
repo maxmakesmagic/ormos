@@ -2,7 +2,6 @@
 id: mmhxxxyw
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-05-triple-your-extended-pleasure
 title: Triple Your Extended Pleasure
 published: '2005-11-05'
 column_slug: feature

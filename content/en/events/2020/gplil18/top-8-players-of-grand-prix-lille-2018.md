@@ -2,7 +2,6 @@
 id: cs732kaa
 kind: event
 lang: en
-path: /en/events/2020/gplil18/top-8-players-of-grand-prix-lille-2018
 title: Top 8 Players of Grand Prix Lille 2018
 published: '2018-10-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9ggxaq90
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-18-grand-prix-washington-d-c-winning-deck
 title: Grand Prix Washington D.C. Winning Deck
 published: '2013-11-18'
 column_slug: feature

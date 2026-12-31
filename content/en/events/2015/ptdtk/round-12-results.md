@@ -2,7 +2,6 @@
 id: 7k2hmzmj
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-04-11'
 column_slug: null

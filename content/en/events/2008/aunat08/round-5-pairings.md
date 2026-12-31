@@ -2,7 +2,6 @@
 id: he809vs4
 kind: event
 lang: en
-path: /en/events/2008/aunat08/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

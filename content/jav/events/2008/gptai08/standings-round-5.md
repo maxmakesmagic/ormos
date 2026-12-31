@@ -2,7 +2,6 @@
 id: caj8kqq8
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/standings-round-5
 title: Standings Round 5
 published: '2008-11-27'
 column_slug: null

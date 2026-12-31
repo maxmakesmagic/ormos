@@ -2,7 +2,6 @@
 id: k5mga0b0
 kind: article
 lang: ja
-path: /ja/articles/makingmagic/2006/01-16-just-the-ten-of-us
 title: 十人だけで
 published: '2006-01-16'
 column_slug: makingmagic

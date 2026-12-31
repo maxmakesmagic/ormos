@@ -2,7 +2,6 @@
 id: tcar44xp
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-30-putting-the-r-d-in-theros
 title: Putting the R&D in Theros
 published: '2013-09-30'
 column_slug: feature

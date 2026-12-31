@@ -2,7 +2,6 @@
 id: bxt2ep09
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2014-12-03'
 column_slug: null

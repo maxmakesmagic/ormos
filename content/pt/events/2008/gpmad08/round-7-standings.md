@@ -2,7 +2,6 @@
 id: 4w5f9hr3
 kind: event
 lang: pt
-path: /pt/events/2008/gpmad08/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

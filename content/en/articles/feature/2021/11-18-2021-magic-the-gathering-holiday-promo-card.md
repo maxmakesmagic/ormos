@@ -2,7 +2,6 @@
 id: qc6zpwqr
 kind: article
 lang: en
-path: /en/articles/feature/2021/11-18-2021-magic-the-gathering-holiday-promo-card
 title: '2021 Magic: The Gathering Holiday Promo Card'
 published: '2021-11-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 28z4vnvy
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2010/02-28-grand-prixmadrid-final-standings
 title: 'Grand Prix–Madrid: Final Standings'
 published: '2010-02-28'
 column_slug: event-coverage

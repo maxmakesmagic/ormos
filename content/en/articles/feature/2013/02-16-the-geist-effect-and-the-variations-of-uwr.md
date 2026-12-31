@@ -2,7 +2,6 @@
 id: 71azk1qk
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-16-the-geist-effect-and-the-variations-of-uwr
 title: The Geist Effect, and the Variations of UWR
 published: '2013-02-16'
 column_slug: feature

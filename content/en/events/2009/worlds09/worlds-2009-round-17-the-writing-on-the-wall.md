@@ -2,7 +2,6 @@
 id: a0dmb5zx
 kind: event
 lang: en
-path: /en/events/2009/worlds09/worlds-2009-round-17-the-writing-on-the-wall
 title: 'Worlds 2009 Round 17: The Writing on the Wall'
 published: '2009-11-21'
 column_slug: null

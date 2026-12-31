@@ -2,7 +2,6 @@
 id: gmxtemz8
 kind: event
 lang: en
-path: /en/events/2003/gppit03/draft-1-2020-vs-the-fun-police
 title: 'Draft 1: 2020 vs. The Fun Police'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: q3h1wwd3
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/the-most-popular-deck-choice-among-the-three-bye-players
 title: The Most Popular Deck Choice among the Three-Bye Players
 published: '2015-11-14'
 column_slug: null

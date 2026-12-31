@@ -2,7 +2,6 @@
 id: 45hp4526
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-07-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sy6sk62g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-11-round-8-kazumasa-shiki-vs-shuuhei-nakamura
 title: 'Round 8: Kazumasa Shiki vs. Shuuhei Nakamura'
 published: '2004-06-11'
 column_slug: event-coverage

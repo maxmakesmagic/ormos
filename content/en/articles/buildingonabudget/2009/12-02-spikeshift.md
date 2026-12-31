@@ -2,7 +2,6 @@
 id: fs1t5168
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/12-02-spikeshift
 title: Spikeshift
 published: '2009-12-02'
 column_slug: buildingonabudget

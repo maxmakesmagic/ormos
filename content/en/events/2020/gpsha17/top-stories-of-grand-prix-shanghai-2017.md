@@ -2,7 +2,6 @@
 id: tvvfgqcn
 kind: event
 lang: en
-path: /en/events/2020/gpsha17/top-stories-of-grand-prix-shanghai-2017
 title: Top Stories of Grand Prix Shanghai 2017
 published: '2017-11-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rhha0zgw
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-02-card-of-the-day-september-2013
 title: Card of the Day - September, 2013
 published: '2013-09-02'
 column_slug: feature

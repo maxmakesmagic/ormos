@@ -2,7 +2,6 @@
 id: d87x7nfp
 kind: article
 lang: en
-path: /en/articles/arcana/2015/08-26-announcing-magic-the-gatheringpuzzle-quest
 title: 'Announcing Magic: The Gathering—Puzzle Quest'
 published: '2015-08-26'
 column_slug: arcana

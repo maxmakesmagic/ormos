@@ -2,7 +2,6 @@
 id: 4tv092aq
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/08-27-combos-amidst-chaos
 title: Combos amidst Chaos
 published: '2009-08-27'
 column_slug: from-the-lab

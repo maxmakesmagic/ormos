@@ -2,7 +2,6 @@
 id: ddfe87nk
 kind: article
 lang: en
-path: /en/articles/wallpapers/2007/11-02-wallpaper-of-the-week-thoughtseize
 title: 'Wallpaper of the Week: Thoughtseize'
 published: '2007-11-02'
 column_slug: wallpapers

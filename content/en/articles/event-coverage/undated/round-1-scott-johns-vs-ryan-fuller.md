@@ -2,7 +2,6 @@
 id: q5m9p8dn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-scott-johns-vs-ryan-fuller
 title: 'Round 1: Scott Johns vs. Ryan Fuller'
 published: null
 column_slug: event-coverage

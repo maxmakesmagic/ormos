@@ -2,7 +2,6 @@
 id: c6jp7ka4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/06-12-germinating-modern
 title: Germinating Modern
 published: '2013-06-12'
 column_slug: daily-deck

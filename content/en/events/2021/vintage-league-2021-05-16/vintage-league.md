@@ -2,7 +2,6 @@
 id: a0pw22cn
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2021-05-16/vintage-league
 title: Vintage League
 published: '2021-05-16'
 column_slug: null

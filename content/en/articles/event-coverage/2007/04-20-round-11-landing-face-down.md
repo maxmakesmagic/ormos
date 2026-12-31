@@ -2,7 +2,6 @@
 id: erfa11dv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-20-round-11-landing-face-down
 title: 'Round 11: Landing Face Down'
 published: '2007-04-20'
 column_slug: event-coverage

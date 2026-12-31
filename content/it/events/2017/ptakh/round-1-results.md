@@ -2,7 +2,6 @@
 id: dcf3j40e
 kind: event
 lang: it
-path: /it/events/2017/ptakh/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-05-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9dav68f9
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-5-results-2
 title: Round 5 Results
 published: null
 column_slug: null

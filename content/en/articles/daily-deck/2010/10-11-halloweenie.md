@@ -2,7 +2,6 @@
 id: 2vmp4md0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/10-11-halloweenie
 title: Halloweenie
 published: '2010-10-11'
 column_slug: daily-deck

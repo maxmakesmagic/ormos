@@ -2,7 +2,6 @@
 id: ezm09dxx
 kind: event
 lang: en
-path: /en/events/2013/oklahomacity13/grand-prix-oklahoma-city-event-information
 title: Grand Prix Oklahoma City Event Information
 published: null
 column_slug: null

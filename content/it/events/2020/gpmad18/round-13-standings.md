@@ -2,7 +2,6 @@
 id: 0vs3y5wb
 kind: event
 lang: it
-path: /it/events/2020/gpmad18/round-13-standings
 title: Round 13 Standings
 published: '2018-03-08'
 column_slug: null

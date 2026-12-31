@@ -2,7 +2,6 @@
 id: 87jc21ev
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/round-7-feature-match-blazing-bonds
 title: 'Round 7 Feature Match: Blazing Bonds'
 published: '2012-05-11'
 column_slug: null

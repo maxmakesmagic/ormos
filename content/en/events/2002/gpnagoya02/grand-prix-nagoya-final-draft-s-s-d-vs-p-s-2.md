@@ -2,7 +2,6 @@
 id: 49v8e2tf
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/grand-prix-nagoya-final-draft-s-s-d-vs-p-s-2
 title: 'Grand Prix Nagoya Final Draft: S.S.D. vs. P.S.2'
 published: null
 column_slug: null

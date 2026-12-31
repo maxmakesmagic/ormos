@@ -2,7 +2,6 @@
 id: sqygnd5q
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-22-round-5-feature-match-patrick-chapin-vs-robert-hayes
 title: ROUND 5 FEATURE MATCH - PATRICK CHAPIN VS. ROBERT HAYES
 published: '2014-03-22'
 column_slug: feature

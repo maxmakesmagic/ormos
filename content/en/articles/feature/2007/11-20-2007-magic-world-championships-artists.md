@@ -2,7 +2,6 @@
 id: f620jd99
 kind: article
 lang: en
-path: /en/articles/feature/2007/11-20-2007-magic-world-championships-artists
 title: 2007 Magic World Championships Artists
 published: '2007-11-20'
 column_slug: feature

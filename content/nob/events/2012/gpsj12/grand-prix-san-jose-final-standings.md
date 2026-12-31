@@ -2,7 +2,6 @@
 id: d7xr97t1
 kind: event
 lang: nob
-path: /nob/events/2012/gpsj12/grand-prix-san-jose-final-standings
 title: Grand Prix San Jose Final Standings
 published: '2012-10-14'
 column_slug: null

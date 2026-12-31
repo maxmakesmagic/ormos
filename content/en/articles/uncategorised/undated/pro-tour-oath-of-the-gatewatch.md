@@ -2,7 +2,6 @@
 id: cmy1pcjq
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/pro-tour-oath-of-the-gatewatch
 title: PRO TOUR OATH OF THE GATEWATCH
 published: null
 column_slug: uncategorised

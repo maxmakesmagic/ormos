@@ -2,7 +2,6 @@
 id: htctfyfj
 kind: event
 lang: pt
-path: /pt/events/2015/gpsev15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-02-16'
 column_slug: null

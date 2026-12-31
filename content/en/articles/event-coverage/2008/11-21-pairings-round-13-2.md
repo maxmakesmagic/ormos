@@ -2,7 +2,6 @@
 id: ez7bv4kp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-21-pairings-round-13-2
 title: Pairings Round 13
 published: '2008-11-21'
 column_slug: event-coverage

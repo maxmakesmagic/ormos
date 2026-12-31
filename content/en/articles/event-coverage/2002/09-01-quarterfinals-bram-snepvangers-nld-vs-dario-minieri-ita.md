@@ -2,7 +2,6 @@
 id: y911k0mp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-quarterfinals-bram-snepvangers-nld-vs-dario-minieri-ita
 title: 'Quarterfinals: Bram Snepvangers (NLD) vs Dario Minieri (ITA)'
 published: '2002-09-01'
 column_slug: event-coverage

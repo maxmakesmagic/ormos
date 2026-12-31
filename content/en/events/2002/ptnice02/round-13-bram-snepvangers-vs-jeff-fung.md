@@ -2,7 +2,6 @@
 id: e0aazk6x
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-13-bram-snepvangers-vs-jeff-fung
 title: 'Round 13: Bram Snepvangers vs. Jeff Fung'
 published: null
 column_slug: null

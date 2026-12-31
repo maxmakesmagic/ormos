@@ -2,7 +2,6 @@
 id: 8xr8jjx3
 kind: event
 lang: en
-path: /en/events/2004/ennat04/8xr8jjx3
 title: Untitled document
 published: null
 column_slug: null

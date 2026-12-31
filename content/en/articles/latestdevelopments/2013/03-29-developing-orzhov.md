@@ -2,7 +2,6 @@
 id: 9x7ybsh7
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/03-29-developing-orzhov
 title: Developing Orzhov
 published: '2013-03-29'
 column_slug: latestdevelopments

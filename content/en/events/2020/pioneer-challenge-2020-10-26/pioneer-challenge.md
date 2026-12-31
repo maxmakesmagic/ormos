@@ -2,7 +2,6 @@
 id: d6yk4h2f
 kind: event
 lang: en
-path: /en/events/2020/pioneer-challenge-2020-10-26/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-10-26'
 column_slug: null

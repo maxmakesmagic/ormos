@@ -2,7 +2,6 @@
 id: rgwqcb6y
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-kyoto-2016
 title: GRAND PRIX KYOTO 2016
 published: null
 column_slug: event-coverage

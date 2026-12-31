@@ -2,7 +2,6 @@
 id: 5y7ercgf
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/08-02-pro-tour-hour-of-devastation-aftermath
 title: Pro Tour Hour of Devastation Aftermath
 published: '2017-08-02'
 column_slug: organized-play

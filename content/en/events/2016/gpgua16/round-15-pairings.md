@@ -2,7 +2,6 @@
 id: 76rbfg0y
 kind: event
 lang: en
-path: /en/events/2016/gpgua16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-08-22'
 column_slug: null

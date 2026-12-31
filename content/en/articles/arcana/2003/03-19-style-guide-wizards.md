@@ -2,7 +2,6 @@
 id: 75yaj2y2
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-19-style-guide-wizards
 title: Style Guide - Wizards
 published: '2003-03-19'
 column_slug: arcana

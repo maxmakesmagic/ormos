@@ -2,7 +2,6 @@
 id: x6t3rgbz
 kind: event
 lang: en
-path: /en/events/2020/standard-preliminary-2020-04-23/standard-preliminary
 title: Standard Preliminary
 published: '2020-04-23'
 column_slug: null

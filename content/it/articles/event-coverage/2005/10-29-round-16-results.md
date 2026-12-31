@@ -2,7 +2,6 @@
 id: ny17n7sv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/10-29-round-16-results
 title: Round 16 Results
 published: '2005-10-29'
 column_slug: event-coverage

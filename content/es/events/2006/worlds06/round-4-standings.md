@@ -2,7 +2,6 @@
 id: n8k4p946
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

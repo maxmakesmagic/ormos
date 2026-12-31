@@ -2,7 +2,6 @@
 id: cwmh18d1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-day-one-recap
 title: Day One Recap
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m68pb30q
 kind: event
 lang: en
-path: /en/events/2004/dc04/grand-prix-washington-d-c-trials
 title: Grand Prix - Washington D.C. Trials
 published: null
 column_slug: null

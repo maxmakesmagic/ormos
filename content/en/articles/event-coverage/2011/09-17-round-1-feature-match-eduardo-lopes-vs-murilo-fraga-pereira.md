@@ -2,7 +2,6 @@
 id: srm9qgr0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-17-round-1-feature-match-eduardo-lopes-vs-murilo-fraga-pereira
 title: 'Round 1: Feature Match - Eduardo Lopes vs. Murilo Fraga Pereira'
 published: '2011-09-17'
 column_slug: event-coverage

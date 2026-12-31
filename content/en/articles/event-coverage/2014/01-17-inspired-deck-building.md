@@ -2,7 +2,6 @@
 id: wmca9cj6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-17-inspired-deck-building
 title: Inspired Deck Building
 published: '2014-01-17'
 column_slug: event-coverage

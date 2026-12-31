@@ -2,7 +2,6 @@
 id: znp8vkjs
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-2-results-blue
 title: Grand Prix Lisbon 05 - Round 2 Results (Blue)
 published: null
 column_slug: null

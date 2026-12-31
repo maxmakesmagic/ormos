@@ -2,7 +2,6 @@
 id: jtx2sx9z
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-tochigi-ken
 title: '2004 Champs: Tochigi-ken'
 published: null
 column_slug: null

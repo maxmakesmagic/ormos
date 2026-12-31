@@ -2,7 +2,6 @@
 id: 8hxzh3g2
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/drafting-orzhov
 title: Drafting Orzhov
 published: '2013-02-16'
 column_slug: null

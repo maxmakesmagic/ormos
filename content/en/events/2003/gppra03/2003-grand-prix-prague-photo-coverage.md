@@ -2,7 +2,6 @@
 id: hgw3me8c
 kind: event
 lang: en
-path: /en/events/2003/gppra03/2003-grand-prix-prague-photo-coverage
 title: 2003 Grand Prix Prague Photo Coverage
 published: null
 column_slug: null

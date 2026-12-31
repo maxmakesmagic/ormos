@@ -2,7 +2,6 @@
 id: b63ke07z
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-20-owen-turtenwalds-origin-story
 title: Owen Turtenwald's Origin Story
 published: '2015-08-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: f2b6v3g1
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-12-results
 title: ROUND 12 RESULTS
 published: '2014-08-02'
 column_slug: null

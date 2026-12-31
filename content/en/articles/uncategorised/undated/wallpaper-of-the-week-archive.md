@@ -2,7 +2,6 @@
 id: 4h634bjm
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/wallpaper-of-the-week-archive
 title: Wallpaper of the Week Archive
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: a4msfb2r
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/decklists-the-top-4-team-decklists
 title: 'Decklists: The Top 4 Team Decklists'
 published: null
 column_slug: null

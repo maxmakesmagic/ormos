@@ -2,7 +2,6 @@
 id: r8qmjhsg
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/grand-prix-boston-round-13-standings
 title: Grand Prix Boston Round 13 Standings
 published: '2012-08-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t48973a1
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-06-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 39xnv5vr
 kind: event
 lang: en
-path: /en/events/2007/gpdal07/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

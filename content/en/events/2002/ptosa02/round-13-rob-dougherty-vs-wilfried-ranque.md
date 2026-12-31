@@ -2,7 +2,6 @@
 id: 3cw2rgfb
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-13-rob-dougherty-vs-wilfried-ranque
 title: 'Round 13: Rob Dougherty vs, Wilfried Ranque'
 published: null
 column_slug: null

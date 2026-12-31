@@ -2,7 +2,6 @@
 id: r0z4es76
 kind: event
 lang: sna
-path: /sna/events/2011/gpkob11/grand-prix-kobe-round-14-pairings
 title: Grand Prix Kobe Round 14 Pairings
 published: '2011-04-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: c9d1tdz7
 kind: event
 lang: de
-path: /de/events/2003/gppra03/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

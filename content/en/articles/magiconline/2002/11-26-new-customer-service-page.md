@@ -2,7 +2,6 @@
 id: t6gng8t1
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/11-26-new-customer-service-page
 title: New Customer Service Page
 published: '2002-11-26'
 column_slug: magiconline

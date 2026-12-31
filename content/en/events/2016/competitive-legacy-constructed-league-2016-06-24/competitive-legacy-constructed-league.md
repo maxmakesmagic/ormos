@@ -2,7 +2,6 @@
 id: ne41d3sk
 kind: event
 lang: en
-path: /en/events/2016/competitive-legacy-constructed-league-2016-06-24/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2016-06-24'
 column_slug: null

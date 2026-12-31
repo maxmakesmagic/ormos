@@ -2,7 +2,6 @@
 id: 0hngcayz
 kind: article
 lang: en
-path: /en/articles/feature/2002/05-10-guru-lands
 title: Guru lands
 published: '2002-05-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ws33sfy0
 kind: event
 lang: nl
-path: /nl/events/2013/gpveg13/grand-prix-las-vegas-round-13-pairings
 title: Grand Prix Las Vegas Round 13 Pairings
 published: '2013-06-23'
 column_slug: null

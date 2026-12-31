@@ -2,7 +2,6 @@
 id: n9f1rzca
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-05-22'
 column_slug: null

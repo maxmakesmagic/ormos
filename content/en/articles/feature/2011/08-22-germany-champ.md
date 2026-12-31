@@ -2,7 +2,6 @@
 id: c1wax1tz
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-22-germany-champ
 title: Germany Champ
 published: '2011-08-22'
 column_slug: feature

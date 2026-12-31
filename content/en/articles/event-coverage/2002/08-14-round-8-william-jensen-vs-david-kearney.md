@@ -2,7 +2,6 @@
 id: rrrcx5xc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-round-8-william-jensen-vs-david-kearney
 title: 'Round 8: William Jensen vs. David Kearney'
 published: '2002-08-14'
 column_slug: event-coverage

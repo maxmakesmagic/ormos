@@ -2,7 +2,6 @@
 id: 9wbw07rv
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/01-21-the-good-the-bad-and-the-nasty
 title: The Good, The Bad, and The Nasty
 published: '2015-01-21'
 column_slug: limitedinformation

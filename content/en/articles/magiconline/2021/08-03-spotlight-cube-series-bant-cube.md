@@ -2,7 +2,6 @@
 id: ftse8fqp
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/08-03-spotlight-cube-series-bant-cube
 title: Spotlight Cube Series – Bant Cube
 published: '2021-08-03'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 4ncwryn7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-10-results
 title: Round 10 Results
 published: '2002-05-04'
 column_slug: event-coverage

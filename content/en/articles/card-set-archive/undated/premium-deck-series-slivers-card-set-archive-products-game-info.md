@@ -2,7 +2,6 @@
 id: e7f4j11h
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/premium-deck-series-slivers-card-set-archive-products-game-info
 title: 'PREMIUM DECK SERIES: SLIVERS - CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
 column_slug: card-set-archive

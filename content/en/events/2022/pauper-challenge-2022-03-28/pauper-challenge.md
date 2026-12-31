@@ -2,7 +2,6 @@
 id: c32fgr39
 kind: event
 lang: en
-path: /en/events/2022/pauper-challenge-2022-03-28/pauper-challenge
 title: Pauper Challenge
 published: '2022-03-28'
 column_slug: null

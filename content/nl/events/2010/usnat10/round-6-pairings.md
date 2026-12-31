@@ -2,7 +2,6 @@
 id: qbz6wrqg
 kind: event
 lang: nl
-path: /nl/events/2010/usnat10/round-6-pairings
 title: Round 6 Pairings
 published: '2010-08-20'
 column_slug: null

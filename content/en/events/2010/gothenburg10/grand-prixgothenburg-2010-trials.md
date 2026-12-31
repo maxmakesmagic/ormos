@@ -2,7 +2,6 @@
 id: xgkqr9m3
 kind: event
 lang: en
-path: /en/events/2010/gothenburg10/grand-prixgothenburg-2010-trials
 title: Grand Prix–Gothenburg 2010 Trials
 published: null
 column_slug: null

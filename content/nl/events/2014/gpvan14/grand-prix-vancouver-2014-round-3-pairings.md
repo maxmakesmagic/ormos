@@ -2,7 +2,6 @@
 id: 2j5msjrn
 kind: event
 lang: nl
-path: /nl/events/2014/gpvan14/grand-prix-vancouver-2014-round-3-pairings
 title: Grand Prix Vancouver 2014 Round 3 Pairings
 published: '2014-01-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ge770x7a
 kind: event
 lang: it
-path: /it/events/2012/gpman12/grand-prix-manchester-round-13-pairings
 title: Grand Prix Manchester Round 13 Pairings
 published: '2012-04-22'
 column_slug: null

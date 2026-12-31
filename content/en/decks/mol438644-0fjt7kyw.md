@@ -2,7 +2,6 @@
 id: 0fjt7kyw
 kind: deck
 lang: en
-path: /en/decks/mol438644-0fjt7kyw
 title: Magic Online Premier Event Top 8 Decklists (mol438644)
 published: null
 event_code: null

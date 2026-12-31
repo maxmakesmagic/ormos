@@ -2,7 +2,6 @@
 id: 6bh70nnn
 kind: article
 lang: en
-path: /en/articles/feature/1999/12-11-god-and-gaming
 title: God and Gaming
 published: '1999-12-11'
 column_slug: feature

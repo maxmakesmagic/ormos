@@ -2,7 +2,6 @@
 id: bzhqw8cc
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/04-21-final-standings
 title: FINAL STANDINGS
 published: '2015-04-21'
 column_slug: uncategorised

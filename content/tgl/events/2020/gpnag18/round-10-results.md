@@ -2,7 +2,6 @@
 id: 1ywk430g
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpnag18/round-10-results
 title: Round 10 Results
 published: '2018-10-11'
 column_slug: null

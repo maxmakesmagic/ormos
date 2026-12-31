@@ -2,7 +2,6 @@
 id: 6y3jcw34
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-ghentgreen-bracket-round-5-results
 title: Grand Prix GhentGreen Bracket Round 5 Results
 published: '2012-07-21'
 column_slug: event-coverage

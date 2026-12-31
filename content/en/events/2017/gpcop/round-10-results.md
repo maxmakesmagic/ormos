@@ -2,7 +2,6 @@
 id: 7vwwdcaq
 kind: event
 lang: en
-path: /en/events/2017/gpcop/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-05-28'
 column_slug: null

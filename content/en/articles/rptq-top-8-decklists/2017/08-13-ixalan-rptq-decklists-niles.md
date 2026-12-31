@@ -2,7 +2,6 @@
 id: ww7s6pf0
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/08-13-ixalan-rptq-decklists-niles
 title: Ixalan RPTQ Decklists Niles
 published: '2017-08-13'
 column_slug: rptq-top-8-decklists

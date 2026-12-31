@@ -2,7 +2,6 @@
 id: tv13f3zs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-results-by-table-21
 title: Round 10 Results (by Table)
 published: null
 column_slug: event-coverage

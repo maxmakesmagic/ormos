@@ -2,7 +2,6 @@
 id: vf600pg0
 kind: event
 lang: en
-path: /en/events/2014/gpott14/semifinal-jamie-hannah-vs-daniel-royde
 title: Semifinal - Jamie Hannah vs. Daniel Royde
 published: '2011-08-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rf8cpzk9
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/07-20-what-were-pointing-at
 title: What We're Pointing At
 published: '2007-07-20'
 column_slug: latestdevelopments

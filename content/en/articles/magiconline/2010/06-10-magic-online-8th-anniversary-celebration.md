@@ -2,7 +2,6 @@
 id: h3w34yjd
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/06-10-magic-online-8th-anniversary-celebration
 title: Magic Online 8th Anniversary Celebration!
 published: '2010-06-10'
 column_slug: magiconline

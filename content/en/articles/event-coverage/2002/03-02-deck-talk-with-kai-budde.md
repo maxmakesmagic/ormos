@@ -2,7 +2,6 @@
 id: mdx3nk70
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-02-deck-talk-with-kai-budde
 title: Deck talk with Kai Budde
 published: '2002-03-02'
 column_slug: event-coverage

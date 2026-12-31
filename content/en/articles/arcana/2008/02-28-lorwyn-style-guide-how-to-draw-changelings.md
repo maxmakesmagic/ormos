@@ -2,7 +2,6 @@
 id: qk64894a
 kind: article
 lang: en
-path: /en/articles/arcana/2008/02-28-lorwyn-style-guide-how-to-draw-changelings
 title: 'Lorwyn Style Guide: How to draw Changelings'
 published: '2008-02-28'
 column_slug: arcana

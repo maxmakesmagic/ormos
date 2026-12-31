@@ -2,7 +2,6 @@
 id: ddtr0r1t
 kind: event
 lang: en
-path: /en/events/2002/usnat02/cool-play-wall-of-swords
 title: 'Cool Play: Wall of Swords'
 published: null
 column_slug: null

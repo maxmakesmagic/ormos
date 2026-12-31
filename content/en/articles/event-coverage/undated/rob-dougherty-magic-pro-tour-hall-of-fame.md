@@ -2,7 +2,6 @@
 id: q4d8fnq3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/rob-dougherty-magic-pro-tour-hall-of-fame
 title: 'Rob Dougherty : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

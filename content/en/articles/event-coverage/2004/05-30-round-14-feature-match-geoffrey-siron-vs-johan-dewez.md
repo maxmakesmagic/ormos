@@ -2,7 +2,6 @@
 id: km5fcene
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-30-round-14-feature-match-geoffrey-siron-vs-johan-dewez
 title: 'Round 14 Feature Match: Geoffrey Siron vs. Johan Dewez'
 published: '2004-05-30'
 column_slug: event-coverage

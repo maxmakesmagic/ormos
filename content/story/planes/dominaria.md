@@ -2,7 +2,6 @@
 id: n1gv8y5r
 kind: story
 lang: en
-path: /story/planes/dominaria
 title: DOMINARIA
 published: null
 authors: []

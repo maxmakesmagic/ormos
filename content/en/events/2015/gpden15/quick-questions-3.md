@@ -2,7 +2,6 @@
 id: br4xtxqt
 kind: event
 lang: en
-path: /en/events/2015/gpden15/quick-questions-3
 title: 'QUICK QUESTIONS #3'
 published: '2015-01-03'
 column_slug: null

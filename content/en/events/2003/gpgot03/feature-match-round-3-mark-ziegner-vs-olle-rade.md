@@ -2,7 +2,6 @@
 id: 1q4qvysh
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/feature-match-round-3-mark-ziegner-vs-olle-rade
 title: 'Feature Match Round 3: Mark Ziegner vs. Olle Rade'
 published: null
 column_slug: null

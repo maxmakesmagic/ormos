@@ -2,7 +2,6 @@
 id: j1zr9gzh
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-23-photos-from-the-first-worlds
 title: Photos from the first Worlds
 published: '2004-08-23'
 column_slug: feature

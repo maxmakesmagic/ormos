@@ -2,7 +2,6 @@
 id: mhcm1kfr
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-12-changes-to-banned-restricted-announcements
 title: Changes to Banned & Restricted Announcements
 published: '2013-04-12'
 column_slug: feature

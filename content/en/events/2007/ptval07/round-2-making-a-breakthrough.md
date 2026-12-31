@@ -2,7 +2,6 @@
 id: 4dj54fx4
 kind: event
 lang: en
-path: /en/events/2007/ptval07/round-2-making-a-breakthrough
 title: 'Round 2: Making a Breakthrough'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: t32htt2t
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2010/07-02-round-4-standings
 title: Round 4 Standings
 published: '2010-07-02'
 column_slug: event-coverage

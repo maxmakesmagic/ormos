@@ -2,7 +2,6 @@
 id: fssjs7rd
 kind: event
 lang: ja
-path: /ja/events/2002/mastersosa02/vs-jelger-wiegersma-2
 title: '準決勝: 安藤玲二 vs. Jelger Wiegersma'
 published: null
 column_slug: null

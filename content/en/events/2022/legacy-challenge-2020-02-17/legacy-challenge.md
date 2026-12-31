@@ -2,7 +2,6 @@
 id: t1a4pvj7
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2020-02-17/legacy-challenge
 title: Legacy Challenge
 published: '2020-02-17'
 column_slug: null

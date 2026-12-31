@@ -2,7 +2,6 @@
 id: snq7dk4e
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2006/11-18-day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2006-11-18'
 column_slug: event-coverage

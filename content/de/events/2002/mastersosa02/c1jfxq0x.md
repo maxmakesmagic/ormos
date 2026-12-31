@@ -2,7 +2,6 @@
 id: c1jfxq0x
 kind: event
 lang: de
-path: /de/events/2002/mastersosa02/c1jfxq0x
 title: Untitled document
 published: null
 column_slug: null

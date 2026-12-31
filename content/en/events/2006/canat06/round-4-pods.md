@@ -2,7 +2,6 @@
 id: ya3mf3g3
 kind: event
 lang: en
-path: /en/events/2006/canat06/round-4-pods
 title: Round 4 Pods
 published: null
 column_slug: null

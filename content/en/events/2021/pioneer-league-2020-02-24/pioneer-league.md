@@ -2,7 +2,6 @@
 id: vcfd4x3f
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2020-02-24/pioneer-league
 title: Pioneer League
 published: '2020-02-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2wnhbe5z
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/02-18-enemy-mine
 title: Enemy Mine
 published: '2002-02-18'
 column_slug: makingmagic

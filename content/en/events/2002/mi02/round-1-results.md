@@ -2,7 +2,6 @@
 id: xc5dxr1b
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

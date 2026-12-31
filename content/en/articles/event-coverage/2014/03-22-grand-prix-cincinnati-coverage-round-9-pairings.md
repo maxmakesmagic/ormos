@@ -2,7 +2,6 @@
 id: 3y1b6963
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-22-grand-prix-cincinnati-coverage-round-9-pairings
 title: Grand Prix Cincinnati Coverage Round 9 Pairings
 published: '2014-03-22'
 column_slug: event-coverage

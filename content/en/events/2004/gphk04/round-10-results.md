@@ -2,7 +2,6 @@
 id: nr05j88r
 kind: event
 lang: en
-path: /en/events/2004/gphk04/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

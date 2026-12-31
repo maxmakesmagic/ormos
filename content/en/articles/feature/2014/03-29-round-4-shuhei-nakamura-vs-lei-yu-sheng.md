@@ -2,7 +2,6 @@
 id: 7wd0rrq0
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-29-round-4-shuhei-nakamura-vs-lei-yu-sheng
 title: 'ROUND 4: SHUHEI NAKAMURA VS. LEI YU SHENG'
 published: '2014-03-29'
 column_slug: feature

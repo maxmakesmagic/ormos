@@ -2,7 +2,6 @@
 id: 1rckfcg0
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-26-friday-night-countdown-return-to-ravnica
 title: 'Friday Night Countdown: Return to Ravnica'
 published: '2012-10-26'
 column_slug: arcana

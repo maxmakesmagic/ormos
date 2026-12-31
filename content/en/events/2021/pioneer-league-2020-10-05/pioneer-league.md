@@ -2,7 +2,6 @@
 id: ja6ndy01
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2020-10-05/pioneer-league
 title: Pioneer League
 published: '2020-10-05'
 column_slug: null

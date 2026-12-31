@@ -2,7 +2,6 @@
 id: hbp5hw2g
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/08-23-round-7-standings
 title: Round 7 Standings
 published: '2008-08-23'
 column_slug: event-coverage

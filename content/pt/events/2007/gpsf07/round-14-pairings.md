@@ -2,7 +2,6 @@
 id: mq01tjk4
 kind: event
 lang: pt
-path: /pt/events/2007/gpsf07/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

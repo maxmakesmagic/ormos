@@ -2,7 +2,6 @@
 id: 31ry5v2s
 kind: event
 lang: en
-path: /en/events/2005/usnat05/round-9-generation-gap-ryan-cimera-vs-bill-stead
 title: 'Round 9: Generation Gap: Ryan Cimera vs. Bill Stead'
 published: null
 column_slug: null

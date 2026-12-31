@@ -2,7 +2,6 @@
 id: b2402h3e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-round-15-go-for-the-throat
 title: 'Round 15: Go for the Throat!'
 published: '2007-02-10'
 column_slug: event-coverage

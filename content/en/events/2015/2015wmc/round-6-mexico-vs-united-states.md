@@ -2,7 +2,6 @@
 id: syfab1xt
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/round-6-mexico-vs-united-states
 title: 'Round 6: Mexico vs. United States'
 published: '2015-12-11'
 column_slug: null

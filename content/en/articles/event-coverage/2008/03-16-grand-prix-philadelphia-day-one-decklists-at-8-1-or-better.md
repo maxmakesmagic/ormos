@@ -2,7 +2,6 @@
 id: 5pfnwjsn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-16-grand-prix-philadelphia-day-one-decklists-at-8-1-or-better
 title: Grand Prix Philadelphia Day One Decklists at 8-1 or Better
 published: '2008-03-16'
 column_slug: event-coverage

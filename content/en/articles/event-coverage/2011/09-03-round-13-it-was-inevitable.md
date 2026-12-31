@@ -2,7 +2,6 @@
 id: qf7w0eam
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-round-13-it-was-inevitable
 title: 'Round 13: It Was... Inevitable'
 published: '2011-09-03'
 column_slug: event-coverage

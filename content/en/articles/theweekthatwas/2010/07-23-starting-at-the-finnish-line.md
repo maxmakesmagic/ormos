@@ -2,7 +2,6 @@
 id: tr0twzqm
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/07-23-starting-at-the-finnish-line
 title: Starting at the Finnish Line
 published: '2010-07-23'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: fp3q4xmm
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-23-grand-prix-lincoln-event-information
 title: Grand Prix Lincoln Event Information
 published: '2011-12-23'
 column_slug: feature

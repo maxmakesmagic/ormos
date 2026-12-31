@@ -2,7 +2,6 @@
 id: cv7xyac2
 kind: event
 lang: en
-path: /en/events/2013/brisbane13/grand-prix-brisbane-event-information
 title: Grand Prix Brisbane Event Information
 published: null
 column_slug: null

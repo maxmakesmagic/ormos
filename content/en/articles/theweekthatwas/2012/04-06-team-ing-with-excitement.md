@@ -2,7 +2,6 @@
 id: r9et8fhm
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/04-06-team-ing-with-excitement
 title: Team-ing With Excitement
 published: '2012-04-06'
 column_slug: theweekthatwas

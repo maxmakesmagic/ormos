@@ -2,7 +2,6 @@
 id: 51wkrzc9
 kind: article
 lang: en
-path: /en/articles/arcana/2009/07-27-sketches-essence-scatter
 title: 'Sketches: Essence Scatter'
 published: '2009-07-27'
 column_slug: arcana

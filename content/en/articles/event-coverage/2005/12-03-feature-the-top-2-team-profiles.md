@@ -2,7 +2,6 @@
 id: eb6nztpv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-03-feature-the-top-2-team-profiles
 title: 'Feature: The Top 2 Team Profiles'
 published: '2005-12-03'
 column_slug: event-coverage

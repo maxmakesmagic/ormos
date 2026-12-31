@@ -2,7 +2,6 @@
 id: v0x12ar5
 kind: article
 lang: en
-path: /en/articles/decks/2014/06-11-ben-rubin-green-white-rebels
 title: Ben Rubin - Green-white Rebels
 published: '2014-06-11'
 column_slug: decks

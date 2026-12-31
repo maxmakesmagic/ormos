@@ -2,7 +2,6 @@
 id: pt4e3rhd
 kind: event
 lang: en
-path: /en/events/2020/modern-super-qualifier-2020-04-19/modern-super-qualifier
 title: Modern Super Qualifier
 published: '2020-04-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1qxm8h8h
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-16-wallpaper-of-the-week-jar-of-eyeballs
 title: 'Wallpaper of the Week: Jar of Eyeballs'
 published: '2012-03-16'
 column_slug: arcana

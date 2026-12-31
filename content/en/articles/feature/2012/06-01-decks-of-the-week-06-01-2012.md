@@ -2,7 +2,6 @@
 id: 85c1zhxc
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-01-decks-of-the-week-06-01-2012
 title: 'Decks of the Week: 06/01/2012'
 published: '2012-06-01'
 column_slug: feature

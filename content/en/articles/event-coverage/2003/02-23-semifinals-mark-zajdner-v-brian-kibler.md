@@ -2,7 +2,6 @@
 id: 719bdt7r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-semifinals-mark-zajdner-v-brian-kibler
 title: 'Semifinals: Mark Zajdner v. Brian Kibler'
 published: '2003-02-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dj8e381w
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/deck-tech-sidisi-whip-with-ondrej-strasky
 title: 'Deck Tech: Sidisi-Whip with Ondřej Stráský'
 published: '2015-04-18'
 column_slug: null

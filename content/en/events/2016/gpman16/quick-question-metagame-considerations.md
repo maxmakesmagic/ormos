@@ -2,7 +2,6 @@
 id: 1mjry74n
 kind: event
 lang: en
-path: /en/events/2016/gpman16/quick-question-metagame-considerations
 title: 'Quick Question: Metagame Considerations'
 published: '2016-05-29'
 column_slug: null

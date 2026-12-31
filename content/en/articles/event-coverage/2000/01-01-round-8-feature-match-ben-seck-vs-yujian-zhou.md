@@ -2,7 +2,6 @@
 id: j59w76m2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-ben-seck-vs-yujian-zhou
 title: 'Round 8 Feature Match: Ben Seck vs. Yujian Zhou'
 published: '2000-01-01'
 column_slug: event-coverage

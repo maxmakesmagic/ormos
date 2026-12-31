@@ -2,7 +2,6 @@
 id: zb9q9w1t
 kind: event
 lang: it
-path: /it/events/2009/itnat09/final-standings-2009-italy-national-championship
 title: Final Standings 2009 Italy National Championship
 published: '2009-07-17'
 column_slug: null

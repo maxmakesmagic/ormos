@@ -2,7 +2,6 @@
 id: 5e0w39eh
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-fantasiapelit-jyvaskyla-jyvaskyla-finland
 title: 'Rise of the Eldrazi Game Day: Fantasiapelit Jyvaskyla, Jyvaskyla, Finland'
 published: null
 column_slug: null

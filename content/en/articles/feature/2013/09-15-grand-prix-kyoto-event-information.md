@@ -2,7 +2,6 @@
 id: k31ejw5y
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-15-grand-prix-kyoto-event-information
 title: Grand Prix Kyōto Event Information
 published: '2013-09-15'
 column_slug: feature

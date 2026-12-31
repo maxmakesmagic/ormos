@@ -2,7 +2,6 @@
 id: 418rd2t5
 kind: event
 lang: en
-path: /en/events/2005/ptla05/round-8-and-then-there-was-one
 title: 'Round 8: And Then There Was One'
 published: null
 column_slug: null

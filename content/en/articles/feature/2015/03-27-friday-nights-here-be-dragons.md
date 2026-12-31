@@ -2,7 +2,6 @@
 id: 0wmkrgax
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-27-friday-nights-here-be-dragons
 title: 'Friday Nights: Here Be Dragons'
 published: '2015-03-27'
 column_slug: feature

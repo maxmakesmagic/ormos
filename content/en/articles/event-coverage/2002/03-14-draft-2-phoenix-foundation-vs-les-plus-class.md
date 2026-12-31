@@ -2,7 +2,6 @@
 id: h6p4jc2g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-draft-2-phoenix-foundation-vs-les-plus-class
 title: 'Draft 2: Phoenix Foundation vs. Les Plus Class'
 published: '2002-03-14'
 column_slug: event-coverage

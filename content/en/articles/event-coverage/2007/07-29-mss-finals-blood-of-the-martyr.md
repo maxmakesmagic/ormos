@@ -2,7 +2,6 @@
 id: gxwasvxm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-29-mss-finals-blood-of-the-martyr
 title: 'MSS Finals: Blood of the Martyr'
 published: '2007-07-29'
 column_slug: event-coverage

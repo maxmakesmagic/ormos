@@ -2,7 +2,6 @@
 id: r38tfmbf
 kind: event
 lang: es
-path: /es/events/2009/gpsao09/grand-prix-sao-paulo-round-9-results
 title: 'Grand-Prix Sao Paulo: Round 9 Results'
 published: '2009-06-13'
 column_slug: null

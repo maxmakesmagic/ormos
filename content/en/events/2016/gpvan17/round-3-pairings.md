@@ -2,7 +2,6 @@
 id: e3ymy0h1
 kind: event
 lang: en
-path: /en/events/2016/gpvan17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-02-18'
 column_slug: null

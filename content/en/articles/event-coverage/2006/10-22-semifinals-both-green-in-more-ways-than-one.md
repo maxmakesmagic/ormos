@@ -2,7 +2,6 @@
 id: g1sjzh1t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-22-semifinals-both-green-in-more-ways-than-one
 title: 'Semifinals: Both Green – In More Ways Than One'
 published: '2006-10-22'
 column_slug: event-coverage

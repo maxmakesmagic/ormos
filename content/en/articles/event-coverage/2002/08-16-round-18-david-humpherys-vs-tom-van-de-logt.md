@@ -2,7 +2,6 @@
 id: snw5axb7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-round-18-david-humpherys-vs-tom-van-de-logt
 title: 'Round 18: David Humpherys vs. Tom Van de Logt'
 published: '2002-08-16'
 column_slug: event-coverage

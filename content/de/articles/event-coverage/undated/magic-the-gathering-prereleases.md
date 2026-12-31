@@ -2,7 +2,6 @@
 id: w79exs1b
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/magic-the-gathering-prereleases
 title: 'Magic: The Gathering Pre-Release Veranstaltung'
 published: null
 column_slug: event-coverage

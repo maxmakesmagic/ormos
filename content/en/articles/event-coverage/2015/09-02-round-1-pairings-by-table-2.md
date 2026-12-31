@@ -2,7 +2,6 @@
 id: x7v1t8mj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-1-pairings-by-table-2
 title: Round 1 Pairings by Table
 published: '2015-09-02'
 column_slug: event-coverage

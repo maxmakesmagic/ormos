@@ -2,7 +2,6 @@
 id: gzmfzwh5
 kind: event
 lang: en
-path: /en/events/2022/competitive-vintage-constructed-league-2017-10-04/competitive-vintage-constructed-league
 title: Competitive Vintage Constructed League
 published: '2017-10-04'
 column_slug: null

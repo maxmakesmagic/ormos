@@ -2,7 +2,6 @@
 id: 276rdcqh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-winning-decklists-from-gp-singapore-trials
 title: Winning Decklists from GP Singapore Trials
 published: '2015-12-16'
 column_slug: event-coverage

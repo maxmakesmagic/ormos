@@ -2,7 +2,6 @@
 id: 81xekd1j
 kind: article
 lang: en
-path: /en/articles/feature/2003/01-24-drafting-black-in-onslaught
 title: Drafting Black In Onslaught
 published: '2003-01-24'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 972ykrec
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/03-16-valakut
 title: Valakut
 published: '2011-03-16'
 column_slug: daily-deck

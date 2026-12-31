@@ -2,7 +2,6 @@
 id: v8smjfgp
 kind: event
 lang: en
-path: /en/events/2002/gptai02/quarterfinal-sheng-hsun-hsia-vs-morris-song
 title: 'Quarterfinal: Sheng Hsun Hsia vs. Morris Song'
 published: null
 column_slug: null

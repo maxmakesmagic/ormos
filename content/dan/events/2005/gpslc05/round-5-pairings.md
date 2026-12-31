@@ -2,7 +2,6 @@
 id: t3nnhb1y
 kind: event
 lang: dan
-path: /dan/events/2005/gpslc05/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

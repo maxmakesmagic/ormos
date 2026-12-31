@@ -2,7 +2,6 @@
 id: mxrge9c2
 kind: article
 lang: en
-path: /en/articles/feature/undated/grand-prix-copenhagen-2000-semi-final-niels-jensen-vs-noah-boeken
 title: Grand Prix Copenhagen 2000 - Semi Final Niels Jensen vs Noah Boeken
 published: null
 column_slug: feature

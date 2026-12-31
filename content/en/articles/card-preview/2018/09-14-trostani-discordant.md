@@ -2,7 +2,6 @@
 id: 0evr6znp
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/09-14-trostani-discordant
 title: Trostani Discordant
 published: '2018-09-14'
 column_slug: card-preview

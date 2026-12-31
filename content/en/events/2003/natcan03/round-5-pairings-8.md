@@ -2,7 +2,6 @@
 id: j5n2b1vp
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-5-pairings-8
 title: Round 5 Pairings
 published: null
 column_slug: null

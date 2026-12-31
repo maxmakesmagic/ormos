@@ -2,7 +2,6 @@
 id: wxfdkvh8
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-17-greetings-from-the-future-future
 title: Greetings from the Future Future
 published: '2011-10-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1ac2hfde
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-2009-world-championships-team-4-pairings
 title: '2009 World Championships: Team 4 Pairings'
 published: '2009-11-21'
 column_slug: event-coverage

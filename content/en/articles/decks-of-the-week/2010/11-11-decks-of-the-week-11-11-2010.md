@@ -2,7 +2,6 @@
 id: r08wkpgh
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2010/11-11-decks-of-the-week-11-11-2010
 title: 'Decks of the Week: 11/11/2010'
 published: '2010-11-11'
 column_slug: decks-of-the-week

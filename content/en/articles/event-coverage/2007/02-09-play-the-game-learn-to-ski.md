@@ -2,7 +2,6 @@
 id: ztsk5j6e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-09-play-the-game-learn-to-ski
 title: Play the Game, Learn to Ski
 published: '2007-02-09'
 column_slug: event-coverage

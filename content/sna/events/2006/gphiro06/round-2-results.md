@@ -2,7 +2,6 @@
 id: jy7vnzy9
 kind: event
 lang: sna
-path: /sna/events/2006/gphiro06/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

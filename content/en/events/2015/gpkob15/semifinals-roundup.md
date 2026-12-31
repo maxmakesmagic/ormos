@@ -2,7 +2,6 @@
 id: 8q3rf931
 kind: event
 lang: en
-path: /en/events/2015/gpkob15/semifinals-roundup
 title: Semifinals Roundup
 published: '2015-11-22'
 column_slug: null

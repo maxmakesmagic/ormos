@@ -2,7 +2,6 @@
 id: tfxb1fj7
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

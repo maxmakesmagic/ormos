@@ -2,7 +2,6 @@
 id: kpqqq7ss
 kind: event
 lang: en
-path: /en/events/2022/pauper-league-2022-08-03/pauper-league
 title: Pauper League
 published: '2022-08-03'
 column_slug: null

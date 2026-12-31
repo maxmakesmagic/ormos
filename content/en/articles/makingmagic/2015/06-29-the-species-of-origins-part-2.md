@@ -2,7 +2,6 @@
 id: qr3vnacc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/06-29-the-species-of-origins-part-2
 title: The Species of Origins, Part 2
 published: '2015-06-29'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: fs6x33qj
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/12-06-round-2-results
 title: Round 2 Results
 published: '2003-12-06'
 column_slug: event-coverage

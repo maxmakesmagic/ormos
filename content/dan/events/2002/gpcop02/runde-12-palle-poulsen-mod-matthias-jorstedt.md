@@ -2,7 +2,6 @@
 id: k93xw5se
 kind: event
 lang: dan
-path: /dan/events/2002/gpcop02/runde-12-palle-poulsen-mod-matthias-jorstedt
 title: 'Runde 12: Palle Poulsen mod Matthias Jorstedt'
 published: null
 column_slug: null

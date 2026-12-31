@@ -2,7 +2,6 @@
 id: 9rqwtz3k
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-08-saviors-of-kamigawa
 title: Saviors of Kamigawa
 published: '2008-08-08'
 column_slug: feature

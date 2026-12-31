@@ -2,7 +2,6 @@
 id: hjb2apkq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-feature-day-two-archetype-breakdown
 title: 'Feature: Day Two Archetype Breakdown'
 published: '2005-10-29'
 column_slug: event-coverage

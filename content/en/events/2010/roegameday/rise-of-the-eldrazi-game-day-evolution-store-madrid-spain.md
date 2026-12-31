@@ -2,7 +2,6 @@
 id: y2xz0e9v
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-evolution-store-madrid-spain
 title: 'Rise of the Eldrazi Game Day: Evolution Store, Madrid, Spain'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7tk1pbpa
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-17-premium-foil-booster
 title: Premium Foil Booster
 published: '2010-05-17'
 column_slug: feature

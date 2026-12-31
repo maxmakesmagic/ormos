@@ -2,7 +2,6 @@
 id: 1mp2efcr
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/07-26-round-8-results-green
 title: Round 8 Results (Green)
 published: '2008-07-26'
 column_slug: event-coverage

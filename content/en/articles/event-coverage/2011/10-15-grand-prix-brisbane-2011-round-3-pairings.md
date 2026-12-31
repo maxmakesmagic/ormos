@@ -2,7 +2,6 @@
 id: snkydhgz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/10-15-grand-prix-brisbane-2011-round-3-pairings
 title: Grand Prix Brisbane 2011 Round 3 Pairings
 published: '2011-10-15'
 column_slug: event-coverage

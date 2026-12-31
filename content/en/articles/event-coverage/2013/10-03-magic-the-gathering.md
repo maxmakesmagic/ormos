@@ -2,7 +2,6 @@
 id: 7yvwc1zp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-03-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2013-10-03'
 column_slug: event-coverage

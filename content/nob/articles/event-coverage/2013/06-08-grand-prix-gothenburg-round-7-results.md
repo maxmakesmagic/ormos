@@ -2,7 +2,6 @@
 id: 5g01ey6n
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-08-grand-prix-gothenburg-round-7-results
 title: Grand Prix Gothenburg Round 7 Results
 published: '2013-06-08'
 column_slug: event-coverage

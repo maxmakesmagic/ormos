@@ -2,7 +2,6 @@
 id: 2ke2x4gk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/u-s-regional-championships-2009
 title: U.S. Regional Championships 2009
 published: null
 column_slug: event-coverage

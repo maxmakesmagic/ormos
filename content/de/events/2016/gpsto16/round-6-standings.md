@@ -2,7 +2,6 @@
 id: p964r285
 kind: event
 lang: de
-path: /de/events/2016/gpsto16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-07-08'
 column_slug: null

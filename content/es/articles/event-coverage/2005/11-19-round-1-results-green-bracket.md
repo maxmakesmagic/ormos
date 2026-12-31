@@ -2,7 +2,6 @@
 id: 2ecch3hz
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-19-round-1-results-green-bracket
 title: Round 1 Results (Green Bracket)
 published: '2005-11-19'
 column_slug: event-coverage

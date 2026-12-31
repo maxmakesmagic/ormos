@@ -2,7 +2,6 @@
 id: 2hfvncv9
 kind: event
 lang: en
-path: /en/events/2016/gpbei16/growing-with-magic-chinas-li-bo
 title: 'Growing with Magic: China''s Li Bo'
 published: '2016-04-17'
 column_slug: null

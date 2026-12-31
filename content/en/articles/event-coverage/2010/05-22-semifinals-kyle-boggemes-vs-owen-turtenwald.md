@@ -2,7 +2,6 @@
 id: z5e75776
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-semifinals-kyle-boggemes-vs-owen-turtenwald
 title: 'Semifinals: Kyle Boggemes vs Owen Turtenwald'
 published: '2010-05-22'
 column_slug: event-coverage

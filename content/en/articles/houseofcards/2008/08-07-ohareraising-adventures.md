@@ -2,7 +2,6 @@
 id: cqm3zehs
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/08-07-ohareraising-adventures
 title: O'Hareraising Adventures
 published: '2008-08-07'
 column_slug: houseofcards

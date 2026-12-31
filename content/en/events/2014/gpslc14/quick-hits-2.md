@@ -2,7 +2,6 @@
 id: ahaz0mm9
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/quick-hits-2
 title: 'QUICK HITS #2'
 published: '2014-09-07'
 column_slug: null

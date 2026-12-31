@@ -2,7 +2,6 @@
 id: y73jqwsf
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/quarterfinals-pat-chapin-vs-david-petersen
 title: Quarterfinals - Pat Chapin vs. David Petersen
 published: null
 column_slug: null

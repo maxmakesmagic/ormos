@@ -2,7 +2,6 @@
 id: 8et8pdxa
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/rochester-draft-coverage-focus-on-kenichi-fujita
 title: 'Rochester Draft Coverage: Focus on Ken''ichi Fujita'
 published: null
 column_slug: null

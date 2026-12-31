@@ -2,7 +2,6 @@
 id: 0bsy0hfc
 kind: article
 lang: en
-path: /en/articles/feature/2004/01-21-darksteel-prerelease-primer
 title: Darksteel Prerelease Primer
 published: '2004-01-21'
 column_slug: feature

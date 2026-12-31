@@ -2,7 +2,6 @@
 id: np9mpy2j
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-18-quarterfinals-patrick-chapin-vs-jamie-parke
 title: 'QUARTERFINALS: PATRICK CHAPIN VS. JAMIE PARKE'
 published: '2014-05-18'
 column_slug: feature

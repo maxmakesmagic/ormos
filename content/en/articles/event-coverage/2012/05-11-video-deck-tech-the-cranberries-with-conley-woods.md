@@ -2,7 +2,6 @@
 id: pwr8tmwf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-11-video-deck-tech-the-cranberries-with-conley-woods
 title: 'Video Deck Tech: The Cranberries with Conley Woods'
 published: '2012-05-11'
 column_slug: event-coverage

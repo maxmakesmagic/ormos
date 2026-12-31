@@ -2,7 +2,6 @@
 id: kka1car8
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/10-29-your-opponents-worst-nightmare
 title: Your Opponent's Worst Nightmare
 published: '2003-10-29'
 column_slug: learningcurve

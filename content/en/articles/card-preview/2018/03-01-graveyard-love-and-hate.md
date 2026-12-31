@@ -2,7 +2,6 @@
 id: dj0w6s8w
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/03-01-graveyard-love-and-hate
 title: Graveyard Love and Hate
 published: '2018-03-01'
 column_slug: card-preview

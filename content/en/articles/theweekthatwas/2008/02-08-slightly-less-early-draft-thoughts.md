@@ -2,7 +2,6 @@
 id: 26kehcs4
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/02-08-slightly-less-early-draft-thoughts
 title: Slightly Less Early Draft Thoughts
 published: '2008-02-08'
 column_slug: theweekthatwas

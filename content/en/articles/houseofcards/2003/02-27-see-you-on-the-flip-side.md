@@ -2,7 +2,6 @@
 id: fpcz01x8
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/02-27-see-you-on-the-flip-side
 title: See You on the Flip Side
 published: '2003-02-27'
 column_slug: houseofcards

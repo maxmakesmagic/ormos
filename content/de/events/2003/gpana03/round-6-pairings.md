@@ -2,7 +2,6 @@
 id: smyv1bzz
 kind: event
 lang: de
-path: /de/events/2003/gpana03/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

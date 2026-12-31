@@ -2,7 +2,6 @@
 id: ewb3th9d
 kind: event
 lang: nob
-path: /nob/events/2013/gppor13/grand-prix-portland-round-5-results
 title: Grand Prix Portland Round 5 Results
 published: '2013-05-11'
 column_slug: null

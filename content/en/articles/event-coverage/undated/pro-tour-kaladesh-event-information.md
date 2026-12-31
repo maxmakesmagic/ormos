@@ -2,7 +2,6 @@
 id: ggs6y3zk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-kaladesh-event-information
 title: Pro Tour Kaladesh Event Information
 published: null
 column_slug: event-coverage

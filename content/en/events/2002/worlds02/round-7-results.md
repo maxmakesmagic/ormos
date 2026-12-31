@@ -2,7 +2,6 @@
 id: e32kdhf0
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: tpvafn5h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-round-11-jeff-cunningham-vs-mike-turian
 title: 'Round 11: Jeff Cunningham vs. Mike Turian'
 published: '2002-02-24'
 column_slug: event-coverage

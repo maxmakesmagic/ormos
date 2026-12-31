@@ -2,7 +2,6 @@
 id: easnv34y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-05-grand-prix-brisbane-2013-round-5-standings
 title: Grand Prix Brisbane 2013 Round 5 Standings
 published: '2013-10-05'
 column_slug: event-coverage

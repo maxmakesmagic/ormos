@@ -2,7 +2,6 @@
 id: jr5gws4a
 kind: article
 lang: en
-path: /en/articles/feature/2004/10-18-a-series-of-fortunate-events-kamigawa-world-design
 title: 'A Series of Fortunate Events: Kamigawa World Design'
 published: '2004-10-18'
 column_slug: feature

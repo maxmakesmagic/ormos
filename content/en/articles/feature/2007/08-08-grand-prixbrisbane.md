@@ -2,7 +2,6 @@
 id: 117wyd3r
 kind: article
 lang: en
-path: /en/articles/feature/2007/08-08-grand-prixbrisbane
 title: Grand Prix–Brisbane
 published: '2007-08-08'
 column_slug: feature

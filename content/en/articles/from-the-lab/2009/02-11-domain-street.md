@@ -2,7 +2,6 @@
 id: 5wbq2p57
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/02-11-domain-street
 title: Domain Street
 published: '2009-02-11'
 column_slug: from-the-lab

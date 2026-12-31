@@ -2,7 +2,6 @@
 id: gfdantfz
 kind: event
 lang: en
-path: /en/events/2021/modern-daily-2014-09-08/modern-daily
 title: Modern Daily
 published: '2014-09-08'
 column_slug: null

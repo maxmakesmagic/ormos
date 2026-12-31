@@ -2,7 +2,6 @@
 id: 2tm5dfq4
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2005/10-03-card-of-the-day-october-2005
 title: Card of the Day - October, 2005
 published: '2005-10-03'
 column_slug: cardoftheday

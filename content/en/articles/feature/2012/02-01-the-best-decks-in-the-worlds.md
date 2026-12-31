@@ -2,7 +2,6 @@
 id: hcyy5a1t
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-01-the-best-decks-in-the-worlds
 title: The Best Decks in the Worlds
 published: '2012-02-01'
 column_slug: feature

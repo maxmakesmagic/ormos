@@ -2,7 +2,6 @@
 id: tc0cx3rw
 kind: event
 lang: en
-path: /en/events/2015/gpsev15/meet-antonio-del-moral-leon
 title: Meet Antonio Del Moral León
 published: '2015-02-15'
 column_slug: null

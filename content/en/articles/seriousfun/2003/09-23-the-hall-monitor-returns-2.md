@@ -2,7 +2,6 @@
 id: 7jz0a277
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/09-23-the-hall-monitor-returns-2
 title: The Hall Monitor Returns
 published: '2003-09-23'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 37yt2akv
 kind: event
 lang: en
-path: /en/events/2017/gpcop17/fact-sheet-grand-prix-copenhagen-2017
 title: FACT SHEET GRAND PRIX COPENHAGEN 2017
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 043xd81v
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/round-3-justin-west-vs-craig-hong
 title: 'Round 3: Justin West vs. Craig Hong'
 published: null
 column_slug: null

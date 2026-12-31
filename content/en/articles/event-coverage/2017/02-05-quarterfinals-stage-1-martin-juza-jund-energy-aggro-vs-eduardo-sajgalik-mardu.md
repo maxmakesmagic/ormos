@@ -2,7 +2,6 @@
 id: bqx9v0y3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/02-05-quarterfinals-stage-1-martin-juza-jund-energy-aggro-vs-eduardo-sajgalik-mardu
 title: 'Quarterfinals Stage 1: Martin Jůza (Jund Energy Aggro) vs. Eduardo Sajgalik
   (Mardu Vehicles)'
 published: '2017-02-05'

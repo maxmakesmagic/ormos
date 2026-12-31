@@ -2,7 +2,6 @@
 id: p9a9ysfe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-05-round-11-pairings
 title: Round 11 Pairings
 published: '2003-01-05'
 column_slug: event-coverage

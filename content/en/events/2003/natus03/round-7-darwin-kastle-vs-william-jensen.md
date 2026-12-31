@@ -2,7 +2,6 @@
 id: 4tmvgzj0
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-7-darwin-kastle-vs-william-jensen
 title: 'Round 7: Darwin Kastle vs. William Jensen'
 published: null
 column_slug: null

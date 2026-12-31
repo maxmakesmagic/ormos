@@ -2,7 +2,6 @@
 id: 3kgadxwt
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-01-caw-blade
 title: Caw-Blade
 published: '2011-03-01'
 column_slug: feature

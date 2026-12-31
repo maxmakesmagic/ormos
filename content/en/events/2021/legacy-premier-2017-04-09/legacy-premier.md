@@ -2,7 +2,6 @@
 id: qy7824qj
 kind: event
 lang: en
-path: /en/events/2021/legacy-premier-2017-04-09/legacy-premier
 title: Legacy Premier
 published: '2017-04-09'
 column_slug: null

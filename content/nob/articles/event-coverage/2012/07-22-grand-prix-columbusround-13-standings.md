@@ -2,7 +2,6 @@
 id: p9fsz2qt
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/07-22-grand-prix-columbusround-13-standings
 title: Grand Prix ColumbusRound 13 Standings
 published: '2012-07-22'
 column_slug: event-coverage

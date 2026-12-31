@@ -2,7 +2,6 @@
 id: n6smr4zx
 kind: article
 lang: en
-path: /en/articles/mtgo-standings/2014/03-28-magic-online-championship-2013-round-7-standings
 title: MAGIC ONLINE CHAMPIONSHIP 2013 ROUND 7 STANDINGS
 published: '2014-03-28'
 column_slug: mtgo-standings

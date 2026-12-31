@@ -2,7 +2,6 @@
 id: 54jrp4xv
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/draft-3-svend-geertsen-and-brian-davis
 title: 'Draft 3: Svend Geertsen and Brian Davis'
 published: null
 column_slug: null

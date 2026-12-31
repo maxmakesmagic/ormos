@@ -2,7 +2,6 @@
 id: b3mywt0m
 kind: event
 lang: en
-path: /en/events/2015/modern-mocs-2015-07-05/modern-mocs
 title: Modern MOCS
 published: '2015-07-05'
 column_slug: null

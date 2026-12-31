@@ -2,7 +2,6 @@
 id: 7s8eg68t
 kind: event
 lang: en
-path: /en/events/2003/gpno03/round-7-james-stroud-vs-antonino-derosa
 title: 'Round 7: James Stroud vs. Antonino DeRosa'
 published: null
 column_slug: null

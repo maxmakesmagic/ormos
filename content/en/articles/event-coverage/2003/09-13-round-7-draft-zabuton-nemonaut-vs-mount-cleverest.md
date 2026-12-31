@@ -2,7 +2,6 @@
 id: j7xbmst5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-round-7-draft-zabuton-nemonaut-vs-mount-cleverest
 title: 'Round 7 Draft: Zabuton Nemonaut vs. Mount Cleverest'
 published: '2003-09-13'
 column_slug: event-coverage

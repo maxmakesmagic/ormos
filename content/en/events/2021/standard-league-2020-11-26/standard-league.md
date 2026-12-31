@@ -2,7 +2,6 @@
 id: k2s0evfv
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2020-11-26/standard-league
 title: Standard League
 published: '2020-11-26'
 column_slug: null

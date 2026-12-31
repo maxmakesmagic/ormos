@@ -2,7 +2,6 @@
 id: t8v896az
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-standings-by-player-9
 title: Round 2 Standings (by Player)
 published: null
 column_slug: event-coverage

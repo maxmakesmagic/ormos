@@ -2,7 +2,6 @@
 id: 2jryy0qz
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-04-2009-magic-world-championships-tournament-format
 title: 2009 Magic World Championships Tournament Format
 published: '2009-05-04'
 column_slug: feature

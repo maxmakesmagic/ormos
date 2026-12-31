@@ -2,7 +2,6 @@
 id: gwkkqz6m
 kind: event
 lang: de
-path: /de/events/2014/gpmin14/grand-prix-minneapolis-2014-coverage-round-12-results
 title: Grand Prix Minneapolis 2014 Coverage Round 12 Results
 published: '2014-05-11'
 column_slug: null

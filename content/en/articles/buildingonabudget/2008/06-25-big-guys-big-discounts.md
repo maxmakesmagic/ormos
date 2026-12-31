@@ -2,7 +2,6 @@
 id: rrn1na6v
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/06-25-big-guys-big-discounts
 title: Big Guys, Big Discounts
 published: '2008-06-25'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: 3rwkbc9j
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/12-09-blankety-blank
 title: Blankety-Blank
 published: '2004-12-09'
 column_slug: houseofcards

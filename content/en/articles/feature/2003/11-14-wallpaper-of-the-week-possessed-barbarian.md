@@ -2,7 +2,6 @@
 id: vq0dg074
 kind: article
 lang: en
-path: /en/articles/feature/2003/11-14-wallpaper-of-the-week-possessed-barbarian
 title: 'Wallpaper of the Week: Possessed Barbarian'
 published: '2003-11-14'
 column_slug: feature

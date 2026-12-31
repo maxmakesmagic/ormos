@@ -2,7 +2,6 @@
 id: r50k7yxe
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-03-04'
 column_slug: null

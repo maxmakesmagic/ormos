@@ -2,7 +2,6 @@
 id: v2pvn72r
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-v2pvn72r
 title: TOP 8 DECKLISTS
 published: 2017-01-29
 event_code: null

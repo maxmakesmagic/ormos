@@ -2,7 +2,6 @@
 id: paaz7g55
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-19-dailymtg-com-podcast-11
 title: 'DailyMTG.com Podcast #11'
 published: '2013-03-19'
 column_slug: feature

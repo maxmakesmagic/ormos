@@ -2,7 +2,6 @@
 id: bj7nrpxp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-04-draft-1-lenny-collins
 title: 'Draft 1: Lenny Collins'
 published: '2003-10-04'
 column_slug: event-coverage

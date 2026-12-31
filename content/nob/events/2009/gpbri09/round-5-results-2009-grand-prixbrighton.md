@@ -2,7 +2,6 @@
 id: 6hg56w1w
 kind: event
 lang: nob
-path: /nob/events/2009/gpbri09/round-5-results-2009-grand-prixbrighton
 title: 'Round 5 Results: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: null

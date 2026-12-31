@@ -2,7 +2,6 @@
 id: rk144kvw
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-13-marco-cammilluzzi-abzan-control-vs-13-seth-manfield-atarka-abzan
 title: 'Round 13: Marco Cammilluzzi (Abzan Control) vs. (13) Seth Manfield (Atarka
   Abzan)'
 published: '2015-04-11'

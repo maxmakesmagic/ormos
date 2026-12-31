@@ -2,7 +2,6 @@
 id: s83p5223
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-05-03'
 column_slug: null

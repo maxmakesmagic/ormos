@@ -2,7 +2,6 @@
 id: bsk2qh5r
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2006/04-09-day-2-blog-archive
 title: Day 2 Blog Archive
 published: '2006-04-09'
 column_slug: event-coverage

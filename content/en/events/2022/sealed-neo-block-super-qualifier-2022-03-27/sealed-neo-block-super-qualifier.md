@@ -2,7 +2,6 @@
 id: 6012jf9n
 kind: event
 lang: en
-path: /en/events/2022/sealed-neo-block-super-qualifier-2022-03-27/sealed-neo-block-super-qualifier
 title: Sealed NEO Block Super Qualifier
 published: '2022-03-27'
 column_slug: null

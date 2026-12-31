@@ -2,7 +2,6 @@
 id: wmbeqmrt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-results-11
 title: Round 4 Results
 published: null
 column_slug: event-coverage

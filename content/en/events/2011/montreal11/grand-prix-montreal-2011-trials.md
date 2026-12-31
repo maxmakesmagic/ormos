@@ -2,7 +2,6 @@
 id: 1j1nf1sd
 kind: event
 lang: en
-path: /en/events/2011/montreal11/grand-prix-montreal-2011-trials
 title: Grand Prix Montreal 2011 Trials
 published: null
 column_slug: null

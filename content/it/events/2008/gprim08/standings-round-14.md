@@ -2,7 +2,6 @@
 id: 65vvzbpe
 kind: event
 lang: it
-path: /it/events/2008/gprim08/standings-round-14
 title: Standings Round 14
 published: '2008-09-13'
 column_slug: null

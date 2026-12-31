@@ -2,7 +2,6 @@
 id: vnxwyc4v
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-22-magic-arcana-archive
 title: Magic Arcana Archive
 published: '2008-08-22'
 column_slug: feature

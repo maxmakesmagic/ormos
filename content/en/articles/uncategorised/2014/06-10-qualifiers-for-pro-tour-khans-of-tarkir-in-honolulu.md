@@ -2,7 +2,6 @@
 id: 2hh3yd5z
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-10-qualifiers-for-pro-tour-khans-of-tarkir-in-honolulu
 title: Qualifiers for Pro Tour Khans of Tarkir in Honolulu
 published: '2014-06-10'
 column_slug: uncategorised

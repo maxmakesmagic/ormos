@@ -2,7 +2,6 @@
 id: ygmpcs2p
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/02-15-round-4-pairings
 title: Round 4 Pairings
 published: '2014-02-15'
 column_slug: event-coverage

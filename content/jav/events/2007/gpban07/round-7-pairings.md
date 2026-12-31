@@ -2,7 +2,6 @@
 id: c8dv6pw5
 kind: event
 lang: jav
-path: /jav/events/2007/gpban07/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: x8yte6ww
 kind: event
 lang: en
-path: /en/events/2002/masters/masters-series-6
 title: Masters Series
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: s0ahwnxn
 kind: event
 lang: en
-path: /en/events/2018/gpsao18/the-8-0-decks-of-grand-prix-sao-paulo-2018
 title: The 8-0 Decks of Grand Prix São Paulo 2018
 published: '2018-07-08'
 column_slug: null

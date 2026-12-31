@@ -2,7 +2,6 @@
 id: wj0b029t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-20-round-7-standings
 title: Round 7 Standings
 published: '2007-10-20'
 column_slug: event-coverage

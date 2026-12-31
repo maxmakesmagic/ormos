@@ -2,7 +2,6 @@
 id: dpy8vrx5
 kind: article
 lang: en
-path: /en/articles/rules-update/2003/01-08-morph-trigger-rules-primer
 title: Morph Trigger Rules Primer
 published: '2003-01-08'
 column_slug: rules-update

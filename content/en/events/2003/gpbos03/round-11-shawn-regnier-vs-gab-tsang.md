@@ -2,7 +2,6 @@
 id: a3rftcpk
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-11-shawn-regnier-vs-gab-tsang
 title: 'Round 11: Shawn Regnier vs. Gab Tsang'
 published: null
 column_slug: null

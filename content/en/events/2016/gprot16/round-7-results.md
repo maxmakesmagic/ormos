@@ -2,7 +2,6 @@
 id: jvq1cf8e
 kind: event
 lang: en
-path: /en/events/2016/gprot16/round-7-results
 title: ROUND 7 RESULTS
 published: '2016-11-12'
 column_slug: null

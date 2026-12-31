@@ -2,7 +2,6 @@
 id: q462decr
 kind: event
 lang: en
-path: /en/events/2014/gporl14/two-cities-one-puzzle
 title: TWO CITIES, ONE PUZZLE
 published: '2014-10-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bpmyhgq1
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/09-08-blinkys-revenge
 title: Blinky’s Revenge
 published: '2005-09-08'
 column_slug: swimmingwithsharks

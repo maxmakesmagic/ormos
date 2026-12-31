@@ -2,7 +2,6 @@
 id: pgd18ekw
 kind: event
 lang: fr
-path: /fr/events/2002/euro02/quart-de-final-amiel-tenebaum-contre-christophe-haim
 title: 'Quart de final: Amiel Tenebaum contre Christophe Haim'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ps3xp1fn
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-photo-coverage-of-grand-prix-st-louis-2000
 title: Photo Coverage of Grand Prix-St. Louis 2000
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3mf4dx1m
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/germany-2009-national-qualifier-standard-format
 title: Germany 2009 National Qualifier – Standard Format
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 640hvas1
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/11-03-sakashima-of-a-thousand-faces
 title: Sakashima of a Thousand Faces
 published: '2020-11-03'
 column_slug: card-preview

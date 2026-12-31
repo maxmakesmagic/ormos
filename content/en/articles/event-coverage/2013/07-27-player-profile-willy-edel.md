@@ -2,7 +2,6 @@
 id: 56cqyzb5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-27-player-profile-willy-edel
 title: 'Player Profile: Willy Edel'
 published: '2013-07-27'
 column_slug: event-coverage

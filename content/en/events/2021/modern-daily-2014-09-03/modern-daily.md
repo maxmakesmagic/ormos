@@ -2,7 +2,6 @@
 id: qdf2fkam
 kind: event
 lang: en
-path: /en/events/2021/modern-daily-2014-09-03/modern-daily
 title: Modern Daily
 published: '2014-09-03'
 column_slug: null

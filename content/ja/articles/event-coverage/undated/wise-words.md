@@ -2,7 +2,6 @@
 id: 181hvx06
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/wise-words
 title: 'Wise Words: 黒'
 published: null
 column_slug: event-coverage

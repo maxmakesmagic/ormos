@@ -2,7 +2,6 @@
 id: 6tx4g07e
 kind: event
 lang: sna
-path: /sna/events/2010/jpnat10/round-12-standings
 title: Round 12 Standings
 published: '2010-07-03'
 column_slug: null

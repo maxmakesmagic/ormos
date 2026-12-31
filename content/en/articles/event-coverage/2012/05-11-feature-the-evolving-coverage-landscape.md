@@ -2,7 +2,6 @@
 id: qgp59q1c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-11-feature-the-evolving-coverage-landscape
 title: 'Feature: The Evolving Coverage Landscape'
 published: '2012-05-11'
 column_slug: event-coverage

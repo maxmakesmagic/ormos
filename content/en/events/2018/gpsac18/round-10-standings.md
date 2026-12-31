@@ -2,7 +2,6 @@
 id: hgmgq2ps
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-10-standings
 title: Round 10 Standings
 published: '2018-07-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: paa1td7d
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/pairings-round-1
 title: Pairings Round 1
 published: '2008-11-21'
 column_slug: null

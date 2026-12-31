@@ -2,7 +2,6 @@
 id: 9feks641
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/04-15-the-contrapositive-of-physics
 title: The Contrapositive of Physics
 published: '2010-04-15'
 column_slug: top-decks

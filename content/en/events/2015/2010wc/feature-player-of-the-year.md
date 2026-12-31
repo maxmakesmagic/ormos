@@ -2,7 +2,6 @@
 id: r5n6prtm
 kind: event
 lang: en
-path: /en/events/2015/2010wc/feature-player-of-the-year
 title: 'Feature: Player of the Year'
 published: '2010-12-13'
 column_slug: null

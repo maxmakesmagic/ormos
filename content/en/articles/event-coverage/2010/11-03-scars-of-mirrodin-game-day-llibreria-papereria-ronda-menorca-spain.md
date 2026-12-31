@@ -2,7 +2,6 @@
 id: wtv0eep7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-llibreria-papereria-ronda-menorca-spain
 title: 'Scars of Mirrodin Game Day: Llibreria-Papereria Ronda, Menorca, Spain'
 published: '2010-11-03'
 column_slug: event-coverage

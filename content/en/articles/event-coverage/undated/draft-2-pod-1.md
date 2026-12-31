@@ -2,7 +2,6 @@
 id: spka8dfj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-2-pod-1
 title: 'Draft 2: Pod 1'
 published: null
 column_slug: event-coverage

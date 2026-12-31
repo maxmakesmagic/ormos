@@ -2,7 +2,6 @@
 id: tz9shbk1
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/05-09-opening-the-gates
 title: Opening the Gates
 published: '2013-05-09'
 column_slug: top-decks

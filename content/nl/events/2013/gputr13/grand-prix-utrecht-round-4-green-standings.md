@@ -2,7 +2,6 @@
 id: 06cg001s
 kind: event
 lang: nl
-path: /nl/events/2013/gputr13/grand-prix-utrecht-round-4-green-standings
 title: Grand Prix Utrecht Round 4 Green Standings
 published: '2013-03-16'
 column_slug: null

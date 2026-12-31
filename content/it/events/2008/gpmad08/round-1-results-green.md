@@ -2,7 +2,6 @@
 id: qgb8tjnh
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-1-results-green
 title: Round 1 Results (Green)
 published: null
 column_slug: null

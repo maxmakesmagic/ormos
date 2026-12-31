@@ -2,7 +2,6 @@
 id: rcv3kcnf
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/10-18-saturday-school-48
 title: 'Saturday School #48'
 published: '2003-10-18'
 column_slug: saturdayschool

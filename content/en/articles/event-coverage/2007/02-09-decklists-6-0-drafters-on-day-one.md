@@ -2,7 +2,6 @@
 id: 1bj1647r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-09-decklists-6-0-drafters-on-day-one
 title: 'Decklists: 6-0 Drafters on Day One'
 published: '2007-02-09'
 column_slug: event-coverage

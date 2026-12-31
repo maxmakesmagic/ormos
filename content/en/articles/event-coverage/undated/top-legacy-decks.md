@@ -2,7 +2,6 @@
 id: f7wezfnc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/top-legacy-decks
 title: Top Legacy Decks
 published: null
 column_slug: event-coverage

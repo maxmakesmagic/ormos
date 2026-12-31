@@ -2,7 +2,6 @@
 id: 0fcmdabq
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/10-29-rograkh-son-of-rohgahh
 title: Rograkh, Son of Rohgahh
 published: '2020-10-29'
 column_slug: card-preview

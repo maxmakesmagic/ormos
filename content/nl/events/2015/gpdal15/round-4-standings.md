@@ -2,7 +2,6 @@
 id: 1ek8xk19
 kind: event
 lang: nl
-path: /nl/events/2015/gpdal15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-07-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g4mekkvc
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/round-2-standings
 title: Round 2 Standings
 published: '2018-05-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0fdsacsh
 kind: event
 lang: en
-path: /en/events/2005/honolulu06/2006-pro-tourhonolulu-format-and-schedule
 title: 2006 Pro Tour–Honolulu Format and Schedule
 published: null
 column_slug: null

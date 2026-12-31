@@ -2,7 +2,6 @@
 id: k0jdb101
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-10-magic-invitational-2002-schedule
 title: Magic Invitational 2002 Schedule
 published: '2002-10-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sc2ewkr7
 kind: event
 lang: nl
-path: /nl/events/2008/gpkc08/final-standings
 title: Final Standings
 published: '2008-10-18'
 column_slug: null

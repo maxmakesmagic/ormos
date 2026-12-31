@@ -2,7 +2,6 @@
 id: kbb1qak6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-18-saturday-3-05-p-m-channeling-resources
 title: Saturday, 3:05 p.m. - Channeling Resources
 published: '2014-01-18'
 column_slug: event-coverage

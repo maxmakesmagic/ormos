@@ -2,7 +2,6 @@
 id: keh3tdar
 kind: event
 lang: it
-path: /it/events/2015/gpmon15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-07-04'
 column_slug: null

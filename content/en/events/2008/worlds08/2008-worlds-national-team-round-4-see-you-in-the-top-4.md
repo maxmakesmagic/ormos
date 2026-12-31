@@ -2,7 +2,6 @@
 id: 6c56ngxf
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-national-team-round-4-see-you-in-the-top-4
 title: '2008 Worlds National Team Round 4: “See You in the Top 4!”'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 809wne76
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/02-15-valentines-special
 title: Valentine's Special
 published: '2010-02-15'
 column_slug: daily-deck

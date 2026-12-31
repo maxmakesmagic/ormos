@@ -2,7 +2,6 @@
 id: qkxzsm3v
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2012/10-13-grand-prix-san-jose-round-10-pairings
 title: Grand Prix San Jose Round 10 Pairings
 published: '2012-10-13'
 column_slug: event-coverage

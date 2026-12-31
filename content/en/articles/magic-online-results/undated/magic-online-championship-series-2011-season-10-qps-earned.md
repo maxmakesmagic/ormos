@@ -2,7 +2,6 @@
 id: xz2067js
 kind: article
 lang: en
-path: /en/articles/magic-online-results/undated/magic-online-championship-series-2011-season-10-qps-earned
 title: Magic Online Championship Series - 2011 Season 10 QPs Earned
 published: null
 column_slug: magic-online-results

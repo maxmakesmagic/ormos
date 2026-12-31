@@ -2,7 +2,6 @@
 id: c89kxe8p
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/10-09-eternally-yours
 title: Eternally Yours
 published: '2015-10-09'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: n4vc98e0
 kind: article
 lang: en
-path: /en/articles/askwizards/2006/02-01-ask-wizards-february-2006
 title: Ask Wizards - February, 2006
 published: '2006-02-01'
 column_slug: askwizards

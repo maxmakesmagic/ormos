@@ -2,7 +2,6 @@
 id: kch6krea
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/01-06-holidaze
 title: HoliDaze
 published: '2011-01-06'
 column_slug: from-the-lab

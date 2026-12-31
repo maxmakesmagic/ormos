@@ -2,7 +2,6 @@
 id: vjbcd8wc
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-12-16'
 column_slug: null

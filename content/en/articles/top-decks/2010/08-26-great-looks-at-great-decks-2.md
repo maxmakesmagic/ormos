@@ -2,7 +2,6 @@
 id: p0tzraz0
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/08-26-great-looks-at-great-decks-2
 title: Great Looks at Great Decks
 published: '2010-08-26'
 column_slug: top-decks

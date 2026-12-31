@@ -2,7 +2,6 @@
 id: 83f3fhhq
 kind: article
 lang: en
-path: /en/articles/announcements/2023/01-24-extended-art-urtet-remnant-of-memnarch-rarity
 title: Extended-Art Urtet, Remnant of Memnarch Rarity
 published: '2023-01-24'
 column_slug: announcements

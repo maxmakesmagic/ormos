@@ -2,7 +2,6 @@
 id: 10gdf2mr
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/tarmogoyf-round-4-pairings
 title: TARMOGOYF ROUND 4 PAIRINGS
 published: '2015-05-30'
 column_slug: null

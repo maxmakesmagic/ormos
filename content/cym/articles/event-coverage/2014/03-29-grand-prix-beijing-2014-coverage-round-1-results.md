@@ -2,7 +2,6 @@
 id: dhdswwby
 kind: event
 lang: cym
-path: /cym/articles/event-coverage/2014/03-29-grand-prix-beijing-2014-coverage-round-1-results
 title: Grand Prix Beijing 2014 Coverage Round 1 Results
 published: '2014-03-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 944gxbjd
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/10-09-grand-prix-sydney-round-1-standings
 title: 'Grand-Prix Sydney: Round 1 Standings'
 published: '2010-10-09'
 column_slug: event-coverage

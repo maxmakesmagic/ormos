@@ -2,7 +2,6 @@
 id: 9rjp7ba5
 kind: event
 lang: en
-path: /en/events/2003/engnat03/semifinals-artturi-bjork-vs-will-turner
 title: 'Semifinals: Artturi Bjork vs Will Turner'
 published: null
 column_slug: null

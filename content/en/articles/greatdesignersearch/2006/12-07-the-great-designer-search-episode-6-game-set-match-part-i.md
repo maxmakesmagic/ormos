@@ -2,7 +2,6 @@
 id: gcvv1y0p
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2006/12-07-the-great-designer-search-episode-6-game-set-match-part-i
 title: 'The Great Designer Search Episode #6 “Game, Set, Match”, Part I'
 published: '2006-12-07'
 column_slug: greatdesignersearch

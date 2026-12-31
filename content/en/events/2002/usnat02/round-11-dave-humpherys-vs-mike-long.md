@@ -2,7 +2,6 @@
 id: hbx23f7a
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-11-dave-humpherys-vs-mike-long
 title: 'Round 11: Dave Humpherys vs. Mike Long'
 published: null
 column_slug: null

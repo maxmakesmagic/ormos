@@ -2,7 +2,6 @@
 id: n76hfr78
 kind: event
 lang: de
-path: /de/events/2012/gpsea12/grand-prix-seattle-round-15-pairings
 title: Grand Prix Seattle Round 15 Pairings
 published: '2012-03-04'
 column_slug: null

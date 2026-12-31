@@ -2,7 +2,6 @@
 id: cyjswbsj
 kind: event
 lang: en
-path: /en/events/2018/pt25a/finals-wu-hull-orange-vs-utter-leyton-stark-juza
 title: 'Finals: Wu/Hull/Orange vs. Utter-Leyton/Stark/Jůza'
 published: '2018-08-05'
 column_slug: null

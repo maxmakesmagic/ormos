@@ -2,7 +2,6 @@
 id: 0dyjt4be
 kind: event
 lang: en
-path: /en/events/2019/mtgochamp18/round-5-pairings
 title: Round 5 Pairings
 published: '2019-05-17'
 column_slug: null

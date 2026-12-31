@@ -2,7 +2,6 @@
 id: y3ywxv00
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-11-11'
 column_slug: null

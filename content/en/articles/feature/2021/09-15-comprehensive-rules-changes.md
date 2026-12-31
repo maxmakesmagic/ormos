@@ -2,7 +2,6 @@
 id: af0bd6kk
 kind: article
 lang: en
-path: /en/articles/feature/2021/09-15-comprehensive-rules-changes
 title: Comprehensive Rules Changes
 published: '2021-09-15'
 column_slug: feature

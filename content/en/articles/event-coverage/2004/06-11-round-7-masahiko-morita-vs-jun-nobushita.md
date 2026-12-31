@@ -2,7 +2,6 @@
 id: hm86eb6t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-11-round-7-masahiko-morita-vs-jun-nobushita
 title: 'Round 7: Masahiko Morita vs. Jun Nobushita'
 published: '2004-06-11'
 column_slug: event-coverage

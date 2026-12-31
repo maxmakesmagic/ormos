@@ -2,7 +2,6 @@
 id: efd4sba0
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-08-10'
 column_slug: null

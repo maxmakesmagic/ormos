@@ -2,7 +2,6 @@
 id: 96pm78nf
 kind: event
 lang: en
-path: /en/events/2013/wc13/round-9-full-of-hot-air
 title: 'Round 9: Full of Hot Air'
 published: '2013-08-01'
 column_slug: null

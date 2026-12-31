@@ -2,7 +2,6 @@
 id: f2bvebrb
 kind: event
 lang: en
-path: /en/events/2016/gppro16/top-5-moments
 title: Top 5 Moments
 published: '2016-10-23'
 column_slug: null

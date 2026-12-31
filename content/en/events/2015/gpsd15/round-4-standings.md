@@ -2,7 +2,6 @@
 id: 8c3y8gt8
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-08-08'
 column_slug: null

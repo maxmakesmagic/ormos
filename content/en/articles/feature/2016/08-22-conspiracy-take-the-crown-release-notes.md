@@ -2,7 +2,6 @@
 id: jg2z7pqx
 kind: article
 lang: en
-path: /en/articles/feature/2016/08-22-conspiracy-take-the-crown-release-notes
 title: 'Conspiracy: Take the Crown Release Notes'
 published: '2016-08-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: z1shjvn2
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2018/12-13-2018-champions-lead-the-way-for-magic-pro-league
 title: 2018 Champions Lead the Way for Magic Pro League
 published: '2018-12-13'
 column_slug: competitive-gaming

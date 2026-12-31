@@ -2,7 +2,6 @@
 id: 74q6bddk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-03-the-return-of-team-belgium
 title: The Return of Team Belgium
 published: '2013-08-03'
 column_slug: event-coverage

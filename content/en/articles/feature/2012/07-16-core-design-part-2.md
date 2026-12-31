@@ -2,7 +2,6 @@
 id: dyz6pjx8
 kind: article
 lang: en
-path: /en/articles/feature/2012/07-16-core-design-part-2
 title: Core Design, Part 2
 published: '2012-07-16'
 column_slug: feature

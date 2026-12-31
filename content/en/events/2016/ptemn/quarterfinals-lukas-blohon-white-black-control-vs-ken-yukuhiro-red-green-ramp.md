@@ -2,7 +2,6 @@
 id: p1a9etfp
 kind: event
 lang: en
-path: /en/events/2016/ptemn/quarterfinals-lukas-blohon-white-black-control-vs-ken-yukuhiro-red-green-ramp
 title: 'Quarterfinals: Lukas Blohon (White-Black Control) vs. Ken Yukuhiro (Red-Green
   Ramp)'
 published: '2016-08-07'

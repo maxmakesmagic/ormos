@@ -2,7 +2,6 @@
 id: s7y536tv
 kind: event
 lang: en
-path: /en/events/2015/gppar15/day-2-standard-metagame-breakdown
 title: Day 2 Standard Metagame Breakdown
 published: '2015-05-10'
 column_slug: null

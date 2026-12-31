@@ -2,7 +2,6 @@
 id: 9ph3kvss
 kind: event
 lang: tgl
-path: /tgl/events/2002/bigcup02/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

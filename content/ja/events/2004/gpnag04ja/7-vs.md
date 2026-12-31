@@ -2,7 +2,6 @@
 id: agzj6z19
 kind: event
 lang: ja
-path: /ja/events/2004/gpnag04ja/7-vs
 title: 'ラウンド 7: 射場本 正巳 vs. 岡本 弘毅'
 published: null
 column_slug: null

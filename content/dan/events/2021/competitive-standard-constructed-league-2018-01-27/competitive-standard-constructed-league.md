@@ -2,7 +2,6 @@
 id: taxyq5r5
 kind: event
 lang: dan
-path: /dan/events/2021/competitive-standard-constructed-league-2018-01-27/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2018-01-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fv5hgfc3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-17-world-magic-cup-2012feature-its-a-whole-new-tournament
 title: 'World Magic Cup 2012Feature: It''s a Whole New Tournament'
 published: '2012-08-17'
 column_slug: event-coverage

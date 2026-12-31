@@ -2,7 +2,6 @@
 id: t8aj21pq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/08-03-pro-tour-magic-origins-winning-decklist
 title: Pro Tour Magic Origins Winning Decklist
 published: '2015-08-03'
 column_slug: daily-deck

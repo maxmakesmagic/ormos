@@ -2,7 +2,6 @@
 id: qbc3wn2z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-final-patrick-sullivan-vs-charles-gindy
 title: 'Final: Patrick Sullivan vs. Charles Gindy'
 published: '2004-04-18'
 column_slug: event-coverage

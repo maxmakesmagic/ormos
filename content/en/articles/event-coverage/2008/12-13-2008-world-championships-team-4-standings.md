@@ -2,7 +2,6 @@
 id: v6582x78
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-2008-world-championships-team-4-standings
 title: '2008 World Championships: Team 4 Standings'
 published: '2008-12-13'
 column_slug: event-coverage

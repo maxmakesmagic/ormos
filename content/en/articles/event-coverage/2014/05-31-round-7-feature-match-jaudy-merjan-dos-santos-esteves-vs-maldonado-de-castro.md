@@ -2,7 +2,6 @@
 id: x9td93s7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-31-round-7-feature-match-jaudy-merjan-dos-santos-esteves-vs-maldonado-de-castro
 title: Round 7 Feature Match – Jaudy/Merjan/dos Santos Esteves vs. Maldonado/ de Castro/Bejgel
 published: '2014-05-31'
 column_slug: event-coverage

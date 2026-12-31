@@ -2,7 +2,6 @@
 id: bn876zqa
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/results-round-4
 title: Results Round 4
 published: '2008-11-21'
 column_slug: null

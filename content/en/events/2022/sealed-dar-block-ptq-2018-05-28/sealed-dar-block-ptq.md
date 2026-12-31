@@ -2,7 +2,6 @@
 id: v0f93thx
 kind: event
 lang: en
-path: /en/events/2022/sealed-dar-block-ptq-2018-05-28/sealed-dar-block-ptq
 title: Sealed DAR Block PTQ
 published: '2018-05-28'
 column_slug: null

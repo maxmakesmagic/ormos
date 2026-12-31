@@ -2,7 +2,6 @@
 id: 2fcfkb0n
 kind: event
 lang: en
-path: /en/events/2015/gpmex15/draft-1-marcelino-freeman
 title: Draft 1 – Marcelino Freeman
 published: '2015-02-01'
 column_slug: null

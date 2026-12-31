@@ -2,7 +2,6 @@
 id: 2s1x2gnk
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-08-05'
 column_slug: null

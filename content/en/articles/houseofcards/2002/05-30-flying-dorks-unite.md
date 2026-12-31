@@ -2,7 +2,6 @@
 id: r4m2gy7f
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/05-30-flying-dorks-unite
 title: Flying Dorks Unite!
 published: '2002-05-30'
 column_slug: houseofcards

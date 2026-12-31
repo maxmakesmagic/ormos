@@ -2,7 +2,6 @@
 id: tqaknnk9
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-17-sleeves-then-and-now
 title: 'Sleeves: Then and Now'
 published: '2004-03-17'
 column_slug: feature

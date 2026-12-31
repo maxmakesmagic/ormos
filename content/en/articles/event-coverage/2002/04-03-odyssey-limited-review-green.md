@@ -2,7 +2,6 @@
 id: y520zkr1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-03-odyssey-limited-review-green
 title: 'Odyssey Limited Review: Green'
 published: '2002-04-03'
 column_slug: event-coverage

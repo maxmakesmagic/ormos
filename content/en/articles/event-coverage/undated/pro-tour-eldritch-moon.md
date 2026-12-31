@@ -2,7 +2,6 @@
 id: 5j3ajn82
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-eldritch-moon
 title: PRO TOUR ELDRITCH MOON
 published: null
 column_slug: event-coverage

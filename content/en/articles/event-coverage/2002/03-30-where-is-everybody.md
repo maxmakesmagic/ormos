@@ -2,7 +2,6 @@
 id: f39rhar5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-30-where-is-everybody
 title: Where Is Everybody?
 published: '2002-03-30'
 column_slug: event-coverage

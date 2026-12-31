@@ -2,7 +2,6 @@
 id: krc1hach
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-15-grand-prix-houston-round-5-standings
 title: Grand Prix Houston Round 5 Standings
 published: '2013-06-15'
 column_slug: event-coverage

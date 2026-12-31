@@ -2,7 +2,6 @@
 id: dcxmhbzj
 kind: article
 lang: en
-path: /en/articles/arcana/2004/01-20-the-thran-symbol-2
 title: The Thran symbol
 published: '2004-01-20'
 column_slug: arcana

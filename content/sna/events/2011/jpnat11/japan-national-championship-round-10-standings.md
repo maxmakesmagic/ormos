@@ -2,7 +2,6 @@
 id: 1sh8krc2
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-10-standings
 title: Japan National Championship Round 10 Standings
 published: '2011-07-16'
 column_slug: null

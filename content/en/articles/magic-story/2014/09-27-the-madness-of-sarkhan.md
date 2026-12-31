@@ -2,7 +2,6 @@
 id: 2ykfp82w
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/09-27-the-madness-of-sarkhan
 title: The Madness of Sarkhan
 published: '2014-09-27'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: b9x2extt
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-4-standings
 title: Round 4 Standings
 published: '2018-06-29'
 column_slug: null

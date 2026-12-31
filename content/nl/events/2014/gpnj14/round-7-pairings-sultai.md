@@ -2,7 +2,6 @@
 id: vcw7wvmv
 kind: event
 lang: nl
-path: /nl/events/2014/gpnj14/round-7-pairings-sultai
 title: ROUND 7 PAIRINGS - SULTAI
 published: '2014-11-16'
 column_slug: null

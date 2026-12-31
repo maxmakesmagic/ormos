@@ -2,7 +2,6 @@
 id: z9gs1e10
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/08-02-wafo-control
 title: Wafo Control
 published: '2010-08-02'
 column_slug: daily-deck

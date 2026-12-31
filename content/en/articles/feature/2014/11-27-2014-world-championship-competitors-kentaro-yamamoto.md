@@ -2,7 +2,6 @@
 id: e3z1dqxz
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-27-2014-world-championship-competitors-kentaro-yamamoto
 title: '2014 World Championship Competitors: Kentaro Yamamoto'
 published: '2014-11-27'
 column_slug: feature

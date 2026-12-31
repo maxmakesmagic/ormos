@@ -2,7 +2,6 @@
 id: k87ejqyk
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/05-06-a-vision-of-compleation
 title: A Vision of Compleation
 published: '2011-05-06'
 column_slug: latestdevelopments

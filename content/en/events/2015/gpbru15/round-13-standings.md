@@ -2,7 +2,6 @@
 id: 8wne9pzw
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-11-15'
 column_slug: null

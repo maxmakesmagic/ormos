@@ -2,7 +2,6 @@
 id: 8sm1mqnt
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-1-results
 title: ROUND 1 RESULTS
 published: '2014-12-13'
 column_slug: null

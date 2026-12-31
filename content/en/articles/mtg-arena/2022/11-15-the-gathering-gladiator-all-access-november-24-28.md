@@ -2,7 +2,6 @@
 id: y0rct5c4
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/11-15-the-gathering-gladiator-all-access-november-24-28
 title: 'The Gathering: Gladiator All Access November 24-28'
 published: '2022-11-15'
 column_slug: mtg-arena

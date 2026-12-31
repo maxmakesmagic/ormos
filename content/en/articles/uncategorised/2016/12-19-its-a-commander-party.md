@@ -2,7 +2,6 @@
 id: w979p6s9
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/12-19-its-a-commander-party
 title: It's a Commander Party!
 published: '2016-12-19'
 column_slug: uncategorised

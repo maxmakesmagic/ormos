@@ -2,7 +2,6 @@
 id: aps7kjw4
 kind: event
 lang: en
-path: /en/events/2012/gpcha12/grand-prix-charleston-round-15-standings
 title: Grand Prix Charleston Round 15 Standings
 published: '2012-11-18'
 column_slug: null

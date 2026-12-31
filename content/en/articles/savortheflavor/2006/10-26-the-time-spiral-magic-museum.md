@@ -2,7 +2,6 @@
 id: yfqzpm3y
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/10-26-the-time-spiral-magic-museum
 title: The Time Spiral Magic Museum
 published: '2006-10-26'
 column_slug: savortheflavor

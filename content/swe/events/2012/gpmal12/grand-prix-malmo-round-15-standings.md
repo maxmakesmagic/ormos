@@ -2,7 +2,6 @@
 id: cjnpe90h
 kind: event
 lang: swe
-path: /swe/events/2012/gpmal12/grand-prix-malmo-round-15-standings
 title: Grand Prix Malmo Round 15 Standings
 published: '2012-05-20'
 column_slug: null

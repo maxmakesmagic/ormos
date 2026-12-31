@@ -2,7 +2,6 @@
 id: pg9mzzz4
 kind: event
 lang: de
-path: /de/events/2007/usnat07/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

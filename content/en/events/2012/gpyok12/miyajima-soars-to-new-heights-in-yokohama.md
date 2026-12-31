@@ -2,7 +2,6 @@
 id: artgg0ya
 kind: event
 lang: en
-path: /en/events/2012/gpyok12/miyajima-soars-to-new-heights-in-yokohama
 title: Miyajima Soars to New Heights in Yokohama
 published: '2012-06-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xcvdmsx4
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-26-twenty-knights
 title: Twenty Knights
 published: '2008-11-26'
 column_slug: feature

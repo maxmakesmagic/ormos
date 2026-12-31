@@ -2,7 +2,6 @@
 id: e326ww5f
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-28-walking-the-planes-episode-28-metamorphoses
 title: 'Walking the Planes Episode #28: Metamorphoses'
 published: '2014-10-28'
 column_slug: feature

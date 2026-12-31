@@ -2,7 +2,6 @@
 id: ndp91y0z
 kind: event
 lang: it
-path: /it/events/2003/euro03/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

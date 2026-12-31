@@ -2,7 +2,6 @@
 id: k3h3xx4h
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-03-theros-promos
 title: Theros Promos
 published: '2013-09-03'
 column_slug: feature

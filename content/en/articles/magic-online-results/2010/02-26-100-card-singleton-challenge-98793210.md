@@ -2,7 +2,6 @@
 id: tcmd88sh
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-26-100-card-singleton-challenge-98793210
 title: '100 Card Singleton Challenge #98793210'
 published: '2010-02-26'
 column_slug: magic-online-results

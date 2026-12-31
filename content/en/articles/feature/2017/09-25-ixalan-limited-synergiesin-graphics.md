@@ -2,7 +2,6 @@
 id: qyv0w4vh
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-25-ixalan-limited-synergiesin-graphics
 title: Ixalan Limited Synergies—In Graphics
 published: '2017-09-25'
 column_slug: feature

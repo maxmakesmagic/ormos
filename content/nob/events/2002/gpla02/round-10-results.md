@@ -2,7 +2,6 @@
 id: 287kageb
 kind: event
 lang: nob
-path: /nob/events/2002/gpla02/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

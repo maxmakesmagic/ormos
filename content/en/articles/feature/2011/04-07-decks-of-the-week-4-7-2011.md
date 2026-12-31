@@ -2,7 +2,6 @@
 id: hcq97t0a
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-07-decks-of-the-week-4-7-2011
 title: 'Decks of the Week: 4/7/2011'
 published: '2011-04-07'
 column_slug: feature

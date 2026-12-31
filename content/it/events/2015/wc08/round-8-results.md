@@ -2,7 +2,6 @@
 id: h1kkemqp
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-8-results
 title: ROUND 8 RESULTS
 published: '2008-12-12'
 column_slug: null

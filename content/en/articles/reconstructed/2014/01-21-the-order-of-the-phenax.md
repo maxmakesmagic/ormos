@@ -2,7 +2,6 @@
 id: 9phs2r1v
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/01-21-the-order-of-the-phenax
 title: The Order of the Phenax
 published: '2014-01-21'
 column_slug: reconstructed

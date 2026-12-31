@@ -2,7 +2,6 @@
 id: 0mtgbrgs
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/11-08-the-november-8-2016-update
 title: The November 8, 2016 Update
 published: '2016-11-08'
 column_slug: daily-magic-update

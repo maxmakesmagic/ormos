@@ -2,7 +2,6 @@
 id: pwt0cd58
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-29-changes-starting-with-pro-tour-magic-origins
 title: Changes Starting with Pro Tour Magic Origins
 published: '2015-06-29'
 column_slug: feature

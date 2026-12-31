@@ -2,7 +2,6 @@
 id: q7r61afz
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-09-03'
 column_slug: null

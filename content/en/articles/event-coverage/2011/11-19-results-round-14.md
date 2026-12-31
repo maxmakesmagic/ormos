@@ -2,7 +2,6 @@
 id: naf2zb3p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-results-round-14
 title: Results Round 14
 published: '2011-11-19'
 column_slug: event-coverage

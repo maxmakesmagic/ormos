@@ -2,7 +2,6 @@
 id: 1e8zcggh
 kind: article
 lang: en
-path: /en/articles/magic-story/2012/11-05-the-seven-bells-part-1
 title: The Seven Bells, Part 1
 published: '2012-11-05'
 column_slug: magic-story

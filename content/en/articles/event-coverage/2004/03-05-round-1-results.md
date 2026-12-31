@@ -2,7 +2,6 @@
 id: 453ck87k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-05-round-1-results
 title: Round 1 Results
 published: '2004-03-05'
 column_slug: event-coverage

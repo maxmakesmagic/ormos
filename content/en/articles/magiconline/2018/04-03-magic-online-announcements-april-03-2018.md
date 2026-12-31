@@ -2,7 +2,6 @@
 id: dn6t3xt5
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/04-03-magic-online-announcements-april-03-2018
 title: Magic Online Announcements, April 03, 2018
 published: '2018-04-03'
 column_slug: magiconline

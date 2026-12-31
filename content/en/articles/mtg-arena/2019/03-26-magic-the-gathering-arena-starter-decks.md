@@ -2,7 +2,6 @@
 id: pjtpjsc4
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/03-26-magic-the-gathering-arena-starter-decks
 title: 'Magic: The Gathering Arena Starter Decks'
 published: '2019-03-26'
 column_slug: mtg-arena

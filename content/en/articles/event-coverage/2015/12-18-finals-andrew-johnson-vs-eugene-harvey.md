@@ -2,7 +2,6 @@
 id: mjpznsjr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-finals-andrew-johnson-vs-eugene-harvey
 title: 'Finals: Andrew Johnson vs. Eugene Harvey'
 published: '2015-12-18'
 column_slug: event-coverage

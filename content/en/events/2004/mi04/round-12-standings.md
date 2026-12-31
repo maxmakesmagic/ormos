@@ -2,7 +2,6 @@
 id: wq7napf2
 kind: event
 lang: en
-path: /en/events/2004/mi04/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

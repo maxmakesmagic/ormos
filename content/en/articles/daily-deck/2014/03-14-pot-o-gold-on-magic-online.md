@@ -2,7 +2,6 @@
 id: c7ew1wrq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-14-pot-o-gold-on-magic-online
 title: Pot o' Gold on Magic Online
 published: '2014-03-14'
 column_slug: daily-deck

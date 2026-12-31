@@ -2,7 +2,6 @@
 id: wva5jv4m
 kind: event
 lang: en
-path: /en/events/2013/detroit13/grand-prix-detroit-event-information
 title: Grand Prix Detroit Event Information
 published: null
 column_slug: null

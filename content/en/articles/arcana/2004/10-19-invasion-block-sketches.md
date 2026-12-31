@@ -2,7 +2,6 @@
 id: 19k88b41
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-19-invasion-block-sketches
 title: Invasion Block Sketches
 published: '2004-10-19'
 column_slug: arcana

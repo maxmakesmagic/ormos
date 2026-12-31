@@ -2,7 +2,6 @@
 id: v17rgzdc
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/01-14-the-blight-we-were-born-for
 title: The Blight We Were Born For
 published: '2016-01-14'
 column_slug: magic-story

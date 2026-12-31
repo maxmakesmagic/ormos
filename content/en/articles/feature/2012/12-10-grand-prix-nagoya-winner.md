@@ -2,7 +2,6 @@
 id: 5fy25qkn
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-10-grand-prix-nagoya-winner
 title: Grand Prix Nagoya Winner
 published: '2012-12-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: m1sfg5py
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/06-06-twenty-years-twenty-lessonspart-2
 title: Twenty Years, Twenty Lessons—Part 2
 published: '2016-06-06'
 column_slug: makingmagic

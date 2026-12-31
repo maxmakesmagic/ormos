@@ -2,7 +2,6 @@
 id: gbfy1pzz
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-15-valakut-ramp
 title: Valakut Ramp
 published: '2009-12-15'
 column_slug: feature

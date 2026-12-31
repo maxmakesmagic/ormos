@@ -2,7 +2,6 @@
 id: 1ephv9s4
 kind: event
 lang: en
-path: /en/events/2015/gphou16/4-color-rally-hero-or-villain
 title: '4-Color Rally: Hero or Villain?'
 published: '2016-02-27'
 column_slug: null

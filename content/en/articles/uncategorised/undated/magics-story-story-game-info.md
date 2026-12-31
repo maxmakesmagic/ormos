@@ -2,7 +2,6 @@
 id: fgkpdk57
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/magics-story-story-game-info
 title: MAGIC'S STORY - STORY - GAME INFO
 published: null
 column_slug: uncategorised

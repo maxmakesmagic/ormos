@@ -2,7 +2,6 @@
 id: 9rd2fykw
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/07-18-the-lost-sixth-color
 title: The Lost Sixth Color?
 published: '2006-07-18'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 37zc2mg3
 kind: article
 lang: en
-path: /en/articles/feature/2006/07-30-three-champions-crowned
 title: Three Champions Crowned
 published: '2006-07-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 5k32y5qs
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-10-feature-the-evolving-coverage-landscape
 title: 'Feature: The Evolving Coverage Landscape'
 published: '2012-05-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3k655pmd
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-extended-deck-lists-f-k
 title: 'Pro Tour–Austin: Extended Deck Lists F-K'
 published: '2009-10-18'
 column_slug: null

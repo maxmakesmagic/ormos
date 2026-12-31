@@ -2,7 +2,6 @@
 id: xbvy5c3b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-paris-2016
 title: GRAND PRIX PARIS 2016
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 54tdntph
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-results-round-13
 title: Results Round 13
 published: '2008-10-18'
 column_slug: event-coverage

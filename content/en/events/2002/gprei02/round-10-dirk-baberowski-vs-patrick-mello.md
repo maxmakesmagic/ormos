@@ -2,7 +2,6 @@
 id: nm65skhq
 kind: event
 lang: en
-path: /en/events/2002/gprei02/round-10-dirk-baberowski-vs-patrick-mello
 title: 'Round 10: Dirk Baberowski vs. Patrick Mello'
 published: null
 column_slug: null

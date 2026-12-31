@@ -2,7 +2,6 @@
 id: fexs6yf0
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2002/10-26-saturday-school-1
 title: 'Saturday School #1'
 published: '2002-10-26'
 column_slug: saturdayschool

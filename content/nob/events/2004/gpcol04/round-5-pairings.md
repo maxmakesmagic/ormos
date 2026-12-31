@@ -2,7 +2,6 @@
 id: b31skq3y
 kind: event
 lang: nob
-path: /nob/events/2004/gpcol04/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

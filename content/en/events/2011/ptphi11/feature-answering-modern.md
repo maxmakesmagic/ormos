@@ -2,7 +2,6 @@
 id: vy6vgfsn
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/feature-answering-modern
 title: 'Feature: Answering Modern'
 published: '2011-09-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xfjjb2s3
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-30-semifinals-11-yuuya-watanabe-vs-alexander-john
 title: 'SEMIFINALS: (11) YUUYA WATANABE VS. ALEXANDER JOHN'
 published: '2014-06-30'
 column_slug: feature

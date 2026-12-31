@@ -2,7 +2,6 @@
 id: qpjpq2vk
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/round-14-a-friendly-rivalry
 title: 'Round 14: A Friendly Rivalry'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6a3mtx19
 kind: event
 lang: nob
-path: /nob/events/2019/gppra19/round-13-standings
 title: Round 13 Standings
 published: '2019-01-09'
 column_slug: null

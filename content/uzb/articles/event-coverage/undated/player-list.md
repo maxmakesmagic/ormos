@@ -2,7 +2,6 @@
 id: bqc5k8kp
 kind: event
 lang: uzb
-path: /uzb/articles/event-coverage/undated/player-list
 title: Player List
 published: null
 column_slug: event-coverage

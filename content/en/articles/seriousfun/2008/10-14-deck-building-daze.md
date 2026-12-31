@@ -2,7 +2,6 @@
 id: 71qd5acb
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/10-14-deck-building-daze
 title: Deck-Building Daze
 published: '2008-10-14'
 column_slug: seriousfun

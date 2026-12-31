@@ -2,7 +2,6 @@
 id: frnzsth6
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpmats05/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

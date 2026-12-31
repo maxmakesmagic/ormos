@@ -2,7 +2,6 @@
 id: jsxq3g7z
 kind: event
 lang: en
-path: /en/events/2015/gplyo15/3-0-decks-from-grand-prix-lyons-first-booster-draft
 title: 3-0 Decks from Grand Prix Lyon's First Booster Draft
 published: '2015-11-01'
 column_slug: null

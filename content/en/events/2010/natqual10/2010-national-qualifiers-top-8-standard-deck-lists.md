@@ -2,7 +2,6 @@
 id: sqdvrbhk
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-top-8-standard-deck-lists
 title: '2010 National Qualifiers: Top 8 Standard Deck Lists'
 published: null
 column_slug: null

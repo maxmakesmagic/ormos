@@ -2,7 +2,6 @@
 id: j0qhtz8b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/04-09-eldrazi-green
 title: Eldrazi Green
 published: '2010-04-09'
 column_slug: daily-deck

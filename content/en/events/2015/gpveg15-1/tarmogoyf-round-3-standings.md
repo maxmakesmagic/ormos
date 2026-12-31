@@ -2,7 +2,6 @@
 id: 3tehk7da
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/tarmogoyf-round-3-standings
 title: TARMOGOYF ROUND 3 STANDINGS
 published: '2015-05-30'
 column_slug: null

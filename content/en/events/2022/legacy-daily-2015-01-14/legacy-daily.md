@@ -2,7 +2,6 @@
 id: et25jx3c
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2015-01-14/legacy-daily
 title: Legacy Daily
 published: '2015-01-14'
 column_slug: null

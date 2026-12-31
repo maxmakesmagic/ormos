@@ -2,7 +2,6 @@
 id: p7hz696y
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-round-8-standings
 title: ROUND 8 STANDINGS
 published: '2013-08-01'
 column_slug: feature

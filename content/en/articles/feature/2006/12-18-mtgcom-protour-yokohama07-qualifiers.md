@@ -2,7 +2,6 @@
 id: vv90znws
 kind: article
 lang: en
-path: /en/articles/feature/2006/12-18-mtgcom-protour-yokohama07-qualifiers
 title: mtgcom_protour_yokohama07-qualifiers
 published: '2006-12-18'
 column_slug: feature

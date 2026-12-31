@@ -2,7 +2,6 @@
 id: e4eb69rc
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-19-walking-the-planes-grand-prix-seatac
 title: 'Walking the Planes: Grand Prix SeaTac'
 published: '2012-03-19'
 column_slug: arcana

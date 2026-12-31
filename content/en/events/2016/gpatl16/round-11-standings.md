@@ -2,7 +2,6 @@
 id: hxbkt16w
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-10-09'
 column_slug: null

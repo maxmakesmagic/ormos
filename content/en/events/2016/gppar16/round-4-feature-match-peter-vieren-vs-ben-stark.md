@@ -2,7 +2,6 @@
 id: h3jkzash
 kind: event
 lang: en
-path: /en/events/2016/gppar16/round-4-feature-match-peter-vieren-vs-ben-stark
 title: 'Round 4 Feature Match: Peter Vieren vs. Ben Stark'
 published: '2016-03-19'
 column_slug: null

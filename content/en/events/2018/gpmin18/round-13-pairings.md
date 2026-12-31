@@ -2,7 +2,6 @@
 id: g7hhjy0z
 kind: event
 lang: en
-path: /en/events/2018/gpmin18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-07-26'
 column_slug: null

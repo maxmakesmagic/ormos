@@ -2,7 +2,6 @@
 id: sgd0hmfe
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/05-01-magic-online-avacyn-restored-prerelease-events
 title: Magic Online Avacyn Restored Prerelease Events
 published: '2012-05-01'
 column_slug: magiconline

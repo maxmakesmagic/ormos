@@ -2,7 +2,6 @@
 id: y6y2bhpp
 kind: event
 lang: en
-path: /en/events/2007/mi07/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

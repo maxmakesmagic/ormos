@@ -2,7 +2,6 @@
 id: mtmkz5g9
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/11-03-seshiro-the-anointed
 title: Seshiro the Anointed
 published: '2004-11-03'
 column_slug: singlecardstrategies

@@ -2,7 +2,6 @@
 id: nfhhdbvp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-michael-gurney-vs-sam-lount
 title: 'Round 12: Michael Gurney vs. Sam Lount'
 published: '2000-01-01'
 column_slug: event-coverage

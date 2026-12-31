@@ -2,7 +2,6 @@
 id: yf0gt4s6
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/01-19-building-on-a-budget-gunner
 title: Building On A Budget - Gunner
 published: '2004-01-19'
 column_slug: buildingonabudget

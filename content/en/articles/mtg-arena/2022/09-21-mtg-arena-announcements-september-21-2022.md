@@ -2,7 +2,6 @@
 id: 1xsnvfa3
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/09-21-mtg-arena-announcements-september-21-2022
 title: MTG Arena Announcements, September 21, 2022
 published: '2022-09-21'
 column_slug: mtg-arena

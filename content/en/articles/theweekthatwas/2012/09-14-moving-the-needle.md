@@ -2,7 +2,6 @@
 id: 8yatj6cv
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/09-14-moving-the-needle
 title: Moving the Needle
 published: '2012-09-14'
 column_slug: theweekthatwas

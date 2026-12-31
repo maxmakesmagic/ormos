@@ -2,7 +2,6 @@
 id: kdy2cxzn
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-1-pairings-by-table-6
 title: Round 1 Pairings (by Table)
 published: null
 column_slug: event-coverage

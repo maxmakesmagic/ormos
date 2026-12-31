@@ -2,7 +2,6 @@
 id: a7mcj5sw
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/pro-tour-avacyn-restored-top-8-profiles
 title: Pro Tour Avacyn Restored Top 8 Profiles
 published: '2012-05-12'
 column_slug: null

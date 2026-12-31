@@ -2,7 +2,6 @@
 id: dmztxeys
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-25-grand-prix-vancouver-2014-round-7-results
 title: Grand Prix Vancouver 2014 Round 7 Results
 published: '2014-01-25'
 column_slug: daily-deck

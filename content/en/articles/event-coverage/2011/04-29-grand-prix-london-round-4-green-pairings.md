@@ -2,7 +2,6 @@
 id: kpjh8ed5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-29-grand-prix-london-round-4-green-pairings
 title: Grand Prix London Round 4 Green Pairings
 published: '2011-04-29'
 column_slug: event-coverage

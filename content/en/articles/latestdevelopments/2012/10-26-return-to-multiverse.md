@@ -2,7 +2,6 @@
 id: 8rrph80e
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/10-26-return-to-multiverse
 title: Return to Multiverse
 published: '2012-10-26'
 column_slug: latestdevelopments

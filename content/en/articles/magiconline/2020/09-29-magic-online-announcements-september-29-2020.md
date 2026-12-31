@@ -2,7 +2,6 @@
 id: 2y5t903m
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/09-29-magic-online-announcements-september-29-2020
 title: Magic Online Announcements, September 29, 2020
 published: '2020-09-29'
 column_slug: magiconline

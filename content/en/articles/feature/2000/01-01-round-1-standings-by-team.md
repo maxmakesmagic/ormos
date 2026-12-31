@@ -2,7 +2,6 @@
 id: 30g52bhf
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-1-standings-by-team
 title: Round 1 Standings (by Team)
 published: '2000-01-01'
 column_slug: feature

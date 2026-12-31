@@ -2,7 +2,6 @@
 id: bs8pyx08
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-16-round-10-pairings
 title: Round 10 Pairings
 published: '2008-08-16'
 column_slug: event-coverage

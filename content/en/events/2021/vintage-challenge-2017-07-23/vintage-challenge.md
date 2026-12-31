@@ -2,7 +2,6 @@
 id: mzatejvn
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2017-07-23/vintage-challenge
 title: Vintage Challenge
 published: '2017-07-23'
 column_slug: null

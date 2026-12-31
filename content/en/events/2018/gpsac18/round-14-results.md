@@ -2,7 +2,6 @@
 id: tyjyq1js
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-14-results
 title: Round 14 Results
 published: '2018-07-18'
 column_slug: null

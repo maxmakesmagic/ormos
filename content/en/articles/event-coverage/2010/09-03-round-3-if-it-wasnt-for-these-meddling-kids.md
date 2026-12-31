@@ -2,7 +2,6 @@
 id: 745zkbs8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-round-3-if-it-wasnt-for-these-meddling-kids
 title: 'Round 3: If It Wasn''t For These Meddling Kids'
 published: '2010-09-03'
 column_slug: event-coverage

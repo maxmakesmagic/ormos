@@ -2,7 +2,6 @@
 id: cddrp0pf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-20-round-10-pairings-2
 title: Round 10 Pairings
 published: '2007-10-20'
 column_slug: event-coverage

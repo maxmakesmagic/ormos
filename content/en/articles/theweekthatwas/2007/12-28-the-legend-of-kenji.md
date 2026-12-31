@@ -2,7 +2,6 @@
 id: 2vskbgp6
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/12-28-the-legend-of-kenji
 title: The Legend of Kenji
 published: '2007-12-28'
 column_slug: theweekthatwas

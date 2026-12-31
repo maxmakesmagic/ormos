@@ -2,7 +2,6 @@
 id: 7kjjxvfq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/09-05-grand-prix-prague-2009-round-4-standings-blue-bracket
 title: 'Grand Prix Prague 2009: Round 4 Standings, Blue Bracket'
 published: '2009-09-05'
 column_slug: event-coverage

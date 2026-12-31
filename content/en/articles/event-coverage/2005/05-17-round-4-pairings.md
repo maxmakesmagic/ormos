@@ -2,7 +2,6 @@
 id: vd6wcvcg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-17-round-4-pairings
 title: Round 4 Pairings
 published: '2005-05-17'
 column_slug: event-coverage

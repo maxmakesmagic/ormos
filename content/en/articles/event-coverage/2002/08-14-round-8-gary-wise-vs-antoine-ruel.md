@@ -2,7 +2,6 @@
 id: yeyb4wws
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-round-8-gary-wise-vs-antoine-ruel
 title: 'Round 8: Gary Wise vs. Antoine Ruel'
 published: '2002-08-14'
 column_slug: event-coverage

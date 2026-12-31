@@ -2,7 +2,6 @@
 id: 8zhncqj8
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/04-12-two-is-better-than-one
 title: Two is Better Than One
 published: '2013-04-12'
 column_slug: theweekthatwas

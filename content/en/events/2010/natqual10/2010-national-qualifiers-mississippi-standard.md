@@ -2,7 +2,6 @@
 id: r1b49p7w
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-mississippi-standard
 title: '2010 National Qualifiers: Mississippi, Standard'
 published: null
 column_slug: null

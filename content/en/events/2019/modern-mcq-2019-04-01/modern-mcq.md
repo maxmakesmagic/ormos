@@ -2,7 +2,6 @@
 id: 2nt17tba
 kind: event
 lang: en
-path: /en/events/2019/modern-mcq-2019-04-01/modern-mcq
 title: Modern MCQ
 published: '2019-04-01'
 column_slug: null

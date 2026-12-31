@@ -2,7 +2,6 @@
 id: ntkyqwjw
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/12-11-arena-open-khans-of-tarkir-december-1617
 title: 'Arena Open: Khans of Tarkir December 16–17'
 published: '2023-12-11'
 column_slug: mtg-arena

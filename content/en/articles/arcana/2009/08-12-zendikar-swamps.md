@@ -2,7 +2,6 @@
 id: 9sc7fx87
 kind: article
 lang: en
-path: /en/articles/arcana/2009/08-12-zendikar-swamps
 title: Zendikar Swamps
 published: '2009-08-12'
 column_slug: arcana

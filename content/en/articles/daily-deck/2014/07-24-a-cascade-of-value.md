@@ -2,7 +2,6 @@
 id: 8fw4sbjh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/07-24-a-cascade-of-value
 title: A Cascade of Value
 published: '2014-07-24'
 column_slug: daily-deck

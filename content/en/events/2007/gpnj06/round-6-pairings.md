@@ -2,7 +2,6 @@
 id: ztx1c0wz
 kind: event
 lang: en
-path: /en/events/2007/gpnj06/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

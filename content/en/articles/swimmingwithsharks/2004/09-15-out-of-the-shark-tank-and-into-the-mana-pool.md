@@ -2,7 +2,6 @@
 id: 84e72cgc
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/09-15-out-of-the-shark-tank-and-into-the-mana-pool
 title: Out of the Shark Tank and Into the Mana Pool
 published: '2004-09-15'
 column_slug: swimmingwithsharks

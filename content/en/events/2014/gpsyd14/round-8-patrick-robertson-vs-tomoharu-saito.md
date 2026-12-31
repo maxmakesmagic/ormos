@@ -2,7 +2,6 @@
 id: 7jvr1e5v
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/round-8-patrick-robertson-vs-tomoharu-saito
 title: 'ROUND 8: PATRICK ROBERTSON VS. TOMOHARU SAITO'
 published: '2014-08-23'
 column_slug: null

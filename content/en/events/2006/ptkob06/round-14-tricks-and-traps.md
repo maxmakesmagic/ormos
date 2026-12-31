@@ -2,7 +2,6 @@
 id: k10bp670
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/round-14-tricks-and-traps
 title: 'Round 14: Tricks and Traps'
 published: null
 column_slug: null

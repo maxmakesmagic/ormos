@@ -2,7 +2,6 @@
 id: 131r1w7m
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/07-22-round-2-pairings
 title: Round 2 Pairings
 published: '2005-07-22'
 column_slug: event-coverage

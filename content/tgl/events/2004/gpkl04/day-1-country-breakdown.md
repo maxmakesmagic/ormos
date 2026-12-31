@@ -2,7 +2,6 @@
 id: r9n1km7e
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpkl04/day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: null
 column_slug: null

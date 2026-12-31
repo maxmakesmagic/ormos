@@ -2,7 +2,6 @@
 id: 17ajc5z3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-17-justin-gary-vs-john-ormerod
 title: 'Round 17: Justin Gary vs. John Ormerod'
 published: '2000-01-01'
 column_slug: event-coverage

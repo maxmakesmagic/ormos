@@ -2,7 +2,6 @@
 id: 0h4jhjfb
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2004/08-14-round-9-pairings
 title: Round 9 Pairings
 published: '2004-08-14'
 column_slug: event-coverage

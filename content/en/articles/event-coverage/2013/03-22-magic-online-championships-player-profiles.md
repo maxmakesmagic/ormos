@@ -2,7 +2,6 @@
 id: 1skqfb5j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-22-magic-online-championships-player-profiles
 title: Magic Online Championships Player Profiles
 published: '2013-03-22'
 column_slug: event-coverage

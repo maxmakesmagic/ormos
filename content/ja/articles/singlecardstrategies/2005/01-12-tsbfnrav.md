@@ -2,7 +2,6 @@
 id: tsbfnrav
 kind: article
 lang: ja
-path: /ja/articles/singlecardstrategies/2005/01-12-tsbfnrav
 title: 《梅澤俊郎》
 published: '2005-01-12'
 column_slug: singlecardstrategies

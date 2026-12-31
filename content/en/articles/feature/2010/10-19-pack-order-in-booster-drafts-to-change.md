@@ -2,7 +2,6 @@
 id: 2jbmj95f
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-19-pack-order-in-booster-drafts-to-change
 title: Pack Order in Booster Drafts to Change
 published: '2010-10-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: bedjbcdh
 kind: article
 lang: en
-path: /en/articles/arcana/2003/10-24-wallpaper-of-the-week-sliver-queen
 title: 'Wallpaper of the Week: Sliver Queen'
 published: '2003-10-24'
 column_slug: arcana

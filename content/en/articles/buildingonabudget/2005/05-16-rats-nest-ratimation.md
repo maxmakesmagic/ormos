@@ -2,7 +2,6 @@
 id: 95bk2152
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/05-16-rats-nest-ratimation
 title: 'Rat''s Nest: Ratimation'
 published: '2005-05-16'
 column_slug: buildingonabudget

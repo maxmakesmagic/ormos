@@ -2,7 +2,6 @@
 id: dm798etd
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/12-14-like-a-bridge-over-tribal-waters
 title: Like a Bridge over Tribal Waters
 published: '2007-12-14'
 column_slug: latestdevelopments

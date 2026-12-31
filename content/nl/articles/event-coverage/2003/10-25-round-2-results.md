@@ -2,7 +2,6 @@
 id: 2stffcvp
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/10-25-round-2-results
 title: Round 2 Results
 published: '2003-10-25'
 column_slug: event-coverage

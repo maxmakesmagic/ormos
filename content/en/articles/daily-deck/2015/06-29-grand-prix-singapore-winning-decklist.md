@@ -2,7 +2,6 @@
 id: fxxq73dm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-29-grand-prix-singapore-winning-decklist
 title: Grand Prix Singapore Winning Decklist
 published: '2015-06-29'
 column_slug: daily-deck

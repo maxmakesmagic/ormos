@@ -2,7 +2,6 @@
 id: xnfvgc0s
 kind: event
 lang: fr
-path: /fr/events/2015/gpqc15/round-2-results
 title: Round 2 Results
 published: '2015-10-24'
 column_slug: null

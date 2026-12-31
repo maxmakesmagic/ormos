@@ -2,7 +2,6 @@
 id: jrbx286q
 kind: event
 lang: de
-path: /de/events/2013/gpoak13/grand-prix-oakland-round-5-results
 title: Grand Prix Oakland Round 5 Results
 published: '2013-08-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: c4x0hbxd
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/7-eugene-harvey-vs-victor-van-den-broek
 title: 'ラウンド 7: Eugene Harvey vs. Victor van den Broek'
 published: null
 column_slug: null

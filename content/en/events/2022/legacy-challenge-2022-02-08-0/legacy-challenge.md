@@ -2,7 +2,6 @@
 id: 5v3p612g
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2022-02-08-0/legacy-challenge
 title: Legacy Challenge
 published: '2022-02-08'
 column_slug: null

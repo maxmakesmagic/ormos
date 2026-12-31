@@ -2,7 +2,6 @@
 id: 8qep5x9n
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/8qep5x9n
 title: 无名倒错
 published: null
 column_slug: uncategorised

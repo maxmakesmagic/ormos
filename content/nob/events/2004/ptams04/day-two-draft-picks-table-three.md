@@ -2,7 +2,6 @@
 id: 7vg93d9k
 kind: event
 lang: nob
-path: /nob/events/2004/ptams04/day-two-draft-picks-table-three
 title: Day Two - Draft Picks - Table Three
 published: null
 column_slug: null

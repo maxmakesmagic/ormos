@@ -2,7 +2,6 @@
 id: nmwvxxjf
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/10-10-tradewind-riders
 title: Tradewind Riders
 published: '2014-10-10'
 column_slug: theweekthatwas

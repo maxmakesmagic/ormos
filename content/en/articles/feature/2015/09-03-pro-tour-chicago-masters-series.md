@@ -2,7 +2,6 @@
 id: n8em1kwq
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-03-pro-tour-chicago-masters-series
 title: Pro Tour - Chicago Masters Series
 published: '2015-09-03'
 column_slug: feature

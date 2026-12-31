@@ -2,7 +2,6 @@
 id: tp23mavv
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-12-standings
 title: Round 12 Standings
 published: '2018-02-14'
 column_slug: null

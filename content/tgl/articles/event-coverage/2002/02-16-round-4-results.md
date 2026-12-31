@@ -2,7 +2,6 @@
 id: hsh4e8gq
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/02-16-round-4-results
 title: Round 4 Results
 published: '2002-02-16'
 column_slug: event-coverage

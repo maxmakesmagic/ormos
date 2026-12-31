@@ -2,7 +2,6 @@
 id: 46m2r5je
 kind: event
 lang: en
-path: /en/events/2003/kobe04/pro-tour-kobe-artist-ron-spencer
 title: 'Pro Tour Kobe Artist: Ron Spencer'
 published: null
 column_slug: null

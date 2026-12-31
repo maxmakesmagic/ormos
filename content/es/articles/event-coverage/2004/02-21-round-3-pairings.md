@@ -2,7 +2,6 @@
 id: 339be0as
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/02-21-round-3-pairings
 title: Round 3 Pairings
 published: '2004-02-21'
 column_slug: event-coverage

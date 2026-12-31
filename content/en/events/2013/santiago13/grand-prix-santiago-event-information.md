@@ -2,7 +2,6 @@
 id: rst5vcmh
 kind: event
 lang: en
-path: /en/events/2013/santiago13/grand-prix-santiago-event-information
 title: Grand Prix Santiago Event Information
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xc3p6rzp
 kind: event
 lang: en
-path: /en/events/2002/gpant02/round-9-jan-doise-vs-jelger-wiegersma
 title: 'Round 9: Jan Doise vs. Jelger Wiegersma'
 published: null
 column_slug: null

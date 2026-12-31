@@ -2,7 +2,6 @@
 id: aeja44cv
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/09-24-sorins-revelation
 title: Sorin's Revelation
 published: '2014-09-24'
 column_slug: magic-story

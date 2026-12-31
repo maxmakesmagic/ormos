@@ -2,7 +2,6 @@
 id: ec6f5360
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/03-05-an-enchanted-world
 title: An Enchanted World
 published: '2002-03-05'
 column_slug: seriousfun

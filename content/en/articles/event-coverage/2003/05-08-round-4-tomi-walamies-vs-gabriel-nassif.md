@@ -2,7 +2,6 @@
 id: 4cys2rww
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-round-4-tomi-walamies-vs-gabriel-nassif
 title: 'Round 4: Tomi Walamies vs. Gabriel Nassif'
 published: '2003-05-08'
 column_slug: event-coverage

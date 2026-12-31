@@ -2,7 +2,6 @@
 id: rbev5w7z
 kind: event
 lang: en
-path: /en/events/2014/warsaw14/grand-prix-warsaw-event-information
 title: Grand Prix Warsaw Event Information
 published: null
 column_slug: null

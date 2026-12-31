@@ -2,7 +2,6 @@
 id: 4cv8ah5q
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/02-27-shadows-over-innistrad-rptq-decklists-westmont
 title: Shadows over Innistrad RPTQ Decklists Westmont
 published: '2016-02-27'
 column_slug: rptq-top-8-decklists

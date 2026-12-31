@@ -2,7 +2,6 @@
 id: rkv9e760
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/01-20-lets-talk-about-stops-pt-ii
 title: Let's Talk About Stops, Pt. II
 published: '2003-01-20'
 column_slug: magiconline

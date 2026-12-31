@@ -2,7 +2,6 @@
 id: rwqp112e
 kind: event
 lang: nob
-path: /nob/events/2014/gpbal15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2014-12-13'
 column_slug: null

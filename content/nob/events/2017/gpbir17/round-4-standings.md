@@ -2,7 +2,6 @@
 id: anrfst41
 kind: event
 lang: nob
-path: /nob/events/2017/gpbir17/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-08-12'
 column_slug: null

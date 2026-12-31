@@ -2,7 +2,6 @@
 id: c7cxe8r9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/09-23-berkowitz-and-the-beast
 title: Berkowitz and the Beast
 published: '2008-09-23'
 column_slug: daily-deck

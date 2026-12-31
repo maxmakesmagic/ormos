@@ -2,7 +2,6 @@
 id: zaha6vgj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-yann-hamon-vs-olivier-ruel-english
 title: Round 6 - Yann Hamon vs. Olivier Ruel (English)
 published: '2000-01-01'
 column_slug: event-coverage

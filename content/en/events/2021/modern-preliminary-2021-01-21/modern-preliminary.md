@@ -2,7 +2,6 @@
 id: r54yvxs6
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2021-01-21/modern-preliminary
 title: Modern Preliminary
 published: '2021-01-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wf1vq5bn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-02-in-the-black
 title: In the Black
 published: '2004-02-02'
 column_slug: makingmagic

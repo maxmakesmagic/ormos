@@ -2,7 +2,6 @@
 id: 1jwv32my
 kind: event
 lang: en
-path: /en/events/2020/gpokc17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-12-09'
 column_slug: null

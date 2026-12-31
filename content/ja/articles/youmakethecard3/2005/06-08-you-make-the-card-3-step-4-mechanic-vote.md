@@ -2,7 +2,6 @@
 id: mrbfx1zq
 kind: article
 lang: ja
-path: /ja/articles/youmakethecard3/2005/06-08-you-make-the-card-3-step-4-mechanic-vote
 title: 第３回「カードを作るのは君だ！」ステップ４：メカニズム投票
 published: '2005-06-08'
 column_slug: youmakethecard3

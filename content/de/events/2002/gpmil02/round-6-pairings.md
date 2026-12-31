@@ -2,7 +2,6 @@
 id: xq1r8bp7
 kind: event
 lang: de
-path: /de/events/2002/gpmil02/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

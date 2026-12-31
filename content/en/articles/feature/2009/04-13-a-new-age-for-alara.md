@@ -2,7 +2,6 @@
 id: qg83pnm6
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-13-a-new-age-for-alara
 title: A New Age for Alara
 published: '2009-04-13'
 column_slug: feature

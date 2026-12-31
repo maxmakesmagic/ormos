@@ -2,7 +2,6 @@
 id: njvb176k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-11-day-one-introduction
 title: Day One Introduction
 published: '2004-06-11'
 column_slug: event-coverage

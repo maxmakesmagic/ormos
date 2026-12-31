@@ -2,7 +2,6 @@
 id: e9vt4qgz
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2004/11-19-kazuki-claims-yokohama
 title: Kazuki Claims Yokohama!
 published: '2004-11-19'
 column_slug: event-coverage

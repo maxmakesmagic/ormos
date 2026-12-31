@@ -2,7 +2,6 @@
 id: pzj330y6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-round-14-the-madness-of-tog
 title: 'Round 14: The Madness of ‘Tog'
 published: '2005-10-29'
 column_slug: event-coverage

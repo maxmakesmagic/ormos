@@ -2,7 +2,6 @@
 id: nhasxhj2
 kind: event
 lang: en
-path: /en/events/2016/gptor16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-05-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 15376tnx
 kind: event
 lang: it
-path: /it/events/2002/gpla02/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

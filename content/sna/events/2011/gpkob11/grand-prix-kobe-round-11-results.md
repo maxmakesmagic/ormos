@@ -2,7 +2,6 @@
 id: 328rr696
 kind: event
 lang: sna
-path: /sna/events/2011/gpkob11/grand-prix-kobe-round-11-results
 title: Grand Prix Kobe Round 11 Results
 published: '2011-04-24'
 column_slug: null

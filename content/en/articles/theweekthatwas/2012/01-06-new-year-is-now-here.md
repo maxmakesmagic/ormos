@@ -2,7 +2,6 @@
 id: 4zkwg2gm
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/01-06-new-year-is-now-here
 title: New Year is Now Here
 published: '2012-01-06'
 column_slug: theweekthatwas

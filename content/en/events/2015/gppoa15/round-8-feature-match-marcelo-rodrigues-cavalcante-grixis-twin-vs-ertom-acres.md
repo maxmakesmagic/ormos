@@ -2,7 +2,6 @@
 id: zmdf6f7w
 kind: event
 lang: en
-path: /en/events/2015/gppoa15/round-8-feature-match-marcelo-rodrigues-cavalcante-grixis-twin-vs-ertom-acres
 title: 'Round 8 Feature Match: Marcelo Rodrigues Cavalcante (Grixis Twin) VS Ertom
   Acres Teixeira (Amulet Bloom)'
 published: '2015-10-31'

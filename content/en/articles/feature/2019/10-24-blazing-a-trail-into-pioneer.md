@@ -2,7 +2,6 @@
 id: bctfc9wb
 kind: article
 lang: en
-path: /en/articles/feature/2019/10-24-blazing-a-trail-into-pioneer
 title: Blazing a Trail into Pioneer
 published: '2019-10-24'
 column_slug: feature

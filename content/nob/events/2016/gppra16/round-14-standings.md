@@ -2,7 +2,6 @@
 id: 9y2d6sj0
 kind: event
 lang: nob
-path: /nob/events/2016/gppra16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-06-12'
 column_slug: null

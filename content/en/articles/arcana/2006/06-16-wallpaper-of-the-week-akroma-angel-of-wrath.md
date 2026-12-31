@@ -2,7 +2,6 @@
 id: 6p2pdrhz
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-16-wallpaper-of-the-week-akroma-angel-of-wrath
 title: 'Wallpaper of the Week: Akroma, Angel of Wrath'
 published: '2006-06-16'
 column_slug: arcana

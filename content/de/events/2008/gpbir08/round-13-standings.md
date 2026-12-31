@@ -2,7 +2,6 @@
 id: 2fy5g0pt
 kind: event
 lang: de
-path: /de/events/2008/gpbir08/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

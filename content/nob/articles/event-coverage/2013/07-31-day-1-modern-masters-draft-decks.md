@@ -2,7 +2,6 @@
 id: pekqb5n7
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/07-31-day-1-modern-masters-draft-decks
 title: Day 1 Modern Masters Draft Decks
 published: '2013-07-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ewn7s8ya
 kind: article
 lang: en
-path: /en/articles/decks/2014/02-26-gruul-siege
 title: GRUUL SIEGE
 published: '2014-02-26'
 column_slug: decks

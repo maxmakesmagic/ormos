@@ -2,7 +2,6 @@
 id: 72mfr7et
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/07-07-a-walk-through-the-cold
 title: A Walk Through the Cold
 published: '2006-07-07'
 column_slug: latestdevelopments

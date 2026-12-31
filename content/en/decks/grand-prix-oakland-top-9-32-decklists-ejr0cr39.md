@@ -2,7 +2,6 @@
 id: ejr0cr39
 kind: deck
 lang: en
-path: /en/decks/grand-prix-oakland-top-9-32-decklists-ejr0cr39
 title: Grand Prix Oakland Top 9-32 Decklists
 published: 2016-01-11
 event_code: null

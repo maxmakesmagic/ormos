@@ -2,7 +2,6 @@
 id: t63wmpbq
 kind: event
 lang: en
-path: /en/events/2004/gpmad04/round-eight-feature-match-2
 title: 'Round Eight Feature Match:'
 published: null
 column_slug: null

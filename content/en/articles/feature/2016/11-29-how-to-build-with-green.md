@@ -2,7 +2,6 @@
 id: 8gyy486k
 kind: article
 lang: en
-path: /en/articles/feature/2016/11-29-how-to-build-with-green
 title: How to Build with Green
 published: '2016-11-29'
 column_slug: feature

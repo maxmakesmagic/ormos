@@ -2,7 +2,6 @@
 id: f82s1s6b
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-8-pairings
 title: Round 8 Pairings
 published: '2019-01-03'
 column_slug: null

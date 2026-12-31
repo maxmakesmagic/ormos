@@ -2,7 +2,6 @@
 id: a3rtdk60
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/10-12-magic-online-commander-format-updates
 title: Magic Online Commander Format Updates
 published: '2011-10-12'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: dxz8hqc6
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/08-13-reminder-about-beta-coupons
 title: Reminder About Beta Coupons
 published: '2002-08-13'
 column_slug: magiconline

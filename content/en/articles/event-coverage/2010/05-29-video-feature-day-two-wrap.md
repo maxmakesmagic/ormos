@@ -2,7 +2,6 @@
 id: 6hzk2c1g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-29-video-feature-day-two-wrap
 title: 'Video Feature: Day Two Wrap'
 published: '2010-05-29'
 column_slug: event-coverage

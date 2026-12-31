@@ -2,7 +2,6 @@
 id: a5v1pm74
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/top-8-player-profiles
 title: 'Top 8: Player Profiles'
 published: '2011-06-11'
 column_slug: null

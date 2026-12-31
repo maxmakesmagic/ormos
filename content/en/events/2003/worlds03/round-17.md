@@ -2,7 +2,6 @@
 id: 7ejxpzz8
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-17
 title: 'Round 17:'
 published: null
 column_slug: null

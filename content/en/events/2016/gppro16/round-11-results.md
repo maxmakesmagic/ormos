@@ -2,7 +2,6 @@
 id: 6yg4ph1m
 kind: event
 lang: en
-path: /en/events/2016/gppro16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-10-23'
 column_slug: null

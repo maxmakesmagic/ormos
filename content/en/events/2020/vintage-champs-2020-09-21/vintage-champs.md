@@ -2,7 +2,6 @@
 id: 82ac018x
 kind: event
 lang: en
-path: /en/events/2020/vintage-champs-2020-09-21/vintage-champs
 title: Vintage Champs
 published: '2020-09-21'
 column_slug: null

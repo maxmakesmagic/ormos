@@ -2,7 +2,6 @@
 id: 8t4an0zf
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-30-fantasy-pro-tour-gatecrash
 title: Fantasy Pro Tour Gatecrash
 published: '2013-01-30'
 column_slug: arcana

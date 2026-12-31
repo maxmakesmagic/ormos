@@ -2,7 +2,6 @@
 id: 58p1svv9
 kind: article
 lang: en
-path: /en/articles/level-one/2014/01-27-strategy
 title: Strategy
 published: '2014-01-27'
 column_slug: level-one

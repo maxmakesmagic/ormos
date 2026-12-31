@@ -2,7 +2,6 @@
 id: 2vf753m5
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/05-10-the-geists-of-christmas-future
 title: The Geists of Christmas Future
 published: '2012-05-10'
 column_slug: top-decks

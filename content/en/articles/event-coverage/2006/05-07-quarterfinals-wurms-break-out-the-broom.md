@@ -2,7 +2,6 @@
 id: q16xvr1x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-07-quarterfinals-wurms-break-out-the-broom
 title: 'Quarterfinals: Wurms Break out the Broom'
 published: '2006-05-07'
 column_slug: event-coverage

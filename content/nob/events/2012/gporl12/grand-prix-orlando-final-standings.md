@@ -2,7 +2,6 @@
 id: nry77ceh
 kind: event
 lang: nob
-path: /nob/events/2012/gporl12/grand-prix-orlando-final-standings
 title: Grand Prix Orlando Final Standings
 published: '2012-01-14'
 column_slug: null

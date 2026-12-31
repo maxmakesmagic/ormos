@@ -2,7 +2,6 @@
 id: jtqvpec5
 kind: event
 lang: en
-path: /en/events/2012/gpmla12/grand-prix-manila-round-11-results
 title: Grand Prix Manila Round 11 Results
 published: '2012-06-17'
 column_slug: null

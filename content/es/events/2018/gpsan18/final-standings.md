@@ -2,7 +2,6 @@
 id: 123b9fht
 kind: event
 lang: es
-path: /es/events/2018/gpsan18/final-standings
 title: Final Standings
 published: '2018-03-12'
 column_slug: null

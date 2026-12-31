@@ -2,7 +2,6 @@
 id: 3b4axjpx
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-03-05'
 column_slug: null

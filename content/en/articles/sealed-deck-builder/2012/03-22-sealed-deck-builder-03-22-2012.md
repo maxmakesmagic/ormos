@@ -2,7 +2,6 @@
 id: aysfwenm
 kind: article
 lang: en
-path: /en/articles/sealed-deck-builder/2012/03-22-sealed-deck-builder-03-22-2012
 title: 'Sealed Deck Builder: 03/22/2012'
 published: '2012-03-22'
 column_slug: sealed-deck-builder

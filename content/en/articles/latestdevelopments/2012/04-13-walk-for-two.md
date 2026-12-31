@@ -2,7 +2,6 @@
 id: zk20ngtt
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/04-13-walk-for-two
 title: Walk For Two
 published: '2012-04-13'
 column_slug: latestdevelopments

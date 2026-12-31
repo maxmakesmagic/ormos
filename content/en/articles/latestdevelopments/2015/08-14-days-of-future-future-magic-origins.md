@@ -2,7 +2,6 @@
 id: q3m7ya8v
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/08-14-days-of-future-future-magic-origins
 title: 'Days of Future Future: Magic Origins'
 published: '2015-08-14'
 column_slug: latestdevelopments

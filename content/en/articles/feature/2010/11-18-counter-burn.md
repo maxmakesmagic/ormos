@@ -2,7 +2,6 @@
 id: y07etj8w
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-18-counter-burn
 title: Counter Burn
 published: '2010-11-18'
 column_slug: feature

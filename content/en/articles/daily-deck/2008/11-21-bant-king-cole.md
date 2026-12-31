@@ -2,7 +2,6 @@
 id: e6ep91wr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/11-21-bant-king-cole
 title: Bant King Cole
 published: '2008-11-21'
 column_slug: daily-deck

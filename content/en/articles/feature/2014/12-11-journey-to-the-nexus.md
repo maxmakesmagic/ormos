@@ -2,7 +2,6 @@
 id: jpmfmqwt
 kind: article
 lang: en
-path: /en/articles/feature/2014/12-11-journey-to-the-nexus
 title: Journey to the Nexus
 published: '2014-12-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: v88a00n7
 kind: event
 lang: en
-path: /en/events/2016/gpgua16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-08-22'
 column_slug: null

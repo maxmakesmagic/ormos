@@ -2,7 +2,6 @@
 id: gyhf3e1s
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-9-results
 title: ROUND 9 RESULTS
 published: '2014-10-11'
 column_slug: null

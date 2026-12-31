@@ -2,7 +2,6 @@
 id: 9y4dybaj
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-14-more-darksteel-big-art
 title: More Darksteel BIG ART
 published: '2004-04-14'
 column_slug: arcana

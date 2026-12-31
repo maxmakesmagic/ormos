@@ -2,7 +2,6 @@
 id: sza938a8
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-13-the-bleed-story
 title: The Bleed Story
 published: '2011-06-13'
 column_slug: feature

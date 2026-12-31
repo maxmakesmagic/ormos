@@ -2,7 +2,6 @@
 id: 7yc12g8s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-20-pro-toursan-diego-round-16-pairings
 title: Pro Tour–San Diego Round 16 Pairings
 published: '2010-02-20'
 column_slug: event-coverage

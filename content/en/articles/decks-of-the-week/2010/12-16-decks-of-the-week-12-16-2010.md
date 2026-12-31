@@ -2,7 +2,6 @@
 id: 3ter3fz9
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2010/12-16-decks-of-the-week-12-16-2010
 title: 'Decks of the Week: 12/16/2010'
 published: '2010-12-16'
 column_slug: decks-of-the-week

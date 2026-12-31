@@ -2,7 +2,6 @@
 id: kvxhdj5c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-magic-the-gathering-invitational-2000round-7-solomon-decks
 title: 'Magic: The Gathering Invitational 2000Round 7 Solomon Decks'
 published: '2015-12-18'
 column_slug: event-coverage

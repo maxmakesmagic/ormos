@@ -2,7 +2,6 @@
 id: jqg49wk6
 kind: event
 lang: en
-path: /en/events/2007/worlds07/video-feature-quarterfinal-recaps
 title: 'Video Feature: Quarterfinal Recaps'
 published: null
 column_slug: null

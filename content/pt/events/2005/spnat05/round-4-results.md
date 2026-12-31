@@ -2,7 +2,6 @@
 id: zfea7cex
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

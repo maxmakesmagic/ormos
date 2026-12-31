@@ -2,7 +2,6 @@
 id: h5mx3y9f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/continental-championship-top-8-lists
 title: Continental Championship Top 8 Lists
 published: null
 column_slug: event-coverage

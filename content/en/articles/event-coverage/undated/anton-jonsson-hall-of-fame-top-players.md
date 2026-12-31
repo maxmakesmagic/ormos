@@ -2,7 +2,6 @@
 id: b8f76q5p
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/anton-jonsson-hall-of-fame-top-players
 title: ANTON JONSSON - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

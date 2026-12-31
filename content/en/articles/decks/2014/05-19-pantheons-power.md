@@ -2,7 +2,6 @@
 id: 72zbq0q7
 kind: article
 lang: en
-path: /en/articles/decks/2014/05-19-pantheons-power
 title: Pantheon's Power
 published: '2014-05-19'
 column_slug: decks

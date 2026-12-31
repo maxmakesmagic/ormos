@@ -2,7 +2,6 @@
 id: 5vwa88c5
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/12-06-round-7-results
 title: Round 7 Results
 published: '2003-12-06'
 column_slug: event-coverage

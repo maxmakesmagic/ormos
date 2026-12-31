@@ -2,7 +2,6 @@
 id: w8e5bpdh
 kind: deck
 lang: en
-path: /en/decks/grand-prix-lilles-9-0-decklists-w8e5bpdh
 title: Grand Prix Lille's 9-0 Decklists
 published: 2015-07-05
 event_code: null

@@ -2,7 +2,6 @@
 id: sf9tyms3
 kind: event
 lang: en
-path: /en/events/2011/chnat11/china-national-championship-day-2-coverage
 title: China National Championship Day 2 Coverage
 published: '2011-07-02'
 column_slug: null

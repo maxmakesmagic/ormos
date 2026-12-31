@@ -2,7 +2,6 @@
 id: fsff7rgv
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-6-vs-2
 title: 'Round 6: 渡辺仁人 vs. 住田政信'
 published: '2000-01-01'
 column_slug: event-coverage

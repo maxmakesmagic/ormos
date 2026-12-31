@@ -2,7 +2,6 @@
 id: vpaezbz8
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/the-professors-field-journal
 title: The Professor's Field Journal
 published: null
 column_slug: null

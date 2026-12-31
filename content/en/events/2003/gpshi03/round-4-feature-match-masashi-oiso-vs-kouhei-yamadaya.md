@@ -2,7 +2,6 @@
 id: jhh1md1z
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/round-4-feature-match-masashi-oiso-vs-kouhei-yamadaya
 title: 'Round 4 Feature Match: Masashi Oiso vs. Kouhei Yamadaya'
 published: null
 column_slug: null

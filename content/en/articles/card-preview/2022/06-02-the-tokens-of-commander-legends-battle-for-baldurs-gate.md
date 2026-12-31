@@ -2,7 +2,6 @@
 id: w15jc96b
 kind: article
 lang: en
-path: /en/articles/card-preview/2022/06-02-the-tokens-of-commander-legends-battle-for-baldurs-gate
 title: 'The Tokens of Commander Legends: Battle for Baldur''s Gate'
 published: '2022-06-02'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: grd45bdy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/11-01-from-vow-on-part-1
 title: From Vow On, Part 1
 published: '2021-11-01'
 column_slug: makingmagic

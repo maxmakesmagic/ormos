@@ -2,7 +2,6 @@
 id: kwj3bea5
 kind: event
 lang: it
-path: /it/events/2006/gptori06/live-coverage-of-2006-grand-prix-torino-32
 title: Live Coverage of 2006 Grand Prix-Torino
 published: null
 column_slug: null

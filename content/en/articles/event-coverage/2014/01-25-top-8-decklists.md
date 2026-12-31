@@ -2,7 +2,6 @@
 id: 8w1sxfmc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-25-top-8-decklists
 title: Top 8 Decklists
 published: '2014-01-25'
 column_slug: event-coverage

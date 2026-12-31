@@ -2,7 +2,6 @@
 id: 9gx4j6sk
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/feature-21
 title: 'Feature: 第2ドラフト1番卓、志村 一郎'
 published: '2005-09-02'
 column_slug: null

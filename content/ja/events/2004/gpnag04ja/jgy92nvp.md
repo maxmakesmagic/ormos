@@ -2,7 +2,6 @@
 id: jgy92nvp
 kind: event
 lang: ja
-path: /ja/events/2004/gpnag04ja/jgy92nvp
 title: スタンダード有力デッキ解説
 published: null
 column_slug: null

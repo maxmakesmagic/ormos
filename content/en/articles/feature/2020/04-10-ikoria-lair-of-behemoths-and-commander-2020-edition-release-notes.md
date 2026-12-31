@@ -2,7 +2,6 @@
 id: smfmf5qh
 kind: article
 lang: en
-path: /en/articles/feature/2020/04-10-ikoria-lair-of-behemoths-and-commander-2020-edition-release-notes
 title: 'Ikoria: Lair of Behemoths and Commander (2020 Edition) Release Notes'
 published: '2020-04-10'
 column_slug: feature

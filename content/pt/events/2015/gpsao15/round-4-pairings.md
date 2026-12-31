@@ -2,7 +2,6 @@
 id: 39zr6gwf
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-05-02'
 column_slug: null

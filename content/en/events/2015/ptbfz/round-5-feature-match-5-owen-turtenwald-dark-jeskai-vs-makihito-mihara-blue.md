@@ -2,7 +2,6 @@
 id: 3wd93n56
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-5-feature-match-5-owen-turtenwald-dark-jeskai-vs-makihito-mihara-blue
 title: 'Round 5 Feature Match: (5) Owen Turtenwald (Dark Jeskai) vs Makihito Mihara
   (Blue Abzan)'
 published: '2015-10-16'

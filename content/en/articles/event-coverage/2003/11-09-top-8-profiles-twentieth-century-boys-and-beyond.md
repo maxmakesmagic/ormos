@@ -2,7 +2,6 @@
 id: sm00pgyc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-09-top-8-profiles-twentieth-century-boys-and-beyond
 title: 'Top 8 Profiles: Twentieth Century Boys and Beyond'
 published: '2003-11-09'
 column_slug: event-coverage

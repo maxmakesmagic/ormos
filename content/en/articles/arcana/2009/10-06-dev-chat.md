@@ -2,7 +2,6 @@
 id: dgtcp7jv
 kind: article
 lang: en
-path: /en/articles/arcana/2009/10-06-dev-chat
 title: Dev Chat!
 published: '2009-10-06'
 column_slug: arcana

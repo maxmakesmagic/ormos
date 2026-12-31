@@ -2,7 +2,6 @@
 id: pq3nw19c
 kind: event
 lang: fr
-path: /fr/events/2015/gpflo15/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-05-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m58f6d00
 kind: event
 lang: en
-path: /en/events/2012/tpc12/player-profile-yuuya-watanabe
 title: 'Player Profile: Yuuya Watanabe'
 published: null
 column_slug: null

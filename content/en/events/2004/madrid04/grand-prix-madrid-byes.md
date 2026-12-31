@@ -2,7 +2,6 @@
 id: fqs857dh
 kind: event
 lang: en
-path: /en/events/2004/madrid04/grand-prix-madrid-byes
 title: Grand Prix Madrid Byes
 published: null
 column_slug: null

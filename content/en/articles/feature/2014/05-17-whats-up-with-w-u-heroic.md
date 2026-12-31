@@ -2,7 +2,6 @@
 id: p7bpb5tj
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-17-whats-up-with-w-u-heroic
 title: WHAT'S UP WITH W/U HEROIC?
 published: '2014-05-17'
 column_slug: feature

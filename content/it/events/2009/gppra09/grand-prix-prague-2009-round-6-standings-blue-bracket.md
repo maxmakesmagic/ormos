@@ -2,7 +2,6 @@
 id: vr65z5qf
 kind: event
 lang: it
-path: /it/events/2009/gppra09/grand-prix-prague-2009-round-6-standings-blue-bracket
 title: 'Grand Prix Prague 2009: Round 6 Standings, Blue Bracket'
 published: '2009-09-05'
 column_slug: null

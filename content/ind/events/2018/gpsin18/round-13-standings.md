@@ -2,7 +2,6 @@
 id: bk4rkk7v
 kind: event
 lang: ind
-path: /ind/events/2018/gpsin18/round-13-standings
 title: Round 13 Standings
 published: '2018-06-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m24vfpkn
 kind: event
 lang: es
-path: /es/events/2017/gpman17/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-06-03'
 column_slug: null

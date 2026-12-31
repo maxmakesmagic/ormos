@@ -2,7 +2,6 @@
 id: sgjz9k28
 kind: event
 lang: en
-path: /en/events/2012/2012/2012-magic-players-championship-event-information
 title: 2012 Magic Players Championship Event Information
 published: null
 column_slug: null

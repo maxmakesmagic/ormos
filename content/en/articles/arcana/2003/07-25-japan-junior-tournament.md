@@ -2,7 +2,6 @@
 id: j9emh76g
 kind: article
 lang: en
-path: /en/articles/arcana/2003/07-25-japan-junior-tournament
 title: Japan Junior Tournament
 published: '2003-07-25'
 column_slug: arcana

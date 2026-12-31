@@ -2,7 +2,6 @@
 id: pxzjqbrk
 kind: event
 lang: en
-path: /en/events/2015/ptbng/round-13-an-aura-of-uncertainty
 title: 'Round 13: An Aura of Uncertainty'
 published: '2014-02-22'
 column_slug: null

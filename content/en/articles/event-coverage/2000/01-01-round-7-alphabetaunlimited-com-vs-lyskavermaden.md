@@ -2,7 +2,6 @@
 id: ye6sa59j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-alphabetaunlimited-com-vs-lyskavermaden
 title: 'Round 7: AlphaBetaUnlimited.com vs. Lyskavermaden'
 published: '2000-01-01'
 column_slug: event-coverage

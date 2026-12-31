@@ -2,7 +2,6 @@
 id: c3eq7rdt
 kind: article
 lang: en
-path: /en/articles/arcana/2007/04-27-wallpaper-of-the-week-llanowar-reborn
 title: 'Wallpaper of the Week: Llanowar Reborn'
 published: '2007-04-27'
 column_slug: arcana

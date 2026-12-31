@@ -2,7 +2,6 @@
 id: s8pmdjw8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-how-the-pros-tested-for-gp-denver
 title: How the Pros Tested for GP Denver
 published: '2000-01-01'
 column_slug: event-coverage

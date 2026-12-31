@@ -2,7 +2,6 @@
 id: 2h7gjp94
 kind: event
 lang: en
-path: /en/events/2013/gothenburg13/grand-prix-gothenburg-event-information
 title: Grand Prix Gothenburg Event Information
 published: '2013-06-03'
 column_slug: null

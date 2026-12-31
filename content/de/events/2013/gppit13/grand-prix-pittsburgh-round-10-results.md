@@ -2,7 +2,6 @@
 id: 98v4m06e
 kind: event
 lang: de
-path: /de/events/2013/gppit13/grand-prix-pittsburgh-round-10-results
 title: Grand Prix Pittsburgh Round 10 Results
 published: '2013-03-23'
 column_slug: null

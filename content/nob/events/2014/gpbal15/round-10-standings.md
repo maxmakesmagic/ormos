@@ -2,7 +2,6 @@
 id: qqpygwmz
 kind: event
 lang: nob
-path: /nob/events/2014/gpbal15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2014-12-14'
 column_slug: null

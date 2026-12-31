@@ -2,7 +2,6 @@
 id: xyx1ay29
 kind: event
 lang: it
-path: /it/events/2003/euro03/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

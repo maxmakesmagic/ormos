@@ -2,7 +2,6 @@
 id: v1d7k8cf
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-10-fairly-faeries
 title: 'Round 10: Fairly Faeries'
 published: null
 column_slug: null

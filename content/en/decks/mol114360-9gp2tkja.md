@@ -2,7 +2,6 @@
 id: 9gp2tkja
 kind: deck
 lang: en
-path: /en/decks/mol114360-9gp2tkja
 title: Magic Online Premier Event Top 8 Decklists (mol114360)
 published: null
 event_code: null

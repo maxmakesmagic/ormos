@@ -2,7 +2,6 @@
 id: k25v1xfw
 kind: article
 lang: en
-path: /en/articles/card-preview/2023/08-24-the-tokens-of-wilds-of-eldraine
 title: The Tokens of Wilds of Eldraine
 published: '2023-08-24'
 column_slug: card-preview

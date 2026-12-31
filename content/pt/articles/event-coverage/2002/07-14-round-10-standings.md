@@ -2,7 +2,6 @@
 id: z9nt9qz3
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2002/07-14-round-10-standings
 title: Round 10 Standings
 published: '2002-07-14'
 column_slug: event-coverage

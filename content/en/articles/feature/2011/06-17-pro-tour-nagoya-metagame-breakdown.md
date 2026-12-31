@@ -2,7 +2,6 @@
 id: 6d7rwcnp
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-17-pro-tour-nagoya-metagame-breakdown
 title: Pro Tour Nagoya Metagame Breakdown
 published: '2011-06-17'
 column_slug: feature

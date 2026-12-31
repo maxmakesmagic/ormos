@@ -2,7 +2,6 @@
 id: 332pf4yr
 kind: event
 lang: tgl
-path: /tgl/events/2021/gpkyoto19/grand-prix-kyoto-2019-final-standings
 title: Grand Prix Kyoto 2019 Final Standings
 published: '2019-03-25'
 column_slug: null

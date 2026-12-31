@@ -2,7 +2,6 @@
 id: ntvnkvg9
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-08-announcing
 title: Announcing
 published: '2006-05-08'
 column_slug: arcana

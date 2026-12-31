@@ -2,7 +2,6 @@
 id: x028kqbz
 kind: event
 lang: en
-path: /en/events/2018/gpbar18/the-8-0-decks-of-grand-prix-barcelona-2018
 title: The 8-0 Decks of Grand Prix Barcelona 2018
 published: '2018-07-01'
 column_slug: null

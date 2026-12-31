@@ -2,7 +2,6 @@
 id: 27f22fe4
 kind: event
 lang: nl
-path: /nl/events/2010/gptor10/round-11-results
 title: Round 11 Results
 published: '2010-10-23'
 column_slug: null

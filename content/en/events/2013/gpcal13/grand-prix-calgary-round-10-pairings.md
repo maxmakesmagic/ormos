@@ -2,7 +2,6 @@
 id: k6ey0n6a
 kind: event
 lang: en
-path: /en/events/2013/gpcal13/grand-prix-calgary-round-10-pairings
 title: Grand Prix Calgary Round 10 Pairings
 published: '2013-07-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gtk92d2h
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/08-08-ravnica-design-handoff-document
 title: Ravnica Design Handoff Document
 published: '2022-08-08'
 column_slug: makingmagic

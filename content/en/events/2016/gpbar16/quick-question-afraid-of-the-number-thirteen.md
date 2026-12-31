@@ -2,7 +2,6 @@
 id: hw6rkgvt
 kind: event
 lang: en
-path: /en/events/2016/gpbar16/quick-question-afraid-of-the-number-thirteen
 title: 'Quick Question: Afraid of the Number Thirteen?'
 published: '2016-04-16'
 column_slug: null

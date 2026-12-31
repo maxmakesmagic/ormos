@@ -2,7 +2,6 @@
 id: 167tkty2
 kind: event
 lang: sna
-path: /sna/events/2015/gpkob15/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2015-11-23'
 column_slug: null

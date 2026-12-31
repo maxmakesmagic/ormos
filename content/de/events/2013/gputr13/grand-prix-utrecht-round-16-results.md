@@ -2,7 +2,6 @@
 id: vecxx3f8
 kind: event
 lang: de
-path: /de/events/2013/gputr13/grand-prix-utrecht-round-16-results
 title: Grand Prix Utrecht Round 16 Results
 published: '2013-03-17'
 column_slug: null

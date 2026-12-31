@@ -2,7 +2,6 @@
 id: 01gkwvb1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-pairings-by-team
 title: Round 5 Pairings (by Team)
 published: null
 column_slug: event-coverage

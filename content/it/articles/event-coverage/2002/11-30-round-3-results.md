@@ -2,7 +2,6 @@
 id: n50347vz
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/11-30-round-3-results
 title: Round 3 Results
 published: '2002-11-30'
 column_slug: event-coverage

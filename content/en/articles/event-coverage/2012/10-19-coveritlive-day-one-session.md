@@ -2,7 +2,6 @@
 id: fm4p223q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-coveritlive-day-one-session
 title: 'CoverItLive: Day One Session'
 published: '2012-10-19'
 column_slug: event-coverage

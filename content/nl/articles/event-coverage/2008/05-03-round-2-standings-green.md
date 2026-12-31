@@ -2,7 +2,6 @@
 id: 4n6kg4q3
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-2-standings-green
 title: Round 2 Standings (Green)
 published: '2008-05-03'
 column_slug: event-coverage

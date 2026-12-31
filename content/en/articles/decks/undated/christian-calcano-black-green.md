@@ -2,7 +2,6 @@
 id: b0w2qv14
 kind: article
 lang: en
-path: /en/articles/decks/undated/christian-calcano-black-green
 title: Christian Calcano - Black-Green
 published: null
 column_slug: decks

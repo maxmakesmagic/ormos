@@ -2,7 +2,6 @@
 id: 4vr60e16
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/11-18-pointing-out-the-obvious
 title: Pointing Out the Obvious
 published: '2005-11-18'
 column_slug: latestdevelopments

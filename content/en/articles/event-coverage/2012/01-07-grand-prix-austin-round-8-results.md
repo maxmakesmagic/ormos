@@ -2,7 +2,6 @@
 id: n625jsg2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/01-07-grand-prix-austin-round-8-results
 title: Grand Prix Austin Round 8 Results
 published: '2012-01-07'
 column_slug: event-coverage

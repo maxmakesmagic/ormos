@@ -2,7 +2,6 @@
 id: s5zpqdcp
 kind: event
 lang: en
-path: /en/events/2017/gpmet17/fact-sheet-grand-prix-metz-2017-fact-sheet
 title: FACT SHEET GRAND PRIX METZ 2017 FACT SHEET
 published: null
 column_slug: null

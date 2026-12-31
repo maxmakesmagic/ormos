@@ -2,7 +2,6 @@
 id: 2egdxqt0
 kind: event
 lang: en
-path: /en/events/2012/sanantonio12/grand-prix-san-antonio-2012-trials
 title: Grand Prix San Antonio 2012 Trials
 published: null
 column_slug: null

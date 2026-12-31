@@ -2,7 +2,6 @@
 id: r6hvg6dd
 kind: event
 lang: en
-path: /en/events/2017/pauper-constructed-league-2017-05-18/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-05-18'
 column_slug: null

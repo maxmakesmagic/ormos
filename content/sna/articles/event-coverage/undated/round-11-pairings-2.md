@@ -2,7 +2,6 @@
 id: qazrn0t8
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-11-pairings-2
 title: Round 11 Pairings
 published: null
 column_slug: event-coverage

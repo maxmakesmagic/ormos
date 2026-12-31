@@ -2,7 +2,6 @@
 id: yh6aahg9
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-28-black-white-goodstuff
 title: Black-White Goodstuff
 published: '2009-05-28'
 column_slug: feature

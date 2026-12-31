@@ -2,7 +2,6 @@
 id: c9455cxb
 kind: event
 lang: sna
-path: /sna/events/2002/jpnat02/draft-2-pods
 title: Draft 2 Pods
 published: '2002-06-01'
 column_slug: null

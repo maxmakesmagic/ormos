@@ -2,7 +2,6 @@
 id: z4awv9jx
 kind: event
 lang: en
-path: /en/events/2014/gpla14/top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-10-19'
 column_slug: null

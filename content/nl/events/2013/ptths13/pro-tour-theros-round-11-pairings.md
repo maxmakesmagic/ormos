@@ -2,7 +2,6 @@
 id: 66wbfkh9
 kind: event
 lang: nl
-path: /nl/events/2013/ptths13/pro-tour-theros-round-11-pairings
 title: Pro Tour Theros Round 11 Pairings
 published: '2013-10-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qerg0pan
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/12-11-isd-block-constructed-daily-313736111
 title: 'ISD Block Constructed Daily #313736111'
 published: '2011-12-11'
 column_slug: magic-online-results

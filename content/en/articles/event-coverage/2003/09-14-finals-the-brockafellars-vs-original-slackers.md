@@ -2,7 +2,6 @@
 id: 9ksj0xey
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-14-finals-the-brockafellars-vs-original-slackers
 title: 'Finals: The Brockafellars vs. Original Slackers'
 published: '2003-09-14'
 column_slug: event-coverage

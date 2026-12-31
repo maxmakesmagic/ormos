@@ -2,7 +2,6 @@
 id: rh7qz0m1
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/12-13-theros-in-the-future-future-league
 title: Theros in the Future Future League
 published: '2013-12-13'
 column_slug: latestdevelopments

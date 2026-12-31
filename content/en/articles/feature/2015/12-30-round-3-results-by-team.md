@@ -2,7 +2,6 @@
 id: ces65v5c
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-3-results-by-team
 title: Round 3 Results (by Team)
 published: '2015-12-30'
 column_slug: feature

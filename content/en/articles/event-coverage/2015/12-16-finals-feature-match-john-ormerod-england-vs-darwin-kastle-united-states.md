@@ -2,7 +2,6 @@
 id: bed7pqhe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-finals-feature-match-john-ormerod-england-vs-darwin-kastle-united-states
 title: 'Finals Feature Match: John Ormerod (England) vs. Darwin Kastle (United States)'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jmpznrm0
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-3-vs
 title: 'Round 3: 小宮忠義 vs. 森田雅彦'
 published: '2000-01-01'
 column_slug: event-coverage

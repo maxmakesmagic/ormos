@@ -2,7 +2,6 @@
 id: dtmmx22y
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-12-wallpaper-of-the-week-enslave
 title: 'Wallpaper of the Week: Enslave'
 published: '2007-01-12'
 column_slug: arcana

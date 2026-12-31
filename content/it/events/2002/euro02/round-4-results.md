@@ -2,7 +2,6 @@
 id: 0m4a2275
 kind: event
 lang: it
-path: /it/events/2002/euro02/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

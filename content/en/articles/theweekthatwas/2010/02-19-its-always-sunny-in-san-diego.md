@@ -2,7 +2,6 @@
 id: 34g1vwpb
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/02-19-its-always-sunny-in-san-diego
 title: It's Always Sunny in San Diego
 published: '2010-02-19'
 column_slug: theweekthatwas

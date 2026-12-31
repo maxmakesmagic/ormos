@@ -2,7 +2,6 @@
 id: xrqf3chz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-7-darwin-kastle-vs-william-jensen
 title: 'Round 7: Darwin Kastle vs. William Jensen'
 published: '2003-06-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: a76d7rpe
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-06-from-the-lab-now-on-wednesdays
 title: From the Lab Now on Wednesdays
 published: '2014-01-06'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: z986yhv8
 kind: event
 lang: dan
-path: /dan/events/2009/gpbos09/round-4-standings-blue-bracket-grand-prixboston
 title: Round 4 Standings - Blue Bracket - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

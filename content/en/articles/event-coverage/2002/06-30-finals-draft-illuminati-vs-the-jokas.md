@@ -2,7 +2,6 @@
 id: ty2af1kc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-finals-draft-illuminati-vs-the-jokas
 title: 'Finals Draft: Illuminati vs. The Jokas'
 published: '2002-06-30'
 column_slug: event-coverage

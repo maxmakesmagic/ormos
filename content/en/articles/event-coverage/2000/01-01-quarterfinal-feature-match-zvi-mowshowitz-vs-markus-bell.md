@@ -2,7 +2,6 @@
 id: 8cy5kwp6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-zvi-mowshowitz-vs-markus-bell
 title: 'Quarterfinal Feature Match: Zvi Mowshowitz vs. Markus Bell'
 published: '2000-01-01'
 column_slug: event-coverage

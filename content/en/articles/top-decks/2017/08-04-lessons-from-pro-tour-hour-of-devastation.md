@@ -2,7 +2,6 @@
 id: w6yr9jk0
 kind: article
 lang: en
-path: /en/articles/top-decks/2017/08-04-lessons-from-pro-tour-hour-of-devastation
 title: Lessons from Pro Tour Hour of Devastation
 published: '2017-08-04'
 column_slug: top-decks

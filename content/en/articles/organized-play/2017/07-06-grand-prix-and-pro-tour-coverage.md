@@ -2,7 +2,6 @@
 id: s6rp7xyp
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/07-06-grand-prix-and-pro-tour-coverage
 title: Grand Prix and Pro Tour Coverage
 published: '2017-07-06'
 column_slug: organized-play

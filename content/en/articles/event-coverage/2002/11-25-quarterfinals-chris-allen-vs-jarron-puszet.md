@@ -2,7 +2,6 @@
 id: 2krcz0bx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-25-quarterfinals-chris-allen-vs-jarron-puszet
 title: 'Quarterfinals: Chris Allen vs. Jarron Puszet'
 published: '2002-11-25'
 column_slug: event-coverage

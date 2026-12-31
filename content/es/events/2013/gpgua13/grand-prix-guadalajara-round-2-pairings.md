@@ -2,7 +2,6 @@
 id: gdh7978t
 kind: event
 lang: es
-path: /es/events/2013/gpgua13/grand-prix-guadalajara-round-2-pairings
 title: Grand Prix Guadalajara Round 2 Pairings
 published: '2013-05-25'
 column_slug: null

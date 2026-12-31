@@ -2,7 +2,6 @@
 id: n946eaa9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-16-round-12-standings
 title: Round 12 Standings
 published: '2018-05-16'
 column_slug: event-coverage

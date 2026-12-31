@@ -2,7 +2,6 @@
 id: nn9e9sec
 kind: event
 lang: it
-path: /it/events/2004/columbus05/pro-tourcolumbus-05-qualifiers
 title: Pro Tour–Columbus 05 Qualifiers
 published: null
 column_slug: null

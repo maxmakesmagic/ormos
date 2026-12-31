@@ -2,7 +2,6 @@
 id: hpv825t8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-results-6
 title: Round 6 Results
 published: null
 column_slug: event-coverage

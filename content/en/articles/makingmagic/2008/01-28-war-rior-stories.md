@@ -2,7 +2,6 @@
 id: 4hsfd23g
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/01-28-war-rior-stories
 title: War(rior) Stories
 published: '2008-01-28'
 column_slug: makingmagic

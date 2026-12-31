@@ -2,7 +2,6 @@
 id: 6c2bv4ks
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/11-12-2011-grand-prix-san-diego-white-bracket-round-5-standings
 title: 2011 Grand Prix San Diego White Bracket Round 5 Standings
 published: '2011-11-12'
 column_slug: event-coverage

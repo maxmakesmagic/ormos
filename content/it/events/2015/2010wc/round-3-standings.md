@@ -2,7 +2,6 @@
 id: j51hq4sg
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-3-standings
 title: Round 3 Standings
 published: '2010-12-09'
 column_slug: null

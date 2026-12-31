@@ -2,7 +2,6 @@
 id: 4cy3qhk7
 kind: event
 lang: en
-path: /en/events/2012/tpc12/round-10-the-hexproof-hustle
 title: 'Round 10: The Hexproof Hustle'
 published: '2012-08-30'
 column_slug: null

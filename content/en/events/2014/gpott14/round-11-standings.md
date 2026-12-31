@@ -2,7 +2,6 @@
 id: trn4cjkz
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2014-11-24'
 column_slug: null

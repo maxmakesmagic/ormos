@@ -2,7 +2,6 @@
 id: 5vz9cyyn
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-01-30'
 column_slug: null

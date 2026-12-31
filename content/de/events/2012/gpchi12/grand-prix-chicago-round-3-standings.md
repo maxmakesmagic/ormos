@@ -2,7 +2,6 @@
 id: ct8rrg7t
 kind: event
 lang: de
-path: /de/events/2012/gpchi12/grand-prix-chicago-round-3-standings
 title: Grand Prix Chicago Round 3 Standings
 published: '2012-11-10'
 column_slug: null

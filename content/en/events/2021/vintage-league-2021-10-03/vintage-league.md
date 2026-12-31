@@ -2,7 +2,6 @@
 id: 7aegrh94
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2021-10-03/vintage-league
 title: Vintage League
 published: '2021-10-03'
 column_slug: null

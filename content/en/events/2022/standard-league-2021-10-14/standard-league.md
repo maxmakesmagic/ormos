@@ -2,7 +2,6 @@
 id: pfff3tcv
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2021-10-14/standard-league
 title: Standard League
 published: '2021-10-14'
 column_slug: null

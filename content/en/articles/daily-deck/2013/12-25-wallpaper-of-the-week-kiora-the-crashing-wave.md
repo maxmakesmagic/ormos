@@ -2,7 +2,6 @@
 id: 61sy4jyg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-25-wallpaper-of-the-week-kiora-the-crashing-wave
 title: 'Wallpaper of the Week: Kiora, the Crashing Wave'
 published: '2013-12-25'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: g3r3j324
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-feature-match-zvi-mowshowitz-vs-gerardo-godinez-estrada
 title: 'Round 8 Feature Match: Zvi Mowshowitz vs. Gerardo Godinez Estrada'
 published: null
 column_slug: event-coverage

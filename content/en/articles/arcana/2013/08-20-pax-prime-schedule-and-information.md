@@ -2,7 +2,6 @@
 id: 9j6bf6aj
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-20-pax-prime-schedule-and-information
 title: PAX Prime Schedule and Information
 published: '2013-08-20'
 column_slug: arcana

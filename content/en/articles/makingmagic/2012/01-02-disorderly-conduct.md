@@ -2,7 +2,6 @@
 id: 8m443r7h
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/01-02-disorderly-conduct
 title: Disorderly Conduct
 published: '2012-01-02'
 column_slug: makingmagic

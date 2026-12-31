@@ -2,7 +2,6 @@
 id: 316gypcp
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-14-may-fnm-card
 title: May FNM card
 published: '2003-05-14'
 column_slug: arcana

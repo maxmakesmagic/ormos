@@ -2,7 +2,6 @@
 id: z5pkgjwd
 kind: event
 lang: en
-path: /en/events/2017/gpmex17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-04-08'
 column_slug: null

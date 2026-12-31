@@ -2,7 +2,6 @@
 id: ncgyncve
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/the-riddles-of-planar-chaos
 title: The Riddles of Planar Chaos
 published: null
 column_slug: podcasts

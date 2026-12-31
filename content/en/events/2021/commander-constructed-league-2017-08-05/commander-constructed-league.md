@@ -2,7 +2,6 @@
 id: de5ga7tv
 kind: event
 lang: en
-path: /en/events/2021/commander-constructed-league-2017-08-05/commander-constructed-league
 title: Commander Constructed League
 published: '2017-08-05'
 column_slug: null

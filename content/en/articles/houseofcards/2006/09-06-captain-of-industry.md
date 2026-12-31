@@ -2,7 +2,6 @@
 id: 0zvkbdwc
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/09-06-captain-of-industry
 title: Captain of Industry
 published: '2006-09-06'
 column_slug: houseofcards

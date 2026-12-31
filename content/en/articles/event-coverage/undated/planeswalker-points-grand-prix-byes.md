@@ -2,7 +2,6 @@
 id: zprkr7dw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/planeswalker-points-grand-prix-byes
 title: PLANESWALKER POINTS GRAND PRIX BYES
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ntj24w4t
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2012/02-15-sympathy-for-the-devils
 title: Sympathy for the Devils
 published: '2012-02-15'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: 30984eny
 kind: event
 lang: fr
-path: /fr/events/2002/gpant02/quarts-de-final-dirk-baberowski-contre-florent-jeudon
 title: 'Quarts de final: Dirk Baberowski contre Florent Jeudon'
 published: null
 column_slug: null

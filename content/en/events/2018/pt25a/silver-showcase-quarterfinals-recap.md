@@ -2,7 +2,6 @@
 id: 0jk3e9j7
 kind: event
 lang: en
-path: /en/events/2018/pt25a/silver-showcase-quarterfinals-recap
 title: Silver Showcase Quarterfinals Recap
 published: '2018-08-04'
 column_slug: null

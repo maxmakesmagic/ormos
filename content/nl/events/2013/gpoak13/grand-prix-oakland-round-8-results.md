@@ -2,7 +2,6 @@
 id: s10w6852
 kind: event
 lang: nl
-path: /nl/events/2013/gpoak13/grand-prix-oakland-round-8-results
 title: Grand Prix Oakland Round 8 Results
 published: '2013-08-24'
 column_slug: null

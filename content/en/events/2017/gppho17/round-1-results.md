@@ -2,7 +2,6 @@
 id: 7dddzsa4
 kind: event
 lang: en
-path: /en/events/2017/gppho17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-10-28'
 column_slug: null

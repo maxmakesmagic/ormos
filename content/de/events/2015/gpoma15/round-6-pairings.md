@@ -2,7 +2,6 @@
 id: xqhg2an0
 kind: event
 lang: de
-path: /de/events/2015/gpoma15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-01-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a2pnr73r
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-23-grand-prix-kyoto-2013-round-7-feature-match-asahara-komuro-kitayama-vs-ishii
 title: Grand Prix Kyoto 2013 - Round 7 Feature Match - Asahara/Komuro/Kitayama vs.
   Ishii/Yoon/Sasaki
 published: '2013-11-23'

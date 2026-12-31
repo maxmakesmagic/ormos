@@ -2,7 +2,6 @@
 id: ycw14zas
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/round-3-you-playing-first
 title: 'Round 3: "You playing first?"'
 published: null
 column_slug: null

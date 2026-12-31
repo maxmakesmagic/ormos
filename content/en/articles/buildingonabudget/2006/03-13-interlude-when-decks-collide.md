@@ -2,7 +2,6 @@
 id: 1yy055bn
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/03-13-interlude-when-decks-collide
 title: 'Interlude: When Decks Collide'
 published: '2006-03-13'
 column_slug: buildingonabudget

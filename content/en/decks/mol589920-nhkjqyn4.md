@@ -2,7 +2,6 @@
 id: nhkjqyn4
 kind: deck
 lang: en
-path: /en/decks/mol589920-nhkjqyn4
 title: Magic Online Premier Event Top 8 Decklists (mol589920)
 published: null
 event_code: null

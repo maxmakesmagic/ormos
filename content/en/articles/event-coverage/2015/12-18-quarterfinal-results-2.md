@@ -2,7 +2,6 @@
 id: fva09mqa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-quarterfinal-results-2
 title: Quarterfinal Results
 published: '2015-12-18'
 column_slug: event-coverage

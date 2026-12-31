@@ -2,7 +2,6 @@
 id: 74294c7v
 kind: article
 lang: en
-path: /en/articles/arcana/2011/12-21-riku-you-are-a-reflection
 title: Riku, You Are a Reflection
 published: '2011-12-21'
 column_slug: arcana

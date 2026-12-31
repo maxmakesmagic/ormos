@@ -2,7 +2,6 @@
 id: 6s2zfcj7
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-31-top-4-draft-with-tulio-jaudy
 title: TOP 4 DRAFT WITH TULIO JAUDY
 published: '2014-05-31'
 column_slug: feature

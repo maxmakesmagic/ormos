@@ -2,7 +2,6 @@
 id: 4vp6p1dh
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-11-feature-spotlight-on-wolfir-silverheart
 title: 'Feature: Spotlight on Wolfir Silverheart'
 published: '2012-05-11'
 column_slug: feature

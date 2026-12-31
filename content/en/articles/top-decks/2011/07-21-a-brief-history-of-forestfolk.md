@@ -2,7 +2,6 @@
 id: 6648hrcy
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/07-21-a-brief-history-of-forestfolk
 title: A Brief History of Forestfolk
 published: '2011-07-21'
 column_slug: top-decks

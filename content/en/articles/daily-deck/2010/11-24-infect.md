@@ -2,7 +2,6 @@
 id: 78nted3t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/11-24-infect
 title: Infect
 published: '2010-11-24'
 column_slug: daily-deck

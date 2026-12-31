@@ -2,7 +2,6 @@
 id: dq47rbpv
 kind: event
 lang: en
-path: /en/events/2007/usnat07/mss-quarterfinals-quarterfinals-roundup
 title: 'MSS Quarterfinals: Quarterfinals Roundup'
 published: null
 column_slug: null

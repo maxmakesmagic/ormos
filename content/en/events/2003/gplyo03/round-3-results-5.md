@@ -2,7 +2,6 @@
 id: nk1xy40w
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-3-results-5
 title: Round 3 Results
 published: null
 column_slug: null

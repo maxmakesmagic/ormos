@@ -2,7 +2,6 @@
 id: xd5pb3vx
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/03-18-planeswalkers-guide-to-dragons-of-tarkir-part-2
 title: Planeswalker's Guide to Dragons of Tarkir, Part 2
 published: '2015-03-18'
 column_slug: magic-story

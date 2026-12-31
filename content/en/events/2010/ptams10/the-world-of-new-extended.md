@@ -2,7 +2,6 @@
 id: bep9nmds
 kind: event
 lang: en
-path: /en/events/2010/ptams10/the-world-of-new-extended
 title: The World of New Extended
 published: '2010-09-03'
 column_slug: null

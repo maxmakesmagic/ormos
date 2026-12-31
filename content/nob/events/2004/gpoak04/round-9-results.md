@@ -2,7 +2,6 @@
 id: th8fgsak
 kind: event
 lang: nob
-path: /nob/events/2004/gpoak04/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

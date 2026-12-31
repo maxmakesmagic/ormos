@@ -2,7 +2,6 @@
 id: bdm7z2v9
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/11-13-oh-my-lord
 title: Oh, My Lord!
 published: '2002-11-13'
 column_slug: uncommonknowledge

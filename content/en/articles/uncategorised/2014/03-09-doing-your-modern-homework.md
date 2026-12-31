@@ -2,7 +2,6 @@
 id: 4pmwp7qq
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/03-09-doing-your-modern-homework
 title: DOING YOUR MODERN HOMEWORK
 published: '2014-03-09'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 4r76my2p
 kind: event
 lang: nl
-path: /nl/events/2013/gpcha13/grand-prix-charlotte-blue-round-2-pairings
 title: Grand Prix Charlotte Blue Round 2 Pairings
 published: '2013-02-23'
 column_slug: null

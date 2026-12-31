@@ -2,7 +2,6 @@
 id: pqvt0fw0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-03-feature-10-years-on-tour
 title: 'Feature: 10 Years on Tour'
 published: '2006-03-03'
 column_slug: event-coverage

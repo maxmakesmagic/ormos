@@ -2,7 +2,6 @@
 id: eny610ak
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-huey-ben-and-casey-vs-s-m-r
 title: 'Round 5 Feature Match: Huey, Ben, and Casey vs. S.M - R.'
 published: '2000-01-01'
 column_slug: event-coverage

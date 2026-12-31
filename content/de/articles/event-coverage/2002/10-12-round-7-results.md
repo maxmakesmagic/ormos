@@ -2,7 +2,6 @@
 id: 5t3h9zvb
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/10-12-round-7-results
 title: Round 7 Results
 published: '2002-10-12'
 column_slug: event-coverage

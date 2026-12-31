@@ -2,7 +2,6 @@
 id: w85yw7qd
 kind: event
 lang: nl
-path: /nl/events/2013/ptths13/pro-tour-theros-round-2-standings
 title: Pro Tour Theros Round 2 Standings
 published: '2013-10-11'
 column_slug: null

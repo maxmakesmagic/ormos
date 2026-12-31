@@ -2,7 +2,6 @@
 id: fyv9xh33
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-31-round-9-feature-match
 title: ROUND 9 FEATURE MATCH
 published: '2014-05-31'
 column_slug: feature

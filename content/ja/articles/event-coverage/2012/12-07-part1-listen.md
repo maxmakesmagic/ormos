@@ -2,7 +2,6 @@
 id: t6r6jb9y
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2012/12-07-part1-listen
 title: 【戦略記事】 スタンダードの基本の「き」 Part1:Listen
 published: '2012-12-07'
 column_slug: event-coverage

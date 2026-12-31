@@ -2,7 +2,6 @@
 id: 10g0gs79
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-11-william-baby-huey-jensen-vs-bob-the-great-one-maher
 title: 'Round 11: William "Baby Huey" Jensen vs. Bob "The Great One" Maher'
 published: '2002-10-27'
 column_slug: event-coverage

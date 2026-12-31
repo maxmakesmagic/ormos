@@ -2,7 +2,6 @@
 id: k4jmgjjg
 kind: event
 lang: en
-path: /en/events/2008/worlds08/national-team-round-3-its-all-about-the-math
 title: 'National Team Round 3: It’s All About the Math'
 published: null
 column_slug: null

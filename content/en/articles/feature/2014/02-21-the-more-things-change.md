@@ -2,7 +2,6 @@
 id: 8m1rz04j
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-21-the-more-things-change
 title: The More Things Change…
 published: '2014-02-21'
 column_slug: feature

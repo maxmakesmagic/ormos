@@ -2,7 +2,6 @@
 id: 0wev976d
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/05-20-winchester-draft
 title: Winchester Draft
 published: '2011-05-20'
 column_slug: latestdevelopments

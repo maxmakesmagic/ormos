@@ -2,7 +2,6 @@
 id: ys67gb33
 kind: event
 lang: nob
-path: /nob/events/2010/gpoak10/grand-prixoakland-round-9-pairings
 title: 'Grand Prix–Oakland: Round 9 Pairings'
 published: '2010-02-13'
 column_slug: null

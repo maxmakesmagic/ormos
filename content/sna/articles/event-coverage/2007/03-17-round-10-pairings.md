@@ -2,7 +2,6 @@
 id: hz4s95gq
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/03-17-round-10-pairings
 title: Round 10 Pairings
 published: '2007-03-17'
 column_slug: event-coverage

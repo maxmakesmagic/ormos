@@ -2,7 +2,6 @@
 id: trc6qfkf
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/08-24-magic-online-leagues-the-circle-is-complete
 title: 'Magic Online Leagues: The Circle Is Complete'
 published: '2016-08-24'
 column_slug: magiconline

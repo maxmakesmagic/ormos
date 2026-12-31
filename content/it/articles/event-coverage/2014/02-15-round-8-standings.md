@@ -2,7 +2,6 @@
 id: sa3a4q1d
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/02-15-round-8-standings
 title: Round 8 Standings
 published: '2014-02-15'
 column_slug: event-coverage

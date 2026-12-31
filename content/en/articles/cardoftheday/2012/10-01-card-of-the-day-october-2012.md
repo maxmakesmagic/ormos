@@ -2,7 +2,6 @@
 id: h52hcbcm
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2012/10-01-card-of-the-day-october-2012
 title: Card of the Day - October, 2012
 published: '2012-10-01'
 column_slug: cardoftheday

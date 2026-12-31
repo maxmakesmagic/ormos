@@ -2,7 +2,6 @@
 id: cqkc0r5g
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/01-12-making-moves
 title: Making Moves
 published: '2017-01-12'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: c32e87fm
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/meet-thiago-saporito
 title: Meet Thiago Saporito
 published: '2015-05-02'
 column_slug: null

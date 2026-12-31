@@ -2,7 +2,6 @@
 id: 3f9f6fgx
 kind: event
 lang: ja
-path: /ja/events/2003/ptchi03/8-vs-alex-werner
 title: 'ラウンド 8: 石田格 vs. Alex Werner'
 published: null
 column_slug: null

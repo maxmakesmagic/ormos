@@ -2,7 +2,6 @@
 id: 9n2qyyg2
 kind: article
 lang: en
-path: /en/articles/feature/2008/04-14-shadowmoor-prerelease-primer
 title: Shadowmoor Prerelease Primer
 published: '2008-04-14'
 column_slug: feature

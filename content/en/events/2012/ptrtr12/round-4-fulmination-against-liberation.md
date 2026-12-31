@@ -2,7 +2,6 @@
 id: 1kytvkh3
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/round-4-fulmination-against-liberation
 title: 'Round 4: Fulmination against Liberation'
 published: '2012-10-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4fb3da7e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-25-grand-prix-boston-round-7-results
 title: Grand Prix Boston Round 7 Results
 published: '2012-08-25'
 column_slug: event-coverage

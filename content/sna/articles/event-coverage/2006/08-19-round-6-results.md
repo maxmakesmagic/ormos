@@ -2,7 +2,6 @@
 id: 4d420gcm
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-19-round-6-results
 title: Round 6 Results
 published: '2006-08-19'
 column_slug: event-coverage

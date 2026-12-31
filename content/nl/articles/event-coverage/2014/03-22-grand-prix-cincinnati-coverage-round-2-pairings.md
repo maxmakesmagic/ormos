@@ -2,7 +2,6 @@
 id: 00g8t902
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2014/03-22-grand-prix-cincinnati-coverage-round-2-pairings
 title: Grand Prix Cincinnati Coverage Round 2 Pairings
 published: '2014-03-22'
 column_slug: event-coverage

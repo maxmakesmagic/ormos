@@ -2,7 +2,6 @@
 id: 28j7fnsw
 kind: event
 lang: de
-path: /de/events/2014/gppor14/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2014-08-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2yebck6y
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-01-gatecrash-booster-packs
 title: Gatecrash Booster Packs
 published: '2013-01-01'
 column_slug: arcana

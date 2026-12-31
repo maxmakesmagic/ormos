@@ -2,7 +2,6 @@
 id: g7ev8m0v
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-02-07'
 column_slug: null

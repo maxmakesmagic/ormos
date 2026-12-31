@@ -2,7 +2,6 @@
 id: ndzhqb3n
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/08-22-wallpaper-of-the-week-grove-of-the-burnwillows
 title: 'Wallpaper of the Week: Grove of the Burnwillows'
 published: '2012-08-22'
 column_slug: wallpapers

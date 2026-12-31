@@ -2,7 +2,6 @@
 id: epaftg6p
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/03-10-round-4-results
 title: Round 4 Results
 published: '2007-03-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z7f0w9y4
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/01-24-round-10-results
 title: Round 10 Results
 published: '2004-01-24'
 column_slug: event-coverage

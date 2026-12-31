@@ -2,7 +2,6 @@
 id: fxd2e19k
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-9-zvi-mowshowitz-vs-brian-hegstad
 title: 'Round 9: Zvi Mowshowitz vs. Brian Hegstad'
 published: null
 column_slug: null

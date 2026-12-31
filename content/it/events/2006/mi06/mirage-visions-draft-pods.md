@@ -2,7 +2,6 @@
 id: p9xtf0sr
 kind: event
 lang: it
-path: /it/events/2006/mi06/mirage-visions-draft-pods
 title: Mirage-Visions Draft Pods
 published: null
 column_slug: null

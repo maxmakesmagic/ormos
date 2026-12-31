@@ -2,7 +2,6 @@
 id: 90ec7718
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/09-22-welcome-to-horrorland
 title: Welcome to Horrorland
 published: '2011-09-22'
 column_slug: from-the-lab

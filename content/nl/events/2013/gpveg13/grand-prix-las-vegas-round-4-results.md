@@ -2,7 +2,6 @@
 id: gtvn28t9
 kind: event
 lang: nl
-path: /nl/events/2013/gpveg13/grand-prix-las-vegas-round-4-results
 title: Grand Prix Las Vegas Round 4 Results
 published: '2013-06-22'
 column_slug: null

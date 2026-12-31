@@ -2,7 +2,6 @@
 id: 7bm5w6rx
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-1-standings
 title: Round 1 Standings
 published: '2018-02-21'
 column_slug: null

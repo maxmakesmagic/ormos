@@ -2,7 +2,6 @@
 id: x86kstk7
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/pt-venice-top-8
 title: PT Venice Top 8 レポート
 published: null
 column_slug: event-coverage

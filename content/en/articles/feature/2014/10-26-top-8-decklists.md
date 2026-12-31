@@ -2,7 +2,6 @@
 id: 5c38bnt6
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-26-top-8-decklists
 title: TOP 8 DECKLISTS
 published: '2014-10-26'
 column_slug: feature

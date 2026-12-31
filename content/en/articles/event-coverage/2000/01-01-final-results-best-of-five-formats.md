@@ -2,7 +2,6 @@
 id: azthz3e6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-final-results-best-of-five-formats
 title: Final Results (Best-of-five-formats)
 published: '2000-01-01'
 column_slug: event-coverage

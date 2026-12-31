@@ -2,7 +2,6 @@
 id: 8cq31xsb
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-04-dragons-maze-credits
 title: Dragon's Maze Credits
 published: '2013-04-04'
 column_slug: feature

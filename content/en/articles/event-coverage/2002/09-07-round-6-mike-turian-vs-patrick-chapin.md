@@ -2,7 +2,6 @@
 id: ggbszs5f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-07-round-6-mike-turian-vs-patrick-chapin
 title: 'Round 6: Mike Turian vs. Patrick Chapin'
 published: '2002-09-07'
 column_slug: event-coverage

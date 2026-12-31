@@ -2,7 +2,6 @@
 id: vztasgst
 kind: event
 lang: de
-path: /de/events/2015/gpqc15/round-3-results
 title: Round 3 Results
 published: '2015-10-24'
 column_slug: null

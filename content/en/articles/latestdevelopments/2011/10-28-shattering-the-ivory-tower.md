@@ -2,7 +2,6 @@
 id: 90gtd76t
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/10-28-shattering-the-ivory-tower
 title: Shattering the Ivory Tower
 published: '2011-10-28'
 column_slug: latestdevelopments

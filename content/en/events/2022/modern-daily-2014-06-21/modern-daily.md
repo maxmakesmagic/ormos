@@ -2,7 +2,6 @@
 id: 4y0nktse
 kind: event
 lang: en
-path: /en/events/2022/modern-daily-2014-06-21/modern-daily
 title: Modern Daily
 published: '2014-06-21'
 column_slug: null

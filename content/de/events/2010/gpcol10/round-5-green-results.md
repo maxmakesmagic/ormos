@@ -2,7 +2,6 @@
 id: e7ysje1t
 kind: event
 lang: de
-path: /de/events/2010/gpcol10/round-5-green-results
 title: Round 5 Green Results
 published: '2010-07-31'
 column_slug: null

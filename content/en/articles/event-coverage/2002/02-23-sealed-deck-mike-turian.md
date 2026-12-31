@@ -2,7 +2,6 @@
 id: b50xh7xr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-23-sealed-deck-mike-turian
 title: 'Sealed Deck: Mike Turian'
 published: '2002-02-23'
 column_slug: event-coverage

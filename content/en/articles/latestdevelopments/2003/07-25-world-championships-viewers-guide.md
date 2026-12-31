@@ -2,7 +2,6 @@
 id: cncat4gr
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/07-25-world-championships-viewers-guide
 title: World Championships Viewers Guide
 published: '2003-07-25'
 column_slug: latestdevelopments

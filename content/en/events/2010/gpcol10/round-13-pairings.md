@@ -2,7 +2,6 @@
 id: je2jdfwe
 kind: event
 lang: en
-path: /en/events/2010/gpcol10/round-13-pairings
 title: Round 13 Pairings
 published: '2010-08-01'
 column_slug: null

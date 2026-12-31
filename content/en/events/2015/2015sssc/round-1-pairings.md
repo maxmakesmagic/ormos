@@ -2,7 +2,6 @@
 id: sk6698t6
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-01-24'
 column_slug: null

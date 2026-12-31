@@ -2,7 +2,6 @@
 id: 6b2658d1
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-7-standings-blue-bracket
 title: Round 7 Standings (Blue Bracket)
 published: null
 column_slug: null

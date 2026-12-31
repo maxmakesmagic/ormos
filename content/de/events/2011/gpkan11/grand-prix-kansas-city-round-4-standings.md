@@ -2,7 +2,6 @@
 id: h35rbwp9
 kind: event
 lang: de
-path: /de/events/2011/gpkan11/grand-prix-kansas-city-round-4-standings
 title: Grand Prix Kansas City Round 4 Standings
 published: '2011-06-18'
 column_slug: null

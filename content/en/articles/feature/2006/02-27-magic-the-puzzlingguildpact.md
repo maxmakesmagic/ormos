@@ -2,7 +2,6 @@
 id: 6g6vzwaq
 kind: article
 lang: en
-path: /en/articles/feature/2006/02-27-magic-the-puzzlingguildpact
 title: 'Magic: The Puzzling—Guildpact'
 published: '2006-02-27'
 column_slug: feature

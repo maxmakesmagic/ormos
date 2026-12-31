@@ -2,7 +2,6 @@
 id: ke6b0888
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/11-10-deck-tech-esper-control
 title: 'Deck Tech: Esper Control'
 published: '2018-11-10'
 column_slug: event-coverage

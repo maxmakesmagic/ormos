@@ -2,7 +2,6 @@
 id: 222q1acx
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2014-08-01'
 column_slug: null

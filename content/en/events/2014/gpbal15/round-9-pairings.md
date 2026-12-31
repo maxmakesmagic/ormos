@@ -2,7 +2,6 @@
 id: adr0sgtk
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2014-12-14'
 column_slug: null

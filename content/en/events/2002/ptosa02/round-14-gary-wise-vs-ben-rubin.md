@@ -2,7 +2,6 @@
 id: 8he5t6sg
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-14-gary-wise-vs-ben-rubin
 title: 'Round 14: Gary Wise vs. Ben Rubin'
 published: null
 column_slug: null

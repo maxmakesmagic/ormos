@@ -2,7 +2,6 @@
 id: ebwphqyj
 kind: event
 lang: ja
-path: /ja/events/2004/gpnag04ja/1-vs
 title: 'ラウンド 1: 重原 聡紀 vs. 谷口 雄亮'
 published: null
 column_slug: null

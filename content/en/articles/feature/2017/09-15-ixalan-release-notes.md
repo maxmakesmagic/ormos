@@ -2,7 +2,6 @@
 id: htd8q64s
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-15-ixalan-release-notes
 title: Ixalan Release Notes
 published: '2017-09-15'
 column_slug: feature

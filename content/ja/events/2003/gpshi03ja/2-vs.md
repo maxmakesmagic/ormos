@@ -2,7 +2,6 @@
 id: 1qzevwvk
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/2-vs
 title: 'ラウンド 2: 三津屋 和彦 vs. 木下 幸一'
 published: null
 column_slug: null

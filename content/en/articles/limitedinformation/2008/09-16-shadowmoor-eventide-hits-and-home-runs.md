@@ -2,7 +2,6 @@
 id: 1z5hegdj
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/09-16-shadowmoor-eventide-hits-and-home-runs
 title: Shadowmoor-Eventide Hits and Home Runs
 published: '2008-09-16'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: rkedwvnq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-17-day-1-draft-with-luis-scott-vargas
 title: Day 1 Draft with Luis Scott-Vargas
 published: '2013-05-17'
 column_slug: event-coverage

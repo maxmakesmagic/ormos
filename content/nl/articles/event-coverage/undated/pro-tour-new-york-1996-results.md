@@ -2,7 +2,6 @@
 id: zx9gtzg7
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/pro-tour-new-york-1996-results
 title: Pro Tour-New York 1996 Results
 published: null
 column_slug: event-coverage

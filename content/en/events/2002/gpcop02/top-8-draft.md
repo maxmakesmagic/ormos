@@ -2,7 +2,6 @@
 id: cgnzqpfb
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/top-8-draft
 title: Top 8 Draft
 published: null
 column_slug: null

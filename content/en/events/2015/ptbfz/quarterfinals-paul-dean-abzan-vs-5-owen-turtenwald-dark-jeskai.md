@@ -2,7 +2,6 @@
 id: wk6rzynt
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/quarterfinals-paul-dean-abzan-vs-5-owen-turtenwald-dark-jeskai
 title: 'Quarterfinals: Paul Dean (Abzan) vs. (5) Owen Turtenwald (Dark Jeskai)'
 published: '2015-10-18'
 column_slug: null

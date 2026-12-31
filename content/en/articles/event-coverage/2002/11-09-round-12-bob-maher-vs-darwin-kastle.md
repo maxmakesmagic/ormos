@@ -2,7 +2,6 @@
 id: 80caqcvg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-round-12-bob-maher-vs-darwin-kastle
 title: 'Round 12: Bob Maher vs. Darwin Kastle'
 published: '2002-11-09'
 column_slug: event-coverage

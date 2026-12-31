@@ -2,7 +2,6 @@
 id: 2nbw046p
 kind: event
 lang: en
-path: /en/events/2003/natcan03/2003-canada-national-championship-final-standings
 title: 2003 Canada National Championship Final Standings
 published: null
 column_slug: null

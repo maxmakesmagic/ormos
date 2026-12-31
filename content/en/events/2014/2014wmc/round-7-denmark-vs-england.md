@@ -2,7 +2,6 @@
 id: nsdv8beb
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/round-7-denmark-vs-england
 title: 'ROUND 7: DENMARK VS. ENGLAND'
 published: '2014-12-05'
 column_slug: null

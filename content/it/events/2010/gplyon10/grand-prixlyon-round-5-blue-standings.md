@@ -2,7 +2,6 @@
 id: wptd7qwj
 kind: event
 lang: it
-path: /it/events/2010/gplyon10/grand-prixlyon-round-5-blue-standings
 title: 'Grand Prix–Lyon: Round 5 Blue Standings'
 published: '2010-05-08'
 column_slug: null

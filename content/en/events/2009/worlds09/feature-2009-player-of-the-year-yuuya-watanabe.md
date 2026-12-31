@@ -2,7 +2,6 @@
 id: wrgqdwsc
 kind: event
 lang: en
-path: /en/events/2009/worlds09/feature-2009-player-of-the-year-yuuya-watanabe
 title: 'Feature: 2009 Player of the Year Yuuya Watanabe'
 published: '2009-11-22'
 column_slug: null

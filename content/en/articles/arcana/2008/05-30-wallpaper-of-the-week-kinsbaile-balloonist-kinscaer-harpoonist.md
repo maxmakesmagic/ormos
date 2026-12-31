@@ -2,7 +2,6 @@
 id: hep4st5w
 kind: article
 lang: en
-path: /en/articles/arcana/2008/05-30-wallpaper-of-the-week-kinsbaile-balloonist-kinscaer-harpoonist
 title: 'Wallpaper of the Week: Kinsbaile Balloonist/Kinscaer Harpoonist'
 published: '2008-05-30'
 column_slug: arcana

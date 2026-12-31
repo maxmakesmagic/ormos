@@ -2,7 +2,6 @@
 id: kzcv5ksx
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2006/10-26-episode-1-in-the-beginning
 title: Episode 1 – "In the Beginning"
 published: '2006-10-26'
 column_slug: greatdesignersearch

@@ -2,7 +2,6 @@
 id: 6jaay5n8
 kind: event
 lang: ind
-path: /ind/events/2009/worlds09/2009-world-championships-round-15-standings
 title: '2009 World Championships: Round 15 Standings'
 published: '2009-11-21'
 column_slug: null

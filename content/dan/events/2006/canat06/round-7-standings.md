@@ -2,7 +2,6 @@
 id: 77ng8rv3
 kind: event
 lang: dan
-path: /dan/events/2006/canat06/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

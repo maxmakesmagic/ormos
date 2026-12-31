@@ -2,7 +2,6 @@
 id: zg2amyf9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/11-06-all-in-red
 title: All-in Red
 published: '2008-11-06'
 column_slug: daily-deck

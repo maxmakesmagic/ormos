@@ -2,7 +2,6 @@
 id: pbgfs7sd
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-19-theros
 title: Theros
 published: '2013-09-19'
 column_slug: feature

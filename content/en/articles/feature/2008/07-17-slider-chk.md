@@ -2,7 +2,6 @@
 id: 4qkpafms
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-17-slider-chk
 title: Slider CHK
 published: '2008-07-17'
 column_slug: feature

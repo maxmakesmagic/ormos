@@ -2,7 +2,6 @@
 id: 2v4156tw
 kind: event
 lang: en
-path: /en/events/2003/shizuoka03/grand-prix-shizuoka-byes
 title: Grand Prix Shizuoka Byes
 published: null
 column_slug: null

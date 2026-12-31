@@ -2,7 +2,6 @@
 id: nhg16fsn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-grand-prix-montreal-round-13-results
 title: Grand Prix Montreal Round 13 Results
 published: '2011-09-18'
 column_slug: event-coverage

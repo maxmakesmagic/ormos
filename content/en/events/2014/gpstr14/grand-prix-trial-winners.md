@@ -2,7 +2,6 @@
 id: jtq4jwhn
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/grand-prix-trial-winners
 title: GRAND PRIX TRIAL WINNERS
 published: '2014-11-29'
 column_slug: null

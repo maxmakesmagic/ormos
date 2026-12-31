@@ -2,7 +2,6 @@
 id: ny848ggm
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/green-round-5-pairings
 title: GREEN ROUND 5 PAIRINGS
 published: '2015-05-30'
 column_slug: null

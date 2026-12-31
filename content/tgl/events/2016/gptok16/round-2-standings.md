@@ -2,7 +2,6 @@
 id: gns1fhhv
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-05-07'
 column_slug: null

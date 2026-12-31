@@ -2,7 +2,6 @@
 id: 6kkr9y4q
 kind: article
 lang: en
-path: /en/articles/arcana/2013/07-11-sympathy-for-the-minotaur-part-3
 title: Sympathy for the Minotaur, Part 3
 published: '2013-07-11'
 column_slug: arcana

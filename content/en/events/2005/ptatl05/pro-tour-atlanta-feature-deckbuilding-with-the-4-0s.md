@@ -2,7 +2,6 @@
 id: fmpz7w4t
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-feature-deckbuilding-with-the-4-0s
 title: 'Pro Tour Atlanta Feature: Deckbuilding with the 4-0s'
 published: null
 column_slug: null

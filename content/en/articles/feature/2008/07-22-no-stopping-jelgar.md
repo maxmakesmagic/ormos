@@ -2,7 +2,6 @@
 id: xnt3atjv
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-22-no-stopping-jelgar
 title: No Stopping Jelgar!
 published: '2008-07-22'
 column_slug: feature

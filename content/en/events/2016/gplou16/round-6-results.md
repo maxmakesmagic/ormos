@@ -2,7 +2,6 @@
 id: 7cdnf77m
 kind: event
 lang: en
-path: /en/events/2016/gplou16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-09-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3ff49d1n
 kind: article
 lang: en
-path: /en/articles/arcana/2003/02-07-jamuraan-lion
 title: Jamuraan Lion
 published: '2003-02-07'
 column_slug: arcana

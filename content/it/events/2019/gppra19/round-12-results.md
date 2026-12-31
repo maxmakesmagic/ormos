@@ -2,7 +2,6 @@
 id: cykss07w
 kind: event
 lang: it
-path: /it/events/2019/gppra19/round-12-results
 title: Round 12 Results
 published: '2019-01-09'
 column_slug: null

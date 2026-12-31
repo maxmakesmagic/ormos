@@ -2,7 +2,6 @@
 id: 5epbsda1
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-16-video-feature-draft-recap
 title: 'Video Feature: Draft Recap'
 published: '2013-02-16'
 column_slug: feature

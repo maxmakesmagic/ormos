@@ -2,7 +2,6 @@
 id: yexxtras
 kind: article
 lang: en
-path: /en/articles/feature/2004/04-23-welcome-to-regionals
 title: Welcome to Regionals
 published: '2004-04-23'
 column_slug: feature

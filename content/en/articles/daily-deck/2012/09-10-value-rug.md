@@ -2,7 +2,6 @@
 id: tp594qzs
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/09-10-value-rug
 title: Value RUG
 published: '2012-09-10'
 column_slug: daily-deck

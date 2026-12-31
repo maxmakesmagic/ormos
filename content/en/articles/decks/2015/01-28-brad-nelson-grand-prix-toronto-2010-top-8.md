@@ -2,7 +2,6 @@
 id: ptjh5xkr
 kind: article
 lang: en
-path: /en/articles/decks/2015/01-28-brad-nelson-grand-prix-toronto-2010-top-8
 title: 'Brad Nelson - Grand Prix Toronto 2010: Top 8'
 published: '2015-01-28'
 column_slug: decks

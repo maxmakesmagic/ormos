@@ -2,7 +2,6 @@
 id: 3mrv6xn8
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-feature-online-world-championships
 title: '2010 Magic: The Gathering World Championships Feature: Online World Championships
   Day Three'
 published: '2010-12-11'

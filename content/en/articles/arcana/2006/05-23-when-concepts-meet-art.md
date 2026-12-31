@@ -2,7 +2,6 @@
 id: 2jw3xwmq
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-23-when-concepts-meet-art
 title: When Concepts Meet Art
 published: '2006-05-23'
 column_slug: arcana

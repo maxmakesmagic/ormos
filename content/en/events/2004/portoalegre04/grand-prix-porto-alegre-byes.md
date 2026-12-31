@@ -2,7 +2,6 @@
 id: tr0trhgb
 kind: event
 lang: en
-path: /en/events/2004/portoalegre04/grand-prix-porto-alegre-byes
 title: Grand Prix Porto Alegre Byes
 published: null
 column_slug: null

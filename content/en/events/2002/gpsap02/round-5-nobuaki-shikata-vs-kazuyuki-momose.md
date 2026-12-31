@@ -2,7 +2,6 @@
 id: 1gs2m7n3
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/round-5-nobuaki-shikata-vs-kazuyuki-momose
 title: 'Round 5: Nobuaki Shikata vs. Kazuyuki Momose'
 published: null
 column_slug: null

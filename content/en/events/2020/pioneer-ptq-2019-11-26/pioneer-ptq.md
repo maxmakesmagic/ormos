@@ -2,7 +2,6 @@
 id: bmhybbc0
 kind: event
 lang: en
-path: /en/events/2020/pioneer-ptq-2019-11-26/pioneer-ptq
 title: Pioneer PTQ
 published: '2019-11-26'
 column_slug: null

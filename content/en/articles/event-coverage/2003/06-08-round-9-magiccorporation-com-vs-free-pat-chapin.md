@@ -2,7 +2,6 @@
 id: qp1zw7dt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-08-round-9-magiccorporation-com-vs-free-pat-chapin
 title: 'Round 9: magiccorporation.com vs. Free Pat Chapin'
 published: '2003-06-08'
 column_slug: event-coverage

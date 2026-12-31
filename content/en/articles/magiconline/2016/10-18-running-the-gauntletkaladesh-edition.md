@@ -2,7 +2,6 @@
 id: c98n9tg4
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/10-18-running-the-gauntletkaladesh-edition
 title: Running the Gauntlet—Kaladesh Edition
 published: '2016-10-18'
 column_slug: magiconline

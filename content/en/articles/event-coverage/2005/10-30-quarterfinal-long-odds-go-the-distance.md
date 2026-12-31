@@ -2,7 +2,6 @@
 id: xb2p4135
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-30-quarterfinal-long-odds-go-the-distance
 title: 'Quarterfinal: Long Odds Go the Distance'
 published: '2005-10-30'
 column_slug: event-coverage

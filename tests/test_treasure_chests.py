@@ -34,13 +34,13 @@ def test_treasure_chests_column(tmp_path: Path) -> None:
         published = "" if path == guide else "published: '2026-05-18'\n"
         write_new(
             source / f"content{path}.md",
-            f"---\nid: {key}\nkind: article\npath: {path}\n{published}"
+            f"---\nid: {key}\nkind: article\n{published}"
             "column: Treasure Chests\ncolumn_slug: treasure-chests\n---\n"
             f"{bodies[path]}",
         )
     write_new(
         source / f"content{news}.md",
-        f"---\nid: news\nkind: article\npath: {news}\ncolumn_slug: magiconline\n"
+        "---\nid: news\nkind: article\ncolumn_slug: magiconline\n"
         "title: Dominaria\npublished: '2018-04-11'\n---\n"
         "<h2>League schedule</h2>"
         '<table><tr id="news-2018-04-11-b5-header"><td>Card</td></tr>'
@@ -48,9 +48,8 @@ def test_treasure_chests_column(tmp_path: Path) -> None:
         "<table><tr><td>League prizes</td></tr></table>",
     )
     write_new(
-        source / "content/other.md",
-        "---\nid: other\nkind: article\npath: /en/articles/other/2026/05-18-other\n"
-        "column: Other\ncolumn_slug: other\n---\n",
+        source / "content/en/articles/other/2026/05-18-other.md",
+        "---\nid: other\nkind: article\ncolumn: Other\ncolumn_slug: other\n---\n",
     )
     output = tmp_path / "site"
     ArchiveBuilder(source, data, output, 1).build()

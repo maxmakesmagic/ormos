@@ -2,7 +2,6 @@
 id: 9dpw527s
 kind: event
 lang: it
-path: /it/events/2013/gpatl13/grand-prix-atlantic-city-round-9-results
 title: Grand Prix Atlantic City Round 9 Results
 published: '2013-01-12'
 column_slug: null

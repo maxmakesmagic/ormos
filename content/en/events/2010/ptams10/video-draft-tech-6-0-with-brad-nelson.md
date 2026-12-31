@@ -2,7 +2,6 @@
 id: zt6b31d4
 kind: event
 lang: en
-path: /en/events/2010/ptams10/video-draft-tech-6-0-with-brad-nelson
 title: 'Video Draft Tech: 6-0 with Brad Nelson'
 published: '2010-09-04'
 column_slug: null

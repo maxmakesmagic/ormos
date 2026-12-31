@@ -2,7 +2,6 @@
 id: b9fmt7aa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-14-round-nine-feature-match-alessandro-vegna-ita-vs-andre-mueller-ger
 title: 'Round Nine Feature Match: Alessandro Vegna (ITA) vs. Andre Mueller (GER)'
 published: '2003-09-14'
 column_slug: event-coverage

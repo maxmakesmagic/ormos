@@ -2,7 +2,6 @@
 id: hxrgdnyy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-09-coverage-of-grand-prix-gothenburg-day-2
 title: Coverage of Grand Prix Gothenburg Day 2
 published: '2013-06-09'
 column_slug: event-coverage

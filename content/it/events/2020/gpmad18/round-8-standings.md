@@ -2,7 +2,6 @@
 id: ksbfyq4s
 kind: event
 lang: it
-path: /it/events/2020/gpmad18/round-8-standings
 title: Round 8 Standings
 published: '2018-03-08'
 column_slug: null

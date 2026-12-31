@@ -2,7 +2,6 @@
 id: hye48s0n
 kind: event
 lang: es
-path: /es/events/2013/gpbil13/grand-prix-bilbao-round-3-pairings
 title: Grand Prix Bilbao Round 3 Pairings
 published: '2013-01-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g3baakyg
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-game-zone-lima-peru
 title: 'Scars of Mirrodin Game Day: Game Zone, Lima, Peru'
 published: null
 column_slug: null

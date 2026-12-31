@@ -2,7 +2,6 @@
 id: 83d1z9qm
 kind: event
 lang: de
-path: /de/events/2016/gppra17/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-01-28'
 column_slug: null

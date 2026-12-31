@@ -2,7 +2,6 @@
 id: czdjz105
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-feature-match-andrew-corney-vs-nathan-russell
 title: 'Round 3 Feature Match: Andrew Corney vs. Nathan Russell'
 published: '2000-01-01'
 column_slug: event-coverage

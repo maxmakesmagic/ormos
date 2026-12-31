@@ -2,7 +2,6 @@
 id: m2sjwfav
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/living-on-heezy-street
 title: Living on Heezy Street
 published: null
 column_slug: event-coverage

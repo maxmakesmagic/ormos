@@ -2,7 +2,6 @@
 id: th9m6byt
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-15-video-feature-day-one-wrap-up
 title: 'Video Feature: Day One Wrap-Up'
 published: '2013-02-15'
 column_slug: feature

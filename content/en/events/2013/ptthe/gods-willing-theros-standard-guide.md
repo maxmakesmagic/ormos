@@ -2,7 +2,6 @@
 id: 1tfs08a2
 kind: event
 lang: en
-path: /en/events/2013/ptthe/gods-willing-theros-standard-guide
 title: Gods Willing (Theros Standard Guide)
 published: '2013-10-10'
 column_slug: null

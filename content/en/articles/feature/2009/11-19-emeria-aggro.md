@@ -2,7 +2,6 @@
 id: p7zhr426
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-19-emeria-aggro
 title: Emeria Aggro
 published: '2009-11-19'
 column_slug: feature

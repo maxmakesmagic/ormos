@@ -2,7 +2,6 @@
 id: q3zawv7m
 kind: event
 lang: en
-path: /en/events/2014/gppor14/raising-the-bar-in-portland
 title: RAISING THE BAR IN PORTLAND
 published: '2014-08-10'
 column_slug: null

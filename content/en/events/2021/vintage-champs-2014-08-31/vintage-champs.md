@@ -2,7 +2,6 @@
 id: 1bhdsdtj
 kind: event
 lang: en
-path: /en/events/2021/vintage-champs-2014-08-31/vintage-champs
 title: Vintage Champs
 published: '2014-08-31'
 column_slug: null

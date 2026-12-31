@@ -2,7 +2,6 @@
 id: rnzd52xy
 kind: article
 lang: en
-path: /en/articles/feature/2008/06-05-grand-prix-denver
 title: Grand Prix – Denver
 published: '2008-06-05'
 column_slug: feature

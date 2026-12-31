@@ -2,7 +2,6 @@
 id: 3srchk8k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-05-grand-prix-singapore-round-14-pairings
 title: Grand Prix Singapore Round 14 Pairings
 published: '2011-06-05'
 column_slug: event-coverage

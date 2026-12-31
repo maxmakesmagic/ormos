@@ -2,7 +2,6 @@
 id: mtgfamaa
 kind: article
 lang: en
-path: /en/articles/top-decks/2003/05-05-2003-worlds-qualifier-tournament-4
 title: 2003 Worlds Qualifier Tournament
 published: '2003-05-05'
 column_slug: top-decks

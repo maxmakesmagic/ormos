@@ -2,7 +2,6 @@
 id: r3m73ahk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-08-round-16-daniel-zink-vs-jin-okamoto
 title: 'Round 16: Daniel Zink vs. Jin Okamoto'
 published: '2003-08-08'
 column_slug: event-coverage

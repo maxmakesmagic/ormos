@@ -2,7 +2,6 @@
 id: xgyp1dh2
 kind: event
 lang: en
-path: /en/events/2016/gpny16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-05-08'
 column_slug: null

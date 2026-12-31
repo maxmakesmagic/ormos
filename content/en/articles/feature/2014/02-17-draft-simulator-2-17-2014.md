@@ -2,7 +2,6 @@
 id: bvjnjws4
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-17-draft-simulator-2-17-2014
 title: 'Draft Simulator: 2/17/2014'
 published: '2014-02-17'
 column_slug: feature

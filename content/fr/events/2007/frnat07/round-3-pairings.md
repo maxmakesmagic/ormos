@@ -2,7 +2,6 @@
 id: mwx9gtp7
 kind: event
 lang: fr
-path: /fr/events/2007/frnat07/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

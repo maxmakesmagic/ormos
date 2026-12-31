@@ -2,7 +2,6 @@
 id: 48cem45h
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/round-8-alex-shvartsman-vs-kelvin-hoon
 title: 'Round 8: Alex Shvartsman vs. Kelvin Hoon'
 published: null
 column_slug: null

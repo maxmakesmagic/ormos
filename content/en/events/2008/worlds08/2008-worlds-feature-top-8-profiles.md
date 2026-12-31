@@ -2,7 +2,6 @@
 id: ha9mf2kt
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-feature-top-8-profiles
 title: '2008 Worlds Feature: Top 8 Profiles'
 published: null
 column_slug: null

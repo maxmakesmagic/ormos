@@ -2,7 +2,6 @@
 id: m5f1pftb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/regional-pro-tour-qualifiers-rptqs-for-pro-tour-25th-anniversary
 title: Regional Pro Tour Qualifiers (RPTQs) for Pro Tour 25th Anniversary
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 24cjxjek
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/05-03-stratus-quo
 title: Stratus Quo
 published: '2006-05-03'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: r57437jg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-pro-tour-geneva-blog
 title: Pro Tour Geneva Blog
 published: '2007-02-10'
 column_slug: event-coverage

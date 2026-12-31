@@ -2,7 +2,6 @@
 id: z17fd19m
 kind: article
 lang: en
-path: /en/articles/arcana/2008/10-23-magic-online-world-championship-qualifier-winner-2
 title: Magic Online World Championship Qualifier Winner
 published: '2008-10-23'
 column_slug: arcana

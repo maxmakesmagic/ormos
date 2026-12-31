@@ -2,7 +2,6 @@
 id: 776z3es3
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/03-23-mix-and-match
 title: Mix And Match
 published: '2005-03-23'
 column_slug: seriousfun

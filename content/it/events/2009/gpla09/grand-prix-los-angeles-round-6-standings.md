@@ -2,7 +2,6 @@
 id: d0t9kpd3
 kind: event
 lang: it
-path: /it/events/2009/gpla09/grand-prix-los-angeles-round-6-standings
 title: 'Grand-Prix Los Angeles: Round 6 Standings'
 published: '2008-10-18'
 column_slug: null

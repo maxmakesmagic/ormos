@@ -2,7 +2,6 @@
 id: edz4hkdw
 kind: event
 lang: en
-path: /en/events/2017/gpbir17/fact-sheet-grand-prix-birmingham
 title: FACT SHEET GRAND PRIX BIRMINGHAM
 published: null
 column_slug: null

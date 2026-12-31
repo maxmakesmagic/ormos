@@ -2,7 +2,6 @@
 id: qxs1gvhp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-30-round-8-feature-match-two-men-enter-one-man-leaves
 title: 'Round 8 Feature Match: Two Men Enter: One Man Leaves'
 published: '2006-07-30'
 column_slug: event-coverage

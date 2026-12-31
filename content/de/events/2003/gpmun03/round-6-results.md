@@ -2,7 +2,6 @@
 id: m1av0tyf
 kind: event
 lang: de
-path: /de/events/2003/gpmun03/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

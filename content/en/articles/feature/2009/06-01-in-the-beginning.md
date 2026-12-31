@@ -2,7 +2,6 @@
 id: je7sdcv1
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-01-in-the-beginning
 title: In The Beginning
 published: '2009-06-01'
 column_slug: feature

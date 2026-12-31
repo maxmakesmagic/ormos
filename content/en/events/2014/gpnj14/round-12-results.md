@@ -2,7 +2,6 @@
 id: j51rffy2
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-12-results
 title: ROUND 12 RESULTS
 published: '2014-11-16'
 column_slug: null

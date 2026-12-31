@@ -2,7 +2,6 @@
 id: 6te3kf92
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/03-14-on-the-shoulders-of-giants
 title: On the Shoulders of Giants
 published: '2013-03-14'
 column_slug: top-decks

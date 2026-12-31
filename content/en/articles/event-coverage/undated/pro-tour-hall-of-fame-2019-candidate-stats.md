@@ -2,7 +2,6 @@
 id: 6pnq2vk6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hall-of-fame-2019-candidate-stats
 title: Pro Tour Hall of Fame 2019 Candidate Stats
 published: null
 column_slug: event-coverage

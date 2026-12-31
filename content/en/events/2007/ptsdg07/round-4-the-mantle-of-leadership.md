@@ -2,7 +2,6 @@
 id: cyqdmw0m
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/round-4-the-mantle-of-leadership
 title: 'Round 4: The Mantle of Leadership'
 published: null
 column_slug: null

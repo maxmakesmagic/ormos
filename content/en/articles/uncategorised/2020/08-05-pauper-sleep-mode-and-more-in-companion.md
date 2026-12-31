@@ -2,7 +2,6 @@
 id: jbt79a58
 kind: article
 lang: en
-path: /en/articles/uncategorised/2020/08-05-pauper-sleep-mode-and-more-in-companion
 title: Pauper, Sleep Mode, and More in Companion
 published: '2020-08-05'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: a8xe0hr1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/06-28-adventures-of-letter-man
 title: Adventures of Letter Man
 published: '2004-06-28'
 column_slug: makingmagic

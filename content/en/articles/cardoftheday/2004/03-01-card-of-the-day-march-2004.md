@@ -2,7 +2,6 @@
 id: ppwvzn0b
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2004/03-01-card-of-the-day-march-2004
 title: Card of the Day - March, 2004
 published: '2004-03-01'
 column_slug: cardoftheday

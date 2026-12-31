@@ -2,7 +2,6 @@
 id: k5h647g4
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/09-19-another-day-at-magic-academy
 title: Another Day at Magic Academy
 published: '2006-09-19'
 column_slug: limitedinformation

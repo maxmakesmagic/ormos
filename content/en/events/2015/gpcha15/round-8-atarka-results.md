@@ -2,7 +2,6 @@
 id: vwzave09
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-8-atarka-results
 title: ROUND 8 ATARKA RESULTS
 published: '2015-06-13'
 column_slug: null

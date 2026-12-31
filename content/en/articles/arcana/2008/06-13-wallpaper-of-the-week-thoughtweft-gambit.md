@@ -2,7 +2,6 @@
 id: mr6hxfvt
 kind: article
 lang: en
-path: /en/articles/arcana/2008/06-13-wallpaper-of-the-week-thoughtweft-gambit
 title: 'Wallpaper of the Week: Thoughtweft Gambit'
 published: '2008-06-13'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ftt902jz
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/02-22-round-13-standings
 title: Round 13 Standings
 published: '2004-02-22'
 column_slug: event-coverage

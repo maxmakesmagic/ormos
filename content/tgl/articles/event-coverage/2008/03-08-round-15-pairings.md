@@ -2,7 +2,6 @@
 id: xs4vqt9h
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-08-round-15-pairings
 title: Round 15 Pairings
 published: '2008-03-08'
 column_slug: event-coverage

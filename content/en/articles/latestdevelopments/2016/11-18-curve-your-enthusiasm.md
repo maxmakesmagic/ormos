@@ -2,7 +2,6 @@
 id: bmzy9m8m
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/11-18-curve-your-enthusiasm
 title: Curve Your Enthusiasm
 published: '2016-11-18'
 column_slug: latestdevelopments

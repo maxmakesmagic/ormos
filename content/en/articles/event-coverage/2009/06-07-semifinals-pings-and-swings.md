@@ -2,7 +2,6 @@
 id: xzb3wcpq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-07-semifinals-pings-and-swings
 title: 'Semifinals: Pings and Swings'
 published: '2009-06-07'
 column_slug: event-coverage

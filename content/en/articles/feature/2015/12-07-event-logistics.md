@@ -2,7 +2,6 @@
 id: 71cx9rwg
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-event-logistics
 title: Event Logistics
 published: '2015-12-07'
 column_slug: feature

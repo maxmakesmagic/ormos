@@ -2,7 +2,6 @@
 id: k8365pbq
 kind: article
 lang: en
-path: /en/articles/announcements/2024/05-10-secret-lair-spring-superdrop-2024
 title: Secret Lair Spring Superdrop 2024
 published: '2024-05-10'
 column_slug: announcements

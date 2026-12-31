@@ -2,7 +2,6 @@
 id: 9pfyb0v1
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/09-19-the-bidder-and-the-sweet
 title: The Bidder and the Sweet
 published: '2007-09-19'
 column_slug: houseofcards

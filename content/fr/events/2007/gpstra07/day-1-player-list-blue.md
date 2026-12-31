@@ -2,7 +2,6 @@
 id: e4hy2rm3
 kind: event
 lang: fr
-path: /fr/events/2007/gpstra07/day-1-player-list-blue
 title: Day 1 Player List (Blue)
 published: null
 column_slug: null

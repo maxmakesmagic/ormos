@@ -2,7 +2,6 @@
 id: wr5be6mh
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat05/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

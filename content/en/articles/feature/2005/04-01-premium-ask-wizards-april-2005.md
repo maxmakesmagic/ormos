@@ -2,7 +2,6 @@
 id: hwy94zkg
 kind: article
 lang: en
-path: /en/articles/feature/2005/04-01-premium-ask-wizards-april-2005
 title: Premium Ask Wizards - April, 2005
 published: '2005-04-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: h6w44374
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-29-day-1-coverage
 title: Day 1 Coverage
 published: '2008-08-29'
 column_slug: event-coverage

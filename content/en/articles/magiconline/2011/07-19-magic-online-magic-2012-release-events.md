@@ -2,7 +2,6 @@
 id: 79ztkdh8
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/07-19-magic-online-magic-2012-release-events
 title: Magic Online Magic 2012 Release Events
 published: '2011-07-19'
 column_slug: magiconline

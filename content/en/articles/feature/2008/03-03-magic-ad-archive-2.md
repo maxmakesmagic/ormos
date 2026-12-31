@@ -2,7 +2,6 @@
 id: xngqhw6j
 kind: article
 lang: en
-path: /en/articles/feature/2008/03-03-magic-ad-archive-2
 title: Magic Ad Archive
 published: '2008-03-03'
 column_slug: feature

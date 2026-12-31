@@ -2,7 +2,6 @@
 id: 8se606rq
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-07-22'
 column_slug: null

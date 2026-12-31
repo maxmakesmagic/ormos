@@ -2,7 +2,6 @@
 id: mceakm80
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/02-16-worldwake-release-events
 title: Worldwake Release Events
 published: '2010-02-16'
 column_slug: magiconline

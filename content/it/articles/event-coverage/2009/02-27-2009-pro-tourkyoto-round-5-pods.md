@@ -2,7 +2,6 @@
 id: drnffa94
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/02-27-2009-pro-tourkyoto-round-5-pods
 title: '2009 Pro Tour–Kyoto: Round 5 Pods'
 published: '2009-02-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6g40d6zs
 kind: article
 lang: en
-path: /en/articles/arcana/2002/07-23-two-adnates-2
 title: Two Adnates
 published: '2002-07-23'
 column_slug: arcana

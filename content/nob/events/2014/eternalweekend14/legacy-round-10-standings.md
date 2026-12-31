@@ -2,7 +2,6 @@
 id: eg11tgmh
 kind: event
 lang: nob
-path: /nob/events/2014/eternalweekend14/legacy-round-10-standings
 title: LEGACY ROUND 10 STANDINGS
 published: '2014-10-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g75cg4gy
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-20-those-trees-2
 title: Those Trees...
 published: '2012-02-20'
 column_slug: arcana

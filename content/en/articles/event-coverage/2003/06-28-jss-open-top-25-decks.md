@@ -2,7 +2,6 @@
 id: y6mftqte
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-jss-open-top-25-decks
 title: JSS Open Top 25 Decks
 published: '2003-06-28'
 column_slug: event-coverage

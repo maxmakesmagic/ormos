@@ -2,7 +2,6 @@
 id: 1kx7vq0w
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/04-30-admiral-obvious
 title: Admiral Obvious
 published: '2009-04-30'
 column_slug: from-the-lab

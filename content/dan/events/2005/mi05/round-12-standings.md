@@ -2,7 +2,6 @@
 id: tax75jaa
 kind: event
 lang: dan
-path: /dan/events/2005/mi05/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

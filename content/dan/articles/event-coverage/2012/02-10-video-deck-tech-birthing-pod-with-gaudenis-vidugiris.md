@@ -2,7 +2,6 @@
 id: 1ydfzphp
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2012/02-10-video-deck-tech-birthing-pod-with-gaudenis-vidugiris
 title: 'Video Deck Tech: Birthing Pod with Gaudenis Vidugiris'
 published: '2012-02-10'
 column_slug: event-coverage

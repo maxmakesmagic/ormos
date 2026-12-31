@@ -2,7 +2,6 @@
 id: bcyawcq4
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/01-06-anybody-whos-anybody
 title: Anybody Who's Anybody
 published: '2011-01-06'
 column_slug: top-decks

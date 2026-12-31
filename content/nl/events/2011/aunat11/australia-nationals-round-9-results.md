@@ -2,7 +2,6 @@
 id: 1jkz4882
 kind: event
 lang: nl
-path: /nl/events/2011/aunat11/australia-nationals-round-9-results
 title: 'Australia Nationals: Round 9 Results'
 published: '2011-07-22'
 column_slug: null

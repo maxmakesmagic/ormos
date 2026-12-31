@@ -2,7 +2,6 @@
 id: pjce5sb3
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/info
 title: 'Info: 日本選手権スタンダード・デッキ分布'
 published: '2005-09-02'
 column_slug: null

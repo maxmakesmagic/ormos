@@ -2,7 +2,6 @@
 id: nv1jbekc
 kind: deck
 lang: en
-path: /en/decks/mol248694-nv1jbekc
 title: Magic Online Premier Event Top 8 Decklists (mol248694)
 published: null
 event_code: null

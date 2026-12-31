@@ -2,7 +2,6 @@
 id: 8g0cgzah
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-8-standings
 title: Round 8 Standings
 published: '2018-08-10'
 column_slug: null

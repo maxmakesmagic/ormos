@@ -2,7 +2,6 @@
 id: bcefmbf6
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

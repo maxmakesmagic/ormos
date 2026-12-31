@@ -2,7 +2,6 @@
 id: pm638b34
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/06-22-fifteen-commanders-fifteen-tales
 title: Fifteen Commanders, Fifteen Tales
 published: '2011-06-22'
 column_slug: savortheflavor

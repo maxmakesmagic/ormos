@@ -2,7 +2,6 @@
 id: 40nhrb9h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-round-7-standings
 title: Round 7 Standings
 published: '2013-08-02'
 column_slug: event-coverage

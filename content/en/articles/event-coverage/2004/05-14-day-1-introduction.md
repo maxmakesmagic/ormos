@@ -2,7 +2,6 @@
 id: r8jgxk1b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-14-day-1-introduction
 title: Day 1 Introduction
 published: '2004-05-14'
 column_slug: event-coverage

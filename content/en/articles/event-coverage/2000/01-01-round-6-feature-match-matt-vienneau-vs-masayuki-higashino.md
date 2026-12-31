@@ -2,7 +2,6 @@
 id: a1dgqas6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-feature-match-matt-vienneau-vs-masayuki-higashino
 title: 'Round 6 Feature Match: Matt Vienneau vs. Masayuki Higashino'
 published: '2000-01-01'
 column_slug: event-coverage

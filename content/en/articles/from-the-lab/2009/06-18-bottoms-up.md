@@ -2,7 +2,6 @@
 id: dn88qsax
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/06-18-bottoms-up
 title: Bottoms Up
 published: '2009-06-18'
 column_slug: from-the-lab

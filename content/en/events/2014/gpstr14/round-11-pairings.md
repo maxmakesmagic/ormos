@@ -2,7 +2,6 @@
 id: rc48gnaw
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2014-11-30'
 column_slug: null

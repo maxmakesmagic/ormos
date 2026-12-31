@@ -2,7 +2,6 @@
 id: qr9ewctx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-16-bob-maher-vs-dave-williams
 title: 'Round 16: Bob Maher vs. Dave Williams'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: amzx133v
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/11-03-teysa-commander
 title: Teysa Commander
 published: '2011-11-03'
 column_slug: daily-deck

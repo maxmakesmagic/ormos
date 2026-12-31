@@ -2,7 +2,6 @@
 id: g2v2d786
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/02-07-hail-hail-the-gangs-all-here
 title: Hail, Hail, The Gang’s All Here
 published: '2006-02-07'
 column_slug: seriousfun

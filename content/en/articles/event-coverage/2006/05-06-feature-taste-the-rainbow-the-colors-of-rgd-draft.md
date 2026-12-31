@@ -2,7 +2,6 @@
 id: w32aamzj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-06-feature-taste-the-rainbow-the-colors-of-rgd-draft
 title: 'Feature: Taste the Rainbow: The Colors of RGD Draft'
 published: '2006-05-06'
 column_slug: event-coverage

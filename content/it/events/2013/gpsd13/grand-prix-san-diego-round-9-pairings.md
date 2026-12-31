@@ -2,7 +2,6 @@
 id: 74n8r2m0
 kind: event
 lang: it
-path: /it/events/2013/gpsd13/grand-prix-san-diego-round-9-pairings
 title: Grand Prix San Diego Round 9 Pairings
 published: '2013-03-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mtk4wc48
 kind: event
 lang: es
-path: /es/events/2008/gpatl08/results-round-13
 title: Results Round 13
 published: '2008-10-18'
 column_slug: null

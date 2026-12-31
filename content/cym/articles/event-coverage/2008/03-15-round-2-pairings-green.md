@@ -2,7 +2,6 @@
 id: t65kpcvz
 kind: event
 lang: cym
-path: /cym/articles/event-coverage/2008/03-15-round-2-pairings-green
 title: Round 2 Pairings (Green)
 published: '2008-03-15'
 column_slug: event-coverage

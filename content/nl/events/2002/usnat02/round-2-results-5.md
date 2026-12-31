@@ -2,7 +2,6 @@
 id: k26xdzme
 kind: event
 lang: nl
-path: /nl/events/2002/usnat02/round-2-results-5
 title: Round 2 Results
 published: null
 column_slug: null

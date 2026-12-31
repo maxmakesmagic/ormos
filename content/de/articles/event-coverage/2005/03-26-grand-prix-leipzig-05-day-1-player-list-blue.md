@@ -2,7 +2,6 @@
 id: 74r0nq4n
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/03-26-grand-prix-leipzig-05-day-1-player-list-blue
 title: Grand Prix Leipzig 05 - Day 1 Player List (Blue)
 published: '2005-03-26'
 column_slug: event-coverage

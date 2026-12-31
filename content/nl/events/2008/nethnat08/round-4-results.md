@@ -2,7 +2,6 @@
 id: j7t514gv
 kind: event
 lang: nl
-path: /nl/events/2008/nethnat08/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

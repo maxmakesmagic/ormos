@@ -2,7 +2,6 @@
 id: nkn07ys6
 kind: event
 lang: swe
-path: /swe/events/2006/gpsyd06/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

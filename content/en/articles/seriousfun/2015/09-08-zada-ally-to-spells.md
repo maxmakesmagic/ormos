@@ -2,7 +2,6 @@
 id: wcs72fvq
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/09-08-zada-ally-to-spells
 title: Zada, Ally to Spells
 published: '2015-09-08'
 column_slug: seriousfun

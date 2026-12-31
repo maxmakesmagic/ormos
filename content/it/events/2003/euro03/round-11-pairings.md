@@ -2,7 +2,6 @@
 id: d52cdbe5
 kind: event
 lang: it
-path: /it/events/2003/euro03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8dqssceg
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-22-building-on-a-budget
 title: Building on a Budget
 published: '2008-08-22'
 column_slug: feature

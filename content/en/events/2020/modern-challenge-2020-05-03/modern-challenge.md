@@ -2,7 +2,6 @@
 id: k33dapev
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2020-05-03/modern-challenge
 title: Modern Challenge
 published: '2020-05-03'
 column_slug: null

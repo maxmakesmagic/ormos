@@ -2,7 +2,6 @@
 id: 57x0x54n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-12-scourge-preview-goblin-warchief
 title: 'Scourge Preview: Goblin Warchief'
 published: '2003-05-12'
 column_slug: event-coverage

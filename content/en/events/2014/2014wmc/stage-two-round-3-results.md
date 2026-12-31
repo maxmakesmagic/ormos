@@ -2,7 +2,6 @@
 id: 8kfjm27j
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/stage-two-round-3-results
 title: STAGE TWO ROUND 3 RESULTS
 published: '2014-12-06'
 column_slug: null

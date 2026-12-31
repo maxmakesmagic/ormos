@@ -2,7 +2,6 @@
 id: 8xg9f8ms
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/11-15-the-here-and-vow-part-1
 title: The Here and Vow, Part 1
 published: '2021-11-15'
 column_slug: makingmagic

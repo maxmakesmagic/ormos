@@ -2,7 +2,6 @@
 id: 1v39p8qt
 kind: article
 lang: en
-path: /en/articles/feature/2015/02-24-tarkir-dragonfury-explanation
 title: Tarkir Dragonfury Explanation
 published: '2015-02-24'
 column_slug: feature

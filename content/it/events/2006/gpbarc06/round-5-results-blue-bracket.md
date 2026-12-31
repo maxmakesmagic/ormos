@@ -2,7 +2,6 @@
 id: g8jhn3mn
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-5-results-blue-bracket
 title: Round 5 Results (Blue Bracket)
 published: null
 column_slug: null

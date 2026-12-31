@@ -2,7 +2,6 @@
 id: bjs7yh01
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2010/03-08-draft-simulator-3-8-2010
 title: 'Draft Simulator: 3/8/2010'
 published: '2010-03-08'
 column_slug: draft-simulator

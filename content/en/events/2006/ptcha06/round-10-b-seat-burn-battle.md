@@ -2,7 +2,6 @@
 id: gctjrhrt
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-10-b-seat-burn-battle
 title: 'Round 10: B-Seat Burn Battle'
 published: null
 column_slug: null

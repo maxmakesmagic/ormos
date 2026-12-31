@@ -2,7 +2,6 @@
 id: zs3ekfkj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-patrick-mello-vs-johan-sadeghpour
 title: 'Round 11: Patrick Mello vs. Johan Sadeghpour'
 published: '2000-01-01'
 column_slug: event-coverage

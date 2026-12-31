@@ -2,7 +2,6 @@
 id: 4yqcntdg
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/11-27-double-mayhem
 title: Double Mayhem
 published: '2006-11-27'
 column_slug: buildingonabudget

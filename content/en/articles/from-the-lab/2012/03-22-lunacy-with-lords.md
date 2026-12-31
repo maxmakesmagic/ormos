@@ -2,7 +2,6 @@
 id: 469tje56
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/03-22-lunacy-with-lords
 title: Lunacy With Lords
 published: '2012-03-22'
 column_slug: from-the-lab

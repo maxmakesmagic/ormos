@@ -2,7 +2,6 @@
 id: j0jwwyyv
 kind: event
 lang: en
-path: /en/events/2003/gpana03/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

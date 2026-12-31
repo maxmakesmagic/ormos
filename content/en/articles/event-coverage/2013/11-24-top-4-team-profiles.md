@@ -2,7 +2,6 @@
 id: d40y3n4z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-24-top-4-team-profiles
 title: Top 4 Team Profiles
 published: '2013-11-24'
 column_slug: event-coverage

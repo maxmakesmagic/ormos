@@ -2,7 +2,6 @@
 id: cbmhpwvm
 kind: article
 lang: en
-path: /en/articles/arcana/2003/10-29-sketches-flayed-nim-2
 title: 'Sketches: Flayed Nim'
 published: '2003-10-29'
 column_slug: arcana

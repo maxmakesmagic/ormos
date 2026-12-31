@@ -2,7 +2,6 @@
 id: akgmmdz6
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-semifinals-ben-rubin-vs-josh-smith
 title: 'Semifinals: Ben Rubin vs. Josh Smith'
 published: '2016-01-04'
 column_slug: feature

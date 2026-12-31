@@ -2,7 +2,6 @@
 id: rwhbb1x0
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/09-06-kaladesh-rptq-decklists-manchester
 title: Kaladesh RPTQ Decklists - Manchester
 published: '2016-09-06'
 column_slug: rptq-top-8-decklists

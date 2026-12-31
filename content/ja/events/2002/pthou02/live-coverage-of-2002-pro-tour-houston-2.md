@@ -2,7 +2,6 @@
 id: tswzcj1p
 kind: event
 lang: ja
-path: /ja/events/2002/pthou02/live-coverage-of-2002-pro-tour-houston-2
 title: Live Coverage of 2002 Pro Tour Houston
 published: null
 column_slug: null

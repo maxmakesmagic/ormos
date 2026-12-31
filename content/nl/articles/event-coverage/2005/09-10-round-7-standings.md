@@ -2,7 +2,6 @@
 id: 9315xxv2
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/09-10-round-7-standings
 title: Round 7 Standings
 published: '2005-09-10'
 column_slug: event-coverage

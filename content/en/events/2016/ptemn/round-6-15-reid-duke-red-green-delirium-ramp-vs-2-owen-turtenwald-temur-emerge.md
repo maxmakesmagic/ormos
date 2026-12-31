@@ -2,7 +2,6 @@
 id: k1jrjb95
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-6-15-reid-duke-red-green-delirium-ramp-vs-2-owen-turtenwald-temur-emerge
 title: 'Round 6: (15) Reid Duke (Red-Green Delirium Ramp) vs. (2) Owen Turtenwald
   (Temur Emerge)'
 published: '2016-08-05'

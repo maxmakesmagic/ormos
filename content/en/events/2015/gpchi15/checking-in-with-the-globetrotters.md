@@ -2,7 +2,6 @@
 id: 6pqtfkmc
 kind: event
 lang: en
-path: /en/events/2015/gpchi15/checking-in-with-the-globetrotters
 title: Checking In with the Globetrotters
 published: '2015-05-30'
 column_slug: null

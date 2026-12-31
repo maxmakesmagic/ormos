@@ -2,7 +2,6 @@
 id: 8dqg6j84
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-feature-match-round-twelve-yaroslav-kondratiev-versus-morgan-karlsson
 title: Feature Match Round Twelve - Yaroslav Kondratiev versus Morgan Karlsson
 published: '2000-01-01'
 column_slug: feature

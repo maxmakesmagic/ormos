@@ -2,7 +2,6 @@
 id: esa3zh77
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-01-04'
 column_slug: null

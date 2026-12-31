@@ -2,7 +2,6 @@
 id: kmqh1ahb
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/semifinal-2
 title: Semifinal
 published: null
 column_slug: event-coverage

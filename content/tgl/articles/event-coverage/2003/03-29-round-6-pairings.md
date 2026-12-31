@@ -2,7 +2,6 @@
 id: phjn70hg
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/03-29-round-6-pairings
 title: Round 6 Pairings
 published: '2003-03-29'
 column_slug: event-coverage

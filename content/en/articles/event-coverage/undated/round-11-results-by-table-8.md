@@ -2,7 +2,6 @@
 id: 8sgp5r4e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-results-by-table-8
 title: Round 11 Results (by Table)
 published: null
 column_slug: event-coverage

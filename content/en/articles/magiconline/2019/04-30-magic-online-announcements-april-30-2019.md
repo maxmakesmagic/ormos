@@ -2,7 +2,6 @@
 id: 6xb8ym5m
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/04-30-magic-online-announcements-april-30-2019
 title: Magic Online Announcements, April 30, 2019
 published: '2019-04-30'
 column_slug: magiconline

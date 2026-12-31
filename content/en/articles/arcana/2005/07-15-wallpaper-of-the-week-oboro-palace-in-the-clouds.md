@@ -2,7 +2,6 @@
 id: cjpsgxxa
 kind: article
 lang: en
-path: /en/articles/arcana/2005/07-15-wallpaper-of-the-week-oboro-palace-in-the-clouds
 title: 'Wallpaper of the Week: Oboro, Palace in the Clouds'
 published: '2005-07-15'
 column_slug: arcana

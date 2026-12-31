@@ -2,7 +2,6 @@
 id: 4e270shw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-29-round-10-results
 title: Round 10 Results
 published: '2007-07-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: t9zbhkm7
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/video-feature-draft-tech-with-denniz-rachid
 title: 'Video Feature: Draft Tech with Denniz Rachid'
 published: '2013-05-17'
 column_slug: null

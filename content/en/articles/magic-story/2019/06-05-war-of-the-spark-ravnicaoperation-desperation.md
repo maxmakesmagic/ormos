@@ -2,7 +2,6 @@
 id: 7pj6gy7y
 kind: article
 lang: en
-path: /en/articles/magic-story/2019/06-05-war-of-the-spark-ravnicaoperation-desperation
 title: 'War of the Spark: Ravnica—Operation Desperation'
 published: '2019-06-05'
 column_slug: magic-story

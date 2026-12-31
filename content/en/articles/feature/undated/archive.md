@@ -2,7 +2,6 @@
 id: jcg07c5d
 kind: article
 lang: en
-path: /en/articles/feature/undated/archive
 title: Archive
 published: null
 column_slug: feature

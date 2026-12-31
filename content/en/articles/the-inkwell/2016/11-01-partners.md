@@ -2,7 +2,6 @@
 id: t2njx7q2
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2016/11-01-partners
 title: Partners
 published: '2016-11-01'
 column_slug: the-inkwell

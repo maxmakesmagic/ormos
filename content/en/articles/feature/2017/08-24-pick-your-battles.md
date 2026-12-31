@@ -2,7 +2,6 @@
 id: 6fqtdtah
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-24-pick-your-battles
 title: Pick Your Battles
 published: '2017-08-24'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gzz7znsf
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/03-09-grand-prix-rio-de-janeiro-round-1-standings
 title: Grand Prix Rio De Janeiro Round 1 Standings
 published: '2013-03-09'
 column_slug: event-coverage

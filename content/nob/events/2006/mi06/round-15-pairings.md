@@ -2,7 +2,6 @@
 id: 0cay3qfh
 kind: event
 lang: nob
-path: /nob/events/2006/mi06/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

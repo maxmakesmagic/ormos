@@ -2,7 +2,6 @@
 id: 82mh8222
 kind: article
 lang: en
-path: /en/articles/event-coverage/2014/11-07-fate-reforged-top-8-draft-decklists
 title: 'Fate Reforged: Top 8 Draft Decklists'
 published: '2014-11-07'
 column_slug: event-coverage

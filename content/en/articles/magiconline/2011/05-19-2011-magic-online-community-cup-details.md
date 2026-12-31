@@ -2,7 +2,6 @@
 id: cgg0qwwb
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/05-19-2011-magic-online-community-cup-details
 title: 2011 Magic Online Community Cup Details
 published: '2011-05-19'
 column_slug: magiconline

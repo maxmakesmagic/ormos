@@ -2,7 +2,6 @@
 id: 925cntnp
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/round-1-standings-by-score
 title: Round 1 Standings (by Score)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: eq9xkn2c
 kind: event
 lang: en
-path: /en/events/2022/standard-champ-qual-2014-12-11-21/standard-champ-qual
 title: Standard Champ Qual
 published: '2014-12-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9ep2q9c5
 kind: event
 lang: es
-path: /es/events/2006/ptkob06/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

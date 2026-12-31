@@ -2,7 +2,6 @@
 id: 4mvy52jp
 kind: article
 lang: en
-path: /en/articles/feature/2017/02-15-the-magic-story-podcast-james-wyatt
 title: 'The Magic Story Podcast: James Wyatt'
 published: '2017-02-15'
 column_slug: feature

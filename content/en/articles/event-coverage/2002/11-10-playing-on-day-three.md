@@ -2,7 +2,6 @@
 id: af5a3651
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-10-playing-on-day-three
 title: Playing on Day Three
 published: '2002-11-10'
 column_slug: event-coverage

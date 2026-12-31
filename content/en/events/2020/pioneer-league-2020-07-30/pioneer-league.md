@@ -2,7 +2,6 @@
 id: xn2akgmd
 kind: event
 lang: en
-path: /en/events/2020/pioneer-league-2020-07-30/pioneer-league
 title: Pioneer League
 published: '2020-07-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xj6h5qqf
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-16-grand-prix-austin-event-information
 title: Grand Prix Austin Event Information
 published: '2011-12-16'
 column_slug: feature

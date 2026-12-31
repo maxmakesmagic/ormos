@@ -2,7 +2,6 @@
 id: zgb0200x
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-3-eugene-harvey-vs-chris-benafel
 title: 'Round 3: Eugene Harvey vs. Chris Benafel'
 published: null
 column_slug: null

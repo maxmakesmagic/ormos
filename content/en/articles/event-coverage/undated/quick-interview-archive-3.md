@@ -2,7 +2,6 @@
 id: mjz7k7pd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quick-interview-archive-3
 title: Quick Interview Archive
 published: null
 column_slug: event-coverage

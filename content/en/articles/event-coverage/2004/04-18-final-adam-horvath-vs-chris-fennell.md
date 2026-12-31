@@ -2,7 +2,6 @@
 id: hm0cs5yg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-final-adam-horvath-vs-chris-fennell
 title: 'Final: - Adam Horvath vs. Chris Fennell'
 published: '2004-04-18'
 column_slug: event-coverage

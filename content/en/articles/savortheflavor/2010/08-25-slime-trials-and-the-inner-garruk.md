@@ -2,7 +2,6 @@
 id: je29wb5s
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/08-25-slime-trials-and-the-inner-garruk
 title: Slime, Trials, and the Inner Garruk
 published: '2010-08-25'
 column_slug: savortheflavor

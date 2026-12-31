@@ -2,7 +2,6 @@
 id: y2s8gtxd
 kind: event
 lang: en
-path: /en/events/2014/standard-daily-2014-11-16/standard-daily
 title: Standard Daily
 published: '2014-11-16'
 column_slug: null

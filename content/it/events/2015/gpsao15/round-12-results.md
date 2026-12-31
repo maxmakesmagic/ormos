@@ -2,7 +2,6 @@
 id: qtd7yqjm
 kind: event
 lang: it
-path: /it/events/2015/gpsao15/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-05-03'
 column_slug: null

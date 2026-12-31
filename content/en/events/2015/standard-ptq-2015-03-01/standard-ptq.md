@@ -2,7 +2,6 @@
 id: depa6g4r
 kind: event
 lang: en
-path: /en/events/2015/standard-ptq-2015-03-01/standard-ptq
 title: Standard PTQ
 published: '2015-03-01'
 column_slug: null

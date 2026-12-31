@@ -2,7 +2,6 @@
 id: h4hdqrvt
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/11-28-wallpaper-of-the-week-sewer-shambler
 title: 'Wallpaper of the Week: Sewer Shambler'
 published: '2012-11-28'
 column_slug: wallpapers

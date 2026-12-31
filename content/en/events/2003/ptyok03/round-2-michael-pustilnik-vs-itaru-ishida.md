@@ -2,7 +2,6 @@
 id: xqehvcz4
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-2-michael-pustilnik-vs-itaru-ishida
 title: 'Round 2: Michael Pustilnik vs. Itaru Ishida'
 published: null
 column_slug: null

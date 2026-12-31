@@ -2,7 +2,6 @@
 id: 2gpf7k8q
 kind: article
 lang: en
-path: /en/articles/academy/2007/06-30-playing-the-game
 title: Playing the Game
 published: '2007-06-30'
 column_slug: academy

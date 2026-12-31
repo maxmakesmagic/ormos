@@ -2,7 +2,6 @@
 id: rzc3trck
 kind: event
 lang: jav
-path: /jav/events/2009/gpsin09/2009-grand-prix-singapore-final-standings
 title: '2009 Grand Prix Singapore: Final Standings'
 published: '2009-03-21'
 column_slug: null

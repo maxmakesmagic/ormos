@@ -2,7 +2,6 @@
 id: d86zjc2p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-semifinals-matt-vienneau-vs-chris-benafel
 title: 'Semifinals: Matt Vienneau vs. Chris Benafel'
 published: '2015-09-02'
 column_slug: event-coverage

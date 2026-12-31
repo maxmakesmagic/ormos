@@ -2,7 +2,6 @@
 id: 75t7rjg7
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-14-feature-match-pity-the-fool
 title: 'Round 14 Feature Match: Pity the Fool'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: aswyhk2b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-results-by-table-10
 title: Round 9 Results (by Table)
 published: null
 column_slug: event-coverage

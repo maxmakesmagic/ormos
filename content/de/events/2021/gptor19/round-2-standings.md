@@ -2,7 +2,6 @@
 id: p41b457g
 kind: event
 lang: de
-path: /de/events/2021/gptor19/round-2-standings
 title: Round 2 Standings
 published: '2019-02-07'
 column_slug: null

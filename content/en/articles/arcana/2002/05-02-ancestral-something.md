@@ -2,7 +2,6 @@
 id: 33f0e7t9
 kind: article
 lang: en
-path: /en/articles/arcana/2002/05-02-ancestral-something
 title: Ancestral Something
 published: '2002-05-02'
 column_slug: arcana

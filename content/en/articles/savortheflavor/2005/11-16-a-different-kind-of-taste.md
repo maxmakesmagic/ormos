@@ -2,7 +2,6 @@
 id: 9dadsgvy
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2005/11-16-a-different-kind-of-taste
 title: A Different Kind of Taste
 published: '2005-11-16'
 column_slug: savortheflavor

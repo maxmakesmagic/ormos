@@ -2,7 +2,6 @@
 id: qzt3q8zp
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2014/03-22-grand-prix-cincinnati-coverage-round-9-standings
 title: Grand Prix Cincinnati Coverage Round 9 Standings
 published: '2014-03-22'
 column_slug: event-coverage

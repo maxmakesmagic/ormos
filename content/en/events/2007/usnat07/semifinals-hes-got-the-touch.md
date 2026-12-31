@@ -2,7 +2,6 @@
 id: 12pb2dxh
 kind: event
 lang: en
-path: /en/events/2007/usnat07/semifinals-hes-got-the-touch
 title: 'Semifinals: He''s Got the Touch'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3cwx15c4
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-01-04'
 column_slug: null

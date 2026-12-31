@@ -2,7 +2,6 @@
 id: zf6tpdmm
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-19-frequently-asked-questions
 title: Frequently Asked Questions
 published: '2012-01-19'
 column_slug: feature

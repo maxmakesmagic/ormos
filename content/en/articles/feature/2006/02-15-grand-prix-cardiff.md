@@ -2,7 +2,6 @@
 id: thw8acwn
 kind: article
 lang: en
-path: /en/articles/feature/2006/02-15-grand-prix-cardiff
 title: Grand Prix - Cardiff
 published: '2006-02-15'
 column_slug: feature

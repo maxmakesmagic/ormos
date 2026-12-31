@@ -2,7 +2,6 @@
 id: n2nr2y3a
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-9-standings-green-bracket
 title: 'Round 9: Standings (Green Bracket)'
 published: null
 column_slug: null

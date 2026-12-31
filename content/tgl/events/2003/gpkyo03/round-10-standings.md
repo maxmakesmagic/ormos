@@ -2,7 +2,6 @@
 id: jrzj5w0s
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpkyo03/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

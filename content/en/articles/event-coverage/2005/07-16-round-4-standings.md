@@ -2,7 +2,6 @@
 id: tfk3t4mf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-16-round-4-standings
 title: Round 4 Standings
 published: '2005-07-16'
 column_slug: event-coverage

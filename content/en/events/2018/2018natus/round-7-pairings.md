@@ -2,7 +2,6 @@
 id: w0a4kpkp
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-7-pairings
 title: Round 7 Pairings
 published: '2018-06-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tnrkv41v
 kind: event
 lang: en
-path: /en/events/2021/pauper-event-2014-08-29/pauper-event
 title: Pauper Event
 published: '2014-08-29'
 column_slug: null

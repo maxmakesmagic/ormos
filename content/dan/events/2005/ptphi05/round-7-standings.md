@@ -2,7 +2,6 @@
 id: 194963mj
 kind: event
 lang: dan
-path: /dan/events/2005/ptphi05/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

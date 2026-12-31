@@ -2,7 +2,6 @@
 id: 26ycxdc0
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/barcelona
 title: Barcelona
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xr2rw94m
 kind: event
 lang: nob
-path: /nob/events/2020/gphou18/round-3-standings
 title: Round 3 Standings
 published: '2018-01-25'
 column_slug: null

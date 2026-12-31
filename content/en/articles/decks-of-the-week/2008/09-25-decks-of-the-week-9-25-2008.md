@@ -2,7 +2,6 @@
 id: eye56kgv
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2008/09-25-decks-of-the-week-9-25-2008
 title: 'Decks of the Week: 9/25/2008'
 published: '2008-09-25'
 column_slug: decks-of-the-week

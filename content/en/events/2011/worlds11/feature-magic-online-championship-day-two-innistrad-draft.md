@@ -2,7 +2,6 @@
 id: z81f72m1
 kind: event
 lang: en
-path: /en/events/2011/worlds11/feature-magic-online-championship-day-two-innistrad-draft
 title: 'Feature: Magic Online Championship Day Two – Innistrad Draft'
 published: '2011-11-19'
 column_slug: null

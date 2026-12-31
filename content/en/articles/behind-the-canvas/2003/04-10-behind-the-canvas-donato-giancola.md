@@ -2,7 +2,6 @@
 id: gejazt9g
 kind: article
 lang: en
-path: /en/articles/behind-the-canvas/2003/04-10-behind-the-canvas-donato-giancola
 title: 'Behind the Canvas: Donato Giancola'
 published: '2003-04-10'
 column_slug: behind-the-canvas

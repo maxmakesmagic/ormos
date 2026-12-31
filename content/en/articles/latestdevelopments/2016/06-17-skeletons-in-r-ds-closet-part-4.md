@@ -2,7 +2,6 @@
 id: wztzc20p
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/06-17-skeletons-in-r-ds-closet-part-4
 title: Skeletons in R&D's Closet, Part 4
 published: '2016-06-17'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: eqggt6b7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-20-2004-united-states-national-championship-feature-match-6
 title: 2004 United States National Championship Feature Match
 published: '2004-06-20'
 column_slug: event-coverage

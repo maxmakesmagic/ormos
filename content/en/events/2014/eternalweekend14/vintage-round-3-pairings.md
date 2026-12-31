@@ -2,7 +2,6 @@
 id: hb4d76kt
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/vintage-round-3-pairings
 title: VINTAGE ROUND 3 PAIRINGS
 published: '2014-10-26'
 column_slug: null

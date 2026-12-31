@@ -2,7 +2,6 @@
 id: 6mza4s5t
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/05-16-sliding-into-vintage
 title: Sliding into Vintage
 published: '2014-05-16'
 column_slug: top-decks

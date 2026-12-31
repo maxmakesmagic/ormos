@@ -2,7 +2,6 @@
 id: 7s3v5jr2
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/09-13-four-riddles-revealed
 title: Four Riddles Revealed
 published: '2012-09-13'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: kwcxcete
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/05-26-early-effect
 title: Early Effect
 published: '2009-05-26'
 column_slug: limitedinformation

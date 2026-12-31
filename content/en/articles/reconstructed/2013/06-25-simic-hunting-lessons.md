@@ -2,7 +2,6 @@
 id: 0wrtkgrn
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/06-25-simic-hunting-lessons
 title: Simic Hunting Lessons
 published: '2013-06-25'
 column_slug: reconstructed

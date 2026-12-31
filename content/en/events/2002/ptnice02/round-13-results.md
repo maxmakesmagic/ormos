@@ -2,7 +2,6 @@
 id: 2vj8k7wa
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

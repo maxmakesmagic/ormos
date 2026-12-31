@@ -2,7 +2,6 @@
 id: anek81y5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-30-round-11-team-standings
 title: Round 11 Team Standings
 published: '2006-11-30'
 column_slug: event-coverage

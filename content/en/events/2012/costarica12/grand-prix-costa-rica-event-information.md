@@ -2,7 +2,6 @@
 id: pth0ysyd
 kind: event
 lang: en
-path: /en/events/2012/costarica12/grand-prix-costa-rica-event-information
 title: Grand Prix Costa Rica Event Information
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: yya283tr
 kind: event
 lang: nob
-path: /nob/events/2018/gpcop18/round-15-standings
 title: Round 15 Standings
 published: '2018-06-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1xkvzz7e
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/04-01-its-not-all-black-and-white
 title: It’s Not All Black and White
 published: '2006-04-01'
 column_slug: saturdayschool

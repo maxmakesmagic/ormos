@@ -2,7 +2,6 @@
 id: c2tcbad4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/08-04-magic-pro-tour-hall-of-fame-ballot
 title: Magic Pro Tour Hall of Fame Ballot
 published: '2007-08-04'
 column_slug: event-coverage

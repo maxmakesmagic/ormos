@@ -2,7 +2,6 @@
 id: 86kccctp
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2016/11-10-card-list-revised
 title: 'Magic Online Treasure Chests: November 10, 2016 (2)'
 column_slug: treasure-chests
 column: Treasure Chests

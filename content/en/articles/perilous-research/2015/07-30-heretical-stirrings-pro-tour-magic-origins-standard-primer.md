@@ -2,7 +2,6 @@
 id: v27gmtmb
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/07-30-heretical-stirrings-pro-tour-magic-origins-standard-primer
 title: Heretical Stirrings (Pro Tour Magic Origins Standard Primer)
 published: '2015-07-30'
 column_slug: perilous-research

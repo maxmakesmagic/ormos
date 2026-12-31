@@ -2,7 +2,6 @@
 id: 0eaqs9k9
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/03-15-channel-dumbo-drop
 title: 'Channel: Dumbo Drop'
 published: '2012-03-15'
 column_slug: top-decks

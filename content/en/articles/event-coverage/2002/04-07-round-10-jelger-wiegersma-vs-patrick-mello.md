@@ -2,7 +2,6 @@
 id: wpn0g0e2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-round-10-jelger-wiegersma-vs-patrick-mello
 title: 'Round 10: Jelger Wiegersma vs. Patrick Mello'
 published: '2002-04-07'
 column_slug: event-coverage

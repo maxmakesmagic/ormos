@@ -2,7 +2,6 @@
 id: tpzc7tss
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/04-02-10-decks-in-10-weeks-rescue-me
 title: '10 Decks in 10 Weeks: Rescue Me'
 published: '2007-04-02'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: g5nrm6gw
 kind: event
 lang: en
-path: /en/events/2008/pthol08/day-2-country-breakdown
 title: Day 2 Country Breakdown
 published: null
 column_slug: null

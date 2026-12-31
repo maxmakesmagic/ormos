@@ -2,7 +2,6 @@
 id: pcrc2ym1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-grand-prix-las-vegas-coverage
 title: 2001 Grand Prix Las Vegas Coverage
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z42y8057
 kind: event
 lang: en
-path: /en/events/2003/jss03/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

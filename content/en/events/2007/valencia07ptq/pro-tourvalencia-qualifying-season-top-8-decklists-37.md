@@ -2,7 +2,6 @@
 id: vsfbt53x
 kind: event
 lang: en
-path: /en/events/2007/valencia07ptq/pro-tourvalencia-qualifying-season-top-8-decklists-37
 title: 'Pro Tour–Valencia Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: a3yqr3dk
 kind: event
 lang: en
-path: /en/events/2017/modern-challenge-2017-09-03/modern-challenge
 title: Modern Challenge
 published: '2017-09-03'
 column_slug: null

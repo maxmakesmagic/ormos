@@ -2,7 +2,6 @@
 id: 6aw25xpv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/07-31-back-to-the-future-future
 title: Back to the Future Future
 published: '2009-07-31'
 column_slug: latestdevelopments

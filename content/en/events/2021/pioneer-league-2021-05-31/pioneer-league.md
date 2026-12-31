@@ -2,7 +2,6 @@
 id: yq6hb7j9
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2021-05-31/pioneer-league
 title: Pioneer League
 published: '2021-05-31'
 column_slug: null

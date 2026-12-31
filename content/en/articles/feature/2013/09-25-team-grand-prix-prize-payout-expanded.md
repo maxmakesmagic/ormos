@@ -2,7 +2,6 @@
 id: mz3hvvy0
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-25-team-grand-prix-prize-payout-expanded
 title: Team Grand Prix Prize Payout Expanded
 published: '2013-09-25'
 column_slug: feature

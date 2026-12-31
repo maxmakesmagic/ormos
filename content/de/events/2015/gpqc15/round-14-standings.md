@@ -2,7 +2,6 @@
 id: adn10d36
 kind: event
 lang: de
-path: /de/events/2015/gpqc15/round-14-standings
 title: Round 14 Standings
 published: '2015-10-25'
 column_slug: null

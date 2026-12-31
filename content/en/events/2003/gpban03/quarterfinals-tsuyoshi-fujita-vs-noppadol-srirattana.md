@@ -2,7 +2,6 @@
 id: kkk7dfef
 kind: event
 lang: en
-path: /en/events/2003/gpban03/quarterfinals-tsuyoshi-fujita-vs-noppadol-srirattana
 title: 'Quarterfinals: Tsuyoshi Fujita vs. Noppadol Srirattana'
 published: null
 column_slug: null

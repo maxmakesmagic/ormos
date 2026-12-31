@@ -2,7 +2,6 @@
 id: gmxdzq9c
 kind: article
 lang: en
-path: /en/articles/feature/2006/08-07-the-queen-and-i
 title: The Queen And I
 published: '2006-08-07'
 column_slug: feature

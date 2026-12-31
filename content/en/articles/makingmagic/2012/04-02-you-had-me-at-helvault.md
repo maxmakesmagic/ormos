@@ -2,7 +2,6 @@
 id: sa70wbxy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/04-02-you-had-me-at-helvault
 title: You Had Me At Helvault
 published: '2012-04-02'
 column_slug: makingmagic

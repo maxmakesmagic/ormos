@@ -2,7 +2,6 @@
 id: 3gs1390y
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/04-01-such-article-very-meme
 title: Such Article, Very Meme
 published: '2014-04-01'
 column_slug: seriousfun

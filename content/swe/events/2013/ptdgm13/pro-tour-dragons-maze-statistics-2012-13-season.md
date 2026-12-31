@@ -2,7 +2,6 @@
 id: mafj2x8t
 kind: event
 lang: swe
-path: /swe/events/2013/ptdgm13/pro-tour-dragons-maze-statistics-2012-13-season
 title: 'Pro Tour Dragon''s Maze Statistics: 2012-13 Season'
 published: null
 column_slug: null

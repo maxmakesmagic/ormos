@@ -2,7 +2,6 @@
 id: bg6a0y0y
 kind: event
 lang: en
-path: /en/events/2020/gpliv18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-12-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p2e759y3
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/feature-top-8-draft-analysis
 title: 'Feature: Top 8 Draft Analysis'
 published: '2011-06-13'
 column_slug: null

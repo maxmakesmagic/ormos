@@ -2,7 +2,6 @@
 id: 1jj0j1ek
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-11-pairings
 title: Round 11 Pairings
 published: '2010-08-01'
 column_slug: null

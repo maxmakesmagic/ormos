@@ -2,7 +2,6 @@
 id: 3f9fesye
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/09-02-canadian-nationals-2000-player-roster
 title: Canadian Nationals 2000 Player Roster
 published: '2015-09-02'
 column_slug: event-coverage

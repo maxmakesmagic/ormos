@@ -2,7 +2,6 @@
 id: h7w7eqkf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-14-feature-match-kai-budde-germany-vs-stefano-fiore-italy
 title: 'Round 14 Feature Match: Kai Budde (Germany) vs. Stefano Fiore (Italy)'
 published: '2015-12-16'
 column_slug: event-coverage

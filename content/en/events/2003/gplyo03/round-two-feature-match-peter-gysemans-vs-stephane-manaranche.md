@@ -2,7 +2,6 @@
 id: nrcb65xh
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-two-feature-match-peter-gysemans-vs-stephane-manaranche
 title: 'Round Two Feature Match: Peter Gysemans vs Stephane Manaranche'
 published: null
 column_slug: null

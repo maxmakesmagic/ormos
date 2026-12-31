@@ -2,7 +2,6 @@
 id: 0nr9k0gs
 kind: event
 lang: en
-path: /en/events/2017/competitive-standard-constructed-league-2016-11-21-0/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2016-11-21'
 column_slug: null

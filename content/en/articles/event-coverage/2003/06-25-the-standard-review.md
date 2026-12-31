@@ -2,7 +2,6 @@
 id: 7g7zvshc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-25-the-standard-review
 title: The Standard Review
 published: '2003-06-25'
 column_slug: event-coverage

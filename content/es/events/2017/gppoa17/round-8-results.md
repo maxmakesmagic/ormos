@@ -2,7 +2,6 @@
 id: yzmw2es4
 kind: event
 lang: es
-path: /es/events/2017/gppoa17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-03-18'
 column_slug: null

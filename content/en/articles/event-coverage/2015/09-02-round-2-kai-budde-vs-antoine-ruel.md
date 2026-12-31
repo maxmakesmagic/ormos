@@ -2,7 +2,6 @@
 id: hq1w8tz0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-2-kai-budde-vs-antoine-ruel
 title: 'Round 2: Kai Budde vs. Antoine Ruel'
 published: '2015-09-02'
 column_slug: event-coverage

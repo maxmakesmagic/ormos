@@ -2,7 +2,6 @@
 id: w816jvtw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-kai-budde-vs-nicolas-olivieri
 title: 'Finals: Kai Budde vs. Nicolas Olivieri'
 published: '2000-01-01'
 column_slug: event-coverage

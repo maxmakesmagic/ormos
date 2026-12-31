@@ -2,7 +2,6 @@
 id: 2q58n2tw
 kind: event
 lang: nl
-path: /nl/events/2008/gpvan08/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

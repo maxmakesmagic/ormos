@@ -2,7 +2,6 @@
 id: t9ftgq7v
 kind: event
 lang: en
-path: /en/events/2021/modern-premier-2021-10-18/modern-premier
 title: Modern Premier
 published: '2021-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y8c47rd4
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-9-standings-5
 title: Round 9 Standings
 published: null
 column_slug: null

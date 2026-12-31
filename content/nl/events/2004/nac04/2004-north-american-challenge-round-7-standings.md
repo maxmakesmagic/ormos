@@ -2,7 +2,6 @@
 id: yc032ke0
 kind: event
 lang: nl
-path: /nl/events/2004/nac04/2004-north-american-challenge-round-7-standings
 title: 2004 North American Challenge Round 7 Standings
 published: null
 column_slug: null

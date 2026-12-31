@@ -2,7 +2,6 @@
 id: 8pqnqnt2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/04-05-grand-prix-phoenix-day-1-coverage
 title: Grand Prix Phoenix Day 1 Coverage
 published: '2014-04-05'
 column_slug: event-coverage

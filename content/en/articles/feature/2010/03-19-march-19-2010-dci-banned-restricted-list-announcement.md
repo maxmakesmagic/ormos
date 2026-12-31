@@ -2,7 +2,6 @@
 id: 80av05t5
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-19-march-19-2010-dci-banned-restricted-list-announcement
 title: March 19 2010 DCI Banned & Restricted List Announcement
 published: '2010-03-19'
 column_slug: feature

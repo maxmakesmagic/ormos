@@ -2,7 +2,6 @@
 id: p9hqhjcy
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-blue-round-3-results
 title: Grand Prix Bochum Blue Round 3 Results
 published: '2012-11-17'
 column_slug: null

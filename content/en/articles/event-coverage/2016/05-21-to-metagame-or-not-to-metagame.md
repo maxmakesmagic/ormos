@@ -2,7 +2,6 @@
 id: b44jdgx8
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/05-21-to-metagame-or-not-to-metagame
 title: To Metagame or Not to Metagame
 published: '2016-05-21'
 column_slug: event-coverage

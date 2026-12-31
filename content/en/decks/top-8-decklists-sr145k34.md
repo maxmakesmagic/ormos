@@ -2,7 +2,6 @@
 id: sr145k34
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-sr145k34
 title: Top 8 Decklists
 published: 2019-01-06
 event_code: null

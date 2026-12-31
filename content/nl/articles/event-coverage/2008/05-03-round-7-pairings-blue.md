@@ -2,7 +2,6 @@
 id: q7svmh8f
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-7-pairings-blue
 title: Round 7 Pairings (Blue)
 published: '2008-05-03'
 column_slug: event-coverage

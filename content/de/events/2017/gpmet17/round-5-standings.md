@@ -2,7 +2,6 @@
 id: 9v6pbrta
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-08-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a5spjfj1
 kind: deck
 lang: en
-path: /en/decks/mol109897-a5spjfj1
 title: Magic Online Premier Event Top 8 Decklists (mol109897)
 published: null
 event_code: null

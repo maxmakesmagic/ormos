@@ -2,7 +2,6 @@
 id: pzfvbqdq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/02-05-the-great-mix-up-part-ii
 title: The Great Mix-Up, Part II
 published: '2007-02-05'
 column_slug: makingmagic

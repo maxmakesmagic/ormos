@@ -2,7 +2,6 @@
 id: 404nnjhn
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-02-the-many-faces-of-jace
 title: The Many Faces of Jace
 published: '2010-08-02'
 column_slug: arcana

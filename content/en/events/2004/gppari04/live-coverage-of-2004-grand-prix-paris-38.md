@@ -2,7 +2,6 @@
 id: 91mjb2q4
 kind: event
 lang: en
-path: /en/events/2004/gppari04/live-coverage-of-2004-grand-prix-paris-38
 title: Live Coverage of 2004 Grand Prix Paris
 published: null
 column_slug: null

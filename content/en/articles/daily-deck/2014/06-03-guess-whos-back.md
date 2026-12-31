@@ -2,7 +2,6 @@
 id: cyv3b9sb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/06-03-guess-whos-back
 title: Guess Who's Back?
 published: '2014-06-03'
 column_slug: daily-deck

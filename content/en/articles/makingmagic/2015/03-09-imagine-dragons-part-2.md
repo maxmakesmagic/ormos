@@ -2,7 +2,6 @@
 id: g0nqgnfg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/03-09-imagine-dragons-part-2
 title: Imagine Dragons, Part 2
 published: '2015-03-09'
 column_slug: makingmagic

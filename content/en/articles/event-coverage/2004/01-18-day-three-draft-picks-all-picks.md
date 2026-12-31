@@ -2,7 +2,6 @@
 id: 7529rbxn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-18-day-three-draft-picks-all-picks
 title: Day Three - Draft Picks - All Picks
 published: '2004-01-18'
 column_slug: event-coverage

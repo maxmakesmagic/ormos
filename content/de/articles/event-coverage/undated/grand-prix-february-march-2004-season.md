@@ -2,7 +2,6 @@
 id: 2fr406qa
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/grand-prix-february-march-2004-season
 title: Grand Prix February-March 2004 Season
 published: null
 column_slug: event-coverage

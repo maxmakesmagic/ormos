@@ -2,7 +2,6 @@
 id: pz1qv9dc
 kind: event
 lang: swe
-path: /swe/events/2002/pthou02/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

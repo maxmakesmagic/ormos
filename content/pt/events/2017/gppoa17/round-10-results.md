@@ -2,7 +2,6 @@
 id: 242cj0kc
 kind: event
 lang: pt
-path: /pt/events/2017/gppoa17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-03-18'
 column_slug: null

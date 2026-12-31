@@ -2,7 +2,6 @@
 id: 5mq00x2a
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-16-the-basics-of-theros-block-constructed
 title: THE BASICS OF THEROS BLOCK CONSTRUCTED
 published: '2014-05-16'
 column_slug: feature

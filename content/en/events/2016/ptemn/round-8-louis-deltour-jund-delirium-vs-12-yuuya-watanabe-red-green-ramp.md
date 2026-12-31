@@ -2,7 +2,6 @@
 id: 07x96xvc
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-8-louis-deltour-jund-delirium-vs-12-yuuya-watanabe-red-green-ramp
 title: 'Round 8: Louis Deltour (Jund Delirium) vs. (12) Yuuya Watanabe (Red-Green
   Ramp)'
 published: '2016-08-05'

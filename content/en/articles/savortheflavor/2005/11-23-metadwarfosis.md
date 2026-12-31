@@ -2,7 +2,6 @@
 id: c3sqzzgt
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2005/11-23-metadwarfosis
 title: Metadwarfosis
 published: '2005-11-23'
 column_slug: savortheflavor

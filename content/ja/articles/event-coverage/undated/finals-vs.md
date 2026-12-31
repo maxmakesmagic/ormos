@@ -2,7 +2,6 @@
 id: rnry9av7
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/finals-vs
 title: 'Finals: 決勝 森田雅彦 vs. 山田屋耕平'
 published: null
 column_slug: event-coverage

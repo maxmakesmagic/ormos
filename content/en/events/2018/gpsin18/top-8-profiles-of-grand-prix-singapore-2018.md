@@ -2,7 +2,6 @@
 id: p593yw0t
 kind: event
 lang: en
-path: /en/events/2018/gpsin18/top-8-profiles-of-grand-prix-singapore-2018
 title: Top 8 Profiles of Grand Prix Singapore 2018
 published: '2018-06-24'
 column_slug: null

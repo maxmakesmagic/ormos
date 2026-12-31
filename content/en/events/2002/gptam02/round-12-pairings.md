@@ -2,7 +2,6 @@
 id: 3e9x28fr
 kind: event
 lang: en
-path: /en/events/2002/gptam02/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

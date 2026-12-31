@@ -2,7 +2,6 @@
 id: 8gad103y
 kind: article
 lang: en
-path: /en/articles/magic-story/2012/06-27-odric-master-tactician
 title: Odric, Master Tactician
 published: '2012-06-27'
 column_slug: magic-story

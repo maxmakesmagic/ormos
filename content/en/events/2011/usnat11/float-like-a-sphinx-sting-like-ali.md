@@ -2,7 +2,6 @@
 id: neq7mej1
 kind: event
 lang: en
-path: /en/events/2011/usnat11/float-like-a-sphinx-sting-like-ali
 title: Float Like a Sphinx, Sting Like Ali
 published: '2011-08-07'
 column_slug: null

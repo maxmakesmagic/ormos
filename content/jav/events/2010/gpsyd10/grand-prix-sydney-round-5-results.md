@@ -2,7 +2,6 @@
 id: 0e6vrgfc
 kind: event
 lang: jav
-path: /jav/events/2010/gpsyd10/grand-prix-sydney-round-5-results
 title: 'Grand-Prix Sydney: Round 5 Results'
 published: '2010-10-09'
 column_slug: null

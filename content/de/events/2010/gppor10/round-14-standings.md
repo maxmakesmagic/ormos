@@ -2,7 +2,6 @@
 id: kjh4223c
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-14-standings
 title: Round 14 Standings
 published: '2010-09-12'
 column_slug: null

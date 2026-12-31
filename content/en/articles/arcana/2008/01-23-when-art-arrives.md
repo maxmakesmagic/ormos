@@ -2,7 +2,6 @@
 id: 4njedmd4
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-23-when-art-arrives
 title: When Art Arrives
 published: '2008-01-23'
 column_slug: arcana

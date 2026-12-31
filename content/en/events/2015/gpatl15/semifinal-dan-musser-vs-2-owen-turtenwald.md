@@ -2,7 +2,6 @@
 id: febjjqhy
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/semifinal-dan-musser-vs-2-owen-turtenwald
 title: 'Semifinal: Dan Musser vs. (2) Owen Turtenwald'
 published: '2015-11-15'
 column_slug: null

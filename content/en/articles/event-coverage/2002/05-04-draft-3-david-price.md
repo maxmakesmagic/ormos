@@ -2,7 +2,6 @@
 id: 1tb7k398
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-draft-3-david-price
 title: 'Draft 3: David Price'
 published: '2002-05-04'
 column_slug: event-coverage

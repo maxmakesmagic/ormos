@@ -2,7 +2,6 @@
 id: 4t8778yy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/04-01-waging-war-of-the-spark-part-1
 title: Waging War of the Spark, Part 1
 published: '2019-04-01'
 column_slug: makingmagic

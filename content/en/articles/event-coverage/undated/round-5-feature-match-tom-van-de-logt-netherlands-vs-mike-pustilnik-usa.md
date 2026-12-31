@@ -2,7 +2,6 @@
 id: mj4hx0f0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-feature-match-tom-van-de-logt-netherlands-vs-mike-pustilnik-usa
 title: 'Round 5 Feature Match: Tom van de Logt (Netherlands) vs. Mike Pustilnik (USA)'
 published: null
 column_slug: event-coverage

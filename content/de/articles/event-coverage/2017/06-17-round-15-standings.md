@@ -2,7 +2,6 @@
 id: 0n4sgdvz
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/06-17-round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-06-17'
 column_slug: event-coverage

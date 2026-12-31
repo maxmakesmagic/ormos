@@ -2,7 +2,6 @@
 id: wn9e9zc9
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/02-19-whos-to-hose
 title: Who’s to Hose?
 published: '2002-02-19'
 column_slug: seriousfun

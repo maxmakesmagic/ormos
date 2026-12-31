@@ -2,7 +2,6 @@
 id: 970x1ge3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-video-deck-tech-podcaster-with-kenny-oberg
 title: 'Video Deck Tech: Podcaster with Kenny Öberg'
 published: '2011-06-11'
 column_slug: event-coverage

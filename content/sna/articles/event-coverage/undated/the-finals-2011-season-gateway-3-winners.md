@@ -2,7 +2,6 @@
 id: reppea6f
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/the-finals-2011-season-gateway-3-winners
 title: The Finals 2011 Season Gateway 3 Winners
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6xkw8tnt
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-04-16'
 column_slug: null

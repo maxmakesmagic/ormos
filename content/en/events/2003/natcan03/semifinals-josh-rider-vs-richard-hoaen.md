@@ -2,7 +2,6 @@
 id: 4fpzmhpn
 kind: event
 lang: en
-path: /en/events/2003/natcan03/semifinals-josh-rider-vs-richard-hoaen
 title: 'Semifinals: Josh Rider vs. Richard Hoaen'
 published: null
 column_slug: null

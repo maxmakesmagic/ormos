@@ -2,7 +2,6 @@
 id: xsvjjnv0
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/02-18-darksteel-mvps
 title: Darksteel MVPs
 published: '2004-02-18'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: vb1cp9dz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-michael-doecke-vs-andrew-corney
 title: 'Round 11: Michael Doecke vs. Andrew Corney'
 published: '2000-01-01'
 column_slug: event-coverage

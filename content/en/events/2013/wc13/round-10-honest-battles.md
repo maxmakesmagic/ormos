@@ -2,7 +2,6 @@
 id: tfcj07f3
 kind: event
 lang: en
-path: /en/events/2013/wc13/round-10-honest-battles
 title: 'Round 10: Honest Battles'
 published: '2013-08-01'
 column_slug: null

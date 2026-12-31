@@ -2,7 +2,6 @@
 id: ctm68718
 kind: event
 lang: nl
-path: /nl/events/2004/gpnj04/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

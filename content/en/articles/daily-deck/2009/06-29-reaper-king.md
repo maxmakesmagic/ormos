@@ -2,7 +2,6 @@
 id: 4s2m8z0f
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/06-29-reaper-king
 title: Reaper King
 published: '2009-06-29'
 column_slug: daily-deck

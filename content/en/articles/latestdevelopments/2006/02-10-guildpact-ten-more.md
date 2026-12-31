@@ -2,7 +2,6 @@
 id: 1ezjsta6
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/02-10-guildpact-ten-more
 title: 'Guildpact: Ten More'
 published: '2006-02-10'
 column_slug: latestdevelopments

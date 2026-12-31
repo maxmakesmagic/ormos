@@ -2,7 +2,6 @@
 id: z9gt1e03
 kind: article
 lang: en
-path: /en/articles/feature/2019/09-20-magic-the-gathering-arena-launch-celebration
 title: 'Magic: The Gathering Arena Launch Celebration'
 published: '2019-09-20'
 column_slug: feature

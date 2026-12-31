@@ -2,7 +2,6 @@
 id: 8nt6vdrk
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/08-05-developing-cards-for-spike
 title: Developing Cards for Spike
 published: '2016-08-05'
 column_slug: latestdevelopments

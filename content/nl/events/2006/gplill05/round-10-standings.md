@@ -2,7 +2,6 @@
 id: 0hzand8b
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

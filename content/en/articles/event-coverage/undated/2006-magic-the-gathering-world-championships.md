@@ -2,7 +2,6 @@
 id: 4g600xk6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2006-magic-the-gathering-world-championships
 title: '2006 Magic: The Gathering ® World Championships'
 published: null
 column_slug: event-coverage

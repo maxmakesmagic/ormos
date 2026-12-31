@@ -2,7 +2,6 @@
 id: hz2a4pdp
 kind: event
 lang: en
-path: /en/events/2022/competitive-legacy-constructed-league-2018-02-09/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2018-02-09'
 column_slug: null

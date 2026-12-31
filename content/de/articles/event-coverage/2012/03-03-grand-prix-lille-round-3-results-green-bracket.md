@@ -2,7 +2,6 @@
 id: rfv484hw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2012/03-03-grand-prix-lille-round-3-results-green-bracket
 title: Grand Prix Lille Round 3 Results Green Bracket
 published: '2012-03-03'
 column_slug: event-coverage

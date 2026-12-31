@@ -2,7 +2,6 @@
 id: c3rnk7mv
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-8-pairings-3
 title: Round 8 Pairings
 published: null
 column_slug: null

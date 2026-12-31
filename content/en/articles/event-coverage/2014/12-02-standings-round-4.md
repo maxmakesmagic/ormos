@@ -2,7 +2,6 @@
 id: nee9wn9p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/12-02-standings-round-4
 title: Standings Round 4
 published: '2014-12-02'
 column_slug: event-coverage

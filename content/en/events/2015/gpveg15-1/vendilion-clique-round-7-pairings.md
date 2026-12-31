@@ -2,7 +2,6 @@
 id: 63022scb
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/vendilion-clique-round-7-pairings
 title: VENDILION CLIQUE ROUND 7 PAIRINGS
 published: '2015-05-31'
 column_slug: null

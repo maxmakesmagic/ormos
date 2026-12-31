@@ -2,7 +2,6 @@
 id: jfzvqfrh
 kind: article
 lang: en
-path: /en/articles/card-preview/2024/02-23-the-tokens-of-magic-the-gathering-fallout
 title: 'The Tokens of Magic: The Gathering® – Fallout®'
 published: '2024-02-23'
 column_slug: card-preview

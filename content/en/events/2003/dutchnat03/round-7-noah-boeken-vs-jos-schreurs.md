@@ -2,7 +2,6 @@
 id: fp2ze7jp
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/round-7-noah-boeken-vs-jos-schreurs
 title: 'Round 7: Noah Boeken vs Jos Schreurs'
 published: null
 column_slug: null

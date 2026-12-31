@@ -2,7 +2,6 @@
 id: p4dyztb1
 kind: deck
 lang: en
-path: /en/decks/mol238442-p4dyztb1
 title: Magic Online Premier Event Top 8 Decklists (mol238442)
 published: null
 event_code: null

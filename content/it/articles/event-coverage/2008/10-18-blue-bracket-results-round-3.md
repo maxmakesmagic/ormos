@@ -2,7 +2,6 @@
 id: gx0vdfbd
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-18-blue-bracket-results-round-3
 title: 'Blue Bracket: Results Round 3'
 published: '2008-10-18'
 column_slug: event-coverage

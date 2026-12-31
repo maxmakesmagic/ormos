@@ -2,7 +2,6 @@
 id: q4egdx2m
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/finals-justin-cohen-amulet-bloom-vs-antonio-del-moral-leon-blue-red-splinter
 title: 'Finals: Justin Cohen (Amulet Bloom) vs. Antonio Del Moral León (Blue-Red Splinter
   Twin)'
 published: '2015-02-08'

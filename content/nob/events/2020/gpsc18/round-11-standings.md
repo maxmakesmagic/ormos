@@ -2,7 +2,6 @@
 id: tm7y3h9w
 kind: event
 lang: nob
-path: /nob/events/2020/gpsc18/round-11-standings
 title: Round 11 Standings
 published: '2018-01-04'
 column_slug: null

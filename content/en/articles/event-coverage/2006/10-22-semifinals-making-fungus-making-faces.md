@@ -2,7 +2,6 @@
 id: jartta95
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-22-semifinals-making-fungus-making-faces
 title: 'Semifinals: Making Fungus, Making Faces'
 published: '2006-10-22'
 column_slug: event-coverage

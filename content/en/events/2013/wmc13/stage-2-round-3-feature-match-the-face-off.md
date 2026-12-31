@@ -2,7 +2,6 @@
 id: a8x5kca2
 kind: event
 lang: en
-path: /en/events/2013/wmc13/stage-2-round-3-feature-match-the-face-off
 title: 'Stage 2 Round 3 Feature Match: The Face-Off'
 published: '2013-08-03'
 column_slug: null

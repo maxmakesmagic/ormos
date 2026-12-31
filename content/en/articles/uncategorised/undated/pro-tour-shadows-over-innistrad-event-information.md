@@ -2,7 +2,6 @@
 id: dt70gajx
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/pro-tour-shadows-over-innistrad-event-information
 title: Pro Tour Shadows Over Innistrad Event Information
 published: null
 column_slug: uncategorised

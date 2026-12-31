@@ -2,7 +2,6 @@
 id: ch5p7fpg
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/2003-grand-prix-singapore-photo-coverage
 title: 2003 Grand Prix Singapore Photo Coverage
 published: null
 column_slug: null

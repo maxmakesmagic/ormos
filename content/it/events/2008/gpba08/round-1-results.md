@@ -2,7 +2,6 @@
 id: w2c1v1ee
 kind: event
 lang: it
-path: /it/events/2008/gpba08/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: b7zf8d5y
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-331
 title: 'Drive to Work: Episode 331'
 published: null
 column_slug: podcasts

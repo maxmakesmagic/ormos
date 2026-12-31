@@ -2,7 +2,6 @@
 id: wfkmhjmm
 kind: event
 lang: pt
-path: /pt/events/2018/gpsao18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-07-05'
 column_slug: null

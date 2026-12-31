@@ -2,7 +2,6 @@
 id: b8wxqhcg
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/06-09-pro-tour-nagoya-round-6-results
 title: Pro Tour Nagoya Round 6 Results
 published: '2011-06-09'
 column_slug: event-coverage

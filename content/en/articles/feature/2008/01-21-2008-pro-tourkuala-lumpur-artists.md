@@ -2,7 +2,6 @@
 id: z57z62dd
 kind: article
 lang: en
-path: /en/articles/feature/2008/01-21-2008-pro-tourkuala-lumpur-artists
 title: 2008 Pro Tour–Kuala Lumpur Artists
 published: '2008-01-21'
 column_slug: feature

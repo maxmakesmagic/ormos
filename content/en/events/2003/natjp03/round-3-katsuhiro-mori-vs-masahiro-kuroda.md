@@ -2,7 +2,6 @@
 id: 491wt9mk
 kind: event
 lang: en
-path: /en/events/2003/natjp03/round-3-katsuhiro-mori-vs-masahiro-kuroda
 title: 'Round 3: Katsuhiro Mori vs. Masahiro Kuroda'
 published: null
 column_slug: null

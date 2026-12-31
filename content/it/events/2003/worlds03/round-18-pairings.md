@@ -2,7 +2,6 @@
 id: x8f7ghxk
 kind: event
 lang: it
-path: /it/events/2003/worlds03/round-18-pairings
 title: Round 18 Pairings
 published: null
 column_slug: null

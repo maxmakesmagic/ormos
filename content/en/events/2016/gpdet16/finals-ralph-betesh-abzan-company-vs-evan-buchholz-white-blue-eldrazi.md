@@ -2,7 +2,6 @@
 id: pd6pydhj
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/finals-ralph-betesh-abzan-company-vs-evan-buchholz-white-blue-eldrazi
 title: 'Finals: Ralph Betesh (Abzan Company) vs. Evan Buchholz (White-Blue Eldrazi)'
 published: '2016-03-07'
 column_slug: null

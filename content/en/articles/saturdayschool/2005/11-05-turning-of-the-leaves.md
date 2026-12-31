@@ -2,7 +2,6 @@
 id: xeyab5vy
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/11-05-turning-of-the-leaves
 title: Turning of the Leaves
 published: '2005-11-05'
 column_slug: saturdayschool

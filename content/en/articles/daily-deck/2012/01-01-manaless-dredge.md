@@ -2,7 +2,6 @@
 id: 22ab3m6d
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-01-manaless-dredge
 title: Manaless Dredge
 published: '2012-01-01'
 column_slug: daily-deck

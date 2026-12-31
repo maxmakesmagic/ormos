@@ -2,7 +2,6 @@
 id: 7ca5qq2x
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-06-delving-the-depths
 title: Delving the Depths
 published: '2013-09-06'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: jr4wdyvm
 kind: event
 lang: ja
-path: /ja/events/2003/ptno03ja/jr4wdyvm
 title: 準々決勝
 published: '2003-11-02'
 column_slug: null

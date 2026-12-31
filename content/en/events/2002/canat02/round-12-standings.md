@@ -2,7 +2,6 @@
 id: pfw6qc3p
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

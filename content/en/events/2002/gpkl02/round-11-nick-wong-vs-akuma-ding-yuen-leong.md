@@ -2,7 +2,6 @@
 id: 4vpdpr5e
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/round-11-nick-wong-vs-akuma-ding-yuen-leong
 title: 'Round 11: Nick Wong vs. Akuma Ding Yuen Leong'
 published: null
 column_slug: null

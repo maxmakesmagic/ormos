@@ -2,7 +2,6 @@
 id: f7tnx39v
 kind: event
 lang: en
-path: /en/events/2012/gpbal12/grand-prix-baltimore-round-10-results
 title: Grand Prix Baltimore Round 10 Results
 published: '2012-02-25'
 column_slug: null

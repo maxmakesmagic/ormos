@@ -2,7 +2,6 @@
 id: nwa83wvm
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/grand-prix-trials
 title: GRAND PRIX TRIALS
 published: '2014-11-01'
 column_slug: null

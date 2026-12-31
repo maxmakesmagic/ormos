@@ -2,7 +2,6 @@
 id: eg6wd3x3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/manfield-triumphs-in-daytona-beach
 title: Manfield Triumphs in Daytona Beach
 published: null
 column_slug: event-coverage

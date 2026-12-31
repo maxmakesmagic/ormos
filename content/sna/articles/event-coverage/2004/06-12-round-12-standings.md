@@ -2,7 +2,6 @@
 id: 1wj23ngg
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-12-round-12-standings
 title: Round 12 Standings
 published: '2004-06-12'
 column_slug: event-coverage

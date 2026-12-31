@@ -2,7 +2,6 @@
 id: z1xp7d8m
 kind: event
 lang: nob
-path: /nob/events/2013/gputr13/grand-prix-utrecht-round-14-results
 title: Grand Prix Utrecht Round 14 Results
 published: '2013-03-17'
 column_slug: null

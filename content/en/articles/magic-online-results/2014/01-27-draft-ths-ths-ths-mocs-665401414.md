@@ -2,7 +2,6 @@
 id: 0racc1nn
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/01-27-draft-ths-ths-ths-mocs-665401414
 title: 'Draft THS THS THS MOCS #665401414'
 published: '2014-01-27'
 column_slug: magic-online-results

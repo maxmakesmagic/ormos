@@ -2,7 +2,6 @@
 id: ms1jbnb8
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/04-18-ixalan-worlds-pro-tour-nationals-and-rptqs
 title: Ixalan, Worlds, Pro Tour, Nationals, and RPTQs
 published: '2017-04-18'
 column_slug: organized-play

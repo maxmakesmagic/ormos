@@ -2,7 +2,6 @@
 id: ze26q72f
 kind: event
 lang: en
-path: /en/events/2017/gpliv17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-10-29'
 column_slug: null

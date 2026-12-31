@@ -2,7 +2,6 @@
 id: 8sbg8ank
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2014-10-10'
 column_slug: null

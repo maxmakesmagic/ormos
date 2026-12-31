@@ -2,7 +2,6 @@
 id: q8ev5hw7
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-03-grand-prix-malmo-2012-trials
 title: Grand Prix Malmo 2012 Trials
 published: '2012-01-03'
 column_slug: feature

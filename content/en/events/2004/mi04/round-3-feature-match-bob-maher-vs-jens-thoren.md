@@ -2,7 +2,6 @@
 id: 9md6pch0
 kind: event
 lang: en
-path: /en/events/2004/mi04/round-3-feature-match-bob-maher-vs-jens-thoren
 title: 'Round 3 Feature Match: Bob Maher vs. Jens Thoren'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: me544tnq
 kind: event
 lang: en
-path: /en/events/2022/standard-preliminary-2020-11-04/standard-preliminary
 title: Standard Preliminary
 published: '2020-11-04'
 column_slug: null

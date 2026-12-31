@@ -2,7 +2,6 @@
 id: gva9kthn
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/12-16-magic-online-development-update-q4-2010
 title: Magic Online Development Update Q4 2010
 published: '2010-12-16'
 column_slug: magiconline

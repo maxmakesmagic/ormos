@@ -2,7 +2,6 @@
 id: 81t4rd02
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/03-07-a-brief-look-at-the-modern-world
 title: A Brief Look at the Modern World
 published: '2013-03-07'
 column_slug: top-decks

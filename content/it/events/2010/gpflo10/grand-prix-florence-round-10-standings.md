@@ -2,7 +2,6 @@
 id: 19f0nrws
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-10-standings
 title: Grand Prix-Florence Round 10 Standings
 published: '2010-11-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bb839f5s
 kind: article
 lang: en
-path: /en/articles/arcana/2012/04-12-avacyn-restored-intro-packs
 title: Avacyn Restored Intro Packs
 published: '2012-04-12'
 column_slug: arcana

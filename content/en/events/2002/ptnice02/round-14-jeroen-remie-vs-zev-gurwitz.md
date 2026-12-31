@@ -2,7 +2,6 @@
 id: m3ah2507
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-14-jeroen-remie-vs-zev-gurwitz
 title: 'Round 14: Jeroen Remie vs. Zev Gurwitz'
 published: null
 column_slug: null

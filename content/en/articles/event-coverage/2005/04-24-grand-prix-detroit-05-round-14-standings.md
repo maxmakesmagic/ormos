@@ -2,7 +2,6 @@
 id: s11hvgjj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-24-grand-prix-detroit-05-round-14-standings
 title: Grand Prix Detroit 05 - Round 14 Standings
 published: '2005-04-24'
 column_slug: event-coverage

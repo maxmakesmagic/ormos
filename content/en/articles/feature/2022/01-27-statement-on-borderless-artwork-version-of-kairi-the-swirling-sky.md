@@ -2,7 +2,6 @@
 id: 46s4vc3d
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-27-statement-on-borderless-artwork-version-of-kairi-the-swirling-sky
 title: Statement on Borderless Artwork Version of Kairi, the Swirling Sky
 published: '2022-01-27'
 column_slug: feature

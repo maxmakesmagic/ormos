@@ -2,7 +2,6 @@
 id: mwxtkvs9
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/03-16-mtg-arena-state-of-the-game-alchemy-kamigawa
 title: 'MTG Arena: State of the Game – Alchemy: Kamigawa'
 published: '2022-03-16'
 column_slug: mtg-arena

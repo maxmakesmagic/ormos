@@ -2,7 +2,6 @@
 id: r81n786v
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-14-legacy-infect
 title: Legacy Infect
 published: '2015-07-14'
 column_slug: daily-deck

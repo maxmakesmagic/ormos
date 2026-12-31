@@ -2,7 +2,6 @@
 id: ex3y65bn
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/07-31-round-8-blue-pairings
 title: Round 8 Blue Pairings
 published: '2010-07-31'
 column_slug: event-coverage

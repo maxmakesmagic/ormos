@@ -2,7 +2,6 @@
 id: 28cm1z7p
 kind: article
 lang: en
-path: /en/articles/play-design/2018/10-12-m-files-guilds-of-ravnica-multicolor
 title: 'M-Files: Guilds of Ravnica – Multicolor'
 published: '2018-10-12'
 column_slug: play-design

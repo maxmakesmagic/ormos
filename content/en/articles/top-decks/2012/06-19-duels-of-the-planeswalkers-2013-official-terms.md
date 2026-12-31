@@ -2,7 +2,6 @@
 id: 6s7q527x
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/06-19-duels-of-the-planeswalkers-2013-official-terms
 title: Duels of the Planeswalkers 2013 Official Terms
 published: '2012-06-19'
 column_slug: top-decks

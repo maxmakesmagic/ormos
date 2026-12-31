@@ -2,7 +2,6 @@
 id: yn6w0d7t
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-8-standings-temur
 title: ROUND 8 STANDINGS - TEMUR
 published: '2014-10-04'
 column_slug: null

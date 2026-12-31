@@ -2,7 +2,6 @@
 id: y0zf35by
 kind: article
 lang: en
-path: /en/articles/arcana/2014/07-11-hot-topic-chandra
 title: Hot Topic Chandra
 published: '2014-07-11'
 column_slug: arcana

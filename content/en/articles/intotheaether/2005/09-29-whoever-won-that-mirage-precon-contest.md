@@ -2,7 +2,6 @@
 id: 1b4zgqw7
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/09-29-whoever-won-that-mirage-precon-contest
 title: Whoever Won That Mirage Precon Contest?
 published: '2005-09-29'
 column_slug: intotheaether

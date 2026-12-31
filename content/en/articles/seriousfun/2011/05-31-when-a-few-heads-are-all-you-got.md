@@ -2,7 +2,6 @@
 id: awjp3t6t
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/05-31-when-a-few-heads-are-all-you-got
 title: When a Few Heads Are All You Got
 published: '2011-05-31'
 column_slug: seriousfun

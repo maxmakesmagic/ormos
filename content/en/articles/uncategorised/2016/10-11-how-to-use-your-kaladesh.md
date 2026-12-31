@@ -2,7 +2,6 @@
 id: jt2t04hr
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/10-11-how-to-use-your-kaladesh
 title: How to Use Your Kaladesh
 published: '2016-10-11'
 column_slug: uncategorised

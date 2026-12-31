@@ -2,7 +2,6 @@
 id: 1t0jcrb5
 kind: event
 lang: en
-path: /en/events/2016/gptor16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-05-01'
 column_slug: null

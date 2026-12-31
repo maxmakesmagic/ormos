@@ -2,7 +2,6 @@
 id: magna2a2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-pairings-8
 title: Round 13 Pairings
 published: null
 column_slug: event-coverage

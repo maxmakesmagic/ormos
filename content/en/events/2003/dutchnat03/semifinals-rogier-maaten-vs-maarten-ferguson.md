@@ -2,7 +2,6 @@
 id: pxcmhpf4
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/semifinals-rogier-maaten-vs-maarten-ferguson
 title: 'Semifinals: Rogier Maaten vs Maarten Ferguson'
 published: null
 column_slug: null

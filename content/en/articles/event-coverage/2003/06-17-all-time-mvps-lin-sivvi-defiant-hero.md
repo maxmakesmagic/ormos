@@ -2,7 +2,6 @@
 id: 3zde1na3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-17-all-time-mvps-lin-sivvi-defiant-hero
 title: 'All-Time MVPs: Lin Sivvi, Defiant Hero'
 published: '2003-06-17'
 column_slug: event-coverage

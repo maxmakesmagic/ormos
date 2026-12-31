@@ -2,7 +2,6 @@
 id: jvpn7rpd
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/02-07-round-14-results
 title: ROUND 14 RESULTS
 published: '2015-02-07'
 column_slug: event-coverage

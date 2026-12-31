@@ -2,7 +2,6 @@
 id: 3frjjk7w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-18-day-2-blog-archive
 title: Day 2 Blog Archive
 published: '2007-11-18'
 column_slug: event-coverage

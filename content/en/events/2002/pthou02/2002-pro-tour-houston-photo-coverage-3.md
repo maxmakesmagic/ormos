@@ -2,7 +2,6 @@
 id: 7b1b1mqy
 kind: event
 lang: en
-path: /en/events/2002/pthou02/2002-pro-tour-houston-photo-coverage-3
 title: 2002 Pro Tour Houston Photo Coverage
 published: null
 column_slug: null

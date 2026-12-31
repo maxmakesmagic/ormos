@@ -2,7 +2,6 @@
 id: 9snnetp9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-draft-2-pod-2-dirk-hein
 title: 'Draft 2, Pod 2: Dirk Hein'
 published: '2003-12-07'
 column_slug: event-coverage

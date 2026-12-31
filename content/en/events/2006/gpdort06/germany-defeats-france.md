@@ -2,7 +2,6 @@
 id: xhp5s8y9
 kind: event
 lang: en
-path: /en/events/2006/gpdort06/germany-defeats-france
 title: Germany Defeats France!
 published: null
 column_slug: null

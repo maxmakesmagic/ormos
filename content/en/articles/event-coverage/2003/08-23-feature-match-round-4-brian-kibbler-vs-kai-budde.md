@@ -2,7 +2,6 @@
 id: a1caasz8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-feature-match-round-4-brian-kibbler-vs-kai-budde
 title: 'Feature Match Round 4: Brian Kibbler vs. Kai Budde'
 published: '2003-08-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0n88etj1
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/eventide-card-set-archive-products-game-info
 title: EVENTIDE - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

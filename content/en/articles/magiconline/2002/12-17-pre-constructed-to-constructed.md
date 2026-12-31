@@ -2,7 +2,6 @@
 id: dh6ed5sd
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/12-17-pre-constructed-to-constructed
 title: Pre-constructed to Constructed
 published: '2002-12-17'
 column_slug: magiconline

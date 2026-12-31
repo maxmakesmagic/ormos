@@ -2,7 +2,6 @@
 id: ctm2k494
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-04-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: km3cpde4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/masashi-oiso-magic-pro-tour-hall-of-fame
 title: 'Masashi Oiso : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

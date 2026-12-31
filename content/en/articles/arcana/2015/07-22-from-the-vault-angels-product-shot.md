@@ -2,7 +2,6 @@
 id: 4v87k9b1
 kind: article
 lang: en
-path: /en/articles/arcana/2015/07-22-from-the-vault-angels-product-shot
 title: 'From the Vault: Angels Product Shot'
 published: '2015-07-22'
 column_slug: arcana

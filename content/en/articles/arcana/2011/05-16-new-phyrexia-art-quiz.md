@@ -2,7 +2,6 @@
 id: n0e8n8ka
 kind: article
 lang: en
-path: /en/articles/arcana/2011/05-16-new-phyrexia-art-quiz
 title: New Phyrexia Art Quiz
 published: '2011-05-16'
 column_slug: arcana

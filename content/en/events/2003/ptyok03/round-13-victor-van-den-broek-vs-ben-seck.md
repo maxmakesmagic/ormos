@@ -2,7 +2,6 @@
 id: b194pp41
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-13-victor-van-den-broek-vs-ben-seck
 title: 'Round 13: Victor van den Broek vs. Ben Seck'
 published: null
 column_slug: null

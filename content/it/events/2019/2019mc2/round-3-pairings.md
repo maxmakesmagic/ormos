@@ -2,7 +2,6 @@
 id: x76zrnn7
 kind: event
 lang: it
-path: /it/events/2019/2019mc2/round-3-pairings
 title: Round 3 Pairings
 published: '2019-04-24'
 column_slug: null

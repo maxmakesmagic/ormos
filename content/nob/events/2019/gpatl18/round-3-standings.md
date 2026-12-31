@@ -2,7 +2,6 @@
 id: 8x9jkw33
 kind: event
 lang: nob
-path: /nob/events/2019/gpatl18/round-3-standings
 title: Round 3 Standings
 published: '2018-10-31'
 column_slug: null

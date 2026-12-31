@@ -2,7 +2,6 @@
 id: cy53eyyh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-21-2011-canada-national-championship-round-10-standings
 title: 2011 Canada National Championship - Round 10 Standings
 published: '2011-08-21'
 column_slug: event-coverage

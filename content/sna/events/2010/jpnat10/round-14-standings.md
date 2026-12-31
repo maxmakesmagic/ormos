@@ -2,7 +2,6 @@
 id: jm1hyy09
 kind: event
 lang: sna
-path: /sna/events/2010/jpnat10/round-14-standings
 title: Round 14 Standings
 published: '2010-07-03'
 column_slug: null

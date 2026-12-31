@@ -2,7 +2,6 @@
 id: 9jy805fa
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2014-11-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1c3fjznx
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/sealed-deck-1-p-s-2
 title: 'Sealed Deck 1: P.S.2'
 published: null
 column_slug: null

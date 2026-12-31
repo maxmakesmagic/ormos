@@ -2,7 +2,6 @@
 id: qc184xzf
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/12-07-a-few-favorite-things
 title: A Few Favorite Things
 published: '2004-12-07'
 column_slug: seriousfun

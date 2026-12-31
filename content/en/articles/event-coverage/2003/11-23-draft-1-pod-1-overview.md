@@ -2,7 +2,6 @@
 id: 03y6y1p2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-draft-1-pod-1-overview
 title: Draft 1 Pod 1 Overview
 published: '2003-11-23'
 column_slug: event-coverage

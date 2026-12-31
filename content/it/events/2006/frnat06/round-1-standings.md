@@ -2,7 +2,6 @@
 id: g77j11de
 kind: event
 lang: it
-path: /it/events/2006/frnat06/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 89mndtxm
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/03-09-fateful-desperation
 title: Fateful Desperation
 published: '2012-03-09'
 column_slug: latestdevelopments

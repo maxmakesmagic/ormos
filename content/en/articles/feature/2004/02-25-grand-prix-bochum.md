@@ -2,7 +2,6 @@
 id: mj51zhev
 kind: article
 lang: en
-path: /en/articles/feature/2004/02-25-grand-prix-bochum
 title: Grand Prix - Bochum
 published: '2004-02-25'
 column_slug: feature

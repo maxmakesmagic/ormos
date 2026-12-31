@@ -2,7 +2,6 @@
 id: aphxx5ep
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-05-free-association-27
 title: "Free Association: Change"
 published: '2004-02-05'
 column_slug: makingmagic

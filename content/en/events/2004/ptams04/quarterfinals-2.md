@@ -2,7 +2,6 @@
 id: kcbq0w6e
 kind: event
 lang: en
-path: /en/events/2004/ptams04/quarterfinals-2
 title: 'Quarterfinals:'
 published: null
 column_slug: null

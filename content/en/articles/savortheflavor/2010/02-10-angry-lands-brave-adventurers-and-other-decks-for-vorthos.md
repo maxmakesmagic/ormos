@@ -2,7 +2,6 @@
 id: 4xgjwfh8
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/02-10-angry-lands-brave-adventurers-and-other-decks-for-vorthos
 title: Angry Lands, Brave Adventurers, and Other Decks for Vorthos
 published: '2010-02-10'
 column_slug: savortheflavor

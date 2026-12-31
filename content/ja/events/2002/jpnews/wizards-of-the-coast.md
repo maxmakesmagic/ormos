@@ -2,7 +2,6 @@
 id: 4ppq7rhj
 kind: event
 lang: ja
-path: /ja/events/2002/jpnews/wizards-of-the-coast
 title: Wizards of the Coast インビテーショナル
 published: null
 column_slug: null

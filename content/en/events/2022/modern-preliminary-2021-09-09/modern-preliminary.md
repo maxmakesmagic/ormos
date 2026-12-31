@@ -2,7 +2,6 @@
 id: 26bejstw
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2021-09-09/modern-preliminary
 title: Modern Preliminary
 published: '2021-09-09'
 column_slug: null

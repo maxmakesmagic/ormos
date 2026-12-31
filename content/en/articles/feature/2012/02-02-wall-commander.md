@@ -2,7 +2,6 @@
 id: e7gefmva
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-02-wall-commander
 title: Wall Commander
 published: '2012-02-02'
 column_slug: feature

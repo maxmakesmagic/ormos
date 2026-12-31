@@ -2,7 +2,6 @@
 id: 53t6zh79
 kind: event
 lang: it
-path: /it/events/2010/ptsj10/pro-toursan-juan-round-3-results
 title: Pro Tour–San Juan Round 3 Results
 published: '2010-05-28'
 column_slug: null

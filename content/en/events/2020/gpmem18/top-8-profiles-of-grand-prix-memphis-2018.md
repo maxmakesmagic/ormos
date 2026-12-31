@@ -2,7 +2,6 @@
 id: vy77y1kd
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/top-8-profiles-of-grand-prix-memphis-2018
 title: Top 8 Profiles of Grand Prix Memphis 2018
 published: '2018-02-26'
 column_slug: null

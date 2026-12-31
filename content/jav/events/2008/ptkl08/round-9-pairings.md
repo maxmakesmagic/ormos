@@ -2,7 +2,6 @@
 id: fc55hx9q
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

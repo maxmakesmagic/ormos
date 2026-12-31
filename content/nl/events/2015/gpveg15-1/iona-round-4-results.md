@@ -2,7 +2,6 @@
 id: 4cjfew1t
 kind: event
 lang: nl
-path: /nl/events/2015/gpveg15-1/iona-round-4-results
 title: IONA ROUND 4 RESULTS
 published: '2015-05-31'
 column_slug: null

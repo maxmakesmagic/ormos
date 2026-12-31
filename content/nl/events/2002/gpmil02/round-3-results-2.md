@@ -2,7 +2,6 @@
 id: p7mmz3pg
 kind: event
 lang: nl
-path: /nl/events/2002/gpmil02/round-3-results-2
 title: Round 3 Results
 published: null
 column_slug: null

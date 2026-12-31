@@ -2,7 +2,6 @@
 id: 0jjww5wd
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-06-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6qfz65xp
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/quarterfinals-zvi-mowshowitz-vs-keith-mclaughlin
 title: 'Quarterfinals: Zvi Mowshowitz vs. Keith McLaughlin'
 published: null
 column_slug: null

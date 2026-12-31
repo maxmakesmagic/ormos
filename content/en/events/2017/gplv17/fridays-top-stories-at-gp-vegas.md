@@ -2,7 +2,6 @@
 id: e5pnwd09
 kind: event
 lang: en
-path: /en/events/2017/gplv17/fridays-top-stories-at-gp-vegas
 title: Friday’s Top Stories at GP Vegas
 published: '2017-06-16'
 column_slug: null

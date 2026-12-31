@@ -2,7 +2,6 @@
 id: rw452h1v
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-jens-thoren-vs-farid-meraghni
 title: '決勝戦: Jens Thoren vs Farid Meraghni'
 published: '2000-01-01'
 column_slug: event-coverage

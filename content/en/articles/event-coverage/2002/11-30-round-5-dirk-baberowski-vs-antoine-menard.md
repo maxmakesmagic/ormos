@@ -2,7 +2,6 @@
 id: qhnshetd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-30-round-5-dirk-baberowski-vs-antoine-menard
 title: 'Round 5: Dirk Baberowski vs. Antoine Menard'
 published: '2002-11-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gh6ac3xg
 kind: event
 lang: jav
-path: /jav/events/2003/gpban03/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7w9cjgtq
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/02-26-hybrid-theory
 title: Hybrid Theory
 published: '2004-02-26'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: xxkgxa3x
 kind: event
 lang: en
-path: /en/events/2014/gptai14/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2014-07-27'
 column_slug: null

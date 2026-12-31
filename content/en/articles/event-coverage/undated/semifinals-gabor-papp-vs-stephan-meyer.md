@@ -2,7 +2,6 @@
 id: qdya5ag3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinals-gabor-papp-vs-stephan-meyer
 title: 'Semifinals: Gabor Papp vs. Stephan Meyer'
 published: null
 column_slug: event-coverage

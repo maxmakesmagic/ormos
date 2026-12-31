@@ -2,7 +2,6 @@
 id: wvj82naa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-06-rising-stock-in-the-elf-tribe
 title: Rising Stock in the Elf Tribe
 published: '2003-03-06'
 column_slug: event-coverage

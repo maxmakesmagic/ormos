@@ -2,7 +2,6 @@
 id: yq31r7kn
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-01-december-1-2008-dci-banned-and-restricted-list-announcement
 title: December 1 2008 DCI Banned and Restricted List Announcement
 published: '2008-12-01'
 column_slug: feature

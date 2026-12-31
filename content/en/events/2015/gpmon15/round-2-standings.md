@@ -2,7 +2,6 @@
 id: 1eps540r
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-07-04'
 column_slug: null

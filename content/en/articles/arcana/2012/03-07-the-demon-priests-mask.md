@@ -2,7 +2,6 @@
 id: 5qg63bs3
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-07-the-demon-priests-mask
 title: The Demon Priest's Mask
 published: '2012-03-07'
 column_slug: arcana

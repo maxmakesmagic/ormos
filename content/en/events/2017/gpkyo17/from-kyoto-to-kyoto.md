@@ -2,7 +2,6 @@
 id: dzgqe44a
 kind: event
 lang: en
-path: /en/events/2017/gpkyo17/from-kyoto-to-kyoto
 title: From Kyoto to Kyoto
 published: '2017-07-23'
 column_slug: null

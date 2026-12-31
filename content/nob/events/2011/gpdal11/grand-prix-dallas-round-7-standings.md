@@ -2,7 +2,6 @@
 id: tma8e87h
 kind: event
 lang: nob
-path: /nob/events/2011/gpdal11/grand-prix-dallas-round-7-standings
 title: Grand Prix Dallas Round 7 Standings
 published: '2011-04-09'
 column_slug: null

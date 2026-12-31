@@ -2,7 +2,6 @@
 id: yw1v2cwg
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/top-8-drafting-with-no-23-yuuki-ichikawa
 title: TOP 8 DRAFTING WITH NO. 23 YUUKI ICHIKAWA
 published: '2015-01-11'
 column_slug: null

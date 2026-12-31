@@ -2,7 +2,6 @@
 id: 7z3t270g
 kind: event
 lang: en
-path: /en/events/2011/worlds11/video-feature-opening-ceremonies
 title: 'Video Feature: Opening Ceremonies'
 published: '2011-11-17'
 column_slug: null

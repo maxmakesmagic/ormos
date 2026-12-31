@@ -2,7 +2,6 @@
 id: 09j3wzws
 kind: event
 lang: ja
-path: /ja/events/2007/worlds07/feature-player-of-the-year-2007
 title: 'Feature : Player of the Year 2007 ― 斎藤 友晴(東京)'
 published: null
 column_slug: null

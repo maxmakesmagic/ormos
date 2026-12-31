@@ -2,7 +2,6 @@
 id: 8xd1v430
 kind: article
 lang: en
-path: /en/articles/announcements/2020/04-16-japanese-exclusives-not-included-in-en-and-fr-collector-boosters
 title: Japanese Exclusives Not Included in EN and FR Collector Boosters
 published: '2020-04-16'
 column_slug: announcements

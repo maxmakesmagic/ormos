@@ -2,7 +2,6 @@
 id: x8b2mwyn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-lenny-collins-vs-andrew-corney
 title: 'Round 8: Lenny Collins vs. Andrew Corney'
 published: '2000-01-01'
 column_slug: event-coverage

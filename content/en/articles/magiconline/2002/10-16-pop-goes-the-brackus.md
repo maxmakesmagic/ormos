@@ -2,7 +2,6 @@
 id: 5cert6ra
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/10-16-pop-goes-the-brackus
 title: Pop Goes The Brackus
 published: '2002-10-16'
 column_slug: magiconline

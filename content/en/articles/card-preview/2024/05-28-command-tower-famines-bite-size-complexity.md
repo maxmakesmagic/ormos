@@ -2,7 +2,6 @@
 id: 4kdjf3ph
 kind: article
 lang: en
-path: /en/articles/card-preview/2024/05-28-command-tower-famines-bite-size-complexity
 title: 'Command Tower: Famine''s Bite-Size Complexity'
 published: '2024-05-28'
 column_slug: card-preview

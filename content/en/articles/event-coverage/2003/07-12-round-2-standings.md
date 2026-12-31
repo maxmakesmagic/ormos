@@ -2,7 +2,6 @@
 id: cygz655a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-2-standings
 title: Round 2 Standings
 published: '2003-07-12'
 column_slug: event-coverage

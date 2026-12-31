@@ -2,7 +2,6 @@
 id: 1rnvtbkb
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/09-28-10-courtneys-boys-vs-2020
 title: 'ラウンド 10: Courtney''s Boys vs. 2020'
 published: '2002-09-28'
 column_slug: event-coverage

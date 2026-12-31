@@ -2,7 +2,6 @@
 id: pra3q86h
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-16-battle-of-wits
 title: Battle of Wits
 published: '2010-02-16'
 column_slug: feature

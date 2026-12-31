@@ -2,7 +2,6 @@
 id: jb77k8w1
 kind: event
 lang: en
-path: /en/events/2021/gpatlanta19/grand-prix-atlanta-2019-final-standings
 title: Grand Prix Atlanta 2019 Final Standings
 published: '2019-09-23'
 column_slug: null

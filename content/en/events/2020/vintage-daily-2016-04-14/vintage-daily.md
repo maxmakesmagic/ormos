@@ -2,7 +2,6 @@
 id: 702zjwxn
 kind: event
 lang: en
-path: /en/events/2020/vintage-daily-2016-04-14/vintage-daily
 title: Vintage Daily
 published: '2016-04-14'
 column_slug: null

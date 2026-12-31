@@ -2,7 +2,6 @@
 id: 299vy5c6
 kind: event
 lang: en
-path: /en/events/2015/wc08/round-3-team-results
 title: ROUND 3 TEAM RESULTS
 published: '2008-12-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: x94jg8nb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/09-11-modern-slivers
 title: Modern Slivers
 published: '2015-09-11'
 column_slug: daily-deck

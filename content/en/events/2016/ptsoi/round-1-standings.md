@@ -2,7 +2,6 @@
 id: x0qm4t98
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-04-22'
 column_slug: null

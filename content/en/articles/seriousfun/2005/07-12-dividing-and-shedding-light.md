@@ -2,7 +2,6 @@
 id: jr7vsbyp
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/07-12-dividing-and-shedding-light
 title: Dividing And Shedding Light
 published: '2005-07-12'
 column_slug: seriousfun

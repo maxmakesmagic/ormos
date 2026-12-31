@@ -2,7 +2,6 @@
 id: 4ymq0hd1
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/01-13-magic-online-announcements-january-13-2015
 title: Magic Online Announcements January 13, 2015
 published: '2015-01-13'
 column_slug: magiconline

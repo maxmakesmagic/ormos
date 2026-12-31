@@ -2,7 +2,6 @@
 id: bg7w9zc9
 kind: event
 lang: en
-path: /en/events/2020/legacy-preliminary-2020-12-08/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-12-08'
 column_slug: null

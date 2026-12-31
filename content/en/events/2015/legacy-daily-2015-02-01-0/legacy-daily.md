@@ -2,7 +2,6 @@
 id: he03m58n
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-02-01-0/legacy-daily
 title: Legacy Daily
 published: '2015-02-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ybx51fya
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/semifinals-a-great-match
 title: 'Semifinals: A Great Match'
 published: '2011-02-13'
 column_slug: null

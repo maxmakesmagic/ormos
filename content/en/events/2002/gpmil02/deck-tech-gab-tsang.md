@@ -2,7 +2,6 @@
 id: 44emmjs1
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/deck-tech-gab-tsang
 title: 'Deck Tech: Gab Tsang'
 published: null
 column_slug: null

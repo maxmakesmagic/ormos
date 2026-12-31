@@ -2,7 +2,6 @@
 id: qv6yg2t4
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/07-08-july-magic-tournament-rules-release-notes
 title: July Magic Tournament Rules Release Notes
 published: '2019-07-08'
 column_slug: competitive-gaming

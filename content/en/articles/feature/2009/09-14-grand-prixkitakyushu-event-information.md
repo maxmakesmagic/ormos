@@ -2,7 +2,6 @@
 id: p9wzm408
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-14-grand-prixkitakyushu-event-information
 title: Grand Prix–Kitakyushu Event Information
 published: '2009-09-14'
 column_slug: feature

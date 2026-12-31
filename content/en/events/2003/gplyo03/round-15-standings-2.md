@@ -2,7 +2,6 @@
 id: 7e4f9c5c
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-15-standings-2
 title: Round 15 Standings
 published: null
 column_slug: null

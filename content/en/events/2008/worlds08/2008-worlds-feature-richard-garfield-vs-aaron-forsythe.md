@@ -2,7 +2,6 @@
 id: tnx10rka
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-feature-richard-garfield-vs-aaron-forsythe
 title: '2008 Worlds Feature: Richard Garfield vs. Aaron Forsythe'
 published: null
 column_slug: null

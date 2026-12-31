@@ -2,7 +2,6 @@
 id: tdjfrdpm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-the-auction-of-champions
 title: The Auction of Champions
 published: '2000-01-01'
 column_slug: event-coverage

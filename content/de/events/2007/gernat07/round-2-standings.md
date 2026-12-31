@@ -2,7 +2,6 @@
 id: wk4fs2fb
 kind: event
 lang: de
-path: /de/events/2007/gernat07/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

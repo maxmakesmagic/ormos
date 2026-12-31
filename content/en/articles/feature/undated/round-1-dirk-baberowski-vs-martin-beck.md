@@ -2,7 +2,6 @@
 id: hxmgp7zb
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-1-dirk-baberowski-vs-martin-beck
 title: 'Round 1: Dirk Baberowski vs. Martin Beck'
 published: null
 column_slug: feature

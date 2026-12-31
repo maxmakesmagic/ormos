@@ -2,7 +2,6 @@
 id: vyq80yy3
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/round-2-julien-nuijten-vs-itaru-ishida-making-the-list
 title: 'Round 2: Julien Nuijten vs. Itaru Ishida: Making the List'
 published: null
 column_slug: null

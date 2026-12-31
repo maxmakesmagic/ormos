@@ -2,7 +2,6 @@
 id: 7ndy2nx1
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-9-black-standings
 title: ROUND 9 BLACK STANDINGS
 published: '2014-08-23'
 column_slug: null

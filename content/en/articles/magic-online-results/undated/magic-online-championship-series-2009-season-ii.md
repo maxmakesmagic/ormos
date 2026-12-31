@@ -2,7 +2,6 @@
 id: kmn2wjm8
 kind: article
 lang: en
-path: /en/articles/magic-online-results/undated/magic-online-championship-series-2009-season-ii
 title: Magic Online Championship Series - 2009 Season II
 published: null
 column_slug: magic-online-results

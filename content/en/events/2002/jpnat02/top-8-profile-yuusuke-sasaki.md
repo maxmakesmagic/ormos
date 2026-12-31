@@ -2,7 +2,6 @@
 id: 8gfkvcs1
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/top-8-profile-yuusuke-sasaki
 title: Top 8 Profile：Yuusuke Sasaki
 published: '2002-06-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 84r8p209
 kind: event
 lang: en
-path: /en/articles/event-coverage/1998/01-01-duelist-invitational-1998
 title: Duelist Invitational 1998
 published: '1998-01-01'
 column_slug: event-coverage

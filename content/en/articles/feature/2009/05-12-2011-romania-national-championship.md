@@ -2,7 +2,6 @@
 id: 477fk2th
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-12-2011-romania-national-championship
 title: 2011 Romania National Championship
 published: '2009-05-12'
 column_slug: feature

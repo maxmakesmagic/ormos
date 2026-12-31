@@ -2,7 +2,6 @@
 id: 2cfhjzkg
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/06-24-fun-with-hybrid-decks
 title: Fun With Hybrid Decks
 published: '2010-06-24'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: hzj8age6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/02-13-phyrexia-all-will-be-one-vision-design-handoff-document-part-1
 title: 'Phyrexia: All Will Be One Vision Design Handoff Document, Part 1'
 published: '2023-02-13'
 column_slug: makingmagic

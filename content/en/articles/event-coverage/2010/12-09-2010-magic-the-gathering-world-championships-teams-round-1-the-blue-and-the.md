@@ -2,7 +2,6 @@
 id: 9ex9fa11
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-09-2010-magic-the-gathering-world-championships-teams-round-1-the-blue-and-the
 title: '2010 Magic: The Gathering World Championships Teams Round 1: The Blue and
   the ... Green?'
 published: '2010-12-09'

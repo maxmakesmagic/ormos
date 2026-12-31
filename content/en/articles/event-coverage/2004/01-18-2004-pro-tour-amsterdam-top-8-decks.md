@@ -2,7 +2,6 @@
 id: 9yq6aeap
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-18-2004-pro-tour-amsterdam-top-8-decks
 title: 2004 Pro Tour Amsterdam Top 8 Decks
 published: '2004-01-18'
 column_slug: event-coverage

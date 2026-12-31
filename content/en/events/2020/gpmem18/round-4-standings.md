@@ -2,7 +2,6 @@
 id: 8q14kxgh
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-4-standings
 title: Round 4 Standings
 published: '2018-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t60bye63
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-28-round-3-standings-green-bracket
 title: 'Round 3: Standings (Green Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

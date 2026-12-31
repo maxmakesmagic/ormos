@@ -2,7 +2,6 @@
 id: jnn9dj56
 kind: event
 lang: en
-path: /en/events/2015/gppoa15/finals-marcos-paulo-de-jesus-freitas-naya-zoo-vs-vagner-william-casatti-naya
 title: 'Finals: Marcos Paulo De Jesus Freitas (Naya Zoo) VS. Vagner William Casatti
   (Naya Burn)'
 published: '2015-11-01'

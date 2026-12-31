@@ -2,7 +2,6 @@
 id: qbggkwrn
 kind: event
 lang: de
-path: /de/events/2010/ptsd10/pro-toursan-diego-round-16-pairings
 title: Pro Tour–San Diego Round 16 Pairings
 published: '2010-02-20'
 column_slug: null

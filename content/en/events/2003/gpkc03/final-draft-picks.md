@@ -2,7 +2,6 @@
 id: rrxvawz6
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/final-draft-picks
 title: Final Draft Picks
 published: null
 column_slug: null

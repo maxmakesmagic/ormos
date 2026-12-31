@@ -2,7 +2,6 @@
 id: smcwx4d0
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/03-09-legacy-comes-to-magic-online
 title: Legacy Comes to Magic Online
 published: '2010-03-09'
 column_slug: magiconline

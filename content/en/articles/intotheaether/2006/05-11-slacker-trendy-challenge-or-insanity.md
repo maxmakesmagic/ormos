@@ -2,7 +2,6 @@
 id: qq1mcmmp
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/05-11-slacker-trendy-challenge-or-insanity
 title: Slacker, Trendy, Challenge, or Insanity?
 published: '2006-05-11'
 column_slug: intotheaether

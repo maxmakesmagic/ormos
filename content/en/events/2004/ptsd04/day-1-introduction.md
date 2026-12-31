@@ -2,7 +2,6 @@
 id: yzw7rcf9
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/day-1-introduction
 title: Day 1 Introduction
 published: null
 column_slug: null

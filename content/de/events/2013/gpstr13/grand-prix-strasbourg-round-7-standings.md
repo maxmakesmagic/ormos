@@ -2,7 +2,6 @@
 id: 92kp19ft
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-round-7-standings
 title: Grand Prix Strasbourg Round 7 Standings
 published: '2013-04-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9t5wmh56
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-17-round-2-riding-the-pike-to-victory
 title: 'Round 2: Riding the Pike to Victory'
 published: '2013-05-17'
 column_slug: feature

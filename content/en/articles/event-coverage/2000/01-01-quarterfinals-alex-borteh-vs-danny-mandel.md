@@ -2,7 +2,6 @@
 id: zs98fgr4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-alex-borteh-vs-danny-mandel
 title: 'Quarterfinals: Alex Borteh vs. Danny Mandel'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ms2jky55
 kind: event
 lang: es
-path: /es/events/2007/gpnott05/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

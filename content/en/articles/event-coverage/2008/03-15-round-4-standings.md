@@ -2,7 +2,6 @@
 id: cy2m8rxy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-15-round-4-standings
 title: Round 4 Standings
 published: '2008-03-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6hte40c9
 kind: event
 lang: it
-path: /it/events/2008/gppar08/blue-bracket-pairings-round-1
 title: 'Blue Bracket: Pairings Round 1'
 published: '2008-10-18'
 column_slug: null

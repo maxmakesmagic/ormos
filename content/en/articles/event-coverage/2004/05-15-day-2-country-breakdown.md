@@ -2,7 +2,6 @@
 id: 5s8t619t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-15-day-2-country-breakdown
 title: Day 2 Country Breakdown
 published: '2004-05-15'
 column_slug: event-coverage

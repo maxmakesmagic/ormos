@@ -2,7 +2,6 @@
 id: a5dp095r
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/round-16-standings
 title: ROUND 16 STANDINGS
 published: '2014-12-14'
 column_slug: null

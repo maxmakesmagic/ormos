@@ -2,7 +2,6 @@
 id: rmc9sj04
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/02-10-round-10-standings
 title: Round 10 Standings
 published: '2007-02-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9adj1gv6
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/04-06-a-look-into-standard-mana-bases
 title: A Look into Standard Mana Bases
 published: '2018-04-06'
 column_slug: card-preview

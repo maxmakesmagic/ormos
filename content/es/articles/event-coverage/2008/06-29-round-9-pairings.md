@@ -2,7 +2,6 @@
 id: 00szeqm3
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/06-29-round-9-pairings
 title: Round 9 Pairings
 published: '2008-06-29'
 column_slug: event-coverage

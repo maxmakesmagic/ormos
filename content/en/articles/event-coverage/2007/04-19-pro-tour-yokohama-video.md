@@ -2,7 +2,6 @@
 id: tm18djvy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-19-pro-tour-yokohama-video
 title: Pro Tour Yokohama Video
 published: '2007-04-19'
 column_slug: event-coverage

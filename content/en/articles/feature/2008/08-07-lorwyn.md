@@ -2,7 +2,6 @@
 id: ftgvy0tf
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-07-lorwyn
 title: Lorwyn
 published: '2008-08-07'
 column_slug: feature

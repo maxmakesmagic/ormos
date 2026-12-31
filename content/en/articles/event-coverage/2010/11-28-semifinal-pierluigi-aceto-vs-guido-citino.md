@@ -2,7 +2,6 @@
 id: bz1hcykn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-28-semifinal-pierluigi-aceto-vs-guido-citino
 title: Semifinal – Pierluigi Aceto vs. Guido Citino
 published: '2010-11-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 995kgsbr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-08-day-2-coverage-of-grand-prix-dallas-fort-worth
 title: Day 2 Coverage of Grand Prix Dallas Fort Worth
 published: '2013-12-08'
 column_slug: event-coverage

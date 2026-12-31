@@ -2,7 +2,6 @@
 id: gz94dpp3
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/01-23-round-4-pairings
 title: Round 4 Pairings
 published: '2004-01-23'
 column_slug: event-coverage

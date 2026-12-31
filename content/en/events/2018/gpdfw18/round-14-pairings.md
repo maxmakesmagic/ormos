@@ -2,7 +2,6 @@
 id: 2wn73tj9
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/round-14-pairings
 title: Round 14 Pairings
 published: '2018-05-04'
 column_slug: null

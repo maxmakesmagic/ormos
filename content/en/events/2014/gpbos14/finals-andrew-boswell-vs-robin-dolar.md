@@ -2,7 +2,6 @@
 id: 7pqzs1v2
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/finals-andrew-boswell-vs-robin-dolar
 title: 'FINALS: ANDREW BOSWELL VS. ROBIN DOLAR'
 published: '2014-07-27'
 column_slug: null

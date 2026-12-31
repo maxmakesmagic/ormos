@@ -2,7 +2,6 @@
 id: gcxngm4r
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-8-results
 title: 'Grand Prix Minneapolis: Round 8 Results'
 published: '2009-11-14'
 column_slug: null

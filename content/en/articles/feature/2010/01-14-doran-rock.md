@@ -2,7 +2,6 @@
 id: 48z2g4hh
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-14-doran-rock
 title: Doran Rock
 published: '2010-01-14'
 column_slug: feature

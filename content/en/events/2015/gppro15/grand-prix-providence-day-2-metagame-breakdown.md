@@ -2,7 +2,6 @@
 id: 0be2fka5
 kind: event
 lang: en
-path: /en/events/2015/gppro15/grand-prix-providence-day-2-metagame-breakdown
 title: Grand Prix Providence Day 2 Metagame Breakdown
 published: '2015-06-21'
 column_slug: null

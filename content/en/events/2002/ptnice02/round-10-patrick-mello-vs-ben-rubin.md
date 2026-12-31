@@ -2,7 +2,6 @@
 id: 615v9xmz
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-10-patrick-mello-vs-ben-rubin
 title: 'Round 10: Patrick Mello vs. Ben Rubin'
 published: null
 column_slug: null

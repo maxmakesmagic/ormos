@@ -2,7 +2,6 @@
 id: z40erf26
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-18-pro-tour-journey-into-nyx-standings-by-format
 title: Pro Tour Journey into Nyx Standings by Format
 published: '2014-05-18'
 column_slug: event-coverage

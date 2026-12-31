@@ -2,7 +2,6 @@
 id: nyj361rj
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/top-4-team-profiles
 title: Top 4 Team Profiles
 published: '2015-02-01'
 column_slug: null

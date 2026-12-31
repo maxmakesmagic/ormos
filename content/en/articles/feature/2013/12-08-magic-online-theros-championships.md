@@ -2,7 +2,6 @@
 id: q21yen4e
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-magic-online-theros-championships
 title: Magic Online Theros Championships
 published: '2013-12-08'
 column_slug: feature

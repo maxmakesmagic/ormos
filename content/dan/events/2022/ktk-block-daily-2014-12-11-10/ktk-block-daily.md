@@ -2,7 +2,6 @@
 id: 3c5fxsc4
 kind: event
 lang: dan
-path: /dan/events/2022/ktk-block-daily-2014-12-11-10/ktk-block-daily
 title: KTK Block Daily
 published: '2014-12-11'
 column_slug: null

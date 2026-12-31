@@ -2,7 +2,6 @@
 id: 6d1eq3pm
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-7-feature-match-jonny-chapman-vs-olivier-ruel
 title: 'Round 7 Feature Match: Jonny Chapman vs Olivier Ruel'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8hw8sm4e
 kind: event
 lang: nob
-path: /nob/events/2006/mi06/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

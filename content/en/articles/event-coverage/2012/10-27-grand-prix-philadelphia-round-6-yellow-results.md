@@ -2,7 +2,6 @@
 id: nh2btyzf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-6-yellow-results
 title: Grand Prix Philadelphia Round 6 Yellow Results
 published: '2012-10-27'
 column_slug: event-coverage

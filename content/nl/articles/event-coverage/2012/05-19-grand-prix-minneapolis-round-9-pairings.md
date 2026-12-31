@@ -2,7 +2,6 @@
 id: vxtytfh4
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/05-19-grand-prix-minneapolis-round-9-pairings
 title: Grand Prix Minneapolis Round 9 Pairings
 published: '2012-05-19'
 column_slug: event-coverage

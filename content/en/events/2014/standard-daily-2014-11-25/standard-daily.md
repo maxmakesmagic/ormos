@@ -2,7 +2,6 @@
 id: 6wvz7pyh
 kind: event
 lang: en
-path: /en/events/2014/standard-daily-2014-11-25/standard-daily
 title: Standard Daily
 published: '2014-11-25'
 column_slug: null

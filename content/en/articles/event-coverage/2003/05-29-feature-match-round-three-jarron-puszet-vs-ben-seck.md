@@ -2,7 +2,6 @@
 id: cxtget8e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-feature-match-round-three-jarron-puszet-vs-ben-seck
 title: 'Feature Match Round Three: Jarron Puszet vs Ben Seck'
 published: '2003-05-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xwn93np9
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/05-24-zndrsplts-judgment
 title: Zndrsplt's Judgment
 published: '2018-05-24'
 column_slug: card-preview

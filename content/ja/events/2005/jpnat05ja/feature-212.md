@@ -2,7 +2,6 @@
 id: 0a4qc6q3
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/feature-212
 title: 'Feature: 「がけっぷちの」第2ドラフト12番卓'
 published: '2005-09-02'
 column_slug: null

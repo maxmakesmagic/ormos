@@ -2,7 +2,6 @@
 id: 829sxch0
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/10-05-theyre-back-and-bigger-than-ever
 title: They’re Back, and Bigger Than Ever
 published: '2006-10-05'
 column_slug: savortheflavor

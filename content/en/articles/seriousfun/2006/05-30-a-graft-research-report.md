@@ -2,7 +2,6 @@
 id: 2x0733y9
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/05-30-a-graft-research-report
 title: A Graft Research Report
 published: '2006-05-30'
 column_slug: seriousfun

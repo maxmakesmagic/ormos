@@ -2,7 +2,6 @@
 id: 1c05ndav
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

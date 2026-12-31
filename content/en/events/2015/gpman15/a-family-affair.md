@@ -2,7 +2,6 @@
 id: xts68vda
 kind: event
 lang: en
-path: /en/events/2015/gpman15/a-family-affair
 title: A FAMILY AFFAIR
 published: '2015-01-03'
 column_slug: null

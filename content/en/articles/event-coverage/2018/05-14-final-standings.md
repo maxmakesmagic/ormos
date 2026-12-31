@@ -2,7 +2,6 @@
 id: 255twvxc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-14-final-standings
 title: Final Standings
 published: '2018-05-14'
 column_slug: event-coverage

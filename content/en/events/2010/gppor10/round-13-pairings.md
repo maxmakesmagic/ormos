@@ -2,7 +2,6 @@
 id: 1svfcq8m
 kind: event
 lang: en
-path: /en/events/2010/gppor10/round-13-pairings
 title: Round 13 Pairings
 published: '2010-09-12'
 column_slug: null

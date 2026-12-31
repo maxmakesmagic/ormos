@@ -2,7 +2,6 @@
 id: 8zhajrwa
 kind: event
 lang: en
-path: /en/events/2008/ptber08/news-player-disqualified-without-prize
 title: 'News: Player Disqualified without Prize'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: k5zt1m3e
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/01-26-five-steps-to-building-a-multiplayer-magic-deck
 title: Five Steps to Building a Multiplayer Magic Deck
 published: '2016-01-26'
 column_slug: how-to-build

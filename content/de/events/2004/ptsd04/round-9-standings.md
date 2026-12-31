@@ -2,7 +2,6 @@
 id: 22sbhcmk
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

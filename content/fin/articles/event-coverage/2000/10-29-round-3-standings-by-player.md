@@ -2,7 +2,6 @@
 id: fabxj8b3
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-3-standings-by-player
 title: Round 3 Standings (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

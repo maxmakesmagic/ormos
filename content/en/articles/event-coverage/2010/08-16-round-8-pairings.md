@@ -2,7 +2,6 @@
 id: 5v59apv8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-16-round-8-pairings
 title: Round 8 Pairings
 published: '2010-08-16'
 column_slug: event-coverage

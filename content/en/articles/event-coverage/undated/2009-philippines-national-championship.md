@@ -2,7 +2,6 @@
 id: 51gj0exm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-philippines-national-championship
 title: 2009 Philippines National Championship
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4dttnhks
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/04-07-magic-online-championship-series-2011-season-4
 title: Magic Online Championship Series - 2011 Season 4
 published: '2011-04-07'
 column_slug: magic-online-results

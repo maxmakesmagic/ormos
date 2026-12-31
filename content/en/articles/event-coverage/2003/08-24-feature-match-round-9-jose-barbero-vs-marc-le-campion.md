@@ -2,7 +2,6 @@
 id: w2rzvjvj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-feature-match-round-9-jose-barbero-vs-marc-le-campion
 title: 'Feature Match Round 9: Jose Barbero vs. Marc Le Campion'
 published: '2003-08-24'
 column_slug: event-coverage

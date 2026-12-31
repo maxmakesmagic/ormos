@@ -2,7 +2,6 @@
 id: 3ek23npc
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-06-13/legacy-daily
 title: Legacy Daily
 published: '2015-06-13'
 column_slug: null

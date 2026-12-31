@@ -2,7 +2,6 @@
 id: j4f5ze75
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-michael-pustilnik-vs-janosch-kuhn
 title: 'Round 9 Feature Match: Michael Pustilnik vs. Janosch Kühn'
 published: '2000-01-01'
 column_slug: event-coverage

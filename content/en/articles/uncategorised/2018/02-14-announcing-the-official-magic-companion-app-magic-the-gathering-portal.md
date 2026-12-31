@@ -2,7 +2,6 @@
 id: jspce4hp
 kind: article
 lang: en
-path: /en/articles/uncategorised/2018/02-14-announcing-the-official-magic-companion-app-magic-the-gathering-portal
 title: 'Announcing the Official Magic Companion App, Magic: The Gathering Portal'
 published: '2018-02-14'
 column_slug: uncategorised

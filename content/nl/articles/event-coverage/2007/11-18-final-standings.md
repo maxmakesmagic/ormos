@@ -2,7 +2,6 @@
 id: x9dbye96
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/11-18-final-standings
 title: Final Standings
 published: '2007-11-18'
 column_slug: event-coverage

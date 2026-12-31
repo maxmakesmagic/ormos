@@ -2,7 +2,6 @@
 id: 4ryfwzyx
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-9-pairings
 title: Japan National Championship Round 9 Pairings
 published: '2011-07-17'
 column_slug: null

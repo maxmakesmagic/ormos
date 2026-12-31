@@ -2,7 +2,6 @@
 id: 8adgtswk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-27-grand-prix-pittsburgh-2011-round-9-pairings
 title: Grand Prix Pittsburgh 2011 - Round 9 Pairings
 published: '2011-08-27'
 column_slug: event-coverage

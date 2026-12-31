@@ -2,7 +2,6 @@
 id: 5jb1v738
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/04-21-the-final-forty
 title: The Final Forty
 published: '2009-04-21'
 column_slug: limitedinformation

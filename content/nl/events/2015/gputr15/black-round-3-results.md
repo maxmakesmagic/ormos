@@ -2,7 +2,6 @@
 id: mjcpdv0z
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/black-round-3-results
 title: BLACK ROUND 3 RESULTS
 published: '2015-05-30'
 column_slug: null

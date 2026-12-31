@@ -2,7 +2,6 @@
 id: a02vp59s
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2018-09-03/legacy-challenge
 title: Legacy Challenge
 published: '2018-09-03'
 column_slug: null

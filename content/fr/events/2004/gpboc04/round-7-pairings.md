@@ -2,7 +2,6 @@
 id: vvfdsb2c
 kind: event
 lang: fr
-path: /fr/events/2004/gpboc04/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

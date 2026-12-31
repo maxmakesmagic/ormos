@@ -2,7 +2,6 @@
 id: gavkeh1r
 kind: event
 lang: de
-path: /de/events/2010/gpboch10/grand-prix-bochum-round-10-blue-results
 title: 'Grand-Prix Bochum: Round 10 Blue Results'
 published: '2010-10-30'
 column_slug: null

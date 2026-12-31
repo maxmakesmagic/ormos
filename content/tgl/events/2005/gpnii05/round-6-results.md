@@ -2,7 +2,6 @@
 id: wgmppvp4
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpnii05/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

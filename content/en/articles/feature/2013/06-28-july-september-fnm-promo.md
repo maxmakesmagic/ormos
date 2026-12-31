@@ -2,7 +2,6 @@
 id: 8t3bxth9
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-28-july-september-fnm-promo
 title: July - September FNM Promo
 published: '2013-06-28'
 column_slug: feature

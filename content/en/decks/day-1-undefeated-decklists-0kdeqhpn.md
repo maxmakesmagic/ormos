@@ -2,7 +2,6 @@
 id: 0kdeqhpn
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-0kdeqhpn
 title: Day 1 Undefeated Decklists
 published: 2016-04-17
 event_code: null

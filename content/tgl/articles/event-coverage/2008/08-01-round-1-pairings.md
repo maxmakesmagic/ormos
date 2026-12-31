@@ -2,7 +2,6 @@
 id: 2w3gcsws
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/08-01-round-1-pairings
 title: Round 1 Pairings
 published: '2008-08-01'
 column_slug: event-coverage

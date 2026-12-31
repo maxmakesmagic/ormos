@@ -2,7 +2,6 @@
 id: 865kgxay
 kind: event
 lang: es
-path: /es/events/2005/ptnag05/live-coverage-of-2005-pro-tour-nagoya-8
 title: Live Coverage of 2005 Pro Tour Nagoya
 published: null
 column_slug: null

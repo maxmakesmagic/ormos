@@ -2,7 +2,6 @@
 id: zv6yw1b9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/06-22-white-black-control
 title: White-Black Control
 published: '2012-06-22'
 column_slug: daily-deck

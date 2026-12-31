@@ -2,7 +2,6 @@
 id: t55swb2w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-top-8-profiles
 title: Top 8 Profiles
 published: '2014-02-15'
 column_slug: event-coverage

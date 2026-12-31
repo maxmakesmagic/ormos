@@ -2,7 +2,6 @@
 id: 6wspk1j8
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkob15/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-11-22'
 column_slug: null

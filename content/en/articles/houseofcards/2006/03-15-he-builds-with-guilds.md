@@ -2,7 +2,6 @@
 id: 4y9e8fbx
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/03-15-he-builds-with-guilds
 title: He Builds With Guilds
 published: '2006-03-15'
 column_slug: houseofcards

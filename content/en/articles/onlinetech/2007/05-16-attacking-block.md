@@ -2,7 +2,6 @@
 id: bbjk3chr
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/05-16-attacking-block
 title: Attacking Block
 published: '2007-05-16'
 column_slug: onlinetech

@@ -2,7 +2,6 @@
 id: agp0q38k
 kind: event
 lang: it
-path: /it/events/2015/gpsev15/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-02-15'
 column_slug: null

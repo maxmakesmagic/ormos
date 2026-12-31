@@ -2,7 +2,6 @@
 id: k7kaxwsd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-dante-rosati-vs-roger-miller
 title: 'Quarterfinal: Dante Rosati vs. Roger Miller'
 published: null
 column_slug: event-coverage

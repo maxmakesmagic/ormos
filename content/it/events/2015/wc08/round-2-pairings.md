@@ -2,7 +2,6 @@
 id: mzqth6py
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2008-12-12'
 column_slug: null

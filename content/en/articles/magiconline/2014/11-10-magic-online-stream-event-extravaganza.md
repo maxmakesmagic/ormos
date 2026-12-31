@@ -2,7 +2,6 @@
 id: 2jq3fk78
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/11-10-magic-online-stream-event-extravaganza
 title: Magic Online Stream Event Extravaganza
 published: '2014-11-10'
 column_slug: magiconline

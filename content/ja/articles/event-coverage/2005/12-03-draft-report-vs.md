@@ -2,7 +2,6 @@
 id: sdgsdrw8
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-03-draft-report-vs
 title: 'Draft Report: 日本代表 vs. スロバキア代表'
 published: '2005-12-03'
 column_slug: event-coverage

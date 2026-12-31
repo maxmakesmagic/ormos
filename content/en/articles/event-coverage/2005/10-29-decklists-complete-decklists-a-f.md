@@ -2,7 +2,6 @@
 id: 3gxvf2hf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-decklists-complete-decklists-a-f
 title: 'Decklists: Complete Decklists A-F'
 published: '2005-10-29'
 column_slug: event-coverage

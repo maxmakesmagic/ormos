@@ -2,7 +2,6 @@
 id: 7aw7t4yx
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/player-of-the-year-showdown-deck-lists
 title: 'Player of the Year Showdown: Deck Lists'
 published: '2011-02-11'
 column_slug: null

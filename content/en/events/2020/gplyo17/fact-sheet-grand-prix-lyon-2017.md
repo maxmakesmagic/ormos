@@ -2,7 +2,6 @@
 id: qs0ssc7s
 kind: event
 lang: en
-path: /en/events/2020/gplyo17/fact-sheet-grand-prix-lyon-2017
 title: FACT SHEET GRAND PRIX LYON 2017
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dz8ny3dp
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-19-puzzles
 title: Puzzles
 published: '2008-08-19'
 column_slug: feature

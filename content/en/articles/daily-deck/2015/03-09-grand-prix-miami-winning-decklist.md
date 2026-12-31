@@ -2,7 +2,6 @@
 id: qg6vqj03
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/03-09-grand-prix-miami-winning-decklist
 title: Grand Prix Miami Winning Decklist
 published: '2015-03-09'
 column_slug: daily-deck

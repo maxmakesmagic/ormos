@@ -2,7 +2,6 @@
 id: g1p8vacb
 kind: event
 lang: swe
-path: /swe/events/2016/gppra16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-06-11'
 column_slug: null

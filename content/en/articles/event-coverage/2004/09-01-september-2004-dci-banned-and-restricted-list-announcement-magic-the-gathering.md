@@ -2,7 +2,6 @@
 id: n34sc02s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/09-01-september-2004-dci-banned-and-restricted-list-announcement-magic-the-gathering
 title: 'September 2004 DCI Banned and Restricted List Announcement -- Magic: the Gathering'
 published: '2004-09-01'
 column_slug: event-coverage

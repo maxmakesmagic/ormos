@@ -2,7 +2,6 @@
 id: 0kmsw3ak
 kind: article
 lang: en
-path: /en/articles/feature/2018/11-30-almost-there-big-red
 title: 'Almost There: Big Red'
 published: '2018-11-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6c5bpgar
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-24-you-make-the-card-4-art-description-results
 title: 'You Make the Card 4: Art Description Results'
 published: '2013-06-24'
 column_slug: feature

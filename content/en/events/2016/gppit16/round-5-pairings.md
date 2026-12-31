@@ -2,7 +2,6 @@
 id: fva6hcra
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-06-25'
 column_slug: null

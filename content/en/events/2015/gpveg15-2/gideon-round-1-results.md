@@ -2,7 +2,6 @@
 id: p704nqb8
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/gideon-round-1-results
 title: GIDEON ROUND 1 RESULTS
 published: '2015-05-30'
 column_slug: null

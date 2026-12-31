@@ -2,7 +2,6 @@
 id: jdgzj16k
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/11-18-round-4-pairings
 title: Round 4 Pairings
 published: '2007-11-18'
 column_slug: event-coverage

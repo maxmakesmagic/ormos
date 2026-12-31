@@ -2,7 +2,6 @@
 id: x2j69vj7
 kind: event
 lang: en
-path: /en/events/2010/sandiego10-artists/pro-toursan-diego-artists
 title: Pro Tour–San Diego Artists
 published: null
 column_slug: null

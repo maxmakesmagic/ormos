@@ -2,7 +2,6 @@
 id: 0pmpfmvw
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/01-18-double-dipping
 title: Double Dipping
 published: '2011-01-18'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 2jbce73w
 kind: article
 lang: en
-path: /en/articles/arcana/2004/09-09-orochi-art-previews
 title: Orochi art previews
 published: '2004-09-09'
 column_slug: arcana

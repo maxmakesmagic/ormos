@@ -2,7 +2,6 @@
 id: n59xhyra
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2014-06-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: kg5nfg9p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-31-pro-tourberlin-round-5-tribal-turns-terrifying
 title: 'Pro Tour–Berlin Round 5: Tribal Turns Terrifying'
 published: '2008-10-31'
 column_slug: event-coverage

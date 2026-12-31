@@ -2,7 +2,6 @@
 id: wrehncbp
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-07-31'
 column_slug: null

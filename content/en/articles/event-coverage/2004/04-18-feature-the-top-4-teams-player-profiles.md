@@ -2,7 +2,6 @@
 id: rpf3679y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-feature-the-top-4-teams-player-profiles
 title: 'Feature: The Top 4 Teams/Player Profiles'
 published: '2004-04-18'
 column_slug: event-coverage

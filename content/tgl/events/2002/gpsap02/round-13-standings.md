@@ -2,7 +2,6 @@
 id: kvx4pk63
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpsap02/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

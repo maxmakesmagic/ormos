@@ -2,7 +2,6 @@
 id: 2cbzqjfb
 kind: event
 lang: en
-path: /en/events/2003/gppra03/round-3-vladimir-komanicky-vs-amiel-tenenbaum
 title: 'Round 3: Vladimir Komanicky vs. Amiel Tenenbaum'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5z6g2f5k
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/round-5-breakfast-of-champions
 title: 'Round 5: Breakfast of Champions'
 published: null
 column_slug: null

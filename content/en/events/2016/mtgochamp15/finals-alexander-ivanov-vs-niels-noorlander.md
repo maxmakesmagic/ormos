@@ -2,7 +2,6 @@
 id: qc1qgh1t
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/finals-alexander-ivanov-vs-niels-noorlander
 title: 'Finals: Alexander Ivanov vs. Niels Noorlander'
 published: '2016-05-15'
 column_slug: null

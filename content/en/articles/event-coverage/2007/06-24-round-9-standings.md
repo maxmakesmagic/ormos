@@ -2,7 +2,6 @@
 id: kvget8tf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-24-round-9-standings
 title: Round 9 Standings
 published: '2007-06-24'
 column_slug: event-coverage

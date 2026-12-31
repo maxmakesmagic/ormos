@@ -2,7 +2,6 @@
 id: bp4hdepm
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/10-15-one-week-to-championships-galore
 title: One Week to Championships Galore
 published: '2005-10-15'
 column_slug: saturdayschool

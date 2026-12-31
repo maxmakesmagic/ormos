@@ -2,7 +2,6 @@
 id: mqyg58c0
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-04-02/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-04-02'
 column_slug: null

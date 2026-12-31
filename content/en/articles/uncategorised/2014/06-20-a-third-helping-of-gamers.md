@@ -2,7 +2,6 @@
 id: 4h6yvqmx
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-20-a-third-helping-of-gamers
 title: A Third Helping of Gamers
 published: '2014-06-20'
 column_slug: uncategorised

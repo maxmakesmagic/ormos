@@ -2,7 +2,6 @@
 id: mefwnpy6
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-30-enjoy-magic
 title: Enjoy Magic
 published: '2011-06-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 5yk1kfm1
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-09-16'
 column_slug: null

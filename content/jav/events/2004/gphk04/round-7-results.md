@@ -2,7 +2,6 @@
 id: hb6kxcpx
 kind: event
 lang: jav
-path: /jav/events/2004/gphk04/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

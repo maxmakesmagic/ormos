@@ -2,7 +2,6 @@
 id: m46pczkr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/week-in-review-march-21-april-4
 title: 'Week In Review: March 21 - April 4'
 published: null
 column_slug: event-coverage

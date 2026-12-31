@@ -2,7 +2,6 @@
 id: y48d1xvt
 kind: article
 lang: en
-path: /en/articles/organized-play/2018/07-30-pro-tour-25th-anniversary-preview
 title: Pro Tour 25th Anniversary Preview
 published: '2018-07-30'
 column_slug: organized-play

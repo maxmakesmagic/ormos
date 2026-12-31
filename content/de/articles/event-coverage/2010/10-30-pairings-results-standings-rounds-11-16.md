@@ -2,7 +2,6 @@
 id: e030c8sh
 kind: event
 lang: de
-path: /de/articles/event-coverage/2010/10-30-pairings-results-standings-rounds-11-16
 title: Pairings, Results & Standings (Rounds 11-16)
 published: '2010-10-30'
 column_slug: event-coverage

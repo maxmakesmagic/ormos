@@ -2,7 +2,6 @@
 id: 62zbbxaa
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/03-26-behold-a-pale-cat
 title: Behold a Pale Cat
 published: '2015-03-26'
 column_slug: uncategorised

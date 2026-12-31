@@ -2,7 +2,6 @@
 id: 1x0v93d0
 kind: event
 lang: nl
-path: /nl/events/2013/gpque13/grand-prix-quebec-city-round-6-standings
 title: Grand Prix Quebec City Round 6 Standings
 published: '2013-02-23'
 column_slug: null

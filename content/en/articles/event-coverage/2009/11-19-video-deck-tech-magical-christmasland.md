@@ -2,7 +2,6 @@
 id: 3n9ttrny
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-19-video-deck-tech-magical-christmasland
 title: 'Video Deck Tech: Magical Christmasland'
 published: '2009-11-19'
 column_slug: event-coverage

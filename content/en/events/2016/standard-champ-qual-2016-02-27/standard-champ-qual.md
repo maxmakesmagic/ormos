@@ -2,7 +2,6 @@
 id: c81seewg
 kind: event
 lang: en
-path: /en/events/2016/standard-champ-qual-2016-02-27/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-02-27'
 column_slug: null

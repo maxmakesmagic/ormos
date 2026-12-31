@@ -2,7 +2,6 @@
 id: 1ymyty9e
 kind: event
 lang: en
-path: /en/events/2011/dallas11/grand-prix-dallas-fort-worth-event-information
 title: Grand Prix Dallas/Fort Worth Event Information
 published: '2011-03-07'
 column_slug: null

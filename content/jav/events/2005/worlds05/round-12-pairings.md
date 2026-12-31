@@ -2,7 +2,6 @@
 id: jv0fz4p8
 kind: event
 lang: jav
-path: /jav/events/2005/worlds05/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

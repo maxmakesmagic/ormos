@@ -2,7 +2,6 @@
 id: 783fm7g7
 kind: event
 lang: ja
-path: /ja/events/2003/ptven03/8-vs-jordan-berkowitz
 title: 'ラウンド 8: 森田雅彦vs. Jordan Berkowitz'
 published: null
 column_slug: null

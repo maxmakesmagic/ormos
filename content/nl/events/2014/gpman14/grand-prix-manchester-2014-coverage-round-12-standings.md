@@ -2,7 +2,6 @@
 id: jc1n5rc7
 kind: event
 lang: nl
-path: /nl/events/2014/gpman14/grand-prix-manchester-2014-coverage-round-12-standings
 title: Grand Prix Manchester 2014 Coverage Round 12 Standings
 published: '2014-06-01'
 column_slug: null

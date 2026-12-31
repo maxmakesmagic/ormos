@@ -2,7 +2,6 @@
 id: 7z1kw7b4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-feature-match-stephen-campbell-vs-early-nguyen
 title: 'Round 1 Feature Match: Stephen Campbell vs. Early Nguyen'
 published: '2000-01-01'
 column_slug: event-coverage

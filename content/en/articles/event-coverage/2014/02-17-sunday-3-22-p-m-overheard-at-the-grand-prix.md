@@ -2,7 +2,6 @@
 id: 1z3cv4zc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-17-sunday-3-22-p-m-overheard-at-the-grand-prix
 title: Sunday, 3:22 p.m. – Overheard at the Grand Prix
 published: '2014-02-17'
 column_slug: event-coverage

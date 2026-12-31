@@ -2,7 +2,6 @@
 id: 258ax1mz
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/07-28-rogues-of-kamigawa-and-introducing-survivor-magic-iv-contestants
 title: Rogues of Kamigawa and Introducing Survivor Magic IV Contestants
 published: '2005-07-28'
 column_slug: intotheaether

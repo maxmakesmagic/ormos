@@ -2,7 +2,6 @@
 id: 0vdf78wb
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/08-11-aiming-the-cannon
 title: Aiming the Cannon
 published: '2009-08-11'
 column_slug: seriousfun

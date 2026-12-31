@@ -2,7 +2,6 @@
 id: 8b6egwh2
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-08-24'
 column_slug: null

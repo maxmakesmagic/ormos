@@ -2,7 +2,6 @@
 id: 34wpnwpc
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

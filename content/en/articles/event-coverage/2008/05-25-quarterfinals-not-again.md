@@ -2,7 +2,6 @@
 id: n4zz6sk5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-25-quarterfinals-not-again
 title: 'Quarterfinals: "Not Again"'
 published: '2008-05-25'
 column_slug: event-coverage

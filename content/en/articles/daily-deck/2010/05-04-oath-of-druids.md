@@ -2,7 +2,6 @@
 id: yms13jqe
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/05-04-oath-of-druids
 title: Oath of Druids
 published: '2010-05-04'
 column_slug: daily-deck

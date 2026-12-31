@@ -2,7 +2,6 @@
 id: vr9mcxj3
 kind: event
 lang: en
-path: /en/events/2012/sydney13/grand-prix-sydney-event-information
 title: Grand Prix Sydney Event Information
 published: null
 column_slug: null

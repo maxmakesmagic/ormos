@@ -2,7 +2,6 @@
 id: 2cjs3hd7
 kind: article
 lang: en
-path: /en/articles/arcana/2010/02-02-worldwake-intro-pack-decklists
 title: Worldwake Intro Pack Decklists
 published: '2010-02-02'
 column_slug: arcana

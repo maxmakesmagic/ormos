@@ -2,7 +2,6 @@
 id: 90jx47tj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2016-17-premier-play-leaderboard-2
 title: 2016-17 Premier Play Leaderboard
 published: null
 column_slug: event-coverage

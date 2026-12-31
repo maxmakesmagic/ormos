@@ -2,7 +2,6 @@
 id: 3n37w5qs
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-09-the-survivors-of-sky-rock
 title: The Survivors of Sky Rock
 published: '2015-09-09'
 column_slug: feature

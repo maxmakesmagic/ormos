@@ -2,7 +2,6 @@
 id: gftghryn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-22-video-deck-tech-living-end-with-michael-hetrick
 title: 'Video Deck Tech: Living End with Michael Hetrick'
 published: '2014-02-22'
 column_slug: daily-deck

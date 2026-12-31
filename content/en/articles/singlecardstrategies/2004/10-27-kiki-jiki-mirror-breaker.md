@@ -2,7 +2,6 @@
 id: g4ke7597
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/10-27-kiki-jiki-mirror-breaker
 title: Kiki-Jiki, Mirror Breaker
 published: '2004-10-27'
 column_slug: singlecardstrategies

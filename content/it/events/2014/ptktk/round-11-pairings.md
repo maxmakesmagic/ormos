@@ -2,7 +2,6 @@
 id: sp3cbjt3
 kind: event
 lang: it
-path: /it/events/2014/ptktk/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2014-10-11'
 column_slug: null

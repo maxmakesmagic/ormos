@@ -2,7 +2,6 @@
 id: s7dj2bh8
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2016/09-16-kaladesh
 title: Kaladesh
 published: '2016-09-16'
 column_slug: card-image-gallery

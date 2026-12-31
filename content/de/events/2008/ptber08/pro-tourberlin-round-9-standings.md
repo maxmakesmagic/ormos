@@ -2,7 +2,6 @@
 id: vf7pajby
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-round-9-standings
 title: Pro Tour–Berlin Round 9 Standings
 published: null
 column_slug: null

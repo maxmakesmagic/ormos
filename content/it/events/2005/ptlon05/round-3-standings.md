@@ -2,7 +2,6 @@
 id: 1mfxqepv
 kind: event
 lang: it
-path: /it/events/2005/ptlon05/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

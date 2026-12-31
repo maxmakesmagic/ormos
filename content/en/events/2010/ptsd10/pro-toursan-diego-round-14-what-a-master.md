@@ -2,7 +2,6 @@
 id: qm2cwqhq
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-round-14-what-a-master
 title: 'Pro Tour–San Diego Round 14: “What a Master”'
 published: '2010-02-20'
 column_slug: null

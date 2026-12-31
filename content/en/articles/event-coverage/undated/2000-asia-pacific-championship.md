@@ -2,7 +2,6 @@
 id: 8dj44zyt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-asia-pacific-championship
 title: 2000 ASIA PACIFIC CHAMPIONSHIP
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 00w5v0f8
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/top-8-decks
 title: Top 8 Decks
 published: null
 column_slug: null

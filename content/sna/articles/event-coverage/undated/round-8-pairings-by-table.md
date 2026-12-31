@@ -2,7 +2,6 @@
 id: 720tgba0
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-8-pairings-by-table
 title: Round 8 Pairings (by Table)
 published: null
 column_slug: event-coverage

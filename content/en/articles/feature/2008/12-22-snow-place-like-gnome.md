@@ -2,7 +2,6 @@
 id: 223rcw62
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-22-snow-place-like-gnome
 title: Snow Place Like Gnome
 published: '2008-12-22'
 column_slug: feature

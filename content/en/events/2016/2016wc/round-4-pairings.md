@@ -2,7 +2,6 @@
 id: vf2q4f44
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-09-01'
 column_slug: null

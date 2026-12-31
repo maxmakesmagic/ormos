@@ -2,7 +2,6 @@
 id: x6q632py
 kind: event
 lang: swe
-path: /swe/events/2015/gplon15/round-8-green-standings
 title: ROUND 8 GREEN STANDINGS
 published: '2015-08-15'
 column_slug: null

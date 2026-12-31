@@ -2,7 +2,6 @@
 id: x10gt26c
 kind: article
 lang: en
-path: /en/articles/arcana/2013/04-29-missing-piec-s
 title: Missing Piec s
 published: '2013-04-29'
 column_slug: arcana

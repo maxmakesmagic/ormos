@@ -2,7 +2,6 @@
 id: 240n36kx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/02-27-day-1-introduction
 title: Day 1 Introduction
 published: '2004-02-27'
 column_slug: event-coverage

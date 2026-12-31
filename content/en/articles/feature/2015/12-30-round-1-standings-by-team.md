@@ -2,7 +2,6 @@
 id: hgdggbct
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-1-standings-by-team
 title: Round 1 Standings (by Team)
 published: '2015-12-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 80z2nhvm
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-18-round-3-results-green-bracket
 title: 'Round 3: Results (Green Bracket)'
 published: '2006-02-18'
 column_slug: event-coverage

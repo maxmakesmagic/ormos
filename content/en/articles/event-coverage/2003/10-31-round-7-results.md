@@ -2,7 +2,6 @@
 id: t9kdqmrf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-31-round-7-results
 title: Round 7 Results
 published: '2003-10-31'
 column_slug: event-coverage

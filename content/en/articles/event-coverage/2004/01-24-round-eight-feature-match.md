@@ -2,7 +2,6 @@
 id: 1527tb2c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-24-round-eight-feature-match
 title: 'Round Eight Feature Match:'
 published: '2004-01-24'
 column_slug: event-coverage

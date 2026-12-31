@@ -2,7 +2,6 @@
 id: 64mb4fz2
 kind: event
 lang: it
-path: /it/events/2011/gplon11/grand-prix-london-round-11-standings
 title: Grand Prix London Round 11 Standings
 published: '2011-05-01'
 column_slug: null

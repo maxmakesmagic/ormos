@@ -2,7 +2,6 @@
 id: bcjjkn5r
 kind: article
 lang: en
-path: /en/articles/arcana/2010/01-18-sketches-vastwood-zendikon
 title: 'Sketches: Vastwood Zendikon'
 published: '2010-01-18'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 7fd2ed99
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-03-day-1-top-4-decklist
 title: Day 1 Top 4 Decklist
 published: '2008-05-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ftq4e0y7
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/07-08-warp-world-revolution
 title: Warp World Revolution
 published: '2009-07-08'
 column_slug: buildingonabudget

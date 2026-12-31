@@ -2,7 +2,6 @@
 id: 6hmx03fq
 kind: article
 lang: en
-path: /en/articles/announcements/2024/01-25-murders-at-karlov-manor-bundle-delay
 title: Murders at Karlov Manor Bundle Delay
 published: '2024-01-25'
 column_slug: announcements

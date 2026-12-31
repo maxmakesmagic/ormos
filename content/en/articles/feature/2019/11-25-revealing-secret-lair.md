@@ -2,7 +2,6 @@
 id: xdka9304
 kind: article
 lang: en
-path: /en/articles/feature/2019/11-25-revealing-secret-lair
 title: Revealing Secret Lair
 published: '2019-11-25'
 column_slug: feature

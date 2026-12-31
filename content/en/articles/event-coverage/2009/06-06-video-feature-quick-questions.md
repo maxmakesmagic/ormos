@@ -2,7 +2,6 @@
 id: vhe154sm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-06-video-feature-quick-questions
 title: 'Video Feature: Quick Questions'
 published: '2009-06-06'
 column_slug: event-coverage

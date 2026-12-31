@@ -2,7 +2,6 @@
 id: 35mchb3q
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-06-12'
 column_slug: null

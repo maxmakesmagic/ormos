@@ -2,7 +2,6 @@
 id: bx27sysf
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/week-in-review-april-11-18-2002
 title: 'Week In Review: April 11-18, 2002'
 published: null
 column_slug: event-coverage

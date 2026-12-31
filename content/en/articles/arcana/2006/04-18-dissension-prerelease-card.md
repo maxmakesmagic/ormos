@@ -2,7 +2,6 @@
 id: mnymjbf5
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-18-dissension-prerelease-card
 title: Dissension Prerelease Card
 published: '2006-04-18'
 column_slug: arcana

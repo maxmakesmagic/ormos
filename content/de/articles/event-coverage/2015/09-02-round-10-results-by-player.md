@@ -2,7 +2,6 @@
 id: 6tmcmzf3
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-round-10-results-by-player
 title: Round 10 Results (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

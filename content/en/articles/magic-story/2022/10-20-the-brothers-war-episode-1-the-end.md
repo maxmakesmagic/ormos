@@ -2,7 +2,6 @@
 id: yevb6594
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/10-20-the-brothers-war-episode-1-the-end
 title: 'The Brothers'' War | Episode 1: The End'
 published: '2022-10-20'
 column_slug: magic-story

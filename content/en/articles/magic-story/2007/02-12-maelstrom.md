@@ -2,7 +2,6 @@
 id: n24t5jhf
 kind: article
 lang: en
-path: /en/articles/magic-story/2007/02-12-maelstrom
 title: Maelstrom
 published: '2007-02-12'
 column_slug: magic-story

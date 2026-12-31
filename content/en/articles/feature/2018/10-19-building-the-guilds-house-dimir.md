@@ -2,7 +2,6 @@
 id: w2kfttra
 kind: article
 lang: en
-path: /en/articles/feature/2018/10-19-building-the-guilds-house-dimir
 title: Building the Guilds – House Dimir
 published: '2018-10-19'
 column_slug: feature

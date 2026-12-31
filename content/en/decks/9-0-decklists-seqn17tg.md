@@ -2,7 +2,6 @@
 id: seqn17tg
 kind: deck
 lang: en
-path: /en/decks/9-0-decklists-seqn17tg
 title: 9-0 Decklists
 published: 2015-06-28
 event_code: null

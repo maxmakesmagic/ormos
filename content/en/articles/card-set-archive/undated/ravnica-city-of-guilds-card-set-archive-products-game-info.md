@@ -2,7 +2,6 @@
 id: 10m197yn
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/ravnica-city-of-guilds-card-set-archive-products-game-info
 title: 'RAVNICA: CITY OF GUILDS - CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
 column_slug: card-set-archive

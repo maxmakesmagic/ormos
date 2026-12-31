@@ -2,7 +2,6 @@
 id: 6bynvcwr
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/round-1-results-by-player-3
 title: Round 1 Results (by Player)
 published: null
 column_slug: event-coverage

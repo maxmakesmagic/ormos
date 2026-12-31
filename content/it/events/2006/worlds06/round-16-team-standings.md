@@ -2,7 +2,6 @@
 id: 1xe72bz5
 kind: event
 lang: it
-path: /it/events/2006/worlds06/round-16-team-standings
 title: Round 16 Team Standings
 published: null
 column_slug: null

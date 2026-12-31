@@ -2,7 +2,6 @@
 id: 8y67ga5t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-2-gary-wise-vs-katsuhiro-mori
 title: 'Round 2: Gary Wise vs. Katsuhiro Mori'
 published: '2002-05-03'
 column_slug: event-coverage

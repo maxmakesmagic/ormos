@@ -2,7 +2,6 @@
 id: btsrnkvj
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-01-23/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-01-23'
 column_slug: null

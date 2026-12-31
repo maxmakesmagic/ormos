@@ -2,7 +2,6 @@
 id: zdf884ym
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mythic-championship-ii-event-information
 title: Mythic Championship II Event Information
 published: null
 column_slug: event-coverage

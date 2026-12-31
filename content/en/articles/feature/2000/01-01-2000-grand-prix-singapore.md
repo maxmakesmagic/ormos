@@ -2,7 +2,6 @@
 id: x6jz6381
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-2000-grand-prix-singapore
 title: 2000 Grand Prix Singapore
 published: '2000-01-01'
 column_slug: feature

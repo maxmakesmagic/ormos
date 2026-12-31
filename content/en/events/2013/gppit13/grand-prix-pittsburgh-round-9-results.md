@@ -2,7 +2,6 @@
 id: c2ynawg0
 kind: event
 lang: en
-path: /en/events/2013/gppit13/grand-prix-pittsburgh-round-9-results
 title: Grand Prix Pittsburgh Round 9 Results
 published: '2013-03-23'
 column_slug: null

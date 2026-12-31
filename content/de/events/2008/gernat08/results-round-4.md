@@ -2,7 +2,6 @@
 id: 9ypj9vqk
 kind: event
 lang: de
-path: /de/events/2008/gernat08/results-round-4
 title: Results Round 4
 published: '2008-08-29'
 column_slug: null

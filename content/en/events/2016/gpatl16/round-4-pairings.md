@@ -2,7 +2,6 @@
 id: 0tedm4sg
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-10-08'
 column_slug: null

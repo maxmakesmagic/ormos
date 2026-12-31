@@ -2,7 +2,6 @@
 id: 292rdm1m
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/round-16-bad-beats
 title: 'Round 16: Bad Beats'
 published: '2011-06-11'
 column_slug: null

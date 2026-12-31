@@ -2,7 +2,6 @@
 id: rnnx6rkx
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/05-20-drop-for-drop
 title: Drop for Drop
 published: '2015-05-20'
 column_slug: magic-story

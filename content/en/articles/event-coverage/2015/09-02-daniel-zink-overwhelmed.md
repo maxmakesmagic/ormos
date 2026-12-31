@@ -2,7 +2,6 @@
 id: 7x9y17x3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-daniel-zink-overwhelmed
 title: 'Daniel Zink: Overwhelmed'
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w042eh55
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-11-11'
 column_slug: null

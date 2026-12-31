@@ -2,7 +2,6 @@
 id: mn1trr0j
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-26-closing-the-first-day-the-undefeated-players
 title: Closing the First Day — The Undefeated Players
 published: '2016-06-26'
 column_slug: event-coverage

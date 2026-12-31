@@ -2,7 +2,6 @@
 id: 0bhavx0v
 kind: event
 lang: de
-path: /de/events/2013/gpoak13/grand-prix-oakland-round-11-results
 title: Grand Prix Oakland Round 11 Results
 published: '2013-08-25'
 column_slug: null

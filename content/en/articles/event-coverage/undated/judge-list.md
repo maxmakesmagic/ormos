@@ -2,7 +2,6 @@
 id: c9gasg32
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/judge-list
 title: Judge List
 published: null
 column_slug: event-coverage

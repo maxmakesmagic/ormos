@@ -2,7 +2,6 @@
 id: s6w1t1d4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-15-i-trusted-you
 title: 'Round 15: "I Trusted You!"'
 published: null
 column_slug: event-coverage

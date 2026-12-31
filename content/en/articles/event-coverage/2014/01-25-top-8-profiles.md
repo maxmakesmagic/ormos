@@ -2,7 +2,6 @@
 id: yn6ee1p9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-25-top-8-profiles
 title: Top 8 Profiles
 published: '2014-01-25'
 column_slug: event-coverage

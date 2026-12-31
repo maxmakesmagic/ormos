@@ -2,7 +2,6 @@
 id: wqfq48e2
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-31-gatecrash-mechanics-2
 title: Gatecrash Mechanics
 published: '2012-12-31'
 column_slug: feature

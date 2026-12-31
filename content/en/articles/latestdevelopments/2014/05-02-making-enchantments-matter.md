@@ -2,7 +2,6 @@
 id: 4bnfeee4
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/05-02-making-enchantments-matter
 title: Making Enchantments Matter
 published: '2014-05-02'
 column_slug: latestdevelopments

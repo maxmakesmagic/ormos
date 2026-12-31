@@ -2,7 +2,6 @@
 id: gvg2e4yh
 kind: article
 lang: en
-path: /en/articles/arcana/2013/06-14-planeswalker-quiz
 title: Planeswalker Quiz
 published: '2013-06-14'
 column_slug: arcana

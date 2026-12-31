@@ -2,7 +2,6 @@
 id: 0e0wt1k8
 kind: event
 lang: en
-path: /en/events/2014/2014wc/the-2014-world-championship-a-photo-essay
 title: THE 2014 WORLD CHAMPIONSHIP, A PHOTO ESSAY
 published: '2014-12-03'
 column_slug: null

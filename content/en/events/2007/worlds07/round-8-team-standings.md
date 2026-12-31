@@ -2,7 +2,6 @@
 id: jq3cayn9
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-8-team-standings
 title: Round 8 Team Standings
 published: null
 column_slug: null

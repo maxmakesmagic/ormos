@@ -2,7 +2,6 @@
 id: kmg002j4
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/round-7-pairings-2
 title: ROUND 7 PAIRINGS
 published: '2016-07-30'
 column_slug: null

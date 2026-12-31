@@ -2,7 +2,6 @@
 id: kb3kw1ys
 kind: event
 lang: en
-path: /en/events/2020/modern-preliminary-2020-05-07/modern-preliminary
 title: Modern Preliminary
 published: '2020-05-07'
 column_slug: null

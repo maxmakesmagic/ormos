@@ -2,7 +2,6 @@
 id: xe2q7mr9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/03-02-jack-kitchens-painter-scg-premier-iqbaltimore
 title: Jack Kitchen's Painter SCG Premier IQ—Baltimore
 published: '2015-03-02'
 column_slug: daily-deck

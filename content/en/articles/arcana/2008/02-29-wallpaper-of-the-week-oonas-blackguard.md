@@ -2,7 +2,6 @@
 id: qrvhvrc9
 kind: article
 lang: en
-path: /en/articles/arcana/2008/02-29-wallpaper-of-the-week-oonas-blackguard
 title: 'Wallpaper of the Week: Oona''s Blackguard'
 published: '2008-02-29'
 column_slug: arcana

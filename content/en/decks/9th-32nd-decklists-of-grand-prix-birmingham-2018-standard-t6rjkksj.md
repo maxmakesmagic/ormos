@@ -2,7 +2,6 @@
 id: t6rjkksj
 kind: deck
 lang: en
-path: /en/decks/9th-32nd-decklists-of-grand-prix-birmingham-2018-standard-t6rjkksj
 title: 9th-32nd Decklists of Grand Prix Birmingham 2018 (Standard)
 published: 2018-05-13
 event_code: null

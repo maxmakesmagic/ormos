@@ -2,7 +2,6 @@
 id: 1pzq4sdn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/05-06-angry-super-friends
 title: Angry Super Friends
 published: '2015-05-06'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: x8gcnn2h
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-08-updated-fan-kits
 title: Updated Fan Kits!
 published: '2013-01-08'
 column_slug: arcana

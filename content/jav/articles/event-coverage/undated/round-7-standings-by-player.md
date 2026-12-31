@@ -2,7 +2,6 @@
 id: 74h92bp3
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-7-standings-by-player
 title: Round 7 Standings (by Player)
 published: null
 column_slug: event-coverage

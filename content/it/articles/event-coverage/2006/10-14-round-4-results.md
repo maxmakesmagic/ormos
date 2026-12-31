@@ -2,7 +2,6 @@
 id: sh40c8qw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/10-14-round-4-results
 title: Round 4 Results
 published: '2006-10-14'
 column_slug: event-coverage

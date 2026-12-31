@@ -2,7 +2,6 @@
 id: 950khpfp
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/02-20-ninjaffinatog
 title: Ninjaffinatog
 published: '2008-02-20'
 column_slug: buildingonabudget

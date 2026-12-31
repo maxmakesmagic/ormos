@@ -2,7 +2,6 @@
 id: 3t2mcnx2
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-4-gabriel-nassif-vs-william-jensen
 title: 'Round 4: Gabriel Nassif vs. William Jensen'
 published: null
 column_slug: null

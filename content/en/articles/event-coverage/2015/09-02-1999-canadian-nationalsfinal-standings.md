@@ -2,7 +2,6 @@
 id: fyvtrgm0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-1999-canadian-nationalsfinal-standings
 title: 1999 Canadian NationalsFinal Standings
 published: '2015-09-02'
 column_slug: event-coverage

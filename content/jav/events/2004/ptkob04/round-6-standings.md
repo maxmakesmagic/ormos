@@ -2,7 +2,6 @@
 id: 75kmcf35
 kind: event
 lang: jav
-path: /jav/events/2004/ptkob04/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

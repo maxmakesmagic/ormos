@@ -2,7 +2,6 @@
 id: bkjfnzdh
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/1997-1998-player-of-the-year-standings
 title: 1997-1998 Player of the Year Standings
 published: null
 column_slug: event-coverage

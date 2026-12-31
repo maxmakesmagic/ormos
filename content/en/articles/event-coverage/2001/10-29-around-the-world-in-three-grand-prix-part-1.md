@@ -2,7 +2,6 @@
 id: 6hgyn9k4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/10-29-around-the-world-in-three-grand-prix-part-1
 title: 'Around the World in Three Grand Prix: Part 1'
 published: '2001-10-29'
 column_slug: event-coverage

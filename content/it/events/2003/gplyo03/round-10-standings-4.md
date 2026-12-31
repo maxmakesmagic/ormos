@@ -2,7 +2,6 @@
 id: p6xn2gg7
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-10-standings-4
 title: Round 10 Standings
 published: null
 column_slug: null

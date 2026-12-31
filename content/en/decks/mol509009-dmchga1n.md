@@ -2,7 +2,6 @@
 id: dmchga1n
 kind: deck
 lang: en
-path: /en/decks/mol509009-dmchga1n
 title: Magic Online Premier Event Top 8 Decklists (mol509009)
 published: null
 event_code: null

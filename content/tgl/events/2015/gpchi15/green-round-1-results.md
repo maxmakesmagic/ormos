@@ -2,7 +2,6 @@
 id: aqsst70x
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/green-round-1-results
 title: GREEN ROUND 1 RESULTS
 published: '2015-05-30'
 column_slug: null

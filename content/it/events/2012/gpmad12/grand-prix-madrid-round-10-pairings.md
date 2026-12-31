@@ -2,7 +2,6 @@
 id: fzvy8w5d
 kind: event
 lang: it
-path: /it/events/2012/gpmad12/grand-prix-madrid-round-10-pairings
 title: Grand Prix Madrid Round 10 Pairings
 published: '2012-02-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: emftsjkc
 kind: event
 lang: en
-path: /en/events/2010/gpcol10/round-8-green-pairings
 title: Round 8 Green Pairings
 published: '2010-07-31'
 column_slug: null

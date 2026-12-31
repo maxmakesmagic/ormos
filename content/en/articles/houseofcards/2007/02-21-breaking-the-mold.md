@@ -2,7 +2,6 @@
 id: fjvjb6qt
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/02-21-breaking-the-mold
 title: Breaking the Mold
 published: '2007-02-21'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: 5z8m091f
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-05-02'
 column_slug: null

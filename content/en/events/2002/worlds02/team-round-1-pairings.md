@@ -2,7 +2,6 @@
 id: 46003j1e
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-round-1-pairings
 title: Team Round 1 Pairings
 published: null
 column_slug: null

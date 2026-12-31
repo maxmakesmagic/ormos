@@ -2,7 +2,6 @@
 id: nc62acm2
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-end-of-day-1-combined-standings
 title: Grand Prix Leipzig 05 - End of Day 1 Combined Standings
 published: null
 column_slug: null

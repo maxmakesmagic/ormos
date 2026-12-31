@@ -2,7 +2,6 @@
 id: 8b6wgd58
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/11-28-picking-the-pieces
 title: Picking the Pieces
 published: '2002-11-28'
 column_slug: houseofcards

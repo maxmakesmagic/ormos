@@ -2,7 +2,6 @@
 id: djjpbnd5
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-aberdeen
 title: '2004 Champs: Aberdeen'
 published: null
 column_slug: null

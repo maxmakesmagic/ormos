@@ -2,7 +2,6 @@
 id: vrhy16et
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/02-10-magic-the-gathering-72
 title: '| MAGIC: THE GATHERING'
 published: '2003-02-10'
 column_slug: makingmagic

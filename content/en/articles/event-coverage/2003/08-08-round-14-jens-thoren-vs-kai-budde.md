@@ -2,7 +2,6 @@
 id: nhzxk0hn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-08-round-14-jens-thoren-vs-kai-budde
 title: 'Round 14: Jens Thoren vs. Kai Budde'
 published: '2003-08-08'
 column_slug: event-coverage

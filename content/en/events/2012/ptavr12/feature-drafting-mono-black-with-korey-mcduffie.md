@@ -2,7 +2,6 @@
 id: 7cay6kzt
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/feature-drafting-mono-black-with-korey-mcduffie
 title: 'Feature: Drafting Mono Black with Korey McDuffie'
 published: '2012-05-12'
 column_slug: null

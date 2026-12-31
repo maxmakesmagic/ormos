@@ -2,7 +2,6 @@
 id: sbg7yf8m
 kind: article
 lang: en
-path: /en/articles/announcements/2023/02-08-phyrexia-all-will-be-one-update-bulletin
 title: 'Phyrexia: All Will Be One Update Bulletin'
 published: '2023-02-08'
 column_slug: announcements

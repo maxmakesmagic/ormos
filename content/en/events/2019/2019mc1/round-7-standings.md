@@ -2,7 +2,6 @@
 id: xeb0trck
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-7-standings
 title: Round 7 Standings
 published: '2019-02-19'
 column_slug: null

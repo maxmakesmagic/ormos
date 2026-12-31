@@ -2,7 +2,6 @@
 id: 77h86aes
 kind: article
 lang: en
-path: /en/articles/arcana/2002/10-22-sketches-green-kamahl
 title: 'Sketches: Green Kamahl'
 published: '2002-10-22'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: h4vzsmn3
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2018/05-16-round-9-results
 title: Round 9 Results
 published: '2018-05-16'
 column_slug: event-coverage

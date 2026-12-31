@@ -2,7 +2,6 @@
 id: t1x2a3p9
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/deck-lists-pro-tour-qualifier-top-8-extended
 title: 'Deck Lists: Pro Tour Qualifier Top 8, Extended'
 published: '2011-02-13'
 column_slug: null

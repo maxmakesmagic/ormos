@@ -2,7 +2,6 @@
 id: x9syjr9j
 kind: event
 lang: en
-path: /en/events/2017/gpmin17/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-08-05'
 column_slug: null

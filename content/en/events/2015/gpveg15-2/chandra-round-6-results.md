@@ -2,7 +2,6 @@
 id: v5v8aqfv
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/chandra-round-6-results
 title: CHANDRA ROUND 6 RESULTS
 published: '2015-05-30'
 column_slug: null

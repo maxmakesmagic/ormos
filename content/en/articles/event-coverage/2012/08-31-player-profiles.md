@@ -2,7 +2,6 @@
 id: sp0xzfb6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-31-player-profiles
 title: Player Profiles
 published: '2012-08-31'
 column_slug: event-coverage

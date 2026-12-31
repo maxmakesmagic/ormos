@@ -2,7 +2,6 @@
 id: 8fr7kfm8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-finals-valentin-moskovich-vs-gabriel-tsang
 title: 'Finals: Valentin Moskovich vs. Gabriel Tsang'
 published: '2002-09-08'
 column_slug: event-coverage

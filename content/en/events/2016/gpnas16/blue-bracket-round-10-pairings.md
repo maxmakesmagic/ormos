@@ -2,7 +2,6 @@
 id: kmvc2xd1
 kind: event
 lang: en
-path: /en/events/2016/gpnas16/blue-bracket-round-10-pairings
 title: BLUE BRACKET ROUND 10 PAIRINGS
 published: '2010-11-20'
 column_slug: null

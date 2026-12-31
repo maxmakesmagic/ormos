@@ -2,7 +2,6 @@
 id: 5shn0v1t
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-04-all-in-red
 title: All-In Red
 published: '2009-12-04'
 column_slug: feature

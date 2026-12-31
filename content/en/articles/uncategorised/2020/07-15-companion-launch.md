@@ -2,7 +2,6 @@
 id: qsfzsmns
 kind: article
 lang: en
-path: /en/articles/uncategorised/2020/07-15-companion-launch
 title: Companion Launch
 published: '2020-07-15'
 column_slug: uncategorised

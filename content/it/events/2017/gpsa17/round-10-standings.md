@@ -2,7 +2,6 @@
 id: b07vmx1v
 kind: event
 lang: it
-path: /it/events/2017/gpsa17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-04-02'
 column_slug: null

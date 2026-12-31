@@ -2,7 +2,6 @@
 id: zvf4desn
 kind: event
 lang: de
-path: /de/events/2011/gppra11/grand-prix-prague-round-12-standings
 title: Grand Prix Prague Round 12 Standings
 published: '2011-05-22'
 column_slug: null

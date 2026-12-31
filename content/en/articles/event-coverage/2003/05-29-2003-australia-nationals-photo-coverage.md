@@ -2,7 +2,6 @@
 id: ky2dhn3p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-2003-australia-nationals-photo-coverage
 title: 2003 Australia Nationals Photo Coverage
 published: '2003-05-29'
 column_slug: event-coverage

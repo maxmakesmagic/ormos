@@ -2,7 +2,6 @@
 id: h1xzgwb6
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/semifinals-irresistible-force
 title: 'Semifinals: Irresistible Force'
 published: null
 column_slug: null

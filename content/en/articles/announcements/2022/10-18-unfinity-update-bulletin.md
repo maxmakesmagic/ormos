@@ -2,7 +2,6 @@
 id: pae2ecnx
 kind: article
 lang: en
-path: /en/articles/announcements/2022/10-18-unfinity-update-bulletin
 title: Unfinity Update Bulletin
 published: '2022-10-18'
 column_slug: announcements

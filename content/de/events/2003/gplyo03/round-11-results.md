@@ -2,7 +2,6 @@
 id: bh6skab5
 kind: event
 lang: de
-path: /de/events/2003/gplyo03/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

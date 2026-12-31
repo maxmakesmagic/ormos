@@ -2,7 +2,6 @@
 id: g018cfg9
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-7-results
 title: Grand Prix New Jersey Round 7 Results
 published: null
 column_slug: null

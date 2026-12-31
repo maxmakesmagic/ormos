@@ -2,7 +2,6 @@
 id: d8yj08xn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-08-worldwake-game-day-hotel-y-montreal-quebec
 title: 'Worldwake Game Day: Hotel Y, Montreal, Quebec'
 published: '2010-03-08'
 column_slug: event-coverage

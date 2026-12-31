@@ -2,7 +2,6 @@
 id: ym6weap9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-sunday-12-23-a-m-drafting-born-of-the-gods-theros-with-marc-lalague
 title: Sunday, 12:23 a.m. – Drafting Born of the Gods/Theros with Marc Lalague
 published: '2014-02-15'
 column_slug: event-coverage

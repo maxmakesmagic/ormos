@@ -2,7 +2,6 @@
 id: rabrc6ty
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-03-quarterfinals-life-is-life
 title: 'Quarterfinals: Life Is Life'
 published: '2006-12-03'
 column_slug: event-coverage

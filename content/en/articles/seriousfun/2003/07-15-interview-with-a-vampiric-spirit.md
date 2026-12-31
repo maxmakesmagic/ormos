@@ -2,7 +2,6 @@
 id: 965vvvk3
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/07-15-interview-with-a-vampiric-spirit
 title: Interview with a Vampiric Spirit
 published: '2003-07-15'
 column_slug: seriousfun

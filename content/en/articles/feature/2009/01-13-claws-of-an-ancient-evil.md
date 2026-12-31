@@ -2,7 +2,6 @@
 id: v3zgze07
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-13-claws-of-an-ancient-evil
 title: Claws of an Ancient Evil
 published: '2009-01-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: cc77j122
 kind: event
 lang: nl
-path: /nl/events/2011/gpkan11/grand-prix-kansas-city-round-10-pairings
 title: Grand Prix Kansas City Round 10 Pairings
 published: '2011-06-19'
 column_slug: null

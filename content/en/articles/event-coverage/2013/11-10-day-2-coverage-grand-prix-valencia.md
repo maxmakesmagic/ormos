@@ -2,7 +2,6 @@
 id: bhzkj78b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-10-day-2-coverage-grand-prix-valencia
 title: Day 2 Coverage Grand Prix Valencia
 published: '2013-11-10'
 column_slug: event-coverage

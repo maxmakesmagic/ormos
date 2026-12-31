@@ -2,7 +2,6 @@
 id: n9z9fajb
 kind: event
 lang: nl
-path: /nl/events/2011/gpkan11/grand-prix-kansas-city-round-5-results
 title: Grand Prix Kansas City Round 5 Results
 published: '2011-06-18'
 column_slug: null

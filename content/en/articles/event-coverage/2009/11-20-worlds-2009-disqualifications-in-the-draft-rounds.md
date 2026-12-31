@@ -2,7 +2,6 @@
 id: jpe54sw2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-20-worlds-2009-disqualifications-in-the-draft-rounds
 title: 'Worlds 2009: Disqualifications in the Draft Rounds'
 published: '2009-11-20'
 column_slug: event-coverage

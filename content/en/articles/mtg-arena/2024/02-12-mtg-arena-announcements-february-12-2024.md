@@ -2,7 +2,6 @@
 id: vgecd5c6
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/02-12-mtg-arena-announcements-february-12-2024
 title: MTG Arena Announcements – February 12, 2024
 published: '2024-02-12'
 column_slug: mtg-arena

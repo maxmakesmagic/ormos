@@ -2,7 +2,6 @@
 id: j93ezhwa
 kind: event
 lang: nl
-path: /nl/events/2002/jpnat02/j93ezhwa
 title: クイックインタビュー
 published: null
 column_slug: null

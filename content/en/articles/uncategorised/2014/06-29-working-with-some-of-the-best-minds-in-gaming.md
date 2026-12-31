@@ -2,7 +2,6 @@
 id: sr0kb0a0
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-29-working-with-some-of-the-best-minds-in-gaming
 title: Working with Some of the Best Minds in Gaming
 published: '2014-06-29'
 column_slug: uncategorised

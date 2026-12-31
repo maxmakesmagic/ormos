@@ -2,7 +2,6 @@
 id: 5d0zbjkg
 kind: article
 lang: en
-path: /en/articles/feature/2005/04-13-grand-prix-taipei
 title: Grand Prix - Taipei
 published: '2005-04-13'
 column_slug: feature

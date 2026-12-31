@@ -2,7 +2,6 @@
 id: jc2tv3gg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-draft-1-pods-2
 title: Draft 1 Pods
 published: '2003-02-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xgy2eb49
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/02-24-born-of-the-digital-gods
 title: Born of the Digital Gods
 published: '2014-02-24'
 column_slug: magiconline

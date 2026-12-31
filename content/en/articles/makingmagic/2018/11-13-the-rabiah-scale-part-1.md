@@ -2,7 +2,6 @@
 id: 2vyqbnd0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/11-13-the-rabiah-scale-part-1
 title: The Rabiah Scale, Part 1
 published: '2018-11-13'
 column_slug: makingmagic

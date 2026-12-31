@@ -2,7 +2,6 @@
 id: p5f4s6n9
 kind: event
 lang: en
-path: /en/events/2002/gpant02/finals-florent-jeudon-vs-kai-budde
 title: 'Finals: Florent Jeudon vs. Kai Budde'
 published: null
 column_slug: null

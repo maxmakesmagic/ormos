@@ -2,7 +2,6 @@
 id: m39jtse4
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/05-24-neuron-neuroff
 title: Neuron, Neuroff
 published: '2005-05-24'
 column_slug: houseofcards

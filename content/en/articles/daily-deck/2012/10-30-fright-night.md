@@ -2,7 +2,6 @@
 id: 3rkcs2n7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/10-30-fright-night
 title: Fright Night
 published: '2012-10-30'
 column_slug: daily-deck

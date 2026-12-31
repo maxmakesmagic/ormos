@@ -2,7 +2,6 @@
 id: tzvpdas2
 kind: event
 lang: en
-path: /en/events/2008/gpcop08/round-2-playerlist
 title: Round 2 Playerlist
 published: null
 column_slug: null

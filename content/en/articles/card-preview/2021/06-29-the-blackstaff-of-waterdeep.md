@@ -2,7 +2,6 @@
 id: 1tzcqt1m
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/06-29-the-blackstaff-of-waterdeep
 title: The Blackstaff of Waterdeep
 published: '2021-06-29'
 column_slug: card-preview

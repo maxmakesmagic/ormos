@@ -2,7 +2,6 @@
 id: j006t7kg
 kind: event
 lang: en
-path: /en/events/2016/gppra17/the-9-0-pools-and-decks
 title: The 9-0 Pools and Decks
 published: '2017-01-29'
 column_slug: null

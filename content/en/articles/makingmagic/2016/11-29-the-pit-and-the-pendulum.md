@@ -2,7 +2,6 @@
 id: v5gke0j7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/11-29-the-pit-and-the-pendulum
 title: The Pit and the Pendulum
 published: '2016-11-29'
 column_slug: makingmagic

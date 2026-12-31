@@ -2,7 +2,6 @@
 id: t465ftqq
 kind: event
 lang: it
-path: /it/events/2008/gppar08/green-bracket-pairings-round-5
 title: 'Green Bracket: Pairings Round 5'
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4dbrfxj0
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/02-07-the-magic-online-championship-approaches
 title: The Magic Online Championship Approaches
 published: '2017-02-07'
 column_slug: magiconline

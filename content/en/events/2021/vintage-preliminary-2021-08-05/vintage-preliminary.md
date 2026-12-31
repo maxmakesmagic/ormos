@@ -2,7 +2,6 @@
 id: 621pkfbv
 kind: event
 lang: en
-path: /en/events/2021/vintage-preliminary-2021-08-05/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-08-05'
 column_slug: null

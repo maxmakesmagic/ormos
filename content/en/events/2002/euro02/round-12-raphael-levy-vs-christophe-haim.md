@@ -2,7 +2,6 @@
 id: znatqs6f
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-12-raphael-levy-vs-christophe-haim
 title: 'Round 12: Raphaël Lévy vs Christophe Haim'
 published: null
 column_slug: null

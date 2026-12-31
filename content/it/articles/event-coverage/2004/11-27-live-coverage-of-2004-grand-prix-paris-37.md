@@ -2,7 +2,6 @@
 id: qmyxavyv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/11-27-live-coverage-of-2004-grand-prix-paris-37
 title: Live Coverage of 2004 Grand Prix Paris
 published: '2004-11-27'
 column_slug: event-coverage

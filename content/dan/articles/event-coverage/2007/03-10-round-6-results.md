@@ -2,7 +2,6 @@
 id: jjbzyr45
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2007/03-10-round-6-results
 title: Round 6 Results
 published: '2007-03-10'
 column_slug: event-coverage

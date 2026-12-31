@@ -2,7 +2,6 @@
 id: cep117ef
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/05-14-the-ascension-begins
 title: The Ascension Begins
 published: '2005-05-14'
 column_slug: saturdayschool

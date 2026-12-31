@@ -2,7 +2,6 @@
 id: deff8fsr
 kind: event
 lang: en
-path: /en/events/2009/kitakyuushuu05/grand-prix-kitakyuushuu
 title: Grand Prix - Kitakyuushuu
 published: null
 column_slug: null

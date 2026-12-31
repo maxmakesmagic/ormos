@@ -2,7 +2,6 @@
 id: gyrrsvt0
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-how-to-organize-a-tournament-part-2-scorekeeping
 title: How to organize a tournament, Part 2 - Scorekeeping
 published: '2015-12-07'
 column_slug: feature

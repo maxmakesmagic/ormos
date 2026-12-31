@@ -2,7 +2,6 @@
 id: dgzejz2z
 kind: event
 lang: en
-path: /en/events/2010/gpmad10/grand-prixmadrid-day-1-coverage
 title: 'Grand Prix–Madrid: Day 1 Coverage'
 published: '2010-02-28'
 column_slug: null

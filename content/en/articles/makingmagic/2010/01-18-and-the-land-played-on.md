@@ -2,7 +2,6 @@
 id: g7get2pk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/01-18-and-the-land-played-on
 title: And the Land Played On
 published: '2010-01-18'
 column_slug: makingmagic

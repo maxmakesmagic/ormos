@@ -2,7 +2,6 @@
 id: bkg2qz5p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-quarterfinals-brian-davis-vs-jeremy-pinter
 title: 'Quarterfinals: Brian Davis vs. Jeremy Pinter'
 published: '2002-09-08'
 column_slug: event-coverage

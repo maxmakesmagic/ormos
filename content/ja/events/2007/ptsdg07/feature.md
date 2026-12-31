@@ -2,7 +2,6 @@
 id: swpz6xbg
 kind: event
 lang: ja
-path: /ja/events/2007/ptsdg07/feature
 title: 'Feature: 決勝ドラフト観戦レポート'
 published: null
 column_slug: null

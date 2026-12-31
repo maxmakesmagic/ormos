@@ -2,7 +2,6 @@
 id: 39t06fbp
 kind: event
 lang: en
-path: /en/events/2016/gpman16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-05-28'
 column_slug: null

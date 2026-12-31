@@ -2,7 +2,6 @@
 id: z4sty5kh
 kind: event
 lang: swe
-path: /swe/events/2005/gpslc05/round-1-player-list
 title: Round 1 Player List
 published: null
 column_slug: null

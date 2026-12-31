@@ -2,7 +2,6 @@
 id: dxprwwh5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-feature-match-ben-rubin-vs-kamiel-cornelissen
 title: 'Round 1 Feature Match: Ben Rubin vs. Kamiel Cornelissen'
 published: '2000-01-01'
 column_slug: event-coverage

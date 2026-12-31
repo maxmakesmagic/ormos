@@ -2,7 +2,6 @@
 id: 4yefvwcv
 kind: event
 lang: en
-path: /en/events/2020/gpsyd19/round-5-standings
 title: Round 5 Standings
 published: '2019-01-31'
 column_slug: null

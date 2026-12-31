@@ -2,7 +2,6 @@
 id: 62r59v6e
 kind: event
 lang: en
-path: /en/events/2013/gpque13/turn-three-take-fourteen-christiansen-mauls-quebec-city
 title: Turn Three, Take Fourteen! Christiansen Mauls Quebec City
 published: '2013-02-23'
 column_slug: null

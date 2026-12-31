@@ -2,7 +2,6 @@
 id: c0vv1x0f
 kind: event
 lang: ind
-path: /ind/events/2002/gpkl02/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

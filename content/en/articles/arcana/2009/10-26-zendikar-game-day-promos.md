@@ -2,7 +2,6 @@
 id: avxf0qvd
 kind: article
 lang: en
-path: /en/articles/arcana/2009/10-26-zendikar-game-day-promos
 title: Zendikar Game Day Promos
 published: '2009-10-26'
 column_slug: arcana

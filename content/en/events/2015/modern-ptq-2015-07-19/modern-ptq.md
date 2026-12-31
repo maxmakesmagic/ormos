@@ -2,7 +2,6 @@
 id: g68g275c
 kind: event
 lang: en
-path: /en/events/2015/modern-ptq-2015-07-19/modern-ptq
 title: Modern PTQ
 published: '2015-07-19'
 column_slug: null

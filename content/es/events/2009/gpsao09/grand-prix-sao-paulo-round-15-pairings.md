@@ -2,7 +2,6 @@
 id: p174nf4b
 kind: event
 lang: es
-path: /es/events/2009/gpsao09/grand-prix-sao-paulo-round-15-pairings
 title: 'Grand-Prix Sao Paulo: Round 15 Pairings'
 published: '2009-06-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wsn425f7
 kind: event
 lang: en
-path: /en/events/2015/gplon15/round-8-green-pairings
 title: ROUND 8 GREEN PAIRINGS
 published: '2015-08-15'
 column_slug: null

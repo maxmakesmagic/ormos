@@ -2,7 +2,6 @@
 id: b16wkyzc
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/02-14-magic-online-announcements-february-14-2017
 title: Magic Online Announcements February 14, 2017
 published: '2017-02-14'
 column_slug: magiconline

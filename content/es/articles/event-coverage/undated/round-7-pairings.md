@@ -2,7 +2,6 @@
 id: jv129246
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: event-coverage

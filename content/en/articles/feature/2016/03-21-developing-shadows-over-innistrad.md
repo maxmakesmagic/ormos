@@ -2,7 +2,6 @@
 id: yv76f404
 kind: article
 lang: en
-path: /en/articles/feature/2016/03-21-developing-shadows-over-innistrad
 title: Developing Shadows over Innistrad
 published: '2016-03-21'
 column_slug: feature

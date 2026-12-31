@@ -2,7 +2,6 @@
 id: 4fq6nywb
 kind: event
 lang: it
-path: /it/events/2007/itnat07/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

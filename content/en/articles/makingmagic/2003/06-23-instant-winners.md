@@ -2,7 +2,6 @@
 id: w38ddwpj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/06-23-instant-winners
 title: Instant Winners
 published: '2003-06-23'
 column_slug: makingmagic

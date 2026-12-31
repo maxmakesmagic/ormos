@@ -2,7 +2,6 @@
 id: 6hcxp6ty
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-28-day-1-undefeated-decks
 title: Day 1 Undefeated Decks
 published: '2007-10-28'
 column_slug: event-coverage

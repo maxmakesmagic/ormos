@@ -2,7 +2,6 @@
 id: 22crv5v1
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-11-19'
 column_slug: null

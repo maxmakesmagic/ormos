@@ -2,7 +2,6 @@
 id: mk8s8yyz
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-19-khans-of-tarkir-ptq-syracuse
 title: Khans of Tarkir PTQ Syracuse
 published: '2014-06-19'
 column_slug: feature

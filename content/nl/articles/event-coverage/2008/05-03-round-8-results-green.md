@@ -2,7 +2,6 @@
 id: fjrxz44q
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-8-results-green
 title: Round 8 Results (Green)
 published: '2008-05-03'
 column_slug: event-coverage

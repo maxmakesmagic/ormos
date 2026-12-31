@@ -2,7 +2,6 @@
 id: jv0m4bmg
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03/5-shin-gill-won-vs
 title: 'ラウンド 5: Shin Gill-won vs. 森田 雅彦'
 published: null
 column_slug: null

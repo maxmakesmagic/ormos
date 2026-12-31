@@ -2,7 +2,6 @@
 id: yrvjhzsb
 kind: article
 lang: en
-path: /en/articles/feature/2022/09-19-where-to-find-unfinity-previews
 title: Where to Find Unfinity Previews
 published: '2022-09-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1r7w6a8f
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/07-18-taking-a-walk-through-standard
 title: Taking a Walk Through Standard
 published: '2007-07-18'
 column_slug: onlinetech

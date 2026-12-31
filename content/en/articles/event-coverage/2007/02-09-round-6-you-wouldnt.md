@@ -2,7 +2,6 @@
 id: gkz1fwn5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-09-round-6-you-wouldnt
 title: 'Round 6: "You Wouldn''t!"'
 published: '2007-02-09'
 column_slug: event-coverage

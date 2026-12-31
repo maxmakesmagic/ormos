@@ -2,7 +2,6 @@
 id: xnvtyrfe
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-30-late-september-2009-update-bulletin-6
 title: Late September 2009 Update Bulletin
 published: '2009-09-30'
 column_slug: feature

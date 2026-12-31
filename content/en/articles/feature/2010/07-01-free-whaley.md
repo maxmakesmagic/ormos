@@ -2,7 +2,6 @@
 id: s46ynypr
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-01-free-whaley
 title: Free Whaley
 published: '2010-07-01'
 column_slug: feature

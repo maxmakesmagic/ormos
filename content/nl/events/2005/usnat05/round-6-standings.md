@@ -2,7 +2,6 @@
 id: cmbd2p1s
 kind: event
 lang: nl
-path: /nl/events/2005/usnat05/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

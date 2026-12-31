@@ -2,7 +2,6 @@
 id: 9qgmf28p
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/04-09-magic-online-announcements-april-9-2019
 title: Magic Online Announcements, April 9, 2019
 published: '2019-04-09'
 column_slug: magiconline

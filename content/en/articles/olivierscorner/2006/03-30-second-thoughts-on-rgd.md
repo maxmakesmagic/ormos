@@ -2,7 +2,6 @@
 id: hdtzy1qg
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/03-30-second-thoughts-on-rgd
 title: Second thoughts on RGD
 published: '2006-03-30'
 column_slug: olivierscorner

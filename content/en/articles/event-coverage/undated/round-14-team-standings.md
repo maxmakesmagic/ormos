@@ -2,7 +2,6 @@
 id: jqx36hk8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-14-team-standings
 title: Round 14 Team Standings
 published: null
 column_slug: event-coverage

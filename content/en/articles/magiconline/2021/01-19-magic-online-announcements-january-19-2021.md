@@ -2,7 +2,6 @@
 id: jyxm1adv
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/01-19-magic-online-announcements-january-19-2021
 title: Magic Online Announcements, January 19, 2021
 published: '2021-01-19'
 column_slug: magiconline

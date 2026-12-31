@@ -2,7 +2,6 @@
 id: 3ry99gdh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-17-grand-prix-charleston-round-5-results
 title: Grand Prix Charleston Round 5 Results
 published: '2012-11-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7yvqttce
 kind: event
 lang: en
-path: /en/events/2006/gpmadi06/japan-strikes-again-sort-of
 title: Japan Strikes Again! Sort of.
 published: null
 column_slug: null

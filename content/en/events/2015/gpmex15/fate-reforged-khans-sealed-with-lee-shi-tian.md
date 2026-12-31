@@ -2,7 +2,6 @@
 id: whytzwy7
 kind: event
 lang: en
-path: /en/events/2015/gpmex15/fate-reforged-khans-sealed-with-lee-shi-tian
 title: FATE REFORGED / KHANS SEALED WITH LEE SHI TIAN
 published: '2015-01-31'
 column_slug: null

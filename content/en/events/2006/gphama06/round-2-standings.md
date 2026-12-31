@@ -2,7 +2,6 @@
 id: 41fya3rh
 kind: event
 lang: en
-path: /en/events/2006/gphama06/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

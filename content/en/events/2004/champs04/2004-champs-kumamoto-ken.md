@@ -2,7 +2,6 @@
 id: 8szrvhsq
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-kumamoto-ken
 title: '2004 Champs: Kumamoto-ken'
 published: null
 column_slug: null

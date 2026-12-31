@@ -2,7 +2,6 @@
 id: tsksqtyn
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-standard-deck-lists-a-f
 title: 'Pro Tour–San Diego Standard Deck Lists: A-F'
 published: '2010-02-21'
 column_slug: null

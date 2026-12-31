@@ -2,7 +2,6 @@
 id: 51afkgbv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-sydney-2017
 title: Grand Prix Sydney 2017
 published: null
 column_slug: event-coverage

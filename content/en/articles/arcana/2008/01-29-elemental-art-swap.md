@@ -2,7 +2,6 @@
 id: cgzcq3hk
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-29-elemental-art-swap
 title: Elemental Art Swap
 published: '2008-01-29'
 column_slug: arcana

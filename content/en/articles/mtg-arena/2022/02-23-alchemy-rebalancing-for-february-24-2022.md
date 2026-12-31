@@ -2,7 +2,6 @@
 id: vpqqhcx2
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/02-23-alchemy-rebalancing-for-february-24-2022
 title: Alchemy Rebalancing for February 24, 2022
 published: '2022-02-23'
 column_slug: mtg-arena

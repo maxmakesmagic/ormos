@@ -2,7 +2,6 @@
 id: rxs43az1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-round-10-jeroen-remie-vs-kamiel-cornelissen
 title: 'Round 10: Jeroen Remie vs Kamiel Cornelissen'
 published: '2003-04-27'
 column_slug: event-coverage

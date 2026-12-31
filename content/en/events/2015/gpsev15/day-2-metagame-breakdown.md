@@ -2,7 +2,6 @@
 id: y0zkgt0c
 kind: event
 lang: en
-path: /en/events/2015/gpsev15/day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2015-02-15'
 column_slug: null

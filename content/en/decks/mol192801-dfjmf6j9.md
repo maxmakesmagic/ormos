@@ -2,7 +2,6 @@
 id: dfjmf6j9
 kind: deck
 lang: en
-path: /en/decks/mol192801-dfjmf6j9
 title: Magic Online Premier Event Top 8 Decklists (mol192801)
 published: null
 event_code: null

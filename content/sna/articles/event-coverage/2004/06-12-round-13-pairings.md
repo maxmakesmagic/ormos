@@ -2,7 +2,6 @@
 id: h77gb1q3
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-12-round-13-pairings
 title: Round 13 Pairings
 published: '2004-06-12'
 column_slug: event-coverage

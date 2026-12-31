@@ -2,7 +2,6 @@
 id: fs94qevq
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/02-20-the-cheese-stands-alone
 title: The "Cheese" Stands Alone
 published: '2002-02-20'
 column_slug: uncommonknowledge

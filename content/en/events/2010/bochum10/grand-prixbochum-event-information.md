@@ -2,7 +2,6 @@
 id: 5ew17y3y
 kind: event
 lang: en
-path: /en/events/2010/bochum10/grand-prixbochum-event-information
 title: Grand Prix–Bochum Event Information
 published: '2010-08-04'
 column_slug: null

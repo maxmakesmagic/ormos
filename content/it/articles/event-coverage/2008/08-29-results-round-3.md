@@ -2,7 +2,6 @@
 id: 2egz3gkh
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-29-results-round-3
 title: Results Round 3
 published: '2008-08-29'
 column_slug: event-coverage

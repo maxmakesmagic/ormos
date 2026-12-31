@@ -2,7 +2,6 @@
 id: hrekwm5y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/11-25-grand-prix-albuquerque-2013-winning-deck
 title: Grand Prix Albuquerque 2013 Winning Deck
 published: '2013-11-25'
 column_slug: daily-deck

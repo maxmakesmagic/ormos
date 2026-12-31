@@ -2,7 +2,6 @@
 id: v13az06x
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/04-21-magic-online-bug-blog-april-21-2016
 title: Magic Online Bug Blog April 21, 2016
 published: '2016-04-21'
 column_slug: magiconline

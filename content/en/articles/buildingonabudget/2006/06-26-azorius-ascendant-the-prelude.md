@@ -2,7 +2,6 @@
 id: 1rrt01ee
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/06-26-azorius-ascendant-the-prelude
 title: 'Azorius Ascendant: The Prelude'
 published: '2006-06-26'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: pa1ex4dv
 kind: event
 lang: en
-path: /en/events/2002/gpsp02/feature-match-round-four-antoine-ruel-fra-vs-ricardo-barros-bra
 title: 'Feature Match Round Four: Antoine Ruel (FRA) vs. Ricardo Barros (BRA)'
 published: null
 column_slug: null

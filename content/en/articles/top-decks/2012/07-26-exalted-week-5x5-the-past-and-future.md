@@ -2,7 +2,6 @@
 id: t2hw2269
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/07-26-exalted-week-5x5-the-past-and-future
 title: 'Exalted Week 5x5: The Past and Future'
 published: '2012-07-26'
 column_slug: top-decks

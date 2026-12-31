@@ -2,7 +2,6 @@
 id: rfqaa9e9
 kind: event
 lang: nob
-path: /nob/events/2020/gpsyd18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-04-12'
 column_slug: null

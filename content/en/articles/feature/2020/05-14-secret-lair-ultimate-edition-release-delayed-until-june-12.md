@@ -2,7 +2,6 @@
 id: 1svy3xgp
 kind: article
 lang: en
-path: /en/articles/feature/2020/05-14-secret-lair-ultimate-edition-release-delayed-until-june-12
 title: 'Secret Lair: Ultimate Edition Release Delayed until June 12'
 published: '2020-05-14'
 column_slug: feature

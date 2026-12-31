@@ -2,7 +2,6 @@
 id: 9j0dgem8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-5-toshiki-tsukamoto-vs-tomohiro-maruyama
 title: 'Round 5: Toshiki Tsukamoto vs. Tomohiro Maruyama'
 published: '2015-09-02'
 column_slug: event-coverage

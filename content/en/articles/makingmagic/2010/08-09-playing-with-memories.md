@@ -2,7 +2,6 @@
 id: 70n0vapt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/08-09-playing-with-memories
 title: Playing With Memories
 published: '2010-08-09'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: xcx4aaj7
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-07-04'
 column_slug: null

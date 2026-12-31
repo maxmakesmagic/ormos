@@ -2,7 +2,6 @@
 id: k6vh5jwr
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2014-11-15'
 column_slug: null

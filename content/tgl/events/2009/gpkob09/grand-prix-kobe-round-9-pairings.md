@@ -2,7 +2,6 @@
 id: 20kdyms0
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-9-pairings
 title: 'Grand-Prix Kobe: Round 9 Pairings'
 published: null
 column_slug: null

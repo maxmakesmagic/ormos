@@ -2,7 +2,6 @@
 id: 2ws7347k
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpchi16/final-standings
 title: Final Standings
 published: '2016-11-28'
 column_slug: null

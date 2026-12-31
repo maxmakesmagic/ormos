@@ -2,7 +2,6 @@
 id: fsy42rpa
 kind: event
 lang: en
-path: /en/events/2006/gphass06/round-15-feature-match
 title: 'Round 15 Feature Match:'
 published: null
 column_slug: null

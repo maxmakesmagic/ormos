@@ -2,7 +2,6 @@
 id: ym8y9gtc
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/01-16-will-you-fight-the-hand-that-feeds
 title: Will You Fight the Hand that Feeds?
 published: '2014-01-16'
 column_slug: command-tower

@@ -2,7 +2,6 @@
 id: 818gyzqh
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2015/01-08-dragons-of-tarkir-ptq-montreal
 title: Dragons of Tarkir PTQ Montreal
 published: '2015-01-08'
 column_slug: ptq-top-8-decklists

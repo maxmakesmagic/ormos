@@ -2,7 +2,6 @@
 id: 8re0gmy1
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-03-duels-of-the-planeswalkers-2013-decks
 title: Duels of the Planeswalkers 2013 Decks
 published: '2009-06-03'
 column_slug: feature

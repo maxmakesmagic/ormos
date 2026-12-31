@@ -2,7 +2,6 @@
 id: ej6svm0p
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/05-18-scry-and-keyword-actions
 title: Scry and Keyword Actions
 published: '2007-05-18'
 column_slug: latestdevelopments

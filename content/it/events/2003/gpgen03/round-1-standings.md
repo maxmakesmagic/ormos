@@ -2,7 +2,6 @@
 id: 0qjw017s
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

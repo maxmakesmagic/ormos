@@ -2,7 +2,6 @@
 id: cd71wf25
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/05-25-bouncing-back-for-you
 title: Bouncing Back For You
 published: '2010-05-25'
 column_slug: seriousfun

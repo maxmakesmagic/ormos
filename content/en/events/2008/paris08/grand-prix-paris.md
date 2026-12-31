@@ -2,7 +2,6 @@
 id: tye5nm6x
 kind: event
 lang: en
-path: /en/events/2008/paris08/grand-prix-paris
 title: Grand Prix-Paris
 published: null
 column_slug: null

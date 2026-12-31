@@ -2,7 +2,6 @@
 id: nkcssv1s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-draft-2-gab-tsang
 title: 'Draft 2: Gab Tsang'
 published: '2015-09-02'
 column_slug: event-coverage

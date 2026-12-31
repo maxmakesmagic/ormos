@@ -2,7 +2,6 @@
 id: wa545ne0
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

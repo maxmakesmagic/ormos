@@ -2,7 +2,6 @@
 id: jtrmvxfp
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/12-26-lost-and-found-deck
 title: Lost and Found Deck
 published: '2003-12-26'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: yv8f8xn6
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/standings-by-format
 title: STANDINGS BY FORMAT
 published: '2015-02-07'
 column_slug: null

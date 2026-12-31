@@ -2,7 +2,6 @@
 id: bawyxmjy
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-2-pairings-by-table
 title: Round 2 Pairings (by Table)
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: k5dt1d04
 kind: event
 lang: en
-path: /en/events/2021/ths-block-daily-2014-07-13/ths-block-daily
 title: THS Block Daily
 published: '2014-07-13'
 column_slug: null

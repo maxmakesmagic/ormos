@@ -2,7 +2,6 @@
 id: dzjvc8f6
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/vs-5
 title: '準々決勝: 藤田憲一 vs. 笹川 知秀'
 published: null
 column_slug: null

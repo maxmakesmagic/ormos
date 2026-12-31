@@ -2,7 +2,6 @@
 id: kye6dqmc
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/07-22-famous-red-decks-in-magic-history
 title: Famous Red Decks in Magic History
 published: '2004-07-22'
 column_slug: weekinreview

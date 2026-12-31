@@ -2,7 +2,6 @@
 id: c5gthycq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-6-results-2
 title: Round 6 Results
 published: '2015-12-18'
 column_slug: event-coverage

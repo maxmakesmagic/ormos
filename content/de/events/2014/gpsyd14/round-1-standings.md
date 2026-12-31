@@ -2,7 +2,6 @@
 id: at6gpnw5
 kind: event
 lang: de
-path: /de/events/2014/gpsyd14/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2014-08-24'
 column_slug: null

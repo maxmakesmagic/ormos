@@ -2,7 +2,6 @@
 id: 8pcxjwbw
 kind: event
 lang: en
-path: /en/events/2018/gpbru18/top-8-players-of-grand-prix-brussels-2018
 title: Top 8 Players of Grand Prix Brussels 2018
 published: '2018-08-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f062bk7e
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-14-ivan-floch-eldrazi-vs-oliver-polak-rottmann-infect
 title: 'Round 14: Ivan Floch (Eldrazi) vs. Oliver Polak-Rottmann (Infect)'
 published: '2016-02-06'
 column_slug: null

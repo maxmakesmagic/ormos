@@ -2,7 +2,6 @@
 id: myfd9pfn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dust-settles-at-mega-gp-2
 title: Dust Settles at Mega GP
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yakq9asn
 kind: event
 lang: de
-path: /de/events/2008/gpind08/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

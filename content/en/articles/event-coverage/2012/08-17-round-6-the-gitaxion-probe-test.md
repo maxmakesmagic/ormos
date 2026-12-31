@@ -2,7 +2,6 @@
 id: qfkg8crp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-17-round-6-the-gitaxion-probe-test
 title: 'Round 6: The Gitaxion Probe Test'
 published: '2012-08-17'
 column_slug: event-coverage

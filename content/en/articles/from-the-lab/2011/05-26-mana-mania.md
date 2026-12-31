@@ -2,7 +2,6 @@
 id: 8w9h48bc
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/05-26-mana-mania
 title: Mana Mania
 published: '2011-05-26'
 column_slug: from-the-lab

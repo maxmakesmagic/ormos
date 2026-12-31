@@ -2,7 +2,6 @@
 id: vvtbqkj3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-semifinal-draft-2020-vs-courtneys-boys
 title: 'Semifinal Draft: 2020 vs. Courtney''s Boys'
 published: '2002-09-29'
 column_slug: event-coverage

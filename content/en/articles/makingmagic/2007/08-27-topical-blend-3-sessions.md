@@ -2,7 +2,6 @@
 id: h1gv5zjp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/08-27-topical-blend-3-sessions
 title: 'Topical Blend #3: Sessions'
 published: '2007-08-27'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: aws8w9hx
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/11-05-innistrad-crimson-vow-card-image-gallery
 title: 'Innistrad: Crimson Vow Card Image Gallery'
 published: '2021-11-05'
 column_slug: card-image-gallery

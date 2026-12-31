@@ -2,7 +2,6 @@
 id: 9c5wsdfd
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-02-21'
 column_slug: null

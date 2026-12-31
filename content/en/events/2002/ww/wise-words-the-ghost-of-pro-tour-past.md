@@ -2,7 +2,6 @@
 id: 0v5mhyfh
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-the-ghost-of-pro-tour-past
 title: 'Wise Words: The Ghost of Pro Tour Past'
 published: '2002-04-04'
 column_slug: null

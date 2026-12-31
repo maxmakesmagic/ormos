@@ -2,7 +2,6 @@
 id: j96r0d0x
 kind: event
 lang: ind
-path: /ind/events/2007/gpkra07/round-8-pairings-green
 title: Round 8 Pairings (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zjasmyv3
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-07-sketches-walking-archive
 title: 'Sketches: Walking Archive'
 published: '2006-06-07'
 column_slug: arcana

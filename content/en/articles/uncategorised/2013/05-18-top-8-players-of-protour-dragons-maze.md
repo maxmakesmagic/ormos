@@ -2,7 +2,6 @@
 id: w7x8weyw
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/05-18-top-8-players-of-protour-dragons-maze
 title: Top 8 Players of ProTour Dragon's Maze
 published: '2013-05-18'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 3kqypvs8
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/final-standings
 title: Final Standings
 published: null
 column_slug: event-coverage

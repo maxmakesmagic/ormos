@@ -2,7 +2,6 @@
 id: cyzt01mh
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/return-of-the-manila-six
 title: RETURN OF THE MANILA SIX
 published: '2015-01-11'
 column_slug: null

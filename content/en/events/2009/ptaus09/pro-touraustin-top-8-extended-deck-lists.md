@@ -2,7 +2,6 @@
 id: 2y2wgz2s
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-top-8-extended-deck-lists
 title: Pro Tour–Austin Top 8 Extended Deck Lists
 published: '2009-10-17'
 column_slug: null

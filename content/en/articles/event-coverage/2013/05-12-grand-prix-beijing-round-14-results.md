@@ -2,7 +2,6 @@
 id: nkt8wdqk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-12-grand-prix-beijing-round-14-results
 title: Grand Prix Beijing Round 14 Results
 published: '2013-05-12'
 column_slug: event-coverage

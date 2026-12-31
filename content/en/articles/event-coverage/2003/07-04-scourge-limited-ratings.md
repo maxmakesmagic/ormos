@@ -2,7 +2,6 @@
 id: fktxzmta
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-04-scourge-limited-ratings
 title: Scourge Limited Ratings
 published: '2003-07-04'
 column_slug: event-coverage

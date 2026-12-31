@@ -2,7 +2,6 @@
 id: rkrb06gy
 kind: event
 lang: ja
-path: /ja/events/2004/ptkob04ja/rkrb06gy
 title: '準決勝:'
 published: null
 column_slug: null

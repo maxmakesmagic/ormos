@@ -2,7 +2,6 @@
 id: b49zn01b
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/11-28-the-return-of-the-son-of-back-to-serious-fun-revisited
 title: The Return of the Son of Back to Serious Fun Revisited
 published: '2006-11-28'
 column_slug: seriousfun

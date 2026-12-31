@@ -2,7 +2,6 @@
 id: 3dwjdd9t
 kind: deck
 lang: en
-path: /en/decks/undefeated-decklists-3dwjdd9t
 title: Undefeated Decklists
 published: 2015-08-08
 event_code: null

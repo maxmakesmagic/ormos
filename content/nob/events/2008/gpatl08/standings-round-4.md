@@ -2,7 +2,6 @@
 id: 1vr6ydtz
 kind: event
 lang: nob
-path: /nob/events/2008/gpatl08/standings-round-4
 title: Standings Round 4
 published: '2008-10-18'
 column_slug: null

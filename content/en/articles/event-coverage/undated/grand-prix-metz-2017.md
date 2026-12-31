@@ -2,7 +2,6 @@
 id: t5zmvhk2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-metz-2017
 title: Grand Prix Metz 2017
 published: null
 column_slug: event-coverage

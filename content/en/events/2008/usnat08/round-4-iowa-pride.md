@@ -2,7 +2,6 @@
 id: 76xerhfe
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-4-iowa-pride
 title: 'Round 4: Iowa Pride'
 published: null
 column_slug: null

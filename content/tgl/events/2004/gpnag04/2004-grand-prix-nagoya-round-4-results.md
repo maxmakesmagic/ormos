@@ -2,7 +2,6 @@
 id: wr10kv2s
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpnag04/2004-grand-prix-nagoya-round-4-results
 title: 2004 Grand Prix Nagoya Round 4 Results
 published: null
 column_slug: null

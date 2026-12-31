@@ -2,7 +2,6 @@
 id: 1bwp64jg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/01-23-dark-shadows-part-1
 title: Dark Shadows, Part 1
 published: '2012-01-23'
 column_slug: makingmagic

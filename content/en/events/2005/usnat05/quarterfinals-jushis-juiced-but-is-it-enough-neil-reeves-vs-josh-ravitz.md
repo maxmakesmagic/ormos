@@ -2,7 +2,6 @@
 id: n4atg88g
 kind: event
 lang: en
-path: /en/events/2005/usnat05/quarterfinals-jushis-juiced-but-is-it-enough-neil-reeves-vs-josh-ravitz
 title: 'Quarterfinals: Jushis Juiced, But Is It Enough? Neil Reeves vs. Josh Ravitz'
 published: null
 column_slug: null

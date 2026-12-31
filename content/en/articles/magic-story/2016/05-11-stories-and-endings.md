@@ -2,7 +2,6 @@
 id: tcwcmbmk
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/05-11-stories-and-endings
 title: Stories and Endings
 published: '2016-05-11'
 column_slug: magic-story

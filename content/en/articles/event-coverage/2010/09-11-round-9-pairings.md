@@ -2,7 +2,6 @@
 id: x01sh2g3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-11-round-9-pairings
 title: Round 9 Pairings
 published: '2010-09-11'
 column_slug: event-coverage

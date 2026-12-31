@@ -2,7 +2,6 @@
 id: hdyh4jxd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-gary-wise-vs-tony-dobson
 title: 'Round 5 Feature Match: Gary Wise vs. Tony Dobson'
 published: '2000-01-01'
 column_slug: event-coverage

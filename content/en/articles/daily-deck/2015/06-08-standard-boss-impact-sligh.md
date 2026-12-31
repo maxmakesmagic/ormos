@@ -2,7 +2,6 @@
 id: gajnr0wc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-08-standard-boss-impact-sligh
 title: Standard Boss Impact Sligh
 published: '2015-06-08'
 column_slug: daily-deck

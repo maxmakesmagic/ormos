@@ -2,7 +2,6 @@
 id: mw55kh7y
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-04-new-theros-t-shirts
 title: New Theros T-Shirts!
 published: '2013-10-04'
 column_slug: arcana

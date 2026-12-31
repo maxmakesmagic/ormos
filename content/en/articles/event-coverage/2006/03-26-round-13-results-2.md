@@ -2,7 +2,6 @@
 id: vpvtsj4x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-26-round-13-results-2
 title: Round 13 Results
 published: '2006-03-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pp3arf0v
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-5-pairings
 title: Round 5 Pairings
 published: '2018-06-29'
 column_slug: null

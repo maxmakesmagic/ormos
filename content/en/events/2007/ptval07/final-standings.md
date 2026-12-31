@@ -2,7 +2,6 @@
 id: ezq28bxa
 kind: event
 lang: en
-path: /en/events/2007/ptval07/final-standings
 title: Final Standings
 published: null
 column_slug: null

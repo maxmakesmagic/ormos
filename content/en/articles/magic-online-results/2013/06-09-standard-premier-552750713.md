@@ -2,7 +2,6 @@
 id: ebwrecxp
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/06-09-standard-premier-552750713
 title: 'Standard Premier #552750713'
 published: '2013-06-09'
 column_slug: magic-online-results

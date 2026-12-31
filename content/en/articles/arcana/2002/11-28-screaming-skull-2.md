@@ -2,7 +2,6 @@
 id: m2ch343a
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-28-screaming-skull-2
 title: Screaming skull
 published: '2002-11-28'
 column_slug: arcana

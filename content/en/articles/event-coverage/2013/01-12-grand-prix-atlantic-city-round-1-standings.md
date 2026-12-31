@@ -2,7 +2,6 @@
 id: 6zz0saea
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-12-grand-prix-atlantic-city-round-1-standings
 title: Grand Prix Atlantic City Round 1 Standings
 published: '2013-01-12'
 column_slug: event-coverage

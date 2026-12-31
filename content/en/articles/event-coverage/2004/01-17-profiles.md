@@ -2,7 +2,6 @@
 id: vw2y7m8j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-profiles
 title: 'Profiles:'
 published: '2004-01-17'
 column_slug: event-coverage

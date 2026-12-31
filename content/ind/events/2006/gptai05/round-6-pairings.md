@@ -2,7 +2,6 @@
 id: th29jj13
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

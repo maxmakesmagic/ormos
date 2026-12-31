@@ -2,7 +2,6 @@
 id: vc5txsjy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/03-16-superion-summoning
 title: Superion Summoning
 published: '2012-03-16'
 column_slug: daily-deck

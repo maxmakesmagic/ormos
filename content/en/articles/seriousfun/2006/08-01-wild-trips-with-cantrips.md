@@ -2,7 +2,6 @@
 id: 9srkdzpx
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/08-01-wild-trips-with-cantrips
 title: Wild Trips With Cantrips
 published: '2006-08-01'
 column_slug: seriousfun

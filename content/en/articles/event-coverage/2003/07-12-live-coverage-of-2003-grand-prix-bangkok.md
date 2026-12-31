@@ -2,7 +2,6 @@
 id: 9ak7zn16
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-live-coverage-of-2003-grand-prix-bangkok
 title: Live Coverage of 2003 Grand Prix Bangkok
 published: '2003-07-12'
 column_slug: event-coverage

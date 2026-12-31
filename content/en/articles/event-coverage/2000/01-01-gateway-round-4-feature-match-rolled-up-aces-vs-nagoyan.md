@@ -2,7 +2,6 @@
 id: kakp4pqr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-4-feature-match-rolled-up-aces-vs-nagoyan
 title: 'Gateway Round 4 Feature Match: Rolled-Up Aces vs. Nagoyan'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vz7c2sf2
 kind: event
 lang: swe
-path: /swe/events/2007/ptgen07/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1qjf48fj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-12-feature-match-matt-linde-vs-craig-wescoe
 title: 'Round 12 Feature Match: Matt Linde vs. Craig Wescoe'
 published: '2015-12-18'
 column_slug: event-coverage

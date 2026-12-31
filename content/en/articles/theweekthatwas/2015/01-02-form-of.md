@@ -2,7 +2,6 @@
 id: fwsvfw84
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/01-02-form-of
 title: Form Of...
 published: '2015-01-02'
 column_slug: theweekthatwas

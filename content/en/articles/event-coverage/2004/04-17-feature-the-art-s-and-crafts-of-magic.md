@@ -2,7 +2,6 @@
 id: fgej7wp0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-feature-the-art-s-and-crafts-of-magic
 title: 'Feature: The Art(s and Crafts) of Magic'
 published: '2004-04-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0t0mdgnv
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-10-09'
 column_slug: null

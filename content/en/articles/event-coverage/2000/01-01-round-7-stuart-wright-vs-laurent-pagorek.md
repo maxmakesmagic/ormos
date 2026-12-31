@@ -2,7 +2,6 @@
 id: wryb2jcq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-stuart-wright-vs-laurent-pagorek
 title: 'Round 7: Stuart Wright vs. Laurent Pagorek'
 published: '2000-01-01'
 column_slug: event-coverage

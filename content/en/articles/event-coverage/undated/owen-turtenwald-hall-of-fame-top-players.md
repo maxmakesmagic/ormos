@@ -2,7 +2,6 @@
 id: 55s0gjrr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/owen-turtenwald-hall-of-fame-top-players
 title: OWEN TURTENWALD - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

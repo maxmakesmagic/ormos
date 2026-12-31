@@ -2,7 +2,6 @@
 id: hz2zzc04
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/08-10-its-not-easy-being-green-revisited
 title: It's Not Easy Being Green Revisited
 published: '2015-08-10'
 column_slug: makingmagic

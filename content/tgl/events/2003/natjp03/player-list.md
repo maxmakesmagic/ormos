@@ -2,7 +2,6 @@
 id: 8m0rb88c
 kind: event
 lang: tgl
-path: /tgl/events/2003/natjp03/player-list
 title: Player List
 published: null
 column_slug: null

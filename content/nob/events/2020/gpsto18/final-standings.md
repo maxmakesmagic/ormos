@@ -2,7 +2,6 @@
 id: s6taavmr
 kind: event
 lang: nob
-path: /nob/events/2020/gpsto18/final-standings
 title: Final Standings
 published: '2018-09-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sj7xvdt3
 kind: event
 lang: en
-path: /en/events/2013/kitakyushu13/grand-prix-kitakyushu-event-information
 title: Grand Prix Kitakyūshū Event Information
 published: null
 column_slug: null

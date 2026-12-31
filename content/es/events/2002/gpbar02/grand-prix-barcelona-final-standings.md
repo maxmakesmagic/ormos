@@ -2,7 +2,6 @@
 id: wmbvb035
 kind: event
 lang: es
-path: /es/events/2002/gpbar02/grand-prix-barcelona-final-standings
 title: Grand Prix Barcelona Final Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: w50j9dk5
 kind: article
 lang: en
-path: /en/articles/arcana/2005/07-13-soldev-the-sort-of-untold-story
 title: 'Soldev: The (sort of) Untold Story'
 published: '2005-07-13'
 column_slug: arcana

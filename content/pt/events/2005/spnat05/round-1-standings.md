@@ -2,7 +2,6 @@
 id: ad0vn2zd
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

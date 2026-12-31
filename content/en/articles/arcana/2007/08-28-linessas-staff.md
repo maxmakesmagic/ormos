@@ -2,7 +2,6 @@
 id: ceanzq3d
 kind: article
 lang: en
-path: /en/articles/arcana/2007/08-28-linessas-staff
 title: Linessa's Staff
 published: '2007-08-28'
 column_slug: arcana

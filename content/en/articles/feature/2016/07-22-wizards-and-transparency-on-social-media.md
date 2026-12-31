@@ -2,7 +2,6 @@
 id: na96jamw
 kind: article
 lang: en
-path: /en/articles/feature/2016/07-22-wizards-and-transparency-on-social-media
 title: Wizards and Transparency on Social Media
 published: '2016-07-22'
 column_slug: feature

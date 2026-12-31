@@ -2,7 +2,6 @@
 id: 7c43wqe2
 kind: event
 lang: es
-path: /es/events/2012/gpkl12/grand-prix-kuala-lumpur-round-11-results
 title: Grand Prix Kuala Lumpur Round 11 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6vqmac2r
 kind: article
 lang: en
-path: /en/articles/arcana/2005/05-12-yomijis-breath
 title: Yomiji's Breath
 published: '2005-05-12'
 column_slug: arcana

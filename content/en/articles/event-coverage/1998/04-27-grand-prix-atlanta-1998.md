@@ -2,7 +2,6 @@
 id: 51v3vqts
 kind: event
 lang: en
-path: /en/articles/event-coverage/1998/04-27-grand-prix-atlanta-1998
 title: Grand Prix Atlanta 1998
 published: '1998-04-27'
 column_slug: event-coverage

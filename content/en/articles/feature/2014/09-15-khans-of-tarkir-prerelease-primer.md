@@ -2,7 +2,6 @@
 id: ct2gv9qs
 kind: article
 lang: en
-path: /en/articles/feature/2014/09-15-khans-of-tarkir-prerelease-primer
 title: Khans of Tarkir Prerelease Primer
 published: '2014-09-15'
 column_slug: feature

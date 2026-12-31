@@ -2,7 +2,6 @@
 id: szy4ffd7
 kind: event
 lang: en
-path: /en/events/2002/welcome/szy4ffd7
 title: '-'
 published: null
 column_slug: null

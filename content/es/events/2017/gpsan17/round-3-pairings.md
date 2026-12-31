@@ -2,7 +2,6 @@
 id: 5p55q52d
 kind: event
 lang: es
-path: /es/events/2017/gpsan17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-05-20'
 column_slug: null

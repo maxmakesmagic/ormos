@@ -2,7 +2,6 @@
 id: qkxdseas
 kind: event
 lang: nob
-path: /nob/events/2008/gpphi08/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

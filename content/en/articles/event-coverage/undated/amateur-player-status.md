@@ -2,7 +2,6 @@
 id: 25bt74qz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/amateur-player-status
 title: Amateur Player Status
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gagzhchm
 kind: event
 lang: en
-path: /en/events/2015/gplyo15/drafting-with-23-joel-larsson
 title: Drafting with (23) Joel Larsson
 published: '2015-11-01'
 column_slug: null

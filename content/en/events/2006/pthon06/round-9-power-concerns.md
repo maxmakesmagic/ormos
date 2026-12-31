@@ -2,7 +2,6 @@
 id: ezjpt64j
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-9-power-concerns
 title: 'Round 9: Power Concerns'
 published: null
 column_slug: null

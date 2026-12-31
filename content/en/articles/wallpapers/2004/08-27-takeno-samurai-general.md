@@ -2,7 +2,6 @@
 id: 58xtt19t
 kind: article
 lang: en
-path: /en/articles/wallpapers/2004/08-27-takeno-samurai-general
 title: Takeno, Samurai General
 published: '2004-08-27'
 column_slug: wallpapers

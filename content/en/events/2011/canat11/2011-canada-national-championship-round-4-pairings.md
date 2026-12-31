@@ -2,7 +2,6 @@
 id: 35s4bykr
 kind: event
 lang: en
-path: /en/events/2011/canat11/2011-canada-national-championship-round-4-pairings
 title: 2011 Canada National Championship - Round 4 Pairings
 published: '2011-08-19'
 column_slug: null

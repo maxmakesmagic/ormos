@@ -2,7 +2,6 @@
 id: 041c60xz
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/09-14-grand-prix-detroit-round-7-results
 title: Grand Prix Detroit Round 7 Results
 published: '2013-09-14'
 column_slug: event-coverage

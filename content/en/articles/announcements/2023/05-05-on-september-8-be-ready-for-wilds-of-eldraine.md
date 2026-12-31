@@ -2,7 +2,6 @@
 id: hgq7nexw
 kind: article
 lang: en
-path: /en/articles/announcements/2023/05-05-on-september-8-be-ready-for-wilds-of-eldraine
 title: On September 8, Be Ready for Wilds of Eldraine
 published: '2023-05-05'
 column_slug: announcements

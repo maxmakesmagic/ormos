@@ -2,7 +2,6 @@
 id: y0pc7n2k
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2000/10-29-round-12-pairings-by-player
 title: Round 12 Pairings (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

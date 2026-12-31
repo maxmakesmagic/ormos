@@ -2,7 +2,6 @@
 id: 1rpp8ct3
 kind: article
 lang: en
-path: /en/articles/arcana/2004/05-10-mask-of-suns
 title: Mask of Suns
 published: '2004-05-10'
 column_slug: arcana

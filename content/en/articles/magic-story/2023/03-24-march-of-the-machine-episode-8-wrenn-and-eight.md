@@ -2,7 +2,6 @@
 id: 9etakheb
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/03-24-march-of-the-machine-episode-8-wrenn-and-eight
 title: 'March of the Machine | Episode 8: Wrenn and Eight'
 published: '2023-03-24'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: tjtfan1k
 kind: event
 lang: nob
-path: /nob/events/2017/gpric17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-05-07'
 column_slug: null

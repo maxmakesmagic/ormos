@@ -2,7 +2,6 @@
 id: czf16r06
 kind: event
 lang: en
-path: /en/events/2015/gp15mon/newfoundlands-long-distance-warriors
 title: Newfoundland’s Long-Distance Warriors
 published: '2015-07-04'
 column_slug: null

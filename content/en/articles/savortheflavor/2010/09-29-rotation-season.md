@@ -2,7 +2,6 @@
 id: 5py9ngjh
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/09-29-rotation-season
 title: Rotation Season
 published: '2010-09-29'
 column_slug: savortheflavor

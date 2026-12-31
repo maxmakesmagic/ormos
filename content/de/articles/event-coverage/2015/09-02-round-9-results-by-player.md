@@ -2,7 +2,6 @@
 id: p7py0j9e
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-round-9-results-by-player
 title: Round 9 Results (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

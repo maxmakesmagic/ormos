@@ -2,7 +2,6 @@
 id: 32g8tj65
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-mini-movies-from-2001-grand-prix-new-orleans
 title: Mini-Movies from 2001 Grand Prix New Orleans
 published: '2000-01-01'
 column_slug: event-coverage

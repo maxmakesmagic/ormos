@@ -2,7 +2,6 @@
 id: k3jh82fp
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/09-09-smugglers-copter
 title: Smuggler's Copter
 published: '2016-09-09'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: das167gy
 kind: article
 lang: en
-path: /en/articles/arcana/2013/06-07-new-art-in-modern-masters
 title: New Art in Modern Masters
 published: '2013-06-07'
 column_slug: arcana

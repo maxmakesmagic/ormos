@@ -2,7 +2,6 @@
 id: 3eqqdv8v
 kind: event
 lang: en
-path: /en/events/2022/modern-daily-2015-04-15-1/modern-daily
 title: Modern Daily
 published: '2015-04-15'
 column_slug: null

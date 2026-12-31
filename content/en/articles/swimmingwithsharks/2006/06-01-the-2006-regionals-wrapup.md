@@ -2,7 +2,6 @@
 id: 45hpg743
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/06-01-the-2006-regionals-wrapup
 title: The 2006 Regionals Wrapup
 published: '2006-06-01'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: ejfprsas
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-feature-match-doctor-wong-taiwan-vs-hon-ming-au-yeung-hong-kong
 title: 'Round 7 Feature Match: Doctor Wong (Taiwan) vs. Hon Ming Au Yeung (Hong Kong)'
 published: null
 column_slug: event-coverage

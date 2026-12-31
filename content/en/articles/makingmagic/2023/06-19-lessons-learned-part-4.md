@@ -2,7 +2,6 @@
 id: 1yb4szb4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/06-19-lessons-learned-part-4
 title: Lessons Learned, Part 4
 published: '2023-06-19'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: vvjvy8k3
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/08-28-2004-grand-prix-nagoya-round-12-results
 title: 2004 Grand Prix Nagoya Round 12 Results
 published: '2004-08-28'
 column_slug: event-coverage

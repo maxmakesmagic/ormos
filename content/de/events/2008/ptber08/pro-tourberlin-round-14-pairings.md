@@ -2,7 +2,6 @@
 id: nhd76h7m
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-round-14-pairings
 title: Pro Tour–Berlin Round 14 Pairings
 published: null
 column_slug: null

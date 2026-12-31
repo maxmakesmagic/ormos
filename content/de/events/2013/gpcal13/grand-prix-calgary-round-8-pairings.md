@@ -2,7 +2,6 @@
 id: aa6dqj5t
 kind: event
 lang: de
-path: /de/events/2013/gpcal13/grand-prix-calgary-round-8-pairings
 title: Grand Prix Calgary Round 8 Pairings
 published: '2013-07-27'
 column_slug: null

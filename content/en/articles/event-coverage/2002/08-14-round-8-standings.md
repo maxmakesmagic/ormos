@@ -2,7 +2,6 @@
 id: 6v829vzc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-round-8-standings
 title: Round 8 Standings
 published: '2002-08-14'
 column_slug: event-coverage

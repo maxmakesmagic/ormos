@@ -2,7 +2,6 @@
 id: nhyxv52y
 kind: event
 lang: nob
-path: /nob/events/2004/ptsd04/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

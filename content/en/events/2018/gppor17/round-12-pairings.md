@@ -2,7 +2,6 @@
 id: 15m90apq
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-11-19'
 column_slug: null

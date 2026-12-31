@@ -2,7 +2,6 @@
 id: vyk54dqh
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/06-15-akroma-vanguard-not-just-for-beatdown-anymore
 title: 'Akroma Vanguard: Not Just for Beatdown Anymore?'
 published: '2006-06-15'
 column_slug: intotheaether

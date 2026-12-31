@@ -2,7 +2,6 @@
 id: 5mg9543f
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/07-09-a-nod-to-the-past-an-eye-to-the-future
 title: A Nod to the Past, an Eye to the Future
 published: '2009-07-09'
 column_slug: top-decks

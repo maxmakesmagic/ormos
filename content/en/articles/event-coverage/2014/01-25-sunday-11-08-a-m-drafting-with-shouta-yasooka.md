@@ -2,7 +2,6 @@
 id: phh0jgg8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-25-sunday-11-08-a-m-drafting-with-shouta-yasooka
 title: Sunday, 11:08 a.m. – Drafting With Shouta Yasooka
 published: '2014-01-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7yd8qwn1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-canadian-nationals-2000-fact-sheet
 title: Canadian Nationals 2000 Fact Sheet
 published: '2015-09-02'
 column_slug: event-coverage

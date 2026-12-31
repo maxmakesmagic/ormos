@@ -2,7 +2,6 @@
 id: y9gefqvb
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/05-13-big-events-in-southern-california
 title: Big Events in Southern California
 published: '2004-05-13'
 column_slug: weekinreview

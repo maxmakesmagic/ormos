@@ -2,7 +2,6 @@
 id: 75jwb619
 kind: event
 lang: it
-path: /it/events/2005/gplisb05/grand-prix-lisbon-05-round-15-pairings
 title: Grand Prix Lisbon 05 - Round 15 Pairings
 published: null
 column_slug: null

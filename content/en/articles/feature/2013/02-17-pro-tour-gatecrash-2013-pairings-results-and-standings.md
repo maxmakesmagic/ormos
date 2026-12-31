@@ -2,7 +2,6 @@
 id: btwm3kj7
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-17-pro-tour-gatecrash-2013-pairings-results-and-standings
 title: 'Pro Tour Gatecrash 2013: Pairings, Results, and Standings'
 published: '2013-02-17'
 column_slug: feature

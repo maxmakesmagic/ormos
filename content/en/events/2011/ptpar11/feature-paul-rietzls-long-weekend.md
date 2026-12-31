@@ -2,7 +2,6 @@
 id: e4m7mg7a
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/feature-paul-rietzls-long-weekend
 title: 'Feature: Paul Rietzl''s Long Weekend'
 published: '2011-02-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wksky9z8
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2019-07-14/vintage-league
 title: Vintage League
 published: '2019-07-14'
 column_slug: null

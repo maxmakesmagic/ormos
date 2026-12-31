@@ -2,7 +2,6 @@
 id: 4n2j9p85
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-jens-thoren-vs-don-gallitz
 title: 'Round 12: Jens Thoren vs. Don Gallitz'
 published: '2000-01-01'
 column_slug: event-coverage

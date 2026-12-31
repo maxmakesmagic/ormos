@@ -2,7 +2,6 @@
 id: wt8hz8dk
 kind: article
 lang: en
-path: /en/articles/decks/2015/01-22-anders-melin-grand-prix-florence-2010
 title: Anders Melin - Grand Prix Florence 2010
 published: '2015-01-22'
 column_slug: decks

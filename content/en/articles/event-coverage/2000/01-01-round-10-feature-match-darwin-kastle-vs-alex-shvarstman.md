@@ -2,7 +2,6 @@
 id: c0j4j3j6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-feature-match-darwin-kastle-vs-alex-shvarstman
 title: 'Round 10 Feature Match: Darwin Kastle vs. Alex Shvarstman'
 published: '2000-01-01'
 column_slug: event-coverage

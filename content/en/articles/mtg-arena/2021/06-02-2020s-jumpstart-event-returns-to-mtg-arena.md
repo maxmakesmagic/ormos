@@ -2,7 +2,6 @@
 id: 638ds0yj
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/06-02-2020s-jumpstart-event-returns-to-mtg-arena
 title: 2020's Jumpstart Event Returns to MTG Arena
 published: '2021-06-02'
 column_slug: mtg-arena

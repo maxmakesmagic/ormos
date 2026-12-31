@@ -2,7 +2,6 @@
 id: n9ad34yh
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-1-pairings
 title: Round 1 Pairings
 published: '2010-12-09'
 column_slug: null

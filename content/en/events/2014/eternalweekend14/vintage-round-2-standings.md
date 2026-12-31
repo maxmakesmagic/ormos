@@ -2,7 +2,6 @@
 id: t5v13fwp
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/vintage-round-2-standings
 title: VINTAGE ROUND 2 STANDINGS
 published: '2014-10-26'
 column_slug: null

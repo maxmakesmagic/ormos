@@ -2,7 +2,6 @@
 id: wa1nb35s
 kind: article
 lang: en
-path: /en/articles/wallpapers/2011/12-16-yule-ooze
 title: Yule Ooze
 published: '2011-12-16'
 column_slug: wallpapers

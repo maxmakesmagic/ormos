@@ -2,7 +2,6 @@
 id: nnejzzk8
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-1-pairings-7
 title: Round 1 Pairings
 published: null
 column_slug: null

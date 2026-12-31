@@ -2,7 +2,6 @@
 id: n5vzjaq5
 kind: event
 lang: en
-path: /en/events/2018/pt25a/round-14-pairings
 title: Round 14 Pairings
 published: '2018-08-02'
 column_slug: null

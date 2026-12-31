@@ -2,7 +2,6 @@
 id: 459zg7qt
 kind: event
 lang: de
-path: /de/events/2008/gpbir08/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

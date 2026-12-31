@@ -2,7 +2,6 @@
 id: xrt37mkb
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/1st-draft-picks-mono-black
 title: 1st Draft Picks:Mono Black
 published: null
 column_slug: null

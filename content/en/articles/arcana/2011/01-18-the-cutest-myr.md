@@ -2,7 +2,6 @@
 id: amkfc10y
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-18-the-cutest-myr
 title: The Cutest Myr
 published: '2011-01-18'
 column_slug: arcana

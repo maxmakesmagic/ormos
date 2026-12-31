@@ -2,7 +2,6 @@
 id: vh13sn0h
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-10-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e3c1qfzg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dg-says-gg-for-gb
 title: DG says GG for GB
 published: null
 column_slug: event-coverage

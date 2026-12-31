@@ -2,7 +2,6 @@
 id: n6q8ctv0
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/06-18-vintage-masters-early-impressions-and-theros-block-update
 title: Vintage Masters Early Impressions and Theros Block Update
 published: '2014-06-18'
 column_slug: limitedinformation

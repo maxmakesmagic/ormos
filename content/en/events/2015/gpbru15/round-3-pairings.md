@@ -2,7 +2,6 @@
 id: qmxpb7mm
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-11-15'
 column_slug: null

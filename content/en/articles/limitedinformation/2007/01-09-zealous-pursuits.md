@@ -2,7 +2,6 @@
 id: r1r2026z
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/01-09-zealous-pursuits
 title: Zealous Pursuits
 published: '2007-01-09'
 column_slug: limitedinformation

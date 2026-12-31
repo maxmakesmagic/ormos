@@ -2,7 +2,6 @@
 id: yxbewq1d
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/11-24-ally-up
 title: Ally Up!
 published: '2015-11-24'
 column_slug: my-favorite-flavor

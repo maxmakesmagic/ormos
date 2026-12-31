@@ -2,7 +2,6 @@
 id: 5ww1mbgn
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/quarterfinals-deprived
 title: 'Quarterfinals: Deprived'
 published: '2010-05-30'
 column_slug: null

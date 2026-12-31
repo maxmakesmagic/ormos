@@ -2,7 +2,6 @@
 id: jmrz3ykp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/10-27-koth-red
 title: Koth Red
 published: '2010-10-27'
 column_slug: daily-deck

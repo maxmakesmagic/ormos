@@ -2,7 +2,6 @@
 id: h9g1s2mm
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-10-darwin-kastle-vs-raphael-levy
 title: 'Round 10: Darwin Kastle vs. Raphael Levy'
 published: null
 column_slug: null

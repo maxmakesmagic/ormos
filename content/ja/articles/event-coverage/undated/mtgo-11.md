@@ -2,7 +2,6 @@
 id: 2c7f8z2e
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/mtgo-11
 title: MTGO奮闘記 第11回
 published: null
 column_slug: event-coverage

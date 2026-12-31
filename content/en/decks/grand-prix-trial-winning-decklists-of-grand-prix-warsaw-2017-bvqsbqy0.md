@@ -2,7 +2,6 @@
 id: bvqsbqy0
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-of-grand-prix-warsaw-2017-bvqsbqy0
 title: Grand Prix Trial Winning Decklists of Grand Prix Warsaw 2017
 published: 2017-11-11
 event_code: null

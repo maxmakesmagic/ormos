@@ -2,7 +2,6 @@
 id: dctgdq37
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/nuijten-claims-second-grand-prix-title-2
 title: Nuijten Claims Second Grand Prix Title
 published: null
 column_slug: event-coverage

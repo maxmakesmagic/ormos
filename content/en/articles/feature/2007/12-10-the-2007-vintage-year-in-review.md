@@ -2,7 +2,6 @@
 id: bk1cc7fq
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-10-the-2007-vintage-year-in-review
 title: The 2007 Vintage Year in Review
 published: '2007-12-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ctg5xahs
 kind: event
 lang: en
-path: /en/events/2013/gpshi13/grand-prix-shizuoka-day-1-coverage
 title: Grand Prix Shizuoka Day 1 Coverage
 published: '2013-12-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zmfvmpjk
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-09-30'
 column_slug: null

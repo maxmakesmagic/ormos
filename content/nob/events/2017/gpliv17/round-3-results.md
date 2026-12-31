@@ -2,7 +2,6 @@
 id: fqek0xht
 kind: event
 lang: nob
-path: /nob/events/2017/gpliv17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-10-28'
 column_slug: null

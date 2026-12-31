@@ -2,7 +2,6 @@
 id: z6sv4a8f
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/interesting-decks-in-day-2-of-grand-prix-brussels-2015
 title: Interesting Decks in Day 2 of Grand Prix Brussels 2015
 published: '2015-11-15'
 column_slug: null

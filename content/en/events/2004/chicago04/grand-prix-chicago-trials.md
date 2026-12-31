@@ -2,7 +2,6 @@
 id: dnjmgf6f
 kind: event
 lang: en
-path: /en/events/2004/chicago04/grand-prix-chicago-trials
 title: Grand Prix - Chicago Trials
 published: null
 column_slug: null

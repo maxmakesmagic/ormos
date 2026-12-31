@@ -2,7 +2,6 @@
 id: gc2y6zsx
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-02-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 589gbb7g
 kind: event
 lang: en
-path: /en/events/2015/gpatc15/deftly-drafting-dragons
 title: Deftly Drafting Dragons
 published: '2015-05-10'
 column_slug: null

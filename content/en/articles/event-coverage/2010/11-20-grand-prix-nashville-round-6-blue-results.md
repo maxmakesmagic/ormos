@@ -2,7 +2,6 @@
 id: w9qh0zfg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-grand-prix-nashville-round-6-blue-results
 title: Grand Prix-Nashville Round 6 Blue Results
 published: '2010-11-20'
 column_slug: event-coverage

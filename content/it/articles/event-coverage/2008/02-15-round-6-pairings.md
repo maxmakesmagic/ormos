@@ -2,7 +2,6 @@
 id: q31fz3yb
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/02-15-round-6-pairings
 title: Round 6 Pairings
 published: '2008-02-15'
 column_slug: event-coverage

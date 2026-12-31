@@ -2,7 +2,6 @@
 id: 54q6kxqg
 kind: event
 lang: it
-path: /it/events/2008/pthol08/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

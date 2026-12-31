@@ -2,7 +2,6 @@
 id: n24z4epr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-round-10-darwin-kastle-vs-ben-stark
 title: 'Round 10: Darwin Kastle vs. Ben Stark'
 published: '2002-11-09'
 column_slug: event-coverage

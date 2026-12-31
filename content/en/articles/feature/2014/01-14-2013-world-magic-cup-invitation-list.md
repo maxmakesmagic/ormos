@@ -2,7 +2,6 @@
 id: yn48g0c1
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-14-2013-world-magic-cup-invitation-list
 title: 2013 World Magic Cup Invitation List
 published: '2014-01-14'
 column_slug: feature

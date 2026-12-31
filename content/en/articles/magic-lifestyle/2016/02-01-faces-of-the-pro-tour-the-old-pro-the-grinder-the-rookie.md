@@ -2,7 +2,6 @@
 id: 62nyrhap
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/02-01-faces-of-the-pro-tour-the-old-pro-the-grinder-the-rookie
 title: 'Faces of the Pro Tour: The Old Pro, the Grinder, the Rookie'
 published: '2016-02-01'
 column_slug: magic-lifestyle

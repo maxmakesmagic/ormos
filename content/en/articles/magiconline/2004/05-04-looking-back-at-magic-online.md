@@ -2,7 +2,6 @@
 id: 339jznjz
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/05-04-looking-back-at-magic-online
 title: Looking Back At Magic Online
 published: '2004-05-04'
 column_slug: magiconline

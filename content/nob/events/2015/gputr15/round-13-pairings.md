@@ -2,7 +2,6 @@
 id: 29pygqyt
 kind: event
 lang: nob
-path: /nob/events/2015/gputr15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-06-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fcm0xmg9
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-7-results
 title: ROUND 7 RESULTS
 published: '2008-12-12'
 column_slug: null

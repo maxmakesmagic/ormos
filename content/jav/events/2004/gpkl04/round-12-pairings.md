@@ -2,7 +2,6 @@
 id: xwp8z4k2
 kind: event
 lang: jav
-path: /jav/events/2004/gpkl04/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

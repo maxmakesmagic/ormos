@@ -2,7 +2,6 @@
 id: zahs9hkg
 kind: article
 lang: en
-path: /en/articles/onlinetech/2006/09-20-on-the-tribes-of-standard
 title: On the tribes of Standard
 published: '2006-09-20'
 column_slug: onlinetech

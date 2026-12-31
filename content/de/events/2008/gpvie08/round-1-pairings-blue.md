@@ -2,7 +2,6 @@
 id: ry7ce1w4
 kind: event
 lang: de
-path: /de/events/2008/gpvie08/round-1-pairings-blue
 title: Round 1 Pairings (Blue)
 published: null
 column_slug: null

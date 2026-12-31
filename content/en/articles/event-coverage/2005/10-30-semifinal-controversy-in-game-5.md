@@ -2,7 +2,6 @@
 id: r29fj5s4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-30-semifinal-controversy-in-game-5
 title: 'Semifinal: Controversy in Game 5'
 published: '2005-10-30'
 column_slug: event-coverage

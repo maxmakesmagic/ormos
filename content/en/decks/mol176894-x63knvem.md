@@ -2,7 +2,6 @@
 id: x63knvem
 kind: deck
 lang: en
-path: /en/decks/mol176894-x63knvem
 title: Magic Online Premier Event Top 8 Decklists (mol176894)
 published: null
 event_code: null

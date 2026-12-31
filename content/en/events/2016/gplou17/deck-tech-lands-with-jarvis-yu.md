@@ -2,7 +2,6 @@
 id: yvrnf72j
 kind: event
 lang: en
-path: /en/events/2016/gplou17/deck-tech-lands-with-jarvis-yu
 title: 'Deck Tech: Lands with Jarvis Yu'
 published: '2017-01-08'
 column_slug: null

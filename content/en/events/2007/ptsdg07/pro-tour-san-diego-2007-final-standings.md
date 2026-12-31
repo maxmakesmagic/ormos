@@ -2,7 +2,6 @@
 id: a0gx9kp4
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/pro-tour-san-diego-2007-final-standings
 title: PRO TOUR SAN DIEGO 2007 FINAL STANDINGS
 published: '2007-07-01'
 column_slug: null

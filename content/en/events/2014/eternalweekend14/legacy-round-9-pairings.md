@@ -2,7 +2,6 @@
 id: 8drf10vm
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/legacy-round-9-pairings
 title: LEGACY ROUND 9 PAIRINGS
 published: '2014-10-26'
 column_slug: null

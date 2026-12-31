@@ -2,7 +2,6 @@
 id: qxxayn7h
 kind: event
 lang: en
-path: /en/events/2011/hiroshima11/grand-prix-hiroshima-event-information
 title: Grand Prix Hiroshima Event Information
 published: '2011-08-22'
 column_slug: null

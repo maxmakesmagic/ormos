@@ -2,7 +2,6 @@
 id: v9hhb906
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/08-23-throwback-standard-gauntlet-7-worldwake
 title: 'Throwback Standard Gauntlet 7: Worldwake'
 published: '2017-08-23'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: pp18xfhm
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/quick-questions-3
 title: 'Quick Questions #3'
 published: '2016-01-09'
 column_slug: null

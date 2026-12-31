@@ -2,7 +2,6 @@
 id: 3wqbn5an
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/04-01-from-the-jaws-of-defeat
 title: From the Jaws of Defeat
 published: '2010-04-01'
 column_slug: from-the-lab

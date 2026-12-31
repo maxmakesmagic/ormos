@@ -2,7 +2,6 @@
 id: 4asac1sb
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-08-day-1-player-list-blue-bracket
 title: Day 1 Player List (Blue Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

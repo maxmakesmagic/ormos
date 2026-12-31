@@ -2,7 +2,6 @@
 id: v4apknk1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/07-03-of-ice-and-men
 title: Of Ice and Men
 published: '2006-07-03'
 column_slug: makingmagic

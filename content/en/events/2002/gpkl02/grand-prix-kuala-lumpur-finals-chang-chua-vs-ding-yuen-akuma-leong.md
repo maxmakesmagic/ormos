@@ -2,7 +2,6 @@
 id: 2dfwzbqe
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/grand-prix-kuala-lumpur-finals-chang-chua-vs-ding-yuen-akuma-leong
 title: 'Grand Prix Kuala Lumpur Finals: Chang Chua vs. Ding Yuen Akuma Leong'
 published: null
 column_slug: null

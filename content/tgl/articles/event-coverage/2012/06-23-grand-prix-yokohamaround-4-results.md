@@ -2,7 +2,6 @@
 id: 036bessz
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2012/06-23-grand-prix-yokohamaround-4-results
 title: Grand Prix YokohamaRound 4 Results
 published: '2012-06-23'
 column_slug: event-coverage

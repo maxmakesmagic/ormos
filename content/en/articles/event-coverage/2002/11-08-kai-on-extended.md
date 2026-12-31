@@ -2,7 +2,6 @@
 id: p0rx00jd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-kai-on-extended
 title: Kai on Extended
 published: '2002-11-08'
 column_slug: event-coverage

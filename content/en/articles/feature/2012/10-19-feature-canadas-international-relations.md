@@ -2,7 +2,6 @@
 id: q8tvcxd8
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-feature-canadas-international-relations
 title: 'Feature: Canada''s International Relations'
 published: '2012-10-19'
 column_slug: feature

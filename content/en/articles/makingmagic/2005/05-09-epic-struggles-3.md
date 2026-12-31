@@ -2,7 +2,6 @@
 id: w966b76d
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/05-09-epic-struggles-3
 title: Epic Struggles
 published: '2005-05-09'
 column_slug: makingmagic

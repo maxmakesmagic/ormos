@@ -2,7 +2,6 @@
 id: 4snkhbsv
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: event-coverage

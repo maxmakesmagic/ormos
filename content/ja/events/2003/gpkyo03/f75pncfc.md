@@ -2,7 +2,6 @@
 id: f75pncfc
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/f75pncfc
 title: レギオン新登場
 published: null
 column_slug: null

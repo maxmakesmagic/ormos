@@ -2,7 +2,6 @@
 id: bybf5d63
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-03-anatomy-of-a-magic-card
 title: Anatomy of a Magic Card
 published: '2013-12-03'
 column_slug: feature

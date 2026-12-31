@@ -2,7 +2,6 @@
 id: qzkk23fm
 kind: event
 lang: it
-path: /it/events/2020/gpmad18/round-6-standings
 title: Round 6 Standings
 published: '2018-03-08'
 column_slug: null

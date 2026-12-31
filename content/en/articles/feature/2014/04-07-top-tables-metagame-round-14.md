@@ -2,7 +2,6 @@
 id: y0zby6m8
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-07-top-tables-metagame-round-14
 title: TOP TABLES METAGAME - ROUND 14
 published: '2014-04-07'
 column_slug: feature

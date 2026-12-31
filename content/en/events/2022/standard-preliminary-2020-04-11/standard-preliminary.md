@@ -2,7 +2,6 @@
 id: 7r7fmtep
 kind: event
 lang: en
-path: /en/events/2022/standard-preliminary-2020-04-11/standard-preliminary
 title: Standard Preliminary
 published: '2020-04-11'
 column_slug: null

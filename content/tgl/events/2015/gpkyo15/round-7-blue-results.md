@@ -2,7 +2,6 @@
 id: m34e7dhq
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-7-blue-results
 title: ROUND 7 BLUE RESULTS
 published: '2015-04-18'
 column_slug: null

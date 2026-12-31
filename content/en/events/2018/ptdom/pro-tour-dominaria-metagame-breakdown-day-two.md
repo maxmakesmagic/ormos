@@ -2,7 +2,6 @@
 id: ckteb34n
 kind: event
 lang: en
-path: /en/events/2018/ptdom/pro-tour-dominaria-metagame-breakdown-day-two
 title: Pro Tour Dominaria Metagame Breakdown – Day Two
 published: '2018-06-02'
 column_slug: null

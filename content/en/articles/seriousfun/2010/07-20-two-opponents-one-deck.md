@@ -2,7 +2,6 @@
 id: 0ggvwkk7
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/07-20-two-opponents-one-deck
 title: Two Opponents, One Deck
 published: '2010-07-20'
 column_slug: seriousfun

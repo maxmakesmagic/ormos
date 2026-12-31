@@ -2,7 +2,6 @@
 id: fxjs1w0b
 kind: event
 lang: sna
-path: /sna/events/2006/jpnat06/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

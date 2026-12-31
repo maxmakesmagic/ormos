@@ -2,7 +2,6 @@
 id: t21bsc1z
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-11-magic-2012-sortable-spoiler
 title: Magic 2012 Sortable Spoiler
 published: '2011-07-11'
 column_slug: feature

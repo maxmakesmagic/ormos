@@ -2,7 +2,6 @@
 id: y0y23278
 kind: article
 lang: en
-path: /en/articles/organized-play/2018/08-30-coverage-through-the-world-championship
 title: Coverage Through the World Championship
 published: '2018-08-30'
 column_slug: organized-play

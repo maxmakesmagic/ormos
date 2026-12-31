@@ -2,7 +2,6 @@
 id: p7wp28gf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/04-05-the-phyrexians
 title: The Phyrexians
 published: '2011-04-05'
 column_slug: daily-deck

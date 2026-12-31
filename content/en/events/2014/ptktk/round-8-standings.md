@@ -2,7 +2,6 @@
 id: jeg8ktat
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2014-10-10'
 column_slug: null

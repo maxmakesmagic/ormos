@@ -2,7 +2,6 @@
 id: rygmgyce
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-20-draft-three-tomoharu-saito-at-6-0
 title: 'Draft Three: Tomoharu Saito at 6-0'
 published: '2006-10-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 34dmb6fx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-semifinals-the-side-steppe-2
 title: 'Semifinals: The Side-Steppe'
 published: '2012-08-29'
 column_slug: event-coverage

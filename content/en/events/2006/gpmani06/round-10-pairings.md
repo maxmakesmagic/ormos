@@ -2,7 +2,6 @@
 id: 4jdekt5y
 kind: event
 lang: en
-path: /en/events/2006/gpmani06/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

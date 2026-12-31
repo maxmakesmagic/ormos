@@ -2,7 +2,6 @@
 id: v681yqzt
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-3-pairings-3
 title: Round 3 Pairings
 published: null
 column_slug: null

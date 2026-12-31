@@ -2,7 +2,6 @@
 id: 4y95bxdj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/kenji-tsumura-hall-of-fame-top-players
 title: KENJI TSUMURA - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

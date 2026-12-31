@@ -2,7 +2,6 @@
 id: wqzgecb4
 kind: article
 lang: en
-path: /en/articles/uncategorised/2022/04-21-the-digital-premier-play-path
 title: The Digital Premier Play Path
 published: '2022-04-21'
 column_slug: uncategorised

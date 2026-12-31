@@ -2,7 +2,6 @@
 id: v1tr2g20
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/02-24-bursting-with-flavor-2
 title: Bursting with Flavor
 published: '2003-02-24'
 column_slug: makingmagic

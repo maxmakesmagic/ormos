@@ -2,7 +2,6 @@
 id: twwfveq4
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-quarterfinal-4-luke-mcglaughlin-vs-nam-sung-wook
 title: QUARTERFINAL 4 - LUKE MCGLAUGHLIN VS. NAM SUNG-WOOK
 published: '2014-03-02'
 column_slug: feature

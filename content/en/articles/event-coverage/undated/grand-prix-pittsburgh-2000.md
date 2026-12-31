@@ -2,7 +2,6 @@
 id: 7z00whx5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-pittsburgh-2000
 title: GRAND PRIX PITTSBURGH 2000
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z7n2dq4t
 kind: event
 lang: en
-path: /en/events/2014/gppor14/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2014-08-09'
 column_slug: null

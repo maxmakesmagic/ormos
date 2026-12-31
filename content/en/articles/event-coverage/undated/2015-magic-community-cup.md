@@ -2,7 +2,6 @@
 id: 08mgmgg3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2015-magic-community-cup
 title: 2015 MAGIC COMMUNITY CUP
 published: null
 column_slug: event-coverage

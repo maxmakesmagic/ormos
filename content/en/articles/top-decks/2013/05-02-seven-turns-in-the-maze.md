@@ -2,7 +2,6 @@
 id: btjmy47t
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/05-02-seven-turns-in-the-maze
 title: Seven Turns in the Maze
 published: '2013-05-02'
 column_slug: top-decks

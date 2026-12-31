@@ -2,7 +2,6 @@
 id: 5p4f8ggb
 kind: article
 lang: en
-path: /en/articles/feature/2003/02-19-you-make-the-card-poll-idea-submission-agreement
 title: You Make The Card Poll - Idea Submission Agreement
 published: '2003-02-19'
 column_slug: feature

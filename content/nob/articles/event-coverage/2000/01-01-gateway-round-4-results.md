@@ -2,7 +2,6 @@
 id: w8q5z5mt
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2000/01-01-gateway-round-4-results
 title: Gateway Round 4 Results
 published: '2000-01-01'
 column_slug: event-coverage

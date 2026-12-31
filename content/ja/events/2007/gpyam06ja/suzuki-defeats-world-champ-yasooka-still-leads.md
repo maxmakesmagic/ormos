@@ -2,7 +2,6 @@
 id: gjwy7kyk
 kind: event
 lang: ja
-path: /ja/events/2007/gpyam06ja/suzuki-defeats-world-champ-yasooka-still-leads
 title: Suzuki Defeats World Champ, Yasooka Still Leads!
 published: null
 column_slug: null

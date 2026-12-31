@@ -2,7 +2,6 @@
 id: 70g50d50
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/03-28-grand-prixbrussels-round-12-standings
 title: 'Grand Prix–Brussels: Round 12 Standings'
 published: '2010-03-28'
 column_slug: event-coverage

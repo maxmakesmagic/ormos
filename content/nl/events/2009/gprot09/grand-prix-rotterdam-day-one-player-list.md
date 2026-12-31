@@ -2,7 +2,6 @@
 id: vp85zva9
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-day-one-player-list
 title: 'Grand-Prix Rotterdam: Day One Player List'
 published: '2009-02-21'
 column_slug: null

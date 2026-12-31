@@ -2,7 +2,6 @@
 id: 7837y1dz
 kind: event
 lang: it
-path: /it/events/2007/itnat07/day-2-blog-archive
 title: Day 2 Blog Archive
 published: null
 column_slug: null

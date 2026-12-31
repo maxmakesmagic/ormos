@@ -2,7 +2,6 @@
 id: 16d6g8t9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-16-draft-report
 title: 'Draft Report:'
 published: '2004-01-16'
 column_slug: event-coverage

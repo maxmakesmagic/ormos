@@ -2,7 +2,6 @@
 id: 7cnhtape
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-11-standings-2
 title: Round 11 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bjayz83s
 kind: event
 lang: nob
-path: /nob/events/2016/gppar16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-03-20'
 column_slug: null

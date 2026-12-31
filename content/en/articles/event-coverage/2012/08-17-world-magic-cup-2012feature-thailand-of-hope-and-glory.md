@@ -2,7 +2,6 @@
 id: 391k1vbt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-17-world-magic-cup-2012feature-thailand-of-hope-and-glory
 title: 'World Magic Cup 2012Feature: Thailand of Hope and Glory'
 published: '2012-08-17'
 column_slug: event-coverage

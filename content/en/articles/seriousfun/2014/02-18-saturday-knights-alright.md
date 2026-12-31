@@ -2,7 +2,6 @@
 id: 4k3m453t
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/02-18-saturday-knights-alright
 title: Saturday Knight's Alright
 published: '2014-02-18'
 column_slug: seriousfun

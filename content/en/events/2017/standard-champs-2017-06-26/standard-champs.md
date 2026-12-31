@@ -2,7 +2,6 @@
 id: 25nx43v4
 kind: event
 lang: en
-path: /en/events/2017/standard-champs-2017-06-26/standard-champs
 title: Standard Champs
 published: '2017-06-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ctth7hjz
 kind: article
 lang: en
-path: /en/articles/feature/2016/02-25-how-to-chaos-draft
 title: How to Chaos Draft
 published: '2016-02-25'
 column_slug: feature

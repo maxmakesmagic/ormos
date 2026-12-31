@@ -2,7 +2,6 @@
 id: w0gm6x1b
 kind: event
 lang: en
-path: /en/events/2015/ptbng/round-10-seeing-red
 title: 'Round 10: Seeing Red'
 published: '2014-02-22'
 column_slug: null

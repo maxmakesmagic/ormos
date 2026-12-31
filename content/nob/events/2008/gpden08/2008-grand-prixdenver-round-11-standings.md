@@ -2,7 +2,6 @@
 id: 591kgghh
 kind: event
 lang: nob
-path: /nob/events/2008/gpden08/2008-grand-prixdenver-round-11-standings
 title: 2008 Grand Prix–Denver Round 11 Standings
 published: null
 column_slug: null

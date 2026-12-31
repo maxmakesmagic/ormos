@@ -2,7 +2,6 @@
 id: 2mdrc0m5
 kind: event
 lang: en
-path: /en/events/2013/ptthe/pro-tour-theros-round-14-pairings
 title: Pro Tour Theros Round 14 Pairings
 published: '2013-10-12'
 column_slug: null

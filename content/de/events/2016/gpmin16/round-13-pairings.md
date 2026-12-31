@@ -2,7 +2,6 @@
 id: hyb7nn3d
 kind: event
 lang: de
-path: /de/events/2016/gpmin16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-05-29'
 column_slug: null

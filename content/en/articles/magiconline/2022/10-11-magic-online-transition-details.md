@@ -2,7 +2,6 @@
 id: nvegqpsr
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/10-11-magic-online-transition-details
 title: Magic Online Transition Details
 published: '2022-10-11'
 column_slug: magiconline

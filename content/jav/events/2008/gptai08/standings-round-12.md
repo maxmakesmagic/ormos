@@ -2,7 +2,6 @@
 id: 5tyfxbvd
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/standings-round-12
 title: Standings Round 12
 published: '2008-11-27'
 column_slug: null

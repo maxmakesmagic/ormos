@@ -2,7 +2,6 @@
 id: xhe7659v
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-21-quarterfinals-washing-the-world-away
 title: 'Quarterfinals: Washing the World Away'
 published: '2012-10-21'
 column_slug: feature

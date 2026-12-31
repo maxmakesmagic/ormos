@@ -2,7 +2,6 @@
 id: 643ch1v7
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-01-26/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-01-26'
 column_slug: null

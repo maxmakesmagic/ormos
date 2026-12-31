@@ -2,7 +2,6 @@
 id: tfb6wk5f
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/08-15-days-of-future-future-part-2
 title: Days of Future Future, Part 2
 published: '2013-08-15'
 column_slug: latestdevelopments

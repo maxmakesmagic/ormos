@@ -2,7 +2,6 @@
 id: be7ggfb3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-12-2011-grand-prix-san-diego-green-bracket-round-3-standings
 title: 2011 Grand Prix San Diego Green Bracket Round 3 Standings
 published: '2011-11-12'
 column_slug: event-coverage

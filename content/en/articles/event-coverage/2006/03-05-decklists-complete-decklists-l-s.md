@@ -2,7 +2,6 @@
 id: 5pfek8tc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-05-decklists-complete-decklists-l-s
 title: 'Decklists: Complete Decklists L-S'
 published: '2006-03-05'
 column_slug: event-coverage

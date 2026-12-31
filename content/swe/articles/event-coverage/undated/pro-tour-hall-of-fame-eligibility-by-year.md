@@ -2,7 +2,6 @@
 id: nybvzvey
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/undated/pro-tour-hall-of-fame-eligibility-by-year
 title: PRO TOUR HALL OF FAME ELIGIBILITY BY YEAR
 published: null
 column_slug: event-coverage

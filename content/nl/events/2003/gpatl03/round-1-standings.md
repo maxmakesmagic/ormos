@@ -2,7 +2,6 @@
 id: senktbky
 kind: event
 lang: nl
-path: /nl/events/2003/gpatl03/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

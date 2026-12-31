@@ -2,7 +2,6 @@
 id: 8gwdh3bs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-round-5-carlos-romao-vs-justin-gary
 title: 'Round 5: Carlos Romao vs. Justin Gary'
 published: '2003-03-21'
 column_slug: event-coverage

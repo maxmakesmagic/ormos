@@ -2,7 +2,6 @@
 id: 5y6ay31h
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-21-wallpapers-2
 title: Wallpapers
 published: '2010-06-21'
 column_slug: feature

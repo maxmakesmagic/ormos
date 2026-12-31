@@ -2,7 +2,6 @@
 id: 1kemt12y
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/03-28-grand-prixbrussels-round-11-standings
 title: 'Grand Prix–Brussels: Round 11 Standings'
 published: '2010-03-28'
 column_slug: event-coverage

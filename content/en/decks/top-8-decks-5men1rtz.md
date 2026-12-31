@@ -2,7 +2,6 @@
 id: 5men1rtz
 kind: deck
 lang: en
-path: /en/decks/top-8-decks-5men1rtz
 title: TOP 8 DECKS
 published: 2015-01-11
 event_code: null

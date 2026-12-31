@@ -2,7 +2,6 @@
 id: xgqsn0g8
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/09-02-pro-tour-philadelphia-round-6-standings
 title: Pro Tour Philadelphia Round 6 Standings
 published: '2011-09-02'
 column_slug: event-coverage

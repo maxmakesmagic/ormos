@@ -2,7 +2,6 @@
 id: 1ds4487c
 kind: event
 lang: de
-path: /de/events/2013/gppor13/grand-prix-portland-round-15-results
 title: Grand Prix Portland Round 15 Results
 published: '2013-05-12'
 column_slug: null

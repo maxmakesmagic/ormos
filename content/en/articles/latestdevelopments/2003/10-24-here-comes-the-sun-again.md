@@ -2,7 +2,6 @@
 id: azsnh3nz
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/10-24-here-comes-the-sun-again
 title: Here Comes The Sun... (again)
 published: '2003-10-24'
 column_slug: latestdevelopments

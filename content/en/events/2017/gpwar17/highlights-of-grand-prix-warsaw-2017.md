@@ -2,7 +2,6 @@
 id: eceg7vv6
 kind: event
 lang: en
-path: /en/events/2017/gpwar17/highlights-of-grand-prix-warsaw-2017
 title: Highlights of Grand Prix Warsaw 2017
 published: '2017-11-12'
 column_slug: null

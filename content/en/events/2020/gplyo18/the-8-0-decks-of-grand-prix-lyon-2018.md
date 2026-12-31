@@ -2,7 +2,6 @@
 id: vyfbqczd
 kind: event
 lang: en
-path: /en/events/2020/gplyo18/the-8-0-decks-of-grand-prix-lyon-2018
 title: The 8-0 Decks of Grand Prix Lyon 2018
 published: '2018-02-18'
 column_slug: null

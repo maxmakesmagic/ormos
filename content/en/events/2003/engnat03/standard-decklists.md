@@ -2,7 +2,6 @@
 id: xgbjpfcv
 kind: event
 lang: en
-path: /en/events/2003/engnat03/standard-decklists
 title: Standard Decklists
 published: null
 column_slug: null

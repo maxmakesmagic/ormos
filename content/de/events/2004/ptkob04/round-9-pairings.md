@@ -2,7 +2,6 @@
 id: 8ks22mfg
 kind: event
 lang: de
-path: /de/events/2004/ptkob04/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

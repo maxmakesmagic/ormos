@@ -2,7 +2,6 @@
 id: 2gbrk7xm
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/02-23-round-2-standings
 title: Round 2 Standings
 published: '2008-02-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 875e54r7
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/top-5-cards
 title: Top 5 Cards
 published: '2015-05-17'
 column_slug: null

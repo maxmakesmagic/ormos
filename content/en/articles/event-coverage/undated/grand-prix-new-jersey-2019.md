@@ -2,7 +2,6 @@
 id: wj2jhx6t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-new-jersey-2019
 title: Grand Prix New Jersey 2019
 published: null
 column_slug: event-coverage

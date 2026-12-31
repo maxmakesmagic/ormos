@@ -2,7 +2,6 @@
 id: bs0b621r
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

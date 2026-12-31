@@ -2,7 +2,6 @@
 id: fcv4qgab
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/video-deck-tech-mono-white-control-with-marijn-lybaert
 title: 'Video Deck Tech: Mono-White Control with Marijn Lybaert'
 published: null
 column_slug: event-coverage

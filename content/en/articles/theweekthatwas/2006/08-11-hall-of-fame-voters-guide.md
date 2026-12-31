@@ -2,7 +2,6 @@
 id: 41pv003y
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/08-11-hall-of-fame-voters-guide
 title: Hall of Fame Voters’ Guide
 published: '2006-08-11'
 column_slug: theweekthatwas

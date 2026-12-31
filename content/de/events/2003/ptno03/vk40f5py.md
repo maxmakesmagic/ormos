@@ -2,7 +2,6 @@
 id: vk40f5py
 kind: event
 lang: de
-path: /de/events/2003/ptno03/vk40f5py
 title: Untitled document
 published: null
 column_slug: null

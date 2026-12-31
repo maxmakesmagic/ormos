@@ -2,7 +2,6 @@
 id: p2j12s9d
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-03-grand-prix-melbourne-2014-final-standings
 title: GRAND PRIX MELBOURNE 2014 FINAL STANDINGS
 published: '2014-03-03'
 column_slug: feature

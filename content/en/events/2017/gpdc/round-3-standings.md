@@ -2,7 +2,6 @@
 id: mbj0x917
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-08-01'
 column_slug: null

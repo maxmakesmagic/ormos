@@ -2,7 +2,6 @@
 id: 7z8tjhs2
 kind: event
 lang: ja
-path: /ja/events/2003/ptchi03/eugene-harvey-vs-dustin-stern
 title: '準々決勝: Eugene Harvey vs. Dustin Stern'
 published: null
 column_slug: null

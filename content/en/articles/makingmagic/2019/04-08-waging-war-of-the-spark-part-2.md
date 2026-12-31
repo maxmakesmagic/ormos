@@ -2,7 +2,6 @@
 id: vkbdcaw1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/04-08-waging-war-of-the-spark-part-2
 title: Waging War of the Spark, Part 2
 published: '2019-04-08'
 column_slug: makingmagic

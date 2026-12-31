@@ -2,7 +2,6 @@
 id: kggb1xx4
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-05-03'
 column_slug: null

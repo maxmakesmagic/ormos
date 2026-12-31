@@ -2,7 +2,6 @@
 id: 85ek1xdj
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2018/04-05-round-15-pairings
 title: Round 15 Pairings
 published: '2018-04-05'
 column_slug: event-coverage

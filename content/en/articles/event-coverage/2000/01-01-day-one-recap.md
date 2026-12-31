@@ -2,7 +2,6 @@
 id: vpf9p79c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-day-one-recap
 title: Day One Recap
 published: '2000-01-01'
 column_slug: event-coverage

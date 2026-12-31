@@ -2,7 +2,6 @@
 id: k62y9xyy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-5-pairings
 title: Gateway Round 5 Pairings
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 427vjygf
 kind: event
 lang: en
-path: /en/events/2003/worlds03/quarterfinals-jin-okamoto-vs-peer-kroger
 title: 'Quarterfinals: Jin Okamoto vs. Peer Kröger'
 published: null
 column_slug: null

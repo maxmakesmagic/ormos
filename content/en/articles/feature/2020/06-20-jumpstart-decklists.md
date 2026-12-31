@@ -2,7 +2,6 @@
 id: mb8yq2xv
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-20-jumpstart-decklists
 title: Jumpstart Decklists
 published: '2020-06-20'
 column_slug: feature

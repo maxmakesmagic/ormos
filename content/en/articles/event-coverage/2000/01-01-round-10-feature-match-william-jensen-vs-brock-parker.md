@@ -2,7 +2,6 @@
 id: mz08nev3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-feature-match-william-jensen-vs-brock-parker
 title: 'Round 10 Feature Match: William Jensen vs. Brock Parker'
 published: '2000-01-01'
 column_slug: event-coverage

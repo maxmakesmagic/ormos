@@ -2,7 +2,6 @@
 id: 9m2qyzf3
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-7-results-jeskai
 title: ROUND 7 RESULTS - JESKAI
 published: '2014-11-16'
 column_slug: null

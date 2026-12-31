@@ -2,7 +2,6 @@
 id: q9xbyap9
 kind: event
 lang: sna
-path: /sna/events/2006/gpkita05/final-standings
 title: Final Standings
 published: null
 column_slug: null

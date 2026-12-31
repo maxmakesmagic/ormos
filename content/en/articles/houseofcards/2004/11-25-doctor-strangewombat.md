@@ -2,7 +2,6 @@
 id: 29ye5aqf
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/11-25-doctor-strangewombat
 title: Doctor Strangewombat
 published: '2004-11-25'
 column_slug: houseofcards

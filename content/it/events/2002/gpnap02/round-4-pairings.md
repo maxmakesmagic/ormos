@@ -2,7 +2,6 @@
 id: f469v68c
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

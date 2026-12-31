@@ -2,7 +2,6 @@
 id: 0arzf02g
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-23-wallpaper-of-the-week-stormbound-geist
 title: 'Wallpaper of the Week: Stormbound Geist'
 published: '2012-03-23'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: g0na8020
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-gateway-finals-ccghouse-com-vs-metagames
 title: 'Gateway Finals: CCGHouse.com vs. Metagames'
 published: '2002-03-14'
 column_slug: event-coverage

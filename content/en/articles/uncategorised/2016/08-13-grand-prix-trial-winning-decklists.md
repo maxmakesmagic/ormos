@@ -2,7 +2,6 @@
 id: 8xkrnym0
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/08-13-grand-prix-trial-winning-decklists
 title: Grand Prix Trial Winning Decklists
 published: '2016-08-13'
 column_slug: uncategorised

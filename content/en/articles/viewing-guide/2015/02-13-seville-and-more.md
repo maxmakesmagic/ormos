@@ -2,7 +2,6 @@
 id: zcfyrc3b
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/02-13-seville-and-more
 title: Seville and More
 published: '2015-02-13'
 column_slug: viewing-guide

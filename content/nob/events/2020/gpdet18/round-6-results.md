@@ -2,7 +2,6 @@
 id: s1w935z5
 kind: event
 lang: nob
-path: /nob/events/2020/gpdet18/round-6-results
 title: Round 6 Results
 published: '2018-09-07'
 column_slug: null

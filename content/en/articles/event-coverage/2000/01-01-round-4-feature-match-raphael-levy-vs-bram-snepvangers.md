@@ -2,7 +2,6 @@
 id: ztm0k0ev
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-feature-match-raphael-levy-vs-bram-snepvangers
 title: 'Round 4 Feature Match: Raphael Levy vs. Bram Snepvangers'
 published: '2000-01-01'
 column_slug: event-coverage

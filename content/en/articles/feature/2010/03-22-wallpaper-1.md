@@ -2,7 +2,6 @@
 id: bgx0v8t5
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-22-wallpaper-1
 title: Wallpaper 1
 published: '2010-03-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: yrba29ww
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-round-13-feature-match-alex-keech-vs-luke-mulcahy
 title: ROUND 13 FEATURE MATCH - ALEX KEECH VS. LUKE MULCAHY
 published: '2014-03-02'
 column_slug: feature

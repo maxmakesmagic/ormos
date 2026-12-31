@@ -2,7 +2,6 @@
 id: vwjawt4r
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/07-09-my-favorite-things-about-magic-2011
 title: My Favorite Things About Magic 2011
 published: '2010-07-09'
 column_slug: latestdevelopments

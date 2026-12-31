@@ -2,7 +2,6 @@
 id: fv125f5a
 kind: event
 lang: nob
-path: /nob/events/2014/eternalweekend14/legacy-round-8-pairings
 title: LEGACY ROUND 8 PAIRINGS
 published: '2014-10-26'
 column_slug: null

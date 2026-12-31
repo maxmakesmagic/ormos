@@ -2,7 +2,6 @@
 id: qf68nzxa
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-07-shards-of-alara-product-information
 title: Shards of Alara Product Information
 published: '2008-10-07'
 column_slug: feature

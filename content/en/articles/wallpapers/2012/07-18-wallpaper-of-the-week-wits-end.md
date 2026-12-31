@@ -2,7 +2,6 @@
 id: mxam4aac
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/07-18-wallpaper-of-the-week-wits-end
 title: 'Wallpaper of the Week: Wit''s End'
 published: '2012-07-18'
 column_slug: wallpapers

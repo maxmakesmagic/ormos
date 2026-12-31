@@ -2,7 +2,6 @@
 id: ddwvvva5
 kind: event
 lang: cat
-path: /cat/events/2014/gpbar14/grand-prix-barcelona-coverage-round-14-pairings
 title: Grand Prix Barcelona Coverage Round 14 Pairings
 published: '2014-03-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1dctzxnn
 kind: article
 lang: en
-path: /en/articles/feature/2008/04-29-grand-prixkobe-trial-list
 title: Grand Prix–Kobe Trial List
 published: '2008-04-29'
 column_slug: feature

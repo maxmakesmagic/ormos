@@ -2,7 +2,6 @@
 id: gw0tevsw
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/12-28-the-start-of-a-race
 title: The Start of a Race
 published: '2010-12-28'
 column_slug: limitedinformation

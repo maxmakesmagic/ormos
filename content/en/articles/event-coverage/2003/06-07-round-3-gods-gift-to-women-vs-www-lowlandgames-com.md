@@ -2,7 +2,6 @@
 id: 1sq5ehzt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-3-gods-gift-to-women-vs-www-lowlandgames-com
 title: 'Round 3: God''s Gift to Women vs. www.lowlandgames.com'
 published: '2003-06-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: j6jfec1m
 kind: deck
 lang: en
-path: /en/decks/mol509042-j6jfec1m
 title: Magic Online Premier Event Top 8 Decklists (mol509042)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: 34zp15xj
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/08-22-round-5-results
 title: Round 5 Results
 published: '2003-08-22'
 column_slug: event-coverage

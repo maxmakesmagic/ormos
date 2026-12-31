@@ -2,7 +2,6 @@
 id: s9k1q192
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-09-worldwake-game-day-pats-games-austin-texas
 title: 'Worldwake Game Day: Pat''s Games, Austin, Texas'
 published: '2010-03-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 07v4zqep
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-30-quarterfinals-ken-sawada-vs-shuhei-nakamura
 title: 'QUARTERFINALS: KEN SAWADA VS. SHUHEI NAKAMURA'
 published: '2014-03-30'
 column_slug: feature

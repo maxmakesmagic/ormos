@@ -2,7 +2,6 @@
 id: svfww8g0
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-30-semifinals-ken-sawada-vs-sherwin-pu
 title: 'SEMIFINALS: KEN SAWADA VS. SHERWIN PU'
 published: '2014-03-30'
 column_slug: feature

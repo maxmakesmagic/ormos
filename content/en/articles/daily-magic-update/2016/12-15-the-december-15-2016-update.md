@@ -2,7 +2,6 @@
 id: 2garpg1j
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/12-15-the-december-15-2016-update
 title: The December 15, 2016 Update
 published: '2016-12-15'
 column_slug: daily-magic-update

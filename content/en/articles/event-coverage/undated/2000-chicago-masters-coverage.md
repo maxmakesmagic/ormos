@@ -2,7 +2,6 @@
 id: 9dks5dtw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-chicago-masters-coverage
 title: 2000 Chicago Masters Coverage
 published: null
 column_slug: event-coverage

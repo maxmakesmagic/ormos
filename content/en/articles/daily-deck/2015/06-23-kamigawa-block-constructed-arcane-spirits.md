@@ -2,7 +2,6 @@
 id: nywpy1mg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-23-kamigawa-block-constructed-arcane-spirits
 title: Kamigawa Block Constructed Arcane Spirits
 published: '2015-06-23'
 column_slug: daily-deck

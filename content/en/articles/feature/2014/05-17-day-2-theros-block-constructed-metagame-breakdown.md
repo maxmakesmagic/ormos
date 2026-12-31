@@ -2,7 +2,6 @@
 id: 12eshqbs
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-17-day-2-theros-block-constructed-metagame-breakdown
 title: DAY 2 THEROS BLOCK CONSTRUCTED METAGAME BREAKDOWN
 published: '2014-05-17'
 column_slug: feature

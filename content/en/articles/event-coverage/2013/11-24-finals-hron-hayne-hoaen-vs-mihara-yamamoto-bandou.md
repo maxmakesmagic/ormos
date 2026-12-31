@@ -2,7 +2,6 @@
 id: eec4gxqr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-24-finals-hron-hayne-hoaen-vs-mihara-yamamoto-bandou
 title: Finals - Hron/Hayne/Hoaen vs. Mihara/Yamamoto/Bandou
 published: '2013-11-24'
 column_slug: event-coverage

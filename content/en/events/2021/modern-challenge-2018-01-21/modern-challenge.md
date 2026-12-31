@@ -2,7 +2,6 @@
 id: wexy3hrt
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2018-01-21/modern-challenge
 title: Modern Challenge
 published: '2018-01-21'
 column_slug: null

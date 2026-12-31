@@ -2,7 +2,6 @@
 id: 54v7zse0
 kind: event
 lang: en
-path: /en/events/2016/gpwar16/finals-niels-molle-vs-gabrielius-kaklauskas
 title: 'Finals: Niels Molle vs. Gabrielius Kaklauskas'
 published: '2016-10-30'
 column_slug: null

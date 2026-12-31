@@ -2,7 +2,6 @@
 id: 0t81aw6k
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-eventides-impact-on-standard
 title: 'Feature: Eventide''s Impact on Standard'
 published: null
 column_slug: event-coverage

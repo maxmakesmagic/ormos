@@ -2,7 +2,6 @@
 id: d8x32a1c
 kind: event
 lang: en
-path: /en/events/2007/gpmalm06/dutchies-dominate-malmo
 title: Dutchies Dominate Malmo!
 published: null
 column_slug: null

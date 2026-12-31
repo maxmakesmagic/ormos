@@ -2,7 +2,6 @@
 id: qr0edh1a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-18-feature-team-sealed-deck-with-the-united-states
 title: 'Feature: Team Sealed Deck with the United States'
 published: '2012-08-18'
 column_slug: event-coverage

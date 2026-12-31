@@ -2,7 +2,6 @@
 id: b4ct33sj
 kind: event
 lang: it
-path: /it/events/2006/gpbeij05/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

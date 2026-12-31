@@ -2,7 +2,6 @@
 id: jk9cddex
 kind: event
 lang: swe
-path: /swe/events/2003/gpgot03/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

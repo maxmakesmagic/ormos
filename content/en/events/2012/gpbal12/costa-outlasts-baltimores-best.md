@@ -2,7 +2,6 @@
 id: n4en077m
 kind: event
 lang: en
-path: /en/events/2012/gpbal12/costa-outlasts-baltimores-best
 title: Costa Outlasts Baltimore's Best
 published: '2012-02-26'
 column_slug: null

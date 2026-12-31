@@ -2,7 +2,6 @@
 id: cbw5ghx8
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/07-22-round-3-pairings
 title: Round 3 Pairings
 published: '2006-07-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8rcd0dzj
 kind: event
 lang: en
-path: /en/events/2005/gpeind05/roux-rules-over-eindhoven
 title: Roux Rules over Eindhoven!
 published: null
 column_slug: null

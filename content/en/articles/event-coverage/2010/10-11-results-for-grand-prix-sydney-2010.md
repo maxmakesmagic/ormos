@@ -2,7 +2,6 @@
 id: 7yxdg91p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-11-results-for-grand-prix-sydney-2010
 title: Results for Grand Prix Sydney 2010
 published: '2010-10-11'
 column_slug: event-coverage

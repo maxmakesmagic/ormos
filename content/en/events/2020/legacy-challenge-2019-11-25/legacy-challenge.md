@@ -2,7 +2,6 @@
 id: csnhqagt
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2019-11-25/legacy-challenge
 title: Legacy Challenge
 published: '2019-11-25'
 column_slug: null

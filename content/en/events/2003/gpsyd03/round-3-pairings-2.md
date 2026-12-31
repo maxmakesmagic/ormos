@@ -2,7 +2,6 @@
 id: 8sj48c1j
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-3-pairings-2
 title: Round 3 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cbtx38x5
 kind: event
 lang: nob
-path: /nob/events/2018/gpdc18/round-3-results
 title: Round 3 Results
 published: '2018-05-24'
 column_slug: null

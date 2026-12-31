@@ -2,7 +2,6 @@
 id: pb70avn6
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2010/03-15-draft-simulator-3-15-2010
 title: 'Draft Simulator: 3/15/2010'
 published: '2010-03-15'
 column_slug: draft-simulator

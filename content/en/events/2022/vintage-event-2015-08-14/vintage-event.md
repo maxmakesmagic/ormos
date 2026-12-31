@@ -2,7 +2,6 @@
 id: zc6ssyr4
 kind: event
 lang: en
-path: /en/events/2022/vintage-event-2015-08-14/vintage-event
 title: Vintage Event
 published: '2015-08-14'
 column_slug: null

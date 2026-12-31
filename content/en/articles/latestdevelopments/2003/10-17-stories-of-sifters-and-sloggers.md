@@ -2,7 +2,6 @@
 id: 98h7qxfz
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/10-17-stories-of-sifters-and-sloggers
 title: Stories of 'Sifters and Sloggers
 published: '2003-10-17'
 column_slug: latestdevelopments

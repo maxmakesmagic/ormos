@@ -2,7 +2,6 @@
 id: v3hn5q2r
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/06-10-off-to-the-east-coast
 title: Off to the East Coast
 published: '2006-06-10'
 column_slug: saturdayschool

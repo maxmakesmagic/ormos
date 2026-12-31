@@ -2,7 +2,6 @@
 id: fc905kd4
 kind: event
 lang: en
-path: /en/events/2012/chicago12/grand-prix-chicago-event-information
 title: Grand Prix Chicago Event Information
 published: null
 column_slug: null

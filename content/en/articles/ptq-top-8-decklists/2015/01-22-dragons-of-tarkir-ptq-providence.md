@@ -2,7 +2,6 @@
 id: 70d9z8h6
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2015/01-22-dragons-of-tarkir-ptq-providence
 title: Dragons of Tarkir PTQ Providence
 published: '2015-01-22'
 column_slug: ptq-top-8-decklists

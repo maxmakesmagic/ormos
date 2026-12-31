@@ -2,7 +2,6 @@
 id: svsxj2x5
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpmats05/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

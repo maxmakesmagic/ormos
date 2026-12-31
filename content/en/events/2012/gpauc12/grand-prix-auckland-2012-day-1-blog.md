@@ -2,7 +2,6 @@
 id: v6g83tcq
 kind: event
 lang: en
-path: /en/events/2012/gpauc12/grand-prix-auckland-2012-day-1-blog
 title: Grand Prix Auckland 2012 Day 1 Blog
 published: '2012-11-03'
 column_slug: null

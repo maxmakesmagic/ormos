@@ -2,7 +2,6 @@
 id: 3r1zkgr2
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/08-29-cup-bearers
 title: Cup Bearers
 published: '2014-08-29'
 column_slug: theweekthatwas

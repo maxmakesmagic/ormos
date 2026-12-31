@@ -2,7 +2,6 @@
 id: 8fa3yhhp
 kind: event
 lang: en
-path: /en/events/2003/natfra03/round-4-christophe-haim-vs-olivier-ruel
 title: 'Round 4: Christophe Haim vs. Olivier Ruel'
 published: null
 column_slug: null

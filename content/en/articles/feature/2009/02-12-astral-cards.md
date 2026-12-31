@@ -2,7 +2,6 @@
 id: cgnmkj4z
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-12-astral-cards
 title: Astral Cards
 published: '2009-02-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: kwdnhm14
 kind: event
 lang: nl
-path: /nl/events/2008/gpkc08/standings-round-10
 title: Standings Round 10
 published: '2008-10-18'
 column_slug: null

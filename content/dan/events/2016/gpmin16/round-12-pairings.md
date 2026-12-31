@@ -2,7 +2,6 @@
 id: 45xs6gea
 kind: event
 lang: dan
-path: /dan/events/2016/gpmin16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-05-29'
 column_slug: null

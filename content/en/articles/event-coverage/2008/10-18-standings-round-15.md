@@ -2,7 +2,6 @@
 id: mzdyenke
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-standings-round-15
 title: Standings Round 15
 published: '2008-10-18'
 column_slug: event-coverage

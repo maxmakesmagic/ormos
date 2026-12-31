@@ -2,7 +2,6 @@
 id: 73r0tewb
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-4-pairings-temur
 title: ROUND 4 PAIRINGS - TEMUR
 published: '2014-10-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rhw8a5sn
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpnag18/round-14-pairings
 title: Round 14 Pairings
 published: '2018-10-11'
 column_slug: null

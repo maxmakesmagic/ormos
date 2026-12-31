@@ -2,7 +2,6 @@
 id: 3w76dpnt
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-09-01'
 column_slug: null

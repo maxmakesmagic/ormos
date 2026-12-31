@@ -2,7 +2,6 @@
 id: yz69j79k
 kind: event
 lang: en
-path: /en/events/2012/gphoustonupdate/format-changed-for-grand-prix-houston-2013
 title: Format Changed for Grand Prix Houston 2013
 published: '2012-11-02'
 column_slug: null

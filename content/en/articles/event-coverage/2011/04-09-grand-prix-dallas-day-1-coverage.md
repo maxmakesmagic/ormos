@@ -2,7 +2,6 @@
 id: ccxmhzxf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-09-grand-prix-dallas-day-1-coverage
 title: Grand Prix Dallas Day 1 Coverage
 published: '2011-04-09'
 column_slug: event-coverage

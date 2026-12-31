@@ -2,7 +2,6 @@
 id: 28z1xph1
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-26-where-the-foil-goes
 title: Where the Foil Goes
 published: '2013-02-26'
 column_slug: feature

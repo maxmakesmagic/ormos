@@ -2,7 +2,6 @@
 id: d5m23cp0
 kind: article
 lang: en
-path: /en/articles/arcana/2004/09-16-sketches-heartbeat-of-spring-2
 title: 'Sketches: Heartbeat of Spring'
 published: '2004-09-16'
 column_slug: arcana

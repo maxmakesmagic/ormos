@@ -2,7 +2,6 @@
 id: bdjy48zp
 kind: event
 lang: en
-path: /en/events/2004/gpmad04/round-eight-feature-match
 title: 'Round Eight Feature Match:'
 published: null
 column_slug: null

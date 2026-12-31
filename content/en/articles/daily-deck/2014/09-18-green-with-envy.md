@@ -2,7 +2,6 @@
 id: hhxg7c3q
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-18-green-with-envy
 title: Green with Envy
 published: '2014-09-18'
 column_slug: daily-deck

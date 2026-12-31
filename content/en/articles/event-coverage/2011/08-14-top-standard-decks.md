@@ -2,7 +2,6 @@
 id: rhk71ydk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-14-top-standard-decks
 title: Top Standard Decks
 published: '2011-08-14'
 column_slug: event-coverage

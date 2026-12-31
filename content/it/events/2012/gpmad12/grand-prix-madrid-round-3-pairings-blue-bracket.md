@@ -2,7 +2,6 @@
 id: 3g9w56zv
 kind: event
 lang: it
-path: /it/events/2012/gpmad12/grand-prix-madrid-round-3-pairings-blue-bracket
 title: Grand Prix Madrid Round 3 Pairings Blue Bracket
 published: '2012-02-25'
 column_slug: null

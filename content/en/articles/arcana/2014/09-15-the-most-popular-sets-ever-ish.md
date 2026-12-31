@@ -2,7 +2,6 @@
 id: 3pr8gv0g
 kind: article
 lang: en
-path: /en/articles/arcana/2014/09-15-the-most-popular-sets-ever-ish
 title: The Most Popular Sets…Ever(ish)
 published: '2014-09-15'
 column_slug: arcana

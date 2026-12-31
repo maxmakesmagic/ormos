@@ -2,7 +2,6 @@
 id: wj7j9g5h
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-feature-ghosts-of-magic-past
 title: 'Feature: Ghosts of Magic Past'
 published: '2012-10-19'
 column_slug: feature

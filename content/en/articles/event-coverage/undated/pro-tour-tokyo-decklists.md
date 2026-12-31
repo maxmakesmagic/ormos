@@ -2,7 +2,6 @@
 id: gn7pge1e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-tokyo-decklists
 title: Pro Tour Tokyo Decklists
 published: null
 column_slug: event-coverage

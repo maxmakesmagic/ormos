@@ -2,7 +2,6 @@
 id: g0yvnk1h
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/quarterfinals-itaru-ishida-vs-shun-jiang
 title: 'Quarterfinals: Itaru Ishida vs. Shun Jiang'
 published: null
 column_slug: null

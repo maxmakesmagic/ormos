@@ -2,7 +2,6 @@
 id: azk418t1
 kind: event
 lang: es
-path: /es/events/2009/worlds09/2009-world-championships-round-9-results
 title: '2009 World Championships: Round 9 Results'
 published: '2009-11-20'
 column_slug: null

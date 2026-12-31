@@ -2,7 +2,6 @@
 id: eq35jeb5
 kind: article
 lang: en
-path: /en/articles/arcana/2008/02-26-behind-the-card-earwig-squad
 title: 'Behind the Card: Earwig Squad'
 published: '2008-02-26'
 column_slug: arcana

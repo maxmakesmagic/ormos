@@ -2,7 +2,6 @@
 id: q06wyme9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-02-gateway-round-4-tommi-hovi-vs-darwin-kastle
 title: 'Gateway Round 4: Tommi Hovi vs. Darwin Kastle'
 published: '2002-05-02'
 column_slug: event-coverage

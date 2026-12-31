@@ -2,7 +2,6 @@
 id: zmx2zt66
 kind: event
 lang: nl
-path: /nl/events/2002/gpmil02/round-2-pairings-9
 title: Round 2 Pairings
 published: null
 column_slug: null

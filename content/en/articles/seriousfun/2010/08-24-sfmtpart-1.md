@@ -2,7 +2,6 @@
 id: 4549a6ye
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/08-24-sfmtpart-1
 title: SFMT—Part 1
 published: '2010-08-24'
 column_slug: seriousfun

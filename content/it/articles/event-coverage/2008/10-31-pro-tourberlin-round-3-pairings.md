@@ -2,7 +2,6 @@
 id: j3m0jyqx
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-31-pro-tourberlin-round-3-pairings
 title: Pro Tour–Berlin Round 3 Pairings
 published: '2008-10-31'
 column_slug: event-coverage

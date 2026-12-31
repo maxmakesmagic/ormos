@@ -2,7 +2,6 @@
 id: nm6cvkn1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-touryokohama-qualifying-season-top-8-decklists-2
 title: 'Pro Tour–Yokohama Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: event-coverage

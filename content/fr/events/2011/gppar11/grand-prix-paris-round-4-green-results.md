@@ -2,7 +2,6 @@
 id: 0f22srvk
 kind: event
 lang: fr
-path: /fr/events/2011/gppar11/grand-prix-paris-round-4-green-results
 title: Grand Prix Paris Round 4 Green Results
 published: '2011-02-12'
 column_slug: null

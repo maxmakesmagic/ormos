@@ -2,7 +2,6 @@
 id: szrvxd9a
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/09-03-crawling
 title: Crawling
 published: '2020-09-03'
 column_slug: card-preview

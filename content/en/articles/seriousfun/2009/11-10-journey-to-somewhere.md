@@ -2,7 +2,6 @@
 id: 8mm5t70h
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/11-10-journey-to-somewhere
 title: Journey to Somewhere
 published: '2009-11-10'
 column_slug: seriousfun

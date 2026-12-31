@@ -2,7 +2,6 @@
 id: zek1mj6g
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/09-10-round-11-results
 title: Round 11 Results
 published: '2006-09-10'
 column_slug: event-coverage

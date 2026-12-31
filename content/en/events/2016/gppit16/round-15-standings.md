@@ -2,7 +2,6 @@
 id: 2e2q9t1e
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-06-26'
 column_slug: null

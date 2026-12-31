@@ -2,7 +2,6 @@
 id: s8jarypp
 kind: event
 lang: es
-path: /es/events/2015/2010wc/2010-world-championships-team-standings
 title: '2010 WORLD CHAMPIONSHIPS: TEAM STANDINGS'
 published: '2010-12-11'
 column_slug: null

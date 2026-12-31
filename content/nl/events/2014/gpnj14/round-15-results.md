@@ -2,7 +2,6 @@
 id: tsac0mdm
 kind: event
 lang: nl
-path: /nl/events/2014/gpnj14/round-15-results
 title: ROUND 15 RESULTS
 published: '2014-11-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: haqvemsd
 kind: event
 lang: sna
-path: /sna/events/2017/gpshi17-2/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-10-01'
 column_slug: null

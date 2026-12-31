@@ -2,7 +2,6 @@
 id: qmtaptwq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-kamiel-cornelissen-vs-justin-gary
 title: 'Round 8 Feature Match: Kamiel Cornelissen vs. Justin Gary'
 published: '2000-01-01'
 column_slug: event-coverage

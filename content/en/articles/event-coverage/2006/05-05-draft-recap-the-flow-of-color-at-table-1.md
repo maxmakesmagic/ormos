@@ -2,7 +2,6 @@
 id: 72pdjwtf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-05-draft-recap-the-flow-of-color-at-table-1
 title: 'Draft Recap: The Flow of Color at Table 1'
 published: '2006-05-05'
 column_slug: event-coverage

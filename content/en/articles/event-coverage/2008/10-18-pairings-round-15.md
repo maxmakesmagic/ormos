@@ -2,7 +2,6 @@
 id: dctfefc5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-pairings-round-15
 title: Pairings Round 15
 published: '2008-10-18'
 column_slug: event-coverage

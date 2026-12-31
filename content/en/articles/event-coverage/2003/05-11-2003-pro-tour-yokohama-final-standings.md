@@ -2,7 +2,6 @@
 id: zvqz5tfz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-11-2003-pro-tour-yokohama-final-standings
 title: 2003 Pro Tour Yokohama Final Standings
 published: '2003-05-11'
 column_slug: event-coverage

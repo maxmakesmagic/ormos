@@ -2,7 +2,6 @@
 id: 2pbbmx9c
 kind: article
 lang: en
-path: /en/articles/arcana/2002/05-30-bambi-meets-wurm
 title: Bambi Meets Wurm
 published: '2002-05-30'
 column_slug: arcana

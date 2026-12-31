@@ -2,7 +2,6 @@
 id: 8x54sctn
 kind: event
 lang: it
-path: /it/events/2013/gpque13/grand-prix-quebec-city-round-4-results
 title: Grand Prix Quebec City Round 4 Results
 published: '2013-02-23'
 column_slug: null

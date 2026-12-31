@@ -2,7 +2,6 @@
 id: e0b8srvz
 kind: article
 lang: en
-path: /en/articles/arcana/2012/09-28-return-to-ravnica-achievement-cards
 title: Return to Ravnica Achievement Cards
 published: '2012-09-28'
 column_slug: arcana

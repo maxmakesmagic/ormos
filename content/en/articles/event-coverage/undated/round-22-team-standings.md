@@ -2,7 +2,6 @@
 id: wv90d1xq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-22-team-standings
 title: Round 22 Team Standings
 published: null
 column_slug: event-coverage

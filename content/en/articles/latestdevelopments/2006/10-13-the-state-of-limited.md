@@ -2,7 +2,6 @@
 id: 5314verp
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/10-13-the-state-of-limited
 title: The State of Limited
 published: '2006-10-13'
 column_slug: latestdevelopments

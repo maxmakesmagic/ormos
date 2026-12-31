@@ -2,7 +2,6 @@
 id: 889aa2py
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/04-30-meet-the-mocs
 title: Meet the MOCS
 published: '2010-04-30'
 column_slug: theweekthatwas

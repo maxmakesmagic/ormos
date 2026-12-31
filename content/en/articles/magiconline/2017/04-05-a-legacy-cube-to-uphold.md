@@ -2,7 +2,6 @@
 id: 6a4t0kw4
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/04-05-a-legacy-cube-to-uphold
 title: A Legacy Cube to Uphold
 published: '2017-04-05'
 column_slug: magiconline

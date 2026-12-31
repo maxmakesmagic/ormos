@@ -2,7 +2,6 @@
 id: 9xy6kzan
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/03-17-round-12-pairings
 title: Round 12 Pairings
 published: '2007-03-17'
 column_slug: event-coverage

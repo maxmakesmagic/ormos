@@ -2,7 +2,6 @@
 id: f6p0591c
 kind: article
 lang: en
-path: /en/articles/arcana/2009/02-10-inside-worldly-counsel
 title: Inside Worldly Counsel
 published: '2009-02-10'
 column_slug: arcana

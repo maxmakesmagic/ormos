@@ -2,7 +2,6 @@
 id: pwb77bxy
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-03-13'
 column_slug: null

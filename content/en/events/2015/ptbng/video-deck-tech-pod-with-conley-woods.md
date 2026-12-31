@@ -2,7 +2,6 @@
 id: 57cpssse
 kind: event
 lang: en
-path: /en/events/2015/ptbng/video-deck-tech-pod-with-conley-woods
 title: 'Video Deck Tech: Pod with Conley Woods'
 published: '2014-02-21'
 column_slug: null

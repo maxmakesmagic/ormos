@@ -2,7 +2,6 @@
 id: 6e731110
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/10-18-double-take
 title: Double Take
 published: '2012-10-18'
 column_slug: top-decks

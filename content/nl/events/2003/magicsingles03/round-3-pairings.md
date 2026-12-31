@@ -2,7 +2,6 @@
 id: 3cvp09rv
 kind: event
 lang: nl
-path: /nl/events/2003/magicsingles03/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

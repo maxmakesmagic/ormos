@@ -2,7 +2,6 @@
 id: xmvx9j69
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-04-round-6-standings
 title: Round 6 Standings
 published: '2006-08-04'
 column_slug: event-coverage

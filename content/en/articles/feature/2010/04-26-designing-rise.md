@@ -2,7 +2,6 @@
 id: p22j9kye
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-26-designing-rise
 title: Designing Rise
 published: '2010-04-26'
 column_slug: feature

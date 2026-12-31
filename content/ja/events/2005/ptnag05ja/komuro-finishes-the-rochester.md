@@ -2,7 +2,6 @@
 id: 6czvedpw
 kind: event
 lang: ja
-path: /ja/events/2005/ptnag05ja/komuro-finishes-the-rochester
 title: Komuro Finishes the Rochester
 published: null
 column_slug: null

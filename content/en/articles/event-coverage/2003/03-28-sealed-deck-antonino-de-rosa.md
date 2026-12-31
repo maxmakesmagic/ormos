@@ -2,7 +2,6 @@
 id: 09qbr8wt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-28-sealed-deck-antonino-de-rosa
 title: 'Sealed Deck: Antonino De Rosa'
 published: '2003-03-28'
 column_slug: event-coverage

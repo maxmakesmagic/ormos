@@ -2,7 +2,6 @@
 id: rxrd27hq
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-21-lost-conscription
 title: Lost Conscription
 published: '2010-04-21'
 column_slug: feature

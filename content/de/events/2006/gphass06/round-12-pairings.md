@@ -2,7 +2,6 @@
 id: zxzqcnja
 kind: event
 lang: de
-path: /de/events/2006/gphass06/round-12-pairings
 title: 'Round 12: Pairings'
 published: null
 column_slug: null

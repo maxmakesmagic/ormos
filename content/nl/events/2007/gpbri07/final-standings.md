@@ -2,7 +2,6 @@
 id: c1fzr9fn
 kind: event
 lang: nl
-path: /nl/events/2007/gpbri07/final-standings
 title: Final Standings
 published: null
 column_slug: null

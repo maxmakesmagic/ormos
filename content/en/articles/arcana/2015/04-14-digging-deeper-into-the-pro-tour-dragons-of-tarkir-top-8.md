@@ -2,7 +2,6 @@
 id: j5he48bv
 kind: article
 lang: en
-path: /en/articles/arcana/2015/04-14-digging-deeper-into-the-pro-tour-dragons-of-tarkir-top-8
 title: Digging Deeper into the Pro Tour Dragons of Tarkir Top 8
 published: '2015-04-14'
 column_slug: arcana

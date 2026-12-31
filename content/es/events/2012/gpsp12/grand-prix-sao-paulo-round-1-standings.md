@@ -2,7 +2,6 @@
 id: 41p5jzxv
 kind: event
 lang: es
-path: /es/events/2012/gpsp12/grand-prix-sao-paulo-round-1-standings
 title: Grand Prix São Paulo Round 1 Standings
 published: '2012-07-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qfnvk8yj
 kind: deck
 lang: en
-path: /en/decks/mol138810-qfnvk8yj
 title: Magic Online Premier Event Top 8 Decklists (mol138810)
 published: null
 event_code: null

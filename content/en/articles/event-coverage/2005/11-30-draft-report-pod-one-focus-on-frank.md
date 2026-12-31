@@ -2,7 +2,6 @@
 id: zqavw337
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-30-draft-report-pod-one-focus-on-frank
 title: 'Draft Report: Pod One – Focus on Frank'
 published: '2005-11-30'
 column_slug: event-coverage

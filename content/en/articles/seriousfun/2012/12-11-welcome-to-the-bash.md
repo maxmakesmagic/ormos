@@ -2,7 +2,6 @@
 id: h58wwh7y
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/12-11-welcome-to-the-bash
 title: Welcome to the Bash
 published: '2012-12-11'
 column_slug: seriousfun

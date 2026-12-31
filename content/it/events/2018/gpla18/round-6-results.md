@@ -2,7 +2,6 @@
 id: 57fwq1vc
 kind: event
 lang: it
-path: /it/events/2018/gpla18/round-6-results
 title: Round 6 Results
 published: '2018-08-17'
 column_slug: null

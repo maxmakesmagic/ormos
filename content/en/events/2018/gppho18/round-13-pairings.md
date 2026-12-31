@@ -2,7 +2,6 @@
 id: xk1ygqkp
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-03-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3ya7xmm4
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/04-12-its-not-easy-being-green
 title: It's Not Easy Being Green
 published: '2004-04-12'
 column_slug: limitedinformation

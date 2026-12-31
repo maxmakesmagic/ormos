@@ -2,7 +2,6 @@
 id: f4scggfh
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/round-7-feature-match-itaru-ishida-vs-masayuki-higashino
 title: 'Round 7 Feature Match: Itaru Ishida vs. Masayuki Higashino'
 published: '2002-06-01'
 column_slug: null

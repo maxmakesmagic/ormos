@@ -2,7 +2,6 @@
 id: phepagfe
 kind: event
 lang: en
-path: /en/events/2014/philadelphia14/grand-prix-philadelphia-event-information
 title: Grand Prix Philadelphia Event Information
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qc5jtc6e
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/10-31-the-best-budget-cards-in-lorwyn
 title: The Best Budget Cards in Lorwyn
 published: '2007-10-31'
 column_slug: buildingonabudget

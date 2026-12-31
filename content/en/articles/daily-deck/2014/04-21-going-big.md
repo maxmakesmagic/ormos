@@ -2,7 +2,6 @@
 id: qqjjc6th
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/04-21-going-big
 title: Going Big
 published: '2014-04-21'
 column_slug: daily-deck

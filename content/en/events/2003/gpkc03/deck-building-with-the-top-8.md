@@ -2,7 +2,6 @@
 id: shdgcz58
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/deck-building-with-the-top-8
 title: Deck Building with the Top 8
 published: null
 column_slug: null

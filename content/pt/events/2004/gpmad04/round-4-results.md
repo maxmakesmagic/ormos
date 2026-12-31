@@ -2,7 +2,6 @@
 id: xbq7srj4
 kind: event
 lang: pt
-path: /pt/events/2004/gpmad04/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

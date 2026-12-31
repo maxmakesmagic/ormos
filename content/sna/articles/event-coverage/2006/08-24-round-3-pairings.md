@@ -2,7 +2,6 @@
 id: geeerpgv
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-24-round-3-pairings
 title: Round 3 Pairings
 published: '2006-08-24'
 column_slug: event-coverage

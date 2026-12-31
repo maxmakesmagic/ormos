@@ -2,7 +2,6 @@
 id: c602tfp8
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/05-26-mtg-arena-announcements-may-26-2021
 title: MTG Arena Announcements, May 26, 2021
 published: '2021-05-26'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: 1b3kgtht
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-5-gabriel-nassif-vs-david-brucker
 title: 'Round 5: Gabriel Nassif vs. David Brucker'
 published: '2003-02-22'
 column_slug: event-coverage

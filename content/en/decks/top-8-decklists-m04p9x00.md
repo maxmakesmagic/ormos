@@ -2,7 +2,6 @@
 id: m04p9x00
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-m04p9x00
 title: TOP 8 DECKLISTS
 published: 2016-08-06
 event_code: null

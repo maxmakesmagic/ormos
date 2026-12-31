@@ -2,7 +2,6 @@
 id: 1q1va59d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-round-6-results
 title: Round 6 Results
 published: '2002-09-27'
 column_slug: event-coverage

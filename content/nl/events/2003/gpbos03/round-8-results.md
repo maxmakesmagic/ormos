@@ -2,7 +2,6 @@
 id: 0g0v85yd
 kind: event
 lang: nl
-path: /nl/events/2003/gpbos03/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

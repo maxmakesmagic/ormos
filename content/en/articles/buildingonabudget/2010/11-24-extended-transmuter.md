@@ -2,7 +2,6 @@
 id: fbn8d1z8
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/11-24-extended-transmuter
 title: Extended Transmuter
 published: '2010-11-24'
 column_slug: buildingonabudget

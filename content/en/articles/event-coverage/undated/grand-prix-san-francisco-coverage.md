@@ -2,7 +2,6 @@
 id: ktywyh58
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-san-francisco-coverage
 title: 'Grand Prix: San Francisco Coverage'
 published: null
 column_slug: event-coverage

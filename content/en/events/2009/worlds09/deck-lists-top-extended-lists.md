@@ -2,7 +2,6 @@
 id: jzan451z
 kind: event
 lang: en
-path: /en/events/2009/worlds09/deck-lists-top-extended-lists
 title: 'Deck Lists: Top Extended Lists'
 published: '2009-11-21'
 column_slug: null

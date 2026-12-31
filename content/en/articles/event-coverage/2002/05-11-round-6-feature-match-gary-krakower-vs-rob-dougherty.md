@@ -2,7 +2,6 @@
 id: 0w6zgyca
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-round-6-feature-match-gary-krakower-vs-rob-dougherty
 title: Round 6 Feature Match - Gary Krakower vs. Rob Dougherty
 published: '2002-05-11'
 column_slug: event-coverage

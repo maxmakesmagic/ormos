@@ -2,7 +2,6 @@
 id: 7ejvwvsv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-24-live-coverage-of-2003-grand-prix-hiroshima
 title: Live Coverage of 2003 Grand Prix Hiroshima
 published: '2003-01-24'
 column_slug: event-coverage

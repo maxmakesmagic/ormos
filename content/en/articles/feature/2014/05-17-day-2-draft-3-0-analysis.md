@@ -2,7 +2,6 @@
 id: 4fz6cz9m
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-17-day-2-draft-3-0-analysis
 title: DAY 2 DRAFT 3-0 ANALYSIS
 published: '2014-05-17'
 column_slug: feature

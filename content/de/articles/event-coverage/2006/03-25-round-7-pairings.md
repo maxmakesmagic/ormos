@@ -2,7 +2,6 @@
 id: 41d20pw0
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/03-25-round-7-pairings
 title: Round 7 Pairings
 published: '2006-03-25'
 column_slug: event-coverage

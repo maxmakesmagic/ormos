@@ -2,7 +2,6 @@
 id: gb04bpcj
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/evolving-eldrazi-in-an-alien-metagame
 title: Evolving Eldrazi in an alien metagame
 published: '2016-03-05'
 column_slug: null

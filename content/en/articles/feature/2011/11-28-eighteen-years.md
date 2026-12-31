@@ -2,7 +2,6 @@
 id: r33q2r19
 kind: article
 lang: en
-path: /en/articles/feature/2011/11-28-eighteen-years
 title: Eighteen Years
 published: '2011-11-28'
 column_slug: feature

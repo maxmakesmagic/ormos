@@ -2,7 +2,6 @@
 id: sm7z4qyj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-draft-1-mike-pustilnik-and-eugene-harvey
 title: 'Draft 1: Mike Pustilnik and Eugene Harvey'
 published: '2002-11-08'
 column_slug: event-coverage

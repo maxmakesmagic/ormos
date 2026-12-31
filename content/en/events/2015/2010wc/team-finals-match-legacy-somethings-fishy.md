@@ -2,7 +2,6 @@
 id: 01a5crn9
 kind: event
 lang: en
-path: /en/events/2015/2010wc/team-finals-match-legacy-somethings-fishy
 title: 'Team Finals Match (Legacy): Something''s Fishy'
 published: '2010-12-12'
 column_slug: null

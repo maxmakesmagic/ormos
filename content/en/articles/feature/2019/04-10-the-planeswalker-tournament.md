@@ -2,7 +2,6 @@
 id: 2bct4epa
 kind: article
 lang: en
-path: /en/articles/feature/2019/04-10-the-planeswalker-tournament
 title: The Planeswalker Tournament
 published: '2019-04-10'
 column_slug: feature

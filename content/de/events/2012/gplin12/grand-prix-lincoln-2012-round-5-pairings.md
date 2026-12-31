@@ -2,7 +2,6 @@
 id: gd0ymgpq
 kind: event
 lang: de
-path: /de/events/2012/gplin12/grand-prix-lincoln-2012-round-5-pairings
 title: Grand Prix Lincoln 2012 - Round 5 Pairings
 published: '2012-02-18'
 column_slug: null

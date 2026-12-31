@@ -2,7 +2,6 @@
 id: st516jyn
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-05-21'
 column_slug: null

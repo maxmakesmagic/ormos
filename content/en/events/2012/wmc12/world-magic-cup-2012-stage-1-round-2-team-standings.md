@@ -2,7 +2,6 @@
 id: e4r941w0
 kind: event
 lang: en
-path: /en/events/2012/wmc12/world-magic-cup-2012-stage-1-round-2-team-standings
 title: World Magic Cup 2012 Stage 1 Round 2 Team Standings
 published: '2012-08-18'
 column_slug: null

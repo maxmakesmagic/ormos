@@ -2,7 +2,6 @@
 id: m3j68xg3
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/11-28-2017-world-magic-cup-preview
 title: 2017 World Magic Cup Preview
 published: '2017-11-28'
 column_slug: organized-play

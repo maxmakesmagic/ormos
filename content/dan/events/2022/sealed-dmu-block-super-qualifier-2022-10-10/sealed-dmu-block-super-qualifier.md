@@ -2,7 +2,6 @@
 id: s1b63wrk
 kind: event
 lang: dan
-path: /dan/events/2022/sealed-dmu-block-super-qualifier-2022-10-10/sealed-dmu-block-super-qualifier
 title: Sealed DMU Block Super Qualifier
 published: '2022-10-10'
 column_slug: null

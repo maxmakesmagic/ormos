@@ -2,7 +2,6 @@
 id: ft6zbbzv
 kind: article
 lang: en
-path: /en/articles/arcana/2007/10-11-sylvan-echoes-secret
 title: Sylvan Echoes Secret
 published: '2007-10-11'
 column_slug: arcana

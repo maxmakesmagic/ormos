@@ -2,7 +2,6 @@
 id: 0hx0yq1e
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/02-13-the-life-and-times-of-autospell
 title: The Life and Times of Autospell
 published: '2004-02-13'
 column_slug: latestdevelopments

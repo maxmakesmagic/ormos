@@ -2,7 +2,6 @@
 id: 0zd0emeh
 kind: article
 lang: en
-path: /en/articles/feature/2017/02-17-the-miserable-mill
 title: The Miserable Mill
 published: '2017-02-17'
 column_slug: feature

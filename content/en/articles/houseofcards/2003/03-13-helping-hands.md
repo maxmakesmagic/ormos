@@ -2,7 +2,6 @@
 id: 4nmpmx83
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/03-13-helping-hands
 title: Helping Hands
 published: '2003-03-13'
 column_slug: houseofcards

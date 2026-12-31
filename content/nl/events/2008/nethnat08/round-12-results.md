@@ -2,7 +2,6 @@
 id: hnd8s1hy
 kind: event
 lang: nl
-path: /nl/events/2008/nethnat08/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

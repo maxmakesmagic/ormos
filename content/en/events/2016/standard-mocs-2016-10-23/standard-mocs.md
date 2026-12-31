@@ -2,7 +2,6 @@
 id: yc93eg32
 kind: event
 lang: en
-path: /en/events/2016/standard-mocs-2016-10-23/standard-mocs
 title: Standard MOCS
 published: '2016-10-23'
 column_slug: null

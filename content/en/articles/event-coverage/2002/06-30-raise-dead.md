@@ -2,7 +2,6 @@
 id: tagw571w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-raise-dead
 title: Raise Dead
 published: '2002-06-30'
 column_slug: event-coverage

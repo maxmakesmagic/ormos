@@ -2,7 +2,6 @@
 id: cbd7qene
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-cbd7qene
 title: TOP 8 DECKLISTS
 published: 2014-09-08
 event_code: null

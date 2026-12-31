@@ -2,7 +2,6 @@
 id: h9pd1th8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-round-8-pairings
 title: Round 8 Pairings
 published: '2003-03-29'
 column_slug: event-coverage

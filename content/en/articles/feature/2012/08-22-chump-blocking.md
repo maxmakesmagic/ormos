@@ -2,7 +2,6 @@
 id: vhv48mqk
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-22-chump-blocking
 title: Chump Blocking
 published: '2012-08-22'
 column_slug: feature

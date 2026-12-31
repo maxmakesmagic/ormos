@@ -2,7 +2,6 @@
 id: 447v0gfe
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-8-pairings-by-table
 title: Round 8 Pairings (by Table)
 published: null
 column_slug: event-coverage

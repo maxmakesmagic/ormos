@@ -2,7 +2,6 @@
 id: sw4e6ajc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-19-martell-displays-mastery-of-theros-in-sacramento
 title: Martell Displays Mastery of Theros in Sacramento
 published: '2014-01-19'
 column_slug: daily-deck

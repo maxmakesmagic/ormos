@@ -2,7 +2,6 @@
 id: j6djgks7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-kyle-rose
 title: 'Top 8: Kyle Rose'
 published: '2000-01-01'
 column_slug: event-coverage

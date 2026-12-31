@@ -2,7 +2,6 @@
 id: 9fz6w8tx
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2012/02-18-grand-prix-kobe-round-8-pairings
 title: Grand Prix Kobe Round 8 Pairings
 published: '2012-02-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4gm99tnr
 kind: event
 lang: de
-path: /de/events/2011/gpkan11/grand-prix-kansas-city-round-7-pairings
 title: Grand Prix Kansas City Round 7 Pairings
 published: '2011-06-18'
 column_slug: null

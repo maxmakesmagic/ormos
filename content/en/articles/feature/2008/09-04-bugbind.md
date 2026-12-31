@@ -2,7 +2,6 @@
 id: g9q86eqp
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-04-bugbind
 title: Bugbind
 published: '2008-09-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 18ptzad9
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/02-27-a-boy-and-his-lark
 title: A Boy and His Lark
 published: '2009-02-27'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: ak3hdr88
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-5-ed-fear-vs-john-larkin
 title: 'Feature Match Round 5: Ed Fear vs. John Larkin'
 published: null
 column_slug: null

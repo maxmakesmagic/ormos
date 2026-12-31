@@ -2,7 +2,6 @@
 id: qpxs8969
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/06-24-grand-prix-taipei
 title: Grand Prix Taipei
 published: '2016-06-24'
 column_slug: event-coverage

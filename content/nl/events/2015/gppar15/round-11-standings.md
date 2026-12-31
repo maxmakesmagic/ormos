@@ -2,7 +2,6 @@
 id: bpntjx9m
 kind: event
 lang: nl
-path: /nl/events/2015/gppar15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-05-11'
 column_slug: null

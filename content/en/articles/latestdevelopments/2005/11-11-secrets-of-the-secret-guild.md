@@ -2,7 +2,6 @@
 id: cafmym74
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/11-11-secrets-of-the-secret-guild
 title: Secrets of the Secret Guild
 published: '2005-11-11'
 column_slug: latestdevelopments

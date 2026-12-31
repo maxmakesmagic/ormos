@@ -2,7 +2,6 @@
 id: ann7wz1k
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/04-24-grand-prix-lisbon-05-round-12-pairings
 title: Grand Prix Lisbon 05 - Round 12 Pairings
 published: '2005-04-24'
 column_slug: event-coverage

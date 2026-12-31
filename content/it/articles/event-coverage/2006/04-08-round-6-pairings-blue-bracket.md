@@ -2,7 +2,6 @@
 id: t2e86v85
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-08-round-6-pairings-blue-bracket
 title: Round 6 Pairings (Blue Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

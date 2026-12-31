@@ -2,7 +2,6 @@
 id: pcc1885a
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-team-finals-aaron-forsythe-usa-vs-sam-lau-canada
 title: Team Finals Aaron Forsythe (USA) vs Sam Lau (Canada)
 published: '2000-01-01'
 column_slug: feature

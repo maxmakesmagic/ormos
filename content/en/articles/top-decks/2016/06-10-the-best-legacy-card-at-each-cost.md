@@ -2,7 +2,6 @@
 id: 70r4pr9n
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/06-10-the-best-legacy-card-at-each-cost
 title: The Best Legacy Card at Each Cost
 published: '2016-06-10'
 column_slug: top-decks

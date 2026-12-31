@@ -2,7 +2,6 @@
 id: sf8pvsnc
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/04-11-split-column-secret-split-cards-split-card
 title: Split Column, Secret Split Cards, Split Card
 published: '2013-04-11'
 column_slug: top-decks

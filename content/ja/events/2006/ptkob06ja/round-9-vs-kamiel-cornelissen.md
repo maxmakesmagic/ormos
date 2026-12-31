@@ -2,7 +2,6 @@
 id: y13pc87c
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-9-vs-kamiel-cornelissen
 title: 'Round 9 : 有田 隆一(東京) vs. Kamiel Cornelissen(オランダ)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: t7bvqa17
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-07-quarterfinal-2-luis-a-salvatto-azorius-master-vs-nicolas-de-nicola-esper
 title: QUARTERFINAL 2 - LUIS A SALVATTO (AZORIUS MASTER) VS. NICOLAS DE NICOLA (ESPER)
 published: '2013-11-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qskkbnj7
 kind: event
 lang: en
-path: /en/events/2016/ptkld/quarterfinals-stage-1-joey-manner-white-blue-flash-vs-carlos-romao-jeskai
 title: 'Quarterfinals Stage 1: Joey Manner (White-Blue Flash) vs. Carlos Romao (Jeskai
   Control)'
 published: '2016-10-16'

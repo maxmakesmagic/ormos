@@ -2,7 +2,6 @@
 id: v74p0bmz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-12-round-3-vladimir-komanicky-vs-amiel-tenenbaum
 title: 'Round 3: Vladimir Komanicky vs. Amiel Tenenbaum'
 published: '2003-04-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: shpqmf4c
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/01-07-big-thinkers-and-realm-razers
 title: Big Thinkers and Realm Razers
 published: '2009-01-07'
 column_slug: from-the-lab

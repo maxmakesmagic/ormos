@@ -2,7 +2,6 @@
 id: tr2bvh6h
 kind: article
 lang: en
-path: /en/articles/feature/2016/05-06-walking-the-planes-episode-39-two-many-faces
 title: 'Walking the Planes, Episode 39: "Two Many Faces"'
 published: '2016-05-06'
 column_slug: feature

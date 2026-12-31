@@ -2,7 +2,6 @@
 id: 9qwtf43p
 kind: event
 lang: de
-path: /de/articles/event-coverage/2012/01-07-grand-prix-austin-round-5-results
 title: Grand Prix Austin Round 5 Results
 published: '2012-01-07'
 column_slug: event-coverage

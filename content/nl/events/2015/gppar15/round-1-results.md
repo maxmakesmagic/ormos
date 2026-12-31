@@ -2,7 +2,6 @@
 id: evfe1eet
 kind: event
 lang: nl
-path: /nl/events/2015/gppar15/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-05-09'
 column_slug: null

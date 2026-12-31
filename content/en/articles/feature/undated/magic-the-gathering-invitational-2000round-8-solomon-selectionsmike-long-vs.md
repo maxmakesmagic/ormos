@@ -2,7 +2,6 @@
 id: 3dqv7wwy
 kind: article
 lang: en
-path: /en/articles/feature/undated/magic-the-gathering-invitational-2000round-8-solomon-selectionsmike-long-vs
 title: 'Magic: The Gathering Invitational 2000Round 8 Solomon SelectionsMike Long
   vs. Darwin Kastle'
 published: null

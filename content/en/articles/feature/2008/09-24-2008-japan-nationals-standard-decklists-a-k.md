@@ -2,7 +2,6 @@
 id: jk721vvh
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-24-2008-japan-nationals-standard-decklists-a-k
 title: 2008 Japan Nationals Standard Decklists (A-K)
 published: '2008-09-24'
 column_slug: feature

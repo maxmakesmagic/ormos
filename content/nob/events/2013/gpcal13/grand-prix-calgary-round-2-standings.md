@@ -2,7 +2,6 @@
 id: f6yqmmbz
 kind: event
 lang: nob
-path: /nob/events/2013/gpcal13/grand-prix-calgary-round-2-standings
 title: Grand Prix Calgary Round 2 Standings
 published: '2013-07-27'
 column_slug: null

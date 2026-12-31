@@ -2,7 +2,6 @@
 id: 6yvwxxdx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-11-costa-rica
 title: Costa Rica
 published: '2013-04-11'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: frw1xyms
 kind: event
 lang: it
-path: /it/events/2015/gpbue15/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-06-27'
 column_slug: null

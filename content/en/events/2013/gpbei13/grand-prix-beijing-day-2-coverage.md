@@ -2,7 +2,6 @@
 id: 6gm89j19
 kind: event
 lang: en
-path: /en/events/2013/gpbei13/grand-prix-beijing-day-2-coverage
 title: Grand Prix Beijing Day 2 Coverage
 published: '2013-05-11'
 column_slug: null

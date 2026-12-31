@@ -2,7 +2,6 @@
 id: pdar8acb
 kind: event
 lang: nl
-path: /nl/events/2015/gpcle15/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-03-14'
 column_slug: null

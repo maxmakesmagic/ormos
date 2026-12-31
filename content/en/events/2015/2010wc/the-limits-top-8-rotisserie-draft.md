@@ -2,7 +2,6 @@
 id: sm977qc7
 kind: event
 lang: en
-path: /en/events/2015/2010wc/the-limits-top-8-rotisserie-draft
 title: The Limits Top 8 Rotisserie Draft
 published: '2010-12-13'
 column_slug: null

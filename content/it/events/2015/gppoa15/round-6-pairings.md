@@ -2,7 +2,6 @@
 id: 60rwbj1x
 kind: event
 lang: it
-path: /it/events/2015/gppoa15/round-6-pairings
 title: Round 6 Pairings
 published: '2015-10-31'
 column_slug: null

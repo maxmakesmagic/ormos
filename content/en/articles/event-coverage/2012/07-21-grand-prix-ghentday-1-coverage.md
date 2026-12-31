@@ -2,7 +2,6 @@
 id: 5tw06s00
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-21-grand-prix-ghentday-1-coverage
 title: Grand Prix GhentDay 1 Coverage
 published: '2012-07-21'
 column_slug: event-coverage

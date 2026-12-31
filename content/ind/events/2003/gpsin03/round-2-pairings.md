@@ -2,7 +2,6 @@
 id: 2q630gkj
 kind: event
 lang: ind
-path: /ind/events/2003/gpsin03/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pdntbqv7
 kind: event
 lang: en
-path: /en/events/2015/gptor15/edmonton-rising
 title: Edmonton Rising
 published: '2015-05-03'
 column_slug: null

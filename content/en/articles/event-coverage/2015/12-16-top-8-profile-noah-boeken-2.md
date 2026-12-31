@@ -2,7 +2,6 @@
 id: e34tg5qf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-profile-noah-boeken-2
 title: Top 8 Profile - Noah Boeken
 published: '2015-12-16'
 column_slug: event-coverage

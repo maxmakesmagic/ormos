@@ -2,7 +2,6 @@
 id: zp66zmka
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/08-06-kaleidosculler
 title: Kaleidosculler
 published: '2009-08-06'
 column_slug: daily-deck

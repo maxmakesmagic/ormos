@@ -2,7 +2,6 @@
 id: fa8q3fp3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-30-mons-johnsons-goblin-raider-circus
 title: Mons Johnson's Goblin Raider Circus
 published: '2015-06-30'
 column_slug: daily-deck

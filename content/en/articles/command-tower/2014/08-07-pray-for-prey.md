@@ -2,7 +2,6 @@
 id: 5d6rfpmw
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/08-07-pray-for-prey
 title: Pray for Prey
 published: '2014-08-07'
 column_slug: command-tower

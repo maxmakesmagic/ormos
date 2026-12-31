@@ -2,7 +2,6 @@
 id: 13n72hxr
 kind: event
 lang: ja
-path: /ja/events/2003/kyoto03/grand-prix-kyoto
 title: グランプリ京都
 published: null
 column_slug: null

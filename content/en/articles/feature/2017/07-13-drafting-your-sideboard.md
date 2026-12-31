@@ -2,7 +2,6 @@
 id: j04xcb2c
 kind: article
 lang: en
-path: /en/articles/feature/2017/07-13-drafting-your-sideboard
 title: Drafting Your Sideboard
 published: '2017-07-13'
 column_slug: feature

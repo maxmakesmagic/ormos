@@ -2,7 +2,6 @@
 id: bh912jdr
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-20-frequently-asked-questions
 title: Frequently Asked Questions
 published: '2012-09-20'
 column_slug: feature

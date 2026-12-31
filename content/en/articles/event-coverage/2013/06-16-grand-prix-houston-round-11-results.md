@@ -2,7 +2,6 @@
 id: wzv28k9f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-16-grand-prix-houston-round-11-results
 title: Grand Prix Houston Round 11 Results
 published: '2013-06-16'
 column_slug: event-coverage

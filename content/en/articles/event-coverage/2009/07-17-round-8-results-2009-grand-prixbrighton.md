@@ -2,7 +2,6 @@
 id: 0wsvgmz3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-17-round-8-results-2009-grand-prixbrighton
 title: 'Round 8 Results: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: event-coverage

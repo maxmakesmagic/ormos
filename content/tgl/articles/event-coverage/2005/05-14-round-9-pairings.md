@@ -2,7 +2,6 @@
 id: e48xsxg8
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/05-14-round-9-pairings
 title: Round 9 Pairings
 published: '2005-05-14'
 column_slug: event-coverage

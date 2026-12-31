@@ -2,7 +2,6 @@
 id: r64cm1bq
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/deck-analysis-cards-in-maindecks
 title: 'Deck Analysis: Cards in Maindecks'
 published: null
 column_slug: null

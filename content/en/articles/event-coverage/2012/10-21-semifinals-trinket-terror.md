@@ -2,7 +2,6 @@
 id: 2kjvsngs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-21-semifinals-trinket-terror
 title: 'Semifinals: Trinket Terror'
 published: '2012-10-21'
 column_slug: event-coverage

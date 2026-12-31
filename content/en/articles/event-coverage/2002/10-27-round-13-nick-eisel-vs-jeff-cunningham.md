@@ -2,7 +2,6 @@
 id: xvdzsmrt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-13-nick-eisel-vs-jeff-cunningham
 title: 'Round 13: Nick Eisel vs. Jeff Cunningham'
 published: '2002-10-27'
 column_slug: event-coverage

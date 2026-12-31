@@ -2,7 +2,6 @@
 id: sjxs7wsb
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/02-22-betrayers-ink-eyes-and-wotc-elf
 title: Betrayers, Ink-Eyes, and wotc_elf
 published: '2005-02-22'
 column_slug: intotheaether

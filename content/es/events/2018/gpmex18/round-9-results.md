@@ -2,7 +2,6 @@
 id: 4g12r5h2
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-9-results
 title: Round 9 Results
 published: '2018-10-04'
 column_slug: null

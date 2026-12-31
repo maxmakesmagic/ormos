@@ -2,7 +2,6 @@
 id: ypgaxvac
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/feature-2012-magic-players-championship-invitees
 title: 'Feature: 2012 Magic Players Championship Invitees'
 published: '2012-05-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nt7r30f4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-31-magic-world-championship-round-5-standings
 title: Magic World Championship Round 5 Standings
 published: '2013-07-31'
 column_slug: event-coverage

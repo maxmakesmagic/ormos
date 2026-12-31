@@ -2,7 +2,6 @@
 id: jgvs3t0h
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-28-sometimes-no-means-no
 title: Sometimes No Means No
 published: '2005-10-28'
 column_slug: feature

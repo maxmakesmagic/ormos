@@ -2,7 +2,6 @@
 id: zzppjhzx
 kind: event
 lang: en
-path: /en/events/2017/competitive-legacy-constructed-league-2017-06-22-0/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2017-06-22'
 column_slug: null

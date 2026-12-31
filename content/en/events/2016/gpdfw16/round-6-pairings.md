@@ -2,7 +2,6 @@
 id: 4rn7701p
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-11-05'
 column_slug: null

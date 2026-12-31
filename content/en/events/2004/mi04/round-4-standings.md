@@ -2,7 +2,6 @@
 id: masxxykd
 kind: event
 lang: en
-path: /en/events/2004/mi04/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

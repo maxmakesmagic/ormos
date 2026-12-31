@@ -2,7 +2,6 @@
 id: sesadmsc
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/11-17-round-6-standings
 title: Round 6 Standings
 published: '2007-11-17'
 column_slug: event-coverage

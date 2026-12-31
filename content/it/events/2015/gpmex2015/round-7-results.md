@@ -2,7 +2,6 @@
 id: vkrp8x41
 kind: event
 lang: it
-path: /it/events/2015/gpmex2015/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-01-31'
 column_slug: null

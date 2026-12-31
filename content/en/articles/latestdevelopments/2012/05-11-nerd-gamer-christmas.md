@@ -2,7 +2,6 @@
 id: w1gvsa9z
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/05-11-nerd-gamer-christmas
 title: Nerd Gamer Christmas
 published: '2012-05-11'
 column_slug: latestdevelopments

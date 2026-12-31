@@ -2,7 +2,6 @@
 id: vqeb2wkb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-26-pro-tourvalencia-qualifying-season-top-8-decklists-4
 title: 'Pro Tour–Valencia Qualifying Season: Top 8 Decklists'
 published: '2007-07-26'
 column_slug: event-coverage

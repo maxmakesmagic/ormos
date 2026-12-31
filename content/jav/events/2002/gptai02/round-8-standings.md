@@ -2,7 +2,6 @@
 id: 4pkstgaq
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

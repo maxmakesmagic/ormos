@@ -2,7 +2,6 @@
 id: x32j8b4v
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-10-04'
 column_slug: null

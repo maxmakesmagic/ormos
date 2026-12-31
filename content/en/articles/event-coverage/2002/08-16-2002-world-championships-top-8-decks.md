@@ -2,7 +2,6 @@
 id: 8tkbsh0k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-2002-world-championships-top-8-decks
 title: 2002 World Championships Top 8 Decks
 published: '2002-08-16'
 column_slug: event-coverage

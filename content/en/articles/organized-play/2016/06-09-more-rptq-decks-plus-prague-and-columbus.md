@@ -2,7 +2,6 @@
 id: 2ktdgzwr
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/06-09-more-rptq-decks-plus-prague-and-columbus
 title: More RPTQ Decks, Plus Prague and Columbus
 published: '2016-06-09'
 column_slug: organized-play

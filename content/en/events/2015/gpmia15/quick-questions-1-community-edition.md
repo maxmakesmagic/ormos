@@ -2,7 +2,6 @@
 id: fmcwek09
 kind: event
 lang: en
-path: /en/events/2015/gpmia15/quick-questions-1-community-edition
 title: 'Quick Questions #1 (Community Edition!)'
 published: '2015-03-07'
 column_slug: null

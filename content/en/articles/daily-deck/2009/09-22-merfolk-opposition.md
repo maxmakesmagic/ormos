@@ -2,7 +2,6 @@
 id: xcrw7105
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/09-22-merfolk-opposition
 title: Merfolk Opposition
 published: '2009-09-22'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: yz78m053
 kind: event
 lang: en
-path: /en/events/2003/gppit03/round-8-supernova-vs-prodigy
 title: 'Round 8: Supernova vs. Prodigy'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ykqt5s05
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-23-grand-prix-prague-event-information
 title: Grand Prix Prague Event Information
 published: '2011-03-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1wcpg8c0
 kind: event
 lang: en
-path: /en/events/2015/2015wc/top-4-player-profiles
 title: Top 4 Player Profiles
 published: '2015-08-28'
 column_slug: null

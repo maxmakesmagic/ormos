@@ -2,7 +2,6 @@
 id: hmp575bw
 kind: article
 lang: en
-path: /en/articles/arcana/2002/10-03-wallpaper-and-screensavers
 title: Wallpaper and screensavers
 published: '2002-10-03'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: gcybamnx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-25-grand-prix-boston-round-3-pairings
 title: Grand Prix Boston Round 3 Pairings
 published: '2012-08-25'
 column_slug: event-coverage

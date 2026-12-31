@@ -2,7 +2,6 @@
 id: xsh3xatt
 kind: article
 lang: en
-path: /en/articles/video/2013/02-15-video-feature-preview
 title: 'Video Feature: Preview'
 published: '2013-02-15'
 column_slug: video

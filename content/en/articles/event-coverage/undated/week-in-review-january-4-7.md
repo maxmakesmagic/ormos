@@ -2,7 +2,6 @@
 id: k14wrr2m
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/week-in-review-january-4-7
 title: 'Week in Review: January 4-7'
 published: null
 column_slug: event-coverage

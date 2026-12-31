@@ -2,7 +2,6 @@
 id: c35kj980
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-17-tom-van-de-logt-vs-ken-krouner
 title: 'Round 17: Tom van de Logt vs. Ken Krouner'
 published: null
 column_slug: null

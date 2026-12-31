@@ -2,7 +2,6 @@
 id: v7tymqz2
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2017/05-02-forged-in-fire
 title: Forged in Fire
 published: '2017-05-02'
 column_slug: magic-lifestyle

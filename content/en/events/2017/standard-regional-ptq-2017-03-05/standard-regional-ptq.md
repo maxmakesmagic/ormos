@@ -2,7 +2,6 @@
 id: 9zewnae4
 kind: event
 lang: en
-path: /en/events/2017/standard-regional-ptq-2017-03-05/standard-regional-ptq
 title: Standard Regional PTQ
 published: '2017-03-05'
 column_slug: null

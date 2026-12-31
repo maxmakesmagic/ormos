@@ -2,7 +2,6 @@
 id: jhd7yh1d
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/07-25-introducing-the-2014-community-team
 title: Introducing the 2014 Community Team!
 published: '2014-07-25'
 column_slug: magiconline

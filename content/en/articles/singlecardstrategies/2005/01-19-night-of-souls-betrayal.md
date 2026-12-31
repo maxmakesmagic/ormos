@@ -2,7 +2,6 @@
 id: kzqasvhy
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/01-19-night-of-souls-betrayal
 title: Night of Souls’ Betrayal
 published: '2005-01-19'
 column_slug: singlecardstrategies

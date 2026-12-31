@@ -2,7 +2,6 @@
 id: 5r819d7g
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-11-intro-packs
 title: Intro Packs
 published: '2013-09-11'
 column_slug: feature

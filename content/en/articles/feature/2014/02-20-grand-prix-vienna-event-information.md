@@ -2,7 +2,6 @@
 id: jbfdxbra
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-20-grand-prix-vienna-event-information
 title: Grand Prix Vienna Event Information
 published: '2014-02-20'
 column_slug: feature

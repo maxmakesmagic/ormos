@@ -2,7 +2,6 @@
 id: bhqgtp8f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-04-round-13-pairings
 title: Round 13 Pairings
 published: '2010-09-04'
 column_slug: event-coverage

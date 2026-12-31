@@ -2,7 +2,6 @@
 id: 3s6jp9w2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-11-john-larkin-vs-dirk-baberowski
 title: 'Round 11: John Larkin vs. Dirk Baberowski'
 published: '2003-01-18'
 column_slug: event-coverage

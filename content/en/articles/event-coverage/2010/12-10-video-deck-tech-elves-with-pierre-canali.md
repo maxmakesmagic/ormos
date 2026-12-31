@@ -2,7 +2,6 @@
 id: 31g462a2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-10-video-deck-tech-elves-with-pierre-canali
 title: 'Video Deck Tech: Elves! with Pierre Canali'
 published: '2010-12-10'
 column_slug: event-coverage

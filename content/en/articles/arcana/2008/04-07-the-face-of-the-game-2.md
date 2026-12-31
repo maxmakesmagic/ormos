@@ -2,7 +2,6 @@
 id: ym2cjcgk
 kind: article
 lang: en
-path: /en/articles/arcana/2008/04-07-the-face-of-the-game-2
 title: The Face of the Game
 published: '2008-04-07'
 column_slug: arcana

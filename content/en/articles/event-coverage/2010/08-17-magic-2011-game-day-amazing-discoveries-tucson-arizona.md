@@ -2,7 +2,6 @@
 id: j5ygnws8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-17-magic-2011-game-day-amazing-discoveries-tucson-arizona
 title: 'Magic 2011 Game Day: Amazing Discoveries, Tucson, Arizona'
 published: '2010-08-17'
 column_slug: event-coverage

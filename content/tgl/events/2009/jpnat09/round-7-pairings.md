@@ -2,7 +2,6 @@
 id: gxkwdpzg
 kind: event
 lang: tgl
-path: /tgl/events/2009/jpnat09/round-7-pairings
 title: Round 7 Pairings
 published: '2009-07-18'
 column_slug: null

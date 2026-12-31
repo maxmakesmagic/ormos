@@ -2,7 +2,6 @@
 id: fnfmrsh6
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/07-13-heaping-helping-of-gamers
 title: Heaping Helping of Gamers
 published: '2012-07-13'
 column_slug: theweekthatwas

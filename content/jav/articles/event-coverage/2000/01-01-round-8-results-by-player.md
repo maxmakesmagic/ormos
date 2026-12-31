@@ -2,7 +2,6 @@
 id: 34e52wmr
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2000/01-01-round-8-results-by-player
 title: Round 8 Results (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

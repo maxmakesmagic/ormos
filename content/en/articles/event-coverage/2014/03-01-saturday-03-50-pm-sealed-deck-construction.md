@@ -2,7 +2,6 @@
 id: cjqgwa8w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-01-saturday-03-50-pm-sealed-deck-construction
 title: Saturday, 03:50 pm - Sealed Deck Construction
 published: '2014-03-01'
 column_slug: event-coverage

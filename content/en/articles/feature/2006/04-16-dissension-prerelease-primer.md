@@ -2,7 +2,6 @@
 id: t5z5hjje
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-16-dissension-prerelease-primer
 title: Dissension Prerelease Primer
 published: '2006-04-16'
 column_slug: feature

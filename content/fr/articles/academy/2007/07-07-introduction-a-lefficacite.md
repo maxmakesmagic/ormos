@@ -2,7 +2,6 @@
 id: wh9d16qw
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/07-07-introduction-a-lefficacite
 title: Introduction à l'efficacité
 published: '2007-07-07'
 column_slug: academy

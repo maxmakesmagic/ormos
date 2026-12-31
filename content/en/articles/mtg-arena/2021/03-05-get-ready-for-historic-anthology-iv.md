@@ -2,7 +2,6 @@
 id: ghwcynt4
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/03-05-get-ready-for-historic-anthology-iv
 title: Get Ready for Historic Anthology IV
 published: '2021-03-05'
 column_slug: mtg-arena

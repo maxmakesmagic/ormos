@@ -2,7 +2,6 @@
 id: hjq73k7k
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-5-results-green
 title: Round 5 Results (Green)
 published: null
 column_slug: null

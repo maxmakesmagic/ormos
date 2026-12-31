@@ -2,7 +2,6 @@
 id: dh4ex3z8
 kind: event
 lang: fr
-path: /fr/events/2003/natfra03/quarterfinals-stephane-damizet-vs-yann-hamon
 title: 'Quarterfinals: Stéphane Damizet vs. Yann Hamon'
 published: null
 column_slug: null

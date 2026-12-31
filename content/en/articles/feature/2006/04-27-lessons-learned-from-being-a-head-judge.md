@@ -2,7 +2,6 @@
 id: ss3df87r
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-27-lessons-learned-from-being-a-head-judge
 title: Lessons Learned From Being A Head Judge
 published: '2006-04-27'
 column_slug: feature

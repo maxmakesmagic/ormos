@@ -2,7 +2,6 @@
 id: 5nd5es9a
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-round-9-steppe-up-2-the-lynx
 title: 'Pro Tour–Austin Round 9: Steppe Up 2: The Lynx'
 published: '2009-10-17'
 column_slug: null

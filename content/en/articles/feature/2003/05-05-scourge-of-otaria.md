@@ -2,7 +2,6 @@
 id: 2rt5cy3s
 kind: article
 lang: en
-path: /en/articles/feature/2003/05-05-scourge-of-otaria
 title: Scourge of Otaria
 published: '2003-05-05'
 column_slug: feature

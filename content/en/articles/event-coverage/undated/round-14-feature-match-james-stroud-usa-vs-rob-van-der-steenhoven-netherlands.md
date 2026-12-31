@@ -2,7 +2,6 @@
 id: ahsg32yc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-14-feature-match-james-stroud-usa-vs-rob-van-der-steenhoven-netherlands
 title: 'Round 14 Feature Match: James Stroud (USA) vs. Rob van der Steenhoven (Netherlands)'
 published: null
 column_slug: event-coverage

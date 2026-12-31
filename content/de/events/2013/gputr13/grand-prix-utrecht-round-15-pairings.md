@@ -2,7 +2,6 @@
 id: hrbnpx6q
 kind: event
 lang: de
-path: /de/events/2013/gputr13/grand-prix-utrecht-round-15-pairings
 title: Grand Prix Utrecht Round 15 Pairings
 published: '2013-03-17'
 column_slug: null

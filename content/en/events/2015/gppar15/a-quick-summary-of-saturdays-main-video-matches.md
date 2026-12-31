@@ -2,7 +2,6 @@
 id: m4rt0h8b
 kind: event
 lang: en
-path: /en/events/2015/gppar15/a-quick-summary-of-saturdays-main-video-matches
 title: A Quick Summary of Saturday's Main Video Matches
 published: '2015-05-09'
 column_slug: null

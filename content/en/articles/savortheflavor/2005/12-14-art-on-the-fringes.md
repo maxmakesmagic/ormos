@@ -2,7 +2,6 @@
 id: emf1k1h1
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2005/12-14-art-on-the-fringes
 title: Art on the Fringes
 published: '2005-12-14'
 column_slug: savortheflavor

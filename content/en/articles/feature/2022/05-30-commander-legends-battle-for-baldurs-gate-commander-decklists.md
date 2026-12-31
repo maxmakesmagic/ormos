@@ -2,7 +2,6 @@
 id: bp9wx38t
 kind: article
 lang: en
-path: /en/articles/feature/2022/05-30-commander-legends-battle-for-baldurs-gate-commander-decklists
 title: 'Commander Legends: Battle for Baldur''s Gate Commander Decklists'
 published: '2022-05-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1jy92cvy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/08-29-you-make-the-card-4-name-top-4-revote
 title: You Make the Card 4 – Name Top 4 REVOTE
 published: '2013-08-29'
 column_slug: makingmagic

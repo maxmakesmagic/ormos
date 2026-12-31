@@ -2,7 +2,6 @@
 id: 9ere876c
 kind: event
 lang: sna
-path: /sna/events/2009/gpnii09/grand-prix-niigata-2009-round-13-pairings
 title: 'Grand Prix Niigata 2009: Round 13 Pairings'
 published: '2009-08-28'
 column_slug: null

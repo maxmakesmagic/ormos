@@ -2,7 +2,6 @@
 id: x9ztc8f3
 kind: event
 lang: es
-path: /es/events/2016/gpsao16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-07-03'
 column_slug: null

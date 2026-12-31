@@ -2,7 +2,6 @@
 id: tbaye8jt
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-11-magic-online-deck-series-legacy-2
 title: 'Magic Online Deck Series: Legacy'
 published: '2010-11-11'
 column_slug: arcana

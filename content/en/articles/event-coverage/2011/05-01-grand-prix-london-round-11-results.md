@@ -2,7 +2,6 @@
 id: cvcy1zvd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-01-grand-prix-london-round-11-results
 title: Grand Prix London Round 11 Results
 published: '2011-05-01'
 column_slug: event-coverage

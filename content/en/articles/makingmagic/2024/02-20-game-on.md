@@ -2,7 +2,6 @@
 id: 7p97y7f9
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/02-20-game-on
 title: Game On
 published: '2024-02-20'
 column_slug: makingmagic

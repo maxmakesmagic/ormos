@@ -2,7 +2,6 @@
 id: 26d09k1n
 kind: event
 lang: es
-path: /es/events/2010/branat10/round-8-pairings
 title: Round 8 Pairings
 published: '2010-09-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sfenva79
 kind: article
 lang: en
-path: /en/articles/feature/2003/02-10-new-zealand-national-championship-faq
 title: New Zealand National Championship FAQ
 published: '2003-02-10'
 column_slug: feature

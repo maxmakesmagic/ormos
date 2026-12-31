@@ -2,7 +2,6 @@
 id: 3vy68h5q
 kind: event
 lang: sna
-path: /sna/events/2005/jpnat05/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

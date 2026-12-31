@@ -2,7 +2,6 @@
 id: nx3h7n4f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-new-york-2000-01-fact-sheet
 title: Pro Tour - New York 2000-01 Fact Sheet
 published: '2000-01-01'
 column_slug: event-coverage

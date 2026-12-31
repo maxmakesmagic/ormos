@@ -2,7 +2,6 @@
 id: jfsx5v1k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinal-feature-match-ryan-fuller-vs-eisaku-itadani
 title: 'Quarterfinal Feature Match: Ryan Fuller vs. Eisaku Itadani'
 published: '2015-12-16'
 column_slug: event-coverage

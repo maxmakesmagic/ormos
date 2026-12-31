@@ -2,7 +2,6 @@
 id: tc6kar7t
 kind: event
 lang: en
-path: /en/events/2022/sealed-mh2-block-mocs-2022-01-09/sealed-mh2-block-mocs
 title: Sealed MH2 Block MOCS
 published: '2022-01-09'
 column_slug: null

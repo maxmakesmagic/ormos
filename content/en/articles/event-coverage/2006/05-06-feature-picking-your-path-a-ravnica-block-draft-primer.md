@@ -2,7 +2,6 @@
 id: var1gxny
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-06-feature-picking-your-path-a-ravnica-block-draft-primer
 title: 'Feature: Picking Your Path: A Ravnica Block Draft Primer'
 published: '2006-05-06'
 column_slug: event-coverage

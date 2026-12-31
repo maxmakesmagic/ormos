@@ -2,7 +2,6 @@
 id: qeh0z20q
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/10-12-spotlight-cube-series-artisan-cube-2021
 title: Spotlight Cube Series – Artisan Cube 2021
 published: '2021-10-12'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: g19vbhz2
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-07-quarterfinals-will-levin-vs-art-macurda
 title: 'QUARTERFINALS: WILL LEVIN VS. ART MACURDA'
 published: '2014-04-07'
 column_slug: feature

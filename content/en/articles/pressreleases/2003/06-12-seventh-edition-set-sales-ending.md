@@ -2,7 +2,6 @@
 id: pa3w51zm
 kind: article
 lang: en
-path: /en/articles/pressreleases/2003/06-12-seventh-edition-set-sales-ending
 title: Seventh Edition Set Sales Ending
 published: '2003-06-12'
 column_slug: pressreleases

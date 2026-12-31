@@ -2,7 +2,6 @@
 id: 32sa4sq1
 kind: article
 lang: en
-path: /en/articles/feature/2005/04-18-fun-with-auction-of-the-people-decks
 title: Fun with Auction of the People Decks
 published: '2005-04-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: cyks3yp9
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-16-frank-lepore-processor-eldrazi-vs-bart-lewandowski-abzan-company
 title: 'Round 16: Frank Lepore (Processor Eldrazi) vs. Bart Lewandowski (Abzan Company)'
 published: '2016-02-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dj9cyaej
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-08-the-sorcerers-apprentice
 title: The Sorcerer's Apprentice
 published: '2010-06-08'
 column_slug: feature

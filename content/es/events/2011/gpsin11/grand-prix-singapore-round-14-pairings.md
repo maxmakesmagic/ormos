@@ -2,7 +2,6 @@
 id: zeeyadc7
 kind: event
 lang: es
-path: /es/events/2011/gpsin11/grand-prix-singapore-round-14-pairings
 title: Grand Prix Singapore Round 14 Pairings
 published: '2011-06-05'
 column_slug: null

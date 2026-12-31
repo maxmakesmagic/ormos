@@ -2,7 +2,6 @@
 id: xw9bqjwn
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/2002-pro-tour-boston-team-player-list
 title: 2002 Pro Tour Boston Team/Player List
 published: null
 column_slug: null

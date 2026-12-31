@@ -2,7 +2,6 @@
 id: y3c77se4
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-08-grand-prix-providence-round-5-standings
 title: Grand Prix Providence Round 5 Standings
 published: '2013-06-08'
 column_slug: event-coverage

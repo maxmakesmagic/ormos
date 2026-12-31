@@ -2,7 +2,6 @@
 id: rxfwknxz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tourkyoto-blog-day-2
 title: 'Pro Tour–Kyoto Blog: Day 2'
 published: null
 column_slug: event-coverage

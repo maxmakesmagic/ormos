@@ -2,7 +2,6 @@
 id: qrm2621h
 kind: event
 lang: jav
-path: /jav/events/2012/gptai12/grand-prix-taipei-round-7-results
 title: Grand Prix Taipei Round 7 Results
 published: '2012-11-24'
 column_slug: null

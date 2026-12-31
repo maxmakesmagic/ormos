@@ -2,7 +2,6 @@
 id: 7tm83n78
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/12-10-server-downtime-december-10-2002
 title: Server Downtime - December 10, 2002
 published: '2002-12-10'
 column_slug: magiconline

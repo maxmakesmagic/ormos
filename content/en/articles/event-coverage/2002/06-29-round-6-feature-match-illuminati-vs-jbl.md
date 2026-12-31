@@ -2,7 +2,6 @@
 id: r814fdb8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-6-feature-match-illuminati-vs-jbl
 title: 'Round 6 Feature Match: Illuminati vs. JBL'
 published: '2002-06-29'
 column_slug: event-coverage

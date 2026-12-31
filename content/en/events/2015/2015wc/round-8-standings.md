@@ -2,7 +2,6 @@
 id: 0z9wpv4s
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-08-28'
 column_slug: null

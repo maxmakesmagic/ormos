@@ -2,7 +2,6 @@
 id: q1k0pmf1
 kind: event
 lang: it
-path: /it/events/2014/ptm15/round-7-results
 title: ROUND 7 RESULTS
 published: '2014-08-01'
 column_slug: null

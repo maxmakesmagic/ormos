@@ -2,7 +2,6 @@
 id: 5spc56vs
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/12-16-standard-premier-645507413
 title: 'Standard Premier #645507413'
 published: '2013-12-16'
 column_slug: magic-online-results

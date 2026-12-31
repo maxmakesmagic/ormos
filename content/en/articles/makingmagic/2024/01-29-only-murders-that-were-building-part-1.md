@@ -2,7 +2,6 @@
 id: xgpk07my
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/01-29-only-murders-that-were-building-part-1
 title: Only Murders That We're Building, Part 1
 published: '2024-01-29'
 column_slug: makingmagic

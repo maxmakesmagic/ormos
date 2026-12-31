@@ -2,7 +2,6 @@
 id: nk87jvvx
 kind: event
 lang: en
-path: /en/events/2020/gplil18/day-1-highlights-of-gp-lille-2018
 title: Day 1 Highlights of GP Lille 2018
 published: '2018-10-27'
 column_slug: null

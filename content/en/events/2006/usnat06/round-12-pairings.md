@@ -2,7 +2,6 @@
 id: 987en4g0
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

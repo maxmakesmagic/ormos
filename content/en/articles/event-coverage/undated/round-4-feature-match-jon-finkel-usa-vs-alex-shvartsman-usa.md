@@ -2,7 +2,6 @@
 id: tgez9d9s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-feature-match-jon-finkel-usa-vs-alex-shvartsman-usa
 title: 'Round 4 Feature Match: Jon Finkel (USA) vs. Alex Shvartsman (USA)'
 published: null
 column_slug: event-coverage

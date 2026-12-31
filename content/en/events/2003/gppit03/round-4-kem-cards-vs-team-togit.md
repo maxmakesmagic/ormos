@@ -2,7 +2,6 @@
 id: 296rqeqc
 kind: event
 lang: en
-path: /en/events/2003/gppit03/round-4-kem-cards-vs-team-togit
 title: 'Round 4: Kem Cards vs. Team TOGIT'
 published: null
 column_slug: null

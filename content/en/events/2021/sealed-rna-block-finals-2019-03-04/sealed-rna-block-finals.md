@@ -2,7 +2,6 @@
 id: r2hrr5ms
 kind: event
 lang: en
-path: /en/events/2021/sealed-rna-block-finals-2019-03-04/sealed-rna-block-finals
 title: Sealed RNA Block Finals
 published: '2019-03-04'
 column_slug: null

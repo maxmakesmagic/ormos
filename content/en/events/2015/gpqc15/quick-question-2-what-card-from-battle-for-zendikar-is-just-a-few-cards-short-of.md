@@ -2,7 +2,6 @@
 id: 6124d95m
 kind: event
 lang: en
-path: /en/events/2015/gpqc15/quick-question-2-what-card-from-battle-for-zendikar-is-just-a-few-cards-short-of
 title: 'Quick Question 2: What card from Battle for Zendikar is just a few cards short
   of finding a home in Standard?'
 published: '2015-10-25'

@@ -2,7 +2,6 @@
 id: 1p416wtc
 kind: event
 lang: en
-path: /en/events/2008/aunat08/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

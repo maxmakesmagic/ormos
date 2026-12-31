@@ -2,7 +2,6 @@
 id: wzkhkgtz
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/round-15-crawling-past-the-finish-line
 title: 'Round 15: Crawling Past the Finish Line'
 published: '2013-05-18'
 column_slug: null

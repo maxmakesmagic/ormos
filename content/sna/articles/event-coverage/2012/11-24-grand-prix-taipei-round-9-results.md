@@ -2,7 +2,6 @@
 id: 5tmyt6jh
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2012/11-24-grand-prix-taipei-round-9-results
 title: Grand Prix Taipei Round 9 Results
 published: '2012-11-24'
 column_slug: event-coverage

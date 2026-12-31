@@ -2,7 +2,6 @@
 id: xv8mdc5k
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/round-16-pairings
 title: Round 16 Pairings
 published: '2010-11-22'
 column_slug: null

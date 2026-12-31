@@ -2,7 +2,6 @@
 id: cng9cpga
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/stage-one-round-3-pairings
 title: STAGE ONE ROUND 3 PAIRINGS
 published: '2015-12-13'
 column_slug: null

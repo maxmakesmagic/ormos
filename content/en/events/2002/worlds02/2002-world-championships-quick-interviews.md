@@ -2,7 +2,6 @@
 id: fyr8r59s
 kind: event
 lang: en
-path: /en/events/2002/worlds02/2002-world-championships-quick-interviews
 title: 2002 World Championships Quick Interviews
 published: null
 column_slug: null

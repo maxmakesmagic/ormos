@@ -2,7 +2,6 @@
 id: 3we69sqg
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-22-cowardice-of-the-hero
 title: Cowardice of the Hero
 published: '2014-01-22'
 column_slug: feature

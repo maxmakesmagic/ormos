@@ -2,7 +2,6 @@
 id: mhbj5ays
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/grand-prix-kobe-round-12-results
 title: 'Grand-Prix Kobe: Round 12 Results'
 published: null
 column_slug: event-coverage

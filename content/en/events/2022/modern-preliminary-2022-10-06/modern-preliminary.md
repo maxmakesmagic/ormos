@@ -2,7 +2,6 @@
 id: cw9cwnws
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2022-10-06/modern-preliminary
 title: Modern Preliminary
 published: '2022-10-06'
 column_slug: null

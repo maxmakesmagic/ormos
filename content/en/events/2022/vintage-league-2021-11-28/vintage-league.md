@@ -2,7 +2,6 @@
 id: j9y49aew
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2021-11-28/vintage-league
 title: Vintage League
 published: '2021-11-28'
 column_slug: null

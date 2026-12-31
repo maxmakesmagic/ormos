@@ -2,7 +2,6 @@
 id: rrxbvrme
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-09-13/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-09-13'
 column_slug: null

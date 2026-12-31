@@ -2,7 +2,6 @@
 id: 29gab3vf
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/08-27-magic-online-championship-series-2009-season-5
 title: Magic Online Championship Series - 2009 Season 5
 published: '2009-08-27'
 column_slug: magic-online-results

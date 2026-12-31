@@ -2,7 +2,6 @@
 id: s9h68xc3
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-s9h68xc3
 title: Grand Prix Trial Winning Decklists
 published: 2016-06-04
 event_code: null

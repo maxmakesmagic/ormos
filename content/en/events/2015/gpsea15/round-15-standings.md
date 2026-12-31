@@ -2,7 +2,6 @@
 id: q05y75pb
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-11-08'
 column_slug: null

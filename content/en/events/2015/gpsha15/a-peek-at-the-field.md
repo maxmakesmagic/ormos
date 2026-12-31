@@ -2,7 +2,6 @@
 id: jyc08sg4
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/a-peek-at-the-field
 title: A Peek at the Field
 published: '2015-05-16'
 column_slug: null

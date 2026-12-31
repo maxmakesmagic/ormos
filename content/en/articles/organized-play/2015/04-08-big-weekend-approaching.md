@@ -2,7 +2,6 @@
 id: 8ja95qwc
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/04-08-big-weekend-approaching
 title: Big Weekend Approaching
 published: '2015-04-08'
 column_slug: organized-play

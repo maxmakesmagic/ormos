@@ -2,7 +2,6 @@
 id: jnng8p6p
 kind: article
 lang: en
-path: /en/articles/uncategorised/2002/01-04-unbreaking-transcendence
 title: Unbreaking Transcendence
 published: '2002-01-04'
 column_slug: uncategorised

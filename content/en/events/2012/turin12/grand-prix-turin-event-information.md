@@ -2,7 +2,6 @@
 id: taqg6k91
 kind: event
 lang: en
-path: /en/events/2012/turin12/grand-prix-turin-event-information
 title: Grand Prix Turin Event Information
 published: null
 column_slug: null

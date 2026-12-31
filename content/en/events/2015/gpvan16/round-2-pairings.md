@@ -2,7 +2,6 @@
 id: 88jgdrc3
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-01-30'
 column_slug: null

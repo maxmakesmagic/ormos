@@ -2,7 +2,6 @@
 id: yrwm12ww
 kind: article
 lang: en
-path: /en/articles/feature/2022/02-07-kamigawa-neon-dynasty-commander-decklists-2
 title: 'Kamigawa: Neon Dynasty Commander Decklists'
 published: '2022-02-07'
 column_slug: feature

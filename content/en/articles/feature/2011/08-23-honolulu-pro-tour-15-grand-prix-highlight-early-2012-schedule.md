@@ -2,7 +2,6 @@
 id: h3v3excr
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-23-honolulu-pro-tour-15-grand-prix-highlight-early-2012-schedule
 title: Honolulu Pro Tour, 15 Grand Prix Highlight Early 2012 Schedule
 published: '2011-08-23'
 column_slug: feature

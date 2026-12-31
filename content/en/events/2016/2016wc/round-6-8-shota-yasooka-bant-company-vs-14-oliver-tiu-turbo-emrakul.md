@@ -2,7 +2,6 @@
 id: zcfgaq40
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-6-8-shota-yasooka-bant-company-vs-14-oliver-tiu-turbo-emrakul
 title: 'Round 6: (8) Shota Yasooka (Bant Company) vs. (14) Oliver Tiu (Turbo Emrakul)'
 published: '2016-09-01'
 column_slug: null

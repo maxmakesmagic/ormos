@@ -2,7 +2,6 @@
 id: 6xab3wc6
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-09-the-return-of-thrulls
 title: The Return of Thrulls
 published: '2006-02-09'
 column_slug: arcana

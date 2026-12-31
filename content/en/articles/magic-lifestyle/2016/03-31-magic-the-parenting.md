@@ -2,7 +2,6 @@
 id: gwmey31s
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/03-31-magic-the-parenting
 title: 'Magic: The Parenting'
 published: '2016-03-31'
 column_slug: magic-lifestyle

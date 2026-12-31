@@ -2,7 +2,6 @@
 id: k62pr2bp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-09-round-2-no-friendlies
 title: 'Round 2: No Friendlies'
 published: '2007-02-09'
 column_slug: event-coverage

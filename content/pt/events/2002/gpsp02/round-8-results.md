@@ -2,7 +2,6 @@
 id: nyxqr2xt
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

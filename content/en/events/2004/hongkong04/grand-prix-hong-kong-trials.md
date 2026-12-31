@@ -2,7 +2,6 @@
 id: 71hbykse
 kind: event
 lang: en
-path: /en/events/2004/hongkong04/grand-prix-hong-kong-trials
 title: Grand Prix - Hong Kong Trials
 published: null
 column_slug: null

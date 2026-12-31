@@ -2,7 +2,6 @@
 id: nyhcrb17
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-5-black-pairings
 title: Grand Prix Paris Round 5 Black Pairings
 published: '2011-02-12'
 column_slug: null

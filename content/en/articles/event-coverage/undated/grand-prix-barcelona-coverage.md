@@ -2,7 +2,6 @@
 id: msc631kz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-barcelona-coverage
 title: Grand Prix Barcelona Coverage
 published: null
 column_slug: event-coverage

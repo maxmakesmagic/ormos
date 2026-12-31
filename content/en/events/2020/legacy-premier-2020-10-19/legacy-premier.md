@@ -2,7 +2,6 @@
 id: 8ph280tt
 kind: event
 lang: en
-path: /en/events/2020/legacy-premier-2020-10-19/legacy-premier
 title: Legacy Premier
 published: '2020-10-19'
 column_slug: null

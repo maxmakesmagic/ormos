@@ -2,7 +2,6 @@
 id: gvwmra87
 kind: article
 lang: en
-path: /en/articles/sealed-deck-builder/2013/07-18-sealed-deck-builder-7-11-2013
 title: 'Sealed Deck Builder: 7/11/2013'
 published: '2013-07-18'
 column_slug: sealed-deck-builder

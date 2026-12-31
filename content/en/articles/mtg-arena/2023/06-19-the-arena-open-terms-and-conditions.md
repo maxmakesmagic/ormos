@@ -2,7 +2,6 @@
 id: zzzhzk4c
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/06-19-the-arena-open-terms-and-conditions
 title: The Arena Open – Terms and Conditions
 published: '2023-06-19'
 column_slug: mtg-arena

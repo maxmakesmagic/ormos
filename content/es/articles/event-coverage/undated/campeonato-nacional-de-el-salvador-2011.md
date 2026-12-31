@@ -2,7 +2,6 @@
 id: h8kderb4
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/campeonato-nacional-de-el-salvador-2011
 title: Campeonato Nacional de El Salvador 2011
 published: null
 column_slug: event-coverage

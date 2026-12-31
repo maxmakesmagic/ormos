@@ -2,7 +2,6 @@
 id: 7nw0e2k2
 kind: event
 lang: es
-path: /es/events/2002/gprei02/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

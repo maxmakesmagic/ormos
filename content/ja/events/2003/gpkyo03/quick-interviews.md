@@ -2,7 +2,6 @@
 id: bsday771
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/quick-interviews
 title: クイックインタビュー
 published: null
 column_slug: null

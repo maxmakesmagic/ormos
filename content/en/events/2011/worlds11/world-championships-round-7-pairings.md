@@ -2,7 +2,6 @@
 id: cyn52bj6
 kind: event
 lang: en
-path: /en/events/2011/worlds11/world-championships-round-7-pairings
 title: World Championships Round 7 Pairings
 published: '2011-11-17'
 column_slug: null

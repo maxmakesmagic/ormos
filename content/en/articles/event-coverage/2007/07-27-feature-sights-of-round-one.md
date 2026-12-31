@@ -2,7 +2,6 @@
 id: cqk7g3yx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-feature-sights-of-round-one
 title: 'Feature: Sights of Round One'
 published: '2007-07-27'
 column_slug: event-coverage

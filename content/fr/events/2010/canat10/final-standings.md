@@ -2,7 +2,6 @@
 id: fwwthnx8
 kind: event
 lang: fr
-path: /fr/events/2010/canat10/final-standings
 title: Final Standings
 published: '2010-07-25'
 column_slug: null

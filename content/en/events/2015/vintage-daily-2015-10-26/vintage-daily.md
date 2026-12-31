@@ -2,7 +2,6 @@
 id: 70ha8f4b
 kind: event
 lang: en
-path: /en/events/2015/vintage-daily-2015-10-26/vintage-daily
 title: Vintage Daily
 published: '2015-10-26'
 column_slug: null

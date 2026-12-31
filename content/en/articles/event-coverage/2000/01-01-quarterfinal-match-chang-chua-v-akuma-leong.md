@@ -2,7 +2,6 @@
 id: p2phga7w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-match-chang-chua-v-akuma-leong
 title: 'Quarterfinal Match: Chang Chua v. Akuma Leong'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: k7551qdv
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-06-1-matt-place-vs-craig-krempels
 title: 'ラウンド 1: Matt Place vs. Craig Krempels'
 published: '2003-08-06'
 column_slug: event-coverage

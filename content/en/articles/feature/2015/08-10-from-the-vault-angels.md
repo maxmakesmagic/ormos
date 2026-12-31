@@ -2,7 +2,6 @@
 id: 841ytgat
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-10-from-the-vault-angels
 title: 'From the Vault: Angels'
 published: '2015-08-10'
 column_slug: feature

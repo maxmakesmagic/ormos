@@ -2,7 +2,6 @@
 id: dqaw7w1d
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/08-22-state-of-design-2011
 title: State of Design 2011
 published: '2011-08-22'
 column_slug: makingmagic

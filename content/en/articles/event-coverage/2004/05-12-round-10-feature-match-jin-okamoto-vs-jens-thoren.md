@@ -2,7 +2,6 @@
 id: cerr673y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-12-round-10-feature-match-jin-okamoto-vs-jens-thoren
 title: 'Round 10 Feature Match: Jin Okamoto vs. Jens Thoren'
 published: '2004-05-12'
 column_slug: event-coverage

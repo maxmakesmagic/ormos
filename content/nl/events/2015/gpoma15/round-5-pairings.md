@@ -2,7 +2,6 @@
 id: r3s82729
 kind: event
 lang: nl
-path: /nl/events/2015/gpoma15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-01-10'
 column_slug: null

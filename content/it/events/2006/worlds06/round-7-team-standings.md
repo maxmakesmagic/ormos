@@ -2,7 +2,6 @@
 id: r3v0z6s0
 kind: event
 lang: it
-path: /it/events/2006/worlds06/round-7-team-standings
 title: Round 7 Team Standings
 published: null
 column_slug: null

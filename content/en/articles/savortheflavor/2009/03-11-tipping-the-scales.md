@@ -2,7 +2,6 @@
 id: 6we929v6
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/03-11-tipping-the-scales
 title: Tipping the Scales
 published: '2009-03-11'
 column_slug: savortheflavor

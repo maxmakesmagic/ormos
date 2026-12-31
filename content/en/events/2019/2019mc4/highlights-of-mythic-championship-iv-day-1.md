@@ -2,7 +2,6 @@
 id: 66q3q6j8
 kind: event
 lang: en
-path: /en/events/2019/2019mc4/highlights-of-mythic-championship-iv-day-1
 title: Highlights of Mythic Championship IV Day 1
 published: '2019-07-26'
 column_slug: null

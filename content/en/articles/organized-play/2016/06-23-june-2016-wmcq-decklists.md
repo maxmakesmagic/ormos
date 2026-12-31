@@ -2,7 +2,6 @@
 id: 884k0tr2
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/06-23-june-2016-wmcq-decklists
 title: June 2016 WMCQ Decklists
 published: '2016-06-23'
 column_slug: organized-play

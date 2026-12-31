@@ -2,7 +2,6 @@
 id: gz89841s
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/05-19-round-8-results
 title: Round 8 Results
 published: '2007-05-19'
 column_slug: event-coverage

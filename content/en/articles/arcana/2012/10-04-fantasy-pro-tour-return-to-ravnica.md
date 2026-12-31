@@ -2,7 +2,6 @@
 id: m0jjjtqt
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-04-fantasy-pro-tour-return-to-ravnica
 title: Fantasy Pro Tour Return to Ravnica
 published: '2012-10-04'
 column_slug: arcana

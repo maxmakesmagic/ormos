@@ -2,7 +2,6 @@
 id: h6552v3z
 kind: event
 lang: en
-path: /en/events/2016/gppro16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-10-23'
 column_slug: null

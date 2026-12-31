@@ -2,7 +2,6 @@
 id: n1czxah9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-01-grand-prix-melbourne-coverage-round-3-results
 title: Grand Prix Melbourne Coverage Round 3 Results
 published: '2014-03-01'
 column_slug: event-coverage

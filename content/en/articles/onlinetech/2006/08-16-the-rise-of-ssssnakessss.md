@@ -2,7 +2,6 @@
 id: nardtmaq
 kind: article
 lang: en
-path: /en/articles/onlinetech/2006/08-16-the-rise-of-ssssnakessss
 title: The Rise Of Ssssnakessss
 published: '2006-08-16'
 column_slug: onlinetech

@@ -2,7 +2,6 @@
 id: hfkz3nww
 kind: event
 lang: en
-path: /en/events/2007/gpday07/manfield-triumphs-in-daytona-beach
 title: Manfield Triumphs in Daytona Beach
 published: null
 column_slug: null

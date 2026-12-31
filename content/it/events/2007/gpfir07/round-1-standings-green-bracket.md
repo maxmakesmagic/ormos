@@ -2,7 +2,6 @@
 id: f3a2w3q7
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-1-standings-green-bracket
 title: Round 1 Standings (Green Bracket)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zvfkv85y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-scott-johns-vs-brian-hegstad
 title: 'Quarterfinals: Scott Johns vs. Brian Hegstad'
 published: '2000-01-01'
 column_slug: event-coverage

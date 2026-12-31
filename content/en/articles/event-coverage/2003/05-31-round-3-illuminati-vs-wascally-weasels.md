@@ -2,7 +2,6 @@
 id: senhvfwx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-31-round-3-illuminati-vs-wascally-weasels
 title: 'Round 3: Illuminati vs. Wascally Weasels'
 published: '2003-05-31'
 column_slug: event-coverage

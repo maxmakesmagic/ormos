@@ -2,7 +2,6 @@
 id: ra4t7g88
 kind: event
 lang: de
-path: /de/events/2014/gppor14/round-6-results
 title: ROUND 6 RESULTS
 published: '2014-08-09'
 column_slug: null

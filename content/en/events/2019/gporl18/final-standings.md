@@ -2,7 +2,6 @@
 id: 37hyga0w
 kind: event
 lang: en
-path: /en/events/2019/gporl18/final-standings
 title: Final Standings
 published: '2018-08-13'
 column_slug: null

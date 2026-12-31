@@ -2,7 +2,6 @@
 id: ymb7qb9y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-round-13-two-times-tings
 title: 'Round 13: Two Times ''Tings'
 published: '2005-10-29'
 column_slug: event-coverage

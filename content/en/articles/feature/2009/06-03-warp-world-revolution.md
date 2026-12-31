@@ -2,7 +2,6 @@
 id: cy69fxja
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-03-warp-world-revolution
 title: Warp World Revolution
 published: '2009-06-03'
 column_slug: feature

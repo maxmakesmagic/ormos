@@ -2,7 +2,6 @@
 id: 2q7n9fkv
 kind: article
 lang: en
-path: /en/articles/arcana/2013/03-04-borborygmos-then-and-now
 title: Borborygmos Then and Now
 published: '2013-03-04'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: t1nmkvdb
 kind: event
 lang: en
-path: /en/events/2016/gpcos16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-06-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g44hx8q6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/11-22-fireball-steel
 title: Fireball Steel
 published: '2011-11-22'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 74gabh1r
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/04-23-magic-online-safety-tips
 title: Magic Online Safety Tips
 published: '2003-04-23'
 column_slug: magiconline

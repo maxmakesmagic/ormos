@@ -2,7 +2,6 @@
 id: t4ry6hd8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-bob-maher-vs-matt-vienneau
 title: 'Semifinals: Bob Maher vs. Matt Vienneau'
 published: '2000-01-01'
 column_slug: event-coverage

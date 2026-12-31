@@ -2,7 +2,6 @@
 id: yddwbfdz
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/12-20-pithy-title
 title: Pithy Title
 published: '2007-12-20'
 column_slug: houseofcards

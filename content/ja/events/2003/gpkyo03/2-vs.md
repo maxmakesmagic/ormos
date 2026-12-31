@@ -2,7 +2,6 @@
 id: 2p4c3c1d
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/2-vs
 title: 'ラウンド 2: 陸野 慶人 vs. 日高 歩'
 published: null
 column_slug: null

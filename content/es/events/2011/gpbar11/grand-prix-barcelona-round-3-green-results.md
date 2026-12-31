@@ -2,7 +2,6 @@
 id: vqdbm9qf
 kind: event
 lang: es
-path: /es/events/2011/gpbar11/grand-prix-barcelona-round-3-green-results
 title: Grand Prix Barcelona Round 3 Green Results
 published: '2011-03-26'
 column_slug: null

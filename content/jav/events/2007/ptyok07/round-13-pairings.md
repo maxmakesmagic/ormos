@@ -2,7 +2,6 @@
 id: 2gbnm0fn
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

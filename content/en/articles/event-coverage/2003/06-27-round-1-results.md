@@ -2,7 +2,6 @@
 id: xjm31ya3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-round-1-results
 title: Round 1 Results
 published: '2003-06-27'
 column_slug: event-coverage

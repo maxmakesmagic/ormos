@@ -2,7 +2,6 @@
 id: 8ysg40er
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-25-nationals-showcase-united-states-france-italy
 title: 'Nationals Showcase: United States, France, Italy'
 published: '2009-07-25'
 column_slug: feature

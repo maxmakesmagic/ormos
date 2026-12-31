@@ -2,7 +2,6 @@
 id: 8qpdnbp4
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2021-06-20/vintage-league
 title: Vintage League
 published: '2021-06-20'
 column_slug: null

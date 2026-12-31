@@ -2,7 +2,6 @@
 id: d3d0bgm7
 kind: event
 lang: ja
-path: /ja/events/2004/ptsd04ja/michael-turian-vs-nicolai-herzog
 title: 準決勝：Michael Turian vs. Nicolai Herzog
 published: null
 column_slug: null

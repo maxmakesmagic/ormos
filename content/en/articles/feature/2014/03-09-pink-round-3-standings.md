@@ -2,7 +2,6 @@
 id: h27mxas1
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-pink-round-3-standings
 title: PINK ROUND 3 STANDINGS
 published: '2014-03-09'
 column_slug: feature

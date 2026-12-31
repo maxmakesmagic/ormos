@@ -2,7 +2,6 @@
 id: sxefm9c8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-12-the-last-chance-qualifier
 title: The Last Chance Qualifier
 published: '2003-09-12'
 column_slug: event-coverage

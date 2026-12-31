@@ -2,7 +2,6 @@
 id: 02f1cyn3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/05-09-the-issue-is-legenwait-for-itdary
 title: The Issue Is Legen—Wait for It—Dary
 published: '2011-05-09'
 column_slug: makingmagic

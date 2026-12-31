@@ -2,7 +2,6 @@
 id: rfssfxx5
 kind: event
 lang: sna
-path: /sna/events/2007/jpnat07/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rka7hrgr
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/03-22-grand-prix-vienna-coverage-round-8-results
 title: Grand Prix Vienna Coverage Round 8 Results
 published: '2014-03-22'
 column_slug: event-coverage

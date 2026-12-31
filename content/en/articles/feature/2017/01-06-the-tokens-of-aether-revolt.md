@@ -2,7 +2,6 @@
 id: gazjvnn6
 kind: article
 lang: en
-path: /en/articles/feature/2017/01-06-the-tokens-of-aether-revolt
 title: The Tokens of Aether Revolt
 published: '2017-01-06'
 column_slug: feature

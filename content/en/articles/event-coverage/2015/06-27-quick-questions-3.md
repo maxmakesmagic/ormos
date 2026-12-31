@@ -2,7 +2,6 @@
 id: kf86mfkh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/06-27-quick-questions-3
 title: 'QUICK QUESTIONS #3'
 published: '2015-06-27'
 column_slug: event-coverage

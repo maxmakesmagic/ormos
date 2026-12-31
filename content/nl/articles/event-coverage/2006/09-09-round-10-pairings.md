@@ -2,7 +2,6 @@
 id: 73r64mrb
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/09-09-round-10-pairings
 title: Round 10 Pairings
 published: '2006-09-09'
 column_slug: event-coverage

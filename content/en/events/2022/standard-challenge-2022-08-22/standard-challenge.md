@@ -2,7 +2,6 @@
 id: 2mawzjd3
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2022-08-22/standard-challenge
 title: Standard Challenge
 published: '2022-08-22'
 column_slug: null

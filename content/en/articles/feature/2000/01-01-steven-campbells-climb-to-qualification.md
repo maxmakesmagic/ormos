@@ -2,7 +2,6 @@
 id: hqy49h41
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-steven-campbells-climb-to-qualification
 title: Steven Campbell's Climb to Qualification
 published: '2000-01-01'
 column_slug: feature

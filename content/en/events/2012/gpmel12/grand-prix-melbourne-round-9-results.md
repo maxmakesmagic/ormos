@@ -2,7 +2,6 @@
 id: mk2j2f03
 kind: event
 lang: en
-path: /en/events/2012/gpmel12/grand-prix-melbourne-round-9-results
 title: Grand Prix Melbourne Round 9 Results
 published: '2012-04-01'
 column_slug: null

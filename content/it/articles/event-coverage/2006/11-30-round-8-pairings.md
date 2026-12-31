@@ -2,7 +2,6 @@
 id: s60t7hve
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/11-30-round-8-pairings
 title: Round 8 Pairings
 published: '2006-11-30'
 column_slug: event-coverage

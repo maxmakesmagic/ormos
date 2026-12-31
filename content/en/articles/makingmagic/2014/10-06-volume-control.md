@@ -2,7 +2,6 @@
 id: 9cm6ww0j
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/10-06-volume-control
 title: Volume Control
 published: '2014-10-06'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 0ehywejy
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-02-the-game-in-the-gulf
 title: The Game in the Gulf
 published: '2009-03-02'
 column_slug: feature

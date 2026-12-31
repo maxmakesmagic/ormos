@@ -2,7 +2,6 @@
 id: m6skds95
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-16-pro-tourhonolulu-metagame-breakdown
 title: Pro Tour–Honolulu Metagame Breakdown
 published: '2009-06-16'
 column_slug: feature

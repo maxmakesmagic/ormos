@@ -2,7 +2,6 @@
 id: ab8aag92
 kind: article
 lang: en
-path: /en/articles/feature/2006/11-16-fast-track-demonstration-locations
 title: Fast Track Demonstration Locations
 published: '2006-11-16'
 column_slug: feature

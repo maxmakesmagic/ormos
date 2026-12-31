@@ -2,7 +2,6 @@
 id: 5ppemw9d
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/08-12-standard-diversity
 title: Standard Diversity
 published: '2016-08-12'
 column_slug: latestdevelopments

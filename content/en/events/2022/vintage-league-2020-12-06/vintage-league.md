@@ -2,7 +2,6 @@
 id: 3etcya4b
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2020-12-06/vintage-league
 title: Vintage League
 published: '2020-12-06'
 column_slug: null

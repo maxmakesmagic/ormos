@@ -2,7 +2,6 @@
 id: 8m7tefcd
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-30-announcing-conflux
 title: Announcing Conflux
 published: '2008-07-30'
 column_slug: feature

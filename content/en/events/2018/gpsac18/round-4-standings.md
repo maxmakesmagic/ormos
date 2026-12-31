@@ -2,7 +2,6 @@
 id: rqdnd24e
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-4-standings
 title: Round 4 Standings
 published: '2018-07-18'
 column_slug: null

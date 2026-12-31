@@ -2,7 +2,6 @@
 id: g8xnefy1
 kind: deck
 lang: en
-path: /en/decks/mol589924-g8xnefy1
 title: Magic Online Premier Event Top 8 Decklists (mol589924)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: 7fq9awc3
 kind: article
 lang: en
-path: /en/articles/arcana/2002/06-12-surfs-up
 title: Surf's Up!
 published: '2002-06-12'
 column_slug: arcana

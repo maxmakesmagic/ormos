@@ -2,7 +2,6 @@
 id: c5d20s6z
 kind: event
 lang: ja
-path: /ja/events/2004/gpyok04ja/vs-2
 title: '準々決勝: 大塚 高太郎 vs. 秋山 貴志'
 published: null
 column_slug: null

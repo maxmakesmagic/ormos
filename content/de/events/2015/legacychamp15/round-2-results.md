@@ -2,7 +2,6 @@
 id: nqhbqms4
 kind: event
 lang: de
-path: /de/events/2015/legacychamp15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-08-22'
 column_slug: null

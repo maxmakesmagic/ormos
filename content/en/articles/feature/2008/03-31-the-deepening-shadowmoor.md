@@ -2,7 +2,6 @@
 id: 99hcaf9x
 kind: article
 lang: en
-path: /en/articles/feature/2008/03-31-the-deepening-shadowmoor
 title: The Deepening Shadowmoor
 published: '2008-03-31'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9h26bsf4
 kind: event
 lang: de
-path: /de/events/2014/gpsyd14/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2014-08-23'
 column_slug: null

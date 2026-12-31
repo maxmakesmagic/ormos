@@ -2,7 +2,6 @@
 id: 9e7z79bf
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-quarterfinals-rickard-osterberg-versus-marcin-sados
 title: Quarterfinals - Rickard Österberg versus Marcin Sados
 published: '2000-01-01'
 column_slug: feature

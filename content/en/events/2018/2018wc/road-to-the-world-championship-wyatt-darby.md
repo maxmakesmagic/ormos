@@ -2,7 +2,6 @@
 id: ryk7rmww
 kind: event
 lang: en
-path: /en/events/2018/2018wc/road-to-the-world-championship-wyatt-darby
 title: 'Road to the World Championship: Wyatt Darby'
 published: '2018-09-21'
 column_slug: null

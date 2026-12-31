@@ -2,7 +2,6 @@
 id: dvb9jnwj
 kind: article
 lang: en
-path: /en/articles/arcana/2009/07-20-borderland-cudgel
 title: Borderland Cudgel
 published: '2009-07-20'
 column_slug: arcana

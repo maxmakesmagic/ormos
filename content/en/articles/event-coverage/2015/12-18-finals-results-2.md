@@ -2,7 +2,6 @@
 id: c0y0xza7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-finals-results-2
 title: Finals Results
 published: '2015-12-18'
 column_slug: event-coverage

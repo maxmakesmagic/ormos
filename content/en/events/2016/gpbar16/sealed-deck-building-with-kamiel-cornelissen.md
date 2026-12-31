@@ -2,7 +2,6 @@
 id: n67k0p4z
 kind: event
 lang: en
-path: /en/events/2016/gpbar16/sealed-deck-building-with-kamiel-cornelissen
 title: Sealed Deck Building with Kamiel Cornelissen
 published: '2016-04-16'
 column_slug: null

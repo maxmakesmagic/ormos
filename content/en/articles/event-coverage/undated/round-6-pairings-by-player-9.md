@@ -2,7 +2,6 @@
 id: mgfp1s55
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-pairings-by-player-9
 title: Round 6 Pairings (by Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bn1ny073
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-feature-first-pick-first-pack
 title: 'Video Feature: First Pick, First Pack?'
 published: '2009-11-20'
 column_slug: null

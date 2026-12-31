@@ -2,7 +2,6 @@
 id: mjk1dyjm
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-16-drawn-together
 title: 'Round 16: Drawn Together'
 published: null
 column_slug: null

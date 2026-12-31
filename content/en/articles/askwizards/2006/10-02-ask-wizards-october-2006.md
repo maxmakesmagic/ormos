@@ -2,7 +2,6 @@
 id: bs3d5tt3
 kind: article
 lang: en
-path: /en/articles/askwizards/2006/10-02-ask-wizards-october-2006
 title: Ask Wizards - October, 2006
 published: '2006-10-02'
 column_slug: askwizards

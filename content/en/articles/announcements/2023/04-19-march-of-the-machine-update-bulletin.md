@@ -2,7 +2,6 @@
 id: b69p4y6s
 kind: article
 lang: en
-path: /en/articles/announcements/2023/04-19-march-of-the-machine-update-bulletin
 title: March of the Machine Update Bulletin
 published: '2023-04-19'
 column_slug: announcements

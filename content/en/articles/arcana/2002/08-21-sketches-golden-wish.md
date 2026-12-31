@@ -2,7 +2,6 @@
 id: 98afcjgd
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-21-sketches-golden-wish
 title: 'Sketches: Golden Wish'
 published: '2002-08-21'
 column_slug: arcana

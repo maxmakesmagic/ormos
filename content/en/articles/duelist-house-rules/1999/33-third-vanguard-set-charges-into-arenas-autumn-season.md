@@ -2,7 +2,6 @@
 id: c403366e
 kind: article
 lang: en
-path: /en/articles/duelist-house-rules/1999/33-third-vanguard-set-charges-into-arenas-autumn-season
 title: Third Vanguard Set Charges into Arena's Autumn Season
 published: '1999'
 column_slug: duelist-house-rules

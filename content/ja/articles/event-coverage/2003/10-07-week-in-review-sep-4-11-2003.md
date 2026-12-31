@@ -2,7 +2,6 @@
 id: 214ba8jt
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/10-07-week-in-review-sep-4-11-2003
 title: 'Week in Review: Sep. 4-11 2003'
 published: '2003-10-07'
 column_slug: event-coverage

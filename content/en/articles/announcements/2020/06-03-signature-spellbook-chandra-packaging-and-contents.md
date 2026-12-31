@@ -2,7 +2,6 @@
 id: 3dnyp9be
 kind: article
 lang: en
-path: /en/articles/announcements/2020/06-03-signature-spellbook-chandra-packaging-and-contents
 title: 'Signature Spellbook: Chandra Packaging and Contents'
 published: '2020-06-03'
 column_slug: announcements

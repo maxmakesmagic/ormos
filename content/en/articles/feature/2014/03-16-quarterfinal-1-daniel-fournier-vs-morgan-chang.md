@@ -2,7 +2,6 @@
 id: 1e43fqev
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-quarterfinal-1-daniel-fournier-vs-morgan-chang
 title: QUARTERFINAL 1 - DANIEL FOURNIER VS. MORGAN CHANG
 published: '2014-03-16'
 column_slug: feature

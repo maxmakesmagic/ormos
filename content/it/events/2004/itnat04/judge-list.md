@@ -2,7 +2,6 @@
 id: rcwa0mav
 kind: event
 lang: it
-path: /it/events/2004/itnat04/judge-list
 title: Judge List
 published: null
 column_slug: null

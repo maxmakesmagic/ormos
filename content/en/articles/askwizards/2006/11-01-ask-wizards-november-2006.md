@@ -2,7 +2,6 @@
 id: zgdnca3q
 kind: article
 lang: en
-path: /en/articles/askwizards/2006/11-01-ask-wizards-november-2006
 title: Ask Wizards - November, 2006
 published: '2006-11-01'
 column_slug: askwizards

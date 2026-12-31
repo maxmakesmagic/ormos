@@ -2,7 +2,6 @@
 id: sf60r6j2
 kind: event
 lang: it
-path: /it/events/2021/gpbilbao19/grand-prix-bilbao-2019-final-standings
 title: Grand Prix Bilbao 2019 Final Standings
 published: '2019-03-18'
 column_slug: null

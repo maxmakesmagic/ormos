@@ -2,7 +2,6 @@
 id: zkcpnd6s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-16-day-2-coverage-of-grand-prix-buenos-aires-2014
 title: Day 2 Coverage of Grand Prix Buenos Aires 2014
 published: '2014-03-16'
 column_slug: event-coverage

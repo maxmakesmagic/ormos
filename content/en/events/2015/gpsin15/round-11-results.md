@@ -2,7 +2,6 @@
 id: n3db6zmt
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-06-28'
 column_slug: null

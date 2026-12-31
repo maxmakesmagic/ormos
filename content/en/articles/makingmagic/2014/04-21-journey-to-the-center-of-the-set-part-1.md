@@ -2,7 +2,6 @@
 id: tda4ffn4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/04-21-journey-to-the-center-of-the-set-part-1
 title: Journey to the Center of the Set, Part 1
 published: '2014-04-21'
 column_slug: makingmagic

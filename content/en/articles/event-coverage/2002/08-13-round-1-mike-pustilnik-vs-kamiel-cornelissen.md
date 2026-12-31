@@ -2,7 +2,6 @@
 id: v3wma70k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-round-1-mike-pustilnik-vs-kamiel-cornelissen
 title: 'Round 1: Mike Pustilnik vs. Kamiel Cornelissen'
 published: '2002-08-13'
 column_slug: event-coverage

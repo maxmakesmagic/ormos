@@ -2,7 +2,6 @@
 id: 5v9ebhgn
 kind: event
 lang: de
-path: /de/events/2019/gpvan18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-12-28'
 column_slug: null

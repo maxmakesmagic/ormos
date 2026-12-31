@@ -2,7 +2,6 @@
 id: 0dedj0vh
 kind: event
 lang: nob
-path: /nob/events/2013/gpveg13/grand-prix-las-vegas-round-10-standings
 title: Grand Prix Las Vegas Round 10 Standings
 published: '2013-06-23'
 column_slug: null

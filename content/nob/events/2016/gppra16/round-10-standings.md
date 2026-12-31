@@ -2,7 +2,6 @@
 id: nb7fgfgd
 kind: event
 lang: nob
-path: /nob/events/2016/gppra16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-06-12'
 column_slug: null

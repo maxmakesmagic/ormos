@@ -2,7 +2,6 @@
 id: 53g32ran
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-23-magics-first-world-championships
 title: Magic’s First World Championships
 published: '2004-08-23'
 column_slug: feature

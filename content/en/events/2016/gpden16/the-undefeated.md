@@ -2,7 +2,6 @@
 id: g6eaa0xc
 kind: event
 lang: en
-path: /en/events/2016/gpden16/the-undefeated
 title: The Undefeated
 published: '2016-12-03'
 column_slug: null

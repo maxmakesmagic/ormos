@@ -2,7 +2,6 @@
 id: rwpbtr6g
 kind: article
 lang: en
-path: /en/articles/feature/2003/02-17-the-leader-of-the-banned
 title: The Leader of the Banned
 published: '2003-02-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 15ctbrfe
 kind: event
 lang: en
-path: /en/events/2016/ptemn/top-5-moments
 title: TOP 5 MOMENTS
 published: '2016-08-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n0sg6g7n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-18-vintage-booster-draft
 title: Vintage Booster Draft
 published: '2002-08-18'
 column_slug: event-coverage

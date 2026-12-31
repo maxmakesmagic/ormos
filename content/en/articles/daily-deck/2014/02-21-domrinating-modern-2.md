@@ -2,7 +2,6 @@
 id: rkzfead0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-21-domrinating-modern-2
 title: Domrinating Modern
 published: '2014-02-21'
 column_slug: daily-deck

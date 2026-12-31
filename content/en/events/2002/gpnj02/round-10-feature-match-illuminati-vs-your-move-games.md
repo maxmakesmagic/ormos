@@ -2,7 +2,6 @@
 id: rwmgb1p9
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/round-10-feature-match-illuminati-vs-your-move-games
 title: 'Round 10 Feature Match: Illuminati vs. Your Move Games'
 published: null
 column_slug: null

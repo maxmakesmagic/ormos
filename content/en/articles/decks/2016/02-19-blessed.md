@@ -2,7 +2,6 @@
 id: tbkkefar
 kind: article
 lang: en
-path: /en/articles/decks/2016/02-19-blessed
 title: Blessed
 published: '2016-02-19'
 column_slug: decks

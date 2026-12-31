@@ -2,7 +2,6 @@
 id: y1x3fnwf
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpkob08/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

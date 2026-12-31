@@ -2,7 +2,6 @@
 id: em9a5sz3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-25-grand-prix-baltimore-round-4-results
 title: Grand Prix Baltimore Round 4 Results
 published: '2012-02-25'
 column_slug: event-coverage

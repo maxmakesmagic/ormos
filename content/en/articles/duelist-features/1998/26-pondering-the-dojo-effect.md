@@ -2,7 +2,6 @@
 id: 83757ff3
 kind: article
 lang: en
-path: /en/articles/duelist-features/1998/26-pondering-the-dojo-effect
 title: Pondering the Dojo Effect
 published: '1998'
 column_slug: duelist-features

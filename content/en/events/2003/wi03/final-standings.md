@@ -2,7 +2,6 @@
 id: p9rbwhz5
 kind: event
 lang: en
-path: /en/events/2003/wi03/final-standings
 title: Final Standings
 published: null
 column_slug: null

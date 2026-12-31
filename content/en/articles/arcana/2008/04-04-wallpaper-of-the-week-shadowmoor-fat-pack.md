@@ -2,7 +2,6 @@
 id: 0t24cbyx
 kind: article
 lang: en
-path: /en/articles/arcana/2008/04-04-wallpaper-of-the-week-shadowmoor-fat-pack
 title: 'Wallpaper of the Week: Shadowmoor Fat Pack'
 published: '2008-04-04'
 column_slug: arcana

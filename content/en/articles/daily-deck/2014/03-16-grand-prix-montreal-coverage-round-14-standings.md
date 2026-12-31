@@ -2,7 +2,6 @@
 id: 0jmsjtry
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-16-grand-prix-montreal-coverage-round-14-standings
 title: Grand Prix Montreal Coverage Round 14 Standings
 published: '2014-03-16'
 column_slug: daily-deck

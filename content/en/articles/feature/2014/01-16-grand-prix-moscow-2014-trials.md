@@ -2,7 +2,6 @@
 id: 05wm944s
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-16-grand-prix-moscow-2014-trials
 title: Grand Prix Moscow 2014 Trials
 published: '2014-01-16'
 column_slug: feature

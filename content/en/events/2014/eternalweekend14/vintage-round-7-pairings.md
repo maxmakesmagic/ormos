@@ -2,7 +2,6 @@
 id: dvh88xfe
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/vintage-round-7-pairings
 title: VINTAGE ROUND 7 PAIRINGS
 published: '2014-10-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bsevjxak
 kind: event
 lang: en
-path: /en/events/2013/mtgoccup13/modern-masters-decklists
 title: Modern Masters Decklists
 published: '2012-08-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rkz19wzt
 kind: article
 lang: ja
-path: /ja/articles/youmakethecard/2003/01-31-you-make-the-card-2
 title: 第２回「カードを作るのは君だ！」
 published: '2003-01-31'
 column_slug: youmakethecard

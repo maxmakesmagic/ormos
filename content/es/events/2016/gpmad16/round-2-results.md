@@ -2,7 +2,6 @@
 id: 949gbkfa
 kind: event
 lang: es
-path: /es/events/2016/gpmad16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-12-03'
 column_slug: null

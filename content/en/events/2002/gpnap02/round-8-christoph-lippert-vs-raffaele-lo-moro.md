@@ -2,7 +2,6 @@
 id: 7t9dmzvs
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/round-8-christoph-lippert-vs-raffaele-lo-moro
 title: 'Round 8: Christoph Lippert vs. Raffaele Lo Moro'
 published: null
 column_slug: null

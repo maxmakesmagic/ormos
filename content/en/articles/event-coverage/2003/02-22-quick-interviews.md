@@ -2,7 +2,6 @@
 id: z9n9nhdv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-quick-interviews
 title: Quick Interviews
 published: '2003-02-22'
 column_slug: event-coverage

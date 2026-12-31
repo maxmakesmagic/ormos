@@ -2,7 +2,6 @@
 id: j4y49a48
 kind: event
 lang: en
-path: /en/events/2021/sealed-soi-block-champ-qual-2016-08-20-4/sealed-soi-block-champ-qual
 title: Sealed SOI Block Champ Qual
 published: '2016-08-20'
 column_slug: null

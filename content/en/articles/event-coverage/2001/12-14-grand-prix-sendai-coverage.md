@@ -2,7 +2,6 @@
 id: rxdckxjy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/12-14-grand-prix-sendai-coverage
 title: Grand Prix Sendai Coverage
 published: '2001-12-14'
 column_slug: event-coverage

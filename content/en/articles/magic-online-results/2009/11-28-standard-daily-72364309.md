@@ -2,7 +2,6 @@
 id: vj8cafyt
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/11-28-standard-daily-72364309
 title: 'Standard Daily #72364309'
 published: '2009-11-28'
 column_slug: magic-online-results

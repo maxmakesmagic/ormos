@@ -2,7 +2,6 @@
 id: dpg98g9x
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/10-11-first-look-at-the-return
 title: First Look at the Return
 published: '2012-10-11'
 column_slug: top-decks

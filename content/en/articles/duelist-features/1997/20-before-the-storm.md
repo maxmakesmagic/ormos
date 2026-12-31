@@ -2,7 +2,6 @@
 id: dfa5e7c2
 kind: article
 lang: en
-path: /en/articles/duelist-features/1997/20-before-the-storm
 title: 'Before the Storm: The Making of Tempest'
 published: '1997'
 column_slug: duelist-features

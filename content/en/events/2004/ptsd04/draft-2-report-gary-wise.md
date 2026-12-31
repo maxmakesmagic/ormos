@@ -2,7 +2,6 @@
 id: wbk7wknw
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/draft-2-report-gary-wise
 title: 'Draft 2 Report: Gary Wise'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: c6j72gwd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-bronwyn-bruce-vs-marcus-hodges
 title: 'Round 1: Bronwyn Bruce vs. Marcus Hodges'
 published: null
 column_slug: event-coverage

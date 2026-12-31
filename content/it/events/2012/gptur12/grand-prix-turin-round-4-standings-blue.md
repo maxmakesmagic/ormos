@@ -2,7 +2,6 @@
 id: zrbf8vqc
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-4-standings-blue
 title: Grand Prix Turin Round 4 Standings (Blue)
 published: '2012-03-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 061s9szv
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-04-magic-the-gathering-pro-tour-qualifiers
 title: 'Magic: The Gathering Pro Tour Qualifiers'
 published: '2006-04-04'
 column_slug: feature

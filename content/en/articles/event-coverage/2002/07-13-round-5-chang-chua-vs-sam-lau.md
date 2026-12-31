@@ -2,7 +2,6 @@
 id: 4j9tqcdp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-13-round-5-chang-chua-vs-sam-lau
 title: 'Round 5: Chang Chua vs. Sam Lau'
 published: '2002-07-13'
 column_slug: event-coverage

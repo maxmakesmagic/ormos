@@ -2,7 +2,6 @@
 id: 5zartzkz
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-12-17'
 column_slug: null

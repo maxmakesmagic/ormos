@@ -2,7 +2,6 @@
 id: fw2j023q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-16-standings
 title: Round 16 Standings
 published: '2002-08-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h24gzpe8
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/round-5-italy-vs-netherlands
 title: 'Round 5: Italy vs Netherlands'
 published: '2015-12-11'
 column_slug: null

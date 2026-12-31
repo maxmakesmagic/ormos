@@ -2,7 +2,6 @@
 id: 1x46dc54
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2021-01-10/vintage-league
 title: Vintage League
 published: '2021-01-10'
 column_slug: null

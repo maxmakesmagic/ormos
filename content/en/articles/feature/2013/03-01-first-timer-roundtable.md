@@ -2,7 +2,6 @@
 id: y9f76j0s
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-01-first-timer-roundtable
 title: First Timer Roundtable
 published: '2013-03-01'
 column_slug: feature

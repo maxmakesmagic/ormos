@@ -2,7 +2,6 @@
 id: nrxfjfm0
 kind: article
 lang: en
-path: /en/articles/feature/2012/07-16-grand-prix-moscow-event-information
 title: Grand Prix Moscow Event Information
 published: '2012-07-16'
 column_slug: feature

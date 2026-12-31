@@ -2,7 +2,6 @@
 id: nw7nrhv5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-14-round-2-pairings
 title: Round 2 Pairings
 published: '2010-08-14'
 column_slug: event-coverage

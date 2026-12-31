@@ -2,7 +2,6 @@
 id: 6ha8mddb
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/07-05-magic-online-announcements-july-5-2022
 title: Magic Online Announcements, July 5, 2022
 published: '2022-07-05'
 column_slug: magiconline

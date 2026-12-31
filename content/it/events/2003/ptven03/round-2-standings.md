@@ -2,7 +2,6 @@
 id: tnqz4fw6
 kind: event
 lang: it
-path: /it/events/2003/ptven03/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

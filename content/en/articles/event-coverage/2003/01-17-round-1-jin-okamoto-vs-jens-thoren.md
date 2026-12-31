@@ -2,7 +2,6 @@
 id: 3c9sxy7e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-1-jin-okamoto-vs-jens-thoren
 title: 'Round 1: Jin Okamoto vs. Jens Thoren'
 published: '2003-01-17'
 column_slug: event-coverage

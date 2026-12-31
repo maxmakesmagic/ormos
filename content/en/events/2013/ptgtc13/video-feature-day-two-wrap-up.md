@@ -2,7 +2,6 @@
 id: g87fvp6x
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/video-feature-day-two-wrap-up
 title: 'Video Feature: Day Two Wrap-Up'
 published: '2013-02-16'
 column_slug: null

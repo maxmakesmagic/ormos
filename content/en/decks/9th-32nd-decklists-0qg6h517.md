@@ -2,7 +2,6 @@
 id: 0qg6h517
 kind: deck
 lang: en
-path: /en/decks/9th-32nd-decklists-0qg6h517
 title: 9th-32nd Decklists
 published: 2017-06-04
 event_code: null

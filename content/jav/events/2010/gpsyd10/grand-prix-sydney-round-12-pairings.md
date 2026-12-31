@@ -2,7 +2,6 @@
 id: 2xna5w3n
 kind: event
 lang: jav
-path: /jav/events/2010/gpsyd10/grand-prix-sydney-round-12-pairings
 title: 'Grand-Prix Sydney: Round 12 Pairings'
 published: '2010-10-10'
 column_slug: null

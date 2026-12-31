@@ -2,7 +2,6 @@
 id: fd0rdx0v
 kind: deck
 lang: en
-path: /en/decks/mol261288-fd0rdx0v
 title: Magic Online Premier Event Top 8 Decklists (mol261288)
 published: null
 event_code: null

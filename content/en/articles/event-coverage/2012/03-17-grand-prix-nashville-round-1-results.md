@@ -2,7 +2,6 @@
 id: 2g3dp8wr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-17-grand-prix-nashville-round-1-results
 title: Grand Prix Nashville Round 1 Results
 published: '2012-03-17'
 column_slug: event-coverage

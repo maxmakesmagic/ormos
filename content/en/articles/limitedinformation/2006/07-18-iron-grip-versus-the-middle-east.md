@@ -2,7 +2,6 @@
 id: yt4ds25h
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/07-18-iron-grip-versus-the-middle-east
 title: Iron Grip versus the Middle East
 published: '2006-07-18'
 column_slug: limitedinformation

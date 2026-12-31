@@ -2,7 +2,6 @@
 id: mfddg6bj
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-25-wallpaper-of-the-week-nightsky-mimic
 title: 'Wallpaper of the Week: Nightsky Mimic'
 published: '2008-07-25'
 column_slug: arcana

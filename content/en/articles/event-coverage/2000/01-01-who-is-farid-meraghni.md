@@ -2,7 +2,6 @@
 id: hjsec4vv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-who-is-farid-meraghni
 title: Who is Farid Meraghni?
 published: '2000-01-01'
 column_slug: event-coverage

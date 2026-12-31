@@ -2,7 +2,6 @@
 id: 7ga053yj
 kind: event
 lang: it
-path: /it/events/2004/gpmad04/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

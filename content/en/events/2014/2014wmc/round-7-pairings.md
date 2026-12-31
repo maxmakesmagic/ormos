@@ -2,7 +2,6 @@
 id: ntkgvg7d
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2014-12-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h8j2msps
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-28-standard-daily-98272610
 title: 'Standard Daily #98272610'
 published: '2010-02-28'
 column_slug: magic-online-results

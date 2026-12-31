@@ -2,7 +2,6 @@
 id: 76asjq70
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-13-saturday-11-19-a-m-deck-tech-what-makes-an-m12-draft-tick
 title: 'Saturday, 11:19 a.m.: Deck Tech - What Makes an M12 Draft Tick?'
 published: '2011-08-13'
 column_slug: event-coverage

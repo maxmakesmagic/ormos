@@ -2,7 +2,6 @@
 id: gtrga6kn
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/feature-2006
 title: 'Feature: 2006年度日本代表チーム'
 published: null
 column_slug: null

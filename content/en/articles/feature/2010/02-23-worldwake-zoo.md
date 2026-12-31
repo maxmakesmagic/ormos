@@ -2,7 +2,6 @@
 id: w2cg67a6
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-23-worldwake-zoo
 title: Worldwake Zoo
 published: '2010-02-23'
 column_slug: feature

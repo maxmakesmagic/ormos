@@ -2,7 +2,6 @@
 id: tj3fypxf
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/05-04-this-weekend-plus-dreamhack-austin-aftermath
 title: This Weekend, Plus Dreamhack Austin Aftermath
 published: '2017-05-04'
 column_slug: organized-play

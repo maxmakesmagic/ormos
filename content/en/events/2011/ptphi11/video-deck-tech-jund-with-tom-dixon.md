@@ -2,7 +2,6 @@
 id: f9rjx8tv
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/video-deck-tech-jund-with-tom-dixon
 title: 'Video Deck Tech: Jund with Tom Dixon'
 published: '2011-09-03'
 column_slug: null

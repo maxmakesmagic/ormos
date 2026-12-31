@@ -2,7 +2,6 @@
 id: qw39bfpg
 kind: event
 lang: en
-path: /en/events/2020/modern-league-2019-09-17/modern-league
 title: Modern League
 published: '2019-09-17'
 column_slug: null

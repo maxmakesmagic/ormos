@@ -2,7 +2,6 @@
 id: bh49tmcg
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/11-04-the-image-lingers
 title: The Image Lingers
 published: '2003-11-04'
 column_slug: seriousfun

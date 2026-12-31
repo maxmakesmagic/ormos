@@ -2,7 +2,6 @@
 id: mtw6ywdn
 kind: article
 lang: en
-path: /en/articles/arcana/2010/07-07-share-magic-with-your-friends-contest
 title: Share Magic with Your Friends Contest
 published: '2010-07-07'
 column_slug: arcana

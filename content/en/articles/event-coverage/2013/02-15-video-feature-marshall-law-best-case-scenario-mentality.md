@@ -2,7 +2,6 @@
 id: c0kc1ha5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-15-video-feature-marshall-law-best-case-scenario-mentality
 title: 'Video Feature: Marshall Law - "Best Case Scenario Mentality"'
 published: '2013-02-15'
 column_slug: event-coverage

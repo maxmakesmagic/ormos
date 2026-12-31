@@ -2,7 +2,6 @@
 id: yq61qx9r
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/05-03-wishing-made-easy
 title: Wishing Made Easy
 published: '2002-05-03'
 column_slug: latestdevelopments

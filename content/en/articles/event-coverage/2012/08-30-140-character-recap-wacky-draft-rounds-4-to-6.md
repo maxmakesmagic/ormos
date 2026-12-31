@@ -2,7 +2,6 @@
 id: wghmgy2t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-30-140-character-recap-wacky-draft-rounds-4-to-6
 title: '140 Character Recap: Wacky Draft Rounds 4 to 6'
 published: '2012-08-30'
 column_slug: event-coverage

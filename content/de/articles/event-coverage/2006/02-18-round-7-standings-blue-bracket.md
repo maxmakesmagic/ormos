@@ -2,7 +2,6 @@
 id: 6n0fjkqs
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-18-round-7-standings-blue-bracket
 title: 'Round 7: Standings (Blue Bracket)'
 published: '2006-02-18'
 column_slug: event-coverage

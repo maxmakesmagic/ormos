@@ -2,7 +2,6 @@
 id: 3wv77z1r
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-4-black-pairings
 title: ROUND 4 BLACK PAIRINGS
 published: '2015-04-17'
 column_slug: null

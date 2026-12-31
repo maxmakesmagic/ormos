@@ -2,7 +2,6 @@
 id: mrgjnyr8
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-11-14'
 column_slug: null

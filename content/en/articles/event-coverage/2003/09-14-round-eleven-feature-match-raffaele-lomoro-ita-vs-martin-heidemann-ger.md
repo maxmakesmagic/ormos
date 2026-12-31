@@ -2,7 +2,6 @@
 id: kw0ag5ha
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-14-round-eleven-feature-match-raffaele-lomoro-ita-vs-martin-heidemann-ger
 title: 'Round Eleven Feature Match: Raffaele LoMoro (ITA) vs. Martin Heidemann (GER)'
 published: '2003-09-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sfbs9pzw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-18-round-4-feature-match-andrew-roystan-street-toys-milton-vt-vs-mike-chung
 title: 'Round 4 Feature Match: Andrew Roystan (Street Toys, Milton, VT) vs. Mike “Chung”
   Ricciardi (Game Masters, Fairlawn, NJ)'
 published: '2003-07-18'

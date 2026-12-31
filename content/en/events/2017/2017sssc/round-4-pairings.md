@@ -2,7 +2,6 @@
 id: yw1tqk05
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-01-07'
 column_slug: null

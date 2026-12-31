@@ -2,7 +2,6 @@
 id: 82g13h07
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-12-welcome-to-ghoul-city-2
 title: Welcome to Ghoul City
 published: '2002-04-12'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: eqzh2w6v
 kind: article
 lang: en
-path: /en/articles/arcana/2014/07-24-toadally-flavorful
 title: Toadally Flavorful
 published: '2014-07-24'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 0w0nr8d8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-dominaria-pptq-locations
 title: Pro Tour Dominaria PPTQ Locations
 published: null
 column_slug: event-coverage

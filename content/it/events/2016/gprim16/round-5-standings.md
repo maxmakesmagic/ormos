@@ -2,7 +2,6 @@
 id: 4dhbjbbs
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-08-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qsz5awv6
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/08-29-kaladesh-rptq-decklists-portsmouth
 title: Kaladesh RPTQ Decklists Portsmouth
 published: '2016-08-29'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: 8hd79gaw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-round-14-standings
 title: Round 14 Standings
 published: '2004-08-15'
 column_slug: event-coverage

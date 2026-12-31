@@ -2,7 +2,6 @@
 id: 61sjwmay
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-kaare-anderson-vs-patrick-selk
 title: Round 9 Feature Match - Kaare Anderson vs. Patrick Selk
 published: '2000-01-01'
 column_slug: event-coverage

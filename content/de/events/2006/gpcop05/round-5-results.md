@@ -2,7 +2,6 @@
 id: 87mtbzxh
 kind: event
 lang: de
-path: /de/events/2006/gpcop05/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

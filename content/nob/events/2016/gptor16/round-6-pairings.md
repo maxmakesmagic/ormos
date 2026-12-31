@@ -2,7 +2,6 @@
 id: djt9w86m
 kind: event
 lang: nob
-path: /nob/events/2016/gptor16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-04-30'
 column_slug: null

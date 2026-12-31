@@ -2,7 +2,6 @@
 id: 12xaq1gk
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/09-09-round-11-pairings
 title: Round 11 Pairings
 published: '2006-09-09'
 column_slug: event-coverage

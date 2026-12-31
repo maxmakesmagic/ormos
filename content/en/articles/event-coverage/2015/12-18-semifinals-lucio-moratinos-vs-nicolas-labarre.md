@@ -2,7 +2,6 @@
 id: cs8nwxaf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-semifinals-lucio-moratinos-vs-nicolas-labarre
 title: 'Semifinals: Lucio Moratinos vs. Nicolas Labarre'
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: szvk6hjx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-25-round-11-itaru-ishida-vs-jun-nobushita
 title: 'Round 11: Itaru Ishida vs. Jun Nobushita'
 published: '2003-01-25'
 column_slug: event-coverage

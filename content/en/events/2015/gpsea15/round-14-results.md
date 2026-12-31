@@ -2,7 +2,6 @@
 id: p01e72e5
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-11-09'
 column_slug: null

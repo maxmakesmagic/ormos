@@ -2,7 +2,6 @@
 id: 802abk1n
 kind: event
 lang: en
-path: /en/events/2021/vintage-preliminary-2021-08-09/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-08-09'
 column_slug: null

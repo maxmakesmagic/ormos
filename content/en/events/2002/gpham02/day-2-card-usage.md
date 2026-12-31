@@ -2,7 +2,6 @@
 id: 6bvra6mf
 kind: event
 lang: en
-path: /en/events/2002/gpham02/day-2-card-usage
 title: Day 2 Card Usage
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ktx25wjs
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2022-01-15/modern-preliminary
 title: Modern Preliminary
 published: '2022-01-15'
 column_slug: null

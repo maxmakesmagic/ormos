@@ -2,7 +2,6 @@
 id: g8sw4jd0
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-final-standings
 title: Grand Prix Bangkok Final Standings
 published: '2013-06-23'
 column_slug: null

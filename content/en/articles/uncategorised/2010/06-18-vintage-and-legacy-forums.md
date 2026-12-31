@@ -2,7 +2,6 @@
 id: h2491h6x
 kind: article
 lang: en
-path: /en/articles/uncategorised/2010/06-18-vintage-and-legacy-forums
 title: Vintage and Legacy Forums
 published: '2010-06-18'
 column_slug: uncategorised

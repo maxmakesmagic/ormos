@@ -2,7 +2,6 @@
 id: 3fvw5pmd
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-bologna-2017-3fvw5pmd
 title: Top 8 Decklists of Grand Prix Bologna 2017
 published: 2017-05-07
 event_code: null

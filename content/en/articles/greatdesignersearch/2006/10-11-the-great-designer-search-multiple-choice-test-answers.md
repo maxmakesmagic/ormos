@@ -2,7 +2,6 @@
 id: 8p2eswgp
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2006/10-11-the-great-designer-search-multiple-choice-test-answers
 title: The Great Designer Search Multiple Choice Test Answers
 published: '2006-10-11'
 column_slug: greatdesignersearch

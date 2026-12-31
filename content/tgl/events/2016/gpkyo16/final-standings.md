@@ -2,7 +2,6 @@
 id: 88zftmn0
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpkyo16/final-standings
 title: FINAL STANDINGS
 published: '2016-09-12'
 column_slug: null

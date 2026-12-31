@@ -2,7 +2,6 @@
 id: efprtnkb
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

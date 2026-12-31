@@ -2,7 +2,6 @@
 id: zmas5sx7
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/09-29-the-brothers-war-card-image-gallery
 title: The Brothers' War Card Image Gallery
 published: '2022-09-29'
 column_slug: card-image-gallery

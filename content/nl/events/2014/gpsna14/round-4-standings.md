@@ -2,7 +2,6 @@
 id: 0r8p0h7m
 kind: event
 lang: nl
-path: /nl/events/2014/gpsna14/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2014-11-29'
 column_slug: null

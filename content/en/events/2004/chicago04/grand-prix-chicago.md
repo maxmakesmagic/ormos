@@ -2,7 +2,6 @@
 id: dqj5r7hy
 kind: event
 lang: en
-path: /en/events/2004/chicago04/grand-prix-chicago
 title: Grand Prix - Chicago
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0sh8r53k
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2003-grand-prix-detroit
 title: Live Coverage of 2003 Grand Prix Detroit
 published: null
 column_slug: event-coverage

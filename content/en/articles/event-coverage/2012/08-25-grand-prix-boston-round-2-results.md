@@ -2,7 +2,6 @@
 id: 7tryr4c1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-25-grand-prix-boston-round-2-results
 title: Grand Prix Boston Round 2 Results
 published: '2012-08-25'
 column_slug: event-coverage

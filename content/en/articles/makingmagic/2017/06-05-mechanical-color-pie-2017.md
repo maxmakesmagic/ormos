@@ -2,7 +2,6 @@
 id: t51eg8va
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/06-05-mechanical-color-pie-2017
 title: Mechanical Color Pie 2017
 published: '2017-06-05'
 column_slug: makingmagic

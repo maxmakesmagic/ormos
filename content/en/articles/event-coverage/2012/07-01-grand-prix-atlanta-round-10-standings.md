@@ -2,7 +2,6 @@
 id: 04wgzhz3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-01-grand-prix-atlanta-round-10-standings
 title: Grand Prix Atlanta Round 10 Standings
 published: '2012-07-01'
 column_slug: event-coverage

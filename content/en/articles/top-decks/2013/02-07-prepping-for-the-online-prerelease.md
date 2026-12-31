@@ -2,7 +2,6 @@
 id: j5f2sc64
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/02-07-prepping-for-the-online-prerelease
 title: Prepping for the Online Prerelease
 published: '2013-02-07'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: cg2a2h51
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-13-feature-rookie-of-the-year-alexander-hayne
 title: 'Feature: Rookie of the Year - Alexander Hayne'
 published: '2012-05-13'
 column_slug: feature

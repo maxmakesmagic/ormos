@@ -2,7 +2,6 @@
 id: yb62c0gk
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-17-pairings
 title: Round 17 Pairings
 published: null
 column_slug: null

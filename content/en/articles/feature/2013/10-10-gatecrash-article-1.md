@@ -2,7 +2,6 @@
 id: 2vmsk0rn
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-10-gatecrash-article-1
 title: GATECRASH ARTICLE 1
 published: '2013-10-10'
 column_slug: feature

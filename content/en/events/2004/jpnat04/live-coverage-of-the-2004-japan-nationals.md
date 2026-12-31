@@ -2,7 +2,6 @@
 id: s829xdam
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/live-coverage-of-the-2004-japan-nationals
 title: Live Coverage of the 2004 Japan Nationals
 published: null
 column_slug: null

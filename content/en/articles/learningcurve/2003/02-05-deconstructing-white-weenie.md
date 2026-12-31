@@ -2,7 +2,6 @@
 id: 5aa5m66q
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/02-05-deconstructing-white-weenie
 title: Deconstructing White Weenie
 published: '2003-02-05'
 column_slug: learningcurve

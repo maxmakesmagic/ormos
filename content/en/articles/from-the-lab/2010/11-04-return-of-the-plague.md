@@ -2,7 +2,6 @@
 id: d0n8fmf3
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/11-04-return-of-the-plague
 title: Return of the Plague
 published: '2010-11-04'
 column_slug: from-the-lab

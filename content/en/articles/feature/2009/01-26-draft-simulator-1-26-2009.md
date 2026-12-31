@@ -2,7 +2,6 @@
 id: hrnpg0jb
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-26-draft-simulator-1-26-2009
 title: 'Draft Simulator: 1/26/2009'
 published: '2009-01-26'
 column_slug: feature

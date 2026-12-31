@@ -2,7 +2,6 @@
 id: e686za9s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-18-2005-champs-decklists-hyogo
 title: '2005 Champs Decklists: Hyogo'
 published: '2005-11-18'
 column_slug: event-coverage

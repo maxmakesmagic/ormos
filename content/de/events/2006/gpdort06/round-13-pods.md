@@ -2,7 +2,6 @@
 id: eh8h803d
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-13-pods
 title: 'Round 13: Pods'
 published: null
 column_slug: null

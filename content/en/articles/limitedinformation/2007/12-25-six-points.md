@@ -2,7 +2,6 @@
 id: gpye99by
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/12-25-six-points
 title: Six Points
 published: '2007-12-25'
 column_slug: limitedinformation

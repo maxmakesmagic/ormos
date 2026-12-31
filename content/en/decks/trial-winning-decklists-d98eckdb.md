@@ -2,7 +2,6 @@
 id: d98eckdb
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-d98eckdb
 title: Trial-Winning Decklists
 published: 2016-12-03
 event_code: null

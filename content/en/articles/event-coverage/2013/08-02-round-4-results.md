@@ -2,7 +2,6 @@
 id: wf07z8y6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-round-4-results
 title: Round 4 Results
 published: '2013-08-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8bwhbxe6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-2-feature-match-a-world-of-1-1s
 title: 'Round 2 Feature Match: A World of 1/1''s'
 published: '2006-07-29'
 column_slug: event-coverage

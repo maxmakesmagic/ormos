@@ -2,7 +2,6 @@
 id: 2a51t81d
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/10-24-to-conference-call
 title: TO Conference Call
 published: '2008-10-24'
 column_slug: theweekthatwas

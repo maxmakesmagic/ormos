@@ -2,7 +2,6 @@
 id: ct34p0s7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-12-round-6-feature-match-till-riffert-vs-daniel-grafensteiner
 title: 'Round 6: Feature Match - Till Riffert vs. Daniel Gräfensteiner'
 published: '2011-08-12'
 column_slug: event-coverage

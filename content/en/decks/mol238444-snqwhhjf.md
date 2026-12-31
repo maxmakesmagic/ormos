@@ -2,7 +2,6 @@
 id: snqwhhjf
 kind: deck
 lang: en
-path: /en/decks/mol238444-snqwhhjf
 title: Magic Online Premier Event Top 8 Decklists (mol238444)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: 4n1pvt94
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-19-two-headed-giant-wrap-up
 title: Two-Headed Giant Wrap-Up
 published: '2002-10-19'
 column_slug: event-coverage

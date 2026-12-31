@@ -2,7 +2,6 @@
 id: cwfvtkj4
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/01-15-the-incredible-shrinking-beast
 title: The Incredible Shrinking Beast
 published: '2004-01-15'
 column_slug: houseofcards

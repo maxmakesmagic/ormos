@@ -2,7 +2,6 @@
 id: wyhbfmdc
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/09-20-isd-block-constructed-daily-436816512
 title: 'ISD Block Constructed Daily #436816512'
 published: '2012-09-20'
 column_slug: magic-online-results

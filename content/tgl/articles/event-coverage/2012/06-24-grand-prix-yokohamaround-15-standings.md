@@ -2,7 +2,6 @@
 id: gxfhn948
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2012/06-24-grand-prix-yokohamaround-15-standings
 title: Grand Prix YokohamaRound 15 Standings
 published: '2012-06-24'
 column_slug: event-coverage

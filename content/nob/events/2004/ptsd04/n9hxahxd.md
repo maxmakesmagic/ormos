@@ -2,7 +2,6 @@
 id: n9hxahxd
 kind: event
 lang: nob
-path: /nob/events/2004/ptsd04/n9hxahxd
 title: Untitled document
 published: null
 column_slug: null

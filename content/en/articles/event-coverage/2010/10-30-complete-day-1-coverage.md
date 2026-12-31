@@ -2,7 +2,6 @@
 id: jt61xftb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-30-complete-day-1-coverage
 title: Complete Day 1 Coverage
 published: '2010-10-30'
 column_slug: event-coverage

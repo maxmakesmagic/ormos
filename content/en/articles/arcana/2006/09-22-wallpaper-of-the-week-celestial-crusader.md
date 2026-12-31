@@ -2,7 +2,6 @@
 id: ccp0cfxj
 kind: article
 lang: en
-path: /en/articles/arcana/2006/09-22-wallpaper-of-the-week-celestial-crusader
 title: 'Wallpaper of the Week: Celestial Crusader'
 published: '2006-09-22'
 column_slug: arcana

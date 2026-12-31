@@ -2,7 +2,6 @@
 id: wfw93cwy
 kind: deck
 lang: en
-path: /en/decks/mol70971-wfw93cwy
 title: Magic Online Premiere Event Top 8 Decklists (mol70971)
 published: null
 event_code: null

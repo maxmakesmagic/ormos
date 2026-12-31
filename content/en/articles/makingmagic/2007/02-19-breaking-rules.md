@@ -2,7 +2,6 @@
 id: 1cmmyxmf
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/02-19-breaking-rules
 title: Breaking Rules
 published: '2007-02-19'
 column_slug: makingmagic

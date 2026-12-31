@@ -2,7 +2,6 @@
 id: aa6b8te4
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/photo-essay-on-the-scene
 title: 'Photo Essay: On the Scene'
 published: '2009-02-28'
 column_slug: null

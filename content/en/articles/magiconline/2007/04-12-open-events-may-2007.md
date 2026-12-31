@@ -2,7 +2,6 @@
 id: 0y85smvz
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/04-12-open-events-may-2007
 title: Open Events – May 2007
 published: '2007-04-12'
 column_slug: magiconline

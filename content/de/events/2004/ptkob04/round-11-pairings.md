@@ -2,7 +2,6 @@
 id: nrcm63ng
 kind: event
 lang: de
-path: /de/events/2004/ptkob04/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

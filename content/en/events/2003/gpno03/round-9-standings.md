@@ -2,7 +2,6 @@
 id: bma4e70p
 kind: event
 lang: en
-path: /en/events/2003/gpno03/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: sfvmqxy3
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-10-26'
 column_slug: null

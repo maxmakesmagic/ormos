@@ -2,7 +2,6 @@
 id: j276fhey
 kind: event
 lang: de
-path: /de/events/2016/gpoak16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-01-10'
 column_slug: null

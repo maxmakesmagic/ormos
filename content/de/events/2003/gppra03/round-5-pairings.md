@@ -2,7 +2,6 @@
 id: ehcnze51
 kind: event
 lang: de
-path: /de/events/2003/gppra03/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

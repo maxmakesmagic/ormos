@@ -2,7 +2,6 @@
 id: 2shqpjnk
 kind: event
 lang: ru
-path: /ru/articles/event-coverage/undated/magic-the-gathering-prereleases
 title: 'Пререлизы Magic: The Gathering'
 published: null
 column_slug: event-coverage

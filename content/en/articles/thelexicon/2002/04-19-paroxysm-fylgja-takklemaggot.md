@@ -2,7 +2,6 @@
 id: fdcj89yp
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/04-19-paroxysm-fylgja-takklemaggot
 title: par·ox·ysm, fyl·gja, tak·kle·mag·got
 published: '2002-04-19'
 column_slug: thelexicon

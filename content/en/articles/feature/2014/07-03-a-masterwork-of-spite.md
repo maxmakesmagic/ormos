@@ -2,7 +2,6 @@
 id: 92mryv4g
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-03-a-masterwork-of-spite
 title: A Masterwork of Spite
 published: '2014-07-03'
 column_slug: feature

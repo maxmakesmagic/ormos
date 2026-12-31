@@ -2,7 +2,6 @@
 id: rbt5xz9a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-chicago-masters-previe
 title: Chicago Masters Previe
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xvdtfqm9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/12-02-soul-sisters-at-gp-madrid
 title: '"Soul Sisters" at GP Madrid'
 published: '2014-12-02'
 column_slug: daily-deck

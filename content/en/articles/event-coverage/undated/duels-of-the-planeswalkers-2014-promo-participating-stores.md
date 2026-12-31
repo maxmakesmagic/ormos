@@ -2,7 +2,6 @@
 id: k1phby9e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/duels-of-the-planeswalkers-2014-promo-participating-stores
 title: Duels of the Planeswalkers 2014 Promo Participating Stores
 published: null
 column_slug: event-coverage

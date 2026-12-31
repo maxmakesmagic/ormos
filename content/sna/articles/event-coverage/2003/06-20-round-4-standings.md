@@ -2,7 +2,6 @@
 id: kmcx9vmm
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/06-20-round-4-standings
 title: Round 4 Standings
 published: '2003-06-20'
 column_slug: event-coverage

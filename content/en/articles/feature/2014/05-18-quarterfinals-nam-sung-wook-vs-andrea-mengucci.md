@@ -2,7 +2,6 @@
 id: 87wc10bv
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-18-quarterfinals-nam-sung-wook-vs-andrea-mengucci
 title: 'QUARTERFINALS: NAM SUNG WOOK VS. ANDREA MENGUCCI'
 published: '2014-05-18'
 column_slug: feature

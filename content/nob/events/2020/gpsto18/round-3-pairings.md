@@ -2,7 +2,6 @@
 id: yxp290dj
 kind: event
 lang: nob
-path: /nob/events/2020/gpsto18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-09-11'
 column_slug: null

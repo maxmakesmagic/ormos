@@ -2,7 +2,6 @@
 id: 5a2g9mfr
 kind: event
 lang: en
-path: /en/events/2011/sandiego11/grand-prix-san-diego-event-information
 title: Grand Prix San Diego Event Information
 published: '2011-09-16'
 column_slug: null

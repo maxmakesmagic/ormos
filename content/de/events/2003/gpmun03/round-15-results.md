@@ -2,7 +2,6 @@
 id: hra7wq2k
 kind: event
 lang: de
-path: /de/events/2003/gpmun03/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

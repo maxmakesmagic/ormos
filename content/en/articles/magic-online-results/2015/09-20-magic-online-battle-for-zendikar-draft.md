@@ -2,7 +2,6 @@
 id: jmj4mhmp
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2015/09-20-magic-online-battle-for-zendikar-draft
 title: Magic Online Battle for Zendikar Draft
 published: '2015-09-20'
 column_slug: magic-online-results

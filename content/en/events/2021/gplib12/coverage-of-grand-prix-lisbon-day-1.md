@@ -2,7 +2,6 @@
 id: 4d05efnw
 kind: event
 lang: en
-path: /en/events/2021/gplib12/coverage-of-grand-prix-lisbon-day-1
 title: Coverage of Grand Prix Lisbon Day 1
 published: '2012-12-01'
 column_slug: null

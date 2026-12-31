@@ -2,7 +2,6 @@
 id: sdh6ss0x
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2014-10-10'
 column_slug: null

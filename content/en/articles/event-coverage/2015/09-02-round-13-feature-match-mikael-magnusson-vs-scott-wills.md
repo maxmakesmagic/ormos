@@ -2,7 +2,6 @@
 id: st0cdjhw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-13-feature-match-mikael-magnusson-vs-scott-wills
 title: 'Round 13 Feature Match: Mikael Magnusson vs. Scott Wills'
 published: '2015-09-02'
 column_slug: event-coverage

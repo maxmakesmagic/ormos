@@ -2,7 +2,6 @@
 id: xw119s8v
 kind: event
 lang: nl
-path: /nl/events/2003/gpbos03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

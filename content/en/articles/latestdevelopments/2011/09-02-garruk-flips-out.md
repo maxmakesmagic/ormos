@@ -2,7 +2,6 @@
 id: ct5kw6sj
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/09-02-garruk-flips-out
 title: Garruk Flips Out
 published: '2011-09-02'
 column_slug: latestdevelopments

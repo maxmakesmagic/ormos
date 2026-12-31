@@ -2,7 +2,6 @@
 id: 4jzepfsa
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/06-01-kiki-ing-the-ffa
 title: Kiki-ing the FFA
 published: '2006-06-01'
 column_slug: intotheaether

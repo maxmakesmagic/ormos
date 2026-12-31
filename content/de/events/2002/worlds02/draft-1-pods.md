@@ -2,7 +2,6 @@
 id: a0177cje
 kind: event
 lang: de
-path: /de/events/2002/worlds02/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

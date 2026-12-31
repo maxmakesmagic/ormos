@@ -2,7 +2,6 @@
 id: rh9hxhrn
 kind: deck
 lang: en
-path: /en/decks/23-21-point-standard-decklists-rh9hxhrn
 title: 23-21 Point Standard Decklists
 published: 2018-06-03
 event_code: null

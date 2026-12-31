@@ -2,7 +2,6 @@
 id: ag78h53w
 kind: event
 lang: en
-path: /en/events/2004/mi04/round-10-feature-match-jin-okamoto-vs-jens-thoren
 title: 'Round 10 Feature Match: Jin Okamoto vs. Jens Thoren'
 published: null
 column_slug: null

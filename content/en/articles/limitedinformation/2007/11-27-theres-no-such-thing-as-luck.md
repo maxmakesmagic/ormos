@@ -2,7 +2,6 @@
 id: k2a086k7
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/11-27-theres-no-such-thing-as-luck
 title: There's No Such Thing as Luck
 published: '2007-11-27'
 column_slug: limitedinformation

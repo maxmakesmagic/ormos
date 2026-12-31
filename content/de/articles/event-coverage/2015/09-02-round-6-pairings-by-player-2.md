@@ -2,7 +2,6 @@
 id: wfxak022
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-round-6-pairings-by-player-2
 title: Round 6 Pairings (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

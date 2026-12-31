@@ -2,7 +2,6 @@
 id: q8jhm1z5
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2014/03-14-decks-of-the-week-3-14-2014
 title: 'Decks of the Week: 3/14/2014'
 published: '2014-03-14'
 column_slug: decks-of-the-week

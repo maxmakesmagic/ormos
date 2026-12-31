@@ -2,7 +2,6 @@
 id: 26pybs52
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-6-blue-pairings
 title: Grand Prix Paris Round 6 Blue Pairings
 published: '2011-02-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3t3fj53d
 kind: article
 lang: en
-path: /en/articles/feature/2006/10-23-the-italicized-world-of-time-spiral
 title: The Italicized World of Time Spiral
 published: '2006-10-23'
 column_slug: feature

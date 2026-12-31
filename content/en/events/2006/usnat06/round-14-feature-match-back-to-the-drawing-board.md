@@ -2,7 +2,6 @@
 id: y7gjbaqp
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-14-feature-match-back-to-the-drawing-board
 title: 'Round 14 Feature Match: Back to the Drawing Board'
 published: null
 column_slug: null

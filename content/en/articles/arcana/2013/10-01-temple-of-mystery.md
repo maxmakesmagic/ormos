@@ -2,7 +2,6 @@
 id: 7pxd7r8h
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-01-temple-of-mystery
 title: Temple of Mystery
 published: '2013-10-01'
 column_slug: arcana

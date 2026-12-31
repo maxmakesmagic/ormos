@@ -2,7 +2,6 @@
 id: fn34kcaj
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-12-results
 title: Round 12 Results
 published: '2018-07-26'
 column_slug: null

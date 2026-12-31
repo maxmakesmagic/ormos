@@ -2,7 +2,6 @@
 id: 2y76ntv3
 kind: article
 lang: en
-path: /en/articles/announcements/2023/01-18-whats-new-on-the-list-for-phyrexia-all-will-be-one
 title: 'What''s New on The List for Phyrexia: All Will Be One'
 published: '2023-01-18'
 column_slug: announcements

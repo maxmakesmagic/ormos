@@ -2,7 +2,6 @@
 id: h1xrc0hb
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-12-04'
 column_slug: null

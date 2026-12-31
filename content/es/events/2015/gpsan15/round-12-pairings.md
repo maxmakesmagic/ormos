@@ -2,7 +2,6 @@
 id: v9nv2tk3
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-08-30'
 column_slug: null

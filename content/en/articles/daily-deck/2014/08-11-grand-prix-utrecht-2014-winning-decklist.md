@@ -2,7 +2,6 @@
 id: aj6f7h1y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-11-grand-prix-utrecht-2014-winning-decklist
 title: GRAND PRIX UTRECHT 2014 WINNING DECKLIST
 published: '2014-08-11'
 column_slug: daily-deck

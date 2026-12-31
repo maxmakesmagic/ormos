@@ -2,7 +2,6 @@
 id: 1ccs0bxn
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/08-04-bloodthirst-quencher
 title: Bloodthirst Quencher
 published: '2011-08-04'
 column_slug: from-the-lab

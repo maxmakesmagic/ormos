@@ -2,7 +2,6 @@
 id: 9znk4b08
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-23-grand-prix-pittsburgh-round-9-standings
 title: Grand Prix Pittsburgh Round 9 Standings
 published: '2013-03-23'
 column_slug: event-coverage

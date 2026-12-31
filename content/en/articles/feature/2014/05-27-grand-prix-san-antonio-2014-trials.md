@@ -2,7 +2,6 @@
 id: 2vgnyj3h
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-27-grand-prix-san-antonio-2014-trials
 title: Grand Prix San Antonio 2014 Trials
 published: '2014-05-27'
 column_slug: feature

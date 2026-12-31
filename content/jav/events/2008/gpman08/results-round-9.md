@@ -2,7 +2,6 @@
 id: 2j6czdf7
 kind: event
 lang: jav
-path: /jav/events/2008/gpman08/results-round-9
 title: Results Round 9
 published: '2008-08-29'
 column_slug: null

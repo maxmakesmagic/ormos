@@ -2,7 +2,6 @@
 id: na2dk6b4
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/1-vs-matt-linde
 title: 'ラウンド 1: 藤田 剛史vs. Matt Linde'
 published: null
 column_slug: null

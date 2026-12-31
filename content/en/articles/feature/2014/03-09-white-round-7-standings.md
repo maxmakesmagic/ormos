@@ -2,7 +2,6 @@
 id: k4egxn68
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-white-round-7-standings
 title: WHITE ROUND 7 STANDINGS
 published: '2014-03-09'
 column_slug: feature

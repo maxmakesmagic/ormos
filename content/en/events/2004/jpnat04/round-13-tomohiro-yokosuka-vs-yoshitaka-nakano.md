@@ -2,7 +2,6 @@
 id: 4th2y220
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-13-tomohiro-yokosuka-vs-yoshitaka-nakano
 title: 'Round 13: Tomohiro Yokosuka vs. Yoshitaka Nakano'
 published: null
 column_slug: null

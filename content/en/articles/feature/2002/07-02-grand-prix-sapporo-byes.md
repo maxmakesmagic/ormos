@@ -2,7 +2,6 @@
 id: 2yxsrgnv
 kind: article
 lang: en
-path: /en/articles/feature/2002/07-02-grand-prix-sapporo-byes
 title: Grand Prix Sapporo Byes
 published: '2002-07-02'
 column_slug: feature

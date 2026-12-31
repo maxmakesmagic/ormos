@@ -2,7 +2,6 @@
 id: qj4r2w8a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-13-round-6-if-you-could-play-just-one-spell-this-match
 title: 'Round 6: If You Could Play Just One Spell This Match...'
 published: '2007-10-13'
 column_slug: event-coverage

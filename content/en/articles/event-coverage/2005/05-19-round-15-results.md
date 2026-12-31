@@ -2,7 +2,6 @@
 id: vrwmjth8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-19-round-15-results
 title: Round 15 Results
 published: '2005-05-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 42x5h36q
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/11-07-act-of-war-part-2
 title: Act of War, Part 2
 published: '2022-11-07'
 column_slug: makingmagic

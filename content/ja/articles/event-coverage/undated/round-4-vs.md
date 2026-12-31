@@ -2,7 +2,6 @@
 id: 2mv1qf2c
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-4-vs
 title: 'Round 4: 長岡崇之 vs. 信下淳'
 published: null
 column_slug: event-coverage

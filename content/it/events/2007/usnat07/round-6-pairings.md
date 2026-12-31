@@ -2,7 +2,6 @@
 id: z0k0bqv0
 kind: event
 lang: it
-path: /it/events/2007/usnat07/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

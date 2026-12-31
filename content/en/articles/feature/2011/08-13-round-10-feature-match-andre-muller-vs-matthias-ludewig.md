@@ -2,7 +2,6 @@
 id: pjsx0vcd
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-13-round-10-feature-match-andre-muller-vs-matthias-ludewig
 title: 'Round 10: Feature Match - Andre Müller vs. Matthias Ludewig'
 published: '2011-08-13'
 column_slug: feature

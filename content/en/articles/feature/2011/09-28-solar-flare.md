@@ -2,7 +2,6 @@
 id: stt90y7d
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-28-solar-flare
 title: Solar Flare
 published: '2011-09-28'
 column_slug: feature

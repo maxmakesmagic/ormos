@@ -2,7 +2,6 @@
 id: 83v5jqbe
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-83v5jqbe
 title: Top 8 Decklists
 published: 2018-11-11
 event_code: null

@@ -2,7 +2,6 @@
 id: 5j6j1sq5
 kind: event
 lang: jav
-path: /jav/events/2007/gpsin07/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

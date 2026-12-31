@@ -2,7 +2,6 @@
 id: bp30ypks
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-st-louis-finals-preview
 title: Grand Prix St. Louis Finals Preview
 published: '2000-01-01'
 column_slug: feature

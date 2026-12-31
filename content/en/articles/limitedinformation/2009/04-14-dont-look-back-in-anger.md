@@ -2,7 +2,6 @@
 id: a2dbn0xk
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/04-14-dont-look-back-in-anger
 title: Don't Look Back in Anger
 published: '2009-04-14'
 column_slug: limitedinformation

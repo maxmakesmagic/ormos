@@ -2,7 +2,6 @@
 id: fene1qwt
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-round-10-results-by-table
 title: Round 10 Results (by Table)
 published: '2015-09-02'
 column_slug: event-coverage

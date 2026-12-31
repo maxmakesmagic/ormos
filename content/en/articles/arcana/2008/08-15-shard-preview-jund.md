@@ -2,7 +2,6 @@
 id: 5k2jq1ge
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-15-shard-preview-jund
 title: 'Shard Preview: Jund'
 published: '2008-08-15'
 column_slug: arcana

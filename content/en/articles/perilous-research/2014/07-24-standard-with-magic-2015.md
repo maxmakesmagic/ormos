@@ -2,7 +2,6 @@
 id: nzvbeqtv
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/07-24-standard-with-magic-2015
 title: Standard with Magic 2015
 published: '2014-07-24'
 column_slug: perilous-research

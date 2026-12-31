@@ -2,7 +2,6 @@
 id: 0dr6z0xb
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-12-kiora-package
 title: Kiora Package
 published: '2014-03-12'
 column_slug: arcana

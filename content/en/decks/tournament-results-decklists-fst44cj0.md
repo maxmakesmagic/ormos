@@ -2,7 +2,6 @@
 id: fst44cj0
 kind: deck
 lang: en
-path: /en/decks/tournament-results-decklists-fst44cj0
 title: Tournament Results & Decklists
 published: null
 event_code: null

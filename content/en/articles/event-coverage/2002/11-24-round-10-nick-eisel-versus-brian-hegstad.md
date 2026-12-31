@@ -2,7 +2,6 @@
 id: 2ew97nwz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-24-round-10-nick-eisel-versus-brian-hegstad
 title: 'Round 10: Nick Eisel versus Brian Hegstad'
 published: '2002-11-24'
 column_slug: event-coverage

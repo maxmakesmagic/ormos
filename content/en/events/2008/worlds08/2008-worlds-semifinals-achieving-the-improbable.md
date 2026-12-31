@@ -2,7 +2,6 @@
 id: nzm8twcj
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-semifinals-achieving-the-improbable
 title: '2008 Worlds Semifinals: Achieving the Improbable'
 published: null
 column_slug: null

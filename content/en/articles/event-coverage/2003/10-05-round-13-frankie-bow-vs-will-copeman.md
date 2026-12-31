@@ -2,7 +2,6 @@
 id: zbz82kpc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-05-round-13-frankie-bow-vs-will-copeman
 title: 'Round 13: Frankie Bow vs Will Copeman'
 published: '2003-10-05'
 column_slug: event-coverage

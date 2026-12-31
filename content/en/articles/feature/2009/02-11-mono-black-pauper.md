@@ -2,7 +2,6 @@
 id: y0qg1b01
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-11-mono-black-pauper
 title: Mono-Black Pauper
 published: '2009-02-11'
 column_slug: feature

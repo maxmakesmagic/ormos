@@ -2,7 +2,6 @@
 id: aweqpq5d
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/the-top-dogs-of-dark-ascension
 title: The Top Dogs of Dark Ascension
 published: '2012-02-10'
 column_slug: null

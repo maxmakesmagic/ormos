@@ -2,7 +2,6 @@
 id: tan0wvp1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-11-quarterfinals-rough-and-tumble-in-the-top-8
 title: 'Quarterfinals: Rough and Tumble in the Top 8'
 published: '2007-02-11'
 column_slug: event-coverage

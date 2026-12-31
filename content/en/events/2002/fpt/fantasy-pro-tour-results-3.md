@@ -2,7 +2,6 @@
 id: n3athpy6
 kind: event
 lang: en
-path: /en/events/2002/fpt/fantasy-pro-tour-results-3
 title: Fantasy Pro Tour Results
 published: null
 column_slug: null

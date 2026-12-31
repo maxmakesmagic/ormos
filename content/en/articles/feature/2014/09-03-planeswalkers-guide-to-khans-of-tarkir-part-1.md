@@ -2,7 +2,6 @@
 id: s0wskbct
 kind: article
 lang: en
-path: /en/articles/feature/2014/09-03-planeswalkers-guide-to-khans-of-tarkir-part-1
 title: Planeswalker's Guide to Khans of Tarkir, Part 1
 published: '2014-09-03'
 column_slug: feature

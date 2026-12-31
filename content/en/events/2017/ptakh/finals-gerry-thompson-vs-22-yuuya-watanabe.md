@@ -2,7 +2,6 @@
 id: gghxfyb6
 kind: event
 lang: en
-path: /en/events/2017/ptakh/finals-gerry-thompson-vs-22-yuuya-watanabe
 title: 'Finals: Gerry Thompson vs. (22) Yuuya Watanabe'
 published: '2017-05-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: waf3q1fj
 kind: event
 lang: en
-path: /en/events/2012/gpmos12/grand-prix-moscow-day-2-coverage
 title: Grand Prix Moscow Day 2 Coverage
 published: '2012-09-16'
 column_slug: null

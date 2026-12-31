@@ -2,7 +2,6 @@
 id: cxjt9kk2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-24-round-12-chris-benafel-versus-peter-ptr-szigeti
 title: 'Round 12: Chris Benafel versus Peter (PTR) Szigeti'
 published: '2002-11-24'
 column_slug: event-coverage

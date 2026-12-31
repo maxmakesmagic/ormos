@@ -2,7 +2,6 @@
 id: ng3btmvw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/07-17-riding-the-wave
 title: Riding the Wave
 published: '2014-07-17'
 column_slug: daily-deck

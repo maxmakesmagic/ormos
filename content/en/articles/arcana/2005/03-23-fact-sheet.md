@@ -2,7 +2,6 @@
 id: w2fr6h9e
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-23-fact-sheet
 title: Fact Sheet
 published: '2005-03-23'
 column_slug: arcana

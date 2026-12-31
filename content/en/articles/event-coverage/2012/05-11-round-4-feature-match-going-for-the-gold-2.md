@@ -2,7 +2,6 @@
 id: pn051rh5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-11-round-4-feature-match-going-for-the-gold-2
 title: 'Round 4 Feature Match: Going for the Gold'
 published: '2012-05-11'
 column_slug: event-coverage

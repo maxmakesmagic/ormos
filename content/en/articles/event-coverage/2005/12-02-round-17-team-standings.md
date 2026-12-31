@@ -2,7 +2,6 @@
 id: etdcncwf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-round-17-team-standings
 title: Round 17 Team Standings
 published: '2005-12-02'
 column_slug: event-coverage

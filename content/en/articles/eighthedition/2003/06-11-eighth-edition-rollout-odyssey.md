@@ -2,7 +2,6 @@
 id: 6rd1v2t3
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-11-eighth-edition-rollout-odyssey
 title: Eighth Edition Rollout - Odyssey
 published: '2003-06-11'
 column_slug: eighthedition

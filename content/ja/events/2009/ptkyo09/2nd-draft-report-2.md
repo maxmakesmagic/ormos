@@ -2,7 +2,6 @@
 id: ht89mqxs
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/2nd-draft-report-2
 title: '2nd Draft Report : 三田村 和弥（千葉）'
 published: '2009-02-28'
 column_slug: null

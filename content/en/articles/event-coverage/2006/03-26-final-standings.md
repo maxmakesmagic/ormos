@@ -2,7 +2,6 @@
 id: k329f4gy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-26-final-standings
 title: Final Standings
 published: '2006-03-26'
 column_slug: event-coverage

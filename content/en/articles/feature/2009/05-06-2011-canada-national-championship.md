@@ -2,7 +2,6 @@
 id: vshjttjq
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-06-2011-canada-national-championship
 title: 2011 Canada National Championship
 published: '2009-05-06'
 column_slug: feature

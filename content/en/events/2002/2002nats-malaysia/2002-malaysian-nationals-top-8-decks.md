@@ -2,7 +2,6 @@
 id: j3vqzzsk
 kind: event
 lang: en
-path: /en/events/2002/2002nats-malaysia/2002-malaysian-nationals-top-8-decks
 title: 2002 Malaysian Nationals - Top 8 Decks
 published: '2002-04-26'
 column_slug: null

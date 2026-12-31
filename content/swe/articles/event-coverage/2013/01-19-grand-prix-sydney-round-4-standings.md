@@ -2,7 +2,6 @@
 id: e8dvrkyw
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/01-19-grand-prix-sydney-round-4-standings
 title: Grand Prix Sydney Round 4 Standings
 published: '2013-01-19'
 column_slug: event-coverage

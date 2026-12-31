@@ -2,7 +2,6 @@
 id: wpxdj5ys
 kind: event
 lang: tgl
-path: /tgl/events/2006/gpkita05/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

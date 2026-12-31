@@ -2,7 +2,6 @@
 id: ts4xdqqh
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/sealed-deck
 title: 'Sealed Deck構築: 鹿島彰浩'
 published: null
 column_slug: null

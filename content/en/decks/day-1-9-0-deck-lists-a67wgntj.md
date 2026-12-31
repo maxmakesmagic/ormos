@@ -2,7 +2,6 @@
 id: a67wgntj
 kind: deck
 lang: en
-path: /en/decks/day-1-9-0-deck-lists-a67wgntj
 title: Day 1 9-0 Deck Lists
 published: 2017-05-07
 event_code: null

@@ -2,7 +2,6 @@
 id: c3bdhhhd
 kind: article
 lang: fr
-path: /fr/articles/tastethemagic/2008/04-30-saveur-hybride
 title: Saveur hybride
 published: '2008-04-30'
 column_slug: tastethemagic

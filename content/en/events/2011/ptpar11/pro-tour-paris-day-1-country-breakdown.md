@@ -2,7 +2,6 @@
 id: awxg051v
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/pro-tour-paris-day-1-country-breakdown
 title: Pro Tour Paris Day 1 Country Breakdown
 published: '2011-02-10'
 column_slug: null

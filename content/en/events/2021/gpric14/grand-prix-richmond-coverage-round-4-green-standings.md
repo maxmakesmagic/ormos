@@ -2,7 +2,6 @@
 id: 8vz5ma5t
 kind: event
 lang: en
-path: /en/events/2021/gpric14/grand-prix-richmond-coverage-round-4-green-standings
 title: Grand Prix Richmond Coverage Round 4 Green Standings
 published: '2014-03-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gywfxawa
 kind: event
 lang: en
-path: /en/events/2002/mi02/standard-wrap-up
 title: Standard Wrap-Up
 published: null
 column_slug: null

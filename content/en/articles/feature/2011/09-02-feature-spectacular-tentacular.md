@@ -2,7 +2,6 @@
 id: cx9rzmv5
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-02-feature-spectacular-tentacular
 title: 'Feature: Spectacular Tentacular'
 published: '2011-09-02'
 column_slug: feature

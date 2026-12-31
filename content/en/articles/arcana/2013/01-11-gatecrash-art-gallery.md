@@ -2,7 +2,6 @@
 id: xv76f2s4
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-11-gatecrash-art-gallery
 title: Gatecrash Art Gallery
 published: '2013-01-11'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 5kj3x12k
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/07-18-round-11-pairings
 title: Round 11 Pairings
 published: '2009-07-18'
 column_slug: event-coverage

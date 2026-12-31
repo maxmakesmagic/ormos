@@ -2,7 +2,6 @@
 id: 23bs6dg9
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-4-ollie-schneider-vs-amiel-tenenbaum
 title: 'Round 4: Ollie Schneider vs. Amiel Tenenbaum'
 published: null
 column_slug: null

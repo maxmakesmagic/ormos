@@ -2,7 +2,6 @@
 id: ma0j9azr
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2003/05-09-scs-hunting-pack
 title: 'SCS: Hunting Pack'
 published: '2003-05-09'
 column_slug: singlecardstrategies

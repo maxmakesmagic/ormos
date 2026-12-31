@@ -2,7 +2,6 @@
 id: 1337f74y
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/04-08-the-one-the-only-nicol-bolas
 title: The One, The Only, Nicol Bolas
 published: '2009-04-08'
 column_slug: savortheflavor

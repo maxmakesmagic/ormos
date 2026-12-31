@@ -2,7 +2,6 @@
 id: nw9qs4ps
 kind: event
 lang: dan
-path: /dan/events/2021/modern-league-2021-11-19/modern-league
 title: Modern League
 published: '2021-11-19'
 column_slug: null

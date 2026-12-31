@@ -2,7 +2,6 @@
 id: 4v05y3fj
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/01-04-in-with-the-new
 title: In With the New
 published: '2011-01-04'
 column_slug: seriousfun

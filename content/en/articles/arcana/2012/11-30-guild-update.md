@@ -2,7 +2,6 @@
 id: 9y8nfyxv
 kind: article
 lang: en
-path: /en/articles/arcana/2012/11-30-guild-update
 title: Guild Update
 published: '2012-11-30'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: zb6gr9mb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-24-week-in-review-june-14-june-21-2002
 title: 'Week in Review: June 14 - June 21, 2002'
 published: '2002-06-24'
 column_slug: event-coverage

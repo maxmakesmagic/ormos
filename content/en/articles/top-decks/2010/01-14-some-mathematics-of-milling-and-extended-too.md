@@ -2,7 +2,6 @@
 id: 3kpwzpzt
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/01-14-some-mathematics-of-milling-and-extended-too
 title: Some Mathematics of Milling (and Extended, too!)
 published: '2010-01-14'
 column_slug: top-decks

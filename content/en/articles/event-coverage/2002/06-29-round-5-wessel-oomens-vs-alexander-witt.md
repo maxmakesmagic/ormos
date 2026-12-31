@@ -2,7 +2,6 @@
 id: x5r60g8m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-5-wessel-oomens-vs-alexander-witt
 title: 'Round 5: Wessel Oomens vs. Alexander Witt'
 published: '2002-06-29'
 column_slug: event-coverage

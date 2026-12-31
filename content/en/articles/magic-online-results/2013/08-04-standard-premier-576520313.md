@@ -2,7 +2,6 @@
 id: sketkv4n
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/08-04-standard-premier-576520313
 title: 'Standard Premier #576520313'
 published: '2013-08-04'
 column_slug: magic-online-results

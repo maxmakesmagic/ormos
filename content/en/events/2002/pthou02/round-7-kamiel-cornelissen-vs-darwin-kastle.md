@@ -2,7 +2,6 @@
 id: xa9twtt1
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-7-kamiel-cornelissen-vs-darwin-kastle
 title: 'Round 7: Kamiel Cornelissen vs. Darwin Kastle'
 published: null
 column_slug: null

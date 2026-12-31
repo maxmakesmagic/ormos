@@ -2,7 +2,6 @@
 id: sgyzvs76
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

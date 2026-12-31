@@ -2,7 +2,6 @@
 id: 59bh8egq
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-13-standings-by-player
 title: Round 13 Standings (by Player)
 published: null
 column_slug: event-coverage

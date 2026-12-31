@@ -2,7 +2,6 @@
 id: 32x53b7t
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpshi08/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

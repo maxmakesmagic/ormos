@@ -2,7 +2,6 @@
 id: xzr94kmg
 kind: event
 lang: jav
-path: /jav/events/2013/gpbei13/grand-prix-beijing-round-10-standings
 title: Grand Prix Beijing Round 10 Standings
 published: '2013-05-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dvvz68zq
 kind: event
 lang: en
-path: /en/events/2021/sealed-stx-block-mocs-2021-05-10/sealed-stx-block-mocs
 title: Sealed STX Block MOCS
 published: '2021-05-10'
 column_slug: null

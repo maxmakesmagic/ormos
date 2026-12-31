@@ -2,7 +2,6 @@
 id: vh7qgcrg
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/05-26-pentabulous
 title: Pentabulous
 published: '2004-05-26'
 column_slug: swimmingwithsharks

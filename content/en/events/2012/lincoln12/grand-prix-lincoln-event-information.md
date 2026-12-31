@@ -2,7 +2,6 @@
 id: 670067ja
 kind: event
 lang: en
-path: /en/events/2012/lincoln12/grand-prix-lincoln-event-information
 title: Grand Prix Lincoln Event Information
 published: null
 column_slug: null

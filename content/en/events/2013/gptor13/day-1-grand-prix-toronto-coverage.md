@@ -2,7 +2,6 @@
 id: 1pvhp0vv
 kind: event
 lang: en
-path: /en/events/2013/gptor13/day-1-grand-prix-toronto-coverage
 title: Day 1 Grand Prix Toronto Coverage
 published: '2013-11-30'
 column_slug: null

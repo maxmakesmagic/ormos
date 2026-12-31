@@ -2,7 +2,6 @@
 id: mxyzvbgd
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/10-19-magic-online-bug-blog-october-19-2017
 title: Magic Online Bug Blog October 19, 2017
 published: '2017-10-19'
 column_slug: magiconline

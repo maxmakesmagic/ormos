@@ -2,7 +2,6 @@
 id: jyw6w9sv
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/04-12-round-1-standings
 title: Round 1 Standings
 published: '2003-04-12'
 column_slug: event-coverage

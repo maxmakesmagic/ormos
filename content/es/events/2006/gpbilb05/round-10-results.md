@@ -2,7 +2,6 @@
 id: 9gq5ex3x
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 068kperb
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/semifinals-reid-duke-jund-vs-steven-tan-affinity
 title: 'Semifinals: Reid Duke (Jund) vs. Steven Tan (Affinity)'
 published: '2015-06-28'
 column_slug: null

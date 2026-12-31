@@ -2,7 +2,6 @@
 id: f3cvwenn
 kind: deck
 lang: en
-path: /en/decks/mol348113-f3cvwenn
 title: Magic Online Premier Event Top 8 Decklists (mol348113)
 published: null
 event_code: null

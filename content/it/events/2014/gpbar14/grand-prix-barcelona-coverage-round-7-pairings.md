@@ -2,7 +2,6 @@
 id: hxmdarvb
 kind: event
 lang: it
-path: /it/events/2014/gpbar14/grand-prix-barcelona-coverage-round-7-pairings
 title: Grand Prix Barcelona Coverage Round 7 Pairings
 published: '2014-03-01'
 column_slug: null

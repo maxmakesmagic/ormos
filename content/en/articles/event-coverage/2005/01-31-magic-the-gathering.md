@@ -2,7 +2,6 @@
 id: 44scp2zw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/01-31-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2005-01-31'
 column_slug: event-coverage

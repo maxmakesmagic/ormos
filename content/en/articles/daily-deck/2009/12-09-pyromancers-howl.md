@@ -2,7 +2,6 @@
 id: 0za178an
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/12-09-pyromancers-howl
 title: Pyromancer's Howl
 published: '2009-12-09'
 column_slug: daily-deck

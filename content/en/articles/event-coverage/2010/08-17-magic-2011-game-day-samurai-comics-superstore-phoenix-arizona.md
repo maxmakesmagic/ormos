@@ -2,7 +2,6 @@
 id: 2aq0qja8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-17-magic-2011-game-day-samurai-comics-superstore-phoenix-arizona
 title: 'Magic 2011 Game Day: Samurai Comics Superstore, Phoenix, Arizona'
 published: '2010-08-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jhecqcv8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/12-02-legacy-fish
 title: Legacy Fish
 published: '2009-12-02'
 column_slug: daily-deck

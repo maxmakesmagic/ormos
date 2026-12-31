@@ -2,7 +2,6 @@
 id: 643d0a26
 kind: article
 lang: en
-path: /en/articles/duelist-enlightened-tutor/1998/27-speed-limits
 title: 'Speed Limits: Stronghold''s Impact on the Standard Environment'
 published: '1998'
 column_slug: duelist-enlightened-tutor

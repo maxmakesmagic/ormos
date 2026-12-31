@@ -2,7 +2,6 @@
 id: exa7b5ca
 kind: article
 lang: en
-path: /en/articles/arcana/2007/11-19-elves-vs-woodland-changeling
 title: Elves vs. Woodland Changeling
 published: '2007-11-19'
 column_slug: arcana

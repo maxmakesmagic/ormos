@@ -2,7 +2,6 @@
 id: 4a7fheh9
 kind: event
 lang: swe
-path: /swe/events/2007/gpams07/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

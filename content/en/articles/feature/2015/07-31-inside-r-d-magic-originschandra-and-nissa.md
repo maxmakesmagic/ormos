@@ -2,7 +2,6 @@
 id: f1bg3707
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-31-inside-r-d-magic-originschandra-and-nissa
 title: 'Inside R&D: Magic Origins—Chandra and Nissa'
 published: '2015-07-31'
 column_slug: feature

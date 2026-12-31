@@ -2,7 +2,6 @@
 id: n5c66j58
 kind: event
 lang: it
-path: /it/events/2008/gppar08/blue-bracket-results-round-6
 title: 'Blue Bracket: Results Round 6'
 published: '2008-10-18'
 column_slug: null

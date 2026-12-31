@@ -2,7 +2,6 @@
 id: 9p0kmcjj
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-2-brian-kibler-vs-patrick-mello
 title: 'Round 2: Brian Kibler vs. Patrick Mello'
 published: null
 column_slug: null

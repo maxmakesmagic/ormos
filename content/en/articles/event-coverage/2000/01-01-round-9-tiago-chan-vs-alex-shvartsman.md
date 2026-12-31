@@ -2,7 +2,6 @@
 id: h0p55mg0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-tiago-chan-vs-alex-shvartsman
 title: 'Round 9: Tiago Chan vs. Alex Shvartsman'
 published: '2000-01-01'
 column_slug: event-coverage

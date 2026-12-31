@@ -2,7 +2,6 @@
 id: 2fhvrg93
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/12-18-saturday-schools-final-exam-2004
 title: Saturday School’s Final Exam 2004
 published: '2004-12-18'
 column_slug: saturdayschool

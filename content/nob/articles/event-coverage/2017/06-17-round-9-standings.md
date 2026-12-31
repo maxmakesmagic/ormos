@@ -2,7 +2,6 @@
 id: wggegk2h
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2017/06-17-round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-06-17'
 column_slug: event-coverage

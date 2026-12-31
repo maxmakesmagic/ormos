@@ -2,7 +2,6 @@
 id: q5vv67pz
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/06-19-jump-into-middle-earth-on-mtg-arena
 title: Jump Into Middle-earth on MTG Arena
 published: '2023-06-19'
 column_slug: mtg-arena

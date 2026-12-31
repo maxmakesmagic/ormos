@@ -2,7 +2,6 @@
 id: bwqbm25w
 kind: event
 lang: it
-path: /it/events/2002/pthou02/round-3-pairings-4
 title: Round 3 Pairings
 published: null
 column_slug: null

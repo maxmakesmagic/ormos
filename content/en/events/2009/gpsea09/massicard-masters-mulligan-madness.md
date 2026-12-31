@@ -2,7 +2,6 @@
 id: p86f58hw
 kind: event
 lang: en
-path: /en/events/2009/gpsea09/massicard-masters-mulligan-madness
 title: Massicard Masters Mulligan Madness
 published: '2009-05-30'
 column_slug: null

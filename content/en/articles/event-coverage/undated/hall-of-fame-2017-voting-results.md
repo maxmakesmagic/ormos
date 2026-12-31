@@ -2,7 +2,6 @@
 id: cxqzd14x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hall-of-fame-2017-voting-results
 title: Hall of Fame 2017 Voting Results
 published: null
 column_slug: event-coverage

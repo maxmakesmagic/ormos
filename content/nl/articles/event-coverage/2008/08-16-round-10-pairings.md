@@ -2,7 +2,6 @@
 id: 78ht24yn
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/08-16-round-10-pairings
 title: Round 10 Pairings
 published: '2008-08-16'
 column_slug: event-coverage

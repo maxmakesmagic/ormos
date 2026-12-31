@@ -2,7 +2,6 @@
 id: 1927rgdt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-11-top-10-teams-for-2004-north-american-challenge
 title: Top 10 Teams For 2004 North American Challenge
 published: '2004-06-11'
 column_slug: event-coverage

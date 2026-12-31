@@ -2,7 +2,6 @@
 id: a527hjd6
 kind: event
 lang: de
-path: /de/events/2013/gptor13/grand-prix-toronto-2013-round-3-pairings
 title: Grand Prix Toronto 2013 Round 3 Pairings
 published: '2013-11-30'
 column_slug: null

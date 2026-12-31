@@ -2,7 +2,6 @@
 id: 6p6ssd04
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

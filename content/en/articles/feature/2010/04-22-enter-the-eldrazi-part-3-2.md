@@ -2,7 +2,6 @@
 id: ncp6gbga
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-22-enter-the-eldrazi-part-3-2
 title: Enter the Eldrazi, Part 3
 published: '2010-04-22'
 column_slug: feature

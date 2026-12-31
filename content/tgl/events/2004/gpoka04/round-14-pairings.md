@@ -2,7 +2,6 @@
 id: czy0m2mb
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpoka04/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

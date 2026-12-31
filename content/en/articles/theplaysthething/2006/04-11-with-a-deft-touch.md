@@ -2,7 +2,6 @@
 id: kftwfdr6
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2006/04-11-with-a-deft-touch
 title: With a Deft Touch
 published: '2006-04-11'
 column_slug: theplaysthething

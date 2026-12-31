@@ -2,7 +2,6 @@
 id: f561jyzw
 kind: event
 lang: sna
-path: /sna/events/2002/gputs02/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

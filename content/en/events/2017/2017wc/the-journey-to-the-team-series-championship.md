@@ -2,7 +2,6 @@
 id: k4q15wnx
 kind: event
 lang: en
-path: /en/events/2017/2017wc/the-journey-to-the-team-series-championship
 title: The Journey to the Team Series Championship
 published: '2017-10-08'
 column_slug: null

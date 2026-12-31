@@ -2,7 +2,6 @@
 id: 1jpk951f
 kind: event
 lang: de
-path: /de/events/2015/gpdal15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-07-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xtzq8q67
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-1999-magic-the-gathering-world-championshipsteam-finals-recap
 title: '1999 Magic: The Gathering World ChampionshipsTeam Finals Recap'
 published: '2000-01-01'
 column_slug: event-coverage

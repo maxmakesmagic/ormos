@@ -2,7 +2,6 @@
 id: 0v38rhp9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-26-day-1-country-breakdown-green
 title: Day 1 Country Breakdown (Green)
 published: '2008-07-26'
 column_slug: event-coverage

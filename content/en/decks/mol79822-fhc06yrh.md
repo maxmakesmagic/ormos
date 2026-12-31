@@ -2,7 +2,6 @@
 id: fhc06yrh
 kind: deck
 lang: en
-path: /en/decks/mol79822-fhc06yrh
 title: Magic Online Premiere Event Top 8 Decklists (mol79822)
 published: null
 event_code: null

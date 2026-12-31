@@ -2,7 +2,6 @@
 id: rw64y3df
 kind: article
 lang: en
-path: /en/articles/askwizards/2013/04-16-ask-wizards
 title: Ask Wizards
 published: '2013-04-16'
 column_slug: askwizards

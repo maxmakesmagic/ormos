@@ -2,7 +2,6 @@
 id: xadmvqaa
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-round-2-top-set-vs-snert
 title: 'Pro Tour Atlanta Round 2: Top Set vs. Snert'
 published: null
 column_slug: null

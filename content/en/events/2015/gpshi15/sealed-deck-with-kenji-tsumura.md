@@ -2,7 +2,6 @@
 id: 73a5epet
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/sealed-deck-with-kenji-tsumura
 title: SEALED DECK WITH KENJI TSUMURA
 published: '2015-01-10'
 column_slug: null

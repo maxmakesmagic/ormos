@@ -2,7 +2,6 @@
 id: wvjn1hc4
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/12-08-play-and-win-big-in-the-mtg-arena-decathlon
 title: Play and Win Big in the MTG Arena Decathlon
 published: '2021-12-08'
 column_slug: mtg-arena

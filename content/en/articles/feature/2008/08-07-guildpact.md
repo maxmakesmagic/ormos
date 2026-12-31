@@ -2,7 +2,6 @@
 id: h8gka3s3
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-07-guildpact
 title: Guildpact
 published: '2008-08-07'
 column_slug: feature

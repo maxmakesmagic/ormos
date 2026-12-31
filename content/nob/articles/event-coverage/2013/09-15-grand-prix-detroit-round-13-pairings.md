@@ -2,7 +2,6 @@
 id: akcfp2dh
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/09-15-grand-prix-detroit-round-13-pairings
 title: Grand Prix Detroit Round 13 Pairings
 published: '2013-09-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: twg27aq8
 kind: event
 lang: en
-path: /en/events/2013/ptthe/standard-metagame-breakdown-2
 title: Standard Metagame Breakdown
 published: '2013-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gnq38ejk
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-17-magic-on-g4
 title: Magic on G4
 published: '2005-03-17'
 column_slug: arcana

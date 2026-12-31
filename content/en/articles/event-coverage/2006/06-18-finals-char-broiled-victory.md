@@ -2,7 +2,6 @@
 id: vna6gcxw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-18-finals-char-broiled-victory
 title: 'Finals: Char-Broiled Victory'
 published: '2006-06-18'
 column_slug: event-coverage

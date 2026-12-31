@@ -2,7 +2,6 @@
 id: emcp82g5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-the-wild-west-of-modern
 title: The Wild West of Modern
 published: '2015-09-13'
 column_slug: event-coverage

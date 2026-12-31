@@ -2,7 +2,6 @@
 id: 77t0skbt
 kind: event
 lang: en
-path: /en/events/2020/gpmad18/round-13-results
 title: Round 13 Results
 published: '2018-03-08'
 column_slug: null

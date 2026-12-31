@@ -2,7 +2,6 @@
 id: 9nq34460
 kind: event
 lang: it
-path: /it/events/2002/gpkl02/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

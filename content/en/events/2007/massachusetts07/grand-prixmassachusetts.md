@@ -2,7 +2,6 @@
 id: 85keenpn
 kind: event
 lang: en
-path: /en/events/2007/massachusetts07/grand-prixmassachusetts
 title: Grand Prix–Massachusetts
 published: null
 column_slug: null

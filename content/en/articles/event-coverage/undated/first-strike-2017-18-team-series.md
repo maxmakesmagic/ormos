@@ -2,7 +2,6 @@
 id: m6yyq1e0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/first-strike-2017-18-team-series
 title: First Strike | 2017-18 Team Series
 published: null
 column_slug: event-coverage

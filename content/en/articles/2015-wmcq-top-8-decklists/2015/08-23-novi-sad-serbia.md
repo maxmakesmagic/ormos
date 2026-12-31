@@ -2,7 +2,6 @@
 id: r9h8z3qd
 kind: article
 lang: en
-path: /en/articles/2015-wmcq-top-8-decklists/2015/08-23-novi-sad-serbia
 title: Novi Sad, Serbia
 published: '2015-08-23'
 column_slug: 2015-wmcq-top-8-decklists

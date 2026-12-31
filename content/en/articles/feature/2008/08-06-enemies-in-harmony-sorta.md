@@ -2,7 +2,6 @@
 id: dy09n431
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-06-enemies-in-harmony-sorta
 title: Enemies in Harmony... Sorta
 published: '2008-08-06'
 column_slug: feature

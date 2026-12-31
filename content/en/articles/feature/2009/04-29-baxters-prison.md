@@ -2,7 +2,6 @@
 id: e1xdbg2k
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-29-baxters-prison
 title: Baxter's Prison
 published: '2009-04-29'
 column_slug: feature

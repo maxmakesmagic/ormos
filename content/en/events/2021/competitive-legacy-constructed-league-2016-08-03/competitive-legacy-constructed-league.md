@@ -2,7 +2,6 @@
 id: 68wmkfcs
 kind: event
 lang: en
-path: /en/events/2021/competitive-legacy-constructed-league-2016-08-03/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2016-08-03'
 column_slug: null

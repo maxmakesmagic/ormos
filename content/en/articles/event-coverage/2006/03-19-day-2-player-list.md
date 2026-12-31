@@ -2,7 +2,6 @@
 id: bahy3cyc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-19-day-2-player-list
 title: Day 2 Player List
 published: '2006-03-19'
 column_slug: event-coverage

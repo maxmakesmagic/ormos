@@ -2,7 +2,6 @@
 id: 1mz88543
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/09-03-wmcqs-round-2
 title: WMCQs Round 2
 published: '2014-09-03'
 column_slug: uncategorised

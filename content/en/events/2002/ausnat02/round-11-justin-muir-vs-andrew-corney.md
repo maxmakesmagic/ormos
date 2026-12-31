@@ -2,7 +2,6 @@
 id: w53nhwmg
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/round-11-justin-muir-vs-andrew-corney
 title: 'Round 11: Justin Muir vs. Andrew Corney'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: d0g8p2yz
 kind: article
 lang: en
-path: /en/articles/feature/2018/09-26-ravnica-guildgate-art-descriptions
 title: Ravnica Guildgate Art Descriptions
 published: '2018-09-26'
 column_slug: feature

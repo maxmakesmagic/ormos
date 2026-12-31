@@ -2,7 +2,6 @@
 id: cbgs6dm8
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-01-03'
 column_slug: null

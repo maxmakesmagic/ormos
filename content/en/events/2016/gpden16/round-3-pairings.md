@@ -2,7 +2,6 @@
 id: fvqkj1g6
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-12-03'
 column_slug: null

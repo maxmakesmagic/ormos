@@ -2,7 +2,6 @@
 id: j7b2vhwb
 kind: event
 lang: en
-path: /en/events/2013/wc13/best-of-five
 title: Best of Five
 published: '2013-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a3awpffb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-pro-tour-hall-of-fame-2018-inductee-results-by-event
 title: Magic Pro Tour Hall Of Fame 2018 Inductee Results By Event
 published: null
 column_slug: event-coverage

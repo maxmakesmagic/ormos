@@ -2,7 +2,6 @@
 id: wqn44hh7
 kind: event
 lang: en
-path: /en/events/2013/gppra13/anatoly-beats-them-black-and-blue-in-prague
 title: Anatoly Beats Them Black and Blue in Prague
 published: '2013-09-01'
 column_slug: null

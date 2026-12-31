@@ -2,7 +2,6 @@
 id: n153vtnx
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-09-wizards-asks-9-9-2008
 title: 'Wizards Asks: 9/9/2008'
 published: '2008-09-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: khb0bs4p
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/07-31-cantrip-down-memory-lane
 title: Cantrip Down Memory Lane
 published: '2006-07-31'
 column_slug: makingmagic

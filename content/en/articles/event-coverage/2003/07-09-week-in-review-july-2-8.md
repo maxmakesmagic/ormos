@@ -2,7 +2,6 @@
 id: cardareh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-09-week-in-review-july-2-8
 title: 'Week in Review: July 2-8'
 published: '2003-07-09'
 column_slug: event-coverage

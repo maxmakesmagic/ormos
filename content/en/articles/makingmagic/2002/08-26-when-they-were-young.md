@@ -2,7 +2,6 @@
 id: f3xfn3b5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/08-26-when-they-were-young
 title: When They Were Young
 published: '2002-08-26'
 column_slug: makingmagic

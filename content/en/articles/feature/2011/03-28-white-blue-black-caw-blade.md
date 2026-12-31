@@ -2,7 +2,6 @@
 id: s73t0qz6
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-28-white-blue-black-caw-blade
 title: White-Blue-Black Caw-Blade
 published: '2011-03-28'
 column_slug: feature

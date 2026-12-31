@@ -2,7 +2,6 @@
 id: gg7wwyk1
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-06-round-10-results
 title: ROUND 10 RESULTS
 published: '2014-04-06'
 column_slug: feature

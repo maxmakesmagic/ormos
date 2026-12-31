@@ -2,7 +2,6 @@
 id: 69nv1e8k
 kind: event
 lang: fr
-path: /fr/events/2007/frnat07/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

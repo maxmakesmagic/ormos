@@ -2,7 +2,6 @@
 id: 2a30z2sk
 kind: event
 lang: nl
-path: /nl/events/2005/usnat05/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

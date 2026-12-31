@@ -2,7 +2,6 @@
 id: qf90a8zp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/03-18-mono-red-aggro-at-gp-miami
 title: Mono-Red Aggro at GP Miami
 published: '2015-03-18'
 column_slug: daily-deck

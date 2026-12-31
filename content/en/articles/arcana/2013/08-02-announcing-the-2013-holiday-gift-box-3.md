@@ -2,7 +2,6 @@
 id: t0r8k06q
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-02-announcing-the-2013-holiday-gift-box-3
 title: Announcing the 2013 Holiday Gift Box
 published: '2013-08-02'
 column_slug: arcana

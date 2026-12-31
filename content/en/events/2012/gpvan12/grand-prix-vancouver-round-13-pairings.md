@@ -2,7 +2,6 @@
 id: ha2dcrxg
 kind: event
 lang: en
-path: /en/events/2012/gpvan12/grand-prix-vancouver-round-13-pairings
 title: Grand Prix Vancouver Round 13 Pairings
 published: '2012-06-24'
 column_slug: null

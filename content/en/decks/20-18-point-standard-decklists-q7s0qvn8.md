@@ -2,7 +2,6 @@
 id: q7s0qvn8
 kind: deck
 lang: en
-path: /en/decks/20-18-point-standard-decklists-q7s0qvn8
 title: 20-18 Point Standard Decklists
 published: 2018-06-03
 event_code: null

@@ -2,7 +2,6 @@
 id: arnqb7gq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-11-grand-prix-warsaw-round-14-pairings
 title: Grand Prix Warsaw Round 14 Pairings
 published: '2013-08-11'
 column_slug: event-coverage

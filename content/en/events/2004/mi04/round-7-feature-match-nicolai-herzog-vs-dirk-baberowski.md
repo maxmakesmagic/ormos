@@ -2,7 +2,6 @@
 id: 9r0sfm3x
 kind: event
 lang: en
-path: /en/events/2004/mi04/round-7-feature-match-nicolai-herzog-vs-dirk-baberowski
 title: 'Round 7 Feature Match: Nicolai Herzog vs. Dirk Baberowski'
 published: null
 column_slug: null

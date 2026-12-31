@@ -2,7 +2,6 @@
 id: mj7c9av4
 kind: event
 lang: de
-path: /de/events/2016/gpcol16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-06-12'
 column_slug: null

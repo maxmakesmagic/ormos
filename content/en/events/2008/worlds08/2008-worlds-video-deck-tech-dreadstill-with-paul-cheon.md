@@ -2,7 +2,6 @@
 id: 671y2ncq
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-video-deck-tech-dreadstill-with-paul-cheon
 title: '2008 Worlds Video Deck Tech: Dreadstill with Paul Cheon'
 published: null
 column_slug: null

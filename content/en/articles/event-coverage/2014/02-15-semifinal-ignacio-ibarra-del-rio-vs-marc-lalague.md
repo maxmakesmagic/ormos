@@ -2,7 +2,6 @@
 id: d76qta45
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-semifinal-ignacio-ibarra-del-rio-vs-marc-lalague
 title: Semifinal – Ignacio Ibarra Del Rio vs. Marc Lalague
 published: '2014-02-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d7pnv3y6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-30-video-draft-tech-magic-2013-with-brian-kibler
 title: 'Video Draft Tech: Magic 2013 with Brian Kibler'
 published: '2012-08-30'
 column_slug: event-coverage

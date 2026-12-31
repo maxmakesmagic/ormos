@@ -2,7 +2,6 @@
 id: 61md0tk9
 kind: event
 lang: en
-path: /en/events/2003/kyoto03/grand-prix-kyoto
 title: Grand Prix - Kyoto
 published: null
 column_slug: null

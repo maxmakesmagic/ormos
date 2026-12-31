@@ -2,7 +2,6 @@
 id: g83qd09m
 kind: event
 lang: en
-path: /en/events/2016/gplou17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-01-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: trzrp4ye
 kind: article
 lang: en
-path: /en/articles/behind-the-canvas/2002/03-27-behind-the-canvas-matt-cavotta
 title: 'Behind the Canvas: Matt Cavotta'
 published: '2002-03-27'
 column_slug: behind-the-canvas

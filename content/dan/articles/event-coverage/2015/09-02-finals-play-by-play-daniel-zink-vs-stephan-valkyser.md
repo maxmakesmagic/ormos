@@ -2,7 +2,6 @@
 id: wb751vcg
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2015/09-02-finals-play-by-play-daniel-zink-vs-stephan-valkyser
 title: 'Finals Play-by-Play: Daniel Zink vs. Stephan Valkyser'
 published: '2015-09-02'
 column_slug: event-coverage

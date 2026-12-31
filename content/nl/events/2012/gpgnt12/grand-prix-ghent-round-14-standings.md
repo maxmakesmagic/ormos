@@ -2,7 +2,6 @@
 id: vvyydq3r
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-round-14-standings
 title: Grand Prix Ghent Round 14 Standings
 published: '2012-07-22'
 column_slug: null

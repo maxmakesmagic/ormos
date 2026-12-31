@@ -2,7 +2,6 @@
 id: xkk8pemh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-17-video-day-two-wrap-up-2
 title: 'Video: Day Two Wrap-up'
 published: '2009-10-17'
 column_slug: event-coverage

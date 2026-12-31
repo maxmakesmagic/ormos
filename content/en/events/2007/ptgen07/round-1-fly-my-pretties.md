@@ -2,7 +2,6 @@
 id: sv75zjqr
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/round-1-fly-my-pretties
 title: 'Round 1: Fly, My Pretties!'
 published: null
 column_slug: null

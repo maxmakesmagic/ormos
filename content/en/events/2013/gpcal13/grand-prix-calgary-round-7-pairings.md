@@ -2,7 +2,6 @@
 id: q4mvty32
 kind: event
 lang: en
-path: /en/events/2013/gpcal13/grand-prix-calgary-round-7-pairings
 title: Grand Prix Calgary Round 7 Pairings
 published: '2013-07-27'
 column_slug: null

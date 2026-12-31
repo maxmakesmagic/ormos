@@ -2,7 +2,6 @@
 id: jw082z9w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-10-day-1-coverage-of-grand-prix-warsaw
 title: Day 1 Coverage of Grand Prix Warsaw
 published: '2013-08-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5sy1n4z6
 kind: event
 lang: en
-path: /en/events/2010/gpman10/grand-prix-manila-top-8-decks
 title: Grand Prix-Manila Top 8 Decks
 published: '2010-06-13'
 column_slug: null

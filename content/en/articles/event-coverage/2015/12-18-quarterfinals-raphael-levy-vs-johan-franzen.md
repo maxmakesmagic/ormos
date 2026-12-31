@@ -2,7 +2,6 @@
 id: xz3209nt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-quarterfinals-raphael-levy-vs-johan-franzen
 title: 'Quarterfinals: Raphael Levy vs. Johan Franzen'
 published: '2015-12-18'
 column_slug: event-coverage

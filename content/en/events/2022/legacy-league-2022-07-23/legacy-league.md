@@ -2,7 +2,6 @@
 id: 44gkccjz
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2022-07-23/legacy-league
 title: Legacy League
 published: '2022-07-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zwk5aazs
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/quarterfinal-redirect-ramifications
 title: 'Quarterfinal: Redirect Ramifications'
 published: '2014-02-22'
 column_slug: null

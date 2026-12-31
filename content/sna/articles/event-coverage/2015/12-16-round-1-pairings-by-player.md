@@ -2,7 +2,6 @@
 id: szxfb9r8
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-1-pairings-by-player
 title: Round 1 Pairings By Player
 published: '2015-12-16'
 column_slug: event-coverage

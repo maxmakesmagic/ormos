@@ -2,7 +2,6 @@
 id: znebg0nm
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/round-11-results
 title: ROUND 11 RESULTS
 published: '2014-08-24'
 column_slug: null

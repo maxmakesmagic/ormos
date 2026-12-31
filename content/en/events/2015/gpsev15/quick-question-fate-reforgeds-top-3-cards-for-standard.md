@@ -2,7 +2,6 @@
 id: 0xrerbcz
 kind: event
 lang: en
-path: /en/events/2015/gpsev15/quick-question-fate-reforgeds-top-3-cards-for-standard
 title: 'Quick Question: Fate Reforged''s Top 3 Cards for Standard'
 published: '2015-02-14'
 column_slug: null

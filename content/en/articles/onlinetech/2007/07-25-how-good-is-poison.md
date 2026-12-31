@@ -2,7 +2,6 @@
 id: 56kyn6gb
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/07-25-how-good-is-poison
 title: How Good is Poison?
 published: '2007-07-25'
 column_slug: onlinetech

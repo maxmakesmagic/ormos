@@ -2,7 +2,6 @@
 id: g22z5rrs
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2013-07-31'
 column_slug: feature

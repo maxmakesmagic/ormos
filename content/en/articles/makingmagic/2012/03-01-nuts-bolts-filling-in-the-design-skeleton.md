@@ -2,7 +2,6 @@
 id: 65ksd1yd
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/03-01-nuts-bolts-filling-in-the-design-skeleton
 title: 'Nuts & Bolts: Filling In the Design Skeleton'
 published: '2012-03-01'
 column_slug: makingmagic

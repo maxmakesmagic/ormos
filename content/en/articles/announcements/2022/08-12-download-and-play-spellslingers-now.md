@@ -2,7 +2,6 @@
 id: cmrctj7v
 kind: article
 lang: en
-path: /en/articles/announcements/2022/08-12-download-and-play-spellslingers-now
 title: Download and Play Spellslingers Now!
 published: '2022-08-12'
 column_slug: announcements

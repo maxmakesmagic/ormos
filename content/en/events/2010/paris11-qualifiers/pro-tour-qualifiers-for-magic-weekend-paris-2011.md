@@ -2,7 +2,6 @@
 id: z5y54h3z
 kind: event
 lang: en
-path: /en/events/2010/paris11-qualifiers/pro-tour-qualifiers-for-magic-weekend-paris-2011
 title: Pro Tour Qualifiers for Magic Weekend Paris 2011
 published: null
 column_slug: null

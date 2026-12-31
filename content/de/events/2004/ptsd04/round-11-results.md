@@ -2,7 +2,6 @@
 id: kj4zy5j7
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

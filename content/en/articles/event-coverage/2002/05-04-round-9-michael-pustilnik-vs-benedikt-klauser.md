@@ -2,7 +2,6 @@
 id: y90fyfzd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-9-michael-pustilnik-vs-benedikt-klauser
 title: 'Round 9: Michael Pustilnik vs. Benedikt Klauser'
 published: '2002-05-04'
 column_slug: event-coverage

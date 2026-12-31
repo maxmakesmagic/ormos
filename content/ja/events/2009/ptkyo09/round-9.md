@@ -2,7 +2,6 @@
 id: mxk68j1y
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/round-9
 title: Round 9
 published: '2009-02-28'
 column_slug: null

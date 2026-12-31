@@ -2,7 +2,6 @@
 id: hn9cnx0b
 kind: event
 lang: en
-path: /en/events/2010/ptams10/video-feature-day-one-wrap-up
 title: 'Video Feature: Day One Wrap-up'
 published: '2010-09-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fq5120xx
 kind: event
 lang: en
-path: /en/events/2002/worlds02/all-odyssey-block-decks-a-f
 title: All Odyssey Block Decks (A-F)
 published: null
 column_slug: null

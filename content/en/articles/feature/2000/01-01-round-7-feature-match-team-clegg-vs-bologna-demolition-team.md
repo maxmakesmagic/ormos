@@ -2,7 +2,6 @@
 id: k159635n
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-7-feature-match-team-clegg-vs-bologna-demolition-team
 title: 'Round 7 Feature Match: Team Clegg vs. Bologna Demolition Team'
 published: '2000-01-01'
 column_slug: feature

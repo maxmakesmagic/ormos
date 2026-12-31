@@ -2,7 +2,6 @@
 id: jnyfyy5z
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/08-24-round-12-standings
 title: Round 12 Standings
 published: '2008-08-24'
 column_slug: event-coverage

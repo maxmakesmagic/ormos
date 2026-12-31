@@ -2,7 +2,6 @@
 id: s1d119ey
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-03-19'
 column_slug: null

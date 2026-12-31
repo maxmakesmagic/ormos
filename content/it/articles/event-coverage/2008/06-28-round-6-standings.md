@@ -2,7 +2,6 @@
 id: xecxjdmj
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/06-28-round-6-standings
 title: Round 6 Standings
 published: '2008-06-28'
 column_slug: event-coverage

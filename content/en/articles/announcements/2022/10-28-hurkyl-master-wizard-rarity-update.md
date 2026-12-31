@@ -2,7 +2,6 @@
 id: ejqq0ndc
 kind: article
 lang: en
-path: /en/articles/announcements/2022/10-28-hurkyl-master-wizard-rarity-update
 title: Hurkyl, Master Wizard Rarity Update
 published: '2022-10-28'
 column_slug: announcements

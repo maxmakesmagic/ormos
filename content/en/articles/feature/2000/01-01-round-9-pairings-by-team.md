@@ -2,7 +2,6 @@
 id: 204gh46z
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-9-pairings-by-team
 title: Round 9 Pairings (by Team)
 published: '2000-01-01'
 column_slug: feature

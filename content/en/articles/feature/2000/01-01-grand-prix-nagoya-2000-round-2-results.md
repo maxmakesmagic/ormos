@@ -2,7 +2,6 @@
 id: vm24zn7s
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-nagoya-2000-round-2-results
 title: Grand Prix-Nagoya 2000 Round 2 Results
 published: '2000-01-01'
 column_slug: feature

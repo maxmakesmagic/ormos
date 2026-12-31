@@ -2,7 +2,6 @@
 id: mv8sv97b
 kind: event
 lang: en
-path: /en/events/2009/kyoto09-public/pro-tourkyoto-2009-public-events
 title: Pro Tour–Kyoto 2009 Public Events
 published: '2009-01-12'
 column_slug: null

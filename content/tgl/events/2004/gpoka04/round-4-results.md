@@ -2,7 +2,6 @@
 id: 3qsbe7rd
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpoka04/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

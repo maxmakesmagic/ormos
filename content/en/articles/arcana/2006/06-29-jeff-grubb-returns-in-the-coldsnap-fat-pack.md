@@ -2,7 +2,6 @@
 id: 2ejhyhgc
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-29-jeff-grubb-returns-in-the-coldsnap-fat-pack
 title: Jeff Grubb Returns in the Coldsnap Fat Pack!
 published: '2006-06-29'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 63fy25cq
 kind: event
 lang: en
-path: /en/events/2012/sydney13/grand-prix-sydney-2013-trials
 title: Grand Prix Sydney 2013 Trials
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wmr254p7
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/01-18-draft-4-pods
 title: Draft 4 Pods
 published: '2003-01-18'
 column_slug: event-coverage

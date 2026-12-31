@@ -2,7 +2,6 @@
 id: qqxzzm35
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2017/05-10-pro-tour-amonkhet-draft-preview
 title: Pro Tour Amonkhet Draft Preview
 published: '2017-05-10'
 column_slug: how-to-play-limited

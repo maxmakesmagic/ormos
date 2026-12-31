@@ -2,7 +2,6 @@
 id: 5ta67zbb
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/3-vs
 title: 'ラウンド 3: 黒田 正城 vs. 今井 公雄'
 published: null
 column_slug: null

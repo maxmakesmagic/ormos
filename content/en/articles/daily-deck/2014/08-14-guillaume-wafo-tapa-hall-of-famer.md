@@ -2,7 +2,6 @@
 id: kybjpvs4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-14-guillaume-wafo-tapa-hall-of-famer
 title: Guillaume Wafo-Tapa, Hall of Famer
 published: '2014-08-14'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 5dx5cx7y
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-08-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wqp9b1qh
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-01-feature-2
 title: 'Feature: 日本勢のエクステンデッド・デッキ選択'
 published: '2005-12-01'
 column_slug: event-coverage

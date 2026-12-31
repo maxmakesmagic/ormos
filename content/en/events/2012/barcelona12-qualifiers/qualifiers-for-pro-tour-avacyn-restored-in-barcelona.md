@@ -2,7 +2,6 @@
 id: ftmxhd2x
 kind: event
 lang: en
-path: /en/events/2012/barcelona12-qualifiers/qualifiers-for-pro-tour-avacyn-restored-in-barcelona
 title: Qualifiers for Pro Tour Avacyn Restored in Barcelona
 published: null
 column_slug: null

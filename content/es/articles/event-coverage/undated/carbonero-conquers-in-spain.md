@@ -2,7 +2,6 @@
 id: dxq5q76h
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/carbonero-conquers-in-spain
 title: Carbonero Conquers in Spain!
 published: null
 column_slug: event-coverage

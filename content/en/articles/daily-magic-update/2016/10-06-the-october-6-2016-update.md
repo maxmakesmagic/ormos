@@ -2,7 +2,6 @@
 id: dqawrehg
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/10-06-the-october-6-2016-update
 title: The October 6, 2016 Update
 published: '2016-10-06'
 column_slug: daily-magic-update

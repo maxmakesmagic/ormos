@@ -2,7 +2,6 @@
 id: jhs488bb
 kind: event
 lang: ja
-path: /ja/events/2012/ptrtr12jp/kelvin-chew-vs
 title: 準々決勝：蔓延する病 Kelvin Chew(シンガポール) vs. 渡辺 雄也(日本)
 published: '2012-10-21'
 column_slug: null

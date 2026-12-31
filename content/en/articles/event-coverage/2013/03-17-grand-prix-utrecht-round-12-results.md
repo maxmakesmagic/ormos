@@ -2,7 +2,6 @@
 id: d682pqqz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-17-grand-prix-utrecht-round-12-results
 title: Grand Prix Utrecht Round 12 Results
 published: '2013-03-17'
 column_slug: event-coverage

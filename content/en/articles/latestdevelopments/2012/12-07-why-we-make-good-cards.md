@@ -2,7 +2,6 @@
 id: m4p0wzhw
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/12-07-why-we-make-good-cards
 title: Why We Make Good Cards
 published: '2012-12-07'
 column_slug: latestdevelopments

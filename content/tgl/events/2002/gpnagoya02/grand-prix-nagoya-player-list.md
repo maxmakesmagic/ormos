@@ -2,7 +2,6 @@
 id: bb2cakd8
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpnagoya02/grand-prix-nagoya-player-list
 title: Grand Prix Nagoya Player List
 published: null
 column_slug: null

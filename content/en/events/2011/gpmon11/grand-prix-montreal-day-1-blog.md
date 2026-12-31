@@ -2,7 +2,6 @@
 id: cvw4tq04
 kind: event
 lang: en
-path: /en/events/2011/gpmon11/grand-prix-montreal-day-1-blog
 title: Grand Prix Montreal Day 1 Blog
 published: '2011-09-17'
 column_slug: null

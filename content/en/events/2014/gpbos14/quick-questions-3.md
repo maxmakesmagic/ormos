@@ -2,7 +2,6 @@
 id: dax7vcbv
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/quick-questions-3
 title: 'QUICK QUESTIONS #3'
 published: '2014-07-27'
 column_slug: null

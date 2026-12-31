@@ -2,7 +2,6 @@
 id: 64njmhrz
 kind: deck
 lang: en
-path: /en/decks/mol206148-64njmhrz
 title: Magic Online Premier Event Top 8 Decklists (mol206148)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: bdsm9n76
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/03-05-beastmaster-bloodrush
 title: Beastmaster Bloodrush
 published: '2013-03-05'
 column_slug: reconstructed

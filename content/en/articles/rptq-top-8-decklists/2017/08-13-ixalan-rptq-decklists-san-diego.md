@@ -2,7 +2,6 @@
 id: twrngy97
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/08-13-ixalan-rptq-decklists-san-diego
 title: Ixalan RPTQ Decklists San Diego
 published: '2017-08-13'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: vckqtb4e
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-6-pairings-4
 title: Round 6 Pairings
 published: null
 column_slug: null

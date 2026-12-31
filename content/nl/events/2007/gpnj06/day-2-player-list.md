@@ -2,7 +2,6 @@
 id: xrcc1w0j
 kind: event
 lang: nl
-path: /nl/events/2007/gpnj06/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

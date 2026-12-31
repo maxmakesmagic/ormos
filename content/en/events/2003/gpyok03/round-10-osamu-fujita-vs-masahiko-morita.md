@@ -2,7 +2,6 @@
 id: 7a5mz9ng
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/round-10-osamu-fujita-vs-masahiko-morita
 title: 'Round 10: Osamu Fujita vs. Masahiko Morita'
 published: null
 column_slug: null

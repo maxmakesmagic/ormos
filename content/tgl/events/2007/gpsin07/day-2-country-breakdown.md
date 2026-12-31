@@ -2,7 +2,6 @@
 id: jszyghf6
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpsin07/day-2-country-breakdown
 title: Day 2 Country Breakdown
 published: null
 column_slug: null

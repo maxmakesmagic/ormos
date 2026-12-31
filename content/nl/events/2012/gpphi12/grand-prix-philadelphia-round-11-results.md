@@ -2,7 +2,6 @@
 id: gq6d8s3x
 kind: event
 lang: nl
-path: /nl/events/2012/gpphi12/grand-prix-philadelphia-round-11-results
 title: Grand Prix Philadelphia Round 11 Results
 published: '2012-10-28'
 column_slug: null

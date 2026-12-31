@@ -2,7 +2,6 @@
 id: w459d6f3
 kind: event
 lang: nl
-path: /nl/events/2007/mi07/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

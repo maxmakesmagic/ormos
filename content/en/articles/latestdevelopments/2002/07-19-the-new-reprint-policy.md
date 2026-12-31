@@ -2,7 +2,6 @@
 id: 1chm2989
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/07-19-the-new-reprint-policy
 title: The New Reprint Policy
 published: '2002-07-19'
 column_slug: latestdevelopments

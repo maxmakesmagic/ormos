@@ -2,7 +2,6 @@
 id: nm7ywfzg
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-2001-02-a-magic-odyssey
 title: 'Wise Words 2001-02: A Magic Odyssey'
 published: '2002-08-29'
 column_slug: null

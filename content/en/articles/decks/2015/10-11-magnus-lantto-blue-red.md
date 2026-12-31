@@ -2,7 +2,6 @@
 id: e5n9ha32
 kind: article
 lang: en
-path: /en/articles/decks/2015/10-11-magnus-lantto-blue-red
 title: Magnus Lantto - Blue-Red
 published: '2015-10-11'
 column_slug: decks

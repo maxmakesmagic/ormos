@@ -2,7 +2,6 @@
 id: hk41xga1
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-11-planeswalkers-guide-to-dragons-of-tarkir-part-1
 title: Planeswalker's Guide to Dragons of Tarkir, Part 1
 published: '2015-03-11'
 column_slug: feature

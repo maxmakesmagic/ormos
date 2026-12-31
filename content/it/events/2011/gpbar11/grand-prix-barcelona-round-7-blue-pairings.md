@@ -2,7 +2,6 @@
 id: bdvs7897
 kind: event
 lang: it
-path: /it/events/2011/gpbar11/grand-prix-barcelona-round-7-blue-pairings
 title: Grand Prix Barcelona Round 7 Blue Pairings
 published: '2011-03-26'
 column_slug: null

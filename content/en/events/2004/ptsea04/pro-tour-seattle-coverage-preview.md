@@ -2,7 +2,6 @@
 id: 24dxty6c
 kind: event
 lang: en
-path: /en/events/2004/ptsea04/pro-tour-seattle-coverage-preview
 title: Pro Tour Seattle Coverage Preview
 published: '2004-07-02'
 column_slug: null

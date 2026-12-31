@@ -2,7 +2,6 @@
 id: f9g360n7
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/06-21-one-metagameone-million-angles
 title: One Metagame—One Million Angles
 published: '2007-06-21'
 column_slug: swimmingwithsharks

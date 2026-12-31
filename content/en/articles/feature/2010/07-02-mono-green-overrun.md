@@ -2,7 +2,6 @@
 id: fvrq03kf
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-02-mono-green-overrun
 title: Mono-Green Overrun
 published: '2010-07-02'
 column_slug: feature

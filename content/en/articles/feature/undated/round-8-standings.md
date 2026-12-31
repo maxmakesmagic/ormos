@@ -2,7 +2,6 @@
 id: 5gx0y20j
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: tj7mcraw
 kind: event
 lang: en
-path: /en/events/2007/worlds07/national-teams-2
 title: National Teams
 published: null
 column_slug: null

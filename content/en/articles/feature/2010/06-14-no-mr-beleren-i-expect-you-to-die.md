@@ -2,7 +2,6 @@
 id: 4qpj0whk
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-14-no-mr-beleren-i-expect-you-to-die
 title: No, Mr. Beleren, I Expect You to Die
 published: '2010-06-14'
 column_slug: feature

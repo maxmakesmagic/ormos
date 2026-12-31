@@ -2,7 +2,6 @@
 id: 167fkndt
 kind: event
 lang: cym
-path: /cym/events/2011/gppra11/grand-prix-prague-round-3-green-results
 title: Grand Prix Prague Round 3 Green Results
 published: '2011-05-21'
 column_slug: null

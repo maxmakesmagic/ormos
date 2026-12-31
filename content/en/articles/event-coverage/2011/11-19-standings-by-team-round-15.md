@@ -2,7 +2,6 @@
 id: g9jzvhat
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-standings-by-team-round-15
 title: 'Standings by Team: Round 15'
 published: '2011-11-19'
 column_slug: event-coverage

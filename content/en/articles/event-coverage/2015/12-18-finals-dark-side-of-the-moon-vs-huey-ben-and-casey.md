@@ -2,7 +2,6 @@
 id: 48p2eb05
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-finals-dark-side-of-the-moon-vs-huey-ben-and-casey
 title: 'Finals: Dark Side of the Moon vs. Huey, Ben, and Casey'
 published: '2015-12-18'
 column_slug: event-coverage

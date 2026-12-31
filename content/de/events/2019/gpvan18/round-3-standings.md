@@ -2,7 +2,6 @@
 id: jytzkhdk
 kind: event
 lang: de
-path: /de/events/2019/gpvan18/round-3-standings
 title: Round 3 Standings
 published: '2018-12-28'
 column_slug: null

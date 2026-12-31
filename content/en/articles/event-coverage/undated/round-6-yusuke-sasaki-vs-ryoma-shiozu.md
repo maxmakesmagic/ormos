@@ -2,7 +2,6 @@
 id: p86fz64b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-yusuke-sasaki-vs-ryoma-shiozu
 title: 'Round 6: Yusuke Sasaki vs. Ryoma Shiozu'
 published: null
 column_slug: event-coverage

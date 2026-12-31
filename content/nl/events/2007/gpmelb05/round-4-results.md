@@ -2,7 +2,6 @@
 id: xd2rjsc0
 kind: event
 lang: nl
-path: /nl/events/2007/gpmelb05/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

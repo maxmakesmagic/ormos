@@ -2,7 +2,6 @@
 id: 6r6knn60
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/08-07-coloring-in-lines
 title: Coloring in Lines
 published: '2012-08-07'
 column_slug: seriousfun

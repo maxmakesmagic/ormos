@@ -2,7 +2,6 @@
 id: t8x3zfbm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/05-27-tokens-of-my-affection
 title: Tokens of My Affection
 published: '2002-05-27'
 column_slug: makingmagic

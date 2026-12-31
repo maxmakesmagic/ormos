@@ -2,7 +2,6 @@
 id: ecepwdsp
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/07-18-in-charge-and-at-large
 title: In Charge and At-Large
 published: '2014-07-18'
 column_slug: theweekthatwas

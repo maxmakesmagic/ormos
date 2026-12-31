@@ -2,7 +2,6 @@
 id: gk04g2zd
 kind: event
 lang: en
-path: /en/events/2016/gpmel16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-03-06'
 column_slug: null

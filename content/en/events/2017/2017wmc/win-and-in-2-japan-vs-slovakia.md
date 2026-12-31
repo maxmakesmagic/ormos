@@ -2,7 +2,6 @@
 id: 24x80753
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/win-and-in-2-japan-vs-slovakia
 title: 'Win-and-In 2: Japan vs. Slovakia'
 published: '2017-12-02'
 column_slug: null

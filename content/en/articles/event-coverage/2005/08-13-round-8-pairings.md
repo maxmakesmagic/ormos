@@ -2,7 +2,6 @@
 id: qhq8508d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-13-round-8-pairings
 title: Round 8 Pairings
 published: '2005-08-13'
 column_slug: event-coverage

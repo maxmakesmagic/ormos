@@ -2,7 +2,6 @@
 id: fc3tf9xq
 kind: event
 lang: nl
-path: /nl/events/2015/gplil15/final-standings
 title: Final Standings
 published: '2015-07-06'
 column_slug: null

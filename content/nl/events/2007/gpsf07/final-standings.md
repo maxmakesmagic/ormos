@@ -2,7 +2,6 @@
 id: bcx5hj1c
 kind: event
 lang: nl
-path: /nl/events/2007/gpsf07/final-standings
 title: Final Standings
 published: null
 column_slug: null

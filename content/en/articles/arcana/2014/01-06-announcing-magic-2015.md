@@ -2,7 +2,6 @@
 id: hja3ghjm
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-06-announcing-magic-2015
 title: Announcing Magic 2015
 published: '2014-01-06'
 column_slug: arcana

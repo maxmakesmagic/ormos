@@ -2,7 +2,6 @@
 id: nw736eda
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-8-standings-2
 title: Round 8 Standings
 published: '2002-06-01'
 column_slug: event-coverage

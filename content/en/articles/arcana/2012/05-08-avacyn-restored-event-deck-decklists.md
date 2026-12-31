@@ -2,7 +2,6 @@
 id: yx379kn9
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-08-avacyn-restored-event-deck-decklists
 title: Avacyn Restored Event Deck Decklists
 published: '2012-05-08'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 5278dchy
 kind: event
 lang: en
-path: /en/events/2016/gplou16/top-5-moments
 title: Top 5 Moments
 published: '2016-09-11'
 column_slug: null

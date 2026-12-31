@@ -2,7 +2,6 @@
 id: q4vqvaq1
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-05-27'
 column_slug: null

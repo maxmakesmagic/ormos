@@ -2,7 +2,6 @@
 id: 2htnbszm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-24-round-3-pairings
 title: Round 3 Pairings
 published: '2007-02-24'
 column_slug: event-coverage

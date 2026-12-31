@@ -2,7 +2,6 @@
 id: bs1ddzj3
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-6-pairings-green
 title: Round 6 Pairings (Green)
 published: null
 column_slug: null

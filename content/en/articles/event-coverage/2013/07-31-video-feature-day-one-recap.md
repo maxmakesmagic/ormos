@@ -2,7 +2,6 @@
 id: gr38t9qf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-31-video-feature-day-one-recap
 title: 'Video Feature: Day One Recap'
 published: '2013-07-31'
 column_slug: event-coverage

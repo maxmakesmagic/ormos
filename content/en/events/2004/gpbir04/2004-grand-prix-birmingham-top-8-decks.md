@@ -2,7 +2,6 @@
 id: aehcm2ev
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/2004-grand-prix-birmingham-top-8-decks
 title: 2004 Grand Prix Birmingham Top 8 Decks
 published: null
 column_slug: null

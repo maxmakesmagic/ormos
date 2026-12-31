@@ -2,7 +2,6 @@
 id: xjejvv53
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-14-patrick-sullivan-vs-gary-wise
 title: 'Round 14: Patrick Sullivan vs. Gary Wise'
 published: '2002-10-27'
 column_slug: event-coverage

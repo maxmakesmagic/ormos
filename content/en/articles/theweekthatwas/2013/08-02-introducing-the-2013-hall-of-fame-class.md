@@ -2,7 +2,6 @@
 id: cmjrm74y
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/08-02-introducing-the-2013-hall-of-fame-class
 title: Introducing the 2013 Hall of Fame Class
 published: '2013-08-02'
 column_slug: theweekthatwas

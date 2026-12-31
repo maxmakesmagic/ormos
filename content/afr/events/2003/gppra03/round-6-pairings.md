@@ -2,7 +2,6 @@
 id: gcq1f3ka
 kind: event
 lang: afr
-path: /afr/events/2003/gppra03/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vzx39h17
 kind: deck
 lang: en
-path: /en/decks/top-standard-deck-lists-vzx39h17
 title: Top Standard Deck Lists
 published: 2010-12-10
 event_code: null

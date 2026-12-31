@@ -2,7 +2,6 @@
 id: 3th9bhhm
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-08-26'
 column_slug: null

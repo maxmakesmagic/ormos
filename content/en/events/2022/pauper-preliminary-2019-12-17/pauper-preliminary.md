@@ -2,7 +2,6 @@
 id: 8pfzmsts
 kind: event
 lang: en
-path: /en/events/2022/pauper-preliminary-2019-12-17/pauper-preliminary
 title: Pauper Preliminary
 published: '2019-12-17'
 column_slug: null

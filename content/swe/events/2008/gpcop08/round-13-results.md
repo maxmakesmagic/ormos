@@ -2,7 +2,6 @@
 id: rvn2mzkw
 kind: event
 lang: swe
-path: /swe/events/2008/gpcop08/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

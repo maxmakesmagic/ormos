@@ -2,7 +2,6 @@
 id: wg52dn07
 kind: event
 lang: en
-path: /en/events/2020/modern-preliminary-2020-03-06/modern-preliminary
 title: Modern Preliminary
 published: '2020-03-06'
 column_slug: null

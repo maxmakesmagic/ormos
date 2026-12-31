@@ -2,7 +2,6 @@
 id: papkfr4x
 kind: event
 lang: ja
-path: /ja/events/2008/worlds08/japanese-coverage-of-the-2008-magic-world-championships
 title: Japanese Coverage of the 2008 Magic World Championships
 published: '2008-12-11'
 column_slug: null

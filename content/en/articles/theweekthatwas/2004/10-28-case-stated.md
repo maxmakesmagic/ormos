@@ -2,7 +2,6 @@
 id: 6js84q7b
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2004/10-28-case-stated
 title: Case Stated
 published: '2004-10-28'
 column_slug: theweekthatwas

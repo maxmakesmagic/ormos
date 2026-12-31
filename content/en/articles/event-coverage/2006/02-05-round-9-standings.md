@@ -2,7 +2,6 @@
 id: tcth7rd3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-05-round-9-standings
 title: 'Round 9: Standings'
 published: '2006-02-05'
 column_slug: event-coverage

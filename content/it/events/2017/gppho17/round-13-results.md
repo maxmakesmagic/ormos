@@ -2,7 +2,6 @@
 id: 2pzjckhx
 kind: event
 lang: it
-path: /it/events/2017/gppho17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-10-29'
 column_slug: null

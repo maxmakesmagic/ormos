@@ -2,7 +2,6 @@
 id: 3mgb66f4
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-14-dont-mess-with-broodmate
 title: Don’t Mess with Broodmate
 published: '2008-11-14'
 column_slug: feature

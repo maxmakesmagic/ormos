@@ -2,7 +2,6 @@
 id: w30694b2
 kind: event
 lang: en
-path: /en/events/2015/wc08/photo-essay-a-look-at-day-2
 title: 'PHOTO ESSAY: A LOOK AT DAY 2'
 published: '2014-12-13'
 column_slug: null

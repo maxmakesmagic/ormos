@@ -2,7 +2,6 @@
 id: 7gb2z3x4
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/05-19-constructed-tempo-powerhouses
 title: Constructed Tempo Powerhouses
 published: '2006-05-19'
 column_slug: latestdevelopments

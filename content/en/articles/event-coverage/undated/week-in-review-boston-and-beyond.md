@@ -2,7 +2,6 @@
 id: s4bjv3kj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/week-in-review-boston-and-beyond
 title: 'Week in Review: Boston and Beyond'
 published: null
 column_slug: event-coverage

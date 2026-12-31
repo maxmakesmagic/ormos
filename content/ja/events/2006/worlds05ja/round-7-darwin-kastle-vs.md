@@ -2,7 +2,6 @@
 id: qa2pv6xw
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-7-darwin-kastle-vs
 title: 'Round 7: Darwin Kastle(アメリカ) vs. 森田 雅彦(大阪)'
 published: null
 column_slug: null

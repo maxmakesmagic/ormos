@@ -2,7 +2,6 @@
 id: pd6afvw4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-australian-nationals-coverage
 title: 2001 Australian Nationals Coverage
 published: '2000-01-01'
 column_slug: event-coverage

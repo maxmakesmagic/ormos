@@ -2,7 +2,6 @@
 id: qw8wqy7c
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-oslo-results
 title: Grand Prix Oslo Results
 published: null
 column_slug: event-coverage

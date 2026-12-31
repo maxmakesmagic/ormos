@@ -2,7 +2,6 @@
 id: 015yfhzn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/03-13-looking-back-part-2
 title: Looking Back, Part 2
 published: '2017-03-13'
 column_slug: makingmagic

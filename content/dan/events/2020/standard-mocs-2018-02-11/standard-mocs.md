@@ -2,7 +2,6 @@
 id: f9fnfjwf
 kind: event
 lang: dan
-path: /dan/events/2020/standard-mocs-2018-02-11/standard-mocs
 title: Standard MOCS
 published: '2018-02-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j3gzqay8
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/12-15-aether-revolt-rptq-decklists-sao-paulo
 title: Aether Revolt RPTQ Decklists São Paulo
 published: '2016-12-15'
 column_slug: rptq-top-8-decklists

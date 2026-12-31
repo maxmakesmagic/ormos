@@ -2,7 +2,6 @@
 id: v33c9nts
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-juan-tavira-vs-vitor-franco
 title: 'Round 3: Juan Tavira vs. Vitor Franco'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1hhj0nkd
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-18-a-special-ravnica-preview
 title: A Special Ravnica Preview
 published: '2005-08-18'
 column_slug: arcana

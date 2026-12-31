@@ -2,7 +2,6 @@
 id: 05703wxs
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-12-vs
 title: 'Round 12: 浅原 晃(神奈川) vs. 鍛冶 友浩(埼玉)'
 published: null
 column_slug: null

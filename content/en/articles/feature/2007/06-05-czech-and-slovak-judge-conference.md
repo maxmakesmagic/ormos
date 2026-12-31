@@ -2,7 +2,6 @@
 id: 7fbjf9as
 kind: article
 lang: en
-path: /en/articles/feature/2007/06-05-czech-and-slovak-judge-conference
 title: Czech and Slovak Judge Conference
 published: '2007-06-05'
 column_slug: feature

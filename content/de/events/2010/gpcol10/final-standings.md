@@ -2,7 +2,6 @@
 id: xry0nb9y
 kind: event
 lang: de
-path: /de/events/2010/gpcol10/final-standings
 title: Final Standings
 published: '2010-08-01'
 column_slug: null

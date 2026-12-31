@@ -2,7 +2,6 @@
 id: zhqvhm5a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-31-round-12-results
 title: Round 12 Results
 published: '2002-03-31'
 column_slug: event-coverage

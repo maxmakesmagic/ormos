@@ -2,7 +2,6 @@
 id: xvvb8z96
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-12-grand-prix-manila-round-11-results
 title: Grand Prix-Manila Round 11 Results
 published: '2010-06-12'
 column_slug: event-coverage

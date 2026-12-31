@@ -2,7 +2,6 @@
 id: 0cyg9xvn
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/the-man-behind-the-art
 title: The Man Behind the Art
 published: '2016-12-10'
 column_slug: null

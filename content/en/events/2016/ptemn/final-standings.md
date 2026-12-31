@@ -2,7 +2,6 @@
 id: xmv06rdb
 kind: event
 lang: en
-path: /en/events/2016/ptemn/final-standings
 title: FINAL STANDINGS
 published: '2016-08-07'
 column_slug: null

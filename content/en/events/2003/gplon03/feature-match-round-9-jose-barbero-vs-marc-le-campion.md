@@ -2,7 +2,6 @@
 id: wbvg4p1p
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-9-jose-barbero-vs-marc-le-campion
 title: 'Feature Match Round 9: Jose Barbero vs. Marc Le Campion'
 published: null
 column_slug: null

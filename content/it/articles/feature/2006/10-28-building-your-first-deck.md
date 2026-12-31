@@ -2,7 +2,6 @@
 id: hq4qn2c1
 kind: article
 lang: it
-path: /it/articles/feature/2006/10-28-building-your-first-deck
 title: Costruisci il tuo primo mazzo
 published: '2006-10-28'
 column_slug: feature

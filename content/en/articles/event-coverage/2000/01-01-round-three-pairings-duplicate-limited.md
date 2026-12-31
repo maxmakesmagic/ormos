@@ -2,7 +2,6 @@
 id: 6njf38j0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-three-pairings-duplicate-limited
 title: Round Three Pairings (Duplicate Limited)
 published: '2000-01-01'
 column_slug: event-coverage

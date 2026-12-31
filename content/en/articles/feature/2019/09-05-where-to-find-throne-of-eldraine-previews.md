@@ -2,7 +2,6 @@
 id: kc9p8jbm
 kind: article
 lang: en
-path: /en/articles/feature/2019/09-05-where-to-find-throne-of-eldraine-previews
 title: Where to Find Throne of Eldraine Previews
 published: '2019-09-05'
 column_slug: feature

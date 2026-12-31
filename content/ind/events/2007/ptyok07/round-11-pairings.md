@@ -2,7 +2,6 @@
 id: sv8pgmej
 kind: event
 lang: ind
-path: /ind/events/2007/ptyok07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

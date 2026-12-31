@@ -2,7 +2,6 @@
 id: zgdt5n4f
 kind: article
 lang: en
-path: /en/articles/arcana/2009/10-12-pro-touraustin-video-contest-2
 title: Pro Tour–Austin Video Contest
 published: '2009-10-12'
 column_slug: arcana

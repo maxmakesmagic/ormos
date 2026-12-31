@@ -2,7 +2,6 @@
 id: 6f8b59e0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-06-grand-prix-denver-round-10-results
 title: Grand Prix Denver Round 10 Results
 published: '2013-01-06'
 column_slug: event-coverage

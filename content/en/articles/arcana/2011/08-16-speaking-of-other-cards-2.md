@@ -2,7 +2,6 @@
 id: r45hjktw
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-16-speaking-of-other-cards-2
 title: Speaking of Other Cards
 published: '2011-08-16'
 column_slug: arcana

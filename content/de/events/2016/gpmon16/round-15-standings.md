@@ -2,7 +2,6 @@
 id: sghb4rjy
 kind: event
 lang: de
-path: /de/events/2016/gpmon16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-07-31'
 column_slug: null

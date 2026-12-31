@@ -2,7 +2,6 @@
 id: xmn075yz
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/10-18-round-6-standings
 title: Round 6 Standings
 published: '2003-10-18'
 column_slug: event-coverage

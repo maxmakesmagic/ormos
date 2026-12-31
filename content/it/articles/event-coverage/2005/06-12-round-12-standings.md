@@ -2,7 +2,6 @@
 id: a8e8093w
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/06-12-round-12-standings
 title: Round 12 Standings
 published: '2005-06-12'
 column_slug: event-coverage

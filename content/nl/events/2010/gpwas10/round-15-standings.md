@@ -2,7 +2,6 @@
 id: cvmtk4d9
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-15-standings
 title: Round 15 Standings
 published: '2010-05-22'
 column_slug: null

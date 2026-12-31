@@ -2,7 +2,6 @@
 id: 4514x0zy
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/09-13-round-5-pairings
 title: Round 5 Pairings
 published: '2003-09-13'
 column_slug: event-coverage

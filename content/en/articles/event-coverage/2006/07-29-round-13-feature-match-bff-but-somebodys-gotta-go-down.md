@@ -2,7 +2,6 @@
 id: x1c6h4pj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-13-feature-match-bff-but-somebodys-gotta-go-down
 title: 'Round 13 Feature Match: BFF, but Somebody''s Gotta Go Down'
 published: '2006-07-29'
 column_slug: event-coverage

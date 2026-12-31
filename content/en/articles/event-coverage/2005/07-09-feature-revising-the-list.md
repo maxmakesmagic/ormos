@@ -2,7 +2,6 @@
 id: a3e707wq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-09-feature-revising-the-list
 title: 'Feature: Revising "The List"'
 published: '2005-07-09'
 column_slug: event-coverage

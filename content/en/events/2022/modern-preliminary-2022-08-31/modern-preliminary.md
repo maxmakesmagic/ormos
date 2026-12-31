@@ -2,7 +2,6 @@
 id: tqbwbyh5
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2022-08-31/modern-preliminary
 title: Modern Preliminary
 published: '2022-08-31'
 column_slug: null

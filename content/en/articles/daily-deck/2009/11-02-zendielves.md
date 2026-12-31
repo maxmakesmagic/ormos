@@ -2,7 +2,6 @@
 id: v1p0qa2n
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/11-02-zendielves
 title: ZendiElves
 published: '2009-11-02'
 column_slug: daily-deck

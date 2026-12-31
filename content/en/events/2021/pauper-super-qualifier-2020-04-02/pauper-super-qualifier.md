@@ -2,7 +2,6 @@
 id: qtma8g34
 kind: event
 lang: en
-path: /en/events/2021/pauper-super-qualifier-2020-04-02/pauper-super-qualifier
 title: Pauper Super Qualifier
 published: '2020-04-02'
 column_slug: null

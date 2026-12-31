@@ -2,7 +2,6 @@
 id: 6h93bkbv
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/12-15-round-7-pairings-green
 title: Round 7 Pairings (Green)
 published: '2007-12-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: a3ceapz6
 kind: event
 lang: it
-path: /it/events/2014/gpla14/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2014-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g54sv4aw
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/01-28-the-man-behind-the-curtain
 title: The Man Behind the Curtain
 published: '2014-01-28'
 column_slug: seriousfun

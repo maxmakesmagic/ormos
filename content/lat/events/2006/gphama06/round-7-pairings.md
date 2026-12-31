@@ -2,7 +2,6 @@
 id: kdnz85c1
 kind: event
 lang: lat
-path: /lat/events/2006/gphama06/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

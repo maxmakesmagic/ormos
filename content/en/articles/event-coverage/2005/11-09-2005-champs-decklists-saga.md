@@ -2,7 +2,6 @@
 id: 5da9va3m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-09-2005-champs-decklists-saga
 title: '2005 Champs Decklists: Saga'
 published: '2005-11-09'
 column_slug: event-coverage

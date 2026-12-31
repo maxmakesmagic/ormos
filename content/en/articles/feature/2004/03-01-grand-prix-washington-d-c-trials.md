@@ -2,7 +2,6 @@
 id: 8tyek2gb
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-01-grand-prix-washington-d-c-trials
 title: Grand Prix - Washington D.C. Trials
 published: '2004-03-01'
 column_slug: feature

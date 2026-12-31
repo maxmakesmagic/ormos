@@ -2,7 +2,6 @@
 id: adb8ww56
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2008/09-01-card-of-the-day-september-2008
 title: Card of the Day - September, 2008
 published: '2008-09-01'
 column_slug: cardoftheday

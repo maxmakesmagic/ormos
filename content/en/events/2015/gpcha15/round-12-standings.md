@@ -2,7 +2,6 @@
 id: 3wdj7dt6
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-06-15'
 column_slug: null

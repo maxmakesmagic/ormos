@@ -2,7 +2,6 @@
 id: wbwa16d4
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/06-22-round-16-vs
 title: 'Round 16: 四本 悠葵(埼玉) vs. 吉田 新太郎(岡山)'
 published: '2012-06-22'
 column_slug: event-coverage

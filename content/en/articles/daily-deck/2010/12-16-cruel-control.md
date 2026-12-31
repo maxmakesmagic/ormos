@@ -2,7 +2,6 @@
 id: h5pnnmwj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/12-16-cruel-control
 title: Cruel Control
 published: '2010-12-16'
 column_slug: daily-deck

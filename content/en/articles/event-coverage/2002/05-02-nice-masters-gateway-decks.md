@@ -2,7 +2,6 @@
 id: 09h9p11m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-02-nice-masters-gateway-decks
 title: Nice Masters Gateway Decks
 published: '2002-05-02'
 column_slug: event-coverage

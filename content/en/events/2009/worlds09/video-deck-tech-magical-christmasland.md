@@ -2,7 +2,6 @@
 id: 4rtnebkz
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-deck-tech-magical-christmasland
 title: 'Video Deck Tech: Magical Christmasland'
 published: '2009-11-19'
 column_slug: null

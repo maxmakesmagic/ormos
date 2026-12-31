@@ -2,7 +2,6 @@
 id: h4tmfgje
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-09-decks-of-the-week-03-09-2012
 title: 'Decks of the Week: 03/09/2012'
 published: '2012-03-09'
 column_slug: feature

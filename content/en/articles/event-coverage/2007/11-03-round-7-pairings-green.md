@@ -2,7 +2,6 @@
 id: 1nb059ws
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-7-pairings-green
 title: Round 7 Pairings (Green)
 published: '2007-11-03'
 column_slug: event-coverage

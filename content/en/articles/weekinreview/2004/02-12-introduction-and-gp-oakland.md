@@ -2,7 +2,6 @@
 id: j4v98cp5
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/02-12-introduction-and-gp-oakland
 title: Introduction and GP Oakland
 published: '2004-02-12'
 column_slug: weekinreview

@@ -2,7 +2,6 @@
 id: bzkp3pnp
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-round-12-the-real-tech
 title: 'Pro Tour–Berlin Round 12: The Real Tech'
 published: null
 column_slug: null

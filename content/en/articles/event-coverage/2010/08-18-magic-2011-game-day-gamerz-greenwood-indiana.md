@@ -2,7 +2,6 @@
 id: c74p39d7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-18-magic-2011-game-day-gamerz-greenwood-indiana
 title: 'Magic 2011 Game Day: Gamerz, Greenwood, Indiana'
 published: '2010-08-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4yxrvhgw
 kind: event
 lang: en
-path: /en/events/2009/gencon09/magic-at-gen-con
 title: Magic at Gen Con
 published: '2009-07-24'
 column_slug: null

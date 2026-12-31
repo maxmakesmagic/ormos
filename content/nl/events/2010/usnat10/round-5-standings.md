@@ -2,7 +2,6 @@
 id: ys8m0923
 kind: event
 lang: nl
-path: /nl/events/2010/usnat10/round-5-standings
 title: Round 5 Standings
 published: '2010-08-20'
 column_slug: null

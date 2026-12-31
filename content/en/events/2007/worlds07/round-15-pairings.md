@@ -2,7 +2,6 @@
 id: c9f6f05k
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

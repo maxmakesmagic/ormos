@@ -2,7 +2,6 @@
 id: 3xhn3mfp
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/06-29-round-14-results
 title: Round 14 Results
 published: '2008-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: q9b7ad9e
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-super-series-championship-final-standings
 title: Super Series Championship Final Standings
 published: '2000-01-01'
 column_slug: feature

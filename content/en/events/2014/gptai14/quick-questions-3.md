@@ -2,7 +2,6 @@
 id: 17zzhxvz
 kind: event
 lang: en
-path: /en/events/2014/gptai14/quick-questions-3
 title: 'Quick Questions #3'
 published: '2014-07-26'
 column_slug: null

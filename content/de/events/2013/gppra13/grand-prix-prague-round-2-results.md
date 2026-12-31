@@ -2,7 +2,6 @@
 id: 424zqbfc
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-2-results
 title: Grand Prix Prague Round 2 Results
 published: '2013-08-31'
 column_slug: null

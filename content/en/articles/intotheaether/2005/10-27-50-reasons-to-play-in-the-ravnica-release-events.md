@@ -2,7 +2,6 @@
 id: se13h6dd
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/10-27-50-reasons-to-play-in-the-ravnica-release-events
 title: 50 Reasons to Play in the Ravnica Release Events
 published: '2005-10-27'
 column_slug: intotheaether

@@ -2,7 +2,6 @@
 id: k4sjp7qg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-29-round-8-feature-match-vasilis-fatouros-vs-stefano-fiore
 title: 'Round 8 Feature Match: Vasilis Fatouros vs. Stefano Fiore'
 published: '2004-05-29'
 column_slug: event-coverage

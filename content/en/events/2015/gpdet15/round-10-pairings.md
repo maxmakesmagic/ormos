@@ -2,7 +2,6 @@
 id: pefa3h21
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-08-16'
 column_slug: null

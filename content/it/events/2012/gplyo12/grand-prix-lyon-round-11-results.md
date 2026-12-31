@@ -2,7 +2,6 @@
 id: j82cybbw
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-11-results
 title: Grand Prix Lyon Round 11 Results
 published: '2012-11-04'
 column_slug: null

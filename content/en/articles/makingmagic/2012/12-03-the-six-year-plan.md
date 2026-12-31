@@ -2,7 +2,6 @@
 id: xkxpt67b
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/12-03-the-six-year-plan
 title: The Six-Year Plan
 published: '2012-12-03'
 column_slug: makingmagic

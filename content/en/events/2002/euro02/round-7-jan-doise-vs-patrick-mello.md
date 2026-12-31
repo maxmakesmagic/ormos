@@ -2,7 +2,6 @@
 id: 1gsnynn3
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-7-jan-doise-vs-patrick-mello
 title: 'Round 7: Jan Doise vs. Patrick Mello'
 published: null
 column_slug: null

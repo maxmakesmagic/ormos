@@ -2,7 +2,6 @@
 id: gq39zfdn
 kind: article
 lang: en
-path: /en/articles/arcana/2012/11-20-duels-of-the-planeswalkers-2013-sale
 title: Duels of the Planeswalkers 2013 Sale!
 published: '2012-11-20'
 column_slug: arcana

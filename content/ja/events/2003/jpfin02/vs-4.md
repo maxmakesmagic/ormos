@@ -2,7 +2,6 @@
 id: qxm8qc44
 kind: event
 lang: ja
-path: /ja/events/2003/jpfin02/vs-4
 title: '準決勝: 中村修平 vs 浅原晃'
 published: null
 column_slug: null

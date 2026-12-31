@@ -2,7 +2,6 @@
 id: chdeh991
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/round-2-results
 title: Round 2 Results
 published: '2018-12-12'
 column_slug: null

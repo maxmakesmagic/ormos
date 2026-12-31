@@ -2,7 +2,6 @@
 id: 00ef3fd0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-semifinals-results
 title: Semifinals Results
 published: '2015-12-18'
 column_slug: event-coverage

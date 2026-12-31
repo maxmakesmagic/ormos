@@ -2,7 +2,6 @@
 id: 86mcj1aw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-6-michael-debard-vs-raphael-levy
 title: 'Round 6: Michael Debard vs. Raphaël Lévy'
 published: '2015-12-18'
 column_slug: event-coverage

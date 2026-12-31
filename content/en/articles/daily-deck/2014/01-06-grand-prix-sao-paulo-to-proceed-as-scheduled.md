@@ -2,7 +2,6 @@
 id: htcrdsp2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-06-grand-prix-sao-paulo-to-proceed-as-scheduled
 title: Grand Prix São Paulo to Proceed as Scheduled
 published: '2014-01-06'
 column_slug: daily-deck

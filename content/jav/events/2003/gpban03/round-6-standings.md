@@ -2,7 +2,6 @@
 id: 573gkz9h
 kind: event
 lang: jav
-path: /jav/events/2003/gpban03/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

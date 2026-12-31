@@ -2,7 +2,6 @@
 id: nemsbzag
 kind: event
 lang: es
-path: /es/events/2010/gpman10/grand-prix-manila-round-4-pairings
 title: Grand Prix-Manila Round 4 Pairings
 published: '2010-06-12'
 column_slug: null

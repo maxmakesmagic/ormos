@@ -2,7 +2,6 @@
 id: q74f7ggv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-12-grand-prix-manila-round-15-results
 title: Grand Prix-Manila Round 15 Results
 published: '2010-06-12'
 column_slug: event-coverage

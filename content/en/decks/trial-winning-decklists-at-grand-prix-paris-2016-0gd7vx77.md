@@ -2,7 +2,6 @@
 id: 0gd7vx77
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-at-grand-prix-paris-2016-0gd7vx77
 title: Trial Winning Decklists at Grand Prix Paris 2016
 published: 2016-03-19
 event_code: null

@@ -2,7 +2,6 @@
 id: 8qn3kh30
 kind: article
 lang: en
-path: /en/articles/arcana/2006/07-11-coldsnap-theme-decks
 title: Coldsnap Theme Decks
 published: '2006-07-11'
 column_slug: arcana

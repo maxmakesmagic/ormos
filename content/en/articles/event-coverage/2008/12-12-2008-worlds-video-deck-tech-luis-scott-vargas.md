@@ -2,7 +2,6 @@
 id: 5gfjbcx4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-12-2008-worlds-video-deck-tech-luis-scott-vargas
 title: '2008 Worlds Video Deck Tech: Luis Scott-Vargas'
 published: '2008-12-12'
 column_slug: event-coverage

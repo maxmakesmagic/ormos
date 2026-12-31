@@ -2,7 +2,6 @@
 id: d328rq11
 kind: event
 lang: en
-path: /en/events/2010/gpkl10/grand-prixkuala-lumpur-day-1-archives
 title: 'Grand Prix–Kuala Lumpur: Day 1 Archives'
 published: '2010-03-13'
 column_slug: null

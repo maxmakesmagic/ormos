@@ -2,7 +2,6 @@
 id: 1k7xwr8q
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/12-18-wise-words
 title: Wise Words ～ かつてのヒーロー
 published: '2002-12-18'
 column_slug: event-coverage

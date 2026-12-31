@@ -2,7 +2,6 @@
 id: j7xzmwk2
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2014-10-25'
 column_slug: null

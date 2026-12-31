@@ -2,7 +2,6 @@
 id: gx317dpc
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/11-14-standard-daily-68749209
 title: 'Standard Daily #68749209'
 published: '2009-11-14'
 column_slug: magic-online-results

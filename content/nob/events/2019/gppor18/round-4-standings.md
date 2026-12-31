@@ -2,7 +2,6 @@
 id: 70mjt2c0
 kind: event
 lang: nob
-path: /nob/events/2019/gppor18/round-4-standings
 title: Round 4 Standings
 published: '2018-12-06'
 column_slug: null

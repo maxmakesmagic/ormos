@@ -2,7 +2,6 @@
 id: qmms80z6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/10-19-concept-vs-execution
 title: Concept vs. Execution
 published: '2015-10-19'
 column_slug: makingmagic

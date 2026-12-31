@@ -2,7 +2,6 @@
 id: bw1tdbxf
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-12-january-2022-arena-open-alchemy
 title: 'January 2022 Arena Open: Alchemy'
 published: '2022-01-12'
 column_slug: feature

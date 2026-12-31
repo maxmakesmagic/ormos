@@ -2,7 +2,6 @@
 id: 9wk989yf
 kind: event
 lang: es
-path: /es/events/2005/gpmex05/final-standings
 title: Final Standings
 published: null
 column_slug: null

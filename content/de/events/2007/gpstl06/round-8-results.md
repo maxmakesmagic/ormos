@@ -2,7 +2,6 @@
 id: 7rc3gs98
 kind: event
 lang: de
-path: /de/events/2007/gpstl06/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

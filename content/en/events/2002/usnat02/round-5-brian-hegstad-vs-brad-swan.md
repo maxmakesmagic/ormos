@@ -2,7 +2,6 @@
 id: tjmz3e5p
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-5-brian-hegstad-vs-brad-swan
 title: 'Round 5: Brian Hegstad vs. Brad Swan'
 published: null
 column_slug: null

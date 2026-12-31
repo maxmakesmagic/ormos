@@ -2,7 +2,6 @@
 id: bcbbyc6w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/12-05-saturday-11-45-a-m-a-brand-new-standard
 title: Saturday, 11:45 a.m. - A Brand New Standard
 published: '2014-12-05'
 column_slug: event-coverage

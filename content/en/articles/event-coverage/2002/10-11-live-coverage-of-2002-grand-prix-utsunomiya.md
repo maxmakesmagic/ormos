@@ -2,7 +2,6 @@
 id: xdbmjdsd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-11-live-coverage-of-2002-grand-prix-utsunomiya
 title: Live Coverage of 2002 Grand Prix Utsunomiya
 published: '2002-10-11'
 column_slug: event-coverage

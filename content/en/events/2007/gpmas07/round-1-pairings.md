@@ -2,7 +2,6 @@
 id: xp80j1dy
 kind: event
 lang: en
-path: /en/events/2007/gpmas07/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

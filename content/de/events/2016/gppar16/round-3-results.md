@@ -2,7 +2,6 @@
 id: c6s7sd1p
 kind: event
 lang: de
-path: /de/events/2016/gppar16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-03-19'
 column_slug: null

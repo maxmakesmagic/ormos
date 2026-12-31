@@ -2,7 +2,6 @@
 id: qms7pn0a
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/12-17-round-9-results-green-bracket
 title: Round 9 Results (Green Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

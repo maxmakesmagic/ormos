@@ -2,7 +2,6 @@
 id: 9x1cdbhq
 kind: event
 lang: en
-path: /en/events/2004/gporl04/round-7-rich-cartman-herbert-vs-gerard-fabiano
 title: 'Round 7: Rich "Cartman" Herbert vs. Gerard Fabiano'
 published: null
 column_slug: null

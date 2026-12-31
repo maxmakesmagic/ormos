@@ -2,7 +2,6 @@
 id: gje2epar
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/09-29-ramirez-depietro-commander
 title: Ramirez DePietro Commander
 published: '2015-09-29'
 column_slug: daily-deck

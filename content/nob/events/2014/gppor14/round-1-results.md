@@ -2,7 +2,6 @@
 id: r4apr29k
 kind: event
 lang: nob
-path: /nob/events/2014/gppor14/round-1-results
 title: ROUND 1 RESULTS
 published: '2014-08-09'
 column_slug: null

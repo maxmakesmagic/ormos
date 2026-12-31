@@ -2,7 +2,6 @@
 id: vqmw9v8g
 kind: event
 lang: swe
-path: /swe/events/2013/gpsyd13/grand-prix-sydney-round-7-pairings
 title: Grand Prix Sydney Round 7 Pairings
 published: '2013-01-19'
 column_slug: null

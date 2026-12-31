@@ -2,7 +2,6 @@
 id: js65t8wz
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-03-announcing-duel-decks-elspeth-vs-kiora
 title: 'Announcing Duel Decks: Elspeth vs. Kiora'
 published: '2014-11-03'
 column_slug: feature

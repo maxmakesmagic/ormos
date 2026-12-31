@@ -2,7 +2,6 @@
 id: cg1ytxq1
 kind: event
 lang: en
-path: /en/events/2006/worlds06/feature-your-extended-ptq-metagame-bomb
 title: 'Feature: Your Extended PTQ Metagame Bomb'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rp3r08pe
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-2-jon-finkel-vs-justin-gary
 title: 'Round 2: Jon Finkel vs. Justin Gary'
 published: null
 column_slug: null

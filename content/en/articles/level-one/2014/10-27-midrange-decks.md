@@ -2,7 +2,6 @@
 id: 1hshqvyp
 kind: article
 lang: en
-path: /en/articles/level-one/2014/10-27-midrange-decks
 title: Midrange Decks
 published: '2014-10-27'
 column_slug: level-one

@@ -2,7 +2,6 @@
 id: aajg9233
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-16-grand-prix-manchester-2014-trials
 title: Grand Prix Manchester 2014 Trials
 published: '2014-01-16'
 column_slug: feature

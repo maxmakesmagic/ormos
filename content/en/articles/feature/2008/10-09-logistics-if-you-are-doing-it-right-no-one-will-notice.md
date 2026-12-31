@@ -2,7 +2,6 @@
 id: ezbw1mvk
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-09-logistics-if-you-are-doing-it-right-no-one-will-notice
 title: 'Logistics: If You are Doing It Right, No One Will Notice.'
 published: '2008-10-09'
 column_slug: feature

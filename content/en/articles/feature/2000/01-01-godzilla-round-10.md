@@ -2,7 +2,6 @@
 id: st44428x
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-godzilla-round-10
 title: Godzilla - Round 10
 published: '2000-01-01'
 column_slug: feature

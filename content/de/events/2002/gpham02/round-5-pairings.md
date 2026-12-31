@@ -2,7 +2,6 @@
 id: n2hcsz65
 kind: event
 lang: de
-path: /de/events/2002/gpham02/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 259h1416
 kind: event
 lang: nob
-path: /nob/events/2008/gpcop08/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

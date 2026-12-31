@@ -2,7 +2,6 @@
 id: nbbdbay6
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/06-05-hour-of-devastation-rptq-decklists-madrid
 title: Hour of Devastation RPTQ Decklists Madrid
 published: '2017-06-05'
 column_slug: rptq-top-8-decklists

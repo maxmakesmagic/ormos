@@ -2,7 +2,6 @@
 id: mrsqegab
 kind: deck
 lang: en
-path: /en/decks/mol508930-mrsqegab
 title: Magic Online Premier Event Top 8 Decklists (mol508930)
 published: null
 event_code: null

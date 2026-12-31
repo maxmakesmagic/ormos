@@ -2,7 +2,6 @@
 id: 3nj6ppzm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/fantasy-pro-tour-houston-results
 title: Fantasy Pro Tour Houston Results
 published: null
 column_slug: event-coverage

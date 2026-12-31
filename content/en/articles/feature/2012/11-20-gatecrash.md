@@ -2,7 +2,6 @@
 id: yy7erz7f
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-20-gatecrash
 title: Gatecrash
 published: '2012-11-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: z351mbe9
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/05-27-am-i-evil-yes-i-am
 title: Am I Evil? Yes I Am
 published: '2008-05-27'
 column_slug: seriousfun

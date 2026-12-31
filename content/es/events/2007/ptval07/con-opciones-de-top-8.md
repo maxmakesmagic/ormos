@@ -2,7 +2,6 @@
 id: k6z3e3se
 kind: event
 lang: es
-path: /es/events/2007/ptval07/con-opciones-de-top-8
 title: Con opciones de Top 8
 published: null
 column_slug: null

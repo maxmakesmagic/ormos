@@ -2,7 +2,6 @@
 id: emzttcn5
 kind: event
 lang: en
-path: /en/events/2016/standard-champ-qual-2016-02-26-2/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-02-26'
 column_slug: null

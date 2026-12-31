@@ -2,7 +2,6 @@
 id: q6ph3ps0
 kind: article
 lang: en
-path: /en/articles/announcements/2023/10-17-calling-all-hydra-heads-rumbles-into-game-stores-this-december
 title: Calling All Hydra Heads Rumbles into Game Stores This December
 published: '2023-10-17'
 column_slug: announcements

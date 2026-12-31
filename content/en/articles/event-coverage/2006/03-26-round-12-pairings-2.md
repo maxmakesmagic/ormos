@@ -2,7 +2,6 @@
 id: x4cs2w5s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-26-round-12-pairings-2
 title: Round 12 Pairings
 published: '2006-03-26'
 column_slug: event-coverage

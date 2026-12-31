@@ -2,7 +2,6 @@
 id: zy81babx
 kind: event
 lang: en
-path: /en/events/2017/competitive-standard-constructed-league-2017-06-23/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2017-06-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bc5fsjeq
 kind: event
 lang: de
-path: /de/events/2007/gpmalm06/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

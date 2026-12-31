@@ -2,7 +2,6 @@
 id: t59y2pe4
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-2-standings-by-team
 title: Round 2 Standings (by Team)
 published: null
 column_slug: feature

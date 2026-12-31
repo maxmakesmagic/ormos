@@ -2,7 +2,6 @@
 id: 6dr05n5x
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-1-standings
 title: Grand Prix New Jersey Round 1 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: byt89q6c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-21-2007-invitational-standings-by-format
 title: 2007 Invitational Standings by Format
 published: '2007-10-21'
 column_slug: event-coverage

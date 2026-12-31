@@ -2,7 +2,6 @@
 id: r8m872z6
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-semifinal-vs
 title: 'Semifinal: 森田雅彦 vs. 塩津龍馬'
 published: '2000-01-01'
 column_slug: event-coverage

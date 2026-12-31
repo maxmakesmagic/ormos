@@ -2,7 +2,6 @@
 id: kjmqg77x
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-11-results
 title: ROUND 11 RESULTS
 published: '2014-11-24'
 column_slug: null

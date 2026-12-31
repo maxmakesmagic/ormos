@@ -2,7 +2,6 @@
 id: 840beb48
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-22-canada-vs-sweden
 title: 'Round 22: Canada vs. Sweden'
 published: '2000-01-01'
 column_slug: event-coverage

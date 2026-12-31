@@ -2,7 +2,6 @@
 id: 71qncxxm
 kind: event
 lang: it
-path: /it/events/2007/ptgen07/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

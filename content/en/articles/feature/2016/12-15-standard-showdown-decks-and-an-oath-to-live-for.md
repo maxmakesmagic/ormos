@@ -2,7 +2,6 @@
 id: psphzgca
 kind: article
 lang: en
-path: /en/articles/feature/2016/12-15-standard-showdown-decks-and-an-oath-to-live-for
 title: Standard Showdown Decks and an Oath to Live For
 published: '2016-12-15'
 column_slug: feature

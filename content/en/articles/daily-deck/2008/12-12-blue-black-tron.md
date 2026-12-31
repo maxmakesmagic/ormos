@@ -2,7 +2,6 @@
 id: 7wpqw08k
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/12-12-blue-black-tron
 title: Blue-Black Tron
 published: '2008-12-12'
 column_slug: daily-deck

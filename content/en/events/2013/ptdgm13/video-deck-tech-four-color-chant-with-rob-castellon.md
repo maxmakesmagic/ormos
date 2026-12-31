@@ -2,7 +2,6 @@
 id: 4fek53bh
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/video-deck-tech-four-color-chant-with-rob-castellon
 title: 'Video Deck Tech: Four-Color Chant with Rob Castellon'
 published: '2013-05-18'
 column_slug: null

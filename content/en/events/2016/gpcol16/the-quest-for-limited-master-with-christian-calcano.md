@@ -2,7 +2,6 @@
 id: mndck828
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/the-quest-for-limited-master-with-christian-calcano
 title: The Quest For Limited Master with Christian Calcano
 published: '2016-06-11'
 column_slug: null

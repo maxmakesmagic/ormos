@@ -2,7 +2,6 @@
 id: sdhe17k2
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/03-28-return-to-dominaria-episode-3
 title: 'Return to Dominaria: Episode 3'
 published: '2018-03-28'
 column_slug: magic-story

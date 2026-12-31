@@ -2,7 +2,6 @@
 id: d0b0eh5n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-28-round-4-svend-geertsen-vs-helmut-summersberger
 title: 'Round 4: Svend Geertsen vs. Helmut Summersberger'
 published: '2002-06-28'
 column_slug: event-coverage

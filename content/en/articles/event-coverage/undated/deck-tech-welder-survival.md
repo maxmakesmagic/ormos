@@ -2,7 +2,6 @@
 id: sqp9hcqm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/deck-tech-welder-survival
 title: Deck Tech – Welder Survival
 published: null
 column_slug: event-coverage

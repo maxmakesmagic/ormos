@@ -2,7 +2,6 @@
 id: 5qptykr6
 kind: event
 lang: en
-path: /en/events/2007/worlds07/team-finals-1-sure-as-the-sunrise
 title: 'Team Finals 1: Sure as the Sunrise'
 published: null
 column_slug: null

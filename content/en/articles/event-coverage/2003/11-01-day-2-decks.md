@@ -2,7 +2,6 @@
 id: m9t3bzwc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-day-2-decks
 title: Day 2 - Decks
 published: '2003-11-01'
 column_slug: event-coverage

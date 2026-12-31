@@ -2,7 +2,6 @@
 id: ca3mdyjg
 kind: article
 lang: en
-path: /en/articles/wallpapers/2011/05-13-new-phyrexia-fat-pack
 title: New Phyrexia Fat Pack
 published: '2011-05-13'
 column_slug: wallpapers

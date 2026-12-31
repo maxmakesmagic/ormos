@@ -2,7 +2,6 @@
 id: trzeb1zf
 kind: event
 lang: en
-path: /en/events/2021/modern-league-2021-01-12/modern-league
 title: Modern League
 published: '2021-01-12'
 column_slug: null

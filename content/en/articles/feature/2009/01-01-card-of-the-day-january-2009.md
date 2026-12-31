@@ -2,7 +2,6 @@
 id: 42czpn59
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-01-card-of-the-day-january-2009
 title: Card of the Day - January, 2009
 published: '2009-01-01'
 column_slug: feature

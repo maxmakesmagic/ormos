@@ -2,7 +2,6 @@
 id: sj3wv9w7
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/draft-2-albertus-law
 title: 'Draft 2: Albertus Law'
 published: null
 column_slug: null

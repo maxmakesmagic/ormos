@@ -2,7 +2,6 @@
 id: byef54ve
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/09-26-sealed-for-return
 title: Sealed For Return
 published: '2012-09-26'
 column_slug: limitedinformation

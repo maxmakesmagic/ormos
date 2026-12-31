@@ -2,7 +2,6 @@
 id: ahs6ffnb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-semifinals-raphael-levy-vs-david-jensen
 title: 'Semifinals: Raphael Levy vs. David Jensen'
 published: '2003-04-13'
 column_slug: event-coverage

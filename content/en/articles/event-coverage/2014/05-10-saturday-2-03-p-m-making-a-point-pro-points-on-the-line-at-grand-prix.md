@@ -2,7 +2,6 @@
 id: 9mtb7568
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-10-saturday-2-03-p-m-making-a-point-pro-points-on-the-line-at-grand-prix
 title: Saturday, 2:03 p.m. – Making a Point – Pro Points on the Line at Grand Prix
   Minneapolis
 published: '2014-05-10'

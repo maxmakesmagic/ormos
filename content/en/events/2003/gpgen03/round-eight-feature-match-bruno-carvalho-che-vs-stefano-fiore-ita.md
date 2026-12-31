@@ -2,7 +2,6 @@
 id: 245kggk0
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/round-eight-feature-match-bruno-carvalho-che-vs-stefano-fiore-ita
 title: 'Round Eight Feature Match: Bruno Carvalho (CHE) vs. Stefano Fiore (ITA)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wn08xq62
 kind: event
 lang: en
-path: /en/events/2004/ptams04/round-2-feature-match
 title: 'Round 2 Feature Match:'
 published: null
 column_slug: null

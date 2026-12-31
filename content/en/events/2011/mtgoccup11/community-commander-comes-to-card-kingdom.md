@@ -2,7 +2,6 @@
 id: yztk8wqv
 kind: event
 lang: en
-path: /en/events/2011/mtgoccup11/community-commander-comes-to-card-kingdom
 title: Community, Commander Comes to Card Kingdom
 published: '2011-06-17'
 column_slug: null

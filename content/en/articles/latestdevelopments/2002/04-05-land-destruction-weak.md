@@ -2,7 +2,6 @@
 id: zg7vea4s
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/04-05-land-destruction-weak
 title: Land Destruction Weak
 published: '2002-04-05'
 column_slug: latestdevelopments

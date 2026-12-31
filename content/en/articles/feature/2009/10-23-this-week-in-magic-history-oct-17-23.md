@@ -2,7 +2,6 @@
 id: kt1ep2h4
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-23-this-week-in-magic-history-oct-17-23
 title: 'This Week in Magic History: Oct 17-23'
 published: '2009-10-23'
 column_slug: feature

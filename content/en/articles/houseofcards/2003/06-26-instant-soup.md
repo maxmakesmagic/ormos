@@ -2,7 +2,6 @@
 id: f4s739dj
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/06-26-instant-soup
 title: Instant Soup
 published: '2003-06-26'
 column_slug: houseofcards

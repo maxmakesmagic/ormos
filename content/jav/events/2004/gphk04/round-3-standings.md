@@ -2,7 +2,6 @@
 id: scj7nbw3
 kind: event
 lang: jav
-path: /jav/events/2004/gphk04/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cvqtjq3c
 kind: event
 lang: en
-path: /en/events/2002/gpant02/round-8-gabriel-nassif-vs-ben-ronaldson
 title: 'Round 8: Gabriel Nassif vs. Ben Ronaldson'
 published: null
 column_slug: null

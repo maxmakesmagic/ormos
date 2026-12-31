@@ -2,7 +2,6 @@
 id: eygt44b5
 kind: article
 lang: en
-path: /en/articles/feature/undated/grand-prix-st-louis-seminfinals-report-your-move-games-vs-antarctica
 title: Grand Prix St. Louis Seminfinals Report (Your Move Games vs. Antarctica)
 published: null
 column_slug: feature

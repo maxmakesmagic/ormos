@@ -2,7 +2,6 @@
 id: 3cvjg191
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/round-8-sean-buckley-vs-morgan-douglass
 title: 'Round 8: Sean Buckley vs. Morgan Douglass'
 published: null
 column_slug: null

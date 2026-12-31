@@ -2,7 +2,6 @@
 id: p9rcnss7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-tobey-tamber-vs-tadayoshi-komiya
 title: 'Round 11: Tobey Tamber vs. Tadayoshi Komiya'
 published: '2000-01-01'
 column_slug: event-coverage

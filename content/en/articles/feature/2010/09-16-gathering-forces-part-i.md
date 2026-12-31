@@ -2,7 +2,6 @@
 id: 3ywmjyb2
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-16-gathering-forces-part-i
 title: Gathering Forces, Part I
 published: '2010-09-16'
 column_slug: feature

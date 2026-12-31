@@ -2,7 +2,6 @@
 id: vdqvhca0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/06-08-white-black-midrange-tokens
 title: White-Black Midrange Tokens
 published: '2012-06-08'
 column_slug: daily-deck

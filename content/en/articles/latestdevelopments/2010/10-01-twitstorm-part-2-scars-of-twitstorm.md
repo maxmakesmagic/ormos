@@ -2,7 +2,6 @@
 id: a8bdd9h6
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/10-01-twitstorm-part-2-scars-of-twitstorm
 title: 'Twitstorm Part 2: Scars of Twitstorm'
 published: '2010-10-01'
 column_slug: latestdevelopments

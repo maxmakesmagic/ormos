@@ -2,7 +2,6 @@
 id: fp4wf87f
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/10-23-friday-night-countdown-pro-tour-theros
 title: 'Friday Night Countdown: Pro Tour Theros'
 published: '2013-10-23'
 column_slug: makingmagic

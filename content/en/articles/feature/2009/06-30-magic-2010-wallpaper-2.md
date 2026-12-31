@@ -2,7 +2,6 @@
 id: d71me2kj
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-30-magic-2010-wallpaper-2
 title: Magic 2010 Wallpaper 2
 published: '2009-06-30'
 column_slug: feature

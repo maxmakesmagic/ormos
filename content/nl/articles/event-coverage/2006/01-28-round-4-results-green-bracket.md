@@ -2,7 +2,6 @@
 id: 0fw34ahb
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-28-round-4-results-green-bracket
 title: 'Round 4: Results (Green Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

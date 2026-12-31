@@ -2,7 +2,6 @@
 id: vvme3crs
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-05-16'
 column_slug: null

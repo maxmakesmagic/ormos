@@ -2,7 +2,6 @@
 id: dsjnam4x
 kind: article
 lang: en
-path: /en/articles/feature/2003/05-08-scourge-desktop-wallpapers
 title: Scourge desktop wallpapers
 published: '2003-05-08'
 column_slug: feature

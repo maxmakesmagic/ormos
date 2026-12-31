@@ -2,7 +2,6 @@
 id: 81yndkaf
 kind: event
 lang: sna
-path: /sna/events/2007/gpkyo07/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

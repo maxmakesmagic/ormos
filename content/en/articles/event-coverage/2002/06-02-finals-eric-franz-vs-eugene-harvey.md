@@ -2,7 +2,6 @@
 id: cf8nxxyt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-02-finals-eric-franz-vs-eugene-harvey
 title: 'Finals: Eric Franz vs. Eugene Harvey'
 published: '2002-06-02'
 column_slug: event-coverage

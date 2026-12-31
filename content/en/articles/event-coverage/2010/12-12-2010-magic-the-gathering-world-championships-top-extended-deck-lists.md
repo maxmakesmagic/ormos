@@ -2,7 +2,6 @@
 id: fz503ecw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-12-2010-magic-the-gathering-world-championships-top-extended-deck-lists
 title: '2010 Magic: The Gathering World Championships: Top Extended Deck Lists'
 published: '2010-12-12'
 column_slug: event-coverage

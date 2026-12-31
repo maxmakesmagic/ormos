@@ -2,7 +2,6 @@
 id: yjdv1qbe
 kind: event
 lang: fr
-path: /fr/events/2008/prerelease-eu-south/conflux-prerelease-schedule
 title: Conflux Prerelease Schedule
 published: null
 column_slug: null

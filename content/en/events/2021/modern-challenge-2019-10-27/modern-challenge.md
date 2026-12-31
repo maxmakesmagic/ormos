@@ -2,7 +2,6 @@
 id: dyajv11d
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2019-10-27/modern-challenge
 title: Modern Challenge
 published: '2019-10-27'
 column_slug: null

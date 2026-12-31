@@ -2,7 +2,6 @@
 id: xrax949m
 kind: event
 lang: de
-path: /de/events/2002/gpcop02/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

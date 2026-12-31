@@ -2,7 +2,6 @@
 id: stt07h0p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-02-round-5-dan-omahoney-schwartz-vs-pete-guevin
 title: 'Round 5: Dan O’Mahoney-Schwartz vs. Pete Guevin'
 published: '2003-05-02'
 column_slug: event-coverage

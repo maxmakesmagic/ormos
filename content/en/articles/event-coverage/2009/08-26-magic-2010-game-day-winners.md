@@ -2,7 +2,6 @@
 id: kc7k3qdr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/08-26-magic-2010-game-day-winners
 title: Magic 2010 Game Day Winners
 published: '2009-08-26'
 column_slug: event-coverage

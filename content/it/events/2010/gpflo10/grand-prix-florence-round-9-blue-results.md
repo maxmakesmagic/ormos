@@ -2,7 +2,6 @@
 id: ztgn4rfw
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-9-blue-results
 title: Grand Prix-Florence Round 9 Blue Results
 published: '2010-11-27'
 column_slug: null

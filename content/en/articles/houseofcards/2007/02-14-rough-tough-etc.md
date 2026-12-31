@@ -2,7 +2,6 @@
 id: a5g5mxnm
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/02-14-rough-tough-etc
 title: Rough, Tough, Etc.
 published: '2007-02-14'
 column_slug: houseofcards

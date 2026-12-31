@@ -2,7 +2,6 @@
 id: 17jtqx2q
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-26-round-13-standings
 title: Round 13 Standings
 published: '2003-10-26'
 column_slug: event-coverage

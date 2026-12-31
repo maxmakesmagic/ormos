@@ -2,7 +2,6 @@
 id: 02fvv6dw
 kind: event
 lang: en
-path: /en/events/2015/ptbng/pro-tour-born-of-the-gods-coverage-roundtable
 title: Pro Tour Born of the Gods Coverage Roundtable
 published: '2014-02-14'
 column_slug: null

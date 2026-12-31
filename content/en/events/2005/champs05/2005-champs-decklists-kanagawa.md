@@ -2,7 +2,6 @@
 id: n58c9teg
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-kanagawa
 title: '2005 Champs Decklists: Kanagawa'
 published: null
 column_slug: null

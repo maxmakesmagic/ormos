@@ -2,7 +2,6 @@
 id: 2jrr4m7d
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-01-round-9-feature-match-aaron-swewll-vs-yifan-wei
 title: ROUND 9 FEATURE MATCH - AARON SWEWLL VS. YIFAN WEI
 published: '2014-03-01'
 column_slug: feature

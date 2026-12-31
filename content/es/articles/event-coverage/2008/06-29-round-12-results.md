@@ -2,7 +2,6 @@
 id: 35pxsp6k
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/06-29-round-12-results
 title: Round 12 Results
 published: '2008-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s2r53akh
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-12-theros-r-d-twitch-stream-2
 title: Theros R&D Twitch Stream
 published: '2013-09-12'
 column_slug: arcana

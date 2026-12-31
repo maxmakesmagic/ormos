@@ -2,7 +2,6 @@
 id: ke07pddz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hall-of-fame-2010-candidate-stats
 title: PRO TOUR HALL OF FAME 2010 CANDIDATE STATS
 published: null
 column_slug: event-coverage

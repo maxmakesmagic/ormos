@@ -2,7 +2,6 @@
 id: qkp0pqwg
 kind: event
 lang: de
-path: /de/events/2007/gpmalm06/final-standings
 title: Final Standings
 published: null
 column_slug: null

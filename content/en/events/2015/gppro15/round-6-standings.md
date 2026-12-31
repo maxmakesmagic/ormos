@@ -2,7 +2,6 @@
 id: mnt691d9
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-06-20'
 column_slug: null

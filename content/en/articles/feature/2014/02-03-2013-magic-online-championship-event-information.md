@@ -2,7 +2,6 @@
 id: 4thvwxmh
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-03-2013-magic-online-championship-event-information
 title: 2013 Magic Online Championship Event Information
 published: '2014-02-03'
 column_slug: feature

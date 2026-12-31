@@ -2,7 +2,6 @@
 id: eynafvss
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-6-bruno-feitosa-vs-carlos-huarapil
 title: 'Round 6: Bruno Feitosa vs. Carlos Huarapil'
 published: '2015-12-30'
 column_slug: feature

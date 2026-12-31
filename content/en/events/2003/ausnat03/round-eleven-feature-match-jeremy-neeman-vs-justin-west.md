@@ -2,7 +2,6 @@
 id: 00kqgcxy
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/round-eleven-feature-match-jeremy-neeman-vs-justin-west
 title: 'Round Eleven Feature Match: Jeremy Neeman vs Justin West'
 published: null
 column_slug: null

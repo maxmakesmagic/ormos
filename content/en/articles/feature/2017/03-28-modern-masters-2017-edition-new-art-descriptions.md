@@ -2,7 +2,6 @@
 id: zpc6ync1
 kind: article
 lang: en
-path: /en/articles/feature/2017/03-28-modern-masters-2017-edition-new-art-descriptions
 title: Modern Masters 2017 Edition New Art Descriptions
 published: '2017-03-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: vk1awdb7
 kind: event
 lang: it
-path: /it/events/2010/worlds10/2010-magic-the-gathering-world-championships-round-4-results
 title: '2010 Magic: The Gathering World Championships Round 4 Results'
 published: '2010-12-09'
 column_slug: null

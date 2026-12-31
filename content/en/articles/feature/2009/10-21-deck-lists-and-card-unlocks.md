@@ -2,7 +2,6 @@
 id: gt3s81vv
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-21-deck-lists-and-card-unlocks
 title: Deck Lists and Card Unlocks
 published: '2009-10-21'
 column_slug: feature

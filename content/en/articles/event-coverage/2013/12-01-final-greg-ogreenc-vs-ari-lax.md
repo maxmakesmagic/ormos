@@ -2,7 +2,6 @@
 id: 8msj0ttf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-final-greg-ogreenc-vs-ari-lax
 title: Final - Greg Ogreenc vs. Ari Lax
 published: '2013-12-01'
 column_slug: event-coverage

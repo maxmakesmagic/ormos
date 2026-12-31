@@ -2,7 +2,6 @@
 id: k41v8xgt
 kind: event
 lang: en
-path: /en/events/2019/legacy-challenge-2019-07-15/legacy-challenge
 title: Legacy Challenge
 published: '2019-07-15'
 column_slug: null

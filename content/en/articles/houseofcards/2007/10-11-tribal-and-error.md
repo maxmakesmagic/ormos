@@ -2,7 +2,6 @@
 id: 0s7qy9yw
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/10-11-tribal-and-error
 title: Tribal and Error
 published: '2007-10-11'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: pq7kxq3p
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/04-02-naya-allies
 title: Naya Allies
 published: '2010-04-02'
 column_slug: daily-deck

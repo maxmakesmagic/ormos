@@ -2,7 +2,6 @@
 id: 7mxag0n5
 kind: event
 lang: es
-path: /es/events/2010/gpman10/grand-prix-manila-round-13-standings
 title: Grand Prix-Manila Round 13 Standings
 published: '2010-06-12'
 column_slug: null

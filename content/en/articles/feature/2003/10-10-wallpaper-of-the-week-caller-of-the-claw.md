@@ -2,7 +2,6 @@
 id: cjspbvap
 kind: article
 lang: en
-path: /en/articles/feature/2003/10-10-wallpaper-of-the-week-caller-of-the-claw
 title: 'Wallpaper of the Week: Caller of the Claw'
 published: '2003-10-10'
 column_slug: feature

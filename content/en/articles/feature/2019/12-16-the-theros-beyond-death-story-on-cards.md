@@ -2,7 +2,6 @@
 id: 1fy781yh
 kind: article
 lang: en
-path: /en/articles/feature/2019/12-16-the-theros-beyond-death-story-on-cards
 title: The Theros Beyond Death Story on Cards
 published: '2019-12-16'
 column_slug: feature

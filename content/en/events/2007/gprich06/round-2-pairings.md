@@ -2,7 +2,6 @@
 id: w0vh04jn
 kind: event
 lang: en
-path: /en/events/2007/gprich06/round-2-pairings
 title: 'Round 2: Pairings'
 published: null
 column_slug: null

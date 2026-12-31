@@ -2,7 +2,6 @@
 id: 0kxhcj2v
 kind: event
 lang: en
-path: /en/events/2011/gbnat11/2011-great-britain-national-championship-round-6-pairings
 title: 2011 Great Britain National Championship - Round 6 Pairings
 published: '2011-08-19'
 column_slug: null

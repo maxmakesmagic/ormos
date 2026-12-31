@@ -2,7 +2,6 @@
 id: vgw8cr5h
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2010/05-19-2010-national-qualifiers-new-hampshire-standard
 title: '2010 National Qualifiers: New Hampshire, Standard'
 published: '2010-05-19'
 column_slug: event-coverage

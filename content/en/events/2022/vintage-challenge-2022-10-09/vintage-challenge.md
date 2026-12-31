@@ -2,7 +2,6 @@
 id: ydf035r4
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2022-10-09/vintage-challenge
 title: Vintage Challenge
 published: '2022-10-09'
 column_slug: null

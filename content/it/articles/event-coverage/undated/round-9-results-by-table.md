@@ -2,7 +2,6 @@
 id: afgk184a
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-9-results-by-table
 title: Round 9 Results (by Table)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gg573sax
 kind: event
 lang: en
-path: /en/events/2022/ktk-block-daily-2015-01-16-0/ktk-block-daily
 title: KTK Block Daily
 published: '2015-01-16'
 column_slug: null

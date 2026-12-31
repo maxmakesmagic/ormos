@@ -2,7 +2,6 @@
 id: 9x3bmm77
 kind: article
 lang: en
-path: /en/articles/arcana/2012/07-12-primal-clay-through-the-ages
 title: Primal Clay Through the Ages
 published: '2012-07-12'
 column_slug: arcana

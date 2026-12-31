@@ -2,7 +2,6 @@
 id: jxjnavsd
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/2007-pro-tour-san-diego-blog
 title: 2007 Pro Tour San Diego Blog
 published: null
 column_slug: null

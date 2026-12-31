@@ -2,7 +2,6 @@
 id: aayvgsx4
 kind: event
 lang: en
-path: /en/events/2021/sealed-rna-block-mcq-2019-03-24/sealed-rna-block-mcq
 title: Sealed RNA Block MCQ
 published: '2019-03-24'
 column_slug: null

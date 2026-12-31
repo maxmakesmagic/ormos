@@ -2,7 +2,6 @@
 id: 56emmcxd
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/bubble-matches-and-the-top-25
 title: BUBBLE MATCHES AND THE TOP 25
 published: '2014-11-01'
 column_slug: null

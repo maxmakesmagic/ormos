@@ -2,7 +2,6 @@
 id: c1q89ze6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-08-grand-prix-providence-round-10-pairings
 title: Grand Prix Providence Round 10 Pairings
 published: '2013-06-08'
 column_slug: event-coverage

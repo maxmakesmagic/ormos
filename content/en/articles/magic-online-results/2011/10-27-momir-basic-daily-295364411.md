@@ -2,7 +2,6 @@
 id: zv61mvpa
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/10-27-momir-basic-daily-295364411
 title: 'Momir Basic Daily #295364411'
 published: '2011-10-27'
 column_slug: magic-online-results

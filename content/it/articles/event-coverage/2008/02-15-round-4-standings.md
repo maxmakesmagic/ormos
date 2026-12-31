@@ -2,7 +2,6 @@
 id: 5rfzwwf2
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/02-15-round-4-standings
 title: Round 4 Standings
 published: '2008-02-15'
 column_slug: event-coverage

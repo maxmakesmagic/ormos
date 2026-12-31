@@ -2,7 +2,6 @@
 id: 0bvagbxv
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2014-11-01'
 column_slug: null

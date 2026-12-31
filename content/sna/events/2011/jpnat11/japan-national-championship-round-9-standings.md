@@ -2,7 +2,6 @@
 id: 79ygbk0p
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-9-standings
 title: Japan National Championship Round 9 Standings
 published: '2011-07-16'
 column_slug: null

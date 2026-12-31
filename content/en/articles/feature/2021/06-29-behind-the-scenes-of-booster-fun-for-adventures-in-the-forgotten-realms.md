@@ -2,7 +2,6 @@
 id: e66dkf70
 kind: article
 lang: en
-path: /en/articles/feature/2021/06-29-behind-the-scenes-of-booster-fun-for-adventures-in-the-forgotten-realms
 title: Behind the Scenes of Booster Fun for Adventures in the Forgotten Realms
 published: '2021-06-29'
 column_slug: feature

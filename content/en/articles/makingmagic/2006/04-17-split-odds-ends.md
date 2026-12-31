@@ -2,7 +2,6 @@
 id: vdwsek2a
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/04-17-split-odds-ends
 title: Split (Odds &) Ends
 published: '2006-04-17'
 column_slug: makingmagic

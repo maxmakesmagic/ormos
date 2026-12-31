@@ -2,7 +2,6 @@
 id: sy1g26ss
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-2003-chicago-masters-gateway-decklists
 title: 2003 Chicago Masters Gateway Decklists
 published: '2003-01-17'
 column_slug: event-coverage

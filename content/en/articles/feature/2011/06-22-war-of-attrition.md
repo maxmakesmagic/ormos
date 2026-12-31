@@ -2,7 +2,6 @@
 id: vaev1dpq
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-22-war-of-attrition
 title: War of Attrition
 published: '2011-06-22'
 column_slug: feature

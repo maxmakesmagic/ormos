@@ -2,7 +2,6 @@
 id: r1kw60d2
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-05-28'
 column_slug: null

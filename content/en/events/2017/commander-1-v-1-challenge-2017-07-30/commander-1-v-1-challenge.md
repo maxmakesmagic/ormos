@@ -2,7 +2,6 @@
 id: 8sxd1bj0
 kind: event
 lang: en
-path: /en/events/2017/commander-1-v-1-challenge-2017-07-30/commander-1-v-1-challenge
 title: Commander (1 v 1) Challenge
 published: '2017-07-30'
 column_slug: null

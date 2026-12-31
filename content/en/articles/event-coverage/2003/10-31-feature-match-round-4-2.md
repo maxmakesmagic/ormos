@@ -2,7 +2,6 @@
 id: y1r1scmw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-31-feature-match-round-4-2
 title: 'Feature Match - Round 4:'
 published: '2003-10-31'
 column_slug: event-coverage

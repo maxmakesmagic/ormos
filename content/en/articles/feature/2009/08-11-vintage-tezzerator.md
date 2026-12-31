@@ -2,7 +2,6 @@
 id: nsdw16h6
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-11-vintage-tezzerator
 title: Vintage Tezzerator
 published: '2009-08-11'
 column_slug: feature

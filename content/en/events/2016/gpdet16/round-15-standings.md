@@ -2,7 +2,6 @@
 id: fqfn7xgs
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-03-07'
 column_slug: null

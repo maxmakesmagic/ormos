@@ -2,7 +2,6 @@
 id: fk0a7gbe
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/05-02-storm-scale-ravnica-and-return-to-ravnica
 title: 'Storm Scale: Ravnica and Return to Ravnica'
 published: '2016-05-02'
 column_slug: makingmagic

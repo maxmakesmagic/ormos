@@ -2,7 +2,6 @@
 id: 2anjxte6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-feature-match-matt-place-vs-lawrence-creech
 title: 'Round 10 Feature Match: Matt Place vs. Lawrence Creech'
 published: '2000-01-01'
 column_slug: event-coverage

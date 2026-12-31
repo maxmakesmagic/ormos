@@ -2,7 +2,6 @@
 id: 9prcfqr4
 kind: article
 lang: en
-path: /en/articles/event-coverage/2004/04-18-semifinal-draft-npc-all-stars-vs-schietkoe
 title: 'Semifinal Draft: NPC All Stars vs. Schietkoe'
 published: '2004-04-18'
 column_slug: event-coverage

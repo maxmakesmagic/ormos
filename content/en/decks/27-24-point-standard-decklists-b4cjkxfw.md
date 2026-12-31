@@ -2,7 +2,6 @@
 id: b4cjkxfw
 kind: deck
 lang: en
-path: /en/decks/27-24-point-standard-decklists-b4cjkxfw
 title: 27-24 Point Standard Decklists
 published: 2018-06-03
 event_code: null

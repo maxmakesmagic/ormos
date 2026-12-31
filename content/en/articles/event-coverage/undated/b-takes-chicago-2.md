@@ -2,7 +2,6 @@
 id: 0wnmq5tk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/b-takes-chicago-2
 title: :B Takes Chicago!
 published: null
 column_slug: event-coverage

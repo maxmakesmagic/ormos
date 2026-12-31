@@ -2,7 +2,6 @@
 id: 5tx498nq
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-quarterfinals-mattias-kettil-versus-przemek-oberbek
 title: Quarterfinals - Mattias Kettil versus Przemek Oberbek
 published: '2000-01-01'
 column_slug: feature

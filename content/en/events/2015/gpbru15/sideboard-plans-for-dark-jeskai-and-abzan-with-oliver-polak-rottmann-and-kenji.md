@@ -2,7 +2,6 @@
 id: xxsccd8z
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/sideboard-plans-for-dark-jeskai-and-abzan-with-oliver-polak-rottmann-and-kenji
 title: Sideboard Plans for Dark Jeskai and Abzan with Oliver Polak-Rottmann and Kenji
   Tsumura
 published: '2015-11-15'

@@ -2,7 +2,6 @@
 id: v2yqmknc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-30-grand-prix-melbourne-round-14-results
 title: Grand Prix Melbourne Round 14 Results
 published: '2012-03-30'
 column_slug: event-coverage

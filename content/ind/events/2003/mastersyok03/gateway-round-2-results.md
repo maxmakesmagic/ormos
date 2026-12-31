@@ -2,7 +2,6 @@
 id: zwgv9wpw
 kind: event
 lang: ind
-path: /ind/events/2003/mastersyok03/gateway-round-2-results
 title: Gateway Round 2 Results
 published: null
 column_slug: null

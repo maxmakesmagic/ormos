@@ -2,7 +2,6 @@
 id: kb1hxyey
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-16-round-12-oh-the-humanity
 title: 'Round 12: Oh the Humanity!'
 published: '2013-02-16'
 column_slug: event-coverage

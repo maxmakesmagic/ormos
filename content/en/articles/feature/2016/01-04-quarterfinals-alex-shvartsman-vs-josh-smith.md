@@ -2,7 +2,6 @@
 id: szdwt0p0
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-quarterfinals-alex-shvartsman-vs-josh-smith
 title: 'Quarterfinals: Alex Shvartsman vs. Josh Smith'
 published: '2016-01-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: jpvh8vq5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/11-17-casual-play
 title: Casual Play
 published: '2020-11-17'
 column_slug: makingmagic

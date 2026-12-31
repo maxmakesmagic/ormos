@@ -2,7 +2,6 @@
 id: etm4k5sg
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

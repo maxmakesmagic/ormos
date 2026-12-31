@@ -2,7 +2,6 @@
 id: x5kzdtxw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-16-mario-pascoli-4cgreen-anche-detto-4cantonino-vs-daniele-canavesi-three-deuce
 title: MARIO PASCOLI (4Cgreen, anche detto 4cAntonino) vs DANIELE CANAVESI (Three-deuce)
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wkyp48f3
 kind: event
 lang: nl
-path: /nl/events/2013/gpveg13/grand-prix-las-vegas-round-7-standings
 title: Grand Prix Las Vegas Round 7 Standings
 published: '2013-06-22'
 column_slug: null

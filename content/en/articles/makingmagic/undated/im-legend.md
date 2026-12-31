@@ -2,7 +2,6 @@
 id: y69jfmna
 kind: article
 lang: en
-path: /en/articles/makingmagic/undated/im-legend
 title: IM Legend
 published: null
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: y8v5zsea
 kind: article
 lang: en
-path: /en/articles/feature/2005/06-27-grand-prix-niigata-artist-rk-post
 title: Grand Prix Niigata Artist - rk post
 published: '2005-06-27'
 column_slug: feature

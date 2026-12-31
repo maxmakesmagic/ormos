@@ -2,7 +2,6 @@
 id: p0w471rx
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-wizards-asylum-norman-oklahoma
 title: 'Rise of the Eldrazi Game Day: Wizards Asylum, Norman, Oklahoma'
 published: null
 column_slug: null

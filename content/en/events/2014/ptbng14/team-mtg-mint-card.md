@@ -2,7 +2,6 @@
 id: bn6c8sqy
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/team-mtg-mint-card
 title: Team MTG Mint Card
 published: '2014-02-22'
 column_slug: null

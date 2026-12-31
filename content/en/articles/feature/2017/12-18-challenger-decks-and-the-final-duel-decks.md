@@ -2,7 +2,6 @@
 id: 54xze9sh
 kind: article
 lang: en
-path: /en/articles/feature/2017/12-18-challenger-decks-and-the-final-duel-decks
 title: Challenger Decks and the Final Duel Decks
 published: '2017-12-18'
 column_slug: feature

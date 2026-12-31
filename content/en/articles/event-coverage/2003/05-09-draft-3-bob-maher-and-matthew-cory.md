@@ -2,7 +2,6 @@
 id: 9egpepab
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-draft-3-bob-maher-and-matthew-cory
 title: 'Draft 3: Bob Maher and Matthew Cory'
 published: '2003-05-09'
 column_slug: event-coverage

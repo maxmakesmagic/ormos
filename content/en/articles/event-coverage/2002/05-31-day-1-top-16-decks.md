@@ -2,7 +2,6 @@
 id: eyk1jza3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-day-1-top-16-decks
 title: Day 1 Top 16 Decks
 published: '2002-05-31'
 column_slug: event-coverage

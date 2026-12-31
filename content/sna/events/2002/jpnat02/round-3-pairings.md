@@ -2,7 +2,6 @@
 id: 804mpv0g
 kind: event
 lang: sna
-path: /sna/events/2002/jpnat02/round-3-pairings
 title: Round 3 Pairings
 published: '2002-05-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cc5e5hsh
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/02-19-wallpaper-of-the-week-archetype-of-finality
 title: 'Wallpaper of the Week: Archetype of Finality'
 published: '2014-02-19'
 column_slug: wallpapers

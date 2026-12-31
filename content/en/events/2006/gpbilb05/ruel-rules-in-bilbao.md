@@ -2,7 +2,6 @@
 id: hgxa9mv6
 kind: event
 lang: en
-path: /en/events/2006/gpbilb05/ruel-rules-in-bilbao
 title: Ruel Rules in Bilbao!
 published: null
 column_slug: null

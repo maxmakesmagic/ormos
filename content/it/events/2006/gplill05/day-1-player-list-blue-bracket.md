@@ -2,7 +2,6 @@
 id: 7dj43xab
 kind: event
 lang: it
-path: /it/events/2006/gplill05/day-1-player-list-blue-bracket
 title: Day 1 Player List (Blue Bracket)
 published: null
 column_slug: null

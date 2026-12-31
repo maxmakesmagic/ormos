@@ -2,7 +2,6 @@
 id: nhm4mab1
 kind: event
 lang: tgl
-path: /tgl/events/2006/jpnat06/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

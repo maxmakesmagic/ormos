@@ -2,7 +2,6 @@
 id: 30r80c5t
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2018/04-30-dominaria-first-picks
 title: Dominaria First Picks
 published: '2018-04-30'
 column_slug: how-to-play-limited

@@ -2,7 +2,6 @@
 id: yvgj3fm4
 kind: event
 lang: es
-path: /es/events/2020/gpmad18/round-1-results
 title: Round 1 Results
 published: '2018-03-08'
 column_slug: null

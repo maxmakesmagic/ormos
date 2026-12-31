@@ -2,7 +2,6 @@
 id: dmqacn97
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-25-2004-champs-west-virginia
 title: '2004 Champs: West Virginia'
 published: '2004-10-25'
 column_slug: event-coverage

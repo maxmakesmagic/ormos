@@ -2,7 +2,6 @@
 id: r7r2g8dn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-10-2002-australian-nationals-coverage
 title: 2002 Australian Nationals Coverage
 published: '2002-05-10'
 column_slug: event-coverage

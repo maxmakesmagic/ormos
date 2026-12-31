@@ -2,7 +2,6 @@
 id: 67p70r2r
 kind: event
 lang: en
-path: /en/events/2003/detroit03/grand-prix-detroit-byes
 title: Grand Prix Detroit Byes
 published: null
 column_slug: null

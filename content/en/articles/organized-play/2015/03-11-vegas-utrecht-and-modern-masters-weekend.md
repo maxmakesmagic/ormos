@@ -2,7 +2,6 @@
 id: besa0dek
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/03-11-vegas-utrecht-and-modern-masters-weekend
 title: Vegas, Utrecht, and Modern Masters Weekend
 published: '2015-03-11'
 column_slug: organized-play

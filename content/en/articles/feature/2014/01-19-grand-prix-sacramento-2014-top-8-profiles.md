@@ -2,7 +2,6 @@
 id: c2hysw05
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-19-grand-prix-sacramento-2014-top-8-profiles
 title: Grand Prix Sacramento 2014 - Top 8 Profiles
 published: '2014-01-19'
 column_slug: feature

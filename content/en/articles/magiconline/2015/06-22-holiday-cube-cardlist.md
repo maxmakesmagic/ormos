@@ -2,7 +2,6 @@
 id: s8j3cm3n
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-22-holiday-cube-cardlist
 title: Holiday Cube Cardlist
 published: '2015-06-22'
 column_slug: magiconline

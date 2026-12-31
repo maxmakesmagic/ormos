@@ -2,7 +2,6 @@
 id: 05naegyj
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-08-championship-round-2-standings
 title: Championship Round 2 Standings
 published: '2014-02-08'
 column_slug: feature

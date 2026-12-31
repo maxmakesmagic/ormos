@@ -2,7 +2,6 @@
 id: ktk69zyg
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-25-hours-of-need-drafting-with-jon-stern
 title: HOURS OF NEED - DRAFTING WITH JON STERN
 published: '2014-05-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6wxv3q68
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

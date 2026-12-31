@@ -2,7 +2,6 @@
 id: 8hmc5gvv
 kind: deck
 lang: en
-path: /en/decks/players-tour-phoenix-2020-decklists-l-o-8hmc5gvv
 title: Players Tour Phoenix 2020 Decklists L-O
 published: null
 event_code: null

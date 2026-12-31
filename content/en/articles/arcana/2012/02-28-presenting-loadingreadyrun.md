@@ -2,7 +2,6 @@
 id: nz7gg2mh
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-28-presenting-loadingreadyrun
 title: Presenting LoadingReadyRun
 published: '2012-02-28'
 column_slug: arcana

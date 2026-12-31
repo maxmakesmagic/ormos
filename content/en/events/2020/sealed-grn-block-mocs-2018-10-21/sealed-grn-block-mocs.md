@@ -2,7 +2,6 @@
 id: 6djc34cw
 kind: event
 lang: en
-path: /en/events/2020/sealed-grn-block-mocs-2018-10-21/sealed-grn-block-mocs
 title: Sealed GRN Block MOCS
 published: '2018-10-21'
 column_slug: null

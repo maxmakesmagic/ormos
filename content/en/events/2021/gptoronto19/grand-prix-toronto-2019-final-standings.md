@@ -2,7 +2,6 @@
 id: stwhyttd
 kind: event
 lang: en
-path: /en/events/2021/gptoronto19/grand-prix-toronto-2019-final-standings
 title: Grand Prix Toronto 2019 Final Standings
 published: '2019-02-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ebw90qjh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-31-round-6-the-jokas-vs-ubermenschen
 title: 'Round 6: The Jokas vs. Ubermenschen'
 published: '2003-05-31'
 column_slug: event-coverage

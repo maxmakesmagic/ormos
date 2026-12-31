@@ -2,7 +2,6 @@
 id: b7r3sqdg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-standings-by-team-round-14
 title: 'Standings by Team: Round 14'
 published: '2011-11-19'
 column_slug: event-coverage

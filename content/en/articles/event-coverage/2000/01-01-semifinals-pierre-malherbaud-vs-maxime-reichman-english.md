@@ -2,7 +2,6 @@
 id: y01af5zq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-pierre-malherbaud-vs-maxime-reichman-english
 title: Semifinals - Pierre Malherbaud vs. Maxime Reichman (English)
 published: '2000-01-01'
 column_slug: event-coverage

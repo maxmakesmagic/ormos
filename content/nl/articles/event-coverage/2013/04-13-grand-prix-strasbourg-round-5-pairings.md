@@ -2,7 +2,6 @@
 id: tp7r23hk
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/04-13-grand-prix-strasbourg-round-5-pairings
 title: Grand Prix Strasbourg Round 5 Pairings
 published: '2013-04-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y2dmr1k4
 kind: event
 lang: ja
-path: /ja/events/2004/gpoka04ja/y2dmr1k4
 title: '準々決勝:'
 published: null
 column_slug: null

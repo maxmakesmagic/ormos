@@ -2,7 +2,6 @@
 id: 2rr4kjrn
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-10-trey-van-cleave-versus-zvi-mowshowitz
 title: 'Round 10: Trey Van Cleave Versus Zvi Mowshowitz'
 published: null
 column_slug: null

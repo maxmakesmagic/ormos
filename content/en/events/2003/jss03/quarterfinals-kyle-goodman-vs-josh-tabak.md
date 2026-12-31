@@ -2,7 +2,6 @@
 id: 5p981eas
 kind: event
 lang: en
-path: /en/events/2003/jss03/quarterfinals-kyle-goodman-vs-josh-tabak
 title: 'Quarterfinals: Kyle Goodman vs. Josh Tabak'
 published: null
 column_slug: null

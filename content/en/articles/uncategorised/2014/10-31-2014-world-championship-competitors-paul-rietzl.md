@@ -2,7 +2,6 @@
 id: 9hwg7bxy
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-31-2014-world-championship-competitors-paul-rietzl
 title: '2014 World Championship Competitors: Paul Rietzl'
 published: '2014-10-31'
 column_slug: uncategorised

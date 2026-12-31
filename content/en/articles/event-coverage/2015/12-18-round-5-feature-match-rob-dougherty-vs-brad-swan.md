@@ -2,7 +2,6 @@
 id: ashhhe62
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-5-feature-match-rob-dougherty-vs-brad-swan
 title: 'Round 5 Feature Match: Rob Dougherty vs. Brad Swan'
 published: '2015-12-18'
 column_slug: event-coverage

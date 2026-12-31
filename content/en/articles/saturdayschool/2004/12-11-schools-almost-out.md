@@ -2,7 +2,6 @@
 id: kthkz2xd
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/12-11-schools-almost-out
 title: School’s Almost Out!
 published: '2004-12-11'
 column_slug: saturdayschool

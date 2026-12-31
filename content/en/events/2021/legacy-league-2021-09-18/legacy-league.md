@@ -2,7 +2,6 @@
 id: bw4gzrvn
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-09-18/legacy-league
 title: Legacy League
 published: '2021-09-18'
 column_slug: null

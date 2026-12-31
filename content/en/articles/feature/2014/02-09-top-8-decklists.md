@@ -2,7 +2,6 @@
 id: x0ebdj6c
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-09-top-8-decklists
 title: Top 8 Decklists
 published: '2014-02-09'
 column_slug: feature

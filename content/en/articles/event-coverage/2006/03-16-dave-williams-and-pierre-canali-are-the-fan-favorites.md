@@ -2,7 +2,6 @@
 id: vrf7b4bt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-16-dave-williams-and-pierre-canali-are-the-fan-favorites
 title: Dave Williams and Pierre Canali are the Fan Favorites!
 published: '2006-03-16'
 column_slug: event-coverage

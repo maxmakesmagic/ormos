@@ -2,7 +2,6 @@
 id: 7stg0aft
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/10-25-round-10-pairings
 title: Round 10 Pairings
 published: '2015-10-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n05c4pns
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-08-05'
 column_slug: null

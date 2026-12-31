@@ -2,7 +2,6 @@
 id: 0sbhrv9m
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/06-15-a-view-from-the-top
 title: A View From the Top
 published: '2009-06-15'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: qr1c14f7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-looking-at-draft-one
 title: Looking at Draft One
 published: '2003-02-23'
 column_slug: event-coverage

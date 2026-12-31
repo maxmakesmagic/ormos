@@ -2,7 +2,6 @@
 id: enyw0aat
 kind: deck
 lang: en
-path: /en/decks/mol104607-enyw0aat
 title: Magic Online Premier Event Top 8 Decklists (mol104607)
 published: null
 event_code: null

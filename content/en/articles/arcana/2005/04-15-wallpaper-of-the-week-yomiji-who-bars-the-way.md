@@ -2,7 +2,6 @@
 id: gh8q784w
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-15-wallpaper-of-the-week-yomiji-who-bars-the-way
 title: 'Wallpaper of the Week: Yomiji, Who Bars the Way'
 published: '2005-04-15'
 column_slug: arcana

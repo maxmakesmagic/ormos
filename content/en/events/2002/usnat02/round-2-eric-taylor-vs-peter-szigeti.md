@@ -2,7 +2,6 @@
 id: qtck64gj
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-2-eric-taylor-vs-peter-szigeti
 title: 'Round 2: Eric Taylor vs. Peter Szigeti'
 published: null
 column_slug: null

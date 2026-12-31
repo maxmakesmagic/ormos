@@ -2,7 +2,6 @@
 id: r23s7zxb
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/04-11-play-dominaria-starting-april-20-on-magic-online
 title: Play Dominaria Starting April 20 on Magic Online
 published: '2018-04-11'
 column_slug: magiconline

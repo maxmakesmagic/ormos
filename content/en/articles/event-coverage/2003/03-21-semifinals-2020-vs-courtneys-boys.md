@@ -2,7 +2,6 @@
 id: 3sq5w5qd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-semifinals-2020-vs-courtneys-boys
 title: 'Semifinals: 2020 vs. Courtney’s Boys'
 published: '2003-03-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ssz19704
 kind: event
 lang: es
-path: /es/events/2009/gpbar09/grand-prix-barcelona-round-11-results
 title: 'Grand-Prix Barcelona: Round 11 Results'
 published: '2009-05-23'
 column_slug: null

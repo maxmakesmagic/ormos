@@ -2,7 +2,6 @@
 id: jzexwwa7
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-23-zendikar-product-section
 title: Zendikar Product Section
 published: '2009-09-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 30hrk6d8
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-casey-mccarrels-turn-one-kill
 title: Casey McCarrel's Turn-One Kill
 published: '2000-01-01'
 column_slug: feature

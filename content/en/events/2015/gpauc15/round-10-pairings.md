@@ -2,7 +2,6 @@
 id: wcpryn8t
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-03-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jxxjskcw
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/morofuji-oiso-shimura-form-team-japan
 title: Morofuji, Oiso, Shimura Form Team Japan
 published: null
 column_slug: null

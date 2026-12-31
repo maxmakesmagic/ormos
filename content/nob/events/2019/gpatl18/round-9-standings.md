@@ -2,7 +2,6 @@
 id: 68d680jy
 kind: event
 lang: nob
-path: /nob/events/2019/gpatl18/round-9-standings
 title: Round 9 Standings
 published: '2018-10-31'
 column_slug: null

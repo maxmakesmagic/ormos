@@ -2,7 +2,6 @@
 id: 2zmkwnm3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/09-16-grand-prix-moscow-round-10-pairings
 title: Grand Prix Moscow Round 10 Pairings
 published: '2012-09-16'
 column_slug: event-coverage

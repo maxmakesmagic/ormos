@@ -2,7 +2,6 @@
 id: fgr1tska
 kind: event
 lang: en
-path: /en/events/2021/standard-mcq-2019-09-01/standard-mcq
 title: Standard MCQ
 published: '2019-09-01'
 column_slug: null

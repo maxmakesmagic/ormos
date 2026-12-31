@@ -2,7 +2,6 @@
 id: ayqdf8gx
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/04-13-2003-grand-prix-prague-final-standings
 title: 2003 Grand Prix Prague Final Standings
 published: '2003-04-13'
 column_slug: event-coverage

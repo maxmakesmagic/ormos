@@ -2,7 +2,6 @@
 id: pye6qcjr
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/05-23-mpl-week-3-time-running-out-for-some
 title: 'MPL Week 3: Time Running Out for Some'
 published: '2019-05-23'
 column_slug: competitive-gaming

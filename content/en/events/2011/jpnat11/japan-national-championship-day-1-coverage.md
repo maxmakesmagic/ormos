@@ -2,7 +2,6 @@
 id: wf17mhw2
 kind: event
 lang: en
-path: /en/events/2011/jpnat11/japan-national-championship-day-1-coverage
 title: Japan National Championship Day 1 Coverage
 published: '2011-07-16'
 column_slug: null

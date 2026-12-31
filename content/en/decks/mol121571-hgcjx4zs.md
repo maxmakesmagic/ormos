@@ -2,7 +2,6 @@
 id: hgcjx4zs
 kind: deck
 lang: en
-path: /en/decks/mol121571-hgcjx4zs
 title: Magic Online Premier Event Top 8 Decklists (mol121571)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: 4b2xh45m
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/01-18-statement-regarding-rei-satos-disqualification-and-the-mpl
 title: Statement Regarding Rei Sato's Disqualification and the MPL
 published: '2019-01-18'
 column_slug: competitive-gaming

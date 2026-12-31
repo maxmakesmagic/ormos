@@ -2,7 +2,6 @@
 id: 60yt2kyr
 kind: event
 lang: nl
-path: /nl/events/2013/gpkc13/grand-prix-kansas-city-round-6-standings
 title: Grand Prix Kansas City Round 6 Standings
 published: '2013-07-06'
 column_slug: null

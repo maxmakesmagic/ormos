@@ -2,7 +2,6 @@
 id: xew5p4n1
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/02-23-bordering-on-lunacy
 title: Bordering on Lunacy
 published: '2007-02-23'
 column_slug: latestdevelopments

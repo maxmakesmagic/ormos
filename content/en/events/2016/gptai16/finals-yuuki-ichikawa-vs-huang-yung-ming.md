@@ -2,7 +2,6 @@
 id: pv7dq3zz
 kind: event
 lang: en
-path: /en/events/2016/gptai16/finals-yuuki-ichikawa-vs-huang-yung-ming
 title: 'Finals: Yuuki Ichikawa vs. Huang Yung-Ming'
 published: '2016-06-26'
 column_slug: null

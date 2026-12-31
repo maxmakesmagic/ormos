@@ -2,7 +2,6 @@
 id: 78r50yqy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-17-feature-day-two-draft-3-0-analysis
 title: 'Feature: Day Two Draft 3-0 Analysis'
 published: '2014-05-17'
 column_slug: event-coverage

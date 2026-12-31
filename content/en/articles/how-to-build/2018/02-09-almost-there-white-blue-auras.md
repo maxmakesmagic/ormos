@@ -2,7 +2,6 @@
 id: 9hp9gt9v
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/02-09-almost-there-white-blue-auras
 title: 'Almost There: White-Blue Auras'
 published: '2018-02-09'
 column_slug: how-to-build

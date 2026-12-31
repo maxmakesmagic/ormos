@@ -2,7 +2,6 @@
 id: ysy53j18
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/05-07-a-unique-prerelease
 title: A Unique Prerelease
 published: '2013-05-07'
 column_slug: seriousfun

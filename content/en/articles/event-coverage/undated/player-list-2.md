@@ -2,7 +2,6 @@
 id: 2ta30a8s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/player-list-2
 title: Player List
 published: null
 column_slug: event-coverage

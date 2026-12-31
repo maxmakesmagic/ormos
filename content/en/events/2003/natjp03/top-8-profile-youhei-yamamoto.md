@@ -2,7 +2,6 @@
 id: f2q0mys7
 kind: event
 lang: en
-path: /en/events/2003/natjp03/top-8-profile-youhei-yamamoto
 title: Top 8 Profile：Youhei Yamamoto
 published: null
 column_slug: null

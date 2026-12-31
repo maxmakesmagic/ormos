@@ -2,7 +2,6 @@
 id: knm21rtj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-22-grand-prix-columbusround-15-pairings
 title: Grand Prix ColumbusRound 15 Pairings
 published: '2012-07-22'
 column_slug: event-coverage

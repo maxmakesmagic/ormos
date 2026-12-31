@@ -2,7 +2,6 @@
 id: gx4xzzx0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-13-feature-match-neil-rigby-england-vs-zvi-mowshowitz-united-states
 title: 'Round 13 Feature Match: Neil Rigby (England) vs. Zvi Mowshowitz (United States)'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: q93cv64v
 kind: event
 lang: en
-path: /en/events/2016/ptjin14/pro-tour-journey-into-nyx-statistics-lifetime-vs-pro-tour-field
 title: 'Pro Tour Journey into Nyx Statistics: Lifetime vs. Pro Tour Field'
 published: '2014-05-14'
 column_slug: null

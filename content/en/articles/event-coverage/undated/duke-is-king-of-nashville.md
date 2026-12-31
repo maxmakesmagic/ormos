@@ -2,7 +2,6 @@
 id: 8n7sxy55
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/duke-is-king-of-nashville
 title: Duke is King of Nashville
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mp6xrbyy
 kind: deck
 lang: en
-path: /en/decks/mythic-championship-iv-21-23-modern-match-point-decklists-mp6xrbyy
 title: Mythic Championship IV 21-23 Modern Match Point Decklists
 published: 2019-07-28
 event_code: null

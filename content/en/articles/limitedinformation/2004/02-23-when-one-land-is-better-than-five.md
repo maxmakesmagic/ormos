@@ -2,7 +2,6 @@
 id: 3ys3pzma
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/02-23-when-one-land-is-better-than-five
 title: When One Land Is Better Than Five
 published: '2004-02-23'
 column_slug: limitedinformation

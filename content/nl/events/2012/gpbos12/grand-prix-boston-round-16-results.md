@@ -2,7 +2,6 @@
 id: 0jk0z6zt
 kind: event
 lang: nl
-path: /nl/events/2012/gpbos12/grand-prix-boston-round-16-results
 title: Grand Prix Boston Round 16 Results
 published: '2012-08-26'
 column_slug: null

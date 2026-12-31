@@ -2,7 +2,6 @@
 id: zmdjey2y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-round-11-standings
 title: Round 11 Standings
 published: '2002-09-28'
 column_slug: event-coverage

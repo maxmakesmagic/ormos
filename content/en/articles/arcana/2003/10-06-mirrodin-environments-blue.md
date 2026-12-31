@@ -2,7 +2,6 @@
 id: f8f3h6v5
 kind: article
 lang: en
-path: /en/articles/arcana/2003/10-06-mirrodin-environments-blue
 title: 'Mirrodin Environments: Blue'
 published: '2003-10-06'
 column_slug: arcana

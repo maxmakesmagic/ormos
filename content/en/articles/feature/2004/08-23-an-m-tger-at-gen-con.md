@@ -2,7 +2,6 @@
 id: g3rdvz72
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-23-an-m-tger-at-gen-con
 title: An M:TGer at Gen Con
 published: '2004-08-23'
 column_slug: feature

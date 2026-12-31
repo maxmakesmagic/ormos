@@ -2,7 +2,6 @@
 id: h73ywxdx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-6-anchans-vs-leftovers
 title: 'Round 6: Anchans vs. LEFTOVERS'
 published: '2000-01-01'
 column_slug: event-coverage

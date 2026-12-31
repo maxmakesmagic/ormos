@@ -2,7 +2,6 @@
 id: 163tc0wn
 kind: event
 lang: de
-path: /de/events/2017/gpams17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-06-04'
 column_slug: null

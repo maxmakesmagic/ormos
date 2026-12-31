@@ -2,7 +2,6 @@
 id: kvj8n6w7
 kind: event
 lang: en
-path: /en/events/2003/ptno03/feature-match-round-13
 title: 'Feature Match - Round 13:'
 published: null
 column_slug: null

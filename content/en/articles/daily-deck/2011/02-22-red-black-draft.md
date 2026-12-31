@@ -2,7 +2,6 @@
 id: 46wmys54
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/02-22-red-black-draft
 title: Red-Black Draft
 published: '2011-02-22'
 column_slug: daily-deck

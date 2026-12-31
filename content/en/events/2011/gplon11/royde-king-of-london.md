@@ -2,7 +2,6 @@
 id: pn2zwp58
 kind: event
 lang: en
-path: /en/events/2011/gplon11/royde-king-of-london
 title: Royde King of London!
 published: '2011-05-01'
 column_slug: null

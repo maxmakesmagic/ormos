@@ -2,7 +2,6 @@
 id: 2bgcvg8z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-draft-2-benafel-humpherys-leiher
 title: 'Draft 2: Benafel, Humpherys, Leiher'
 published: '2015-09-02'
 column_slug: event-coverage

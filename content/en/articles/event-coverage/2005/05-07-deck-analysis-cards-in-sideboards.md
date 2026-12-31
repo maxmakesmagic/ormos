@@ -2,7 +2,6 @@
 id: dfpqs8c2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-07-deck-analysis-cards-in-sideboards
 title: 'Deck Analysis: Cards in Sideboards'
 published: '2005-05-07'
 column_slug: event-coverage

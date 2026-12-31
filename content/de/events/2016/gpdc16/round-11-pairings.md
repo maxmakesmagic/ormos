@@ -2,7 +2,6 @@
 id: z75aq132
 kind: event
 lang: de
-path: /de/events/2016/gpdc16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-03-14'
 column_slug: null

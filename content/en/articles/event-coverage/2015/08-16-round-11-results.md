@@ -2,7 +2,6 @@
 id: h6cpb43j
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/08-16-round-11-results
 title: ROUND 11 RESULTS
 published: '2015-08-16'
 column_slug: event-coverage

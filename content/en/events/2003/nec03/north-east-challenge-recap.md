@@ -2,7 +2,6 @@
 id: xxgwzqx4
 kind: event
 lang: en
-path: /en/events/2003/nec03/north-east-challenge-recap
 title: North East Challenge Recap
 published: null
 column_slug: null

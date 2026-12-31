@@ -2,7 +2,6 @@
 id: vj20z360
 kind: event
 lang: cat
-path: /cat/events/2003/gpsev03/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

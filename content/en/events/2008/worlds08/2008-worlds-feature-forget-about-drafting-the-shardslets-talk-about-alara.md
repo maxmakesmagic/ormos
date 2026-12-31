@@ -2,7 +2,6 @@
 id: xmpw6d4t
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-feature-forget-about-drafting-the-shardslets-talk-about-alara
 title: '2008 Worlds Feature: Forget About Drafting the Shards—Let’s Talk About Alara'
 published: null
 column_slug: null

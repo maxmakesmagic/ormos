@@ -2,7 +2,6 @@
 id: mwgm5j9n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-11-feature-thoughts-on-the-top-8-draft
 title: 'Feature: Thoughts on the Top 8 Draft'
 published: '2007-02-11'
 column_slug: event-coverage

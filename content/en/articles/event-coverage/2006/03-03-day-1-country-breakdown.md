@@ -2,7 +2,6 @@
 id: nxyat7as
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-03-day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: '2006-03-03'
 column_slug: event-coverage

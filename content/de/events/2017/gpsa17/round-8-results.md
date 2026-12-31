@@ -2,7 +2,6 @@
 id: n78jyvsj
 kind: event
 lang: de
-path: /de/events/2017/gpsa17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-04-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q25ncwbh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-15-pairings
 title: Round 15 Pairings
 published: '2015-09-02'
 column_slug: event-coverage

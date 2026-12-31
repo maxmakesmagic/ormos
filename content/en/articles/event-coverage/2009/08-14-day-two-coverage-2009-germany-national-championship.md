@@ -2,7 +2,6 @@
 id: nyw3aq7q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/08-14-day-two-coverage-2009-germany-national-championship
 title: Day Two Coverage -- 2009 Germany National Championship
 published: '2009-08-14'
 column_slug: event-coverage

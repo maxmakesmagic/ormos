@@ -2,7 +2,6 @@
 id: v2h7rvwa
 kind: event
 lang: en
-path: /en/events/2016/gpsan16/gp-santiago-2016-day-1-end-of-day-wrap-up-the-undefeated-players
 title: GP Santiago 2016 - Day 1 - End of Day Wrap-up & The Undefeated Players
 published: '2016-10-29'
 column_slug: null

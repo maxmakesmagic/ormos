@@ -2,7 +2,6 @@
 id: 5wxfcbdj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-2002-grand-prix-hamburg-photo-coverage
 title: 2002 Grand Prix Hamburg Photo Coverage
 published: '2002-09-28'
 column_slug: event-coverage

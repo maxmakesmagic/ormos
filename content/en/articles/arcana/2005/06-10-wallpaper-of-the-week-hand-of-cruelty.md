@@ -2,7 +2,6 @@
 id: t3ajypka
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-10-wallpaper-of-the-week-hand-of-cruelty
 title: 'Wallpaper of the Week: Hand of Cruelty'
 published: '2005-06-10'
 column_slug: arcana

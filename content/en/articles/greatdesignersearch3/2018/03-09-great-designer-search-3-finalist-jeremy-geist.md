@@ -2,7 +2,6 @@
 id: 78nqn3de
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch3/2018/03-09-great-designer-search-3-finalist-jeremy-geist
 title: Great Designer Search 3 Finalist – Jeremy Geist
 published: '2018-03-09'
 column_slug: greatdesignersearch3

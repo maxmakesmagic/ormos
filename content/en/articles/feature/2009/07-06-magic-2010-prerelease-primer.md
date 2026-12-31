@@ -2,7 +2,6 @@
 id: s7tn59pt
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-06-magic-2010-prerelease-primer
 title: Magic 2010 Prerelease Primer
 published: '2009-07-06'
 column_slug: feature

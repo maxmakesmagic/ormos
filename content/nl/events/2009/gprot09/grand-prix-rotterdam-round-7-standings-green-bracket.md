@@ -2,7 +2,6 @@
 id: q75e1yag
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-7-standings-green-bracket
 title: 'Grand-Prix Rotterdam: Round 7 Standings (Green Bracket)'
 published: '2009-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mts8qmvv
 kind: event
 lang: nob
-path: /nob/events/2016/gptor16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-05-01'
 column_slug: null

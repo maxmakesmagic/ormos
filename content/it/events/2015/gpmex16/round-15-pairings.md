@@ -2,7 +2,6 @@
 id: qr6ncr5e
 kind: event
 lang: it
-path: /it/events/2015/gpmex16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-02-01'
 column_slug: null

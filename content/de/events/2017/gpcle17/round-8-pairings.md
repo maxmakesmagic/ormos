@@ -2,7 +2,6 @@
 id: k9wy5jt9
 kind: event
 lang: de
-path: /de/events/2017/gpcle17/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-06-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g16d6pvv
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/08-04-the-august-4-2017-update
 title: The August 4, 2017 Update
 published: '2017-08-04'
 column_slug: daily-magic-update

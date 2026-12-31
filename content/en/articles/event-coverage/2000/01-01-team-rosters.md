@@ -2,7 +2,6 @@
 id: 4mckd72f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-rosters
 title: Team Rosters
 published: '2000-01-01'
 column_slug: event-coverage

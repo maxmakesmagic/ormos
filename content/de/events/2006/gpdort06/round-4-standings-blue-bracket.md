@@ -2,7 +2,6 @@
 id: bwhseh3a
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-4-standings-blue-bracket
 title: 'Round 4: Standings (Blue Bracket)'
 published: null
 column_slug: null

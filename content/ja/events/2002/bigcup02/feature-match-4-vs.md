@@ -2,7 +2,6 @@
 id: 5j4mvng2
 kind: event
 lang: ja
-path: /ja/events/2002/bigcup02/feature-match-4-vs
 title: 'Feature Match ラウンド 4: 阿南剛 vs. 藤本知也'
 published: null
 column_slug: null

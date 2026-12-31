@@ -2,7 +2,6 @@
 id: 85ddp2xt
 kind: event
 lang: it
-path: /it/events/2009/japan09/85ddp2xt
 title: マジックイベント 開催情報
 published: '2009-01-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 45q840aj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-4-nicolai-herzog-vs-mattias-jorstedt
 title: 'Gateway Round 4: Nicolai Herzog vs. Mattias Jorstedt'
 published: null
 column_slug: event-coverage

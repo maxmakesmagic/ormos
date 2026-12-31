@@ -2,7 +2,6 @@
 id: 2sxpvjbb
 kind: event
 lang: en
-path: /en/events/2009/honolulu09-public/pro-tourhonolulu-public-event-information
 title: Pro Tour–Honolulu Public Event Information
 published: '2009-04-07'
 column_slug: null

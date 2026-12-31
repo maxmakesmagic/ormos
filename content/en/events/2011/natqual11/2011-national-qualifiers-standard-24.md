@@ -2,7 +2,6 @@
 id: t42d16db
 kind: event
 lang: en
-path: /en/events/2011/natqual11/2011-national-qualifiers-standard-24
 title: '2011 National Qualifiers: Standard'
 published: null
 column_slug: null

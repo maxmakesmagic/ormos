@@ -2,7 +2,6 @@
 id: 9mfn5fwv
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-02-28'
 column_slug: null

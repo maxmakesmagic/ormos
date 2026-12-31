@@ -2,7 +2,6 @@
 id: 5rsg9k6p
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/grand-prix-december-2003-january-2004-season
 title: Grand Prix December 2003 - January 2004 Season
 published: null
 column_slug: event-coverage

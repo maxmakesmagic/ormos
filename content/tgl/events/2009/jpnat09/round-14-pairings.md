@@ -2,7 +2,6 @@
 id: vjtz8h90
 kind: event
 lang: tgl
-path: /tgl/events/2009/jpnat09/round-14-pairings
 title: Round 14 Pairings
 published: '2009-07-18'
 column_slug: null

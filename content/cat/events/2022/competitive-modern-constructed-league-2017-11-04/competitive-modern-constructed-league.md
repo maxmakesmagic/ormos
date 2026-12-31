@@ -2,7 +2,6 @@
 id: 2qbgag68
 kind: event
 lang: cat
-path: /cat/events/2022/competitive-modern-constructed-league-2017-11-04/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2017-11-04'
 column_slug: null

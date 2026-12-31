@@ -2,7 +2,6 @@
 id: 8n1c6hgy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-13-sundays-highlights-of-grand-prix-birmingham
 title: Sunday's Highlights of Grand Prix Birmingham
 published: '2018-05-13'
 column_slug: event-coverage

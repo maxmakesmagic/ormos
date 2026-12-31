@@ -2,7 +2,6 @@
 id: kjy26zpy
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-26-setting-the-scene-day-2-edition
 title: Setting the Scene, Day 2 Edition
 published: '2016-06-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gz0yz628
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/12-17-round-6-pairings-blue-bracket
 title: Round 6 Pairings (Blue Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0qa0njhp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-21-standings-round-9
 title: Standings Round 9
 published: '2008-11-21'
 column_slug: event-coverage

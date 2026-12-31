@@ -2,7 +2,6 @@
 id: 381w39zp
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2020-10-18/vintage-league
 title: Vintage League
 published: '2020-10-18'
 column_slug: null

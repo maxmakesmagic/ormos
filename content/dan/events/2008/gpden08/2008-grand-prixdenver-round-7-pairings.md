@@ -2,7 +2,6 @@
 id: qc75kxv5
 kind: event
 lang: dan
-path: /dan/events/2008/gpden08/2008-grand-prixdenver-round-7-pairings
 title: 2008 Grand Prix–Denver Round 7 Pairings
 published: null
 column_slug: null

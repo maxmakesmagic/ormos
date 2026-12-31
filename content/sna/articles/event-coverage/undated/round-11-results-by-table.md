@@ -2,7 +2,6 @@
 id: afbvmrst
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-11-results-by-table
 title: Round 11 Results (by Table)
 published: null
 column_slug: event-coverage

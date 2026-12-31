@@ -2,7 +2,6 @@
 id: da2ant8t
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/08-01-round-12-pairings
 title: Round 12 Pairings
 published: '2010-08-01'
 column_slug: event-coverage

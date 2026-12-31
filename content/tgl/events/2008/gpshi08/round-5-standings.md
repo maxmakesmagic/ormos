@@ -2,7 +2,6 @@
 id: 376ch6ma
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpshi08/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

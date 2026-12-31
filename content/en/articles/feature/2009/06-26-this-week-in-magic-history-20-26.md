@@ -2,7 +2,6 @@
 id: ctvrbx5y
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-26-this-week-in-magic-history-20-26
 title: 'This Week in Magic History: 20-26'
 published: '2009-06-26'
 column_slug: feature

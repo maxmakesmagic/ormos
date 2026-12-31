@@ -2,7 +2,6 @@
 id: c01yxzfx
 kind: deck
 lang: en
-path: /en/decks/tournament-results-decklists-c01yxzfx
 title: Tournament Results & Decklists
 published: null
 event_code: null

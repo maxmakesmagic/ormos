@@ -2,7 +2,6 @@
 id: k02gj3fs
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-11-what-is-magic
 title: What is Magic?
 published: '2014-08-11'
 column_slug: feature

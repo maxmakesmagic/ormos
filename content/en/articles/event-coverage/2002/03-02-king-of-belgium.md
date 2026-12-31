@@ -2,7 +2,6 @@
 id: awgv4ddm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-02-king-of-belgium
 title: King of Belgium
 published: '2002-03-02'
 column_slug: event-coverage

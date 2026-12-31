@@ -2,7 +2,6 @@
 id: 62jkjsb8
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-3-results
 title: Round 3 Results
 published: '2015-10-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: b6rgkpw7
 kind: article
 lang: en
-path: /en/articles/feature/2018/12-12-december-state-of-the-beta-grn-bot-personalities-breakdown
 title: 'December State of the Beta: GRN Bot Personalities Breakdown'
 published: '2018-12-12'
 column_slug: feature

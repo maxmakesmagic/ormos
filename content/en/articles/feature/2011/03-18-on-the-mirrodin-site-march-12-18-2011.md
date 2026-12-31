@@ -2,7 +2,6 @@
 id: 7x9raacd
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-18-on-the-mirrodin-site-march-12-18-2011
 title: 'On the Mirrodin Site: March 12-18, 2011'
 published: '2011-03-18'
 column_slug: feature

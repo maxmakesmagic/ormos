@@ -2,7 +2,6 @@
 id: 416yybrz
 kind: event
 lang: en
-path: /en/events/2011/worlds11/quarterfinal-holding-a-grudge
 title: 'Quarterfinal: Holding a Grudge'
 published: '2011-11-19'
 column_slug: null

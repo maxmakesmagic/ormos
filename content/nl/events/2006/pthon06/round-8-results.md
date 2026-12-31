@@ -2,7 +2,6 @@
 id: vze9jf0x
 kind: event
 lang: nl
-path: /nl/events/2006/pthon06/round-8-results
 title: 'Round 8: Results'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: s5fbr4s4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/11-04-the-tezzerator
 title: The Tezzerator
 published: '2008-11-04'
 column_slug: daily-deck

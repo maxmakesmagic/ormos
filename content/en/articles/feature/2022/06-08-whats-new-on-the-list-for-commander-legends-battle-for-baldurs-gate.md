@@ -2,7 +2,6 @@
 id: 4kfxmtrp
 kind: article
 lang: en
-path: /en/articles/feature/2022/06-08-whats-new-on-the-list-for-commander-legends-battle-for-baldurs-gate
 title: 'What''s New on The List for Commander Legends: Battle for Baldur''s Gate'
 published: '2022-06-08'
 column_slug: feature

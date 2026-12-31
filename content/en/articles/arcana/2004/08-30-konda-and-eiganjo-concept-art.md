@@ -2,7 +2,6 @@
 id: 9g80ndvb
 kind: article
 lang: en
-path: /en/articles/arcana/2004/08-30-konda-and-eiganjo-concept-art
 title: Konda and Eiganjo Concept Art
 published: '2004-08-30'
 column_slug: arcana

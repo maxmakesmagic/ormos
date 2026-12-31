@@ -2,7 +2,6 @@
 id: a07kmc4b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/10-18-through-the-fog
 title: Through the Fog
 published: '2012-10-18'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: ys0y4q7j
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/10-14-building-for-multiplayer
 title: Building for Multiplayer
 published: '2014-10-14'
 column_slug: reconstructed

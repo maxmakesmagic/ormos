@@ -2,7 +2,6 @@
 id: yk1btg9p
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-03-15'
 column_slug: null

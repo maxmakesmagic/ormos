@@ -2,7 +2,6 @@
 id: 99k9ytps
 kind: event
 lang: en
-path: /en/events/2006/prague06/pro-tourprague-06-qualifiers-2
 title: Pro Tour–Prague 06 Qualifiers
 published: null
 column_slug: null

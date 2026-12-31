@@ -2,7 +2,6 @@
 id: 2c9sy50a
 kind: event
 lang: en
-path: /en/events/2015/legacychamp15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-08-23'
 column_slug: null

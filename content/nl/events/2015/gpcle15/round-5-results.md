@@ -2,7 +2,6 @@
 id: 0yq3rx4h
 kind: event
 lang: nl
-path: /nl/events/2015/gpcle15/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-03-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8pmqj2qk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-30-round-11-pairings
 title: Round 11 Pairings
 published: '2013-11-30'
 column_slug: event-coverage

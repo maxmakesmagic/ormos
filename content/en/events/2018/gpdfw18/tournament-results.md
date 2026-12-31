@@ -2,7 +2,6 @@
 id: 4hpd5c9y
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/tournament-results
 title: Tournament Results
 published: null
 column_slug: null

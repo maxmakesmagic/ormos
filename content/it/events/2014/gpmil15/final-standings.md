@@ -2,7 +2,6 @@
 id: w0yfwycz
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/final-standings
 title: FINAL STANDINGS
 published: '2014-12-16'
 column_slug: null

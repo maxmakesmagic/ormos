@@ -2,7 +2,6 @@
 id: xpsr8h8j
 kind: event
 lang: es
-path: /es/events/2013/gpbil13/grand-prix-bilbao-round-5-standings
 title: Grand Prix Bilbao Round 5 Standings
 published: '2013-01-19'
 column_slug: null

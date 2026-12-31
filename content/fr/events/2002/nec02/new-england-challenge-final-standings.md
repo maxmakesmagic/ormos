@@ -2,7 +2,6 @@
 id: txbc3v7c
 kind: event
 lang: fr
-path: /fr/events/2002/nec02/new-england-challenge-final-standings
 title: New England Challenge Final Standings
 published: null
 column_slug: null

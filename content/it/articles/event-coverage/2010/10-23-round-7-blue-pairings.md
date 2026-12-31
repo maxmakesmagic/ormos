@@ -2,7 +2,6 @@
 id: ptbppw4a
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/10-23-round-7-blue-pairings
 title: Round 7 Blue Pairings
 published: '2010-10-23'
 column_slug: event-coverage

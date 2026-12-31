@@ -2,7 +2,6 @@
 id: frv3gynj
 kind: event
 lang: en
-path: /en/events/2016/gprim16/a-summary-dismissal-of-temur-emerge
 title: A Summary Dismissal of Temur Emerge
 published: '2016-08-14'
 column_slug: null

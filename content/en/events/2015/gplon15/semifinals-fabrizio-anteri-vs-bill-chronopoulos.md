@@ -2,7 +2,6 @@
 id: 980vx20j
 kind: event
 lang: en
-path: /en/events/2015/gplon15/semifinals-fabrizio-anteri-vs-bill-chronopoulos
 title: 'Semifinals: Fabrizio Anteri vs. Bill Chronopoulos'
 published: '2015-08-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bj8f2t3c
 kind: event
 lang: es
-path: /es/events/2009/spnat09/round-1-standings
 title: Round 1 Standings
 published: '2009-07-18'
 column_slug: null

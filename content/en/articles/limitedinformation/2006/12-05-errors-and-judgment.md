@@ -2,7 +2,6 @@
 id: zwhvjjw3
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/12-05-errors-and-judgment
 title: Errors and Judgment
 published: '2006-12-05'
 column_slug: limitedinformation

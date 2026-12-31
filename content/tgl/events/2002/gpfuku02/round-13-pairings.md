@@ -2,7 +2,6 @@
 id: zka1167t
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpfuku02/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

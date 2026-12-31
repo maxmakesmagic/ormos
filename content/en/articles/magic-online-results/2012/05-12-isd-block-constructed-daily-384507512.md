@@ -2,7 +2,6 @@
 id: jcvg149d
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/05-12-isd-block-constructed-daily-384507512
 title: 'ISD Block Constructed Daily #384507512'
 published: '2012-05-12'
 column_slug: magic-online-results

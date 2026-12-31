@@ -2,7 +2,6 @@
 id: kbhvq90j
 kind: event
 lang: it
-path: /it/events/2010/ptams10/round-5-pairings
 title: Round 5 Pairings
 published: '2010-09-03'
 column_slug: null

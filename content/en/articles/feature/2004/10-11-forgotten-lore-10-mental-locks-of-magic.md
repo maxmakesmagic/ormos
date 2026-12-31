@@ -2,7 +2,6 @@
 id: bmctgmya
 kind: article
 lang: en
-path: /en/articles/feature/2004/10-11-forgotten-lore-10-mental-locks-of-magic
 title: 'Forgotten Lore: 10 Mental Locks of Magic'
 published: '2004-10-11'
 column_slug: feature

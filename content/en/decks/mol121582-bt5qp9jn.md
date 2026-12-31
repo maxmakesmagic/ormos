@@ -2,7 +2,6 @@
 id: bt5qp9jn
 kind: deck
 lang: en
-path: /en/decks/mol121582-bt5qp9jn
 title: Magic Online Premier Event Top 8 Decklists (mol121582)
 published: null
 event_code: null

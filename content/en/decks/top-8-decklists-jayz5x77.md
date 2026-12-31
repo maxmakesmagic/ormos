@@ -2,7 +2,6 @@
 id: jayz5x77
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-jayz5x77
 title: TOP 8 DECKLISTS
 published: 2016-07-31
 event_code: null

@@ -2,7 +2,6 @@
 id: 70phdbb0
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/02-03-magic-online-announcements-february-3-2015
 title: Magic Online Announcements February 3, 2015
 published: '2015-02-03'
 column_slug: magiconline

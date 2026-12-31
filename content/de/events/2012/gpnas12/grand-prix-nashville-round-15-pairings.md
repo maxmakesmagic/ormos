@@ -2,7 +2,6 @@
 id: g60g4nhg
 kind: event
 lang: de
-path: /de/events/2012/gpnas12/grand-prix-nashville-round-15-pairings
 title: Grand Prix Nashville Round 15 Pairings
 published: '2012-03-18'
 column_slug: null

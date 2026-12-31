@@ -2,7 +2,6 @@
 id: 0xnwfq2v
 kind: event
 lang: en
-path: /en/events/2013/ptthe/round-15-feature-match
 title: Round 15 Feature Match
 published: '2013-10-13'
 column_slug: null

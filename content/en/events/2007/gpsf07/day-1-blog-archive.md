@@ -2,7 +2,6 @@
 id: 7pa0e8p0
 kind: event
 lang: en
-path: /en/events/2007/gpsf07/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

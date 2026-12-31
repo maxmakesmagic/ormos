@@ -2,7 +2,6 @@
 id: a5kj3965
 kind: event
 lang: es
-path: /es/events/2008/gpba08/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

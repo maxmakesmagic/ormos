@@ -2,7 +2,6 @@
 id: 6rsshymt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-26-2003-grand-prix-lyon-top-8-decks
 title: 2003 Grand Prix Lyon Top 8 Decks
 published: '2003-10-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ev7jx1je
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-twelve-mike-turian-vs-walter-goochie-egli
 title: Feature Match Round Twelve - Mike Turian vs. Walter "Goochie" Egli
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: q1n1tqz3
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-15-portal-instants
 title: Portal instants
 published: '2004-04-15'
 column_slug: arcana

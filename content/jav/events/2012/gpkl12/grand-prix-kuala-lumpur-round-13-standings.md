@@ -2,7 +2,6 @@
 id: 7fg11zf2
 kind: event
 lang: jav
-path: /jav/events/2012/gpkl12/grand-prix-kuala-lumpur-round-13-standings
 title: Grand Prix Kuala Lumpur Round 13 Standings
 published: '2012-03-25'
 column_slug: null

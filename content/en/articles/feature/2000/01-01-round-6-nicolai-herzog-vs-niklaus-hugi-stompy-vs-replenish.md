@@ -2,7 +2,6 @@
 id: 29wm1vmv
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-6-nicolai-herzog-vs-niklaus-hugi-stompy-vs-replenish
 title: 'Round 6: Nicolai Herzog vs. Niklaus Hugi Stompy vs. Replenish'
 published: '2000-01-01'
 column_slug: feature

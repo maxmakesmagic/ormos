@@ -2,7 +2,6 @@
 id: 2y4116zk
 kind: event
 lang: de
-path: /de/events/2013/gpdfw13/grand-prix-dallas-fort-worth-2013-round-12-results
 title: Grand Prix Dallas-Fort Worth 2013 Round 12 Results
 published: '2013-12-08'
 column_slug: null

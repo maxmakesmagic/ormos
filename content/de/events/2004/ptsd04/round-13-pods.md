@@ -2,7 +2,6 @@
 id: ej1gmqx1
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-13-pods
 title: Round 13 Pods
 published: null
 column_slug: null

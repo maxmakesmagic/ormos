@@ -2,7 +2,6 @@
 id: h6gwg43s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-feature-match-billy-baby-huey-jensen-vs-mike-potato-turian
 title: 'Round 12 Feature Match: Billy "Baby Huey" Jensen vs. Mike "Potato" Turian'
 published: null
 column_slug: event-coverage

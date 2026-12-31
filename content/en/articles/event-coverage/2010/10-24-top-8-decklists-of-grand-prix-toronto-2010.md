@@ -2,7 +2,6 @@
 id: y9h8czbz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-24-top-8-decklists-of-grand-prix-toronto-2010
 title: Top 8 Decklists of Grand Prix Toronto 2010
 published: '2010-10-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: as6cqpdm
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-11-round-14-results
 title: ROUND 14 RESULTS
 published: '2014-05-11'
 column_slug: feature

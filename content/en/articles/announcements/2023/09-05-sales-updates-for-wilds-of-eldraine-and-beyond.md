@@ -2,7 +2,6 @@
 id: 9t43msx2
 kind: article
 lang: en
-path: /en/articles/announcements/2023/09-05-sales-updates-for-wilds-of-eldraine-and-beyond
 title: Sales Updates for Wilds of Eldraine and Beyond
 published: '2023-09-05'
 column_slug: announcements

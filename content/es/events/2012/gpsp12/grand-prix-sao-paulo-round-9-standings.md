@@ -2,7 +2,6 @@
 id: ngd0r3xn
 kind: event
 lang: es
-path: /es/events/2012/gpsp12/grand-prix-sao-paulo-round-9-standings
 title: Grand Prix São Paulo Round 9 Standings
 published: '2012-07-21'
 column_slug: null

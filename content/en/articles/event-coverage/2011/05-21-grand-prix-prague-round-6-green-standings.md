@@ -2,7 +2,6 @@
 id: ya5227gh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-21-grand-prix-prague-round-6-green-standings
 title: Grand Prix Prague Round 6 Green Standings
 published: '2011-05-21'
 column_slug: event-coverage

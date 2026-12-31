@@ -2,7 +2,6 @@
 id: yzz76vdr
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2025/04-03-card-list
 title: 'Magic Online Treasure Chests: April 3, 2025'
 column_slug: treasure-chests
 column: Treasure Chests

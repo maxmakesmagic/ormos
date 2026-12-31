@@ -2,7 +2,6 @@
 id: gzj8w3kk
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/draft-2-table-2
 title: 'Draft 2: Table 2'
 published: null
 column_slug: null

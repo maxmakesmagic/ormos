@@ -2,7 +2,6 @@
 id: z0gnf68e
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/guide-to-the-extended-deck-types
 title: Guide to the Extended Deck Types
 published: null
 column_slug: null

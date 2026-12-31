@@ -2,7 +2,6 @@
 id: 8tmxs3ma
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-30-generator-servant-a-canadian-card
 title: 'Generator Servant: a Canadian Card!'
 published: '2014-06-30'
 column_slug: uncategorised

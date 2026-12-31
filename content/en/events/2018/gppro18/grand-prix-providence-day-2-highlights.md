@@ -2,7 +2,6 @@
 id: sqm1eys0
 kind: event
 lang: en
-path: /en/events/2018/gppro18/grand-prix-providence-day-2-highlights
 title: Grand Prix Providence Day 2 Highlights
 published: '2018-08-20'
 column_slug: null

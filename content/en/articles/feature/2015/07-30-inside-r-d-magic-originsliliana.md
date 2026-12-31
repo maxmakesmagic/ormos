@@ -2,7 +2,6 @@
 id: n24dksrd
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-30-inside-r-d-magic-originsliliana
 title: 'Inside R&D: Magic Origins—Liliana'
 published: '2015-07-30'
 column_slug: feature

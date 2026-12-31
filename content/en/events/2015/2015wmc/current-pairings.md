@@ -2,7 +2,6 @@
 id: 3xfqx648
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/current-pairings
 title: CURRENT PAIRINGS
 published: '2015-12-11'
 column_slug: null

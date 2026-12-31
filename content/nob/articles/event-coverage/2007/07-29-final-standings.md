@@ -2,7 +2,6 @@
 id: hfraqyb0
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/07-29-final-standings
 title: Final Standings
 published: '2007-07-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: veex9tk9
 kind: article
 lang: en
-path: /en/articles/feature/2003/05-27-the-story-of-the-story
 title: The Story of the Story
 published: '2003-05-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: se5zx9nw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-australian-open-top-8-decks
 title: Australian Open Top 8 Decks
 published: '2002-08-17'
 column_slug: event-coverage

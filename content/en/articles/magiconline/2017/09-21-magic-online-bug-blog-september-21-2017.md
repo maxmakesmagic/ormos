@@ -2,7 +2,6 @@
 id: 3eraftnk
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/09-21-magic-online-bug-blog-september-21-2017
 title: Magic Online Bug Blog September 21, 2017
 published: '2017-09-21'
 column_slug: magiconline

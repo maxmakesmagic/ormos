@@ -2,7 +2,6 @@
 id: ws84r1gr
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/semifinals-andrew-elenbogen-vs-shota-takao
 title: 'Semifinals: Andrew Elenbogen vs. Shota Takao'
 published: '2016-05-30'
 column_slug: null

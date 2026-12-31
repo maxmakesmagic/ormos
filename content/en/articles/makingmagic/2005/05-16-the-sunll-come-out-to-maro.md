@@ -2,7 +2,6 @@
 id: r1y80mzq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/05-16-the-sunll-come-out-to-maro
 title: The Sun’ll Come Out To Maro
 published: '2005-05-16'
 column_slug: makingmagic

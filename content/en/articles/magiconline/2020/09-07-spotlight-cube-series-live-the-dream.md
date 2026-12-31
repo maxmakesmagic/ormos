@@ -2,7 +2,6 @@
 id: xfn7qwav
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/09-07-spotlight-cube-series-live-the-dream
 title: Spotlight Cube Series – Live the Dream
 published: '2020-09-07'
 column_slug: magiconline

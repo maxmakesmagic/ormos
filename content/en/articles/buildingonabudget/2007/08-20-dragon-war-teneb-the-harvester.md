@@ -2,7 +2,6 @@
 id: 1q63mpf4
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/08-20-dragon-war-teneb-the-harvester
 title: 'Dragon War: Teneb, the Harvester!'
 published: '2007-08-20'
 column_slug: buildingonabudget

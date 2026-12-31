@@ -2,7 +2,6 @@
 id: dgtwtqb9
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-10-matthew-schempp-vs-gerard-fabiano
 title: 'Round 10: Matthew Schempp vs. Gerard Fabiano'
 published: null
 column_slug: null

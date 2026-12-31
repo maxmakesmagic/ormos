@@ -2,7 +2,6 @@
 id: j1qxq8xj
 kind: event
 lang: en
-path: /en/events/2004/gphk04/2004-grand-prix-hong-kong-top-8-decks
 title: 2004 Grand Prix Hong Kong Top 8 Decks
 published: null
 column_slug: null

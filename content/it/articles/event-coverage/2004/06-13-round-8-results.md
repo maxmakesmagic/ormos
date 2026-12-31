@@ -2,7 +2,6 @@
 id: dbyxfx36
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/06-13-round-8-results
 title: Round 8 Results
 published: '2004-06-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hrdz07gb
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-04-jace-vs-chandra
 title: Jace vs. Chandra
 published: '2008-11-04'
 column_slug: feature

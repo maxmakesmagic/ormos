@@ -2,7 +2,6 @@
 id: xgzk6amr
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-9-black-pairings
 title: ROUND 9 BLACK PAIRINGS
 published: '2015-04-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wv77jras
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-9-pairings-green-bracket
 title: Round 9 Pairings (Green Bracket)
 published: null
 column_slug: null

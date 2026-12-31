@@ -2,7 +2,6 @@
 id: 2n4z0nbt
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/04-29-allies-enemies-and-auras
 title: Allies, Enemies, and Auras
 published: '2008-04-29'
 column_slug: limitedinformation

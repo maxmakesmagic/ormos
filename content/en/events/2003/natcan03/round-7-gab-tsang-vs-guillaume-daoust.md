@@ -2,7 +2,6 @@
 id: nhxkm790
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-7-gab-tsang-vs-guillaume-daoust
 title: 'Round 7: Gab Tsang vs. Guillaume Daoust'
 published: null
 column_slug: null

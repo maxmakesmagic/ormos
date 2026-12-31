@@ -2,7 +2,6 @@
 id: jymmftty
 kind: event
 lang: de
-path: /de/events/2020/gpmel18/round-6-standings
 title: Round 6 Standings
 published: '2018-11-15'
 column_slug: null

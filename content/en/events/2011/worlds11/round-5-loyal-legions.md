@@ -2,7 +2,6 @@
 id: jf4vt3bg
 kind: event
 lang: en
-path: /en/events/2011/worlds11/round-5-loyal-legions
 title: 'Round 5: Loyal Legions'
 published: '2011-11-17'
 column_slug: null

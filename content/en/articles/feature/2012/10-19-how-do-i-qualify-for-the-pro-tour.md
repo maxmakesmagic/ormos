@@ -2,7 +2,6 @@
 id: fxyqwtf1
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-how-do-i-qualify-for-the-pro-tour
 title: How Do I Qualify for the Pro Tour?
 published: '2012-10-19'
 column_slug: feature

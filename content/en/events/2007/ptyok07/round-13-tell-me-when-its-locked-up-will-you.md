@@ -2,7 +2,6 @@
 id: 211zd6x6
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/round-13-tell-me-when-its-locked-up-will-you
 title: 'Round 13: "Tell Me When It''s Locked Up, Will You?"'
 published: null
 column_slug: null

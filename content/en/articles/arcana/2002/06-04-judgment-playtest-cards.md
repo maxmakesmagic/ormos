@@ -2,7 +2,6 @@
 id: 6ed6mqy4
 kind: article
 lang: en
-path: /en/articles/arcana/2002/06-04-judgment-playtest-cards
 title: Judgment playtest cards
 published: '2002-06-04'
 column_slug: arcana

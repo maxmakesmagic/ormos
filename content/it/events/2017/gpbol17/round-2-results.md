@@ -2,7 +2,6 @@
 id: xgemrbgx
 kind: event
 lang: it
-path: /it/events/2017/gpbol17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-05-06'
 column_slug: null

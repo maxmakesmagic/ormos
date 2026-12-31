@@ -2,7 +2,6 @@
 id: j6jr7z7k
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/11-02-oath-of-the-gatewatch-rptq-montreal
 title: Oath of the Gatewatch RPTQ Montreal
 published: '2015-11-02'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: baxe22x0
 kind: event
 lang: swe
-path: /swe/events/2007/gpday07/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nzj1825n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2003-grand-prix-boston
 title: Live Coverage of 2003 Grand Prix Boston
 published: null
 column_slug: event-coverage

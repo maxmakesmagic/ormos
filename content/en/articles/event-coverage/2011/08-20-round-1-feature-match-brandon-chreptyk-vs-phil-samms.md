@@ -2,7 +2,6 @@
 id: g76e7kvb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-round-1-feature-match-brandon-chreptyk-vs-phil-samms
 title: 'Round 1: Feature Match - Brandon Chreptyk vs. Phil Samms'
 published: '2011-08-20'
 column_slug: event-coverage

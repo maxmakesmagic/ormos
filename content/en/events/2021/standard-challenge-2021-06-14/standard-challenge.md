@@ -2,7 +2,6 @@
 id: b111fqer
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-06-14/standard-challenge
 title: Standard Challenge
 published: '2021-06-14'
 column_slug: null

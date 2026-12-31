@@ -2,7 +2,6 @@
 id: jq9weqxh
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/four-things-we-learned-about-modern
 title: Four Things we Learned about Modern
 published: '2014-02-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pcpvycmf
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/08-21-round-14-shuhei-nakamura-vs-shoupeng-wang
 title: 'ROUND 14: SHUHEI NAKAMURA VS. SHOUPENG WANG'
 published: '2014-08-21'
 column_slug: uncategorised

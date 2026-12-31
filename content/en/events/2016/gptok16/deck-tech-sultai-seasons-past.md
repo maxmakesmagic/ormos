@@ -2,7 +2,6 @@
 id: 3t97ctfz
 kind: event
 lang: en
-path: /en/events/2016/gptok16/deck-tech-sultai-seasons-past
 title: 'Deck Tech: Sultai Seasons Past'
 published: '2016-05-07'
 column_slug: null

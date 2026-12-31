@@ -2,7 +2,6 @@
 id: f75st1k4
 kind: event
 lang: de
-path: /de/events/2017/gpams17/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-06-03'
 column_slug: null

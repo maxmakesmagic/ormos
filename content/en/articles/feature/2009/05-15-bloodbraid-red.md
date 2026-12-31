@@ -2,7 +2,6 @@
 id: 77e8stxd
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-15-bloodbraid-red
 title: Bloodbraid Red
 published: '2009-05-15'
 column_slug: feature

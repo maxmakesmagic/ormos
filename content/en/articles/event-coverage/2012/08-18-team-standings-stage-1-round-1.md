@@ -2,7 +2,6 @@
 id: eb4yhw2a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-18-team-standings-stage-1-round-1
 title: Team Standings Stage 1 Round 1
 published: '2012-08-18'
 column_slug: event-coverage

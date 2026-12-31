@@ -2,7 +2,6 @@
 id: mxbpph9p
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-05-30'
 column_slug: null

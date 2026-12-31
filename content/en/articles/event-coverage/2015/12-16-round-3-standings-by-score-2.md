@@ -2,7 +2,6 @@
 id: jwc20d54
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-3-standings-by-score-2
 title: Round 3 Standings By Score
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kr3zad47
 kind: event
 lang: en
-path: /en/events/2022/modern-showcase-challenge-2022-06-12/modern-showcase-challenge
 title: Modern Showcase Challenge
 published: '2022-06-12'
 column_slug: null

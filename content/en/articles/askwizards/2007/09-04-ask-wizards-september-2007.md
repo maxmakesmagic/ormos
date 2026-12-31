@@ -2,7 +2,6 @@
 id: xfkr4say
 kind: article
 lang: en
-path: /en/articles/askwizards/2007/09-04-ask-wizards-september-2007
 title: Ask Wizards - September, 2007
 published: '2007-09-04'
 column_slug: askwizards

@@ -2,7 +2,6 @@
 id: 3w8zzdqs
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/01-10-the-legacy-cube-returns-again
 title: The Legacy Cube Returns, Again!
 published: '2017-01-10'
 column_slug: magiconline

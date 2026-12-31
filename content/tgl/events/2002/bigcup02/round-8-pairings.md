@@ -2,7 +2,6 @@
 id: 95n24h4x
 kind: event
 lang: tgl
-path: /tgl/events/2002/bigcup02/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

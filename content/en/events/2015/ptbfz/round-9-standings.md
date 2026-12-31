@@ -2,7 +2,6 @@
 id: q0b0basc
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-10-17'
 column_slug: null

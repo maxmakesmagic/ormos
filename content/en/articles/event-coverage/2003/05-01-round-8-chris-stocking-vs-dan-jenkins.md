@@ -2,7 +2,6 @@
 id: byg5ftvz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-01-round-8-chris-stocking-vs-dan-jenkins
 title: 'Round 8: Chris Stocking vs Dan Jenkins'
 published: '2003-05-01'
 column_slug: event-coverage

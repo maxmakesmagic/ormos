@@ -2,7 +2,6 @@
 id: 928c7a3w
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/quarterfinals
 title: 'Quarterfinals:'
 published: null
 column_slug: null

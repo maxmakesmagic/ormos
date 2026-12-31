@@ -2,7 +2,6 @@
 id: tk06r6t2
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/08-05-magic-online-announcements-august-5-2014
 title: Magic Online Announcements August 5, 2014
 published: '2014-08-05'
 column_slug: magiconline

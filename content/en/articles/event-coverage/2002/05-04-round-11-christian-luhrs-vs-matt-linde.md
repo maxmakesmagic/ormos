@@ -2,7 +2,6 @@
 id: jkz6q82g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-11-christian-luhrs-vs-matt-linde
 title: 'Round 11: Christian Luhrs vs. Matt Linde'
 published: '2002-05-04'
 column_slug: event-coverage

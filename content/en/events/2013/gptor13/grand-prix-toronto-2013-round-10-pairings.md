@@ -2,7 +2,6 @@
 id: s4kmasq4
 kind: event
 lang: en
-path: /en/events/2013/gptor13/grand-prix-toronto-2013-round-10-pairings
 title: Grand Prix Toronto 2013 Round 10 Pairings
 published: '2013-12-01'
 column_slug: null

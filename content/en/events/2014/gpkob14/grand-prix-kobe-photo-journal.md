@@ -2,7 +2,6 @@
 id: j65d7v50
 kind: event
 lang: en
-path: /en/events/2014/gpkob14/grand-prix-kobe-photo-journal
 title: GRAND PRIX KŌBE PHOTO JOURNAL
 published: '2014-08-22'
 column_slug: null

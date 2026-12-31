@@ -2,7 +2,6 @@
 id: ndaj30rw
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/02-10-eulaliaaaaaaaaaaa
 title: Eulaliaaaaaaaaaaa!
 published: '2011-02-10'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: y8x0ec2c
 kind: event
 lang: nl
-path: /nl/events/2002/gpmil02/round-2-pairings-8
 title: Round 2 Pairings
 published: null
 column_slug: null

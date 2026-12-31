@@ -2,7 +2,6 @@
 id: jn7h510g
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/10-09-my-entire-deck-is-on-the-battlefield
 title: My Entire Deck Is on the Battlefield
 published: '2012-10-09'
 column_slug: reconstructed

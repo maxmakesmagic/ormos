@@ -2,7 +2,6 @@
 id: nj7fj5cb
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-2-pairings-blue-bracket
 title: Round 2 Pairings (Blue Bracket)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vzfnhscy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/03-08-tell-me-what-you-want
 title: Tell Me What You Want
 published: '2016-03-08'
 column_slug: makingmagic

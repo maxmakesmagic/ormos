@@ -2,7 +2,6 @@
 id: a6psgxqh
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

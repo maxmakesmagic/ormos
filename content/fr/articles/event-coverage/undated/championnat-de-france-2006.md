@@ -2,7 +2,6 @@
 id: nqg4emq9
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/championnat-de-france-2006
 title: Championnat de France 2006
 published: null
 column_slug: event-coverage

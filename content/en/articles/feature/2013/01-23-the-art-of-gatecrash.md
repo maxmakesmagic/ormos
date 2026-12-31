@@ -2,7 +2,6 @@
 id: 04689e0k
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-23-the-art-of-gatecrash
 title: The Art of Gatecrash
 published: '2013-01-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ze8vt4h5
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/round-6-somebodys-day-is-over
 title: 'Round 6: Somebody''s Day is Over'
 published: null
 column_slug: null

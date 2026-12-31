@@ -2,7 +2,6 @@
 id: w8ncrg60
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2009/02-28-2nd-draft-report
 title: '2nd Draft Report : 三田村 和弥（千葉）'
 published: '2009-02-28'
 column_slug: event-coverage

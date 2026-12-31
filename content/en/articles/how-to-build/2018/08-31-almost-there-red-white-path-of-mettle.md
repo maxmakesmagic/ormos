@@ -2,7 +2,6 @@
 id: 8vnjj59c
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/08-31-almost-there-red-white-path-of-mettle
 title: 'Almost There: Red-White Path of Mettle'
 published: '2018-08-31'
 column_slug: how-to-build

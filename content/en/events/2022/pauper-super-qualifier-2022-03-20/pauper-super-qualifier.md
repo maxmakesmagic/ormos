@@ -2,7 +2,6 @@
 id: 0rzg8wnv
 kind: event
 lang: en
-path: /en/events/2022/pauper-super-qualifier-2022-03-20/pauper-super-qualifier
 title: Pauper Super Qualifier
 published: '2022-03-20'
 column_slug: null

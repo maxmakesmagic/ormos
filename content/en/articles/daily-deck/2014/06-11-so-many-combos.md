@@ -2,7 +2,6 @@
 id: ebmq9qzw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/06-11-so-many-combos
 title: So Many Combos
 published: '2014-06-11'
 column_slug: daily-deck

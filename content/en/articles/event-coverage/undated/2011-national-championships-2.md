@@ -2,7 +2,6 @@
 id: q3vprnz2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-national-championships-2
 title: 2011 National Championships
 published: null
 column_slug: event-coverage

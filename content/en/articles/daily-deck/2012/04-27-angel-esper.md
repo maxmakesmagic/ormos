@@ -2,7 +2,6 @@
 id: j1s8j6s2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/04-27-angel-esper
 title: Angel Esper
 published: '2012-04-27'
 column_slug: daily-deck

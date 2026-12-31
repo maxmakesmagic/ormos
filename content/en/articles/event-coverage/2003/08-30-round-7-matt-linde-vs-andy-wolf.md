@@ -2,7 +2,6 @@
 id: zr2eyb95
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-30-round-7-matt-linde-vs-andy-wolf
 title: 'Round 7: Matt Linde vs. Andy Wolf'
 published: '2003-08-30'
 column_slug: event-coverage

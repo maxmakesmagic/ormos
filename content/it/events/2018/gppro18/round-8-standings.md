@@ -2,7 +2,6 @@
 id: 19raw5e5
 kind: event
 lang: it
-path: /it/events/2018/gppro18/round-8-standings
 title: Round 8 Standings
 published: '2018-08-17'
 column_slug: null

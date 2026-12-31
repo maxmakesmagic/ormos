@@ -2,7 +2,6 @@
 id: wz2krfpy
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/12-15-2015-magic-online-player-rewards
 title: 2015 Magic Online Player Rewards
 published: '2014-12-15'
 column_slug: magiconline

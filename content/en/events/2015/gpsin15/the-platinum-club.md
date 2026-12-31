@@ -2,7 +2,6 @@
 id: wehtq52p
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/the-platinum-club
 title: The Platinum Club
 published: '2015-06-27'
 column_slug: null

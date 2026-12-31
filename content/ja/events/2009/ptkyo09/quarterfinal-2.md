@@ -2,7 +2,6 @@
 id: r0nbnfd6
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/quarterfinal-2
 title: Quarterfinal
 published: null
 column_slug: null

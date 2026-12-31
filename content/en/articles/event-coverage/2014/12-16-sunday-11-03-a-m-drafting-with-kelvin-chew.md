@@ -2,7 +2,6 @@
 id: k0v1f36f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/12-16-sunday-11-03-a-m-drafting-with-kelvin-chew
 title: Sunday, 11:03 a.m. – Drafting with Kelvin Chew
 published: '2014-12-16'
 column_slug: event-coverage

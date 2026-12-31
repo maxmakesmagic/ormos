@@ -2,7 +2,6 @@
 id: x6vqjrar
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/round-6-nathan-russell-vs-dante-rosati
 title: 'Round 6: Nathan Russell vs. Dante Rosati'
 published: null
 column_slug: null

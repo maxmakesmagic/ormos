@@ -2,7 +2,6 @@
 id: 695a6ct7
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2002/07-12-round-2-pairings
 title: Round 2 Pairings
 published: '2002-07-12'
 column_slug: event-coverage

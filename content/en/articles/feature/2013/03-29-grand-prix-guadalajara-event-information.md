@@ -2,7 +2,6 @@
 id: dkxev428
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-29-grand-prix-guadalajara-event-information
 title: Grand Prix Guadalajara Event Information
 published: '2013-03-29'
 column_slug: feature

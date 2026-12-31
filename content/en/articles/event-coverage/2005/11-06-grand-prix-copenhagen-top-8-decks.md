@@ -2,7 +2,6 @@
 id: s9d7tjhp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-06-grand-prix-copenhagen-top-8-decks
 title: 'Grand Prix Copenhagen: Top 8 Decks'
 published: '2005-11-06'
 column_slug: event-coverage

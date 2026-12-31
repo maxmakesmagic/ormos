@@ -2,7 +2,6 @@
 id: t91f4cv3
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/10-13-round-13-standings
 title: Round 13 Standings
 published: '2002-10-13'
 column_slug: event-coverage

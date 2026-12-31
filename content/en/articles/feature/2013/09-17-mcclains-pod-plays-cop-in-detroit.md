@@ -2,7 +2,6 @@
 id: w1r5p5kw
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-17-mcclains-pod-plays-cop-in-detroit
 title: McClain's Pod Plays Cop in Detroit
 published: '2013-09-17'
 column_slug: feature

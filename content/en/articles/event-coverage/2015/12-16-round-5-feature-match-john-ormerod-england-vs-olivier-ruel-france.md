@@ -2,7 +2,6 @@
 id: wwazp9aa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-5-feature-match-john-ormerod-england-vs-olivier-ruel-france
 title: 'Round 5 Feature Match: John Ormerod (England) vs. Olivier Ruel (France)'
 published: '2015-12-16'
 column_slug: event-coverage

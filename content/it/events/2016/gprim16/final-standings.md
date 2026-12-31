@@ -2,7 +2,6 @@
 id: 41hebxtq
 kind: event
 lang: it
-path: /it/events/2016/gprim16/final-standings
 title: FINAL STANDINGS
 published: '2016-08-14'
 column_slug: null

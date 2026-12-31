@@ -2,7 +2,6 @@
 id: 46vz1xga
 kind: event
 lang: en
-path: /en/events/2012/gplil12/grand-prix-lille-day-1-blog
 title: Grand Prix Lille Day 1 Blog
 published: '2012-03-03'
 column_slug: null

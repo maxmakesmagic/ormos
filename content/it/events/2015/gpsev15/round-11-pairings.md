@@ -2,7 +2,6 @@
 id: jbxsegc3
 kind: event
 lang: it
-path: /it/events/2015/gpsev15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-02-15'
 column_slug: null

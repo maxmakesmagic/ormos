@@ -2,7 +2,6 @@
 id: 4f35vac6
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-semifinal-feature-draft-angstschreeuw-vs-team-clegg
 title: 'Semifinal Feature Draft: Angstschreeuw vs. Team Clegg'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: hm5zv0ew
 kind: event
 lang: es
-path: /es/events/2005/worlds05/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

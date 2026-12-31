@@ -2,7 +2,6 @@
 id: ce5nvgar
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-21-round-14-pairings
 title: Round 14 Pairings
 published: '2010-08-21'
 column_slug: event-coverage

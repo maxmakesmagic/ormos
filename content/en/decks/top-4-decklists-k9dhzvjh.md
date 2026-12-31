@@ -2,7 +2,6 @@
 id: k9dhzvjh
 kind: deck
 lang: en
-path: /en/decks/top-4-decklists-k9dhzvjh
 title: Top 4 Decklists
 published: 2018-08-05
 event_code: null

@@ -2,7 +2,6 @@
 id: v87xvy8d
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/10-26-ludevic-necro-alchemist
 title: Ludevic, Necro-Alchemist
 published: '2016-10-26'
 column_slug: card-preview

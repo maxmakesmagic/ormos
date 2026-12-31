@@ -2,7 +2,6 @@
 id: 0rq60h4j
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/11-20-the-lost-caverns-of-ixalan-story-decks-and-festival-event
 title: The Lost Caverns of Ixalan Story Decks and Festival Event
 published: '2023-11-20'
 column_slug: mtg-arena

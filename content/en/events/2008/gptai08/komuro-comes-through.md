@@ -2,7 +2,6 @@
 id: bq0kpjmd
 kind: event
 lang: en
-path: /en/events/2008/gptai08/komuro-comes-through
 title: Komuro Comes Through
 published: '2008-11-27'
 column_slug: null

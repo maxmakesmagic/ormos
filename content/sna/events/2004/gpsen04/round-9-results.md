@@ -2,7 +2,6 @@
 id: xw8zdkzz
 kind: event
 lang: sna
-path: /sna/events/2004/gpsen04/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

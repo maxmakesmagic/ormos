@@ -2,7 +2,6 @@
 id: k66398ct
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/10-31-clique-clique-pull
 title: Clique, Clique, Pull
 published: '2012-10-31'
 column_slug: daily-deck

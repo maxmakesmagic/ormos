@@ -2,7 +2,6 @@
 id: vd5ya5zj
 kind: event
 lang: ja
-path: /ja/events/2004/gpyok04ja/vs-4
 title: '決勝戦: 加藤 一貴 vs. 鍛冶 友浩'
 published: null
 column_slug: null

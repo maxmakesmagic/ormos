@@ -2,7 +2,6 @@
 id: e1r06rwr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-29-grand-prix-kuala-lumpur-photo-coverage
 title: Grand Prix Kuala Lumpur Photo Coverage
 published: '2002-03-29'
 column_slug: event-coverage

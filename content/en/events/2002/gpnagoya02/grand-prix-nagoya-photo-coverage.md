@@ -2,7 +2,6 @@
 id: fk6d72x0
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/grand-prix-nagoya-photo-coverage
 title: Grand Prix Nagoya Photo Coverage
 published: null
 column_slug: null

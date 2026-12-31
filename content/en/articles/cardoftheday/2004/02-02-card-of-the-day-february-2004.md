@@ -2,7 +2,6 @@
 id: 75yj7qta
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2004/02-02-card-of-the-day-february-2004
 title: Card of the Day - February, 2004
 published: '2004-02-02'
 column_slug: cardoftheday

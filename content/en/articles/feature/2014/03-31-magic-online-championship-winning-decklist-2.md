@@ -2,7 +2,6 @@
 id: 9c29frt4
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-31-magic-online-championship-winning-decklist-2
 title: Magic Online Championship Winning Decklist
 published: '2014-03-31'
 column_slug: feature

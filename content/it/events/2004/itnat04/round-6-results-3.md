@@ -2,7 +2,6 @@
 id: xnbb0x32
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-6-results-3
 title: Round 6 Results
 published: null
 column_slug: null

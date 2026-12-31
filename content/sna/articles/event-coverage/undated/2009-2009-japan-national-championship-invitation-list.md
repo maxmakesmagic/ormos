@@ -2,7 +2,6 @@
 id: n4ptehwd
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/2009-2009-japan-national-championship-invitation-list
 title: ２００９年度日本選手権招待選手一覧 2009 Japan National Championship Invitation List
 published: null
 column_slug: event-coverage

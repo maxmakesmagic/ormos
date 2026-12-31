@@ -2,7 +2,6 @@
 id: f9q94186
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-team-pairings-round-2
 title: Team Pairings Round 2
 published: '2011-11-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x6zp6bz4
 kind: article
 lang: en
-path: /en/articles/feature/undated/grand-prix-san-diego-1999photo-coverage-11
 title: Grand Prix-San Diego 1999Photo Coverage
 published: null
 column_slug: feature

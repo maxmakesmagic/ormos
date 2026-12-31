@@ -2,7 +2,6 @@
 id: jprajg1z
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/05-15-round-12-standings
 title: Round 12 Standings
 published: '2004-05-15'
 column_slug: event-coverage

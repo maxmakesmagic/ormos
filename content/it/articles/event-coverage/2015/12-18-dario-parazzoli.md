@@ -2,7 +2,6 @@
 id: w85q8bf5
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-18-dario-parazzoli
 title: Dario Parazzoli
 published: '2015-12-18'
 column_slug: event-coverage

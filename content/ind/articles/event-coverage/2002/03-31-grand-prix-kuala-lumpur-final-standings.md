@@ -2,7 +2,6 @@
 id: qrm39zh9
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2002/03-31-grand-prix-kuala-lumpur-final-standings
 title: Grand Prix Kuala Lumpur Final Standings
 published: '2002-03-31'
 column_slug: event-coverage

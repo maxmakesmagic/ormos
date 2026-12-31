@@ -2,7 +2,6 @@
 id: y2cg7b8c
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-08-announcing-planar-chaos
 title: Announcing Planar Chaos
 published: '2006-05-08'
 column_slug: arcana

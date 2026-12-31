@@ -2,7 +2,6 @@
 id: 27s91tmr
 kind: article
 lang: fr
-path: /fr/articles/feature/2008/03-19-the-known-mutliverse
 title: Le Multivers connu
 published: '2008-03-19'
 column_slug: feature

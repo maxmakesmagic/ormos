@@ -2,7 +2,6 @@
 id: bgq4t292
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-round-16-results
 title: Round 16 Results
 published: '2010-05-22'
 column_slug: event-coverage

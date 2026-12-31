@@ -2,7 +2,6 @@
 id: qzjpv3vf
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/01-05-draft-1-jon-finkel-jon-finkel-and-the-table-of-death
 title: 'Draft 1: Jon Finkel Jon Finkel and the Table of Death'
 published: '2016-01-05'
 column_slug: uncategorised

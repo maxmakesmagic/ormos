@@ -2,7 +2,6 @@
 id: tpngprat
 kind: event
 lang: en
-path: /en/events/2012/madrid12/grand-prix-madrid-2012-trials
 title: Grand Prix Madrid 2012 Trials
 published: null
 column_slug: null

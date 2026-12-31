@@ -2,7 +2,6 @@
 id: 5ze2v5n7
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/08-02-round-5-pairings
 title: Round 5 Pairings
 published: '2008-08-02'
 column_slug: event-coverage

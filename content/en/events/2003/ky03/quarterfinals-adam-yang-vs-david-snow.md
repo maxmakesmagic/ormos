@@ -2,7 +2,6 @@
 id: 8gd8fyxm
 kind: event
 lang: en
-path: /en/events/2003/ky03/quarterfinals-adam-yang-vs-david-snow
 title: 'Quarterfinals: Adam Yang vs. David Snow'
 published: null
 column_slug: null

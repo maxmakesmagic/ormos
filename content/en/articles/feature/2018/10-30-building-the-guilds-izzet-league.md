@@ -2,7 +2,6 @@
 id: 96qa4ece
 kind: article
 lang: en
-path: /en/articles/feature/2018/10-30-building-the-guilds-izzet-league
 title: Building the Guilds – Izzet League
 published: '2018-10-30'
 column_slug: feature

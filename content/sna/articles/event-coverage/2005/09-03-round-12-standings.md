@@ -2,7 +2,6 @@
 id: hnnc4j0b
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/09-03-round-12-standings
 title: Round 12 Standings
 published: '2005-09-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hbthsjz2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-2-by-table
 title: Gateway Round 2 (By Table)
 published: null
 column_slug: event-coverage

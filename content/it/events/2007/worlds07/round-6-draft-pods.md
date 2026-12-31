@@ -2,7 +2,6 @@
 id: getnp3cc
 kind: event
 lang: it
-path: /it/events/2007/worlds07/round-6-draft-pods
 title: Round 6 Draft Pods
 published: null
 column_slug: null

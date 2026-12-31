@@ -2,7 +2,6 @@
 id: 9t9e3x9a
 kind: event
 lang: de
-path: /de/events/2011/gpkan11/grand-prix-kansas-city-round-9-standings
 title: Grand Prix Kansas City Round 9 Standings
 published: '2011-06-18'
 column_slug: null

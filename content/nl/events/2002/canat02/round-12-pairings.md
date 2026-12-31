@@ -2,7 +2,6 @@
 id: 0w1m1d19
 kind: event
 lang: nl
-path: /nl/events/2002/canat02/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: k0tdk8bg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-05-round-9-pairings
 title: 'Round 9: Pairings'
 published: '2006-02-05'
 column_slug: event-coverage

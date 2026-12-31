@@ -2,7 +2,6 @@
 id: mgb7h4jv
 kind: article
 lang: en
-path: /en/articles/feature/2008/06-25-merfolk-resurfaced
 title: Merfolk Resurfaced
 published: '2008-06-25'
 column_slug: feature

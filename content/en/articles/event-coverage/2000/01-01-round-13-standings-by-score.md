@@ -2,7 +2,6 @@
 id: gdh5d92v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-standings-by-score
 title: Round 13 Standings (by Score)
 published: '2000-01-01'
 column_slug: event-coverage

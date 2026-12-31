@@ -2,7 +2,6 @@
 id: 3ys19p24
 kind: event
 lang: es
-path: /es/events/2013/gpgua13/grand-prix-guadalajara-round-2-standings
 title: Grand Prix Guadalajara Round 2 Standings
 published: '2013-05-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0r68dkzj
 kind: event
 lang: es
-path: /es/events/2017/gpsan17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-05-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xn4vx8cd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-pairings-round-7
 title: Pairings Round 7
 published: '2008-10-18'
 column_slug: event-coverage

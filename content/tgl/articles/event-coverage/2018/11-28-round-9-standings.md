@@ -2,7 +2,6 @@
 id: tbetx4mr
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2018/11-28-round-9-standings
 title: Round 9 Standings
 published: '2018-11-28'
 column_slug: event-coverage

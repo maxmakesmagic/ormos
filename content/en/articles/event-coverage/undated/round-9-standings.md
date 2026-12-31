@@ -2,7 +2,6 @@
 id: 1zbtnpty
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: event-coverage

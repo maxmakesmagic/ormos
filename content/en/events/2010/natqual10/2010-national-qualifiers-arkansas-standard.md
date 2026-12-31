@@ -2,7 +2,6 @@
 id: xy0j9xc6
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-arkansas-standard
 title: '2010 National Qualifiers: Arkansas, Standard'
 published: null
 column_slug: null

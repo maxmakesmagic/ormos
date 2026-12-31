@@ -2,7 +2,6 @@
 id: 2dn5wdm2
 kind: event
 lang: en
-path: /en/events/2022/standard-constructed-league-2016-01-22/standard-constructed-league
 title: Standard Constructed League
 published: '2016-01-22'
 column_slug: null

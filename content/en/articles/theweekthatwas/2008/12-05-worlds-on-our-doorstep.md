@@ -2,7 +2,6 @@
 id: 5rsqhhnt
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/12-05-worlds-on-our-doorstep
 title: Worlds on our Doorstep
 published: '2008-12-05'
 column_slug: theweekthatwas

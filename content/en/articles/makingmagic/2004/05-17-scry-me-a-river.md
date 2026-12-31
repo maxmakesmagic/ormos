@@ -2,7 +2,6 @@
 id: g6yn0yna
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/05-17-scry-me-a-river
 title: Scry Me a River
 published: '2004-05-17'
 column_slug: makingmagic

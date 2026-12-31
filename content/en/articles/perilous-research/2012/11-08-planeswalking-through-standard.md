@@ -2,7 +2,6 @@
 id: 1wswq1bh
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/11-08-planeswalking-through-standard
 title: Planeswalking Through Standard
 published: '2012-11-08'
 column_slug: perilous-research

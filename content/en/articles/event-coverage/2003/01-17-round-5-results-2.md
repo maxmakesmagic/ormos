@@ -2,7 +2,6 @@
 id: wsr1vw74
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-5-results-2
 title: Round 5 Results
 published: '2003-01-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zz40gx00
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-01-grand-prix-london-round-13-results
 title: Grand Prix London Round 13 Results
 published: '2011-05-01'
 column_slug: event-coverage

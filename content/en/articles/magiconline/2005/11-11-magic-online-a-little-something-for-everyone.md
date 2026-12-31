@@ -2,7 +2,6 @@
 id: 6bapyk77
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/11-11-magic-online-a-little-something-for-everyone
 title: Magic Online – A Little Something For Everyone
 published: '2005-11-11'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: t36t4p49
 kind: event
 lang: en
-path: /en/events/2017/competitive-standard-constructed-league-2017-05-26/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2017-05-26'
 column_slug: null

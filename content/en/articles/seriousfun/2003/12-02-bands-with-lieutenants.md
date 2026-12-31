@@ -2,7 +2,6 @@
 id: 757xgh59
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/12-02-bands-with-lieutenants
 title: Bands With Lieutenants
 published: '2003-12-02'
 column_slug: seriousfun

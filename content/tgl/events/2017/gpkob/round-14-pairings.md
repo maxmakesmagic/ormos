@@ -2,7 +2,6 @@
 id: 9p776g72
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-05-28'
 column_slug: null

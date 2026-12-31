@@ -2,7 +2,6 @@
 id: v4382jtn
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-17-round-16-pairings
 title: ROUND 16 PAIRINGS
 published: '2014-05-17'
 column_slug: feature

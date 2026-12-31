@@ -2,7 +2,6 @@
 id: w89dsz4t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-27-round-13-standings
 title: Round 13 Standings
 published: '2004-02-27'
 column_slug: event-coverage

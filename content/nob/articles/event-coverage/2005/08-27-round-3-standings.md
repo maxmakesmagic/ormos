@@ -2,7 +2,6 @@
 id: z709x9ra
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2005/08-27-round-3-standings
 title: Round 3 Standings
 published: '2005-08-27'
 column_slug: event-coverage

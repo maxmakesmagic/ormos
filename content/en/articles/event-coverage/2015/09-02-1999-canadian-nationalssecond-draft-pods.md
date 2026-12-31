@@ -2,7 +2,6 @@
 id: x17pnp9r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-1999-canadian-nationalssecond-draft-pods
 title: 1999 Canadian NationalsSecond Draft Pods
 published: '2015-09-02'
 column_slug: event-coverage

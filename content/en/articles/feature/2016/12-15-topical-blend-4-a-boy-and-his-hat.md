@@ -2,7 +2,6 @@
 id: wkw9any2
 kind: article
 lang: en
-path: /en/articles/feature/2016/12-15-topical-blend-4-a-boy-and-his-hat
 title: 'Topical Blend #4: A Boy and his Hat'
 published: '2016-12-15'
 column_slug: feature

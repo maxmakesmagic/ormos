@@ -2,7 +2,6 @@
 id: xv210ad8
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2018-02-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 81p8k0hp
 kind: event
 lang: nob
-path: /nob/events/2010/gbnat10/round-14-results
 title: Round 14 Results
 published: '2010-08-21'
 column_slug: null

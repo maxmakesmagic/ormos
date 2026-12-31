@@ -2,7 +2,6 @@
 id: pxfr23qz
 kind: event
 lang: en
-path: /en/events/2016/gpcos16/a-prisoners-dilemma-attempted-evolution-of-blue-prison
 title: A Prisoner’s Dilemma – Attempted Evolution of Blue Prison
 published: '2016-06-05'
 column_slug: null

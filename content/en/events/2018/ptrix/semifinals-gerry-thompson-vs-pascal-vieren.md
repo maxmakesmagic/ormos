@@ -2,7 +2,6 @@
 id: 16enwg5m
 kind: event
 lang: en
-path: /en/events/2018/ptrix/semifinals-gerry-thompson-vs-pascal-vieren
 title: 'Semifinals: Gerry Thompson vs. Pascal Vieren'
 published: '2018-02-04'
 column_slug: null

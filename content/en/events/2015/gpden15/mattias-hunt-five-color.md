@@ -2,7 +2,6 @@
 id: qprfkb3v
 kind: event
 lang: en
-path: /en/events/2015/gpden15/mattias-hunt-five-color
 title: MATTIAS HUNT & FIVE-COLOR
 published: '2015-01-04'
 column_slug: null

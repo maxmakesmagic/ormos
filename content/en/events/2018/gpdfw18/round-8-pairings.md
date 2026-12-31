@@ -2,7 +2,6 @@
 id: qa8tq41j
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-05-04'
 column_slug: null

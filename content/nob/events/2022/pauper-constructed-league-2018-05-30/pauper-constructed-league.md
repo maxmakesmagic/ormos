@@ -2,7 +2,6 @@
 id: 5xvhc486
 kind: event
 lang: nob
-path: /nob/events/2022/pauper-constructed-league-2018-05-30/pauper-constructed-league
 title: Pauper Constructed League
 published: '2018-05-30'
 column_slug: null

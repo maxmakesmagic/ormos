@@ -2,7 +2,6 @@
 id: v7k3br49
 kind: event
 lang: en
-path: /en/events/2020/gphou18/round-1-results
 title: Round 1 Results
 published: '2018-01-25'
 column_slug: null

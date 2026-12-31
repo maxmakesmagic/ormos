@@ -2,7 +2,6 @@
 id: bxgtv3y9
 kind: event
 lang: fr
-path: /fr/events/2011/gppar11/grand-prix-paris-round-3-green-results
 title: Grand Prix Paris Round 3 Green Results
 published: '2011-02-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h3bj80rj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/11-30-day-1-highlights-of-grand-prix-shizuoka-legacy-2018
 title: Day 1 Highlights of Grand Prix Shizuoka (Legacy) 2018
 published: '2018-11-30'
 column_slug: event-coverage

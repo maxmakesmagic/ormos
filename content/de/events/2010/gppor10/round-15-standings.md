@@ -2,7 +2,6 @@
 id: 7cxw3a4b
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-15-standings
 title: Round 15 Standings
 published: '2010-09-12'
 column_slug: null

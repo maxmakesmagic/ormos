@@ -2,7 +2,6 @@
 id: r5s65y21
 kind: article
 lang: en
-path: /en/articles/wallpapers/2015/02-04-tasigur-the-golden-fang
 title: Tasigur, the Golden Fang
 published: '2015-02-04'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: 1k85snap
 kind: article
 lang: en
-path: /en/articles/onlineandenjoyingit/2004/08-17-mtgo-sets-the-standard
 title: MTGO Sets the Standard
 published: '2004-08-17'
 column_slug: onlineandenjoyingit

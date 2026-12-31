@@ -2,7 +2,6 @@
 id: d2bgf2ak
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2021-07-27/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-07-27'
 column_slug: null

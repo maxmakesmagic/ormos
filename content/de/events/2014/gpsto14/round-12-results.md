@@ -2,7 +2,6 @@
 id: sw6srnc8
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-12-results
 title: ROUND 12 RESULTS
 published: '2014-10-26'
 column_slug: null

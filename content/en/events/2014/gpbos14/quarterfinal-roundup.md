@@ -2,7 +2,6 @@
 id: av1pjxqp
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/quarterfinal-roundup
 title: QUARTERFINAL ROUNDUP
 published: '2014-07-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: apa1f19k
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2020-06-06/vintage-preliminary
 title: Vintage Preliminary
 published: '2020-06-06'
 column_slug: null

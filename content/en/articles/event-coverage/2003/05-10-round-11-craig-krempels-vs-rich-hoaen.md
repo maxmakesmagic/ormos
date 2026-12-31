@@ -2,7 +2,6 @@
 id: qybtcpkx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-10-round-11-craig-krempels-vs-rich-hoaen
 title: 'Round 11: Craig Krempels vs. Rich Hoaen'
 published: '2003-05-10'
 column_slug: event-coverage

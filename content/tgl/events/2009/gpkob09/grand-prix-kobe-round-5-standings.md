@@ -2,7 +2,6 @@
 id: yb2frz9b
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-5-standings
 title: 'Grand-Prix Kobe: Round 5 Standings'
 published: '2008-10-18'
 column_slug: null

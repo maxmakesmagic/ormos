@@ -2,7 +2,6 @@
 id: hyq232nm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-20-round-5-breakfast-of-champions
 title: 'Round 5: Breakfast of Champions'
 published: '2006-10-20'
 column_slug: event-coverage

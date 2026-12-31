@@ -2,7 +2,6 @@
 id: pwjn0we1
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/06-19-dino-cores
 title: Dino-Cores!
 published: '2019-06-19'
 column_slug: card-preview

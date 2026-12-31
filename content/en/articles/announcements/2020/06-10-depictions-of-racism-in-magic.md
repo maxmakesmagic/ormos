@@ -2,7 +2,6 @@
 id: s7z0a3ve
 kind: article
 lang: en
-path: /en/articles/announcements/2020/06-10-depictions-of-racism-in-magic
 title: Depictions of Racism in Magic
 published: '2020-06-10'
 column_slug: announcements

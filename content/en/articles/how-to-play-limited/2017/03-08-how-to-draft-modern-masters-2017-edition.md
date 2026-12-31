@@ -2,7 +2,6 @@
 id: 27z12nhp
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2017/03-08-how-to-draft-modern-masters-2017-edition
 title: How To Draft Modern Masters 2017 Edition
 published: '2017-03-08'
 column_slug: how-to-play-limited

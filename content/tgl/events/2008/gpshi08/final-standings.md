@@ -2,7 +2,6 @@
 id: wv2vdze7
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpshi08/final-standings
 title: Final Standings
 published: null
 column_slug: null

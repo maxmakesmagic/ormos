@@ -2,7 +2,6 @@
 id: dgnwpqcv
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/05-11-sit-down-and-let-me-tell-you
 title: Sit Down And Let Me Tell You…
 published: '2005-05-11'
 column_slug: seriousfun

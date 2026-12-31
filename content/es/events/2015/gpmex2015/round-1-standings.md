@@ -2,7 +2,6 @@
 id: 0h8bn66c
 kind: event
 lang: es
-path: /es/events/2015/gpmex2015/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-01-31'
 column_slug: null

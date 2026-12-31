@@ -2,7 +2,6 @@
 id: 0favnnd1
 kind: article
 lang: en
-path: /en/articles/arcana/undated/who-made-that-spell-syphon
 title: Who Made That Spell Syphon?
 published: null
 column_slug: arcana

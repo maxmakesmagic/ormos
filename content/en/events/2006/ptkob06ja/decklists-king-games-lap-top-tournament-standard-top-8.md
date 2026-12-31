@@ -2,7 +2,6 @@
 id: ar9nb8pw
 kind: event
 lang: en
-path: /en/events/2006/ptkob06ja/decklists-king-games-lap-top-tournament-standard-top-8
 title: 'Decklists: King Game''s "Lap Top Tournament" Standard Top 8'
 published: null
 column_slug: null

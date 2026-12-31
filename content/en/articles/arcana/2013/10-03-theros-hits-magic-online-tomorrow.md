@@ -2,7 +2,6 @@
 id: 200xq8jm
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-03-theros-hits-magic-online-tomorrow
 title: Theros Hits Magic Online Tomorrow
 published: '2013-10-03'
 column_slug: arcana

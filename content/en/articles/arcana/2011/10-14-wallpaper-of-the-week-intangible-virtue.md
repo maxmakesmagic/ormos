@@ -2,7 +2,6 @@
 id: b7wb5sam
 kind: article
 lang: en
-path: /en/articles/arcana/2011/10-14-wallpaper-of-the-week-intangible-virtue
 title: 'Wallpaper of the Week: Intangible Virtue'
 published: '2011-10-14'
 column_slug: arcana

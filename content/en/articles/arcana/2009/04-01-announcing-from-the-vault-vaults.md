@@ -2,7 +2,6 @@
 id: eeqnn7c7
 kind: article
 lang: en
-path: /en/articles/arcana/2009/04-01-announcing-from-the-vault-vaults
 title: 'Announcing From the Vault: Vaults'
 published: '2009-04-01'
 column_slug: arcana

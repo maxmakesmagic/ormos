@@ -2,7 +2,6 @@
 id: wyp69hd1
 kind: event
 lang: it
-path: /it/events/2011/gpmil11/grand-prix-milan-2011-round-16-standings
 title: Grand Prix Milan 2011 Round 16 Standings
 published: '2011-10-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dfecmr7q
 kind: event
 lang: de
-path: /de/events/2010/gpoak10/grand-prixoakland-round-1-pairings
 title: 'Grand Prix–Oakland: Round 1 Pairings'
 published: '2010-02-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pnwwc7v8
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/05-02-baby-grands
 title: Baby Grands
 published: '2007-05-02'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: d8evn1q3
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-world-quarterfinals-alls-faer-in-love-and-war-akira-asahara-vs-antti-malin
 title: '2008 WORLD QUARTERFINALS: ALL''S FAER IN LOVE AND WAR - AKIRA ASAHARA VS ANTTI
   MALIN'
 published: '2008-12-14'

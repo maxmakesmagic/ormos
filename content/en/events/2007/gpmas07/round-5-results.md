@@ -2,7 +2,6 @@
 id: eg1fjhxq
 kind: event
 lang: en
-path: /en/events/2007/gpmas07/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

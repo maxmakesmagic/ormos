@@ -2,7 +2,6 @@
 id: 59mt7pkr
 kind: event
 lang: en
-path: /en/events/2003/kansascity03/grand-prix-kansas-city
 title: Grand Prix - Kansas City
 published: null
 column_slug: null

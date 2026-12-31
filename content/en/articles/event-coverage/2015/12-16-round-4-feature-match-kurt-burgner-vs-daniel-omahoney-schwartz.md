@@ -2,7 +2,6 @@
 id: qm4sy5nd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-4-feature-match-kurt-burgner-vs-daniel-omahoney-schwartz
 title: 'Round 4 Feature Match: Kurt Burgner vs. Daniel O''Mahoney-Schwartz'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jkzq65j0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-tokyo-top-8-deck-breakdown
 title: Pro Tour Tokyo Top 8 Deck Breakdown
 published: '2000-01-01'
 column_slug: event-coverage

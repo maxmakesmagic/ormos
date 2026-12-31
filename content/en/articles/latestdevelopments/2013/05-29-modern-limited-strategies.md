@@ -2,7 +2,6 @@
 id: v104xwdf
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/05-29-modern-limited-strategies
 title: Modern Limited Strategies
 published: '2013-05-29'
 column_slug: latestdevelopments

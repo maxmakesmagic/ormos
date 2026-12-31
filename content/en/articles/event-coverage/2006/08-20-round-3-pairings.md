@@ -2,7 +2,6 @@
 id: 6yhgda8z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-20-round-3-pairings
 title: Round 3 Pairings
 published: '2006-08-20'
 column_slug: event-coverage

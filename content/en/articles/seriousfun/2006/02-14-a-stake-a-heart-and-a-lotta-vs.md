@@ -2,7 +2,6 @@
 id: 1apgavsc
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/02-14-a-stake-a-heart-and-a-lotta-vs
 title: A Stake. A Heart. And A Lotta V’s.
 published: '2006-02-14'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: daxyrrmg
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/04-14-collected-company-combos
 title: Collected Company Combos
 published: '2015-04-14'
 column_slug: reconstructed

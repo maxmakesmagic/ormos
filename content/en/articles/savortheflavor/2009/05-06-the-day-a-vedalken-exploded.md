@@ -2,7 +2,6 @@
 id: dp1n0gth
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/05-06-the-day-a-vedalken-exploded
 title: The Day a Vedalken Exploded
 published: '2009-05-06'
 column_slug: savortheflavor

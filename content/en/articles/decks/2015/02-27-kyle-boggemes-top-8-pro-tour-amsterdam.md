@@ -2,7 +2,6 @@
 id: ye6x61tq
 kind: article
 lang: en
-path: /en/articles/decks/2015/02-27-kyle-boggemes-top-8-pro-tour-amsterdam
 title: Kyle Boggemes, Top 8 Pro Tour Amsterdam
 published: '2015-02-27'
 column_slug: decks

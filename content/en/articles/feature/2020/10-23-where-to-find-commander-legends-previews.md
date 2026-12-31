@@ -2,7 +2,6 @@
 id: s277s3a4
 kind: article
 lang: en
-path: /en/articles/feature/2020/10-23-where-to-find-commander-legends-previews
 title: Where to Find Commander Legends Previews
 published: '2020-10-23'
 column_slug: feature

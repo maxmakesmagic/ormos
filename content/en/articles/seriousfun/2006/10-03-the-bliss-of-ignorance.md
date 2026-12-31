@@ -2,7 +2,6 @@
 id: 1bed6q5h
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/10-03-the-bliss-of-ignorance
 title: The Bliss of Ignorance
 published: '2006-10-03'
 column_slug: seriousfun

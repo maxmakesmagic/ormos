@@ -2,7 +2,6 @@
 id: 21gnmznw
 kind: event
 lang: en
-path: /en/events/2014/gpla14/top-5-cards
 title: TOP 5 CARDS
 published: '2014-10-19'
 column_slug: null

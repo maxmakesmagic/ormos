@@ -2,7 +2,6 @@
 id: amznwyka
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-super-series-championship
 title: 2000 SUPER SERIES CHAMPIONSHIP
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vt5773vq
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/european-domination
 title: European Domination
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 47w4azts
 kind: event
 lang: it
-path: /it/events/2005/itnat05/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

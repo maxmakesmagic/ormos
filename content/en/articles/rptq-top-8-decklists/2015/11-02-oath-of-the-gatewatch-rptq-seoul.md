@@ -2,7 +2,6 @@
 id: 2f4wvzan
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/11-02-oath-of-the-gatewatch-rptq-seoul
 title: Oath of the Gatewatch RPTQ Seoul
 published: '2015-11-02'
 column_slug: rptq-top-8-decklists

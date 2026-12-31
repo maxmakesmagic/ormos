@@ -2,7 +2,6 @@
 id: kb8pe5wy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-28-round-3-nothing-nothing-nothing-nothing-nothing
 title: 'Round 3: "Nothing Nothing Nothing Nothing Nothing ...."'
 published: '2010-05-28'
 column_slug: event-coverage

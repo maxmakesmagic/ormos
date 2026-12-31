@@ -2,7 +2,6 @@
 id: 4gcm1m5c
 kind: event
 lang: en
-path: /en/events/2010/nycc10-schedule/new-york-comic-con-magic-event-schedule
 title: New York Comic Con Magic Event Schedule
 published: null
 column_slug: null

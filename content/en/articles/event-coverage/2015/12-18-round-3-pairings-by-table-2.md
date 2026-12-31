@@ -2,7 +2,6 @@
 id: f2zach7n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-3-pairings-by-table-2
 title: Round 3 Pairings by Table
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vpdjndkp
 kind: article
 lang: en
-path: /en/articles/play-design/2017/07-14-hour-of-devastation-comprehensive-rules-changes
 title: Hour of Devastation Comprehensive Rules Changes
 published: '2017-07-14'
 column_slug: play-design

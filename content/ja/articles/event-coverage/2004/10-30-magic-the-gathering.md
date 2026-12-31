@@ -2,7 +2,6 @@
 id: eshdbtbg
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/10-30-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2004-10-30'
 column_slug: event-coverage

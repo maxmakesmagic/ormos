@@ -2,7 +2,6 @@
 id: 0myrg1yq
 kind: event
 lang: nl
-path: /nl/events/2015/gpmem15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-02-21'
 column_slug: null

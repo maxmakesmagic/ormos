@@ -2,7 +2,6 @@
 id: zg7rv9pd
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-11-not-just-good-but-great
 title: 'Round 11: Not Just Good, but Great'
 published: null
 column_slug: null

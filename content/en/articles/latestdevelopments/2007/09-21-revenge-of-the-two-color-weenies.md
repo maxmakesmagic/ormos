@@ -2,7 +2,6 @@
 id: 5tss1g35
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/09-21-revenge-of-the-two-color-weenies
 title: Revenge of the Two-Color Weenies
 published: '2007-09-21'
 column_slug: latestdevelopments

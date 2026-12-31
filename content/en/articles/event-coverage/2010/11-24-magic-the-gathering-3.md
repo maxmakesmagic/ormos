@@ -2,7 +2,6 @@
 id: zfpnbd1h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-24-magic-the-gathering-3
 title: '| MAGIC: THE GATHERING'
 published: '2010-11-24'
 column_slug: event-coverage

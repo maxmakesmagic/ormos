@@ -2,7 +2,6 @@
 id: md3rwwhc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/05-20-grand-prix-charlotte
 title: Grand Prix Charlotte
 published: '2016-05-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m4h1m4zd
 kind: event
 lang: en
-path: /en/events/2007/ptval07/semifinal-in-the-balance
 title: 'Semifinal: In the Balance'
 published: null
 column_slug: null

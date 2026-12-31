@@ -2,7 +2,6 @@
 id: c3p8pxye
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/11-21-2009-world-championships-giovedi-blog
 title: '2009 World Championships: Giovedì Blog'
 published: '2009-11-21'
 column_slug: event-coverage

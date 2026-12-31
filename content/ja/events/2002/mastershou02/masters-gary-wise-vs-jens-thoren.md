@@ -2,7 +2,6 @@
 id: vvdyd6da
 kind: event
 lang: ja
-path: /ja/events/2002/mastershou02/masters-gary-wise-vs-jens-thoren
 title: 'Masters決勝: Gary Wise vs. Jens Thoren'
 published: null
 column_slug: null

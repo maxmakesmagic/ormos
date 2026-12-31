@@ -2,7 +2,6 @@
 id: va9d7a04
 kind: article
 lang: en
-path: /en/articles/feature/2021/01-21-the-legends-of-kaldheim
 title: The Legends of Kaldheim
 published: '2021-01-21'
 column_slug: feature

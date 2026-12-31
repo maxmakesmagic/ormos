@@ -2,7 +2,6 @@
 id: jvmypcge
 kind: event
 lang: ja
-path: /ja/events/2002/gpsap02/1-vs
 title: 'ラウンド 1: 市川洋平 vs. 山田努'
 published: null
 column_slug: null

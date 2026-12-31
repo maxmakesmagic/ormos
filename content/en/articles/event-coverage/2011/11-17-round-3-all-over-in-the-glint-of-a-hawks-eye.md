@@ -2,7 +2,6 @@
 id: 6g2d4jr5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-round-3-all-over-in-the-glint-of-a-hawks-eye
 title: 'Round 3: All Over in the Glint of a Hawk''s Eye'
 published: '2011-11-17'
 column_slug: event-coverage

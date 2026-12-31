@@ -2,7 +2,6 @@
 id: e84nfzw9
 kind: article
 lang: en
-path: /en/articles/arcana/2009/01-19-conflux-tokens
 title: Conflux Tokens
 published: '2009-01-19'
 column_slug: arcana

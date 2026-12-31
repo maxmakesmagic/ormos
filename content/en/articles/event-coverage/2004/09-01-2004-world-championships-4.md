@@ -2,7 +2,6 @@
 id: b9j7v03r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/09-01-2004-world-championships-4
 title: 2004 World Championships
 published: '2004-09-01'
 column_slug: event-coverage

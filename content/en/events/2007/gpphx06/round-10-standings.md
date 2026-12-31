@@ -2,7 +2,6 @@
 id: 1gg83yjp
 kind: event
 lang: en
-path: /en/events/2007/gpphx06/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bqt1xg6n
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/07-02-scry-havoc
 title: Scry Havoc
 published: '2010-07-02'
 column_slug: latestdevelopments

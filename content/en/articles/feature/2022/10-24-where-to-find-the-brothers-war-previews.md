@@ -2,7 +2,6 @@
 id: 5n1wvt0g
 kind: article
 lang: en
-path: /en/articles/feature/2022/10-24-where-to-find-the-brothers-war-previews
 title: Where to Find The Brothers' War Previews
 published: '2022-10-24'
 column_slug: feature

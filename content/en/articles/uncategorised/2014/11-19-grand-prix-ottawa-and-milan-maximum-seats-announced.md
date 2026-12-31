@@ -2,7 +2,6 @@
 id: 6b8x757q
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/11-19-grand-prix-ottawa-and-milan-maximum-seats-announced
 title: Grand Prix Ottawa and Milan Maximum Seats Announced
 published: '2014-11-19'
 column_slug: uncategorised

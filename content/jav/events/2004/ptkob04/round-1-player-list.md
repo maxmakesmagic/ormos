@@ -2,7 +2,6 @@
 id: yd3r3pev
 kind: event
 lang: jav
-path: /jav/events/2004/ptkob04/round-1-player-list
 title: Round 1 Player List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qkvtetpz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-11-mirage-visions-draft-pods
 title: Mirage-Visions Draft Pods
 published: '2006-05-11'
 column_slug: event-coverage

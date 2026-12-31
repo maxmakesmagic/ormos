@@ -2,7 +2,6 @@
 id: jbrpsmdd
 kind: event
 lang: ja
-path: /ja/events/2004/columbus05/pro-tour-columbus-preview-extended-format-before-kamigawa
 title: Pro Tour Columbus Preview – Extended Format before Kamigawa
 published: '2004-10-28'
 column_slug: null

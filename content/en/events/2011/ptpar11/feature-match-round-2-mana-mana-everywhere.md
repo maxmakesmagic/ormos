@@ -2,7 +2,6 @@
 id: s4vjxjmk
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/feature-match-round-2-mana-mana-everywhere
 title: 'Feature Match Round 2: Mana, Mana Everywhere'
 published: '2011-02-10'
 column_slug: null

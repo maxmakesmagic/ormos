@@ -2,7 +2,6 @@
 id: 3p994vzg
 kind: event
 lang: en
-path: /en/events/2012/gpnas12/grand-prix-nashville-day-2-coverage
 title: Grand Prix Nashville Day 2 Coverage
 published: '2012-03-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9jwk6xby
 kind: article
 lang: en
-path: /en/articles/feature/2007/11-05-single-card-strategy-one-giant-kithkin
 title: 'Single Card Strategy: One Giant Kithkin'
 published: '2007-11-05'
 column_slug: feature

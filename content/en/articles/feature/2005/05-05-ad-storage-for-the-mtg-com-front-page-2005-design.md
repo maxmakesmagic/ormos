@@ -2,7 +2,6 @@
 id: ghkynr2f
 kind: article
 lang: en
-path: /en/articles/feature/2005/05-05-ad-storage-for-the-mtg-com-front-page-2005-design
 title: Ad storage for the MTG.com front page, 2005 design
 published: '2005-05-05'
 column_slug: feature

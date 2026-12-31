@@ -2,7 +2,6 @@
 id: qyyf52nd
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/10-30-magic-online-tournament-update
 title: Magic Online Tournament Update
 published: '2002-10-30'
 column_slug: magiconline

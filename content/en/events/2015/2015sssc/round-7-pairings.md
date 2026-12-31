@@ -2,7 +2,6 @@
 id: em7v046x
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-01-25'
 column_slug: null

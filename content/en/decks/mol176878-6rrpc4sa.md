@@ -2,7 +2,6 @@
 id: 6rrpc4sa
 kind: deck
 lang: en
-path: /en/decks/mol176878-6rrpc4sa
 title: Magic Online Premier Event Top 8 Decklists (mol176878)
 published: null
 event_code: null

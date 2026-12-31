@@ -2,7 +2,6 @@
 id: f3j987j9
 kind: event
 lang: en
-path: /en/events/2015/gplon15/introducing-your-uk-and-ireland-world-magic-cup-captains
 title: Introducing your UK and Ireland World Magic Cup Captains
 published: '2015-08-15'
 column_slug: null

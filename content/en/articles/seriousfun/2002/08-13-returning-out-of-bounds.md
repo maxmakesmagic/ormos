@@ -2,7 +2,6 @@
 id: j9w4bf9f
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/08-13-returning-out-of-bounds
 title: Returning Out of Bounds
 published: '2002-08-13'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: ed7gmj3x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-janosch-kuhn-vs-bob-maher
 title: 'Round 5 Feature Match: Janosch Kühn vs. Bob Maher'
 published: '2000-01-01'
 column_slug: event-coverage

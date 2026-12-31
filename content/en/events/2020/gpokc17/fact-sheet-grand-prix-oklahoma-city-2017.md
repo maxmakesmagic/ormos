@@ -2,7 +2,6 @@
 id: 9k6gh583
 kind: event
 lang: en
-path: /en/events/2020/gpokc17/fact-sheet-grand-prix-oklahoma-city-2017
 title: FACT SHEET GRAND PRIX OKLAHOMA CITY 2017
 published: null
 column_slug: null

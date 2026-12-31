@@ -2,7 +2,6 @@
 id: 3j09h9t0
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/05-17-the-third-miracle
 title: The Third Miracle
 published: '2016-05-17'
 column_slug: magic-lifestyle

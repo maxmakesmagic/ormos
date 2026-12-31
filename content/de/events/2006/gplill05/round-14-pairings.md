@@ -2,7 +2,6 @@
 id: f927mp2k
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

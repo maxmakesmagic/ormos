@@ -2,7 +2,6 @@
 id: y3ex6hqc
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-14-fourth-edition
 title: Fourth Edition
 published: '2008-08-14'
 column_slug: feature

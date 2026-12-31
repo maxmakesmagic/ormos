@@ -2,7 +2,6 @@
 id: 5pz9g2dx
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/02-04-more-odds-and-ends-theros-beyond-death
 title: 'More Odds and Ends: Theros Beyond Death'
 published: '2020-02-04'
 column_slug: makingmagic

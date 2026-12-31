@@ -2,7 +2,6 @@
 id: h35rrtsa
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-11-mono-black-control
 title: Mono-Black Control
 published: '2010-11-11'
 column_slug: feature

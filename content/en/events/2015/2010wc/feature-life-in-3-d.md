@@ -2,7 +2,6 @@
 id: h6228mkh
 kind: event
 lang: en
-path: /en/events/2015/2010wc/feature-life-in-3-d
 title: 'Feature: Life in 3-D'
 published: '2010-12-12'
 column_slug: null

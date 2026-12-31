@@ -2,7 +2,6 @@
 id: es0gazj5
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/2009-germany-national-championship
 title: 2009 Germany National Championship
 published: null
 column_slug: event-coverage

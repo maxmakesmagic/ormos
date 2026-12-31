@@ -2,7 +2,6 @@
 id: s94dp2zd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/top-8-profiles-5
 title: Top 8 Profiles
 published: null
 column_slug: event-coverage

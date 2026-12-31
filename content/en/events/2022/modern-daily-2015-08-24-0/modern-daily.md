@@ -2,7 +2,6 @@
 id: dmphskwc
 kind: event
 lang: en
-path: /en/events/2022/modern-daily-2015-08-24-0/modern-daily
 title: Modern Daily
 published: '2015-08-24'
 column_slug: null

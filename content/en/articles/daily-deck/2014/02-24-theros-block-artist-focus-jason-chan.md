@@ -2,7 +2,6 @@
 id: ar9x3pjh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-24-theros-block-artist-focus-jason-chan
 title: 'Theros Block Artist Focus: Jason Chan'
 published: '2014-02-24'
 column_slug: daily-deck

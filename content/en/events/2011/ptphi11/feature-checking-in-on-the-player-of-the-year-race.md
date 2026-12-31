@@ -2,7 +2,6 @@
 id: 4cz2dwa9
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/feature-checking-in-on-the-player-of-the-year-race
 title: 'Feature: Checking in on the Player of the Year Race'
 published: '2011-09-03'
 column_slug: null

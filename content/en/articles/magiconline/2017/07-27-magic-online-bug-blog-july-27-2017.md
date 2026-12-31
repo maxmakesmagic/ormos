@@ -2,7 +2,6 @@
 id: zj9zt2kp
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/07-27-magic-online-bug-blog-july-27-2017
 title: Magic Online Bug Blog July 27, 2017
 published: '2017-07-27'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 3ahmxs1w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-17-feature-day-one-3-0-draft-analysis
 title: 'Feature: Day One 3-0 Draft Analysis'
 published: '2014-05-17'
 column_slug: event-coverage

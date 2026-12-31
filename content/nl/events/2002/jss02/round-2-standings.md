@@ -2,7 +2,6 @@
 id: asfb1x5c
 kind: event
 lang: nl
-path: /nl/events/2002/jss02/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

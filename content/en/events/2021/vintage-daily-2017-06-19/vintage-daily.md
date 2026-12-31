@@ -2,7 +2,6 @@
 id: 93s84emv
 kind: event
 lang: en
-path: /en/events/2021/vintage-daily-2017-06-19/vintage-daily
 title: Vintage Daily
 published: '2017-06-19'
 column_slug: null

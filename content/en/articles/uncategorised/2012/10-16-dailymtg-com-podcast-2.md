@@ -2,7 +2,6 @@
 id: d0h9bx3y
 kind: article
 lang: en
-path: /en/articles/uncategorised/2012/10-16-dailymtg-com-podcast-2
 title: 'DailyMTG.com Podcast #2'
 published: '2012-10-16'
 column_slug: uncategorised

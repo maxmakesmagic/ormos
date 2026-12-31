@@ -2,7 +2,6 @@
 id: pk9jcppv
 kind: deck
 lang: en
-path: /en/decks/mol603083-pk9jcppv
 title: Magic Online Premier Event Top 8 Decklists (mol603083)
 published: null
 event_code: null

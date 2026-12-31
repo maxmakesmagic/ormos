@@ -2,7 +2,6 @@
 id: ane0twrg
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-03-mtg-event-protour-journeyintonyx14
 title: mtg_event_protour_journeyintonyx14
 published: '2014-02-03'
 column_slug: feature

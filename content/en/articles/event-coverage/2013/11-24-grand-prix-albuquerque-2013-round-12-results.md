@@ -2,7 +2,6 @@
 id: pc41892c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-24-grand-prix-albuquerque-2013-round-12-results
 title: Grand Prix Albuquerque 2013 Round 12 Results
 published: '2013-11-24'
 column_slug: event-coverage

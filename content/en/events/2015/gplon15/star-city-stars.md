@@ -2,7 +2,6 @@
 id: nppb7j2h
 kind: event
 lang: en
-path: /en/events/2015/gplon15/star-city-stars
 title: Star City Stars
 published: '2015-08-16'
 column_slug: null

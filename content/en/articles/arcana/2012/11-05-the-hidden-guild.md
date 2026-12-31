@@ -2,7 +2,6 @@
 id: y3b8mdmt
 kind: article
 lang: en
-path: /en/articles/arcana/2012/11-05-the-hidden-guild
 title: The Hidden Guild
 published: '2012-11-05'
 column_slug: arcana

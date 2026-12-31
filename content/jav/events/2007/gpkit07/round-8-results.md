@@ -2,7 +2,6 @@
 id: j6vxzhg8
 kind: event
 lang: jav
-path: /jav/events/2007/gpkit07/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

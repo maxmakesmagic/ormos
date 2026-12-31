@@ -2,7 +2,6 @@
 id: sqp9zrj2
 kind: article
 lang: en
-path: /en/articles/decks/2014/10-26-christian-seibold-grand-prix-stockholm-2014-top-8
 title: CHRISTIAN SEIBOLD - GRAND PRIX STOCKHOLM 2014 TOP 8
 published: '2014-10-26'
 column_slug: decks

@@ -2,7 +2,6 @@
 id: e7msbx01
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/02-01-goodbye-gruul-world
 title: Goodbye, Gruul World
 published: '2006-02-01'
 column_slug: houseofcards

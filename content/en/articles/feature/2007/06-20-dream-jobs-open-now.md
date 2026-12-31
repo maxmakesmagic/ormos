@@ -2,7 +2,6 @@
 id: jgtt2cc9
 kind: article
 lang: en
-path: /en/articles/feature/2007/06-20-dream-jobs-open-now
 title: Dream Jobs Open Now
 published: '2007-06-20'
 column_slug: feature

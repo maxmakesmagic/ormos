@@ -2,7 +2,6 @@
 id: c86cted4
 kind: article
 lang: en
-path: /en/articles/feature/2018/11-09-major-competitive-magic-gaming-announcement-december-6
 title: Major Competitive Magic Gaming Announcement December 6
 published: '2018-11-09'
 column_slug: feature

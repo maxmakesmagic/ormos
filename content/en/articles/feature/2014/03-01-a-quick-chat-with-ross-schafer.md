@@ -2,7 +2,6 @@
 id: 6m4yah24
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-01-a-quick-chat-with-ross-schafer
 title: A QUICK CHAT WITH ROSS SCHAFER
 published: '2014-03-01'
 column_slug: feature

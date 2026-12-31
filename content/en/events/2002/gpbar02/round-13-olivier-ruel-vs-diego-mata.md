@@ -2,7 +2,6 @@
 id: hxx1y0nw
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/round-13-olivier-ruel-vs-diego-mata
 title: 'Round 13: Olivier Ruel vs. Diego Mata'
 published: null
 column_slug: null

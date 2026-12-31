@@ -2,7 +2,6 @@
 id: k4cqfkcm
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/07-16-scrybaby-scry
 title: Scrybaby, Scry!
 published: '2010-07-16'
 column_slug: theweekthatwas

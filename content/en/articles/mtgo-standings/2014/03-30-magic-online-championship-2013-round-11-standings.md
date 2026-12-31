@@ -2,7 +2,6 @@
 id: 5d6vsnnh
 kind: article
 lang: en
-path: /en/articles/mtgo-standings/2014/03-30-magic-online-championship-2013-round-11-standings
 title: MAGIC ONLINE CHAMPIONSHIP 2013 ROUND 11 STANDINGS
 published: '2014-03-30'
 column_slug: mtgo-standings

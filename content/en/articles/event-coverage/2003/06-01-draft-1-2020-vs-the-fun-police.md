@@ -2,7 +2,6 @@
 id: yb7syr3g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-01-draft-1-2020-vs-the-fun-police
 title: 'Draft 1: 2020 vs. The Fun Police'
 published: '2003-06-01'
 column_slug: event-coverage

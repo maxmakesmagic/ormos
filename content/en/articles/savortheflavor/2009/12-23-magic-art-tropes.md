@@ -2,7 +2,6 @@
 id: dg614e3k
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/12-23-magic-art-tropes
 title: Magic Art Tropes
 published: '2009-12-23'
 column_slug: savortheflavor

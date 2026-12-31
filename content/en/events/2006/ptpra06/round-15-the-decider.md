@@ -2,7 +2,6 @@
 id: 9z2jmv11
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/round-15-the-decider
 title: 'Round 15: The Decider!'
 published: null
 column_slug: null

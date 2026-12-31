@@ -2,7 +2,6 @@
 id: a3tp8m9p
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-06-qualifiers-for-pro-tour-dark-ascension-in-honolulu
 title: Qualifiers for Pro Tour Dark Ascension in Honolulu
 published: '2011-09-06'
 column_slug: feature

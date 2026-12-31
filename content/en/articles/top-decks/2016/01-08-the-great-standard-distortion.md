@@ -2,7 +2,6 @@
 id: d1jhq2pm
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/01-08-the-great-standard-distortion
 title: The Great Standard Distortion
 published: '2016-01-08'
 column_slug: top-decks

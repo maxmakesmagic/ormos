@@ -2,7 +2,6 @@
 id: vqksx2v8
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2019-02-05/pauper-challenge
 title: Pauper Challenge
 published: '2019-02-05'
 column_slug: null

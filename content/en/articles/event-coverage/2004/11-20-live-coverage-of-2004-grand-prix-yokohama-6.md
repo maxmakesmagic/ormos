@@ -2,7 +2,6 @@
 id: qrpdx0d1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama-6
 title: Live Coverage of 2004 Grand Prix Yokohama
 published: '2004-11-20'
 column_slug: event-coverage

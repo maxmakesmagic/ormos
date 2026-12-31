@@ -2,7 +2,6 @@
 id: 8bw6dj47
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-21-playing-in-good-faith
 title: Playing in Good Faith
 published: '2002-08-21'
 column_slug: event-coverage

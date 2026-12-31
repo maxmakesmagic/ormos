@@ -2,7 +2,6 @@
 id: cmghc6hr
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-31-pro-tourberlin-player-list
 title: Pro Tour–Berlin Player List
 published: '2008-10-31'
 column_slug: event-coverage

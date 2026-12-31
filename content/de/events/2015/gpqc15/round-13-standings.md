@@ -2,7 +2,6 @@
 id: v5zxx743
 kind: event
 lang: de
-path: /de/events/2015/gpqc15/round-13-standings
 title: Round 13 Standings
 published: '2015-10-25'
 column_slug: null

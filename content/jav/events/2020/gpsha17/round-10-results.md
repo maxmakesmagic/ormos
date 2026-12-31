@@ -2,7 +2,6 @@
 id: h90zvmt8
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-11-13'
 column_slug: null

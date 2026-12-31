@@ -2,7 +2,6 @@
 id: f0t2z0g6
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/08-02-round-12-results
 title: Round 12 Results
 published: '2008-08-02'
 column_slug: event-coverage

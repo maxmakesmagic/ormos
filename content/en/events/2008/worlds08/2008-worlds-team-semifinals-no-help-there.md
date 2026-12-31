@@ -2,7 +2,6 @@
 id: j628hbht
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-team-semifinals-no-help-there
 title: '2008 Worlds Team Semifinals: No Help There'
 published: null
 column_slug: null

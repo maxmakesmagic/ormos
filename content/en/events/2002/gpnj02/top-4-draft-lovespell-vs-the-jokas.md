@@ -2,7 +2,6 @@
 id: hdx2t33b
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/top-4-draft-lovespell-vs-the-jokas
 title: 'Top 4 Draft: Lovespell vs. The Jokas'
 published: null
 column_slug: null

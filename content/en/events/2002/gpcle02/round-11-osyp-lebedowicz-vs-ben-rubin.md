@@ -2,7 +2,6 @@
 id: gdh4rrys
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-11-osyp-lebedowicz-vs-ben-rubin
 title: 'Round 11: Osyp Lebedowicz vs. Ben Rubin'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rr63svta
 kind: event
 lang: cym
-path: /cym/events/2008/gpbir08/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

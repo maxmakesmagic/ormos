@@ -2,7 +2,6 @@
 id: pjbqy8qp
 kind: event
 lang: nob
-path: /nob/events/2022/standard-daily-2015-11-02/standard-daily
 title: Standard Daily
 published: '2015-11-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6ywjffs4
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpsen10/grand-prix-sendai-round-8-pairings
 title: Grand Prix-Sendai Round 8 Pairings
 published: '2010-06-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m5qw41fm
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-11-extended-daily-84783710
 title: 'Extended Daily #84783710'
 published: '2010-01-11'
 column_slug: magic-online-results

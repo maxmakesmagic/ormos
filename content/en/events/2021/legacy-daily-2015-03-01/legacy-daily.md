@@ -2,7 +2,6 @@
 id: y7bh7wck
 kind: event
 lang: en
-path: /en/events/2021/legacy-daily-2015-03-01/legacy-daily
 title: Legacy Daily
 published: '2015-03-01'
 column_slug: null

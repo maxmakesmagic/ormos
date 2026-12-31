@@ -2,7 +2,6 @@
 id: vg58nqmf
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/12-21-historic-brawl
 title: Historic Brawl
 published: '2020-12-21'
 column_slug: mtg-arena

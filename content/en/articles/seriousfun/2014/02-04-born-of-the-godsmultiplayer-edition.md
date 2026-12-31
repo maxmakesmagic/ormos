@@ -2,7 +2,6 @@
 id: ehnpga98
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/02-04-born-of-the-godsmultiplayer-edition
 title: Born of the Gods—Multiplayer Edition
 published: '2014-02-04'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: r0zkwsk4
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/12-17-closing-shop-on-2005
 title: Closing Shop on 2005
 published: '2005-12-17'
 column_slug: saturdayschool

@@ -2,7 +2,6 @@
 id: 7vvsf0rx
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-interview-with-ben-rubin
 title: Interview with Ben Rubin
 published: '2000-01-01'
 column_slug: feature

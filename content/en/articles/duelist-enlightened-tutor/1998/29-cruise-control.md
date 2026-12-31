@@ -2,7 +2,6 @@
 id: eb500407
 kind: article
 lang: en
-path: /en/articles/duelist-enlightened-tutor/1998/29-cruise-control
 title: 'Cruise Control: The Impact of Exodus on Speed Decks'
 published: '1998'
 column_slug: duelist-enlightened-tutor

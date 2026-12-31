@@ -2,7 +2,6 @@
 id: a01txva8
 kind: event
 lang: en
-path: /en/events/2016/gplil16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-08-24'
 column_slug: null

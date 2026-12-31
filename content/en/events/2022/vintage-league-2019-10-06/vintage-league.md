@@ -2,7 +2,6 @@
 id: chrxzhmc
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2019-10-06/vintage-league
 title: Vintage League
 published: '2019-10-06'
 column_slug: null

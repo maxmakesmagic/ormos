@@ -2,7 +2,6 @@
 id: 82xhzh54
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/06-24-round-10-vs
 title: 'Round 10: 隋 金(中国) vs. 長谷川 裕(新潟)'
 published: '2012-06-24'
 column_slug: event-coverage

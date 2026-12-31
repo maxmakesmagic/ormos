@@ -2,7 +2,6 @@
 id: bs3y19xh
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-14-eventide-visual-spoiler-and-sortable-spoiler
 title: Eventide Visual Spoiler and Sortable Spoiler
 published: '2008-07-14'
 column_slug: feature

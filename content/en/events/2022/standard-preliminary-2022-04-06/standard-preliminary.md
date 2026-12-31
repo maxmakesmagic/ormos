@@ -2,7 +2,6 @@
 id: 111gg50c
 kind: event
 lang: en
-path: /en/events/2022/standard-preliminary-2022-04-06/standard-preliminary
 title: Standard Preliminary
 published: '2022-04-06'
 column_slug: null

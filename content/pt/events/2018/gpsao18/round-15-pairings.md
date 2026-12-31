@@ -2,7 +2,6 @@
 id: h8b6e1mj
 kind: event
 lang: pt
-path: /pt/events/2018/gpsao18/round-15-pairings
 title: Round 15 Pairings
 published: '2018-07-05'
 column_slug: null

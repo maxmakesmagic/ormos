@@ -2,7 +2,6 @@
 id: y024jve5
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/quick-questions-4-what-are-you-playing-today-and-what-would-your-second-deck
 title: 'Quick Questions #4: What are you playing today and what would your second
   deck choice be?'
 published: '2015-04-18'

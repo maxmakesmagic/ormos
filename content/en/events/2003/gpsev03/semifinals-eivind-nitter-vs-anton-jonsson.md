@@ -2,7 +2,6 @@
 id: 2vmyr84t
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/semifinals-eivind-nitter-vs-anton-jonsson
 title: 'Semifinals: Eivind Nitter vs. Anton Jonsson'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3ah2fv0r
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-3ah2fv0r
 title: TOP 8 DECKLISTS
 published: 2014-11-16
 event_code: null

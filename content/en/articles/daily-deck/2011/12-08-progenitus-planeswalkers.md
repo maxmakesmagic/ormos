@@ -2,7 +2,6 @@
 id: ddf9awcf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/12-08-progenitus-planeswalkers
 title: Progenitus Planeswalkers
 published: '2011-12-08'
 column_slug: daily-deck

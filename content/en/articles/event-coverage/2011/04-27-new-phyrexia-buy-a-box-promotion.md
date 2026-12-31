@@ -2,7 +2,6 @@
 id: 70vy0q7p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-27-new-phyrexia-buy-a-box-promotion
 title: New Phyrexia Buy a Box Promotion
 published: '2011-04-27'
 column_slug: event-coverage

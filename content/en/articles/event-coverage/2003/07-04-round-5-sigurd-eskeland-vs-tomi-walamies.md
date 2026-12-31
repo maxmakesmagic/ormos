@@ -2,7 +2,6 @@
 id: v401wqhh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-04-round-5-sigurd-eskeland-vs-tomi-walamies
 title: 'Round 5: Sigurd Eskeland vs. Tomi Walamies'
 published: '2003-07-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g3kbj1x2
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-14-four-new-faces
 title: Four New Faces
 published: '2012-12-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1xe79ybp
 kind: event
 lang: sna
-path: /sna/events/2015/gpchi15/blue-round-6-results
 title: BLUE ROUND 6 RESULTS
 published: '2015-05-30'
 column_slug: null

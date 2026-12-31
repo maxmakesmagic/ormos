@@ -2,7 +2,6 @@
 id: 4arqge92
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-27-country-breakdown
 title: Country Breakdown
 published: '2004-06-27'
 column_slug: event-coverage

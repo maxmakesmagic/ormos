@@ -2,7 +2,6 @@
 id: mm16889r
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/quarterfinals-kai-budde-vs-jens-thoren
 title: 'Quarterfinals: Kai Budde vs. Jens Thorén'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: yjged38p
 kind: event
 lang: en
-path: /en/events/2002/pthou02/semifinals-robert-dougherty-vs-darwin-kastle
 title: 'Semifinals: Robert Dougherty vs. Darwin Kastle'
 published: null
 column_slug: null

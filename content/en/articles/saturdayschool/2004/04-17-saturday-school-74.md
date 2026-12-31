@@ -2,7 +2,6 @@
 id: bgg5dy0z
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/04-17-saturday-school-74
 title: 'Saturday School #74'
 published: '2004-04-17'
 column_slug: saturdayschool

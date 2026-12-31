@@ -2,7 +2,6 @@
 id: e4bedh1r
 kind: event
 lang: en
-path: /en/events/2012/gpind12/grand-prix-indianapolis-round-11-pairings
 title: Grand Prix Indianapolis Round 11 Pairings
 published: '2012-03-11'
 column_slug: null

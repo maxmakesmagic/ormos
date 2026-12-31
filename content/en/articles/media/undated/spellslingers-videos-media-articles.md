@@ -2,7 +2,6 @@
 id: 7hd9667m
 kind: article
 lang: en
-path: /en/articles/media/undated/spellslingers-videos-media-articles
 title: SPELLSLINGERS - VIDEOS - MEDIA - ARTICLES
 published: null
 column_slug: media

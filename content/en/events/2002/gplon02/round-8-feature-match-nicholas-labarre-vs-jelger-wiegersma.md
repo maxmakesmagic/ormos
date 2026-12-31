@@ -2,7 +2,6 @@
 id: bmw3xy0a
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-8-feature-match-nicholas-labarre-vs-jelger-wiegersma
 title: 'Round 8 Feature Match: Nicholas Labarre vs Jelger Wiegersma'
 published: null
 column_slug: null

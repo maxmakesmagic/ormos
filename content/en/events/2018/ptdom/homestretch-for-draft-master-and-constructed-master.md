@@ -2,7 +2,6 @@
 id: tr6q6dpq
 kind: event
 lang: en
-path: /en/events/2018/ptdom/homestretch-for-draft-master-and-constructed-master
 title: Homestretch for Draft Master and Constructed Master
 published: '2018-06-01'
 column_slug: null

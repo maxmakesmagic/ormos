@@ -2,7 +2,6 @@
 id: fzqats72
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-26-player-experience-sphere
 title: Player Experience Sphere
 published: '2015-08-26'
 column_slug: feature

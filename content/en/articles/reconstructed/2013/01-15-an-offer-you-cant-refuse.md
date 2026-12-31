@@ -2,7 +2,6 @@
 id: f356zkcm
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/01-15-an-offer-you-cant-refuse
 title: An Offer You Can't Refuse
 published: '2013-01-15'
 column_slug: reconstructed

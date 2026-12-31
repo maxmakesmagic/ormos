@@ -2,7 +2,6 @@
 id: agrveeda
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/03-12-wallpaper-of-the-week-fated-infatuation-2
 title: 'WALLPAPER OF THE WEEK: FATED INFATUATION'
 published: '2014-03-12'
 column_slug: wallpapers

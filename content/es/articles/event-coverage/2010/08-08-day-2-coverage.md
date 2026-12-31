@@ -2,7 +2,6 @@
 id: eamgqact
 kind: event
 lang: es
-path: /es/articles/event-coverage/2010/08-08-day-2-coverage
 title: Day 2 Coverage
 published: '2010-08-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sybras39
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/avants-premieres-magic-the-gathering-2
 title: 'Avants Premières - Magic: The Gathering'
 published: null
 column_slug: event-coverage

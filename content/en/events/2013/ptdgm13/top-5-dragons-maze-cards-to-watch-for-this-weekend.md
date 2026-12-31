@@ -2,7 +2,6 @@
 id: r31cwb0f
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/top-5-dragons-maze-cards-to-watch-for-this-weekend
 title: Top 5 Dragon's Maze Cards to Watch for This Weekend
 published: '2013-05-17'
 column_slug: null

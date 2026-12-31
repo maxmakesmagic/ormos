@@ -2,7 +2,6 @@
 id: 3f8qs8hz
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-21-standard-daily-96548710
 title: 'Standard Daily #96548710'
 published: '2010-02-21'
 column_slug: magic-online-results

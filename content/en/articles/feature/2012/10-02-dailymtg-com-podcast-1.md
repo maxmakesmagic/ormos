@@ -2,7 +2,6 @@
 id: w5pzv6zf
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-02-dailymtg-com-podcast-1
 title: 'DailyMTG.com Podcast #1'
 published: '2012-10-02'
 column_slug: feature

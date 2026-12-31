@@ -2,7 +2,6 @@
 id: ztvxanxz
 kind: event
 lang: nob
-path: /nob/events/2013/gppor13/grand-prix-portland-round-10-standings
 title: Grand Prix Portland Round 10 Standings
 published: '2013-05-12'
 column_slug: null

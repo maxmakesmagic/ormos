@@ -2,7 +2,6 @@
 id: fz0aaz6s
 kind: article
 lang: en
-path: /en/articles/feature/2005/07-29-wallpaper-of-the-week-serra-angel
 title: 'Wallpaper of the Week: Serra Angel'
 published: '2005-07-29'
 column_slug: feature

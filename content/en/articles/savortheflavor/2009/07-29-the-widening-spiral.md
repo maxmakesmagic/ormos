@@ -2,7 +2,6 @@
 id: qahxw3s2
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/07-29-the-widening-spiral
 title: The Widening Spiral
 published: '2009-07-29'
 column_slug: savortheflavor

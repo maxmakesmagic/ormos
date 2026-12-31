@@ -2,7 +2,6 @@
 id: 045dccmz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-13-feature-match-noah-boeken-netherlands-vs-tom-harle-england
 title: 'Round 13 Feature Match: Noah Boeken (Netherlands) vs. Tom Harle (England)'
 published: '2015-12-16'
 column_slug: event-coverage

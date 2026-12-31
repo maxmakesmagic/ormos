@@ -2,7 +2,6 @@
 id: tqsz5c7k
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/top-8-deck-lists
 title: Top 8 Deck Lists
 published: null
 column_slug: null

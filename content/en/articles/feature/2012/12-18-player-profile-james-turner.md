@@ -2,7 +2,6 @@
 id: 6bd67mxv
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-18-player-profile-james-turner
 title: 'Player Profile: James Turner'
 published: '2012-12-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1hxzfkct
 kind: event
 lang: it
-path: /it/events/2010/gplyon10/grand-prixlyon-round-2-blue-results
 title: 'Grand Prix–Lyon: Round 2 Blue Results'
 published: '2010-05-08'
 column_slug: null

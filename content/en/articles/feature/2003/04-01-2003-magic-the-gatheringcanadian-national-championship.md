@@ -2,7 +2,6 @@
 id: yaj69za4
 kind: article
 lang: en
-path: /en/articles/feature/2003/04-01-2003-magic-the-gatheringcanadian-national-championship
 title: '2003 Magic: The GatheringCanadian National Championship'
 published: '2003-04-01'
 column_slug: feature

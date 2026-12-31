@@ -2,7 +2,6 @@
 id: rs13gw64
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-16-round-5-bavarian-soccer-fans-brutalize-north-american-trio
 title: 'Round 5: Bavarian Soccer Fans Brutalize North American Trio'
 published: '2006-06-16'
 column_slug: event-coverage

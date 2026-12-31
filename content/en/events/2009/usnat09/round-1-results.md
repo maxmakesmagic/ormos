@@ -2,7 +2,6 @@
 id: 629f3s8y
 kind: event
 lang: en
-path: /en/events/2009/usnat09/round-1-results
 title: Round 1 Results
 published: '2009-07-17'
 column_slug: null

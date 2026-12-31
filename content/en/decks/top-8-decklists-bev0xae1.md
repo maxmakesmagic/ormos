@@ -2,7 +2,6 @@
 id: bev0xae1
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-bev0xae1
 title: Top 8 Decklists
 published: 2017-11-12
 event_code: null

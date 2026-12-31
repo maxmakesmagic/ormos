@@ -2,7 +2,6 @@
 id: 7m2g25ys
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/round-1-rob-nadebaum-vs-gregory-romans
 title: 'Round 1: Rob Nadebaum vs. Gregory Romans'
 published: null
 column_slug: null

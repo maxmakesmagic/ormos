@@ -2,7 +2,6 @@
 id: fkfkdsbm
 kind: event
 lang: nob
-path: /nob/events/2012/gpchi12/grand-prix-chicago-round-11-standings
 title: Grand Prix Chicago Round 11 Standings
 published: '2012-11-11'
 column_slug: null

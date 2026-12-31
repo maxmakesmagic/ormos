@@ -2,7 +2,6 @@
 id: vyd7g4w5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-28-grand-prixbrussels-round-15-results
 title: 'Grand Prix–Brussels: Round 15 Results'
 published: '2010-03-28'
 column_slug: event-coverage

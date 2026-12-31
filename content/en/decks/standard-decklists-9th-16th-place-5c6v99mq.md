@@ -2,7 +2,6 @@
 id: 5c6v99mq
 kind: deck
 lang: en
-path: /en/decks/standard-decklists-9th-16th-place-5c6v99mq
 title: STANDARD DECKLISTS - 9TH-16TH PLACE
 published: 2014-12-06
 event_code: null

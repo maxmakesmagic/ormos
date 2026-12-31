@@ -2,7 +2,6 @@
 id: rfwprrt2
 kind: article
 lang: en
-path: /en/articles/arcana/2007/10-12-wallpaper-of-the-week-eyes-of-the-wisent
 title: 'Wallpaper of the Week: Eyes of the Wisent'
 published: '2007-10-12'
 column_slug: arcana

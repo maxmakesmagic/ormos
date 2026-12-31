@@ -2,7 +2,6 @@
 id: vk4ncgvz
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/sealed-deck-1-your-move-games
 title: 'Sealed Deck 1: Your Move Games'
 published: null
 column_slug: null

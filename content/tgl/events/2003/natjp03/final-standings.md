@@ -2,7 +2,6 @@
 id: yhcdst2n
 kind: event
 lang: tgl
-path: /tgl/events/2003/natjp03/final-standings
 title: Final Standings
 published: null
 column_slug: null

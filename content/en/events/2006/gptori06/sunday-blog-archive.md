@@ -2,7 +2,6 @@
 id: 4z5kp1y3
 kind: event
 lang: en
-path: /en/events/2006/gptori06/sunday-blog-archive
 title: Sunday Blog Archive
 published: null
 column_slug: null

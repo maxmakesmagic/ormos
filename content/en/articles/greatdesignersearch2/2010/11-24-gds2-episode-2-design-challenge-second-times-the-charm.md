@@ -2,7 +2,6 @@
 id: r6twk462
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/11-24-gds2-episode-2-design-challenge-second-times-the-charm
 title: 'GDS2, Episode 2 Design Challenge: "Second Time''s the Charm"'
 published: '2010-11-24'
 column_slug: greatdesignersearch2

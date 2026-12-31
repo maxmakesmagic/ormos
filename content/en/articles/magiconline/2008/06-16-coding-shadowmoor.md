@@ -2,7 +2,6 @@
 id: 1ejkhzc2
 kind: article
 lang: en
-path: /en/articles/magiconline/2008/06-16-coding-shadowmoor
 title: Coding Shadowmoor
 published: '2008-06-16'
 column_slug: magiconline

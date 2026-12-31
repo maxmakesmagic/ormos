@@ -2,7 +2,6 @@
 id: bdrwn2y3
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/09-11-you-just-fell-for-the-trap
 title: You Just Fell For The Trap
 published: '2009-09-11'
 column_slug: latestdevelopments

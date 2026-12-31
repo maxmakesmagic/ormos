@@ -2,7 +2,6 @@
 id: h1bm8798
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-27-the-argyle-process
 title: The Argyle Process
 published: '2009-05-27'
 column_slug: feature

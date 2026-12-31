@@ -2,7 +2,6 @@
 id: h464g04h
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/semifinals-liu-he-zhang-vs-watanabe-mihara-ichikawa
 title: 'Semifinals: Liu/He/Zhang vs. Watanabe/Mihara/Ichikawa'
 published: '2015-10-25'
 column_slug: null

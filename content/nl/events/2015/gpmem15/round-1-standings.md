@@ -2,7 +2,6 @@
 id: tjmbwev3
 kind: event
 lang: nl
-path: /nl/events/2015/gpmem15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-02-21'
 column_slug: null

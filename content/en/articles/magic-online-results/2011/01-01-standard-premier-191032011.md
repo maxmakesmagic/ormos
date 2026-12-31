@@ -2,7 +2,6 @@
 id: aqety3gz
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/01-01-standard-premier-191032011
 title: 'Standard Premier #191032011'
 published: '2011-01-01'
 column_slug: magic-online-results

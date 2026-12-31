@@ -2,7 +2,6 @@
 id: j32rga12
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-5-manuel-bevand-france-vs-jakub-slemr-czech-republic
 title: 'Round 5: Manuel Bevand (France) vs. Jakub Slemr (Czech Republic)'
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e2b73hdt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-draft-2-arto-hiltunen-noah-boeken-and-ryan-fuller
 title: 'Draft 2: Arto Hiltunen, Noah Boeken, and Ryan Fuller'
 published: '2015-12-16'
 column_slug: event-coverage

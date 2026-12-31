@@ -2,7 +2,6 @@
 id: 6j13kxa8
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2007/03-10-round-6-pairings
 title: Round 6 Pairings
 published: '2007-03-10'
 column_slug: event-coverage

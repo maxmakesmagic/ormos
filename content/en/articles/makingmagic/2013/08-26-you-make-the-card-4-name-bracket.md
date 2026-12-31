@@ -2,7 +2,6 @@
 id: drfh8mvk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/08-26-you-make-the-card-4-name-bracket
 title: 'You Make the Card 4: Name Bracket'
 published: '2013-08-26'
 column_slug: makingmagic

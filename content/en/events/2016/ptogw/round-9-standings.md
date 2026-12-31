@@ -2,7 +2,6 @@
 id: y24zxfdh
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-02-07'
 column_slug: null

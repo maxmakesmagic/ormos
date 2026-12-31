@@ -2,7 +2,6 @@
 id: 01k7cafs
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/01-19-grand-prix-sydney-round-2-standings
 title: Grand Prix Sydney Round 2 Standings
 published: '2013-01-19'
 column_slug: event-coverage

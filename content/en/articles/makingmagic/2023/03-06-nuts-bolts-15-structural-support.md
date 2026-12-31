@@ -2,7 +2,6 @@
 id: xmsyqdnh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/03-06-nuts-bolts-15-structural-support
 title: 'Nuts & Bolts #15: Structural Support'
 published: '2023-03-06'
 column_slug: makingmagic

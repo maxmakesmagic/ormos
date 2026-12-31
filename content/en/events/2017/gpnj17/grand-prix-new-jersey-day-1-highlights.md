@@ -2,7 +2,6 @@
 id: zcq5eq1c
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/grand-prix-new-jersey-day-1-highlights
 title: Grand Prix New Jersey Day 1 Highlights
 published: '2017-03-11'
 column_slug: null

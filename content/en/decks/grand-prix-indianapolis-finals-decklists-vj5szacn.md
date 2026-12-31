@@ -2,7 +2,6 @@
 id: vj5szacn
 kind: deck
 lang: en
-path: /en/decks/grand-prix-indianapolis-finals-decklists-vj5szacn
 title: Grand Prix Indianapolis Finals Decklists
 published: 2018-01-22
 event_code: null

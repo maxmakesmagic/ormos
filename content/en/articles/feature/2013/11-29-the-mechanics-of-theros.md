@@ -2,7 +2,6 @@
 id: brp2w4c5
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-29-the-mechanics-of-theros
 title: The Mechanics of Theros
 published: '2013-11-29'
 column_slug: feature

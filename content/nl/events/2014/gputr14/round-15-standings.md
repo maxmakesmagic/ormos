@@ -2,7 +2,6 @@
 id: xq0r2874
 kind: event
 lang: nl
-path: /nl/events/2014/gputr14/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2014-08-10'
 column_slug: null

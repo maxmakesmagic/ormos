@@ -2,7 +2,6 @@
 id: afk3ha9w
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/04-02-connect-the-dots
 title: Connect The Dots
 published: '2007-04-02'
 column_slug: makingmagic

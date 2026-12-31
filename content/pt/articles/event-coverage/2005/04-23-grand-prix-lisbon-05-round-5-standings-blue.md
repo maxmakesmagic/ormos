@@ -2,7 +2,6 @@
 id: 2dmx4e32
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2005/04-23-grand-prix-lisbon-05-round-5-standings-blue
 title: Grand Prix Lisbon 05 - Round 5 Standings (Blue)
 published: '2005-04-23'
 column_slug: event-coverage

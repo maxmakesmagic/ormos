@@ -2,7 +2,6 @@
 id: xxf97cjv
 kind: article
 lang: en
-path: /en/articles/uncategorised/2011/12-19-happy-holidays
 title: Happy Holidays
 published: '2011-12-19'
 column_slug: uncategorised

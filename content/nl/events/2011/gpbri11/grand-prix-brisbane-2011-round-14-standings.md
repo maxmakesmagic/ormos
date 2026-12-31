@@ -2,7 +2,6 @@
 id: h2rraeeq
 kind: event
 lang: nl
-path: /nl/events/2011/gpbri11/grand-prix-brisbane-2011-round-14-standings
 title: Grand Prix Brisbane 2011 Round 14 Standings
 published: '2011-10-16'
 column_slug: null

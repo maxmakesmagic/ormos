@@ -2,7 +2,6 @@
 id: gg6ssyr7
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-16-the-buelher-deck
 title: The "Buelher" deck
 published: '2002-08-16'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: gy7w02bd
 kind: event
 lang: it
-path: /it/events/2010/ptsj10/pro-toursan-juan-round-3-standings
 title: Pro Tour–San Juan Round 3 Standings
 published: '2010-05-28'
 column_slug: null

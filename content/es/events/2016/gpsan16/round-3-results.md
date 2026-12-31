@@ -2,7 +2,6 @@
 id: npsfamjr
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-10-26'
 column_slug: null

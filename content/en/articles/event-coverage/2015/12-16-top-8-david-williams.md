@@ -2,7 +2,6 @@
 id: p2r8ggrf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-david-williams
 title: 'Top 8: David Williams'
 published: '2015-12-16'
 column_slug: event-coverage

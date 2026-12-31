@@ -2,7 +2,6 @@
 id: y86bt130
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/02-21-round-1-standings
 title: Round 1 Standings
 published: '2004-02-21'
 column_slug: event-coverage

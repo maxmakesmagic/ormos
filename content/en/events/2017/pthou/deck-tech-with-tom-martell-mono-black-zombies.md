@@ -2,7 +2,6 @@
 id: vk6f9tks
 kind: event
 lang: en
-path: /en/events/2017/pthou/deck-tech-with-tom-martell-mono-black-zombies
 title: 'Deck Tech with Tom Martell: Mono-Black Zombies'
 published: '2017-07-28'
 column_slug: null

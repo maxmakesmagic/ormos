@@ -2,7 +2,6 @@
 id: 6twvnqph
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-19-dark-discoveries
 title: Dark Discoveries
 published: '2011-05-19'
 column_slug: feature

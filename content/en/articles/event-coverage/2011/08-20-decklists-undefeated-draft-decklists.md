@@ -2,7 +2,6 @@
 id: rsc32q5t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-decklists-undefeated-draft-decklists
 title: Decklists - Undefeated Draft Decklists
 published: '2011-08-20'
 column_slug: event-coverage

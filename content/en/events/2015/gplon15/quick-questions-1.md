@@ -2,7 +2,6 @@
 id: btvset87
 kind: event
 lang: en
-path: /en/events/2015/gplon15/quick-questions-1
 title: 'Quick Questions #1'
 published: '2015-08-15'
 column_slug: null

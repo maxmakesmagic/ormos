@@ -2,7 +2,6 @@
 id: wf98rz4a
 kind: article
 lang: fr
-path: /fr/articles/makingmagic/2002/03-11-timmy-johnny-et-spike
 title: Timmy, Johnny, et Spike
 published: '2002-03-11'
 column_slug: makingmagic

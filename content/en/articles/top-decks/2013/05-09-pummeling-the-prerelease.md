@@ -2,7 +2,6 @@
 id: 9mdtg7rg
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/05-09-pummeling-the-prerelease
 title: Pummeling the Prerelease
 published: '2013-05-09'
 column_slug: top-decks

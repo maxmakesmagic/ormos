@@ -2,7 +2,6 @@
 id: smb1h5v4
 kind: event
 lang: en
-path: /en/events/2015/2010wc/video-deck-tech-faeries-with-jonathan-randle
 title: 'Video Deck Tech: Faeries with Jonathan Randle'
 published: '2010-12-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k47z4aw5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-ben-seck-vs-wei-ren-khoo
 title: 'Round 7: Ben Seck vs. Wei Ren Khoo'
 published: '2000-01-01'
 column_slug: event-coverage

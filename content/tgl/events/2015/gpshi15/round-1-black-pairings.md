@@ -2,7 +2,6 @@
 id: 34fjhwpp
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-1-black-pairings
 title: ROUND 1 BLACK PAIRINGS
 published: '2015-01-10'
 column_slug: null

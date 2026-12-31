@@ -2,7 +2,6 @@
 id: 98wbm9za
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-6-itaru-ishida-vs-alexander-witt
 title: 'Gateway Round 6: Itaru Ishida vs. Alexander Witt'
 published: null
 column_slug: event-coverage

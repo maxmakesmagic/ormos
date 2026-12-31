@@ -2,7 +2,6 @@
 id: qtchaxfy
 kind: event
 lang: it
-path: /it/events/2006/gpbeij05/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

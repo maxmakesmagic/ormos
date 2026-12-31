@@ -2,7 +2,6 @@
 id: 1a43mep0
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/08-11-magic-online-announcements-august-11-2015
 title: Magic Online Announcements August 11, 2015
 published: '2015-08-11'
 column_slug: magiconline

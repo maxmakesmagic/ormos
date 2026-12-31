@@ -2,7 +2,6 @@
 id: 3mk1ew22
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/02-02-wwwar-cry
 title: WWWar Cry!
 published: '2011-02-02'
 column_slug: daily-deck

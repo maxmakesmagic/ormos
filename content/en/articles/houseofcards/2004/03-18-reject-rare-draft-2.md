@@ -2,7 +2,6 @@
 id: mz3c1nrx
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/03-18-reject-rare-draft-2
 title: Reject Rare Draft 2
 published: '2004-03-18'
 column_slug: houseofcards

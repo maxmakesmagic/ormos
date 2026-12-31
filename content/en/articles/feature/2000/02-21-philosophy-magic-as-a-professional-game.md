@@ -2,7 +2,6 @@
 id: sm5bdkxs
 kind: article
 lang: en
-path: /en/articles/feature/2000/02-21-philosophy-magic-as-a-professional-game
 title: 'Philosophy: Magic as a Professional Game'
 published: '2000-02-21'
 column_slug: feature

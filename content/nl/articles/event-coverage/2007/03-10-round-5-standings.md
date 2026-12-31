@@ -2,7 +2,6 @@
 id: 6jrqk2fq
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/03-10-round-5-standings
 title: Round 5 Standings
 published: '2007-03-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: k2fkrgvk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-20-video-feature-day-four-wrap-up
 title: 'Video Feature: Day Four Wrap-up'
 published: '2011-11-20'
 column_slug: event-coverage

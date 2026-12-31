@@ -2,7 +2,6 @@
 id: 9v2j332n
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/02-15-nuts-bolts-design-skeleton
 title: "Nuts \x1A Bolts: Design Skeleton"
 published: '2010-02-15'
 column_slug: makingmagic

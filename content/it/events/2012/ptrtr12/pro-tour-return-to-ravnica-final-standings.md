@@ -2,7 +2,6 @@
 id: 16xpkwyn
 kind: event
 lang: it
-path: /it/events/2012/ptrtr12/pro-tour-return-to-ravnica-final-standings
 title: Pro Tour Return to Ravnica Final Standings
 published: '2012-10-21'
 column_slug: null

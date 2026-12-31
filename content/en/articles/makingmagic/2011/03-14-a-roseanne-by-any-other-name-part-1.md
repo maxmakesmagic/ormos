@@ -2,7 +2,6 @@
 id: zbrra72w
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/03-14-a-roseanne-by-any-other-name-part-1
 title: A Roseanne By Any Other Name, Part 1
 published: '2011-03-14'
 column_slug: makingmagic

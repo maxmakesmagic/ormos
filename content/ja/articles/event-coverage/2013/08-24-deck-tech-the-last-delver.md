@@ -2,7 +2,6 @@
 id: f6g0q01t
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2013/08-24-deck-tech-the-last-delver
 title: 'Deck Tech: 高橋優太の「The Last Delver」'
 published: '2013-08-24'
 column_slug: event-coverage

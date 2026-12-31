@@ -2,7 +2,6 @@
 id: yzzcsfjx
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/draft-report-zabutan-nemonau-vs-shenanigans
 title: 'Draft Report: Zabutan Nemonau vs. Shenanigans'
 published: null
 column_slug: null

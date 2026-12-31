@@ -2,7 +2,6 @@
 id: qyhch8ab
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/03-08-identifying-the-right-pick
 title: Identifying The Right Pick
 published: '2004-03-08'
 column_slug: limitedinformation

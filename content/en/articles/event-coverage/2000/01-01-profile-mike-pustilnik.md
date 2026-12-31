@@ -2,7 +2,6 @@
 id: evq887jr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-profile-mike-pustilnik
 title: 'Profile: Mike Pustilnik'
 published: '2000-01-01'
 column_slug: event-coverage

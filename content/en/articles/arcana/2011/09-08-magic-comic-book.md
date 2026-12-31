@@ -2,7 +2,6 @@
 id: gm0g4bhq
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-08-magic-comic-book
 title: Magic Comic Book
 published: '2011-09-08'
 column_slug: arcana

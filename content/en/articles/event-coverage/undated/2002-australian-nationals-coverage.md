@@ -2,7 +2,6 @@
 id: a92g3p8t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2002-australian-nationals-coverage
 title: 2002 Australian Nationals Coverage
 published: null
 column_slug: event-coverage

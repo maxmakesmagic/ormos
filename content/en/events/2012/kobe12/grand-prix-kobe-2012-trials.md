@@ -2,7 +2,6 @@
 id: fqgtzbmr
 kind: event
 lang: en
-path: /en/events/2012/kobe12/grand-prix-kobe-2012-trials
 title: Grand Prix Kobe 2012 Trials
 published: null
 column_slug: null

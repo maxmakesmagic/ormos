@@ -2,7 +2,6 @@
 id: 7pafftt6
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/stage-two-round-2-hong-kong-vs-israel
 title: 'STAGE TWO ROUND 2: HONG KONG VS. ISRAEL'
 published: '2014-12-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dhfrjatf
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2022-06-25/legacy-league
 title: Legacy League
 published: '2022-06-25'
 column_slug: null

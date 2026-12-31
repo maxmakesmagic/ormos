@@ -2,7 +2,6 @@
 id: ysnb1hsc
 kind: event
 lang: en
-path: /en/events/2008/ptber08/lsv-elves-equals-champion
 title: LSV + ELVES Equals Champion!
 published: '2008-10-31'
 column_slug: null

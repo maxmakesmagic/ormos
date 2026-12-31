@@ -2,7 +2,6 @@
 id: k7gj2aht
 kind: event
 lang: nl
-path: /nl/events/2014/gpsyd14/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2014-08-23'
 column_slug: null

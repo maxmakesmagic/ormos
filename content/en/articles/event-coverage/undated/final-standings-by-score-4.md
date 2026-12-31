@@ -2,7 +2,6 @@
 id: amv20j3d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/final-standings-by-score-4
 title: Final Standings (By Score)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6m8g3p62
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/06-05-collecting-core-set-2021
 title: Collecting Core Set 2021
 published: '2020-06-05'
 column_slug: card-preview

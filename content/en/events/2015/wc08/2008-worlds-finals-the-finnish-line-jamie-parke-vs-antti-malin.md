@@ -2,7 +2,6 @@
 id: pr876m6g
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-worlds-finals-the-finnish-line-jamie-parke-vs-antti-malin
 title: '2008 WORLDS FINALS: THE FINNISH LINE - JAMIE PARKE VS ANTTI MALIN'
 published: '2008-12-14'
 column_slug: null

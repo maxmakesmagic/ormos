@@ -2,7 +2,6 @@
 id: tnvzk03m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-03-round-22-defending-your-turf
 title: 'Round 22: Defending Your Turf'
 published: '2005-12-03'
 column_slug: event-coverage

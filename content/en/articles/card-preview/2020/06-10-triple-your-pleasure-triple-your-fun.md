@@ -2,7 +2,6 @@
 id: 4yjjs788
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/06-10-triple-your-pleasure-triple-your-fun
 title: Triple Your Pleasure, Triple Your Fun
 published: '2020-06-10'
 column_slug: card-preview

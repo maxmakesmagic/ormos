@@ -2,7 +2,6 @@
 id: db9xccse
 kind: event
 lang: cat
-path: /cat/events/2022/vintage-challenge-2021-08-22/vintage-challenge
 title: Vintage Challenge
 published: '2021-08-22'
 column_slug: null

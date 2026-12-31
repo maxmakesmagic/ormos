@@ -2,7 +2,6 @@
 id: w7x8dnsh
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/02-15-round-13-pairings
 title: Round 13 Pairings
 published: '2014-02-15'
 column_slug: event-coverage

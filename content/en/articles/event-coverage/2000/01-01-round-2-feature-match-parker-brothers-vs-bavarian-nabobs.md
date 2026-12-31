@@ -2,7 +2,6 @@
 id: se33mh40
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-parker-brothers-vs-bavarian-nabobs
 title: 'Round 2 Feature Match: Parker Brothers vs. Bavarian Nabobs'
 published: '2000-01-01'
 column_slug: event-coverage

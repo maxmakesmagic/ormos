@@ -2,7 +2,6 @@
 id: zyrwqrzc
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2013/06-09-grand-prix-gothenburg-round-15-standings
 title: Grand Prix Gothenburg Round 15 Standings
 published: '2013-06-09'
 column_slug: event-coverage

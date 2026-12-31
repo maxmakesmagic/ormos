@@ -2,7 +2,6 @@
 id: jz67mtr2
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/semfinals-mattias-jorstedt-vs-jon-finkel
 title: 'Semfinals: Mattias Jorstedt vs. Jon Finkel'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nzyjr51b
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-round-8-clique-clique-clique-boom
 title: 'Pro Tour–Berlin Round 8: Clique Clique Clique... BOOM'
 published: null
 column_slug: null

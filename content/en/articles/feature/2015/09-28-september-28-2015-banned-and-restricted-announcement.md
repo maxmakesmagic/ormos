@@ -2,7 +2,6 @@
 id: 2bhegfn4
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-28-september-28-2015-banned-and-restricted-announcement
 title: September 28, 2015 Banned and Restricted Announcement
 published: '2015-09-28'
 column_slug: feature

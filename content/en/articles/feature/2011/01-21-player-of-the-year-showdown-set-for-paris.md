@@ -2,7 +2,6 @@
 id: at8rbb06
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-21-player-of-the-year-showdown-set-for-paris
 title: Player of the Year Showdown Set for Paris
 published: '2011-01-21'
 column_slug: feature

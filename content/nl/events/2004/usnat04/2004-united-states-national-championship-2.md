@@ -2,7 +2,6 @@
 id: ghh182p7
 kind: event
 lang: nl
-path: /nl/events/2004/usnat04/2004-united-states-national-championship-2
 title: 2004 United States National Championship
 published: null
 column_slug: null

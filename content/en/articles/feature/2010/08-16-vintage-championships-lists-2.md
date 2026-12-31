@@ -2,7 +2,6 @@
 id: kd9h0cnk
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-16-vintage-championships-lists-2
 title: Vintage Championships Lists
 published: '2010-08-16'
 column_slug: feature

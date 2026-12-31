@@ -2,7 +2,6 @@
 id: 8nq9ate9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-ten-brian-lyons-vs-michael-musser
 title: 'Round ten: Brian Lyons vs. Michael Musser'
 published: '2003-06-07'
 column_slug: event-coverage

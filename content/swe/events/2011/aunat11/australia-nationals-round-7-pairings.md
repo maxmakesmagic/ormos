@@ -2,7 +2,6 @@
 id: a4bxmykj
 kind: event
 lang: swe
-path: /swe/events/2011/aunat11/australia-nationals-round-7-pairings
 title: 'Australia Nationals: Round 7 Pairings'
 published: '2011-07-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nh4zrwcc
 kind: article
 lang: en
-path: /en/articles/arcana/2003/11-25-mirrodin-playtest-cards-iv-artifact-lands-2
 title: 'Mirrodin playtest cards IV: Artifact lands'
 published: '2003-11-25'
 column_slug: arcana

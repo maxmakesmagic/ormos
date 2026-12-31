@@ -2,7 +2,6 @@
 id: fv117e8e
 kind: event
 lang: en
-path: /en/events/2015/gputr15/walking-the-halls-of-grand-prix-utrecht
 title: Walking the Halls of Grand Prix Utrecht
 published: '2015-05-30'
 column_slug: null

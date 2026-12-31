@@ -2,7 +2,6 @@
 id: qnsmm9rd
 kind: event
 lang: it
-path: /it/events/2007/worlds07/round-16-results
 title: Round 16 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jqamhp3f
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-feature-match-round-8-rafael-le-saux-chile-vs-pablo-huerta-argentina-espanol
 title: 'Feature Match Round 8: Rafael Le Saux (Chile) vs. Pablo Huerta (Argentina)
   (Espanol)'
 published: '2015-12-16'

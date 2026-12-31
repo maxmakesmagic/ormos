@@ -2,7 +2,6 @@
 id: sb3b02yb
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-04-10'
 column_slug: null

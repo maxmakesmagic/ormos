@@ -2,7 +2,6 @@
 id: dscjmkmq
 kind: deck
 lang: en
-path: /en/decks/grand-prix-memphis-day-2-archetype-decklists-dscjmkmq
 title: Grand Prix Memphis Day 2 Archetype Decklists
 published: 2015-02-22
 event_code: null

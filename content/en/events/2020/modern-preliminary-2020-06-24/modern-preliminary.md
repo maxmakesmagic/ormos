@@ -2,7 +2,6 @@
 id: 2tc18t1c
 kind: event
 lang: en
-path: /en/events/2020/modern-preliminary-2020-06-24/modern-preliminary
 title: Modern Preliminary
 published: '2020-06-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e7js44pk
 kind: event
 lang: en
-path: /en/events/2015/gpsan15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-08-30'
 column_slug: null

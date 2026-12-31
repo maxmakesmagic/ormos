@@ -2,7 +2,6 @@
 id: 07ba4tx2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-15-day-1-deck-totals
 title: Day 1 Deck Totals
 published: '2002-03-15'
 column_slug: event-coverage

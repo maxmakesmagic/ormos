@@ -2,7 +2,6 @@
 id: pejc22y2
 kind: event
 lang: jav
-path: /jav/events/2015/gpbej15/round-3-standings
 title: Round 3 Standings
 published: '2015-10-24'
 column_slug: null

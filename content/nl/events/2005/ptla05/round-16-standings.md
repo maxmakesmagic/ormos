@@ -2,7 +2,6 @@
 id: bdjafmeb
 kind: event
 lang: nl
-path: /nl/events/2005/ptla05/round-16-standings
 title: Round 16 Standings
 published: null
 column_slug: null

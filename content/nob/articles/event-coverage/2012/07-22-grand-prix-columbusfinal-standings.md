@@ -2,7 +2,6 @@
 id: mvnwsygb
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/07-22-grand-prix-columbusfinal-standings
 title: Grand Prix ColumbusFinal Standings
 published: '2012-07-22'
 column_slug: event-coverage

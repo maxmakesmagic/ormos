@@ -2,7 +2,6 @@
 id: kq27n312
 kind: event
 lang: ja
-path: /ja/events/2004/osaka05/grand-prix-osaka
 title: グランプリ大阪
 published: null
 column_slug: null

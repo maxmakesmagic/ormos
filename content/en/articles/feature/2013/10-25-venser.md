@@ -2,7 +2,6 @@
 id: 5rqnxham
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-25-venser
 title: VENSER
 published: '2013-10-25'
 column_slug: feature

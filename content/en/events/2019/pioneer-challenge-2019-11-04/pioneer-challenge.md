@@ -2,7 +2,6 @@
 id: 212bf3s3
 kind: event
 lang: en
-path: /en/events/2019/pioneer-challenge-2019-11-04/pioneer-challenge
 title: Pioneer Challenge
 published: '2019-11-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dbp48a6k
 kind: event
 lang: nob
-path: /nob/events/2007/gpmas07/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

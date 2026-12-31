@@ -2,7 +2,6 @@
 id: 9eb56g9y
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/11-18-mardus-and-mardonts
 title: Mardus and Mardon'ts
 published: '2014-11-18'
 column_slug: limitedinformation

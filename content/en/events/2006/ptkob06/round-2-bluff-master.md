@@ -2,7 +2,6 @@
 id: keff5dsr
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/round-2-bluff-master
 title: 'Round 2: "Bluff Master!"'
 published: null
 column_slug: null

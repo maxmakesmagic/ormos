@@ -2,7 +2,6 @@
 id: 81grsb97
 kind: event
 lang: en
-path: /en/events/2010/worlds10/feature-the-magic-game-show
 title: 'Feature: The Magic Game Show'
 published: '2010-12-11'
 column_slug: null

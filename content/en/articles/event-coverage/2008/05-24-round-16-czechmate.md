@@ -2,7 +2,6 @@
 id: pxvtzcj4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-round-16-czechmate
 title: 'Round 16: Czechmate'
 published: '2008-05-24'
 column_slug: event-coverage

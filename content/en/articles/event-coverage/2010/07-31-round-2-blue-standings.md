@@ -2,7 +2,6 @@
 id: ff6c7fwv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-31-round-2-blue-standings
 title: Round 2 Blue Standings
 published: '2010-07-31'
 column_slug: event-coverage

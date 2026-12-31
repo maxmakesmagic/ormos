@@ -2,7 +2,6 @@
 id: dxa6dc62
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/deck-tech-dragon-megamorph
 title: 'Deck Tech: Dragon Megamorph'
 published: '2015-05-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: athmeyc1
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/04-27-nephilim-are-prismatastic
 title: Nephilim Are Prismatastic!
 published: '2006-04-27'
 column_slug: intotheaether

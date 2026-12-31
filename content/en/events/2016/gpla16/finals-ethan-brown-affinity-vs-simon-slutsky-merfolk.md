@@ -2,7 +2,6 @@
 id: 4d62hq2n
 kind: event
 lang: en
-path: /en/events/2016/gpla16/finals-ethan-brown-affinity-vs-simon-slutsky-merfolk
 title: 'Finals: Ethan Brown (Affinity) vs. Simon Slutsky (Merfolk)'
 published: '2016-05-23'
 column_slug: null

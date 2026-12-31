@@ -2,7 +2,6 @@
 id: s6vwegt7
 kind: event
 lang: en
-path: /en/events/2017/gpbir17/top-stories-of-grand-prix-birmingham-2017
 title: Top Stories of Grand Prix Birmingham 2017
 published: '2017-08-13'
 column_slug: null

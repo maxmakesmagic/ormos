@@ -2,7 +2,6 @@
 id: h1x85jz7
 kind: article
 lang: en
-path: /en/articles/announcements/2024/05-09-outlaws-of-thunder-junction-update-bulletin
 title: Outlaws of Thunder Junction Update Bulletin
 published: '2024-05-09'
 column_slug: announcements

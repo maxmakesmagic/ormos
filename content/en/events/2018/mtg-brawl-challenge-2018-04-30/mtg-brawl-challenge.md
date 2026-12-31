@@ -2,7 +2,6 @@
 id: 68d5beck
 kind: event
 lang: en
-path: /en/events/2018/mtg-brawl-challenge-2018-04-30/mtg-brawl-challenge
 title: MTG Brawl Challenge
 published: '2018-04-30'
 column_slug: null

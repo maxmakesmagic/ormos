@@ -2,7 +2,6 @@
 id: hstmcnf7
 kind: event
 lang: en
-path: /en/events/2012/nagoya12/grand-prix-nagoya-2012-trials
 title: Grand Prix Nagoya 2012 Trials
 published: null
 column_slug: null

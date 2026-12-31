@@ -2,7 +2,6 @@
 id: nwr27z26
 kind: event
 lang: en
-path: /en/events/2021/sealed-m15-block-champ-qual-2014-09-04-1/sealed-m15-block-champ-qual
 title: Sealed M15 Block Champ Qual
 published: '2014-09-04'
 column_slug: null

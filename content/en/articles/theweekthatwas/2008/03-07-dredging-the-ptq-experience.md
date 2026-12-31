@@ -2,7 +2,6 @@
 id: gzfvx9qh
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/03-07-dredging-the-ptq-experience
 title: Dredging the PTQ Experience
 published: '2008-03-07'
 column_slug: theweekthatwas

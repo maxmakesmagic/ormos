@@ -2,7 +2,6 @@
 id: d7h42cv7
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/05-23-podcast-the-mad-genius-and-the-skull
 title: 'Podcast: The Mad Genius and the Skull'
 published: '2016-05-23'
 column_slug: card-preview

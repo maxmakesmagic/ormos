@@ -2,7 +2,6 @@
 id: m2nv65qw
 kind: article
 lang: en
-path: /en/articles/podcasts/2010/09-03-podcasting-from-pro-touramsterdam
 title: Podcasting from Pro Tour–Amsterdam
 published: '2010-09-03'
 column_slug: podcasts

@@ -2,7 +2,6 @@
 id: g90bcp2s
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-north-dakota
 title: '2004 Champs: North Dakota'
 published: null
 column_slug: null

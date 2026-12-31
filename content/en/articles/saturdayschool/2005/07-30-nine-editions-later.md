@@ -2,7 +2,6 @@
 id: kzxmyp5p
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/07-30-nine-editions-later
 title: Nine Editions Later…
 published: '2005-07-30'
 column_slug: saturdayschool

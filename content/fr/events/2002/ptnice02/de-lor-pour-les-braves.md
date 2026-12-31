@@ -2,7 +2,6 @@
 id: btzykvka
 kind: event
 lang: fr
-path: /fr/events/2002/ptnice02/de-lor-pour-les-braves
 title: De l’or pour les braves
 published: null
 column_slug: null

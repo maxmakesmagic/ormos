@@ -2,7 +2,6 @@
 id: xpy5js8k
 kind: event
 lang: en
-path: /en/events/2016/gptok16/semifinals-kazushige-suzuki-grixis-control-vs-takuma-morofuji-green-white-tokens
 title: 'Semifinals: Kazushige Suzuki (Grixis Control) vs. Takuma Morofuji Green-White
   Tokens)'
 published: '2016-05-08'

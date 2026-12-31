@@ -2,7 +2,6 @@
 id: etv9w2q6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-24-round-7-chikara-nakajima-vs-tsuyoshi-fujita
 title: 'Round 7: Chikara Nakajima vs. Tsuyoshi Fujita'
 published: '2002-08-24'
 column_slug: event-coverage

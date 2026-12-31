@@ -2,7 +2,6 @@
 id: 6d1t7xrf
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-23-bringing-elspeth-to-life
 title: BRINGING ELSPETH TO LIFE
 published: '2014-03-23'
 column_slug: feature

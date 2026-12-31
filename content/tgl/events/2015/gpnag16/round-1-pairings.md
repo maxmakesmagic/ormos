@@ -2,7 +2,6 @@
 id: wka77ag8
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-01-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g1j3ndwe
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-2-standings-by-player
 title: Round 2 Standings (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

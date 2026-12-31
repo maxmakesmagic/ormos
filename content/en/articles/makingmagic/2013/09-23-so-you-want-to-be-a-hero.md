@@ -2,7 +2,6 @@
 id: ftmqb9m0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/09-23-so-you-want-to-be-a-hero
 title: So You Want to be a Hero
 published: '2013-09-23'
 column_slug: makingmagic

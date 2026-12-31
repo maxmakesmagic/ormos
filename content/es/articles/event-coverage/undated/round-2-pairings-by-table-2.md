@@ -2,7 +2,6 @@
 id: wp3w233e
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-2-pairings-by-table-2
 title: Round 2 Pairings (by Table)
 published: null
 column_slug: event-coverage

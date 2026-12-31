@@ -2,7 +2,6 @@
 id: w2b53cm2
 kind: event
 lang: es
-path: /es/events/2012/gpmla12/grand-prix-manila-round-4-standings
 title: Grand Prix Manila Round 4 Standings
 published: '2012-06-16'
 column_slug: null

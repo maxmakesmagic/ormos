@@ -2,7 +2,6 @@
 id: h1w5385e
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-11-pairings-by-player
 title: Round 11 Pairings (by Player)
 published: null
 column_slug: event-coverage

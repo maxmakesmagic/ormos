@@ -2,7 +2,6 @@
 id: 59n0fmp6
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/11-04-draft
 title: '"Draft?"'
 published: '2008-11-04'
 column_slug: seriousfun

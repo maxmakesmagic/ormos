@@ -2,7 +2,6 @@
 id: wdty3gdt
 kind: event
 lang: en
-path: /en/events/2004/detroit05/grand-prix-detroit-byes
 title: Grand Prix Detroit Byes
 published: null
 column_slug: null

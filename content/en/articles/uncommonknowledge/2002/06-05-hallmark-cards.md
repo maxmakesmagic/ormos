@@ -2,7 +2,6 @@
 id: md602k8b
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/06-05-hallmark-cards
 title: Hallmark Cards
 published: '2002-06-05'
 column_slug: uncommonknowledge

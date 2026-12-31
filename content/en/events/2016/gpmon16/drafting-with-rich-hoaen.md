@@ -2,7 +2,6 @@
 id: s043vgt5
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/drafting-with-rich-hoaen
 title: Drafting with Rich Hoaen
 published: '2016-07-31'
 column_slug: null

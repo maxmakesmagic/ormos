@@ -2,7 +2,6 @@
 id: rhahmjp3
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/top-8-profile-ken-ho
 title: 'Top 8 Profile: Ken Ho'
 published: null
 column_slug: null

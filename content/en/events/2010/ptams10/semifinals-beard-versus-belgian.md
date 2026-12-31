@@ -2,7 +2,6 @@
 id: 4dtyrrzr
 kind: event
 lang: en
-path: /en/events/2010/ptams10/semifinals-beard-versus-belgian
 title: 'Semifinals: Beard versus Belgian'
 published: '2010-09-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 37ajrf98
 kind: article
 lang: en
-path: /en/articles/arcana/2008/02-21-wallpaper-of-the-people
 title: Wallpaper of the People
 published: '2008-02-21'
 column_slug: arcana

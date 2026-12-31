@@ -2,7 +2,6 @@
 id: ntmabfb5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-30-decklists-magic-2013-pod-1-2
 title: 'Decklists: Magic 2013, Pod 1'
 published: '2012-08-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vm9f4bga
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2004/05-29-round-1-standings
 title: Round 1 Standings
 published: '2004-05-29'
 column_slug: event-coverage

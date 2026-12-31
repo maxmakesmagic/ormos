@@ -2,7 +2,6 @@
 id: c2jfz1ev
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/06-10-a-few-more-words-from-r-amp-d
 title: A Few More Words from R&amp;D
 published: '2013-06-10'
 column_slug: makingmagic

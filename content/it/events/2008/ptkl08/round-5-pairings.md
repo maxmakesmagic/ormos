@@ -2,7 +2,6 @@
 id: e2k580yf
 kind: event
 lang: it
-path: /it/events/2008/ptkl08/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

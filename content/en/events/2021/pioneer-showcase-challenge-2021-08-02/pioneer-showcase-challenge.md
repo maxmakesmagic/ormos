@@ -2,7 +2,6 @@
 id: fhcfn8j5
 kind: event
 lang: en
-path: /en/events/2021/pioneer-showcase-challenge-2021-08-02/pioneer-showcase-challenge
 title: Pioneer Showcase Challenge
 published: '2021-08-02'
 column_slug: null

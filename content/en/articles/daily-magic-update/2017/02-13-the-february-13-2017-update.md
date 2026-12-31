@@ -2,7 +2,6 @@
 id: eh0vw4zf
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/02-13-the-february-13-2017-update
 title: The February 13, 2017 Update
 published: '2017-02-13'
 column_slug: daily-magic-update

@@ -2,7 +2,6 @@
 id: asdp4yqa
 kind: event
 lang: en
-path: /en/events/2011/worlds11/2011-world-championships-round-12-standings
 title: 2011 World Championships Round 12 Standings
 published: '2011-11-18'
 column_slug: null

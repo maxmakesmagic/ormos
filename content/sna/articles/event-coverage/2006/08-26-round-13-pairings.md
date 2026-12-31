@@ -2,7 +2,6 @@
 id: tdtcnj00
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-26-round-13-pairings
 title: Round 13 Pairings
 published: '2006-08-26'
 column_slug: event-coverage

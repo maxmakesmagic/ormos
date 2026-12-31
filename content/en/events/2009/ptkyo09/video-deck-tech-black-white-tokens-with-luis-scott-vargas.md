@@ -2,7 +2,6 @@
 id: y2rn664j
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/video-deck-tech-black-white-tokens-with-luis-scott-vargas
 title: 'Video Deck Tech: Black-White Tokens with Luis Scott-Vargas'
 published: '2009-02-28'
 column_slug: null

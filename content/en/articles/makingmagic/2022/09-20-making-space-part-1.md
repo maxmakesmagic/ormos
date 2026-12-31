@@ -2,7 +2,6 @@
 id: yn279e3g
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/09-20-making-space-part-1
 title: Making Space, Part 1
 published: '2022-09-20'
 column_slug: makingmagic

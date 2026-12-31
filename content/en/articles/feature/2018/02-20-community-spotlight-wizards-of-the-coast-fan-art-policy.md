@@ -2,7 +2,6 @@
 id: 4a10hnqk
 kind: article
 lang: en
-path: /en/articles/feature/2018/02-20-community-spotlight-wizards-of-the-coast-fan-art-policy
 title: 'Community Spotlight: Wizards of the Coast Fan Art Policy'
 published: '2018-02-20'
 column_slug: feature

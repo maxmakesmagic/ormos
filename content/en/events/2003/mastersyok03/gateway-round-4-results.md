@@ -2,7 +2,6 @@
 id: 5hy0gq2m
 kind: event
 lang: en
-path: /en/events/2003/mastersyok03/gateway-round-4-results
 title: Gateway Round 4 Results
 published: null
 column_slug: null

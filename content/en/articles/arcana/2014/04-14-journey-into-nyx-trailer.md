@@ -2,7 +2,6 @@
 id: m5epfz4h
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-14-journey-into-nyx-trailer
 title: Journey into Nyx Trailer
 published: '2014-04-14'
 column_slug: arcana

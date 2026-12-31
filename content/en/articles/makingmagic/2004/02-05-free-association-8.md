@@ -2,7 +2,6 @@
 id: 27r9sfv6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-05-free-association-8
 title: "Free Association: Potato Nation"
 published: '2004-02-05'
 column_slug: makingmagic

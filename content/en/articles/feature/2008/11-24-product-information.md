@@ -2,7 +2,6 @@
 id: y4mzf2j4
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-24-product-information
 title: Product Information
 published: '2008-11-24'
 column_slug: feature

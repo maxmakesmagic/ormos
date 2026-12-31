@@ -2,7 +2,6 @@
 id: p6xpygas
 kind: event
 lang: en
-path: /en/events/2013/ptthe/variations-on-a-greek-theme
 title: Variations on a Greek Theme
 published: '2013-10-11'
 column_slug: null

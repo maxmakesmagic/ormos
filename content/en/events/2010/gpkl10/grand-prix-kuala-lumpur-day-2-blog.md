@@ -2,7 +2,6 @@
 id: 7wb7v065
 kind: event
 lang: en
-path: /en/events/2010/gpkl10/grand-prix-kuala-lumpur-day-2-blog
 title: 'Grand Prix Kuala Lumpur: Day 2 Blog'
 published: '2010-03-14'
 column_slug: null

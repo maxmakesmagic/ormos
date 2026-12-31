@@ -2,7 +2,6 @@
 id: tb778x0n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-29-magic-online-championship-coverage-round-9-results
 title: Magic Online Championship Coverage Round 9 Results
 published: '2014-03-29'
 column_slug: event-coverage

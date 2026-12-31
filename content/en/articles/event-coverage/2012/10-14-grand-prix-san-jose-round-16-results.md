@@ -2,7 +2,6 @@
 id: 7fw1stez
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-14-grand-prix-san-jose-round-16-results
 title: Grand Prix San Jose Round 16 Results
 published: '2012-10-14'
 column_slug: event-coverage

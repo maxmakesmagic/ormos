@@ -2,7 +2,6 @@
 id: 00gs4y20
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2022-01-06/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2022-01-06'
 column_slug: null

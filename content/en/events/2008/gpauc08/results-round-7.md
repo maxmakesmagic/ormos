@@ -2,7 +2,6 @@
 id: mdc05124
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/results-round-7
 title: Results Round 7
 published: '2008-11-21'
 column_slug: null

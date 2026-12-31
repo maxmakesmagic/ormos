@@ -2,7 +2,6 @@
 id: 76sm6hfy
 kind: event
 lang: en
-path: /en/events/2013/mocs12/gatecrash-sealed-deck-decklists
 title: Gatecrash Sealed Deck Decklists
 published: '2013-03-22'
 column_slug: null

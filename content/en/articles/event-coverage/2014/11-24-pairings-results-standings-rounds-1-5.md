@@ -2,7 +2,6 @@
 id: z4y6wjkx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-24-pairings-results-standings-rounds-1-5
 title: Pairings, Results & Standings (Rounds 1-5)
 published: '2014-11-24'
 column_slug: event-coverage

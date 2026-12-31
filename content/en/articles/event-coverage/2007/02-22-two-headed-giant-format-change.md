@@ -2,7 +2,6 @@
 id: vn19t7ng
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-22-two-headed-giant-format-change
 title: Two-Headed Giant Format Change
 published: '2007-02-22'
 column_slug: event-coverage

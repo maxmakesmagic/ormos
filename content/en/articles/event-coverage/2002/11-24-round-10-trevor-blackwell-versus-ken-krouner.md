@@ -2,7 +2,6 @@
 id: ttq86k4c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-24-round-10-trevor-blackwell-versus-ken-krouner
 title: 'Round 10: Trevor Blackwell versus Ken Krouner'
 published: '2002-11-24'
 column_slug: event-coverage

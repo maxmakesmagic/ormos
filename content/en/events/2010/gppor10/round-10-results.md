@@ -2,7 +2,6 @@
 id: zhrxk1sp
 kind: event
 lang: en
-path: /en/events/2010/gppor10/round-10-results
 title: Round 10 Results
 published: '2010-09-12'
 column_slug: null

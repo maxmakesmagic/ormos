@@ -2,7 +2,6 @@
 id: 9v89dwy9
 kind: article
 lang: en
-path: /en/articles/feature/2020/08-27-zendikar-rising-mastery-details
 title: Zendikar Rising Mastery Details
 published: '2020-08-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: kh4v6fm4
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/08-30-goodbye
 title: Goodbye
 published: '2013-08-30'
 column_slug: latestdevelopments

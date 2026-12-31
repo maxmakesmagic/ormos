@@ -2,7 +2,6 @@
 id: vem313bz
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-05-08'
 column_slug: null

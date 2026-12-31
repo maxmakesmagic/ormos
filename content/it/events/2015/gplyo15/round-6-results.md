@@ -2,7 +2,6 @@
 id: p388hf7j
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-6-results
 title: Round 6 Results
 published: '2015-10-31'
 column_slug: null

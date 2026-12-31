@@ -2,7 +2,6 @@
 id: d33k4b41
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/04-22-the-future-reflected-back
 title: The Future Reflected Back
 published: '2016-04-22'
 column_slug: top-decks

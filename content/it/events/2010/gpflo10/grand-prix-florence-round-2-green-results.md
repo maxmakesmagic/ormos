@@ -2,7 +2,6 @@
 id: 9kr9bsey
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-2-green-results
 title: Grand Prix-Florence Round 2 Green Results
 published: '2010-11-27'
 column_slug: null

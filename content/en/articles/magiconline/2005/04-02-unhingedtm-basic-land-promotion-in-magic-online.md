@@ -2,7 +2,6 @@
 id: k292gatr
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/04-02-unhingedtm-basic-land-promotion-in-magic-online
 title: Unhinged™ Basic Land Promotion in Magic Online
 published: '2005-04-02'
 column_slug: magiconline

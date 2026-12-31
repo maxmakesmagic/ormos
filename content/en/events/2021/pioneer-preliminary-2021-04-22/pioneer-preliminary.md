@@ -2,7 +2,6 @@
 id: g82xdced
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2021-04-22/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-04-22'
 column_slug: null

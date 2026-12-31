@@ -2,7 +2,6 @@
 id: z13nehvf
 kind: event
 lang: nob
-path: /nob/events/2014/gppor14/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2014-08-10'
 column_slug: null

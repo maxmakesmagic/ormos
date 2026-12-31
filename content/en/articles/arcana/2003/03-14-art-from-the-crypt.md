@@ -2,7 +2,6 @@
 id: 5qc3tzss
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-14-art-from-the-crypt
 title: Art from the Crypt
 published: '2003-03-14'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: a85n3rs6
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-8-green-pairings
 title: Grand Prix-Florence Round 8 Green Pairings
 published: '2010-11-27'
 column_slug: null

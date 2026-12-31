@@ -2,7 +2,6 @@
 id: hect64z2
 kind: article
 lang: en
-path: /en/articles/arcana/2008/10-30-sketches-predator-dragon
 title: 'Sketches: Predator Dragon'
 published: '2008-10-30'
 column_slug: arcana

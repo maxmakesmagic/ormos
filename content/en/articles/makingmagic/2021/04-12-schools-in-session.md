@@ -2,7 +2,6 @@
 id: 843gnh93
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/04-12-schools-in-session
 title: School's in Session
 published: '2021-04-12'
 column_slug: makingmagic

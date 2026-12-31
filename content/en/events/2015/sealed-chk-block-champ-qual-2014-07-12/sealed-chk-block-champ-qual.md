@@ -2,7 +2,6 @@
 id: pgnh73st
 kind: event
 lang: en
-path: /en/events/2015/sealed-chk-block-champ-qual-2014-07-12/sealed-chk-block-champ-qual
 title: Sealed CHK Block Champ Qual
 published: '2014-07-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7z93jp70
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-11-win-one-for-texas
 title: Win One for Texas!
 published: '2002-04-11'
 column_slug: event-coverage

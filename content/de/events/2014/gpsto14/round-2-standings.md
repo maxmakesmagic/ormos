@@ -2,7 +2,6 @@
 id: 53f4b4vq
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2014-10-25'
 column_slug: null

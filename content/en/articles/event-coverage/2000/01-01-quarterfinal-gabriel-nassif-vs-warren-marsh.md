@@ -2,7 +2,6 @@
 id: asx5djwn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-gabriel-nassif-vs-warren-marsh
 title: 'Quarterfinal: Gabriel Nassif vs. Warren Marsh'
 published: '2000-01-01'
 column_slug: event-coverage

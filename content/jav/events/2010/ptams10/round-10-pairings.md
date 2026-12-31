@@ -2,7 +2,6 @@
 id: ffgnyr9w
 kind: event
 lang: jav
-path: /jav/events/2010/ptams10/round-10-pairings
 title: Round 10 Pairings
 published: '2010-09-04'
 column_slug: null

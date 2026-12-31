@@ -2,7 +2,6 @@
 id: bbmpxch0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hall-of-fame-2012-voting-results
 title: HALL OF FAME 2012 VOTING RESULTS
 published: null
 column_slug: event-coverage

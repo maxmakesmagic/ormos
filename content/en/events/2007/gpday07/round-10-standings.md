@@ -2,7 +2,6 @@
 id: genhj8h2
 kind: event
 lang: en
-path: /en/events/2007/gpday07/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4a97xnc5
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-5-tom-guevin-vs-olivier-ruel-replenish-vs-replenish
 title: 'Round 5: Tom Guevin vs. Olivier Ruel Replenish vs. Replenish'
 published: '2000-01-01'
 column_slug: feature

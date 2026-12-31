@@ -2,7 +2,6 @@
 id: kje4jgmk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinals-noah-boeken-denmark-vs-gert-coeckelbergh-belgium
 title: 'Quarterfinals: Noah Boeken (Denmark) vs. Gert Coeckelbergh (Belgium)'
 published: '2015-12-16'
 column_slug: event-coverage

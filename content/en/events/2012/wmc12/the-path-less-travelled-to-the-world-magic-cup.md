@@ -2,7 +2,6 @@
 id: qnpsp307
 kind: event
 lang: en
-path: /en/events/2012/wmc12/the-path-less-travelled-to-the-world-magic-cup
 title: The Path Less Travelled to the World Magic Cup
 published: '2012-08-17'
 column_slug: null

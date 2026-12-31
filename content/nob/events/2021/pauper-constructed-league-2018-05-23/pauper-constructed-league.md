@@ -2,7 +2,6 @@
 id: brby9z8x
 kind: event
 lang: nob
-path: /nob/events/2021/pauper-constructed-league-2018-05-23/pauper-constructed-league
 title: Pauper Constructed League
 published: '2018-05-23'
 column_slug: null

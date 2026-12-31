@@ -2,7 +2,6 @@
 id: bc7np6ng
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/06-17-core-to-the-point
 title: Core to the Point
 published: '2019-06-17'
 column_slug: makingmagic

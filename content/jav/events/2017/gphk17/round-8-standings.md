@@ -2,7 +2,6 @@
 id: s7b5mdah
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-10-28'
 column_slug: null

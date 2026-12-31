@@ -2,7 +2,6 @@
 id: rs6cfmzq
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/05-10-behold-the-power-of-kashkaval
 title: Behold, the Power of Kashkaval!
 published: '2006-05-10'
 column_slug: savortheflavor

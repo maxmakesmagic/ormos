@@ -2,7 +2,6 @@
 id: 560mpadk
 kind: event
 lang: de
-path: /de/events/2020/gpmel18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-11-15'
 column_slug: null

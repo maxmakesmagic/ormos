@@ -2,7 +2,6 @@
 id: kp4swsh9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-15-lalague-monstrous-in-mexico-city
 title: Lalague Monstrous in Mexico City
 published: '2014-02-15'
 column_slug: daily-deck

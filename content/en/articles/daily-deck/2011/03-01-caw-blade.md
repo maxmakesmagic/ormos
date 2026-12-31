@@ -2,7 +2,6 @@
 id: qw6ba6j9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/03-01-caw-blade
 title: Caw-Blade
 published: '2011-03-01'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: am8wx42p
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-us-open-5-deck-summary
 title: US Open 5 Deck Summary
 published: '2000-01-01'
 column_slug: feature

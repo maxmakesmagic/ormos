@@ -2,7 +2,6 @@
 id: h6pbsmag
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/02-17-zendikars-last-stand
 title: Zendikar's Last Stand
 published: '2016-02-17'
 column_slug: magic-story

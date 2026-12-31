@@ -2,7 +2,6 @@
 id: d52y7nmc
 kind: article
 lang: en
-path: /en/articles/feature/2021/05-18-where-to-find-modern-horizons-2-previews
 title: Where to Find Modern Horizons 2 Previews
 published: '2021-05-18'
 column_slug: feature

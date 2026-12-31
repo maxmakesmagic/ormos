@@ -2,7 +2,6 @@
 id: 6wvc8j85
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/new-limited-archetypes-ascending
 title: New Limited Archetypes Ascending
 published: '2012-02-10'
 column_slug: null

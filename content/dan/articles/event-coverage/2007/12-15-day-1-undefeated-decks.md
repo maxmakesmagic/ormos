@@ -2,7 +2,6 @@
 id: cbk1med8
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2007/12-15-day-1-undefeated-decks
 title: Day 1 Undefeated Decks
 published: '2007-12-15'
 column_slug: event-coverage

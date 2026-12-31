@@ -2,7 +2,6 @@
 id: 5kvef31q
 kind: event
 lang: sna
-path: /sna/events/2012/gpmos12/grand-prix-moscow-round-10-pairings
 title: Grand Prix Moscow Round 10 Pairings
 published: '2012-09-16'
 column_slug: null

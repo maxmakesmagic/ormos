@@ -2,7 +2,6 @@
 id: m7mk6k8m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-08-round-9-player-list
 title: Round 9 Player List
 published: '2004-02-08'
 column_slug: event-coverage

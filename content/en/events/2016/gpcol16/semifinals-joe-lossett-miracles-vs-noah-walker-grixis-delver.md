@@ -2,7 +2,6 @@
 id: ba1my4vj
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/semifinals-joe-lossett-miracles-vs-noah-walker-grixis-delver
 title: 'Semifinals: Joe Lossett (Miracles) vs. Noah Walker (Grixis Delver)'
 published: '2016-06-12'
 column_slug: null

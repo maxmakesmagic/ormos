@@ -2,7 +2,6 @@
 id: gdpsbr7f
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-08-13'
 column_slug: null

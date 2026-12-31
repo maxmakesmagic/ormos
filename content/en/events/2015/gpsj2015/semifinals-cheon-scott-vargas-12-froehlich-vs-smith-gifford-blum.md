@@ -2,7 +2,6 @@
 id: 9mwydf67
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/semifinals-cheon-scott-vargas-12-froehlich-vs-smith-gifford-blum
 title: 'Semifinals: Cheon/Scott-Vargas/(12) Froehlich vs Smith/Gifford/Blum'
 published: '2015-02-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2nvw57gd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/02-14-all-in-goblins
 title: All-In Goblins
 published: '2011-02-14'
 column_slug: daily-deck

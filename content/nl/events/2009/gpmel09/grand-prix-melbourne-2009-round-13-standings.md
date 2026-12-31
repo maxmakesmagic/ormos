@@ -2,7 +2,6 @@
 id: n3tjh7jv
 kind: event
 lang: nl
-path: /nl/events/2009/gpmel09/grand-prix-melbourne-2009-round-13-standings
 title: 'Grand Prix Melbourne 2009: Round 13 Standings'
 published: '2009-10-11'
 column_slug: null

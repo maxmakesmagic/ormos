@@ -2,7 +2,6 @@
 id: greqwt4r
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-12-sixth-edition
 title: Sixth Edition
 published: '2008-08-12'
 column_slug: feature

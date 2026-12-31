@@ -2,7 +2,6 @@
 id: thd1ehm5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/10-29-quarterfinal-results
 title: Quarterfinal Results
 published: '2000-10-29'
 column_slug: event-coverage

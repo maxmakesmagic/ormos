@@ -2,7 +2,6 @@
 id: 2cy45k71
 kind: article
 lang: en
-path: /en/articles/feature/2007/04-09-back-to-the-future-sight
 title: Back to the Future Sight
 published: '2007-04-09'
 column_slug: feature

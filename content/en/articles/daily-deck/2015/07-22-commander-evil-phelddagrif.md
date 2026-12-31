@@ -2,7 +2,6 @@
 id: vszjeby4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-22-commander-evil-phelddagrif
 title: Commander Evil Phelddagrif
 published: '2015-07-22'
 column_slug: daily-deck

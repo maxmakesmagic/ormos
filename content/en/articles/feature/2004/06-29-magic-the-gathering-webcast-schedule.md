@@ -2,7 +2,6 @@
 id: jw9tjqws
 kind: article
 lang: en
-path: /en/articles/feature/2004/06-29-magic-the-gathering-webcast-schedule
 title: 'Magic: The Gathering Webcast Schedule'
 published: '2004-06-29'
 column_slug: feature

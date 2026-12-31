@@ -2,7 +2,6 @@
 id: p0gb57jb
 kind: deck
 lang: en
-path: /en/decks/18-20-point-standard-decklists-p0gb57jb
 title: 18-20 Point Standard Decklists
 published: 2016-10-16
 event_code: null

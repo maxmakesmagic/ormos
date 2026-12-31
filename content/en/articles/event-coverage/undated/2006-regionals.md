@@ -2,7 +2,6 @@
 id: ehgdh1x1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2006-regionals
 title: 2006 Regionals
 published: null
 column_slug: event-coverage

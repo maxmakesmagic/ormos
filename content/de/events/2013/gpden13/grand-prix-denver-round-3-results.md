@@ -2,7 +2,6 @@
 id: cqz5g56r
 kind: event
 lang: de
-path: /de/events/2013/gpden13/grand-prix-denver-round-3-results
 title: Grand Prix Denver Round 3 Results
 published: '2013-01-05'
 column_slug: null

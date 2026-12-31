@@ -2,7 +2,6 @@
 id: m1n52x1c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-round-9-pairings-2
 title: Round 9 Pairings
 published: '2007-07-28'
 column_slug: event-coverage

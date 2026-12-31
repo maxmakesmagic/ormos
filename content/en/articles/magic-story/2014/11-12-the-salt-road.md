@@ -2,7 +2,6 @@
 id: gc7h3f1j
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/11-12-the-salt-road
 title: The Salt Road
 published: '2014-11-12'
 column_slug: magic-story

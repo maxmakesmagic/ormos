@@ -2,7 +2,6 @@
 id: exq2tyn1
 kind: event
 lang: en
-path: /en/events/2020/gpmel18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-11-15'
 column_slug: null

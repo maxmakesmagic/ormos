@@ -2,7 +2,6 @@
 id: pe5yywrt
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2004/03-20-decks
 title: 'Decks:'
 published: '2004-03-20'
 column_slug: event-coverage

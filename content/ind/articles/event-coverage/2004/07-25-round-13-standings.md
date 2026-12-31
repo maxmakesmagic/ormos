@@ -2,7 +2,6 @@
 id: p27qb3t0
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2004/07-25-round-13-standings
 title: Round 13 Standings
 published: '2004-07-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hgjdb9y3
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/8-vs-darwin-kastle
 title: 'ラウンド 8: 深田 崇聖 vs. Darwin Kastle'
 published: null
 column_slug: null

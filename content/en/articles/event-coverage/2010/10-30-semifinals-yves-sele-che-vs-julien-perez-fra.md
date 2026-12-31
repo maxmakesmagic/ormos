@@ -2,7 +2,6 @@
 id: a0657stz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-30-semifinals-yves-sele-che-vs-julien-perez-fra
 title: Semifinals – Yves Sele (CHE) vs. Julien Perez (FRA)
 published: '2010-10-30'
 column_slug: event-coverage

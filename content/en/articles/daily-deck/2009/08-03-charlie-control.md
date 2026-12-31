@@ -2,7 +2,6 @@
 id: myjp4450
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/08-03-charlie-control
 title: Charlie Control
 published: '2009-08-03'
 column_slug: daily-deck

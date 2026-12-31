@@ -2,7 +2,6 @@
 id: bw0yeqyx
 kind: event
 lang: nob
-path: /nob/events/2003/gpno03/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

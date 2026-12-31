@@ -2,7 +2,6 @@
 id: z5ezmje1
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-9-results
 title: ROUND 9 RESULTS
 published: '2014-11-02'
 column_slug: null

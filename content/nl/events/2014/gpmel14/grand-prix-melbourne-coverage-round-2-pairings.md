@@ -2,7 +2,6 @@
 id: j85jzn72
 kind: event
 lang: nl
-path: /nl/events/2014/gpmel14/grand-prix-melbourne-coverage-round-2-pairings
 title: Grand Prix Melbourne Coverage Round 2 Pairings
 published: '2014-03-01'
 column_slug: null

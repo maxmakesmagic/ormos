@@ -2,7 +2,6 @@
 id: r0ar1jd4
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-round-4-the-rise-of-cobra
 title: 'Pro Tour–San Diego Round 4: The Rise of Cobra'
 published: '2010-02-19'
 column_slug: null

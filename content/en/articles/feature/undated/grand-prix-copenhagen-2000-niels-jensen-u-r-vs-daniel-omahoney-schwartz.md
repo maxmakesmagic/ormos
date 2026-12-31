@@ -2,7 +2,6 @@
 id: ge3tg1rg
 kind: article
 lang: en
-path: /en/articles/feature/undated/grand-prix-copenhagen-2000-niels-jensen-u-r-vs-daniel-omahoney-schwartz
 title: Grand Prix Copenhagen 2000 - Niels Jensen (U/R) vs Daniel O'Mahoney Schwartz
 published: null
 column_slug: feature

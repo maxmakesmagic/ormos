@@ -2,7 +2,6 @@
 id: 8hcn800c
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/o-captain-my-captain-and-your-captain-and-maybe-their-captain-maybe
 title: O Captain! My Captain! And your Captain! And maybe their Captain, maybe!
 published: '2015-06-27'
 column_slug: null

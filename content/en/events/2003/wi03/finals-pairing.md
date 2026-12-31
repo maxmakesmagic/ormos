@@ -2,7 +2,6 @@
 id: 2wnpcgpb
 kind: event
 lang: en
-path: /en/events/2003/wi03/finals-pairing
 title: Finals Pairing
 published: null
 column_slug: null

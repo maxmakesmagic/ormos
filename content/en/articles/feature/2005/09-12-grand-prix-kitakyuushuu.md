@@ -2,7 +2,6 @@
 id: 6tj0azvz
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-12-grand-prix-kitakyuushuu
 title: Grand Prix - Kitakyuushuu
 published: '2005-09-12'
 column_slug: feature

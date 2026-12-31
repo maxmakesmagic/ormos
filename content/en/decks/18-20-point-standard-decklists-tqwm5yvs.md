@@ -2,7 +2,6 @@
 id: tqwm5yvs
 kind: deck
 lang: en
-path: /en/decks/18-20-point-standard-decklists-tqwm5yvs
 title: 18-20 Point Standard Decklists
 published: 2015-04-12
 event_code: null

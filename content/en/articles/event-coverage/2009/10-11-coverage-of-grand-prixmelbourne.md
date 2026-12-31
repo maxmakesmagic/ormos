@@ -2,7 +2,6 @@
 id: 1naarech
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-11-coverage-of-grand-prixmelbourne
 title: Coverage of Grand Prix–Melbourne
 published: '2009-10-11'
 column_slug: event-coverage

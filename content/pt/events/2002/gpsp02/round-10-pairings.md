@@ -2,7 +2,6 @@
 id: wj5p7285
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

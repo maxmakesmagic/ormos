@@ -2,7 +2,6 @@
 id: tbvpd95q
 kind: event
 lang: es
-path: /es/events/2005/spnat05/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

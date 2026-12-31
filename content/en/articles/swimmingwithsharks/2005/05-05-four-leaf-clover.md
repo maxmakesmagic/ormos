@@ -2,7 +2,6 @@
 id: 05b7cpnq
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/05-05-four-leaf-clover
 title: Four Leaf Clover
 published: '2005-05-05'
 column_slug: swimmingwithsharks

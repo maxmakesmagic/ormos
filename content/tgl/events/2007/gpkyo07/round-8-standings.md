@@ -2,7 +2,6 @@
 id: adjr0hq6
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkyo07/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

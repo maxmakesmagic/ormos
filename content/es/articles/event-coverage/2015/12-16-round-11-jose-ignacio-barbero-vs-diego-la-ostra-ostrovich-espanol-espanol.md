@@ -2,7 +2,6 @@
 id: yazzhasc
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-round-11-jose-ignacio-barbero-vs-diego-la-ostra-ostrovich-espanol-espanol
 title: Round 11, Jose Ignacio Barbero vs. Diego "La Ostra" Ostrovich (Espanol) (Espanol)
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 97nqthk7
 kind: event
 lang: sna
-path: /sna/events/2004/gpsen04/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

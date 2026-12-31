@@ -2,7 +2,6 @@
 id: d150ma6h
 kind: event
 lang: en
-path: /en/events/2006/pthon06/pro-tour-honolulu-preview-welcome-to-paradise
 title: 'Pro Tour-Honolulu Preview: Welcome to Paradise'
 published: null
 column_slug: null

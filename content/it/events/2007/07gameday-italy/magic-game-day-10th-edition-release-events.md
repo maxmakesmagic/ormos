@@ -2,7 +2,6 @@
 id: 42r3a64s
 kind: event
 lang: it
-path: /it/events/2007/07gameday-italy/magic-game-day-10th-edition-release-events
 title: Magic Game Day 10th Edition Release Events
 published: null
 column_slug: null

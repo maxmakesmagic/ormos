@@ -2,7 +2,6 @@
 id: sfhgaj8b
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/10-17-download-magic-online
 title: Download Magic Online
 published: '2011-10-17'
 column_slug: magiconline

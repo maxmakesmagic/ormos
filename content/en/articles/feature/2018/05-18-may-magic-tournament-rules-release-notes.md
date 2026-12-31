@@ -2,7 +2,6 @@
 id: w1pbyhsf
 kind: article
 lang: en
-path: /en/articles/feature/2018/05-18-may-magic-tournament-rules-release-notes
 title: May Magic Tournament Rules Release Notes
 published: '2018-05-18'
 column_slug: feature

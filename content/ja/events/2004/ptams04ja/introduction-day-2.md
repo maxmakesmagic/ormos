@@ -2,7 +2,6 @@
 id: abqrfpjh
 kind: event
 lang: ja
-path: /ja/events/2004/ptams04ja/introduction-day-2
 title: Introduction - Day 2
 published: null
 column_slug: null

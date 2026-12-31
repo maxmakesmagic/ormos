@@ -2,7 +2,6 @@
 id: nghhs3bg
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-29-the-adult-judge
 title: The Adult Judge
 published: '2010-11-29'
 column_slug: feature

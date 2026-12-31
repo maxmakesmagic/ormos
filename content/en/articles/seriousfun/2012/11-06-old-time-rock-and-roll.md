@@ -2,7 +2,6 @@
 id: cf0nqy6x
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/11-06-old-time-rock-and-roll
 title: Old Time Rock and Roll
 published: '2012-11-06'
 column_slug: seriousfun

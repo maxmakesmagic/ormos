@@ -2,7 +2,6 @@
 id: pjw6trb5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-26-day-2-player-list
 title: Day 2 Player List
 published: '2005-11-26'
 column_slug: event-coverage

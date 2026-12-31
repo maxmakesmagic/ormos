@@ -2,7 +2,6 @@
 id: ms7ncnwk
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2021-12-09/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-12-09'
 column_slug: null

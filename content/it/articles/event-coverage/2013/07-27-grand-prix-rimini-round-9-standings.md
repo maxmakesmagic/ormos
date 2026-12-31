@@ -2,7 +2,6 @@
 id: 3pkd28cr
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-27-grand-prix-rimini-round-9-standings
 title: Grand Prix Rimini Round 9 Standings
 published: '2013-07-27'
 column_slug: event-coverage

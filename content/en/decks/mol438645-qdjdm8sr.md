@@ -2,7 +2,6 @@
 id: qdjdm8sr
 kind: deck
 lang: en
-path: /en/decks/mol438645-qdjdm8sr
 title: Magic Online Premier Event Top 8 Decklists (mol438645)
 published: null
 event_code: null

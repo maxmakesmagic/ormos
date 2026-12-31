@@ -2,7 +2,6 @@
 id: a59v3bj7
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-14-standings
 title: Round 14 Standings
 published: '2018-08-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3bj1kbea
 kind: event
 lang: nl
-path: /nl/events/2014/gpnj14/round-4-results-sultai
 title: ROUND 4 RESULTS - SULTAI
 published: '2014-11-15'
 column_slug: null

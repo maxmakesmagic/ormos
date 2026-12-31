@@ -2,7 +2,6 @@
 id: dtm0w5hs
 kind: deck
 lang: en
-path: /en/decks/mol114387-dtm0w5hs
 title: Magic Online Premier Event Top 8 Decklists (mol114387)
 published: null
 event_code: null

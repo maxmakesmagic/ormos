@@ -2,7 +2,6 @@
 id: 8fyzreyb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-22-quarterfinals-its-getting-hot-in-here
 title: 'Quarterfinals: It''s Getting Hot in Here'
 published: '2007-04-22'
 column_slug: event-coverage

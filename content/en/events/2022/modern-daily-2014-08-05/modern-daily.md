@@ -2,7 +2,6 @@
 id: 841hw1n4
 kind: event
 lang: en
-path: /en/events/2022/modern-daily-2014-08-05/modern-daily
 title: Modern Daily
 published: '2014-08-05'
 column_slug: null

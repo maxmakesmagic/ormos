@@ -2,7 +2,6 @@
 id: fvy3sjap
 kind: article
 lang: en
-path: /en/articles/feature/2020/01-15-theros-beyond-death-promo-pack-updates
 title: Theros Beyond Death Promo Pack Updates
 published: '2020-01-15'
 column_slug: feature

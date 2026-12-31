@@ -2,7 +2,6 @@
 id: 3wn3abyn
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

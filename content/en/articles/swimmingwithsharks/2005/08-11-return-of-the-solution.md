@@ -2,7 +2,6 @@
 id: 4mgpgpjm
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/08-11-return-of-the-solution
 title: Return of the Solution
 published: '2005-08-11'
 column_slug: swimmingwithsharks

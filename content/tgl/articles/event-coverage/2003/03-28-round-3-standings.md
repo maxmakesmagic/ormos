@@ -2,7 +2,6 @@
 id: ch91v9zp
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/03-28-round-3-standings
 title: Round 3 Standings
 published: '2003-03-28'
 column_slug: event-coverage

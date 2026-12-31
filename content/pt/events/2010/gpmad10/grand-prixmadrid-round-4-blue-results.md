@@ -2,7 +2,6 @@
 id: vhk8d1pw
 kind: event
 lang: pt
-path: /pt/events/2010/gpmad10/grand-prixmadrid-round-4-blue-results
 title: 'Grand Prix–Madrid: Round 4 Blue Results'
 published: '2010-02-27'
 column_slug: null

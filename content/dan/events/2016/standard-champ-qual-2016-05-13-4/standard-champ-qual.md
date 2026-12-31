@@ -2,7 +2,6 @@
 id: x701zz99
 kind: event
 lang: dan
-path: /dan/events/2016/standard-champ-qual-2016-05-13-4/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-05-13'
 column_slug: null

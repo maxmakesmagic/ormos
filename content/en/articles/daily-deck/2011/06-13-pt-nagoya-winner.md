@@ -2,7 +2,6 @@
 id: p17xftcf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/06-13-pt-nagoya-winner
 title: PT Nagoya Winner
 published: '2011-06-13'
 column_slug: daily-deck

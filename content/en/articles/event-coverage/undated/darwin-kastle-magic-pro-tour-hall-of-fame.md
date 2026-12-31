@@ -2,7 +2,6 @@
 id: wxtn0z5s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/darwin-kastle-magic-pro-tour-hall-of-fame
 title: 'Darwin Kastle : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

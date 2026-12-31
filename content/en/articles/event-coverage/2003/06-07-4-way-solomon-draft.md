@@ -2,7 +2,6 @@
 id: sq15n3wk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-4-way-solomon-draft
 title: 4-way Solomon Draft
 published: '2003-06-07'
 column_slug: event-coverage

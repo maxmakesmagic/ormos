@@ -2,7 +2,6 @@
 id: awzqr0dm
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/10-30-tricks-treats
 title: Tricks & Treats
 published: '2003-10-30'
 column_slug: houseofcards

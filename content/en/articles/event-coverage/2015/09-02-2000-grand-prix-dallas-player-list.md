@@ -2,7 +2,6 @@
 id: ckpn246y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-2000-grand-prix-dallas-player-list
 title: 2000 Grand Prix Dallas Player List
 published: '2015-09-02'
 column_slug: event-coverage

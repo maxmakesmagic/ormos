@@ -2,7 +2,6 @@
 id: q18krwa5
 kind: event
 lang: en
-path: /en/events/2021/pauper-daily-2015-08-25-0/pauper-daily
 title: Pauper Daily
 published: '2015-08-25'
 column_slug: null

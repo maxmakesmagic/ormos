@@ -2,7 +2,6 @@
 id: 7ysjjcjb
 kind: event
 lang: en
-path: /en/events/2020/gpmad18/grand-prix-madrid-2018-highlights
 title: Grand Prix Madrid 2018 Highlights
 published: '2018-03-11'
 column_slug: null

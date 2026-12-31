@@ -2,7 +2,6 @@
 id: 3y9c21y2
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-06-shuffling-sorin-torturing-with-tibalt
 title: Shuffling Sorin, Torturing with Tibalt
 published: '2013-03-06'
 column_slug: feature

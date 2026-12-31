@@ -2,7 +2,6 @@
 id: r6qd7tpm
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-8-pairings
 title: 'Grand Prix Minneapolis: Round 8 Pairings'
 published: '2009-11-14'
 column_slug: null

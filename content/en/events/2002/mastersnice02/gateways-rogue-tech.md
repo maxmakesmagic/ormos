@@ -2,7 +2,6 @@
 id: vzpqwqq1
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/gateways-rogue-tech
 title: Gateway's Rogue Tech
 published: null
 column_slug: null

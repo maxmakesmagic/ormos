@@ -2,7 +2,6 @@
 id: hahmqph8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2000-magic-the-gathering-invitational-formats
 title: '2000 Magic: the Gathering Invitational Formats'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kxme9879
 kind: event
 lang: en
-path: /en/events/2014/standard-daily-2014-11-15/standard-daily
 title: Standard Daily
 published: '2014-11-15'
 column_slug: null

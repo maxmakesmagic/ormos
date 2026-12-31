@@ -2,7 +2,6 @@
 id: 94d26m4q
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/08-12-lessons-and-emrakuls
 title: Lessons and Emrakuls
 published: '2016-08-12'
 column_slug: top-decks

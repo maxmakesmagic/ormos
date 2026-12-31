@@ -2,7 +2,6 @@
 id: 6wv7m1qn
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-15-round-9-feature-match-alejandro-betschart-vs-willy-edel
 title: 'ROUND 9 FEATURE MATCH: ALEJANDRO BETSCHART VS. WILLY EDEL'
 published: '2014-03-15'
 column_slug: feature

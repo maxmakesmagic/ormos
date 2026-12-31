@@ -2,7 +2,6 @@
 id: 5b3v0xgq
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-07-new-article-for-sdl
 title: New Article for SDL
 published: '2013-01-07'
 column_slug: feature

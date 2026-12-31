@@ -2,7 +2,6 @@
 id: 6dwts1v4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-round-12-pairings
 title: Round 12 Pairings
 published: '2007-02-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gf9xz9k2
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-13-wise-words
 title: 'Wise Words: メガチームと出会う'
 published: '2003-05-13'
 column_slug: event-coverage

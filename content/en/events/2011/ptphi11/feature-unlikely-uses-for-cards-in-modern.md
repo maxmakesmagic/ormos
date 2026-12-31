@@ -2,7 +2,6 @@
 id: qjsj9a0b
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/feature-unlikely-uses-for-cards-in-modern
 title: 'Feature: Unlikely Uses for Cards in Modern'
 published: '2011-09-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 46y6hs3y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-24-top-8-decks
 title: Top 8 Decks
 published: '2008-02-24'
 column_slug: event-coverage

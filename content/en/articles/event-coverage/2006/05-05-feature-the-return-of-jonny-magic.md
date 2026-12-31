@@ -2,7 +2,6 @@
 id: hegszb85
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-05-feature-the-return-of-jonny-magic
 title: 'Feature: The Return of Jonny Magic'
 published: '2006-05-05'
 column_slug: event-coverage

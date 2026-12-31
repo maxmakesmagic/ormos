@@ -2,7 +2,6 @@
 id: hwenzpxn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-21-olivier-ruel-france-vs-tomas-rosholm-sweden
 title: 'Round 21: Olivier Ruel (France) vs. Tomas Rosholm (Sweden)'
 published: '2000-01-01'
 column_slug: event-coverage

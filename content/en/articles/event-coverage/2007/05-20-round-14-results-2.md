@@ -2,7 +2,6 @@
 id: mv2cqesk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/05-20-round-14-results-2
 title: Round 14 Results
 published: '2007-05-20'
 column_slug: event-coverage

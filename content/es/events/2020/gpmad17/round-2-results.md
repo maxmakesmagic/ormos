@@ -2,7 +2,6 @@
 id: f5qcrgy9
 kind: event
 lang: es
-path: /es/events/2020/gpmad17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-12-09'
 column_slug: null

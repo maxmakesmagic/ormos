@@ -2,7 +2,6 @@
 id: sq7dbqre
 kind: event
 lang: en
-path: /en/events/2006/globalprix06/global-prix-2006-fact-sheet
 title: Global Prix 2006 Fact Sheet
 published: null
 column_slug: null

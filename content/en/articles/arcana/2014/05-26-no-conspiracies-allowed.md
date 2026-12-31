@@ -2,7 +2,6 @@
 id: k7key72n
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-26-no-conspiracies-allowed
 title: No Conspiracies Allowed
 published: '2014-05-26'
 column_slug: arcana

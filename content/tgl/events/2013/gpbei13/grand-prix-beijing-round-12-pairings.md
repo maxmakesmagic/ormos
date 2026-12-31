@@ -2,7 +2,6 @@
 id: hfrqspe0
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpbei13/grand-prix-beijing-round-12-pairings
 title: Grand Prix Beijing Round 12 Pairings
 published: '2013-05-12'
 column_slug: null

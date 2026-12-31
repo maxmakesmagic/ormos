@@ -2,7 +2,6 @@
 id: 1c9qh1a4
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/round-2-i-thought-you-said-your-deck-was-loose
 title: 'Round 2: "I Thought You Said Your Deck Was Loose!"'
 published: null
 column_slug: null

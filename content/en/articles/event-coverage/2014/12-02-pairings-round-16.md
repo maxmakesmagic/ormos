@@ -2,7 +2,6 @@
 id: 8py0v618
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/12-02-pairings-round-16
 title: Pairings Round 16
 published: '2014-12-02'
 column_slug: event-coverage

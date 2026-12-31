@@ -2,7 +2,6 @@
 id: y3003fsf
 kind: event
 lang: ja
-path: /ja/events/2004/gpyok04ja/1st-rochester-pod-1
 title: ドラフト分析：1st Rochester Pod#1
 published: null
 column_slug: null

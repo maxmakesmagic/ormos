@@ -2,7 +2,6 @@
 id: s11xhp3n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinal-feature-match-kim-brebach-vs-gordon-lin
 title: 'Quarterfinal Feature Match: Kim Brebach vs. Gordon Lin'
 published: '2015-12-16'
 column_slug: event-coverage

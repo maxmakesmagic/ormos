@@ -2,7 +2,6 @@
 id: nm50v0dr
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-2-results
 title: ROUND 2 RESULTS
 published: '2014-09-06'
 column_slug: null

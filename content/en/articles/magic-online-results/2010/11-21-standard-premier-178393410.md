@@ -2,7 +2,6 @@
 id: 3xgjbaek
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/11-21-standard-premier-178393410
 title: 'Standard Premier #178393410'
 published: '2010-11-21'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: pt8s9jy6
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-15-michaels-mono-red
 title: Michael's Mono-red
 published: '2008-09-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: x0rr9tgs
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-1-pairings-2
 title: Round 1 Pairings
 published: null
 column_slug: null

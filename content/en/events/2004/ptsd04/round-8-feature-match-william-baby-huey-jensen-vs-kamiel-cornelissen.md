@@ -2,7 +2,6 @@
 id: bbhdy0ya
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-8-feature-match-william-baby-huey-jensen-vs-kamiel-cornelissen
 title: 'Round 8 Feature Match: William "Baby Huey" Jensen vs. Kamiel Cornelissen'
 published: null
 column_slug: null

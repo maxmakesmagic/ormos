@@ -2,7 +2,6 @@
 id: x58me22q
 kind: deck
 lang: en
-path: /en/decks/unified-rgd-r-constructed-deck-lists-x58me22q
 title: Unified RGD-R Constructed Deck Lists
 published: 2012-10-25
 event_code: null

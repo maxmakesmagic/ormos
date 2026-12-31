@@ -2,7 +2,6 @@
 id: gy613914
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-4-pairings-blue
 title: Round 4 Pairings (Blue)
 published: null
 column_slug: null

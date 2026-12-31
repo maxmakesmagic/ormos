@@ -2,7 +2,6 @@
 id: 9y8wgk8q
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/round-7-pods
 title: Round 7 Pods
 published: null
 column_slug: null

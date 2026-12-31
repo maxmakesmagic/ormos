@@ -2,7 +2,6 @@
 id: x3mz9mw1
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/day-1-highlights-of-grand-prix-dallas-fort-worth-2018
 title: Day 1 Highlights of Grand Prix Dallas-Fort Worth 2018
 published: '2018-05-06'
 column_slug: null

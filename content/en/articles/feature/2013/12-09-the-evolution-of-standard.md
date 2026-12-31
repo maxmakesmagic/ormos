@@ -2,7 +2,6 @@
 id: c2bjtdbx
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-the-evolution-of-standard
 title: THE EVOLUTION OF STANDARD
 published: '2013-12-09'
 column_slug: feature

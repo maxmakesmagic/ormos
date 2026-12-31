@@ -2,7 +2,6 @@
 id: 7vtexn4k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-01-feature-exploring-extended
 title: 'Feature: Exploring Extended'
 published: '2006-12-01'
 column_slug: event-coverage

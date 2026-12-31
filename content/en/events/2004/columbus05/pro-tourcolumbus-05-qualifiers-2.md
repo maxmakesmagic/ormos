@@ -2,7 +2,6 @@
 id: b2ax6x8y
 kind: event
 lang: en
-path: /en/events/2004/columbus05/pro-tourcolumbus-05-qualifiers-2
 title: Pro Tour–Columbus 05 Qualifiers
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dm7549q8
 kind: event
 lang: en
-path: /en/events/2004/ptams04/day-two-intro
 title: 'Day Two: Intro'
 published: null
 column_slug: null

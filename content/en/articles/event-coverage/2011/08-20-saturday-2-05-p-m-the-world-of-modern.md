@@ -2,7 +2,6 @@
 id: s7v2p5qx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-saturday-2-05-p-m-the-world-of-modern
 title: Saturday, 2:05 p.m. – The World of Modern
 published: '2011-08-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fzp2w1h7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-04-grand-prix-lyon-round-15-results
 title: Grand Prix Lyon Round 15 Results
 published: '2012-11-04'
 column_slug: event-coverage

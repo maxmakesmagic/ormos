@@ -2,7 +2,6 @@
 id: gxn3624k
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-07-24'
 column_slug: null

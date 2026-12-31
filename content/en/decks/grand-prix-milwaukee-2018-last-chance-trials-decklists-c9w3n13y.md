@@ -2,7 +2,6 @@
 id: c9w3n13y
 kind: deck
 lang: en
-path: /en/decks/grand-prix-milwaukee-2018-last-chance-trials-decklists-c9w3n13y
 title: Grand Prix Milwaukee 2018 Last Chance Trials Decklists
 published: 2018-11-17
 event_code: null

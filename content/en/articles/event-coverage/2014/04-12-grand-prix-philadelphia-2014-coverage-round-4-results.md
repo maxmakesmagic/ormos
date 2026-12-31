@@ -2,7 +2,6 @@
 id: 55xe3w5m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/04-12-grand-prix-philadelphia-2014-coverage-round-4-results
 title: Grand Prix Philadelphia 2014 Coverage Round 4 Results
 published: '2014-04-12'
 column_slug: event-coverage

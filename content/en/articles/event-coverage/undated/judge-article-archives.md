@@ -2,7 +2,6 @@
 id: xwtejc8n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/judge-article-archives
 title: Judge Article Archives
 published: null
 column_slug: event-coverage

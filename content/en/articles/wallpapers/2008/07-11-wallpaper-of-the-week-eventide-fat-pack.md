@@ -2,7 +2,6 @@
 id: 502h7544
 kind: article
 lang: en
-path: /en/articles/wallpapers/2008/07-11-wallpaper-of-the-week-eventide-fat-pack
 title: 'Wallpaper of the Week: Eventide Fat Pack'
 published: '2008-07-11'
 column_slug: wallpapers

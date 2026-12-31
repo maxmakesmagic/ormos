@@ -2,7 +2,6 @@
 id: 34zmfbvv
 kind: event
 lang: nob
-path: /nob/events/2017/gppho17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-10-28'
 column_slug: null

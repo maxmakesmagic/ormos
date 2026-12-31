@@ -2,7 +2,6 @@
 id: y9djxkcb
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat06/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

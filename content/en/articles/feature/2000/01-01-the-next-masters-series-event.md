@@ -2,7 +2,6 @@
 id: qqy77k07
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-the-next-masters-series-event
 title: The Next Masters Series Event
 published: '2000-01-01'
 column_slug: feature

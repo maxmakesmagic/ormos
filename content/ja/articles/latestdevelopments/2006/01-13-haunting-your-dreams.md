@@ -2,7 +2,6 @@
 id: g8y5bf4x
 kind: article
 lang: ja
-path: /ja/articles/latestdevelopments/2006/01-13-haunting-your-dreams
 title: 君の夢に憑依
 published: '2006-01-13'
 column_slug: latestdevelopments

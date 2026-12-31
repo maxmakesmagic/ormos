@@ -2,7 +2,6 @@
 id: rbp8mba7
 kind: event
 lang: it
-path: /it/events/2018/ptdom/round-6-pairings
 title: Round 6 Pairings
 published: '2018-05-30'
 column_slug: null

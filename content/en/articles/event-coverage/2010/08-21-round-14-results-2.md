@@ -2,7 +2,6 @@
 id: yr3s56gz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-21-round-14-results-2
 title: Round 14 Results
 published: '2010-08-21'
 column_slug: event-coverage

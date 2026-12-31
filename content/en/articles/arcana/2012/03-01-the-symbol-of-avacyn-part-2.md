@@ -2,7 +2,6 @@
 id: a9854d4t
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-01-the-symbol-of-avacyn-part-2
 title: The Symbol of Avacyn, Part 2
 published: '2012-03-01'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: nbmeb1m0
 kind: event
 lang: en
-path: /en/events/2011/gpmon11/grand-prix-montreal-round-6-sorin-pairings
 title: Grand Prix Montreal Round 6 "Sorin" Pairings
 published: '2011-09-17'
 column_slug: null

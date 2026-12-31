@@ -2,7 +2,6 @@
 id: tjayn1m0
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/10-29-round-15-pairings
 title: Round 15 Pairings
 published: '2005-10-29'
 column_slug: event-coverage

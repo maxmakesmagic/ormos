@@ -2,7 +2,6 @@
 id: 3d0svw2t
 kind: event
 lang: nl
-path: /nl/events/2004/gpaus04/live-coverage-of-the-2004-grand-prix-austin-2
 title: Live Coverage of the 2004 Grand Prix Austin
 published: null
 column_slug: null

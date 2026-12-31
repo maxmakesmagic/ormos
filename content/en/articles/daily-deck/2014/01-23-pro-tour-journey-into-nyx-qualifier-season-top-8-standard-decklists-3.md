@@ -2,7 +2,6 @@
 id: xsv6dfh8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-23-pro-tour-journey-into-nyx-qualifier-season-top-8-standard-decklists-3
 title: 'Pro Tour Journey Into Nyx Qualifier Season: Top 8 Standard Decklists'
 published: '2014-01-23'
 column_slug: daily-deck

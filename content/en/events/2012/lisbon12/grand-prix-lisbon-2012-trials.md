@@ -2,7 +2,6 @@
 id: rx42qdkr
 kind: event
 lang: en
-path: /en/events/2012/lisbon12/grand-prix-lisbon-2012-trials
 title: Grand Prix Lisbon 2012 Trials
 published: null
 column_slug: null

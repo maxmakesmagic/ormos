@@ -2,7 +2,6 @@
 id: pca6hmmh
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/round-9-taking-the-loss
 title: 'Round 9: Taking the Loss'
 published: null
 column_slug: null

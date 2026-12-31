@@ -2,7 +2,6 @@
 id: ht90b73w
 kind: event
 lang: nl
-path: /nl/events/2002/gpant02/ronde-11-kamiel-cornelissen-tegen-alexander-witt
 title: 'Ronde 11: Kamiel Cornelissen tegen Alexander Witt'
 published: null
 column_slug: null

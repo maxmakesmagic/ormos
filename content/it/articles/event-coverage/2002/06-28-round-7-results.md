@@ -2,7 +2,6 @@
 id: 4qxzjk6d
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/06-28-round-7-results
 title: Round 7 Results
 published: '2002-06-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bnx5n4qp
 kind: event
 lang: it
-path: /it/events/2004/itnat04/region-breakdown
 title: Region Breakdown
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: t0x47fk3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-18-grand-prix-nashville-round-11-standings
 title: Grand Prix Nashville Round 11 Standings
 published: '2012-03-18'
 column_slug: event-coverage

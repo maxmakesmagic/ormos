@@ -2,7 +2,6 @@
 id: f0varbba
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/09-09-gifts-rapt
 title: Gifts Rapt
 published: '2004-09-09'
 column_slug: houseofcards

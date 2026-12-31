@@ -2,7 +2,6 @@
 id: 34fg1nc4
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-ghentblue-bracket-round-2-results
 title: Grand Prix GhentBlue Bracket Round 2 Results
 published: '2012-07-21'
 column_slug: event-coverage

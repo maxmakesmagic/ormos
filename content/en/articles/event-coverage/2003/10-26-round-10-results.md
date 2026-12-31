@@ -2,7 +2,6 @@
 id: na2nw8j0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-26-round-10-results
 title: Round 10 Results
 published: '2003-10-26'
 column_slug: event-coverage

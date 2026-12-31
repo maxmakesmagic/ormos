@@ -2,7 +2,6 @@
 id: 641gswy8
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-02-grand-prixsendai-trials
 title: Grand Prix–Sendai Trials
 published: '2010-04-02'
 column_slug: feature

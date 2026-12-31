@@ -2,7 +2,6 @@
 id: cmd3a4d6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-08-round-11-standings
 title: Round 11 Standings
 published: '2003-06-08'
 column_slug: event-coverage

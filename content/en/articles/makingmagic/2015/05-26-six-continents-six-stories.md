@@ -2,7 +2,6 @@
 id: khsqqq3h
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/05-26-six-continents-six-stories
 title: Six Continents, Six Stories
 published: '2015-05-26'
 column_slug: makingmagic

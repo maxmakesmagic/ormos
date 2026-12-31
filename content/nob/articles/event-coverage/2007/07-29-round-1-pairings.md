@@ -2,7 +2,6 @@
 id: 6wxe459z
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/07-29-round-1-pairings
 title: Round 1 Pairings
 published: '2007-07-29'
 column_slug: event-coverage

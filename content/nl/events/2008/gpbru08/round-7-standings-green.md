@@ -2,7 +2,6 @@
 id: e6msstbn
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-7-standings-green
 title: Round 7 Standings (Green)
 published: null
 column_slug: null

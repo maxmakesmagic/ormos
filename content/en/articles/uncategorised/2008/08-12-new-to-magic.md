@@ -2,7 +2,6 @@
 id: qw99rpcv
 kind: article
 lang: en
-path: /en/articles/uncategorised/2008/08-12-new-to-magic
 title: New to Magic
 published: '2008-08-12'
 column_slug: uncategorised

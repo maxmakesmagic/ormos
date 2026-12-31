@@ -2,7 +2,6 @@
 id: xt7yqc42
 kind: event
 lang: en
-path: /en/events/2018/ptdom/top-stories-of-pro-tour-dominaria
 title: Top Stories of Pro Tour Dominaria
 published: '2018-06-03'
 column_slug: null

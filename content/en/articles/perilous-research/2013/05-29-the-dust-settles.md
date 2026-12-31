@@ -2,7 +2,6 @@
 id: ksx1wh7m
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/05-29-the-dust-settles
 title: The Dust Settles
 published: '2013-05-29'
 column_slug: perilous-research

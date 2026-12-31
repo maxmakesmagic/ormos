@@ -2,7 +2,6 @@
 id: 542kdxq3
 kind: event
 lang: de
-path: /de/events/2013/gputr13/grand-prix-utrecht-round-8-blue-pairings
 title: Grand Prix Utrecht Round 8 Blue Pairings
 published: '2013-03-16'
 column_slug: null

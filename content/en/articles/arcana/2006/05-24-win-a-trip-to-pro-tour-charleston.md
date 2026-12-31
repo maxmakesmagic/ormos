@@ -2,7 +2,6 @@
 id: p2pq0fp2
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-24-win-a-trip-to-pro-tour-charleston
 title: Win a Trip to Pro Tour Charleston!
 published: '2006-05-24'
 column_slug: arcana

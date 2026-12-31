@@ -2,7 +2,6 @@
 id: xkndw138
 kind: event
 lang: ja
-path: /ja/events/2007/gpyam06ja/day-2-blog-archive
 title: Day 2 Blog Archive
 published: null
 column_slug: null

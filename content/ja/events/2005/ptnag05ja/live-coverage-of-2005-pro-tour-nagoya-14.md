@@ -2,7 +2,6 @@
 id: nb4jk6g0
 kind: event
 lang: ja
-path: /ja/events/2005/ptnag05ja/live-coverage-of-2005-pro-tour-nagoya-14
 title: Live Coverage of 2005 Pro Tour Nagoya
 published: null
 column_slug: null

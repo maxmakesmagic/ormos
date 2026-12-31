@@ -2,7 +2,6 @@
 id: zdqsg80a
 kind: event
 lang: sna
-path: /sna/events/2004/gpnag04/2004-grand-prix-nagoya-round-12-pairings
 title: 2004 Grand Prix Nagoya Round 12 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: fawdtjg1
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-7-standings-green
 title: Round 7 Standings (Green)
 published: null
 column_slug: null

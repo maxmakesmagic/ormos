@@ -2,7 +2,6 @@
 id: x1b0956b
 kind: event
 lang: nob
-path: /nob/events/2014/gpbal15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2014-12-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rgcd9kds
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/03-03-grand-prix-seattleround-6-standings
 title: Grand Prix SeattleRound 6 Standings
 published: '2012-03-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 42wvtws4
 kind: article
 lang: en
-path: /en/articles/arcana/2011/02-01-home-on-ps3
 title: Home on PS3
 published: '2011-02-01'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: hvzvxp9g
 kind: event
 lang: en
-path: /en/events/2008/gpkc08/round-10-playerlist
 title: Round 10 Playerlist
 published: '2008-10-18'
 column_slug: null

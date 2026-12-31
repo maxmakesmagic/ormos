@@ -2,7 +2,6 @@
 id: 3m6mwdvj
 kind: event
 lang: de
-path: /de/events/2015/gpsyd15/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-10-10'
 column_slug: null

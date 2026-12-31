@@ -2,7 +2,6 @@
 id: yx0p1gsf
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-12-04'
 column_slug: null

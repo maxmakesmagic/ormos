@@ -2,7 +2,6 @@
 id: anq2qyj8
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-8-blue-standings
 title: ROUND 8 BLUE STANDINGS
 published: '2015-04-17'
 column_slug: null

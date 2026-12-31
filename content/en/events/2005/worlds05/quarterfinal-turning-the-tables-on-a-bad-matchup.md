@@ -2,7 +2,6 @@
 id: 7g8s1g5p
 kind: event
 lang: en
-path: /en/events/2005/worlds05/quarterfinal-turning-the-tables-on-a-bad-matchup
 title: 'Quarterfinal: Turning the Tables on a Bad Matchup'
 published: null
 column_slug: null

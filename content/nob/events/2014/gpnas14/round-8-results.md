@@ -2,7 +2,6 @@
 id: a81v5hnw
 kind: event
 lang: nob
-path: /nob/events/2014/gpnas14/round-8-results
 title: ROUND 8 RESULTS
 published: '2014-11-01'
 column_slug: null

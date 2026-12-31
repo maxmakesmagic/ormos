@@ -2,7 +2,6 @@
 id: ya467075
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/10-21-anti-gravity
 title: Anti-Gravity
 published: '2004-10-21'
 column_slug: houseofcards

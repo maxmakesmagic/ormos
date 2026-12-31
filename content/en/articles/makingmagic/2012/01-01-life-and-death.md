@@ -2,7 +2,6 @@
 id: dhn2p9e9
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/01-01-life-and-death
 title: Life and Death
 published: '2012-01-01'
 column_slug: makingmagic

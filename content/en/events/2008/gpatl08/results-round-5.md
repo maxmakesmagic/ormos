@@ -2,7 +2,6 @@
 id: 67cnkw8p
 kind: event
 lang: en
-path: /en/events/2008/gpatl08/results-round-5
 title: Results Round 5
 published: '2008-10-18'
 column_slug: null

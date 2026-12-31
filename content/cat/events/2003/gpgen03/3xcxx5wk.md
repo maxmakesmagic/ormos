@@ -2,7 +2,6 @@
 id: 3xcxx5wk
 kind: event
 lang: cat
-path: /cat/events/2003/gpgen03/3xcxx5wk
 title: Untitled document
 published: null
 column_slug: null

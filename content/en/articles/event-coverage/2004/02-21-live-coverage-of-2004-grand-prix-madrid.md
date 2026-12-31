@@ -2,7 +2,6 @@
 id: 9hyk8mmf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-21-live-coverage-of-2004-grand-prix-madrid
 title: Live Coverage of 2004 Grand Prix Madrid
 published: '2004-02-21'
 column_slug: event-coverage

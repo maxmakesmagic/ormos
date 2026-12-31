@@ -2,7 +2,6 @@
 id: ee2kgg7t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-jose-echeverria-vs-matias-gabrenja
 title: 'Semifinals: Jose Echeverria vs. Matias Gabrenja'
 published: '2000-01-01'
 column_slug: event-coverage

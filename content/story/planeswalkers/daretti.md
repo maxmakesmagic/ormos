@@ -2,7 +2,6 @@
 id: pyd4etfq
 kind: story
 lang: en
-path: /story/planeswalkers/daretti
 title: DARETTI
 published: null
 authors: []

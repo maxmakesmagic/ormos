@@ -2,7 +2,6 @@
 id: g7ac8qes
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-finals-neil-reeves-vs-trent-boneau
 title: 'Finals: Neil Reeves vs. Trent Boneau'
 published: '2003-06-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tvm4xbx3
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-17-grand-prix-philadelphia-event-information
 title: Grand Prix Philadelphia Event Information
 published: '2014-01-17'
 column_slug: feature

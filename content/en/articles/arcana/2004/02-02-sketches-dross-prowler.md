@@ -2,7 +2,6 @@
 id: gj0yg89b
 kind: article
 lang: en
-path: /en/articles/arcana/2004/02-02-sketches-dross-prowler
 title: 'Sketches: Dross Prowler'
 published: '2004-02-02'
 column_slug: arcana

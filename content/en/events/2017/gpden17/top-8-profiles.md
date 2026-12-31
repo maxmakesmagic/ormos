@@ -2,7 +2,6 @@
 id: 71th7dxf
 kind: event
 lang: en
-path: /en/events/2017/gpden17/top-8-profiles
 title: Top 8 Profiles
 published: '2017-08-20'
 column_slug: null

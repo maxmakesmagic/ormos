@@ -2,7 +2,6 @@
 id: zmqpq1en
 kind: event
 lang: de
-path: /de/events/2010/gpbru10/grand-prixbrussels-round-3-blue-results
 title: 'Grand Prix–Brussels: Round 3 Blue Results'
 published: '2010-03-27'
 column_slug: null

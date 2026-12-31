@@ -2,7 +2,6 @@
 id: c0fzfz7c
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-information-on-the-masters-series
 title: Information on the Masters Series
 published: '2000-01-01'
 column_slug: feature

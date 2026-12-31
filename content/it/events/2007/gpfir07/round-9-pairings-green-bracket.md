@@ -2,7 +2,6 @@
 id: zqpxexkj
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-9-pairings-green-bracket
 title: Round 9 Pairings (Green Bracket)
 published: null
 column_slug: null

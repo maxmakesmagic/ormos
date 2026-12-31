@@ -2,7 +2,6 @@
 id: wjapgfpv
 kind: event
 lang: de
-path: /de/events/2016/gpsyd16/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-07-30'
 column_slug: null

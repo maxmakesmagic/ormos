@@ -2,7 +2,6 @@
 id: vyvn3bgj
 kind: event
 lang: en
-path: /en/events/2017/gppit17/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-02-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s74vprsv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-06-quarterfinals-lenny-collins-vs-daniel-turner
 title: 'Quarterfinals: Lenny Collins vs. Daniel Turner'
 published: '2003-10-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: k8wqhwdj
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-25-september-magic-tournament-rules-release-notes
 title: September Magic Tournament Rules Release Notes
 published: '2017-09-25'
 column_slug: feature

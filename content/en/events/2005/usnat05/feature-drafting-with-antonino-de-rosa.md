@@ -2,7 +2,6 @@
 id: jzgn01nc
 kind: event
 lang: en
-path: /en/events/2005/usnat05/feature-drafting-with-antonino-de-rosa
 title: 'Feature: Drafting with Antonino De Rosa'
 published: null
 column_slug: null

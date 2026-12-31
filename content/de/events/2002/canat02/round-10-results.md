@@ -2,7 +2,6 @@
 id: mb7yzpqx
 kind: event
 lang: de
-path: /de/events/2002/canat02/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

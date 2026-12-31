@@ -2,7 +2,6 @@
 id: k24kd57m
 kind: event
 lang: nob
-path: /nob/events/2008/gpden08/2008-grand-prixdenver-round-3-standings
 title: 2008 Grand Prix–Denver Round 3 Standings
 published: null
 column_slug: null

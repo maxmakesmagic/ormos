@@ -2,7 +2,6 @@
 id: g8d2zw1q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-04-round-6-pairings
 title: Round 6 Pairings
 published: '2003-10-04'
 column_slug: event-coverage

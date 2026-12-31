@@ -2,7 +2,6 @@
 id: cr4fbqs6
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpyok10/grand-prixyokohama-round-3-pairings
 title: 'Grand Prix–Yokohama: Round 3 Pairings'
 published: '2010-03-20'
 column_slug: null

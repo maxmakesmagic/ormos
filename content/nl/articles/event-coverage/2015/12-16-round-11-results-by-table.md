@@ -2,7 +2,6 @@
 id: vz0qh3fx
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2015/12-16-round-11-results-by-table
 title: Round 11 Results by Table
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nvs0yk6b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-23-and-the-winner-is-u-g
 title: And the Winner Is... U-G
 published: '2003-07-23'
 column_slug: event-coverage

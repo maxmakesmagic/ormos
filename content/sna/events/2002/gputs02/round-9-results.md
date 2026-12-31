@@ -2,7 +2,6 @@
 id: rpv17hq6
 kind: event
 lang: sna
-path: /sna/events/2002/gputs02/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: d17w27vc
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-8-results
 title: Round 8 Results
 published: '2010-08-01'
 column_slug: null

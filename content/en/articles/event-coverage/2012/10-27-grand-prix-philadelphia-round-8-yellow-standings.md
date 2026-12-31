@@ -2,7 +2,6 @@
 id: zfbez8mc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-8-yellow-standings
 title: Grand Prix Philadelphia Round 8 Yellow Standings
 published: '2012-10-27'
 column_slug: event-coverage

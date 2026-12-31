@@ -2,7 +2,6 @@
 id: bjc6r797
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/03-29-prerelease-storiesshadows-over-innistrad-edition
 title: Prerelease Stories—Shadows over Innistrad Edition
 published: '2016-03-29'
 column_slug: magic-lifestyle

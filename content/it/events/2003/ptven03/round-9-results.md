@@ -2,7 +2,6 @@
 id: q5e2477k
 kind: event
 lang: it
-path: /it/events/2003/ptven03/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

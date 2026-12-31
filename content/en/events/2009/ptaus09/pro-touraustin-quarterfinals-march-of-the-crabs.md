@@ -2,7 +2,6 @@
 id: 0zwvhjqm
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-quarterfinals-march-of-the-crabs
 title: 'Pro Tour–Austin Quarterfinals: March of the Crabs'
 published: '2009-10-18'
 column_slug: null

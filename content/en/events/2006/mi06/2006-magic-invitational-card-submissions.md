@@ -2,7 +2,6 @@
 id: 8y2r1xc9
 kind: event
 lang: en
-path: /en/events/2006/mi06/2006-magic-invitational-card-submissions
 title: 2006 Magic Invitational Card Submissions
 published: null
 column_slug: null

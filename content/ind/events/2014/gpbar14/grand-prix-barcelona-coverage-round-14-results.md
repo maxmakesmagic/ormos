@@ -2,7 +2,6 @@
 id: wf4zmcwc
 kind: event
 lang: ind
-path: /ind/events/2014/gpbar14/grand-prix-barcelona-coverage-round-14-results
 title: Grand Prix Barcelona Coverage Round 14 Results
 published: '2014-03-02'
 column_slug: null

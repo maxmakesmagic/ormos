@@ -2,7 +2,6 @@
 id: 091b5n2j
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/03-20-grand-prix-cincinnati-standard-primer
 title: Grand Prix Cincinnati Standard Primer
 published: '2014-03-20'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: nnqxq0d7
 kind: event
 lang: de
-path: /de/events/2003/gpbos03/round-10-pairings-5
 title: Round 10 Pairings
 published: null
 column_slug: null

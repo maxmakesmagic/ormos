@@ -2,7 +2,6 @@
 id: zg6ncnah
 kind: article
 lang: en
-path: /en/articles/feature/2004/10-26-grand-prix-paris
 title: Grand Prix - Paris
 published: '2004-10-26'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: v6w9pkdv
 kind: event
 lang: es
-path: /es/events/2010/branat10/final-standings
 title: Final Standings
 published: '2010-09-19'
 column_slug: null

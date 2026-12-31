@@ -2,7 +2,6 @@
 id: 3jk1a75e
 kind: article
 lang: en
-path: /en/articles/announcements/2023/11-20-celebrate-secret-lair-with-the-secretversary-superdrop-2023
 title: Celebrate Secret Lair with the Secretversary Superdrop 2023
 published: '2023-11-20'
 column_slug: announcements

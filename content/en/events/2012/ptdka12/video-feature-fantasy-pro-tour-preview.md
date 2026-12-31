@@ -2,7 +2,6 @@
 id: baeahbsq
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/video-feature-fantasy-pro-tour-preview
 title: 'Video Feature: Fantasy Pro Tour Preview'
 published: '2012-02-09'
 column_slug: null

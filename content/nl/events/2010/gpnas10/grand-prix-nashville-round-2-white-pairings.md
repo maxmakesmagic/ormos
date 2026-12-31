@@ -2,7 +2,6 @@
 id: c4skw6pn
 kind: event
 lang: nl
-path: /nl/events/2010/gpnas10/grand-prix-nashville-round-2-white-pairings
 title: Grand Prix-Nashville Round 2 White Pairings
 published: '2010-11-20'
 column_slug: null

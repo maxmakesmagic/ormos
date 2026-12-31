@@ -2,7 +2,6 @@
 id: vwhxj75g
 kind: article
 lang: en
-path: /en/articles/feature/undated/grand-prix-kuala-lumpurquartefinals-recap-2
 title: Grand Prix-Kuala LumpurQuartefinals Recap
 published: null
 column_slug: feature

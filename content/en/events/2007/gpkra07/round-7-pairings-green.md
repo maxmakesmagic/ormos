@@ -2,7 +2,6 @@
 id: x7qvamcs
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/round-7-pairings-green
 title: Round 7 Pairings (Green)
 published: null
 column_slug: null

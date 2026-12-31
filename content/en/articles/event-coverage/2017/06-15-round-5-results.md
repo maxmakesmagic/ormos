@@ -2,7 +2,6 @@
 id: hm2yzfjj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-15-round-5-results
 title: ROUND 5 RESULTS
 published: '2017-06-15'
 column_slug: event-coverage

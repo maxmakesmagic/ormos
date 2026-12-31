@@ -2,7 +2,6 @@
 id: fht97ft9
 kind: event
 lang: pt
-path: /pt/events/2017/gppoa17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-03-19'
 column_slug: null

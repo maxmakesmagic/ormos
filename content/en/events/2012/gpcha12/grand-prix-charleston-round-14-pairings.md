@@ -2,7 +2,6 @@
 id: p4a07erj
 kind: event
 lang: en
-path: /en/events/2012/gpcha12/grand-prix-charleston-round-14-pairings
 title: Grand Prix Charleston Round 14 Pairings
 published: '2012-11-17'
 column_slug: null

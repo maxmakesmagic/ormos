@@ -2,7 +2,6 @@
 id: k0fnapea
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/07-23-the-x-files
 title: The X Files
 published: '2007-07-23'
 column_slug: makingmagic

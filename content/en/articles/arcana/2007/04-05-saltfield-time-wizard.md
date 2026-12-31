@@ -2,7 +2,6 @@
 id: 6f83kxft
 kind: article
 lang: en
-path: /en/articles/arcana/2007/04-05-saltfield-time-wizard
 title: Saltfield Time Wizard
 published: '2007-04-05'
 column_slug: arcana

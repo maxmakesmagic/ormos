@@ -2,7 +2,6 @@
 id: 175z7wbq
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/03-29-dominaria-card-of-the-day-the-mirari-conjecture
 title: 'Dominaria Card of the Day: The Mirari Conjecture'
 published: '2018-03-29'
 column_slug: card-preview

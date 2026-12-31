@@ -2,7 +2,6 @@
 id: wy5g5y7c
 kind: event
 lang: nl
-path: /nl/events/2005/usnat05/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

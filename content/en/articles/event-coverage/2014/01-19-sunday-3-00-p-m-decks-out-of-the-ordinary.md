@@ -2,7 +2,6 @@
 id: e2g6n24y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-19-sunday-3-00-p-m-decks-out-of-the-ordinary
 title: Sunday, 3:00 p.m. – Decks Out of the Ordinary
 published: '2014-01-19'
 column_slug: event-coverage

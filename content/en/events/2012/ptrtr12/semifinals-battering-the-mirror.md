@@ -2,7 +2,6 @@
 id: q8wh3e1t
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/semifinals-battering-the-mirror
 title: 'Semifinals: Battering the Mirror'
 published: '2012-10-21'
 column_slug: null

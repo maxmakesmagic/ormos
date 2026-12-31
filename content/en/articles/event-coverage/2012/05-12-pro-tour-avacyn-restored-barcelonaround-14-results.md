@@ -2,7 +2,6 @@
 id: 12w9rmtv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-12-pro-tour-avacyn-restored-barcelonaround-14-results
 title: Pro Tour Avacyn Restored BarcelonaRound 14 Results
 published: '2012-05-12'
 column_slug: event-coverage

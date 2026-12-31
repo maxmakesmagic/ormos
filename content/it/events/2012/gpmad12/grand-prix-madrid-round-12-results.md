@@ -2,7 +2,6 @@
 id: an3f139n
 kind: event
 lang: it
-path: /it/events/2012/gpmad12/grand-prix-madrid-round-12-results
 title: Grand Prix Madrid Round 12 Results
 published: '2012-02-26'
 column_slug: null

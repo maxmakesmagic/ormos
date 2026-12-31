@@ -2,7 +2,6 @@
 id: frn1tke3
 kind: event
 lang: de
-path: /de/events/2010/gpboch10/grand-prix-bochum-round-15-pairings
 title: 'Grand-Prix Bochum: Round 15 Pairings'
 published: '2010-10-31'
 column_slug: null

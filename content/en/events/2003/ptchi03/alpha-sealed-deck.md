@@ -2,7 +2,6 @@
 id: zat2rssf
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/alpha-sealed-deck
 title: Alpha Sealed Deck
 published: null
 column_slug: null

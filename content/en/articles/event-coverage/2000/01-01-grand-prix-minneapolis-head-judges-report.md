@@ -2,7 +2,6 @@
 id: j7rj6b4j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-grand-prix-minneapolis-head-judges-report
 title: Grand Prix Minneapolis Head Judge's Report
 published: '2000-01-01'
 column_slug: event-coverage

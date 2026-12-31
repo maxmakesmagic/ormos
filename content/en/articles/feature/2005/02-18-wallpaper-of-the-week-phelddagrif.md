@@ -2,7 +2,6 @@
 id: d0meahjg
 kind: article
 lang: en
-path: /en/articles/feature/2005/02-18-wallpaper-of-the-week-phelddagrif
 title: 'Wallpaper of the Week: Phelddagrif'
 published: '2005-02-18'
 column_slug: feature

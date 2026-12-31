@@ -2,7 +2,6 @@
 id: vsb8ea22
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-4-blue-results
 title: Round 4 Blue Results
 published: '2010-05-22'
 column_slug: null

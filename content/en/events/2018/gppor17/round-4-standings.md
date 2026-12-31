@@ -2,7 +2,6 @@
 id: 19k6t5ga
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-11-18'
 column_slug: null

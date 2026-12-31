@@ -2,7 +2,6 @@
 id: 9csqcqcf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-25-grand-prix-baltimore-round-10-standings
 title: Grand Prix Baltimore Round 10 Standings
 published: '2012-02-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5z16vs8h
 kind: event
 lang: en
-path: /en/events/2003/gpmun03/round-12-feature-match
 title: 'Round 12 Feature Match:'
 published: null
 column_slug: null

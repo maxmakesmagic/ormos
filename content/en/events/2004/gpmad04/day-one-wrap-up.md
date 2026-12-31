@@ -2,7 +2,6 @@
 id: zz5bcfsh
 kind: event
 lang: en
-path: /en/events/2004/gpmad04/day-one-wrap-up
 title: 'Day One: Wrap-Up'
 published: null
 column_slug: null

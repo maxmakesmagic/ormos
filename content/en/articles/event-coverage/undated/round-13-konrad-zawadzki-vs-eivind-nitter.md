@@ -2,7 +2,6 @@
 id: bsn22m4a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-konrad-zawadzki-vs-eivind-nitter
 title: 'Round 13: Konrad Zawadzki vs. Eivind Nitter'
 published: null
 column_slug: event-coverage

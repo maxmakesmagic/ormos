@@ -2,7 +2,6 @@
 id: 1h3pcnsf
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/01-13-more-and-more-big-winners
 title: More and More Big Winners
 published: '2011-01-13'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: 4z07dbab
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-team-playoff-draft-denmark-vs-united-states
 title: 'Team Playoff Draft: Denmark vs. United States'
 published: '2002-08-17'
 column_slug: event-coverage

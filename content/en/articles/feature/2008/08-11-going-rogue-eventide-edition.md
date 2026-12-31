@@ -2,7 +2,6 @@
 id: vk3abxbr
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-11-going-rogue-eventide-edition
 title: Going Rogue – Eventide Edition
 published: '2008-08-11'
 column_slug: feature

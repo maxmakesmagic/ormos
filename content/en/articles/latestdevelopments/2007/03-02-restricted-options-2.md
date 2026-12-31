@@ -2,7 +2,6 @@
 id: 3zt45s38
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/03-02-restricted-options-2
 title: Restricted Options
 published: '2007-03-02'
 column_slug: latestdevelopments

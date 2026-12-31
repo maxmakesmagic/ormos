@@ -2,7 +2,6 @@
 id: 7jck9tsj
 kind: event
 lang: en
-path: /en/events/2015/gpmia15/for-de-rosa-a-weekend-of-comebacks
 title: For De Rosa, A Weekend Of Comebacks
 published: '2015-03-07'
 column_slug: null

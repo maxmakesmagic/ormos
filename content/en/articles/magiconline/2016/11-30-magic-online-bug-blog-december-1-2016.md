@@ -2,7 +2,6 @@
 id: csmw8x7h
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/11-30-magic-online-bug-blog-december-1-2016
 title: Magic Online Bug Blog December 1, 2016
 published: '2016-11-30'
 column_slug: magiconline

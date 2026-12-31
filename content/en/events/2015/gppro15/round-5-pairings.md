@@ -2,7 +2,6 @@
 id: '82362277'
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-06-20'
 column_slug: null

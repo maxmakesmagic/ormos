@@ -2,7 +2,6 @@
 id: wmx8x0h9
 kind: event
 lang: it
-path: /it/events/2017/gpmex17/final-standings
 title: FINAL STANDINGS
 published: '2017-04-09'
 column_slug: null

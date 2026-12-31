@@ -2,7 +2,6 @@
 id: cbdj0m3e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-17-semifinals-adam-yang-vs-brett-reliford
 title: 'Semifinals: Adam Yang vs. Brett Reliford'
 published: '2003-08-17'
 column_slug: event-coverage

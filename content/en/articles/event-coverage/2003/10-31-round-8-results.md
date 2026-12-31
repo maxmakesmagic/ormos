@@ -2,7 +2,6 @@
 id: 9nz9jxk2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-31-round-8-results
 title: Round 8 Results
 published: '2003-10-31'
 column_slug: event-coverage

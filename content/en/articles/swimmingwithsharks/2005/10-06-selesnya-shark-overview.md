@@ -2,7 +2,6 @@
 id: mjycqm32
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/10-06-selesnya-shark-overview
 title: 'Selesnya: Shark Overview'
 published: '2005-10-06'
 column_slug: swimmingwithsharks

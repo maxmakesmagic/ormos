@@ -2,7 +2,6 @@
 id: bnfmv1dd
 kind: event
 lang: de
-path: /de/events/2013/gputr13/grand-prix-utrecht-round-2-blue-standings
 title: Grand Prix Utrecht Round 2 Blue Standings
 published: '2013-03-16'
 column_slug: null

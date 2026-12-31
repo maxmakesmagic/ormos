@@ -2,7 +2,6 @@
 id: 8jmsqhzg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-round-7-kamiel-cornelissen-vs-darwin-kastle
 title: 'Round 7: Kamiel Cornelissen vs. Darwin Kastle'
 published: '2002-11-08'
 column_slug: event-coverage

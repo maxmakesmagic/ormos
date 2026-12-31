@@ -2,7 +2,6 @@
 id: 0b47gr24
 kind: article
 lang: en
-path: /en/articles/arcana/2011/05-05-mays-fnm-card
 title: May's FNM Card
 published: '2011-05-05'
 column_slug: arcana

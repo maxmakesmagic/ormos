@@ -2,7 +2,6 @@
 id: 51fw4fmk
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2014-12-05'
 column_slug: null

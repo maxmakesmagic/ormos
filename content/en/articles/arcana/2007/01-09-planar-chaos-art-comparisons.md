@@ -2,7 +2,6 @@
 id: 4h27nfbh
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-09-planar-chaos-art-comparisons
 title: Planar Chaos Art Comparisons
 published: '2007-01-09'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: c9d2y67x
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/07-15-bant-aggro
 title: Bant Aggro
 published: '2011-07-15'
 column_slug: daily-deck

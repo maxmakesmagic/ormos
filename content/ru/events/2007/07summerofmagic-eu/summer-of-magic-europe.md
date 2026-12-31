@@ -2,7 +2,6 @@
 id: s9jcf5ev
 kind: event
 lang: ru
-path: /ru/events/2007/07summerofmagic-eu/summer-of-magic-europe
 title: 'Магическое Лето: Европа'
 published: null
 column_slug: null

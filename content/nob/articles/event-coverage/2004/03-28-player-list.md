@@ -2,7 +2,6 @@
 id: 16n0vk1m
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2004/03-28-player-list
 title: Player List
 published: '2004-03-28'
 column_slug: event-coverage

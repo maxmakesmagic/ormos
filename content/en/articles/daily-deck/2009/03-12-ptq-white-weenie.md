@@ -2,7 +2,6 @@
 id: ak587mmh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/03-12-ptq-white-weenie
 title: PTQ White Weenie
 published: '2009-03-12'
 column_slug: daily-deck

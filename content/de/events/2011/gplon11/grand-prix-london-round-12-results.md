@@ -2,7 +2,6 @@
 id: prjm2zkt
 kind: event
 lang: de
-path: /de/events/2011/gplon11/grand-prix-london-round-12-results
 title: Grand Prix London Round 12 Results
 published: '2011-05-01'
 column_slug: null

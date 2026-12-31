@@ -2,7 +2,6 @@
 id: 66bj191p
 kind: event
 lang: en
-path: /en/events/2014/gppor14/breaking-through-the-bubble
 title: BREAKING THROUGH THE BUBBLE
 published: '2014-08-09'
 column_slug: null

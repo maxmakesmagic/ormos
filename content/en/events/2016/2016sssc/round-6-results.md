@@ -2,7 +2,6 @@
 id: ktmbh76f
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-01-23'
 column_slug: null

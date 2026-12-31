@@ -2,7 +2,6 @@
 id: b2gqjtfp
 kind: article
 lang: en
-path: /en/articles/magiconline/2008/10-13-shards-of-alara-release-events
 title: Shards of Alara Release Events
 published: '2008-10-13'
 column_slug: magiconline

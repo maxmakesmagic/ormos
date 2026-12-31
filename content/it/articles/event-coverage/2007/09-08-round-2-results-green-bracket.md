@@ -2,7 +2,6 @@
 id: 3ca58swv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-round-2-results-green-bracket
 title: Round 2 Results (Green Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

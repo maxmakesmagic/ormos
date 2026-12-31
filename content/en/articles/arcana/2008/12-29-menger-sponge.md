@@ -2,7 +2,6 @@
 id: 3n14303s
 kind: article
 lang: en
-path: /en/articles/arcana/2008/12-29-menger-sponge
 title: Menger Sponge
 published: '2008-12-29'
 column_slug: arcana

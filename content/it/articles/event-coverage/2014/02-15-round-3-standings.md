@@ -2,7 +2,6 @@
 id: mtk4ghjk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/02-15-round-3-standings
 title: Round 3 Standings
 published: '2014-02-15'
 column_slug: event-coverage

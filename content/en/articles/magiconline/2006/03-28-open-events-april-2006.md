@@ -2,7 +2,6 @@
 id: jwh1v6tt
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/03-28-open-events-april-2006
 title: Open Events – April 2006
 published: '2006-03-28'
 column_slug: magiconline

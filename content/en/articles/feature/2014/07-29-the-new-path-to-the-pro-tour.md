@@ -2,7 +2,6 @@
 id: 26hdpye0
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-29-the-new-path-to-the-pro-tour
 title: The New Path to the Pro Tour
 published: '2014-07-29'
 column_slug: feature

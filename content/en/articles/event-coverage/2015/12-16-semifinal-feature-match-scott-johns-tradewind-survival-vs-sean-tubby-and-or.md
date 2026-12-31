@@ -2,7 +2,6 @@
 id: x3rsvg5y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-semifinal-feature-match-scott-johns-tradewind-survival-vs-sean-tubby-and-or
 title: 'Semifinal Feature Match: Scott Johns (Tradewind-Survival) vs. Sean "Tubby
   and/or Tabby" Fitzgerald (CounterSliver)'
 published: '2015-12-16'

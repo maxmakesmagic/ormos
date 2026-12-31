@@ -2,7 +2,6 @@
 id: txdt43at
 kind: event
 lang: en
-path: /en/events/2004/gpoka04/semi-finals
 title: 'Semi-Finals:'
 published: null
 column_slug: null

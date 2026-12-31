@@ -2,7 +2,6 @@
 id: 600vam18
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/08-31-saturday-open-events-september-2005
 title: Saturday Open Events – September, 2005
 published: '2005-08-31'
 column_slug: magiconline

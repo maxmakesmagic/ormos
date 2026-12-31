@@ -2,7 +2,6 @@
 id: 3mbas8xj
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/roccos-magic-school-bus
 title: Rocco's Magic School Bus
 published: null
 column_slug: null

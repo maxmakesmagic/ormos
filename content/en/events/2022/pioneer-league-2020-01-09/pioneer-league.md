@@ -2,7 +2,6 @@
 id: qfwzrme9
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2020-01-09/pioneer-league
 title: Pioneer League
 published: '2020-01-09'
 column_slug: null

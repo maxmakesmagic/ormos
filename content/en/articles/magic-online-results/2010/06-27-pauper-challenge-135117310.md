@@ -2,7 +2,6 @@
 id: wy48ex7m
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/06-27-pauper-challenge-135117310
 title: 'Pauper Challenge #135117310'
 published: '2010-06-27'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: 8ks4ya16
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/future-sight-card-set-archive-products-game-info
 title: FUTURE SIGHT - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

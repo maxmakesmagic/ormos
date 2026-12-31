@@ -2,7 +2,6 @@
 id: 30nzwwtx
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-6-results-temur
 title: ROUND 6 RESULTS - TEMUR
 published: '2014-10-05'
 column_slug: null

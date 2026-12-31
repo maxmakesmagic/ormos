@@ -2,7 +2,6 @@
 id: natk70cn
 kind: event
 lang: en
-path: /en/events/2012/mtgoccup12/multiball-wacky-draft-results
 title: Multiball Wacky Draft Results
 published: '2012-10-25'
 column_slug: null

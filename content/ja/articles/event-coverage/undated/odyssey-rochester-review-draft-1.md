@@ -2,7 +2,6 @@
 id: vp5v8phs
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/odyssey-rochester-review-draft-1
 title: 'Odyssey Rochester Review: Draft 1'
 published: null
 column_slug: event-coverage

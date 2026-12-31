@@ -2,7 +2,6 @@
 id: f2hk8q31
 kind: article
 lang: en
-path: /en/articles/feature/2002/06-12-peasant-magic
 title: Peasant Magic
 published: '2002-06-12'
 column_slug: feature

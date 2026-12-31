@@ -2,7 +2,6 @@
 id: wx97bcb4
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/10-20-round-7-standings
 title: Round 7 Standings
 published: '2006-10-20'
 column_slug: event-coverage

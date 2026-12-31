@@ -2,7 +2,6 @@
 id: t79bam0m
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-24-4-color-sidisi-at-pro-tour-khans-of-tarkir
 title: 4-Color Sidisi at Pro Tour Khans of Tarkir
 published: '2014-10-24'
 column_slug: daily-deck

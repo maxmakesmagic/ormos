@@ -2,7 +2,6 @@
 id: 6fpgxyqn
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/enter-the-battlefield
 title: Enter The Battlefield
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 5g5jrwmy
 kind: article
 lang: en
-path: /en/articles/feature/2019/09-24-throne-of-eldraine-prerelease-primer
 title: Throne of Eldraine Prerelease Primer
 published: '2019-09-24'
 column_slug: feature

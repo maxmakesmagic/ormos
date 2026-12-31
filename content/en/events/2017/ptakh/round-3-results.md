@@ -2,7 +2,6 @@
 id: 82cqj11m
 kind: event
 lang: en
-path: /en/events/2017/ptakh/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-05-12'
 column_slug: null

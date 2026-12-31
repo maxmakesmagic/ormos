@@ -2,7 +2,6 @@
 id: k966sw79
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-08-27'
 column_slug: null

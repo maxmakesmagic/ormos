@@ -2,7 +2,6 @@
 id: z69ddgsp
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-05-27'
 column_slug: null

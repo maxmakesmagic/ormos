@@ -2,7 +2,6 @@
 id: t9xxrpgm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-2-feature-match-francisco-gaeta-vs-matias-novarinoo
 title: 'Round 2 Feature Match: Francisco Gaeta vs. Matias Novarinoo'
 published: '2015-12-16'
 column_slug: event-coverage

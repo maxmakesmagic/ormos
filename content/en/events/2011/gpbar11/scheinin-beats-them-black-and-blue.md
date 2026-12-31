@@ -2,7 +2,6 @@
 id: tvb5d5hq
 kind: event
 lang: en
-path: /en/events/2011/gpbar11/scheinin-beats-them-black-and-blue
 title: Scheinin Beats Them Black and Blue
 published: '2011-03-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 59b0hdv1
 kind: article
 lang: en
-path: /en/articles/arcana/2004/03-11-sliver-checklist
 title: Sliver Checklist
 published: '2004-03-11'
 column_slug: arcana

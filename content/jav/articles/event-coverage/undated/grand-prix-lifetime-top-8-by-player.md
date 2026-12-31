@@ -2,7 +2,6 @@
 id: zfy5memn
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/grand-prix-lifetime-top-8-by-player
 title: GRAND PRIX LIFETIME TOP 8 BY PLAYER
 published: null
 column_slug: event-coverage

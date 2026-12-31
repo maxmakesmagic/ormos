@@ -2,7 +2,6 @@
 id: dj29pssc
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/05-14-wallpaper-of-the-week-selvala-explorer-returned
 title: 'Wallpaper of the Week: Selvala, Explorer Returned'
 published: '2014-05-14'
 column_slug: wallpapers

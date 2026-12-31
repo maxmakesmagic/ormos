@@ -2,7 +2,6 @@
 id: 348499k9
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-06-20'
 column_slug: null

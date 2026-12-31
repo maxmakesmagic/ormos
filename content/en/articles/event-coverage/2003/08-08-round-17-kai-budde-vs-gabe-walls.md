@@ -2,7 +2,6 @@
 id: 6hbexcm6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-08-round-17-kai-budde-vs-gabe-walls
 title: 'Round 17: Kai Budde vs. Gabe Walls'
 published: '2003-08-08'
 column_slug: event-coverage

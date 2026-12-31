@@ -2,7 +2,6 @@
 id: hqj79yy0
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-7-standings-by-player
 title: Round 7 Standings (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

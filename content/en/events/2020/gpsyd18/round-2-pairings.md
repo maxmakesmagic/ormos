@@ -2,7 +2,6 @@
 id: 9sb0wx95
 kind: event
 lang: en
-path: /en/events/2020/gpsyd18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-04-12'
 column_slug: null

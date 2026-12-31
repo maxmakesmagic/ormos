@@ -2,7 +2,6 @@
 id: w5mn56fx
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-12-17'
 column_slug: null

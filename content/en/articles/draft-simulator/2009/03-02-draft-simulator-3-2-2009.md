@@ -2,7 +2,6 @@
 id: 265755py
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2009/03-02-draft-simulator-3-2-2009
 title: 'Draft Simulator: 3/2/2009'
 published: '2009-03-02'
 column_slug: draft-simulator

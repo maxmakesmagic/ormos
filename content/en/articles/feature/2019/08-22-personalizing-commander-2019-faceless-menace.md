@@ -2,7 +2,6 @@
 id: pkczy1q9
 kind: article
 lang: en
-path: /en/articles/feature/2019/08-22-personalizing-commander-2019-faceless-menace
 title: 'Personalizing Commander 2019: Faceless Menace'
 published: '2019-08-22'
 column_slug: feature

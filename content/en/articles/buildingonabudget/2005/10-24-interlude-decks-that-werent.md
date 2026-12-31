@@ -2,7 +2,6 @@
 id: js3czwmm
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/10-24-interlude-decks-that-werent
 title: 'Interlude: Decks That Weren’t'
 published: '2005-10-24'
 column_slug: buildingonabudget

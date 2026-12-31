@@ -2,7 +2,6 @@
 id: v74f24q5
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-07-wallpaper-of-the-week-dawnglare-invoker
 title: 'Wallpaper of the Week: Dawnglare Invoker'
 published: '2010-05-07'
 column_slug: feature

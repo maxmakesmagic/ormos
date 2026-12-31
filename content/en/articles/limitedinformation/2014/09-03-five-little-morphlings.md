@@ -2,7 +2,6 @@
 id: 4ksm0s90
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/09-03-five-little-morphlings
 title: Five Little Morphlings
 published: '2014-09-03'
 column_slug: limitedinformation

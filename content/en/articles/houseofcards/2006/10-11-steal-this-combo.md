@@ -2,7 +2,6 @@
 id: e07ddscs
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/10-11-steal-this-combo
 title: Steal this Combo
 published: '2006-10-11'
 column_slug: houseofcards

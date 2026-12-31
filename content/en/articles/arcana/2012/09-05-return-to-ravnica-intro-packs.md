@@ -2,7 +2,6 @@
 id: e22qrep2
 kind: article
 lang: en
-path: /en/articles/arcana/2012/09-05-return-to-ravnica-intro-packs
 title: Return to Ravnica Intro Packs
 published: '2012-09-05'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 663bky9g
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/01-29-mirror-mirror
 title: Mirror Mirror
 published: '2009-01-29'
 column_slug: buildingonabudget

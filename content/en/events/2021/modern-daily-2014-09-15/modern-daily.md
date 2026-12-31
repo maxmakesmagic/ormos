@@ -2,7 +2,6 @@
 id: k2m3t1mz
 kind: event
 lang: en
-path: /en/events/2021/modern-daily-2014-09-15/modern-daily
 title: Modern Daily
 published: '2014-09-15'
 column_slug: null

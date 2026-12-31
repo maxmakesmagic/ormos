@@ -2,7 +2,6 @@
 id: s5rr9rar
 kind: event
 lang: es
-path: /es/events/2002/gpbar02/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cns2qxjd
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/05-08-2010-community-cup-limited-formats
 title: 2010 Community Cup Limited Formats!
 published: '2010-05-08'
 column_slug: magiconline

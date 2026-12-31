@@ -2,7 +2,6 @@
 id: gzgajew9
 kind: article
 lang: en
-path: /en/articles/feature/2022/11-07-the-brothers-war-release-notes
 title: The Brothers' War Release Notes
 published: '2022-11-07'
 column_slug: feature

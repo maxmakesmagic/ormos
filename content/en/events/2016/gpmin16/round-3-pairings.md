@@ -2,7 +2,6 @@
 id: 4n2x87nk
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-05-28'
 column_slug: null

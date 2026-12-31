@@ -2,7 +2,6 @@
 id: enj641nn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/08-10-tezzeret-the-trader
 title: Tezzeret the Trader
 published: '2012-08-10'
 column_slug: daily-deck

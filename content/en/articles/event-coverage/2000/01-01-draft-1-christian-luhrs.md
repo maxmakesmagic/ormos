@@ -2,7 +2,6 @@
 id: pfjhh0w4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-christian-luhrs
 title: Draft 1, Christian Lührs
 published: '2000-01-01'
 column_slug: event-coverage

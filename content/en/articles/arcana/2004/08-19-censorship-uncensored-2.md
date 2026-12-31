@@ -2,7 +2,6 @@
 id: 6hfmv9d6
 kind: article
 lang: en
-path: /en/articles/arcana/2004/08-19-censorship-uncensored-2
 title: Censorship Uncensored
 published: '2004-08-19'
 column_slug: arcana

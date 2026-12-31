@@ -2,7 +2,6 @@
 id: mgpea6ne
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/09-27-magic-online-innistrad-prerelease-events
 title: Magic Online Innistrad Prerelease Events
 published: '2011-09-27'
 column_slug: magiconline

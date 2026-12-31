@@ -2,7 +2,6 @@
 id: cax44t9p
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/06-10-north-american-challenge
 title: North American Challenge
 published: '2004-06-10'
 column_slug: weekinreview

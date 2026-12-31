@@ -2,7 +2,6 @@
 id: fd2hzpn7
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-04-izzetron
 title: Izzetron
 published: '2011-01-04'
 column_slug: feature

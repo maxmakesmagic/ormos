@@ -2,7 +2,6 @@
 id: fwjt7xtz
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/05-08-todays-moderngrand-prix-minneapolis-primer
 title: Today's Modern—Grand Prix Minneapolis Primer
 published: '2014-05-08'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: my95s3j3
 kind: event
 lang: en
-path: /en/events/2016/gpny16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-05-07'
 column_slug: null

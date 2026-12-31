@@ -2,7 +2,6 @@
 id: pcsbp8jv
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/12-08-vintage-super-league-play-in-tournament-episode-3
 title: Vintage Super League Play-In Tournament Episode 3
 published: '2015-12-08'
 column_slug: magiconline

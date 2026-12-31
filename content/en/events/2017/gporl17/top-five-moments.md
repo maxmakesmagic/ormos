@@ -2,7 +2,6 @@
 id: 7tdjeyem
 kind: event
 lang: en
-path: /en/events/2017/gporl17/top-five-moments
 title: Top Five Moments
 published: '2017-03-27'
 column_slug: null

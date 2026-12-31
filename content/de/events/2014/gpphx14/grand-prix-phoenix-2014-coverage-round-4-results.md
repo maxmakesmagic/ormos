@@ -2,7 +2,6 @@
 id: vjwtx4yb
 kind: event
 lang: de
-path: /de/events/2014/gpphx14/grand-prix-phoenix-2014-coverage-round-4-results
 title: Grand Prix Phoenix 2014 Coverage Round 4 Results
 published: '2014-04-05'
 column_slug: null

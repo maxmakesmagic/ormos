@@ -2,7 +2,6 @@
 id: ccrsd3j6
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-12-grand-prixboston-2009-trials
 title: Grand Prix–Boston 2009 Trials
 published: '2009-06-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 0zk4pzbg
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/04-24-standard-with-journey-into-nyx
 title: Standard with Journey into Nyx
 published: '2014-04-24'
 column_slug: perilous-research

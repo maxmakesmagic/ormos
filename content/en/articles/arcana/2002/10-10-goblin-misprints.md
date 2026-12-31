@@ -2,7 +2,6 @@
 id: qg4ent5e
 kind: article
 lang: en
-path: /en/articles/arcana/2002/10-10-goblin-misprints
 title: Goblin misprints
 published: '2002-10-10'
 column_slug: arcana

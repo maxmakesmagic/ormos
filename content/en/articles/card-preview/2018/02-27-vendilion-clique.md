@@ -2,7 +2,6 @@
 id: 5dzd2cqa
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/02-27-vendilion-clique
 title: Vendilion Clique
 published: '2018-02-27'
 column_slug: card-preview

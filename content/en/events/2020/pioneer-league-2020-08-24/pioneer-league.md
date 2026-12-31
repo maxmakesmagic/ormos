@@ -2,7 +2,6 @@
 id: 7hbmqaeq
 kind: event
 lang: en
-path: /en/events/2020/pioneer-league-2020-08-24/pioneer-league
 title: Pioneer League
 published: '2020-08-24'
 column_slug: null

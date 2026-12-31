@@ -2,7 +2,6 @@
 id: 2npja1sq
 kind: event
 lang: sna
-path: /sna/events/2014/gpkob14/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2014-08-24'
 column_slug: null

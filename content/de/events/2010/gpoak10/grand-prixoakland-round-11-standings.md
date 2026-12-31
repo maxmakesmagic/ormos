@@ -2,7 +2,6 @@
 id: ass6yk83
 kind: event
 lang: de
-path: /de/events/2010/gpoak10/grand-prixoakland-round-11-standings
 title: 'Grand Prix–Oakland: Round 11 Standings'
 published: '2010-02-14'
 column_slug: null

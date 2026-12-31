@@ -2,7 +2,6 @@
 id: sd2j8cdq
 kind: article
 lang: en
-path: /en/articles/feature/2019/05-28-announcing-the-european-modern-series
 title: Announcing the European Modern Series
 published: '2019-05-28'
 column_slug: feature

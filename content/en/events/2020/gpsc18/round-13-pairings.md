@@ -2,7 +2,6 @@
 id: knnjwb66
 kind: event
 lang: en
-path: /en/events/2020/gpsc18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-01-04'
 column_slug: null

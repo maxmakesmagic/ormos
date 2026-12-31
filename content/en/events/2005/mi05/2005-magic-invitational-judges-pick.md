@@ -2,7 +2,6 @@
 id: xmb54r1e
 kind: event
 lang: en
-path: /en/events/2005/mi05/2005-magic-invitational-judges-pick
 title: 2005 Magic Invitational Judges Pick
 published: null
 column_slug: null

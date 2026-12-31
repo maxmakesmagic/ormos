@@ -2,7 +2,6 @@
 id: 4y4hc6kd
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-7-results
 title: ROUND 7 RESULTS
 published: '2016-01-30'
 column_slug: null

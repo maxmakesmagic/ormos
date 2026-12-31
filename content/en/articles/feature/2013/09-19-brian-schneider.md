@@ -2,7 +2,6 @@
 id: b380afcj
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-19-brian-schneider
 title: Brian Schneider
 published: '2013-09-19'
 column_slug: feature

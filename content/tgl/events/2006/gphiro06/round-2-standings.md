@@ -2,7 +2,6 @@
 id: 0tf0qa1d
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphiro06/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

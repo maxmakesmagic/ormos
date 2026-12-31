@@ -2,7 +2,6 @@
 id: c670w2qq
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/10-12-um-welcome-home
 title: Um, Welcome Home?
 published: '2006-10-12'
 column_slug: savortheflavor

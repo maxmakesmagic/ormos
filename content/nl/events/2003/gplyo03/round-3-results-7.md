@@ -2,7 +2,6 @@
 id: thczqnvv
 kind: event
 lang: nl
-path: /nl/events/2003/gplyo03/round-3-results-7
 title: Round 3 Results
 published: null
 column_slug: null

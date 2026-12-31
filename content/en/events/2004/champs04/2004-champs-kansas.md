@@ -2,7 +2,6 @@
 id: 9dpxpjbb
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-kansas
 title: '2004 Champs: Kansas'
 published: null
 column_slug: null

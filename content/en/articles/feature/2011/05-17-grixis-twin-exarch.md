@@ -2,7 +2,6 @@
 id: cnjcet4w
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-17-grixis-twin-exarch
 title: Grixis Twin Exarch
 published: '2011-05-17'
 column_slug: feature

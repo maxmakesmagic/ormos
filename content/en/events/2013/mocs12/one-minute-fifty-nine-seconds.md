@@ -2,7 +2,6 @@
 id: w8hbxkb5
 kind: event
 lang: en
-path: /en/events/2013/mocs12/one-minute-fifty-nine-seconds
 title: One Minute Fifty Nine Seconds
 published: '2013-03-23'
 column_slug: null

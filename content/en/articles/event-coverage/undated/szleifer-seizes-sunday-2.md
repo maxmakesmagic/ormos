@@ -2,7 +2,6 @@
 id: ts3setbb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/szleifer-seizes-sunday-2
 title: Szleifer Seizes Sunday
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 36n2t902
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/09-18-the-rite-stuff
 title: The Rite Stuff
 published: '2012-09-18'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: m12r56wc
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-09-sketching-primal-surge
 title: Sketching Primal Surge
 published: '2012-10-09'
 column_slug: arcana

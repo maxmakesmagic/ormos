@@ -2,7 +2,6 @@
 id: 8qpnbkhb
 kind: event
 lang: en
-path: /en/events/2008/berlin08-qualifiers/pro-tourberlin-2008-qualifiers
 title: Pro Tour–Berlin 2008 Qualifiers
 published: null
 column_slug: null

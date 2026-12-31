@@ -2,7 +2,6 @@
 id: z2q6240h
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/deck-lists-grand-prix-trial-top-4-legacy
 title: 'Deck Lists: Grand Prix Trial Top 4 (Legacy)'
 published: '2010-05-29'
 column_slug: null

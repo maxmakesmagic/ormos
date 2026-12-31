@@ -2,7 +2,6 @@
 id: 46a3ad35
 kind: event
 lang: es
-path: /es/events/2017/gpsan17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-05-20'
 column_slug: null

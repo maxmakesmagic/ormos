@@ -2,7 +2,6 @@
 id: wnn8pxm2
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-29-1st-sealed-deck-www-alphabetaunlimited-com
 title: '1st Sealed Deck: www.alphabetaunlimited.com/'
 published: '2015-12-29'
 column_slug: feature

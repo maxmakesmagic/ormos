@@ -2,7 +2,6 @@
 id: axv7h5mb
 kind: article
 lang: en
-path: /en/articles/selecting9e/2004/07-26-selecting-ninth-edition-week-7
 title: Selecting Ninth Edition Week 7
 published: '2004-07-26'
 column_slug: selecting9e

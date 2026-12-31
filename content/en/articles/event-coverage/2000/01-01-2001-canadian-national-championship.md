@@ -2,7 +2,6 @@
 id: 7mxjfxz4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-canadian-national-championship
 title: 2001 Canadian National Championship
 published: '2000-01-01'
 column_slug: event-coverage

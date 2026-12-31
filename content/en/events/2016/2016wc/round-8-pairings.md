@@ -2,7 +2,6 @@
 id: 39t4nzfa
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-08-30'
 column_slug: null

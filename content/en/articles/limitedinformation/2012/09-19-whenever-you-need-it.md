@@ -2,7 +2,6 @@
 id: g6sz7ejn
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/09-19-whenever-you-need-it
 title: Whenever You Need It
 published: '2012-09-19'
 column_slug: limitedinformation

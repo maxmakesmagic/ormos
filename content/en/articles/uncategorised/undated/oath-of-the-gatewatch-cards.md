@@ -2,7 +2,6 @@
 id: vqg249ec
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/oath-of-the-gatewatch-cards
 title: Oath of the Gatewatch Cards
 published: null
 column_slug: uncategorised

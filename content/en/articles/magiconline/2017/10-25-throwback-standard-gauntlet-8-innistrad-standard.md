@@ -2,7 +2,6 @@
 id: xqtqjpry
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/10-25-throwback-standard-gauntlet-8-innistrad-standard
 title: 'Throwback Standard Gauntlet 8: Innistrad Standard'
 published: '2017-10-25'
 column_slug: magiconline

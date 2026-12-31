@@ -2,7 +2,6 @@
 id: 1bkxjjw7
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-chiba-shi-min-kaikan-chiba-japan
 title: 'Rise of the Eldrazi Game Day: Chiba Shi-min Kaikan, Chiba, Japan'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2y3gk36k
 kind: event
 lang: en
-path: /en/events/2008/hollywood08-invitations/pro-tourhollywood-2008-2
 title: Pro Tour–Hollywood 2008
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2shv07hx
 kind: event
 lang: de
-path: /de/events/2015/gpsyd15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-10-10'
 column_slug: null

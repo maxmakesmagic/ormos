@@ -2,7 +2,6 @@
 id: cjt1cqcw
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/semifinals-draft-zabutan-nemonaut-vs-original-slackers
 title: 'Semifinals Draft: Zabutan Nemonaut vs. Original Slackers'
 published: null
 column_slug: null

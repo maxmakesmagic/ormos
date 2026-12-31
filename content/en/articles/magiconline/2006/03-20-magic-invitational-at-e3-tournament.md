@@ -2,7 +2,6 @@
 id: j1qz7vma
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/03-20-magic-invitational-at-e3-tournament
 title: '"Magic Invitational at E3" Tournament'
 published: '2006-03-20'
 column_slug: magiconline

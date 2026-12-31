@@ -2,7 +2,6 @@
 id: 7xg4j8y9
 kind: event
 lang: en
-path: /en/events/2003/worlds03/semifinals-david-humpherys-vs-daniel-zink
 title: 'Semifinals: David Humpherys vs. Daniel Zink'
 published: null
 column_slug: null

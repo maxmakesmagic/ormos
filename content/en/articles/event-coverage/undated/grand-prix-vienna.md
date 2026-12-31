@@ -2,7 +2,6 @@
 id: hd5btkxs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-vienna
 title: Grand Prix Vienna
 published: null
 column_slug: event-coverage

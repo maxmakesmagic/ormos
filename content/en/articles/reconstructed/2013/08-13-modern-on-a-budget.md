@@ -2,7 +2,6 @@
 id: 41b43wgh
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/08-13-modern-on-a-budget
 title: Modern on a Budget
 published: '2013-08-13'
 column_slug: reconstructed

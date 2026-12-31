@@ -2,7 +2,6 @@
 id: 0ewmgfw3
 kind: event
 lang: en
-path: /en/events/2006/worlds06/event-coverage-daily-mtg-magic-the-gathering
 title: 'Event Coverage : Daily MTG : Magic: The Gathering'
 published: null
 column_slug: null

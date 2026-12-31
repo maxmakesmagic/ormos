@@ -2,7 +2,6 @@
 id: j3zy7tej
 kind: event
 lang: en
-path: /en/events/2015/gppro15/rubin-for-worlds
 title: Rubin for Worlds
 published: '2015-06-21'
 column_slug: null

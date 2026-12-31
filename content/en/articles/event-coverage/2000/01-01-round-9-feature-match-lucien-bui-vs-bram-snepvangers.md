@@ -2,7 +2,6 @@
 id: 0ah3ntwp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-lucien-bui-vs-bram-snepvangers
 title: 'Round 9 Feature Match: Lucien Bui vs. Bram Snepvangers'
 published: '2000-01-01'
 column_slug: event-coverage

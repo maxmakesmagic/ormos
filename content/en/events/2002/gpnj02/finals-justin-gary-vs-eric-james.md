@@ -2,7 +2,6 @@
 id: dbenzvh8
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/finals-justin-gary-vs-eric-james
 title: 'Finals: Justin Gary vs. Eric James'
 published: null
 column_slug: null

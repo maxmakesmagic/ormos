@@ -2,7 +2,6 @@
 id: nqp740b8
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-07-05'
 column_slug: null

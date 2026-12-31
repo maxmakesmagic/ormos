@@ -2,7 +2,6 @@
 id: dnb91war
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/11-01-pro-tourberlin-round-13-pairings
 title: Pro Tour–Berlin Round 13 Pairings
 published: '2008-11-01'
 column_slug: event-coverage

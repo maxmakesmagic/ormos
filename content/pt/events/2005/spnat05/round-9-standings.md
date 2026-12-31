@@ -2,7 +2,6 @@
 id: 5v1myw78
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

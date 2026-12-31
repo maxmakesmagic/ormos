@@ -2,7 +2,6 @@
 id: 8pj4z7yv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-where-are-they-now
 title: Where are they now?
 published: '2002-06-29'
 column_slug: event-coverage

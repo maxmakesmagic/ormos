@@ -2,7 +2,6 @@
 id: ga5a4qj4
 kind: event
 lang: en
-path: /en/events/2011/worlds11/top-5-cards-of-2011-magic-the-gathering-world-championship
 title: 'Top 5 Cards of 2011 Magic: The Gathering World Championship'
 published: '2011-11-19'
 column_slug: null

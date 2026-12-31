@@ -2,7 +2,6 @@
 id: k23v0djd
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-k23v0djd
 title: 9-32 Decklists
 published: 2015-11-02
 event_code: null

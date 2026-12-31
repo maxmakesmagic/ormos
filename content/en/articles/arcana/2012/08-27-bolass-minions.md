@@ -2,7 +2,6 @@
 id: fhn986nw
 kind: article
 lang: en
-path: /en/articles/arcana/2012/08-27-bolass-minions
 title: Bolas's Minions
 published: '2012-08-27'
 column_slug: arcana

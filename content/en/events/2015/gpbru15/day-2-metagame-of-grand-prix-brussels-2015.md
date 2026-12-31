@@ -2,7 +2,6 @@
 id: nhasbtbk
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/day-2-metagame-of-grand-prix-brussels-2015
 title: Day 2 Metagame of Grand Prix Brussels 2015
 published: '2015-11-15'
 column_slug: null

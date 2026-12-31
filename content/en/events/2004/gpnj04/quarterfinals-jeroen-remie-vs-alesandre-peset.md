@@ -2,7 +2,6 @@
 id: d1hkmgk3
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/quarterfinals-jeroen-remie-vs-alesandre-peset
 title: 'Quarterfinals: Jeroen Remie vs. Alesandre Peset'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4kvbssep
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-28-round-2-jinpei-hassaku-vs-kenji-ito
 title: 'Round 2: Jinpei Hassaku vs. Kenji Ito'
 published: '2003-03-28'
 column_slug: event-coverage

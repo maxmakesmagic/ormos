@@ -2,7 +2,6 @@
 id: dn2ed9gz
 kind: article
 lang: en
-path: /en/articles/arcana/2014/12-17-khans-of-tarkir-worldbuilding-panel-at-pax
 title: Khans of Tarkir Worldbuilding Panel at PAX
 published: '2014-12-17'
 column_slug: arcana

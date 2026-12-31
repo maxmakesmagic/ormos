@@ -2,7 +2,6 @@
 id: sgwdvvks
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3dyjhfy5
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/12-29-the-promos-of-oath-of-the-gatewatch
 title: The Promos of Oath of the Gatewatch
 published: '2015-12-29'
 column_slug: uncategorised

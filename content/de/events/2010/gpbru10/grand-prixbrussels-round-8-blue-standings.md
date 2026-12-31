@@ -2,7 +2,6 @@
 id: rzas6ae4
 kind: event
 lang: de
-path: /de/events/2010/gpbru10/grand-prixbrussels-round-8-blue-standings
 title: 'Grand Prix–Brussels: Round 8 Blue Standings'
 published: '2010-03-27'
 column_slug: null

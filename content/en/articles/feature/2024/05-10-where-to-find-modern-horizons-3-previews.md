@@ -2,7 +2,6 @@
 id: 0va7wpxf
 kind: article
 lang: en
-path: /en/articles/feature/2024/05-10-where-to-find-modern-horizons-3-previews
 title: Where to Find Modern Horizons 3 Previews
 published: '2024-05-10'
 column_slug: feature

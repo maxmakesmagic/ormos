@@ -2,7 +2,6 @@
 id: st8s5d4r
 kind: event
 lang: it
-path: /it/events/2003/ptno03/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

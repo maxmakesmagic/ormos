@@ -2,7 +2,6 @@
 id: f26qnsms
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-draft-1-pods
 title: Draft 1 Pods
 published: '2003-11-23'
 column_slug: event-coverage

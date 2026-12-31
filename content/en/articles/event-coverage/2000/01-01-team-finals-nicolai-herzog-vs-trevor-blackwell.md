@@ -2,7 +2,6 @@
 id: g4t19nvz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-finals-nicolai-herzog-vs-trevor-blackwell
 title: 'Team Finals: Nicolai Herzog vs. Trevor Blackwell'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wwmf437g
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-11-05'
 column_slug: null

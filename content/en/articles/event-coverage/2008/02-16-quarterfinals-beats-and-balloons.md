@@ -2,7 +2,6 @@
 id: w2b81807
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-16-quarterfinals-beats-and-balloons
 title: 'Quarterfinals: Beats and Balloons'
 published: '2008-02-16'
 column_slug: event-coverage

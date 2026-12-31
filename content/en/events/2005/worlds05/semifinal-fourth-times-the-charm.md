@@ -2,7 +2,6 @@
 id: p021d5q8
 kind: event
 lang: en
-path: /en/events/2005/worlds05/semifinal-fourth-times-the-charm
 title: 'Semifinal: Fourth Time''s the Charm'
 published: null
 column_slug: null

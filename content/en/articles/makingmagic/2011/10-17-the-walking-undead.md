@@ -2,7 +2,6 @@
 id: xy14yg77
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/10-17-the-walking-undead
 title: The Walking Undead
 published: '2011-10-17'
 column_slug: makingmagic

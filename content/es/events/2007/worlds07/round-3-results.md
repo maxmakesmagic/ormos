@@ -2,7 +2,6 @@
 id: 2rca0rc0
 kind: event
 lang: es
-path: /es/events/2007/worlds07/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

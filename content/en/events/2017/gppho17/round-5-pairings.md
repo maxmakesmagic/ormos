@@ -2,7 +2,6 @@
 id: 90szcp9k
 kind: event
 lang: en
-path: /en/events/2017/gppho17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-10-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 32ksqm6h
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/04-23-pro-tour-yokohama-2007-standings
 title: PRO TOUR YOKOHAMA 2007 STANDINGS
 published: '2007-04-23'
 column_slug: event-coverage

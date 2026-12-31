@@ -2,7 +2,6 @@
 id: ayppxz54
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/03-23-dredge-at-grand-prix-auckland-side-event
 title: Dredge at Grand Prix Auckland Side Event
 published: '2015-03-23'
 column_slug: daily-deck

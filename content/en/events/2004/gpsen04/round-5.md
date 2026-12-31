@@ -2,7 +2,6 @@
 id: cw59d9bd
 kind: event
 lang: en
-path: /en/events/2004/gpsen04/round-5
 title: 'Round 5:'
 published: null
 column_slug: null

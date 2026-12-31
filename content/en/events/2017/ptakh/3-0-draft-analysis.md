@@ -2,7 +2,6 @@
 id: vyc66gq4
 kind: event
 lang: en
-path: /en/events/2017/ptakh/3-0-draft-analysis
 title: 3-0 Draft Analysis
 published: '2017-05-12'
 column_slug: null

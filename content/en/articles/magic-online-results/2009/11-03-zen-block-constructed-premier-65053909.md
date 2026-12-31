@@ -2,7 +2,6 @@
 id: km5e8wh3
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/11-03-zen-block-constructed-premier-65053909
 title: 'ZEN Block Constructed Premier #65053909'
 published: '2009-11-03'
 column_slug: magic-online-results

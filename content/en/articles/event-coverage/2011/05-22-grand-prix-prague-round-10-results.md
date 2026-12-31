@@ -2,7 +2,6 @@
 id: ryp0yyw0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-22-grand-prix-prague-round-10-results
 title: Grand Prix Prague Round 10 Results
 published: '2011-05-22'
 column_slug: event-coverage

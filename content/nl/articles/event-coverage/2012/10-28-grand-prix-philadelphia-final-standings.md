@@ -2,7 +2,6 @@
 id: 7ny234dt
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/10-28-grand-prix-philadelphia-final-standings
 title: Grand Prix Philadelphia Final Standings
 published: '2012-10-28'
 column_slug: event-coverage

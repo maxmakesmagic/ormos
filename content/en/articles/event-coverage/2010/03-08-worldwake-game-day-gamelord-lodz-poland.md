@@ -2,7 +2,6 @@
 id: 9x1g6zzt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-08-worldwake-game-day-gamelord-lodz-poland
 title: 'Worldwake Game Day: GameLord, Lodz, Poland'
 published: '2010-03-08'
 column_slug: event-coverage

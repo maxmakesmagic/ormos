@@ -2,7 +2,6 @@
 id: 7cbgs12g
 kind: event
 lang: it
-path: /it/events/2009/ptaus09/2009-pro-touraustin-round-15-standings
 title: '2009 Pro Tour–Austin: Round 15 Standings'
 published: '2009-10-17'
 column_slug: null

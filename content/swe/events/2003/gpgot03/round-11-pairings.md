@@ -2,7 +2,6 @@
 id: j7f9mm4a
 kind: event
 lang: swe
-path: /swe/events/2003/gpgot03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

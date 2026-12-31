@@ -2,7 +2,6 @@
 id: e0ak7b8x
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/03-15-round-9-pairings-blue
 title: Round 9 Pairings (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

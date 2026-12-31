@@ -2,7 +2,6 @@
 id: 3x3jd0yr
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/round-8-results-by-player
 title: Round 8 Results (by Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: srj84860
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/09-10-round-10-results
 title: Round 10 Results
 published: '2006-09-10'
 column_slug: event-coverage

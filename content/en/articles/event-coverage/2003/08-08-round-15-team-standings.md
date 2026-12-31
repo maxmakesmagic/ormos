@@ -2,7 +2,6 @@
 id: f3w750qj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-08-round-15-team-standings
 title: Round 15 Team Standings
 published: '2003-08-08'
 column_slug: event-coverage

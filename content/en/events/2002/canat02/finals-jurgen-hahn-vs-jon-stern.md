@@ -2,7 +2,6 @@
 id: rtj3tfg7
 kind: event
 lang: en
-path: /en/events/2002/canat02/finals-jurgen-hahn-vs-jon-stern
 title: 'Finals: Jurgen Hahn vs. Jon Stern'
 published: null
 column_slug: null

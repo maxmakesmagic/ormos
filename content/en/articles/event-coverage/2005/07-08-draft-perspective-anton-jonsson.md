@@ -2,7 +2,6 @@
 id: bve4eabb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-08-draft-perspective-anton-jonsson
 title: 'Draft Perspective: Anton Jonsson'
 published: '2005-07-08'
 column_slug: event-coverage

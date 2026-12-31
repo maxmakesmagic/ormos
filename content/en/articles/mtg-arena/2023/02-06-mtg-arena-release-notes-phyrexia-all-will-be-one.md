@@ -2,7 +2,6 @@
 id: d50wj8e5
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/02-06-mtg-arena-release-notes-phyrexia-all-will-be-one
 title: 'MTG Arena Release Notes – Phyrexia: All Will Be One'
 published: '2023-02-06'
 column_slug: mtg-arena

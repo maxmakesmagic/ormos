@@ -2,7 +2,6 @@
 id: 8nnxd2zk
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/bringing-trophies-to-the-pro-tour
 title: Bringing Trophies to the Pro Tour
 published: '2018-11-10'
 column_slug: null

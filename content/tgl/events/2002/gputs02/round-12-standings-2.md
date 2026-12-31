@@ -2,7 +2,6 @@
 id: am2w488f
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/round-12-standings-2
 title: Round 12 Standings
 published: null
 column_slug: null

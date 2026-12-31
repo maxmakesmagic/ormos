@@ -2,7 +2,6 @@
 id: wkrrsct9
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-10-16'
 column_slug: null

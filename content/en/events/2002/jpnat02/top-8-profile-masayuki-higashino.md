@@ -2,7 +2,6 @@
 id: 1j2q3rv6
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/top-8-profile-masayuki-higashino
 title: 'Top 8 Profile: Masayuki Higashino'
 published: '2002-06-02'
 column_slug: null

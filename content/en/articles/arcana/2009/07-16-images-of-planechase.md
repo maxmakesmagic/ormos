@@ -2,7 +2,6 @@
 id: 0fgg66nz
 kind: article
 lang: en
-path: /en/articles/arcana/2009/07-16-images-of-planechase
 title: Images of Planechase
 published: '2009-07-16'
 column_slug: arcana

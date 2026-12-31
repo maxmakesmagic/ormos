@@ -2,7 +2,6 @@
 id: rhs6vxzd
 kind: event
 lang: tgl
-path: /tgl/events/2002/jpnat02/round-9-standings
 title: Round 9 Standings
 published: '2002-06-01'
 column_slug: null

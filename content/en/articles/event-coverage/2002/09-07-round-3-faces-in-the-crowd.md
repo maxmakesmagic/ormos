@@ -2,7 +2,6 @@
 id: ef0d6zwb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-07-round-3-faces-in-the-crowd
 title: 'Round 3: Faces in the Crowd'
 published: '2002-09-07'
 column_slug: event-coverage

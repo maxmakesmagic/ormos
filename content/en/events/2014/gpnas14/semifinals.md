@@ -2,7 +2,6 @@
 id: k6j6sk9b
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/semifinals
 title: SEMIFINALS
 published: '2014-11-02'
 column_slug: null

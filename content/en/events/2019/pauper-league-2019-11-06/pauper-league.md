@@ -2,7 +2,6 @@
 id: s8fxhhx7
 kind: event
 lang: en
-path: /en/events/2019/pauper-league-2019-11-06/pauper-league
 title: Pauper League
 published: '2019-11-06'
 column_slug: null

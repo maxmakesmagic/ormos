@@ -2,7 +2,6 @@
 id: shm0gaee
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-15-mtgrelaunch-fivecolors-blue
 title: mtgrelaunch_fivecolors_blue
 published: '2008-07-15'
 column_slug: feature

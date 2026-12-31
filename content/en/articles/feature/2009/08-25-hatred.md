@@ -2,7 +2,6 @@
 id: 0yyz9rvx
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-25-hatred
 title: Hatred
 published: '2009-08-25'
 column_slug: feature

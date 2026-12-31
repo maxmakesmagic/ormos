@@ -2,7 +2,6 @@
 id: xv1y94gh
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

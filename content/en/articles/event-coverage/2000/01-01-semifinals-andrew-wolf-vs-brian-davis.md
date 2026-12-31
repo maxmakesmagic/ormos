@@ -2,7 +2,6 @@
 id: a7qhy8wa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-andrew-wolf-vs-brian-davis
 title: Semifinals - Andrew Wolf vs Brian Davis
 published: '2000-01-01'
 column_slug: event-coverage

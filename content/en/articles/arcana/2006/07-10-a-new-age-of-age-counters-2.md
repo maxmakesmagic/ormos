@@ -2,7 +2,6 @@
 id: sgbwq01q
 kind: article
 lang: en
-path: /en/articles/arcana/2006/07-10-a-new-age-of-age-counters-2
 title: A New Age of Age Counters
 published: '2006-07-10'
 column_slug: arcana

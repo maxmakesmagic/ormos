@@ -2,7 +2,6 @@
 id: v8bx9zd5
 kind: event
 lang: en
-path: /en/events/2012/gpsan12/grand-prix-san-antonio-round-15-pairings
 title: Grand Prix San Antonio Round 15 Pairings
 published: '2012-11-25'
 column_slug: null

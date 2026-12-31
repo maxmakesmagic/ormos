@@ -2,7 +2,6 @@
 id: v2r370jb
 kind: event
 lang: en
-path: /en/events/2014/ptm15/deck-tech-with-zvi-mowshowitz-white-black-aggro
 title: DECK TECH WITH ZVI MOWSHOWITZ "WHITE/BLACK AGGRO"
 published: '2014-08-02'
 column_slug: null

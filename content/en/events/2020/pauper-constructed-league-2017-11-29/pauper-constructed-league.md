@@ -2,7 +2,6 @@
 id: x7535aqq
 kind: event
 lang: en
-path: /en/events/2020/pauper-constructed-league-2017-11-29/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-11-29'
 column_slug: null

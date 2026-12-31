@@ -2,7 +2,6 @@
 id: ht018p8z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-team-standings
 title: Round 9 Team Standings
 published: null
 column_slug: event-coverage

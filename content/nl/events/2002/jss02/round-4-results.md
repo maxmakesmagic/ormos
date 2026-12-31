@@ -2,7 +2,6 @@
 id: gdxtf9jh
 kind: event
 lang: nl
-path: /nl/events/2002/jss02/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0yjjmnr7
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-05-13'
 column_slug: null

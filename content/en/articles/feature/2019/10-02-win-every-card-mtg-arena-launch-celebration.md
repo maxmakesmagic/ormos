@@ -2,7 +2,6 @@
 id: xjx16smp
 kind: article
 lang: en
-path: /en/articles/feature/2019/10-02-win-every-card-mtg-arena-launch-celebration
 title: Win Every Card - MTG Arena Launch Celebration
 published: '2019-10-02'
 column_slug: feature

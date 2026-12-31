@@ -2,7 +2,6 @@
 id: p4yjxc62
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/11-26-the-blank-page-a-different-take
 title: The Blank Page, A Different Take
 published: '2019-11-26'
 column_slug: makingmagic

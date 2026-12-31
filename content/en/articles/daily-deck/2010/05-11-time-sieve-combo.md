@@ -2,7 +2,6 @@
 id: jqygtb5m
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/05-11-time-sieve-combo
 title: Time Sieve Combo
 published: '2010-05-11'
 column_slug: daily-deck

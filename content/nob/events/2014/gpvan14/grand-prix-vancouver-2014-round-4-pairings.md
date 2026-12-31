@@ -2,7 +2,6 @@
 id: qs4dz2f8
 kind: event
 lang: nob
-path: /nob/events/2014/gpvan14/grand-prix-vancouver-2014-round-4-pairings
 title: Grand Prix Vancouver 2014 Round 4 Pairings
 published: '2014-01-25'
 column_slug: null

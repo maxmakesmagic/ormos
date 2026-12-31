@@ -2,7 +2,6 @@
 id: nv1fyy4s
 kind: event
 lang: it
-path: /it/events/2014/ptm15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2014-08-02'
 column_slug: null

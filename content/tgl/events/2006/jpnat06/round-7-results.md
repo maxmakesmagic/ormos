@@ -2,7 +2,6 @@
 id: 5365y5zp
 kind: event
 lang: tgl
-path: /tgl/events/2006/jpnat06/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

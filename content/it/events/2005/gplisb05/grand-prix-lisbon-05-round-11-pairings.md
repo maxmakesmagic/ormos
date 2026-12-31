@@ -2,7 +2,6 @@
 id: mspf6wp5
 kind: event
 lang: it
-path: /it/events/2005/gplisb05/grand-prix-lisbon-05-round-11-pairings
 title: Grand Prix Lisbon 05 - Round 11 Pairings
 published: null
 column_slug: null

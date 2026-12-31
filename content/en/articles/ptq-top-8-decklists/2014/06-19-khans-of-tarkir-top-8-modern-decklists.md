@@ -2,7 +2,6 @@
 id: yd6nd4f8
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2014/06-19-khans-of-tarkir-top-8-modern-decklists
 title: 'Khans of Tarkir: Top 8 Modern Decklists'
 published: '2014-06-19'
 column_slug: ptq-top-8-decklists

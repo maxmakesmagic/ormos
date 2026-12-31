@@ -2,7 +2,6 @@
 id: mc270t2e
 kind: article
 lang: en
-path: /en/articles/feature/2008/02-04-my-first-ever-design-article
 title: My First Ever Design Article
 published: '2008-02-04'
 column_slug: feature

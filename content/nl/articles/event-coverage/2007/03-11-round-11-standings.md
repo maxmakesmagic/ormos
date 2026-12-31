@@ -2,7 +2,6 @@
 id: es3tbbze
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/03-11-round-11-standings
 title: Round 11 Standings
 published: '2007-03-11'
 column_slug: event-coverage

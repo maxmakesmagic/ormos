@@ -2,7 +2,6 @@
 id: w685v9w3
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-06-draft-viewer-1-6-2010
 title: 'Draft Viewer: 1/6/2010'
 published: '2010-01-06'
 column_slug: feature

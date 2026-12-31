@@ -2,7 +2,6 @@
 id: 23b9x878
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/04-04-top-8-from-the-top-8s
 title: Top 8 from the Top 8s
 published: '2008-04-04'
 column_slug: theweekthatwas

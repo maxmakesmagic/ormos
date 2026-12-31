@@ -2,7 +2,6 @@
 id: hseqb2a6
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/grand-prix-february-april-2003-season
 title: Grand Prix February-April 2003 Season
 published: null
 column_slug: event-coverage

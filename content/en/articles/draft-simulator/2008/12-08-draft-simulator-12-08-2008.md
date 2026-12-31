@@ -2,7 +2,6 @@
 id: tm82p67r
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2008/12-08-draft-simulator-12-08-2008
 title: 'Draft Simulator: 12/08/2008'
 published: '2008-12-08'
 column_slug: draft-simulator

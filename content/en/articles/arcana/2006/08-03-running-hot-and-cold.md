@@ -2,7 +2,6 @@
 id: 9cjgmexm
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-03-running-hot-and-cold
 title: Running Hot and Cold
 published: '2006-08-03'
 column_slug: arcana

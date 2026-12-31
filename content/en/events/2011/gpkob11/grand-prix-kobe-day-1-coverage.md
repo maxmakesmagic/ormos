@@ -2,7 +2,6 @@
 id: ktty6xvp
 kind: event
 lang: en
-path: /en/events/2011/gpkob11/grand-prix-kobe-day-1-coverage
 title: Grand Prix Kobe - Day 1 Coverage
 published: '2011-04-23'
 column_slug: null

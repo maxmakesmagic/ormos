@@ -2,7 +2,6 @@
 id: t3y1kt4s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-30-grand-prix-miami-round-15-standings
 title: Grand Prix Miami Round 15 Standings
 published: '2013-06-30'
 column_slug: event-coverage

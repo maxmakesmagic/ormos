@@ -2,7 +2,6 @@
 id: r55pp49h
 kind: article
 lang: en
-path: /en/articles/feature/2007/10-22-chandras-ultimate
 title: Chandra's Ultimate
 published: '2007-10-22'
 column_slug: feature

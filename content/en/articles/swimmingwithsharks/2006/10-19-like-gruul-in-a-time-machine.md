@@ -2,7 +2,6 @@
 id: 1gcxxxm3
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/10-19-like-gruul-in-a-time-machine
 title: Like Gruul in a Time Machine…
 published: '2006-10-19'
 column_slug: swimmingwithsharks

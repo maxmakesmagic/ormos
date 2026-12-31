@@ -2,7 +2,6 @@
 id: 2rxtg9a2
 kind: event
 lang: nl
-path: /nl/events/2003/gplyo03/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

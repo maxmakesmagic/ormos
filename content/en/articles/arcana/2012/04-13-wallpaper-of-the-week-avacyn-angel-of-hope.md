@@ -2,7 +2,6 @@
 id: 7961mewz
 kind: article
 lang: en
-path: /en/articles/arcana/2012/04-13-wallpaper-of-the-week-avacyn-angel-of-hope
 title: 'Wallpaper of the Week: Avacyn, Angel of Hope'
 published: '2012-04-13'
 column_slug: arcana

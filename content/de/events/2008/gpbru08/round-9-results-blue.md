@@ -2,7 +2,6 @@
 id: cjb74t3z
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-9-results-blue
 title: Round 9 Results (Blue)
 published: null
 column_slug: null

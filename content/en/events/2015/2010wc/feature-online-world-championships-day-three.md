@@ -2,7 +2,6 @@
 id: 49rncvjz
 kind: event
 lang: en
-path: /en/events/2015/2010wc/feature-online-world-championships-day-three
 title: 'Feature: Online World Championships Day Three'
 published: '2010-12-11'
 column_slug: null

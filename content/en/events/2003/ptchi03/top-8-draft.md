@@ -2,7 +2,6 @@
 id: a3q8jdk0
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/top-8-draft
 title: Top 8 Draft
 published: null
 column_slug: null

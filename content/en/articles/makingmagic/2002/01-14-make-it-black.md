@@ -2,7 +2,6 @@
 id: x5h448z7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/01-14-make-it-black
 title: Make It Black
 published: '2002-01-14'
 column_slug: makingmagic

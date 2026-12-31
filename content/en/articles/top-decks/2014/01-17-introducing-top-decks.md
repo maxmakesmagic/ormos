@@ -2,7 +2,6 @@
 id: 1zhyvarn
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/01-17-introducing-top-decks
 title: Introducing Top Decks
 published: '2014-01-17'
 column_slug: top-decks

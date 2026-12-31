@@ -2,7 +2,6 @@
 id: sy1f32hs
 kind: event
 lang: en
-path: /en/events/2016/vintage-premier-2014-07-15/vintage-premier
 title: Vintage Premier
 published: '2014-07-15'
 column_slug: null

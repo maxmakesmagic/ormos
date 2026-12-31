@@ -2,7 +2,6 @@
 id: 0aqk4xbv
 kind: event
 lang: dan
-path: /dan/events/2015/gpcop15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-06-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rdreapts
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/12-02-exodus-magic-online-release-events
 title: Exodus Magic Online Release Events
 published: '2009-12-02'
 column_slug: magiconline

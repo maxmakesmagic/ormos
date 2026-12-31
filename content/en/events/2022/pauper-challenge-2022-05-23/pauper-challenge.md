@@ -2,7 +2,6 @@
 id: phy4tx8s
 kind: event
 lang: en
-path: /en/events/2022/pauper-challenge-2022-05-23/pauper-challenge
 title: Pauper Challenge
 published: '2022-05-23'
 column_slug: null

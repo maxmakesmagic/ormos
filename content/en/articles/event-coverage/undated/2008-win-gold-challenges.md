@@ -2,7 +2,6 @@
 id: pj8pz4qs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2008-win-gold-challenges
 title: 2008 WIN GOLD Challenges
 published: null
 column_slug: event-coverage

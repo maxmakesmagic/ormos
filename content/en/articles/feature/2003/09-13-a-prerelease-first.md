@@ -2,7 +2,6 @@
 id: p34r2j62
 kind: article
 lang: en
-path: /en/articles/feature/2003/09-13-a-prerelease-first
 title: A Prerelease First
 published: '2003-09-13'
 column_slug: feature

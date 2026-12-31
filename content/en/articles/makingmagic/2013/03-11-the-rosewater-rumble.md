@@ -2,7 +2,6 @@
 id: 2dw3zyxr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/03-11-the-rosewater-rumble
 title: The Rosewater Rumble
 published: '2013-03-11'
 column_slug: makingmagic

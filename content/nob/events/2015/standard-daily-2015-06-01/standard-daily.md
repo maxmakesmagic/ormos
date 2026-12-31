@@ -2,7 +2,6 @@
 id: x3kbah71
 kind: event
 lang: nob
-path: /nob/events/2015/standard-daily-2015-06-01/standard-daily
 title: Standard Daily
 published: '2015-06-01'
 column_slug: null

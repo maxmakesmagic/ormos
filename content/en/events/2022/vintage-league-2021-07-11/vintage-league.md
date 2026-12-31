@@ -2,7 +2,6 @@
 id: vkk42hvz
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2021-07-11/vintage-league
 title: Vintage League
 published: '2021-07-11'
 column_slug: null

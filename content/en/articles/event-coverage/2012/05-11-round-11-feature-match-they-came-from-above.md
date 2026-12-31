@@ -2,7 +2,6 @@
 id: g521bk0r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-11-round-11-feature-match-they-came-from-above
 title: 'Round 11 Feature Match: They Came From Above'
 published: '2012-05-11'
 column_slug: event-coverage

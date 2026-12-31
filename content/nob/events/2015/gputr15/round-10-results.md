@@ -2,7 +2,6 @@
 id: 3579vnqy
 kind: event
 lang: nob
-path: /nob/events/2015/gputr15/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-06-01'
 column_slug: null

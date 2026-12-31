@@ -2,7 +2,6 @@
 id: x2pk6pfn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-25-2004-champs-shiga-ken
 title: '2004 Champs: Shiga-ken'
 published: '2004-10-25'
 column_slug: event-coverage

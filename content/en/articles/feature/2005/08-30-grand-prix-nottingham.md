@@ -2,7 +2,6 @@
 id: 5s5w0d24
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-30-grand-prix-nottingham
 title: Grand Prix - Nottingham
 published: '2005-08-30'
 column_slug: feature

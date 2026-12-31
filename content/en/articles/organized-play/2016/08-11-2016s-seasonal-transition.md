@@ -2,7 +2,6 @@
 id: ejahfpcp
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/08-11-2016s-seasonal-transition
 title: 2016's Seasonal Transition
 published: '2016-08-11'
 column_slug: organized-play

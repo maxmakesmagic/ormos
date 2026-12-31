@@ -2,7 +2,6 @@
 id: 6csvkh54
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/03-08-cross-em-off
 title: Cross 'Em Off
 published: '2013-03-08'
 column_slug: theweekthatwas

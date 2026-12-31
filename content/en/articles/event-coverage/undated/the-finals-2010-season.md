@@ -2,7 +2,6 @@
 id: 0tw06ky0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-finals-2010-season
 title: The Finals 2010 Season
 published: null
 column_slug: event-coverage

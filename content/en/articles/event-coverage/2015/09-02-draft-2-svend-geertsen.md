@@ -2,7 +2,6 @@
 id: rj2agdzf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-draft-2-svend-geertsen
 title: 'Draft 2: Svend Geertsen'
 published: '2015-09-02'
 column_slug: event-coverage

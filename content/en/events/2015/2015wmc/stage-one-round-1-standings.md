@@ -2,7 +2,6 @@
 id: j953mjka
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/stage-one-round-1-standings
 title: STAGE ONE ROUND 1 STANDINGS
 published: '2015-12-13'
 column_slug: null

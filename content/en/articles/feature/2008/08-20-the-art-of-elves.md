@@ -2,7 +2,6 @@
 id: zbct741d
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-20-the-art-of-elves
 title: The Art of Elves
 published: '2008-08-20'
 column_slug: feature

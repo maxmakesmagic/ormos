@@ -2,7 +2,6 @@
 id: rsndkr0f
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-feature-rookie-of-the-year-aaron-nicastri
 title: '2008 Worlds Feature: Rookie of the Year - Aaron Nicastri'
 published: null
 column_slug: null

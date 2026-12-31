@@ -2,7 +2,6 @@
 id: 95byb3p2
 kind: event
 lang: en
-path: /en/events/2003/gpno03/round-12-morgan-douglass-vs-jarod-burt
 title: 'Round 12: Morgan Douglass vs. Jarod Burt'
 published: null
 column_slug: null

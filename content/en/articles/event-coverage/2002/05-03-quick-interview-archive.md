@@ -2,7 +2,6 @@
 id: zjgrfn9x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-quick-interview-archive
 title: Quick Interview Archive
 published: '2002-05-03'
 column_slug: event-coverage

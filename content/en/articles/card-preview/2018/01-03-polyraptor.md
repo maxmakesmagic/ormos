@@ -2,7 +2,6 @@
 id: 2ggxy7xa
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/01-03-polyraptor
 title: Polyraptor
 published: '2018-01-03'
 column_slug: card-preview

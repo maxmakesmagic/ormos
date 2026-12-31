@@ -2,7 +2,6 @@
 id: 2fh12wx5
 kind: event
 lang: nob
-path: /nob/events/2003/gpgot03/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

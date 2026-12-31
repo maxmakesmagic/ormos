@@ -2,7 +2,6 @@
 id: darjw81s
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/07-23-magic-online-announcements-july-23-2014
 title: Magic Online Announcements July 23, 2014
 published: '2014-07-23'
 column_slug: magiconline

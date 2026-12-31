@@ -2,7 +2,6 @@
 id: 86xmf2jf
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/02-09-round-6-standings
 title: Round 6 Standings
 published: '2007-02-09'
 column_slug: event-coverage

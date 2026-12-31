@@ -2,7 +2,6 @@
 id: cnjg7wzh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-28-video-feature-preview
 title: 'Video Feature: Preview'
 published: '2012-08-28'
 column_slug: event-coverage

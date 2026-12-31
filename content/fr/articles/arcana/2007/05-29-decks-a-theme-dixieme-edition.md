@@ -2,7 +2,6 @@
 id: bpf76w1e
 kind: article
 lang: fr
-path: /fr/articles/arcana/2007/05-29-decks-a-theme-dixieme-edition
 title: Decks à thème Dixième édition
 published: '2007-05-29'
 column_slug: arcana

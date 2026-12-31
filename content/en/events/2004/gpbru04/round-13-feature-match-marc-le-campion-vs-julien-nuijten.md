@@ -2,7 +2,6 @@
 id: 1b7pk790
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/round-13-feature-match-marc-le-campion-vs-julien-nuijten
 title: 'Round 13 Feature Match: Marc Le Campion vs. Julien Nuijten'
 published: null
 column_slug: null

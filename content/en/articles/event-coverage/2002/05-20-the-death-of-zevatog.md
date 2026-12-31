@@ -2,7 +2,6 @@
 id: j5h7b43s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-20-the-death-of-zevatog
 title: The Death of ZevAtog?
 published: '2002-05-20'
 column_slug: event-coverage

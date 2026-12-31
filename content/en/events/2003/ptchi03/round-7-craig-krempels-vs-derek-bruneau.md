@@ -2,7 +2,6 @@
 id: r0x343rn
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-7-craig-krempels-vs-derek-bruneau
 title: 'Round 7: Craig Krempels vs. Derek Bruneau'
 published: null
 column_slug: null

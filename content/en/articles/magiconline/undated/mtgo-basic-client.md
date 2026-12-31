@@ -2,7 +2,6 @@
 id: wt4kj9pt
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/mtgo-basic-client
 title: MTGO Basic Client
 published: null
 column_slug: magiconline

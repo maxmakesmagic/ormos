@@ -2,7 +2,6 @@
 id: gn0w3by3
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-8-chris-benafel-vs-alex-borteh
 title: 'Round 8: Chris Benafel vs. Alex Borteh'
 published: '2016-01-04'
 column_slug: feature

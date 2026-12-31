@@ -2,7 +2,6 @@
 id: za90670z
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/11-01-throwback-standard-gauntlet-9-recent-past
 title: 'Throwback Standard Gauntlet 9: Recent Past'
 published: '2017-11-01'
 column_slug: magiconline

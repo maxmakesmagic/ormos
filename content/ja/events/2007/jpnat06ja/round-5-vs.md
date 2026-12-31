@@ -2,7 +2,6 @@
 id: xprjxdz7
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-5-vs
 title: 'Round 5: 小室 修（東京） vs. 大澤 拓也（神奈川）'
 published: null
 column_slug: null

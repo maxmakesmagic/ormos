@@ -2,7 +2,6 @@
 id: k2xswty2
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/02-11-results-round-8
 title: Results Round 8
 published: '2012-02-11'
 column_slug: event-coverage

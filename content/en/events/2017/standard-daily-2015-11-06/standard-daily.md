@@ -2,7 +2,6 @@
 id: x80b130y
 kind: event
 lang: en
-path: /en/events/2017/standard-daily-2015-11-06/standard-daily
 title: Standard Daily
 published: '2015-11-06'
 column_slug: null

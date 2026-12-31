@@ -2,7 +2,6 @@
 id: pgq4828m
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-08-14'
 column_slug: null

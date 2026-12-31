@@ -2,7 +2,6 @@
 id: hwkhbprp
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/white-aluren-astro-nine
 title: White Aluren - ASTRO NINE
 published: null
 column_slug: event-coverage

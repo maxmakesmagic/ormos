@@ -2,7 +2,6 @@
 id: n346ppgj
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/10-01-server-downtime-october-1-2002
 title: Server Downtime - October 1, 2002
 published: '2002-10-01'
 column_slug: magiconline

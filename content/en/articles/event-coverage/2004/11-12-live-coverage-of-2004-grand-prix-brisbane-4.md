@@ -2,7 +2,6 @@
 id: g9r94epa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-12-live-coverage-of-2004-grand-prix-brisbane-4
 title: Live Coverage of 2004 Grand Prix Brisbane
 published: '2004-11-12'
 column_slug: event-coverage

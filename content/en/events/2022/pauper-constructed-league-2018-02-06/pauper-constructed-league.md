@@ -2,7 +2,6 @@
 id: p35vqvdy
 kind: event
 lang: en
-path: /en/events/2022/pauper-constructed-league-2018-02-06/pauper-constructed-league
 title: Pauper Constructed League
 published: '2018-02-06'
 column_slug: null

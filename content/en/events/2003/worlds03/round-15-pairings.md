@@ -2,7 +2,6 @@
 id: 49ye1z50
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

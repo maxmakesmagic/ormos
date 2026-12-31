@@ -2,7 +2,6 @@
 id: rnngsb08
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-quarterfinals-walter-witt-vs-diego-ostrovich-espanol
 title: 'Quarterfinals: Walter Witt vs. Diego Ostrovich (Espanol)'
 published: '2015-12-16'
 column_slug: event-coverage

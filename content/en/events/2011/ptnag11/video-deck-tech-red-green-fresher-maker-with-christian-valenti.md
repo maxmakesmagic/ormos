@@ -2,7 +2,6 @@
 id: 3ck5hw0m
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/video-deck-tech-red-green-fresher-maker-with-christian-valenti
 title: 'Video Deck Tech: Red-green Fresher-maker with Christian Valenti'
 published: '2011-06-11'
 column_slug: null

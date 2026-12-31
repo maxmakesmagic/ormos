@@ -2,7 +2,6 @@
 id: 2bw6n3a7
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/11-24-brains-for-thanksgiving
 title: Brains for Thanksgiving
 published: '2005-11-24'
 column_slug: intotheaether

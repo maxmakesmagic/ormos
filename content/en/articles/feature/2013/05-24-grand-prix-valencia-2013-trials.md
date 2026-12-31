@@ -2,7 +2,6 @@
 id: v9sba8q0
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-24-grand-prix-valencia-2013-trials
 title: Grand Prix Valencia 2013 Trials
 published: '2013-05-24'
 column_slug: feature

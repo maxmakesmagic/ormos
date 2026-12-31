@@ -2,7 +2,6 @@
 id: x90pz4aa
 kind: event
 lang: it
-path: /it/events/2015/ptfrf/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-02-07'
 column_slug: null

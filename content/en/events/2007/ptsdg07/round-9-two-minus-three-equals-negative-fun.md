@@ -2,7 +2,6 @@
 id: zdj5gcqt
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/round-9-two-minus-three-equals-negative-fun
 title: 'Round 9: Two Minus Three Equals Negative Fun'
 published: null
 column_slug: null

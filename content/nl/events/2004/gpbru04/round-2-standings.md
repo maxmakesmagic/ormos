@@ -2,7 +2,6 @@
 id: 2hd4k6fs
 kind: event
 lang: nl
-path: /nl/events/2004/gpbru04/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

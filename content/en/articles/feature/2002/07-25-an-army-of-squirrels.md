@@ -2,7 +2,6 @@
 id: 9haprq66
 kind: article
 lang: en
-path: /en/articles/feature/2002/07-25-an-army-of-squirrels
 title: An Army of Squirrels
 published: '2002-07-25'
 column_slug: feature

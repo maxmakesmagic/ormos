@@ -2,7 +2,6 @@
 id: 9d8ffm6e
 kind: event
 lang: de
-path: /de/events/2017/gpcle17/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-06-24'
 column_slug: null

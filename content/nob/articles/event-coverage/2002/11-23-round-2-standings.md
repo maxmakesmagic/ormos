@@ -2,7 +2,6 @@
 id: rwb6632e
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/11-23-round-2-standings
 title: Round 2 Standings
 published: '2002-11-23'
 column_slug: event-coverage

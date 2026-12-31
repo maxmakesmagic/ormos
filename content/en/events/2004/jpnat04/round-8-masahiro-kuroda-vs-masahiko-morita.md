@@ -2,7 +2,6 @@
 id: f3kkc17v
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-8-masahiro-kuroda-vs-masahiko-morita
 title: 'Round 8: Masahiro Kuroda vs. Masahiko Morita'
 published: null
 column_slug: null

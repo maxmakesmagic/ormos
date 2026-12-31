@@ -2,7 +2,6 @@
 id: vehgn2f9
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-18-pro-tour-players-club-silver-level-magic-online-pro-tour-qualifiers-gatecrash-in
 title: 'Pro Tour Players Club – Silver Level Magic Online Pro Tour Qualifiers: Gatecrash
   in Montreal'
 published: '2012-09-18'

@@ -2,7 +2,6 @@
 id: wnkdr40t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-11-round-5-standings
 title: Round 5 Standings
 published: '2004-05-11'
 column_slug: event-coverage

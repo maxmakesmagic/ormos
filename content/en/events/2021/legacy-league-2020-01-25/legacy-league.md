@@ -2,7 +2,6 @@
 id: gkz753j1
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2020-01-25/legacy-league
 title: Legacy League
 published: '2020-01-25'
 column_slug: null

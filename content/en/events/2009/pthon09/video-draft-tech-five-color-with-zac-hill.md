@@ -2,7 +2,6 @@
 id: han1g9pk
 kind: event
 lang: en
-path: /en/events/2009/pthon09/video-draft-tech-five-color-with-zac-hill
 title: 'Video Draft Tech: Five-Color with Zac Hill'
 published: '2009-06-06'
 column_slug: null

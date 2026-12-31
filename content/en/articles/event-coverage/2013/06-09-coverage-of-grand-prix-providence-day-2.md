@@ -2,7 +2,6 @@
 id: 7fanaxe8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-09-coverage-of-grand-prix-providence-day-2
 title: Coverage of Grand Prix Providence Day 2
 published: '2013-06-09'
 column_slug: event-coverage

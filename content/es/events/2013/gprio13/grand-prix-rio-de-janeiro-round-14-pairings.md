@@ -2,7 +2,6 @@
 id: hbkkp21c
 kind: event
 lang: es
-path: /es/events/2013/gprio13/grand-prix-rio-de-janeiro-round-14-pairings
 title: Grand Prix Rio De Janeiro Round 14 Pairings
 published: '2013-03-10'
 column_slug: null

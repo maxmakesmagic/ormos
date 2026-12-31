@@ -2,7 +2,6 @@
 id: y1f08e4t
 kind: article
 lang: en
-path: /en/articles/feature/2019/10-31-planeswalkers-guide-to-eldraine
 title: Planeswalker's Guide to Eldraine
 published: '2019-10-31'
 column_slug: feature

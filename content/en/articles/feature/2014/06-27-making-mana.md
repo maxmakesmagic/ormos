@@ -2,7 +2,6 @@
 id: nwnsqrby
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-27-making-mana
 title: Making Mana
 published: '2014-06-27'
 column_slug: feature

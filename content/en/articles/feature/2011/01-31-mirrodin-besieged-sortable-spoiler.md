@@ -2,7 +2,6 @@
 id: 5n2qn57t
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-31-mirrodin-besieged-sortable-spoiler
 title: Mirrodin Besieged Sortable Spoiler
 published: '2011-01-31'
 column_slug: feature

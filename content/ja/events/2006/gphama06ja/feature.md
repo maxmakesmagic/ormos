@@ -2,7 +2,6 @@
 id: d6cj3mcw
 kind: event
 lang: ja
-path: /ja/events/2006/gphama06ja/feature
 title: 'Feature: 二日目進出デックからはじめるチームスタンダード戦術の再構築'
 published: null
 column_slug: null

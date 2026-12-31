@@ -2,7 +2,6 @@
 id: h3dac90n
 kind: event
 lang: nl
-path: /nl/events/2005/frnat05/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

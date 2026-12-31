@@ -2,7 +2,6 @@
 id: b51xnfrb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-03-feature-european-junior-finals
 title: 'Feature: European Junior Finals'
 published: '2006-12-03'
 column_slug: event-coverage

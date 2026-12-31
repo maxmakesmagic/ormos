@@ -2,7 +2,6 @@
 id: s1cy00rf
 kind: event
 lang: en
-path: /en/events/2022/sealed-vow-block-super-qualifier-2021-12-27/sealed-vow-block-super-qualifier
 title: Sealed VOW Block Super Qualifier
 published: '2021-12-27'
 column_slug: null

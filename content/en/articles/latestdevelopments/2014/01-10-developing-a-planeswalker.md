@@ -2,7 +2,6 @@
 id: 82j8xvh1
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/01-10-developing-a-planeswalker
 title: Developing a Planeswalker
 published: '2014-01-10'
 column_slug: latestdevelopments

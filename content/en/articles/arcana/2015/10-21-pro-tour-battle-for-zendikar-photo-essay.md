@@ -2,7 +2,6 @@
 id: xqgxbaex
 kind: article
 lang: en
-path: /en/articles/arcana/2015/10-21-pro-tour-battle-for-zendikar-photo-essay
 title: Pro Tour Battle for Zendikar Photo Essay
 published: '2015-10-21'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: estfrs73
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-12-carlos-romao-vs-alex-shvartsman
 title: 'Round 12: Carlos Romao vs. Alex Shvartsman'
 published: null
 column_slug: null

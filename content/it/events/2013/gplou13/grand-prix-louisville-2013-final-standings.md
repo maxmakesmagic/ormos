@@ -2,7 +2,6 @@
 id: trha2edt
 kind: event
 lang: it
-path: /it/events/2013/gplou13/grand-prix-louisville-2013-final-standings
 title: Grand Prix Louisville 2013 Final Standings
 published: '2013-10-20'
 column_slug: null

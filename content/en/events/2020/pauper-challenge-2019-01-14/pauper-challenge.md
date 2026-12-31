@@ -2,7 +2,6 @@
 id: w2avzqwt
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2019-01-14/pauper-challenge
 title: Pauper Challenge
 published: '2019-01-14'
 column_slug: null

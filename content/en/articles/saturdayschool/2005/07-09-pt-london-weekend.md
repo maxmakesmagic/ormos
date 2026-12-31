@@ -2,7 +2,6 @@
 id: jm37j2k6
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/07-09-pt-london-weekend
 title: PT London Weekend
 published: '2005-07-09'
 column_slug: saturdayschool

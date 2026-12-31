@@ -2,7 +2,6 @@
 id: zc47vs5x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-12-thursday-at-the-2006-magic-invitational
 title: Thursday at the 2006 Magic Invitational
 published: '2006-05-12'
 column_slug: event-coverage

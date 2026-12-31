@@ -2,7 +2,6 @@
 id: jdzcy5fk
 kind: article
 lang: en
-path: /en/articles/feature/2018/10-16-building-the-guilds-boros-legion
 title: Building the Guilds – Boros Legion
 published: '2018-10-16'
 column_slug: feature

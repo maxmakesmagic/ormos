@@ -2,7 +2,6 @@
 id: hbek0f0p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-10-week-in-review-june-1-7-2002
 title: 'Week in Review: June 1 – 7, 2002'
 published: '2002-06-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8zqgqtxk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-day-2-blog
 title: Grand Prix Shanghai 2011 - Day 2 Blog
 published: '2011-08-20'
 column_slug: event-coverage

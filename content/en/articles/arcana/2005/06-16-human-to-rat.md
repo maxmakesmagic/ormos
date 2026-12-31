@@ -2,7 +2,6 @@
 id: 9dhyhs31
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-16-human-to-rat
 title: Human to Rat
 published: '2005-06-16'
 column_slug: arcana

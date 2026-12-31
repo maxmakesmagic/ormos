@@ -2,7 +2,6 @@
 id: aek797b7
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/duel-decks-garruk-vs-liliana-card-set-archive-products-game-info
 title: 'DUEL DECKS: GARRUK VS. LILIANA - CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
 column_slug: card-set-archive

@@ -2,7 +2,6 @@
 id: z6crmkj9
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/11-10-phelddagrif
 title: Phelddagrif
 published: '2004-11-10'
 column_slug: swimmingwithsharks

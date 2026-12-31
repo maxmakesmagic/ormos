@@ -2,7 +2,6 @@
 id: ypwt0wsd
 kind: event
 lang: en
-path: /en/events/2016/gpind16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-08-27'
 column_slug: null

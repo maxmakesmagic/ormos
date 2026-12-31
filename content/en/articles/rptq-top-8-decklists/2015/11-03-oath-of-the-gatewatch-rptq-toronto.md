@@ -2,7 +2,6 @@
 id: a97h1tw5
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/11-03-oath-of-the-gatewatch-rptq-toronto
 title: Oath of the Gatewatch RPTQ Toronto
 published: '2015-11-03'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: y2j3trbr
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-7-results-green-bracket
 title: Round 7 Results (Green Bracket)
 published: null
 column_slug: null

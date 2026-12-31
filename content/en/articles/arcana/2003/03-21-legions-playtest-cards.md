@@ -2,7 +2,6 @@
 id: 9qr8jpxn
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-21-legions-playtest-cards
 title: Legions playtest cards
 published: '2003-03-21'
 column_slug: arcana

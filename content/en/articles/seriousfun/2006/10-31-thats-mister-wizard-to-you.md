@@ -2,7 +2,6 @@
 id: 4vr69n2m
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/10-31-thats-mister-wizard-to-you
 title: That’s Mister Wizard To You
 published: '2006-10-31'
 column_slug: seriousfun

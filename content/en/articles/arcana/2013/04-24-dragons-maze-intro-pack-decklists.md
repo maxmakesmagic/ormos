@@ -2,7 +2,6 @@
 id: am0y1wnh
 kind: article
 lang: en
-path: /en/articles/arcana/2013/04-24-dragons-maze-intro-pack-decklists
 title: Dragon's Maze Intro Pack Decklists
 published: '2013-04-24'
 column_slug: arcana

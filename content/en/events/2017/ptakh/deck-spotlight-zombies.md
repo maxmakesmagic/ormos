@@ -2,7 +2,6 @@
 id: rj9seawm
 kind: event
 lang: en
-path: /en/events/2017/ptakh/deck-spotlight-zombies
 title: 'Deck Spotlight: Zombies'
 published: '2017-05-14'
 column_slug: null

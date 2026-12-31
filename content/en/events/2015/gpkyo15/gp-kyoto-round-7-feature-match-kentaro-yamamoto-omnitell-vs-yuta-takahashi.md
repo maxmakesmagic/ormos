@@ -2,7 +2,6 @@
 id: yrcjxkzr
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/gp-kyoto-round-7-feature-match-kentaro-yamamoto-omnitell-vs-yuta-takahashi
 title: 'GP Kyoto Round 7 Feature Match: Kentaro Yamamoto (OmniTell) vs Yuta Takahashi
   (Miracles)'
 published: '2015-04-18'

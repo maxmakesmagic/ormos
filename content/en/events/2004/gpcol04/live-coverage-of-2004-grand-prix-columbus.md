@@ -2,7 +2,6 @@
 id: g80rvh0d
 kind: event
 lang: en
-path: /en/events/2004/gpcol04/live-coverage-of-2004-grand-prix-columbus
 title: Live Coverage of 2004 Grand Prix Columbus
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5ny05pve
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-lee-curtis-vs-andrew-wolf
 title: Quarterfinals - Lee Curtis vs Andrew Wolf
 published: null
 column_slug: event-coverage

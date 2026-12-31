@@ -2,7 +2,6 @@
 id: 51k53tjt
 kind: event
 lang: nob
-path: /nob/events/2002/usnat02/round-5-standings-2
 title: Round 5 Standings
 published: null
 column_slug: null

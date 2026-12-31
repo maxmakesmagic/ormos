@@ -2,7 +2,6 @@
 id: 5na0eybc
 kind: event
 lang: en
-path: /en/events/2011/worlds11/rookie-of-the-year-matthias-hunt
 title: 'Rookie of the Year: Matthias Hunt'
 published: '2011-11-20'
 column_slug: null

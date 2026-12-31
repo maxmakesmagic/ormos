@@ -2,7 +2,6 @@
 id: 7tvfdz2v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-20-finals-jens-thoren-vs-tomi-walamies
 title: 'Finals: Jens Thoren vs. Tomi Walamies'
 published: '2002-10-20'
 column_slug: event-coverage

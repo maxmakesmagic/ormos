@@ -2,7 +2,6 @@
 id: xshgeazk
 kind: article
 lang: en
-path: /en/articles/arcana/2015/10-01-a-peek-at-playtest-names
 title: A Peek at Playtest Names
 published: '2015-10-01'
 column_slug: arcana

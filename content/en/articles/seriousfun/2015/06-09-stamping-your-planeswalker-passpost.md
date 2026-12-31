@@ -2,7 +2,6 @@
 id: qbabsw67
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/06-09-stamping-your-planeswalker-passpost
 title: Stamping Your Planeswalker Passpost
 published: '2015-06-09'
 column_slug: seriousfun

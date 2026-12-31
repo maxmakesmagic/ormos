@@ -2,7 +2,6 @@
 id: b7k3yz6n
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/08-15-round-2-white-results
 title: ROUND 2 WHITE RESULTS
 published: '2015-08-15'
 column_slug: event-coverage

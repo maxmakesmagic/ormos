@@ -2,7 +2,6 @@
 id: mer2v84q
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/08-28-standard-premier-153013810
 title: 'Standard Premier #153013810'
 published: '2010-08-28'
 column_slug: magic-online-results

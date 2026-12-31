@@ -2,7 +2,6 @@
 id: s0k8ty18
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-21-decks-of-the-week-9-21-2012
 title: 'Decks of the Week: 9/21/2012'
 published: '2012-09-21'
 column_slug: feature

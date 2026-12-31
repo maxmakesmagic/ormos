@@ -2,7 +2,6 @@
 id: yvw6b33h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-1999-canadian-nationalsanalysis-and-breakdown-of-standard-portion-by-deck
 title: 1999 Canadian NationalsAnalysis and Breakdown of Standard Portion by Deck Archetype
 published: '2015-09-02'
 column_slug: event-coverage

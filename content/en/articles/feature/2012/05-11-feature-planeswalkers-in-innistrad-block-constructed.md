@@ -2,7 +2,6 @@
 id: 02x929j3
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-11-feature-planeswalkers-in-innistrad-block-constructed
 title: 'Feature: Planeswalkers in Innistrad Block Constructed'
 published: '2012-05-11'
 column_slug: feature

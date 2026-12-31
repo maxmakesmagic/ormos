@@ -2,7 +2,6 @@
 id: a2c8zbda
 kind: event
 lang: en
-path: /en/events/2018/2018wc/ken-yukuhiros-tempest-djinn
 title: Ken Yukuhiro's Tempest Djinn
 published: '2018-09-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t5n90fqb
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/pro-tour-guilds-of-ravnica-quarterfinals-upper-bracket
 title: 'Pro Tour Guilds of Ravnica Quarterfinals: Upper Bracket'
 published: '2018-11-11'
 column_slug: null

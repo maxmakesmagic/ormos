@@ -2,7 +2,6 @@
 id: r56fjkc2
 kind: event
 lang: de
-path: /de/events/2017/gpams17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-06-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: twrf0s8t
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

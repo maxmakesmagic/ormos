@@ -2,7 +2,6 @@
 id: 4eggv41q
 kind: article
 lang: en
-path: /en/articles/arcana/2003/01-20-pro-tour-chicago
 title: Pro Tour - Chicago
 published: '2003-01-20'
 column_slug: arcana

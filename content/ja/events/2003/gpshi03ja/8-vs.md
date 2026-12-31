@@ -2,7 +2,6 @@
 id: cavr75gq
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/8-vs
 title: 'ラウンド 8: 石田 格 vs. 佐々木 佑介'
 published: null
 column_slug: null

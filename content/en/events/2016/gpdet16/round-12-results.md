@@ -2,7 +2,6 @@
 id: d3rvxasv
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-03-07'
 column_slug: null

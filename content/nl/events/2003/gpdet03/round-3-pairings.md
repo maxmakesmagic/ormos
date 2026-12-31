@@ -2,7 +2,6 @@
 id: 0qy2s6vb
 kind: event
 lang: nl
-path: /nl/events/2003/gpdet03/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

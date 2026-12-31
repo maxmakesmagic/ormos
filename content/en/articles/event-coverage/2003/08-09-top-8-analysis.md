@@ -2,7 +2,6 @@
 id: 335x464c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-09-top-8-analysis
 title: Top 8 Analysis
 published: '2003-08-09'
 column_slug: event-coverage

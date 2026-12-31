@@ -2,7 +2,6 @@
 id: nbj3bmk6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dci-judge-membership-renewal
 title: DCI Judge Membership Renewal
 published: null
 column_slug: event-coverage

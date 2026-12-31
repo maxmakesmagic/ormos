@@ -2,7 +2,6 @@
 id: yc10rf0z
 kind: event
 lang: en
-path: /en/events/2016/gpbol16/round-8-simon-nielsen-vs-piotr-glogowski-in-the-lantern-mirror
 title: 'Round 8: Simon Nielsen vs. Piotr Glogowski in the Lantern mirror!'
 published: '2016-03-05'
 column_slug: null

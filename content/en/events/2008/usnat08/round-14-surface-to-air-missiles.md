@@ -2,7 +2,6 @@
 id: t15fynz2
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-14-surface-to-air-missiles
 title: 'Round 14: Surface to Air Missiles'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dedx2pnt
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-11-brian-hegstad-vs-eric-taylor
 title: 'Round 11: Brian Hegstad vs. Eric Taylor'
 published: '2016-01-04'
 column_slug: feature

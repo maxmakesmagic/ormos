@@ -2,7 +2,6 @@
 id: wp0hcrr5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/10-31-a-modern-sensibility
 title: A Modern Sensibility
 published: '2011-10-31'
 column_slug: makingmagic

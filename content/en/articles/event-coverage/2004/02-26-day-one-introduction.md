@@ -2,7 +2,6 @@
 id: byzz3n4h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-26-day-one-introduction
 title: 'Day One: Introduction'
 published: '2004-02-26'
 column_slug: event-coverage

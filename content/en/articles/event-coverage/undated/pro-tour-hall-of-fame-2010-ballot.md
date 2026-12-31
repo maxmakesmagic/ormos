@@ -2,7 +2,6 @@
 id: j6p4gpq9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hall-of-fame-2010-ballot
 title: PRO TOUR HALL OF FAME 2010 BALLOT
 published: null
 column_slug: event-coverage

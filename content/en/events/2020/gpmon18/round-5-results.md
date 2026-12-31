@@ -2,7 +2,6 @@
 id: aedrn04q
 kind: event
 lang: en
-path: /en/events/2020/gpmon18/round-5-results
 title: Round 5 Results
 published: '2018-10-04'
 column_slug: null

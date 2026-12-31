@@ -2,7 +2,6 @@
 id: 8m55qsmk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-avacyn-restored-in-barcelona
 title: Pro Tour Avacyn Restored in Barcelona
 published: null
 column_slug: event-coverage

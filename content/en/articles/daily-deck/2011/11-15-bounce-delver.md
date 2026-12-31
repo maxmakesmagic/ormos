@@ -2,7 +2,6 @@
 id: qktv8h7m
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/11-15-bounce-delver
 title: Bounce-Delver
 published: '2011-11-15'
 column_slug: daily-deck

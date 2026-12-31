@@ -2,7 +2,6 @@
 id: j8kx2csw
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/11-vs-abraham-snepvangers
 title: 'ラウンド 11: 岡本 尋 vs. Abraham Snepvangers'
 published: null
 column_slug: null

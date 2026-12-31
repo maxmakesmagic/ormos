@@ -2,7 +2,6 @@
 id: pf8hqw1g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-01-saturday-9-44-p-m-sealed-deck-building-exercise-revelation
 title: 'Saturday, 9:44 p.m. – Sealed Deck Building Exercise: Revelation'
 published: '2014-03-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ny0zfbx7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-feature-match-round-12-2
 title: 'Feature Match - Round 12:'
 published: '2003-11-01'
 column_slug: event-coverage

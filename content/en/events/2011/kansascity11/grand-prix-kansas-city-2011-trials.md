@@ -2,7 +2,6 @@
 id: 84zzbmv1
 kind: event
 lang: en
-path: /en/events/2011/kansascity11/grand-prix-kansas-city-2011-trials
 title: Grand Prix Kansas City 2011 Trials
 published: null
 column_slug: null

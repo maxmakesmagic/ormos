@@ -2,7 +2,6 @@
 id: x2skmv5k
 kind: event
 lang: nl
-path: /nl/events/2015/gpveg15-2/nissa-round-1-pairings
 title: NISSA ROUND 1 PAIRINGS
 published: '2015-05-30'
 column_slug: null

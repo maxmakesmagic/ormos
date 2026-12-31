@@ -2,7 +2,6 @@
 id: tt8mzp9a
 kind: event
 lang: en
-path: /en/events/2020/gpsc18/round-8-results
 title: Round 8 Results
 published: '2018-01-04'
 column_slug: null

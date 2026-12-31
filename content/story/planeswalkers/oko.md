@@ -2,7 +2,6 @@
 id: 9fa0d381
 kind: story
 lang: en
-path: /story/planeswalkers/oko
 title: Oko
 published: null
 authors: []

@@ -2,7 +2,6 @@
 id: 4j8ghq2h
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-round-6-guillaume-wafo-tapa-vs-andrea-mengucci
 title: 'Round 6: Guillaume Wafo-Tapa vs. Andrea Mengucci'
 published: '2014-06-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: seqvd7np
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-20-scarred
 title: Scarred
 published: '2011-01-20'
 column_slug: feature

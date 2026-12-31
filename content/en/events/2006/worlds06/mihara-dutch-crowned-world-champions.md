@@ -2,7 +2,6 @@
 id: s237v83j
 kind: event
 lang: en
-path: /en/events/2006/worlds06/mihara-dutch-crowned-world-champions
 title: Mihara, Dutch Crowned World Champions!
 published: null
 column_slug: null

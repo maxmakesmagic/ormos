@@ -2,7 +2,6 @@
 id: x5stynnq
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/ajani-goldmane
 title: Ajani Goldmane
 published: null
 column_slug: uncategorised

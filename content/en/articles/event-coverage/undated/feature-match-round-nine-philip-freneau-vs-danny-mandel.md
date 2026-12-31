@@ -2,7 +2,6 @@
 id: sbgmd5p1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-nine-philip-freneau-vs-danny-mandel
 title: Feature Match Round Nine - Philip Freneau vs Danny Mandel
 published: null
 column_slug: event-coverage

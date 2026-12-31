@@ -2,7 +2,6 @@
 id: qchy2hh1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/top-8-draft-review
 title: Top 8 Draft Review
 published: null
 column_slug: event-coverage

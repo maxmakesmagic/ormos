@@ -2,7 +2,6 @@
 id: fgmecsts
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/07-31-week-in-review-72-8
 title: 'Week in Review: ７月２日～８日'
 published: '2003-07-31'
 column_slug: event-coverage

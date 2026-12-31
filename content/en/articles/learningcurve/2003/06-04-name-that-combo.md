@@ -2,7 +2,6 @@
 id: e22efnn7
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/06-04-name-that-combo
 title: Name That Combo
 published: '2003-06-04'
 column_slug: learningcurve

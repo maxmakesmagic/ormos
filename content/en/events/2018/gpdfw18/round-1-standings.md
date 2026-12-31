@@ -2,7 +2,6 @@
 id: 1xee7f50
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/round-1-standings
 title: Round 1 Standings
 published: '2018-05-04'
 column_slug: null

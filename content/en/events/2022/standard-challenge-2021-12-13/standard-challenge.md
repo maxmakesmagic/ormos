@@ -2,7 +2,6 @@
 id: aadks6zm
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2021-12-13/standard-challenge
 title: Standard Challenge
 published: '2021-12-13'
 column_slug: null

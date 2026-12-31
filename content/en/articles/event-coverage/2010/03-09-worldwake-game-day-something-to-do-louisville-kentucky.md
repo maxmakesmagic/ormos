@@ -2,7 +2,6 @@
 id: dwapr30h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-09-worldwake-game-day-something-to-do-louisville-kentucky
 title: 'Worldwake Game Day: Something To Do, Louisville, Kentucky'
 published: '2010-03-09'
 column_slug: event-coverage

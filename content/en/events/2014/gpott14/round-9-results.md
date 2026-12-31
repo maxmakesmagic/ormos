@@ -2,7 +2,6 @@
 id: a3f9tmnw
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-03-18'
 column_slug: null

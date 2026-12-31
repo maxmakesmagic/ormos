@@ -2,7 +2,6 @@
 id: xynajebp
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/deck-tech-grixis-thopters-with-hunter-cochran
 title: 'Deck Tech: Grixis Thopters with Hunter Cochran'
 published: '2016-01-09'
 column_slug: null

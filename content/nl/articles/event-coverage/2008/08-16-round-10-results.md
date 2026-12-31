@@ -2,7 +2,6 @@
 id: 8x1rnbpm
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/08-16-round-10-results
 title: Round 10 Results
 published: '2008-08-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hygwm5gb
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

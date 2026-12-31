@@ -2,7 +2,6 @@
 id: whk8aasm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-22-finals-pressure-and-skill
 title: 'Finals: Pressure and Skill'
 published: '2006-10-22'
 column_slug: event-coverage

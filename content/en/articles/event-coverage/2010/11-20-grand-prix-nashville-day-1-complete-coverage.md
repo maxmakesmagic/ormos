@@ -2,7 +2,6 @@
 id: pbm7n98x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-grand-prix-nashville-day-1-complete-coverage
 title: Grand Prix-Nashville Day 1 Complete Coverage
 published: '2010-11-20'
 column_slug: event-coverage

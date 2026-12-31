@@ -2,7 +2,6 @@
 id: zpbndpse
 kind: event
 lang: en
-path: /en/events/2013/gptor13/lax-wins-canadas-largest-gp
 title: Lax Wins Canada's Largest GP
 published: '2013-12-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w3ahfq72
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/06-10-myrrer-myrrer
 title: Myrrer, Myrrer
 published: '2004-06-10'
 column_slug: houseofcards

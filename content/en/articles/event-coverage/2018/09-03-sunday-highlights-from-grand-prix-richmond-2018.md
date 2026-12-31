@@ -2,7 +2,6 @@
 id: 97dr8er3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/09-03-sunday-highlights-from-grand-prix-richmond-2018
 title: Sunday Highlights from Grand Prix Richmond 2018
 published: '2018-09-03'
 column_slug: event-coverage

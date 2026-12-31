@@ -2,7 +2,6 @@
 id: 9jcym0tc
 kind: event
 lang: en
-path: /en/events/2012/wmc12/video-feature-players-to-watch
 title: 'Video Feature: Players to Watch'
 published: '2012-08-17'
 column_slug: null

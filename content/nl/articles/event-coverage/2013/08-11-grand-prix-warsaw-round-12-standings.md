@@ -2,7 +2,6 @@
 id: gnem285p
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/08-11-grand-prix-warsaw-round-12-standings
 title: Grand Prix Warsaw Round 12 Standings
 published: '2013-08-11'
 column_slug: event-coverage

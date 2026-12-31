@@ -2,7 +2,6 @@
 id: d31p3r5n
 kind: event
 lang: es
-path: /es/events/2010/gpman10/grand-prix-manila-round-7-standings
 title: Grand Prix-Manila Round 7 Standings
 published: '2010-06-12'
 column_slug: null

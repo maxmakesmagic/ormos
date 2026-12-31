@@ -2,7 +2,6 @@
 id: y3y6v6ha
 kind: event
 lang: de
-path: /de/events/2004/worlds96/final-standings
 title: Final Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8c8w8rnq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-feature-designing-coverage
 title: 'Feature: Designing Coverage'
 published: '2008-05-24'
 column_slug: event-coverage

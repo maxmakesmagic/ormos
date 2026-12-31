@@ -2,7 +2,6 @@
 id: tfefpk35
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-25-grand-prix-kuala-lumpur-byes
 title: Grand Prix Kuala Lumpur Byes
 published: '2004-05-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 789hcpw8
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/03-01-amonkhet-rptq-decklists-tokyo
 title: Amonkhet RPTQ Decklists Tokyo
 published: '2017-03-01'
 column_slug: rptq-top-8-decklists

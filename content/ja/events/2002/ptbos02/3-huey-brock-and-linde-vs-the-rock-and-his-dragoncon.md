@@ -2,7 +2,6 @@
 id: kxgdsjz8
 kind: event
 lang: ja
-path: /ja/events/2002/ptbos02/3-huey-brock-and-linde-vs-the-rock-and-his-dragoncon
 title: 'ラウンド 3: Huey, Brock and Linde vs. The Rock and his DragonCon'
 published: null
 column_slug: null

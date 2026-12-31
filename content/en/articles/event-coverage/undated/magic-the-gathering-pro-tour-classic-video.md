@@ -2,7 +2,6 @@
 id: pvft4heb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-the-gathering-pro-tour-classic-video
 title: 'Magic: The Gathering Pro Tour Classic Video'
 published: null
 column_slug: event-coverage

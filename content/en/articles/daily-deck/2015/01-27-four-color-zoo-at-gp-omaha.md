@@ -2,7 +2,6 @@
 id: 41hx94nn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/01-27-four-color-zoo-at-gp-omaha
 title: Four-Color Zoo at GP Omaha
 published: '2015-01-27'
 column_slug: daily-deck

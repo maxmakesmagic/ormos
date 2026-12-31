@@ -2,7 +2,6 @@
 id: tp2b02gg
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-01-card-of-the-day-november-2012
 title: Card of the Day - November, 2012
 published: '2012-11-01'
 column_slug: feature

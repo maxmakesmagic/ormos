@@ -2,7 +2,6 @@
 id: 00zpn935
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-10-results
 title: Round 10 Results
 published: '2018-10-04'
 column_slug: null

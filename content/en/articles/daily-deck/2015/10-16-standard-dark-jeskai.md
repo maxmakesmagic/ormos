@@ -2,7 +2,6 @@
 id: ffjqjwch
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/10-16-standard-dark-jeskai
 title: Standard Dark Jeskai
 published: '2015-10-16'
 column_slug: daily-deck

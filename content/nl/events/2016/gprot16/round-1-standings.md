@@ -2,7 +2,6 @@
 id: sx75bgbb
 kind: event
 lang: nl
-path: /nl/events/2016/gprot16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-11-12'
 column_slug: null

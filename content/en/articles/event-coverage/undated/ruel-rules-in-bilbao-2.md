@@ -2,7 +2,6 @@
 id: r4m5ff0k
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/ruel-rules-in-bilbao-2
 title: Ruel Rules in Bilbao!
 published: null
 column_slug: event-coverage

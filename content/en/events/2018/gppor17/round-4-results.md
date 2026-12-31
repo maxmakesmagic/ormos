@@ -2,7 +2,6 @@
 id: thme1885
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-11-18'
 column_slug: null

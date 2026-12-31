@@ -2,7 +2,6 @@
 id: efen8s9t
 kind: event
 lang: en
-path: /en/events/2004/seattle04/2004-pro-tour-seattle-artist-anthony-waters
 title: '2004 Pro Tour Seattle Artist: Anthony Waters'
 published: null
 column_slug: null

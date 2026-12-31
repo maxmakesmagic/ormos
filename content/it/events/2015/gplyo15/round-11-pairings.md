@@ -2,7 +2,6 @@
 id: qrnq0xt0
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-11-pairings
 title: Round 11 Pairings
 published: '2015-11-01'
 column_slug: null

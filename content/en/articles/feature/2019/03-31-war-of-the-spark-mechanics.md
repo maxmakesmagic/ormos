@@ -2,7 +2,6 @@
 id: dav3t2ys
 kind: article
 lang: en
-path: /en/articles/feature/2019/03-31-war-of-the-spark-mechanics
 title: War of the Spark Mechanics
 published: '2019-03-31'
 column_slug: feature

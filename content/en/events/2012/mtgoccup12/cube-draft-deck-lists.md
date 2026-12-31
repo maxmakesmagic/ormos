@@ -2,7 +2,6 @@
 id: fwjqey4d
 kind: event
 lang: en
-path: /en/events/2012/mtgoccup12/cube-draft-deck-lists
 title: Cube Draft Deck Lists
 published: '2012-10-24'
 column_slug: null

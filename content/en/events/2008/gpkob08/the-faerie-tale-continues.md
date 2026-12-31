@@ -2,7 +2,6 @@
 id: 89ns246c
 kind: event
 lang: en
-path: /en/events/2008/gpkob08/the-faerie-tale-continues
 title: The Faerie Tale Continues
 published: null
 column_slug: null

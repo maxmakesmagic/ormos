@@ -2,7 +2,6 @@
 id: ajng0j9r
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-15-grand-prix-buenos-aires-event-information-2
 title: Grand Prix Buenos Aires Event Information
 published: '2014-01-15'
 column_slug: feature

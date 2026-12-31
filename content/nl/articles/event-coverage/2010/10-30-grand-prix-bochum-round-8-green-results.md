@@ -2,7 +2,6 @@
 id: fgfsn5xh
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/10-30-grand-prix-bochum-round-8-green-results
 title: 'Grand-Prix Bochum: Round 8 Green Results'
 published: '2010-10-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: awdmvfsa
 kind: event
 lang: nob
-path: /nob/events/2022/standard-daily-2015-09-07/standard-daily
 title: Standard Daily
 published: '2015-09-07'
 column_slug: null

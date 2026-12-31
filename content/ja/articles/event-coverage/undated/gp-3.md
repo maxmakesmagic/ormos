@@ -2,7 +2,6 @@
 id: sa9hv1th
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/gp-3
 title: GP宇都宮参戦レポート
 published: null
 column_slug: event-coverage

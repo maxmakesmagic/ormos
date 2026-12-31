@@ -2,7 +2,6 @@
 id: 8qxsd2fw
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/round-14-pairings
 title: Round 14 Pairings
 published: '2019-04-24'
 column_slug: null

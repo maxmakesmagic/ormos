@@ -2,7 +2,6 @@
 id: hb90kb98
 kind: event
 lang: es
-path: /es/events/2016/gpcos16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-06-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p36kbehh
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-09-house-rules-compendium
 title: House Rules Compendium
 published: '2010-08-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: g3c8nk30
 kind: event
 lang: en
-path: /en/events/2015/gpmex16/fact-sheet-grand-prix-mexico-city-2016
 title: FACT SHEET GRAND PRIX MEXICO CITY 2016
 published: null
 column_slug: null

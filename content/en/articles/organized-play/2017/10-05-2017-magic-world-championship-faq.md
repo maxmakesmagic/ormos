@@ -2,7 +2,6 @@
 id: 8ja2c9z6
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/10-05-2017-magic-world-championship-faq
 title: 2017 Magic World Championship FAQ
 published: '2017-10-05'
 column_slug: organized-play

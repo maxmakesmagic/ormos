@@ -2,7 +2,6 @@
 id: yf846m9j
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/05-16-budget-reanimator
 title: Budget Reanimator
 published: '2012-05-16'
 column_slug: buildingonabudget

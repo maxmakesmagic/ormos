@@ -2,7 +2,6 @@
 id: 86dr8zbp
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/03-07-climbing-right-back-on-the-akroan-horse
 title: Climbing Right Back on the Akroan Horse
 published: '2014-03-07'
 column_slug: theweekthatwas

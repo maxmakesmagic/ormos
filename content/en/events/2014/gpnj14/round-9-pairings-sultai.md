@@ -2,7 +2,6 @@
 id: hj0jk0dw
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-9-pairings-sultai
 title: ROUND 9 PAIRINGS - SULTAI
 published: '2014-11-16'
 column_slug: null

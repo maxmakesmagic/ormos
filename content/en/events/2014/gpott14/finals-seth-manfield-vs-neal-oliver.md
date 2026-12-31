@@ -2,7 +2,6 @@
 id: d7h4zjbc
 kind: event
 lang: en
-path: /en/events/2014/gpott14/finals-seth-manfield-vs-neal-oliver
 title: 'FINALS: SETH MANFIELD VS. NEAL OLIVER'
 published: '2014-11-23'
 column_slug: null

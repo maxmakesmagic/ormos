@@ -2,7 +2,6 @@
 id: j998sw6b
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-08-tournaments-and-events-schedule
 title: Tournaments and Events Schedule
 published: '2008-08-08'
 column_slug: feature

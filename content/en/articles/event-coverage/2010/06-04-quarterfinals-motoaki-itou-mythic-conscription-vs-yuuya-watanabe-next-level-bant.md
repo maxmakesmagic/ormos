@@ -2,7 +2,6 @@
 id: gznnm932
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-04-quarterfinals-motoaki-itou-mythic-conscription-vs-yuuya-watanabe-next-level-bant
 title: Quarterfinals - Motoaki Itou (Mythic Conscription) vs. Yuuya Watanabe (Next
   Level Bant)
 published: '2010-06-04'

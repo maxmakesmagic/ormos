@@ -2,7 +2,6 @@
 id: pzn2sggx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-18-round-7-results
 title: Round 7 Results
 published: '2005-05-18'
 column_slug: event-coverage

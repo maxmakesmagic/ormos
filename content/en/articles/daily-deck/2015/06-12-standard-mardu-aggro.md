@@ -2,7 +2,6 @@
 id: 32t9j76c
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-12-standard-mardu-aggro
 title: Standard Mardu Aggro
 published: '2015-06-12'
 column_slug: daily-deck

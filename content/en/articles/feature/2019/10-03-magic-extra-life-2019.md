@@ -2,7 +2,6 @@
 id: vmx61t3r
 kind: article
 lang: en
-path: /en/articles/feature/2019/10-03-magic-extra-life-2019
 title: Magic Extra Life 2019
 published: '2019-10-03'
 column_slug: feature

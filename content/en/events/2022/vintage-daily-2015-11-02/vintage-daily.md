@@ -2,7 +2,6 @@
 id: axh449kg
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2015-11-02/vintage-daily
 title: Vintage Daily
 published: '2015-11-02'
 column_slug: null

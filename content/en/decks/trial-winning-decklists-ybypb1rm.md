@@ -2,7 +2,6 @@
 id: ybypb1rm
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-ybypb1rm
 title: Trial Winning Decklists
 published: 2017-08-05
 event_code: null

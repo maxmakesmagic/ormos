@@ -2,7 +2,6 @@
 id: e08k9jpd
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2008-12-13'
 column_slug: null

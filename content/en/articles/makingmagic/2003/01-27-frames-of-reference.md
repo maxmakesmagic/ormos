@@ -2,7 +2,6 @@
 id: frp17z64
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/01-27-frames-of-reference
 title: Frames of Reference
 published: '2003-01-27'
 column_slug: makingmagic

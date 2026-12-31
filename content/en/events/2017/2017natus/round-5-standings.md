@@ -2,7 +2,6 @@
 id: fejq0pzy
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-10-14'
 column_slug: null

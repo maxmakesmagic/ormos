@@ -2,7 +2,6 @@
 id: xnc8cdth
 kind: article
 lang: en
-path: /en/articles/feature/2004/11-19-unhinged-faqtiwdawcc
 title: Unhinged FAQTIWDAWCC
 published: '2004-11-19'
 column_slug: feature

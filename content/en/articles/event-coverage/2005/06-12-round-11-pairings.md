@@ -2,7 +2,6 @@
 id: 08tzfc34
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/06-12-round-11-pairings
 title: Round 11 Pairings
 published: '2005-06-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hnjzy7bd
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-02-semifinals-daybreak-dreams
 title: 'Semifinals: Daybreak Dreams'
 published: '2013-08-02'
 column_slug: feature

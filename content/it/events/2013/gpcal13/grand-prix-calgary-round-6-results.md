@@ -2,7 +2,6 @@
 id: tvrwwk37
 kind: event
 lang: it
-path: /it/events/2013/gpcal13/grand-prix-calgary-round-6-results
 title: Grand Prix Calgary Round 6 Results
 published: '2013-07-27'
 column_slug: null

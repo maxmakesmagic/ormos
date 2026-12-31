@@ -2,7 +2,6 @@
 id: q3czpxqh
 kind: event
 lang: en
-path: /en/events/2017/gpsa17/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-04-01'
 column_slug: null

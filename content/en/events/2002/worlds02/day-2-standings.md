@@ -2,7 +2,6 @@
 id: yb2dt13m
 kind: event
 lang: en
-path: /en/events/2002/worlds02/day-2-standings
 title: Day 2 Standings
 published: null
 column_slug: null

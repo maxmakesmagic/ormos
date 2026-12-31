@@ -2,7 +2,6 @@
 id: phvg19t2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-video-feature-cards-to-watch
 title: 'Video Feature: Cards to Watch'
 published: '2011-11-17'
 column_slug: event-coverage

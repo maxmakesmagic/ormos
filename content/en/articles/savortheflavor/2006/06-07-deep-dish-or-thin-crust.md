@@ -2,7 +2,6 @@
 id: rnmtc35n
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/06-07-deep-dish-or-thin-crust
 title: Deep Dish or Thin Crust?
 published: '2006-06-07'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: fycmce50
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/12-31-allied-command-er
 title: Allied Command(er)
 published: '2015-12-31'
 column_slug: command-tower

@@ -2,7 +2,6 @@
 id: k0a0qpx2
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/03-21-march-of-the-machine-ixalan-three-hundred-steps-under-the-sun
 title: 'March of the Machine | Ixalan: Three Hundred Steps Under the Sun'
 published: '2023-03-21'
 column_slug: magic-story

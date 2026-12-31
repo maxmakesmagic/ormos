@@ -2,7 +2,6 @@
 id: dmkxtzkk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-feature-match-hoon-kelvin-yew-teck-vs-leong-akuma-ding-yuan
 title: 'Round 9 Feature Match: Hoon, Kelvin Yew Teck vs. Leong, Akuma Ding Yuan'
 published: null
 column_slug: event-coverage

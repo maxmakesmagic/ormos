@@ -2,7 +2,6 @@
 id: jb9waw8f
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/10-24-a-true-master
 title: A True Master
 published: '2008-10-24'
 column_slug: daily-deck

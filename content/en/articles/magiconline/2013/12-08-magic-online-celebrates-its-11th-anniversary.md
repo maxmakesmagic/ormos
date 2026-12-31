@@ -2,7 +2,6 @@
 id: 46pkxp0q
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/12-08-magic-online-celebrates-its-11th-anniversary
 title: Magic Online Celebrates its 11th Anniversary!
 published: '2013-12-08'
 column_slug: magiconline

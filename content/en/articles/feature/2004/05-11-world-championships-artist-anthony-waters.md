@@ -2,7 +2,6 @@
 id: 9kzrhtd0
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-11-world-championships-artist-anthony-waters
 title: 'World Championships Artist: Anthony Waters'
 published: '2004-05-11'
 column_slug: feature

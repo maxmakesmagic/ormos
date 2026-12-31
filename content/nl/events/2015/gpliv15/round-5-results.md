@@ -2,7 +2,6 @@
 id: m6g2zgs3
 kind: event
 lang: nl
-path: /nl/events/2015/gpliv15/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-03-07'
 column_slug: null

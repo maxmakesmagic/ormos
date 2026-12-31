@@ -2,7 +2,6 @@
 id: 8we4bxtv
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/03-20-march-of-the-machine-ikoria-survival-of-the-fittest
 title: 'March of the Machine | Ikoria: Survival of the Fittest'
 published: '2023-03-20'
 column_slug: magic-story

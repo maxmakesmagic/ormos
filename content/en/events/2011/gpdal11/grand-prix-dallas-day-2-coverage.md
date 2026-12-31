@@ -2,7 +2,6 @@
 id: hzw0jhxg
 kind: event
 lang: en
-path: /en/events/2011/gpdal11/grand-prix-dallas-day-2-coverage
 title: Grand Prix Dallas Day 2 Coverage
 published: '2011-04-10'
 column_slug: null

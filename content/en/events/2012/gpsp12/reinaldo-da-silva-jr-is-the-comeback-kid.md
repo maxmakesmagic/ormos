@@ -2,7 +2,6 @@
 id: 9xf4esk3
 kind: event
 lang: en
-path: /en/events/2012/gpsp12/reinaldo-da-silva-jr-is-the-comeback-kid
 title: Reinaldo da Silva Jr. is the Comeback Kid!
 published: '2012-07-22'
 column_slug: null

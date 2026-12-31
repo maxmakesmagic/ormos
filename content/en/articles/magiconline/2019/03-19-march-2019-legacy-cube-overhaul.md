@@ -2,7 +2,6 @@
 id: 45w8g20s
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/03-19-march-2019-legacy-cube-overhaul
 title: March 2019 Legacy Cube Overhaul
 published: '2019-03-19'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 40rtcpd4
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2014/05-11-grand-prix-warsaw-2014-coverage-round-14-standings
 title: Grand Prix Warsaw 2014 Coverage Round 14 Standings
 published: '2014-05-11'
 column_slug: event-coverage

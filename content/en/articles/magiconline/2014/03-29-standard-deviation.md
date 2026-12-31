@@ -2,7 +2,6 @@
 id: 8b82q9sw
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/03-29-standard-deviation
 title: STANDARD DEVIATION
 published: '2014-03-29'
 column_slug: magiconline

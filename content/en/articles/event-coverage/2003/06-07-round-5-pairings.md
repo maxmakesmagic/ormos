@@ -2,7 +2,6 @@
 id: v7hdz8wz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-5-pairings
 title: Round 5 Pairings
 published: '2003-06-07'
 column_slug: event-coverage

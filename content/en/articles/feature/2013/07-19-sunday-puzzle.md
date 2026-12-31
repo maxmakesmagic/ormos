@@ -2,7 +2,6 @@
 id: 6bzaf2vv
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-19-sunday-puzzle
 title: Sunday Puzzle
 published: '2013-07-19'
 column_slug: feature

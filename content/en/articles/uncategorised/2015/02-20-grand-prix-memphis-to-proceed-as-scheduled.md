@@ -2,7 +2,6 @@
 id: xrhe5z68
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/02-20-grand-prix-memphis-to-proceed-as-scheduled
 title: Grand Prix Memphis to Proceed as Scheduled
 published: '2015-02-20'
 column_slug: uncategorised

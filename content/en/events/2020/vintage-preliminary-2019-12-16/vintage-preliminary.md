@@ -2,7 +2,6 @@
 id: r1q7yc3y
 kind: event
 lang: en
-path: /en/events/2020/vintage-preliminary-2019-12-16/vintage-preliminary
 title: Vintage Preliminary
 published: '2019-12-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kzqjcf76
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-pink-round-6-pairings
 title: PINK ROUND 6 PAIRINGS
 published: '2014-03-09'
 column_slug: feature

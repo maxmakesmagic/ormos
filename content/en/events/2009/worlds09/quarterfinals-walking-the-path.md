@@ -2,7 +2,6 @@
 id: 5xwr3kdb
 kind: event
 lang: en
-path: /en/events/2009/worlds09/quarterfinals-walking-the-path
 title: 'Quarterfinals: Walking the Path'
 published: '2009-11-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0bjqx8gn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-10-deck-tech-infect-with-francesco-hugony
 title: 'Deck Tech: Infect with Francesco Hugony'
 published: '2011-02-10'
 column_slug: event-coverage

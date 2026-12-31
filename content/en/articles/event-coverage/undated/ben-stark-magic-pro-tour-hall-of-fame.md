@@ -2,7 +2,6 @@
 id: j2ys4nf3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/ben-stark-magic-pro-tour-hall-of-fame
 title: 'Ben Stark : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

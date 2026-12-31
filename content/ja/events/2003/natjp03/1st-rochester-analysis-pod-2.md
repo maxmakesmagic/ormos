@@ -2,7 +2,6 @@
 id: bf27r1d2
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/1st-rochester-analysis-pod-2
 title: 1st Rochester Analysis:Pod 2
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: s6630hyz
 kind: event
 lang: fr
-path: /fr/events/2007/frnat07/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

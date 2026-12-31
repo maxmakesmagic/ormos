@@ -2,7 +2,6 @@
 id: dwdxgjtz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-los-angeles-1998-results
 title: Pro Tour Los Angeles 1998 Results
 published: null
 column_slug: event-coverage

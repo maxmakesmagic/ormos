@@ -2,7 +2,6 @@
 id: 3sjzz9ew
 kind: event
 lang: en
-path: /en/articles/event-coverage/1998/04-19-pro-tour-new-york-1998
 title: Pro Tour New York 1998
 published: '1998-04-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8zpz7nzb
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-9-jeff-fung-vs-paul-russell
 title: 'Round 9: Jeff Fung vs. Paul Russell'
 published: null
 column_slug: null

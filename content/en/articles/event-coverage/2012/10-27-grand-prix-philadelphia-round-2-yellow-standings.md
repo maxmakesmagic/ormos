@@ -2,7 +2,6 @@
 id: 9wm38c28
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-2-yellow-standings
 title: Grand Prix Philadelphia Round 2 Yellow Standings
 published: '2012-10-27'
 column_slug: event-coverage

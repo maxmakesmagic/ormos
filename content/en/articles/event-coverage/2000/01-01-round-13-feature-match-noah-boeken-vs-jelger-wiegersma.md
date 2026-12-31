@@ -2,7 +2,6 @@
 id: 280fc92m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-feature-match-noah-boeken-vs-jelger-wiegersma
 title: 'Round 13 Feature Match: Noah Boeken vs. Jelger Wiegersma'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 86bs6dr1
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-05-16/standard-daily
 title: Standard Daily
 published: '2015-05-16'
 column_slug: null

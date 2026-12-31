@@ -2,7 +2,6 @@
 id: pk81ejxq
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/06-04-digital-event-coordinator-support
 title: Digital Event Coordinator Support
 published: '2014-06-04'
 column_slug: magiconline

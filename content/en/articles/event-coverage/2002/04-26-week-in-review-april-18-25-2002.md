@@ -2,7 +2,6 @@
 id: 2x6b9dnb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-26-week-in-review-april-18-25-2002
 title: 'Week in Review: April 18-25, 2002'
 published: '2002-04-26'
 column_slug: event-coverage

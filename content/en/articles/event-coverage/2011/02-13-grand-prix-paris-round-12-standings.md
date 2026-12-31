@@ -2,7 +2,6 @@
 id: ynz3r59m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-13-grand-prix-paris-round-12-standings
 title: Grand Prix Paris Round 12 Standings
 published: '2011-02-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gnrhej12
 kind: event
 lang: en
-path: /en/events/2022/legacy-super-qualifier-2022-09-04/legacy-super-qualifier
 title: Legacy Super Qualifier
 published: '2022-09-04'
 column_slug: null

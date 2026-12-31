@@ -2,7 +2,6 @@
 id: 2aja297q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-20-round-8-standings
 title: Round 8 Standings
 published: '2006-08-20'
 column_slug: event-coverage

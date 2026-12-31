@@ -2,7 +2,6 @@
 id: 609py675
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-01-pro-tourberlin-round-9-bittersweet-blossom
 title: 'Pro Tour–Berlin Round 9: Bittersweet Blossom'
 published: '2008-11-01'
 column_slug: event-coverage

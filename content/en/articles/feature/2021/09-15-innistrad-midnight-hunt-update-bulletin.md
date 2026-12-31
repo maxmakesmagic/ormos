@@ -2,7 +2,6 @@
 id: ccd1efq3
 kind: article
 lang: en
-path: /en/articles/feature/2021/09-15-innistrad-midnight-hunt-update-bulletin
 title: 'Innistrad: Midnight Hunt Update Bulletin'
 published: '2021-09-15'
 column_slug: feature

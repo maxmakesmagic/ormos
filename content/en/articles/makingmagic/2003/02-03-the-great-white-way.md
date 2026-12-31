@@ -2,7 +2,6 @@
 id: 46td3yqp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/02-03-the-great-white-way
 title: The Great White Way
 published: '2003-02-03'
 column_slug: makingmagic

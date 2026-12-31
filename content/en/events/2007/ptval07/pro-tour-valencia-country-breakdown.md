@@ -2,7 +2,6 @@
 id: p1m0e678
 kind: event
 lang: en
-path: /en/events/2007/ptval07/pro-tour-valencia-country-breakdown
 title: Pro Tour-Valencia Country Breakdown
 published: null
 column_slug: null

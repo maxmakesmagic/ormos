@@ -2,7 +2,6 @@
 id: d2410tvr
 kind: event
 lang: it
-path: /it/events/2014/ptbng14/pro-tour-born-of-the-gods-round-3-pairings
 title: Pro Tour Born of the Gods Round 3 Pairings
 published: '2014-02-21'
 column_slug: null

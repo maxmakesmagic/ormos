@@ -2,7 +2,6 @@
 id: kfh4h9gy
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-20-launch-weekend-february-7-9
 title: Launch Weekend | February 7-9,
 published: '2013-08-20'
 column_slug: feature

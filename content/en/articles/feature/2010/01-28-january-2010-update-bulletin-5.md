@@ -2,7 +2,6 @@
 id: jg8w5a4z
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-28-january-2010-update-bulletin-5
 title: January 2010 Update Bulletin
 published: '2010-01-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qdy4ev42
 kind: article
 lang: en
-path: /en/articles/feature/2004/04-01-ach-hans-run-its-unhinged
 title: Ach! Hans, run! It's Unhinged!
 published: '2004-04-01'
 column_slug: feature

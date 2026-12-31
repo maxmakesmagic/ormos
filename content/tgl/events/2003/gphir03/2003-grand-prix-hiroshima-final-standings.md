@@ -2,7 +2,6 @@
 id: 7d8yqe5k
 kind: event
 lang: tgl
-path: /tgl/events/2003/gphir03/2003-grand-prix-hiroshima-final-standings
 title: 2003 Grand Prix Hiroshima Final Standings
 published: null
 column_slug: null

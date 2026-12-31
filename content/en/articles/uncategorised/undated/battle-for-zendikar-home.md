@@ -2,7 +2,6 @@
 id: az68hsgp
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/battle-for-zendikar-home
 title: Battle For Zendikar Home
 published: null
 column_slug: uncategorised

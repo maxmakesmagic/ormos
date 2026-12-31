@@ -2,7 +2,6 @@
 id: 25b7j4wy
 kind: article
 lang: en
-path: /en/articles/arcana/2005/11-28-voja-token-art
 title: '"Voja" Token Art'
 published: '2005-11-28'
 column_slug: arcana

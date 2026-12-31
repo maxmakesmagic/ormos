@@ -2,7 +2,6 @@
 id: vbebseqj
 kind: event
 lang: en
-path: /en/events/2016/gpmel16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-03-06'
 column_slug: null

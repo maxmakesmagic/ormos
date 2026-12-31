@@ -2,7 +2,6 @@
 id: 86z1035n
 kind: article
 lang: en
-path: /en/articles/feature/2000/05-26-prophecy-faq2
 title: Prophecy FAQ2
 published: '2000-05-26'
 column_slug: feature

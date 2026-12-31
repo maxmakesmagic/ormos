@@ -2,7 +2,6 @@
 id: 3xf0qytm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-mainz-1997-results
 title: Pro Tour Mainz 1997 Results
 published: null
 column_slug: event-coverage

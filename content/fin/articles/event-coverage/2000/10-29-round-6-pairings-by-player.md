@@ -2,7 +2,6 @@
 id: 8y78qxsv
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-6-pairings-by-player
 title: Round 6 Pairings (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

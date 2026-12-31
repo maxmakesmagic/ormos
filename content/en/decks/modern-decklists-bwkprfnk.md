@@ -2,7 +2,6 @@
 id: bwkprfnk
 kind: deck
 lang: en
-path: /en/decks/modern-decklists-bwkprfnk
 title: MODERN DECKLISTS
 published: 2014-12-02
 event_code: null

@@ -2,7 +2,6 @@
 id: 9q9z5pb7
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-4-results
 title: Round 4 Results
 published: '2018-06-29'
 column_slug: null

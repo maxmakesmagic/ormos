@@ -2,7 +2,6 @@
 id: da16je26
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-2-pairings
 title: 'Round 2: Pairings'
 published: null
 column_slug: null

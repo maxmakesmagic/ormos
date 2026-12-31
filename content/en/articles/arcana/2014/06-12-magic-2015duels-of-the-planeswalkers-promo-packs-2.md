@@ -2,7 +2,6 @@
 id: 8y275yhg
 kind: article
 lang: en
-path: /en/articles/arcana/2014/06-12-magic-2015duels-of-the-planeswalkers-promo-packs-2
 title: Magic 2015—Duels of the Planeswalkers Promo Packs
 published: '2014-06-12'
 column_slug: arcana

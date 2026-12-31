@@ -2,7 +2,6 @@
 id: 1xx8tx4w
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/11-30-almost-there-big-red
 title: 'Almost There: Big Red'
 published: '2018-11-30'
 column_slug: how-to-build

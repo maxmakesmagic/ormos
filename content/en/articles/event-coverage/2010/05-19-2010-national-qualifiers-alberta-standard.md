@@ -2,7 +2,6 @@
 id: y90apwdf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-19-2010-national-qualifiers-alberta-standard
 title: '2010 National Qualifiers: Alberta, Standard'
 published: '2010-05-19'
 column_slug: event-coverage

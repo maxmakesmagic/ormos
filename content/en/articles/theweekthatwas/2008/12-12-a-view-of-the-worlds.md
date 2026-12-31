@@ -2,7 +2,6 @@
 id: 2jseckp8
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/12-12-a-view-of-the-worlds
 title: A View of the Worlds
 published: '2008-12-12'
 column_slug: theweekthatwas

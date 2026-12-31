@@ -2,7 +2,6 @@
 id: gen7x30z
 kind: event
 lang: de
-path: /de/events/2013/gputr13/grand-prix-utrecht-round-9-green-results
 title: Grand Prix Utrecht Round 9 Green Results
 published: '2013-03-16'
 column_slug: null

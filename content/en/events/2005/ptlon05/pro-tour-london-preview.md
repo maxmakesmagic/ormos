@@ -2,7 +2,6 @@
 id: 0nnc8nww
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/pro-tour-london-preview
 title: Pro Tour-London Preview
 published: null
 column_slug: null

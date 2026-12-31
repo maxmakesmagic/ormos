@@ -2,7 +2,6 @@
 id: h94a88wc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-12-ondrej-baudys-vs-rickard-osterberg
 title: 'Round 12: Ondrej Baudys vs. Rickard Osterberg'
 published: '2015-12-18'
 column_slug: event-coverage

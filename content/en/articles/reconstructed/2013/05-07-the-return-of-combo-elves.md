@@ -2,7 +2,6 @@
 id: m5ce8ypm
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/05-07-the-return-of-combo-elves
 title: The Return of Combo Elves
 published: '2013-05-07'
 column_slug: reconstructed

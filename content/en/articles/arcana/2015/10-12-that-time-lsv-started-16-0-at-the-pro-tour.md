@@ -2,7 +2,6 @@
 id: tehkywbw
 kind: article
 lang: en
-path: /en/articles/arcana/2015/10-12-that-time-lsv-started-16-0-at-the-pro-tour
 title: That Time LSV Started 16-0 at the Pro Tour
 published: '2015-10-12'
 column_slug: arcana

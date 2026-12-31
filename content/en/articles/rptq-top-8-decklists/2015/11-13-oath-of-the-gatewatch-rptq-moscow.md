@@ -2,7 +2,6 @@
 id: ww5vsg6m
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/11-13-oath-of-the-gatewatch-rptq-moscow
 title: Oath of the Gatewatch RPTQ Moscow
 published: '2015-11-13'
 column_slug: rptq-top-8-decklists

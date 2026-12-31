@@ -2,7 +2,6 @@
 id: wym056g9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/12-04-round-8-feature-match-wu-yue-black-green-vs-wei-ligong-white-green
 title: 'Round 8: Feature Match - Wu Yue (Black-Green) vs. Wei Ligong (White-Green)'
 published: '2014-12-04'
 column_slug: event-coverage

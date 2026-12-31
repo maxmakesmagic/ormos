@@ -2,7 +2,6 @@
 id: s6xye0ej
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-29-grand-prix-vancouver-2014-the-evolution-of-theros-standard
 title: GRAND PRIX VANCOUVER 2014 - THE EVOLUTION OF THEROS STANDARD
 published: '2014-01-29'
 column_slug: feature

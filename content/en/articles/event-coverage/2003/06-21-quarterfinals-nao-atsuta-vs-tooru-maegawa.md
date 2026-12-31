@@ -2,7 +2,6 @@
 id: q3m2r4qm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-quarterfinals-nao-atsuta-vs-tooru-maegawa
 title: 'Quarterfinals: Nao Atsuta vs. Tooru Maegawa'
 published: '2003-06-21'
 column_slug: event-coverage

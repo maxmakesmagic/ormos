@@ -2,7 +2,6 @@
 id: hha9s9rx
 kind: deck
 lang: en
-path: /en/decks/mol325305-hha9s9rx
 title: Magic Online Premier Event Top 8 Decklists (mol325305)
 published: null
 event_code: null

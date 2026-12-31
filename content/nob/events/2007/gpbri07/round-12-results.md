@@ -2,7 +2,6 @@
 id: w1cy6aqd
 kind: event
 lang: nob
-path: /nob/events/2007/gpbri07/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

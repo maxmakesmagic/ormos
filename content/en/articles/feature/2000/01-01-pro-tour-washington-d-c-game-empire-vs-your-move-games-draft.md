@@ -2,7 +2,6 @@
 id: ak2hj7cm
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-washington-d-c-game-empire-vs-your-move-games-draft
 title: Pro Tour - Washington D.C.Game Empire vs. Your Move Games Draft
 published: '2000-01-01'
 column_slug: feature

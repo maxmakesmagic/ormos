@@ -2,7 +2,6 @@
 id: h7svmgy3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-kai-budde-germany-vs-jay-elarar-canada
 title: 'Quarterfinal Feature Match: Kai Budde (Germany) vs. Jay Elarar (Canada)'
 published: null
 column_slug: event-coverage

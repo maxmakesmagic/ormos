@@ -2,7 +2,6 @@
 id: a9kcjy9j
 kind: article
 lang: en
-path: /en/articles/arcana/2015/08-12-hints-of-nissa
 title: Hints of Nissa
 published: '2015-08-12'
 column_slug: arcana

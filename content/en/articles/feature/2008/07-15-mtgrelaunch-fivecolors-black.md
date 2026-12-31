@@ -2,7 +2,6 @@
 id: t9rvtcbg
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-15-mtgrelaunch-fivecolors-black
 title: mtgrelaunch_fivecolors_black
 published: '2008-07-15'
 column_slug: feature

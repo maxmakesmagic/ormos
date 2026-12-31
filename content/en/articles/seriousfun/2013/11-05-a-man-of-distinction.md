@@ -2,7 +2,6 @@
 id: tctc3c53
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/11-05-a-man-of-distinction
 title: A Man of Distinction
 published: '2013-11-05'
 column_slug: seriousfun

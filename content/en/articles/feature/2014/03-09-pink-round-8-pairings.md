@@ -2,7 +2,6 @@
 id: 3a9y152f
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-pink-round-8-pairings
 title: PINK ROUND 8 PAIRINGS
 published: '2014-03-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: n4crs55m
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/07-25-estrid-the-masked
 title: Estrid, the Masked
 published: '2018-07-25'
 column_slug: card-preview

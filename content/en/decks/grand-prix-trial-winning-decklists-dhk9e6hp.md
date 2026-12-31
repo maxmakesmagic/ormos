@@ -2,7 +2,6 @@
 id: dhk9e6hp
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-dhk9e6hp
 title: Grand Prix Trial Winning Decklists
 published: 2017-03-18
 event_code: null

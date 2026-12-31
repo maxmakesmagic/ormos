@@ -2,7 +2,6 @@
 id: 3kkrgpdb
 kind: event
 lang: tgl
-path: /tgl/events/2020/2017natjp/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-09-10'
 column_slug: null

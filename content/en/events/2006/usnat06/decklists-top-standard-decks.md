@@ -2,7 +2,6 @@
 id: ka83g31y
 kind: event
 lang: en
-path: /en/events/2006/usnat06/decklists-top-standard-decks
 title: 'Decklists: Top Standard Decks'
 published: null
 column_slug: null

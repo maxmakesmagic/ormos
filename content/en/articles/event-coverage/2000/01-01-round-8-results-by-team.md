@@ -2,7 +2,6 @@
 id: kgm0f249
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-results-by-team
 title: Round 8 Results (by Team)
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c5vme7px
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/12-10-historic-suspension-announcement
 title: Historic Suspension Announcement
 published: '2019-12-10'
 column_slug: mtg-arena

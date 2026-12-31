@@ -2,7 +2,6 @@
 id: fqtrtd3t
 kind: event
 lang: nob
-path: /nob/events/2020/gppra18/round-9-standings
 title: Round 9 Standings
 published: '2018-08-24'
 column_slug: null

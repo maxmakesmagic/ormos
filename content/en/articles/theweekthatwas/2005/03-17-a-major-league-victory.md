@@ -2,7 +2,6 @@
 id: ynnghqnc
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/03-17-a-major-league-victory
 title: A Major-League Victory
 published: '2005-03-17'
 column_slug: theweekthatwas

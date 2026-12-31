@@ -2,7 +2,6 @@
 id: swj61rpr
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/final-bill-stead-vs-osyp-lebedowicz
 title: 'Final: Bill Stead vs. Osyp Lebedowicz'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: '75129282'
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-17-grand-prix-manilaround-15-results
 title: Grand Prix ManilaRound 15 Results
 published: '2012-06-17'
 column_slug: event-coverage

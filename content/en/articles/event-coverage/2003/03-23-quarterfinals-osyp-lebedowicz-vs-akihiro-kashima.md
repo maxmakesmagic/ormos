@@ -2,7 +2,6 @@
 id: 39tez67a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-23-quarterfinals-osyp-lebedowicz-vs-akihiro-kashima
 title: 'Quarterfinals: Osyp Lebedowicz vs. Akihiro Kashima'
 published: '2003-03-23'
 column_slug: event-coverage

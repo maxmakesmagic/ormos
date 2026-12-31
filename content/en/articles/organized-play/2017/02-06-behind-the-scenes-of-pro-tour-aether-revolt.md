@@ -2,7 +2,6 @@
 id: 52s1a1m7
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/02-06-behind-the-scenes-of-pro-tour-aether-revolt
 title: Behind the scenes of Pro Tour Aether Revolt
 published: '2017-02-06'
 column_slug: organized-play

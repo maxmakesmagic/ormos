@@ -2,7 +2,6 @@
 id: h7t99kf7
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/10-11-cross-block-synergies-in-theros
 title: Cross-Block Synergies in Theros
 published: '2013-10-11'
 column_slug: latestdevelopments

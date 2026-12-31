@@ -2,7 +2,6 @@
 id: ype88x5k
 kind: article
 lang: en
-path: /en/articles/feature/2016/10-28-commander-2016-edition-decklists
 title: Commander (2016 Edition) Decklists
 published: '2016-10-28'
 column_slug: feature

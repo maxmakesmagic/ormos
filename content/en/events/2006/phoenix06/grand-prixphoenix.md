@@ -2,7 +2,6 @@
 id: nbdhdavf
 kind: event
 lang: en
-path: /en/events/2006/phoenix06/grand-prixphoenix
 title: Grand Prix–Phoenix
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xx5a43nz
 kind: event
 lang: ja
-path: /ja/events/2003/gphir03/vs-6
 title: '準決勝: 康志相 vs. 藤田修'
 published: null
 column_slug: null

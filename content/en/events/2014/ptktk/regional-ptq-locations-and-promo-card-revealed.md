@@ -2,7 +2,6 @@
 id: 22mamx4g
 kind: event
 lang: en
-path: /en/events/2014/ptktk/regional-ptq-locations-and-promo-card-revealed
 title: REGIONAL PTQ LOCATIONS AND PROMO CARD REVEALED
 published: '2014-10-11'
 column_slug: null

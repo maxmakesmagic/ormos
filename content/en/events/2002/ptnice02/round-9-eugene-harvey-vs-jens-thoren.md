@@ -2,7 +2,6 @@
 id: a3pmv76e
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-9-eugene-harvey-vs-jens-thoren
 title: 'Round 9: Eugene Harvey vs. Jens Thoren'
 published: null
 column_slug: null

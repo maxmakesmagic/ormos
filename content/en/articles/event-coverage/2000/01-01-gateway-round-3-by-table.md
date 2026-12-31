@@ -2,7 +2,6 @@
 id: w807ezmg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-3-by-table
 title: Gateway Round 3 (By Table)
 published: '2000-01-01'
 column_slug: event-coverage

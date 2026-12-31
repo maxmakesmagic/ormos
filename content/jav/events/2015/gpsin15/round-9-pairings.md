@@ -2,7 +2,6 @@
 id: mkmkbawa
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-06-27'
 column_slug: null

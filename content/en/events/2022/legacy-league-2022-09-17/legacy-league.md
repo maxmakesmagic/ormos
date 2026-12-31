@@ -2,7 +2,6 @@
 id: 431mxmr8
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2022-09-17/legacy-league
 title: Legacy League
 published: '2022-09-17'
 column_slug: null

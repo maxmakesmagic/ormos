@@ -2,7 +2,6 @@
 id: n3fj611t
 kind: event
 lang: it
-path: /it/events/2008/gprim08/results-round-14
 title: Results Round 14
 published: '2008-09-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gafrvhpd
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-8-vs
 title: 'Round 8: 黒田正城 vs. 森 勝弘'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: byrvzn65
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/06-29-bonus-actual-magic-content-section
 title: Bonus Actual Magic Content Section
 published: '2004-06-29'
 column_slug: seriousfun

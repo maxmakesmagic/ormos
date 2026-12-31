@@ -2,7 +2,6 @@
 id: v8td049t
 kind: article
 lang: en
-path: /en/articles/askthepro/2006/06-01-ask-the-pro-june
 title: 'Ask the Pro: June'
 published: '2006-06-01'
 column_slug: askthepro

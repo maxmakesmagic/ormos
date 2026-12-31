@@ -2,7 +2,6 @@
 id: jc0c9qmv
 kind: event
 lang: en
-path: /en/events/2010/gptor10/hometown-hero-seizes-the-initiative
 title: Hometown Hero Seizes the Initiative!
 published: '2010-10-24'
 column_slug: null

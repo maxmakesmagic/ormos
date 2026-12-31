@@ -2,7 +2,6 @@
 id: 2cbw2qqf
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/12-26-10-decks-in-10-weeks-fungal-behemoth-u-g
 title: '10 Decks in 10 Weeks: Fungal Behemoth (U/G)'
 published: '2007-12-26'
 column_slug: buildingonabudget

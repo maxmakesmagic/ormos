@@ -2,7 +2,6 @@
 id: xyq99mzc
 kind: event
 lang: nl
-path: /nl/events/2015/gpcha15/round-5-ojutai-pairings
 title: ROUND 5 OJUTAI PAIRINGS
 published: '2015-06-13'
 column_slug: null

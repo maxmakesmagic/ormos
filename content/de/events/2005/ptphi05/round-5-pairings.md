@@ -2,7 +2,6 @@
 id: mb3nk864
 kind: event
 lang: de
-path: /de/events/2005/ptphi05/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

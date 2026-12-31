@@ -2,7 +2,6 @@
 id: xmphq20h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-17-pro-tour-paris-metagame-breakdown
 title: Pro Tour Paris Metagame Breakdown
 published: '2011-02-17'
 column_slug: event-coverage

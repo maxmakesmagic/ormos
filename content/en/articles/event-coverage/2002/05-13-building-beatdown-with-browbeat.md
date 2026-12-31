@@ -2,7 +2,6 @@
 id: jrrcdqa2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-13-building-beatdown-with-browbeat
 title: Building Beatdown with Browbeat
 published: '2002-05-13'
 column_slug: event-coverage

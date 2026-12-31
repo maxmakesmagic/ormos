@@ -2,7 +2,6 @@
 id: 1wh8n5ad
 kind: event
 lang: es
-path: /es/events/2012/gpmex12/grand-prix-mexico-city-round-2-standings
 title: Grand Prix Mexico City Round 2 Standings
 published: '2012-03-24'
 column_slug: null

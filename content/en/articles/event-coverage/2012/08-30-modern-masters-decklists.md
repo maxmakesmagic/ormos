@@ -2,7 +2,6 @@
 id: 457a0cnk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-30-modern-masters-decklists
 title: Modern Masters Decklists
 published: '2012-08-30'
 column_slug: event-coverage

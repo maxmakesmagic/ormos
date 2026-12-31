@@ -2,7 +2,6 @@
 id: zdteq9f3
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-04-modern-sneak-and-show
 title: Modern Sneak and Show
 published: '2013-03-04'
 column_slug: feature

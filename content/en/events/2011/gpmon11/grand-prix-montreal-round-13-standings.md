@@ -2,7 +2,6 @@
 id: 4shcvbw0
 kind: event
 lang: en
-path: /en/events/2011/gpmon11/grand-prix-montreal-round-13-standings
 title: Grand Prix Montreal Round 13 Standings
 published: '2011-09-18'
 column_slug: null

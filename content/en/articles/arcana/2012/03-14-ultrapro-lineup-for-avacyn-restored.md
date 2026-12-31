@@ -2,7 +2,6 @@
 id: 2bn8w6e4
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-14-ultrapro-lineup-for-avacyn-restored
 title: UltraPro Lineup for Avacyn Restored
 published: '2012-03-14'
 column_slug: arcana

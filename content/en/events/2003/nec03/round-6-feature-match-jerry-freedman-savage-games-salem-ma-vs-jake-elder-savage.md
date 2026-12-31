@@ -2,7 +2,6 @@
 id: mh7s5ebm
 kind: event
 lang: en
-path: /en/events/2003/nec03/round-6-feature-match-jerry-freedman-savage-games-salem-ma-vs-jake-elder-savage
 title: 'Round 6 Feature Match: Jerry Freedman (Savage Games, Salem, MA) vs. Jake Elder
   (Savage Games, Salem, MA)'
 published: null

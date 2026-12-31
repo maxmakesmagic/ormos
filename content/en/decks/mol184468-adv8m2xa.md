@@ -2,7 +2,6 @@
 id: adv8m2xa
 kind: deck
 lang: en
-path: /en/decks/mol184468-adv8m2xa
 title: Magic Online Premier Event Top 8 Decklists (mol184468)
 published: null
 event_code: null

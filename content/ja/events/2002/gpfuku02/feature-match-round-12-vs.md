@@ -2,7 +2,6 @@
 id: t5cr1mkg
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-12-vs
 title: 'Feature Match Round 12: 信下淳 vs. 森田雅彦'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: yscv8tjv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-15-standard-goblins
 title: Standard Goblins
 published: '2015-07-15'
 column_slug: daily-deck

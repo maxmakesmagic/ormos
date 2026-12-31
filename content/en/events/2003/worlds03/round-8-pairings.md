@@ -2,7 +2,6 @@
 id: a68k4sw9
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

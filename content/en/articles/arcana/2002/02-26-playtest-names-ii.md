@@ -2,7 +2,6 @@
 id: j59twckn
 kind: article
 lang: en
-path: /en/articles/arcana/2002/02-26-playtest-names-ii
 title: Playtest names II
 published: '2002-02-26'
 column_slug: arcana

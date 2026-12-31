@@ -2,7 +2,6 @@
 id: 9q45t09f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-boston-worcester-2014-coverage-events
 title: GRAND PRIX BOSTON-WORCESTER 2014 - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

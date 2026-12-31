@@ -2,7 +2,6 @@
 id: er8c3fta
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2021-07-01/pioneer-league
 title: Pioneer League
 published: '2021-07-01'
 column_slug: null

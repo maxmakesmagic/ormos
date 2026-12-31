@@ -2,7 +2,6 @@
 id: vv6mcp60
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/quarterfinals-a-class-act
 title: 'Quarterfinals: A Class Act'
 published: '2011-06-11'
 column_slug: null

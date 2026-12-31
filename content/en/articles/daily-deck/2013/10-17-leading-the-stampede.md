@@ -2,7 +2,6 @@
 id: 9k1afm8x
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/10-17-leading-the-stampede
 title: Leading the Stampede
 published: '2013-10-17'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: xbfbyq4q
 kind: article
 lang: en
-path: /en/articles/arcana/2015/10-14-inside-r-d-battle-for-zendikara-new-era
 title: 'Inside R&D: Battle for Zendikar—A New Era'
 published: '2015-10-14'
 column_slug: arcana

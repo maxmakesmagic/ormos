@@ -2,7 +2,6 @@
 id: xs913a1h
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-27-february-2011-update-bulletin-4
 title: February 2011 Update Bulletin
 published: '2011-01-27'
 column_slug: feature

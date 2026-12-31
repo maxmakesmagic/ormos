@@ -2,7 +2,6 @@
 id: dj281cwj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-18-round-10-results
 title: Round 10 Results
 published: '2005-12-18'
 column_slug: event-coverage

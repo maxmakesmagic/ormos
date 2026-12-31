@@ -2,7 +2,6 @@
 id: rh01z6cb
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/photo-coverage-4
 title: Photo Coverage
 published: null
 column_slug: null

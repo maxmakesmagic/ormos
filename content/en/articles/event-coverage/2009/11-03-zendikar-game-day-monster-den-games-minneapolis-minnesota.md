@@ -2,7 +2,6 @@
 id: xjgmrhyg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-03-zendikar-game-day-monster-den-games-minneapolis-minnesota
 title: 'Zendikar Game Day: Monster Den Games, Minneapolis, Minnesota'
 published: '2009-11-03'
 column_slug: event-coverage

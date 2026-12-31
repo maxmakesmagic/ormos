@@ -2,7 +2,6 @@
 id: f9mgh4q7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-28-2004-english-national-championship-top-8-decks
 title: 2004 English National Championship Top 8 Decks
 published: '2004-06-28'
 column_slug: event-coverage

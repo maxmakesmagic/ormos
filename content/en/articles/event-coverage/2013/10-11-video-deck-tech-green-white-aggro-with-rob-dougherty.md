@@ -2,7 +2,6 @@
 id: gqnfqkcb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-11-video-deck-tech-green-white-aggro-with-rob-dougherty
 title: 'Video Deck Tech: Green White Aggro with Rob Dougherty'
 published: '2013-10-11'
 column_slug: event-coverage

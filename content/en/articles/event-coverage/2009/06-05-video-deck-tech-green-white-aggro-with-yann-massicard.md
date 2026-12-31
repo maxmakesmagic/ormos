@@ -2,7 +2,6 @@
 id: mpv22c8q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-05-video-deck-tech-green-white-aggro-with-yann-massicard
 title: 'Video Deck Tech: Green-white Aggro with Yann Massicard'
 published: '2009-06-05'
 column_slug: event-coverage

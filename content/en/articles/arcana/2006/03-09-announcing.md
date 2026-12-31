@@ -2,7 +2,6 @@
 id: asb1d6q6
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-09-announcing
 title: Announcing
 published: '2006-03-09'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 56rqy8yw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/11-07-grand-prix-paris-2009-round-6-standings-blue
 title: 'Grand Prix Paris 2009: Round 6 Standings Blue'
 published: '2009-11-07'
 column_slug: event-coverage

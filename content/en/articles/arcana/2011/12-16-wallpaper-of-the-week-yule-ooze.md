@@ -2,7 +2,6 @@
 id: f2mberk8
 kind: article
 lang: en
-path: /en/articles/arcana/2011/12-16-wallpaper-of-the-week-yule-ooze
 title: 'Wallpaper of the Week: Yule Ooze'
 published: '2011-12-16'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: zepf7khs
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

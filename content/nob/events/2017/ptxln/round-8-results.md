@@ -2,7 +2,6 @@
 id: fjffpqhk
 kind: event
 lang: nob
-path: /nob/events/2017/ptxln/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-11-03'
 column_slug: null

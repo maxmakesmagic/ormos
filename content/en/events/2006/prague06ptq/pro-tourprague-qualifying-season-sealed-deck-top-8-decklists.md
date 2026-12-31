@@ -2,7 +2,6 @@
 id: phpehzfc
 kind: event
 lang: en
-path: /en/events/2006/prague06ptq/pro-tourprague-qualifying-season-sealed-deck-top-8-decklists
 title: 'Pro Tour–Prague Qualifying Season: Sealed Deck Top 8 Decklists'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: r6wschje
 kind: event
 lang: de
-path: /de/events/2008/gpind08/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

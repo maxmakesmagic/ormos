@@ -2,7 +2,6 @@
 id: axnge39f
 kind: event
 lang: jav
-path: /jav/events/2004/ptkob04/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

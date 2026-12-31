@@ -2,7 +2,6 @@
 id: fm3dfmcg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/09-17-return-on-investment-part-3
 title: Return on Investment, Part 3
 published: '2012-09-17'
 column_slug: makingmagic

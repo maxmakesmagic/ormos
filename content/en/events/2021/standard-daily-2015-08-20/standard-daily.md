@@ -2,7 +2,6 @@
 id: bpq4fthv
 kind: event
 lang: en
-path: /en/events/2021/standard-daily-2015-08-20/standard-daily
 title: Standard Daily
 published: '2015-08-20'
 column_slug: null

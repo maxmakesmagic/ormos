@@ -2,7 +2,6 @@
 id: v3tzbeqt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-team-finals-draft-united-states-vs-germany
 title: 'Team Finals Draft: United States vs. Germany'
 published: '2002-08-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e8mxj40h
 kind: event
 lang: en
-path: /en/events/2009/honolulu09-invitations/pro-tourhonolulu-2009
 title: Pro Tour–Honolulu 2009
 published: null
 column_slug: null

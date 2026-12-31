@@ -2,7 +2,6 @@
 id: 9avs4k0p
 kind: event
 lang: en
-path: /en/events/2019/gphk18/tournament-results
 title: Tournament Results
 published: null
 column_slug: null

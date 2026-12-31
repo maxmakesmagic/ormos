@@ -2,7 +2,6 @@
 id: cqg7m324
 kind: event
 lang: en
-path: /en/events/2007/worlds07/top-standard-decks-2
 title: Top Standard Decks
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rcxny2zt
 kind: article
 lang: en
-path: /en/articles/announcements/2020/09-22-comprehensive-rules-changes
 title: Comprehensive Rules Changes
 published: '2020-09-22'
 column_slug: announcements

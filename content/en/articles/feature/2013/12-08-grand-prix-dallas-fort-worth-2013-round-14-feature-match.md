@@ -2,7 +2,6 @@
 id: ye5kkcpp
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-grand-prix-dallas-fort-worth-2013-round-14-feature-match
 title: GRAND PRIX DALLAS-FORT WORTH 2013 - ROUND 14 FEATURE MATCH
 published: '2013-12-08'
 column_slug: feature

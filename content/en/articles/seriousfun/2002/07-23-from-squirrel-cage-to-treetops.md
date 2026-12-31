@@ -2,7 +2,6 @@
 id: vv42rgmf
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/07-23-from-squirrel-cage-to-treetops
 title: From Squirrel Cage to Treetops
 published: '2002-07-23'
 column_slug: seriousfun

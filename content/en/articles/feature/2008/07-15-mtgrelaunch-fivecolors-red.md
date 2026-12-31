@@ -2,7 +2,6 @@
 id: xpywncjv
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-15-mtgrelaunch-fivecolors-red
 title: mtgrelaunch_fivecolors_red
 published: '2008-07-15'
 column_slug: feature

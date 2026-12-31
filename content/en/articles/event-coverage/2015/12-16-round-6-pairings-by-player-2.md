@@ -2,7 +2,6 @@
 id: 5s8ghxsn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-6-pairings-by-player-2
 title: Round 6 Pairings by Player
 published: '2015-12-16'
 column_slug: event-coverage

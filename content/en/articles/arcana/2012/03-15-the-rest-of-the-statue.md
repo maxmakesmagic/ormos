@@ -2,7 +2,6 @@
 id: vfx6jr02
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-15-the-rest-of-the-statue
 title: The Rest of the Statue
 published: '2012-03-15'
 column_slug: arcana

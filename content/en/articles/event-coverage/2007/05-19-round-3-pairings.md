@@ -2,7 +2,6 @@
 id: svd4kngj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/05-19-round-3-pairings
 title: Round 3 Pairings
 published: '2007-05-19'
 column_slug: event-coverage

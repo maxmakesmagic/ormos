@@ -2,7 +2,6 @@
 id: 35s1cyj4
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/06-17-the-tribes-that-time-forgot
 title: The Tribes That Time Forgot
 published: '2008-06-17'
 column_slug: seriousfun

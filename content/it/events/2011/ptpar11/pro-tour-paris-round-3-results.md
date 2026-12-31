@@ -2,7 +2,6 @@
 id: jznsv98q
 kind: event
 lang: it
-path: /it/events/2011/ptpar11/pro-tour-paris-round-3-results
 title: Pro Tour Paris Round 3 Results
 published: '2011-02-10'
 column_slug: null

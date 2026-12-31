@@ -2,7 +2,6 @@
 id: zx870m2v
 kind: event
 lang: nob
-path: /nob/events/2007/gpmas07/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

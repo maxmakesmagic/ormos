@@ -2,7 +2,6 @@
 id: rp0yvq9e
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-round-2-threes-company
 title: '2010 Magic: The Gathering World Championships Round 2: Three''s Company'
 published: '2010-12-09'
 column_slug: null

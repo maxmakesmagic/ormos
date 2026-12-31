@@ -2,7 +2,6 @@
 id: sxhx6nng
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-4-pairings-5
 title: Round 4 Pairings
 published: null
 column_slug: null

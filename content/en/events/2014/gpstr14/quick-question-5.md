@@ -2,7 +2,6 @@
 id: cdfxhc9s
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/quick-question-5
 title: 'QUICK QUESTION #5'
 published: '2014-11-30'
 column_slug: null

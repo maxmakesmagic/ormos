@@ -2,7 +2,6 @@
 id: 19129bxq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-20-grand-prix-minneapolis-round-11-results
 title: Grand Prix Minneapolis Round 11 Results
 published: '2012-05-20'
 column_slug: event-coverage

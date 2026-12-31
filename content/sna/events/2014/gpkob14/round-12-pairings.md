@@ -2,7 +2,6 @@
 id: mr5efay5
 kind: event
 lang: sna
-path: /sna/events/2014/gpkob14/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2014-08-23'
 column_slug: null

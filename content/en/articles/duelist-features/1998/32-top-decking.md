@@ -2,7 +2,6 @@
 id: 41ab93fb
 kind: article
 lang: en
-path: /en/articles/duelist-features/1998/32-top-decking
 title: 'Top Decking: The Best Players In The World Share Championship Deck Strategies'
 published: '1998'
 column_slug: duelist-features

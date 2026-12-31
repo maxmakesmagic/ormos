@@ -2,7 +2,6 @@
 id: hzva0v8g
 kind: event
 lang: en
-path: /en/events/2021/vintage-preliminary-2020-11-02/vintage-preliminary
 title: Vintage Preliminary
 published: '2020-11-02'
 column_slug: null

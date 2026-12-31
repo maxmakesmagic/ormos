@@ -2,7 +2,6 @@
 id: 2nn1n0c7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/07-22-garfield-of-play
 title: Garfield of Play
 published: '2013-07-22'
 column_slug: makingmagic

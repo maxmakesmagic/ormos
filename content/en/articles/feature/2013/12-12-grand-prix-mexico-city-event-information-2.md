@@ -2,7 +2,6 @@
 id: sbd34gy9
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-12-grand-prix-mexico-city-event-information-2
 title: Grand Prix Mexico City Event Information
 published: '2013-12-12'
 column_slug: feature

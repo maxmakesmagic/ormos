@@ -2,7 +2,6 @@
 id: mbr5c2rs
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-14-now-or-later
 title: Now or Later
 published: '2016-09-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: c65wp0sw
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-05-13/standard-daily
 title: Standard Daily
 published: '2015-05-13'
 column_slug: null

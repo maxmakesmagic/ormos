@@ -2,7 +2,6 @@
 id: 65ex2zft
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-17-draft-simulator-01-17-2011
 title: 'Draft Simulator: 01/17/2011'
 published: '2011-01-17'
 column_slug: feature

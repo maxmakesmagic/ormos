@@ -2,7 +2,6 @@
 id: 2k7dtk76
 kind: event
 lang: en
-path: /en/events/2017/gpric17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-05-06'
 column_slug: null

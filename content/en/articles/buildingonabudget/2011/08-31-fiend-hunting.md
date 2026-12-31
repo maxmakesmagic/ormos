@@ -2,7 +2,6 @@
 id: y3px1nvn
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/08-31-fiend-hunting
 title: Fiend Hunting
 published: '2011-08-31'
 column_slug: buildingonabudget

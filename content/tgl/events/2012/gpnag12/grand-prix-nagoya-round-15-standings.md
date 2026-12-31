@@ -2,7 +2,6 @@
 id: 2jczb7f6
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpnag12/grand-prix-nagoya-round-15-standings
 title: Grand Prix Nagoya Round 15 Standings
 published: '2012-12-09'
 column_slug: null

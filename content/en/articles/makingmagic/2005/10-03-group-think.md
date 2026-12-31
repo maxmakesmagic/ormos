@@ -2,7 +2,6 @@
 id: 40mm482r
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/10-03-group-think
 title: Group Think
 published: '2005-10-03'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 5q3bcs9f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-22-quarterfinals-cinderella-story-continues
 title: 'Quarterfinals: Cinderella Story Continues'
 published: '2006-10-22'
 column_slug: event-coverage

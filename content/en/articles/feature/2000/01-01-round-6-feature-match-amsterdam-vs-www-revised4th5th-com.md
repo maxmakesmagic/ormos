@@ -2,7 +2,6 @@
 id: vt6a28f1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-6-feature-match-amsterdam-vs-www-revised4th5th-com
 title: 'Round 6 Feature Match: Amsterdam vs. www.revised4th5th.com'
 published: '2000-01-01'
 column_slug: feature

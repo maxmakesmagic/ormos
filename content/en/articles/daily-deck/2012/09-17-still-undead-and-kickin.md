@@ -2,7 +2,6 @@
 id: 03dbzg5x
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/09-17-still-undead-and-kickin
 title: Still Undead and Kickin'
 published: '2012-09-17'
 column_slug: daily-deck

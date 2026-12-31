@@ -2,7 +2,6 @@
 id: 4b770qb5
 kind: article
 lang: en
-path: /en/articles/arcana/2015/07-13-a-brief-history-of-the-standard-banned-list
 title: A Brief History of the Standard Banned List
 published: '2015-07-13'
 column_slug: arcana

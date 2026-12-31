@@ -2,7 +2,6 @@
 id: c9n0tjf3
 kind: event
 lang: en
-path: /en/events/2013/wc13/round-11-good-ol-rock
 title: 'Round 11: Good Ol'' Rock'
 published: '2013-08-01'
 column_slug: null

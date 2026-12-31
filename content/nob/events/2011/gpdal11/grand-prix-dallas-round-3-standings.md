@@ -2,7 +2,6 @@
 id: gdqqw3fv
 kind: event
 lang: nob
-path: /nob/events/2011/gpdal11/grand-prix-dallas-round-3-standings
 title: Grand Prix Dallas Round 3 Standings
 published: '2011-04-09'
 column_slug: null

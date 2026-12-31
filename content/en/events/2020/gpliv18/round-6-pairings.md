@@ -2,7 +2,6 @@
 id: gwrfstm2
 kind: event
 lang: en
-path: /en/events/2020/gpliv18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-12-06'
 column_slug: null

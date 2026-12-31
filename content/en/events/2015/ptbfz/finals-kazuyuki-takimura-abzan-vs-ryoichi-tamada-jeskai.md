@@ -2,7 +2,6 @@
 id: s5k4hevt
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/finals-kazuyuki-takimura-abzan-vs-ryoichi-tamada-jeskai
 title: 'Finals: Kazuyuki Takimura (Abzan) vs. Ryoichi Tamada (Jeskai)'
 published: '2015-10-18'
 column_slug: null

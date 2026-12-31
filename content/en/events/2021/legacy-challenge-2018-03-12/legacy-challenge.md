@@ -2,7 +2,6 @@
 id: z05thr6a
 kind: event
 lang: en
-path: /en/events/2021/legacy-challenge-2018-03-12/legacy-challenge
 title: Legacy Challenge
 published: '2018-03-12'
 column_slug: null

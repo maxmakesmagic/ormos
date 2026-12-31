@@ -2,7 +2,6 @@
 id: 8kn4z1dw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-01-grand-prix-melbourne-coverage-round-7-results
 title: Grand Prix Melbourne Coverage Round 7 Results
 published: '2014-03-01'
 column_slug: event-coverage

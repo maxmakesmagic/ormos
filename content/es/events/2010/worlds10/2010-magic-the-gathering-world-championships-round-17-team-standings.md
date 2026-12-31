@@ -2,7 +2,6 @@
 id: 4rzca8pd
 kind: event
 lang: es
-path: /es/events/2010/worlds10/2010-magic-the-gathering-world-championships-round-17-team-standings
 title: '2010 Magic: The Gathering World Championships Round 17 Team Standings'
 published: '2010-12-11'
 column_slug: null

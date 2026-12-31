@@ -2,7 +2,6 @@
 id: df1g1td2
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/03-02-green-around-the-gills
 title: Green around the Gills
 published: '2010-03-02'
 column_slug: limitedinformation

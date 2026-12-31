@@ -2,7 +2,6 @@
 id: j7a1ywkn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-2-feature-match-john-taro-keyama-japan-vs-miguel-suaco-philippines
 title: Round 2 Feature Match - John Taro Keyama (Japan) vs. Miguel Suaco (Philippines)
 published: '2015-12-16'
 column_slug: event-coverage

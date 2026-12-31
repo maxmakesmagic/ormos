@@ -2,7 +2,6 @@
 id: 5q9fftwj
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/masters-edition-iii-card-set-archive-products-game-info
 title: MASTERS EDITION III - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

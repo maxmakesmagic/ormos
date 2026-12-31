@@ -2,7 +2,6 @@
 id: qra6yqgj
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-14-results
 title: ROUND 14 RESULTS
 published: '2014-12-03'
 column_slug: null

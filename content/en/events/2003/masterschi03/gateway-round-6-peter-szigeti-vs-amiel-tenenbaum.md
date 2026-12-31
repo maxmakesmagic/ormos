@@ -2,7 +2,6 @@
 id: nrew1rj6
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/gateway-round-6-peter-szigeti-vs-amiel-tenenbaum
 title: 'Gateway Round 6: Peter Szigeti vs. Amiel Tenenbaum'
 published: null
 column_slug: null

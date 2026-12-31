@@ -2,7 +2,6 @@
 id: xss8asjd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-19-round-10-standings
 title: Round 10 Standings
 published: '2008-07-19'
 column_slug: event-coverage

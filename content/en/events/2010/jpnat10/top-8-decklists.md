@@ -2,7 +2,6 @@
 id: 3jh2bdz4
 kind: event
 lang: en
-path: /en/events/2010/jpnat10/top-8-decklists
 title: Top 8 Decklists
 published: '2010-07-03'
 column_slug: null

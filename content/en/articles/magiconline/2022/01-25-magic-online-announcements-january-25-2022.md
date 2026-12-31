@@ -2,7 +2,6 @@
 id: 9d0jaeyw
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/01-25-magic-online-announcements-january-25-2022
 title: Magic Online Announcements, January 25, 2022
 published: '2022-01-25'
 column_slug: magiconline

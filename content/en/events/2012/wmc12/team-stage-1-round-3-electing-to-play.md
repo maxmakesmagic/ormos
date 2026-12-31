@@ -2,7 +2,6 @@
 id: 68z738p8
 kind: event
 lang: en
-path: /en/events/2012/wmc12/team-stage-1-round-3-electing-to-play
 title: 'Team Stage 1 Round 3: Electing to Play'
 published: '2012-08-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: byf2a54m
 kind: article
 lang: en
-path: /en/articles/academy/2007/05-26-strategies-and-techniques-for-booster-draft
 title: Strategies and Techniques for Booster Draft
 published: '2007-05-26'
 column_slug: academy

@@ -2,7 +2,6 @@
 id: s50kr78p
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-2-results
 title: 'Grand-Prix Kobe: Round 2 Results'
 published: '2008-10-18'
 column_slug: null

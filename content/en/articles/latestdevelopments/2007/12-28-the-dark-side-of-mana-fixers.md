@@ -2,7 +2,6 @@
 id: 8g2ec989
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/12-28-the-dark-side-of-mana-fixers
 title: The Dark Side of Mana Fixers
 published: '2007-12-28'
 column_slug: latestdevelopments

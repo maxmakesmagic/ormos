@@ -2,7 +2,6 @@
 id: zsyq2n8s
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-25-teampanda
 title: '#TeamPanda'
 published: '2014-06-25'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: k2ws38f8
 kind: article
 lang: en
-path: /en/articles/arcana/2015/09-30-interviewing-maro-on-battle-for-zendikar
 title: Interviewing Maro on Battle for Zendikar
 published: '2015-09-30'
 column_slug: arcana

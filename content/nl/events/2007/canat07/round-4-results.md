@@ -2,7 +2,6 @@
 id: 4dw9g6eg
 kind: event
 lang: nl
-path: /nl/events/2007/canat07/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

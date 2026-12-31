@@ -2,7 +2,6 @@
 id: dnvg619c
 kind: article
 lang: en
-path: /en/articles/announcements/2008/07-02-eventide-minisite-update
 title: Eventide Minisite Update!
 published: '2008-07-02'
 column_slug: announcements

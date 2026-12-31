@@ -2,7 +2,6 @@
 id: 4x4ts16r
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2014-10-26'
 column_slug: null

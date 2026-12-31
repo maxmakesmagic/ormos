@@ -2,7 +2,6 @@
 id: 60b56rtj
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-8-thien-nguyen-black-green-constrictor-vs-cesar-segovia-black-red-aggro
 title: 'Round 8: Thien Nguyen (Black-Green Constrictor) vs. César Segovia (Black-Red
   Aggro)'
 published: '2017-02-03'

@@ -2,7 +2,6 @@
 id: j0z5pta2
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-09-grand-prix-providence-final-standings
 title: Grand Prix Providence Final Standings
 published: '2013-06-09'
 column_slug: event-coverage

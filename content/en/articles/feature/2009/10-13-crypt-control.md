@@ -2,7 +2,6 @@
 id: d9ga4cnf
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-13-crypt-control
 title: Crypt Control
 published: '2009-10-13'
 column_slug: feature

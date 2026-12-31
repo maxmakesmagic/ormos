@@ -2,7 +2,6 @@
 id: 4e4f7w68
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-18-final-team-standings
 title: Final Team Standings
 published: '2002-08-18'
 column_slug: event-coverage

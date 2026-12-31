@@ -2,7 +2,6 @@
 id: rw3pht3v
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2018-02-28'
 column_slug: null

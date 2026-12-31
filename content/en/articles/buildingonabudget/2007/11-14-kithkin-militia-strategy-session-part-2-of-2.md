@@ -2,7 +2,6 @@
 id: eptkj1wf
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/11-14-kithkin-militia-strategy-session-part-2-of-2
 title: 'Kithkin Militia: Strategy Session (Part 2 of 2)'
 published: '2007-11-14'
 column_slug: buildingonabudget

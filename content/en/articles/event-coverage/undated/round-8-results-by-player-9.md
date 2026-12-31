@@ -2,7 +2,6 @@
 id: mwt4hm14
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-results-by-player-9
 title: Round 8 Results (by Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m6yw7ygz
 kind: event
 lang: nl
-path: /nl/events/2014/eternalweekend14/legacy-round-1-results
 title: LEGACY ROUND 1 RESULTS
 published: '2014-10-25'
 column_slug: null

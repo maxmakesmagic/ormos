@@ -2,7 +2,6 @@
 id: p49p3385
 kind: event
 lang: nob
-path: /nob/events/2020/gplyo17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-11-26'
 column_slug: null

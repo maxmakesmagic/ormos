@@ -2,7 +2,6 @@
 id: vy8jwzsd
 kind: event
 lang: en
-path: /en/events/2003/anaheim03/grand-prix-anaheim-byes
 title: Grand Prix Anaheim Byes
 published: null
 column_slug: null

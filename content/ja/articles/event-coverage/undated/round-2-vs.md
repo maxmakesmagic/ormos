@@ -2,7 +2,6 @@
 id: nmj3x06g
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-2-vs
 title: 'Round 2: 村瀬浩司 vs. 中野史樹'
 published: null
 column_slug: event-coverage

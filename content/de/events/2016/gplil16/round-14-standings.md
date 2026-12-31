@@ -2,7 +2,6 @@
 id: vxywq11n
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-08-24'
 column_slug: null

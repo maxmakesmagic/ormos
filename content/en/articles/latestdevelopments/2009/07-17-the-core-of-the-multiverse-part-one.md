@@ -2,7 +2,6 @@
 id: hfnbzxsz
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/07-17-the-core-of-the-multiverse-part-one
 title: The Core of the Multiverse, Part One
 published: '2009-07-17'
 column_slug: latestdevelopments

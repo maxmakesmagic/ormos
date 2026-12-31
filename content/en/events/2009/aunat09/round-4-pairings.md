@@ -2,7 +2,6 @@
 id: t2q44ab8
 kind: event
 lang: en
-path: /en/events/2009/aunat09/round-4-pairings
 title: Round 4 Pairings
 published: '2009-07-17'
 column_slug: null

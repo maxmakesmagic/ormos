@@ -2,7 +2,6 @@
 id: c92t8xpe
 kind: article
 lang: en
-path: /en/articles/youmakethecard2/2003/09-05-you-make-the-card-2-step-11
 title: You Make The Card 2 - Step 11
 published: '2003-09-05'
 column_slug: youmakethecard2

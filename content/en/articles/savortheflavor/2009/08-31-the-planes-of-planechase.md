@@ -2,7 +2,6 @@
 id: xezm85kn
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/08-31-the-planes-of-planechase
 title: The Planes of Planechase
 published: '2009-08-31'
 column_slug: savortheflavor

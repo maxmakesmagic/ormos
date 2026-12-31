@@ -2,7 +2,6 @@
 id: ykhwryvp
 kind: article
 lang: en
-path: /en/articles/feature/2007/10-13-fortier-reigns-in-spain-2
 title: Fortier Reigns in Spain!
 published: '2007-10-13'
 column_slug: feature

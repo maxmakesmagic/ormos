@@ -2,7 +2,6 @@
 id: zppbqzcc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-round-2-standings-2
 title: Round 2 Standings
 published: '2004-04-17'
 column_slug: event-coverage

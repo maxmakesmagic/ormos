@@ -2,7 +2,6 @@
 id: sh9z8kgq
 kind: event
 lang: nob
-path: /nob/events/2006/gpchar06/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

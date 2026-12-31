@@ -2,7 +2,6 @@
 id: q58dstev
 kind: event
 lang: pt
-path: /pt/events/2010/gpmad10/grand-prixmadrid-round-2-blue-pairings
 title: 'Grand Prix–Madrid: Round 2 Blue Pairings'
 published: '2010-02-27'
 column_slug: null

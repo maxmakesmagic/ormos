@@ -2,7 +2,6 @@
 id: ak9rf9tp
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/06-01-gone-in-a-flash
 title: Gone in a Flash
 published: '2007-06-01'
 column_slug: latestdevelopments

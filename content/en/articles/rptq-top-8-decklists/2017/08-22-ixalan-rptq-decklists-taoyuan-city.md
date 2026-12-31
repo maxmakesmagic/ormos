@@ -2,7 +2,6 @@
 id: x9x5bsns
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/08-22-ixalan-rptq-decklists-taoyuan-city
 title: Ixalan RPTQ Decklists Taoyuan City
 published: '2017-08-22'
 column_slug: rptq-top-8-decklists

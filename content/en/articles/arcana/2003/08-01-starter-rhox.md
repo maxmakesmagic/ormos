@@ -2,7 +2,6 @@
 id: pzwgwh2v
 kind: article
 lang: en
-path: /en/articles/arcana/2003/08-01-starter-rhox
 title: Starter Rhox
 published: '2003-08-01'
 column_slug: arcana

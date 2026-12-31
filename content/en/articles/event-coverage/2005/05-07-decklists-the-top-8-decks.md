@@ -2,7 +2,6 @@
 id: qz4xfqrg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-07-decklists-the-top-8-decks
 title: 'Decklists: The Top 8 Decks'
 published: '2005-05-07'
 column_slug: event-coverage

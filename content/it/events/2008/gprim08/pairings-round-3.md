@@ -2,7 +2,6 @@
 id: a8s4s74p
 kind: event
 lang: it
-path: /it/events/2008/gprim08/pairings-round-3
 title: Pairings Round 3
 published: '2008-09-13'
 column_slug: null

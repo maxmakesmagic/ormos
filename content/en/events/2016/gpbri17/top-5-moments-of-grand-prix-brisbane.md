@@ -2,7 +2,6 @@
 id: 3fr8v3gs
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/top-5-moments-of-grand-prix-brisbane
 title: Top 5 Moments of Grand Prix Brisbane
 published: '2017-02-19'
 column_slug: null

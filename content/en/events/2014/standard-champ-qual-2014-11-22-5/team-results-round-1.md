@@ -2,7 +2,6 @@
 id: ed4bkj7d
 kind: event
 lang: en
-path: /en/events/2014/standard-champ-qual-2014-11-22-5/team-results-round-1
 title: Team Results Round 1
 published: '2011-11-17'
 column_slug: null

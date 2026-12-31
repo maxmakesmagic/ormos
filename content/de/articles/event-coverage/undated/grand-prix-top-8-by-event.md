@@ -2,7 +2,6 @@
 id: wx4ztcsz
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/grand-prix-top-8-by-event
 title: GRAND PRIX TOP 8 BY EVENT
 published: null
 column_slug: event-coverage

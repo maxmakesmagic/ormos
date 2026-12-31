@@ -2,7 +2,6 @@
 id: szd9tjnf
 kind: event
 lang: en
-path: /en/events/2014/gptai14/quick-questions-6
 title: 'Quick Questions #6'
 published: '2014-07-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s0aqcmek
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-17-day-2-coverage
 title: Day 2 Coverage
 published: '2008-08-17'
 column_slug: event-coverage

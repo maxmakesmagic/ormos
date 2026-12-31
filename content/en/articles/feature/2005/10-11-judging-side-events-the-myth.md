@@ -2,7 +2,6 @@
 id: 1q24eg7k
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-11-judging-side-events-the-myth
 title: 'Judging Side Events: The myth'
 published: '2005-10-11'
 column_slug: feature

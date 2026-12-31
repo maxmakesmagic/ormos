@@ -2,7 +2,6 @@
 id: 71m918w2
 kind: event
 lang: en
-path: /en/events/2013/gpoak13/grand-prix-oakland-round-6-results
 title: Grand Prix Oakland Round 6 Results
 published: '2013-08-24'
 column_slug: null

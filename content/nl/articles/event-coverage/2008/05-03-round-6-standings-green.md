@@ -2,7 +2,6 @@
 id: zm96cx41
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-6-standings-green
 title: Round 6 Standings (Green)
 published: '2008-05-03'
 column_slug: event-coverage

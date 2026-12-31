@@ -2,7 +2,6 @@
 id: 5a7mryks
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/11-01-pro-tourberlin-decktech-ad-nauseam-minds-desire
 title: 'Pro Tour–Berlin Decktech: Ad Nauseam / Mind''s Desire'
 published: '2008-11-01'
 column_slug: event-coverage

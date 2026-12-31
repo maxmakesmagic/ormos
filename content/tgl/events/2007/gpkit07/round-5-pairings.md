@@ -2,7 +2,6 @@
 id: erx3vs5s
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkit07/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

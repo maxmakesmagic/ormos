@@ -2,7 +2,6 @@
 id: 9sak4e90
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/08-15-round-9-white-pairings
 title: ROUND 9 WHITE PAIRINGS
 published: '2015-08-15'
 column_slug: event-coverage

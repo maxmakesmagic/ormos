@@ -2,7 +2,6 @@
 id: 9y87ty01
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/03-04-beyond-river-of-tears
 title: Beyond River of Tears
 published: '2010-03-04'
 column_slug: top-decks

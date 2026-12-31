@@ -2,7 +2,6 @@
 id: tah0cqbx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-feature-match-jon-finkel-usa-vs-ben-rubin-usa
 title: 'Finals Feature Match: Jon Finkel (USA) vs. Ben Rubin (USA)'
 published: '2000-01-01'
 column_slug: event-coverage

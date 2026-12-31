@@ -2,7 +2,6 @@
 id: e78zf1jp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-07-feature-the-top-8-player-profiles
 title: 'Feature: The Top 8 Player Profiles'
 published: '2005-05-07'
 column_slug: event-coverage

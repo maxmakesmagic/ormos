@@ -2,7 +2,6 @@
 id: cnfw93np
 kind: article
 lang: en
-path: /en/articles/arcana/2015/04-29-sliver-quiz
 title: Sliver Quiz
 published: '2015-04-29'
 column_slug: arcana

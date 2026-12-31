@@ -2,7 +2,6 @@
 id: zrqwd1cz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/02-25-draft-one-pod-two-kai-budde
 title: 'Draft One, Pod Two: Kai Budde'
 published: '2001-02-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kfvppfkv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-05-pro-touramsterdam-extended-decks-g-l
 title: Pro Tour–Amsterdam Extended Decks G-L
 published: '2010-09-05'
 column_slug: event-coverage

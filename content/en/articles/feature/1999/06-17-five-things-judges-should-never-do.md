@@ -2,7 +2,6 @@
 id: s5bphjxq
 kind: article
 lang: en
-path: /en/articles/feature/1999/06-17-five-things-judges-should-never-do
 title: Five Things Judges Should Never Do
 published: '1999-06-17'
 column_slug: feature

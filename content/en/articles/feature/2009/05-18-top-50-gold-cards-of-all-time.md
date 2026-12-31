@@ -2,7 +2,6 @@
 id: 4wn4xzbv
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-18-top-50-gold-cards-of-all-time
 title: Top 50 Gold Cards of All Time
 published: '2009-05-18'
 column_slug: feature

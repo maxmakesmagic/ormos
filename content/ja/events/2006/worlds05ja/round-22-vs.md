@@ -2,7 +2,6 @@
 id: 50mnavjs
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-22-vs
 title: 'Round 22: 日本代表 vs. スロバキア代表'
 published: null
 column_slug: null

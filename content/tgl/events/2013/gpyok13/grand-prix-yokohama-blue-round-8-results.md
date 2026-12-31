@@ -2,7 +2,6 @@
 id: ghynjs7h
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpyok13/grand-prix-yokohama-blue-round-8-results
 title: Grand Prix Yokohama Blue Round 8 Results
 published: '2013-03-02'
 column_slug: null

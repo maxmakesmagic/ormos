@@ -2,7 +2,6 @@
 id: yz2h70cv
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/8-kamiel-cornelissen-vs-nicolai-herzog
 title: 'ラウンド 8: Kamiel Cornelissen vs. Nicolai Herzog'
 published: null
 column_slug: null

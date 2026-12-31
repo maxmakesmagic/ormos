@@ -2,7 +2,6 @@
 id: wn1bej28
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-michael-doecke-vs-andrew-corney
 title: 'Round 11: Michael Doecke vs. Andrew Corney'
 published: null
 column_slug: event-coverage

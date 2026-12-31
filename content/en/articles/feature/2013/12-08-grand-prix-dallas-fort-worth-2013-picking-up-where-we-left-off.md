@@ -2,7 +2,6 @@
 id: v53r4jwy
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-grand-prix-dallas-fort-worth-2013-picking-up-where-we-left-off
 title: GRAND PRIX DALLAS-FORT WORTH 2013 - PICKING UP WHERE WE LEFT OFF
 published: '2013-12-08'
 column_slug: feature

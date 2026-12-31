@@ -2,7 +2,6 @@
 id: 3wtw62hd
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/02-20-interlude-the-budget-golgari
 title: 'Interlude: The Budget Golgari'
 published: '2006-02-20'
 column_slug: buildingonabudget

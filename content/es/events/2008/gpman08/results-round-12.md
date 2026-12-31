@@ -2,7 +2,6 @@
 id: 7ebmpg9b
 kind: event
 lang: es
-path: /es/events/2008/gpman08/results-round-12
 title: Results Round 12
 published: '2008-08-29'
 column_slug: null

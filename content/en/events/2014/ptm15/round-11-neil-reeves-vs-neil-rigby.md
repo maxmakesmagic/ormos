@@ -2,7 +2,6 @@
 id: yj64nbe5
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-11-neil-reeves-vs-neil-rigby
 title: 'ROUND 11: NEIL REEVES VS. NEIL RIGBY'
 published: '2014-08-02'
 column_slug: null

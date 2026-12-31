@@ -2,7 +2,6 @@
 id: r645b85m
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-quarterfinals-ghost-quarters
 title: 'Pro Tour–Austin Quarterfinals: Ghost Quarters'
 published: '2009-10-18'
 column_slug: null

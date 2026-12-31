@@ -2,7 +2,6 @@
 id: fej372mw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-round-9-feature-match-rob-dougherty-vs-will-baby-huey-jensen
 title: Round 9 Feature Match - Rob Dougherty vs. Will "Baby Huey" Jensen
 published: '2002-05-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s88bs6nf
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/round-6-results
 title: ROUND 6 RESULTS
 published: '2014-12-05'
 column_slug: null

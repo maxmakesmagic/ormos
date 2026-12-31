@@ -2,7 +2,6 @@
 id: x7n71aja
 kind: event
 lang: nl
-path: /nl/events/2009/gpmel09/grand-prix-melbourne-2009-round-3-standings
 title: 'Grand Prix Melbourne 2009: Round 3 Standings'
 published: '2009-10-10'
 column_slug: null

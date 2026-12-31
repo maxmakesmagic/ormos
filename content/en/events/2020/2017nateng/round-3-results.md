@@ -2,7 +2,6 @@
 id: vb57x89z
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-09-16'
 column_slug: null

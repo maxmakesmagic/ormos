@@ -2,7 +2,6 @@
 id: 6n4ep48q
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

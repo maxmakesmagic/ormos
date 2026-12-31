@@ -2,7 +2,6 @@
 id: 2gkc09ee
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2005/08-27-round-5-pairings
 title: Round 5 Pairings
 published: '2005-08-27'
 column_slug: event-coverage

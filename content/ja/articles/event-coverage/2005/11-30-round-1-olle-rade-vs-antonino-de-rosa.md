@@ -2,7 +2,6 @@
 id: xkvjqvxa
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-30-round-1-olle-rade-vs-antonino-de-rosa
 title: 'Round 1: Olle Rade（スウェーデン） vs. Antonino De Rosa（アメリカ）'
 published: '2005-11-30'
 column_slug: event-coverage

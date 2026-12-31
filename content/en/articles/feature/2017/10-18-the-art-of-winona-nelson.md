@@ -2,7 +2,6 @@
 id: 1mwt4wh0
 kind: article
 lang: en
-path: /en/articles/feature/2017/10-18-the-art-of-winona-nelson
 title: The Art of Winona Nelson
 published: '2017-10-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: nhh5zc0a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-finals-hugo-araiza-mexico-vs-walter-witt-chile
 title: 'Finals: Hugo Araiza (Mexico) vs. Walter Witt (Chile)'
 published: '2015-12-16'
 column_slug: event-coverage

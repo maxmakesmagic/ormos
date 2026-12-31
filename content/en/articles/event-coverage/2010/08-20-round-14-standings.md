@@ -2,7 +2,6 @@
 id: 09b7bzgx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-20-round-14-standings
 title: Round 14 Standings
 published: '2010-08-20'
 column_slug: event-coverage

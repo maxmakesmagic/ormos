@@ -2,7 +2,6 @@
 id: h7g17tjd
 kind: article
 lang: en
-path: /en/articles/feature/2017/10-02-building-with-pirates
 title: Building with Pirates
 published: '2017-10-02'
 column_slug: feature

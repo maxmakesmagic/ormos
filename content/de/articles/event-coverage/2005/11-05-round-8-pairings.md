@@ -2,7 +2,6 @@
 id: 0p1td83x
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/11-05-round-8-pairings
 title: Round 8 Pairings
 published: '2005-11-05'
 column_slug: event-coverage

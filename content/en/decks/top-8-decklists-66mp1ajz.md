@@ -2,7 +2,6 @@
 id: 66mp1ajz
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-66mp1ajz
 title: TOP 8 DECKLISTS
 published: 2014-12-15
 event_code: null

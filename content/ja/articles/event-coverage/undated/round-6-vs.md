@@ -2,7 +2,6 @@
 id: 6j36p0w1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-6-vs
 title: 'Round 6: 渡辺仁人 vs. 住田政信'
 published: null
 column_slug: event-coverage

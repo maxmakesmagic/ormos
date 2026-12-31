@@ -2,7 +2,6 @@
 id: kq2p0326
 kind: event
 lang: en
-path: /en/events/2003/gpno03/a-look-around
 title: A Look Around
 published: null
 column_slug: null

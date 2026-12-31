@@ -2,7 +2,6 @@
 id: mntgf1d3
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-confidences-recueilllies
 title: Confidences Recueilllies
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: er1050hj
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-08-round-14-pairings
 title: Round 14 Pairings
 published: '2003-08-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: etaa38j2
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/03-26-something-shiny
 title: Something Shiny
 published: '2009-03-26'
 column_slug: top-decks

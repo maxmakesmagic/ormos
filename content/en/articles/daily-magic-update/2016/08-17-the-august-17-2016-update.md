@@ -2,7 +2,6 @@
 id: 3t84rmqt
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/08-17-the-august-17-2016-update
 title: The August 17, 2016 Update
 published: '2016-08-17'
 column_slug: daily-magic-update

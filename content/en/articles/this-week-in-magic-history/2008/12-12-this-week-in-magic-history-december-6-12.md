@@ -2,7 +2,6 @@
 id: tgw11trh
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2008/12-12-this-week-in-magic-history-december-6-12
 title: 'This Week in Magic History: December 6-12'
 published: '2008-12-12'
 column_slug: this-week-in-magic-history

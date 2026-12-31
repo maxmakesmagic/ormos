@@ -2,7 +2,6 @@
 id: gasabwds
 kind: event
 lang: en
-path: /en/events/2014/gpphi14/grand-prix-philadelphia-coverage
 title: Grand Prix Philadelphia Coverage
 published: '2014-04-13'
 column_slug: null

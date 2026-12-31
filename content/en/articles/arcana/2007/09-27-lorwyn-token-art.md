@@ -2,7 +2,6 @@
 id: yj106tpn
 kind: article
 lang: en
-path: /en/articles/arcana/2007/09-27-lorwyn-token-art
 title: Lorwyn Token Art
 published: '2007-09-27'
 column_slug: arcana

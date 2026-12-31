@@ -2,7 +2,6 @@
 id: 5vezzbc6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-4-results-green
 title: Round 4 Results (Green)
 published: '2007-11-03'
 column_slug: event-coverage

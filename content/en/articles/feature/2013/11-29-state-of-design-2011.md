@@ -2,7 +2,6 @@
 id: 5ja5wrzb
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-29-state-of-design-2011
 title: State of Design 2011
 published: '2013-11-29'
 column_slug: feature

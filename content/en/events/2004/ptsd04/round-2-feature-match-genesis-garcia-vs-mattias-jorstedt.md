@@ -2,7 +2,6 @@
 id: j1a6bd0n
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-2-feature-match-genesis-garcia-vs-mattias-jorstedt
 title: 'Round 2 Feature Match: Genesis Garcia vs. Mattias Jorstedt'
 published: null
 column_slug: null

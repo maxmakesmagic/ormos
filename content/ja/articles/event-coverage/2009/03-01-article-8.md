@@ -2,7 +2,6 @@
 id: m5rdakfw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2009/03-01-article-8
 title: 'Article : 八十岡×川崎のスタンダードウォッチング プロツアー京都トップ8編'
 published: '2009-03-01'
 column_slug: event-coverage

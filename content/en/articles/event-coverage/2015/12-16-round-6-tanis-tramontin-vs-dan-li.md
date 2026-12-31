@@ -2,7 +2,6 @@
 id: 42gwcqrr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-6-tanis-tramontin-vs-dan-li
 title: 'Round 6: Tanis Tramontin vs. Dan Li'
 published: '2015-12-16'
 column_slug: event-coverage

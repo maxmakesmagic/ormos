@@ -2,7 +2,6 @@
 id: 4e1ne9mv
 kind: event
 lang: de
-path: /de/events/2016/gpoak16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-01-09'
 column_slug: null

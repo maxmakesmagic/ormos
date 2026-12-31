@@ -2,7 +2,6 @@
 id: cx5k5mgj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-01-semifinals-momentary-blink-and-youll-miss-it
 title: 'Semifinals: Momentary Blink and You''ll Miss It'
 published: '2007-07-01'
 column_slug: event-coverage

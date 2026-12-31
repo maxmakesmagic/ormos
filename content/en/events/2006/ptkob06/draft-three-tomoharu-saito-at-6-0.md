@@ -2,7 +2,6 @@
 id: x1ff5mr7
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/draft-three-tomoharu-saito-at-6-0
 title: 'Draft Three: Tomoharu Saito at 6-0'
 published: null
 column_slug: null

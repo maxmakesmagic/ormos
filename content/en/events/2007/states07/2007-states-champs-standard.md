@@ -2,7 +2,6 @@
 id: 06pp75zd
 kind: event
 lang: en
-path: /en/events/2007/states07/2007-states-champs-standard
 title: '2007 States / Champs: Standard'
 published: null
 column_slug: null

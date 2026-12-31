@@ -2,7 +2,6 @@
 id: j9brn370
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-quarterfinals-jelger-wiegersma-vs-christoph-lippert
 title: 'Quarterfinals: Jelger Wiegersma vs. Christoph Lippert'
 published: '2002-04-07'
 column_slug: event-coverage

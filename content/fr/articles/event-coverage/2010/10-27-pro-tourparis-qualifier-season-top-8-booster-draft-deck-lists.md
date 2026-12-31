@@ -2,7 +2,6 @@
 id: 64q9ygfk
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2010/10-27-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists
 title: 'Pro Tour–Paris Qualifier Season: Top 8 Booster Draft Deck Lists'
 published: '2010-10-27'
 column_slug: event-coverage

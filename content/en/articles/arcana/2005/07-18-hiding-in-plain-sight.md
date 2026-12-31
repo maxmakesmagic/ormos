@@ -2,7 +2,6 @@
 id: 5fajamna
 kind: article
 lang: en
-path: /en/articles/arcana/2005/07-18-hiding-in-plain-sight
 title: Hiding In Plain Sight
 published: '2005-07-18'
 column_slug: arcana

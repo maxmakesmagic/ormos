@@ -2,7 +2,6 @@
 id: pvdqpa9c
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/12-08-alchemy-innistrad
 title: 'Alchemy: Innistrad'
 published: '2021-12-08'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: byyy3fzz
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/12-19-the-2014-class-of-the-pro-tour-hall-of-fame
 title: The 2014 Class of the Pro Tour Hall of Fame
 published: '2014-12-19'
 column_slug: theweekthatwas

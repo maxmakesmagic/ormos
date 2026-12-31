@@ -2,7 +2,6 @@
 id: 8v86sphe
 kind: event
 lang: nl
-path: /nl/events/2015/gpmem15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-02-21'
 column_slug: null

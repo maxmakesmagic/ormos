@@ -2,7 +2,6 @@
 id: awrmxtz1
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/11-03-results-round-5
 title: Results Round 5
 published: '2013-11-03'
 column_slug: uncategorised

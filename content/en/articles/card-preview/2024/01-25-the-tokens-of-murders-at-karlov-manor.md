@@ -2,7 +2,6 @@
 id: nm1k7q9n
 kind: article
 lang: en
-path: /en/articles/card-preview/2024/01-25-the-tokens-of-murders-at-karlov-manor
 title: The Tokens of Murders at Karlov Manor
 published: '2024-01-25'
 column_slug: card-preview

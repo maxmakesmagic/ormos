@@ -2,7 +2,6 @@
 id: g5a5nvmy
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/sealed-deck-construction-with-raphael-levy
 title: SEALED DECK CONSTRUCTION WITH RAPHAËL LÉVY
 published: '2014-11-29'
 column_slug: null

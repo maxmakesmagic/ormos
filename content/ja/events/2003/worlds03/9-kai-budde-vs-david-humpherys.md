@@ -2,7 +2,6 @@
 id: 0s62bv5s
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/9-kai-budde-vs-david-humpherys
 title: 'ラウンド 9: Kai Budde vs. David Humpherys'
 published: null
 column_slug: null

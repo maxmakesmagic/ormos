@@ -2,7 +2,6 @@
 id: zdsaz6f1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-masters-series-top-4-predictions
 title: Masters Series Top 4 Predictions
 published: '2000-01-01'
 column_slug: feature

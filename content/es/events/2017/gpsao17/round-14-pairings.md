@@ -2,7 +2,6 @@
 id: 3thjp1jc
 kind: event
 lang: es
-path: /es/events/2017/gpsao17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-08-13'
 column_slug: null

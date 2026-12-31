@@ -2,7 +2,6 @@
 id: 3s5fkrza
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/07-07-traffic-and-weather-report
 title: Traffic and Weather Report
 published: '2004-07-07'
 column_slug: swimmingwithsharks

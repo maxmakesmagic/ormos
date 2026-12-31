@@ -2,7 +2,6 @@
 id: wxx709xz
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-10-29'
 column_slug: null

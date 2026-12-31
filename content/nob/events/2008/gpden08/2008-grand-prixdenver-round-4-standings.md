@@ -2,7 +2,6 @@
 id: vgkht1f6
 kind: event
 lang: nob
-path: /nob/events/2008/gpden08/2008-grand-prixdenver-round-4-standings
 title: 2008 Grand Prix–Denver Round 4 Standings
 published: null
 column_slug: null

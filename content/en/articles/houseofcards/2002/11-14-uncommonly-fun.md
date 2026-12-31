@@ -2,7 +2,6 @@
 id: xf0y4qp7
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/11-14-uncommonly-fun
 title: Uncommonly Fun
 published: '2002-11-14'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: kpb47cdx
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-04-11'
 column_slug: null

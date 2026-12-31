@@ -2,7 +2,6 @@
 id: 2f5dkp69
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2007/06-30-round-8-pairings
 title: Round 8 Pairings
 published: '2007-06-30'
 column_slug: event-coverage

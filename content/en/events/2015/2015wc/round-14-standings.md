@@ -2,7 +2,6 @@
 id: 0ys62803
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-08-28'
 column_slug: null

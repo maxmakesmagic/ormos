@@ -2,7 +2,6 @@
 id: r1rvsshq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-byes-2
 title: Grand Prix Byes
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cq8058m3
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2017/08-18-tribal-throwdown-2017
 title: Tribal Throwdown 2017
 published: '2017-08-18'
 column_slug: the-inkwell

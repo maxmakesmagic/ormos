@@ -2,7 +2,6 @@
 id: 5aserjep
 kind: article
 lang: en
-path: /en/articles/arcana/2005/09-07-ravnica-preview-sketches
 title: Ravnica Preview Sketches
 published: '2005-09-07'
 column_slug: arcana

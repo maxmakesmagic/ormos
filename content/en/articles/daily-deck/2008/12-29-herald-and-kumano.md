@@ -2,7 +2,6 @@
 id: 1qgnv4wt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/12-29-herald-and-kumano
 title: Herald and Kumano
 published: '2008-12-29'
 column_slug: daily-deck

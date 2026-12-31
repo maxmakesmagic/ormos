@@ -2,7 +2,6 @@
 id: ckbcvh60
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/02-24-magic-online-announcements-february-24-2015
 title: Magic Online Announcements February 24, 2015
 published: '2015-02-24'
 column_slug: magiconline

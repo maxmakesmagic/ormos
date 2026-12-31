@@ -2,7 +2,6 @@
 id: 0hr2ymv2
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-02-magic-online-technical-troubleshooting
 title: 'Magic Online: Technical Troubleshooting'
 published: '2015-06-02'
 column_slug: magiconline

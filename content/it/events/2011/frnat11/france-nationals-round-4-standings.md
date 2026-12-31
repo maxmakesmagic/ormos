@@ -2,7 +2,6 @@
 id: mydbznnp
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-4-standings
 title: 'France Nationals: Round 4 Standings'
 published: '2011-07-22'
 column_slug: null

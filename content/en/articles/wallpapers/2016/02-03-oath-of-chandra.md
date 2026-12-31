@@ -2,7 +2,6 @@
 id: hqh9s8he
 kind: article
 lang: en
-path: /en/articles/wallpapers/2016/02-03-oath-of-chandra
 title: Oath of Chandra
 published: '2016-02-03'
 column_slug: wallpapers

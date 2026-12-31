@@ -2,7 +2,6 @@
 id: 715z3wc8
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-24-2005-magic-invitational
 title: 2005 Magic Invitational
 published: '2004-03-24'
 column_slug: feature

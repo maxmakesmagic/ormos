@@ -2,7 +2,6 @@
 id: gd48e6b2
 kind: event
 lang: en
-path: /en/events/2021/commander-1-v-1-challenge-2018-02-25/commander-1-v-1-challenge
 title: Commander (1 v 1) Challenge
 published: '2018-02-25'
 column_slug: null

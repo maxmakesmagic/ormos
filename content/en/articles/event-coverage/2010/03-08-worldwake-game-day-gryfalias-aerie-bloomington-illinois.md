@@ -2,7 +2,6 @@
 id: ac46bqgq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-08-worldwake-game-day-gryfalias-aerie-bloomington-illinois
 title: 'Worldwake Game Day: Gryfalias Aerie, Bloomington, Illinois'
 published: '2010-03-08'
 column_slug: event-coverage

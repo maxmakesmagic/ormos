@@ -2,7 +2,6 @@
 id: hbs9nf41
 kind: event
 lang: nl
-path: /nl/events/2012/gpatl12/grand-prix-atlanta-round-9-results
 title: Grand Prix Atlanta Round 9 Results
 published: '2012-06-30'
 column_slug: null

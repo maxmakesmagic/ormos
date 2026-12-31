@@ -2,7 +2,6 @@
 id: ktjp4j6n
 kind: event
 lang: jav
-path: /jav/events/2009/gpsin09/2009-grand-prix-singapore-round-6-standings
 title: '2009 Grand Prix Singapore: Round 6 Standings'
 published: '2009-03-21'
 column_slug: null

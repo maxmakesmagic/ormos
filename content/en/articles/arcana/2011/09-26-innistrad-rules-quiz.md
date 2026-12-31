@@ -2,7 +2,6 @@
 id: v3mf9139
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-26-innistrad-rules-quiz
 title: Innistrad Rules Quiz
 published: '2011-09-26'
 column_slug: arcana

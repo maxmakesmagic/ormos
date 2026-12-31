@@ -2,7 +2,6 @@
 id: t4sn49xw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-04-semifinal-2
 title: Semifinal
 published: '2007-11-04'
 column_slug: event-coverage

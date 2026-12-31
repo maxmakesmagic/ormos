@@ -2,7 +2,6 @@
 id: 65v720hx
 kind: event
 lang: nl
-path: /nl/events/2011/gpams11/grand-prix-amsterdam-2011-round-16-pairings
 title: Grand Prix Amsterdam 2011 Round 16 Pairings
 published: '2011-10-22'
 column_slug: null

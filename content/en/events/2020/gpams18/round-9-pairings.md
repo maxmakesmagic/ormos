@@ -2,7 +2,6 @@
 id: 9em0v03f
 kind: event
 lang: en
-path: /en/events/2020/gpams18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-03-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pd305nr5
 kind: event
 lang: en
-path: /en/events/2014/ptm15/top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-08-02'
 column_slug: null

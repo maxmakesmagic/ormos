@@ -2,7 +2,6 @@
 id: pvrf5ase
 kind: event
 lang: nob
-path: /nob/events/2020/gphou18/round-1-standings
 title: Round 1 Standings
 published: '2018-01-25'
 column_slug: null

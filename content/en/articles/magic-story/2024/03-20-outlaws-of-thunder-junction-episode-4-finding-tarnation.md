@@ -2,7 +2,6 @@
 id: pgmtkqsq
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/03-20-outlaws-of-thunder-junction-episode-4-finding-tarnation
 title: 'Outlaws of Thunder Junction | Episode 4: Finding Tarnation'
 published: '2024-03-20'
 column_slug: magic-story

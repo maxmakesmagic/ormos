@@ -2,7 +2,6 @@
 id: w5sjzb1y
 kind: deck
 lang: en
-path: /en/decks/mol479034-w5sjzb1y
 title: Magic Online Premier Event Top 8 Decklists (mol479034)
 published: null
 event_code: null

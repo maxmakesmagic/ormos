@@ -2,7 +2,6 @@
 id: zr53xn66
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/07-19-get-tied-up-with-our-core-set
 title: Get Tied Up With Our Core Set
 published: '2011-07-19'
 column_slug: seriousfun

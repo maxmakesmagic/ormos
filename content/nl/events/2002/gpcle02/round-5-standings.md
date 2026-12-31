@@ -2,7 +2,6 @@
 id: 776bq66f
 kind: event
 lang: nl
-path: /nl/events/2002/gpcle02/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

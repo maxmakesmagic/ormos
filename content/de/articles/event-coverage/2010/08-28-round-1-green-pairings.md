@@ -2,7 +2,6 @@
 id: t4d0vz21
 kind: event
 lang: de
-path: /de/articles/event-coverage/2010/08-28-round-1-green-pairings
 title: Round 1 Green Pairings
 published: '2010-08-28'
 column_slug: event-coverage

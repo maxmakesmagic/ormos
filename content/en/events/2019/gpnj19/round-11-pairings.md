@@ -2,7 +2,6 @@
 id: c7h3rz6a
 kind: event
 lang: en
-path: /en/events/2019/gpnj19/round-11-pairings
 title: Round 11 Pairings
 published: '2019-01-24'
 column_slug: null

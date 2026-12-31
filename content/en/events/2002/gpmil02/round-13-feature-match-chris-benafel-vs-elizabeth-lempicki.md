@@ -2,7 +2,6 @@
 id: rm4sant0
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-13-feature-match-chris-benafel-vs-elizabeth-lempicki
 title: Round 13 Feature Match - Chris Benafel vs. Elizabeth Lempicki
 published: null
 column_slug: null

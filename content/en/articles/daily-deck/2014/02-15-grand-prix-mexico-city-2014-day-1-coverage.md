@@ -2,7 +2,6 @@
 id: w0ensjg0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-15-grand-prix-mexico-city-2014-day-1-coverage
 title: Grand Prix Mexico City 2014 Day 1 Coverage
 published: '2014-02-15'
 column_slug: daily-deck

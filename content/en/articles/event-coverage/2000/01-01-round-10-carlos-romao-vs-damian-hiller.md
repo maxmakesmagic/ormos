@@ -2,7 +2,6 @@
 id: htvpebyf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-carlos-romao-vs-damian-hiller
 title: 'Round 10: Carlos Romao vs. Damian Hiller'
 published: '2000-01-01'
 column_slug: event-coverage

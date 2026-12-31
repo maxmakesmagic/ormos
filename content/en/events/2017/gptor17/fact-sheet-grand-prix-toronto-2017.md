@@ -2,7 +2,6 @@
 id: jq26yxab
 kind: event
 lang: en
-path: /en/events/2017/gptor17/fact-sheet-grand-prix-toronto-2017
 title: FACT SHEET GRAND PRIX TORONTO 2017
 published: null
 column_slug: null

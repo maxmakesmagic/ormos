@@ -2,7 +2,6 @@
 id: s0qw3yeq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-16-die-hard-to-a-vengeance
 title: 'Die Hard: To a Vengeance'
 published: '2012-07-16'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: kjxb3gan
 kind: event
 lang: en
-path: /en/events/2016/gpkyo16/out-of-retirement-kazuya-mitamura
 title: 'Out of Retirement: Kazuya Mitamura'
 published: '2016-09-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mtfwyez0
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-10-vs-2
 title: 'Round 10 : 浅原 晃（神奈川） vs. 森 勝洋（東京）'
 published: null
 column_slug: null

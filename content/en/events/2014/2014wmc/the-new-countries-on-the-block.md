@@ -2,7 +2,6 @@
 id: ahx764xs
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/the-new-countries-on-the-block
 title: THE NEW COUNTRIES ON THE BLOCK
 published: '2014-12-05'
 column_slug: null

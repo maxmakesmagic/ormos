@@ -2,7 +2,6 @@
 id: b1cy6maf
 kind: event
 lang: en
-path: /en/events/2013/ptthe/round-5-feature-match
 title: Round 5 Feature Match
 published: '2013-10-11'
 column_slug: null

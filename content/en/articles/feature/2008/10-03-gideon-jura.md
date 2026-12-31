@@ -2,7 +2,6 @@
 id: wfzztbzm
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-03-gideon-jura
 title: Gideon Jura
 published: '2008-10-03'
 column_slug: feature

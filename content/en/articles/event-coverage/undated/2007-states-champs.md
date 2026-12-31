@@ -2,7 +2,6 @@
 id: 9ty81z4v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2007-states-champs
 title: 2007 States/Champs
 published: null
 column_slug: event-coverage

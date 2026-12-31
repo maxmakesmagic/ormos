@@ -2,7 +2,6 @@
 id: 70pjv2r9
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-03-duels-of-the-planeswalkers-challenge-your-might
 title: 'Duels of the Planeswalkers: Challenge Your Might'
 published: '2009-06-03'
 column_slug: feature

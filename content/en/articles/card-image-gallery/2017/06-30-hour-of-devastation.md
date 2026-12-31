@@ -2,7 +2,6 @@
 id: 2g96qrrp
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2017/06-30-hour-of-devastation
 title: Hour of Devastation
 published: '2017-06-30'
 column_slug: card-image-gallery

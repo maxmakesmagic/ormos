@@ -2,7 +2,6 @@
 id: mfd9znqq
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-10-vs-2
 title: 'Round 10: 栗原 伸豪（東京） vs. 小室 修（東京）'
 published: null
 column_slug: null

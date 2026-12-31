@@ -2,7 +2,6 @@
 id: 54bx75tk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-day-before-trial-winners
 title: Day-Before Trial Winners
 published: '2000-01-01'
 column_slug: event-coverage

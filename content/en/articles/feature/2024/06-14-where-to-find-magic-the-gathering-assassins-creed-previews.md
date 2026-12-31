@@ -2,7 +2,6 @@
 id: hjs131r7
 kind: article
 lang: en
-path: /en/articles/feature/2024/06-14-where-to-find-magic-the-gathering-assassins-creed-previews
 title: 'Where to Find Magic: The Gathering® – Assassin''s Creed® Previews'
 published: '2024-06-14'
 column_slug: feature

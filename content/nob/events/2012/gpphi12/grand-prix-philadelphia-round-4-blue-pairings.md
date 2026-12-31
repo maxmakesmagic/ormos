@@ -2,7 +2,6 @@
 id: 8s41fz15
 kind: event
 lang: nob
-path: /nob/events/2012/gpphi12/grand-prix-philadelphia-round-4-blue-pairings
 title: Grand Prix Philadelphia Round 4 Blue Pairings
 published: '2012-10-27'
 column_slug: null

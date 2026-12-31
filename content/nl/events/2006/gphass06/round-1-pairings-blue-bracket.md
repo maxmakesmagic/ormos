@@ -2,7 +2,6 @@
 id: m7q0fgnt
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-1-pairings-blue-bracket
 title: 'Round 1: Pairings (Blue Bracket)'
 published: null
 column_slug: null

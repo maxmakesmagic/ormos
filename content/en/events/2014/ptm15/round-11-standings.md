@@ -2,7 +2,6 @@
 id: c4t30tns
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2014-08-02'
 column_slug: null

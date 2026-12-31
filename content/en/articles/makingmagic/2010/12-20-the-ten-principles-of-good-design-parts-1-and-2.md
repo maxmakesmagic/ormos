@@ -2,7 +2,6 @@
 id: m35nrn1p
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/12-20-the-ten-principles-of-good-design-parts-1-and-2
 title: The Ten Principles of Good Design, Parts 1 and 2
 published: '2010-12-20'
 column_slug: makingmagic

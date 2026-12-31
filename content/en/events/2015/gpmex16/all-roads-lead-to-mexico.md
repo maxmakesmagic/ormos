@@ -2,7 +2,6 @@
 id: bsfn61v1
 kind: event
 lang: en
-path: /en/events/2015/gpmex16/all-roads-lead-to-mexico
 title: All Roads Lead to Mexico
 published: '2016-01-31'
 column_slug: null

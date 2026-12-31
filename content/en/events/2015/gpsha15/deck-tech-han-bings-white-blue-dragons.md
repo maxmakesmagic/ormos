@@ -2,7 +2,6 @@
 id: cvdpvce3
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/deck-tech-han-bings-white-blue-dragons
 title: 'Deck Tech: Han Bing''s White Blue Dragons'
 published: '2015-05-16'
 column_slug: null

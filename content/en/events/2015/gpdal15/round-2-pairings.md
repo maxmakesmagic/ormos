@@ -2,7 +2,6 @@
 id: y0m4rgbj
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-07-25'
 column_slug: null

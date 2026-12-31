@@ -2,7 +2,6 @@
 id: xd926ka3
 kind: event
 lang: en
-path: /en/events/2003/regionals2003decks/2003-regionals-decklists-39
 title: 2003 Regionals Decklists
 published: null
 column_slug: null

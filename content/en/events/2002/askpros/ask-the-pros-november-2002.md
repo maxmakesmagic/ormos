@@ -2,7 +2,6 @@
 id: v42dth77
 kind: event
 lang: en
-path: /en/events/2002/askpros/ask-the-pros-november-2002
 title: Ask the Pros - November, 2002
 published: null
 column_slug: null

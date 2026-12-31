@@ -2,7 +2,6 @@
 id: 9s2qbggk
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2011/09-18-brazil-nationals-round-8-pairings
 title: Brazil Nationals Round 8 Pairings
 published: '2011-09-18'
 column_slug: event-coverage

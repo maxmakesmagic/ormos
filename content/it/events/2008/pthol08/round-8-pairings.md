@@ -2,7 +2,6 @@
 id: fasz81tb
 kind: event
 lang: it
-path: /it/events/2008/pthol08/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

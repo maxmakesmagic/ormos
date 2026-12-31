@@ -2,7 +2,6 @@
 id: mw4gv40p
 kind: article
 lang: en
-path: /en/articles/arcana/2012/08-07-the-rings-of-magic-2013
 title: The Rings of Magic 2013
 published: '2012-08-07'
 column_slug: arcana

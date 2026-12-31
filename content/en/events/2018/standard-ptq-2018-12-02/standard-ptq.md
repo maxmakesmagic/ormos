@@ -2,7 +2,6 @@
 id: v1gzxgx6
 kind: event
 lang: en
-path: /en/events/2018/standard-ptq-2018-12-02/standard-ptq
 title: Standard PTQ
 published: '2018-12-02'
 column_slug: null

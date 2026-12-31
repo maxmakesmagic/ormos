@@ -2,7 +2,6 @@
 id: ev6f22tn
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2020-03-16/standard-league
 title: Standard League
 published: '2020-03-16'
 column_slug: null

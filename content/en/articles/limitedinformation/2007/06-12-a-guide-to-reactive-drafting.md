@@ -2,7 +2,6 @@
 id: 0w6w2fym
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/06-12-a-guide-to-reactive-drafting
 title: A Guide to Reactive Drafting
 published: '2007-06-12'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: m9atjk90
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-28-mono-green-combo
 title: Mono-Green Combo
 published: '2014-01-28'
 column_slug: feature

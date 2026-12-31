@@ -2,7 +2,6 @@
 id: y3qmjwxe
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-01-31'
 column_slug: null

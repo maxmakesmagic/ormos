@@ -2,7 +2,6 @@
 id: j4cfty67
 kind: article
 lang: fr
-path: /fr/articles/seriousfun/2006/09-05-un-alleluia-peut-etre
 title: Un alléluia, peut être ?!
 published: '2006-09-05'
 column_slug: seriousfun

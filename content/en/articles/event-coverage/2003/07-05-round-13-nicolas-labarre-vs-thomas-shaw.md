@@ -2,7 +2,6 @@
 id: pn2ns2aw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-05-round-13-nicolas-labarre-vs-thomas-shaw
 title: 'Round 13: Nicolas Labarre vs. Thomas Shaw'
 published: '2003-07-05'
 column_slug: event-coverage

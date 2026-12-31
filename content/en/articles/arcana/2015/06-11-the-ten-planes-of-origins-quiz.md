@@ -2,7 +2,6 @@
 id: yw6dsz50
 kind: article
 lang: en
-path: /en/articles/arcana/2015/06-11-the-ten-planes-of-origins-quiz
 title: The Ten Planes of Origins Quiz
 published: '2015-06-11'
 column_slug: arcana

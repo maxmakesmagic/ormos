@@ -2,7 +2,6 @@
 id: 9rqts0kv
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-09-playtest-cards
 title: Playtest Cards
 published: '2011-08-09'
 column_slug: arcana

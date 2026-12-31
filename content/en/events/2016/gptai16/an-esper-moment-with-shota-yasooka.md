@@ -2,7 +2,6 @@
 id: g9sc3jbq
 kind: event
 lang: en
-path: /en/events/2016/gptai16/an-esper-moment-with-shota-yasooka
 title: An Esper Moment with Shota Yasooka
 published: '2016-06-25'
 column_slug: null

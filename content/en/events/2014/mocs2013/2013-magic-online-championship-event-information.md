@@ -2,7 +2,6 @@
 id: 4abhpyxm
 kind: event
 lang: en
-path: /en/events/2014/mocs2013/2013-magic-online-championship-event-information
 title: 2013 Magic Online Championship Event Information
 published: null
 column_slug: null

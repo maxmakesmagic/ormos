@@ -2,7 +2,6 @@
 id: 0pyqk74g
 kind: event
 lang: en
-path: /en/events/2018/gpdc18/round-14-results
 title: Round 14 Results
 published: '2018-05-24'
 column_slug: null

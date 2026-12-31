@@ -2,7 +2,6 @@
 id: 5pgtrrdp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/10-08-gunslinger-ken-nagle
 title: 'Gunslinger: Ken Nagle'
 published: '2009-10-08'
 column_slug: daily-deck

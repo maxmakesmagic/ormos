@@ -2,7 +2,6 @@
 id: mktv4t9x
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-29-magic-at-comic-con
 title: Magic at Comic Con
 published: '2011-06-29'
 column_slug: arcana

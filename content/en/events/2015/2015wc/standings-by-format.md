@@ -2,7 +2,6 @@
 id: 9jeyt76w
 kind: event
 lang: en
-path: /en/events/2015/2015wc/standings-by-format
 title: Standings By Format
 published: '2015-08-28'
 column_slug: null

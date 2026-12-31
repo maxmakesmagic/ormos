@@ -2,7 +2,6 @@
 id: a6j1rjdr
 kind: article
 lang: en
-path: /en/articles/arcana/2009/12-16-worldwake-fat-pack
 title: Worldwake Fat Pack
 published: '2009-12-16'
 column_slug: arcana

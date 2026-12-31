@@ -2,7 +2,6 @@
 id: 2fx2vd08
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-1998-world-championshipsfeatured-match-reports-wednesday
 title: 1998 World ChampionshipsFeatured Match Reports, Wednesday
 published: '2000-01-01'
 column_slug: event-coverage

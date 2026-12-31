@@ -2,7 +2,6 @@
 id: 0ye08p5v
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/07-16-colorful-replies
 title: Colorful Replies
 published: '2018-07-16'
 column_slug: makingmagic

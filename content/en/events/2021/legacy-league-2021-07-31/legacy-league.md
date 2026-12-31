@@ -2,7 +2,6 @@
 id: 329jt3x4
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-07-31/legacy-league
 title: Legacy League
 published: '2021-07-31'
 column_slug: null

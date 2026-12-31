@@ -2,7 +2,6 @@
 id: sg6xqaq4
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/feature-a-look-at-flicker-effects-in-avacyn-restored-limited
 title: 'Feature: A Look at Flicker Effects in Avacyn Restored Limited'
 published: '2012-05-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3qxckvz7
 kind: event
 lang: en
-path: /en/events/2011/worlds11/2011-world-championships-standings-by-format
 title: '2011 World Championships: Standings by Format'
 published: '2011-11-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5y346j7p
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/feature-match-round-4-paging-mr-jura
 title: 'Feature Match Round 4: Paging Mr. Jura'
 published: '2011-02-10'
 column_slug: null

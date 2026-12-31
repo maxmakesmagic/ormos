@@ -2,7 +2,6 @@
 id: 9370jgff
 kind: article
 lang: en
-path: /en/articles/arcana/2009/05-20-bodyguard-of-the-air
 title: Bodyguard of the Air
 published: '2009-05-20'
 column_slug: arcana

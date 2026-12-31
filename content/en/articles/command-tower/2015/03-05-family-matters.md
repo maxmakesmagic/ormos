@@ -2,7 +2,6 @@
 id: dm8zx37f
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/03-05-family-matters
 title: Family Matters
 published: '2015-03-05'
 column_slug: command-tower

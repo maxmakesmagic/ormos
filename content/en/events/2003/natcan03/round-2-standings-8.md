@@ -2,7 +2,6 @@
 id: z4y0yz85
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-2-standings-8
 title: Round 2 Standings
 published: null
 column_slug: null

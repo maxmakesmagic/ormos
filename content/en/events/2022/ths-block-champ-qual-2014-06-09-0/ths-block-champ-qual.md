@@ -2,7 +2,6 @@
 id: 78bgmcxn
 kind: event
 lang: en
-path: /en/events/2022/ths-block-champ-qual-2014-06-09-0/ths-block-champ-qual
 title: THS Block Champ Qual
 published: '2014-06-09'
 column_slug: null

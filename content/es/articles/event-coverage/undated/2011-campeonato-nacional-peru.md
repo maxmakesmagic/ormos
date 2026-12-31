@@ -2,7 +2,6 @@
 id: gdh19a74
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/2011-campeonato-nacional-peru
 title: 2011 Campeonato Nacional Peru
 published: null
 column_slug: event-coverage

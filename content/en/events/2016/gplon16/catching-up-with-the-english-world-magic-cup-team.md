@@ -2,7 +2,6 @@
 id: vd4qnac1
 kind: event
 lang: en
-path: /en/events/2016/gplon16/catching-up-with-the-english-world-magic-cup-team
 title: Catching up with the English World Magic Cup Team
 published: '2016-10-09'
 column_slug: null

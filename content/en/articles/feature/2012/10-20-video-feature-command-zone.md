@@ -2,7 +2,6 @@
 id: 27672y6z
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-20-video-feature-command-zone
 title: 'Video Feature: Command Zone'
 published: '2012-10-20'
 column_slug: feature

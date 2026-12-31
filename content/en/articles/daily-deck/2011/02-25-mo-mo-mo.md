@@ -2,7 +2,6 @@
 id: 9z5ws2g1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/02-25-mo-mo-mo
 title: Mo Mo Mo
 published: '2011-02-25'
 column_slug: daily-deck

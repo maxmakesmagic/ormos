@@ -2,7 +2,6 @@
 id: wv9b7wt0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/02-06-back-issues
 title: Back Issues
 published: '2006-02-06'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 7ga492vk
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/day-1-undefeated-decks
 title: Day 1 Undefeated Decks
 published: null
 column_slug: null

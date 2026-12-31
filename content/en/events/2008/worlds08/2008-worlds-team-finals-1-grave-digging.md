@@ -2,7 +2,6 @@
 id: 6cjp779b
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-team-finals-1-grave-digging
 title: '2008 Worlds Team Finals 1: Grave Digging'
 published: null
 column_slug: null

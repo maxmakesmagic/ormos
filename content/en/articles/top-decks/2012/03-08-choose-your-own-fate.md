@@ -2,7 +2,6 @@
 id: 17a1989x
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/03-08-choose-your-own-fate
 title: Choose Your Own Fate
 published: '2012-03-08'
 column_slug: top-decks

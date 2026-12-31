@@ -2,7 +2,6 @@
 id: prp23h7p
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

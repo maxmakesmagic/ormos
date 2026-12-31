@@ -2,7 +2,6 @@
 id: a49v1kv7
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-round-6-pairings-by-table
 title: Round 6 Pairings by Table
 published: '2015-12-16'
 column_slug: event-coverage

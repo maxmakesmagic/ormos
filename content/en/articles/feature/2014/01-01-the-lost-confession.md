@@ -2,7 +2,6 @@
 id: ra6zfqjx
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-01-the-lost-confession
 title: The Lost Confession
 published: '2014-01-01'
 column_slug: feature

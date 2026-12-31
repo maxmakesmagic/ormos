@@ -2,7 +2,6 @@
 id: 840es9cw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-12-grand-prix-beijing-round-10-results
 title: Grand Prix Beijing Round 10 Results
 published: '2013-05-12'
 column_slug: event-coverage

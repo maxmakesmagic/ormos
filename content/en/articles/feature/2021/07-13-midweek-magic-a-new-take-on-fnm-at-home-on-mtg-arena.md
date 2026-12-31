@@ -2,7 +2,6 @@
 id: scphgwk0
 kind: article
 lang: en
-path: /en/articles/feature/2021/07-13-midweek-magic-a-new-take-on-fnm-at-home-on-mtg-arena
 title: 'Midweek Magic: A New Take on FNM at Home on MTG Arena'
 published: '2021-07-13'
 column_slug: feature

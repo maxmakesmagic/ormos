@@ -2,7 +2,6 @@
 id: p2zbm0dh
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-08-quick-hits-2
 title: 'Quick Hits #2'
 published: '2014-02-08'
 column_slug: feature

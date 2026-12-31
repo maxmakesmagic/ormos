@@ -2,7 +2,6 @@
 id: rtj057m0
 kind: event
 lang: tr
-path: /tr/events/2004/mi04/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

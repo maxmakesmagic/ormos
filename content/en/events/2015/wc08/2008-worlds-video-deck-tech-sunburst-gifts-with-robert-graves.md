@@ -2,7 +2,6 @@
 id: q0tde4yz
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-worlds-video-deck-tech-sunburst-gifts-with-robert-graves
 title: '2008 Worlds Video Deck Tech: Sunburst Gifts with Robert Graves'
 published: '2008-12-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 74d4ca15
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-08-bryan-hawleys-trained-orgg-aggro
 title: Bryan Hawley's Trained Orgg Aggro
 published: '2015-07-08'
 column_slug: daily-deck

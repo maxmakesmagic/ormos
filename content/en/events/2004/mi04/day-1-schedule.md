@@ -2,7 +2,6 @@
 id: x319k908
 kind: event
 lang: en
-path: /en/events/2004/mi04/day-1-schedule
 title: Day 1 Schedule
 published: null
 column_slug: null

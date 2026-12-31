@@ -2,7 +2,6 @@
 id: 47vedz44
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/10-04-selesnya-maverick
 title: Selesnya Maverick
 published: '2012-10-04'
 column_slug: perilous-research

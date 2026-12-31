@@ -2,7 +2,6 @@
 id: f0ap5bh8
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/pro-tour-dark-ascension-photo-essay
 title: Pro Tour Dark Ascension Photo Essay
 published: '2012-02-10'
 column_slug: null

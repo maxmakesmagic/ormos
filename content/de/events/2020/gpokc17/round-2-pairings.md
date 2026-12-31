@@ -2,7 +2,6 @@
 id: pnewjebd
 kind: event
 lang: de
-path: /de/events/2020/gpokc17/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-12-09'
 column_slug: null

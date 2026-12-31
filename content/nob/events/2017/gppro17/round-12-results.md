@@ -2,7 +2,6 @@
 id: 47wyb4ws
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-10-01'
 column_slug: null

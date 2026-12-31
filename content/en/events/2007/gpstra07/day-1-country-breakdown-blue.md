@@ -2,7 +2,6 @@
 id: 7vq3njcr
 kind: event
 lang: en
-path: /en/events/2007/gpstra07/day-1-country-breakdown-blue
 title: Day 1 Country Breakdown (Blue)
 published: null
 column_slug: null

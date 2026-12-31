@@ -2,7 +2,6 @@
 id: fd7tjmsq
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/round-14-masahiko-morita-vs-shu-komuro
 title: 'Round 14: Masahiko Morita vs. Shu Komuro'
 published: null
 column_slug: null

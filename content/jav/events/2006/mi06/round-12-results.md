@@ -2,7 +2,6 @@
 id: 7fbdnj52
 kind: event
 lang: jav
-path: /jav/events/2006/mi06/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

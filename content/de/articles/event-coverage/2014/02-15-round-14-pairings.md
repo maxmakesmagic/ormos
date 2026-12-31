@@ -2,7 +2,6 @@
 id: mabbme84
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/02-15-round-14-pairings
 title: Round 14 Pairings
 published: '2014-02-15'
 column_slug: event-coverage

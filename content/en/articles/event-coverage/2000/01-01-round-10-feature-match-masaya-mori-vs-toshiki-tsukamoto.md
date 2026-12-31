@@ -2,7 +2,6 @@
 id: hjaw96wr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-feature-match-masaya-mori-vs-toshiki-tsukamoto
 title: 'Round 10 Feature Match: Masaya Mori vs. Toshiki Tsukamoto'
 published: '2000-01-01'
 column_slug: event-coverage

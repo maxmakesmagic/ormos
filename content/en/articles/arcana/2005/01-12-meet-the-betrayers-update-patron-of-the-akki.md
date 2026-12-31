@@ -2,7 +2,6 @@
 id: nbhqbrfc
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-12-meet-the-betrayers-update-patron-of-the-akki
 title: 'Meet the Betrayers Update: Patron of the Akki'
 published: '2005-01-12'
 column_slug: arcana

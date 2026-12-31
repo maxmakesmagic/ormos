@@ -2,7 +2,6 @@
 id: 1mrvqm6k
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/a-look-back-at-south-american-grand-prix
 title: A LOOK BACK AT SOUTH AMERICAN GRAND PRIX
 published: '2014-11-01'
 column_slug: null

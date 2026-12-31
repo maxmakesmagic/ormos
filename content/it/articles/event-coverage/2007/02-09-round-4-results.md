@@ -2,7 +2,6 @@
 id: 0hpjwgdk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/02-09-round-4-results
 title: Round 4 Results
 published: '2007-02-09'
 column_slug: event-coverage

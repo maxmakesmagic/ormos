@@ -2,7 +2,6 @@
 id: 7fx4c6hm
 kind: event
 lang: en
-path: /en/events/2010/m11gameday/magic-2011-game-day-gamerz-greenwood-indiana
 title: 'Magic 2011 Game Day: Gamerz, Greenwood, Indiana'
 published: null
 column_slug: null

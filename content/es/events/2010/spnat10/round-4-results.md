@@ -2,7 +2,6 @@
 id: vjz5a1tw
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-4-results
 title: Round 4 Results
 published: '2010-08-07'
 column_slug: null

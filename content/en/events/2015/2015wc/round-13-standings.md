@@ -2,7 +2,6 @@
 id: ag8ff9em
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-08-28'
 column_slug: null

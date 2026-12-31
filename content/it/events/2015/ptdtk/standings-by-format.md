@@ -2,7 +2,6 @@
 id: kf80brr3
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/standings-by-format
 title: STANDINGS BY FORMAT
 published: '2015-04-11'
 column_slug: null

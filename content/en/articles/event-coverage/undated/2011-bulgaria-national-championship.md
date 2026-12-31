@@ -2,7 +2,6 @@
 id: sv0aqgbp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-bulgaria-national-championship
 title: 2011 Bulgaria National Championship
 published: null
 column_slug: event-coverage

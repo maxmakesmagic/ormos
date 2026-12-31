@@ -2,7 +2,6 @@
 id: ezvwdsr0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-17-saturday-1-00-p-m-a-brief-word-with-willy-edel
 title: Saturday, 1:00 p.m. - A Brief Word with Willy Edel
 published: '2011-09-17'
 column_slug: event-coverage

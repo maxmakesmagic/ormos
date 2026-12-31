@@ -2,7 +2,6 @@
 id: 3y8wy309
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-30-morningtide-launch-parties
 title: Morningtide Launch Parties
 published: '2008-01-30'
 column_slug: arcana

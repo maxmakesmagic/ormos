@@ -2,7 +2,6 @@
 id: xear5sd8
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-6-results
 title: Round 6 Results
 published: '2010-12-09'
 column_slug: null

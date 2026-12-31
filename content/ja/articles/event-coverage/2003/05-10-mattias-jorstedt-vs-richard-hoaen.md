@@ -2,7 +2,6 @@
 id: awbypn8s
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-10-mattias-jorstedt-vs-richard-hoaen
 title: '準々決勝: Mattias Jorstedt vs. Richard Hoaen'
 published: '2003-05-10'
 column_slug: event-coverage

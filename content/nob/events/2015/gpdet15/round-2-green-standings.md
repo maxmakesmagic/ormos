@@ -2,7 +2,6 @@
 id: p5jzevb3
 kind: event
 lang: nob
-path: /nob/events/2015/gpdet15/round-2-green-standings
 title: ROUND 2 GREEN STANDINGS
 published: '2015-08-15'
 column_slug: null

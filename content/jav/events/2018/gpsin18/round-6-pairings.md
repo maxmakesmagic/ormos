@@ -2,7 +2,6 @@
 id: wy40zcp7
 kind: event
 lang: jav
-path: /jav/events/2018/gpsin18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-06-21'
 column_slug: null

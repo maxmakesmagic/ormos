@@ -2,7 +2,6 @@
 id: bfay1e6v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-05-round-6-results
 title: Round 6 Results
 published: '2018-04-05'
 column_slug: event-coverage

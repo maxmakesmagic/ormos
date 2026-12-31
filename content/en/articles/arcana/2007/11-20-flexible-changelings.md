@@ -2,7 +2,6 @@
 id: nr6cqafr
 kind: article
 lang: en
-path: /en/articles/arcana/2007/11-20-flexible-changelings
 title: Flexible Changelings
 published: '2007-11-20'
 column_slug: arcana

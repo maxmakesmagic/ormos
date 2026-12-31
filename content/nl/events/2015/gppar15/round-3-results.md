@@ -2,7 +2,6 @@
 id: hkk1vqdh
 kind: event
 lang: nl
-path: /nl/events/2015/gppar15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-05-09'
 column_slug: null

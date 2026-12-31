@@ -2,7 +2,6 @@
 id: sadwkmts
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/09-13-day-2-player-list
 title: Day 2 Player List
 published: '2008-09-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qr702drg
 kind: article
 lang: en
-path: /en/articles/youmakethecard3/2005/07-11-you-make-the-card-3-step-6-name-submission
 title: You Make the Card 3 Step 6 - Name Submission
 published: '2005-07-11'
 column_slug: youmakethecard3

@@ -2,7 +2,6 @@
 id: 899rmz98
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-las-vegas-2017
 title: Grand Prix Las Vegas 2017
 published: null
 column_slug: event-coverage

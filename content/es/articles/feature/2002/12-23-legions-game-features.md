@@ -2,7 +2,6 @@
 id: 34qhtcs9
 kind: article
 lang: es
-path: /es/articles/feature/2002/12-23-legions-game-features
 title: Nuevas características en Legiones
 published: '2002-12-23'
 column_slug: feature

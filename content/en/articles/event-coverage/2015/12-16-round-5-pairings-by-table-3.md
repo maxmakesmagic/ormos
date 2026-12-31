@@ -2,7 +2,6 @@
 id: fr8n2gz5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-5-pairings-by-table-3
 title: Round 5 Pairings By Table
 published: '2015-12-16'
 column_slug: event-coverage

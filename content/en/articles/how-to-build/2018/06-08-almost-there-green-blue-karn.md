@@ -2,7 +2,6 @@
 id: 3gx35wdy
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/06-08-almost-there-green-blue-karn
 title: 'Almost There: Green-Blue Karn'
 published: '2018-06-08'
 column_slug: how-to-build

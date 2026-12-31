@@ -2,7 +2,6 @@
 id: qr2yeq8j
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/current-results
 title: CURRENT RESULTS
 published: '2015-10-15'
 column_slug: null

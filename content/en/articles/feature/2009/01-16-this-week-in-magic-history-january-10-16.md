@@ -2,7 +2,6 @@
 id: mt67yh81
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-16-this-week-in-magic-history-january-10-16
 title: 'This Week in Magic History: January 10-16'
 published: '2009-01-16'
 column_slug: feature

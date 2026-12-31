@@ -2,7 +2,6 @@
 id: h9tka2c5
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/03-17-magic-online-announcements-march-17-2015
 title: Magic Online Announcements March 17, 2015
 published: '2015-03-17'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: st3339ay
 kind: event
 lang: en
-path: /en/events/2016/gppro16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-10-23'
 column_slug: null

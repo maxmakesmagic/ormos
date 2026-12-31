@@ -2,7 +2,6 @@
 id: nk02emm4
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-12-lost-in-the-shuffle-dues-and-riches
 title: 'Lost in the Shuffle: Dues and Riches'
 published: '2012-03-12'
 column_slug: feature

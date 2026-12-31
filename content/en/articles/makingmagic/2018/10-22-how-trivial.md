@@ -2,7 +2,6 @@
 id: de6z1e6d
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/10-22-how-trivial
 title: How Trivial
 published: '2018-10-22'
 column_slug: makingmagic

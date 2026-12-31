@@ -2,7 +2,6 @@
 id: b7fgzd0t
 kind: event
 lang: en
-path: /en/events/2018/gppit18/top-8-profiles-of-grand-prix-pittsburgh-2018
 title: Top 8 Profiles of Grand Prix Pittsburgh 2018
 published: '2018-06-24'
 column_slug: null

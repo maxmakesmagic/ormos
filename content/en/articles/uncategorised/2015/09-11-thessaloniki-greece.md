@@ -2,7 +2,6 @@
 id: 84cr4shn
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/09-11-thessaloniki-greece
 title: Thessaloniki, Greece
 published: '2015-09-11'
 column_slug: uncategorised

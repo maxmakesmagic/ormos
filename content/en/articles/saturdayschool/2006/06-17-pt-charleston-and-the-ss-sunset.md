@@ -2,7 +2,6 @@
 id: dqqa5ede
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/06-17-pt-charleston-and-the-ss-sunset
 title: PT Charleston and the SS Sunset
 published: '2006-06-17'
 column_slug: saturdayschool

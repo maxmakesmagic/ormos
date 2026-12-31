@@ -2,7 +2,6 @@
 id: xhhze8ms
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/stage-two-round-1-pairings
 title: Stage Two Round 1 Pairings
 published: '2018-12-12'
 column_slug: null

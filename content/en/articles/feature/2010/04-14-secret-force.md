@@ -2,7 +2,6 @@
 id: 7snd4vhx
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-14-secret-force
 title: Secret Force
 published: '2010-04-14'
 column_slug: feature

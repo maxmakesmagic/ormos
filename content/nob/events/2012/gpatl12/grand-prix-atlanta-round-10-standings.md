@@ -2,7 +2,6 @@
 id: hr9nba13
 kind: event
 lang: nob
-path: /nob/events/2012/gpatl12/grand-prix-atlanta-round-10-standings
 title: Grand Prix Atlanta Round 10 Standings
 published: '2012-07-01'
 column_slug: null

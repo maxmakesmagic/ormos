@@ -2,7 +2,6 @@
 id: t7p227qw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-03-round-10-results
 title: Round 10 Results
 published: '2002-03-03'
 column_slug: event-coverage

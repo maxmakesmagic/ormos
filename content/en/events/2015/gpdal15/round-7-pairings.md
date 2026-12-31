@@ -2,7 +2,6 @@
 id: 9ghv5347
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-07-25'
 column_slug: null

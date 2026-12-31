@@ -2,7 +2,6 @@
 id: fp8qyytv
 kind: article
 lang: en
-path: /en/articles/arcana/2010/01-14-opening-the-foil-booster
 title: Opening the Foil Booster
 published: '2010-01-14'
 column_slug: arcana

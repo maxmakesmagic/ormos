@@ -2,7 +2,6 @@
 id: dcd3zf4c
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/willy-edel-on-latin-american-pro-magic
 title: WILLY EDEL ON LATIN AMERICAN PRO MAGIC
 published: '2014-11-01'
 column_slug: null

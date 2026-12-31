@@ -2,7 +2,6 @@
 id: qn20ctf9
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

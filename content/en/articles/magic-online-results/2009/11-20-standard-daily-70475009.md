@@ -2,7 +2,6 @@
 id: 8ker8429
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/11-20-standard-daily-70475009
 title: 'Standard Daily #70475009'
 published: '2009-11-20'
 column_slug: magic-online-results

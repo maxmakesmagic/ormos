@@ -2,7 +2,6 @@
 id: nxzx7k2h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-finals-pairing-3
 title: Finals Pairing
 published: '2015-09-02'
 column_slug: event-coverage

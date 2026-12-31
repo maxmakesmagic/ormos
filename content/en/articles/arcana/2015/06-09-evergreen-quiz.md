@@ -2,7 +2,6 @@
 id: 6fv0tjre
 kind: article
 lang: en
-path: /en/articles/arcana/2015/06-09-evergreen-quiz
 title: Evergreen Quiz
 published: '2015-06-09'
 column_slug: arcana

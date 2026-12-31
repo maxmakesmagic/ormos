@@ -2,7 +2,6 @@
 id: ms2xmt9r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-round-10-feature-match-7-samuel-black-vs-gerard-fabiano
 title: Round 10 Feature Match - (7) Samuel Black vs. Gerard Fabiano
 published: '2013-12-01'
 column_slug: event-coverage

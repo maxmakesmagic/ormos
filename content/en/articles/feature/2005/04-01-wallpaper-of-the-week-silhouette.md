@@ -2,7 +2,6 @@
 id: rhtf7zhq
 kind: article
 lang: en
-path: /en/articles/feature/2005/04-01-wallpaper-of-the-week-silhouette
 title: 'Wallpaper of the Week: Silhouette'
 published: '2005-04-01'
 column_slug: feature

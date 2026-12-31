@@ -2,7 +2,6 @@
 id: fvpz738m
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-8-standings
 title: Round 8 Standings
 published: '2018-02-14'
 column_slug: null

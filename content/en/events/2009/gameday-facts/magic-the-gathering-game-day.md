@@ -2,7 +2,6 @@
 id: 50p070eb
 kind: event
 lang: en
-path: /en/events/2009/gameday-facts/magic-the-gathering-game-day
 title: 'Magic: The Gathering Game Day'
 published: null
 column_slug: null

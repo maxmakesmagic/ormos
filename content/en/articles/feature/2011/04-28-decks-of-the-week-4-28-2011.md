@@ -2,7 +2,6 @@
 id: 2f5kbxh6
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-28-decks-of-the-week-4-28-2011
 title: 'Decks of the Week: 4/28/2011'
 published: '2011-04-28'
 column_slug: feature

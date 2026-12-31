@@ -2,7 +2,6 @@
 id: bz7mf5ke
 kind: event
 lang: en
-path: /en/events/2007/regionals07/2007-regionals-16
 title: 2007 Regionals
 published: null
 column_slug: null

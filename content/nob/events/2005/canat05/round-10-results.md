@@ -2,7 +2,6 @@
 id: vfdzee0e
 kind: event
 lang: nob
-path: /nob/events/2005/canat05/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

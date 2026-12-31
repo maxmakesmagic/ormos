@@ -2,7 +2,6 @@
 id: m25xz7ba
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-2-finkel-ruel-vs-nassif-kibler
 title: 'Round 2: Finkel & Ruel vs. Nassif & Kibler'
 published: null
 column_slug: null

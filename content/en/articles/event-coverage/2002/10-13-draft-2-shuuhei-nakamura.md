@@ -2,7 +2,6 @@
 id: 8gram4ff
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-draft-2-shuuhei-nakamura
 title: 'Draft 2: Shuuhei Nakamura'
 published: '2002-10-13'
 column_slug: event-coverage

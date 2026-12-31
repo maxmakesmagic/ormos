@@ -2,7 +2,6 @@
 id: fqntbh3t
 kind: event
 lang: en
-path: /en/events/2007/worlds07/feature-the-teams-competition-explained
 title: 'Feature: The Teams Competition Explained'
 published: null
 column_slug: null

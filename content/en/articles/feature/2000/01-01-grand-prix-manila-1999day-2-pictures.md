@@ -2,7 +2,6 @@
 id: xvcgtcp1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-manila-1999day-2-pictures
 title: Grand Prix-Manila 1999Day 2 Pictures
 published: '2000-01-01'
 column_slug: feature

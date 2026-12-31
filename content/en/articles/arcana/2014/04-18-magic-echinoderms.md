@@ -2,7 +2,6 @@
 id: 4kvaam6x
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-18-magic-echinoderms
 title: Magic Echinoderms
 published: '2014-04-18'
 column_slug: arcana

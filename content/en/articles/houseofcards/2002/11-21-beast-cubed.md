@@ -2,7 +2,6 @@
 id: 9bvgxm7j
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/11-21-beast-cubed
 title: Beast Cubed
 published: '2002-11-21'
 column_slug: houseofcards

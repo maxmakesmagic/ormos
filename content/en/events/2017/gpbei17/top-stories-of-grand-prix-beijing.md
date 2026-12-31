@@ -2,7 +2,6 @@
 id: yem8xctk
 kind: event
 lang: en
-path: /en/events/2017/gpbei17/top-stories-of-grand-prix-beijing
 title: Top Stories of Grand Prix Beijing
 published: '2017-05-07'
 column_slug: null

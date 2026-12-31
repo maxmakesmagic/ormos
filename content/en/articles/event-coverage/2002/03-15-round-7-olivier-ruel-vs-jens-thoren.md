@@ -2,7 +2,6 @@
 id: sxen9v9x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-15-round-7-olivier-ruel-vs-jens-thoren
 title: 'Round 7: Olivier Ruel vs. Jens Thoren'
 published: '2002-03-15'
 column_slug: event-coverage

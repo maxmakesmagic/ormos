@@ -2,7 +2,6 @@
 id: x8kxz07s
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2006/01-04-heres-your-chance
 title: Here’s Your Chance
 published: '2006-01-04'
 column_slug: theplaysthething

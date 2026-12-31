@@ -2,7 +2,6 @@
 id: wd92yr57
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/11-03-round-3-standings-blue
 title: Round 3 Standings (Blue)
 published: '2007-11-03'
 column_slug: event-coverage

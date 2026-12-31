@@ -2,7 +2,6 @@
 id: asxt706g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-01-teams-that-made-day-2
 title: Teams that Made Day 2
 published: '2003-06-01'
 column_slug: event-coverage

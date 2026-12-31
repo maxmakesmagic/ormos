@@ -2,7 +2,6 @@
 id: y876k6xx
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2013/11-24-final-standings
 title: Final Standings
 published: '2013-11-24'
 column_slug: event-coverage

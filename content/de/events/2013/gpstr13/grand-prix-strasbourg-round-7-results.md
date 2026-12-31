@@ -2,7 +2,6 @@
 id: x6w20yrh
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-round-7-results
 title: Grand Prix Strasbourg Round 7 Results
 published: '2013-04-13'
 column_slug: null

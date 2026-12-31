@@ -2,7 +2,6 @@
 id: d4h844eh
 kind: event
 lang: en
-path: /en/events/2020/legacy-preliminary-2020-05-06/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-05-06'
 column_slug: null

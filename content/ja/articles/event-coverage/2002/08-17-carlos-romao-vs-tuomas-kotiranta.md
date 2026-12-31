@@ -2,7 +2,6 @@
 id: zwsyg98n
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-17-carlos-romao-vs-tuomas-kotiranta
 title: '準々決勝: Carlos Romao vs. Tuomas Kotiranta'
 published: '2002-08-17'
 column_slug: event-coverage

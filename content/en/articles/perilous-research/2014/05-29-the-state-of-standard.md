@@ -2,7 +2,6 @@
 id: 8abyhkmr
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/05-29-the-state-of-standard
 title: The State of Standard
 published: '2014-05-29'
 column_slug: perilous-research

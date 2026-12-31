@@ -2,7 +2,6 @@
 id: 2gcf64vq
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-08-10/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-08-10'
 column_slug: null

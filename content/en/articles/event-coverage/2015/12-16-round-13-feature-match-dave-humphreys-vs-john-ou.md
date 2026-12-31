@@ -2,7 +2,6 @@
 id: rtvqrp76
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-13-feature-match-dave-humphreys-vs-john-ou
 title: 'Round 13 Feature Match: Dave Humphreys vs. John Ou'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fc6fjhmj
 kind: article
 lang: en
-path: /en/articles/on-the-mirrodin-site/2011/01-21-on-the-mirrodin-site-january-15-21-2011
 title: 'On the Mirrodin Site: January 15-21, 2011'
 published: '2011-01-21'
 column_slug: on-the-mirrodin-site

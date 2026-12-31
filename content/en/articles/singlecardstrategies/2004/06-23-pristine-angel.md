@@ -2,7 +2,6 @@
 id: m12jrzpb
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/06-23-pristine-angel
 title: Pristine Angel
 published: '2004-06-23'
 column_slug: singlecardstrategies

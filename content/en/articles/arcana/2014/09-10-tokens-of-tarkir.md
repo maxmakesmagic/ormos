@@ -2,7 +2,6 @@
 id: jntyx685
 kind: article
 lang: en
-path: /en/articles/arcana/2014/09-10-tokens-of-tarkir
 title: Tokens of Tarkir
 published: '2014-09-10'
 column_slug: arcana

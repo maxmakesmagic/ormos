@@ -2,7 +2,6 @@
 id: 13850ta0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-10-magic-online-community-cup-rise-of-the-eldrazi-sealed-deck-results
 title: 'Magic Online Community Cup: Rise of the Eldrazi Sealed Deck Results'
 published: '2010-06-10'
 column_slug: event-coverage

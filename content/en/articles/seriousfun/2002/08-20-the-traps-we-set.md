@@ -2,7 +2,6 @@
 id: 9pyek9kx
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/08-20-the-traps-we-set
 title: The Traps We Set
 published: '2002-08-20'
 column_slug: seriousfun

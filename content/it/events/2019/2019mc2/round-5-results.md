@@ -2,7 +2,6 @@
 id: peedm1dz
 kind: event
 lang: it
-path: /it/events/2019/2019mc2/round-5-results
 title: Round 5 Results
 published: '2019-04-24'
 column_slug: null

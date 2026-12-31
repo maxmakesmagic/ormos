@@ -2,7 +2,6 @@
 id: jjgge731
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2015/05-04-breaking-day
 title: Breaking Day
 published: '2015-05-04'
 column_slug: from-the-lab

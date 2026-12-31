@@ -2,7 +2,6 @@
 id: f15rbc89
 kind: event
 lang: es
-path: /es/events/2010/gpoak10/grand-prixoakland-round-11-results
 title: 'Grand Prix–Oakland: Round 11 Results'
 published: '2010-02-14'
 column_slug: null

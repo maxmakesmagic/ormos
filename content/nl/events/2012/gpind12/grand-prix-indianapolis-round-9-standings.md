@@ -2,7 +2,6 @@
 id: 2wtvn7w1
 kind: event
 lang: nl
-path: /nl/events/2012/gpind12/grand-prix-indianapolis-round-9-standings
 title: Grand Prix Indianapolis Round 9 Standings
 published: '2012-03-10'
 column_slug: null

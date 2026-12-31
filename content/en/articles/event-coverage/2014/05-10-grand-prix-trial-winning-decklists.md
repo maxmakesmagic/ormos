@@ -2,7 +2,6 @@
 id: brbnbh82
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-10-grand-prix-trial-winning-decklists
 title: Grand Prix Trial Winning Decklists
 published: '2014-05-10'
 column_slug: event-coverage

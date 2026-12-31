@@ -2,7 +2,6 @@
 id: 7s7qne3n
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-10-vs
 title: 'Round 10 : 藤田 剛史（大阪） vs. 有田 隆一（東京）'
 published: null
 column_slug: null

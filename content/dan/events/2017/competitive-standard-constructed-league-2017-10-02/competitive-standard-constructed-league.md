@@ -2,7 +2,6 @@
 id: n9dg91g9
 kind: event
 lang: dan
-path: /dan/events/2017/competitive-standard-constructed-league-2017-10-02/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2017-10-02'
 column_slug: null

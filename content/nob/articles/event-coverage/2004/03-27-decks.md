@@ -2,7 +2,6 @@
 id: d3fqdejq
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2004/03-27-decks
 title: 'Decks:'
 published: '2004-03-27'
 column_slug: event-coverage

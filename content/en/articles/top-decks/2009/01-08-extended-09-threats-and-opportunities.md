@@ -2,7 +2,6 @@
 id: e852ab7z
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/01-08-extended-09-threats-and-opportunities
 title: 'Extended ''09: Threats and Opportunities'
 published: '2009-01-08'
 column_slug: top-decks

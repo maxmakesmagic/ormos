@@ -2,7 +2,6 @@
 id: d7mb6q55
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-25-dark-ascension-update-bulletin
 title: Dark Ascension Update Bulletin
 published: '2012-01-25'
 column_slug: feature

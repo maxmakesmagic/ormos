@@ -2,7 +2,6 @@
 id: dbwpd5vq
 kind: event
 lang: de
-path: /de/articles/event-coverage/2018/06-14-round-7-standings-2
 title: Round 7 Standings
 published: '2018-06-14'
 column_slug: event-coverage

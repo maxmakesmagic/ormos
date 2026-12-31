@@ -2,7 +2,6 @@
 id: 4sft386r
 kind: event
 lang: de
-path: /de/events/2012/ptdka12/2012-pro-tour-dark-ascension-round-5-standings
 title: 2012 Pro Tour Dark Ascension Round 5 Standings
 published: '2012-02-10'
 column_slug: null

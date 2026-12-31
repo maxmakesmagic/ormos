@@ -2,7 +2,6 @@
 id: 0qdckgzy
 kind: article
 lang: en
-path: /en/articles/arcana/2007/05-09-killing-creatures-in-past-present-and-future
 title: Killing Creatures in Past, Present and Future
 published: '2007-05-09'
 column_slug: arcana

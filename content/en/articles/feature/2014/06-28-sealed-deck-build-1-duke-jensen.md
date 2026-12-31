@@ -2,7 +2,6 @@
 id: 92cwmetc
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-sealed-deck-build-1-duke-jensen
 title: 'SEALED DECK BUILD #1: DUKE/JENSEN'
 published: '2014-06-28'
 column_slug: feature

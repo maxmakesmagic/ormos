@@ -2,7 +2,6 @@
 id: d1ytjsvq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-26-top-8-profiles
 title: Top 8 Profiles
 published: '2014-01-26'
 column_slug: event-coverage

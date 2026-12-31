@@ -2,7 +2,6 @@
 id: sx7kmd19
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2003/07-12-round-2-results
 title: Round 2 Results
 published: '2003-07-12'
 column_slug: event-coverage

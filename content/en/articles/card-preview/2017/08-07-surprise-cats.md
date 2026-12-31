@@ -2,7 +2,6 @@
 id: fy6nnwc2
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/08-07-surprise-cats
 title: Surprise Cats
 published: '2017-08-07'
 column_slug: card-preview

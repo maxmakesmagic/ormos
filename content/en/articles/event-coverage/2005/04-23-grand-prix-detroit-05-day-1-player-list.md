@@ -2,7 +2,6 @@
 id: jjhm8a55
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-23-grand-prix-detroit-05-day-1-player-list
 title: Grand Prix Detroit 05 - Day 1 Player List
 published: '2005-04-23'
 column_slug: event-coverage

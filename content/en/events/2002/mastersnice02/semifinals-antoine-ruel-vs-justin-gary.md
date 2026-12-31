@@ -2,7 +2,6 @@
 id: 5np1qp9p
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/semifinals-antoine-ruel-vs-justin-gary
 title: 'Semifinals: Antoine Ruel vs. Justin Gary'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dwbn8g6b
 kind: event
 lang: en
-path: /en/events/2016/ptjin14/top-8-profiles
 title: Top 8 Profiles
 published: '2014-05-17'
 column_slug: null

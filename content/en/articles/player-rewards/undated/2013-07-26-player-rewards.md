@@ -2,7 +2,6 @@
 id: f5bam42h
 kind: article
 lang: en
-path: /en/articles/player-rewards/undated/2013-07-26-player-rewards
 title: 'Magic Online Player Rewards: first seen July 26, 2013'
 column_slug: player-rewards
 column: Player Rewards

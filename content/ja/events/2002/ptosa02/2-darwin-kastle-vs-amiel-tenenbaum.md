@@ -2,7 +2,6 @@
 id: crn39yth
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/2-darwin-kastle-vs-amiel-tenenbaum
 title: 'ラウンド 2: Darwin Kastle vs. Amiel Tenenbaum'
 published: null
 column_slug: null

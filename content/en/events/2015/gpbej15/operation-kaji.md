@@ -2,7 +2,6 @@
 id: j3wb6cmk
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/operation-kaji
 title: Operation Kaji
 published: '2015-10-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qke8zqtp
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/quick-interviews-archive
 title: Quick Interviews Archive
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xg7h7gef
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-07-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 334e261b
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/11-14-scout-the-borders
 title: Scout the Borders
 published: '2014-11-14'
 column_slug: theweekthatwas

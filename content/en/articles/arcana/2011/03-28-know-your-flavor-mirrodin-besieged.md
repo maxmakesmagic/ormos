@@ -2,7 +2,6 @@
 id: gvpwnxqv
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-28-know-your-flavor-mirrodin-besieged
 title: 'Know Your Flavor: Mirrodin Besieged'
 published: '2011-03-28'
 column_slug: arcana

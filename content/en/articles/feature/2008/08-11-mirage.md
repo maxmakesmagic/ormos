@@ -2,7 +2,6 @@
 id: vbh61x2h
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-11-mirage
 title: Mirage
 published: '2008-08-11'
 column_slug: feature

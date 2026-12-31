@@ -2,7 +2,6 @@
 id: 8d7vm79z
 kind: article
 lang: en
-path: /en/articles/arcana/2009/09-17-planeswalker-costumes
 title: Planeswalker Costumes
 published: '2009-09-17'
 column_slug: arcana

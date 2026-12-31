@@ -2,7 +2,6 @@
 id: xnrwch5k
 kind: event
 lang: en
-path: /en/events/2022/vintage-champs-2014-12-22/vintage-champs
 title: Vintage Champs
 published: '2014-12-22'
 column_slug: null

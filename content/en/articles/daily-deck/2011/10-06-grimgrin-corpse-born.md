@@ -2,7 +2,6 @@
 id: kq9dzpyb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/10-06-grimgrin-corpse-born
 title: GrimGrin, Corpse-Born
 published: '2011-10-06'
 column_slug: daily-deck

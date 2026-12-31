@@ -2,7 +2,6 @@
 id: 94cb3f1y
 kind: event
 lang: dan
-path: /dan/events/2021/legacy-challenge-2019-10-07/legacy-challenge
 title: Legacy Challenge
 published: '2019-10-07'
 column_slug: null

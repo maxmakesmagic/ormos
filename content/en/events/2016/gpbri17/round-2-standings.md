@@ -2,7 +2,6 @@
 id: cgrphzd8
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-02-18'
 column_slug: null

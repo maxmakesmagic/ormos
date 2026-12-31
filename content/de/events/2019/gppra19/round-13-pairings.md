@@ -2,7 +2,6 @@
 id: 8d6k2fk5
 kind: event
 lang: de
-path: /de/events/2019/gppra19/round-13-pairings
 title: Round 13 Pairings
 published: '2019-01-09'
 column_slug: null

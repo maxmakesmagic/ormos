@@ -2,7 +2,6 @@
 id: d2m2r8sz
 kind: article
 lang: en
-path: /en/articles/arcana/2009/06-15-magic-2010-fat-pack-2
 title: Magic 2010 Fat Pack
 published: '2009-06-15'
 column_slug: arcana

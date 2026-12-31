@@ -2,7 +2,6 @@
 id: fgmwyfb4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-01-magic-world-championship-round-8-results
 title: Magic World Championship Round 8 Results
 published: '2013-08-01'
 column_slug: event-coverage

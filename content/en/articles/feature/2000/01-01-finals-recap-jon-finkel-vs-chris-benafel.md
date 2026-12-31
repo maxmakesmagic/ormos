@@ -2,7 +2,6 @@
 id: ymeyqjcy
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-finals-recap-jon-finkel-vs-chris-benafel
 title: Finals Recap - Jon Finkel vs. Chris Benafel
 published: '2000-01-01'
 column_slug: feature

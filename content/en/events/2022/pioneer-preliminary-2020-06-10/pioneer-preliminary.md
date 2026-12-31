@@ -2,7 +2,6 @@
 id: smf03kaz
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2020-06-10/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2020-06-10'
 column_slug: null

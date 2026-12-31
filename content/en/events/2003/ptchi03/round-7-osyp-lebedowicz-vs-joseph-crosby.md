@@ -2,7 +2,6 @@
 id: 2j85cfy3
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-7-osyp-lebedowicz-vs-joseph-crosby
 title: 'Round 7: Osyp Lebedowicz vs. Joseph Crosby'
 published: null
 column_slug: null

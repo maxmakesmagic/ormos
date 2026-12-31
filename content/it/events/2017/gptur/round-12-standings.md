@@ -2,7 +2,6 @@
 id: ebgdhtq9
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-09-03'
 column_slug: null

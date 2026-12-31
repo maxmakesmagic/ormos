@@ -2,7 +2,6 @@
 id: a52xsqng
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/08-17-single-card-strategies-takes-a-bow
 title: Single Card Strategies Takes a Bow
 published: '2005-08-17'
 column_slug: singlecardstrategies

@@ -2,7 +2,6 @@
 id: 0p6ctfax
 kind: event
 lang: fr
-path: /fr/events/2007/gpkra07/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

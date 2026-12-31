@@ -2,7 +2,6 @@
 id: t9r95nqm
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-4-atarka-pairings
 title: ROUND 4 ATARKA PAIRINGS
 published: '2015-06-13'
 column_slug: null

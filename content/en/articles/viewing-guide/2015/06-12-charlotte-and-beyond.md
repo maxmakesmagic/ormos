@@ -2,7 +2,6 @@
 id: c7a1caxj
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/06-12-charlotte-and-beyond
 title: Charlotte and Beyond
 published: '2015-06-12'
 column_slug: viewing-guide

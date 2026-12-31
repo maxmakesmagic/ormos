@@ -2,7 +2,6 @@
 id: 1dye44g0
 kind: article
 lang: en
-path: /en/articles/arcana/2015/07-20-do-you-know-jace
 title: Do You Know Jace?
 published: '2015-07-20'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: c4czzfz9
 kind: article
 lang: it
-path: /it/articles/feature/2002/12-23-product-information
 title: Product information
 published: '2002-12-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: g1xmn3rx
 kind: event
 lang: sna
-path: /sna/events/2006/gpkita05/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

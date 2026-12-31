@@ -2,7 +2,6 @@
 id: x0pzysm3
 kind: event
 lang: en
-path: /en/events/2016/gpchi16/grand-prix-chiba-2016
 title: GRAND PRIX CHIBA 2016
 published: null
 column_slug: null

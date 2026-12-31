@@ -2,7 +2,6 @@
 id: 2djwgpt3
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/prominent-team-bios
 title: Prominent Team Bios
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cf3rkmtw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-12-standings-by-player-2
 title: Round 12 Standings (By Player)
 published: '2015-09-02'
 column_slug: event-coverage

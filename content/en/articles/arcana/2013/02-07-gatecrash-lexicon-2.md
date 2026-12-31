@@ -2,7 +2,6 @@
 id: fxg8mstf
 kind: article
 lang: en
-path: /en/articles/arcana/2013/02-07-gatecrash-lexicon-2
 title: Gatecrash Lexicon
 published: '2013-02-07'
 column_slug: arcana

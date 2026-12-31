@@ -2,7 +2,6 @@
 id: zqb687aa
 kind: event
 lang: nl
-path: /nl/events/2014/gpnj14/round-6-pairings-sultai
 title: ROUND 6 PAIRINGS - SULTAI
 published: '2014-11-16'
 column_slug: null

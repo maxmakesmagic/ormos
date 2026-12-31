@@ -2,7 +2,6 @@
 id: 1ymgawzy
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-29-decks-of-the-week-3-29-2013
 title: 'Decks of the Week: 3/29/2013'
 published: '2013-03-29'
 column_slug: feature

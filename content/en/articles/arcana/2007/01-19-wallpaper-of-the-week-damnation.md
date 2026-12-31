@@ -2,7 +2,6 @@
 id: bjf89d1x
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-19-wallpaper-of-the-week-damnation
 title: 'Wallpaper of the Week: Damnation'
 published: '2007-01-19'
 column_slug: arcana

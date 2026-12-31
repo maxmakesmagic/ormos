@@ -2,7 +2,6 @@
 id: kdwpwc8a
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-4-standings-by-player
 title: Round 4 Standings (by Player)
 published: null
 column_slug: event-coverage

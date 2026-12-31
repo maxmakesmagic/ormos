@@ -2,7 +2,6 @@
 id: vj7ck2st
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-12-round-8-results
 title: ROUND 8 RESULTS
 published: '2015-09-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 42067dye
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/09-12-momir-basic-daily-280333711
 title: 'Momir Basic Daily #280333711'
 published: '2011-09-12'
 column_slug: magic-online-results

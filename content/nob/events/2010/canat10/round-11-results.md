@@ -2,7 +2,6 @@
 id: be4cgfrh
 kind: event
 lang: nob
-path: /nob/events/2010/canat10/round-11-results
 title: Round 11 Results
 published: '2010-07-24'
 column_slug: null

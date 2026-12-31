@@ -2,7 +2,6 @@
 id: z0n8y2d3
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-04-boggemes-breaks-through-in-bearcat-country
 title: Boggemes Breaks Through in Bearcat Country
 published: '2014-04-04'
 column_slug: feature

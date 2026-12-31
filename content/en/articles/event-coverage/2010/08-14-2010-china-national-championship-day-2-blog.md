@@ -2,7 +2,6 @@
 id: 1ptwdq6q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-14-2010-china-national-championship-day-2-blog
 title: 2010 China National Championship Day 2 Blog
 published: '2010-08-14'
 column_slug: event-coverage

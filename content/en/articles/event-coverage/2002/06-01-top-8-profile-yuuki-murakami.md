@@ -2,7 +2,6 @@
 id: 3975ng8g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-top-8-profile-yuuki-murakami
 title: Top 8 Profile：Yuuki Murakami
 published: '2002-06-01'
 column_slug: event-coverage

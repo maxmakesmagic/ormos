@@ -2,7 +2,6 @@
 id: 38x0qsf5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-results-3
 title: Round 7 Results
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5zgpyjzk
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/03-13-the-march-13-2017-update
 title: The March 13, 2017 Update
 published: '2017-03-13'
 column_slug: daily-magic-update

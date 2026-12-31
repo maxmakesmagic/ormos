@@ -2,7 +2,6 @@
 id: vfpg977p
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/09-15-mono-pestilence
 title: Mono Pestilence
 published: '2011-09-15'
 column_slug: daily-deck

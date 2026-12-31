@@ -2,7 +2,6 @@
 id: 5czb1tdm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-feature-match-noah-boeken-vs-steve-omahoney-schwartz
 title: 'Round 4 Feature Match: Noah Boeken vs. Steve O''Mahoney-Schwartz'
 published: null
 column_slug: event-coverage

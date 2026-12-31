@@ -2,7 +2,6 @@
 id: ak9de174
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-1-pairings
 title: Round 1 Pairings
 published: '2015-09-02'
 column_slug: event-coverage

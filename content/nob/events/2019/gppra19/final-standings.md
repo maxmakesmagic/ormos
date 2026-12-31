@@ -2,7 +2,6 @@
 id: yps5jh3k
 kind: event
 lang: nob
-path: /nob/events/2019/gppra19/final-standings
 title: Final Standings
 published: '2019-01-14'
 column_slug: null

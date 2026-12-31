@@ -2,7 +2,6 @@
 id: sb6wx20x
 kind: event
 lang: nob
-path: /nob/events/2012/gpatl12/grand-prix-atlanta-round-12-standings
 title: Grand Prix Atlanta Round 12 Standings
 published: '2012-07-01'
 column_slug: null

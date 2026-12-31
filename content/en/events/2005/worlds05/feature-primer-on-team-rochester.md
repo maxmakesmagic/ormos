@@ -2,7 +2,6 @@
 id: hg2dtz0p
 kind: event
 lang: en
-path: /en/events/2005/worlds05/feature-primer-on-team-rochester
 title: 'Feature: Primer on Team Rochester'
 published: null
 column_slug: null

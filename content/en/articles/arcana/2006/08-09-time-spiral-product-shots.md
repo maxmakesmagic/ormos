@@ -2,7 +2,6 @@
 id: kvs1jx6a
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-09-time-spiral-product-shots
 title: Time Spiral Product Shots
 published: '2006-08-09'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 891cb56e
 kind: event
 lang: en
-path: /en/events/2016/gppro16/statement-regarding-the-disqualification-of-oliver-tiu
 title: Statement Regarding the Disqualification of Oliver Tiu
 published: '2016-10-23'
 column_slug: null

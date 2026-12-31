@@ -2,7 +2,6 @@
 id: 8qfffqxm
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/02-17-o-captain-my-captain
 title: O Captain! My Captain!
 published: '2015-02-17'
 column_slug: seriousfun

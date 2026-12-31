@@ -2,7 +2,6 @@
 id: vhcnc1gs
 kind: event
 lang: de
-path: /de/events/2012/gpnas12/grand-prix-nashville-round-14-pairings
 title: Grand Prix Nashville Round 14 Pairings
 published: '2012-03-18'
 column_slug: null

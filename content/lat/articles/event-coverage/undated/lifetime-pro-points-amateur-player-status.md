@@ -2,7 +2,6 @@
 id: c2wpyq2g
 kind: event
 lang: lat
-path: /lat/articles/event-coverage/undated/lifetime-pro-points-amateur-player-status
 title: Lifetime Pro Points/Amateur Player Status
 published: null
 column_slug: event-coverage

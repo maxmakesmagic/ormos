@@ -2,7 +2,6 @@
 id: z4rcptvk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-15-born-of-the-gods-promos
 title: Born of the Gods Promos
 published: '2014-01-15'
 column_slug: daily-deck

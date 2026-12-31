@@ -2,7 +2,6 @@
 id: gs5hmdaq
 kind: article
 lang: en
-path: /en/articles/feature/2024/07-09-bloomburrow-mechanics
 title: Bloomburrow Mechanics
 published: '2024-07-09'
 column_slug: feature

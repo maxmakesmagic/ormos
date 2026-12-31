@@ -2,7 +2,6 @@
 id: sq1h2tvq
 kind: event
 lang: en
-path: /en/events/2016/gpwar16/top-5-moments-of-grand-prix-warsaw-2016
 title: Top 5 Moments of Grand Prix Warsaw 2016
 published: '2016-10-30'
 column_slug: null

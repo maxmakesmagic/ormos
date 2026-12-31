@@ -2,7 +2,6 @@
 id: kv10yzdz
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/09-04-policy-summary-and-changes
 title: Policy Summary And Changes
 published: '2003-09-04'
 column_slug: magiconline

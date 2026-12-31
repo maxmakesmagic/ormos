@@ -2,7 +2,6 @@
 id: gs66836q
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2005/05-13-akira-levels-matsuyama
 title: Akira Levels Matsuyama!
 published: '2005-05-13'
 column_slug: event-coverage

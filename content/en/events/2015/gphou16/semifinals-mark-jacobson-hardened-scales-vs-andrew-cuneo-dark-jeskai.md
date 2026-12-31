@@ -2,7 +2,6 @@
 id: m71v6e0g
 kind: event
 lang: en
-path: /en/events/2015/gphou16/semifinals-mark-jacobson-hardened-scales-vs-andrew-cuneo-dark-jeskai
 title: 'Semifinals: Mark Jacobson (Hardened Scales) vs. Andrew Cuneo (Dark Jeskai)'
 published: '2016-02-29'
 column_slug: null

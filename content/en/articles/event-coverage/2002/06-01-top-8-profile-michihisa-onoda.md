@@ -2,7 +2,6 @@
 id: s3kfqby1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-top-8-profile-michihisa-onoda
 title: Top 8 Profile：Michihisa Onoda
 published: '2002-06-01'
 column_slug: event-coverage

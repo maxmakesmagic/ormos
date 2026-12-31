@@ -2,7 +2,6 @@
 id: d2dvdbv0
 kind: event
 lang: it
-path: /it/events/2009/ptaus09/2009-pro-touraustin-player-list
 title: 2009 Pro Tour–Austin Player List
 published: '2009-10-16'
 column_slug: null

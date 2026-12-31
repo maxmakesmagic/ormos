@@ -2,7 +2,6 @@
 id: k52jjt2f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-round-10-john-lagges-vs-albertus-law
 title: 'Round 10: John Lagges vs. Albertus Law'
 published: '2003-03-29'
 column_slug: event-coverage

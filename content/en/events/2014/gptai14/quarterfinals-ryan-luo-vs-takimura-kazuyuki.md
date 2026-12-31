@@ -2,7 +2,6 @@
 id: 7hjhpng0
 kind: event
 lang: en
-path: /en/events/2014/gptai14/quarterfinals-ryan-luo-vs-takimura-kazuyuki
 title: 'Quarterfinals: Ryan Luo vs. Takimura Kazuyuki'
 published: '2014-07-27'
 column_slug: null

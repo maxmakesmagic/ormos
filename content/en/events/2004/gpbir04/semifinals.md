@@ -2,7 +2,6 @@
 id: 1g2r44s8
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/semifinals
 title: 'Semifinals:'
 published: null
 column_slug: null

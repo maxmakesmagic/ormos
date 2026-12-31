@@ -2,7 +2,6 @@
 id: gkktnacq
 kind: event
 lang: de
-path: /de/events/2020/gpokc17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-12-10'
 column_slug: null

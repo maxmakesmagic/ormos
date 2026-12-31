@@ -2,7 +2,6 @@
 id: g1rs9kvx
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-g1rs9kvx
 title: Top 8 Decklists
 published: 2015-08-02
 event_code: null

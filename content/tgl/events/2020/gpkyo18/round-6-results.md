@@ -2,7 +2,6 @@
 id: b3cdf8e9
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpkyo18/round-6-results
 title: Round 6 Results
 published: '2018-03-15'
 column_slug: null

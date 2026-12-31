@@ -2,7 +2,6 @@
 id: 3nvrnqrp
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2015/09-20-community-cup-battle-for-zendikar-draft-decklists
 title: Community Cup Battle for Zendikar Draft Decklists
 published: '2015-09-20'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: x47s414b
 kind: article
 lang: en
-path: /en/articles/arcana/2003/11-18-fun-with-haste-2
 title: Fun with haste
 published: '2003-11-18'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: pmzmaxbw
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/09-25-khans-of-commander
 title: Khans of Commander
 published: '2014-09-25'
 column_slug: command-tower

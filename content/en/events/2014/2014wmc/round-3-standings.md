@@ -2,7 +2,6 @@
 id: 82bbb6p3
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2014-12-05'
 column_slug: null

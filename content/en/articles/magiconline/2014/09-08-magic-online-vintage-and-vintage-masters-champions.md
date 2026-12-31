@@ -2,7 +2,6 @@
 id: dzfwfq9r
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/09-08-magic-online-vintage-and-vintage-masters-champions
 title: Magic Online Vintage and Vintage Masters Champions
 published: '2014-09-08'
 column_slug: magiconline

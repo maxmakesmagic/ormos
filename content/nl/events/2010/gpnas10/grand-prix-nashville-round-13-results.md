@@ -2,7 +2,6 @@
 id: x4rgs8ey
 kind: event
 lang: nl
-path: /nl/events/2010/gpnas10/grand-prix-nashville-round-13-results
 title: Grand Prix-Nashville Round 13 Results
 published: '2010-11-20'
 column_slug: null

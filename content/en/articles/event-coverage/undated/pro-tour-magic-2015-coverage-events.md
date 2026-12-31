@@ -2,7 +2,6 @@
 id: 1gzrkr6a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-magic-2015-coverage-events
 title: PRO TOUR MAGIC 2015 - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

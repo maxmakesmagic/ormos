@@ -2,7 +2,6 @@
 id: r5wwwade
 kind: article
 lang: en
-path: /en/articles/announcements/2023/12-04-explanation-of-pauper-bans-for-december-4-2023
 title: Explanation of Pauper Bans for December 4, 2023
 published: '2023-12-04'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: bn8nz57c
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/07-05-invasiontm-block-ipa-sealed-deck-tournament-iii
 title: Invasion™ Block (IPA) Sealed Deck Tournament III
 published: '2005-07-05'
 column_slug: magiconline

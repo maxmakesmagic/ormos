@@ -2,7 +2,6 @@
 id: 4e3k7y05
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/07-15-mtg-arena-state-of-the-game-july-2020
 title: 'MTG Arena: State of The Game – July 2020'
 published: '2020-07-15'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: jkvtst22
 kind: event
 lang: en
-path: /en/events/2015/gpman15/quarterfinals-lee-shi-tian-vs-taghoy-arnulfo-jr
 title: 'QUARTERFINALS: LEE SHI TIAN VS. TAGHOY ARNULFO JR.'
 published: '2015-01-04'
 column_slug: null

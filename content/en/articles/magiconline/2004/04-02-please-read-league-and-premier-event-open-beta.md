@@ -2,7 +2,6 @@
 id: 8px6cgvq
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/04-02-please-read-league-and-premier-event-open-beta
 title: 'Please Read: League And Premier Event Open Beta'
 published: '2004-04-02'
 column_slug: magiconline

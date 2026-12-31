@@ -2,7 +2,6 @@
 id: dsq92n4m
 kind: event
 lang: dan
-path: /dan/events/2021/ktk-block-daily-2015-01-06/ktk-block-daily
 title: KTK Block Daily
 published: '2015-01-06'
 column_slug: null

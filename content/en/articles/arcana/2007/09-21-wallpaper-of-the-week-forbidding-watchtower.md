@@ -2,7 +2,6 @@
 id: 7p1n1skk
 kind: article
 lang: en
-path: /en/articles/arcana/2007/09-21-wallpaper-of-the-week-forbidding-watchtower
 title: 'Wallpaper of the Week: Forbidding Watchtower'
 published: '2007-09-21'
 column_slug: arcana

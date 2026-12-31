@@ -2,7 +2,6 @@
 id: 4ej5e259
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-2-by-table
 title: Gateway Round 2 (By Table)
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 71twnqph
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-previous-columns
 title: PREVIOUS COLUMNS
 published: '2013-09-18'
 column_slug: feature

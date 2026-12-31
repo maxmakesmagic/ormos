@@ -2,7 +2,6 @@
 id: 58cvd2jp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/01-14-grand-prix-orlando-day-2-blog
 title: Grand Prix Orlando Day 2 Blog
 published: '2012-01-14'
 column_slug: event-coverage

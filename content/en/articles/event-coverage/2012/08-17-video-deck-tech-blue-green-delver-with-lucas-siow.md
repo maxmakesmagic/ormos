@@ -2,7 +2,6 @@
 id: d45f9xem
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-17-video-deck-tech-blue-green-delver-with-lucas-siow
 title: 'Video Deck Tech: Blue-Green Delver with Lucas Siow'
 published: '2012-08-17'
 column_slug: event-coverage

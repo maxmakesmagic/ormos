@@ -2,7 +2,6 @@
 id: q8t27th4
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2015/12-18-round-11-standings-by-player
 title: Round 11 Standings by Player
 published: '2015-12-18'
 column_slug: event-coverage

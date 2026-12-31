@@ -2,7 +2,6 @@
 id: 0nab47a0
 kind: event
 lang: de
-path: /de/events/2012/gporl12/grand-prix-orlando-round-11-pairings
 title: Grand Prix Orlando Round 11 Pairings
 published: '2012-01-14'
 column_slug: null

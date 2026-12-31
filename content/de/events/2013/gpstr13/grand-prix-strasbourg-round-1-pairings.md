@@ -2,7 +2,6 @@
 id: xxzfad1j
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-round-1-pairings
 title: Grand Prix Strasbourg Round 1 Pairings
 published: '2013-04-13'
 column_slug: null

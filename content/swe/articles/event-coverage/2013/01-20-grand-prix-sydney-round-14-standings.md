@@ -2,7 +2,6 @@
 id: 9hm22pb0
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/01-20-grand-prix-sydney-round-14-standings
 title: Grand Prix Sydney Round 14 Standings
 published: '2013-01-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1e671wa4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-05-quarterfinals-mattias-jorstedt-vs-christoph-lippert
 title: 'Quarterfinals: Mattias Jorstedt vs. Christoph Lippert'
 published: '2002-03-05'
 column_slug: event-coverage

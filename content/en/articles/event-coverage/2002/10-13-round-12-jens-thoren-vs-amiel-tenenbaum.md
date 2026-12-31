@@ -2,7 +2,6 @@
 id: qn01k8j6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-round-12-jens-thoren-vs-amiel-tenenbaum
 title: 'Round 12: Jens Thorén vs. Amiel Tenenbaum'
 published: '2002-10-13'
 column_slug: event-coverage

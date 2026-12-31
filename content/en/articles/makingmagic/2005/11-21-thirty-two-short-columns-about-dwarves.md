@@ -2,7 +2,6 @@
 id: k2t3sec5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/11-21-thirty-two-short-columns-about-dwarves
 title: Thirty-Two Short Columns About Dwarves
 published: '2005-11-21'
 column_slug: makingmagic

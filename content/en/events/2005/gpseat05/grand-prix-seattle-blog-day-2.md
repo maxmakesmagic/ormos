@@ -2,7 +2,6 @@
 id: k13yeyj4
 kind: event
 lang: en
-path: /en/events/2005/gpseat05/grand-prix-seattle-blog-day-2
 title: 'Grand Prix Seattle Blog: Day 2'
 published: null
 column_slug: null

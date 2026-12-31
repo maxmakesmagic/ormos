@@ -2,7 +2,6 @@
 id: rnmvn545
 kind: event
 lang: de
-path: /de/events/2003/gpmun03/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

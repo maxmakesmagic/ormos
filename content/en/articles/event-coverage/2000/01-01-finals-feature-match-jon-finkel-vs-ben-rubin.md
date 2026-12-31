@@ -2,7 +2,6 @@
 id: cz85wtdw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-feature-match-jon-finkel-vs-ben-rubin
 title: 'Finals Feature Match: Jon Finkel vs. Ben Rubin'
 published: '2000-01-01'
 column_slug: event-coverage

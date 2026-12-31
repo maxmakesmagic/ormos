@@ -2,7 +2,6 @@
 id: jdfpq684
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/grand-prix-prague-2016
 title: GRAND PRIX PRAGUE 2016
 published: null
 column_slug: uncategorised

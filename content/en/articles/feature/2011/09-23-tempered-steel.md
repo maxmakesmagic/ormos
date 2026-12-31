@@ -2,7 +2,6 @@
 id: 3rt2epj9
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-23-tempered-steel
 title: Tempered Steel
 published: '2011-09-23'
 column_slug: feature

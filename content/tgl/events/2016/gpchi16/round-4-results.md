@@ -2,7 +2,6 @@
 id: gv171epz
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpchi16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-11-26'
 column_slug: null

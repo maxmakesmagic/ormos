@@ -2,7 +2,6 @@
 id: 6wswezmc
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-final-standings
 title: Grand Prix Lisbon 05 - Final Standings
 published: null
 column_slug: null

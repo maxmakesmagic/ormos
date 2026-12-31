@@ -2,7 +2,6 @@
 id: k8gm5b71
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-standings-3
 title: Round 7 Standings
 published: null
 column_slug: event-coverage

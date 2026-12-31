@@ -2,7 +2,6 @@
 id: gkx9ep70
 kind: event
 lang: nob
-path: /nob/events/2017/gpliv17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-10-28'
 column_slug: null

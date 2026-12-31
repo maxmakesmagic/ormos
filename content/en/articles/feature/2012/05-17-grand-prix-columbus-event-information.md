@@ -2,7 +2,6 @@
 id: s491ybwf
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-17-grand-prix-columbus-event-information
 title: Grand Prix Columbus Event Information
 published: '2012-05-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rg6xsw91
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-28-grand-prix-providence-blue-round-2-results
 title: Grand Prix Providence Blue Round 2 Results
 published: '2011-05-28'
 column_slug: event-coverage

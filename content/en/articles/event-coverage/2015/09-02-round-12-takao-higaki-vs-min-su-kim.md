@@ -2,7 +2,6 @@
 id: fnge8qcw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-12-takao-higaki-vs-min-su-kim
 title: 'Round 12: Takao Higaki vs. Min-Su Kim'
 published: '2015-09-02'
 column_slug: event-coverage

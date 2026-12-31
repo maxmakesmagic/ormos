@@ -2,7 +2,6 @@
 id: pfqvj3qy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-16-standings
 title: Round 16 Standings
 published: '2005-12-01'
 column_slug: event-coverage

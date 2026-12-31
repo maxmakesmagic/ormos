@@ -2,7 +2,6 @@
 id: cam9pmqe
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-14-grand-prix-atlantic-city-winner
 title: Grand Prix Atlantic City Winner
 published: '2013-01-14'
 column_slug: feature

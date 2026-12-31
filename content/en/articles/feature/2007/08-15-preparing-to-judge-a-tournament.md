@@ -2,7 +2,6 @@
 id: bz805665
 kind: article
 lang: en
-path: /en/articles/feature/2007/08-15-preparing-to-judge-a-tournament
 title: Preparing to Judge a Tournament
 published: '2007-08-15'
 column_slug: feature

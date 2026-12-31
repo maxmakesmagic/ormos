@@ -2,7 +2,6 @@
 id: 39ct3m31
 kind: event
 lang: en
-path: /en/events/2017/modern-mocs-2017-01-22/modern-mocs
 title: Modern MOCS
 published: '2017-01-22'
 column_slug: null

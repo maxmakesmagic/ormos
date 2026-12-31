@@ -2,7 +2,6 @@
 id: 005w5m3n
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-02-23'
 column_slug: null

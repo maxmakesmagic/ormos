@@ -2,7 +2,6 @@
 id: gccvfnc9
 kind: article
 lang: en
-path: /en/articles/feature/2002/02-11-magic-glossary-extended
 title: 'Magic Glossary: Extended'
 published: '2002-02-11'
 column_slug: feature

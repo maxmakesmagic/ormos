@@ -2,7 +2,6 @@
 id: cshrr3mm
 kind: article
 lang: en
-path: /en/articles/feature/2006/08-01-applying-penalties
 title: Applying Penalties
 published: '2006-08-01'
 column_slug: feature

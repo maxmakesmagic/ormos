@@ -2,7 +2,6 @@
 id: 291ya3st
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/09-17-decks-of-the-week-9-17-2009
 title: 'Decks of the Week: 9/17/2009'
 published: '2009-09-17'
 column_slug: decks-of-the-week

@@ -2,7 +2,6 @@
 id: 4b91msat
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/04-22-bringing-the-thunder-part-1
 title: Bringing the Thunder, Part 1
 published: '2024-04-22'
 column_slug: makingmagic

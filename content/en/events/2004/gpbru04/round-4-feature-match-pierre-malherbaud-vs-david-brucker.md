@@ -2,7 +2,6 @@
 id: fa69vns6
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/round-4-feature-match-pierre-malherbaud-vs-david-brucker
 title: 'Round 4 Feature Match: Pierre Malherbaud vs. David Brucker'
 published: null
 column_slug: null

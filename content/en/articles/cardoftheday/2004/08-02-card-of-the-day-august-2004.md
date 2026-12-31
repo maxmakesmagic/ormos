@@ -2,7 +2,6 @@
 id: wft43fg7
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2004/08-02-card-of-the-day-august-2004
 title: Card of the Day - August, 2004
 published: '2004-08-02'
 column_slug: cardoftheday

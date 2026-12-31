@@ -2,7 +2,6 @@
 id: rf66jz3f
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/10-26-the-nineteen-principles-for-developing-planeswalkers
 title: The Nineteen Principles for Developing Planeswalkers
 published: '2007-10-26'
 column_slug: latestdevelopments

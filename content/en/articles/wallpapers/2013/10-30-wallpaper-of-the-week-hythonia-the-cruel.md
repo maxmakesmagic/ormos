@@ -2,7 +2,6 @@
 id: tq3h5tmy
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/10-30-wallpaper-of-the-week-hythonia-the-cruel
 title: 'Wallpaper of the Week: Hythonia the Cruel'
 published: '2013-10-30'
 column_slug: wallpapers

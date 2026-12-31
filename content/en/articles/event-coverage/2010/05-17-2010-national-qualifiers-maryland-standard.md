@@ -2,7 +2,6 @@
 id: 74vtgd50
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-17-2010-national-qualifiers-maryland-standard
 title: '2010 National Qualifiers: Maryland, Standard'
 published: '2010-05-17'
 column_slug: event-coverage

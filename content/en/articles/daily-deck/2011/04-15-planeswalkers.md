@@ -2,7 +2,6 @@
 id: c24jzae6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/04-15-planeswalkers
 title: Planeswalkers
 published: '2011-04-15'
 column_slug: daily-deck

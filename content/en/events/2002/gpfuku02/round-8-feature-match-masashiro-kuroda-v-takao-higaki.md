@@ -2,7 +2,6 @@
 id: 7ge57zkj
 kind: event
 lang: en
-path: /en/events/2002/gpfuku02/round-8-feature-match-masashiro-kuroda-v-takao-higaki
 title: 'Round 8 Feature Match: Masashiro Kuroda v. Takao Higaki'
 published: null
 column_slug: null

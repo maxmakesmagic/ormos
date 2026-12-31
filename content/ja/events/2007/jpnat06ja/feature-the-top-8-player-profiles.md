@@ -2,7 +2,6 @@
 id: yg583jpm
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/feature-the-top-8-player-profiles
 title: 'Feature: The Top 8 Player Profiles'
 published: null
 column_slug: null

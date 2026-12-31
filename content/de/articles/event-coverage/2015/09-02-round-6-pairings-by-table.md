@@ -2,7 +2,6 @@
 id: 0w3rpjst
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-round-6-pairings-by-table
 title: Round 6 Pairings (by Table)
 published: '2015-09-02'
 column_slug: event-coverage

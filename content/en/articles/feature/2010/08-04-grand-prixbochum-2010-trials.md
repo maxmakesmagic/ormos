@@ -2,7 +2,6 @@
 id: 6w6fb2y1
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-04-grand-prixbochum-2010-trials
 title: Grand Prix–Bochum 2010 Trials
 published: '2010-08-04'
 column_slug: feature

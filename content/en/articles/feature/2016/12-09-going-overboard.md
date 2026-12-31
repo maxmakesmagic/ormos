@@ -2,7 +2,6 @@
 id: srrt5wz0
 kind: article
 lang: en
-path: /en/articles/feature/2016/12-09-going-overboard
 title: Going Overboard
 published: '2016-12-09'
 column_slug: feature

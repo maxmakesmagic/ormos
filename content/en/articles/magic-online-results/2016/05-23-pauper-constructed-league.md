@@ -2,7 +2,6 @@
 id: 4kw5cq02
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2016/05-23-pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-05-23'
 column_slug: magic-online-results

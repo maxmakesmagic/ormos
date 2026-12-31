@@ -2,7 +2,6 @@
 id: vfdm90mf
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-06-20'
 column_slug: null

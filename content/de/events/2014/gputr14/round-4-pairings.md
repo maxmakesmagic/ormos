@@ -2,7 +2,6 @@
 id: 6c9mcaer
 kind: event
 lang: de
-path: /de/events/2014/gputr14/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2014-08-09'
 column_slug: null

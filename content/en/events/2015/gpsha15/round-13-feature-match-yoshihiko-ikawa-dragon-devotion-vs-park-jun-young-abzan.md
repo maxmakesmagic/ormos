@@ -2,7 +2,6 @@
 id: d4v3hemx
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/round-13-feature-match-yoshihiko-ikawa-dragon-devotion-vs-park-jun-young-abzan
 title: 'Round 13 Feature Match: Yoshihiko Ikawa (Dragon Devotion) vs Park Jun Young
   (Abzan)'
 published: '2015-05-17'

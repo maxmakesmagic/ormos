@@ -2,7 +2,6 @@
 id: 1nwtskbh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-10-2009-regionals
 title: 2009 Regionals
 published: '2009-06-10'
 column_slug: event-coverage

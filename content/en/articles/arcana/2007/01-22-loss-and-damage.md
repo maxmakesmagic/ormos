@@ -2,7 +2,6 @@
 id: 27wyscsp
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-22-loss-and-damage
 title: Loss and Damage
 published: '2007-01-22'
 column_slug: arcana

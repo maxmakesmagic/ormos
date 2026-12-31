@@ -2,7 +2,6 @@
 id: c58mkj9m
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2006/11-11-round-5-results
 title: Round 5 Results
 published: '2006-11-11'
 column_slug: event-coverage

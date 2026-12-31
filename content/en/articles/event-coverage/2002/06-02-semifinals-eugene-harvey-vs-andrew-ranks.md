@@ -2,7 +2,6 @@
 id: 606e6ssb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-02-semifinals-eugene-harvey-vs-andrew-ranks
 title: 'Semifinals: Eugene Harvey vs. Andrew Ranks'
 published: '2002-06-02'
 column_slug: event-coverage

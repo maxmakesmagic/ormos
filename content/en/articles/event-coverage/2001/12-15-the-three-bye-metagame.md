@@ -2,7 +2,6 @@
 id: jqfwxd40
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/12-15-the-three-bye-metagame
 title: The Three-Bye Metagame
 published: '2001-12-15'
 column_slug: event-coverage

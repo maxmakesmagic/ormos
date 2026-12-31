@@ -2,7 +2,6 @@
 id: 8fg3h4q5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-02-2003-magicsingles-com-invitational-recap
 title: 2003 MagicSingles.com Invitational Recap
 published: '2003-05-02'
 column_slug: event-coverage

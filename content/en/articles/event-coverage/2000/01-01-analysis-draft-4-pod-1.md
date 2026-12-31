@@ -2,7 +2,6 @@
 id: 8zcmy2nk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-analysis-draft-4-pod-1
 title: 'Analysis: Draft 4, Pod 1'
 published: '2000-01-01'
 column_slug: event-coverage

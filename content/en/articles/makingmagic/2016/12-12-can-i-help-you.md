@@ -2,7 +2,6 @@
 id: nfrpafzm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/12-12-can-i-help-you
 title: '"Can I Help You?"'
 published: '2016-12-12'
 column_slug: makingmagic

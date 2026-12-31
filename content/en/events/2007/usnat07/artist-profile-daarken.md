@@ -2,7 +2,6 @@
 id: 0cz8re73
 kind: event
 lang: en
-path: /en/events/2007/usnat07/artist-profile-daarken
 title: 'Artist Profile: Daarken'
 published: null
 column_slug: null

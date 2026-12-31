@@ -2,7 +2,6 @@
 id: hp7pes4p
 kind: event
 lang: en
-path: /en/events/2018/ptdom/quarterfinals-kazuyuki-takimura-vs-marcio-carvalho
 title: 'Quarterfinals: Kazuyuki Takimura vs. Márcio Carvalho'
 published: '2018-06-03'
 column_slug: null

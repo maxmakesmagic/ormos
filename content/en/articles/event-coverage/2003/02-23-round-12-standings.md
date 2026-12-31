@@ -2,7 +2,6 @@
 id: anmvx76p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-12-standings
 title: Round 12 Standings
 published: '2003-02-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qxk40me9
 kind: event
 lang: en
-path: /en/events/2021/gplib12/coverage-of-grand-prix-lisbon-day-2
 title: Coverage of Grand Prix Lisbon Day 2
 published: '2012-12-02'
 column_slug: null

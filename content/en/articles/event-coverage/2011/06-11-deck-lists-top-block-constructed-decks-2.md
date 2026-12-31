@@ -2,7 +2,6 @@
 id: eeysv3h3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-deck-lists-top-block-constructed-decks-2
 title: 'Deck Lists: Top Block Constructed Decks'
 published: '2011-06-11'
 column_slug: event-coverage

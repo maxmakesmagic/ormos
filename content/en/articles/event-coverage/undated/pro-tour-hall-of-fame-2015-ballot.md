@@ -2,7 +2,6 @@
 id: k0bg41e3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hall-of-fame-2015-ballot
 title: PRO TOUR HALL OF FAME 2015 BALLOT
 published: null
 column_slug: event-coverage

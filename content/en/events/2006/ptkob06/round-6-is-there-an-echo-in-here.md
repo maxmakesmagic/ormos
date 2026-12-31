@@ -2,7 +2,6 @@
 id: tzmb4da2
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/round-6-is-there-an-echo-in-here
 title: 'Round 6: Is There an Echo in Here?'
 published: null
 column_slug: null

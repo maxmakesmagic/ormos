@@ -2,7 +2,6 @@
 id: 59k5t2gc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-22-round-thirteen-feature-match-2
 title: 'Round Thirteen Feature Match:'
 published: '2004-02-22'
 column_slug: event-coverage

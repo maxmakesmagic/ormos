@@ -2,7 +2,6 @@
 id: 3nnztch3
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-10-sealed-deck-building-with-antonino-de-rosa
 title: SEALED DECK BUILDING WITH ANTONINO DE ROSA
 published: '2014-05-10'
 column_slug: feature

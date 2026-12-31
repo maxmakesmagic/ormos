@@ -2,7 +2,6 @@
 id: ms056kjg
 kind: event
 lang: de
-path: /de/events/2015/gpsyd15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-10-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9tvw3da3
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-13-nearly-25-years-of-magic-in-graphics
 title: (Nearly) 25 Years of Magic in Graphics
 published: '2017-06-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: zdsvxect
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/11-21-pairings-round-10
 title: Pairings Round 10
 published: '2008-11-21'
 column_slug: event-coverage

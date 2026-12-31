@@ -2,7 +2,6 @@
 id: cynnm297
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-20-round-3-results
 title: Round 3 Results
 published: '2010-08-20'
 column_slug: event-coverage

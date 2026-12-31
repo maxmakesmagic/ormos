@@ -2,7 +2,6 @@
 id: 01y84rdx
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

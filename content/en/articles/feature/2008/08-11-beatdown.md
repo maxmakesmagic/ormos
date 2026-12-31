@@ -2,7 +2,6 @@
 id: 9c98ezkf
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-11-beatdown
 title: Beatdown
 published: '2008-08-11'
 column_slug: feature

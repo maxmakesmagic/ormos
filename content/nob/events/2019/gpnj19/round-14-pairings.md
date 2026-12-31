@@ -2,7 +2,6 @@
 id: dq3wkwq7
 kind: event
 lang: nob
-path: /nob/events/2019/gpnj19/round-14-pairings
 title: Round 14 Pairings
 published: '2019-01-24'
 column_slug: null

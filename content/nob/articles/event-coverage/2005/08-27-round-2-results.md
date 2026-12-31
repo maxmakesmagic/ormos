@@ -2,7 +2,6 @@
 id: 9592r8hj
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2005/08-27-round-2-results
 title: Round 2 Results
 published: '2005-08-27'
 column_slug: event-coverage

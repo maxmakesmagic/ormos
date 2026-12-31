@@ -2,7 +2,6 @@
 id: rfazj69n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hall-of-fame-2012-ballot
 title: PRO TOUR HALL OF FAME 2012 BALLOT
 published: null
 column_slug: event-coverage

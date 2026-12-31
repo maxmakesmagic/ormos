@@ -2,7 +2,6 @@
 id: vrzbp780
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-08-31'
 column_slug: null

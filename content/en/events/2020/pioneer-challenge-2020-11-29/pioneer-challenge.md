@@ -2,7 +2,6 @@
 id: nxaq1630
 kind: event
 lang: en
-path: /en/events/2020/pioneer-challenge-2020-11-29/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-11-29'
 column_slug: null

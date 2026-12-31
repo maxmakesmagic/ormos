@@ -2,7 +2,6 @@
 id: zygv33k8
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2014/04-25-decks-of-the-week-4-25-2014
 title: 'Decks of the Week: 4/25/2014'
 published: '2014-04-25'
 column_slug: decks-of-the-week

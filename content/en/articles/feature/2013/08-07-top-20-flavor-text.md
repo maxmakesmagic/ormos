@@ -2,7 +2,6 @@
 id: c4wn46w0
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-07-top-20-flavor-text
 title: Top 20 Flavor Text
 published: '2013-08-07'
 column_slug: feature

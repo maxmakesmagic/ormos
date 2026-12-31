@@ -2,7 +2,6 @@
 id: k3gt0na3
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-10-09'
 column_slug: null

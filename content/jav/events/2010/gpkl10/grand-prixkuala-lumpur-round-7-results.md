@@ -2,7 +2,6 @@
 id: rx9sdfaq
 kind: event
 lang: jav
-path: /jav/events/2010/gpkl10/grand-prixkuala-lumpur-round-7-results
 title: 'Grand Prix–Kuala Lumpur: Round 7 Results'
 published: '2010-03-13'
 column_slug: null

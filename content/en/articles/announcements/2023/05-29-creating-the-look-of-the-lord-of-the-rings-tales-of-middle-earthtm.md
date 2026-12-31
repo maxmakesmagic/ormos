@@ -2,7 +2,6 @@
 id: a73t02q2
 kind: article
 lang: en
-path: /en/articles/announcements/2023/05-29-creating-the-look-of-the-lord-of-the-rings-tales-of-middle-earthtm
 title: 'Creating the Look of The Lord of the Rings: Tales of Middle-earth™'
 published: '2023-05-29'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: 48n78znb
 kind: article
 lang: en
-path: /en/articles/feature/2004/10-08-2005-pro-touratlanta
 title: 2005 Pro Tour–Atlanta
 published: '2004-10-08'
 column_slug: feature

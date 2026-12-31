@@ -2,7 +2,6 @@
 id: 6phr66tw
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/grand-prix-top-8-lists
 title: Grand Prix Top 8 Lists
 published: null
 column_slug: event-coverage

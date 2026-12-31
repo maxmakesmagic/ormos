@@ -2,7 +2,6 @@
 id: 2t9rgf8h
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-01-31'
 column_slug: null

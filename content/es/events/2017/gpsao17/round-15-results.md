@@ -2,7 +2,6 @@
 id: 5108z54f
 kind: event
 lang: es
-path: /es/events/2017/gpsao17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-08-13'
 column_slug: null

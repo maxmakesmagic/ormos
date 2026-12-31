@@ -2,7 +2,6 @@
 id: h4dxd805
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-6-chris-benafel-vs-ben-rubin
 title: 'Round 6: Chris Benafel vs. Ben Rubin'
 published: '2002-06-01'
 column_slug: event-coverage

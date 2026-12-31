@@ -2,7 +2,6 @@
 id: 8nmz0qbc
 kind: event
 lang: en
-path: /en/events/2021/sealed-soi-block-champ-qual-2016-08-18-1/sealed-soi-block-champ-qual
 title: Sealed SOI Block Champ Qual
 published: '2016-08-18'
 column_slug: null

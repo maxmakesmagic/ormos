@@ -2,7 +2,6 @@
 id: szq6en4m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-04-round-16-pairings
 title: Round 16 Pairings
 published: '2010-09-04'
 column_slug: event-coverage

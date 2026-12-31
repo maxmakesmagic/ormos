@@ -2,7 +2,6 @@
 id: jee20ztn
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/round-4-jin-okamoto-vs-tsuyoshi-douyama
 title: 'Round 4: Jin Okamoto vs. Tsuyoshi Douyama'
 published: null
 column_slug: null

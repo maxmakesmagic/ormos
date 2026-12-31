@@ -2,7 +2,6 @@
 id: r41w9f41
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-10-chris-benafel-vs-alex-shvartsman
 title: 'Round 10: Chris Benafel vs. Alex Shvartsman'
 published: '2000-01-01'
 column_slug: event-coverage

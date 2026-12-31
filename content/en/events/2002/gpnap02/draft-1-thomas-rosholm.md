@@ -2,7 +2,6 @@
 id: p1kak83e
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/draft-1-thomas-rosholm
 title: 'Draft 1: Thomas Rosholm'
 published: null
 column_slug: null

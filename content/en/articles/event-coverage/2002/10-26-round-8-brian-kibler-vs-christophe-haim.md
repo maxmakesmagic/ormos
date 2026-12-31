@@ -2,7 +2,6 @@
 id: d8kjf0m0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-round-8-brian-kibler-vs-christophe-haim
 title: 'Round 8: Brian Kibler vs. Christophe Haim'
 published: '2002-10-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pv5d6rh1
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

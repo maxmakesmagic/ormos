@@ -2,7 +2,6 @@
 id: 61f9j73r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/12-31-round-20-results
 title: Round 20 Results
 published: '2007-12-31'
 column_slug: event-coverage

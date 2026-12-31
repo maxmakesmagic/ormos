@@ -2,7 +2,6 @@
 id: c4j0c9n3
 kind: article
 lang: en
-path: /en/articles/feature/2006/07-13-2006-magic-the-gatheringenglish-nationalslast-chance-qualifiers-and-side-events
 title: '2006 Magic: The GatheringEnglish NationalsLast Chance Qualifiers and Side
   Events'
 published: '2006-07-13'

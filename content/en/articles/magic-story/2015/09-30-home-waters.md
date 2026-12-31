@@ -2,7 +2,6 @@
 id: e918zmp1
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/09-30-home-waters
 title: Home Waters
 published: '2015-09-30'
 column_slug: magic-story

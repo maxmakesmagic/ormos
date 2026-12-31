@@ -2,7 +2,6 @@
 id: pqz5feh9
 kind: event
 lang: en
-path: /en/events/2020/pioneer-challenge-2020-07-12/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-07-12'
 column_slug: null

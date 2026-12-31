@@ -2,7 +2,6 @@
 id: 6nssnbe1
 kind: event
 lang: nl
-path: /nl/events/2004/ptkob04/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

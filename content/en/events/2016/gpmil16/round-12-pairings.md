@@ -2,7 +2,6 @@
 id: qt0976kd
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-12-11'
 column_slug: null

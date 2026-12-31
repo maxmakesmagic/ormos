@@ -2,7 +2,6 @@
 id: c8k3mym9
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-11-sketches-fiery-temper
 title: 'Sketches: Fiery Temper'
 published: '2002-03-11'
 column_slug: arcana

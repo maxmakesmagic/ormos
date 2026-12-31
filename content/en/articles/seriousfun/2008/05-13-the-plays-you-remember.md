@@ -2,7 +2,6 @@
 id: 3jazmbrg
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/05-13-the-plays-you-remember
 title: The Plays You Remember
 published: '2008-05-13'
 column_slug: seriousfun

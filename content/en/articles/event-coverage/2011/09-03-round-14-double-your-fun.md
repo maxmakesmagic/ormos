@@ -2,7 +2,6 @@
 id: xdynfh78
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-round-14-double-your-fun
 title: 'Round 14: Double Your Fun'
 published: '2011-09-03'
 column_slug: event-coverage

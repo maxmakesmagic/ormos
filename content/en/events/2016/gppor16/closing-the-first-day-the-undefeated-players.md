@@ -2,7 +2,6 @@
 id: sja0sc5v
 kind: event
 lang: en
-path: /en/events/2016/gppor16/closing-the-first-day-the-undefeated-players
 title: Closing the First Day - The Undefeated Players
 published: '2016-08-13'
 column_slug: null

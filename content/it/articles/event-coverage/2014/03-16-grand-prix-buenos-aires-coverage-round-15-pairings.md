@@ -2,7 +2,6 @@
 id: agc3z218
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/03-16-grand-prix-buenos-aires-coverage-round-15-pairings
 title: Grand Prix Buenos Aires Coverage Round 15 Pairings
 published: '2014-03-16'
 column_slug: event-coverage

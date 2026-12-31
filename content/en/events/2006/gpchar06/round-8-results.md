@@ -2,7 +2,6 @@
 id: 7weqc2hj
 kind: event
 lang: en
-path: /en/events/2006/gpchar06/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

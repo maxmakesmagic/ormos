@@ -2,7 +2,6 @@
 id: xb7gpw0s
 kind: event
 lang: de
-path: /de/events/2008/gpbir08/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

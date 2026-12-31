@@ -2,7 +2,6 @@
 id: wanjh3wa
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-2-results-4
 title: Round 2 Results
 published: null
 column_slug: event-coverage

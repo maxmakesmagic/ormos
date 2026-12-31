@@ -2,7 +2,6 @@
 id: 93mmczcy
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-10-22'
 column_slug: null

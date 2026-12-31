@@ -2,7 +2,6 @@
 id: mmhg4123
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-05-21'
 column_slug: null

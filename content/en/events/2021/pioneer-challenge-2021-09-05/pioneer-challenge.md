@@ -2,7 +2,6 @@
 id: 043814ad
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2021-09-05/pioneer-challenge
 title: Pioneer Challenge
 published: '2021-09-05'
 column_slug: null

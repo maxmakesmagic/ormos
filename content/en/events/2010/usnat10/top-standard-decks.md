@@ -2,7 +2,6 @@
 id: kqn4qnxs
 kind: event
 lang: en
-path: /en/events/2010/usnat10/top-standard-decks
 title: Top Standard Decks
 published: '2010-08-22'
 column_slug: null

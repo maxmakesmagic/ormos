@@ -2,7 +2,6 @@
 id: 2t53wk3e
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/2002-grand-prix-philadelphia-photo-coverage
 title: 2002 Grand Prix Philadelphia Photo Coverage
 published: null
 column_slug: null

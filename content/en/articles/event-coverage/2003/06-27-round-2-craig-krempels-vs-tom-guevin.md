@@ -2,7 +2,6 @@
 id: mxvaktsx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-round-2-craig-krempels-vs-tom-guevin
 title: 'Round 2: Craig Krempels vs. Tom Guevin'
 published: '2003-06-27'
 column_slug: event-coverage

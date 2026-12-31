@@ -2,7 +2,6 @@
 id: 9q7c00dv
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-08-27'
 column_slug: null

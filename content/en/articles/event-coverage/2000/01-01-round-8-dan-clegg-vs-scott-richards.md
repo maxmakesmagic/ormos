@@ -2,7 +2,6 @@
 id: vvyys2wy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-dan-clegg-vs-scott-richards
 title: 'Round 8: Dan Clegg vs. Scott Richards'
 published: '2000-01-01'
 column_slug: event-coverage

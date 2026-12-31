@@ -2,7 +2,6 @@
 id: twzajdz2
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/07-12-magic-online-announcements-july-12-2022
 title: Magic Online Announcements, July 12, 2022
 published: '2022-07-12'
 column_slug: magiconline

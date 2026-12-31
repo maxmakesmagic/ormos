@@ -2,7 +2,6 @@
 id: 4xmjwx8e
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-22-holiday-cube-updates
 title: Holiday Cube Updates
 published: '2015-06-22'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 62wzxhke
 kind: article
 lang: en
-path: /en/articles/feature/2007/04-12-gb-national-qualifiers-2009
 title: GB National Qualifiers 2009
 published: '2007-04-12'
 column_slug: feature

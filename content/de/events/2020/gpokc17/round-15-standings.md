@@ -2,7 +2,6 @@
 id: z292m2wf
 kind: event
 lang: de
-path: /de/events/2020/gpokc17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-12-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cj9bmr3k
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/11-03-round-1-standings-blue
 title: Round 1 Standings (Blue)
 published: '2007-11-03'
 column_slug: event-coverage

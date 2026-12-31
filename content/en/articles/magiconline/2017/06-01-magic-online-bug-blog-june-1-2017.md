@@ -2,7 +2,6 @@
 id: ppfvt0av
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/06-01-magic-online-bug-blog-june-1-2017
 title: Magic Online Bug Blog June 1, 2017
 published: '2017-06-01'
 column_slug: magiconline

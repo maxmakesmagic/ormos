@@ -2,7 +2,6 @@
 id: 346d5jtt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-15-round-1-results
 title: ROUND 1 RESULTS
 published: '2017-06-15'
 column_slug: event-coverage

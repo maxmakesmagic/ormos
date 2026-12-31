@@ -2,7 +2,6 @@
 id: dt8z1tae
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-28-battle-the-horde-with-your-friends
 title: Battle The Horde With Your Friends!
 published: '2014-02-28'
 column_slug: feature

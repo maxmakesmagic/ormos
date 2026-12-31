@@ -2,7 +2,6 @@
 id: c3gjqeef
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-team-sealed-deck-canada-first-deckbuild
 title: 'Team Sealed Deck: Canada First Deckbuild'
 published: '2000-01-01'
 column_slug: feature

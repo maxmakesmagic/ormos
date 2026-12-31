@@ -2,7 +2,6 @@
 id: c4fxc4z0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-grand-prix-brisbane-coverage
 title: 2001 Grand Prix Brisbane Coverage
 published: null
 column_slug: event-coverage

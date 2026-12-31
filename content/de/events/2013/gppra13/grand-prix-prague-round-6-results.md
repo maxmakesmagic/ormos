@@ -2,7 +2,6 @@
 id: 39qqncj5
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-6-results
 title: Grand Prix Prague Round 6 Results
 published: '2013-08-31'
 column_slug: null

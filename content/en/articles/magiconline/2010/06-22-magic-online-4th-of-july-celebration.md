@@ -2,7 +2,6 @@
 id: n0kewcm2
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/06-22-magic-online-4th-of-july-celebration
 title: Magic Online 4th of July Celebration
 published: '2010-06-22'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: e9k9ft5y
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/10-18-round-1-standings
 title: Round 1 Standings
 published: '2003-10-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nrh46qzg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-29-pro-tour-san-diego-video
 title: Pro Tour San Diego Video
 published: '2007-06-29'
 column_slug: event-coverage

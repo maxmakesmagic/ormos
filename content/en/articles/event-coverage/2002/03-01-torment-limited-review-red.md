@@ -2,7 +2,6 @@
 id: 83fe53vp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-01-torment-limited-review-red
 title: 'Torment Limited Review: Red'
 published: '2002-03-01'
 column_slug: event-coverage

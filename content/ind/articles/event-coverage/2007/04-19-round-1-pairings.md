@@ -2,7 +2,6 @@
 id: xcjghgh9
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2007/04-19-round-1-pairings
 title: Round 1 Pairings
 published: '2007-04-19'
 column_slug: event-coverage

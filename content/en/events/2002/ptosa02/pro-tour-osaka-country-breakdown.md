@@ -2,7 +2,6 @@
 id: ensdr56w
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/pro-tour-osaka-country-breakdown
 title: Pro Tour Osaka Country Breakdown
 published: null
 column_slug: null

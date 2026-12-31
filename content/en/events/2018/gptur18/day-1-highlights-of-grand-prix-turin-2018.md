@@ -2,7 +2,6 @@
 id: b220079f
 kind: event
 lang: en
-path: /en/events/2018/gptur18/day-1-highlights-of-grand-prix-turin-2018
 title: Day 1 Highlights of Grand Prix Turin 2018
 published: '2018-07-28'
 column_slug: null

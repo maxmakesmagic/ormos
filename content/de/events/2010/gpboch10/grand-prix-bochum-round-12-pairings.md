@@ -2,7 +2,6 @@
 id: fy415g10
 kind: event
 lang: de
-path: /de/events/2010/gpboch10/grand-prix-bochum-round-12-pairings
 title: 'Grand-Prix Bochum: Round 12 Pairings'
 published: '2010-10-31'
 column_slug: null

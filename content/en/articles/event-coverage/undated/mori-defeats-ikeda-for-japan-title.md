@@ -2,7 +2,6 @@
 id: a5nm34mn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mori-defeats-ikeda-for-japan-title
 title: Mori Defeats Ikeda for Japan Title
 published: null
 column_slug: event-coverage

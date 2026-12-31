@@ -2,7 +2,6 @@
 id: kex297q9
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/06-15-round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-06-15'
 column_slug: event-coverage

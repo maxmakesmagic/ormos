@@ -2,7 +2,6 @@
 id: rkdrw6pn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-draft-3-rubin-thoren-and-jensen
 title: 'Draft 3: Rubin, Thoren, and Jensen'
 published: '2003-01-18'
 column_slug: event-coverage

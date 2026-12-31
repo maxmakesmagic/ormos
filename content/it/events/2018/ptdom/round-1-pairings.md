@@ -2,7 +2,6 @@
 id: cj1n9j69
 kind: event
 lang: it
-path: /it/events/2018/ptdom/round-1-pairings
 title: Round 1 Pairings
 published: '2018-05-30'
 column_slug: null

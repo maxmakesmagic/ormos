@@ -2,7 +2,6 @@
 id: jn59jx76
 kind: event
 lang: en
-path: /en/events/2016/gppor16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-08-09'
 column_slug: null

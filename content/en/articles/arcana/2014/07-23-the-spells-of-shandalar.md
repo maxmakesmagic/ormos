@@ -2,7 +2,6 @@
 id: pq8ndz84
 kind: article
 lang: en
-path: /en/articles/arcana/2014/07-23-the-spells-of-shandalar
 title: The Spells of Shandalar
 published: '2014-07-23'
 column_slug: arcana

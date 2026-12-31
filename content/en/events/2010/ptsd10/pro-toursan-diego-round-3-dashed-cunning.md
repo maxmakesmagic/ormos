@@ -2,7 +2,6 @@
 id: 6pdx23sd
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-round-3-dashed-cunning
 title: 'Pro Tour–San Diego Round 3: Dashed Cunning'
 published: '2010-02-19'
 column_slug: null

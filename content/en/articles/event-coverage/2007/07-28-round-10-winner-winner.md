@@ -2,7 +2,6 @@
 id: w4dnvvwx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-round-10-winner-winner
 title: 'Round 10: Winner Winner'
 published: '2007-07-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ry0hjr66
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/06-17-grand-prix-manilaround-12-standings
 title: Grand Prix ManilaRound 12 Standings
 published: '2012-06-17'
 column_slug: event-coverage

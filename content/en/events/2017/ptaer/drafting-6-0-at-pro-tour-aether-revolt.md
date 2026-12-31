@@ -2,7 +2,6 @@
 id: mgwty2ff
 kind: event
 lang: en
-path: /en/events/2017/ptaer/drafting-6-0-at-pro-tour-aether-revolt
 title: Drafting 6-0 at Pro Tour Aether Revolt
 published: '2017-02-04'
 column_slug: null

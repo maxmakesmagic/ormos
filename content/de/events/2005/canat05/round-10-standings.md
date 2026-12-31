@@ -2,7 +2,6 @@
 id: s2b7es03
 kind: event
 lang: de
-path: /de/events/2005/canat05/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

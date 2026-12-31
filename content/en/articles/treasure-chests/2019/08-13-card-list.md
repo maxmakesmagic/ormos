@@ -2,7 +2,6 @@
 id: jrrj8q9e
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2019/08-13-card-list
 title: 'Magic Online Treasure Chests: August 13, 2019'
 column_slug: treasure-chests
 column: Treasure Chests

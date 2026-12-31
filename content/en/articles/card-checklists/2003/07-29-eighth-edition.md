@@ -2,7 +2,6 @@
 id: 40cec8hc
 kind: article
 lang: en
-path: /en/articles/card-checklists/2003/07-29-eighth-edition
 title: Eighth Edition
 published: '2003-07-29'
 column_slug: card-checklists

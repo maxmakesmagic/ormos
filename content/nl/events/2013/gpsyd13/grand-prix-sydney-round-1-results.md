@@ -2,7 +2,6 @@
 id: fx5y5fr1
 kind: event
 lang: nl
-path: /nl/events/2013/gpsyd13/grand-prix-sydney-round-1-results
 title: Grand Prix Sydney Round 1 Results
 published: '2013-01-19'
 column_slug: null

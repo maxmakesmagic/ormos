@@ -2,7 +2,6 @@
 id: ama288z6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/03-21-round-5-pairings
 title: Round 5 Pairings
 published: '2003-03-21'
 column_slug: event-coverage

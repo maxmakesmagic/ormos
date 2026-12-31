@@ -2,7 +2,6 @@
 id: bqqeh4jc
 kind: event
 lang: en
-path: /en/events/2016/ptogw/standings-by-format
 title: STANDINGS BY FORMAT
 published: '2016-02-07'
 column_slug: null

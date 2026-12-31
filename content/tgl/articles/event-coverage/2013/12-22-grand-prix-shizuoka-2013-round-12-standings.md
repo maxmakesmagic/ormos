@@ -2,7 +2,6 @@
 id: dvbjbjny
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2013/12-22-grand-prix-shizuoka-2013-round-12-standings
 title: Grand Prix Shizuoka 2013 Round 12 Standings
 published: '2013-12-22'
 column_slug: event-coverage

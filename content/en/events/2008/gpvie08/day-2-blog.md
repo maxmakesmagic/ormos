@@ -2,7 +2,6 @@
 id: 3tpjag70
 kind: event
 lang: en
-path: /en/events/2008/gpvie08/day-2-blog
 title: Day 2 Blog
 published: null
 column_slug: null

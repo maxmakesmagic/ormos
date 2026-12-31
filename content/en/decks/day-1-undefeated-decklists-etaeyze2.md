@@ -2,7 +2,6 @@
 id: etaeyze2
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-etaeyze2
 title: DAY 1 UNDEFEATED DECKLISTS
 published: 2014-10-19
 event_code: null

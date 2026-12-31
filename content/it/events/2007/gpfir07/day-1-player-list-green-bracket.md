@@ -2,7 +2,6 @@
 id: e9vf52ma
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/day-1-player-list-green-bracket
 title: Day 1 Player List (Green Bracket)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: f1hdcrp2
 kind: event
 lang: it
-path: /it/events/2018/gpla18/round-5-results
 title: Round 5 Results
 published: '2018-08-17'
 column_slug: null

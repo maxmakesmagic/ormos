@@ -2,7 +2,6 @@
 id: wngwh3md
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-18-round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-06-18'
 column_slug: event-coverage

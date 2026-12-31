@@ -2,7 +2,6 @@
 id: 7d6atwk6
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/feature-the-rise-of-the-super-team
 title: 'Feature: The Rise of the Super-Team'
 published: '2011-09-03'
 column_slug: null

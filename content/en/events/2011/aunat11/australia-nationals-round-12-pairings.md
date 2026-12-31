@@ -2,7 +2,6 @@
 id: 91bn6qe6
 kind: event
 lang: en
-path: /en/events/2011/aunat11/australia-nationals-round-12-pairings
 title: 'Australia Nationals: Round 12 Pairings'
 published: '2011-07-22'
 column_slug: null

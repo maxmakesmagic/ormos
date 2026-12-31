@@ -2,7 +2,6 @@
 id: ct14mjm3
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-26-grand-prix-moscow-event-information
 title: Grand Prix Moscow Event Information
 published: '2014-03-26'
 column_slug: feature

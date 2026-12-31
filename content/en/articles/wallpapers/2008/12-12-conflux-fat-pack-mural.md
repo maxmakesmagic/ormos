@@ -2,7 +2,6 @@
 id: nrhp7m8t
 kind: article
 lang: en
-path: /en/articles/wallpapers/2008/12-12-conflux-fat-pack-mural
 title: Conflux Fat Pack Mural
 published: '2008-12-12'
 column_slug: wallpapers

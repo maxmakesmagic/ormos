@@ -2,7 +2,6 @@
 id: 8nxkthqq
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/12-29-eternal-pilgrim
 title: Eternal Pilgrim
 published: '2015-12-29'
 column_slug: seriousfun

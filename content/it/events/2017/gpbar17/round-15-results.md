@@ -2,7 +2,6 @@
 id: jk8jbm5v
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-03-12'
 column_slug: null

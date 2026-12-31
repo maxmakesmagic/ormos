@@ -2,7 +2,6 @@
 id: w9cdk8f7
 kind: event
 lang: es
-path: /es/events/2008/gpman08/standings-round-7
 title: Standings Round 7
 published: '2008-08-29'
 column_slug: null

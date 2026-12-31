@@ -2,7 +2,6 @@
 id: 768tcxje
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/feature-getting-to-know-your-role
 title: 'Feature: Getting to Know Your Role'
 published: null
 column_slug: null

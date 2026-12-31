@@ -2,7 +2,6 @@
 id: 3k3bhgbh
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-3-pairings
 title: Round 3 Pairings
 published: '2010-09-11'
 column_slug: null

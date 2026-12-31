@@ -2,7 +2,6 @@
 id: d1mh65fb
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-4-standings
 title: Round 4 Standings
 published: '2010-12-09'
 column_slug: null

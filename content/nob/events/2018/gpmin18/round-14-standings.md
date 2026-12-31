@@ -2,7 +2,6 @@
 id: qwye46jt
 kind: event
 lang: nob
-path: /nob/events/2018/gpmin18/round-14-standings
 title: Round 14 Standings
 published: '2018-07-26'
 column_slug: null

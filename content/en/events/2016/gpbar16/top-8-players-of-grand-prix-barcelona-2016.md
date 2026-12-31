@@ -2,7 +2,6 @@
 id: 02cxk524
 kind: event
 lang: en
-path: /en/events/2016/gpbar16/top-8-players-of-grand-prix-barcelona-2016
 title: Top 8 Players of Grand Prix Barcelona 2016
 published: '2016-04-17'
 column_slug: null

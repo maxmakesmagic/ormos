@@ -2,7 +2,6 @@
 id: 78r7rafg
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-78r7rafg
 title: Day 1 Undefeated Decklists
 published: 2016-05-22
 event_code: null

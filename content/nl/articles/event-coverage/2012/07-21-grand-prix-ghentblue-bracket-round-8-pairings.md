@@ -2,7 +2,6 @@
 id: zrbep55e
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-ghentblue-bracket-round-8-pairings
 title: Grand Prix GhentBlue Bracket Round 8 Pairings
 published: '2012-07-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5m9tayxz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/12-01-round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-12-01'
 column_slug: event-coverage

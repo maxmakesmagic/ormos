@@ -2,7 +2,6 @@
 id: ne8jyqec
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-08-grand-prix-providence-round-1-pairings
 title: Grand Prix Providence Round 1 Pairings
 published: '2013-06-08'
 column_slug: event-coverage

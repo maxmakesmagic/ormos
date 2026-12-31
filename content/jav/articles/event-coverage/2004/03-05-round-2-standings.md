@@ -2,7 +2,6 @@
 id: j2ydh7rz
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2004/03-05-round-2-standings
 title: Round 2 Standings
 published: '2004-03-05'
 column_slug: event-coverage

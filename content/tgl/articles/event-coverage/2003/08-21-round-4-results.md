@@ -2,7 +2,6 @@
 id: j6v6nvz0
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/08-21-round-4-results
 title: Round 4 Results
 published: '2003-08-21'
 column_slug: event-coverage

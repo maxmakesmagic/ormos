@@ -2,7 +2,6 @@
 id: egm456w2
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-22-penumbra-tokens
 title: Penumbra tokens
 published: '2002-08-22'
 column_slug: arcana

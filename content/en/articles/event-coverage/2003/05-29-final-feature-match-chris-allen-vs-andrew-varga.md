@@ -2,7 +2,6 @@
 id: 8hrm122h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-final-feature-match-chris-allen-vs-andrew-varga
 title: 'Final Feature Match: Chris Allen vs Andrew Varga'
 published: '2003-05-29'
 column_slug: event-coverage

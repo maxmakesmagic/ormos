@@ -2,7 +2,6 @@
 id: ksg1xbgw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/06-28-goblin-insurance
 title: Goblin Insurance
 published: '2010-06-28'
 column_slug: daily-deck

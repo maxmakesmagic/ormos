@@ -2,7 +2,6 @@
 id: qzxhc6vq
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkit07/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

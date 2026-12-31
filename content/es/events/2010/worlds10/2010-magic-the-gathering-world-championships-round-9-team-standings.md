@@ -2,7 +2,6 @@
 id: gahaxbfb
 kind: event
 lang: es
-path: /es/events/2010/worlds10/2010-magic-the-gathering-world-championships-round-9-team-standings
 title: '2010 Magic: The Gathering World Championships Round 9 Team Standings'
 published: '2010-12-10'
 column_slug: null

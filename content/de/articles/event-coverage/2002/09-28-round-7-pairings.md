@@ -2,7 +2,6 @@
 id: x0the3zj
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/09-28-round-7-pairings
 title: Round 7 Pairings
 published: '2002-09-28'
 column_slug: event-coverage

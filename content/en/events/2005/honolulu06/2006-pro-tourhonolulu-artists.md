@@ -2,7 +2,6 @@
 id: 709wmc44
 kind: event
 lang: en
-path: /en/events/2005/honolulu06/2006-pro-tourhonolulu-artists
 title: 2006 Pro Tour–Honolulu Artists
 published: null
 column_slug: null

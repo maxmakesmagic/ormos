@@ -2,7 +2,6 @@
 id: pn51krjw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-20-2004-u-s-national-championship-top-8-decklists
 title: 2004 U.S. National Championship Top 8 Decklists
 published: '2004-06-20'
 column_slug: event-coverage

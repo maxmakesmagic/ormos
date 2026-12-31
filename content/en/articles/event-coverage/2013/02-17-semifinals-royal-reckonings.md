@@ -2,7 +2,6 @@
 id: hkk0shca
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-17-semifinals-royal-reckonings
 title: 'Semifinals: Royal Reckonings'
 published: '2013-02-17'
 column_slug: event-coverage

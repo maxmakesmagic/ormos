@@ -2,7 +2,6 @@
 id: gf1mkc8e
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-31-interview-with-willy-edel
 title: INTERVIEW WITH WILLY EDEL
 published: '2014-05-31'
 column_slug: feature

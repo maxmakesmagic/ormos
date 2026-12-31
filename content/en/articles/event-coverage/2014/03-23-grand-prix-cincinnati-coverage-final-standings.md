@@ -2,7 +2,6 @@
 id: tp9ndx5v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-23-grand-prix-cincinnati-coverage-final-standings
 title: Grand Prix Cincinnati Coverage Final Standings
 published: '2014-03-23'
 column_slug: event-coverage

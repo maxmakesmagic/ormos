@@ -2,7 +2,6 @@
 id: 9cg9et1p
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/11-15-how-planeswalker-cards-work
 title: HOW PLANESWALKER CARDS WORK
 published: '2013-11-15'
 column_slug: uncategorised

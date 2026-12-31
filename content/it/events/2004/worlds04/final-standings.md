@@ -2,7 +2,6 @@
 id: ezbf2c44
 kind: event
 lang: it
-path: /it/events/2004/worlds04/final-standings
 title: Final Standings
 published: null
 column_slug: null

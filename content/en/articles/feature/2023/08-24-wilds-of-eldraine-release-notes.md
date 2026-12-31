@@ -2,7 +2,6 @@
 id: 3cp52c5r
 kind: article
 lang: en
-path: /en/articles/feature/2023/08-24-wilds-of-eldraine-release-notes
 title: Wilds of Eldraine Release Notes
 published: '2023-08-24'
 column_slug: feature

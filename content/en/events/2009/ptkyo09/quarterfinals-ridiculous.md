@@ -2,7 +2,6 @@
 id: 51nfs0es
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/quarterfinals-ridiculous
 title: 'Quarterfinals: Ridiculous'
 published: '2009-02-28'
 column_slug: null

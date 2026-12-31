@@ -2,7 +2,6 @@
 id: 2txp1hq2
 kind: event
 lang: nob
-path: /nob/events/2004/gpcol04/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0w8hej8n
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-29-magic-2014-core-set-rules-preview
 title: Magic 2014 Core Set Rules Preview
 published: '2013-11-29'
 column_slug: feature

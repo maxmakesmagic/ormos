@@ -2,7 +2,6 @@
 id: njpwkc9k
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/12-03-more-maro-on-maro
 title: More Maro on Maro
 published: '2019-12-03'
 column_slug: makingmagic

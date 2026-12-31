@@ -2,7 +2,6 @@
 id: q8798h5p
 kind: article
 lang: en
-path: /en/articles/feature/2019/06-13-where-to-find-core-set-2020-previews
 title: Where to Find Core Set 2020 Previews
 published: '2019-06-13'
 column_slug: feature

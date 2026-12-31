@@ -2,7 +2,6 @@
 id: 7nm54a5s
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2015-03-28/legacy-daily
 title: Legacy Daily
 published: '2015-03-28'
 column_slug: null

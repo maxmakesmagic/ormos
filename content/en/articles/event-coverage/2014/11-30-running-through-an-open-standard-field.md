@@ -2,7 +2,6 @@
 id: dqbw54m7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-30-running-through-an-open-standard-field
 title: Running Through an Open (Standard) Field
 published: '2014-11-30'
 column_slug: event-coverage

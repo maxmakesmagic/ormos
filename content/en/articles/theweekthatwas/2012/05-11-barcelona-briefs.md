@@ -2,7 +2,6 @@
 id: tv5p6zw9
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/05-11-barcelona-briefs
 title: Barcelona Briefs
 published: '2012-05-11'
 column_slug: theweekthatwas

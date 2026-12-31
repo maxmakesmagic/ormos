@@ -2,7 +2,6 @@
 id: 5n66gt9n
 kind: article
 lang: en
-path: /en/articles/arcana/2014/08-06-ensoul-arcana
 title: Ensoul Arcana
 published: '2014-08-06'
 column_slug: arcana

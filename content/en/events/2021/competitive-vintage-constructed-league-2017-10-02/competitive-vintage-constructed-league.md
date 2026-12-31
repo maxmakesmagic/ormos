@@ -2,7 +2,6 @@
 id: ae1mvnrx
 kind: event
 lang: en
-path: /en/events/2021/competitive-vintage-constructed-league-2017-10-02/competitive-vintage-constructed-league
 title: Competitive Vintage Constructed League
 published: '2017-10-02'
 column_slug: null

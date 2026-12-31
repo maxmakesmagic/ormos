@@ -2,7 +2,6 @@
 id: 1h7cjpcw
 kind: event
 lang: de
-path: /de/events/2010/usnat10/round-7-pairings
 title: Round 7 Pairings
 published: '2010-08-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zhwxdwn6
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2010/07-01-card-of-the-day-july-2010
 title: Card of the Day - July, 2010
 published: '2010-07-01'
 column_slug: cardoftheday

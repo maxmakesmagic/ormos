@@ -2,7 +2,6 @@
 id: wfsjk6jw
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-10-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bbm6qkyb
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/12-18-december-18-2009-dci-banned-restricted-list-announcement
 title: December 18 2009 DCI Banned & Restricted List Announcement
 published: '2009-12-18'
 column_slug: magiconline

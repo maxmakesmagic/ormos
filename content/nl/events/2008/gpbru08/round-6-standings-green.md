@@ -2,7 +2,6 @@
 id: y890yyt2
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-6-standings-green
 title: Round 6 Standings (Green)
 published: null
 column_slug: null

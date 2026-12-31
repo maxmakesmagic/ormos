@@ -2,7 +2,6 @@
 id: xw11m907
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

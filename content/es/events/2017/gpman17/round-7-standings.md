@@ -2,7 +2,6 @@
 id: 12s0t6y4
 kind: event
 lang: es
-path: /es/events/2017/gpman17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-06-03'
 column_slug: null

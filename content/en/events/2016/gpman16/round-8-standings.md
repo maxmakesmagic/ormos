@@ -2,7 +2,6 @@
 id: 0ajrt7cc
 kind: event
 lang: en
-path: /en/events/2016/gpman16/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2016-05-28'
 column_slug: null

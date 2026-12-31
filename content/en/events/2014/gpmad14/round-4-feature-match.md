@@ -2,7 +2,6 @@
 id: kk54e3gf
 kind: event
 lang: en
-path: /en/events/2014/gpmad14/round-4-feature-match
 title: ROUND 4 FEATURE MATCH
 published: '2014-11-15'
 column_slug: null

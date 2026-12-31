@@ -2,7 +2,6 @@
 id: hr2phwnb
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/07-14-snow-daze
 title: Snow Daze
 published: '2006-07-14'
 column_slug: theweekthatwas

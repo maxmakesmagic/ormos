@@ -2,7 +2,6 @@
 id: a9j697hs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-round-8-venga-venga-carta-roja-vs-two-on-three
 title: 'Round 8: Venga Venga Carta Roja vs. Two on Three'
 published: '2003-09-13'
 column_slug: event-coverage

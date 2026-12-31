@@ -2,7 +2,6 @@
 id: bzcddg1f
 kind: event
 lang: fr
-path: /fr/events/2002/gprei02/cest-la-fin
 title: C'est la fin
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: d7jjbx9s
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-11-19'
 column_slug: null

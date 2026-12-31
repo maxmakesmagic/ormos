@@ -2,7 +2,6 @@
 id: 2h59svfk
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/vs-4
 title: 準々決勝 村上裕樹 vs. 大塚高太郎
 published: '2002-06-02'
 column_slug: null

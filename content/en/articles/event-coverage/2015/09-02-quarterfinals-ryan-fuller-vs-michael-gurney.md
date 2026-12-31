@@ -2,7 +2,6 @@
 id: kszkwr53
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinals-ryan-fuller-vs-michael-gurney
 title: 'Quarterfinals: Ryan Fuller vs. Michael Gurney'
 published: '2015-09-02'
 column_slug: event-coverage

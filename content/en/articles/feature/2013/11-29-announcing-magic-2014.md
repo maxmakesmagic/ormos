@@ -2,7 +2,6 @@
 id: as4s77my
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-29-announcing-magic-2014
 title: Announcing Magic 2014
 published: '2013-11-29'
 column_slug: feature

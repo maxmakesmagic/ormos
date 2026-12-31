@@ -2,7 +2,6 @@
 id: tw69w9tk
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/photo-essay-magic-slope-style
 title: 'Photo Essay: Magic , Slope Style'
 published: null
 column_slug: null

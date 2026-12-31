@@ -2,7 +2,6 @@
 id: qg32hyxe
 kind: article
 lang: en
-path: /en/articles/feature/2020/09-23-hasbro-zendikar-rising-challenge-eu
 title: HASBRO ZENDIKAR RISING CHALLENGE (EU)
 published: '2020-09-23'
 column_slug: feature

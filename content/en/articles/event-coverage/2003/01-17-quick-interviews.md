@@ -2,7 +2,6 @@
 id: c6xcfj38
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-quick-interviews
 title: Quick Interviews
 published: '2003-01-17'
 column_slug: event-coverage

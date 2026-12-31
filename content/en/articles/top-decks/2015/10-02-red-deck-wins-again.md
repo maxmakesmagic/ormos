@@ -2,7 +2,6 @@
 id: qg6j5czv
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/10-02-red-deck-wins-again
 title: Red Deck Wins (Again)
 published: '2015-10-02'
 column_slug: top-decks

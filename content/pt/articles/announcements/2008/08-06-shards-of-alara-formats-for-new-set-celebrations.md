@@ -2,7 +2,6 @@
 id: mek4c68v
 kind: article
 lang: pt
-path: /pt/articles/announcements/2008/08-06-shards-of-alara-formats-for-new-set-celebrations
 title: Formatos de Fragmentos de Alara para as festividades da nova coleção
 published: '2008-08-06'
 column_slug: announcements

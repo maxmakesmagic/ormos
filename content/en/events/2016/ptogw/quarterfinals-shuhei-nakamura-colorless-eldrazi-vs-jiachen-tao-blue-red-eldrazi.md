@@ -2,7 +2,6 @@
 id: qhqn66w3
 kind: event
 lang: en
-path: /en/events/2016/ptogw/quarterfinals-shuhei-nakamura-colorless-eldrazi-vs-jiachen-tao-blue-red-eldrazi
 title: 'Quarterfinals: Shuhei Nakamura (Colorless Eldrazi) vs. Jiachen Tao (Blue-Red
   Eldrazi)'
 published: '2016-02-07'

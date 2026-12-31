@@ -2,7 +2,6 @@
 id: mmntq1t5
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/06-26-saturday-school-84
 title: 'Saturday School #84'
 published: '2004-06-26'
 column_slug: saturdayschool

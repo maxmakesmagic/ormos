@@ -2,7 +2,6 @@
 id: f2fqf813
 kind: event
 lang: en
-path: /en/events/2011/worlds11/magic-online-championship-standings
 title: Magic Online Championship Standings
 published: '2011-11-19'
 column_slug: null

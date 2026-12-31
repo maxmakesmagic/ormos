@@ -2,7 +2,6 @@
 id: fmh3yn7c
 kind: event
 lang: en
-path: /en/events/2003/jss03/jss-open-top-25-decks
 title: JSS Open Top 25 Decks
 published: null
 column_slug: null

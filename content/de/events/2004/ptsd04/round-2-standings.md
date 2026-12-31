@@ -2,7 +2,6 @@
 id: 9pxc71ds
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

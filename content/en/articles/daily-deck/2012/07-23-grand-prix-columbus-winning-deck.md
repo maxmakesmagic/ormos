@@ -2,7 +2,6 @@
 id: 31wv809j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-23-grand-prix-columbus-winning-deck
 title: Grand Prix Columbus Winning Deck
 published: '2012-07-23'
 column_slug: daily-deck

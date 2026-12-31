@@ -2,7 +2,6 @@
 id: gnq2b64j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/11-15-mirran-quest
 title: Mirran Quest
 published: '2010-11-15'
 column_slug: daily-deck

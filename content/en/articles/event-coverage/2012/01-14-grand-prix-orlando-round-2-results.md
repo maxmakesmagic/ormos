@@ -2,7 +2,6 @@
 id: 0grpsvwp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/01-14-grand-prix-orlando-round-2-results
 title: Grand Prix Orlando Round 2 Results
 published: '2012-01-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jr5d6wpj
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/video-draft-tech-azorius
 title: 'Video Draft Tech: Azorius'
 published: '2012-10-19'
 column_slug: null

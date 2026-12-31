@@ -2,7 +2,6 @@
 id: dy0jj9t9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-round-3-diego-ostrovich-vs-tomi-walamies
 title: 'Round 3: Diego Ostrovich vs. Tomi Walamies'
 published: '2003-05-08'
 column_slug: event-coverage

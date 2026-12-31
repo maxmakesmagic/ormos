@@ -2,7 +2,6 @@
 id: eaqbcxgh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-08-decklists-k-p
 title: 'Decklists: K-P'
 published: '2005-05-08'
 column_slug: event-coverage

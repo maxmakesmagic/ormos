@@ -2,7 +2,6 @@
 id: m0x5zjj2
 kind: event
 lang: en
-path: /en/events/2018/gppho18/final-standings
 title: Final Standings
 published: '2018-03-19'
 column_slug: null

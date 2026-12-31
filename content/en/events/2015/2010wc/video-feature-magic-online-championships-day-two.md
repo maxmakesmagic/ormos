@@ -2,7 +2,6 @@
 id: v1wagfe8
 kind: event
 lang: en
-path: /en/events/2015/2010wc/video-feature-magic-online-championships-day-two
 title: 'Video Feature: Magic Online Championships Day Two'
 published: '2010-12-10'
 column_slug: null

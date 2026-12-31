@@ -2,7 +2,6 @@
 id: tb4t02jw
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/2011-core-set-card-set-archive-products-game-info
 title: 2011 CORE SET - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

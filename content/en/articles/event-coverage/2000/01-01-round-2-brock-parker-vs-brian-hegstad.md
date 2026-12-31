@@ -2,7 +2,6 @@
 id: 1ejqnch5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-brock-parker-vs-brian-hegstad
 title: 'Round 2: Brock Parker vs. Brian Hegstad'
 published: '2000-01-01'
 column_slug: event-coverage

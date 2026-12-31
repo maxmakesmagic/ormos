@@ -2,7 +2,6 @@
 id: g4aezayb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-11-important-announcement-changes-to-mtgo-ptq-and-mocs-schedules
 title: 'Important Announcement: Changes to MTGO PTQ and MOCS schedules'
 published: '2014-03-11'
 column_slug: daily-deck

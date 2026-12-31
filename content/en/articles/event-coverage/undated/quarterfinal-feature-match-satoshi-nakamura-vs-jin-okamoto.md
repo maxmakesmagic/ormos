@@ -2,7 +2,6 @@
 id: nt8f8vtg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-satoshi-nakamura-vs-jin-okamoto
 title: 'Quarterfinal Feature Match: Satoshi Nakamura vs. Jin Okamoto'
 published: null
 column_slug: event-coverage

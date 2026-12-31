@@ -2,7 +2,6 @@
 id: wh1eefmc
 kind: article
 lang: en
-path: /en/articles/feature/2006/02-23-2006-pro-tourcharleston
 title: 2006 Pro Tour–Charleston
 published: '2006-02-23'
 column_slug: feature

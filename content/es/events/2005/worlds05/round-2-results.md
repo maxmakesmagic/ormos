@@ -2,7 +2,6 @@
 id: g468m49j
 kind: event
 lang: es
-path: /es/events/2005/worlds05/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

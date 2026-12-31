@@ -2,7 +2,6 @@
 id: azwx37sa
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/12-01-two-faced-tricks
 title: Two-Faced Tricks
 published: '2011-12-01'
 column_slug: from-the-lab

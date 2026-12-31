@@ -2,7 +2,6 @@
 id: pwz1dc8y
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-19-slide
 title: Slide
 published: '2009-03-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: mpj9f7p1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/08-29-the-end-of-a-very-long-turn
 title: The End Of A Very Long Turn
 published: '2006-08-29'
 column_slug: seriousfun

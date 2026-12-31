@@ -2,7 +2,6 @@
 id: 4af3nwam
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/12-08-80-000-words-with-directors-commentary-part-ii-2
 title: 80,000 Words (with Director's Commentary), Part II
 published: '2008-12-08'
 column_slug: makingmagic

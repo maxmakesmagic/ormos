@@ -2,7 +2,6 @@
 id: arz3rc8e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-17-2010-national-qualifiers-new-york-standard
 title: '2010 National Qualifiers: New York, Standard'
 published: '2010-05-17'
 column_slug: event-coverage

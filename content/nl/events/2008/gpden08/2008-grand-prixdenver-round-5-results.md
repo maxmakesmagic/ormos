@@ -2,7 +2,6 @@
 id: qygx733w
 kind: event
 lang: nl
-path: /nl/events/2008/gpden08/2008-grand-prixdenver-round-5-results
 title: 2008 Grand Prix–Denver Round 5 Results
 published: null
 column_slug: null

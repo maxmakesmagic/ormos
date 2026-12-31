@@ -2,7 +2,6 @@
 id: dh08cc53
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/01-28-magic-online-premier-event-top-8-decklists-5
 title: Magic Online Premier Event Top 8 Decklists
 published: '2009-01-28'
 column_slug: decks-of-the-week

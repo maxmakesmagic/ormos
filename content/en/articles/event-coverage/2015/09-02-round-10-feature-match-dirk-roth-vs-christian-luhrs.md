@@ -2,7 +2,6 @@
 id: bwkntxxz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-10-feature-match-dirk-roth-vs-christian-luhrs
 title: 'Round 10 Feature Match: Dirk Roth vs. Christian Lührs'
 published: '2015-09-02'
 column_slug: event-coverage

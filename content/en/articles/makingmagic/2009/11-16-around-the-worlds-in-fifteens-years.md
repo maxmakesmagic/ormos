@@ -2,7 +2,6 @@
 id: mkzcg61n
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/11-16-around-the-worlds-in-fifteens-years
 title: Around the Worlds in Fifteens Years
 published: '2009-11-16'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: t6y2kdsc
 kind: event
 lang: en
-path: /en/events/2008/gppar08/grand-prixparis-2008
 title: Grand Prix–Paris 2008
 published: '2008-10-18'
 column_slug: null

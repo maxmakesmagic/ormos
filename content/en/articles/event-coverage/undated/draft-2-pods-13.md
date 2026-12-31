@@ -2,7 +2,6 @@
 id: xy3ddjdb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-2-pods-13
 title: Draft 2 Pods
 published: null
 column_slug: event-coverage

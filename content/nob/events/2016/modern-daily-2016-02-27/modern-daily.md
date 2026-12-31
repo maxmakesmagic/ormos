@@ -2,7 +2,6 @@
 id: zkt520ym
 kind: event
 lang: nob
-path: /nob/events/2016/modern-daily-2016-02-27/modern-daily
 title: Modern Daily
 published: '2016-02-27'
 column_slug: null

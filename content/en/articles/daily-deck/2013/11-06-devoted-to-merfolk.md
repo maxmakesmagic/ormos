@@ -2,7 +2,6 @@
 id: 5trkfr9m
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/11-06-devoted-to-merfolk
 title: Devoted to Merfolk
 published: '2013-11-06'
 column_slug: daily-deck

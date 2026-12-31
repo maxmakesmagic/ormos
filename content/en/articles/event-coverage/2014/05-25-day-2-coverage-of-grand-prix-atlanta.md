@@ -2,7 +2,6 @@
 id: ynanwhay
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-25-day-2-coverage-of-grand-prix-atlanta
 title: Day 2 Coverage of Grand Prix Atlanta
 published: '2014-05-25'
 column_slug: event-coverage

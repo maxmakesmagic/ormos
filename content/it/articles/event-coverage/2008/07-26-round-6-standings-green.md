@@ -2,7 +2,6 @@
 id: 1rkengm9
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-26-round-6-standings-green
 title: Round 6 Standings (Green)
 published: '2008-07-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vm0csbmj
 kind: event
 lang: en
-path: /en/events/2002/2002regionals-se/southeast-regionals
 title: Southeast Regionals
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mxzjs401
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-10-wallpaper-of-the-week-stoic-angel
 title: 'Wallpaper of the Week: Stoic Angel'
 published: '2008-10-10'
 column_slug: feature

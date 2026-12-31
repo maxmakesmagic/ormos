@@ -2,7 +2,6 @@
 id: pc1786yv
 kind: event
 lang: fr
-path: /fr/events/2007/frnat07/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

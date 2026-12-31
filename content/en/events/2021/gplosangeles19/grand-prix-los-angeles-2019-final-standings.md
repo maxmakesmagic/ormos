@@ -2,7 +2,6 @@
 id: nv7vkxkw
 kind: event
 lang: en
-path: /en/events/2021/gplosangeles19/grand-prix-los-angeles-2019-final-standings
 title: Grand Prix Los Angeles 2019 Final Standings
 published: '2019-03-04'
 column_slug: null

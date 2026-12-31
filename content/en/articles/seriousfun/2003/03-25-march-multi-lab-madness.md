@@ -2,7 +2,6 @@
 id: 0na9qwfb
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/03-25-march-multi-lab-madness
 title: March Multi-Lab Madness!
 published: '2003-03-25'
 column_slug: seriousfun

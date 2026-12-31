@@ -2,7 +2,6 @@
 id: f1qsfwes
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2022-03-13/vintage-league
 title: Vintage League
 published: '2022-03-13'
 column_slug: null

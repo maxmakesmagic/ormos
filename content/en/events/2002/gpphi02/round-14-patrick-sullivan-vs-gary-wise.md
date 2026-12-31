@@ -2,7 +2,6 @@
 id: 2swk0jgd
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-14-patrick-sullivan-vs-gary-wise
 title: 'Round 14: Patrick Sullivan vs. Gary Wise'
 published: null
 column_slug: null

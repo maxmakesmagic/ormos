@@ -2,7 +2,6 @@
 id: 65e2sgfa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-mike-turian-vs-gerardo-godinez
 title: 'Round 2 Feature Match: Mike Turian vs. Gerardo Godinez'
 published: '2000-01-01'
 column_slug: event-coverage

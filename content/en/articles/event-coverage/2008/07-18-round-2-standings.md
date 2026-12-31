@@ -2,7 +2,6 @@
 id: mwk4y8g7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-18-round-2-standings
 title: Round 2 Standings
 published: '2008-07-18'
 column_slug: event-coverage

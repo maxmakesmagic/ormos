@@ -2,7 +2,6 @@
 id: zeg1sm9g
 kind: event
 lang: en
-path: /en/events/2020/modern-league-2020-11-27/modern-league
 title: Modern League
 published: '2020-11-27'
 column_slug: null

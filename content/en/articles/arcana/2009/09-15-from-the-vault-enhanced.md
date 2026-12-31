@@ -2,7 +2,6 @@
 id: amnnacex
 kind: article
 lang: en
-path: /en/articles/arcana/2009/09-15-from-the-vault-enhanced
 title: 'From the Vault: Enhanced'
 published: '2009-09-15'
 column_slug: arcana

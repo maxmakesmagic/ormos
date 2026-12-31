@@ -2,7 +2,6 @@
 id: cjeh7eh5
 kind: event
 lang: swe
-path: /swe/events/2003/gpgot03/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

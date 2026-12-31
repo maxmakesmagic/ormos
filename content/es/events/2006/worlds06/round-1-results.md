@@ -2,7 +2,6 @@
 id: p6q51g4n
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

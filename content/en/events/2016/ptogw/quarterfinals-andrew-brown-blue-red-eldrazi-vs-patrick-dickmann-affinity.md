@@ -2,7 +2,6 @@
 id: 73qzbtkp
 kind: event
 lang: en
-path: /en/events/2016/ptogw/quarterfinals-andrew-brown-blue-red-eldrazi-vs-patrick-dickmann-affinity
 title: 'Quarterfinals: Andrew Brown (Blue-Red Eldrazi) vs. Patrick Dickmann (Affinity)'
 published: '2016-02-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qfyfxtzm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-22-australia-nationals-round-8-results
 title: 'Australia Nationals: Round 8 Results'
 published: '2011-07-22'
 column_slug: event-coverage

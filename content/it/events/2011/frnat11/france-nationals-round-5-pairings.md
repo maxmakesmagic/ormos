@@ -2,7 +2,6 @@
 id: hxxe78x7
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-5-pairings
 title: 'France Nationals: Round 5 Pairings'
 published: '2011-07-22'
 column_slug: null

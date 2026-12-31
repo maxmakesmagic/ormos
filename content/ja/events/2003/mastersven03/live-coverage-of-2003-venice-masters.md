@@ -2,7 +2,6 @@
 id: 8pwpj07s
 kind: event
 lang: ja
-path: /ja/events/2003/mastersven03/live-coverage-of-2003-venice-masters
 title: Live Coverage of 2003 Venice Masters
 published: '2003-03-21'
 column_slug: null

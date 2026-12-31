@@ -2,7 +2,6 @@
 id: kxek9wq5
 kind: event
 lang: en
-path: /en/events/2021/legacy-showcase-challenge-2021-04-12/legacy-showcase-challenge
 title: Legacy Showcase Challenge
 published: '2021-04-12'
 column_slug: null

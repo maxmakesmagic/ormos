@@ -2,7 +2,6 @@
 id: m88rbmrk
 kind: event
 lang: en
-path: /en/events/2017/competitive-modern-constructed-league-2016-11-19/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2016-11-19'
 column_slug: null

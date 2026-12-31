@@ -2,7 +2,6 @@
 id: s0ccycmp
 kind: event
 lang: nl
-path: /nl/events/2010/usnat10/round-1-pairings
 title: Round 1 Pairings
 published: '2010-08-20'
 column_slug: null

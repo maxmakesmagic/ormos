@@ -2,7 +2,6 @@
 id: c4c7zes9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-10-grand-prix-indianapolis-round-8-results
 title: Grand Prix Indianapolis Round 8 Results
 published: '2012-03-10'
 column_slug: event-coverage

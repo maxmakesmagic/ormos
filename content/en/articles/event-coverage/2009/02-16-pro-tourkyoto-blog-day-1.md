@@ -2,7 +2,6 @@
 id: jfejbkc1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-16-pro-tourkyoto-blog-day-1
 title: 'Pro Tour–Kyoto Blog: Day 1'
 published: '2009-02-16'
 column_slug: event-coverage

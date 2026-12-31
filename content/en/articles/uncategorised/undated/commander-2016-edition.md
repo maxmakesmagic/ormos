@@ -2,7 +2,6 @@
 id: qy5xcx2f
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/commander-2016-edition
 title: Commander (2016 Edition)
 published: null
 column_slug: uncategorised

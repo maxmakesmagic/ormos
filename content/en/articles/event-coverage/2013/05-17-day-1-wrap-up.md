@@ -2,7 +2,6 @@
 id: t2y293xa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-17-day-1-wrap-up
 title: Day 1 Wrap-Up
 published: '2013-05-17'
 column_slug: event-coverage

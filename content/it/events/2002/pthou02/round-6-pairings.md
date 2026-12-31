@@ -2,7 +2,6 @@
 id: 0vgg6y3d
 kind: event
 lang: it
-path: /it/events/2002/pthou02/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

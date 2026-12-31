@@ -2,7 +2,6 @@
 id: 18f3j4zw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-round-6-stephen-cassell-vs-kyle-hadfield
 title: 'Round 6: Stephen Cassell vs. Kyle Hadfield'
 published: '2002-06-14'
 column_slug: event-coverage

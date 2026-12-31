@@ -2,7 +2,6 @@
 id: 0247npqn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-hungary-national-championship
 title: 2011 Hungary National Championship
 published: null
 column_slug: event-coverage

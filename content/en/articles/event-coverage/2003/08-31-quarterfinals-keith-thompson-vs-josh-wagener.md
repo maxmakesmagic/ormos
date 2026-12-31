@@ -2,7 +2,6 @@
 id: ka8b84ft
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-quarterfinals-keith-thompson-vs-josh-wagener
 title: 'Quarterfinals: Keith Thompson vs. Josh Wagener'
 published: '2003-08-31'
 column_slug: event-coverage

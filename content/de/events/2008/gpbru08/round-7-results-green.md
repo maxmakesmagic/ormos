@@ -2,7 +2,6 @@
 id: yfjjs3ze
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-7-results-green
 title: Round 7 Results (Green)
 published: null
 column_slug: null

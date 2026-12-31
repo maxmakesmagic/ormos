@@ -2,7 +2,6 @@
 id: 8cjh35r0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-25-grand-prix-tampa-2009-round-14-standings
 title: 'Grand Prix Tampa 2009: Round 14 Standings'
 published: '2009-10-25'
 column_slug: event-coverage

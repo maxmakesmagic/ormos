@@ -2,7 +2,6 @@
 id: 4hxe1sc4
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-9-green-results
 title: Grand Prix-Florence Round 9 Green Results
 published: '2010-11-27'
 column_slug: null

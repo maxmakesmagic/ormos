@@ -2,7 +2,6 @@
 id: f7h50zr6
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-3-results-green
 title: Round 3 Results (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1bz8mqy3
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-28-grand-prix-torino
 title: Grand Prix - Torino
 published: '2006-04-28'
 column_slug: feature

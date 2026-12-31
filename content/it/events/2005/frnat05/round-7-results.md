@@ -2,7 +2,6 @@
 id: bpdy8npx
 kind: event
 lang: it
-path: /it/events/2005/frnat05/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

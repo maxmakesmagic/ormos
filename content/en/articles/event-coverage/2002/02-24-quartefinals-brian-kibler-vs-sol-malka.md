@@ -2,7 +2,6 @@
 id: tabapqa0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-quartefinals-brian-kibler-vs-sol-malka
 title: 'Quartefinals: Brian Kibler vs. Sol Malka'
 published: '2002-02-24'
 column_slug: event-coverage

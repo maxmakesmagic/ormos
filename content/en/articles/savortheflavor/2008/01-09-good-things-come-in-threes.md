@@ -2,7 +2,6 @@
 id: 92nfdzr1
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/01-09-good-things-come-in-threes
 title: Good Things Come in Threes
 published: '2008-01-09'
 column_slug: savortheflavor

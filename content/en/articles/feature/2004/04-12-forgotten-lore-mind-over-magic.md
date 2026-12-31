@@ -2,7 +2,6 @@
 id: nnar7jxk
 kind: article
 lang: en
-path: /en/articles/feature/2004/04-12-forgotten-lore-mind-over-magic
 title: 'Forgotten Lore: Mind Over Magic'
 published: '2004-04-12'
 column_slug: feature

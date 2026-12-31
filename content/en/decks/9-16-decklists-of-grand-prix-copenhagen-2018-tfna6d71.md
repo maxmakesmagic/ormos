@@ -2,7 +2,6 @@
 id: tfna6d71
 kind: deck
 lang: en
-path: /en/decks/9-16-decklists-of-grand-prix-copenhagen-2018-tfna6d71
 title: 9-16 Decklists of Grand Prix Copenhagen 2018
 published: 2018-06-10
 event_code: null

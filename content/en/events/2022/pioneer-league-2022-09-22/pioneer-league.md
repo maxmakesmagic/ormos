@@ -2,7 +2,6 @@
 id: qr1ws98n
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2022-09-22/pioneer-league
 title: Pioneer League
 published: '2022-09-22'
 column_slug: null

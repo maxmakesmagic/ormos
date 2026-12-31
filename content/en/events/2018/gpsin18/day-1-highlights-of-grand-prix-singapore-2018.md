@@ -2,7 +2,6 @@
 id: 662h8rrd
 kind: event
 lang: en
-path: /en/events/2018/gpsin18/day-1-highlights-of-grand-prix-singapore-2018
 title: Day 1 Highlights of Grand Prix Singapore 2018
 published: '2018-06-23'
 column_slug: null

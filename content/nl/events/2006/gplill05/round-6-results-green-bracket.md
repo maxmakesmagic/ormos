@@ -2,7 +2,6 @@
 id: v20cph7d
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-6-results-green-bracket
 title: Round 6 Results (Green Bracket)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: kxd9deqe
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/05-05-green-white-creatures
 title: Green-White Creatures
 published: '2009-05-05'
 column_slug: daily-deck

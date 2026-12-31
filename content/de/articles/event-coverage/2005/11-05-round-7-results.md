@@ -2,7 +2,6 @@
 id: vnppjgxy
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/11-05-round-7-results
 title: Round 7 Results
 published: '2005-11-05'
 column_slug: event-coverage

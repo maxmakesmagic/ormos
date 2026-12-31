@@ -2,7 +2,6 @@
 id: prmz5aq7
 kind: article
 lang: en
-path: /en/articles/arcana/2013/06-25-magic-2014-core-set-promos-tokens
 title: Magic 2014 —Core Set Promos & Tokens
 published: '2013-06-25'
 column_slug: arcana

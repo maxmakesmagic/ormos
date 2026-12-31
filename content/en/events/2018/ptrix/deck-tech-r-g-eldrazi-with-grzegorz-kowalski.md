@@ -2,7 +2,6 @@
 id: 0an5d1mh
 kind: event
 lang: en
-path: /en/events/2018/ptrix/deck-tech-r-g-eldrazi-with-grzegorz-kowalski
 title: 'Deck Tech: R/G Eldrazi with Grzegorz Kowalski'
 published: '2018-02-03'
 column_slug: null

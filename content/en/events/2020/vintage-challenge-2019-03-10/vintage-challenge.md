@@ -2,7 +2,6 @@
 id: vqmyphsa
 kind: event
 lang: en
-path: /en/events/2020/vintage-challenge-2019-03-10/vintage-challenge
 title: Vintage Challenge
 published: '2019-03-10'
 column_slug: null

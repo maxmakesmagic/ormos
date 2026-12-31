@@ -2,7 +2,6 @@
 id: gtdyx0xa
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/01-02-the-new-year
 title: The New Year
 published: '2015-01-02'
 column_slug: viewing-guide

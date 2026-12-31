@@ -2,7 +2,6 @@
 id: ss4bsf0y
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-08-diary-of-a-judge-trainee
 title: Diary of a Judge Trainee
 published: '2015-12-08'
 column_slug: feature

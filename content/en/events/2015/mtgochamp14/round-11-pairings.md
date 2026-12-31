@@ -2,7 +2,6 @@
 id: r4yc8wzp
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-05-16'
 column_slug: null

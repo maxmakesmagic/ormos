@@ -2,7 +2,6 @@
 id: jse7z6a4
 kind: event
 lang: en
-path: /en/events/2006/kualalumpur06/grand-prixkuala-lumpur
 title: Grand Prix–Kuala Lumpur
 published: null
 column_slug: null

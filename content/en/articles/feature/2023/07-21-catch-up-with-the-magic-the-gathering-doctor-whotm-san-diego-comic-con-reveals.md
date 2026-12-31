@@ -2,7 +2,6 @@
 id: t9dvqkcn
 kind: article
 lang: en
-path: /en/articles/feature/2023/07-21-catch-up-with-the-magic-the-gathering-doctor-whotm-san-diego-comic-con-reveals
 title: 'Catch Up with the Magic: The Gathering® – Doctor Who™ San Diego Comic-Con
   Reveals'
 published: '2023-07-21'

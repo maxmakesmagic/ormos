@@ -2,7 +2,6 @@
 id: f3m2tpqd
 kind: event
 lang: ja
-path: /ja/events/2006/gpkita05ja/best-top-8-ever
 title: Best Top 8 Ever?
 published: null
 column_slug: null

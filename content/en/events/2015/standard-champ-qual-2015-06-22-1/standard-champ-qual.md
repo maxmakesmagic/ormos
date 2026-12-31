@@ -2,7 +2,6 @@
 id: ry9dp1sd
 kind: event
 lang: en
-path: /en/events/2015/standard-champ-qual-2015-06-22-1/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-06-22'
 column_slug: null

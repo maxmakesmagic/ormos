@@ -2,7 +2,6 @@
 id: 49850qet
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-08-day-two-introduction
 title: 'Day Two: Introduction'
 published: '2004-02-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rc0wys4p
 kind: article
 lang: en
-path: /en/articles/announcements/2023/12-15-incorrect-version-printed-for-fanatical-strength-in-murders-at-karlov-manor
 title: Incorrect Version Printed for Fanatical Strength in Murders at Karlov Manor
 published: '2023-12-15'
 column_slug: announcements

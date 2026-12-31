@@ -2,7 +2,6 @@
 id: xk7f7bdb
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/player-list-2
 title: Player List
 published: null
 column_slug: null

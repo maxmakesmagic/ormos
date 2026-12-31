@@ -2,7 +2,6 @@
 id: 7sq8459a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-feature-communication-is-key
 title: 'Feature: Communication Is Key'
 published: '2006-06-17'
 column_slug: event-coverage

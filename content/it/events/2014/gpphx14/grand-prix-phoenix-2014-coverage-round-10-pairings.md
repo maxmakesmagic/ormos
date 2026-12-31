@@ -2,7 +2,6 @@
 id: mfkypwya
 kind: event
 lang: it
-path: /it/events/2014/gpphx14/grand-prix-phoenix-2014-coverage-round-10-pairings
 title: Grand Prix Phoenix 2014 Coverage Round 10 Pairings
 published: '2014-04-05'
 column_slug: null

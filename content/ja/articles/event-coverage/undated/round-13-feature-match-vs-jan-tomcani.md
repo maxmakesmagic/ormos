@@ -2,7 +2,6 @@
 id: 7n87a6q1
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/undated/round-13-feature-match-vs-jan-tomcani
 title: 'Round 13 Feature Match: 吉井達郎 VS Jan Tomcani'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tfnt98jx
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/fate-reforged-card-set-archive-products-game-info
 title: FATE REFORGED - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

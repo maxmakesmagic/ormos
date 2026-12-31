@@ -2,7 +2,6 @@
 id: c2hqt301
 kind: event
 lang: nl
-path: /nl/events/2012/gpind12/grand-prix-indianapolis-round-10-standings
 title: Grand Prix Indianapolis Round 10 Standings
 published: '2012-03-11'
 column_slug: null

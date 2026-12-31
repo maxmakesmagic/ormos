@@ -2,7 +2,6 @@
 id: mgxcv4ph
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-deck-tech-the-nightmare-cube-deck
 title: 'Deck Tech: The Nightmare Cube Deck'
 published: '2012-08-29'
 column_slug: event-coverage

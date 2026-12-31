@@ -2,7 +2,6 @@
 id: ypd7aw5g
 kind: event
 lang: en
-path: /en/events/2020/gpsyd18/tournament-results
 title: Tournament Results
 published: null
 column_slug: null

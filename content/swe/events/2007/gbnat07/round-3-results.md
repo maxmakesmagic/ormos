@@ -2,7 +2,6 @@
 id: z73t3sn8
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

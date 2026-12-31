@@ -2,7 +2,6 @@
 id: v8vtxs3h
 kind: event
 lang: en
-path: /en/events/2010/gpsyd10/neeman-shatters-the-opposition-in-sydney
 title: Neeman Shatters the Opposition in Sydney
 published: '2010-10-10'
 column_slug: null

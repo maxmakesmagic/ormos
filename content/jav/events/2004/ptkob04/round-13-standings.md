@@ -2,7 +2,6 @@
 id: t0kpeadg
 kind: event
 lang: jav
-path: /jav/events/2004/ptkob04/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

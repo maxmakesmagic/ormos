@@ -2,7 +2,6 @@
 id: 3rkbghen
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/decklists-the-top-50-decks
 title: 'Decklists: The Top 50 Decks'
 published: null
 column_slug: null

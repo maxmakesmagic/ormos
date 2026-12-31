@@ -2,7 +2,6 @@
 id: 124jm1hg
 kind: event
 lang: en
-path: /en/events/2021/pauper-daily-2014-08-31/pauper-daily
 title: Pauper Daily
 published: '2014-08-31'
 column_slug: null

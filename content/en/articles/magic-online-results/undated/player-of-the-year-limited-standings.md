@@ -2,7 +2,6 @@
 id: 96h4hwep
 kind: article
 lang: en
-path: /en/articles/magic-online-results/undated/player-of-the-year-limited-standings
 title: Player of the Year Limited Standings
 published: null
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: exf0nhn4
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/white-round-4-results
 title: WHITE ROUND 4 RESULTS
 published: '2015-05-30'
 column_slug: null

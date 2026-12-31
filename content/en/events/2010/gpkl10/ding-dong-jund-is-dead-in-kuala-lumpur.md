@@ -2,7 +2,6 @@
 id: phg4t32h
 kind: event
 lang: en
-path: /en/events/2010/gpkl10/ding-dong-jund-is-dead-in-kuala-lumpur
 title: Ding, Dong, Jund Is Dead In Kuala Lumpur
 published: '2010-03-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mjv4r013
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-8-brian-davis-vs-terry-tsang
 title: 'Round 8: Brian Davis vs. Terry Tsang'
 published: null
 column_slug: null

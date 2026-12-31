@@ -2,7 +2,6 @@
 id: jhhd3zm4
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-6-pairings-by-table
 title: Round 6 Pairings (by Table)
 published: '2015-12-30'
 column_slug: feature

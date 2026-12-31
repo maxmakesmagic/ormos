@@ -2,7 +2,6 @@
 id: x8nz85fd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-grant-van-dyk-vs-andrew-monteith
 title: 'Round 11: Grant van Dyk vs. Andrew Monteith'
 published: null
 column_slug: event-coverage

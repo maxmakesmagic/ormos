@@ -2,7 +2,6 @@
 id: b3rr0nsd
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-12-03'
 column_slug: null

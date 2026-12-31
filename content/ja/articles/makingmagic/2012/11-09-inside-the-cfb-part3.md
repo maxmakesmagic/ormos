@@ -2,7 +2,6 @@
 id: x3y4zgmm
 kind: article
 lang: ja
-path: /ja/articles/makingmagic/2012/11-09-inside-the-cfb-part3
 title: Inside the CFB Part3
 published: '2012-11-09'
 column_slug: makingmagic

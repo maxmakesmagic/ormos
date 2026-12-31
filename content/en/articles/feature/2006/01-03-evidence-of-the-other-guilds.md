@@ -2,7 +2,6 @@
 id: 92ww600b
 kind: article
 lang: en
-path: /en/articles/feature/2006/01-03-evidence-of-the-other-guilds
 title: Evidence of the Other Guilds
 published: '2006-01-03'
 column_slug: feature

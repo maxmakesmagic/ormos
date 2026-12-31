@@ -2,7 +2,6 @@
 id: nw36en1f
 kind: event
 lang: lat
-path: /lat/articles/event-coverage/2013/11-30-grand-prix-vienna-2013-round-9-results
 title: Grand Prix Vienna 2013 Round 9 Results
 published: '2013-11-30'
 column_slug: event-coverage

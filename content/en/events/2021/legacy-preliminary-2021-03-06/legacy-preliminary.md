@@ -2,7 +2,6 @@
 id: mkxmfqr4
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-03-06/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-03-06'
 column_slug: null

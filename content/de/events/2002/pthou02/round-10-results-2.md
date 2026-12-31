@@ -2,7 +2,6 @@
 id: 4nrya1c4
 kind: event
 lang: de
-path: /de/events/2002/pthou02/round-10-results-2
 title: Round 10 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 17p2dgsm
 kind: event
 lang: dan
-path: /dan/events/2020/sealed-war-block-mcq-2019-06-02/sealed-war-block-mcq
 title: Sealed WAR Block MCQ
 published: '2019-06-02'
 column_slug: null

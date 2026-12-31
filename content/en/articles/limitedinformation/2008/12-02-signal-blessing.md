@@ -2,7 +2,6 @@
 id: 5dvjzz9n
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/12-02-signal-blessing
 title: Signal Blessing
 published: '2008-12-02'
 column_slug: limitedinformation

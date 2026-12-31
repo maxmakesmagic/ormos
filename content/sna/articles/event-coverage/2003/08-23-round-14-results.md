@@ -2,7 +2,6 @@
 id: ms9ka7p7
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/08-23-round-14-results
 title: Round 14 Results
 published: '2003-08-23'
 column_slug: event-coverage

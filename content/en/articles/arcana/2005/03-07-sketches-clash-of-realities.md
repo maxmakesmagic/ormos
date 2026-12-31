@@ -2,7 +2,6 @@
 id: xcc8avfj
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-07-sketches-clash-of-realities
 title: 'Sketches: Clash of Realities'
 published: '2005-03-07'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: tpyh7a41
 kind: article
 lang: en
-path: /en/articles/announcements/2022/07-18-changes-to-magic-product-languages
 title: Changes to Magic Product Languages
 published: '2022-07-18'
 column_slug: announcements

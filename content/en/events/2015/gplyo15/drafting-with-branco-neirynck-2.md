@@ -2,7 +2,6 @@
 id: 7d25a2a8
 kind: event
 lang: en
-path: /en/events/2015/gplyo15/drafting-with-branco-neirynck-2
 title: Drafting With Branco Neirynck
 published: '2015-11-01'
 column_slug: null

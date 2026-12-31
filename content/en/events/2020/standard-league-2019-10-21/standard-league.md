@@ -2,7 +2,6 @@
 id: tesv0bnd
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2019-10-21/standard-league
 title: Standard League
 published: '2019-10-21'
 column_slug: null

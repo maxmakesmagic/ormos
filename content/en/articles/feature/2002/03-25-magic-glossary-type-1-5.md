@@ -2,7 +2,6 @@
 id: yv97z9yx
 kind: article
 lang: en
-path: /en/articles/feature/2002/03-25-magic-glossary-type-1-5
 title: 'Magic Glossary: Type 1.5'
 published: '2002-03-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 28d8g2ne
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/03-07-what-do-you-do-for-a-living-weapon
 title: What Do You Do for a Living Weapon?
 published: '2011-03-07'
 column_slug: makingmagic

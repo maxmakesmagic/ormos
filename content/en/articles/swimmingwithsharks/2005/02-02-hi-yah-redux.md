@@ -2,7 +2,6 @@
 id: z1ekcfct
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/02-02-hi-yah-redux
 title: Hi-Yah Redux
 published: '2005-02-02'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: 458tgt0v
 kind: event
 lang: en
-path: /en/events/2011/gpdal11/grand-prix-dallas-day-1-coverage
 title: Grand Prix Dallas Day 1 Coverage
 published: '2011-04-09'
 column_slug: null

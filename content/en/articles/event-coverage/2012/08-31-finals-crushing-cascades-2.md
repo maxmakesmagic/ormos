@@ -2,7 +2,6 @@
 id: 9hj2mz3k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-31-finals-crushing-cascades-2
 title: 'Finals: Crushing Cascades'
 published: '2012-08-31'
 column_slug: event-coverage

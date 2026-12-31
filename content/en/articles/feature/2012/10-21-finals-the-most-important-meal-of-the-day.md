@@ -2,7 +2,6 @@
 id: 1pxzcbxd
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-21-finals-the-most-important-meal-of-the-day
 title: 'Finals: The Most Important Meal of the Day'
 published: '2012-10-21'
 column_slug: feature

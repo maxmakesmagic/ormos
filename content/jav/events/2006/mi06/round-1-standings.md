@@ -2,7 +2,6 @@
 id: fxk7bq5p
 kind: event
 lang: jav
-path: /jav/events/2006/mi06/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wkx8e9yn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/09-15-day-2-coverage-of-grand-prix-detroit
 title: Day 2 Coverage of Grand Prix Detroit
 published: '2013-09-15'
 column_slug: event-coverage

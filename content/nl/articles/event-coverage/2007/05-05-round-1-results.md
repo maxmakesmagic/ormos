@@ -2,7 +2,6 @@
 id: cy8gyba0
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/05-05-round-1-results
 title: Round 1 Results
 published: '2007-05-05'
 column_slug: event-coverage

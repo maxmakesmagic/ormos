@@ -2,7 +2,6 @@
 id: k0qmrrve
 kind: event
 lang: en
-path: /en/events/2002/2002regionals-m/mountain-regionals
 title: Mountain Regionals
 published: null
 column_slug: null

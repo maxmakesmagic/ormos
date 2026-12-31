@@ -2,7 +2,6 @@
 id: paj11p2k
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/08-17-world-magic-cup-2012round-3-team-standings
 title: World Magic Cup 2012Round 3 Team Standings
 published: '2012-08-17'
 column_slug: event-coverage

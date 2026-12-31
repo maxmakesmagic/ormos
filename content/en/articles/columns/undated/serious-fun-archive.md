@@ -2,7 +2,6 @@
 id: vca140eq
 kind: article
 lang: en
-path: /en/articles/columns/undated/serious-fun-archive
 title: Serious Fun Archive
 published: null
 column_slug: columns

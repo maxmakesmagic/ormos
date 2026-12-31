@@ -2,7 +2,6 @@
 id: mxxvj49s
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/03-02-mirrodin-besieged-in-paint-and-pixel
 title: Mirrodin Besieged in Paint and Pixel
 published: '2011-03-02'
 column_slug: savortheflavor

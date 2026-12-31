@@ -2,7 +2,6 @@
 id: 58pz7azj
 kind: event
 lang: en
-path: /en/events/2015/gpnag16/drafting-with-park-jun-young
 title: Drafting with Park Jun Young
 published: '2016-01-30'
 column_slug: null

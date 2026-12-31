@@ -2,7 +2,6 @@
 id: vr4s1dxp
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/12-12-predator-and-prey
 title: Predator and Prey
 published: '2008-12-12'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 2nw5dgp0
 kind: article
 lang: en
-path: /en/articles/arcana/2008/06-24-guess-the-playtest-card
 title: Guess the Playtest Card!
 published: '2008-06-24'
 column_slug: arcana

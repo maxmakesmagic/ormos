@@ -2,7 +2,6 @@
 id: dy7f00ah
 kind: event
 lang: en
-path: /en/events/2014/gppor14/semifinal-reid-duke-vs-paul-cheon
 title: 'SEMIFINAL: REID DUKE VS. PAUL CHEON'
 published: '2014-08-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2jsw8wm8
 kind: article
 lang: en
-path: /en/articles/arcana/2003/04-14-art-close-up-phyrexian-dreadnought
 title: 'Art Close-Up: Phyrexian Dreadnought'
 published: '2003-04-14'
 column_slug: arcana

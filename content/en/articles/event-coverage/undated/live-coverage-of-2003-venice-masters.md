@@ -2,7 +2,6 @@
 id: g46a4w94
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2003-venice-masters
 title: Live Coverage of 2003 Venice Masters
 published: null
 column_slug: event-coverage

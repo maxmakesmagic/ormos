@@ -2,7 +2,6 @@
 id: sgf6ac4m
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/cheon-conquers-canada-2
 title: Cheon Conquers Canada!
 published: null
 column_slug: event-coverage

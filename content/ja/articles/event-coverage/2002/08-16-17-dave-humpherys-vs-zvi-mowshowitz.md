@@ -2,7 +2,6 @@
 id: k4rhar69
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-16-17-dave-humpherys-vs-zvi-mowshowitz
 title: 'ラウンド 17: Dave Humpherys vs. Zvi Mowshowitz'
 published: '2002-08-16'
 column_slug: event-coverage

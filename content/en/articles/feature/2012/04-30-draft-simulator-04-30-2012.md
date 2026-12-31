@@ -2,7 +2,6 @@
 id: f94v4etm
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-30-draft-simulator-04-30-2012
 title: 'Draft Simulator: 04/30/2012'
 published: '2012-04-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 09nf3f1n
 kind: event
 lang: es
-path: /es/events/2002/gprei02/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

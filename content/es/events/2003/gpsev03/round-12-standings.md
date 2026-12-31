@@ -2,7 +2,6 @@
 id: e126j2x6
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

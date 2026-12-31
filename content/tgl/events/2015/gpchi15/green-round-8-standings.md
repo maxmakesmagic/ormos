@@ -2,7 +2,6 @@
 id: emh71gwx
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/green-round-8-standings
 title: GREEN ROUND 8 STANDINGS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wp62jads
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/02-22-making-a-stand
 title: Making a Stand
 published: '2011-02-22'
 column_slug: limitedinformation

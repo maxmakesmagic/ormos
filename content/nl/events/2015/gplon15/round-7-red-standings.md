@@ -2,7 +2,6 @@
 id: e40fgtwp
 kind: event
 lang: nl
-path: /nl/events/2015/gplon15/round-7-red-standings
 title: ROUND 7 RED STANDINGS
 published: '2015-08-15'
 column_slug: null

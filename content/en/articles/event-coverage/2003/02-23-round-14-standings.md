@@ -2,7 +2,6 @@
 id: 1kqtf180
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-14-standings
 title: Round 14 Standings
 published: '2003-02-23'
 column_slug: event-coverage

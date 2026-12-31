@@ -2,7 +2,6 @@
 id: szmsk35y
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-atlanta-2015
 title: GRAND PRIX ATLANTA 2015
 published: null
 column_slug: event-coverage

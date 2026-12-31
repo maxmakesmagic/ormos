@@ -2,7 +2,6 @@
 id: qdescxfv
 kind: article
 lang: en
-path: /en/articles/decks/2015/11-15-brian-easons-white-black-lifegain
 title: Brian Eason's White-Black Lifegain
 published: '2015-11-15'
 column_slug: decks

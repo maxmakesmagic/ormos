@@ -2,7 +2,6 @@
 id: kmgwpvp9
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-07-dissension
 title: Dissension
 published: '2008-08-07'
 column_slug: feature

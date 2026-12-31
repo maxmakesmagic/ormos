@@ -2,7 +2,6 @@
 id: bk5r1t7q
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-10-pairings
 title: Round 10 Pairings
 published: '2018-09-19'
 column_slug: null

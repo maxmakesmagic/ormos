@@ -2,7 +2,6 @@
 id: a54s3asy
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/06-07-realitys-ridge
 title: Reality's Ridge
 published: '2012-06-07'
 column_slug: from-the-lab

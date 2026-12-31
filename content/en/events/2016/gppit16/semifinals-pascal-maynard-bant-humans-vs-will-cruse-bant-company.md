@@ -2,7 +2,6 @@
 id: f53bnfzd
 kind: event
 lang: en
-path: /en/events/2016/gppit16/semifinals-pascal-maynard-bant-humans-vs-will-cruse-bant-company
 title: 'Semifinals: Pascal Maynard (Bant Humans) vs. Will Cruse (Bant Company)'
 published: '2016-06-27'
 column_slug: null

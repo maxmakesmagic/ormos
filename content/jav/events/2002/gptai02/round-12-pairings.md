@@ -2,7 +2,6 @@
 id: zqcqqq6t
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

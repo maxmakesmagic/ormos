@@ -2,7 +2,6 @@
 id: 19qrq50h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-fans-of-the-menno
 title: Fans of the Menno
 published: '2002-05-04'
 column_slug: event-coverage

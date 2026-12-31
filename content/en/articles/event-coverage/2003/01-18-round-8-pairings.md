@@ -2,7 +2,6 @@
 id: pywhft06
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-8-pairings
 title: Round 8 Pairings
 published: '2003-01-18'
 column_slug: event-coverage

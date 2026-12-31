@@ -2,7 +2,6 @@
 id: 4fsd06vc
 kind: article
 lang: en
-path: /en/articles/wallpapers/2015/12-30-kozilek-the-great-distortion
 title: Kozilek, the Great Distortion
 published: '2015-12-30'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: nnqg7qfz
 kind: event
 lang: en
-path: /en/events/2020/gpsyd18/round-14-standings
 title: Round 14 Standings
 published: '2018-04-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ygbr0s9c
 kind: event
 lang: en
-path: /en/events/2003/gppit03/round-11-northern-lights-5-vs-ubermenschen
 title: 'Round 11: Northern Lights #5 vs. Ubermenschen'
 published: null
 column_slug: null

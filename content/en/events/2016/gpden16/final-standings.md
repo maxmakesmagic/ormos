@@ -2,7 +2,6 @@
 id: kr8d6sqq
 kind: event
 lang: en
-path: /en/events/2016/gpden16/final-standings
 title: FINAL STANDINGS
 published: '2016-12-06'
 column_slug: null

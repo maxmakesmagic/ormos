@@ -2,7 +2,6 @@
 id: tkw9ph6m
 kind: article
 lang: en
-path: /en/articles/feature/2000/07-28-ruling-concept-back-to-basics
 title: 'Ruling Concept: Back to Basics'
 published: '2000-07-28'
 column_slug: feature

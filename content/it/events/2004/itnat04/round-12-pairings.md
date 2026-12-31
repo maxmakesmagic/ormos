@@ -2,7 +2,6 @@
 id: 81w6cmkr
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

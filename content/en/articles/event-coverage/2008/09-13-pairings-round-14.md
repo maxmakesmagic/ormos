@@ -2,7 +2,6 @@
 id: 6esry4dc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/09-13-pairings-round-14
 title: Pairings Round 14
 published: '2008-09-13'
 column_slug: event-coverage

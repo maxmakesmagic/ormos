@@ -2,7 +2,6 @@
 id: frkqj1jk
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2009/03-02-card-of-the-day-march-2009
 title: Card of the Day - March, 2009
 published: '2009-03-02'
 column_slug: cardoftheday

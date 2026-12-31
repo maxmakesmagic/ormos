@@ -2,7 +2,6 @@
 id: mqw1dgmr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-noah-boeken-vs-jens-thoren
 title: 'Quarterfinal Feature Match: Noah Boeken vs. Jens Thoren'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6kfyj28h
 kind: event
 lang: dan
-path: /dan/events/2021/pauper-event-2014-07-15/pauper-event
 title: Pauper Event
 published: '2014-07-15'
 column_slug: null

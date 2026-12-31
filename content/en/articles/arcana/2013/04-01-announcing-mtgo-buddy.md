@@ -2,7 +2,6 @@
 id: mk0xjh39
 kind: article
 lang: en
-path: /en/articles/arcana/2013/04-01-announcing-mtgo-buddy
 title: Announcing MTGO Buddy!
 published: '2013-04-01'
 column_slug: arcana

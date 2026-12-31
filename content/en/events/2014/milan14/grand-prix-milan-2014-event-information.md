@@ -2,7 +2,6 @@
 id: yffaweke
 kind: event
 lang: en
-path: /en/events/2014/milan14/grand-prix-milan-2014-event-information
 title: Grand Prix Milan 2014 Event Information
 published: null
 column_slug: null

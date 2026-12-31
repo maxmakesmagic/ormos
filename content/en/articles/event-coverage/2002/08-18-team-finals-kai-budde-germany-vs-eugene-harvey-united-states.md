@@ -2,7 +2,6 @@
 id: krn3qv7w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-18-team-finals-kai-budde-germany-vs-eugene-harvey-united-states
 title: 'Team Finals: Kai Budde (Germany) vs. Eugene Harvey (United States)'
 published: '2002-08-18'
 column_slug: event-coverage

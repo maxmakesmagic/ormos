@@ -2,7 +2,6 @@
 id: w2v0zsbt
 kind: event
 lang: en
-path: /en/events/2002/newjersey02/grand-prix-new-jersey-byes
 title: Grand Prix New Jersey Byes
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: z69mnwa4
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/round-11-feature-match-bark-at-the-moonmist
 title: 'Round 11 Feature Match: Bark At The Moonmist'
 published: '2012-02-11'
 column_slug: null

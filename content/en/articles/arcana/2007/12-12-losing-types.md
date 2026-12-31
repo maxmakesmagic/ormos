@@ -2,7 +2,6 @@
 id: ddcazz4c
 kind: article
 lang: en
-path: /en/articles/arcana/2007/12-12-losing-types
 title: Losing Types
 published: '2007-12-12'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 2cb899zm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-05-decklists-complete-decklists-t-z
 title: 'Decklists: Complete Decklists T-Z'
 published: '2006-03-05'
 column_slug: event-coverage

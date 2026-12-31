@@ -2,7 +2,6 @@
 id: 6gpx5wym
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

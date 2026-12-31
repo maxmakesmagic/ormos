@@ -2,7 +2,6 @@
 id: 1qaehs8h
 kind: event
 lang: sna
-path: /sna/events/2020/gpnag18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-10-11'
 column_slug: null

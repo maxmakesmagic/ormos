@@ -2,7 +2,6 @@
 id: ahbsagf8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-14-grand-prixoakland-day-2-blog
 title: 'Grand Prix–Oakland: Day 2 Blog'
 published: '2010-02-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w503rs51
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-16-grand-prix-montreal-coverage-round-11-standings
 title: Grand Prix Montreal Coverage Round 11 Standings
 published: '2014-03-16'
 column_slug: event-coverage

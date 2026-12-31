@@ -2,7 +2,6 @@
 id: mz394aye
 kind: event
 lang: en
-path: /en/events/2015/vintage-daily-2015-09-05/vintage-daily
 title: Vintage Daily
 published: '2015-09-05'
 column_slug: null

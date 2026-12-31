@@ -2,7 +2,6 @@
 id: kkqajgpy
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-20-turbo-grind-2-0
 title: Turbo Grind 2.0
 published: '2009-08-20'
 column_slug: feature

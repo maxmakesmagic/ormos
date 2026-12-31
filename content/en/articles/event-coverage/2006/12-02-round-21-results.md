@@ -2,7 +2,6 @@
 id: 7b2wfp1f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-02-round-21-results
 title: Round 21 Results
 published: '2006-12-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xx2pdmwc
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/01-15-this-card-is-for-the-birds
 title: This Card Is for the Birds
 published: '2003-01-15'
 column_slug: learningcurve

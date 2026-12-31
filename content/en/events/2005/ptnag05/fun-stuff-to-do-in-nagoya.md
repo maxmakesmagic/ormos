@@ -2,7 +2,6 @@
 id: ajeqz4dg
 kind: event
 lang: en
-path: /en/events/2005/ptnag05/fun-stuff-to-do-in-nagoya
 title: Fun Stuff To Do In Nagoya
 published: null
 column_slug: null

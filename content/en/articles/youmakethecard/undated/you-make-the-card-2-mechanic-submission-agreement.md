@@ -2,7 +2,6 @@
 id: 6j1y3565
 kind: article
 lang: en
-path: /en/articles/youmakethecard/undated/you-make-the-card-2-mechanic-submission-agreement
 title: You Make The Card 2 - Mechanic Submission Agreement
 published: null
 column_slug: youmakethecard

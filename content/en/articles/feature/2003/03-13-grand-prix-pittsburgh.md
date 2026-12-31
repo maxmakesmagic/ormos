@@ -2,7 +2,6 @@
 id: 1dgntk9f
 kind: article
 lang: en
-path: /en/articles/feature/2003/03-13-grand-prix-pittsburgh
 title: Grand Prix - Pittsburgh
 published: '2003-03-13'
 column_slug: feature

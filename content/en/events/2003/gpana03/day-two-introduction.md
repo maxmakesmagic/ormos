@@ -2,7 +2,6 @@
 id: 1ncv6k2f
 kind: event
 lang: en
-path: /en/events/2003/gpana03/day-two-introduction
 title: Day Two Introduction
 published: null
 column_slug: null

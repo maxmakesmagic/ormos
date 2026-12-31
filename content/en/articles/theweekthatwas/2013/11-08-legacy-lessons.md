@@ -2,7 +2,6 @@
 id: jyz1jd17
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/11-08-legacy-lessons
 title: Legacy Lessons
 published: '2013-11-08'
 column_slug: theweekthatwas

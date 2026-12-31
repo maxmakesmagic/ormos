@@ -2,7 +2,6 @@
 id: nrr9fyvz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-bram-snepvangers-vs-jakub-slemr
 title: 'Round 10: Bram Snepvangers vs. Jakub Slemr'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 80dazv3d
 kind: event
 lang: cat
-path: /cat/events/2014/gpbar14/grand-prix-barcelona-coverage-round-12-pairings
 title: Grand Prix Barcelona Coverage Round 12 Pairings
 published: '2014-03-02'
 column_slug: null

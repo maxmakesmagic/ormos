@@ -2,7 +2,6 @@
 id: cnrr6ea9
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-18-david-humpherys-vs-tom-van-de-logt
 title: 'Round 18: David Humpherys vs. Tom Van de Logt'
 published: null
 column_slug: null

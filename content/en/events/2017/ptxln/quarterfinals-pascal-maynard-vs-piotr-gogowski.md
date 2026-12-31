@@ -2,7 +2,6 @@
 id: ee4denja
 kind: event
 lang: en
-path: /en/events/2017/ptxln/quarterfinals-pascal-maynard-vs-piotr-gogowski
 title: 'Quarterfinals: Pascal Maynard vs. Piotr Głogowski'
 published: '2017-11-05'
 column_slug: null

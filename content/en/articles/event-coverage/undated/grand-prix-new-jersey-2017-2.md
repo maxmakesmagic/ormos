@@ -2,7 +2,6 @@
 id: vchsdjc4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-new-jersey-2017-2
 title: Grand Prix New Jersey 2017
 published: null
 column_slug: event-coverage

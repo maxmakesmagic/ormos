@@ -2,7 +2,6 @@
 id: et01sfs7
 kind: article
 lang: es
-path: /es/articles/feature/2002/12-23-product-information
 title: Información pormenorizada del producto
 published: '2002-12-23'
 column_slug: feature

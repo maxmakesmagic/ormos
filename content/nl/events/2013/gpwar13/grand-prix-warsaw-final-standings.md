@@ -2,7 +2,6 @@
 id: xwv8f442
 kind: event
 lang: nl
-path: /nl/events/2013/gpwar13/grand-prix-warsaw-final-standings
 title: Grand Prix Warsaw Final Standings
 published: '2013-08-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4pqyt268
 kind: event
 lang: en
-path: /en/events/2015/gpmex16/finals-17-fabrizio-anteri-vs-tomoharu-saito
 title: 'Finals: (17) Fabrizio Anteri vs. Tomoharu Saito'
 published: '2016-01-31'
 column_slug: null

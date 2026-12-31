@@ -2,7 +2,6 @@
 id: h30bajg7
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-10-kentaro-yamamoto-vs-19-patrick-chapin
 title: 'ROUND 10: KENTARO YAMAMOTO VS. (19) PATRICK CHAPIN'
 published: '2014-12-03'
 column_slug: null

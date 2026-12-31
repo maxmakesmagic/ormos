@@ -2,7 +2,6 @@
 id: jm57r92n
 kind: article
 lang: en
-path: /en/articles/feature/2003/04-01-mental-magic-card-advantage
 title: 'Mental Magic: Card Advantage'
 published: '2003-04-01'
 column_slug: feature

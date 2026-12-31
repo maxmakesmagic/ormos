@@ -2,7 +2,6 @@
 id: v8qt5g2b
 kind: event
 lang: nob
-path: /nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-10-standings
 title: Grand Prix Salt Lake City Round 10 Standings
 published: '2012-04-01'
 column_slug: null

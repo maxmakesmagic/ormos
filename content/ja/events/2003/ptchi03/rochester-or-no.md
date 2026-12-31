@@ -2,7 +2,6 @@
 id: bmw7empw
 kind: event
 lang: ja
-path: /ja/events/2003/ptchi03/rochester-or-no
 title: Rochester or No?
 published: null
 column_slug: null

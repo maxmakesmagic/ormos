@@ -2,7 +2,6 @@
 id: ngsd7j5a
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-04-pro-tour-dark-ascension-event-information
 title: Pro Tour Dark Ascension Event Information
 published: '2012-01-04'
 column_slug: feature

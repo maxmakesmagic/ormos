@@ -2,7 +2,6 @@
 id: a4ktq4vy
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/feature
 title: 'Feature: スタンダード全勝デッキのできるまで'
 published: '2005-09-02'
 column_slug: null

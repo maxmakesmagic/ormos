@@ -2,7 +2,6 @@
 id: 4pnj6cx5
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-15-grand-prixtoronto-2010-trials
 title: Grand Prix–Toronto 2010 Trials
 published: '2010-07-15'
 column_slug: feature

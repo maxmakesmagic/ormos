@@ -2,7 +2,6 @@
 id: 7f65xrts
 kind: event
 lang: en
-path: /en/events/2015/gpatcity15/semifinal-jacob-wilson-14-blue-black-v-alexander-hayne-24-white-red
 title: 'Semifinal: Jacob Wilson (14) (Blue-Black) v. Alexander Hayne (24) (White-Red)'
 published: '2015-05-11'
 column_slug: null

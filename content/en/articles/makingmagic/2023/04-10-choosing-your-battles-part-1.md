@@ -2,7 +2,6 @@
 id: 34g5480y
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/04-10-choosing-your-battles-part-1
 title: Choosing Your Battles, Part 1
 published: '2023-04-10'
 column_slug: makingmagic

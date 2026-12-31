@@ -2,7 +2,6 @@
 id: de3kqhp2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-20-thursday-at-the-2005-magic-invitational
 title: Thursday at the 2005 Magic Invitational
 published: '2005-05-20'
 column_slug: event-coverage

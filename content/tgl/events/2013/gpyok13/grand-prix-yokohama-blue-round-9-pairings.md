@@ -2,7 +2,6 @@
 id: 936xxg2w
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpyok13/grand-prix-yokohama-blue-round-9-pairings
 title: Grand Prix Yokohama Blue Round 9 Pairings
 published: '2013-03-02'
 column_slug: null

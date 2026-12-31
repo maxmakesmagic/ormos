@@ -2,7 +2,6 @@
 id: f3z5ndns
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/07-11-the-m-files-magic-2015-part-1
 title: 'The M Files: Magic 2015, Part 1'
 published: '2014-07-11'
 column_slug: latestdevelopments

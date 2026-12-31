@@ -2,7 +2,6 @@
 id: 4drjq7zq
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-13-city-in-a-bottle
 title: City in a Bottle!
 published: '2014-05-13'
 column_slug: arcana

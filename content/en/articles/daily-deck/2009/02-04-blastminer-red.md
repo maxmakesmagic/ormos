@@ -2,7 +2,6 @@
 id: qnka7w8r
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/02-04-blastminer-red
 title: Blastminer Red
 published: '2009-02-04'
 column_slug: daily-deck

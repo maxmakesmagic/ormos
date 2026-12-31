@@ -2,7 +2,6 @@
 id: sgjjyj5g
 kind: event
 lang: en
-path: /en/events/2011/worlds11/team-finals-legacy
 title: Team Finals – Legacy
 published: '2011-11-19'
 column_slug: null

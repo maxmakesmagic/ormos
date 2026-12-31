@@ -2,7 +2,6 @@
 id: q72da43c
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/eldrazi-versus-the-world
 title: Eldrazi Versus the World
 published: '2016-03-05'
 column_slug: null

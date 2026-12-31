@@ -2,7 +2,6 @@
 id: ghnkdcvy
 kind: event
 lang: en
-path: /en/events/2021/sealed-m19-block-ptq-2018-09-25/sealed-m19-block-ptq
 title: Sealed M19 Block PTQ
 published: '2018-09-25'
 column_slug: null

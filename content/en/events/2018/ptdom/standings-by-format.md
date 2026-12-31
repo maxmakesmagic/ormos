@@ -2,7 +2,6 @@
 id: yqj34wpe
 kind: event
 lang: en
-path: /en/events/2018/ptdom/standings-by-format
 title: Standings by Format
 published: '2018-06-03'
 column_slug: null

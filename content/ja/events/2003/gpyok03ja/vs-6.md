@@ -2,7 +2,6 @@
 id: fqbnpdpc
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03ja/vs-6
 title: 'アマチュア選手権準決勝: 岩野 秀造 vs. 柳 宏樹'
 published: null
 column_slug: null

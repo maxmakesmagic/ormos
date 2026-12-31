@@ -2,7 +2,6 @@
 id: zj986ef7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/02-18-mono-white-quest
 title: Mono-White Quest
 published: '2011-02-18'
 column_slug: daily-deck

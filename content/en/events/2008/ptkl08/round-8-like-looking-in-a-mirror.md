@@ -2,7 +2,6 @@
 id: kyn7t95g
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/round-8-like-looking-in-a-mirror
 title: 'Round 8: Like Looking in a Mirror'
 published: null
 column_slug: null

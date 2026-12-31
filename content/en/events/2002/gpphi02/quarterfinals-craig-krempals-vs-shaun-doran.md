@@ -2,7 +2,6 @@
 id: 99t5jws7
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/quarterfinals-craig-krempals-vs-shaun-doran
 title: 'Quarterfinals: Craig Krempals vs. Shaun Doran'
 published: null
 column_slug: null

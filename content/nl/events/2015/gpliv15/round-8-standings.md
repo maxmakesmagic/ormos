@@ -2,7 +2,6 @@
 id: e2q589t5
 kind: event
 lang: nl
-path: /nl/events/2015/gpliv15/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-03-08'
 column_slug: null

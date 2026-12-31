@@ -2,7 +2,6 @@
 id: hpw9cjk9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-17-top-8-profiles
 title: Top 8 Profiles
 published: '2017-06-17'
 column_slug: event-coverage

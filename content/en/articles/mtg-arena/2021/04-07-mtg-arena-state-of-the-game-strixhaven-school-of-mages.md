@@ -2,7 +2,6 @@
 id: pex77jzb
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/04-07-mtg-arena-state-of-the-game-strixhaven-school-of-mages
 title: 'MTG Arena: State of the Game – Strixhaven: School of Mages'
 published: '2021-04-07'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: 2eefrfg4
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/01-03-pt-atlanta-1996-continues
 title: PT Atlanta 1996 Continues
 published: '2006-01-03'
 column_slug: limitedinformation

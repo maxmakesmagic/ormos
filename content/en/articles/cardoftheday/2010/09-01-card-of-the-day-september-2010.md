@@ -2,7 +2,6 @@
 id: a8kysn6x
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2010/09-01-card-of-the-day-september-2010
 title: Card of the Day - September, 2010
 published: '2010-09-01'
 column_slug: cardoftheday

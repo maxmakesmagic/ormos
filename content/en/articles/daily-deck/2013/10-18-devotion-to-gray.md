@@ -2,7 +2,6 @@
 id: fa2w1gc7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/10-18-devotion-to-gray
 title: Devotion to Gray
 published: '2013-10-18'
 column_slug: daily-deck

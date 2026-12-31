@@ -2,7 +2,6 @@
 id: dgdtvp5k
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-07-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: easdpfaz
 kind: event
 lang: jav
-path: /jav/events/2016/gptai16/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-06-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jq1mkpc1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-09-grand-prix-providence-round-16-pairings
 title: Grand Prix Providence Round 16 Pairings
 published: '2013-06-09'
 column_slug: event-coverage

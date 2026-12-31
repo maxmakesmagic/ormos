@@ -2,7 +2,6 @@
 id: 54z7bb14
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/05-04-round-14-pairings
 title: Round 14 Pairings
 published: '2008-05-04'
 column_slug: event-coverage

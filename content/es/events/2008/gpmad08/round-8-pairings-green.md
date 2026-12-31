@@ -2,7 +2,6 @@
 id: yasq5hcw
 kind: event
 lang: es
-path: /es/events/2008/gpmad08/round-8-pairings-green
 title: Round 8 Pairings (Green)
 published: null
 column_slug: null

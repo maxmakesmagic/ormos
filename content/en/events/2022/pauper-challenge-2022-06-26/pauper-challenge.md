@@ -2,7 +2,6 @@
 id: t0wv0fc1
 kind: event
 lang: en
-path: /en/events/2022/pauper-challenge-2022-06-26/pauper-challenge
 title: Pauper Challenge
 published: '2022-06-26'
 column_slug: null

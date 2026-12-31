@@ -2,7 +2,6 @@
 id: th1z77n6
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2014-09-06'
 column_slug: null

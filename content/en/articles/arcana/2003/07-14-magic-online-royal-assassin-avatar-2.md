@@ -2,7 +2,6 @@
 id: pjrwv7p7
 kind: article
 lang: en
-path: /en/articles/arcana/2003/07-14-magic-online-royal-assassin-avatar-2
 title: Magic Online Royal Assassin Avatar
 published: '2003-07-14'
 column_slug: arcana

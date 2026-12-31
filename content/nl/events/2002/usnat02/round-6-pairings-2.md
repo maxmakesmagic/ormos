@@ -2,7 +2,6 @@
 id: 1y5zpq6x
 kind: event
 lang: nl
-path: /nl/events/2002/usnat02/round-6-pairings-2
 title: Round 6 Pairings
 published: null
 column_slug: null

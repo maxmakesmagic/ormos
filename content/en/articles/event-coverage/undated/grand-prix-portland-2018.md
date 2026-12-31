@@ -2,7 +2,6 @@
 id: 0gramr1w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-portland-2018
 title: Grand Prix Portland 2018
 published: null
 column_slug: event-coverage

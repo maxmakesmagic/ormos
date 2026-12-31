@@ -2,7 +2,6 @@
 id: wq63szhb
 kind: article
 lang: en
-path: /en/articles/feature/2021/05-11-companion-what-youll-need-to-play-in-stores
 title: 'Companion: What You''ll Need to Play in Stores'
 published: '2021-05-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 53arv66p
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/12-09-over-and-under-estimating-that-is
 title: Over and Under (Estimating, That Is)
 published: '2008-12-09'
 column_slug: limitedinformation

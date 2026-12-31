@@ -2,7 +2,6 @@
 id: 2kmsk2rc
 kind: event
 lang: en
-path: /en/events/2014/gpsao14/the-gods-have-spoken-in-sao-paulo
 title: The Gods Have Spoken in São Paulo!
 published: '2014-06-01'
 column_slug: null

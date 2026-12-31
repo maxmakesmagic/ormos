@@ -2,7 +2,6 @@
 id: js5jqfrv
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-11-duels-paradise
 title: Duel's Paradise
 published: '2012-06-11'
 column_slug: feature

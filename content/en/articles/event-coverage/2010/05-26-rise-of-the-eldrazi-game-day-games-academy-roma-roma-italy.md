@@ -2,7 +2,6 @@
 id: 1nbe3m4q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-games-academy-roma-roma-italy
 title: 'Rise of the Eldrazi Game Day: Games Academy Roma, Roma, Italy'
 published: '2010-05-26'
 column_slug: event-coverage

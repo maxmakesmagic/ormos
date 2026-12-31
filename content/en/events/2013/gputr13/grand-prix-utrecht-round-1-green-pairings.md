@@ -2,7 +2,6 @@
 id: r9v1w8sx
 kind: event
 lang: en
-path: /en/events/2013/gputr13/grand-prix-utrecht-round-1-green-pairings
 title: Grand Prix Utrecht Round 1 Green Pairings
 published: '2013-03-16'
 column_slug: null

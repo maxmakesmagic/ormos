@@ -2,7 +2,6 @@
 id: sx213j8p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-05-legacy-deck-tech-ooze-on-a-rug-a-conversation-with-reed-hartman
 title: 'Legacy Deck Tech: Ooze on a RUG - A Conversation with Reed Hartman'
 published: '2011-08-05'
 column_slug: event-coverage

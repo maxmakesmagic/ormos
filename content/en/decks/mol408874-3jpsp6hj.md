@@ -2,7 +2,6 @@
 id: 3jpsp6hj
 kind: deck
 lang: en
-path: /en/decks/mol408874-3jpsp6hj
 title: Magic Online Premier Event Top 8 Decklists (mol408874)
 published: null
 event_code: null

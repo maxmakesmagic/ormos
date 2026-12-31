@@ -2,7 +2,6 @@
 id: w0hs8c7w
 kind: article
 lang: en
-path: /en/articles/deconstructing-famous-decks/2002/05-06-deconstructing-green-white-prison
 title: Deconstructing Green/White Prison
 published: '2002-05-06'
 column_slug: deconstructing-famous-decks

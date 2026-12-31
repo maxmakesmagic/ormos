@@ -2,7 +2,6 @@
 id: v83k6vjs
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/2010-core-set-card-set-archive-products-game-info
 title: 2010 CORE SET - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

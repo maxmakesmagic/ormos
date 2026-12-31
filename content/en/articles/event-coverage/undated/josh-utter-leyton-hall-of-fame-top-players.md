@@ -2,7 +2,6 @@
 id: atd8p25a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/josh-utter-leyton-hall-of-fame-top-players
 title: JOSH UTTER-LEYTON - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

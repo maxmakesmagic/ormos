@@ -2,7 +2,6 @@
 id: etr41cn4
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/08-29-standings-round-14
 title: Standings Round 14
 published: '2008-08-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xct7rqtb
 kind: event
 lang: dan
-path: /dan/events/2015/standard-daily-2015-07-22/standard-daily
 title: Standard Daily
 published: '2015-07-22'
 column_slug: null

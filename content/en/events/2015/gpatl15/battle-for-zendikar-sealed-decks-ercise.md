@@ -2,7 +2,6 @@
 id: 6zmewzjj
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/battle-for-zendikar-sealed-decks-ercise
 title: Battle for Zendikar Sealed Decks-ercise
 published: '2015-11-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t740344v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-feature-match-sturla-bingen-norway-vs-satoshi-nakamura-japan
 title: 'Round 1 Feature Match: Sturla Bingen (Norway) vs. Satoshi Nakamura (Japan)'
 published: null
 column_slug: event-coverage

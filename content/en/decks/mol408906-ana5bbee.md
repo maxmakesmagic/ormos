@@ -2,7 +2,6 @@
 id: ana5bbee
 kind: deck
 lang: en
-path: /en/decks/mol408906-ana5bbee
 title: Magic Online Premier Event Top 8 Decklists (mol408906)
 published: null
 event_code: null

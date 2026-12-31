@@ -2,7 +2,6 @@
 id: d63vged0
 kind: article
 lang: en
-path: /en/articles/feature/2002/07-02-grand-prix-sapporo-2002-trials
 title: Grand Prix - Sapporo 2002 Trials
 published: '2002-07-02'
 column_slug: feature

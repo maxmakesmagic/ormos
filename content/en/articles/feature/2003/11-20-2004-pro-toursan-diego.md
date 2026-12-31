@@ -2,7 +2,6 @@
 id: ea136jqm
 kind: article
 lang: en
-path: /en/articles/feature/2003/11-20-2004-pro-toursan-diego
 title: 2004 Pro Tour–San Diego
 published: '2003-11-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: mts4bn9h
 kind: event
 lang: en
-path: /en/events/2010/gpwas10/round-3-blue-standings
 title: Round 3 Blue Standings
 published: '2010-05-22'
 column_slug: null

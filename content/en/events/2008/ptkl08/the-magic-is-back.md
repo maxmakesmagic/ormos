@@ -2,7 +2,6 @@
 id: ck4pcye2
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/the-magic-is-back
 title: The Magic is Back!
 published: null
 column_slug: null

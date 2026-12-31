@@ -2,7 +2,6 @@
 id: hb1n5aas
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-2-pairings-green
 title: Round 2 Pairings (Green)
 published: null
 column_slug: null

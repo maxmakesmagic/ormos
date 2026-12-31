@@ -2,7 +2,6 @@
 id: 0a207hfe
 kind: article
 lang: en
-path: /en/articles/feature/2017/04-04-amonkhet-split-card-rules-changes
 title: Amonkhet Split Card Rules Changes
 published: '2017-04-04'
 column_slug: feature

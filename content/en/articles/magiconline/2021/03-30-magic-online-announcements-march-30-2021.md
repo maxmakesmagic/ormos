@@ -2,7 +2,6 @@
 id: 527r2kdh
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/03-30-magic-online-announcements-march-30-2021
 title: Magic Online Announcements, March 30, 2021
 published: '2021-03-30'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: ab2b1khg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-round-five-feature-match-jan-doise-bel-vs-sylvain-lauriol-fra
 title: 'Round Five Feature Match: Jan Doise (BEL) vs. Sylvain Lauriol (FRA)'
 published: '2003-09-13'
 column_slug: event-coverage

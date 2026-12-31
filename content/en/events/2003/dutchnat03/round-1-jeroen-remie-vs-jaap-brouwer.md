@@ -2,7 +2,6 @@
 id: 79qgbm0r
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/round-1-jeroen-remie-vs-jaap-brouwer
 title: 'Round 1: Jeroen Remie vs Jaap Brouwer'
 published: null
 column_slug: null

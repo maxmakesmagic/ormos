@@ -2,7 +2,6 @@
 id: 2wdhy07y
 kind: article
 lang: en
-path: /en/articles/arcana/2002/12-20-squees-resolve
 title: Squee's Resolve
 published: '2002-12-20'
 column_slug: arcana

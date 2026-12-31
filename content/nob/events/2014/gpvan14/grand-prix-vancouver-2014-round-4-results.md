@@ -2,7 +2,6 @@
 id: ydkf4nqc
 kind: event
 lang: nob
-path: /nob/events/2014/gpvan14/grand-prix-vancouver-2014-round-4-results
 title: Grand Prix Vancouver 2014 Round 4 Results
 published: '2014-01-25'
 column_slug: null

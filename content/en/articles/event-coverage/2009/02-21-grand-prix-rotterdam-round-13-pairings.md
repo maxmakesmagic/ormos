@@ -2,7 +2,6 @@
 id: 7d4rgrkz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-21-grand-prix-rotterdam-round-13-pairings
 title: 'Grand-Prix Rotterdam: Round 13 Pairings'
 published: '2009-02-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: esj0ts71
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/06-02-the-long-and-winding-road
 title: The Long and Winding Road
 published: '2009-06-02'
 column_slug: seriousfun

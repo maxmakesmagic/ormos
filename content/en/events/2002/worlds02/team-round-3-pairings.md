@@ -2,7 +2,6 @@
 id: 1km1shb1
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-round-3-pairings
 title: Team Round 3 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: s5fns4gr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-24-2004-magic-state-province-territory-island-champs-new-brunswick
 title: '2004 Magic State/Province/ Territory/Island Champs: New Brunswick'
 published: '2004-10-24'
 column_slug: event-coverage

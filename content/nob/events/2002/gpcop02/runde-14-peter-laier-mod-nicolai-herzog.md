@@ -2,7 +2,6 @@
 id: skw562sv
 kind: event
 lang: nob
-path: /nob/events/2002/gpcop02/runde-14-peter-laier-mod-nicolai-herzog
 title: Runde 14 Peter Laier mod Nicolai Herzog
 published: null
 column_slug: null

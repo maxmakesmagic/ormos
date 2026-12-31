@@ -2,7 +2,6 @@
 id: 8bwkcp9h
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-decktech-die-verschiedenen-gesichter-der-elfen
 title: 'Pro Tour–Berlin Decktech: Die verschiedenen Gesichter der Elfen'
 published: null
 column_slug: null

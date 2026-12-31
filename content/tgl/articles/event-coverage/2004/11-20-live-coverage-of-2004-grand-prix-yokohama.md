@@ -2,7 +2,6 @@
 id: 05gccqtr
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/11-20-live-coverage-of-2004-grand-prix-yokohama
 title: Live Coverage of 2004 Grand Prix Yokohama
 published: '2004-11-20'
 column_slug: event-coverage

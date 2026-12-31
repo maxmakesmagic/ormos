@@ -2,7 +2,6 @@
 id: sqeveyzc
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-06-12'
 column_slug: null

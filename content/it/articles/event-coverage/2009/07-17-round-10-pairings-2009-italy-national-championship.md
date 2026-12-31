@@ -2,7 +2,6 @@
 id: 89capran
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/07-17-round-10-pairings-2009-italy-national-championship
 title: Round 10 Pairings 2009 Italy National Championship
 published: '2009-07-17'
 column_slug: event-coverage

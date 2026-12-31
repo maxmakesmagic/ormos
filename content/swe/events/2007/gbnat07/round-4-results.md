@@ -2,7 +2,6 @@
 id: 088cnyrf
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

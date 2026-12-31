@@ -2,7 +2,6 @@
 id: n9gf8q1a
 kind: event
 lang: nl
-path: /nl/events/2008/gpvie08/round-5-results-blue
 title: Round 5 Results (Blue)
 published: null
 column_slug: null

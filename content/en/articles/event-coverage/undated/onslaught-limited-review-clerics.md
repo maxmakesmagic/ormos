@@ -2,7 +2,6 @@
 id: wabjrmzb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/onslaught-limited-review-clerics
 title: 'Onslaught Limited Review: Clerics'
 published: null
 column_slug: event-coverage

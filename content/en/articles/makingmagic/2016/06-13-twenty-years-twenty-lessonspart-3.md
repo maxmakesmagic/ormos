@@ -2,7 +2,6 @@
 id: a42qprnc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/06-13-twenty-years-twenty-lessonspart-3
 title: Twenty Years, Twenty Lessons—Part 3
 published: '2016-06-13'
 column_slug: makingmagic

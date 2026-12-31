@@ -2,7 +2,6 @@
 id: tpbhgr6e
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-st-louis-round-4-pairings
 title: Grand Prix St. Louis Round 4 Pairings
 published: '2000-01-01'
 column_slug: feature

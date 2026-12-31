@@ -2,7 +2,6 @@
 id: ap0mjzs2
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/10-18-the-october-18-2017-update
 title: The October 18, 2017 Update
 published: '2017-10-18'
 column_slug: daily-magic-update

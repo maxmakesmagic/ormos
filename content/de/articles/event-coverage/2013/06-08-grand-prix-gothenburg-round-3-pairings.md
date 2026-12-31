@@ -2,7 +2,6 @@
 id: 6mqb9ban
 kind: event
 lang: de
-path: /de/articles/event-coverage/2013/06-08-grand-prix-gothenburg-round-3-pairings
 title: Grand Prix Gothenburg Round 3 Pairings
 published: '2013-06-08'
 column_slug: event-coverage

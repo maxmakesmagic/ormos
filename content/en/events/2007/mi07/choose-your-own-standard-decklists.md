@@ -2,7 +2,6 @@
 id: dazgrps2
 kind: event
 lang: en
-path: /en/events/2007/mi07/choose-your-own-standard-decklists
 title: Choose Your Own Standard Decklists
 published: null
 column_slug: null

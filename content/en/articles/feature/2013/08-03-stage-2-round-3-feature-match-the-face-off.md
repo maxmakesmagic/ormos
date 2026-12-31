@@ -2,7 +2,6 @@
 id: tewtt7f0
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-03-stage-2-round-3-feature-match-the-face-off
 title: 'Stage 2 Round 3 Feature Match: The Face-Off'
 published: '2013-08-03'
 column_slug: feature

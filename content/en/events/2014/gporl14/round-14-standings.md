@@ -2,7 +2,6 @@
 id: 6hyzydd7
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2014-10-05'
 column_slug: null

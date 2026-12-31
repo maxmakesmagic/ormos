@@ -2,7 +2,6 @@
 id: m17tjbkw
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/undated/quarterfinal-feature-match-kai-budde-vs-albertus-hui-chin-law
 title: 'Quarterfinal Feature Match: Kai Budde vs Albertus Hui Chin Law'
 published: null
 column_slug: event-coverage

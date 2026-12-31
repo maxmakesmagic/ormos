@@ -2,7 +2,6 @@
 id: qa9w3sa5
 kind: event
 lang: en
-path: /en/events/2006/worlds05ja/draft-picks-vs
 title: 'Draft Picks: 日本代表 vs. アメリカ代表'
 published: null
 column_slug: null

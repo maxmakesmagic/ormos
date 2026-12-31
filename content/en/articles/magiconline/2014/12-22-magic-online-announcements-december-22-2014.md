@@ -2,7 +2,6 @@
 id: 9e89b8ne
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/12-22-magic-online-announcements-december-22-2014
 title: Magic Online Announcements December 22, 2014
 published: '2014-12-22'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: q6jeppq9
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/02-26-a-tarkir-of-dragons
 title: A Tarkir of Dragons
 published: '2015-02-26'
 column_slug: magic-story

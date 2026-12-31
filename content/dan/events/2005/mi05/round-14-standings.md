@@ -2,7 +2,6 @@
 id: fdq11gec
 kind: event
 lang: dan
-path: /dan/events/2005/mi05/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

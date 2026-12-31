@@ -2,7 +2,6 @@
 id: 3nw5b1gd
 kind: event
 lang: it
-path: /it/events/2009/gpla09/grand-prix-los-angeles-round-4-pairings
 title: 'Grand-Prix Los Angeles: Round 4 Pairings'
 published: '2008-10-18'
 column_slug: null

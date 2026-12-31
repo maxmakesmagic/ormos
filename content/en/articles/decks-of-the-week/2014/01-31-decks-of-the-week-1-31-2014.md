@@ -2,7 +2,6 @@
 id: h51dev0w
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2014/01-31-decks-of-the-week-1-31-2014
 title: 'Decks of the Week: 1/31/2014'
 published: '2014-01-31'
 column_slug: decks-of-the-week

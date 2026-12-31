@@ -2,7 +2,6 @@
 id: af5n90ma
 kind: event
 lang: swe
-path: /swe/events/2012/gpphi12/grand-prix-philadelphia-round-11-standings
 title: Grand Prix Philadelphia Round 11 Standings
 published: '2012-10-28'
 column_slug: null

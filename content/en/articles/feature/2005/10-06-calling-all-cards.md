@@ -2,7 +2,6 @@
 id: rnebk8sc
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-06-calling-all-cards
 title: Calling All Cards!
 published: '2005-10-06'
 column_slug: feature

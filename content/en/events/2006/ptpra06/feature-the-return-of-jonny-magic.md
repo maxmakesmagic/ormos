@@ -2,7 +2,6 @@
 id: ah67d9nd
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/feature-the-return-of-jonny-magic
 title: 'Feature: The Return of Jonny Magic'
 published: null
 column_slug: null

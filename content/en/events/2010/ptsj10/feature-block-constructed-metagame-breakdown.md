@@ -2,7 +2,6 @@
 id: nzk3ccms
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/feature-block-constructed-metagame-breakdown
 title: 'Feature: Block Constructed Metagame Breakdown'
 published: '2010-05-28'
 column_slug: null

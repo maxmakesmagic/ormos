@@ -2,7 +2,6 @@
 id: qrfcqbq6
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2015/09-12-round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-09-12'
 column_slug: event-coverage

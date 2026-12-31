@@ -2,7 +2,6 @@
 id: z5pdsy9t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/canada-regional-championships-2009
 title: Canada Regional Championships 2009
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: przmb5v1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-13-results
 title: Round 13 Results
 published: '2003-01-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z69f6khh
 kind: event
 lang: en
-path: /en/events/2021/legacy-daily-2014-07-23/legacy-daily
 title: Legacy Daily
 published: '2014-07-23'
 column_slug: null

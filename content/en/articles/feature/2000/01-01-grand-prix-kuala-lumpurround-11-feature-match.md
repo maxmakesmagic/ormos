@@ -2,7 +2,6 @@
 id: 928fthfq
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-kuala-lumpurround-11-feature-match
 title: Grand Prix-Kuala LumpurRound 11 Feature Match
 published: '2000-01-01'
 column_slug: feature

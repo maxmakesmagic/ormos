@@ -2,7 +2,6 @@
 id: hncx6xhd
 kind: event
 lang: en
-path: /en/events/2012/gpsea12/grand-prix-seattle-round-4-results
 title: Grand Prix Seattle Round 4 Results
 published: '2012-03-03'
 column_slug: null

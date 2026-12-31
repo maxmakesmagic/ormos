@@ -2,7 +2,6 @@
 id: 5j7fezk9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/04-23-zach-sterns-naya-tokens
 title: Zach Stern’s Naya Tokens
 published: '2015-04-23'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: zfw7qzr1
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2014/04-12-grand-prix-philadelphia-2014-coverage-round-8-results
 title: Grand Prix Philadelphia 2014 Coverage Round 8 Results
 published: '2014-04-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nrqk3js6
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

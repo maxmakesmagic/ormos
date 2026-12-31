@@ -2,7 +2,6 @@
 id: qg3z7feg
 kind: event
 lang: en
-path: /en/events/2016/gppit16/grand-prix-pittsburgh-2016-fact-sheet
 title: GRAND PRIX PITTSBURGH 2016 FACT SHEET
 published: null
 column_slug: null

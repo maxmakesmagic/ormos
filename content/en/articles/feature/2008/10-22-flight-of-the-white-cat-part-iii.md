@@ -2,7 +2,6 @@
 id: v7039bdx
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-22-flight-of-the-white-cat-part-iii
 title: Flight of the White Cat Part III
 published: '2008-10-22'
 column_slug: feature

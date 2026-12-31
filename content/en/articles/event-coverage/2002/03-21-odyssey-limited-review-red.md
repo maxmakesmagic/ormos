@@ -2,7 +2,6 @@
 id: ej90yjjd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-21-odyssey-limited-review-red
 title: 'Odyssey Limited Review: Red'
 published: '2002-03-21'
 column_slug: event-coverage

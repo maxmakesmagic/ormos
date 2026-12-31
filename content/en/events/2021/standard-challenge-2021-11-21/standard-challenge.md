@@ -2,7 +2,6 @@
 id: c2z726xz
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-11-21/standard-challenge
 title: Standard Challenge
 published: '2021-11-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h9eembb5
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-12-results
 title: 'France Nationals: Round 12 Results'
 published: '2011-07-23'
 column_slug: null

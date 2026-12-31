@@ -2,7 +2,6 @@
 id: 619kbggj
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/04-01-announcing-duet-decks-liliana-with-gideon
 title: 'Announcing Duet Decks: Liliana with Gideon'
 published: '2011-04-01'
 column_slug: latestdevelopments

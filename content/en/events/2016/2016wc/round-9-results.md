@@ -2,7 +2,6 @@
 id: tpaj4wab
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-09-02'
 column_slug: null

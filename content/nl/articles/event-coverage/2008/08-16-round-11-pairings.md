@@ -2,7 +2,6 @@
 id: rjz6mjrb
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/08-16-round-11-pairings
 title: Round 11 Pairings
 published: '2008-08-16'
 column_slug: event-coverage

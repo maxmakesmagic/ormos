@@ -2,7 +2,6 @@
 id: zn2b9v7k
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-02-19'
 column_slug: null

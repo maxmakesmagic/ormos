@@ -2,7 +2,6 @@
 id: xafm40pw
 kind: event
 lang: en
-path: /en/events/2015/modern-daily-2014-07-24/modern-daily
 title: Modern Daily
 published: '2014-07-24'
 column_slug: null

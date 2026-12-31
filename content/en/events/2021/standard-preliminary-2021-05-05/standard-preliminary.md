@@ -2,7 +2,6 @@
 id: wf6kwtbb
 kind: event
 lang: en
-path: /en/events/2021/standard-preliminary-2021-05-05/standard-preliminary
 title: Standard Preliminary
 published: '2021-05-05'
 column_slug: null

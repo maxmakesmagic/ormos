@@ -2,7 +2,6 @@
 id: fax8ayxe
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/round-6
 title: Round 6
 published: '2009-02-27'
 column_slug: null

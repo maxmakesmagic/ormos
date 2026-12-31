@@ -2,7 +2,6 @@
 id: hfczc3tb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/china-national-qualifier-championships-2011
 title: China National Qualifier Championships 2011
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bqeqfsxe
 kind: event
 lang: ja
-path: /ja/events/2005/ptphi05ja/szleifer-seizes-sunday
 title: Szleifer Seizes Sunday
 published: null
 column_slug: null

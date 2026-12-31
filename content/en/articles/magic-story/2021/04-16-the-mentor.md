@@ -2,7 +2,6 @@
 id: c1qksz80
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/04-16-the-mentor
 title: The Mentor
 published: '2021-04-16'
 column_slug: magic-story

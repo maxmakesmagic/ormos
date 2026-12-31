@@ -2,7 +2,6 @@
 id: y2wwavt2
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-15-mtgrelaunch-planeswalker-ajani
 title: mtgrelaunch_planeswalker_ajani
 published: '2008-07-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: n9p26d2w
 kind: event
 lang: es
-path: /es/events/2013/gpgua13/grand-prix-guadalajara-round-11-results
 title: Grand Prix Guadalajara Round 11 Results
 published: '2013-05-26'
 column_slug: null

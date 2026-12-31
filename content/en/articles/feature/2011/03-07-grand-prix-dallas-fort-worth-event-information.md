@@ -2,7 +2,6 @@
 id: 13hgy721
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-07-grand-prix-dallas-fort-worth-event-information
 title: Grand Prix Dallas/Fort Worth Event Information
 published: '2011-03-07'
 column_slug: feature

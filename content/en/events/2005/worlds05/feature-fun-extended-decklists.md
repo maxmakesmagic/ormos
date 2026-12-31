@@ -2,7 +2,6 @@
 id: ft580hqq
 kind: event
 lang: en
-path: /en/events/2005/worlds05/feature-fun-extended-decklists
 title: 'Feature: Fun Extended Decklists'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9wxgmhea
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2026/03-02-card-list
 title: 'Magic Online Treasure Chests: March 2, 2026'
 column_slug: treasure-chests
 column: Treasure Chests

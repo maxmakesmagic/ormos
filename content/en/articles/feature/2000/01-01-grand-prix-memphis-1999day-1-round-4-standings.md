@@ -2,7 +2,6 @@
 id: fe3sd66j
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-memphis-1999day-1-round-4-standings
 title: Grand Prix-Memphis 1999Day 1 Round 4 Standings
 published: '2000-01-01'
 column_slug: feature

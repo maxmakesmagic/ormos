@@ -2,7 +2,6 @@
 id: xd4ecejz
 kind: event
 lang: pt
-path: /pt/events/2015/gpsev15/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-02-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mn50r0kt
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/07-27-bridge-your-way-to-new-historic-decks-with-historic-anthology-6
 title: Bridge Your Way to New Historic Decks with Historic Anthology 6!
 published: '2022-07-27'
 column_slug: mtg-arena

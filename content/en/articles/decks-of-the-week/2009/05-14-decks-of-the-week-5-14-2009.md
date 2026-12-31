@@ -2,7 +2,6 @@
 id: gc4ra0ex
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/05-14-decks-of-the-week-5-14-2009
 title: 'Decks of the Week: 5/14/2009'
 published: '2009-05-14'
 column_slug: decks-of-the-week

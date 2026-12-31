@@ -2,7 +2,6 @@
 id: bcab3wdg
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/04-12-round-7-standings
 title: Round 7 Standings
 published: '2003-04-12'
 column_slug: event-coverage

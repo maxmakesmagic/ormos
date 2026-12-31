@@ -2,7 +2,6 @@
 id: jhyt1yhd
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/01-31-kamigawa-neon-dynasty-variants
 title: 'Kamigawa: Neon Dynasty Variants'
 published: '2022-01-31'
 column_slug: card-image-gallery

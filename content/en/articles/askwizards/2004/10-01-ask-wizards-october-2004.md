@@ -2,7 +2,6 @@
 id: afqp6xp2
 kind: article
 lang: en
-path: /en/articles/askwizards/2004/10-01-ask-wizards-october-2004
 title: Ask Wizards - October, 2004
 published: '2004-10-01'
 column_slug: askwizards

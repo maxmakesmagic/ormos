@@ -2,7 +2,6 @@
 id: qpj6fz1w
 kind: event
 lang: tgl
-path: /tgl/events/2006/jpnat06/round-8-pods
 title: Round 8 Pods
 published: null
 column_slug: null

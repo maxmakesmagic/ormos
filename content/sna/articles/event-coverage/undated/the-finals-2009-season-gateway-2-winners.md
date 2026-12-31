@@ -2,7 +2,6 @@
 id: 38n7n05m
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/the-finals-2009-season-gateway-2-winners
 title: The Finals 2009 Season Gateway 2 Winners
 published: null
 column_slug: event-coverage

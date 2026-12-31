@@ -2,7 +2,6 @@
 id: q34aprmr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-08-quarterfinals-kenji-tsumura-vs-ryan-cimera-2-500-color-confusion-confounds
 title: 'Quarterfinals: Kenji Tsumura vs. Ryan Cimera ($2,500): Color Confusion Confounds'
 published: '2005-05-08'
 column_slug: event-coverage

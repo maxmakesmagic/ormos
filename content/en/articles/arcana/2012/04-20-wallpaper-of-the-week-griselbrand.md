@@ -2,7 +2,6 @@
 id: g64mhfy6
 kind: article
 lang: en
-path: /en/articles/arcana/2012/04-20-wallpaper-of-the-week-griselbrand
 title: 'Wallpaper of the Week: Griselbrand'
 published: '2012-04-20'
 column_slug: arcana

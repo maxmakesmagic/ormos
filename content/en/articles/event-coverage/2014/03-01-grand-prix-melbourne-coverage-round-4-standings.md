@@ -2,7 +2,6 @@
 id: fsrmxkrg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-01-grand-prix-melbourne-coverage-round-4-standings
 title: Grand Prix Melbourne Coverage Round 4 Standings
 published: '2014-03-01'
 column_slug: event-coverage

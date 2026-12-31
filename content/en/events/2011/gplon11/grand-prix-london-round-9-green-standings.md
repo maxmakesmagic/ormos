@@ -2,7 +2,6 @@
 id: vmz54r64
 kind: event
 lang: en
-path: /en/events/2011/gplon11/grand-prix-london-round-9-green-standings
 title: Grand Prix London Round 9 Green Standings
 published: '2011-04-29'
 column_slug: null

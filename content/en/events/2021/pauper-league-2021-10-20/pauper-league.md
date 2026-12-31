@@ -2,7 +2,6 @@
 id: 3q70hy2z
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2021-10-20/pauper-league
 title: Pauper League
 published: '2021-10-20'
 column_slug: null

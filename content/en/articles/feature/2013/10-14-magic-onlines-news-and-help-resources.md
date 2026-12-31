@@ -2,7 +2,6 @@
 id: h62936kn
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-14-magic-onlines-news-and-help-resources
 title: Magic Online's News and Help Resources
 published: '2013-10-14'
 column_slug: feature

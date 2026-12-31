@@ -2,7 +2,6 @@
 id: r2epkbq1
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-09-pro-tourkyoto-in-review
 title: Pro Tour–Kyoto in Review
 published: '2009-03-09'
 column_slug: feature

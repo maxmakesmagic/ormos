@@ -2,7 +2,6 @@
 id: ya7h2w8k
 kind: event
 lang: de
-path: /de/events/2006/gernat06/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

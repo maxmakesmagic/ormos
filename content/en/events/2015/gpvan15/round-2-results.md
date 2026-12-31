@@ -2,7 +2,6 @@
 id: n2akv9hq
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-02-22'
 column_slug: null

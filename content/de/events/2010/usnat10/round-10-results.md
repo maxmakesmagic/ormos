@@ -2,7 +2,6 @@
 id: 9y6r6m0m
 kind: event
 lang: de
-path: /de/events/2010/usnat10/round-10-results
 title: Round 10 Results
 published: '2010-08-20'
 column_slug: null

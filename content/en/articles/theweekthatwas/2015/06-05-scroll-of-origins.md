@@ -2,7 +2,6 @@
 id: s4vpw5rb
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/06-05-scroll-of-origins
 title: Scroll of Origins
 published: '2015-06-05'
 column_slug: theweekthatwas

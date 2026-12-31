@@ -2,7 +2,6 @@
 id: 8hjdshad
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/01-25-8hjdshad
 title: '準々決勝:'
 published: '2004-01-25'
 column_slug: event-coverage

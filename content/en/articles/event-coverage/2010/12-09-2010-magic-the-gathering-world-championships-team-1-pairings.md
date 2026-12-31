@@ -2,7 +2,6 @@
 id: sfnmadnk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-09-2010-magic-the-gathering-world-championships-team-1-pairings
 title: '2010 Magic: The Gathering World Championships Team 1 Pairings'
 published: '2010-12-09'
 column_slug: event-coverage

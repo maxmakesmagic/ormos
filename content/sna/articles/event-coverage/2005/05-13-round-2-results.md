@@ -2,7 +2,6 @@
 id: f5r6d28w
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/05-13-round-2-results
 title: Round 2 Results
 published: '2005-05-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ngwjqygd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-new-york-1999day-3-scenes
 title: Pro Tour-New York 1999Day 3 Scenes
 published: '2000-01-01'
 column_slug: event-coverage

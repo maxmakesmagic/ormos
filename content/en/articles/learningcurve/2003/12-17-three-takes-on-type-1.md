@@ -2,7 +2,6 @@
 id: rbjwv4q2
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/12-17-three-takes-on-type-1
 title: Three Takes on Type 1
 published: '2003-12-17'
 column_slug: learningcurve

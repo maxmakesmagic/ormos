@@ -2,7 +2,6 @@
 id: djdvan0c
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-14-a-look-back-at-magic-weekend-paris
 title: A Look Back at Magic Weekend Paris
 published: '2011-02-14'
 column_slug: feature

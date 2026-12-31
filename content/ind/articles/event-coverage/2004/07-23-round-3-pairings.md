@@ -2,7 +2,6 @@
 id: wf67evrn
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2004/07-23-round-3-pairings
 title: Round 3 Pairings
 published: '2004-07-23'
 column_slug: event-coverage

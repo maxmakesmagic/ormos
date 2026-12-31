@@ -2,7 +2,6 @@
 id: r45wn4v1
 kind: event
 lang: nob
-path: /nob/events/2013/gpsd13/grand-prix-san-diego-round-6-standings
 title: Grand Prix San Diego Round 6 Standings
 published: '2013-03-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: avw2nmpe
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/02-13-two-explorers-in-a-new-domain
 title: Two Explorers in a New Domain
 published: '2009-02-13'
 column_slug: latestdevelopments

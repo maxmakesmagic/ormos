@@ -2,7 +2,6 @@
 id: 60tey21f
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/chronicles-card-set-archive-products-game-info
 title: CHRONICLES - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

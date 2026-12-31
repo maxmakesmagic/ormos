@@ -2,7 +2,6 @@
 id: k5fc46sm
 kind: article
 lang: en
-path: /en/articles/announcements/2022/10-06-transformers-arrives-with-the-brothers-war
 title: TRANSFORMERS Arrives with The Brothers' War
 published: '2022-10-06'
 column_slug: announcements

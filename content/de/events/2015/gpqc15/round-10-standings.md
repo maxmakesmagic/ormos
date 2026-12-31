@@ -2,7 +2,6 @@
 id: k147e73t
 kind: event
 lang: de
-path: /de/events/2015/gpqc15/round-10-standings
 title: Round 10 Standings
 published: '2015-10-26'
 column_slug: null

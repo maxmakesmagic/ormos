@@ -2,7 +2,6 @@
 id: jw6xe60y
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/01-24-card-evaluation-the-results
 title: 'Card Evaluation: The Results!'
 published: '2005-01-24'
 column_slug: limitedinformation

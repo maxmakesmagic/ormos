@@ -2,7 +2,6 @@
 id: vz57j8gg
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-24-grand-prix-paris-byes
 title: Grand Prix Paris Byes
 published: '2004-08-24'
 column_slug: feature

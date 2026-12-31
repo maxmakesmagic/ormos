@@ -2,7 +2,6 @@
 id: 907vthz2
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-round-3-nicolas-olivieri-vs-pierre-malherbaud
 title: Round 3 - Nicolas Olivieri vs. Pierre Malherbaud
 published: '2000-01-01'
 column_slug: event-coverage

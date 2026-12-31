@@ -2,7 +2,6 @@
 id: 3ngw3b08
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-rizzo
 title: Wise Words - Rizzo
 published: '2002-04-24'
 column_slug: null

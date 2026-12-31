@@ -2,7 +2,6 @@
 id: k4m1wseq
 kind: event
 lang: en
-path: /en/events/2020/competitive-legacy-constructed-league-2018-09-22/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2018-09-22'
 column_slug: null

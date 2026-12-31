@@ -2,7 +2,6 @@
 id: 54rnspar
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-9-jose-luis-echevarria-paredes-vs
 title: 'Round 9 : Jose Luis Echevarria Paredes（チリ） vs. 三田村 和弥（千葉）'
 published: null
 column_slug: null

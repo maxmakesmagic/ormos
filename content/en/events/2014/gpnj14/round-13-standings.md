@@ -2,7 +2,6 @@
 id: dp26wfgc
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2014-11-16'
 column_slug: null

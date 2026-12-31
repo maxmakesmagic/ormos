@@ -2,7 +2,6 @@
 id: wa3je0yx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-feature-match-just-for-men-vs-juggernaut
 title: 'Round 1 Feature Match: Just for Men vs. Juggernaut'
 published: '2000-01-01'
 column_slug: event-coverage

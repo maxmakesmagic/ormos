@@ -2,7 +2,6 @@
 id: jdjamz2w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-25-grand-prix-oakland-round-11-results
 title: Grand Prix Oakland Round 11 Results
 published: '2013-08-25'
 column_slug: event-coverage

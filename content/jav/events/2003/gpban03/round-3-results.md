@@ -2,7 +2,6 @@
 id: myvat56a
 kind: event
 lang: jav
-path: /jav/events/2003/gpban03/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

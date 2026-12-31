@@ -2,7 +2,6 @@
 id: 8b4dhzk8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-grand-prix-nagoya
 title: 2000 GRAND PRIX NAGOYA
 published: null
 column_slug: event-coverage

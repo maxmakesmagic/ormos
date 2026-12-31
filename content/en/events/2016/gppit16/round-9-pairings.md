@@ -2,7 +2,6 @@
 id: 1bfd12c0
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-06-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gae5dh2v
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-26-round-5-results
 title: Round 5 Results
 published: '2008-07-26'
 column_slug: event-coverage

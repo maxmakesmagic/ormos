@@ -2,7 +2,6 @@
 id: fpp3r9b5
 kind: event
 lang: en
-path: /en/events/2012/gpmos12/grand-prix-moscow-day-1-coverage
 title: Grand Prix Moscow Day 1 Coverage
 published: '2012-09-15'
 column_slug: null

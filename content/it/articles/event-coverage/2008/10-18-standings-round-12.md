@@ -2,7 +2,6 @@
 id: ba06wqv8
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-18-standings-round-12
 title: Standings Round 12
 published: '2008-10-18'
 column_slug: event-coverage

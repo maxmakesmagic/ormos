@@ -2,7 +2,6 @@
 id: qmafhk8x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-15-round-9-results
 title: Round 9 Results
 published: '2006-10-15'
 column_slug: event-coverage

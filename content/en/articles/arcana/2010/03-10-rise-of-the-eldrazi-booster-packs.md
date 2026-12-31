@@ -2,7 +2,6 @@
 id: k2vcqfmk
 kind: article
 lang: en
-path: /en/articles/arcana/2010/03-10-rise-of-the-eldrazi-booster-packs
 title: Rise of the Eldrazi Booster Packs
 published: '2010-03-10'
 column_slug: arcana

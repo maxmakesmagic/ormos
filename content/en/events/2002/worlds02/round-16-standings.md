@@ -2,7 +2,6 @@
 id: t80ayykm
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-16-standings
 title: Round 16 Standings
 published: null
 column_slug: null

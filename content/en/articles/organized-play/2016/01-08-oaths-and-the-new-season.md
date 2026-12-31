@@ -2,7 +2,6 @@
 id: 0ancgkpd
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/01-08-oaths-and-the-new-season
 title: Oaths and the New Season
 published: '2016-01-08'
 column_slug: organized-play

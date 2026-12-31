@@ -2,7 +2,6 @@
 id: ws0nex75
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-29-duels-of-the-planeswalkers-faqs
 title: Duels of the Planeswalkers FAQs
 published: '2011-07-29'
 column_slug: feature

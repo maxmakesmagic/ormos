@@ -2,7 +2,6 @@
 id: 5v1wnaqn
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-20-world-magic-cup-champions
 title: World Magic Cup Champions
 published: '2012-08-20'
 column_slug: feature

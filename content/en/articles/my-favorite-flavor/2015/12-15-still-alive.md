@@ -2,7 +2,6 @@
 id: f20za104
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/12-15-still-alive
 title: Still Alive
 published: '2015-12-15'
 column_slug: my-favorite-flavor

@@ -2,7 +2,6 @@
 id: pn8ktpkj
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/12-18-library-of-alexandria
 title: Library of Alexandria
 published: '2012-12-18'
 column_slug: wallpapers

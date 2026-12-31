@@ -2,7 +2,6 @@
 id: 1mnezq1r
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/round-11-bas-postema-vs-noah-boeken
 title: 'Round 11: Bas Postema vs Noah Boeken'
 published: null
 column_slug: null

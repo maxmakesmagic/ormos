@@ -2,7 +2,6 @@
 id: ee0r8tha
 kind: event
 lang: es
-path: /es/events/2018/gpsan18/round-4-standings
 title: Round 4 Standings
 published: '2018-03-08'
 column_slug: null

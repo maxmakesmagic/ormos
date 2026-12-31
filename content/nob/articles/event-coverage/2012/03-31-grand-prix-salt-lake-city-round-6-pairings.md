@@ -2,7 +2,6 @@
 id: a2qac6hc
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/03-31-grand-prix-salt-lake-city-round-6-pairings
 title: Grand Prix Salt Lake City Round 6 Pairings
 published: '2012-03-31'
 column_slug: event-coverage

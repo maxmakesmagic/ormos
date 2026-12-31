@@ -2,7 +2,6 @@
 id: 0cztwm94
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/02-16-black-white-tokens
 title: Black-White Tokens
 published: '2012-02-16'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 1dtxzq6y
 kind: event
 lang: nob
-path: /nob/events/2019/gpnj19/round-13-standings
 title: Round 13 Standings
 published: '2019-01-24'
 column_slug: null

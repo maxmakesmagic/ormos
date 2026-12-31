@@ -2,7 +2,6 @@
 id: zzxpa65r
 kind: event
 lang: nl
-path: /nl/events/2007/frnat07/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

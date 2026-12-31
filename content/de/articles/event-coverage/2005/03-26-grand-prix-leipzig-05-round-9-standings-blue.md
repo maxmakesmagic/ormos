@@ -2,7 +2,6 @@
 id: 44qg0z32
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/03-26-grand-prix-leipzig-05-round-9-standings-blue
 title: Grand Prix Leipzig 05 - Round 9 Standings (Blue)
 published: '2005-03-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 40mteen7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-b-i-g-vs-outland
 title: 'Round 11 Feature Match: B.I.G. vs. Outland'
 published: '2000-01-01'
 column_slug: event-coverage

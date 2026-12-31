@@ -2,7 +2,6 @@
 id: ykgv6d7r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-29-pairings-round-12
 title: Pairings Round 12
 published: '2008-08-29'
 column_slug: event-coverage

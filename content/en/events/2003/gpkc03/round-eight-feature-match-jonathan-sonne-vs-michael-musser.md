@@ -2,7 +2,6 @@
 id: gshrbqgx
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-eight-feature-match-jonathan-sonne-vs-michael-musser
 title: 'Round Eight Feature Match: Jonathan Sonne vs. Michael Musser'
 published: null
 column_slug: null

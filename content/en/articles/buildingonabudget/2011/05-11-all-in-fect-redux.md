@@ -2,7 +2,6 @@
 id: 06avvxg3
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/05-11-all-in-fect-redux
 title: All-In-Fect Redux
 published: '2011-05-11'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: fmv1x5ax
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-30-round-3-sharing-is-special
 title: 'Round 3: Sharing is Special'
 published: '2005-11-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h6cspr79
 kind: event
 lang: en
-path: /en/events/2020/vintage-challenge-2019-06-23/vintage-challenge
 title: Vintage Challenge
 published: '2019-06-23'
 column_slug: null

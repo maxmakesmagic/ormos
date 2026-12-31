@@ -2,7 +2,6 @@
 id: xy5azm91
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-29-naya-leas-presence
 title: Naya-lea's Presence
 published: '2014-01-29'
 column_slug: feature

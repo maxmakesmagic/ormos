@@ -2,7 +2,6 @@
 id: r52y3w3d
 kind: article
 lang: en
-path: /en/articles/uncategorised/2010/01-29-community-spotlight-1-29-2009
 title: 'Community Spotlight: 1/29/2009'
 published: '2010-01-29'
 column_slug: uncategorised

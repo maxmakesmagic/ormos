@@ -2,7 +2,6 @@
 id: f4b7964f
 kind: article
 lang: en
-path: /en/articles/arcana/2011/10-05-innistrad-live-chat-2
 title: Innistrad Live Chat
 published: '2011-10-05'
 column_slug: arcana

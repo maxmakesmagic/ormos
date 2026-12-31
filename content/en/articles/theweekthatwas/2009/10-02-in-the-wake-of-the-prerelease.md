@@ -2,7 +2,6 @@
 id: dmrafed0
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/10-02-in-the-wake-of-the-prerelease
 title: In the Wake of the Prerelease
 published: '2009-10-02'
 column_slug: theweekthatwas

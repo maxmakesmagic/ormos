@@ -2,7 +2,6 @@
 id: h1nhtf15
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-19-quarterfinals-experiment-successful
 title: 'Quarterfinals: Experiment Successful'
 published: '2013-05-19'
 column_slug: event-coverage

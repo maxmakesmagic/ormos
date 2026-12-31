@@ -2,7 +2,6 @@
 id: 75bs5c7x
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-75bs5c7x
 title: TOP 8 DECKLISTS
 published: 2015-11-16
 event_code: null

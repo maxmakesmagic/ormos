@@ -2,7 +2,6 @@
 id: pwk43wq2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-02-semifinals-alex-shvartsman-vs-mike-landers
 title: 'Semifinals: Alex Shvartsman vs Mike Landers'
 published: '2003-05-02'
 column_slug: event-coverage

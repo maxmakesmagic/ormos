@@ -2,7 +2,6 @@
 id: qxr12m15
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/pro-tour-nice-coverage
 title: Pro Tour Nice Coverage
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0e985pkc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-round-10-results
 title: 'Round 10: Results'
 published: '2006-03-04'
 column_slug: event-coverage

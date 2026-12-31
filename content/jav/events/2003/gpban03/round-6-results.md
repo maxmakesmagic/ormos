@@ -2,7 +2,6 @@
 id: k6cxjstg
 kind: event
 lang: jav
-path: /jav/events/2003/gpban03/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: kbv7wczd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-tony-dobson-vs-mike-pustilnik
 title: 'Round 11 Feature Match: Tony Dobson vs. Mike Pustilnik'
 published: '2000-01-01'
 column_slug: event-coverage

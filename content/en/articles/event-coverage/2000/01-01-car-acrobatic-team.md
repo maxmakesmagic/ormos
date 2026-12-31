@@ -2,7 +2,6 @@
 id: ztrch05j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-car-acrobatic-team
 title: Car Acrobatic Team
 published: '2000-01-01'
 column_slug: event-coverage

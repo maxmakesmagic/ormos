@@ -2,7 +2,6 @@
 id: 5vy4p987
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-16-day-1-player-list-team-roster
 title: Day 1 Player List / Team Roster
 published: '2006-06-16'
 column_slug: event-coverage

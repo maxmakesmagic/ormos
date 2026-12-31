@@ -2,7 +2,6 @@
 id: j66ybcq4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-04-video-feature-day-three-wrap-up
 title: 'Video Feature: Day Three Wrap-up'
 published: '2011-09-04'
 column_slug: event-coverage

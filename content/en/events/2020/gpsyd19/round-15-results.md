@@ -2,7 +2,6 @@
 id: bsqeekyq
 kind: event
 lang: en
-path: /en/events/2020/gpsyd19/round-15-results
 title: Round 15 Results
 published: '2019-01-31'
 column_slug: null

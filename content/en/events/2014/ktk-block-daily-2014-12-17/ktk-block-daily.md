@@ -2,7 +2,6 @@
 id: m3h1n7tp
 kind: event
 lang: en
-path: /en/events/2014/ktk-block-daily-2014-12-17/ktk-block-daily
 title: KTK Block Daily
 published: '2014-12-17'
 column_slug: null

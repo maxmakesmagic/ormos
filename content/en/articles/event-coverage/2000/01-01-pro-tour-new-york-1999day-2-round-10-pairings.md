@@ -2,7 +2,6 @@
 id: g5kqg5tc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-new-york-1999day-2-round-10-pairings
 title: Pro Tour-New York 1999Day 2 Round 10 Pairings
 published: '2000-01-01'
 column_slug: event-coverage

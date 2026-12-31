@@ -2,7 +2,6 @@
 id: s9pbzrq5
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-02-01'
 column_slug: null

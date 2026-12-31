@@ -2,7 +2,6 @@
 id: 1dhdx0pg
 kind: event
 lang: de
-path: /de/events/2007/gernat07/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

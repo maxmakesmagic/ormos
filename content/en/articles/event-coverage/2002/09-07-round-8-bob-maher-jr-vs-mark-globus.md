@@ -2,7 +2,6 @@
 id: x4xr4z5h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-07-round-8-bob-maher-jr-vs-mark-globus
 title: 'Round 8: Bob Maher Jr. vs. Mark Globus'
 published: '2002-09-07'
 column_slug: event-coverage

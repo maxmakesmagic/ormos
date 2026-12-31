@@ -2,7 +2,6 @@
 id: g68g6wbj
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/green-round-2-pairings
 title: Green Round 2 Pairings
 published: '2010-05-22'
 column_slug: null

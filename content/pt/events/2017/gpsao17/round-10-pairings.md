@@ -2,7 +2,6 @@
 id: trk1kvew
 kind: event
 lang: pt
-path: /pt/events/2017/gpsao17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-08-13'
 column_slug: null

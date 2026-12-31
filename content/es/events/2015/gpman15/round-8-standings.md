@@ -2,7 +2,6 @@
 id: 2ex9vhr5
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-01-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 376zp0jj
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rmyjjjyy
 kind: event
 lang: de
-path: /de/events/2005/canat05/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: a0jh8cwq
 kind: event
 lang: en
-path: /en/events/2015/gpflo15/finals-robin-steinborn-vs-adrian-rosada-jasper-grimmer-vs-frank-schafer
 title: 'Finals: Robin Steinborn vs. Adrian Rosada, Jasper Grimmer vs. Frank Schäfer'
 published: '2015-05-17'
 column_slug: null

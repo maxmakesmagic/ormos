@@ -2,7 +2,6 @@
 id: 21hcbeq9
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/09-02-pro-tour-philadelphia-round-1-standings
 title: Pro Tour Philadelphia Round 1 Standings
 published: '2011-09-02'
 column_slug: event-coverage

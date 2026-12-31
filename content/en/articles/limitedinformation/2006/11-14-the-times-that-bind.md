@@ -2,7 +2,6 @@
 id: bswm8tmy
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/11-14-the-times-that-bind
 title: The Times That Bind
 published: '2006-11-14'
 column_slug: limitedinformation

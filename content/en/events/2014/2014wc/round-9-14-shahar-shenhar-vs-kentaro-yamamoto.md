@@ -2,7 +2,6 @@
 id: 54dpg0xh
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-9-14-shahar-shenhar-vs-kentaro-yamamoto
 title: 'ROUND 9: (14) SHAHAR SHENHAR VS. KENTARO YAMAMOTO'
 published: '2014-12-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gxb691wy
 kind: event
 lang: it
-path: /it/events/2005/itnat05/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

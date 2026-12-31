@@ -2,7 +2,6 @@
 id: d5sw1e67
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-4-iwan-tan-vs-nicolai-herzog
 title: 'Round 4: Iwan Tan vs. Nicolai Herzog'
 published: '2003-02-22'
 column_slug: event-coverage

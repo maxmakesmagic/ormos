@@ -2,7 +2,6 @@
 id: hgdpa98a
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-04-mtg-merchandise-main
 title: mtg_merchandise_main
 published: '2012-09-04'
 column_slug: feature

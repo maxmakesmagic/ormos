@@ -2,7 +2,6 @@
 id: gnqkncdc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-09-round-5-the-melancholy-blues
 title: 'Round 5: The Melancholy Blues'
 published: '2007-02-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5q7fbrrv
 kind: event
 lang: nob
-path: /nob/events/2014/gpsto14/round-9-results
 title: ROUND 9 RESULTS
 published: '2014-10-25'
 column_slug: null

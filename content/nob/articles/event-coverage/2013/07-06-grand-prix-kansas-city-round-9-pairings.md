@@ -2,7 +2,6 @@
 id: m7rt8pde
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/07-06-grand-prix-kansas-city-round-9-pairings
 title: Grand Prix Kansas City Round 9 Pairings
 published: '2013-07-06'
 column_slug: event-coverage

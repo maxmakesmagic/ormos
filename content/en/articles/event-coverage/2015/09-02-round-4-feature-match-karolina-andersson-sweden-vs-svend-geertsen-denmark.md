@@ -2,7 +2,6 @@
 id: fv1apjxr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-4-feature-match-karolina-andersson-sweden-vs-svend-geertsen-denmark
 title: 'Round 4 Feature Match: Karolina Andersson (Sweden) vs. Svend Geertsen (Denmark)'
 published: '2015-09-02'
 column_slug: event-coverage

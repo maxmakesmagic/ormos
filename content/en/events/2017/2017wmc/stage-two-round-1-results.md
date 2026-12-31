@@ -2,7 +2,6 @@
 id: brdrcfrx
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/stage-two-round-1-results
 title: STAGE TWO ROUND 1 RESULTS
 published: '2017-12-02'
 column_slug: null

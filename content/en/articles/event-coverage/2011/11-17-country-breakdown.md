@@ -2,7 +2,6 @@
 id: arjzpqqa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-country-breakdown
 title: Country Breakdown
 published: '2011-11-17'
 column_slug: event-coverage

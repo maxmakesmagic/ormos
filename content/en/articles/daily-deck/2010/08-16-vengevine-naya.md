@@ -2,7 +2,6 @@
 id: ft80qvvq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/08-16-vengevine-naya
 title: Vengevine Naya
 published: '2010-08-16'
 column_slug: daily-deck

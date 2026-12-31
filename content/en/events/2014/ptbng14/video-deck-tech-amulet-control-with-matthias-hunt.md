@@ -2,7 +2,6 @@
 id: vxdkfsff
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/video-deck-tech-amulet-control-with-matthias-hunt
 title: 'Video Deck Tech: Amulet Control with Matthias Hunt'
 published: '2014-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z2pkzdaa
 kind: event
 lang: de
-path: /de/events/2016/gpmin16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-05-29'
 column_slug: null

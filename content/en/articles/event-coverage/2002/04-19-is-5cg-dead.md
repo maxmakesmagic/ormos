@@ -2,7 +2,6 @@
 id: r5a02t5g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-19-is-5cg-dead
 title: Is 5cG Dead?
 published: '2002-04-19'
 column_slug: event-coverage

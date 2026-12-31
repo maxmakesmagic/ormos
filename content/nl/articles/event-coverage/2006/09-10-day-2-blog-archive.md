@@ -2,7 +2,6 @@
 id: 9esbz8yw
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/09-10-day-2-blog-archive
 title: Day 2 Blog Archive
 published: '2006-09-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qtyjv48z
 kind: event
 lang: en
-path: /en/events/2006/gptori06/dust-settles-at-mega-gp
 title: Dust Settles at Mega GP
 published: null
 column_slug: null

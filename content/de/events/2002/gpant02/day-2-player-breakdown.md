@@ -2,7 +2,6 @@
 id: azwae9e6
 kind: event
 lang: de
-path: /de/events/2002/gpant02/day-2-player-breakdown
 title: Day 2 Player Breakdown
 published: null
 column_slug: null

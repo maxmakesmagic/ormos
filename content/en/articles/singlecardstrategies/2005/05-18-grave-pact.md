@@ -2,7 +2,6 @@
 id: y9qfa3ve
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/05-18-grave-pact
 title: Grave Pact
 published: '2005-05-18'
 column_slug: singlecardstrategies

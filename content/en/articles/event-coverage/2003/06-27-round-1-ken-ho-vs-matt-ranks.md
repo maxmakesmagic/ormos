@@ -2,7 +2,6 @@
 id: zg8wm0c6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-round-1-ken-ho-vs-matt-ranks
 title: 'Round 1: Ken Ho vs. Matt Ranks'
 published: '2003-06-27'
 column_slug: event-coverage

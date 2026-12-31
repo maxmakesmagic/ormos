@@ -2,7 +2,6 @@
 id: f7d8shzf
 kind: event
 lang: en
-path: /en/events/2017/gppit17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-02-12'
 column_slug: null

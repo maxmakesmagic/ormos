@@ -2,7 +2,6 @@
 id: nd8b13vh
 kind: article
 lang: en
-path: /en/articles/magic-story/2012/08-28-the-shadows-of-prahv-part-1
 title: The Shadows of Prahv, Part 1
 published: '2012-08-28'
 column_slug: magic-story

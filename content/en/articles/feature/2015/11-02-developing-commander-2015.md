@@ -2,7 +2,6 @@
 id: 53vzywhd
 kind: article
 lang: en
-path: /en/articles/feature/2015/11-02-developing-commander-2015
 title: Developing Commander 2015
 published: '2015-11-02'
 column_slug: feature

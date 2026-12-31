@@ -2,7 +2,6 @@
 id: z62p3heq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-9-zvi-mowshowitz-vs-brian-hegstad
 title: 'Round 9: Zvi Mowshowitz vs. Brian Hegstad'
 published: '2003-06-28'
 column_slug: event-coverage

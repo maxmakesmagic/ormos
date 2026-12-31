@@ -2,7 +2,6 @@
 id: azpde0d9
 kind: event
 lang: it
-path: /it/events/2011/gpbar11/grand-prix-barcelona-round-13-standings
 title: Grand Prix Barcelona Round 13 Standings
 published: '2011-03-27'
 column_slug: null

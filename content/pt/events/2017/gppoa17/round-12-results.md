@@ -2,7 +2,6 @@
 id: 36twbxkb
 kind: event
 lang: pt
-path: /pt/events/2017/gppoa17/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-03-18'
 column_slug: null

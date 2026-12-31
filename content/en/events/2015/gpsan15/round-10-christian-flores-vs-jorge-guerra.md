@@ -2,7 +2,6 @@
 id: ys2vpd8f
 kind: event
 lang: en
-path: /en/events/2015/gpsan15/round-10-christian-flores-vs-jorge-guerra
 title: 'Round 10: Christian Flores vs. Jorge Guerra'
 published: '2015-08-30'
 column_slug: null

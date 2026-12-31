@@ -2,7 +2,6 @@
 id: herazdj6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-24-live-coverage-of-the-2007-great-britain-national-championships
 title: Live Coverage of the 2007 Great Britain National Championships
 published: '2007-07-24'
 column_slug: event-coverage

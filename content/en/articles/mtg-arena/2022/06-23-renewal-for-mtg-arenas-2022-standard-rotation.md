@@ -2,7 +2,6 @@
 id: efys97ck
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/06-23-renewal-for-mtg-arenas-2022-standard-rotation
 title: Renewal for MTG Arena's 2022 Standard Rotation
 published: '2022-06-23'
 column_slug: mtg-arena

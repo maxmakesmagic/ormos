@@ -2,7 +2,6 @@
 id: ycppsk5k
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/05-29-new-angles-of-attack
 title: New Angles of Attack
 published: '2015-05-29'
 column_slug: top-decks

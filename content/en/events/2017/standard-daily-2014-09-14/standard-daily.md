@@ -2,7 +2,6 @@
 id: ahsvt8t5
 kind: event
 lang: en
-path: /en/events/2017/standard-daily-2014-09-14/standard-daily
 title: Standard Daily
 published: '2014-09-14'
 column_slug: null

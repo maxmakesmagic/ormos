@@ -2,7 +2,6 @@
 id: jcpkn5sj
 kind: event
 lang: en
-path: /en/events/2008/indianapolis08/grand-prixindianapolis
 title: Grand Prix–Indianapolis
 published: null
 column_slug: null

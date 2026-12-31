@@ -2,7 +2,6 @@
 id: rm5v5wgp
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/04-22-parsing-the-prerelease
 title: Parsing the Prerelease
 published: '2008-04-22'
 column_slug: limitedinformation

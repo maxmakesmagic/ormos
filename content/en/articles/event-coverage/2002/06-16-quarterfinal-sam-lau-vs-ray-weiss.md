@@ -2,7 +2,6 @@
 id: fbjkbxzy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-16-quarterfinal-sam-lau-vs-ray-weiss
 title: 'Quarterfinal: Sam Lau vs. Ray Weiss'
 published: '2002-06-16'
 column_slug: event-coverage

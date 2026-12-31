@@ -2,7 +2,6 @@
 id: e2b7zsw2
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-10-booster-battle-packs
 title: Booster Battle Packs
 published: '2013-01-10'
 column_slug: arcana

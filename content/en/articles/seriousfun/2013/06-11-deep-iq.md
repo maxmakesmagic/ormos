@@ -2,7 +2,6 @@
 id: 0e9fpt7b
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/06-11-deep-iq
 title: Deep IQ
 published: '2013-06-11'
 column_slug: seriousfun

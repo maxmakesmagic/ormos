@@ -2,7 +2,6 @@
 id: m1dzb7bd
 kind: article
 lang: en
-path: /en/articles/feature/2022/02-11-the-legends-of-kamigawa-neon-dynasty
 title: 'The Legends of Kamigawa: Neon Dynasty'
 published: '2022-02-11'
 column_slug: feature

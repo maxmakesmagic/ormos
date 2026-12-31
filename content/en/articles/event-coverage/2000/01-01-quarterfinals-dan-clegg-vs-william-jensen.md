@@ -2,7 +2,6 @@
 id: e1j03r2y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-dan-clegg-vs-william-jensen
 title: 'Quarterfinals: Dan Clegg vs. William Jensen'
 published: '2000-01-01'
 column_slug: event-coverage

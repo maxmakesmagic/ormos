@@ -2,7 +2,6 @@
 id: t78td3x1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-grand-prixwashington-dc-day-1-coverage
 title: Grand Prix–Washington DC Day 1 Coverage
 published: '2010-05-22'
 column_slug: event-coverage

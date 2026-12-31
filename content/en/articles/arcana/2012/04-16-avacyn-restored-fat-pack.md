@@ -2,7 +2,6 @@
 id: fyc6cq07
 kind: article
 lang: en
-path: /en/articles/arcana/2012/04-16-avacyn-restored-fat-pack
 title: Avacyn Restored Fat Pack
 published: '2012-04-16'
 column_slug: arcana

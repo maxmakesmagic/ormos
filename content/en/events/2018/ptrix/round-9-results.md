@@ -2,7 +2,6 @@
 id: kgs2tqtd
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-9-results
 title: Round 9 Results
 published: '2018-02-03'
 column_slug: null

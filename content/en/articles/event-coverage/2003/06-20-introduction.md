@@ -2,7 +2,6 @@
 id: khrn0qym
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-introduction
 title: Introduction
 published: '2003-06-20'
 column_slug: event-coverage

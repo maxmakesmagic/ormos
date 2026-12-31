@@ -2,7 +2,6 @@
 id: fj838n0n
 kind: event
 lang: nl
-path: /nl/events/2013/gputr13/grand-prix-utrecht-round-final-standings
 title: Grand Prix Utrecht Round Final Standings
 published: '2013-03-17'
 column_slug: null

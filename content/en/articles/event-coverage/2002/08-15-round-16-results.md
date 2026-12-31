@@ -2,7 +2,6 @@
 id: tx0me6ms
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-16-results
 title: Round 16 Results
 published: '2002-08-15'
 column_slug: event-coverage

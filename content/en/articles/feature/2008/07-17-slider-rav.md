@@ -2,7 +2,6 @@
 id: fbk8n086
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-17-slider-rav
 title: Slider RAV
 published: '2008-07-17'
 column_slug: feature

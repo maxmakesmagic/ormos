@@ -2,7 +2,6 @@
 id: w75bjg2x
 kind: event
 lang: nob
-path: /nob/events/2002/gpmil02/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

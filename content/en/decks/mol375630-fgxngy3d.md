@@ -2,7 +2,6 @@
 id: fgxngy3d
 kind: deck
 lang: en
-path: /en/decks/mol375630-fgxngy3d
 title: Magic Online Premier Event Top 8 Decklists (mol375630)
 published: null
 event_code: null

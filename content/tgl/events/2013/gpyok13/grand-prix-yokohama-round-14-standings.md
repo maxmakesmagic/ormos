@@ -2,7 +2,6 @@
 id: pf3v4ev9
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpyok13/grand-prix-yokohama-round-14-standings
 title: Grand Prix Yokohama Round 14 Standings
 published: '2013-03-03'
 column_slug: null

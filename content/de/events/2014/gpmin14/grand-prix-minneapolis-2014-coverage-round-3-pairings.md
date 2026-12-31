@@ -2,7 +2,6 @@
 id: 1we8cv1p
 kind: event
 lang: de
-path: /de/events/2014/gpmin14/grand-prix-minneapolis-2014-coverage-round-3-pairings
 title: Grand Prix Minneapolis 2014 Coverage Round 3 Pairings
 published: '2014-05-10'
 column_slug: null

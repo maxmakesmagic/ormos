@@ -2,7 +2,6 @@
 id: rvvkdsfr
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-04-17/legacy-league
 title: Legacy League
 published: '2021-04-17'
 column_slug: null

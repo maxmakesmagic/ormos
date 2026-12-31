@@ -2,7 +2,6 @@
 id: ms3mjsm4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-18-2004-united-states-national-championship-feature-match-5
 title: 2004 United States National Championship Feature Match
 published: '2004-06-18'
 column_slug: event-coverage

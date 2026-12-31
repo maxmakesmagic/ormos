@@ -2,7 +2,6 @@
 id: 813p05ze
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/09-24-alive-and-unwell
 title: Alive and Unwell
 published: '2008-09-24'
 column_slug: savortheflavor

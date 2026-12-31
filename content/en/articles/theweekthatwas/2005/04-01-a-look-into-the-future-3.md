@@ -2,7 +2,6 @@
 id: rdchmayw
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/04-01-a-look-into-the-future-3
 title: A Look Into the Future
 published: '2005-04-01'
 column_slug: theweekthatwas

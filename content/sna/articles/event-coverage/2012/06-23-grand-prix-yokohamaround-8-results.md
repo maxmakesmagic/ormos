@@ -2,7 +2,6 @@
 id: vy30174n
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2012/06-23-grand-prix-yokohamaround-8-results
 title: Grand Prix YokohamaRound 8 Results
 published: '2012-06-23'
 column_slug: event-coverage

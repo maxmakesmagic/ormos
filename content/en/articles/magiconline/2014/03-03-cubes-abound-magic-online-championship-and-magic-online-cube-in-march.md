@@ -2,7 +2,6 @@
 id: 4x0tfadb
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/03-03-cubes-abound-magic-online-championship-and-magic-online-cube-in-march
 title: Cubes Abound! Magic Online Championship and Magic Online Cube in March
 published: '2014-03-03'
 column_slug: magiconline

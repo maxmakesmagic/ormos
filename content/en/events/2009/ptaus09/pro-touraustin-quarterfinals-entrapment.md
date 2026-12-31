@@ -2,7 +2,6 @@
 id: 00g0gxs0
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-quarterfinals-entrapment
 title: 'Pro Tour–Austin Quarterfinals: Entrapment'
 published: '2009-10-18'
 column_slug: null

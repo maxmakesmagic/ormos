@@ -2,7 +2,6 @@
 id: nnrs7wwp
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/semifinals-austria-vs-italy
 title: 'Semifinals: Austria vs. Italy'
 published: '2015-12-13'
 column_slug: null

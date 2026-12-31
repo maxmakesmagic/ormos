@@ -2,7 +2,6 @@
 id: m39wdjwf
 kind: story
 lang: en
-path: /story/planeswalkers/tezzeret
 title: TEZZERET
 published: null
 authors: []

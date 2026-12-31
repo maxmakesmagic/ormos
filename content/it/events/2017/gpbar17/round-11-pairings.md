@@ -2,7 +2,6 @@
 id: 9fc1a0w8
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-03-12'
 column_slug: null

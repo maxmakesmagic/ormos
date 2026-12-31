@@ -2,7 +2,6 @@
 id: ja84mmf2
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-18-beast
 title: Beast
 published: '2014-06-18'
 column_slug: feature

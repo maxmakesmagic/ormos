@@ -2,7 +2,6 @@
 id: sy0p5kn0
 kind: deck
 lang: en
-path: /en/decks/932-decklists-sy0p5kn0
 title: 9–32 Decklists
 published: 2016-06-06
 event_code: null

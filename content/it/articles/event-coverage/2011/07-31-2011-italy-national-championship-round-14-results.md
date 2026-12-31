@@ -2,7 +2,6 @@
 id: 8cw6jces
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/07-31-2011-italy-national-championship-round-14-results
 title: 2011 Italy National Championship - Round 14 Results
 published: '2011-07-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5g165n4f
 kind: event
 lang: en
-path: /en/events/2006/worlds06/feature-not-your-standard-decklist
 title: 'Feature: Not Your Standard Decklist'
 published: null
 column_slug: null

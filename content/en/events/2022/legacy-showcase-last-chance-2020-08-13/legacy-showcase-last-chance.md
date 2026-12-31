@@ -2,7 +2,6 @@
 id: g2kk3y86
 kind: event
 lang: en
-path: /en/events/2022/legacy-showcase-last-chance-2020-08-13/legacy-showcase-last-chance
 title: Legacy Showcase Last Chance
 published: '2020-08-13'
 column_slug: null

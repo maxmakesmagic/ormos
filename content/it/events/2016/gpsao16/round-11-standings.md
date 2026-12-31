@@ -2,7 +2,6 @@
 id: 0bw02swg
 kind: event
 lang: it
-path: /it/events/2016/gpsao16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-07-03'
 column_slug: null

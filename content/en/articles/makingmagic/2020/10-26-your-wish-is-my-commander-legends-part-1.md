@@ -2,7 +2,6 @@
 id: 9y14tpqe
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/10-26-your-wish-is-my-commander-legends-part-1
 title: Your Wish Is My Commander Legends, Part 1
 published: '2020-10-26'
 column_slug: makingmagic

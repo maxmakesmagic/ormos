@@ -2,7 +2,6 @@
 id: he940b07
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/pt
 title: PTベニスにむけて 第一回
 published: null
 column_slug: event-coverage

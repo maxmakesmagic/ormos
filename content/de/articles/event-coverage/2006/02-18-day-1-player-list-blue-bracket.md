@@ -2,7 +2,6 @@
 id: 9f8kr49m
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-18-day-1-player-list-blue-bracket
 title: Day 1 Player List (Blue Bracket)
 published: '2006-02-18'
 column_slug: event-coverage

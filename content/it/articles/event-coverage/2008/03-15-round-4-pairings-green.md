@@ -2,7 +2,6 @@
 id: 213fx16r
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/03-15-round-4-pairings-green
 title: Round 4 Pairings (Green)
 published: '2008-03-15'
 column_slug: event-coverage

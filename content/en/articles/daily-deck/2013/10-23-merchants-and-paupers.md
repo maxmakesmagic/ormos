@@ -2,7 +2,6 @@
 id: 0sq4rv1y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/10-23-merchants-and-paupers
 title: Merchants and Paupers
 published: '2013-10-23'
 column_slug: daily-deck

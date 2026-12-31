@@ -2,7 +2,6 @@
 id: p6kj427s
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-06-magic-online-wide-beta-spotlight-reminder
 title: Magic Online Wide Beta Spotlight Reminder
 published: '2014-05-06'
 column_slug: arcana

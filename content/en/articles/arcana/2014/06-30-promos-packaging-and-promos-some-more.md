@@ -2,7 +2,6 @@
 id: wn5kp1vn
 kind: article
 lang: en
-path: /en/articles/arcana/2014/06-30-promos-packaging-and-promos-some-more
 title: Promos, Packaging, and Promos Some More
 published: '2014-06-30'
 column_slug: arcana

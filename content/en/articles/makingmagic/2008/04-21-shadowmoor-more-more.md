@@ -2,7 +2,6 @@
 id: 1k0jz1m4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/04-21-shadowmoor-more-more
 title: Shadowmoor More More
 published: '2008-04-21'
 column_slug: makingmagic

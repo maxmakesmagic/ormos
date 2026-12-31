@@ -2,7 +2,6 @@
 id: nvxzw0s2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-13-grand-prixkuala-lumpur-round-10-results
 title: 'Grand Prix–Kuala Lumpur: Round 10 Results'
 published: '2010-03-13'
 column_slug: event-coverage

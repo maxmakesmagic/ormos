@@ -2,7 +2,6 @@
 id: taxaskx7
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/finals-tom-ross-vs-brian-braun-duin-2
 title: 'FINALS: TOM ROSS VS. BRIAN BRAUN-DUIN'
 published: '2014-11-16'
 column_slug: null

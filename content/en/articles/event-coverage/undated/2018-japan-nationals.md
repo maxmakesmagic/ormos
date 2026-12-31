@@ -2,7 +2,6 @@
 id: yq39wejf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2018-japan-nationals
 title: 2018 Japan Nationals
 published: null
 column_slug: event-coverage

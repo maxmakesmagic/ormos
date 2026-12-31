@@ -2,7 +2,6 @@
 id: 1z39wb41
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-25-top-8-profile
 title: Top 8 Profile
 published: '2002-08-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w926p7pb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/09-01-grand-prix-prague-round-14-results
 title: Grand Prix Prague Round 14 Results
 published: '2013-09-01'
 column_slug: event-coverage

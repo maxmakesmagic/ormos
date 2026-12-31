@@ -2,7 +2,6 @@
 id: 33k2sn97
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

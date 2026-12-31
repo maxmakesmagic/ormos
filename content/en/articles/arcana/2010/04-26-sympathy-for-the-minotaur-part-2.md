@@ -2,7 +2,6 @@
 id: p16fwm0s
 kind: article
 lang: en
-path: /en/articles/arcana/2010/04-26-sympathy-for-the-minotaur-part-2
 title: Sympathy for the Minotaur, Part 2
 published: '2010-04-26'
 column_slug: arcana

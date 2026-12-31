@@ -2,7 +2,6 @@
 id: pjgzhg1h
 kind: article
 lang: en
-path: /en/articles/feature/2022/02-09-kamigawa-neon-dynasty-update-bulletin
 title: 'Kamigawa: Neon Dynasty Update Bulletin'
 published: '2022-02-09'
 column_slug: feature

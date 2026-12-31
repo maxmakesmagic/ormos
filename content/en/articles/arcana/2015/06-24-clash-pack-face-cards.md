@@ -2,7 +2,6 @@
 id: q9nz9fmx
 kind: article
 lang: en
-path: /en/articles/arcana/2015/06-24-clash-pack-face-cards
 title: Clash Pack Face Cards
 published: '2015-06-24'
 column_slug: arcana

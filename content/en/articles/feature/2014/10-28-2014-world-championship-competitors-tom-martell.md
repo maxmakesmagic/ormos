@@ -2,7 +2,6 @@
 id: qk34hyev
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-28-2014-world-championship-competitors-tom-martell
 title: '2014 World Championship Competitors: Tom Martell'
 published: '2014-10-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: e2b8y1na
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-1-analysis
 title: Draft 1 Analysis
 published: null
 column_slug: event-coverage

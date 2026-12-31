@@ -2,7 +2,6 @@
 id: e40ccvmd
 kind: article
 lang: en
-path: /en/articles/feature/2021/11-10-innistrad-crimson-vow-prerelease-primer
 title: 'Innistrad: Crimson Vow Prerelease Primer'
 published: '2021-11-10'
 column_slug: feature

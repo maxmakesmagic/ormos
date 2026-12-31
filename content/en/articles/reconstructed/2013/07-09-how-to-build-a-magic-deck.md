@@ -2,7 +2,6 @@
 id: kxbtr4zh
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/07-09-how-to-build-a-magic-deck
 title: How to Build a Magic Deck
 published: '2013-07-09'
 column_slug: reconstructed

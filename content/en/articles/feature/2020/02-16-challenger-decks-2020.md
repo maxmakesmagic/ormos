@@ -2,7 +2,6 @@
 id: fyz6wrwh
 kind: article
 lang: en
-path: /en/articles/feature/2020/02-16-challenger-decks-2020
 title: Challenger Decks 2020
 published: '2020-02-16'
 column_slug: feature

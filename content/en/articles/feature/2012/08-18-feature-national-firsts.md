@@ -2,7 +2,6 @@
 id: 3p7201a1
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-18-feature-national-firsts
 title: 'Feature: National Firsts'
 published: '2012-08-18'
 column_slug: feature

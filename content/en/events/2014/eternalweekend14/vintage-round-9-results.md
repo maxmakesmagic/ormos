@@ -2,7 +2,6 @@
 id: 91bwzvcj
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/vintage-round-9-results
 title: VINTAGE ROUND 9 RESULTS
 published: '2014-10-27'
 column_slug: null

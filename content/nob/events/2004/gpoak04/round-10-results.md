@@ -2,7 +2,6 @@
 id: 7rndpt3k
 kind: event
 lang: nob
-path: /nob/events/2004/gpoak04/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ccm8q9wg
 kind: article
 lang: en
-path: /en/articles/arcana/2015/03-31-tempest-pre-mastered
 title: Tempest Pre-mastered
 published: '2015-03-31'
 column_slug: arcana

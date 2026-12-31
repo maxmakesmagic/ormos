@@ -2,7 +2,6 @@
 id: h81ybett
 kind: event
 lang: en
-path: /en/events/2010/ptams10/video-feature-day-three-wrap-up
 title: 'Video Feature: Day Three Wrap-up'
 published: '2010-09-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5t3df1c2
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-20-mirrodin-besieged-intro-packs
 title: Mirrodin Besieged Intro Packs
 published: '2011-01-20'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ang2ytjd
 kind: article
 lang: en
-path: /en/articles/feature/2014/09-19-world-magic-cup-qualifier-australia
 title: World Magic Cup Qualifier Australia
 published: '2014-09-19'
 column_slug: feature

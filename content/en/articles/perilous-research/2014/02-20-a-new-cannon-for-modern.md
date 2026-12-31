@@ -2,7 +2,6 @@
 id: q7v2myzg
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/02-20-a-new-cannon-for-modern
 title: A New Cannon for Modern
 published: '2014-02-20'
 column_slug: perilous-research

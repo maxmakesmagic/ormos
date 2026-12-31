@@ -2,7 +2,6 @@
 id: rcvkbceb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-03-meet-team-ireland
 title: Meet Team Ireland
 published: '2013-08-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: k2p3a1y1
 kind: event
 lang: nl
-path: /nl/events/2003/dutchnat03/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

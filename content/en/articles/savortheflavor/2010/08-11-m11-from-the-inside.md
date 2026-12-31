@@ -2,7 +2,6 @@
 id: b8ezddm0
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/08-11-m11-from-the-inside
 title: M11 from the Inside
 published: '2010-08-11'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: rdet19sp
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/new-standard-4
 title: New Standard - サイカトグは死んだのか？
 published: null
 column_slug: event-coverage

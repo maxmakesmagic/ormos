@@ -2,7 +2,6 @@
 id: 1q8cjk4x
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-03-the-main-course
 title: The Main Course
 published: '2017-08-03'
 column_slug: feature

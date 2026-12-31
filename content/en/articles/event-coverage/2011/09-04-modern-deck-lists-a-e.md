@@ -2,7 +2,6 @@
 id: qhr7t995
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-04-modern-deck-lists-a-e
 title: Modern Deck Lists, A-E
 published: '2011-09-04'
 column_slug: event-coverage

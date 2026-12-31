@@ -2,7 +2,6 @@
 id: e1zytspy
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2009/09-05-grand-prix-prague-2009-round-8-results-green-bracket
 title: 'Grand Prix Prague 2009: Round 8 Results, Green Bracket'
 published: '2009-09-05'
 column_slug: event-coverage

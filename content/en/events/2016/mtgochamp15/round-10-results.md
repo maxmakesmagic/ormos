@@ -2,7 +2,6 @@
 id: wgpgf0eq
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-05-14'
 column_slug: null

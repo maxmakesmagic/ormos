@@ -2,7 +2,6 @@
 id: 0re7bqmw
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/top-8-draft-decks-of-the-20th-century-boys
 title: 'Top 8: Draft decks of the 20th Century Boys'
 published: null
 column_slug: null

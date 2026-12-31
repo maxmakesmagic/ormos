@@ -2,7 +2,6 @@
 id: cwvy7zz9
 kind: article
 lang: en
-path: /en/articles/feature/2003/06-12-10th-anniversary-online-contest-rules
 title: 10th Anniversary Online Contest Rules
 published: '2003-06-12'
 column_slug: feature

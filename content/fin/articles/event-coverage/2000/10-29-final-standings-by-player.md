@@ -2,7 +2,6 @@
 id: 6jp9zdqa
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-final-standings-by-player
 title: Final Standings (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

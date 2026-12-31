@@ -2,7 +2,6 @@
 id: hseq2mvm
 kind: event
 lang: nob
-path: /nob/events/2015/vintagechamp15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-08-23'
 column_slug: null

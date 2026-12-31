@@ -2,7 +2,6 @@
 id: ggzy8vgx
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/draft-2-pods-7
 title: Draft 2 Pods
 published: null
 column_slug: null

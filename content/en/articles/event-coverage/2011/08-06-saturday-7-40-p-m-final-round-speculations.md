@@ -2,7 +2,6 @@
 id: ktmyay71
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-saturday-7-40-p-m-final-round-speculations
 title: Saturday, 7:40 p.m. – Final Round Speculations
 published: '2011-08-06'
 column_slug: event-coverage

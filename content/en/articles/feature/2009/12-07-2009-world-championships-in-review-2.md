@@ -2,7 +2,6 @@
 id: yyd6kw1p
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-07-2009-world-championships-in-review-2
 title: 2009 World Championships in Review
 published: '2009-12-07'
 column_slug: feature

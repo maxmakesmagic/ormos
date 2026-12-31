@@ -2,7 +2,6 @@
 id: 5cc2jk13
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2014-10-25'
 column_slug: null

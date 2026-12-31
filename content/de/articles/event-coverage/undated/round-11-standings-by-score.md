@@ -2,7 +2,6 @@
 id: cdcftb1d
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-11-standings-by-score
 title: Round 11 Standings (by Score)
 published: null
 column_slug: event-coverage

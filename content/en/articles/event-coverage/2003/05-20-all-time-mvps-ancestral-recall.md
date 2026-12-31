@@ -2,7 +2,6 @@
 id: 3dr1kchg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-20-all-time-mvps-ancestral-recall
 title: 'All-Time MVPs: Ancestral Recall'
 published: '2003-05-20'
 column_slug: event-coverage

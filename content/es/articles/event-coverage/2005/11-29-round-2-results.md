@@ -2,7 +2,6 @@
 id: 4h7mf1fc
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-29-round-2-results
 title: Round 2 Results
 published: '2005-11-29'
 column_slug: event-coverage

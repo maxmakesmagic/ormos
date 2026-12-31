@@ -2,7 +2,6 @@
 id: jdg4d2gn
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/05-27-shamans-trounce-2009
 title: Shamans Trounce 2009
 published: '2009-05-27'
 column_slug: buildingonabudget

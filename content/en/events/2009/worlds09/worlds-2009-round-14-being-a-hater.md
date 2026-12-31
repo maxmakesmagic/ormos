@@ -2,7 +2,6 @@
 id: 50qnjj41
 kind: event
 lang: en
-path: /en/events/2009/worlds09/worlds-2009-round-14-being-a-hater
 title: 'Worlds 2009 Round 14: Being a Hater'
 published: '2009-11-21'
 column_slug: null

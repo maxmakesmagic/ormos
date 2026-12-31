@@ -2,7 +2,6 @@
 id: xs8qewc8
 kind: event
 lang: en
-path: /en/events/2007/usnat07/artist-profile-dan-scott
 title: 'Artist Profile: Dan Scott'
 published: null
 column_slug: null

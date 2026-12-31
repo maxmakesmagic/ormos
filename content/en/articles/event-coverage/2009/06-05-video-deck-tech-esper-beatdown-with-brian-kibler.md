@@ -2,7 +2,6 @@
 id: s98r09ej
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-05-video-deck-tech-esper-beatdown-with-brian-kibler
 title: 'Video Deck Tech: Esper Beatdown with Brian Kibler'
 published: '2009-06-05'
 column_slug: event-coverage

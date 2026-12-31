@@ -2,7 +2,6 @@
 id: 5gs90rvm
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/round-9-results
 title: Round 9 Results
 published: '2018-05-04'
 column_slug: null

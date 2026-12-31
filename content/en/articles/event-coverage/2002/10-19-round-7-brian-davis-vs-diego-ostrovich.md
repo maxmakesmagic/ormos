@@ -2,7 +2,6 @@
 id: s4jxj3nq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-19-round-7-brian-davis-vs-diego-ostrovich
 title: 'Round 7: Brian Davis vs. Diego Ostrovich'
 published: '2002-10-19'
 column_slug: event-coverage

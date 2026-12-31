@@ -2,7 +2,6 @@
 id: k8109wtt
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/08-22-world-magic-cup-dreams-come-true
 title: World Magic Cup Dreams Come True
 published: '2014-08-22'
 column_slug: theweekthatwas

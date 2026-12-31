@@ -2,7 +2,6 @@
 id: 58y02n5g
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2015/12-16-round-13-standings-by-score
 title: Round 13 Standings (by Score)
 published: '2015-12-16'
 column_slug: event-coverage

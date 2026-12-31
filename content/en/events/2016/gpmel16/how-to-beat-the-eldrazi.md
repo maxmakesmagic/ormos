@@ -2,7 +2,6 @@
 id: tx8k2zyj
 kind: event
 lang: en
-path: /en/events/2016/gpmel16/how-to-beat-the-eldrazi
 title: How to beat the Eldrazi
 published: '2016-03-05'
 column_slug: null

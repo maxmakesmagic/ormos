@@ -2,7 +2,6 @@
 id: 972rs4s7
 kind: event
 lang: en
-path: /en/events/2009/honolulu09/pro-tourhonolulu-event-information
 title: Pro Tour–Honolulu Event Information
 published: '2009-04-07'
 column_slug: null

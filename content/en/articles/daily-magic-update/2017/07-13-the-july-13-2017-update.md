@@ -2,7 +2,6 @@
 id: tmz6099b
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/07-13-the-july-13-2017-update
 title: The July 13, 2017 Update
 published: '2017-07-13'
 column_slug: daily-magic-update

@@ -2,7 +2,6 @@
 id: zxjnx66g
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2020-05-24/vintage-league
 title: Vintage League
 published: '2020-05-24'
 column_slug: null

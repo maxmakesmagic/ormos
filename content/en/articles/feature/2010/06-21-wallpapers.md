@@ -2,7 +2,6 @@
 id: 00nx5crn
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-21-wallpapers
 title: Wallpapers
 published: '2010-06-21'
 column_slug: feature

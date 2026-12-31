@@ -2,7 +2,6 @@
 id: tpwe9887
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/08-02-round-3-results
 title: Round 3 Results
 published: '2008-08-02'
 column_slug: event-coverage

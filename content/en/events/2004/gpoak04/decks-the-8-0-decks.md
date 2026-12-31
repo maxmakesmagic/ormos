@@ -2,7 +2,6 @@
 id: wv1dcwry
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/decks-the-8-0-decks
 title: 'Decks: The 8-0 Decks'
 published: null
 column_slug: null

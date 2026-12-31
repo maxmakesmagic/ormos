@@ -2,7 +2,6 @@
 id: 6x0fzqj1
 kind: article
 lang: en
-path: /en/articles/feature/2011/11-02-deep-dive-into-magics-organized-play-changes
 title: Deep Dive into Magic's Organized Play Changes
 published: '2011-11-02'
 column_slug: feature

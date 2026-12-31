@@ -2,7 +2,6 @@
 id: 0fc1pqnb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-1998-world-championshipssaturday-coverage
 title: 1998 World ChampionshipsSaturday Coverage
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: f62kh6a0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-15-coverage-of-grand-prixatlanta-2008-2
 title: Coverage of Grand Prix–Atlanta 2008
 published: '2008-11-15'
 column_slug: event-coverage

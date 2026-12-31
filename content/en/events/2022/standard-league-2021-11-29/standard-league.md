@@ -2,7 +2,6 @@
 id: 21pem282
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2021-11-29/standard-league
 title: Standard League
 published: '2021-11-29'
 column_slug: null

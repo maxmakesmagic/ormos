@@ -2,7 +2,6 @@
 id: hqfrr1fn
 kind: deck
 lang: en
-path: /en/decks/mol487791-hqfrr1fn
 title: Magic Online Premier Event Top 8 Decklists (mol487791)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: 0c4jw1dm
 kind: event
 lang: it
-path: /it/events/2011/ptpar11/pro-tour-paris-round-4-standings
 title: Pro Tour Paris Round 4 Standings
 published: '2011-02-10'
 column_slug: null

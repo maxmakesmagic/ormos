@@ -2,7 +2,6 @@
 id: hh6mst6g
 kind: event
 lang: en
-path: /en/events/2005/mi05/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2wbyf00y
 kind: event
 lang: nl
-path: /nl/events/2010/gpnas10/grand-prix-nashville-round-15-standings
 title: Grand Prix-Nashville Round 15 Standings
 published: '2010-11-20'
 column_slug: null

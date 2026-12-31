@@ -2,7 +2,6 @@
 id: 4xs76j86
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-2-black-results
 title: ROUND 2 BLACK RESULTS
 published: '2015-04-17'
 column_slug: null

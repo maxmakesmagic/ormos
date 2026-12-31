@@ -2,7 +2,6 @@
 id: tznzeayn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-09-team-draft-4-finland-vs-brazil
 title: 'Team Draft 4: Finland vs. Brazil'
 published: '2003-08-09'
 column_slug: event-coverage

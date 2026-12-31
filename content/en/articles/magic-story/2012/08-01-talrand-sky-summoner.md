@@ -2,7 +2,6 @@
 id: 755nvc5x
 kind: article
 lang: en
-path: /en/articles/magic-story/2012/08-01-talrand-sky-summoner
 title: Talrand, Sky Summoner
 published: '2012-08-01'
 column_slug: magic-story

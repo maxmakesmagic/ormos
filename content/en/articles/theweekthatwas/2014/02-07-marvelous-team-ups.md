@@ -2,7 +2,6 @@
 id: bn32cxxn
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/02-07-marvelous-team-ups
 title: Marvelous Team-Ups
 published: '2014-02-07'
 column_slug: theweekthatwas

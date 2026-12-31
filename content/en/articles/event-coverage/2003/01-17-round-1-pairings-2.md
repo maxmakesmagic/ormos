@@ -2,7 +2,6 @@
 id: h1fn5bg7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-1-pairings-2
 title: Round 1 Pairings
 published: '2003-01-17'
 column_slug: event-coverage

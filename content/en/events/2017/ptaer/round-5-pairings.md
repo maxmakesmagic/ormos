@@ -2,7 +2,6 @@
 id: cnrfhe28
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-02-03'
 column_slug: null

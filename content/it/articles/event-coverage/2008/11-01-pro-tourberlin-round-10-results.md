@@ -2,7 +2,6 @@
 id: dc7cx3pb
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/11-01-pro-tourberlin-round-10-results
 title: Pro Tour–Berlin Round 10 Results
 published: '2008-11-01'
 column_slug: event-coverage

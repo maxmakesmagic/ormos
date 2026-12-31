@@ -2,7 +2,6 @@
 id: x2z9eh49
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-30-round-5-sam-lau-vs-ben-seck
 title: 'Round 5: Sam Lau vs. Ben Seck'
 published: '2002-03-30'
 column_slug: event-coverage

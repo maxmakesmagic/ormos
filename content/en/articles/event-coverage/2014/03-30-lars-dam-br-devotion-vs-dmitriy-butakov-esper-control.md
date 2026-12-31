@@ -2,7 +2,6 @@
 id: njn1anjx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-30-lars-dam-br-devotion-vs-dmitriy-butakov-esper-control
 title: Lars Dam (Br Devotion) vs. Dmitriy Butakov (Esper Control)
 published: '2014-03-30'
 column_slug: event-coverage

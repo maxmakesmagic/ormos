@@ -2,7 +2,6 @@
 id: sdv3ad7x
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

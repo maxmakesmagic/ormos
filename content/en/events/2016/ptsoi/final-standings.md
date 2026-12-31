@@ -2,7 +2,6 @@
 id: 051k69r0
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/final-standings
 title: FINAL STANDINGS
 published: '2016-04-24'
 column_slug: null

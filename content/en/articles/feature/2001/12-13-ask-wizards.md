@@ -2,7 +2,6 @@
 id: htgehpw0
 kind: article
 lang: en
-path: /en/articles/feature/2001/12-13-ask-wizards
 title: Ask Wizards
 published: '2001-12-13'
 column_slug: feature

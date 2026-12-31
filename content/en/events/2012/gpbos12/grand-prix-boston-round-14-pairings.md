@@ -2,7 +2,6 @@
 id: m84v4qmb
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/grand-prix-boston-round-14-pairings
 title: Grand Prix Boston Round 14 Pairings
 published: '2012-08-26'
 column_slug: null

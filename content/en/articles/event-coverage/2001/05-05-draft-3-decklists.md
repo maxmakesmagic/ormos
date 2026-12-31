@@ -2,7 +2,6 @@
 id: 8t4hxn8y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/05-05-draft-3-decklists
 title: Draft 3 Decklists
 published: '2001-05-05'
 column_slug: event-coverage

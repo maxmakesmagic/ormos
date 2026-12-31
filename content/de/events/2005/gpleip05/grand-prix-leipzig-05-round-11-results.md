@@ -2,7 +2,6 @@
 id: sadq76ck
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-11-results
 title: Grand Prix Leipzig 05 - Round 11 Results
 published: null
 column_slug: null

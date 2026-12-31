@@ -2,7 +2,6 @@
 id: snj2mhfd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-29-all-time-mvps-library-of-alexandria
 title: 'All-Time MVPs: Library of Alexandria'
 published: '2003-07-29'
 column_slug: event-coverage

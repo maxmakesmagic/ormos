@@ -2,7 +2,6 @@
 id: 76j0fj1r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-round-7-word-of-mouth-vs-the-black-hole
 title: 'Round 7: Word of Mouth vs. The Black Hole'
 published: '2004-04-17'
 column_slug: event-coverage

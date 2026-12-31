@@ -2,7 +2,6 @@
 id: 4nzmb65y
 kind: article
 lang: en
-path: /en/articles/arcana/2010/09-13-scars-of-mirrodin-fat-pack
 title: Scars of Mirrodin Fat Pack
 published: '2010-09-13'
 column_slug: arcana

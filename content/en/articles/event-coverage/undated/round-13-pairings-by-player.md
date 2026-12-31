@@ -2,7 +2,6 @@
 id: 3ssx0q4r
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-pairings-by-player
 title: Round 13 Pairings (by Player)
 published: null
 column_slug: event-coverage

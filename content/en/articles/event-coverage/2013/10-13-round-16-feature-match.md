@@ -2,7 +2,6 @@
 id: a0kdmfpp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-13-round-16-feature-match
 title: Round 16 Feature Match
 published: '2013-10-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5jrmmchq
 kind: event
 lang: en
-path: /en/events/2002/masters/2003-venice-masters-tournament-format-document
 title: 2003 Venice Masters Tournament Format Document
 published: null
 column_slug: null

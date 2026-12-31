@@ -2,7 +2,6 @@
 id: 93vs0rg5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-player-profile-chen-yu-weng-a-k-a-doctor-wong
 title: 'Player Profile: Chen Yu Weng (a.k.a. Doctor Wong)'
 published: '2000-01-01'
 column_slug: event-coverage

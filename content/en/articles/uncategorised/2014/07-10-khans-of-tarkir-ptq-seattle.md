@@ -2,7 +2,6 @@
 id: b2myh7vq
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/07-10-khans-of-tarkir-ptq-seattle
 title: Khans of Tarkir PTQ Seattle
 published: '2014-07-10'
 column_slug: uncategorised

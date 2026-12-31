@@ -2,7 +2,6 @@
 id: cw54vkwx
 kind: article
 lang: en
-path: /en/articles/announcements/2023/03-13-the-magic-story-podcast-returns
 title: The Magic Story Podcast Returns!
 published: '2023-03-13'
 column_slug: announcements

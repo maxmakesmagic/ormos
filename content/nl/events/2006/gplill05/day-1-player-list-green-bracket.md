@@ -2,7 +2,6 @@
 id: 46ydmfxs
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/day-1-player-list-green-bracket
 title: Day 1 Player List (Green Bracket)
 published: null
 column_slug: null

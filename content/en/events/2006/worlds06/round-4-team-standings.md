@@ -2,7 +2,6 @@
 id: 16kjn266
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-4-team-standings
 title: Round 4 Team Standings
 published: null
 column_slug: null

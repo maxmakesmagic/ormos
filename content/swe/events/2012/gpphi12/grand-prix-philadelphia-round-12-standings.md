@@ -2,7 +2,6 @@
 id: srsqmhrf
 kind: event
 lang: swe
-path: /swe/events/2012/gpphi12/grand-prix-philadelphia-round-12-standings
 title: Grand Prix Philadelphia Round 12 Standings
 published: '2012-10-28'
 column_slug: null

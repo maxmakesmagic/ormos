@@ -2,7 +2,6 @@
 id: 949f1mvw
 kind: event
 lang: en
-path: /en/events/2008/usnat08/final-standings
 title: Final Standings
 published: null
 column_slug: null

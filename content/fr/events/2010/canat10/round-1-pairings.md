@@ -2,7 +2,6 @@
 id: rqakvj51
 kind: event
 lang: fr
-path: /fr/events/2010/canat10/round-1-pairings
 title: Round 1 Pairings
 published: '2010-07-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9hy96tq0
 kind: event
 lang: en
-path: /en/events/2016/gpvan17/final-standings
 title: Final Standings
 published: '2017-02-20'
 column_slug: null

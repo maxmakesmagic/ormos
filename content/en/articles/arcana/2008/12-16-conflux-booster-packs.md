@@ -2,7 +2,6 @@
 id: 25cwm3ty
 kind: article
 lang: en
-path: /en/articles/arcana/2008/12-16-conflux-booster-packs
 title: Conflux Booster Packs
 published: '2008-12-16'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: sdxqb50v
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-08-29'
 column_slug: null

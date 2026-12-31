@@ -2,7 +2,6 @@
 id: 4hmw8p3t
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/04-27-alphabet-soup
 title: Alphabet Soup
 published: '2005-04-27'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: hkfckefc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-14-raul-mestre-vs-antoine-ruel
 title: 'Round 14: Raul Mestre vs. Antoine Ruel'
 published: '2003-02-23'
 column_slug: event-coverage

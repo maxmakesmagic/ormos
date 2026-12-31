@@ -2,7 +2,6 @@
 id: h5zrcn6a
 kind: article
 lang: en
-path: /en/articles/play-design/2020/04-30-ikoria-lair-of-behemoths-m-files-the-humans-and-everything-else
 title: 'Ikoria: Lair of Behemoths M-Files – The Humans and Everything Else'
 published: '2020-04-30'
 column_slug: play-design

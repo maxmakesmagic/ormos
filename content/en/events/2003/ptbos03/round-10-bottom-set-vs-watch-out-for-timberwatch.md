@@ -2,7 +2,6 @@
 id: q7sf3v6r
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/round-10-bottom-set-vs-watch-out-for-timberwatch
 title: 'Round 10: Bottom Set vs. Watch Out for Timberwatch'
 published: null
 column_slug: null

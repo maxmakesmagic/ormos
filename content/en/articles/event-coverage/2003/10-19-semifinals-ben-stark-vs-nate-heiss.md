@@ -2,7 +2,6 @@
 id: f6sm4bra
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-19-semifinals-ben-stark-vs-nate-heiss
 title: 'Semifinals: Ben Stark vs. Nate Heiss'
 published: '2003-10-19'
 column_slug: event-coverage

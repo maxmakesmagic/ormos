@@ -2,7 +2,6 @@
 id: 187s9ybm
 kind: article
 lang: en
-path: /en/articles/feature/2006/05-22-2006-pro-tourkobe
 title: 2006 Pro Tour–Kobe
 published: '2006-05-22'
 column_slug: feature

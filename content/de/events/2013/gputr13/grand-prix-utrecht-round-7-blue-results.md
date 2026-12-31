@@ -2,7 +2,6 @@
 id: x5nzfgbt
 kind: event
 lang: de
-path: /de/events/2013/gputr13/grand-prix-utrecht-round-7-blue-results
 title: Grand Prix Utrecht Round 7 Blue Results
 published: '2013-03-16'
 column_slug: null

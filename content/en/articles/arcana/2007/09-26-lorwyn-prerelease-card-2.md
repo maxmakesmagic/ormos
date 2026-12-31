@@ -2,7 +2,6 @@
 id: r54hbq30
 kind: article
 lang: en
-path: /en/articles/arcana/2007/09-26-lorwyn-prerelease-card-2
 title: Lorwyn Prerelease Card
 published: '2007-09-26'
 column_slug: arcana

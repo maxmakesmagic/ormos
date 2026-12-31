@@ -2,7 +2,6 @@
 id: 6sf04atp
 kind: event
 lang: nl
-path: /nl/events/2009/gpchi09/2009-grand-prix-chicago-final-standings
 title: '2009 Grand Prix Chicago: Final Standings'
 published: '2009-03-07'
 column_slug: null

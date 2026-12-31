@@ -2,7 +2,6 @@
 id: 5jrt64vs
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-2nd-draft-pod-3
 title: '2nd Draft:Pod #3'
 published: '2000-01-01'
 column_slug: event-coverage

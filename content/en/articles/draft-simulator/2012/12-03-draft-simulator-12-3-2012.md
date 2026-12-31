@@ -2,7 +2,6 @@
 id: dmjbkek2
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2012/12-03-draft-simulator-12-3-2012
 title: 'Draft Simulator: 12/3/2012'
 published: '2012-12-03'
 column_slug: draft-simulator

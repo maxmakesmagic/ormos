@@ -2,7 +2,6 @@
 id: j8vzy8fr
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-6-pairings
 title: Japan National Championship Round 6 Pairings
 published: '2011-07-16'
 column_slug: null

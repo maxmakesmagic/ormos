@@ -2,7 +2,6 @@
 id: d25h11tj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-round-8-frenetic-efreet-vs-s-s-d
 title: 'Round 8: Frenetic Efreet vs. S.S.D.'
 published: '2002-05-11'
 column_slug: event-coverage

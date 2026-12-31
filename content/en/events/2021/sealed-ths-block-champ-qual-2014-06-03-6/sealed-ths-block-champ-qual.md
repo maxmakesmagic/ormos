@@ -2,7 +2,6 @@
 id: 6mkjk2q5
 kind: event
 lang: en
-path: /en/events/2021/sealed-ths-block-champ-qual-2014-06-03-6/sealed-ths-block-champ-qual
 title: Sealed THS Block Champ Qual
 published: '2014-06-03'
 column_slug: null

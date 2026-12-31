@@ -2,7 +2,6 @@
 id: wek412a5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-standings-by-score-13
 title: Round 9 Standings (by Score)
 published: null
 column_slug: event-coverage

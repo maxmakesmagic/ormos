@@ -2,7 +2,6 @@
 id: vjmt2qfx
 kind: article
 lang: en
-path: /en/articles/friday-night-magic/2014/02-26-friday-nights-the-ordeal
 title: 'Friday Nights: The Ordeal'
 published: '2014-02-26'
 column_slug: friday-night-magic

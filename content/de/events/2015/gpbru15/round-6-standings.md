@@ -2,7 +2,6 @@
 id: sy3xad2h
 kind: event
 lang: de
-path: /de/events/2015/gpbru15/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-11-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kb7tnmjn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/03-21-player-list
 title: Player List
 published: '2003-03-21'
 column_slug: event-coverage

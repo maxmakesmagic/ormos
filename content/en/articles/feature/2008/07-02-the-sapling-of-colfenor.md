@@ -2,7 +2,6 @@
 id: 6acz5n5x
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-02-the-sapling-of-colfenor
 title: The Sapling of Colfenor
 published: '2008-07-02'
 column_slug: feature

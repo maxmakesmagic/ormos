@@ -2,7 +2,6 @@
 id: mp3199m7
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-29-final-standings
 title: Final Standings
 published: '2006-01-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wps24a7e
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-27-grand-prix-rimini-round-3-results
 title: Grand Prix Rimini Round 3 Results
 published: '2013-07-27'
 column_slug: event-coverage

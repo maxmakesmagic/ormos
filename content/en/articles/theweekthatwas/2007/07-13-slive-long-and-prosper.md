@@ -2,7 +2,6 @@
 id: 1m31mv65
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/07-13-slive-long-and-prosper
 title: Slive Long and Prosper
 published: '2007-07-13'
 column_slug: theweekthatwas

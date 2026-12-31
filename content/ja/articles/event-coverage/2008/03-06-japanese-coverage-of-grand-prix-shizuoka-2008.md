@@ -2,7 +2,6 @@
 id: kmwhs9t7
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2008/03-06-japanese-coverage-of-grand-prix-shizuoka-2008
 title: Japanese Coverage of Grand Prix-Shizuoka 2008
 published: '2008-03-06'
 column_slug: event-coverage

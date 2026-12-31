@@ -2,7 +2,6 @@
 id: 5z4wdanm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/01-20-fate-ful-stories-part-2
 title: Fate-ful Stories, Part 2
 published: '2015-01-20'
 column_slug: makingmagic

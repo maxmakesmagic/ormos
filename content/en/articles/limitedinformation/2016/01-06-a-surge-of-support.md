@@ -2,7 +2,6 @@
 id: ctyz6p6h
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2016/01-06-a-surge-of-support
 title: A Surge of Support
 published: '2016-01-06'
 column_slug: limitedinformation

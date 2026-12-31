@@ -2,7 +2,6 @@
 id: hv0rqmxz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-24-2005-champs-decklists-alberta
 title: '2005 Champs Decklists: Alberta'
 published: '2005-10-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 06vtvcm3
 kind: article
 lang: en
-path: /en/articles/feature/2018/02-14-introducing-martha-wells-dominaria-magic-story-author
 title: Introducing Martha Wells, Dominaria Magic Story Author
 published: '2018-02-14'
 column_slug: feature

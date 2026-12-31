@@ -2,7 +2,6 @@
 id: wbd2fj23
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/finals-satoshi-harada-vs-kazuki-katou
 title: 'Finals: Satoshi Harada vs. Kazuki Katou'
 published: null
 column_slug: null

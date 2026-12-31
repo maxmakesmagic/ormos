@@ -2,7 +2,6 @@
 id: a4rckyqz
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-13-standings-by-player
 title: Round 13 Standings by Player
 published: '2015-12-16'
 column_slug: event-coverage

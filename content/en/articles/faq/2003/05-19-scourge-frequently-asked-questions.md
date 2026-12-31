@@ -2,7 +2,6 @@
 id: y83kybv5
 kind: article
 lang: en
-path: /en/articles/faq/2003/05-19-scourge-frequently-asked-questions
 title: Scourge Frequently Asked Questions
 published: '2003-05-19'
 column_slug: faq

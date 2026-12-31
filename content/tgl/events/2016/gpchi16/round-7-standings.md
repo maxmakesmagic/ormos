@@ -2,7 +2,6 @@
 id: f0x0043x
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpchi16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-11-26'
 column_slug: null

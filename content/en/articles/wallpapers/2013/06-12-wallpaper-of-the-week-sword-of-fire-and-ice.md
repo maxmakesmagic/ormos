@@ -2,7 +2,6 @@
 id: 0jd2qtwq
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/06-12-wallpaper-of-the-week-sword-of-fire-and-ice
 title: 'Wallpaper of the Week: Sword of Fire and Ice'
 published: '2013-06-12'
 column_slug: wallpapers

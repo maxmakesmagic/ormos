@@ -2,7 +2,6 @@
 id: q263pzr9
 kind: event
 lang: en
-path: /en/events/2008/prerelease-us-enc/shards-of-alara-prerelease-schedule
 title: Shards of Alara Prerelease Schedule
 published: null
 column_slug: null

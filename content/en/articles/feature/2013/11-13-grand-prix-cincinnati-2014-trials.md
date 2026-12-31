@@ -2,7 +2,6 @@
 id: 0ee1p4z3
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-13-grand-prix-cincinnati-2014-trials
 title: Grand Prix Cincinnati 2014 Trials
 published: '2013-11-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: hpcacw90
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2012/07-28-grand-prix-shanghairound-1-pairings
 title: Grand Prix ShanghaiRound 1 Pairings
 published: '2012-07-28'
 column_slug: event-coverage

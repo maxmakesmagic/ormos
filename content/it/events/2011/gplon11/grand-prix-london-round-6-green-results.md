@@ -2,7 +2,6 @@
 id: fs0hqeh5
 kind: event
 lang: it
-path: /it/events/2011/gplon11/grand-prix-london-round-6-green-results
 title: Grand Prix London Round 6 Green Results
 published: '2011-04-29'
 column_slug: null

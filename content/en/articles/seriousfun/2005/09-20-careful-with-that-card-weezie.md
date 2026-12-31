@@ -2,7 +2,6 @@
 id: 6zrr02x3
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/09-20-careful-with-that-card-weezie
 title: Careful With That Card, Weezie
 published: '2005-09-20'
 column_slug: seriousfun

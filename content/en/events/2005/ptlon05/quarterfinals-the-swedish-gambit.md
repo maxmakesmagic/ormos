@@ -2,7 +2,6 @@
 id: 17466qya
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/quarterfinals-the-swedish-gambit
 title: 'Quarterfinals: The Swedish Gambit'
 published: null
 column_slug: null

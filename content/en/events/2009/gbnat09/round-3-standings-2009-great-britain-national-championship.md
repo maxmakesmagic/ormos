@@ -2,7 +2,6 @@
 id: b6y39eqd
 kind: event
 lang: en
-path: /en/events/2009/gbnat09/round-3-standings-2009-great-britain-national-championship
 title: 'Round 3 Standings: 2009 Great Britain National Championship'
 published: '2009-08-06'
 column_slug: null

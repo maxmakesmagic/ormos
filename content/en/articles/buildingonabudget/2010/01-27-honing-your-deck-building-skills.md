@@ -2,7 +2,6 @@
 id: ge3paf7j
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/01-27-honing-your-deck-building-skills
 title: Honing your Deck-Building Skills
 published: '2010-01-27'
 column_slug: buildingonabudget

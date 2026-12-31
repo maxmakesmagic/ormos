@@ -2,7 +2,6 @@
 id: zdqj48jn
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/quick-questions-2-who-are-you-wearing
 title: 'Quick Questions #2 – “Who Are You Wearing?”'
 published: '2016-03-13'
 column_slug: null

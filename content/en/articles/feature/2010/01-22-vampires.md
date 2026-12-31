@@ -2,7 +2,6 @@
 id: edjqsy4p
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-22-vampires
 title: Vampires
 published: '2010-01-22'
 column_slug: feature

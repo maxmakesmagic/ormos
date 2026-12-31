@@ -2,7 +2,6 @@
 id: 5a58prf0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-11-standings-round-10
 title: Standings Round 10
 published: '2012-02-11'
 column_slug: event-coverage

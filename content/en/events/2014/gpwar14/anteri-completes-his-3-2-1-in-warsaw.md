@@ -2,7 +2,6 @@
 id: qv08znsp
 kind: event
 lang: en
-path: /en/events/2014/gpwar14/anteri-completes-his-3-2-1-in-warsaw
 title: Anteri Completes his 3 2 1 in Warsaw!
 published: '2014-05-11'
 column_slug: null

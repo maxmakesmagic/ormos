@@ -2,7 +2,6 @@
 id: t23qja7n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-video-deck-tech-zombie-station
 title: 'Video Deck Tech: Zombie Station'
 published: '2012-10-19'
 column_slug: event-coverage

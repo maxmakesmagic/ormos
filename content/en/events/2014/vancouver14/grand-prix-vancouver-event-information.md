@@ -2,7 +2,6 @@
 id: bkmse5fr
 kind: event
 lang: en
-path: /en/events/2014/vancouver14/grand-prix-vancouver-event-information
 title: Grand Prix Vancouver Event Information
 published: null
 column_slug: null

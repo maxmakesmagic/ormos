@@ -2,7 +2,6 @@
 id: da6czexf
 kind: event
 lang: cat
-path: /cat/events/2008/release-japan/shards-of-alara-launch-party-schedule
 title: Shards of Alara Launch Party Schedule
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: y83jvhgj
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2012/06-24-grand-prix-yokohamaround-13-standings
 title: Grand Prix YokohamaRound 13 Standings
 published: '2012-06-24'
 column_slug: event-coverage

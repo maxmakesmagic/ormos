@@ -2,7 +2,6 @@
 id: rpn0gffy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-01-magic-pro-tour-hall-of-fame-statistics
 title: Magic Pro Tour Hall of Fame Statistics
 published: '2009-07-01'
 column_slug: event-coverage

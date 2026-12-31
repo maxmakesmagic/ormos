@@ -2,7 +2,6 @@
 id: hnc6229j
 kind: event
 lang: nob
-path: /nob/events/2005/gpphi05/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

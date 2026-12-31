@@ -2,7 +2,6 @@
 id: xthq3x7h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-23-round-7-results
 title: Round 7 Results
 published: '2007-06-23'
 column_slug: event-coverage

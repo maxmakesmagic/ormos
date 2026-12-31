@@ -2,7 +2,6 @@
 id: pgns44b9
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/07-28-introduction-to-innovation
 title: Introduction à l'innovation
 published: '2007-07-28'
 column_slug: academy

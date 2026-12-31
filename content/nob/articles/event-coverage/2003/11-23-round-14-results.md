@@ -2,7 +2,6 @@
 id: aez13jzn
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/11-23-round-14-results
 title: Round 14 Results
 published: '2003-11-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3xrhp743
 kind: event
 lang: en
-path: /en/events/2022/modern-league-2022-05-10/modern-league
 title: Modern League
 published: '2022-05-10'
 column_slug: null

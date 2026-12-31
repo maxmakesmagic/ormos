@@ -2,7 +2,6 @@
 id: ew4892cb
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/11-06-wallpaper-of-the-week-nekusar-the-mindrazer
 title: 'Wallpaper of the Week: Nekusar, the Mindrazer'
 published: '2013-11-06'
 column_slug: wallpapers

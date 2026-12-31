@@ -2,7 +2,6 @@
 id: yyjr6qdz
 kind: article
 lang: en
-path: /en/articles/feature/2019/12-12-magic-at-the-game-awards-2019
 title: Magic at The Game Awards 2019
 published: '2019-12-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2w9bkqfp
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-2-results-temur
 title: ROUND 2 RESULTS - TEMUR
 published: '2014-10-04'
 column_slug: null

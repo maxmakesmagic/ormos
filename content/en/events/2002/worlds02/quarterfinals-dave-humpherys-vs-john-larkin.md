@@ -2,7 +2,6 @@
 id: 6q04hwpm
 kind: event
 lang: en
-path: /en/events/2002/worlds02/quarterfinals-dave-humpherys-vs-john-larkin
 title: 'Quarterfinals: Dave Humpherys vs. John Larkin'
 published: null
 column_slug: null

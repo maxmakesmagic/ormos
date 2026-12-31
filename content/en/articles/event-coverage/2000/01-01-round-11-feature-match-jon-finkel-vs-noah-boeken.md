@@ -2,7 +2,6 @@
 id: cx8fbmae
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-jon-finkel-vs-noah-boeken
 title: 'Round 11 Feature Match: Jon Finkel vs. Noah Boeken'
 published: '2000-01-01'
 column_slug: event-coverage

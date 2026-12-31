@@ -2,7 +2,6 @@
 id: md88rey0
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/grand-prix-kobe-round-11-results
 title: 'Grand-Prix Kobe: Round 11 Results'
 published: null
 column_slug: event-coverage

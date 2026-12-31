@@ -2,7 +2,6 @@
 id: dhwbmykz
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/quick-question-8-what-card-are-you-most-looking-forward-to-playing-at-the
 title: 'Quick Question #8: What card are you most looking forward to playing at the
   Prerelease next weekend, and where will you be playing?'
 published: '2015-03-15'

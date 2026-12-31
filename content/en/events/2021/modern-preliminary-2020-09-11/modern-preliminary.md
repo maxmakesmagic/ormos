@@ -2,7 +2,6 @@
 id: rcyk5m3y
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2020-09-11/modern-preliminary
 title: Modern Preliminary
 published: '2020-09-11'
 column_slug: null

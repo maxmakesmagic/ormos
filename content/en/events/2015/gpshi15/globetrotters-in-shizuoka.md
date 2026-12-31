@@ -2,7 +2,6 @@
 id: x8ygbwwa
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/globetrotters-in-shizuoka
 title: GLOBETROTTERS IN SHIZUOKA
 published: '2015-01-10'
 column_slug: null

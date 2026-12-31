@@ -2,7 +2,6 @@
 id: z4nk2djb
 kind: event
 lang: en
-path: /en/events/2020/vintage-challenge-2020-04-12/vintage-challenge
 title: Vintage Challenge
 published: '2020-04-12'
 column_slug: null

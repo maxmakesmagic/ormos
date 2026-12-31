@@ -2,7 +2,6 @@
 id: 2vza4zye
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-quarterfinals-tommi-hovi-vs-david-linder
 title: 'Quarterfinals: Tommi Hovi vs David Linder'
 published: '2003-11-23'
 column_slug: event-coverage

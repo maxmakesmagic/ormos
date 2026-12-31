@@ -2,7 +2,6 @@
 id: stxx3tnc
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-stxx3tnc
 title: Top 8 Decklists
 published: 2017-03-27
 event_code: null

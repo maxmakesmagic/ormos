@@ -2,7 +2,6 @@
 id: 8dq98111
 kind: event
 lang: nl
-path: /nl/events/2003/gpdet03/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

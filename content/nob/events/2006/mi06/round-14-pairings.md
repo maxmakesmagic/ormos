@@ -2,7 +2,6 @@
 id: 46x8s5vq
 kind: event
 lang: nob
-path: /nob/events/2006/mi06/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

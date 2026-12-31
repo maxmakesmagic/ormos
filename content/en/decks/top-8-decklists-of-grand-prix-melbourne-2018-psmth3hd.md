@@ -2,7 +2,6 @@
 id: psmth3hd
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-melbourne-2018-psmth3hd
 title: Top 8 Decklists of Grand Prix Melbourne 2018
 published: 2018-11-18
 event_code: null

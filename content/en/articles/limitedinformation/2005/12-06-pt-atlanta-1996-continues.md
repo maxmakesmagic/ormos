@@ -2,7 +2,6 @@
 id: 8cmjgpvk
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/12-06-pt-atlanta-1996-continues
 title: PT Atlanta 1996 Continues
 published: '2005-12-06'
 column_slug: limitedinformation

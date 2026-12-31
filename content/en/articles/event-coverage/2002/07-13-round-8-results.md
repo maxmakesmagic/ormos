@@ -2,7 +2,6 @@
 id: rtqd6ecb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-13-round-8-results
 title: Round 8 Results
 published: '2002-07-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 97jm8d6w
 kind: event
 lang: de
-path: /de/events/2020/gpliv18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-12-06'
 column_slug: null

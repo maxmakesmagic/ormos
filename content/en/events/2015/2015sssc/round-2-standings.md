@@ -2,7 +2,6 @@
 id: ya8g6n37
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-01-24'
 column_slug: null

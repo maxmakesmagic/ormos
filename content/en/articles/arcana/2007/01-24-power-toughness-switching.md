@@ -2,7 +2,6 @@
 id: 8cry3rgc
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-24-power-toughness-switching
 title: Power/Toughness Switching
 published: '2007-01-24'
 column_slug: arcana

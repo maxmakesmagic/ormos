@@ -2,7 +2,6 @@
 id: ja2j6yke
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/10-25-top-10-champions-combos
 title: Top 10 Champions Combos
 published: '2004-10-25'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: p7148k1r
 kind: event
 lang: en
-path: /en/events/2017/gpbir17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-08-13'
 column_slug: null

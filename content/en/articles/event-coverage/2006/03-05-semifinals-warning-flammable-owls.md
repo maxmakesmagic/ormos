@@ -2,7 +2,6 @@
 id: tyshwrj8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-05-semifinals-warning-flammable-owls
 title: 'Semifinals: Warning: Flammable Owls'
 published: '2006-03-05'
 column_slug: event-coverage

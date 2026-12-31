@@ -2,7 +2,6 @@
 id: r559x42h
 kind: article
 lang: en
-path: /en/articles/arcana/2005/05-27-wallpaper-of-the-week-iizuka-the-ruthless
 title: 'Wallpaper of the Week: Iizuka the Ruthless'
 published: '2005-05-27'
 column_slug: arcana

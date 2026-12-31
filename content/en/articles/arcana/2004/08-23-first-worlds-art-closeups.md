@@ -2,7 +2,6 @@
 id: 14yssbq9
 kind: article
 lang: en
-path: /en/articles/arcana/2004/08-23-first-worlds-art-closeups
 title: First Worlds Art Closeups
 published: '2004-08-23'
 column_slug: arcana

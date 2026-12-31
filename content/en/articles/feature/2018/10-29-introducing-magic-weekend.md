@@ -2,7 +2,6 @@
 id: hxznkr9h
 kind: article
 lang: en
-path: /en/articles/feature/2018/10-29-introducing-magic-weekend
 title: Introducing Magic Weekend
 published: '2018-10-29'
 column_slug: feature

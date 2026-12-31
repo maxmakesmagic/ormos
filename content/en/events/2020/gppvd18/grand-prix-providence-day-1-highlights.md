@@ -2,7 +2,6 @@
 id: cbke55q8
 kind: event
 lang: en
-path: /en/events/2020/gppvd18/grand-prix-providence-day-1-highlights
 title: Grand Prix Providence Day 1 Highlights
 published: '2018-08-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ncr1m3dq
 kind: event
 lang: en
-path: /en/events/2015/gppar15/top-5-cards-of-grand-prix-paris-2015
 title: Top 5 Cards of Grand Prix Paris 2015
 published: '2015-05-10'
 column_slug: null

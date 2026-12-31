@@ -2,7 +2,6 @@
 id: 4g3t9n4x
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/11-20-sky-writing
 title: Sky Writing
 published: '2003-11-20'
 column_slug: houseofcards

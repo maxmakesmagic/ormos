@@ -2,7 +2,6 @@
 id: pqhp4y53
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-eleven-chris-pikula-vs-dustin-stern
 title: Feature Match Round Eleven - Chris Pikula vs. Dustin Stern
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9a3ddmhs
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/update-on-infect-and-phil-napoli
 title: Update on Infect and Phil Napoli
 published: '2016-11-06'
 column_slug: null

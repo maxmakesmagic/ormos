@@ -2,7 +2,6 @@
 id: nxdha86r
 kind: event
 lang: en
-path: /en/events/2003/okayama04/grand-prix-okayama
 title: Grand Prix - Okayama
 published: null
 column_slug: null

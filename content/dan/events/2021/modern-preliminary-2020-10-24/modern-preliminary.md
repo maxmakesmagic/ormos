@@ -2,7 +2,6 @@
 id: 5wn5ngw8
 kind: event
 lang: dan
-path: /dan/events/2021/modern-preliminary-2020-10-24/modern-preliminary
 title: Modern Preliminary
 published: '2020-10-24'
 column_slug: null

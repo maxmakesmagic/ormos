@@ -2,7 +2,6 @@
 id: k8t22k1y
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2007/02-25-round-15-pairings
 title: Round 15 Pairings
 published: '2007-02-25'
 column_slug: event-coverage

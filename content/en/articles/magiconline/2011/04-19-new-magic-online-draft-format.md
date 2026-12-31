@@ -2,7 +2,6 @@
 id: c6690r3t
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/04-19-new-magic-online-draft-format
 title: New Magic Online Draft Format
 published: '2011-04-19'
 column_slug: magiconline

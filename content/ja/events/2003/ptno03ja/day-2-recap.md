@@ -2,7 +2,6 @@
 id: r3sra0sw
 kind: event
 lang: ja
-path: /ja/events/2003/ptno03ja/day-2-recap
 title: Day 2 Recap
 published: '2003-11-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wgf5bng2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/05-20-round-10-standings
 title: Round 10 Standings
 published: '2007-05-20'
 column_slug: event-coverage

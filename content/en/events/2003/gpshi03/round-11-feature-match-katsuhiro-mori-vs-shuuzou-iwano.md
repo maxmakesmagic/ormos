@@ -2,7 +2,6 @@
 id: v8xbfjf0
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/round-11-feature-match-katsuhiro-mori-vs-shuuzou-iwano
 title: 'Round 11 Feature Match: Katsuhiro Mori vs. Shuuzou Iwano'
 published: null
 column_slug: null

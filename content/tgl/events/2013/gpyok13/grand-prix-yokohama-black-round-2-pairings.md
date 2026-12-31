@@ -2,7 +2,6 @@
 id: wc0ye7c0
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpyok13/grand-prix-yokohama-black-round-2-pairings
 title: Grand Prix Yokohama Black Round 2 Pairings
 published: '2013-03-02'
 column_slug: null

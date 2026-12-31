@@ -2,7 +2,6 @@
 id: 8et6q42f
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/11-13-oath-of-the-gatewatch-rptq-london
 title: Oath of the Gatewatch RPTQ London
 published: '2015-11-13'
 column_slug: rptq-top-8-decklists

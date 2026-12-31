@@ -2,7 +2,6 @@
 id: w83fbtr8
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/stage-one-round-3-standings
 title: STAGE ONE ROUND 3 STANDINGS
 published: '2016-11-19'
 column_slug: null

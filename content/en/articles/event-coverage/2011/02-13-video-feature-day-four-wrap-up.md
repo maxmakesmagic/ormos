@@ -2,7 +2,6 @@
 id: 48r6gwb7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-13-video-feature-day-four-wrap-up
 title: 'Video Feature: Day Four Wrap-up'
 published: '2011-02-13'
 column_slug: event-coverage

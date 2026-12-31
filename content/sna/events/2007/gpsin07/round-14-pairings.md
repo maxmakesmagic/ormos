@@ -2,7 +2,6 @@
 id: 1df1gq94
 kind: event
 lang: sna
-path: /sna/events/2007/gpsin07/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

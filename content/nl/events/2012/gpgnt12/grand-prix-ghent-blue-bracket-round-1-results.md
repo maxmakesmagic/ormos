@@ -2,7 +2,6 @@
 id: 7s3t82m0
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-blue-bracket-round-1-results
 title: Grand Prix Ghent Blue Bracket Round 1 Results
 published: '2012-07-21'
 column_slug: null

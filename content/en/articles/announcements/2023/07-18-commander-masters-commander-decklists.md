@@ -2,7 +2,6 @@
 id: gafrr01f
 kind: article
 lang: en
-path: /en/articles/announcements/2023/07-18-commander-masters-commander-decklists
 title: Commander Masters Commander Decklists
 published: '2023-07-18'
 column_slug: announcements

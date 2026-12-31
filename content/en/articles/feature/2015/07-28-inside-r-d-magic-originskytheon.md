@@ -2,7 +2,6 @@
 id: t68p3k79
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-28-inside-r-d-magic-originskytheon
 title: 'Inside R&D: Magic Origins—Kytheon'
 published: '2015-07-28'
 column_slug: feature

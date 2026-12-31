@@ -2,7 +2,6 @@
 id: nzj9bqcw
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-2-pairings-green
 title: Round 2 Pairings (Green)
 published: null
 column_slug: null

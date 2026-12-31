@@ -2,7 +2,6 @@
 id: 6ab63exw
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-19-mirrodin-besieged-tokens
 title: Mirrodin Besieged Tokens
 published: '2011-01-19'
 column_slug: arcana

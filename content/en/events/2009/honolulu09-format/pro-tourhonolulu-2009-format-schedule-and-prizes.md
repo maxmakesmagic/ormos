@@ -2,7 +2,6 @@
 id: gapersbd
 kind: event
 lang: en
-path: /en/events/2009/honolulu09-format/pro-tourhonolulu-2009-format-schedule-and-prizes
 title: Pro Tour–Honolulu 2009 Format, Schedule, and Prizes
 published: null
 column_slug: null

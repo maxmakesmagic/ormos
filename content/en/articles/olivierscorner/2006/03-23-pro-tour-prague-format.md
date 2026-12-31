@@ -2,7 +2,6 @@
 id: cnsxcgqx
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/03-23-pro-tour-prague-format
 title: Pro Tour-Prague Format
 published: '2006-03-23'
 column_slug: olivierscorner

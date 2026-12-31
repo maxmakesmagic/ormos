@@ -2,7 +2,6 @@
 id: fe0zyv6h
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-11-legends
 title: Legends
 published: '2008-08-11'
 column_slug: feature

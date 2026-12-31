@@ -2,7 +2,6 @@
 id: 5ddr8veg
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-24-round-11-standings
 title: Round 11 Standings
 published: '2002-08-24'
 column_slug: event-coverage

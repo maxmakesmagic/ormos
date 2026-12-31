@@ -2,7 +2,6 @@
 id: 1k64h5b2
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-9-champion-a-champion
 title: 'Round 9: Champion a Champion?'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 723z355c
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/09-18-from-pre-constructed-to-constructed
 title: From Pre-constructed to Constructed
 published: '2002-09-18'
 column_slug: magiconline

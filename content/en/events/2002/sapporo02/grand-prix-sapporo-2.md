@@ -2,7 +2,6 @@
 id: ksgxzp94
 kind: event
 lang: en
-path: /en/events/2002/sapporo02/grand-prix-sapporo-2
 title: Grand Prix - Sapporo
 published: null
 column_slug: null

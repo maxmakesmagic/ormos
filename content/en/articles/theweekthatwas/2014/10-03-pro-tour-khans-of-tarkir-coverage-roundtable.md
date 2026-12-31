@@ -2,7 +2,6 @@
 id: 3368mgpb
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/10-03-pro-tour-khans-of-tarkir-coverage-roundtable
 title: Pro Tour Khans of Tarkir Coverage Roundtable
 published: '2014-10-03'
 column_slug: theweekthatwas

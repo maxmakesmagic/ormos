@@ -2,7 +2,6 @@
 id: armg3cpt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-19-the-question-mark-game-show
 title: The Question Mark Game Show
 published: '2003-01-19'
 column_slug: event-coverage

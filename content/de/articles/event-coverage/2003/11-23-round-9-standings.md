@@ -2,7 +2,6 @@
 id: weyj7qp4
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/11-23-round-9-standings
 title: Round 9 Standings
 published: '2003-11-23'
 column_slug: event-coverage

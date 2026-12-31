@@ -2,7 +2,6 @@
 id: kjqd041q
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/09-19-something-wicked-this-way-comes-part-3
 title: Something Wicked This Way Comes, Part 3
 published: '2010-09-19'
 column_slug: makingmagic

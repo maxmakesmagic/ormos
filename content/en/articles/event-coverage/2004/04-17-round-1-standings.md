@@ -2,7 +2,6 @@
 id: 4hb543r1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-round-1-standings
 title: Round 1 Standings
 published: '2004-04-17'
 column_slug: event-coverage

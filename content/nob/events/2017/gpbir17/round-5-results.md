@@ -2,7 +2,6 @@
 id: dbcr0n4s
 kind: event
 lang: nob
-path: /nob/events/2017/gpbir17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-08-12'
 column_slug: null

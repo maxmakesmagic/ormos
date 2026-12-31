@@ -2,7 +2,6 @@
 id: gdpch4sn
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/draft-1-the-ruel-brothers
 title: 'Draft 1: The Ruel Brothers'
 published: null
 column_slug: null

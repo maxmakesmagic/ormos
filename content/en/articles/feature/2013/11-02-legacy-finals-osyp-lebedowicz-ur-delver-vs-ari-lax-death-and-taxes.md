@@ -2,7 +2,6 @@
 id: zd047re3
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-02-legacy-finals-osyp-lebedowicz-ur-delver-vs-ari-lax-death-and-taxes
 title: Legacy Finals - Osyp Lebedowicz (UR Delver) vs. Ari Lax (Death and Taxes)
 published: '2013-11-02'
 column_slug: feature

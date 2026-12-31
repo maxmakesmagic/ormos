@@ -2,7 +2,6 @@
 id: 7qpppce7
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/03-23-round-2-standings
 title: Round 2 Standings
 published: '2002-03-23'
 column_slug: event-coverage

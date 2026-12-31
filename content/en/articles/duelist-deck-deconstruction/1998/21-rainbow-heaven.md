@@ -2,7 +2,6 @@
 id: '54072112'
 kind: article
 lang: en
-path: /en/articles/duelist-deck-deconstruction/1998/21-rainbow-heaven
 title: Rainbow Heaven
 published: '1998'
 column_slug: duelist-deck-deconstruction

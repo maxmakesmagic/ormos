@@ -2,7 +2,6 @@
 id: at1jj46e
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/first-picks-with-jake-mondello
 title: First Picks with Jake Mondello
 published: '2016-07-31'
 column_slug: null

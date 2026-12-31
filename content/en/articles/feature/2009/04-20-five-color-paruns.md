@@ -2,7 +2,6 @@
 id: 09eq1wv8
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-20-five-color-paruns
 title: Five-Color Paruns
 published: '2009-04-20'
 column_slug: feature

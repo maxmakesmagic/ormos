@@ -2,7 +2,6 @@
 id: v7tp36ns
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/03-26-pauper-challenge-106458810
 title: 'Pauper Challenge #106458810'
 published: '2010-03-26'
 column_slug: magic-online-results

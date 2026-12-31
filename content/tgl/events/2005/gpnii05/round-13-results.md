@@ -2,7 +2,6 @@
 id: fb5c4ssd
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpnii05/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

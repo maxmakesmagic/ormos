@@ -2,7 +2,6 @@
 id: 11swvhya
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/05-03-round-4-results
 title: Round 4 Results
 published: '2002-05-03'
 column_slug: event-coverage

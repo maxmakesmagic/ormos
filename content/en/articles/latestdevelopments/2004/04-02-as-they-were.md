@@ -2,7 +2,6 @@
 id: skct4k85
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/04-02-as-they-were
 title: As They Were
 published: '2004-04-02'
 column_slug: latestdevelopments

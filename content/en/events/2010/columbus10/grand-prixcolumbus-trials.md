@@ -2,7 +2,6 @@
 id: vcqr6489
 kind: event
 lang: en
-path: /en/events/2010/columbus10/grand-prixcolumbus-trials
 title: Grand Prix–Columbus Trials
 published: null
 column_slug: null

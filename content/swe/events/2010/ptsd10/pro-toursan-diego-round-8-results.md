@@ -2,7 +2,6 @@
 id: jbjgxk6f
 kind: event
 lang: swe
-path: /swe/events/2010/ptsd10/pro-toursan-diego-round-8-results
 title: Pro Tour–San Diego Round 8 Results
 published: '2010-02-19'
 column_slug: null

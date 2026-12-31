@@ -2,7 +2,6 @@
 id: hp2tc0ee
 kind: event
 lang: en
-path: /en/events/2003/euro03/semifinals-pierre-malherbaud-vs-sigurd-eskeland
 title: 'Semifinals: Pierre Malherbaud vs. Sigurd Eskeland'
 published: null
 column_slug: null

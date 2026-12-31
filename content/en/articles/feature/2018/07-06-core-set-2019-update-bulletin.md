@@ -2,7 +2,6 @@
 id: jx4f6a8b
 kind: article
 lang: en
-path: /en/articles/feature/2018/07-06-core-set-2019-update-bulletin
 title: Core Set 2019 Update Bulletin
 published: '2018-07-06'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: b0jk5gg3
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpnag04/2004-grand-prix-nagoya-round-5-pairings
 title: 2004 Grand Prix Nagoya Round 5 Pairings
 published: null
 column_slug: null

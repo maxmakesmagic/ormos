@@ -2,7 +2,6 @@
 id: wx917v80
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/09-15-grand-prix-moscow-round-5-pairings
 title: Grand Prix Moscow Round 5 Pairings
 published: '2012-09-15'
 column_slug: event-coverage

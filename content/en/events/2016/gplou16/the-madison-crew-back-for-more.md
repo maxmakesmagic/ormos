@@ -2,7 +2,6 @@
 id: 4cekz0hv
 kind: event
 lang: en
-path: /en/events/2016/gplou16/the-madison-crew-back-for-more
 title: The Madison Crew - Back For More
 published: '2016-09-11'
 column_slug: null

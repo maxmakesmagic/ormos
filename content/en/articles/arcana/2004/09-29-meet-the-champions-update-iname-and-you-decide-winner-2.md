@@ -2,7 +2,6 @@
 id: a37na6w4
 kind: article
 lang: en
-path: /en/articles/arcana/2004/09-29-meet-the-champions-update-iname-and-you-decide-winner-2
 title: 'Meet the Champions Update: Iname and You Decide! Winner'
 published: '2004-09-29'
 column_slug: arcana

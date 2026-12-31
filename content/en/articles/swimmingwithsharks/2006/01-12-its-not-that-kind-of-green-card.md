@@ -2,7 +2,6 @@
 id: q1b8hbf4
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/01-12-its-not-that-kind-of-green-card
 title: It’s Not That Kind of Green Card
 published: '2006-01-12'
 column_slug: swimmingwithsharks

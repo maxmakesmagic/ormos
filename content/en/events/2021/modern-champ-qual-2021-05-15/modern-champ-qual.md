@@ -2,7 +2,6 @@
 id: 3y83v19v
 kind: event
 lang: en
-path: /en/events/2021/modern-champ-qual-2021-05-15/modern-champ-qual
 title: Modern Champ Qual
 published: '2021-05-15'
 column_slug: null

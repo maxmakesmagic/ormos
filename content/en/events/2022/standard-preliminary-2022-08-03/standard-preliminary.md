@@ -2,7 +2,6 @@
 id: hbq3zjre
 kind: event
 lang: en
-path: /en/events/2022/standard-preliminary-2022-08-03/standard-preliminary
 title: Standard Preliminary
 published: '2022-08-03'
 column_slug: null

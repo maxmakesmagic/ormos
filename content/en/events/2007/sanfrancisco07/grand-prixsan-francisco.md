@@ -2,7 +2,6 @@
 id: k69b0ypm
 kind: event
 lang: en
-path: /en/events/2007/sanfrancisco07/grand-prixsan-francisco
 title: Grand Prix–San Francisco
 published: null
 column_slug: null

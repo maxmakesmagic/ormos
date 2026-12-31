@@ -2,7 +2,6 @@
 id: ze9vyxa7
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-world-champion-decks-2004-theme-decks
 title: World Champion Decks 2004 Theme Decks
 published: '2008-08-18'
 column_slug: feature

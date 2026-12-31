@@ -2,7 +2,6 @@
 id: z21g4403
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-round-2-pairings
 title: Round 2 Pairings
 published: '2003-12-13'
 column_slug: event-coverage

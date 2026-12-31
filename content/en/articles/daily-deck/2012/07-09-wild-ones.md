@@ -2,7 +2,6 @@
 id: 60bt6g07
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-09-wild-ones
 title: Wild Ones
 published: '2012-07-09'
 column_slug: daily-deck

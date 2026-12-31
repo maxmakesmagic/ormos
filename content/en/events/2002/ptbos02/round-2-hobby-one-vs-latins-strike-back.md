@@ -2,7 +2,6 @@
 id: hy7stphd
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/round-2-hobby-one-vs-latins-strike-back
 title: 'Round 2: Hobby One vs. Latins Strike Back'
 published: null
 column_slug: null

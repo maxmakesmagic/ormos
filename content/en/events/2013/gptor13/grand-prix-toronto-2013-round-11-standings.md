@@ -2,7 +2,6 @@
 id: 98avzygm
 kind: event
 lang: en
-path: /en/events/2013/gptor13/grand-prix-toronto-2013-round-11-standings
 title: Grand Prix Toronto 2013 Round 11 Standings
 published: '2013-12-01'
 column_slug: null

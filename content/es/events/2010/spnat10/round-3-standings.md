@@ -2,7 +2,6 @@
 id: sfqb2g9t
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-3-standings
 title: Round 3 Standings
 published: '2010-08-07'
 column_slug: null

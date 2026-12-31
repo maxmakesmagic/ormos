@@ -2,7 +2,6 @@
 id: 0ddde51f
 kind: article
 lang: en
-path: /en/articles/duelist-deck-deconstruction/1998/28-gift-of-the-donais
 title: 'Gift of the Donais: Five-Color Blue is all about control'
 published: '1998'
 column_slug: duelist-deck-deconstruction

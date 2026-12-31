@@ -2,7 +2,6 @@
 id: rfjv70yh
 kind: event
 lang: cat
-path: /cat/events/2014/sss14/super-sunday-series-championship-round-2-standings
 title: Super Sunday Series Championship Round 2 Standings
 published: '2014-02-08'
 column_slug: null

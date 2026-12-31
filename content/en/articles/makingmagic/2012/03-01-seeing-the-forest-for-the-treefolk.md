@@ -2,7 +2,6 @@
 id: nyjhe2vv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/03-01-seeing-the-forest-for-the-treefolk
 title: Seeing the Forest for the Treefolk
 published: '2012-03-01'
 column_slug: makingmagic

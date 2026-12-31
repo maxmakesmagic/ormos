@@ -2,7 +2,6 @@
 id: g8b01b4t
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/round-12-feature-match-javier-dominguez-vs-lukas-blohon
 title: 'Round 12 Feature Match: Javier Dominguez vs. Lukas Blohon'
 published: '2015-03-08'
 column_slug: null

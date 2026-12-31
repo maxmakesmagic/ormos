@@ -2,7 +2,6 @@
 id: tchf4hp2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-14-round-5-lords-of-the-lands
 title: 'Round 5: Lords of the Lands'
 published: '2013-02-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 95rs2gaf
 kind: article
 lang: en
-path: /en/articles/arcana/2009/01-13-magic-in-spectrum-15
 title: Magic in Spectrum 15
 published: '2009-01-13'
 column_slug: arcana

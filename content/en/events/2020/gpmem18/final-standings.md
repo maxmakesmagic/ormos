@@ -2,7 +2,6 @@
 id: 48f54xee
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/final-standings
 title: Final Standings
 published: '2018-02-26'
 column_slug: null

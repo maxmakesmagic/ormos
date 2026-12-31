@@ -2,7 +2,6 @@
 id: f2feqs81
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2016-01-24/legacy-daily
 title: Legacy Daily
 published: '2016-01-24'
 column_slug: null

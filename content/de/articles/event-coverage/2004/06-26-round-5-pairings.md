@@ -2,7 +2,6 @@
 id: sergnfbh
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/06-26-round-5-pairings
 title: Round 5 Pairings
 published: '2004-06-26'
 column_slug: event-coverage

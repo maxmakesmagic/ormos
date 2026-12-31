@@ -2,7 +2,6 @@
 id: am40fhh1
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/06-16-block-building
 title: Block Building
 published: '2004-06-16'
 column_slug: swimmingwithsharks

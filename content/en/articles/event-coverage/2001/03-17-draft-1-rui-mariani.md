@@ -2,7 +2,6 @@
 id: wav7yafd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/03-17-draft-1-rui-mariani
 title: 'Draft 1: Rui Mariani'
 published: '2001-03-17'
 column_slug: event-coverage

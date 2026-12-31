@@ -2,7 +2,6 @@
 id: tkmhsk2f
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-5-21-andrew-cuneo-blue-red-mill-vs-ben-rubin-jeskai
 title: 'Round 5: (21) Andrew Cuneo (Blue-Red Mill) vs. Ben Rubin (Jeskai)'
 published: '2015-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8gsje9xt
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-1-nicolai-herzog-vs-diego-ostrovich
 title: 'Round 1: Nicolai Herzog vs. Diego Ostrovich'
 published: null
 column_slug: null

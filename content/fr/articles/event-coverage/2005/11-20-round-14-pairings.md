@@ -2,7 +2,6 @@
 id: 8vygk50s
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2005/11-20-round-14-pairings
 title: Round 14 Pairings
 published: '2005-11-20'
 column_slug: event-coverage

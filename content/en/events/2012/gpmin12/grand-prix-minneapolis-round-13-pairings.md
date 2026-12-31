@@ -2,7 +2,6 @@
 id: g33q7r4j
 kind: event
 lang: en
-path: /en/events/2012/gpmin12/grand-prix-minneapolis-round-13-pairings
 title: Grand Prix Minneapolis Round 13 Pairings
 published: '2012-05-20'
 column_slug: null

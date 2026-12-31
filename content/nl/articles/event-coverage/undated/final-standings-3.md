@@ -2,7 +2,6 @@
 id: mt52nrcb
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/final-standings-3
 title: Final Standings
 published: null
 column_slug: event-coverage

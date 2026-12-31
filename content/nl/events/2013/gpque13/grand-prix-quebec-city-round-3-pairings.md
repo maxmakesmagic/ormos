@@ -2,7 +2,6 @@
 id: spzart73
 kind: event
 lang: nl
-path: /nl/events/2013/gpque13/grand-prix-quebec-city-round-3-pairings
 title: Grand Prix Quebec City Round 3 Pairings
 published: '2013-02-23'
 column_slug: null

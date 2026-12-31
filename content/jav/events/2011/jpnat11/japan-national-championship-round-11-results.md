@@ -2,7 +2,6 @@
 id: ty5bsbdc
 kind: event
 lang: jav
-path: /jav/events/2011/jpnat11/japan-national-championship-round-11-results
 title: Japan National Championship Round 11 Results
 published: '2011-07-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7f35tb2g
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/08-20-a-failure-to-exile
 title: A Failure to Exile
 published: '2009-08-20'
 column_slug: top-decks

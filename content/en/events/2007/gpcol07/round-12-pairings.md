@@ -2,7 +2,6 @@
 id: 2vs68x1b
 kind: event
 lang: en
-path: /en/events/2007/gpcol07/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

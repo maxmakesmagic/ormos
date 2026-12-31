@@ -2,7 +2,6 @@
 id: w8vbnrst
 kind: event
 lang: en
-path: /en/events/2017/gpmin17/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-08-06'
 column_slug: null

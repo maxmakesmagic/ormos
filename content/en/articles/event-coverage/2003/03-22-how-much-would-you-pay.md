@@ -2,7 +2,6 @@
 id: 537p51ee
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-22-how-much-would-you-pay
 title: How Much Would You Pay?
 published: '2003-03-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d8mf3pbb
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-11-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d7q5pxqd
 kind: article
 lang: en
-path: /en/articles/arcana/2007/11-08-springjack-sketches
 title: Springjack Sketches
 published: '2007-11-08'
 column_slug: arcana

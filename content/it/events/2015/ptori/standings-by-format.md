@@ -2,7 +2,6 @@
 id: pj1yn81x
 kind: event
 lang: it
-path: /it/events/2015/ptori/standings-by-format
 title: STANDINGS BY FORMAT
 published: '2015-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 69egh3qj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-16-around-the-block-top-10-cards-in-theros-block-constructed
 title: 'Around the Block: Top 10 cards in Theros Block Constructed'
 published: '2014-05-16'
 column_slug: event-coverage

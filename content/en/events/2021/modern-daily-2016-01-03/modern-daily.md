@@ -2,7 +2,6 @@
 id: npejf3tn
 kind: event
 lang: en
-path: /en/events/2021/modern-daily-2016-01-03/modern-daily
 title: Modern Daily
 published: '2016-01-03'
 column_slug: null

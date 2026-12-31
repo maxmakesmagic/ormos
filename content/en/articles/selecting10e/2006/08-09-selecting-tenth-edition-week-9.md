@@ -2,7 +2,6 @@
 id: ntdmg1p5
 kind: article
 lang: en
-path: /en/articles/selecting10e/2006/08-09-selecting-tenth-edition-week-9
 title: Selecting Tenth Edition Week 9
 published: '2006-08-09'
 column_slug: selecting10e

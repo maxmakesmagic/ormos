@@ -2,7 +2,6 @@
 id: 9726z9gb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-feature-match-round-9-antoine-ruel-vs-sigurd-eskeland
 title: 'Feature Match Round 9: Antoine Ruel vs. Sigurd Eskeland'
 published: '2003-11-23'
 column_slug: event-coverage

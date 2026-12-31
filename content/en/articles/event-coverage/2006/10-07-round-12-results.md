@@ -2,7 +2,6 @@
 id: qk17h27x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-07-round-12-results
 title: Round 12 Results
 published: '2006-10-07'
 column_slug: event-coverage

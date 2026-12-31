@@ -2,7 +2,6 @@
 id: 28dh9kh8
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/rochester-or-no
 title: Rochester or No?
 published: null
 column_slug: null

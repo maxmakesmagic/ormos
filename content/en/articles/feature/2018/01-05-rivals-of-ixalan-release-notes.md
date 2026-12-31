@@ -2,7 +2,6 @@
 id: fa4zyaqe
 kind: article
 lang: en
-path: /en/articles/feature/2018/01-05-rivals-of-ixalan-release-notes
 title: Rivals of Ixalan Release Notes
 published: '2018-01-05'
 column_slug: feature

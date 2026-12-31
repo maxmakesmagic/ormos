@@ -2,7 +2,6 @@
 id: sfqaebbc
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/deck-tech-with-ken-yukuhiro-next-level-abzan
 title: 'Deck Tech with Ken Yukuhiro: Next Level Abzan'
 published: '2015-06-27'
 column_slug: null

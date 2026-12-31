@@ -2,7 +2,6 @@
 id: sxwe32tb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinals-tim-mckenna-vs-mike-turian
 title: Semifinals - Tim McKenna vs. Mike Turian
 published: null
 column_slug: event-coverage

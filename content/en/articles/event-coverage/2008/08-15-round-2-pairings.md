@@ -2,7 +2,6 @@
 id: gr1sbd7h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-15-round-2-pairings
 title: Round 2 Pairings
 published: '2008-08-15'
 column_slug: event-coverage

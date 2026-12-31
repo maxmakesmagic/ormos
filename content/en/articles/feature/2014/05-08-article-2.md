@@ -2,7 +2,6 @@
 id: p3xfs7f7
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-08-article-2
 title: Article 2
 published: '2014-05-08'
 column_slug: feature

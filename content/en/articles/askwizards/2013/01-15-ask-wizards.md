@@ -2,7 +2,6 @@
 id: 8y7bq8tg
 kind: article
 lang: en
-path: /en/articles/askwizards/2013/01-15-ask-wizards
 title: Ask Wizards
 published: '2013-01-15'
 column_slug: askwizards

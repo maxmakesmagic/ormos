@@ -2,7 +2,6 @@
 id: qsha44kb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/supergrow-metagame-analysis
 title: SuperGrow Metagame Analysis
 published: null
 column_slug: event-coverage

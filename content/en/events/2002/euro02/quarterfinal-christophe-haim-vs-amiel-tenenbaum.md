@@ -2,7 +2,6 @@
 id: wwbn5tfn
 kind: event
 lang: en
-path: /en/events/2002/euro02/quarterfinal-christophe-haim-vs-amiel-tenenbaum
 title: 'Quarterfinal: Christophe Haim vs. Amiel Tenenbaum'
 published: null
 column_slug: null

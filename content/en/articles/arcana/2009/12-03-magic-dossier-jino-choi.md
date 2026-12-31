@@ -2,7 +2,6 @@
 id: x254fd5a
 kind: article
 lang: en
-path: /en/articles/arcana/2009/12-03-magic-dossier-jino-choi
 title: 'Magic Dossier: Jino Choi'
 published: '2009-12-03'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: xzy8ywwf
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-2-pairings-6
 title: Round 2 Pairings
 published: null
 column_slug: null

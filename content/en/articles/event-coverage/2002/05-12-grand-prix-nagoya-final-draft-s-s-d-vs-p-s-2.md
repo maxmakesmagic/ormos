@@ -2,7 +2,6 @@
 id: m7y2n9c4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-grand-prix-nagoya-final-draft-s-s-d-vs-p-s-2
 title: 'Grand Prix Nagoya Final Draft: S.S.D. vs. P.S.2'
 published: '2002-05-12'
 column_slug: event-coverage

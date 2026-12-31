@@ -2,7 +2,6 @@
 id: 5h8z8ch3
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/09-03-temptation-from-the-gods
 title: Temptation from the Gods
 published: '2013-09-03'
 column_slug: seriousfun

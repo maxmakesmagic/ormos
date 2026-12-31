@@ -2,7 +2,6 @@
 id: 75df1kp7
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/magic-2015-core-set-card-set-archive-products-game-info
 title: MAGIC 2015 CORE SET - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

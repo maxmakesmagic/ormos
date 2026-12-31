@@ -2,7 +2,6 @@
 id: dbxr0gbz
 kind: event
 lang: en
-path: /en/events/2012/gpmin12/grand-prix-minneapolis-day-1-coverage
 title: Grand Prix Minneapolis Day 1 Coverage
 published: '2012-05-19'
 column_slug: null

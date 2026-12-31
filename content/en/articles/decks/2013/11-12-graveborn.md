@@ -2,7 +2,6 @@
 id: m2qjrtpw
 kind: article
 lang: en
-path: /en/articles/decks/2013/11-12-graveborn
 title: Graveborn
 published: '2013-11-12'
 column_slug: decks

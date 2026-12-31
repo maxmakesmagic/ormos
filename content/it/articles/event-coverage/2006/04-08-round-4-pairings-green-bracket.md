@@ -2,7 +2,6 @@
 id: ef645x34
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-08-round-4-pairings-green-bracket
 title: Round 4 Pairings (Green Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

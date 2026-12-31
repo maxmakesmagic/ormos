@@ -2,7 +2,6 @@
 id: j1ef00zp
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/10-28-whats-in-the-box
 title: What's in the Box
 published: '2008-10-28'
 column_slug: seriousfun

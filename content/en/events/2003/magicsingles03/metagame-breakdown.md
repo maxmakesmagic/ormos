@@ -2,7 +2,6 @@
 id: byahmevj
 kind: event
 lang: en
-path: /en/events/2003/magicsingles03/metagame-breakdown
 title: Metagame Breakdown
 published: null
 column_slug: null

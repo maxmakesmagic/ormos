@@ -2,7 +2,6 @@
 id: 062bv8hf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-25-grand-prix-kuala-lumpur-round-13-pairings
 title: Grand Prix Kuala Lumpur Round 13 Pairings
 published: '2012-03-25'
 column_slug: event-coverage

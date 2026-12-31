@@ -2,7 +2,6 @@
 id: aw8y5yph
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-video-deck-tech-countercat-with-conley-woods-modern
 title: 'Video Deck Tech: CounterCat with Conley Woods (Modern)'
 published: '2011-11-19'
 column_slug: event-coverage

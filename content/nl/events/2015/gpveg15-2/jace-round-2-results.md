@@ -2,7 +2,6 @@
 id: 1ef0d9e1
 kind: event
 lang: nl
-path: /nl/events/2015/gpveg15-2/jace-round-2-results
 title: JACE ROUND 2 RESULTS
 published: '2015-05-30'
 column_slug: null

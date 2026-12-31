@@ -2,7 +2,6 @@
 id: x46244wg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/domingo-ottati-gives-rimini-a-rude-awakening
 title: Domingo Ottati Gives Rimini a Rude Awakening
 published: null
 column_slug: event-coverage

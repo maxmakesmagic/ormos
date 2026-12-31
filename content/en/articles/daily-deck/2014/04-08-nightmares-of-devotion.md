@@ -2,7 +2,6 @@
 id: 33db5rf1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/04-08-nightmares-of-devotion
 title: Nightmares of Devotion
 published: '2014-04-08'
 column_slug: daily-deck

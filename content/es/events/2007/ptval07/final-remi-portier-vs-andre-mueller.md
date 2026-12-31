@@ -2,7 +2,6 @@
 id: p03kapq0
 kind: event
 lang: es
-path: /es/events/2007/ptval07/final-remi-portier-vs-andre-mueller
 title: 'Final: Remi Portier vs Andre Mueller'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: x0m60fxv
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-4-standings-blue
 title: Round 4 Standings (Blue)
 published: null
 column_slug: null

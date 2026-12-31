@@ -2,7 +2,6 @@
 id: 74d81j5e
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/11-21-rivals-of-ixalan-rptq-decklists-rotterdam
 title: Rivals of Ixalan RPTQ Decklists Rotterdam
 published: '2017-11-21'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: 4gya1633
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-03-day-2-recap
 title: Day 2 Recap
 published: '2002-03-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gvcdedzk
 kind: event
 lang: en
-path: /en/events/2017/gptor17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-07-23'
 column_slug: null

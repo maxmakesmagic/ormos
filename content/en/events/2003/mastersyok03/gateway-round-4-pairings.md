@@ -2,7 +2,6 @@
 id: 5ja8ss71
 kind: event
 lang: en
-path: /en/events/2003/mastersyok03/gateway-round-4-pairings
 title: Gateway Round 4 Pairings
 published: null
 column_slug: null

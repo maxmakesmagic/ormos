@@ -2,7 +2,6 @@
 id: az7wjgkb
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/04-02-myr-engineering
 title: Myr Engineering
 published: '2004-04-02'
 column_slug: buildingonabudget

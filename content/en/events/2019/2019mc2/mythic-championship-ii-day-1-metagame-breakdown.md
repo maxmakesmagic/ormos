@@ -2,7 +2,6 @@
 id: 4ea0n2fn
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/mythic-championship-ii-day-1-metagame-breakdown
 title: Mythic Championship II Day 1 Metagame Breakdown
 published: '2019-04-26'
 column_slug: null

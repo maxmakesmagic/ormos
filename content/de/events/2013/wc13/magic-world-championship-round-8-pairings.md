@@ -2,7 +2,6 @@
 id: nch3w2je
 kind: event
 lang: de
-path: /de/events/2013/wc13/magic-world-championship-round-8-pairings
 title: Magic World Championship Round 8 Pairings
 published: '2013-08-01'
 column_slug: null

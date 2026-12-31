@@ -2,7 +2,6 @@
 id: bfrb7eww
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/06-28-player-list
 title: Player List
 published: '2003-06-28'
 column_slug: event-coverage

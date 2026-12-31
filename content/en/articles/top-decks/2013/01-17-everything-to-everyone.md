@@ -2,7 +2,6 @@
 id: fsnmv5hp
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/01-17-everything-to-everyone
 title: Everything to Everyone
 published: '2013-01-17'
 column_slug: top-decks

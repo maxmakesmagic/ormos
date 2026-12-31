@@ -2,7 +2,6 @@
 id: 3v3pt3ek
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-masayuki-higashino-vs-nobuaki-shikata
 title: 'Semifinals: Masayuki Higashino vs. Nobuaki Shikata'
 published: '2000-01-01'
 column_slug: event-coverage

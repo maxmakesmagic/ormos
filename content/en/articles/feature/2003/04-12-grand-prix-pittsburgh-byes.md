@@ -2,7 +2,6 @@
 id: z65y3s68
 kind: article
 lang: en
-path: /en/articles/feature/2003/04-12-grand-prix-pittsburgh-byes
 title: Grand Prix Pittsburgh Byes
 published: '2003-04-12'
 column_slug: feature

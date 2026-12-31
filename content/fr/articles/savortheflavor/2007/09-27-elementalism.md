@@ -2,7 +2,6 @@
 id: pzkgvrhw
 kind: article
 lang: fr
-path: /fr/articles/savortheflavor/2007/09-27-elementalism
 title: Élémentalisme
 published: '2007-09-27'
 column_slug: savortheflavor

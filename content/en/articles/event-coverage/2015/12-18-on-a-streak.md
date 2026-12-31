@@ -2,7 +2,6 @@
 id: yjgtv66q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-on-a-streak
 title: On a Streak
 published: '2015-12-18'
 column_slug: event-coverage

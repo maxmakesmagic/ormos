@@ -2,7 +2,6 @@
 id: zhj3s81h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-23-grand-prix-barcelona
 title: Grand Prix Barcelona
 published: '2002-03-23'
 column_slug: event-coverage

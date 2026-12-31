@@ -2,7 +2,6 @@
 id: nbggtjb7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-23-reader-submission-cruel-teachings
 title: 'Reader Submission: Cruel Teachings'
 published: '2013-07-23'
 column_slug: daily-deck

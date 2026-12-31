@@ -2,7 +2,6 @@
 id: ddbtpk8x
 kind: event
 lang: tgl
-path: /tgl/events/2007/jpnat07/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

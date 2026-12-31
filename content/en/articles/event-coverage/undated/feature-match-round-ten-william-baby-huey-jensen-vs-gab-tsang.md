@@ -2,7 +2,6 @@
 id: qgrbjb9m
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-ten-william-baby-huey-jensen-vs-gab-tsang
 title: Feature Match Round Ten - William "Baby Huey" Jensen vs. Gab Tsang
 published: null
 column_slug: event-coverage

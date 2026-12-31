@@ -2,7 +2,6 @@
 id: 9rgbtkcx
 kind: event
 lang: es
-path: /es/articles/event-coverage/2007/10-08-welcome-to-2007-pro-tourvalencia
 title: Welcome to 2007 Pro Tour–Valencia!
 published: '2007-10-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1d6gmtbg
 kind: event
 lang: en
-path: /en/events/2012/gpyok12/grand-prix-yokohama-day-1-coverage
 title: Grand Prix Yokohama Day 1 Coverage
 published: '2012-06-23'
 column_slug: null

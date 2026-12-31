@@ -2,7 +2,6 @@
 id: 9jxbabcb
 kind: event
 lang: dan
-path: /dan/events/2018/gppor17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-11-18'
 column_slug: null

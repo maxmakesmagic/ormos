@@ -2,7 +2,6 @@
 id: 8g3sgb2v
 kind: event
 lang: en
-path: /en/events/2017/gpbir17/grand-prix-birmingham-2017-day-1-highlights
 title: Grand Prix Birmingham 2017 Day 1 Highlights
 published: '2017-08-12'
 column_slug: null

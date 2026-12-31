@@ -2,7 +2,6 @@
 id: ffsjby3h
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/trap-secures-rosadas-monument-in-paris
 title: Trap Secures Rosada’s Monument in Paris
 published: null
 column_slug: event-coverage

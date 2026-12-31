@@ -2,7 +2,6 @@
 id: f3fm6mw6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/12-10-designing-for-rakdos
 title: Designing for Rakdos
 published: '2012-12-10'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 3k52z6gw
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-7-pairings
 title: Round 7 Pairings
 published: '2018-02-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 57g2m8xm
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-16-round-6-luis-scott-vargas-vs-vidianto-wijaya
 title: 'ROUND 6: LUIS SCOTT-VARGAS VS. VIDIANTO WIJAYA'
 published: '2014-05-16'
 column_slug: feature

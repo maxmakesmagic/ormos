@@ -2,7 +2,6 @@
 id: 4md26wh9
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

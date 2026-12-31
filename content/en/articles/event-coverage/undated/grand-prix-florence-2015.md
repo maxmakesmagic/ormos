@@ -2,7 +2,6 @@
 id: hk92gz4h
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-florence-2015
 title: GRAND PRIX FLORENCE 2015
 published: null
 column_slug: event-coverage

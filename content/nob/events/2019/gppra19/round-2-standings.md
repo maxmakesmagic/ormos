@@ -2,7 +2,6 @@
 id: wp7mf1cd
 kind: event
 lang: nob
-path: /nob/events/2019/gppra19/round-2-standings
 title: Round 2 Standings
 published: '2019-01-09'
 column_slug: null

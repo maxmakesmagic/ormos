@@ -2,7 +2,6 @@
 id: w2gta4cf
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2021-10-21/standard-league
 title: Standard League
 published: '2021-10-21'
 column_slug: null

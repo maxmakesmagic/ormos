@@ -2,7 +2,6 @@
 id: ce7n7a76
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-11-boros
 title: Boros
 published: '2011-01-11'
 column_slug: feature

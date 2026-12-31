@@ -2,7 +2,6 @@
 id: hka16x9e
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-round-15-trace-buster-buster
 title: 'Pro Tour–Berlin Round 15: Trace Buster Buster'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: s394g5g5
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-11-semifinals-round-up
 title: SEMIFINALS ROUND-UP
 published: '2014-05-11'
 column_slug: feature

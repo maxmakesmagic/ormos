@@ -2,7 +2,6 @@
 id: 8b3yvy01
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-31-round-7-blue-pairings
 title: Round 7 Blue Pairings
 published: '2010-07-31'
 column_slug: event-coverage

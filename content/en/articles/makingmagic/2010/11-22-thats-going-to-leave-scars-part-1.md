@@ -2,7 +2,6 @@
 id: e4yyffds
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/11-22-thats-going-to-leave-scars-part-1
 title: That's Going To Leave Scars, Part 1
 published: '2010-11-22'
 column_slug: makingmagic

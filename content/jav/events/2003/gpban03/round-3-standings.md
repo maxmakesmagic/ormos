@@ -2,7 +2,6 @@
 id: gd7yxy6s
 kind: event
 lang: jav
-path: /jav/events/2003/gpban03/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

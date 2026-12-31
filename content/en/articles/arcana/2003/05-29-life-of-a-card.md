@@ -2,7 +2,6 @@
 id: 4y8hen77
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-29-life-of-a-card
 title: Life of a Card
 published: '2003-05-29'
 column_slug: arcana

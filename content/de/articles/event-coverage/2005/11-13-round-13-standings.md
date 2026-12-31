@@ -2,7 +2,6 @@
 id: m68w4wtt
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/11-13-round-13-standings
 title: Round 13 Standings
 published: '2005-11-13'
 column_slug: event-coverage

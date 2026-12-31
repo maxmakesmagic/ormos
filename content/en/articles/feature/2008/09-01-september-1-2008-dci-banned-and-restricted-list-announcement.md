@@ -2,7 +2,6 @@
 id: hbaxv2kw
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-01-september-1-2008-dci-banned-and-restricted-list-announcement
 title: September 1 2008 DCI Banned and Restricted List Announcement
 published: '2008-09-01'
 column_slug: feature

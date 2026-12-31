@@ -2,7 +2,6 @@
 id: pe5js5yy
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/finals-shuhei-nakamura-vs-ross-merriam
 title: 'Finals: Shuhei Nakamura vs. Ross Merriam'
 published: '2015-07-26'
 column_slug: null

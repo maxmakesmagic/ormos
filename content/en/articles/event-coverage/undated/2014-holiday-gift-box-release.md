@@ -2,7 +2,6 @@
 id: 3x67ba3v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2014-holiday-gift-box-release
 title: 2014 Holiday Gift Box Release
 published: null
 column_slug: event-coverage

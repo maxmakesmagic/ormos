@@ -2,7 +2,6 @@
 id: 43kpytz2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-18-round-1-standings
 title: Round 1 Standings
 published: '2008-07-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5692zq9v
 kind: article
 lang: en
-path: /en/articles/card-preview/2022/04-20-the-tokens-from-streets-of-new-capenna
 title: The Tokens from Streets of New Capenna
 published: '2022-04-20'
 column_slug: card-preview

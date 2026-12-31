@@ -2,7 +2,6 @@
 id: 9knbmhw1
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-6-standings
 title: Grand Prix Prague Round 6 Standings
 published: '2013-08-31'
 column_slug: null

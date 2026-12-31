@@ -2,7 +2,6 @@
 id: sb172b34
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-15-standings-by-score
 title: Round 15 Standings (by Score)
 published: '2000-01-01'
 column_slug: event-coverage

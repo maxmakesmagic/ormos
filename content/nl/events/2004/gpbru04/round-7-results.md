@@ -2,7 +2,6 @@
 id: 4a2j81fk
 kind: event
 lang: nl
-path: /nl/events/2004/gpbru04/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

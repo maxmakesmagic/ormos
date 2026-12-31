@@ -2,7 +2,6 @@
 id: 1649cg3k
 kind: article
 lang: en
-path: /en/articles/arcana/2012/07-19-magic-at-gen-con-2012
 title: Magic at Gen Con 2012
 published: '2012-07-19'
 column_slug: arcana

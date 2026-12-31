@@ -2,7 +2,6 @@
 id: hej393g0
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-hej393g0
 title: TOP 8 DECKLISTS
 published: 2017-02-20
 event_code: null

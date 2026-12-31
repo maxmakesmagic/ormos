@@ -2,7 +2,6 @@
 id: y5tysz9w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-25-draft-2-albertus-law
 title: 'Draft 2: Albertus Law'
 published: '2002-11-25'
 column_slug: event-coverage

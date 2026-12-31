@@ -2,7 +2,6 @@
 id: vehqk1hs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-grand-prix-tampa-recap
 title: Grand Prix Tampa Recap
 published: '2002-02-24'
 column_slug: event-coverage

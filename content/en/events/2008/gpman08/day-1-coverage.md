@@ -2,7 +2,6 @@
 id: rxjqa2g7
 kind: event
 lang: en
-path: /en/events/2008/gpman08/day-1-coverage
 title: Day 1 Coverage
 published: '2008-08-29'
 column_slug: null

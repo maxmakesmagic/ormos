@@ -2,7 +2,6 @@
 id: p45q658a
 kind: event
 lang: en
-path: /en/events/2009/prerelease-us-pw/conflux-prerelease-schedule
 title: Conflux Prerelease Schedule
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5p6d7haa
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/08-22-draft-extravagance-part-1
 title: 'Draft Extravagance: Part 1'
 published: '2006-08-22'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 42237x82
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-06-round-3-olivier-ruel-vs-gabriel-nassif
 title: 'Round 3: Olivier Ruel vs. Gabriel Nassif'
 published: '2003-08-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: db0qg7yy
 kind: event
 lang: en
-path: /en/events/2007/prereleases-eu/eventide-prereleases-europe
 title: Eventide Prereleases - Europe
 published: null
 column_slug: null

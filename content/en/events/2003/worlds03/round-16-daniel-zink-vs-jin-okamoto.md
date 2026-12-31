@@ -2,7 +2,6 @@
 id: 0x7a5gcc
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-16-daniel-zink-vs-jin-okamoto
 title: 'Round 16: Daniel Zink vs. Jin Okamoto'
 published: null
 column_slug: null

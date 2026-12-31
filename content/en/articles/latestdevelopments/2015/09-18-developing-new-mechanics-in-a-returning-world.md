@@ -2,7 +2,6 @@
 id: bcxmw73s
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/09-18-developing-new-mechanics-in-a-returning-world
 title: Developing New Mechanics in a Returning World
 published: '2015-09-18'
 column_slug: latestdevelopments

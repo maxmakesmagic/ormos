@@ -2,7 +2,6 @@
 id: w4jm5mxk
 kind: event
 lang: sna
-path: /sna/events/2002/gptai02/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

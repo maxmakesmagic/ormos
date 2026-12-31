@@ -2,7 +2,6 @@
 id: 3kdc4pqt
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

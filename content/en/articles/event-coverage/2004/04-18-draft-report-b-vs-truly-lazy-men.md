@@ -2,7 +2,6 @@
 id: km297bn1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-draft-report-b-vs-truly-lazy-men
 title: 'Draft Report: :B vs. Truly Lazy Men'
 published: '2004-04-18'
 column_slug: event-coverage

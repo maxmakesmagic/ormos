@@ -2,7 +2,6 @@
 id: 2ctxqkq5
 kind: article
 lang: en
-path: /en/articles/feature/2016/02-17-making-your-own-magic-format
 title: Making Your Own Magic Format
 published: '2016-02-17'
 column_slug: feature

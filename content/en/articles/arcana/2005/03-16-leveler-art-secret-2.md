@@ -2,7 +2,6 @@
 id: vbnqq1fc
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-16-leveler-art-secret-2
 title: Leveler art secret
 published: '2005-03-16'
 column_slug: arcana

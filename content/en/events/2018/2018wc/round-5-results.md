@@ -2,7 +2,6 @@
 id: kay6swkt
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-5-results
 title: Round 5 Results
 published: '2018-09-19'
 column_slug: null

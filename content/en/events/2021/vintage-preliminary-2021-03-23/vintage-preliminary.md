@@ -2,7 +2,6 @@
 id: k579va8f
 kind: event
 lang: en
-path: /en/events/2021/vintage-preliminary-2021-03-23/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-03-23'
 column_slug: null

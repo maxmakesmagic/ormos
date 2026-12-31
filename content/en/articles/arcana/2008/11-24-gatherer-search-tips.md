@@ -2,7 +2,6 @@
 id: 0zn8t75q
 kind: article
 lang: en
-path: /en/articles/arcana/2008/11-24-gatherer-search-tips
 title: Gatherer Search Tips
 published: '2008-11-24'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: gbfd99sk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-06-draft-recap-soh-stays-on-target
 title: 'Draft Recap: Soh Stays on Target'
 published: '2006-05-06'
 column_slug: event-coverage

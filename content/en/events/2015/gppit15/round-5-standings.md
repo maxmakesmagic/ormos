@@ -2,7 +2,6 @@
 id: z8gavf0b
 kind: event
 lang: en
-path: /en/events/2015/gppit15/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-11-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m0nse3bq
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-02-18'
 column_slug: null

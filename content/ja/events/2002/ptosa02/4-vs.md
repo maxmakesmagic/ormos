@@ -2,7 +2,6 @@
 id: fd92fk9v
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/4-vs
 title: 'ラウンド 4: 浅原晃 vs. 藤田剛史'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7zj3p0w2
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-finals-recap-solomon-draft
 title: Finals Recap - Solomon Draft
 published: '2000-01-01'
 column_slug: feature

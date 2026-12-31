@@ -2,7 +2,6 @@
 id: 8y75crgw
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpkyo18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-03-15'
 column_slug: null

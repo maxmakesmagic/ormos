@@ -2,7 +2,6 @@
 id: 4dcy8jra
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-12-03'
 column_slug: null

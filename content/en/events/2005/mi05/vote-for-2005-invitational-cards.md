@@ -2,7 +2,6 @@
 id: wrs9ct6c
 kind: event
 lang: en
-path: /en/events/2005/mi05/vote-for-2005-invitational-cards
 title: Vote for 2005 Invitational Cards
 published: null
 column_slug: null

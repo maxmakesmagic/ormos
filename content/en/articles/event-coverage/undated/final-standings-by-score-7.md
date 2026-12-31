@@ -2,7 +2,6 @@
 id: edac7d1t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/final-standings-by-score-7
 title: Final Standings (By Score)
 published: null
 column_slug: event-coverage

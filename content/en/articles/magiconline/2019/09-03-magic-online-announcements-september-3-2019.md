@@ -2,7 +2,6 @@
 id: qjj04tmn
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/09-03-magic-online-announcements-september-3-2019
 title: Magic Online Announcements, September 3, 2019
 published: '2019-09-03'
 column_slug: magiconline

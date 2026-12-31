@@ -2,7 +2,6 @@
 id: wfg8bkha
 kind: event
 lang: en
-path: /en/events/2016/gpbar16/the-best-draft-deck-ever-chris-fennells-blue-black-spells
 title: The Best Draft Deck Ever? Chris Fennell’s Blue Black Spells
 published: '2016-04-17'
 column_slug: null

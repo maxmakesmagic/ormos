@@ -2,7 +2,6 @@
 id: j579wgem
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-07-05'
 column_slug: null

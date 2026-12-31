@@ -2,7 +2,6 @@
 id: 6mn4y6m1
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-16-drafting-gruul-with-tom-martell-and-reid-duke
 title: Drafting Gruul with Tom Martell and Reid Duke
 published: '2013-02-16'
 column_slug: feature

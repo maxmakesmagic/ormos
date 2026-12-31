@@ -2,7 +2,6 @@
 id: 1arn7m0n
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-pink-round-4-standings
 title: PINK ROUND 4 STANDINGS
 published: '2014-03-09'
 column_slug: feature

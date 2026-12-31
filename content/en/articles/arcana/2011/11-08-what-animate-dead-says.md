@@ -2,7 +2,6 @@
 id: kk458pm2
 kind: article
 lang: en
-path: /en/articles/arcana/2011/11-08-what-animate-dead-says
 title: What Animate Dead Says
 published: '2011-11-08'
 column_slug: arcana

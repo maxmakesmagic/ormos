@@ -2,7 +2,6 @@
 id: 5h3g58b3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-15-round-12-feature-match
 title: 'Round 12 Feature Match:'
 published: '2004-05-15'
 column_slug: event-coverage

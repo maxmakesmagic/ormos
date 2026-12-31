@@ -2,7 +2,6 @@
 id: 89dfnv1v
 kind: event
 lang: nl
-path: /nl/events/2009/gpbos09/round-3-results-blue-bracket-grand-prixboston
 title: Round 3 Results - Blue Bracket - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

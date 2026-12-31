@@ -2,7 +2,6 @@
 id: 1qhx8dsf
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-12-ben-rubin-vs-dan-flood
 title: 'Round 12: Ben Rubin vs. Dan Flood'
 published: '2016-01-04'
 column_slug: feature

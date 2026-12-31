@@ -2,7 +2,6 @@
 id: 22d02w7r
 kind: event
 lang: es
-path: /es/events/2012/gpmex12/grand-prix-mexico-city-round-6-pairings
 title: Grand Prix Mexico City Round 6 Pairings
 published: '2012-03-24'
 column_slug: null

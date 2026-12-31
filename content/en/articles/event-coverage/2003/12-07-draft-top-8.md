@@ -2,7 +2,6 @@
 id: wqya4r9e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-draft-top-8
 title: Draft - Top 8
 published: '2003-12-07'
 column_slug: event-coverage

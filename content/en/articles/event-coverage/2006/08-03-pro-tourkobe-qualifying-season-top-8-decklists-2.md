@@ -2,7 +2,6 @@
 id: mf0f6yb7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-03-pro-tourkobe-qualifying-season-top-8-decklists-2
 title: 'Pro Tour–Kobe Qualifying Season: Top 8 Decklists'
 published: '2006-08-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bvt8c8k4
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/vs-4
 title: '準決勝: 笹川 和秀 vs. 加藤 一貴'
 published: null
 column_slug: null

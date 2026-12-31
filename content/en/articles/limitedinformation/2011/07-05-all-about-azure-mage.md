@@ -2,7 +2,6 @@
 id: 7vfqew8e
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/07-05-all-about-azure-mage
 title: All About Azure Mage
 published: '2011-07-05'
 column_slug: limitedinformation

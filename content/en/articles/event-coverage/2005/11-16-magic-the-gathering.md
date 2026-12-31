@@ -2,7 +2,6 @@
 id: rfnx3exc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-16-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2005-11-16'
 column_slug: event-coverage

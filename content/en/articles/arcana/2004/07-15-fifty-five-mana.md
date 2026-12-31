@@ -2,7 +2,6 @@
 id: db9x9fk3
 kind: article
 lang: en
-path: /en/articles/arcana/2004/07-15-fifty-five-mana
 title: Fifty-Five Mana?
 published: '2004-07-15'
 column_slug: arcana

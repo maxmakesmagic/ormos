@@ -2,7 +2,6 @@
 id: 5bzx53yb
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/03-21-the-troubled-one
 title: The Troubled One
 published: '2005-03-21'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: hf5c9s59
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/controlling-modern-with-patrick-chapin
 title: Controlling Modern with Patrick Chapin
 published: '2015-06-14'
 column_slug: null

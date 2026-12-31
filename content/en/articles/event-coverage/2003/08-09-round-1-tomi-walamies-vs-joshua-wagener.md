@@ -2,7 +2,6 @@
 id: mx824nrn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-09-round-1-tomi-walamies-vs-joshua-wagener
 title: 'Round 1: Tomi Walamies vs. Joshua Wagener'
 published: '2003-08-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7a68tt47
 kind: event
 lang: ja
-path: /ja/events/2004/gpyok04ja/4-vs
 title: 'ラウンド 4: 浅原 晃 vs. 黒田 正城'
 published: null
 column_slug: null

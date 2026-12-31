@@ -2,7 +2,6 @@
 id: ek5hd8m6
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-9-results-green-bracket
 title: Round 9 Results (Green Bracket)
 published: null
 column_slug: null

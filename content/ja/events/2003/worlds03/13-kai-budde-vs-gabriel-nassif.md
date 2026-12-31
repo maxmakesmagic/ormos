@@ -2,7 +2,6 @@
 id: 46x713tf
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/13-kai-budde-vs-gabriel-nassif
 title: 'ラウンド 13: Kai Budde vs. Gabriel Nassif'
 published: null
 column_slug: null

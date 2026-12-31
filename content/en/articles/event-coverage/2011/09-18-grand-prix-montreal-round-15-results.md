@@ -2,7 +2,6 @@
 id: 3pee84hj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-grand-prix-montreal-round-15-results
 title: Grand Prix Montreal Round 15 Results
 published: '2011-09-18'
 column_slug: event-coverage

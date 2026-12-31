@@ -2,7 +2,6 @@
 id: tsaet280
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-atlanta-2016
 title: GRAND PRIX ATLANTA 2016
 published: null
 column_slug: event-coverage

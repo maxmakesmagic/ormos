@@ -2,7 +2,6 @@
 id: c79mmnd2
 kind: event
 lang: en
-path: /en/events/2009/gameday-facts/magic-the-gathering-game-day-2
 title: 'Magic: The Gathering Game Day'
 published: null
 column_slug: null

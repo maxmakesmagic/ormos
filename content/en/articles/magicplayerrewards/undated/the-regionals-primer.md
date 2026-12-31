@@ -2,7 +2,6 @@
 id: 1e4yaxve
 kind: article
 lang: en
-path: /en/articles/magicplayerrewards/undated/the-regionals-primer
 title: The Regionals Primer
 published: null
 column_slug: magicplayerrewards

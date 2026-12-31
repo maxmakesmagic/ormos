@@ -2,7 +2,6 @@
 id: 8gpkdg7k
 kind: event
 lang: cym
-path: /cym/events/2008/gpbir08/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

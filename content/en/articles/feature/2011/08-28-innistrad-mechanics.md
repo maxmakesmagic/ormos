@@ -2,7 +2,6 @@
 id: ef3abgqb
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-28-innistrad-mechanics
 title: Innistrad Mechanics
 published: '2011-08-28'
 column_slug: feature

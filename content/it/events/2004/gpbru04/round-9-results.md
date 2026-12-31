@@ -2,7 +2,6 @@
 id: njk1s18t
 kind: event
 lang: it
-path: /it/events/2004/gpbru04/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

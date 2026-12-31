@@ -2,7 +2,6 @@
 id: dh2r4nda
 kind: event
 lang: swe
-path: /swe/events/2007/ptgen07/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

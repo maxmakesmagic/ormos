@@ -2,7 +2,6 @@
 id: qqkgb40t
 kind: article
 lang: en
-path: /en/articles/arcana/2009/08-13-zendikar-mountains-2
 title: Zendikar Mountains
 published: '2009-08-13'
 column_slug: arcana

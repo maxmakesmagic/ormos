@@ -2,7 +2,6 @@
 id: s3qhd7r4
 kind: event
 lang: en
-path: /en/events/2007/prereleases-mor/morningtide-worldwide-prerelease-fact-sheet
 title: Morningtide Worldwide Prerelease Fact Sheet
 published: null
 column_slug: null

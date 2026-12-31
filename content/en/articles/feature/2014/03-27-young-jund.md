@@ -2,7 +2,6 @@
 id: sjymsv98
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-27-young-jund
 title: Young Jund
 published: '2014-03-27'
 column_slug: feature

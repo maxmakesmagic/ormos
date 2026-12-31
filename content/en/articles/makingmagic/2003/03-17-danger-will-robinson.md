@@ -2,7 +2,6 @@
 id: vg3fmf47
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/03-17-danger-will-robinson
 title: Danger, Will Robinson
 published: '2003-03-17'
 column_slug: makingmagic

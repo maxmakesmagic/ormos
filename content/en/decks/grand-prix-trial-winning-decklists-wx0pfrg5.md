@@ -2,7 +2,6 @@
 id: wx0pfrg5
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-wx0pfrg5
 title: Grand Prix Trial Winning Decklists
 published: 2017-11-11
 event_code: null

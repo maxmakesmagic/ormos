@@ -2,7 +2,6 @@
 id: ymc1yp2h
 kind: event
 lang: nl
-path: /nl/events/2013/gpdet13/grand-prix-detroit-round-12-pairings
 title: Grand Prix Detroit Round 12 Pairings
 published: '2013-09-15'
 column_slug: null

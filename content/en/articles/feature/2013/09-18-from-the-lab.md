@@ -2,7 +2,6 @@
 id: w7q6hxdt
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-from-the-lab
 title: FROM THE LAB
 published: '2013-09-18'
 column_slug: feature

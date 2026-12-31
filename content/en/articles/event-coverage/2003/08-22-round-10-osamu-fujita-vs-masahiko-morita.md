@@ -2,7 +2,6 @@
 id: fgbx6p82
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-22-round-10-osamu-fujita-vs-masahiko-morita
 title: 'Round 10: Osamu Fujita vs. Masahiko Morita'
 published: '2003-08-22'
 column_slug: event-coverage

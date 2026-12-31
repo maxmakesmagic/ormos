@@ -2,7 +2,6 @@
 id: 0jq8n75d
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/03-10-spotlight-cube-series-pauper-cube
 title: Spotlight Cube Series – Pauper Cube
 published: '2020-03-10'
 column_slug: magiconline

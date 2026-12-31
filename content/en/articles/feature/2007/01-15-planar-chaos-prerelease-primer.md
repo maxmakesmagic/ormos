@@ -2,7 +2,6 @@
 id: 98hmk49d
 kind: article
 lang: en
-path: /en/articles/feature/2007/01-15-planar-chaos-prerelease-primer
 title: Planar Chaos Prerelease Primer
 published: '2007-01-15'
 column_slug: feature

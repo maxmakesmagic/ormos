@@ -2,7 +2,6 @@
 id: 50em78gk
 kind: event
 lang: es
-path: /es/events/2007/gpmalm06/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

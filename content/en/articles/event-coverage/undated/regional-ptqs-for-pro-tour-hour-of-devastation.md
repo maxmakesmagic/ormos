@@ -2,7 +2,6 @@
 id: fxrjnt7z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/regional-ptqs-for-pro-tour-hour-of-devastation
 title: Regional PTQs for Pro Tour Hour of Devastation
 published: null
 column_slug: event-coverage

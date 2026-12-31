@@ -2,7 +2,6 @@
 id: jr3g4r9j
 kind: event
 lang: fr
-path: /fr/events/2009/prerelease-regional/zendikar-worldwide-regional-prerelease-schedule
 title: Zendikar Worldwide Regional Prerelease Schedule
 published: null
 column_slug: null

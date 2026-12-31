@@ -2,7 +2,6 @@
 id: 5hvd3pv6
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/11-30-vintage-cube-cardlist
 title: Vintage Cube Cardlist
 published: '2016-11-30'
 column_slug: magiconline

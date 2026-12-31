@@ -2,7 +2,6 @@
 id: jzj2r5es
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/07-18-the-hunt-is-on
 title: The Hunt is On
 published: '2013-07-18'
 column_slug: top-decks

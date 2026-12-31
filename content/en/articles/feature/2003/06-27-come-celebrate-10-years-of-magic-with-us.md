@@ -2,7 +2,6 @@
 id: qc1ybxq4
 kind: article
 lang: en
-path: /en/articles/feature/2003/06-27-come-celebrate-10-years-of-magic-with-us
 title: Come Celebrate 10 Years of Magic with Us!
 published: '2003-06-27'
 column_slug: feature

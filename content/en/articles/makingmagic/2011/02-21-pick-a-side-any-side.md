@@ -2,7 +2,6 @@
 id: vkz98qtg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/02-21-pick-a-side-any-side
 title: Pick a Side, Any Side
 published: '2011-02-21'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: xrbqdg4q
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/11-01-round-14-results
 title: Round 14 Results
 published: '2015-11-01'
 column_slug: event-coverage

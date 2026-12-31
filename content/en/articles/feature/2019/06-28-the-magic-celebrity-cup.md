@@ -2,7 +2,6 @@
 id: p5nb8w9y
 kind: article
 lang: en
-path: /en/articles/feature/2019/06-28-the-magic-celebrity-cup
 title: The Magic Celebrity Cup
 published: '2019-06-28'
 column_slug: feature

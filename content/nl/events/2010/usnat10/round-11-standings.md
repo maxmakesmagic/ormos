@@ -2,7 +2,6 @@
 id: aday0z5d
 kind: event
 lang: nl
-path: /nl/events/2010/usnat10/round-11-standings
 title: Round 11 Standings
 published: '2010-08-20'
 column_slug: null

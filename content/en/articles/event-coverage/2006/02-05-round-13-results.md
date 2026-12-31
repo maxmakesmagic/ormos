@@ -2,7 +2,6 @@
 id: njn70edx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-05-round-13-results
 title: 'Round 13: Results'
 published: '2006-02-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gg58tb4r
 kind: article
 lang: en
-path: /en/articles/mtgo-standings/2014/03-29-magic-online-championship-2013-round-14-pairings
 title: MAGIC ONLINE CHAMPIONSHIP 2013 ROUND 14 PAIRINGS
 published: '2014-03-29'
 column_slug: mtgo-standings

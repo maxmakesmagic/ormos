@@ -2,7 +2,6 @@
 id: 1ya6v7z4
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/round-5-jake-hart-vs-adrian-rimmer
 title: 'Round 5: Jake Hart vs. Adrian Rimmer'
 published: null
 column_slug: null

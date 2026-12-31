@@ -2,7 +2,6 @@
 id: xpzmd9se
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-results-by-player-11
 title: Round 13 Results (by Player)
 published: null
 column_slug: event-coverage

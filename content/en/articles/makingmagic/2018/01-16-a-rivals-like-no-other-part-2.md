@@ -2,7 +2,6 @@
 id: mtbzvma8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/01-16-a-rivals-like-no-other-part-2
 title: A Rivals Like No Other, Part 2
 published: '2018-01-16'
 column_slug: makingmagic

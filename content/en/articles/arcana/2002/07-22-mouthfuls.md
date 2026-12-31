@@ -2,7 +2,6 @@
 id: a0tsx81z
 kind: article
 lang: en
-path: /en/articles/arcana/2002/07-22-mouthfuls
 title: Mouthfuls
 published: '2002-07-22'
 column_slug: arcana

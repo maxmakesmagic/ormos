@@ -2,7 +2,6 @@
 id: x3etgb9y
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/12-27-december-standard-compendium
 title: December Standard Compendium
 published: '2012-12-27'
 column_slug: top-decks

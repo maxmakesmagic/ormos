@@ -2,7 +2,6 @@
 id: ktqvd51n
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/08-21-round-8-pairings
 title: Round 8 Pairings
 published: '2010-08-21'
 column_slug: event-coverage

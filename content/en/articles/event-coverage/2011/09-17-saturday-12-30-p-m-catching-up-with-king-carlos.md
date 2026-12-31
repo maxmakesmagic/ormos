@@ -2,7 +2,6 @@
 id: 9tgb051j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-17-saturday-12-30-p-m-catching-up-with-king-carlos
 title: Saturday, 12:30 p.m. - Catching Up with King Carlos
 published: '2011-09-17'
 column_slug: event-coverage

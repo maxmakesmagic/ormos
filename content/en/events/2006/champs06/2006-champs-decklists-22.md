@@ -2,7 +2,6 @@
 id: fdsvp36k
 kind: event
 lang: en
-path: /en/events/2006/champs06/2006-champs-decklists-22
 title: 2006 Champs Decklists
 published: null
 column_slug: null

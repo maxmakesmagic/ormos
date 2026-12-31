@@ -2,7 +2,6 @@
 id: zq17za0h
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-02-magic-story-podcast-vampires
 title: 'Magic Story Podcast: Vampires'
 published: '2017-08-02'
 column_slug: feature

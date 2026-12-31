@@ -2,7 +2,6 @@
 id: jcx900fj
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/11-24-the-psychic-vortex-challenge
 title: The Psychic Vortex Challenge
 published: '2004-11-24'
 column_slug: singlecardstrategies

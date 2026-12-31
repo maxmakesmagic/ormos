@@ -2,7 +2,6 @@
 id: ns79b4r7
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-5-results-green
 title: Round 5 Results (Green)
 published: '2008-05-03'
 column_slug: event-coverage

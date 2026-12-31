@@ -2,7 +2,6 @@
 id: e533xyjf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-23-the-worst-plays-of-the-day
 title: The Worst Plays of the Day
 published: '2002-02-23'
 column_slug: event-coverage

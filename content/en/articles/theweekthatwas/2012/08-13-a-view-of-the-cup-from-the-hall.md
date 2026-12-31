@@ -2,7 +2,6 @@
 id: bfsv455n
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/08-13-a-view-of-the-cup-from-the-hall
 title: A View of the Cup from the Hall
 published: '2012-08-13'
 column_slug: theweekthatwas

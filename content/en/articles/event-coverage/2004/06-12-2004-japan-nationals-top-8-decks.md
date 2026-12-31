@@ -2,7 +2,6 @@
 id: he0kxv35
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-12-2004-japan-nationals-top-8-decks
 title: 2004 Japan Nationals Top 8 Decks
 published: '2004-06-12'
 column_slug: event-coverage

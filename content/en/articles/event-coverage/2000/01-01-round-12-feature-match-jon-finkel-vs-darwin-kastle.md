@@ -2,7 +2,6 @@
 id: hzeksmez
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-jon-finkel-vs-darwin-kastle
 title: 'Round 12 Feature Match: Jon Finkel vs. Darwin Kastle'
 published: '2000-01-01'
 column_slug: event-coverage

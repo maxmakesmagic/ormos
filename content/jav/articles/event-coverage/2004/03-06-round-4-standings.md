@@ -2,7 +2,6 @@
 id: jzf4brkk
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2004/03-06-round-4-standings
 title: Round 4 Standings
 published: '2004-03-06'
 column_slug: event-coverage

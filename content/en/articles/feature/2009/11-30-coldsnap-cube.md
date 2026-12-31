@@ -2,7 +2,6 @@
 id: 7zxm5dta
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-30-coldsnap-cube
 title: Coldsnap Cube
 published: '2009-11-30'
 column_slug: feature

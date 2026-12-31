@@ -2,7 +2,6 @@
 id: 3vx8ynd9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-feature-match-jon-finkel-vs-kamiel-cornelissen
 title: 'Semifinal Feature Match: Jon Finkel vs. Kamiel Cornelissen'
 published: '2000-01-01'
 column_slug: event-coverage

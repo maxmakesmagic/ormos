@@ -2,7 +2,6 @@
 id: 6ek4cvdb
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2017-08-06/vintage-challenge
 title: Vintage Challenge
 published: '2017-08-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y49c9xxd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-02-metagame-breakdown
 title: Metagame Breakdown
 published: '2003-05-02'
 column_slug: event-coverage

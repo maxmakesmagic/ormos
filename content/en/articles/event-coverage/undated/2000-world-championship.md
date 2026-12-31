@@ -2,7 +2,6 @@
 id: 61wvxayb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-world-championship
 title: 2000 World Championship
 published: null
 column_slug: event-coverage

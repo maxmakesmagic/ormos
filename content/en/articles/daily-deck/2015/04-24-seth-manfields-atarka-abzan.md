@@ -2,7 +2,6 @@
 id: ex43mt87
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/04-24-seth-manfields-atarka-abzan
 title: Seth Manfield’s Atarka Abzan
 published: '2015-04-24'
 column_slug: daily-deck

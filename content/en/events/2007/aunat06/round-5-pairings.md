@@ -2,7 +2,6 @@
 id: h33bhecc
 kind: event
 lang: en
-path: /en/events/2007/aunat06/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

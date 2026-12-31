@@ -2,7 +2,6 @@
 id: 0cxx78rj
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/12-18-festival-in-a-box-event-terms-and-conditions
 title: Festival in a Box Event - Terms and Conditions
 published: '2023-12-18'
 column_slug: mtg-arena

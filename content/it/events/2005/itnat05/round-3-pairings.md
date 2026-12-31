@@ -2,7 +2,6 @@
 id: xnjsf5ca
 kind: event
 lang: it
-path: /it/events/2005/itnat05/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

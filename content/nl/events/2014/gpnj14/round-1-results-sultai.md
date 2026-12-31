@@ -2,7 +2,6 @@
 id: 3vxfh2mj
 kind: event
 lang: nl
-path: /nl/events/2014/gpnj14/round-1-results-sultai
 title: ROUND 1 RESULTS - SULTAI
 published: '2014-11-15'
 column_slug: null

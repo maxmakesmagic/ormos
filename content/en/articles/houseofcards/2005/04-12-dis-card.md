@@ -2,7 +2,6 @@
 id: dvv4vgw1
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/04-12-dis-card
 title: Dis Card
 published: '2005-04-12'
 column_slug: houseofcards

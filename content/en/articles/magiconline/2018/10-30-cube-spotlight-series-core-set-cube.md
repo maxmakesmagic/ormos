@@ -2,7 +2,6 @@
 id: xhjvv180
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/10-30-cube-spotlight-series-core-set-cube
 title: Cube Spotlight Series – Core Set Cube
 published: '2018-10-30'
 column_slug: magiconline

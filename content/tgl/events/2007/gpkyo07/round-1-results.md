@@ -2,7 +2,6 @@
 id: 3zndgw8n
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkyo07/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: myksxnkc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/12-12-2008-world-championships-round-10-pairings
 title: '2008 World Championships: Round 10 Pairings'
 published: '2008-12-12'
 column_slug: event-coverage

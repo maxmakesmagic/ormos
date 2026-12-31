@@ -2,7 +2,6 @@
 id: w0asnatg
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/12-16-round-14-standings-by-player
 title: Round 14 Standings (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

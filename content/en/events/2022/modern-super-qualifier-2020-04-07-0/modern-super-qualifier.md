@@ -2,7 +2,6 @@
 id: yats93tf
 kind: event
 lang: en
-path: /en/events/2022/modern-super-qualifier-2020-04-07-0/modern-super-qualifier
 title: Modern Super Qualifier
 published: '2020-04-07'
 column_slug: null

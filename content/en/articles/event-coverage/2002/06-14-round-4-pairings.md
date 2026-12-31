@@ -2,7 +2,6 @@
 id: a5y0nbs5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-round-4-pairings
 title: Round 4 Pairings
 published: '2002-06-14'
 column_slug: event-coverage

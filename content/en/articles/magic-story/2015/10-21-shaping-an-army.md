@@ -2,7 +2,6 @@
 id: sw8nt46m
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/10-21-shaping-an-army
 title: Shaping an Army
 published: '2015-10-21'
 column_slug: magic-story

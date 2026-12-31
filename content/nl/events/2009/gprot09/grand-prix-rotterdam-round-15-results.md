@@ -2,7 +2,6 @@
 id: vypbfp67
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-15-results
 title: 'Grand-Prix Rotterdam: Round 15 Results'
 published: '2009-02-21'
 column_slug: null

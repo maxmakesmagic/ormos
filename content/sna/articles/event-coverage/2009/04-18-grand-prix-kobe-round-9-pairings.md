@@ -2,7 +2,6 @@
 id: naypa04q
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/04-18-grand-prix-kobe-round-9-pairings
 title: 'Grand-Prix Kobe: Round 9 Pairings'
 published: '2009-04-18'
 column_slug: event-coverage

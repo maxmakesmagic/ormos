@@ -2,7 +2,6 @@
 id: 312mrs09
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/03-23-top-8-profile
 title: Top 8 Profile：鹿島彰浩
 published: '2003-03-23'
 column_slug: event-coverage

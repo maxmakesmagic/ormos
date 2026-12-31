@@ -2,7 +2,6 @@
 id: 8z25eazq
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/semifinals-greece-vs-belarus
 title: 'Semifinals: Greece vs. Belarus'
 published: '2016-11-20'
 column_slug: null

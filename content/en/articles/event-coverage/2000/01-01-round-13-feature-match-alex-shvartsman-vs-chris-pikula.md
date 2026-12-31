@@ -2,7 +2,6 @@
 id: m16pw7w6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-feature-match-alex-shvartsman-vs-chris-pikula
 title: 'Round 13 Feature Match: Alex Shvartsman vs. Chris Pikula'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: avny3d6k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-31-saturday-1-25-p-m-team-sealed-with-brazils-best
 title: Saturday, 1:25 p.m. – Team Sealed with Brazil's Best
 published: '2014-05-31'
 column_slug: event-coverage

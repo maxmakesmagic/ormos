@@ -2,7 +2,6 @@
 id: 9d38phsg
 kind: article
 lang: en
-path: /en/articles/feature/2002/02-19-hate-is-enough
 title: Hate Is Enough
 published: '2002-02-19'
 column_slug: feature

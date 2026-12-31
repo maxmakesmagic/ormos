@@ -2,7 +2,6 @@
 id: khqj0vy3
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-10-14'
 column_slug: null

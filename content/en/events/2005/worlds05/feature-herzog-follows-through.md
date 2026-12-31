@@ -2,7 +2,6 @@
 id: xpa9hgbw
 kind: event
 lang: en
-path: /en/events/2005/worlds05/feature-herzog-follows-through
 title: 'Feature: Herzog Follows Through'
 published: null
 column_slug: null

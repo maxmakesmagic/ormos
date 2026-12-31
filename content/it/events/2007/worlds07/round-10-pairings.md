@@ -2,7 +2,6 @@
 id: dp0qh2eh
 kind: event
 lang: it
-path: /it/events/2007/worlds07/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 79zwync6
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/04-17-mtg-arena-announcements-april-17-2023
 title: MTG Arena Announcements – April 17, 2023
 published: '2023-04-17'
 column_slug: mtg-arena

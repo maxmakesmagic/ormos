@@ -2,7 +2,6 @@
 id: 07yzdyff
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-22-round-2-pairings
 title: Round 2 Pairings
 published: '2006-07-22'
 column_slug: event-coverage

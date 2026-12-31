@@ -2,7 +2,6 @@
 id: eer58a6q
 kind: article
 lang: en
-path: /en/articles/feature/2007/07-09-countdown-to-tenth-edition-5
 title: Countdown to Tenth Edition 5
 published: '2007-07-09'
 column_slug: feature

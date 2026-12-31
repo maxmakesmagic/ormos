@@ -2,7 +2,6 @@
 id: 83mshnng
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-18-reader-submission-immortal-servitude
 title: 'Reader Submission: Immortal Servitude'
 published: '2013-04-18'
 column_slug: feature

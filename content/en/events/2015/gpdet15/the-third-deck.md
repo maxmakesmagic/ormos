@@ -2,7 +2,6 @@
 id: 95fq2eya
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/the-third-deck
 title: The Third Deck
 published: '2015-08-15'
 column_slug: null

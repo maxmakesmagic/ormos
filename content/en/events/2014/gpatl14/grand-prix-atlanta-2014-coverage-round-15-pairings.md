@@ -2,7 +2,6 @@
 id: czz9jzp7
 kind: event
 lang: en
-path: /en/events/2014/gpatl14/grand-prix-atlanta-2014-coverage-round-15-pairings
 title: Grand Prix Atlanta 2014 Coverage Round 15 Pairings
 published: '2014-05-25'
 column_slug: null

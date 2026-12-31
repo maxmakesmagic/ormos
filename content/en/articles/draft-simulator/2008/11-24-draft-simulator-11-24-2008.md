@@ -2,7 +2,6 @@
 id: wxrzr121
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2008/11-24-draft-simulator-11-24-2008
 title: 'Draft Simulator: 11/24/2008'
 published: '2008-11-24'
 column_slug: draft-simulator

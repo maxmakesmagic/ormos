@@ -2,7 +2,6 @@
 id: k7e0kbnf
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2014-11-01'
 column_slug: null

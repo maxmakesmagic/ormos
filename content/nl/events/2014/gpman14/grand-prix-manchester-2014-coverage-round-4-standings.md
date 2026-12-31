@@ -2,7 +2,6 @@
 id: mxxfpgrr
 kind: event
 lang: nl
-path: /nl/events/2014/gpman14/grand-prix-manchester-2014-coverage-round-4-standings
 title: Grand Prix Manchester 2014 Coverage Round 4 Standings
 published: '2014-05-31'
 column_slug: null

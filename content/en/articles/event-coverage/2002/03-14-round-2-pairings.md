@@ -2,7 +2,6 @@
 id: q5xw9kbz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-round-2-pairings
 title: Round 2 Pairings
 published: '2002-03-14'
 column_slug: event-coverage

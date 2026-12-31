@@ -2,7 +2,6 @@
 id: rwnrzx11
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-11-12'
 column_slug: null

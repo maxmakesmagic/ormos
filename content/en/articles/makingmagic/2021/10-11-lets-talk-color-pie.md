@@ -2,7 +2,6 @@
 id: 4k3maw4y
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/10-11-lets-talk-color-pie
 title: Let's Talk Color Pie
 published: '2021-10-11'
 column_slug: makingmagic

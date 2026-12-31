@@ -2,7 +2,6 @@
 id: m04t3nxh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-13-video-feature-top-8-quarterfinals-highlights
 title: 'Video Feature: Top 8 Quarterfinals Highlights'
 published: '2011-02-13'
 column_slug: event-coverage

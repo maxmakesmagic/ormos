@@ -2,7 +2,6 @@
 id: 53b1t2g3
 kind: event
 lang: it
-path: /it/events/2003/jss03/player-list
 title: Player List
 published: null
 column_slug: null

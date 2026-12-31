@@ -2,7 +2,6 @@
 id: hk9kmnxv
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-15-new-mtgo-avatars
 title: New MTGO Avatars
 published: '2012-10-15'
 column_slug: arcana

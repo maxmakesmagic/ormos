@@ -2,7 +2,6 @@
 id: dw313tv3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-semifinals-antarctica-vs-huey-ben-and-casey
 title: 'Semifinals: Antarctica vs. Huey, Ben, and Casey'
 published: '2015-12-18'
 column_slug: event-coverage

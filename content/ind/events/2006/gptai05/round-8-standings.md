@@ -2,7 +2,6 @@
 id: mhby720e
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

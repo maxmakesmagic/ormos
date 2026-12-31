@@ -2,7 +2,6 @@
 id: pmgs62e8
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/12-30-back-to-the-soulfire-future
 title: Back to the Soulfire Future
 published: '2014-12-30'
 column_slug: reconstructed

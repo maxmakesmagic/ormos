@@ -2,7 +2,6 @@
 id: pscdb592
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-alex-alford-vs-thomas-haver
 title: 'Round 8: Alex Alford vs. Thomas Haver'
 published: '2000-01-01'
 column_slug: event-coverage

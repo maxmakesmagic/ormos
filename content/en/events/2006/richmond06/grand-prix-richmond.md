@@ -2,7 +2,6 @@
 id: bkhm53nb
 kind: event
 lang: en
-path: /en/events/2006/richmond06/grand-prix-richmond
 title: Grand Prix - Richmond
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zkyv6kwr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-player-profile-raphael-levy
 title: 'Player Profile: Raphael Levy'
 published: '2015-12-16'
 column_slug: event-coverage

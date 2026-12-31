@@ -2,7 +2,6 @@
 id: 6zqzxnsg
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2014/04-12-grand-prix-nagoya-2014-coverage-round-9-black-results
 title: Grand Prix Nagoya 2014 Coverage Round 9 Black Results
 published: '2014-04-12'
 column_slug: event-coverage

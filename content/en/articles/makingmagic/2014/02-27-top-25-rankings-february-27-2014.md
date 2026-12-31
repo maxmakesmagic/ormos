@@ -2,7 +2,6 @@
 id: 11dnrcb5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/02-27-top-25-rankings-february-27-2014
 title: 'Top 25 Rankings: February 27, 2014'
 published: '2014-02-27'
 column_slug: makingmagic

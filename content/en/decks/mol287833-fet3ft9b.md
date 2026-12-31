@@ -2,7 +2,6 @@
 id: fet3ft9b
 kind: deck
 lang: en
-path: /en/decks/mol287833-fet3ft9b
 title: Magic Online Premier Event Top 8 Decklists (mol287833)
 published: null
 event_code: null

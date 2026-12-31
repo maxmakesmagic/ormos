@@ -2,7 +2,6 @@
 id: 987pv32c
 kind: event
 lang: it
-path: /it/events/2016/gptor16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-04-30'
 column_slug: null

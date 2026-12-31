@@ -2,7 +2,6 @@
 id: 60712c63
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-11-round-6-feature-match
 title: Round 6 Feature Match
 published: '2013-10-11'
 column_slug: event-coverage

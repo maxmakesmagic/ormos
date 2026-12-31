@@ -2,7 +2,6 @@
 id: 2b60ab00
 kind: event
 lang: en
-path: /en/events/2021/legacy-challenge-2021-10-11/legacy-challenge
 title: Legacy Challenge
 published: '2021-10-11'
 column_slug: null

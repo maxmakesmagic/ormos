@@ -2,7 +2,6 @@
 id: db20ye3w
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/05-09-barcelona-bound
 title: Barcelona Bound
 published: '2012-05-09'
 column_slug: limitedinformation

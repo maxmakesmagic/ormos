@@ -2,7 +2,6 @@
 id: 4bkg2f94
 kind: event
 lang: jav
-path: /jav/events/2004/ptkob04/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

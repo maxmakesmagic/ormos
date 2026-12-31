@@ -2,7 +2,6 @@
 id: x2gmgfgr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/12-12-burning-command
 title: Burning Command
 published: '2012-12-12'
 column_slug: daily-deck

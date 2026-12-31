@@ -2,7 +2,6 @@
 id: 40jd1b51
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2014-10-10'
 column_slug: null

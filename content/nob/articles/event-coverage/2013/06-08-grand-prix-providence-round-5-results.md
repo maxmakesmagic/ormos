@@ -2,7 +2,6 @@
 id: x4jfd6ek
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-08-grand-prix-providence-round-5-results
 title: Grand Prix Providence Round 5 Results
 published: '2013-06-08'
 column_slug: event-coverage

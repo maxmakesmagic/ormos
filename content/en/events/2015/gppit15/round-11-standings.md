@@ -2,7 +2,6 @@
 id: 401g2220
 kind: event
 lang: en
-path: /en/events/2015/gppit15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-11-23'
 column_slug: null

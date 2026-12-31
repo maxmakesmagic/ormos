@@ -2,7 +2,6 @@
 id: ejnz72a7
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/current-standings
 title: Current Standings
 published: '2017-03-03'
 column_slug: null

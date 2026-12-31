@@ -2,7 +2,6 @@
 id: 17510yte
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-04-23'
 column_slug: null

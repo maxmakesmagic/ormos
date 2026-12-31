@@ -2,7 +2,6 @@
 id: 8e2cz1z2
 kind: event
 lang: en
-path: /en/events/2020/gpmad18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-03-08'
 column_slug: null

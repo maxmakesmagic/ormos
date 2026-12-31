@@ -2,7 +2,6 @@
 id: 944afhbd
 kind: article
 lang: en
-path: /en/articles/selecting9e/2004/07-05-selecting-ninth-edition-week-4
 title: Selecting Ninth Edition Week 4
 published: '2004-07-05'
 column_slug: selecting9e

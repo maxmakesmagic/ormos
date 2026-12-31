@@ -2,7 +2,6 @@
 id: xbkn254m
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/07-30-magazine-front-page-video
 title: Magazine Front Page Video
 published: '2008-07-30'
 column_slug: daily-deck

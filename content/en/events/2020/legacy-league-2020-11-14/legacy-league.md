@@ -2,7 +2,6 @@
 id: 8vgwzds3
 kind: event
 lang: en
-path: /en/events/2020/legacy-league-2020-11-14/legacy-league
 title: Legacy League
 published: '2020-11-14'
 column_slug: null

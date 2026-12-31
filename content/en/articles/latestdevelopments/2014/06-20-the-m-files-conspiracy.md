@@ -2,7 +2,6 @@
 id: 6adm9e68
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/06-20-the-m-files-conspiracy
 title: 'The M Files: Conspiracy'
 published: '2014-06-20'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 64jk6stv
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2008/01-01-card-of-the-day-january-2008
 title: Card of the Day - January, 2008
 published: '2008-01-01'
 column_slug: cardoftheday

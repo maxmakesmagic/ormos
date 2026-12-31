@@ -2,7 +2,6 @@
 id: wcbbjy3b
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/05-23-judgment-is-upon-us
 title: Judgment Is Upon Us
 published: '2002-05-23'
 column_slug: houseofcards

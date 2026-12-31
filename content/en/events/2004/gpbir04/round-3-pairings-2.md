@@ -2,7 +2,6 @@
 id: qw0hf38x
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-3-pairings-2
 title: Round 3 Pairings
 published: null
 column_slug: null

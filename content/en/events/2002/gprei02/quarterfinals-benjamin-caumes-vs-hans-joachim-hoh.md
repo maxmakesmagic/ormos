@@ -2,7 +2,6 @@
 id: mw9tyggk
 kind: event
 lang: en
-path: /en/events/2002/gprei02/quarterfinals-benjamin-caumes-vs-hans-joachim-hoh
 title: 'Quarterfinals: Benjamin Caumes vs. Hans Joachim Höh'
 published: null
 column_slug: null

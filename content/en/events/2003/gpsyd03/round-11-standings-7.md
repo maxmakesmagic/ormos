@@ -2,7 +2,6 @@
 id: v6m9k69r
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-11-standings-7
 title: Round 11 Standings
 published: null
 column_slug: null

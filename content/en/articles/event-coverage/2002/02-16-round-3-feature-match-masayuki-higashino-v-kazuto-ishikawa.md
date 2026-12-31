@@ -2,7 +2,6 @@
 id: xwn0wgh3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-16-round-3-feature-match-masayuki-higashino-v-kazuto-ishikawa
 title: 'Round 3 Feature Match: Masayuki Higashino v. Kazuto Ishikawa'
 published: '2002-02-16'
 column_slug: event-coverage

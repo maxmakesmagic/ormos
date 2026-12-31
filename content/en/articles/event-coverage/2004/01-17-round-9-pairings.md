@@ -2,7 +2,6 @@
 id: 0hsnjwp3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-round-9-pairings
 title: Round 9 Pairings
 published: '2004-01-17'
 column_slug: event-coverage

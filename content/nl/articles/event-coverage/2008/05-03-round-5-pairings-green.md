@@ -2,7 +2,6 @@
 id: f9a6s8b9
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-5-pairings-green
 title: Round 5 Pairings (Green)
 published: '2008-05-03'
 column_slug: event-coverage

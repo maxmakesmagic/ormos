@@ -2,7 +2,6 @@
 id: 4wkmd3r9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-28-round-3-silence-marks-the-match
 title: 'Round 3: Silence Marks The Match'
 published: '2005-10-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2zxts47b
 kind: article
 lang: en
-path: /en/articles/arcana/2013/07-12-magic-2014-quiz
 title: Magic 2014 Quiz
 published: '2013-07-12'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 8bb3rm7j
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/fact-sheet-grand-prix-san-diego-2015
 title: FACT SHEET GRAND PRIX SAN DIEGO 2015
 published: null
 column_slug: uncategorised

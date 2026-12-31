@@ -2,7 +2,6 @@
 id: evkd96ec
 kind: event
 lang: it
-path: /it/events/2020/gplil18/round-8-standings
 title: Round 8 Standings
 published: '2018-10-25'
 column_slug: null

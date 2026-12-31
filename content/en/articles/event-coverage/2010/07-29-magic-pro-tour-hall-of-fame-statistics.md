@@ -2,7 +2,6 @@
 id: tdfw81th
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-29-magic-pro-tour-hall-of-fame-statistics
 title: Magic Pro Tour Hall of Fame Statistics
 published: '2010-07-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jqa6pwv4
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2004/10-07-in-it-to-win-it
 title: In It to Win It
 published: '2004-10-07'
 column_slug: theweekthatwas

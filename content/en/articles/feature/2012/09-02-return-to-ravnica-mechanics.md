@@ -2,7 +2,6 @@
 id: 04pb941m
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-02-return-to-ravnica-mechanics
 title: Return to Ravnica Mechanics
 published: '2012-09-02'
 column_slug: feature

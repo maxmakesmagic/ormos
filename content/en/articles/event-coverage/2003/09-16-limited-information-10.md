@@ -2,7 +2,6 @@
 id: 9bgkmawv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-16-limited-information-10
 title: Limited Information 10
 published: '2003-09-16'
 column_slug: event-coverage

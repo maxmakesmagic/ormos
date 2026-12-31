@@ -2,7 +2,6 @@
 id: 5cjh6ggx
 kind: event
 lang: en
-path: /en/events/2015/modern-premier-2015-09-19/modern-premier
 title: Modern Premier
 published: '2015-09-19'
 column_slug: null

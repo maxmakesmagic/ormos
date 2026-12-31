@@ -2,7 +2,6 @@
 id: bbktej89
 kind: event
 lang: dan
-path: /dan/events/2015/gpveg15-2/jace-round-6-pairings
 title: JACE ROUND 6 PAIRINGS
 published: '2015-05-31'
 column_slug: null

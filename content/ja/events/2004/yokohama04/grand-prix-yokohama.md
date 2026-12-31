@@ -2,7 +2,6 @@
 id: wsk1p43x
 kind: event
 lang: ja
-path: /ja/events/2004/yokohama04/grand-prix-yokohama
 title: グランプリ横浜
 published: null
 column_slug: null

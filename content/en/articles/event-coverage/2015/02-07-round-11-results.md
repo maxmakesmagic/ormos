@@ -2,7 +2,6 @@
 id: erczmefv
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/02-07-round-11-results
 title: ROUND 11 RESULTS
 published: '2015-02-07'
 column_slug: event-coverage

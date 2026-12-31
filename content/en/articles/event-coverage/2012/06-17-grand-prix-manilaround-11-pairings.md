@@ -2,7 +2,6 @@
 id: hrz9w8y4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-17-grand-prix-manilaround-11-pairings
 title: Grand Prix ManilaRound 11 Pairings
 published: '2012-06-17'
 column_slug: event-coverage

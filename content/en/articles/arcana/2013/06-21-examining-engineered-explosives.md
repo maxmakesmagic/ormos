@@ -2,7 +2,6 @@
 id: xwmdfq7n
 kind: article
 lang: en
-path: /en/articles/arcana/2013/06-21-examining-engineered-explosives
 title: Examining Engineered Explosives
 published: '2013-06-21'
 column_slug: arcana

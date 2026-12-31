@@ -2,7 +2,6 @@
 id: xcfhezsv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-27-magic-pro-tour-hall-of-fame-statistics
 title: Magic Pro Tour Hall of Fame Statistics
 published: '2013-06-27'
 column_slug: event-coverage

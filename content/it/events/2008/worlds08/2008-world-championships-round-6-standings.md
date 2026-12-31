@@ -2,7 +2,6 @@
 id: t7yt3d9s
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-6-standings
 title: '2008 World Championships: Round 6 Standings'
 published: '2008-10-18'
 column_slug: null

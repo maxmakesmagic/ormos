@@ -2,7 +2,6 @@
 id: 4pyw3866
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed
 title: The Fate of Mirrodin Revealed
 published: '2011-04-27'
 column_slug: event-coverage

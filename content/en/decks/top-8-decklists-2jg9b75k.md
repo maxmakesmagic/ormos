@@ -2,7 +2,6 @@
 id: 2jg9b75k
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-2jg9b75k
 title: TOP 8 DECKLISTS
 published: 2015-11-22
 event_code: null

@@ -2,7 +2,6 @@
 id: jm5fv10q
 kind: article
 lang: en
-path: /en/articles/arcana/2014/07-15-magic-2015-flavor-text-quiz
 title: Magic 2015 Flavor Text Quiz
 published: '2014-07-15'
 column_slug: arcana

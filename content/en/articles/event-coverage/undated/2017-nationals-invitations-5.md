@@ -2,7 +2,6 @@
 id: sk0242d9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2017-nationals-invitations-5
 title: 2017 NATIONALS INVITATIONS
 published: null
 column_slug: event-coverage

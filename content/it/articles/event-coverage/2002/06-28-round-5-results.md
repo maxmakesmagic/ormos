@@ -2,7 +2,6 @@
 id: zf6khg7a
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/06-28-round-5-results
 title: Round 5 Results
 published: '2002-06-28'
 column_slug: event-coverage

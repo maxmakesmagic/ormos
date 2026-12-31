@@ -2,7 +2,6 @@
 id: 6r34e9n0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-grand-prix-singapore-day-1-deck-breakdown
 title: Grand Prix Singapore Day 1 Deck Breakdown
 published: '2015-12-16'
 column_slug: event-coverage

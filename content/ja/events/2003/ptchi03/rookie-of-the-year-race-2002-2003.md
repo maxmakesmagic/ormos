@@ -2,7 +2,6 @@
 id: gyvrk3b6
 kind: event
 lang: ja
-path: /ja/events/2003/ptchi03/rookie-of-the-year-race-2002-2003
 title: Rookie of the Year Race 2002-2003
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: y1nbfxyj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-27-2009-pro-tourkyoto-round-10-results
 title: '2009 Pro Tour–Kyoto: Round 10 Results'
 published: '2009-02-27'
 column_slug: event-coverage

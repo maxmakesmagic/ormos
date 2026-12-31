@@ -2,7 +2,6 @@
 id: 7xm3hmx4
 kind: event
 lang: nob
-path: /nob/events/2010/gbnat10/final-standings
 title: Final Standings
 published: '2010-08-22'
 column_slug: null

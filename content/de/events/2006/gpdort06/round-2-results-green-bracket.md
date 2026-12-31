@@ -2,7 +2,6 @@
 id: k6jm46f1
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-2-results-green-bracket
 title: 'Round 2: Results (Green Bracket)'
 published: null
 column_slug: null

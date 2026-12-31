@@ -2,7 +2,6 @@
 id: cgbymht1
 kind: article
 lang: en
-path: /en/articles/feature/2003/05-19-the-creation-of-scourge
 title: The Creation of Scourge
 published: '2003-05-19'
 column_slug: feature

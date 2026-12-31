@@ -2,7 +2,6 @@
 id: e46y5cvc
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

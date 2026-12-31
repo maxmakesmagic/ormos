@@ -2,7 +2,6 @@
 id: 7a212cfz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-11-round-14-standings-2
 title: Round 14 Standings
 published: '2018-05-11'
 column_slug: event-coverage

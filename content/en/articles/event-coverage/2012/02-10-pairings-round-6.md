@@ -2,7 +2,6 @@
 id: 4tvfmkbc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-pairings-round-6
 title: Pairings Round 6
 published: '2012-02-10'
 column_slug: event-coverage

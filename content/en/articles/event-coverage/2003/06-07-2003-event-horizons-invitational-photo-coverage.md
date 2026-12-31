@@ -2,7 +2,6 @@
 id: 0v5n7brz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-2003-event-horizons-invitational-photo-coverage
 title: 2003 Event Horizons Invitational Photo Coverage
 published: '2003-06-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h7pseww1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-14-nicolai-herzog-vs-derek-bruneau-2
 title: 'Round 14: Nicolai Herzog vs. Derek Bruneau'
 published: '2003-01-18'
 column_slug: event-coverage

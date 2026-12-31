@@ -2,7 +2,6 @@
 id: 1xh5h83s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/09-18-buy-a-box-promotion
 title: Buy a Box Promotion
 published: '2013-09-18'
 column_slug: event-coverage

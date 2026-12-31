@@ -2,7 +2,6 @@
 id: 31asm25v
 kind: article
 lang: en
-path: /en/articles/card-preview/2022/09-22-the-most-dangerous-gamer
 title: The Most Dangerous Gamer
 published: '2022-09-22'
 column_slug: card-preview

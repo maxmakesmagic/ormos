@@ -2,7 +2,6 @@
 id: a1dh4nxy
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/01-06-three-times-the-champs
 title: Three Times the Champs
 published: '2006-01-06'
 column_slug: theweekthatwas

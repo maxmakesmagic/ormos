@@ -2,7 +2,6 @@
 id: 3s1xc2dr
 kind: event
 lang: en
-path: /en/events/2009/gpsin09/2009-grand-prix-singapore-day-2-blog-archive
 title: '2009 Grand Prix Singapore: Day 2 Blog Archive'
 published: '2009-03-22'
 column_slug: null

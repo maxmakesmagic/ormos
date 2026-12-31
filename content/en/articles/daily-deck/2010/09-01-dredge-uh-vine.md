@@ -2,7 +2,6 @@
 id: cs583ck4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/09-01-dredge-uh-vine
 title: Dredge-Uh-Vine
 published: '2010-09-01'
 column_slug: daily-deck

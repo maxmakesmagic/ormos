@@ -2,7 +2,6 @@
 id: 1p79s4e3
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/top-8-profiles
 title: Top 8 Profiles
 published: null
 column_slug: null

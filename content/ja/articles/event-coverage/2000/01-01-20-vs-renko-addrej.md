@@ -2,7 +2,6 @@
 id: hywehzsq
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-20-vs-renko-addrej
 title: 'ラウンド 20: 松尾悟郎（日本）vs Renko,Addrej'
 published: '2000-01-01'
 column_slug: event-coverage

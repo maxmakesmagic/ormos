@@ -2,7 +2,6 @@
 id: ds7bsysj
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-10-mtg-digital-dotp-claim
 title: mtg_digital_dotp_claim
 published: '2008-12-10'
 column_slug: feature

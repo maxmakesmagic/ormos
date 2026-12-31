@@ -2,7 +2,6 @@
 id: dhvejd31
 kind: article
 lang: en
-path: /en/articles/arcana/2012/07-09-magic-2013-art-quiz
 title: Magic 2013 Art Quiz
 published: '2012-07-09'
 column_slug: arcana

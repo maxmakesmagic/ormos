@@ -2,7 +2,6 @@
 id: bqwcttzs
 kind: event
 lang: en
-path: /en/events/2005/worlds05/decklists-the-6-0-standard-decks
 title: 'Decklists: The 6-0 Standard Decks'
 published: null
 column_slug: null

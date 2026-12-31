@@ -2,7 +2,6 @@
 id: 82ydrprm
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/12-23-whats-in-a-name
 title: What's In A Name?
 published: '2002-12-23'
 column_slug: magiconline

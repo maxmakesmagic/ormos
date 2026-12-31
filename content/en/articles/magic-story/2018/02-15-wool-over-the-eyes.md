@@ -2,7 +2,6 @@
 id: ta6et843
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/02-15-wool-over-the-eyes
 title: Wool Over the Eyes
 published: '2018-02-15'
 column_slug: magic-story

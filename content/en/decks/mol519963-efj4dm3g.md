@@ -2,7 +2,6 @@
 id: efj4dm3g
 kind: deck
 lang: en
-path: /en/decks/mol519963-efj4dm3g
 title: Magic Online Premier Event Top 8 Decklists (mol519963)
 published: null
 event_code: null

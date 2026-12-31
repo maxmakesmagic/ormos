@@ -2,7 +2,6 @@
 id: k5gefcgp
 kind: article
 lang: en
-path: /en/articles/selecting10e/2006/08-23-selecting-tenth-edition-wrap-up
 title: Selecting Tenth Edition Wrap-up
 published: '2006-08-23'
 column_slug: selecting10e

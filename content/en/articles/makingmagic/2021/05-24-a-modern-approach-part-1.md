@@ -2,7 +2,6 @@
 id: z25repp8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/05-24-a-modern-approach-part-1
 title: A Modern Approach, Part 1
 published: '2021-05-24'
 column_slug: makingmagic

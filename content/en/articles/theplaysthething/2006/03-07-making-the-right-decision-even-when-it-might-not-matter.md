@@ -2,7 +2,6 @@
 id: 25w8yty3
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2006/03-07-making-the-right-decision-even-when-it-might-not-matter
 title: Making the Right Decision Even When It Might Not Matter
 published: '2006-03-07'
 column_slug: theplaysthething

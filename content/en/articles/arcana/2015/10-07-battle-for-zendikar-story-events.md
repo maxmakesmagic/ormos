@@ -2,7 +2,6 @@
 id: wm52tjmx
 kind: article
 lang: en
-path: /en/articles/arcana/2015/10-07-battle-for-zendikar-story-events
 title: Battle for Zendikar Story Events
 published: '2015-10-07'
 column_slug: arcana

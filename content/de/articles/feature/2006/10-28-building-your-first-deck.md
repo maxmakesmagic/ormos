@@ -2,7 +2,6 @@
 id: qy87ntr1
 kind: article
 lang: de
-path: /de/articles/feature/2006/10-28-building-your-first-deck
 title: Dein erstes Deck zusammenstellen
 published: '2006-10-28'
 column_slug: feature

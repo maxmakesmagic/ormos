@@ -2,7 +2,6 @@
 id: fzp0h2f1
 kind: event
 lang: en
-path: /en/events/2009/gpkob09/grand-prix-kobe-day-1-archive
 title: 'Grand-Prix Kobe: Day 1 Archive'
 published: '2009-04-18'
 column_slug: null

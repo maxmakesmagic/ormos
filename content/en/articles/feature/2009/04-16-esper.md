@@ -2,7 +2,6 @@
 id: fktzp34r
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-16-esper
 title: Esper!
 published: '2009-04-16'
 column_slug: feature

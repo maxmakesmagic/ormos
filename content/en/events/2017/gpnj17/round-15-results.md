@@ -2,7 +2,6 @@
 id: he8b9vq2
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-03-12'
 column_slug: null

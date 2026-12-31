@@ -2,7 +2,6 @@
 id: 60d2nhxr
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-07-arabian-rarities
 title: Arabian rarities
 published: '2002-08-07'
 column_slug: arcana

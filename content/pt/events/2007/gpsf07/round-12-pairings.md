@@ -2,7 +2,6 @@
 id: eb62jn1f
 kind: event
 lang: pt
-path: /pt/events/2007/gpsf07/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

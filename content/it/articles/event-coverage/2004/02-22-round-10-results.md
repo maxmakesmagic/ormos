@@ -2,7 +2,6 @@
 id: m0xk4zrk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/02-22-round-10-results
 title: Round 10 Results
 published: '2004-02-22'
 column_slug: event-coverage

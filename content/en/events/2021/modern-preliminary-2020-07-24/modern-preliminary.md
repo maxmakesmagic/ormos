@@ -2,7 +2,6 @@
 id: 263h2gkn
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2020-07-24/modern-preliminary
 title: Modern Preliminary
 published: '2020-07-24'
 column_slug: null

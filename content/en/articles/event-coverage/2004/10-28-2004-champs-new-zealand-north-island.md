@@ -2,7 +2,6 @@
 id: vfxctkd5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-28-2004-champs-new-zealand-north-island
 title: '2004 Champs: New Zealand, North Island'
 published: '2004-10-28'
 column_slug: event-coverage

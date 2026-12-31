@@ -2,7 +2,6 @@
 id: nw43f6mp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-round-2-pairings
 title: Round 2 Pairings
 published: '2002-09-27'
 column_slug: event-coverage

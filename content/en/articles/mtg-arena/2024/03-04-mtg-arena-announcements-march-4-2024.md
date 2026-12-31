@@ -2,7 +2,6 @@
 id: bvgjhx2w
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/03-04-mtg-arena-announcements-march-4-2024
 title: MTG Arena Announcements – March 4, 2024
 published: '2024-03-04'
 column_slug: mtg-arena

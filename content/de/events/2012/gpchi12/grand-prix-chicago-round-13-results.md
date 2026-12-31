@@ -2,7 +2,6 @@
 id: xrkn1wxn
 kind: event
 lang: de
-path: /de/events/2012/gpchi12/grand-prix-chicago-round-13-results
 title: Grand Prix Chicago Round 13 Results
 published: '2012-11-11'
 column_slug: null

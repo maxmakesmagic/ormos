@@ -2,7 +2,6 @@
 id: 2wa6rp82
 kind: event
 lang: en
-path: /en/events/2004/austin04/grand-prix-austin-trial-winners
 title: Grand Prix - Austin Trial Winners
 published: null
 column_slug: null

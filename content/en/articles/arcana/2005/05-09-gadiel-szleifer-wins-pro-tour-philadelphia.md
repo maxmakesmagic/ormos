@@ -2,7 +2,6 @@
 id: 8zfxg9r5
 kind: article
 lang: en
-path: /en/articles/arcana/2005/05-09-gadiel-szleifer-wins-pro-tour-philadelphia
 title: Gadiel Szleifer Wins Pro Tour-Philadelphia!
 published: '2005-05-09'
 column_slug: arcana

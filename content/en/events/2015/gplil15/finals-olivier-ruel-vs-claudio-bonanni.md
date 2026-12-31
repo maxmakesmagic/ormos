@@ -2,7 +2,6 @@
 id: gt9q0qza
 kind: event
 lang: en
-path: /en/events/2015/gplil15/finals-olivier-ruel-vs-claudio-bonanni
 title: 'Finals: Olivier Ruel vs. Claudio Bonanni'
 published: '2015-07-05'
 column_slug: null

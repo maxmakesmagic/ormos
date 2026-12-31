@@ -2,7 +2,6 @@
 id: j4kh6rkj
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/08-06-stand-hard
 title: Stand Hard
 published: '2012-08-06'
 column_slug: from-the-lab

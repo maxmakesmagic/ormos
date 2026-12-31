@@ -2,7 +2,6 @@
 id: njcdhqd5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/11-12-red-white-control
 title: Red-White Control
 published: '2009-11-12'
 column_slug: daily-deck

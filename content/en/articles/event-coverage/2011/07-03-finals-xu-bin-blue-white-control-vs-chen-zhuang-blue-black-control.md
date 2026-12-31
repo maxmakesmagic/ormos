@@ -2,7 +2,6 @@
 id: py6q7pfb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-03-finals-xu-bin-blue-white-control-vs-chen-zhuang-blue-black-control
 title: Finals – Xu Bin (Blue White Control) vs. Chen Zhuang (Blue Black Control)
 published: '2011-07-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cpz2nb0x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-02-saturday-12-55-p-m-deck-construction-with-18-martin-juza-9-shuhei-nakamura-and
 title: Saturday, 12:55 p.m. – Deck Construction with (18) Martin Jůza, (9) Shuhei
   Nakamura, and Paulo Vitor Damo da Rosa
 published: '2014-03-02'

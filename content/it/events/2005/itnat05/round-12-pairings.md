@@ -2,7 +2,6 @@
 id: bbfxxy1z
 kind: event
 lang: it
-path: /it/events/2005/itnat05/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

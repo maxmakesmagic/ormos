@@ -2,7 +2,6 @@
 id: pz0cwffx
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-4-pairings-blue-bracket
 title: Round 4 Pairings (Blue Bracket)
 published: null
 column_slug: null

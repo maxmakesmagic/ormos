@@ -2,7 +2,6 @@
 id: jsqrhjcm
 kind: article
 lang: en
-path: /en/articles/feature/2002/12-20-grand-prix-sevilla-byes
 title: Grand Prix Sevilla Byes
 published: '2002-12-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: w4cy096n
 kind: event
 lang: jav
-path: /jav/events/2003/gpban03/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1ypvvz6p
 kind: event
 lang: nob
-path: /nob/events/2019/gpatl18/round-12-standings
 title: Round 12 Standings
 published: '2018-10-31'
 column_slug: null

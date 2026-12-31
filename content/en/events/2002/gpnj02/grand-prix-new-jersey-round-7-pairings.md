@@ -2,7 +2,6 @@
 id: gr525v6r
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-7-pairings
 title: Grand Prix New Jersey Round 7 Pairings
 published: null
 column_slug: null

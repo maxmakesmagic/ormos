@@ -2,7 +2,6 @@
 id: 92hmaffb
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-02-standard-super-league-episode-5-recap
 title: Standard Super League Episode 5 Recap
 published: '2015-06-02'
 column_slug: magiconline

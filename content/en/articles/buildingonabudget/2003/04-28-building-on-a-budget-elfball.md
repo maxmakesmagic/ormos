@@ -2,7 +2,6 @@
 id: bwc9amb4
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/04-28-building-on-a-budget-elfball
 title: Building On A Budget - ElfBall
 published: '2003-04-28'
 column_slug: buildingonabudget

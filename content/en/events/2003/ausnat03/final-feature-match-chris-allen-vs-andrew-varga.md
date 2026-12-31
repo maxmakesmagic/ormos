@@ -2,7 +2,6 @@
 id: 9qbwygvc
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/final-feature-match-chris-allen-vs-andrew-varga
 title: 'Final Feature Match: Chris Allen vs Andrew Varga'
 published: null
 column_slug: null

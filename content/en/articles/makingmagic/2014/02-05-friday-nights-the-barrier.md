@@ -2,7 +2,6 @@
 id: ahr0fvmf
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/02-05-friday-nights-the-barrier
 title: 'Friday Nights: The Barrier'
 published: '2014-02-05'
 column_slug: makingmagic

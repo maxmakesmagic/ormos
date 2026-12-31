@@ -2,7 +2,6 @@
 id: qhg415wh
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-18-all-five-commander-decklists
 title: All Five Commander Decklists
 published: '2013-10-18'
 column_slug: feature

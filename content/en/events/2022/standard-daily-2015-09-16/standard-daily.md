@@ -2,7 +2,6 @@
 id: x2rvwwj2
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2015-09-16/standard-daily
 title: Standard Daily
 published: '2015-09-16'
 column_slug: null

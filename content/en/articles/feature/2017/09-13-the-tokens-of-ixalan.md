@@ -2,7 +2,6 @@
 id: 7qhbat6g
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-13-the-tokens-of-ixalan
 title: The Tokens of Ixalan
 published: '2017-09-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ydcrekct
 kind: event
 lang: it
-path: /it/events/2005/ptlon05/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

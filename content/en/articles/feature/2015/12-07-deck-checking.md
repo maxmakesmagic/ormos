@@ -2,7 +2,6 @@
 id: wxzm3aqw
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-deck-checking
 title: Deck Checking
 published: '2015-12-07'
 column_slug: feature

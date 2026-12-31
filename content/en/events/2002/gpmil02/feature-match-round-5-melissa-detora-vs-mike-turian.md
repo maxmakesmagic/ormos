@@ -2,7 +2,6 @@
 id: gzafy8qa
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/feature-match-round-5-melissa-detora-vs-mike-turian
 title: Feature Match Round 5 - Melissa DeTora vs. Mike Turian
 published: null
 column_slug: null

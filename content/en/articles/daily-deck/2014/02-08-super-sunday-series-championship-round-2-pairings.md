@@ -2,7 +2,6 @@
 id: zs3cvvwr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-08-super-sunday-series-championship-round-2-pairings
 title: Super Sunday Series Championship Round 2 Pairings
 published: '2014-02-08'
 column_slug: daily-deck

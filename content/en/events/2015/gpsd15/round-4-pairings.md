@@ -2,7 +2,6 @@
 id: 48ja12aj
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-08-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fyjtgxz8
 kind: event
 lang: it
-path: /it/events/2018/ptgrn/round-1-results
 title: Round 1 Results
 published: '2018-11-07'
 column_slug: null

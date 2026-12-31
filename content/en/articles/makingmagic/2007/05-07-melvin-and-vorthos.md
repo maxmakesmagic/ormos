@@ -2,7 +2,6 @@
 id: rngy5vw4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/05-07-melvin-and-vorthos
 title: Melvin and Vorthos
 published: '2007-05-07'
 column_slug: makingmagic

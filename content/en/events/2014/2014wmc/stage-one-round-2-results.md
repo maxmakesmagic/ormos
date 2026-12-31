@@ -2,7 +2,6 @@
 id: ymmhmr00
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/stage-one-round-2-results
 title: STAGE ONE ROUND 2 RESULTS
 published: '2014-12-06'
 column_slug: null

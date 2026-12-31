@@ -2,7 +2,6 @@
 id: t9s8vs09
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/round-7-feature-match-mark-herberholz-vs-aeo-paquette
 title: 'Round 7 Feature Match: Mark Herberholz vs. Aeo Paquette'
 published: null
 column_slug: null

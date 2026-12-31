@@ -2,7 +2,6 @@
 id: q9fvkndg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-2-results
 title: Round 2 Results
 published: '2006-07-29'
 column_slug: event-coverage

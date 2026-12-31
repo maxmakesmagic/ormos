@@ -2,7 +2,6 @@
 id: 0kv6da8z
 kind: event
 lang: ind
-path: /ind/events/2002/pthou02/0kv6da8z
 title: Untitled document
 published: null
 column_slug: null

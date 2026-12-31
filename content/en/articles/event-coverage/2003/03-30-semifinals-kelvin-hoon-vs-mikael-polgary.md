@@ -2,7 +2,6 @@
 id: ckjss3bt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-30-semifinals-kelvin-hoon-vs-mikael-polgary
 title: 'Semifinals: Kelvin Hoon vs. Mikael Polgary'
 published: '2003-03-30'
 column_slug: event-coverage

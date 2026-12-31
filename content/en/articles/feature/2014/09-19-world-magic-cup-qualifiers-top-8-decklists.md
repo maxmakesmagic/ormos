@@ -2,7 +2,6 @@
 id: a20bz2b0
 kind: article
 lang: en
-path: /en/articles/feature/2014/09-19-world-magic-cup-qualifiers-top-8-decklists
 title: 'World Magic Cup Qualifiers: Top 8 Decklists'
 published: '2014-09-19'
 column_slug: feature

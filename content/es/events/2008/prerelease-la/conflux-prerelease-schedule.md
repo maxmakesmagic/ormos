@@ -2,7 +2,6 @@
 id: npx6ash7
 kind: event
 lang: es
-path: /es/events/2008/prerelease-la/conflux-prerelease-schedule
 title: Conflux Prerelease Schedule
 published: null
 column_slug: null

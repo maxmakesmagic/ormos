@@ -2,7 +2,6 @@
 id: rxq4k2xz
 kind: event
 lang: en
-path: /en/events/2020/gpmil18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-11-15'
 column_slug: null

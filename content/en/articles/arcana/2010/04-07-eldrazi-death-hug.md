@@ -2,7 +2,6 @@
 id: apjeh57c
 kind: article
 lang: en
-path: /en/articles/arcana/2010/04-07-eldrazi-death-hug
 title: Eldrazi Death Hug
 published: '2010-04-07'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: g5st0m1h
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-11-15'
 column_slug: null

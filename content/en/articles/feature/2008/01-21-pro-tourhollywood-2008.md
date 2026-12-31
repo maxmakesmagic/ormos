@@ -2,7 +2,6 @@
 id: 4jxs9hvk
 kind: article
 lang: en
-path: /en/articles/feature/2008/01-21-pro-tourhollywood-2008
 title: Pro Tour–Hollywood 2008
 published: '2008-01-21'
 column_slug: feature

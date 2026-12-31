@@ -2,7 +2,6 @@
 id: 2t8ggxat
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-21-godos-warrior-tokens
 title: Godo's Warrior tokens
 published: '2005-06-21'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 3ky2p0hr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-15-round-7-pairings
 title: Round 7 Pairings
 published: '2002-06-15'
 column_slug: event-coverage

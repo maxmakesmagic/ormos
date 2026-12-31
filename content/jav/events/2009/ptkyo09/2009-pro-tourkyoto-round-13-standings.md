@@ -2,7 +2,6 @@
 id: gks85gws
 kind: event
 lang: jav
-path: /jav/events/2009/ptkyo09/2009-pro-tourkyoto-round-13-standings
 title: '2009 Pro Tour–Kyoto: Round 13 Standings'
 published: '2009-02-28'
 column_slug: null

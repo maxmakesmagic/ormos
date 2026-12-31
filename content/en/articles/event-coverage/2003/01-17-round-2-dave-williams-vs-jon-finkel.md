@@ -2,7 +2,6 @@
 id: y0g7qxmm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-2-dave-williams-vs-jon-finkel
 title: 'Round 2: Dave Williams vs. Jon Finkel'
 published: '2003-01-17'
 column_slug: event-coverage

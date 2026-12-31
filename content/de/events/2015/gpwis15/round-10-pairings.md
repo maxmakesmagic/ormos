@@ -2,7 +2,6 @@
 id: a9y4ptvx
 kind: event
 lang: de
-path: /de/events/2015/gpwis15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-10-11'
 column_slug: null

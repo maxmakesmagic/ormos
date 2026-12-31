@@ -2,7 +2,6 @@
 id: andw3nx4
 kind: article
 lang: en
-path: /en/articles/arcana/2002/12-24-magic-meets-d-d
 title: Magic meets D&D
 published: '2002-12-24'
 column_slug: arcana

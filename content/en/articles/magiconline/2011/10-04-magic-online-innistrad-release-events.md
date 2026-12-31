@@ -2,7 +2,6 @@
 id: b50sffzg
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/10-04-magic-online-innistrad-release-events
 title: Magic Online Innistrad Release Events
 published: '2011-10-04'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: vy7mktkm
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/09-18-building-a-better-battle
 title: Building a Better Battle
 published: '2015-09-18'
 column_slug: top-decks

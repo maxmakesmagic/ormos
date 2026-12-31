@@ -2,7 +2,6 @@
 id: xmt2xemy
 kind: event
 lang: en
-path: /en/events/2014/gpott14/top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-11-23'
 column_slug: null

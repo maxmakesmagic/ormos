@@ -2,7 +2,6 @@
 id: tbav5q8h
 kind: article
 lang: en
-path: /en/articles/on-the-mirrodin-site/2011/04-08-on-the-mirrodin-site-april-2-8-2011
 title: 'On the Mirrodin Site: April 2-8, 2011'
 published: '2011-04-08'
 column_slug: on-the-mirrodin-site

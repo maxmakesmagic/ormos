@@ -2,7 +2,6 @@
 id: 07dfwrqh
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/11-10-ita-with-swk
 title: ITA with SWK
 published: '2005-11-10'
 column_slug: intotheaether

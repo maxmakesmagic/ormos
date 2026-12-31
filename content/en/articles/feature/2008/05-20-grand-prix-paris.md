@@ -2,7 +2,6 @@
 id: 66exm55s
 kind: article
 lang: en
-path: /en/articles/feature/2008/05-20-grand-prix-paris
 title: Grand Prix – Paris
 published: '2008-05-20'
 column_slug: feature

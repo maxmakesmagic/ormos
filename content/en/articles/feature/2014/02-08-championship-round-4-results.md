@@ -2,7 +2,6 @@
 id: 93t3prew
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-08-championship-round-4-results
 title: Championship Round 4 Results
 published: '2014-02-08'
 column_slug: feature

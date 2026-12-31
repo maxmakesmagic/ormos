@@ -2,7 +2,6 @@
 id: 87rmsn74
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/05-19-round-2-results-blue
 title: Round 2 Results (Blue)
 published: '2007-05-19'
 column_slug: event-coverage

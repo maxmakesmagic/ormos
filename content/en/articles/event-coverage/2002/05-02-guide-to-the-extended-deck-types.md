@@ -2,7 +2,6 @@
 id: 4ps7127m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-02-guide-to-the-extended-deck-types
 title: Guide to the Extended Deck Types
 published: '2002-05-02'
 column_slug: event-coverage

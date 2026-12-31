@@ -2,7 +2,6 @@
 id: c58fpbbw
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/round-12-feature-match-yoshitaka-iwaide-death-and-taxes-vs-kenta-harane-omnitell
 title: 'Round 12 Feature Match: Yoshitaka Iwaide (Death and Taxes) vs. Kenta Harane
   (OmniTell)'
 published: '2015-04-19'

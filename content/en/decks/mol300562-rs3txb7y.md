@@ -2,7 +2,6 @@
 id: rs3txb7y
 kind: deck
 lang: en
-path: /en/decks/mol300562-rs3txb7y
 title: Magic Online Premier Event Top 8 Decklists (mol300562)
 published: null
 event_code: null

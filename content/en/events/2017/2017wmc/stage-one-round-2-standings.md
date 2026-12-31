@@ -2,7 +2,6 @@
 id: d8j9cmka
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/stage-one-round-2-standings
 title: STAGE ONE ROUND 2 STANDINGS
 published: '2017-12-02'
 column_slug: null

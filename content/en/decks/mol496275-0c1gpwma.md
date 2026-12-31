@@ -2,7 +2,6 @@
 id: 0c1gpwma
 kind: deck
 lang: en
-path: /en/decks/mol496275-0c1gpwma
 title: Magic Online Premier Event Top 8 Decklists (mol496275)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: sq61j8xv
 kind: event
 lang: en
-path: /en/events/2017/legacy-challenge-2017-06-19/legacy-challenge
 title: Legacy Challenge
 published: '2017-06-19'
 column_slug: null

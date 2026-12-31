@@ -2,7 +2,6 @@
 id: zpe868nh
 kind: event
 lang: en
-path: /en/events/2016/gpkl16/finals-fumiya-matsumoto-mardu-vehicles-vs-mark-lawrence-tubola-white-blue-flash
 title: 'Finals: Fumiya Matsumoto (Mardu Vehicles) vs. Mark Lawrence Tubola (White-Blue
   Flash)'
 published: '2016-10-23'

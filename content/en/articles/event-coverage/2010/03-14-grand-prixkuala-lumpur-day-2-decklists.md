@@ -2,7 +2,6 @@
 id: nh6rh85a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-14-grand-prixkuala-lumpur-day-2-decklists
 title: 'Grand Prix–Kuala Lumpur: Day 2 Decklists'
 published: '2010-03-14'
 column_slug: event-coverage

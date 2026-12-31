@@ -2,7 +2,6 @@
 id: j75pbmfx
 kind: event
 lang: en
-path: /en/events/2022/modern-daily-2014-06-25/modern-daily
 title: Modern Daily
 published: '2014-06-25'
 column_slug: null

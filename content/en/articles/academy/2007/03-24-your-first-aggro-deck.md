@@ -2,7 +2,6 @@
 id: m3chq2gm
 kind: article
 lang: en
-path: /en/articles/academy/2007/03-24-your-first-aggro-deck
 title: Your First Aggro Deck
 published: '2007-03-24'
 column_slug: academy

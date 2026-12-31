@@ -2,7 +2,6 @@
 id: zspace3a
 kind: event
 lang: en
-path: /en/events/2011/gppro11/grand-prix-providence-green-round-2-pairings
 title: Grand Prix Providence Green Round 2 Pairings
 published: '2011-05-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9kfayrwp
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/08-09-the-august-9-2017-update
 title: The August 9, 2017 Update
 published: '2017-08-09'
 column_slug: daily-magic-update

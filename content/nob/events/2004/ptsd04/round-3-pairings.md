@@ -2,7 +2,6 @@
 id: swsrx407
 kind: event
 lang: nob
-path: /nob/events/2004/ptsd04/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

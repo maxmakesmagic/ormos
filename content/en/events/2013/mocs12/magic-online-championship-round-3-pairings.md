@@ -2,7 +2,6 @@
 id: q7wyx5za
 kind: event
 lang: en
-path: /en/events/2013/mocs12/magic-online-championship-round-3-pairings
 title: Magic Online Championship Round 3 Pairings
 published: '2013-02-22'
 column_slug: null

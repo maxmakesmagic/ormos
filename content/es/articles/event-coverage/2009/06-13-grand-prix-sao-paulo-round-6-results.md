@@ -2,7 +2,6 @@
 id: mnv3mna0
 kind: event
 lang: es
-path: /es/articles/event-coverage/2009/06-13-grand-prix-sao-paulo-round-6-results
 title: 'Grand-Prix Sao Paulo: Round 6 Results'
 published: '2009-06-13'
 column_slug: event-coverage

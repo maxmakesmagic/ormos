@@ -2,7 +2,6 @@
 id: xkgdee4n
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/forcing-your-way-through-the-maze-with-ben-stark
 title: Forcing your Way Through the Maze with Ben Stark
 published: '2013-05-18'
 column_slug: null

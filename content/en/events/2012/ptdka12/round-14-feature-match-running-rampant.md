@@ -2,7 +2,6 @@
 id: w8ba4zyq
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/round-14-feature-match-running-rampant
 title: 'Round 14 Feature Match: Running Rampant'
 published: '2012-02-11'
 column_slug: null

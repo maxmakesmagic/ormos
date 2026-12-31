@@ -2,7 +2,6 @@
 id: 44tj6h9c
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/undated/gateway-round-5-feature-match-vs-pierre-malherband
 title: 'Gateway Round 5 Feature Match: 中村聡 VS Pierre Malherband'
 published: null
 column_slug: event-coverage

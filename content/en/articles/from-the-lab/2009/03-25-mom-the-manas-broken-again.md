@@ -2,7 +2,6 @@
 id: ay114h8v
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/03-25-mom-the-manas-broken-again
 title: Mom, the Mana's Broken Again!
 published: '2009-03-25'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: 2mx8aa7z
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpyok10/grand-prixyokohama-round-6-standings
 title: 'Grand Prix–Yokohama: Round 6 Standings'
 published: '2010-03-20'
 column_slug: null

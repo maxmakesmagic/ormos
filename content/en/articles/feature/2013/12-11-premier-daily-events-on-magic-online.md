@@ -2,7 +2,6 @@
 id: mtwc6w8g
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-11-premier-daily-events-on-magic-online
 title: Premier & Daily Events on Magic Online
 published: '2013-12-11'
 column_slug: feature

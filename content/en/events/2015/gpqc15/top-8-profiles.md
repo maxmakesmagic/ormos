@@ -2,7 +2,6 @@
 id: va5w0acc
 kind: event
 lang: en
-path: /en/events/2015/gpqc15/top-8-profiles
 title: TOP 8 PROFILES
 published: '2015-10-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qmdn5zc6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-day-1-player-list-green
 title: Day 1 Player List (Green)
 published: '2007-11-03'
 column_slug: event-coverage

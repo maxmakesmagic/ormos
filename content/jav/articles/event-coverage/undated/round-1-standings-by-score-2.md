@@ -2,7 +2,6 @@
 id: 8gv5pmbp
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-1-standings-by-score-2
 title: Round 1 Standings (by Score)
 published: null
 column_slug: event-coverage

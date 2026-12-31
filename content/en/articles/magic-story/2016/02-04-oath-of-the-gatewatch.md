@@ -2,7 +2,6 @@
 id: d5hf3v9e
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/02-04-oath-of-the-gatewatch
 title: Oath of the Gatewatch
 published: '2016-02-04'
 column_slug: magic-story

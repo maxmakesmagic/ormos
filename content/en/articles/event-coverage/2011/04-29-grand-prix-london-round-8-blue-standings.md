@@ -2,7 +2,6 @@
 id: zdgvtawm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-29-grand-prix-london-round-8-blue-standings
 title: Grand Prix London Round 8 Blue Standings
 published: '2011-04-29'
 column_slug: event-coverage

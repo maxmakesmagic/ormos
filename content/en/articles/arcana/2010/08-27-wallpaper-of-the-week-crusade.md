@@ -2,7 +2,6 @@
 id: 4k0wy7nt
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-27-wallpaper-of-the-week-crusade
 title: 'Wallpaper of the Week: Crusade'
 published: '2010-08-27'
 column_slug: arcana

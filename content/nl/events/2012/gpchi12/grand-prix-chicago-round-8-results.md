@@ -2,7 +2,6 @@
 id: srajv384
 kind: event
 lang: nl
-path: /nl/events/2012/gpchi12/grand-prix-chicago-round-8-results
 title: Grand Prix Chicago Round 8 Results
 published: '2012-11-10'
 column_slug: null

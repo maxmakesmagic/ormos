@@ -2,7 +2,6 @@
 id: 98n5zn2f
 kind: event
 lang: en
-path: /en/events/2003/natfra03/round-1-franck-canu-vs-adrien-claudel
 title: 'Round 1: Franck Canu vs. Adrien Claudel'
 published: null
 column_slug: null

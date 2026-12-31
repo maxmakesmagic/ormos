@@ -2,7 +2,6 @@
 id: 4gh33bgp
 kind: event
 lang: en
-path: /en/events/2012/tpc12/feature-upheaval-the-draft-sculptor
 title: 'Feature: Upheaval, the Draft Sculptor'
 published: '2012-08-29'
 column_slug: null

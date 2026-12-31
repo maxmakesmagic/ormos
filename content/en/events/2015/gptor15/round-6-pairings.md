@@ -2,7 +2,6 @@
 id: 3d44tc9e
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-05-02'
 column_slug: null

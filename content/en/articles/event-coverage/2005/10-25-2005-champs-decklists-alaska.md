@@ -2,7 +2,6 @@
 id: xc5wdxsy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-25-2005-champs-decklists-alaska
 title: '2005 Champs Decklists: Alaska'
 published: '2005-10-25'
 column_slug: event-coverage

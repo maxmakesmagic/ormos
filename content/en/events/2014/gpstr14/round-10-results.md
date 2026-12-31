@@ -2,7 +2,6 @@
 id: 03gtzsas
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/round-10-results
 title: ROUND 10 RESULTS
 published: '2014-11-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7snnjph9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-10-brazil
 title: Brazil
 published: '2013-04-10'
 column_slug: daily-deck

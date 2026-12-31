@@ -2,7 +2,6 @@
 id: 2q4fb6yq
 kind: event
 lang: it
-path: /it/events/2020/gpmad18/round-2-standings
 title: Round 2 Standings
 published: '2018-03-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sarfmry8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-03-quarterfinals-mori-no-more
 title: 'Quarterfinals: Mori no More'
 published: '2006-12-03'
 column_slug: event-coverage

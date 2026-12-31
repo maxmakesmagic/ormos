@@ -2,7 +2,6 @@
 id: tfytg5x8
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-10-video-feature-drafting-dark-ascension-with-ben-stark
 title: 'Video Feature: Drafting Dark Ascension with Ben Stark'
 published: '2012-02-10'
 column_slug: organized-play

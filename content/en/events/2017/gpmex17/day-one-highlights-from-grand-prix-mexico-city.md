@@ -2,7 +2,6 @@
 id: syyn4b3x
 kind: event
 lang: en
-path: /en/events/2017/gpmex17/day-one-highlights-from-grand-prix-mexico-city
 title: Day One Highlights from Grand Prix Mexico City
 published: '2017-04-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: byvx97xn
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/deck-tech-dragon-devotion
 title: 'Deck Tech: Dragon Devotion'
 published: '2015-05-17'
 column_slug: null

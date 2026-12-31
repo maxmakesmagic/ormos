@@ -2,7 +2,6 @@
 id: ccyh7jhb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-15-grand-prix-minneapolis-round-13-pairings
 title: 'Grand Prix Minneapolis: Round 13 Pairings'
 published: '2009-11-15'
 column_slug: event-coverage

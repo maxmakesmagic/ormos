@@ -2,7 +2,6 @@
 id: khjwa54c
 kind: article
 lang: de
-path: /de/articles/magic10/2003/06-09-magics-10th-anniversary
 title: Magic feiert 10jähriges Jubiläum!
 published: '2003-06-09'
 column_slug: magic10

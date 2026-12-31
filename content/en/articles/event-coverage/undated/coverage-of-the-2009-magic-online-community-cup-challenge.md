@@ -2,7 +2,6 @@
 id: xp32sxpw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/coverage-of-the-2009-magic-online-community-cup-challenge
 title: Coverage of the 2009 Magic Online Community Cup Challenge
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1dssgcc2
 kind: article
 lang: en
-path: /en/articles/card-preview/2022/04-12-jinnie-fay-jetmirs-second
 title: Jinnie Fay, Jetmir's Second
 published: '2022-04-12'
 column_slug: card-preview

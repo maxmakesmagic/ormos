@@ -2,7 +2,6 @@
 id: bmxxsxkf
 kind: article
 lang: en
-path: /en/articles/arcana/2009/07-08-ultrapro-accessories
 title: Ultra•PRO Accessories
 published: '2009-07-08'
 column_slug: arcana

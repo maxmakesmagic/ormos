@@ -2,7 +2,6 @@
 id: 9aq8hpg9
 kind: event
 lang: en
-path: /en/events/2011/gppra11/grand-prix-prague-round-1-standings
 title: Grand Prix Prague Round 1 Standings
 published: '2011-05-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: c3e9zajm
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/05-07-cascadence
 title: Cascadence
 published: '2009-05-07'
 column_slug: from-the-lab

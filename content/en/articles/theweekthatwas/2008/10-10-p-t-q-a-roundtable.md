@@ -2,7 +2,6 @@
 id: gypen2kd
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/10-10-p-t-q-a-roundtable
 title: "P T Q \x1A A Roundtable"
 published: '2008-10-10'
 column_slug: theweekthatwas

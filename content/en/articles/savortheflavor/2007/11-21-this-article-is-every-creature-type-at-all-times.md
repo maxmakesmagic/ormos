@@ -2,7 +2,6 @@
 id: 0p1yv2zb
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/11-21-this-article-is-every-creature-type-at-all-times
 title: This Article is Every Creature Type at All Times
 published: '2007-11-21'
 column_slug: savortheflavor

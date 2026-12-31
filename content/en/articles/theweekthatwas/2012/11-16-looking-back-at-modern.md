@@ -2,7 +2,6 @@
 id: b916k9fa
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/11-16-looking-back-at-modern
 title: Looking Back at Modern
 published: '2012-11-16'
 column_slug: theweekthatwas

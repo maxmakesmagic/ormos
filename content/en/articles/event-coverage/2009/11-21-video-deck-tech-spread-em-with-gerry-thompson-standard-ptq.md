@@ -2,7 +2,6 @@
 id: gpxbz2r2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-video-deck-tech-spread-em-with-gerry-thompson-standard-ptq
 title: 'Video Deck Tech: Spread ''Em with Gerry Thompson (Standard PTQ)'
 published: '2009-11-21'
 column_slug: event-coverage

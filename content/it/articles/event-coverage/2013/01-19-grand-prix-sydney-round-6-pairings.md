@@ -2,7 +2,6 @@
 id: c5h1dp65
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/01-19-grand-prix-sydney-round-6-pairings
 title: Grand Prix Sydney Round 6 Pairings
 published: '2013-01-19'
 column_slug: event-coverage

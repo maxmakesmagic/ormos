@@ -2,7 +2,6 @@
 id: 2150xer4
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/09-22-magic-online-bug-blog-september-22-2016
 title: Magic Online Bug Blog September 22, 2016
 published: '2016-09-22'
 column_slug: magiconline

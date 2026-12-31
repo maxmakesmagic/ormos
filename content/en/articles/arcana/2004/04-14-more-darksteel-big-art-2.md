@@ -2,7 +2,6 @@
 id: p2cbzpbs
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-14-more-darksteel-big-art-2
 title: More Darksteel BIG ART
 published: '2004-04-14'
 column_slug: arcana

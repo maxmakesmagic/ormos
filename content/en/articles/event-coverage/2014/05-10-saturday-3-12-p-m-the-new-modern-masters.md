@@ -2,7 +2,6 @@
 id: yahz0hrg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-10-saturday-3-12-p-m-the-new-modern-masters
 title: Saturday, 3:12 p.m. – The New Modern Masters
 published: '2014-05-10'
 column_slug: event-coverage

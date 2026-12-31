@@ -2,7 +2,6 @@
 id: 3y6q2c5e
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-15-origin-of-energy-objects
 title: Origin of "Energy Objects"
 published: '2005-03-15'
 column_slug: arcana

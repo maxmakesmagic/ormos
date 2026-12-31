@@ -2,7 +2,6 @@
 id: 95xnentw
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/02-26-the-february-26-2016-update
 title: The February 26, 2016 Update
 published: '2016-02-26'
 column_slug: daily-magic-update

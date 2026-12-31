@@ -2,7 +2,6 @@
 id: z31dnbwp
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/01-02-standard-singleton-daily-191033211
 title: 'Standard Singleton Daily #191033211'
 published: '2011-01-02'
 column_slug: magic-online-results

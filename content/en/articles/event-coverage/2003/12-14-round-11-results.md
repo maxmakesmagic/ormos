@@ -2,7 +2,6 @@
 id: scf9vr9b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-round-11-results
 title: Round 11 Results
 published: '2003-12-14'
 column_slug: event-coverage

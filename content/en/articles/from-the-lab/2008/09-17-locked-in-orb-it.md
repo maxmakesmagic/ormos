@@ -2,7 +2,6 @@
 id: 7p885t7k
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2008/09-17-locked-in-orb-it
 title: Locked in Orb-it
 published: '2008-09-17'
 column_slug: from-the-lab

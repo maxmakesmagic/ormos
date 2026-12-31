@@ -2,7 +2,6 @@
 id: f3ka0qqx
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/12-12-magic-online-announcements-december-13-2016
 title: Magic Online Announcements December 13, 2016
 published: '2016-12-12'
 column_slug: magiconline

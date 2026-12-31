@@ -2,7 +2,6 @@
 id: 02xdgcd0
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-21-the-modern-age
 title: The Modern Age
 published: '2022-01-21'
 column_slug: feature

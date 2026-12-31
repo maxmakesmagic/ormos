@@ -2,7 +2,6 @@
 id: amwn1zhs
 kind: article
 lang: en
-path: /en/articles/feature/2008/03-17-magicthegathering-combos-morningtide-edition
 title: Magicthegathering.Combos — Morningtide Edition
 published: '2008-03-17'
 column_slug: feature

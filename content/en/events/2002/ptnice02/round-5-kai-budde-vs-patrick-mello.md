@@ -2,7 +2,6 @@
 id: 4ptg9ags
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-5-kai-budde-vs-patrick-mello
 title: 'Round 5: Kai Budde vs. Patrick Mello'
 published: null
 column_slug: null

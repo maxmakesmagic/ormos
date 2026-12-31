@@ -2,7 +2,6 @@
 id: w1jq30e5
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-13-feature-match
 title: ROUND 13 FEATURE MATCH
 published: '2014-10-12'
 column_slug: null

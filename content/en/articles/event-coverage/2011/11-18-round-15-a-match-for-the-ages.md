@@ -2,7 +2,6 @@
 id: 01286913
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-round-15-a-match-for-the-ages
 title: 'Round 15: A Match For The Ages'
 published: '2011-11-18'
 column_slug: event-coverage

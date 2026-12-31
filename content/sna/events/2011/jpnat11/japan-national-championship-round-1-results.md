@@ -2,7 +2,6 @@
 id: zdz42a0s
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-1-results
 title: Japan National Championship Round 1 Results
 published: '2011-07-16'
 column_slug: null

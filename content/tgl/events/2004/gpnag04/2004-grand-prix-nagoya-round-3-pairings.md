@@ -2,7 +2,6 @@
 id: 1fy28jhh
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpnag04/2004-grand-prix-nagoya-round-3-pairings
 title: 2004 Grand Prix Nagoya Round 3 Pairings
 published: null
 column_slug: null

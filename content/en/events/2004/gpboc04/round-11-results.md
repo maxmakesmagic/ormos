@@ -2,7 +2,6 @@
 id: ee5rzege
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

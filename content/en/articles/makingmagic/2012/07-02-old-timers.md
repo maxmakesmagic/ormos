@@ -2,7 +2,6 @@
 id: 357r85cq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/07-02-old-timers
 title: Old Timers
 published: '2012-07-02'
 column_slug: makingmagic

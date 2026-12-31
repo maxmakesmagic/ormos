@@ -2,7 +2,6 @@
 id: yw0sznry
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2020-09-16/pauper-league
 title: Pauper League
 published: '2020-09-16'
 column_slug: null

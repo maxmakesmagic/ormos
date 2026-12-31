@@ -2,7 +2,6 @@
 id: zcxfah6x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-30-quarterfinals-itaru-ishida-vs-akihiro-takakuwa
 title: 'Quarterfinals: Itaru Ishida vs. Akihiro Takakuwa'
 published: '2003-03-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mjneak2c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-09-round-13-results
 title: Round 13 Results
 published: '2003-11-09'
 column_slug: event-coverage

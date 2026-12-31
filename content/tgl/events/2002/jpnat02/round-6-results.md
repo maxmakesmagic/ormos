@@ -2,7 +2,6 @@
 id: 79bzz128
 kind: event
 lang: tgl
-path: /tgl/events/2002/jpnat02/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

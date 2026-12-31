@@ -2,7 +2,6 @@
 id: thjvg1aw
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/feature-match-round-12-tuomo-nieminen-vs-jens-thoren
 title: 'Feature Match Round 12: Tuomo Nieminen vs Jens Thorén'
 published: null
 column_slug: null

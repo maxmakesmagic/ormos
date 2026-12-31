@@ -2,7 +2,6 @@
 id: vspzadrc
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/09-10-momir-basic-daily-280325311
 title: 'Momir Basic Daily #280325311'
 published: '2011-09-10'
 column_slug: magic-online-results

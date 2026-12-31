@@ -2,7 +2,6 @@
 id: 82az53zc
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-11-draft-simulator-1-11-2010
 title: 'Draft Simulator: 1/11/2010'
 published: '2010-01-11'
 column_slug: feature

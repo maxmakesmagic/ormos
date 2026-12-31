@@ -2,7 +2,6 @@
 id: cx98zjwb
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/07-05-magic-online-development-update-q2-2011
 title: Magic Online Development Update Q2 2011
 published: '2011-07-05'
 column_slug: magiconline

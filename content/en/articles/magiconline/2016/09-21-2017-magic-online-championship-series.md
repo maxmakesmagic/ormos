@@ -2,7 +2,6 @@
 id: rcf2658d
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/09-21-2017-magic-online-championship-series
 title: 2017 Magic Online Championship Series
 published: '2016-09-21'
 column_slug: magiconline

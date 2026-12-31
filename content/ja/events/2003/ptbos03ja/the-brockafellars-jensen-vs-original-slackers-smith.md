@@ -2,7 +2,6 @@
 id: bg6ez874
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/the-brockafellars-jensen-vs-original-slackers-smith
 title: '決勝: The Brockafellars (Jensen) vs. Original Slackers (Smith)'
 published: null
 column_slug: null

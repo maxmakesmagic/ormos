@@ -2,7 +2,6 @@
 id: v2fephjp
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

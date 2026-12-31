@@ -2,7 +2,6 @@
 id: hwz301pq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-feature-match-round-4-carlos-romao-vs-jose-barbero
 title: 'Feature Match Round 4: Carlos Romao vs. Jose Barbero'
 published: '2003-08-23'
 column_slug: event-coverage

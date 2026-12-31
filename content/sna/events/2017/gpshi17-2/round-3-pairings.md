@@ -2,7 +2,6 @@
 id: 4dx59qpy
 kind: event
 lang: sna
-path: /sna/events/2017/gpshi17-2/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-09-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jeg8yb12
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-3-pairings-2
 title: Round 3 Pairings
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jwn8y0v0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-complete-the-block-recap-and-final-standings
 title: Complete the Block Recap and Final Standings
 published: '2003-06-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: v3zsedg5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-15-round-15-pairings
 title: Round 15 Pairings
 published: '2004-05-15'
 column_slug: event-coverage

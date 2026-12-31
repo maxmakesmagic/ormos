@@ -2,7 +2,6 @@
 id: 0047pwyy
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/02-22-round-10-pairings
 title: Round 10 Pairings
 published: '2004-02-22'
 column_slug: event-coverage

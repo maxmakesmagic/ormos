@@ -2,7 +2,6 @@
 id: waaw8t34
 kind: event
 lang: nob
-path: /nob/events/2012/gpmal12/grand-prix-malmo-round-4-results-blue-bracket
 title: Grand Prix Malmo Round 4 Results Blue Bracket
 published: '2012-05-19'
 column_slug: null

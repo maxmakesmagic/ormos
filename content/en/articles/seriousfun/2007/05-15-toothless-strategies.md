@@ -2,7 +2,6 @@
 id: fzn4tb9f
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/05-15-toothless-strategies
 title: Toothless Strategies
 published: '2007-05-15'
 column_slug: seriousfun

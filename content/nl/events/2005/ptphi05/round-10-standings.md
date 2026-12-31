@@ -2,7 +2,6 @@
 id: n8t0kt9m
 kind: event
 lang: nl
-path: /nl/events/2005/ptphi05/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

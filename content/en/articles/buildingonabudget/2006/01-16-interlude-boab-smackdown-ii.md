@@ -2,7 +2,6 @@
 id: 48agbz2f
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/01-16-interlude-boab-smackdown-ii
 title: 'Interlude: BOAB Smackdown II!'
 published: '2006-01-16'
 column_slug: buildingonabudget

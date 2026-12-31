@@ -2,7 +2,6 @@
 id: cgm8hhb6
 kind: event
 lang: it
-path: /it/events/2020/gpliv18/round-9-standings
 title: Round 9 Standings
 published: '2018-12-06'
 column_slug: null

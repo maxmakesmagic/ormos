@@ -2,7 +2,6 @@
 id: 3cnqbyv3
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-25-gp-yokohama-winning-decklist-modern
 title: GP Yokohama Winning Decklist (Modern)
 published: '2012-06-25'
 column_slug: feature

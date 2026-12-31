@@ -2,7 +2,6 @@
 id: j61w3ka8
 kind: article
 lang: en
-path: /en/articles/how-to-build/2020/01-27-gavin-verheys-no-longer-secret-lair-year-of-the-rat-commander-deck
 title: Gavin Verhey's No Longer Secret (Lair) Year of the Rat Commander Deck
 published: '2020-01-27'
 column_slug: how-to-build

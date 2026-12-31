@@ -2,7 +2,6 @@
 id: dyr8mw0j
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-05-free-association-34
 title: "Free Association: This Column"
 published: '2004-02-05'
 column_slug: makingmagic

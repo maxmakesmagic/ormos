@@ -2,7 +2,6 @@
 id: ebpgcnqv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/star-wars-trading-card-game-links
 title: Star Wars Trading Card Game Links
 published: null
 column_slug: event-coverage

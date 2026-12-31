@@ -2,7 +2,6 @@
 id: 66t80wkg
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-19-new-japanese-cardstock
 title: New Japanese Cardstock
 published: '2016-09-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gz7f3p11
 kind: event
 lang: nl
-path: /nl/events/2010/gpbru10/grand-prixbrussels-round-5-blue-pairings
 title: 'Grand Prix–Brussels: Round 5 Blue Pairings'
 published: '2010-03-27'
 column_slug: null

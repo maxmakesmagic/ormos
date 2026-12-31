@@ -2,7 +2,6 @@
 id: x4wngvkz
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-05-14/legacy-daily
 title: Legacy Daily
 published: '2015-05-14'
 column_slug: null

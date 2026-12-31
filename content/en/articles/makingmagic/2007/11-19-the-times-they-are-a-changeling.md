@@ -2,7 +2,6 @@
 id: tpf78p88
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/11-19-the-times-they-are-a-changeling
 title: The Times They Are A Changeling
 published: '2007-11-19'
 column_slug: makingmagic

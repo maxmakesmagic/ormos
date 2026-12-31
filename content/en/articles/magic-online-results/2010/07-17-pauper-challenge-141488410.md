@@ -2,7 +2,6 @@
 id: vpsjgask
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/07-17-pauper-challenge-141488410
 title: 'Pauper Challenge #141488410'
 published: '2010-07-17'
 column_slug: magic-online-results

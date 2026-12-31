@@ -2,7 +2,6 @@
 id: ddf9xahh
 kind: event
 lang: en
-path: /en/events/2016/ptkld/semifinals-carlos-romao-jeskai-control-vs-makis-matsoukas-r-w-tokens
 title: 'Semifinals: Carlos Romao (Jeskai Control) vs. Makis Matsoukas (R/W Tokens)'
 published: '2016-10-17'
 column_slug: null

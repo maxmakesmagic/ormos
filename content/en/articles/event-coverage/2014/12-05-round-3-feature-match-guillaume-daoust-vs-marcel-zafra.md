@@ -2,7 +2,6 @@
 id: x65ny5vg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/12-05-round-3-feature-match-guillaume-daoust-vs-marcel-zafra
 title: 'Round 3: Feature Match - Guillaume Daoust vs. Marcel Zafra'
 published: '2014-12-05'
 column_slug: event-coverage

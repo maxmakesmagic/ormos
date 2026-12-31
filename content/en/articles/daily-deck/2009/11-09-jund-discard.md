@@ -2,7 +2,6 @@
 id: dqcskgfv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/11-09-jund-discard
 title: Jund Discard
 published: '2009-11-09'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 9ey3nqyp
 kind: event
 lang: es
-path: /es/events/2007/ptval07/metajuego-extendido
 title: Metajuego Extendido
 published: null
 column_slug: null

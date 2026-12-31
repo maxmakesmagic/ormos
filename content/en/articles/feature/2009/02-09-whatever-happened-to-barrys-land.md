@@ -2,7 +2,6 @@
 id: 89m4etax
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-09-whatever-happened-to-barrys-land
 title: Whatever Happened to Barry's Land?
 published: '2009-02-09'
 column_slug: feature

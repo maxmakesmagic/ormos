@@ -2,7 +2,6 @@
 id: 79a79r3b
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2022-01-19/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2022-01-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j14avdvn
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/12-22-standard-premier-648861813
 title: 'Standard Premier #648861813'
 published: '2013-12-22'
 column_slug: magic-online-results

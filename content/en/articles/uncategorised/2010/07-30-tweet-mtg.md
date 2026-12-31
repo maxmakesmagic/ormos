@@ -2,7 +2,6 @@
 id: ksm0syxd
 kind: article
 lang: en
-path: /en/articles/uncategorised/2010/07-30-tweet-mtg
 title: Tweet MTG
 published: '2010-07-30'
 column_slug: uncategorised

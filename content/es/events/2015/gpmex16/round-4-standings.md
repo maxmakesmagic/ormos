@@ -2,7 +2,6 @@
 id: t33t3p9p
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-01-30'
 column_slug: null

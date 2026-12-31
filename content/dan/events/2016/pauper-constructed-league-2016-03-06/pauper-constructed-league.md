@@ -2,7 +2,6 @@
 id: jfzzzgse
 kind: event
 lang: dan
-path: /dan/events/2016/pauper-constructed-league-2016-03-06/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-03-06'
 column_slug: null

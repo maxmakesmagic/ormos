@@ -2,7 +2,6 @@
 id: dzpn1pxa
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-01-mark-rosewater-makes-an-ass-of-himself
 title: Mark Rosewater Makes an Ass of Himself
 published: '2004-12-01'
 column_slug: arcana

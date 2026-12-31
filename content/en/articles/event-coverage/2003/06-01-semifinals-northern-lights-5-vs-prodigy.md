@@ -2,7 +2,6 @@
 id: apwzg9mb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-01-semifinals-northern-lights-5-vs-prodigy
 title: 'Semifinals: Northern Lights #5 vs. Prodigy'
 published: '2003-06-01'
 column_slug: event-coverage

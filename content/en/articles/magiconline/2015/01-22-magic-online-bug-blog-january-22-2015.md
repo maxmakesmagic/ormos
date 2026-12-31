@@ -2,7 +2,6 @@
 id: ekkyf5sf
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/01-22-magic-online-bug-blog-january-22-2015
 title: Magic Online Bug Blog January 22, 2015
 published: '2015-01-22'
 column_slug: magiconline

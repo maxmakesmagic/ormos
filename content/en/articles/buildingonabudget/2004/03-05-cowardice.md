@@ -2,7 +2,6 @@
 id: ew7zh8gt
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/03-05-cowardice
 title: Cowardice
 published: '2004-03-05'
 column_slug: buildingonabudget

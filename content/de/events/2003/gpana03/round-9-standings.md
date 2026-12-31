@@ -2,7 +2,6 @@
 id: e8be66w2
 kind: event
 lang: de
-path: /de/events/2003/gpana03/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

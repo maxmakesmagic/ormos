@@ -2,7 +2,6 @@
 id: 4e6dzx1s
 kind: event
 lang: it
-path: /it/events/2018/gpsan18/round-11-results
 title: Round 11 Results
 published: '2018-03-08'
 column_slug: null

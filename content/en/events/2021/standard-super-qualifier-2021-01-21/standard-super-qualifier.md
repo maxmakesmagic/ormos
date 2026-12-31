@@ -2,7 +2,6 @@
 id: rtg8g2js
 kind: event
 lang: en
-path: /en/events/2021/standard-super-qualifier-2021-01-21/standard-super-qualifier
 title: Standard Super Qualifier
 published: '2021-01-21'
 column_slug: null

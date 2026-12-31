@@ -2,7 +2,6 @@
 id: b88vbvbq
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2013/06-08-grand-prix-gothenburg-round-7-standings
 title: Grand Prix Gothenburg Round 7 Standings
 published: '2013-06-08'
 column_slug: event-coverage

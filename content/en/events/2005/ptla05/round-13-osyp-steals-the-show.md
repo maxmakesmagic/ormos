@@ -2,7 +2,6 @@
 id: tt78a4hj
 kind: event
 lang: en
-path: /en/events/2005/ptla05/round-13-osyp-steals-the-show
 title: 'Round 13: Osyp Steals the Show'
 published: null
 column_slug: null

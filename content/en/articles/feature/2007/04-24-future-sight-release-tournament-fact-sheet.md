@@ -2,7 +2,6 @@
 id: f5zx8s5y
 kind: article
 lang: en
-path: /en/articles/feature/2007/04-24-future-sight-release-tournament-fact-sheet
 title: Future Sight Release Tournament Fact Sheet
 published: '2007-04-24'
 column_slug: feature

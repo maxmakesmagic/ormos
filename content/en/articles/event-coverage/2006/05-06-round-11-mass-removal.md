@@ -2,7 +2,6 @@
 id: gkhtma09
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-06-round-11-mass-removal
 title: 'Round 11: Mass Removal'
 published: '2006-05-06'
 column_slug: event-coverage

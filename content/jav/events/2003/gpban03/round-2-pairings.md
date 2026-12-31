@@ -2,7 +2,6 @@
 id: mv27ypdg
 kind: event
 lang: jav
-path: /jav/events/2003/gpban03/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

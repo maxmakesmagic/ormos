@@ -2,7 +2,6 @@
 id: tx76534h
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-20-finest-hour
 title: Finest Hour
 published: '2009-05-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7g7hmpej
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-01-07'
 column_slug: null

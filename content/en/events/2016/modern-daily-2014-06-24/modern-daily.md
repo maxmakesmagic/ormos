@@ -2,7 +2,6 @@
 id: 4c3zabbs
 kind: event
 lang: en
-path: /en/events/2016/modern-daily-2014-06-24/modern-daily
 title: Modern Daily
 published: '2014-06-24'
 column_slug: null

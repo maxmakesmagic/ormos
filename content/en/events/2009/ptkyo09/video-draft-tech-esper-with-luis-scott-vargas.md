@@ -2,7 +2,6 @@
 id: sdebza6t
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/video-draft-tech-esper-with-luis-scott-vargas
 title: 'Video Draft Tech: Esper with Luis Scott-Vargas'
 published: '2009-02-27'
 column_slug: null

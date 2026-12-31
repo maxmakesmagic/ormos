@@ -2,7 +2,6 @@
 id: 8wwvd17y
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/white-humans-with-12-sam-black
 title: White Humans with (12) Sam Black
 published: '2016-05-28'
 column_slug: null

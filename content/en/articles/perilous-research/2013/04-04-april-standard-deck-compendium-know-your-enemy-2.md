@@ -2,7 +2,6 @@
 id: b78b2ffk
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/04-04-april-standard-deck-compendium-know-your-enemy-2
 title: 'April Standard Deck Compendium: Know Your Enemy'
 published: '2013-04-04'
 column_slug: perilous-research

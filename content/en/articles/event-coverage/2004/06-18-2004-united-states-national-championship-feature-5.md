@@ -2,7 +2,6 @@
 id: q28870ra
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-18-2004-united-states-national-championship-feature-5
 title: 2004 United States National Championship Feature
 published: '2004-06-18'
 column_slug: event-coverage

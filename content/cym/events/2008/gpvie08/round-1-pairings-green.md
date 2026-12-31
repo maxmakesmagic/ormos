@@ -2,7 +2,6 @@
 id: dfddyad5
 kind: event
 lang: cym
-path: /cym/events/2008/gpvie08/round-1-pairings-green
 title: Round 1 Pairings (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8b7e5dq6
 kind: article
 lang: en
-path: /en/articles/feature/2020/09-03-tinkerers-cube
 title: Tinkerer's Cube
 published: '2020-09-03'
 column_slug: feature

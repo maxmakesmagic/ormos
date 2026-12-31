@@ -2,7 +2,6 @@
 id: w9n75seb
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-03-vs-andre-coimbra
 title: '準々決勝: 鍛冶 友浩(日本) vs. Andre Coimbra(ポルトガル)'
 published: '2005-12-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ghxghj3w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-14-undefeated-decks
 title: Undefeated Decks
 published: '2003-09-14'
 column_slug: event-coverage

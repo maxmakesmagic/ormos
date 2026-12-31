@@ -2,7 +2,6 @@
 id: 4jt03y1n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-results-8
 title: Semifinal Results
 published: null
 column_slug: event-coverage

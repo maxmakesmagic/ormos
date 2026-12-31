@@ -2,7 +2,6 @@
 id: 6a131bg1
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-31-alan-comers-hair
 title: Alan Comer's Hair
 published: '2012-05-31'
 column_slug: arcana

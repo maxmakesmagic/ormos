@@ -2,7 +2,6 @@
 id: qeq6wewj
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

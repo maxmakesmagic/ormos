@@ -2,7 +2,6 @@
 id: kmpt8nf1
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-round-12-nothing-to-say
 title: 'Pro Tour–San Diego Round 12: Nothing to Say'
 published: '2010-02-20'
 column_slug: null

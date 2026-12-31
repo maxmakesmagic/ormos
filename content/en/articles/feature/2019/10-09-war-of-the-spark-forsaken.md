@@ -2,7 +2,6 @@
 id: pkban7wz
 kind: article
 lang: en
-path: /en/articles/feature/2019/10-09-war-of-the-spark-forsaken
 title: 'War of the Spark: Forsaken'
 published: '2019-10-09'
 column_slug: feature

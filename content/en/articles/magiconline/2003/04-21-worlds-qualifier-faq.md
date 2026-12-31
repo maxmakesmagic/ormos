@@ -2,7 +2,6 @@
 id: rq252n45
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/04-21-worlds-qualifier-faq
 title: Worlds Qualifier FAQ
 published: '2003-04-21'
 column_slug: magiconline

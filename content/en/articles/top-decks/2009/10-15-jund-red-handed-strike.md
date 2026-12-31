@@ -2,7 +2,6 @@
 id: 7vc63ct5
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/10-15-jund-red-handed-strike
 title: Jund-Red Handed Strike
 published: '2009-10-15'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: f59pkacm
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/07-13-almost-there-zombies
 title: 'Almost There: Zombies'
 published: '2018-07-13'
 column_slug: how-to-build

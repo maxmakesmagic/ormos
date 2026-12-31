@@ -2,7 +2,6 @@
 id: 6fpwftce
 kind: event
 lang: en
-path: /en/events/2015/gpsan15/photo-essay
 title: Photo Essay
 published: '2015-08-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: r1hsd3nh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/03-30-saito-naya
 title: Saito Naya
 published: '2009-03-30'
 column_slug: daily-deck

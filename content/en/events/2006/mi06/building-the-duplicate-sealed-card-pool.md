@@ -2,7 +2,6 @@
 id: p4faq29z
 kind: event
 lang: en
-path: /en/events/2006/mi06/building-the-duplicate-sealed-card-pool
 title: Building the Duplicate Sealed Card Pool
 published: null
 column_slug: null

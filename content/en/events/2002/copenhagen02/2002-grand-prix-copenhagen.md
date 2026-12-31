@@ -2,7 +2,6 @@
 id: gg69e1kv
 kind: event
 lang: en
-path: /en/events/2002/copenhagen02/2002-grand-prix-copenhagen
 title: 2002 Grand Prix Copenhagen
 published: null
 column_slug: null

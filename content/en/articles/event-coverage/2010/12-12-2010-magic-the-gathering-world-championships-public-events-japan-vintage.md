@@ -2,7 +2,6 @@
 id: drvcg4x0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-12-2010-magic-the-gathering-world-championships-public-events-japan-vintage
 title: '2010 Magic: The Gathering World Championships Public Events: Japan Vintage
   Championship'
 published: '2010-12-12'

@@ -2,7 +2,6 @@
 id: d0f8ee2d
 kind: article
 lang: en
-path: /en/articles/duelist-deck-deconstruction/1998/32-welcome-to-my-nightmare
 title: 'Welcome to My Nightmare: Nightmare Survival Decks Were a Scream at Worlds'
 published: '1998'
 column_slug: duelist-deck-deconstruction

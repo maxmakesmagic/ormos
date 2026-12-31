@@ -2,7 +2,6 @@
 id: pzbrpvre
 kind: event
 lang: ja
-path: /ja/events/2004/ptams04ja/pzbrpvre
 title: 決勝
 published: null
 column_slug: null

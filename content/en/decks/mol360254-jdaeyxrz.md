@@ -2,7 +2,6 @@
 id: jdaeyxrz
 kind: deck
 lang: en
-path: /en/decks/mol360254-jdaeyxrz
 title: Magic Online Premier Event Top 8 Decklists (mol360254)
 published: null
 event_code: null

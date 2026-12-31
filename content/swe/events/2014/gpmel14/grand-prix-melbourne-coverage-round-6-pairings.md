@@ -2,7 +2,6 @@
 id: 88tqbfa0
 kind: event
 lang: swe
-path: /swe/events/2014/gpmel14/grand-prix-melbourne-coverage-round-6-pairings
 title: Grand Prix Melbourne Coverage Round 6 Pairings
 published: '2014-03-01'
 column_slug: null

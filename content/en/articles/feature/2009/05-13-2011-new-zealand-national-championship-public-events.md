@@ -2,7 +2,6 @@
 id: f1t8zfbf
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-13-2011-new-zealand-national-championship-public-events
 title: 2011 New Zealand National Championship Public Events
 published: '2009-05-13'
 column_slug: feature

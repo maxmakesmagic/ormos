@@ -2,7 +2,6 @@
 id: gt1688vx
 kind: event
 lang: jav
-path: /jav/events/2015/gphk15/final-standings
 title: Final Standings
 published: '2015-08-10'
 column_slug: null

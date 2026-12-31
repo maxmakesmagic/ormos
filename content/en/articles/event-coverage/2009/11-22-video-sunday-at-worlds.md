@@ -2,7 +2,6 @@
 id: y4ztfgab
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-22-video-sunday-at-worlds
 title: 'Video: Sunday at Worlds'
 published: '2009-11-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tj6q6eft
 kind: article
 lang: en
-path: /en/articles/feature/2007/05-18-pro-toursan-diego-2007-artists
 title: Pro Tour–San Diego 2007 Artists
 published: '2007-05-18'
 column_slug: feature

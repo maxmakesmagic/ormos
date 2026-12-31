@@ -2,7 +2,6 @@
 id: a59bjrv5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-07-round-4-dave-williams-vs-danny-mandel
 title: 'Round 4: Dave Williams vs. Danny Mandel'
 published: '2002-09-07'
 column_slug: event-coverage

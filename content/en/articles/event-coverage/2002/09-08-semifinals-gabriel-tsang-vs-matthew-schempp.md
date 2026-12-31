@@ -2,7 +2,6 @@
 id: cr9hm2f2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-semifinals-gabriel-tsang-vs-matthew-schempp
 title: 'Semifinals: Gabriel Tsang vs. Matthew Schempp'
 published: '2002-09-08'
 column_slug: event-coverage

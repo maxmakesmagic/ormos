@@ -2,7 +2,6 @@
 id: y49wgy0r
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/01-18-draft-3-pods
 title: Draft 3 Pods
 published: '2003-01-18'
 column_slug: event-coverage

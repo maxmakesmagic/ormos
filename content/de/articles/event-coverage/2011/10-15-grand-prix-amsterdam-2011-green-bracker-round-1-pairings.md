@@ -2,7 +2,6 @@
 id: 0n0mv289
 kind: event
 lang: de
-path: /de/articles/event-coverage/2011/10-15-grand-prix-amsterdam-2011-green-bracker-round-1-pairings
 title: Grand Prix Amsterdam 2011 Green Bracker Round 1 Pairings
 published: '2011-10-15'
 column_slug: event-coverage

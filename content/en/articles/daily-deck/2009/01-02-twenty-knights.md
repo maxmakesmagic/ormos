@@ -2,7 +2,6 @@
 id: qsyhjnhj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/01-02-twenty-knights
 title: Twenty Knights
 published: '2009-01-02'
 column_slug: daily-deck

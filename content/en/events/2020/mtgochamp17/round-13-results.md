@@ -2,7 +2,6 @@
 id: 91t9x5aj
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/round-13-results
 title: ROUND 13 RESULTS
 published: '2018-02-28'
 column_slug: null

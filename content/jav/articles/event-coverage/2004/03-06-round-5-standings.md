@@ -2,7 +2,6 @@
 id: 4p386gch
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2004/03-06-round-5-standings
 title: Round 5 Standings
 published: '2004-03-06'
 column_slug: event-coverage

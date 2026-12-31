@@ -2,7 +2,6 @@
 id: kp2bn0xs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-10-day-1-grand-prix-minneapolis-coverage
 title: Day 1 Grand Prix Minneapolis Coverage
 published: '2014-05-10'
 column_slug: event-coverage

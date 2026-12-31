@@ -2,7 +2,6 @@
 id: jrzcesh3
 kind: story
 lang: en
-path: /story/planes/lorwyn-shadowmoor
 title: LORWYN / SHADOWMOOR
 published: null
 authors: []

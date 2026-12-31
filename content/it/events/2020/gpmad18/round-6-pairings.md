@@ -2,7 +2,6 @@
 id: f6kbycyv
 kind: event
 lang: it
-path: /it/events/2020/gpmad18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-03-08'
 column_slug: null

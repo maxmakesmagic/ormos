@@ -2,7 +2,6 @@
 id: f8mrjkhe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-27-round-11-results
 title: Round 11 Results
 published: '2004-02-27'
 column_slug: event-coverage

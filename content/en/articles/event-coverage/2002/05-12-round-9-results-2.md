@@ -2,7 +2,6 @@
 id: 7gf93ygy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-round-9-results-2
 title: Round 9 Results
 published: '2002-05-12'
 column_slug: event-coverage

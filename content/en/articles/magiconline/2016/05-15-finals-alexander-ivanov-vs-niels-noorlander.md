@@ -2,7 +2,6 @@
 id: 4t40k7df
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/05-15-finals-alexander-ivanov-vs-niels-noorlander
 title: 'Finals: Alexander Ivanov vs. Niels Noorlander'
 published: '2016-05-15'
 column_slug: magiconline

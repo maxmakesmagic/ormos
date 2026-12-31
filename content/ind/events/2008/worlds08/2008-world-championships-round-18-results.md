@@ -2,7 +2,6 @@
 id: jkqbh4mt
 kind: event
 lang: ind
-path: /ind/events/2008/worlds08/2008-world-championships-round-18-results
 title: '2008 World Championships: Round 18 Results'
 published: null
 column_slug: null

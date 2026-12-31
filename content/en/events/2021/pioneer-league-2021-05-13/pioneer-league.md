@@ -2,7 +2,6 @@
 id: zjvjvtsa
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2021-05-13/pioneer-league
 title: Pioneer League
 published: '2021-05-13'
 column_slug: null

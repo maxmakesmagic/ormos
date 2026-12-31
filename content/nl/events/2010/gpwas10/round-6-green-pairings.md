@@ -2,7 +2,6 @@
 id: d9qejj8a
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-6-green-pairings
 title: Round 6 Green Pairings
 published: '2010-05-22'
 column_slug: null

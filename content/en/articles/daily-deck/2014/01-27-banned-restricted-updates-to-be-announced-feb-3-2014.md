@@ -2,7 +2,6 @@
 id: a2fcz7kr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-27-banned-restricted-updates-to-be-announced-feb-3-2014
 title: "Banned \x1A Restricted Updates To Be Announced Feb. 3, 2014"
 published: '2014-01-27'
 column_slug: daily-deck

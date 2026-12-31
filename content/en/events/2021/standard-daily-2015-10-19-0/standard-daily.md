@@ -2,7 +2,6 @@
 id: vbfvc41r
 kind: event
 lang: en
-path: /en/events/2021/standard-daily-2015-10-19-0/standard-daily
 title: Standard Daily
 published: '2015-10-19'
 column_slug: null

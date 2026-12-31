@@ -2,7 +2,6 @@
 id: qh4dv4w0
 kind: event
 lang: de
-path: /de/events/2002/euro02/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

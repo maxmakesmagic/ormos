@@ -2,7 +2,6 @@
 id: qfvd6knr
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-11-11'
 column_slug: null

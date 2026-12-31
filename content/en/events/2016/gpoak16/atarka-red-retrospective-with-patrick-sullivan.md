@@ -2,7 +2,6 @@
 id: mndjehv7
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/atarka-red-retrospective-with-patrick-sullivan
 title: Atarka Red Retrospective with Patrick Sullivan
 published: '2016-01-09'
 column_slug: null

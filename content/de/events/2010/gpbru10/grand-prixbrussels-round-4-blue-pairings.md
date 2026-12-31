@@ -2,7 +2,6 @@
 id: fe613cmv
 kind: event
 lang: de
-path: /de/events/2010/gpbru10/grand-prixbrussels-round-4-blue-pairings
 title: 'Grand Prix–Brussels: Round 4 Blue Pairings'
 published: '2010-03-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fyedpwph
 kind: event
 lang: en
-path: /en/events/2011/aunat11/australian-national-championships-day-1-blog-2
 title: Australian National Championships Day 1 Blog
 published: '2011-07-22'
 column_slug: null

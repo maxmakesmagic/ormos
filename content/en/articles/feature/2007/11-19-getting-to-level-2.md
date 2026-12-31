@@ -2,7 +2,6 @@
 id: ef5k4wrg
 kind: article
 lang: en
-path: /en/articles/feature/2007/11-19-getting-to-level-2
 title: Getting to Level 2
 published: '2007-11-19'
 column_slug: feature

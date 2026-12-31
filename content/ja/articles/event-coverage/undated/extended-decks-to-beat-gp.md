@@ -2,7 +2,6 @@
 id: x3df8xdw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/extended-decks-to-beat-gp
 title: Extended Decks to Beat ～GP 仙台～
 published: null
 column_slug: event-coverage

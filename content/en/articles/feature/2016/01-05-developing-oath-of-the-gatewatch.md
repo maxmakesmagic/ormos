@@ -2,7 +2,6 @@
 id: d9vtc180
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-05-developing-oath-of-the-gatewatch
 title: Developing Oath of the Gatewatch
 published: '2016-01-05'
 column_slug: feature

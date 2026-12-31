@@ -2,7 +2,6 @@
 id: 113yjry0
 kind: event
 lang: dan
-path: /dan/events/2021/pioneer-challenge-2020-04-16/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-04-16'
 column_slug: null

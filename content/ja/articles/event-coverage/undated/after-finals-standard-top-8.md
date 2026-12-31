@@ -2,7 +2,6 @@
 id: nx8n03b2
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/after-finals-standard-top-8
 title: After Finals ~Standard Top 8~
 published: null
 column_slug: event-coverage

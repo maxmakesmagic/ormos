@@ -2,7 +2,6 @@
 id: 7frctmpv
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-11-11'
 column_slug: null

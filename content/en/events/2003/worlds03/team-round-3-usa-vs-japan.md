@@ -2,7 +2,6 @@
 id: 36v7sswp
 kind: event
 lang: en
-path: /en/events/2003/worlds03/team-round-3-usa-vs-japan
 title: 'Team Round 3: USA vs. Japan'
 published: null
 column_slug: null

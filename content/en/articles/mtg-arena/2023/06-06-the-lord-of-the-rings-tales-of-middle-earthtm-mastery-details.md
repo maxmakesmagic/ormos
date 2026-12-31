@@ -2,7 +2,6 @@
 id: psra73te
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/06-06-the-lord-of-the-rings-tales-of-middle-earthtm-mastery-details
 title: 'The Lord of the Rings: Tales of Middle-earth™ Mastery Details'
 published: '2023-06-06'
 column_slug: mtg-arena

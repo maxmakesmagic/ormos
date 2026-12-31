@@ -2,7 +2,6 @@
 id: 537fg1rs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-25-round-4-standings
 title: Round 4 Standings
 published: '2006-03-25'
 column_slug: event-coverage

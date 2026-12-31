@@ -2,7 +2,6 @@
 id: bjd9s8wr
 kind: event
 lang: de
-path: /de/articles/event-coverage/2018/06-18-limited-final-standings
 title: Limited Final Standings
 published: '2018-06-18'
 column_slug: event-coverage

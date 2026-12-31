@@ -2,7 +2,6 @@
 id: ss516vas
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/round-14-when-antoninos-attack
 title: 'Round 14: When Antoninos Attack'
 published: null
 column_slug: null

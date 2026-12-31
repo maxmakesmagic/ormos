@@ -2,7 +2,6 @@
 id: 0xmj3n83
 kind: event
 lang: en
-path: /en/events/2007/worlds07/semifinals-shots-from-the-gassy-knoll
 title: 'Semifinals: Shots from the Gassy Knoll'
 published: null
 column_slug: null

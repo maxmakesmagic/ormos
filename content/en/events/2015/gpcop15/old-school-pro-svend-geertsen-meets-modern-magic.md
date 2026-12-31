@@ -2,7 +2,6 @@
 id: r4zfc2sw
 kind: event
 lang: en
-path: /en/events/2015/gpcop15/old-school-pro-svend-geertsen-meets-modern-magic
 title: Old-School Pro Svend Geertsen Meets Modern Magic
 published: '2015-06-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 977kr7cn
 kind: event
 lang: en
-path: /en/events/2009/gptam09/grand-prix-tampa-2009-round-1-pairings
 title: 'Grand Prix Tampa 2009: Round 1 Pairings'
 published: '2009-10-24'
 column_slug: null

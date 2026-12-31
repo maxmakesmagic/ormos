@@ -2,7 +2,6 @@
 id: 2sjg6ws7
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/08-25-budget-elves
 title: Budget Elves
 published: '2015-08-25'
 column_slug: reconstructed

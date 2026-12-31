@@ -2,7 +2,6 @@
 id: 13ms2myn
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-8-pairings-by-player
 title: Round 8 Pairings (by Player)
 published: '2000-01-01'
 column_slug: feature

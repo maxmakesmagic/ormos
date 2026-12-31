@@ -2,7 +2,6 @@
 id: ht1y2k5q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-01-grand-prix-london-charlie-taylor-aged-10
 title: 'Grand Prix London: Charlie Taylor, Aged 10'
 published: '2011-05-01'
 column_slug: event-coverage

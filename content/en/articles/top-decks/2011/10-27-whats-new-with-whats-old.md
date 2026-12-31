@@ -2,7 +2,6 @@
 id: c2xn6trg
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/10-27-whats-new-with-whats-old
 title: What's New With What's Old?
 published: '2011-10-27'
 column_slug: top-decks

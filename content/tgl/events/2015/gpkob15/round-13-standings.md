@@ -2,7 +2,6 @@
 id: srpdq3yd
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkob15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-11-23'
 column_slug: null

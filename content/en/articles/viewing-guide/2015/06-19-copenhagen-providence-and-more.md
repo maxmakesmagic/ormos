@@ -2,7 +2,6 @@
 id: 6y0q1459
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/06-19-copenhagen-providence-and-more
 title: Copenhagen, Providence, and More
 published: '2015-06-19'
 column_slug: viewing-guide

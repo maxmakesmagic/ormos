@@ -2,7 +2,6 @@
 id: dw1xtzsz
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-27-single-card-strategy-puppet-conjurer
 title: 'Single Card Strategy: Puppet Conjurer'
 published: '2008-10-27'
 column_slug: feature

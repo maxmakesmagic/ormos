@@ -2,7 +2,6 @@
 id: a0hy150p
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-01-30'
 column_slug: null

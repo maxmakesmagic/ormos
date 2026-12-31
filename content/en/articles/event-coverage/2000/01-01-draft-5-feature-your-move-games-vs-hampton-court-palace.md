@@ -2,7 +2,6 @@
 id: cn8j2fcv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-5-feature-your-move-games-vs-hampton-court-palace
 title: 'Draft 5 Feature: Your Move Games vs. Hampton Court Palace'
 published: '2000-01-01'
 column_slug: event-coverage

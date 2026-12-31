@@ -2,7 +2,6 @@
 id: 70ga5xxk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-lee-curtis-vs-andrew-wolf
 title: Quarterfinals - Lee Curtis vs Andrew Wolf
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cyfb2g5x
 kind: article
 lang: en
-path: /en/articles/wallpapers/2009/01-16-wallpaper-of-the-week-nyxathid
 title: 'Wallpaper of the Week: Nyxathid'
 published: '2009-01-16'
 column_slug: wallpapers

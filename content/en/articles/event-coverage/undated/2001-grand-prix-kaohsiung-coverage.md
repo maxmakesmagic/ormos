@@ -2,7 +2,6 @@
 id: 41wppan6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-grand-prix-kaohsiung-coverage
 title: 2001 Grand Prix Kaohsiung Coverage
 published: null
 column_slug: event-coverage

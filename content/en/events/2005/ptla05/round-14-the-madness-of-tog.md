@@ -2,7 +2,6 @@
 id: 17drphac
 kind: event
 lang: en
-path: /en/events/2005/ptla05/round-14-the-madness-of-tog
 title: 'Round 14: The Madness of ‘Tog'
 published: null
 column_slug: null

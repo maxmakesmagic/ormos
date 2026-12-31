@@ -2,7 +2,6 @@
 id: kxmsk0d0
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-4-green-standings
 title: Grand Prix-Florence Round 4 Green Standings
 published: '2010-11-27'
 column_slug: null

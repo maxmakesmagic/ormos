@@ -2,7 +2,6 @@
 id: f5wdgs8e
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-12-results
 title: Round 12 Results
 published: '2018-03-15'
 column_slug: null

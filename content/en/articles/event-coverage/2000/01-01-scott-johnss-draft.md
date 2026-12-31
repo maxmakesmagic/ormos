@@ -2,7 +2,6 @@
 id: 23dc76gd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-scott-johnss-draft
 title: Scott Johns's Draft
 published: '2000-01-01'
 column_slug: event-coverage

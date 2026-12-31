@@ -2,7 +2,6 @@
 id: zeh9j0ke
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/05-04-chisei-heart-of-oceans
 title: Chisei, Heart of Oceans
 published: '2005-05-04'
 column_slug: singlecardstrategies

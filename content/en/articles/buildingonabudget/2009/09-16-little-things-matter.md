@@ -2,7 +2,6 @@
 id: 3xs0k2r7
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/09-16-little-things-matter
 title: Little Things Matter
 published: '2009-09-16'
 column_slug: buildingonabudget

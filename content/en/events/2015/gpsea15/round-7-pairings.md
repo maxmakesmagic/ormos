@@ -2,7 +2,6 @@
 id: 5b3z5fn4
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-11-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jyvx8pdd
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/top-4-team-profiles
 title: TOP 4 TEAM PROFILES
 published: '2014-11-02'
 column_slug: null

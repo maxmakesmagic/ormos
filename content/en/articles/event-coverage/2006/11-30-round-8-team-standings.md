@@ -2,7 +2,6 @@
 id: sc3pm80n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-30-round-8-team-standings
 title: Round 8 Team Standings
 published: '2006-11-30'
 column_slug: event-coverage

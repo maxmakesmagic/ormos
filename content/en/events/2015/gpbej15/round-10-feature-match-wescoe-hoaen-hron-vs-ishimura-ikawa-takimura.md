@@ -2,7 +2,6 @@
 id: dp3qjpfc
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/round-10-feature-match-wescoe-hoaen-hron-vs-ishimura-ikawa-takimura
 title: 'Round 10 Feature Match: Wescoe/Hoaen/Hron vs. Ishimura/Ikawa/Takimura'
 published: '2015-10-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p9mv3xkv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/08-06-setting-the-standard
 title: Setting The Standard
 published: '2012-08-06'
 column_slug: makingmagic

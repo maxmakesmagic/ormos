@@ -2,7 +2,6 @@
 id: 4d3n0v76
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-11-blink-twice
 title: Blink Twice
 published: '2012-07-11'
 column_slug: daily-deck

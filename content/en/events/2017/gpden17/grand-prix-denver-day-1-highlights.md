@@ -2,7 +2,6 @@
 id: rexve4d6
 kind: event
 lang: en
-path: /en/events/2017/gpden17/grand-prix-denver-day-1-highlights
 title: Grand Prix Denver Day 1 Highlights
 published: '2017-08-19'
 column_slug: null

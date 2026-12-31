@@ -2,7 +2,6 @@
 id: az0szq4s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-round-4-results
 title: Round 4 Results
 published: '2002-10-26'
 column_slug: event-coverage

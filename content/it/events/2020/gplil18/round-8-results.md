@@ -2,7 +2,6 @@
 id: mp4ecbbq
 kind: event
 lang: it
-path: /it/events/2020/gplil18/round-8-results
 title: Round 8 Results
 published: '2018-10-25'
 column_slug: null

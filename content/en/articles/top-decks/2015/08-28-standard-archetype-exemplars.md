@@ -2,7 +2,6 @@
 id: 572154g9
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/08-28-standard-archetype-exemplars
 title: Standard Archetype Exemplars
 published: '2015-08-28'
 column_slug: top-decks

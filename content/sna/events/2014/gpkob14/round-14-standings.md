@@ -2,7 +2,6 @@
 id: egfka0tt
 kind: event
 lang: sna
-path: /sna/events/2014/gpkob14/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2014-08-23'
 column_slug: null

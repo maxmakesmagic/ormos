@@ -2,7 +2,6 @@
 id: eghf88cx
 kind: event
 lang: it
-path: /it/events/2013/gpque13/grand-prix-quebec-city-round-8-pairings
 title: Grand Prix Quebec City Round 8 Pairings
 published: '2013-02-23'
 column_slug: null

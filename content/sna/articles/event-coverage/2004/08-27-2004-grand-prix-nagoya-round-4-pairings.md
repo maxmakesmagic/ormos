@@ -2,7 +2,6 @@
 id: 14m2xwtj
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/08-27-2004-grand-prix-nagoya-round-4-pairings
 title: 2004 Grand Prix Nagoya Round 4 Pairings
 published: '2004-08-27'
 column_slug: event-coverage

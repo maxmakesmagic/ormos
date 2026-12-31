@@ -2,7 +2,6 @@
 id: 567ekwcm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-eric-taylor-eats-his-hat
 title: Eric Taylor eats his hat!
 published: '2000-01-01'
 column_slug: event-coverage

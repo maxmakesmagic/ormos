@@ -2,7 +2,6 @@
 id: d3zf1b6s
 kind: article
 lang: en
-path: /en/articles/arcana/2002/05-10-guru-lands
 title: Guru lands
 published: '2002-05-10'
 column_slug: arcana

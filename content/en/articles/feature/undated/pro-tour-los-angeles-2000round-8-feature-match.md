@@ -2,7 +2,6 @@
 id: jsn99c1y
 kind: article
 lang: en
-path: /en/articles/feature/undated/pro-tour-los-angeles-2000round-8-feature-match
 title: Pro Tour-Los Angeles 2000Round 8 Feature Match
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: r90r5nsv
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-round-4-flash-back-flash-by
 title: 'Round 4: Flash Back, Flash By'
 published: '2013-07-31'
 column_slug: feature

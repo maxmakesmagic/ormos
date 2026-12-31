@@ -2,7 +2,6 @@
 id: 3essfz10
 kind: event
 lang: en
-path: /en/events/2015/gpflo15/grand-prix-florence-2015-top-4-team-profiles
 title: Grand Prix Florence 2015 Top 4 Team Profiles
 published: '2015-05-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9hsxxqyv
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/quick-interview-archive
 title: Quick Interview Archive
 published: null
 column_slug: null

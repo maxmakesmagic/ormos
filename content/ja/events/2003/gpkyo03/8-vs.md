@@ -2,7 +2,6 @@
 id: 2dhw2q21
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/8-vs
 title: 'ラウンド 8: 東野 将幸 vs. 中村 修平'
 published: null
 column_slug: null

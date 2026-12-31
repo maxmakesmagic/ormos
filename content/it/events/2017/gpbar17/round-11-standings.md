@@ -2,7 +2,6 @@
 id: x8hze0x3
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-03-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6vhagtwv
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-26-marriage-of-convenience
 title: Marriage of Convenience
 published: '2002-04-26'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: vmw6h1j3
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/semifinals-masashi-ooiso-vs-hayashi-tanaka
 title: 'Semifinals: Masashi Ooiso vs. Hayashi Tanaka'
 published: null
 column_slug: null

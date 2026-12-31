@@ -2,7 +2,6 @@
 id: ctnqb071
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/02-07-auction-of-the-pauple
 title: Auction of the Pauple
 published: '2008-02-07'
 column_slug: houseofcards

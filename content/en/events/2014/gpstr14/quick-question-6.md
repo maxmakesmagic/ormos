@@ -2,7 +2,6 @@
 id: 9stggm8g
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/quick-question-6
 title: 'QUICK QUESTION #6'
 published: '2014-11-30'
 column_slug: null

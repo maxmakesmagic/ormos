@@ -2,7 +2,6 @@
 id: yysbnsae
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-4-noah-boeken-vs-antoine-ruel
 title: 'Round 4: Noah Boeken vs. Antoine Ruel'
 published: null
 column_slug: null

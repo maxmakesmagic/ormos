@@ -2,7 +2,6 @@
 id: 39c7tswc
 kind: deck
 lang: en
-path: /en/decks/5th-to-10th-decklists-39c7tswc
 title: 5th to 10th Decklists
 published: 2018-12-09
 event_code: null

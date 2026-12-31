@@ -2,7 +2,6 @@
 id: gngfxk69
 kind: event
 lang: de
-path: /de/events/2009/prereleases-de/shadowmoor-prerelease-event-locations
 title: Shadowmoor Prerelease Event Locations
 published: null
 column_slug: null

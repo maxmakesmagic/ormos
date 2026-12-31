@@ -2,7 +2,6 @@
 id: a162jzaf
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2021-07-03/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-07-03'
 column_slug: null

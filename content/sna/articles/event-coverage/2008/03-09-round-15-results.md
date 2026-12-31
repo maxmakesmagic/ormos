@@ -2,7 +2,6 @@
 id: exsgp1m9
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/03-09-round-15-results
 title: Round 15 Results
 published: '2008-03-09'
 column_slug: event-coverage

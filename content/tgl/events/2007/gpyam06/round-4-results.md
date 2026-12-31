@@ -2,7 +2,6 @@
 id: prd3zbgr
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

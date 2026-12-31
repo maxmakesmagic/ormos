@@ -2,7 +2,6 @@
 id: es5gmg5k
 kind: article
 lang: en
-path: /en/articles/feature/2018/01-08-rivals-of-ixalan-prerelease-primer
 title: Rivals of Ixalan Prerelease Primer
 published: '2018-01-08'
 column_slug: feature

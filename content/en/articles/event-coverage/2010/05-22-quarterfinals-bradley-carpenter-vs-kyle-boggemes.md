@@ -2,7 +2,6 @@
 id: c0wwhjd0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-quarterfinals-bradley-carpenter-vs-kyle-boggemes
 title: 'Quarterfinals: Bradley Carpenter vs. Kyle Boggemes'
 published: '2010-05-22'
 column_slug: event-coverage

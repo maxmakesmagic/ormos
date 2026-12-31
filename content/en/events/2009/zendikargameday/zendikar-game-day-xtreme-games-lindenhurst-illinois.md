@@ -2,7 +2,6 @@
 id: jvf8z0x5
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-xtreme-games-lindenhurst-illinois
 title: 'Zendikar Game Day: Xtreme Games, Lindenhurst, Illinois'
 published: null
 column_slug: null

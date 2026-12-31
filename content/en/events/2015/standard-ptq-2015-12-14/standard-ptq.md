@@ -2,7 +2,6 @@
 id: khrr7hng
 kind: event
 lang: en
-path: /en/events/2015/standard-ptq-2015-12-14/standard-ptq
 title: Standard PTQ
 published: '2015-12-14'
 column_slug: null

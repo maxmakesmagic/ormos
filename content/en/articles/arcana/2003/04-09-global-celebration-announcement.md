@@ -2,7 +2,6 @@
 id: 8b5dbgj3
 kind: article
 lang: en
-path: /en/articles/arcana/2003/04-09-global-celebration-announcement
 title: Global Celebration announcement
 published: '2003-04-09'
 column_slug: arcana

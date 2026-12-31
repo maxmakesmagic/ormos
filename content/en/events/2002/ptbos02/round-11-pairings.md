@@ -2,7 +2,6 @@
 id: 21r3ecvb
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

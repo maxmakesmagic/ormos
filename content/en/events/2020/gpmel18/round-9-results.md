@@ -2,7 +2,6 @@
 id: 3pkhx79q
 kind: event
 lang: en
-path: /en/events/2020/gpmel18/round-9-results
 title: Round 9 Results
 published: '2018-11-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k8j13fpb
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/11-13-duel-decks-elves-vs-goblins
 title: 'Duel Decks: Elves vs. Goblins'
 published: '2007-11-13'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 2fpvr6ts
 kind: event
 lang: en
-path: /en/events/2012/tpc12/player-profile-junya-iyanaga
 title: 'Player Profile: Jun''ya Iyanaga'
 published: null
 column_slug: null

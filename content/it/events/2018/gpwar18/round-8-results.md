@@ -2,7 +2,6 @@
 id: x36z83rx
 kind: event
 lang: it
-path: /it/events/2018/gpwar18/round-8-results
 title: Round 8 Results
 published: '2018-11-21'
 column_slug: null

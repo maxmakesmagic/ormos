@@ -2,7 +2,6 @@
 id: 5wmxv65a
 kind: article
 lang: en
-path: /en/articles/uncategorised/2017/02-21-what-i-love-about-magic-the-engagement
 title: 'What I love About Magic: The Engagement'
 published: '2017-02-21'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: mdw9en82
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/05-06-round-3-standings
 title: Round 3 Standings
 published: '2005-05-06'
 column_slug: event-coverage

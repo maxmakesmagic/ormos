@@ -2,7 +2,6 @@
 id: bvzc7v6a
 kind: article
 lang: en
-path: /en/articles/arcana/2008/02-25-whos-that-rogue
 title: Who's That Rogue?
 published: '2008-02-25'
 column_slug: arcana

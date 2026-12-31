@@ -2,7 +2,6 @@
 id: 74k9n28e
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-eighth-edition-theme-decks
 title: Eighth Edition Theme Decks
 published: '2008-08-18'
 column_slug: feature

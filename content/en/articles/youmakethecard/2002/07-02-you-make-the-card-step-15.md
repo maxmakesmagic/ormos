@@ -2,7 +2,6 @@
 id: gzy00zf4
 kind: article
 lang: en
-path: /en/articles/youmakethecard/2002/07-02-you-make-the-card-step-15
 title: You Make The Card - Step 15
 published: '2002-07-02'
 column_slug: youmakethecard

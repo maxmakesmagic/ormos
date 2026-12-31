@@ -2,7 +2,6 @@
 id: nt55tsn8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/01-30-dark-shadows-part-2
 title: Dark Shadows, Part 2
 published: '2012-01-30'
 column_slug: makingmagic

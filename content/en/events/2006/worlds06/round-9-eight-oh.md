@@ -2,7 +2,6 @@
 id: cs4nyep3
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-9-eight-oh
 title: 'Round 9: Eight… Oh!'
 published: null
 column_slug: null

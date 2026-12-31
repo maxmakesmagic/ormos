@@ -2,7 +2,6 @@
 id: 2qpena6c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/01-19-pro-tour-nagoya-qualifier-season-top-8-extended-deck-lists
 title: 'Pro Tour Nagoya Qualifier Season: Top 8 Extended Deck Lists'
 published: '2011-01-19'
 column_slug: event-coverage

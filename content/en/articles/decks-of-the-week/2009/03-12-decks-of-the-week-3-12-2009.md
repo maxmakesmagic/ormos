@@ -2,7 +2,6 @@
 id: 4dmcj33x
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/03-12-decks-of-the-week-3-12-2009
 title: 'Decks of the Week: 3/12/2009'
 published: '2009-03-12'
 column_slug: decks-of-the-week

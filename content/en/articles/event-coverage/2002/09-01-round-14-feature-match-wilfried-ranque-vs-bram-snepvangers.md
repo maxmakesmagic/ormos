@@ -2,7 +2,6 @@
 id: bsz40v4x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-round-14-feature-match-wilfried-ranque-vs-bram-snepvangers
 title: 'Round 14 Feature Match: Wilfried Ranque vs Bram Snepvangers'
 published: '2002-09-01'
 column_slug: event-coverage

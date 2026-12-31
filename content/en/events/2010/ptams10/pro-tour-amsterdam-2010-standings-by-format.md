@@ -2,7 +2,6 @@
 id: p5jhz2hz
 kind: event
 lang: en
-path: /en/events/2010/ptams10/pro-tour-amsterdam-2010-standings-by-format
 title: PRO TOUR AMSTERDAM 2010 STANDINGS BY FORMAT
 published: '2010-09-04'
 column_slug: null

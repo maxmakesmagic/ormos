@@ -2,7 +2,6 @@
 id: hf6nha2f
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/02-18-round-1-pairings
 title: Round 1 Pairings
 published: '2012-02-18'
 column_slug: event-coverage

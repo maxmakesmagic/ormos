@@ -2,7 +2,6 @@
 id: rqz7pfkr
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-09-03'
 column_slug: null

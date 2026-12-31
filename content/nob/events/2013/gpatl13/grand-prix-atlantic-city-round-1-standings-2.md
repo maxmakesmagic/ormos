@@ -2,7 +2,6 @@
 id: qrtr4f5r
 kind: event
 lang: nob
-path: /nob/events/2013/gpatl13/grand-prix-atlantic-city-round-1-standings-2
 title: Grand Prix Atlantic City Round 1 Standings
 published: '2013-01-12'
 column_slug: null

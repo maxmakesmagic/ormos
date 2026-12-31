@@ -2,7 +2,6 @@
 id: as85n378
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/10-14-multiplayer-hall-of-fame-part-3
 title: Multiplayer Hall of Fame, Part 3
 published: '2003-10-14'
 column_slug: seriousfun

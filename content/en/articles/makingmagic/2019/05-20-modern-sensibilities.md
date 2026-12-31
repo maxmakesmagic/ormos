@@ -2,7 +2,6 @@
 id: 2wbsrvdp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/05-20-modern-sensibilities
 title: Modern Sensibilities
 published: '2019-05-20'
 column_slug: makingmagic

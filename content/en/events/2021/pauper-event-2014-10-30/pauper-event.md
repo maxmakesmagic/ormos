@@ -2,7 +2,6 @@
 id: ajwp3v1g
 kind: event
 lang: en
-path: /en/events/2021/pauper-event-2014-10-30/pauper-event
 title: Pauper Event
 published: '2014-10-30'
 column_slug: null

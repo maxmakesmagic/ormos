@@ -2,7 +2,6 @@
 id: d257vagb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/05-19-day-1-country-breakdown-blue
 title: Day 1 Country Breakdown (Blue)
 published: '2007-05-19'
 column_slug: event-coverage

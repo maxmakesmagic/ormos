@@ -2,7 +2,6 @@
 id: avgyr1rt
 kind: event
 lang: it
-path: /it/events/2002/pthou02/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

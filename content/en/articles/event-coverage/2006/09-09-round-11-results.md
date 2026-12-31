@@ -2,7 +2,6 @@
 id: 802ctb8k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/09-09-round-11-results
 title: Round 11 Results
 published: '2006-09-09'
 column_slug: event-coverage

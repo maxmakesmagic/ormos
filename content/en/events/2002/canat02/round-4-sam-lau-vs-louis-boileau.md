@@ -2,7 +2,6 @@
 id: 1qm67a8v
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-4-sam-lau-vs-louis-boileau
 title: 'Round 4: Sam Lau vs. Louis Boileau'
 published: null
 column_slug: null

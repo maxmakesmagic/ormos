@@ -2,7 +2,6 @@
 id: n9vppck3
 kind: event
 lang: de
-path: /de/events/2012/gptor12/grand-prix-toronto-round-14-results
 title: Grand Prix Toronto Round 14 Results
 published: '2012-12-09'
 column_slug: null

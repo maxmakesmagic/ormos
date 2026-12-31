@@ -2,7 +2,6 @@
 id: 9n13by7g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-12-grand-prix-singapore-round-3-results
 title: Grand Prix Singapore Round 3 Results
 published: '2013-01-12'
 column_slug: event-coverage

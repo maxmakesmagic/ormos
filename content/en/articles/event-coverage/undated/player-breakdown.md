@@ -2,7 +2,6 @@
 id: 17k9hf68
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/player-breakdown
 title: Player Breakdown
 published: null
 column_slug: event-coverage

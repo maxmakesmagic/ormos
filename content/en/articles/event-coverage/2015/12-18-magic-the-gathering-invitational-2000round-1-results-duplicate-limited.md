@@ -2,7 +2,6 @@
 id: x06r1jdk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-magic-the-gathering-invitational-2000round-1-results-duplicate-limited
 title: 'Magic: The Gathering Invitational 2000Round 1 Results (Duplicate Limited)'
 published: '2015-12-18'
 column_slug: event-coverage

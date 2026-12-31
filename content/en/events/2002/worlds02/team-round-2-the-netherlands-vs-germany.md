@@ -2,7 +2,6 @@
 id: rvvj1t4q
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-round-2-the-netherlands-vs-germany
 title: 'Team Round 2: The Netherlands vs. Germany'
 published: null
 column_slug: null

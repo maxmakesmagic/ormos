@@ -2,7 +2,6 @@
 id: f3t04vd1
 kind: event
 lang: ja
-path: /ja/events/2002/gputs02/3-vs
 title: 'ラウンド 3: 藤田憲一 vs. 藤枝勇'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ay46j5d2
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2018/05-16-round-10-pairings
 title: Round 10 Pairings
 published: '2018-05-16'
 column_slug: event-coverage

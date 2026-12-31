@@ -2,7 +2,6 @@
 id: em0h6295
 kind: article
 lang: en
-path: /en/articles/feature/2004/12-07-grand-prix-chicago-trial-byes
 title: Grand Prix Chicago Trial Byes
 published: '2004-12-07'
 column_slug: feature

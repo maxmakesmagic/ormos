@@ -2,7 +2,6 @@
 id: spyc954a
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/08-27-madman-with-a-box
 title: Madman with a Box
 published: '2013-08-27'
 column_slug: reconstructed

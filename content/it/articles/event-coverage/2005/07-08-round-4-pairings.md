@@ -2,7 +2,6 @@
 id: rcsrkxqm
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/07-08-round-4-pairings
 title: Round 4 Pairings
 published: '2005-07-08'
 column_slug: event-coverage

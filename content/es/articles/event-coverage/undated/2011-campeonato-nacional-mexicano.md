@@ -2,7 +2,6 @@
 id: 2pzfm9ze
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/2011-campeonato-nacional-mexicano
 title: 2011 Campeonato Nacional Mexicano
 published: null
 column_slug: event-coverage

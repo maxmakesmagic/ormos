@@ -2,7 +2,6 @@
 id: jfxqprxt
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2021-05-02/vintage-challenge
 title: Vintage Challenge
 published: '2021-05-02'
 column_slug: null

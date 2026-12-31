@@ -2,7 +2,6 @@
 id: w2x7dbxt
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-02-owling-mine
 title: Owling Mine
 published: '2009-04-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: eg31aprg
 kind: article
 lang: en
-path: /en/articles/feature/2020/11-20-historic-brawl-fest
 title: Historic Brawl Fest
 published: '2020-11-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 17ar31ch
 kind: event
 lang: de
-path: /de/events/2011/gpsd11/2011-grand-prix-san-diego-yellow-bracket-round-3-pairings
 title: 2011 Grand Prix San Diego Yellow Bracket Round 3 Pairings
 published: '2011-11-12'
 column_slug: null

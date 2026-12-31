@@ -2,7 +2,6 @@
 id: xrgre5nt
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/08-25-cards-that-time-forgot-part-three
 title: 'Cards That Time Forgot: Part Three'
 published: '2015-08-25'
 column_slug: seriousfun

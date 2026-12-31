@@ -2,7 +2,6 @@
 id: mc76hgrh
 kind: event
 lang: en
-path: /en/articles/event-coverage/1998/03-22-grand-prix-stockholm-1998
 title: Grand Prix Stockholm 1998
 published: '1998-03-22'
 column_slug: event-coverage

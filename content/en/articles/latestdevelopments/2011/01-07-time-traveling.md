@@ -2,7 +2,6 @@
 id: 0r9je63w
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/01-07-time-traveling
 title: Time Traveling
 published: '2011-01-07'
 column_slug: latestdevelopments

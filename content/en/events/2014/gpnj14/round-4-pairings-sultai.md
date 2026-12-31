@@ -2,7 +2,6 @@
 id: dkv28hed
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-4-pairings-sultai
 title: ROUND 4 PAIRINGS - SULTAI
 published: '2014-11-15'
 column_slug: null

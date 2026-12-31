@@ -2,7 +2,6 @@
 id: jvfkwxcr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-19-quick-questions-2-which-of-the-born-of-the-gods-previews-are-you-most-excited-to
 title: 'Quick Questions #2 - Which of the Born of the Gods previews are you most excited
   to open in your Sealed pool at your Prerelease?'
 published: '2014-01-19'

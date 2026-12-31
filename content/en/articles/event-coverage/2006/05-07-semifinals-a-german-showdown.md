@@ -2,7 +2,6 @@
 id: bad300vc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-07-semifinals-a-german-showdown
 title: 'Semifinals: A German Showdown'
 published: '2006-05-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fngr5x9v
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/1st-draft-analysis
 title: 1st Draft Analysis：藤田憲一
 published: null
 column_slug: null

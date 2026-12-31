@@ -2,7 +2,6 @@
 id: 0b8n5ga7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/raphael-levy-magic-pro-tour-hall-of-fame
 title: 'Raphaël Lévy : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

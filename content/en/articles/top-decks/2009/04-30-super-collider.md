@@ -2,7 +2,6 @@
 id: 511wbbz2
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/04-30-super-collider
 title: Super Collider
 published: '2009-04-30'
 column_slug: top-decks

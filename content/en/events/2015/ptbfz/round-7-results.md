@@ -2,7 +2,6 @@
 id: 1kfrxxv9
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-10-16'
 column_slug: null

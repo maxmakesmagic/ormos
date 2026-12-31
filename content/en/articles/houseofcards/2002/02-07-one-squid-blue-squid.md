@@ -2,7 +2,6 @@
 id: 50g98nbt
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/02-07-one-squid-blue-squid
 title: One Squid, Blue Squid
 published: '2002-02-07'
 column_slug: houseofcards

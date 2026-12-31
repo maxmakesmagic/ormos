@@ -2,7 +2,6 @@
 id: x44fj545
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-12-results-by-player-3
 title: Round 12 Results (By Player)
 published: '2015-09-02'
 column_slug: event-coverage

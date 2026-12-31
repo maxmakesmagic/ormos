@@ -2,7 +2,6 @@
 id: gc1jmr9r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-round-3-pairings
 title: Round 3 Pairings
 published: '2002-10-26'
 column_slug: event-coverage

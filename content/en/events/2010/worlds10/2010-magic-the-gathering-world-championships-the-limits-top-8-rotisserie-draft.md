@@ -2,7 +2,6 @@
 id: 0q6vxztm
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-the-limits-top-8-rotisserie-draft
 title: '2010 Magic: The Gathering World Championships: The Limits Top 8 Rotisserie
   Draft'
 published: '2010-12-12'

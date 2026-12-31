@@ -2,7 +2,6 @@
 id: 7fapk3cf
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-8-results
 title: Round 8 Results
 published: '2010-09-11'
 column_slug: null

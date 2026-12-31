@@ -2,7 +2,6 @@
 id: d8trpdre
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-10-duels-of-the-planeswalkers-expansion-2-may-12-2010-3
 title: 'Duels of the Planeswalkers Expansion 2: May 12, 2010'
 published: '2010-05-10'
 column_slug: feature

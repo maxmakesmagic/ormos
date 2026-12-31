@@ -2,7 +2,6 @@
 id: 7ed1v8k7
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpkyo03/2003-grand-prix-kyoto-final-standings
 title: 2003 Grand Prix Kyoto Final Standings
 published: null
 column_slug: null

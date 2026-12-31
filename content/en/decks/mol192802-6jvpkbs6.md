@@ -2,7 +2,6 @@
 id: 6jvpkbs6
 kind: deck
 lang: en
-path: /en/decks/mol192802-6jvpkbs6
 title: Magic Online Premier Event Top 8 Decklists (mol192802)
 published: null
 event_code: null

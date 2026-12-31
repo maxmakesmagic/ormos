@@ -2,7 +2,6 @@
 id: xt15g4n3
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/07-21-building-on-a-budget-mutants
 title: Building On A Budget - Mutants
 published: '2003-07-21'
 column_slug: buildingonabudget

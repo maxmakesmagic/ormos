@@ -2,7 +2,6 @@
 id: xmzpp1gp
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-02-07/legacy-daily
 title: Legacy Daily
 published: '2015-02-07'
 column_slug: null

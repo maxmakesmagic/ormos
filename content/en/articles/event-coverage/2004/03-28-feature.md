@@ -2,7 +2,6 @@
 id: 2tx32bjt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-feature
 title: 'Feature:'
 published: '2004-03-28'
 column_slug: event-coverage

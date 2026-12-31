@@ -2,7 +2,6 @@
 id: 289z1rrb
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/05-25-double-billing
 title: Double Billing
 published: '2007-05-25'
 column_slug: theweekthatwas

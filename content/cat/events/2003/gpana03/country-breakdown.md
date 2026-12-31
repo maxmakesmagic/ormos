@@ -2,7 +2,6 @@
 id: qt161mpw
 kind: event
 lang: cat
-path: /cat/events/2003/gpana03/country-breakdown
 title: Country Breakdown
 published: null
 column_slug: null

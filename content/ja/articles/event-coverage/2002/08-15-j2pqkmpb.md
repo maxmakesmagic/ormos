@@ -2,7 +2,6 @@
 id: j2pqkmpb
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-15-j2pqkmpb
 title: クイックインタビュー
 published: '2002-08-15'
 column_slug: event-coverage

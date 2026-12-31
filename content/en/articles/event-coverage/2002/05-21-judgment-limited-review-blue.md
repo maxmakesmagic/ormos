@@ -2,7 +2,6 @@
 id: g3vx0m33
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-21-judgment-limited-review-blue
 title: 'Judgment Limited Review: Blue'
 published: '2002-05-21'
 column_slug: event-coverage

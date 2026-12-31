@@ -2,7 +2,6 @@
 id: qfw1p3p2
 kind: event
 lang: ja
-path: /ja/events/2002/pthou02/japanese-playtest-team-2
 title: Japanese Playtest Team
 published: null
 column_slug: null

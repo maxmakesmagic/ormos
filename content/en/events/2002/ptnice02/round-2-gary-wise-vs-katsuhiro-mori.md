@@ -2,7 +2,6 @@
 id: q5xe853g
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-2-gary-wise-vs-katsuhiro-mori
 title: 'Round 2: Gary Wise vs. Katsuhiro Mori'
 published: null
 column_slug: null

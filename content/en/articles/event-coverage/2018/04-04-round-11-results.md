@@ -2,7 +2,6 @@
 id: gvndgkm3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-04-round-11-results
 title: Round 11 Results
 published: '2018-04-04'
 column_slug: event-coverage

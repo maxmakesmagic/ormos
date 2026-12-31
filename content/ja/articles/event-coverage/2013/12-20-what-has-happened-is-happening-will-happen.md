@@ -2,7 +2,6 @@
 id: emwfm11n
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2013/12-20-what-has-happened-is-happening-will-happen
 title: What has happened? / is happening? / will happen?
 published: '2013-12-20'
 column_slug: event-coverage

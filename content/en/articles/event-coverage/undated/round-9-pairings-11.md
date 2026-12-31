@@ -2,7 +2,6 @@
 id: v8sp1bkk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-pairings-11
 title: Round 9 Pairings
 published: null
 column_slug: event-coverage

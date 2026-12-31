@@ -2,7 +2,6 @@
 id: ky7fbxrx
 kind: event
 lang: ja
-path: /ja/events/2002/gpnagoya02/8-pi-taso-vs-t-a-o
 title: 'ラウンド 8: Pi-taso vs T.A.O'
 published: null
 column_slug: null

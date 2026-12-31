@@ -2,7 +2,6 @@
 id: x4xbbaa5
 kind: event
 lang: en
-path: /en/events/2007/worlds07/top-legacy-decks
 title: Top Legacy Decks
 published: null
 column_slug: null

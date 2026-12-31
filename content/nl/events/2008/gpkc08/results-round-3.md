@@ -2,7 +2,6 @@
 id: v5gdm828
 kind: event
 lang: nl
-path: /nl/events/2008/gpkc08/results-round-3
 title: Results Round 3
 published: '2008-10-18'
 column_slug: null

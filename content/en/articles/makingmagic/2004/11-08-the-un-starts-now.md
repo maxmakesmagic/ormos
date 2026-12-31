@@ -2,7 +2,6 @@
 id: kkg4md56
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/11-08-the-un-starts-now
 title: The Un Starts Now
 published: '2004-11-08'
 column_slug: makingmagic

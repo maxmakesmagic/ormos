@@ -2,7 +2,6 @@
 id: kk9dmhrz
 kind: event
 lang: en
-path: /en/events/2008/gpcop08/day-2-coverage
 title: Day 2 Coverage
 published: null
 column_slug: null

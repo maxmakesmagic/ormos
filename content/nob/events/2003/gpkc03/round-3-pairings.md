@@ -2,7 +2,6 @@
 id: jv5zd9ak
 kind: event
 lang: nob
-path: /nob/events/2003/gpkc03/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

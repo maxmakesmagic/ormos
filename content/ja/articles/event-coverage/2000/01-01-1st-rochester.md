@@ -2,7 +2,6 @@
 id: hekw3kme
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-1st-rochester
 title: 1st Rochester：森勝洋
 published: '2000-01-01'
 column_slug: event-coverage

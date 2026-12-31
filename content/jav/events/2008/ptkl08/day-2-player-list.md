@@ -2,7 +2,6 @@
 id: wshahc46
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

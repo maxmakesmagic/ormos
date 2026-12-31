@@ -2,7 +2,6 @@
 id: rabddbz0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-4-andrea-redi-italy-white-christian-gregorich-austria-black-blue
 title: 'Round 4: Andrea Redi (Italy, White) - Christian Gregorich (Austria, Black-Blue)'
 published: '2015-12-16'
 column_slug: event-coverage

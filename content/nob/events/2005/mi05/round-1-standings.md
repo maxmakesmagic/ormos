@@ -2,7 +2,6 @@
 id: 2fknnsav
 kind: event
 lang: nob
-path: /nob/events/2005/mi05/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

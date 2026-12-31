@@ -2,7 +2,6 @@
 id: kv1anred
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-round-7-shipping-gifts-downstream
 title: 'Round 7: Shipping Gifts Downstream'
 published: '2007-07-27'
 column_slug: event-coverage

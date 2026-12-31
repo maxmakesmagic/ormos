@@ -2,7 +2,6 @@
 id: e1mkckc7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-02-2012-legacy-championship-event-information
 title: 2012 Legacy Championship Event Information
 published: '2011-06-02'
 column_slug: event-coverage

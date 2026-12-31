@@ -2,7 +2,6 @@
 id: zjanx3tg
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-04-four-color-doran
 title: Four-Color Doran
 published: '2009-03-04'
 column_slug: feature

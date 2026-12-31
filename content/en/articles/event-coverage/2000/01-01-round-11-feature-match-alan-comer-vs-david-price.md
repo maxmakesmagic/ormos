@@ -2,7 +2,6 @@
 id: 5a4p8hfv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-alan-comer-vs-david-price
 title: 'Round 11 Feature Match: Alan Comer vs. David Price'
 published: '2000-01-01'
 column_slug: event-coverage

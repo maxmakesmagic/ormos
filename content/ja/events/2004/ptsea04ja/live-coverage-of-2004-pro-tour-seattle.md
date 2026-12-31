@@ -2,7 +2,6 @@
 id: 0za00zy0
 kind: event
 lang: ja
-path: /ja/events/2004/ptsea04ja/live-coverage-of-2004-pro-tour-seattle
 title: Live Coverage of 2004 Pro Tour Seattle
 published: null
 column_slug: null

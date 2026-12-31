@@ -2,7 +2,6 @@
 id: rn4jkkjw
 kind: article
 lang: en
-path: /en/articles/feature/2018/05-17-playing-card-board
 title: Playing Card Board
 published: '2018-05-17'
 column_slug: feature

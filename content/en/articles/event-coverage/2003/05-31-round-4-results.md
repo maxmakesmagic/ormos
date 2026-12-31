@@ -2,7 +2,6 @@
 id: n5bmypnk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-31-round-4-results
 title: Round 4 Results
 published: '2003-05-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7ebvj3b3
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2017-07-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: c5278s5w
 kind: event
 lang: nl
-path: /nl/events/2011/gpbri11/grand-prix-brisbane-2011-round-4-standings
 title: Grand Prix Brisbane 2011 Round 4 Standings
 published: '2011-10-15'
 column_slug: null

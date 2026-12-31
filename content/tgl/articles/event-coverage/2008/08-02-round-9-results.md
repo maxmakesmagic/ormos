@@ -2,7 +2,6 @@
 id: a6016y5j
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/08-02-round-9-results
 title: Round 9 Results
 published: '2008-08-02'
 column_slug: event-coverage

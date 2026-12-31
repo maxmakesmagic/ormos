@@ -2,7 +2,6 @@
 id: b7yrv8t0
 kind: event
 lang: it
-path: /it/events/2013/gplou13/grand-prix-louisville-2013-round-9-pairings
 title: Grand Prix Louisville 2013 Round 9 Pairings
 published: '2013-10-19'
 column_slug: null

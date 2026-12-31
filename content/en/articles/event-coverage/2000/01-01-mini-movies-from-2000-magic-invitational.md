@@ -2,7 +2,6 @@
 id: rjsr8yry
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-mini-movies-from-2000-magic-invitational
 title: Mini-Movies from 2000 Magic Invitational
 published: '2000-01-01'
 column_slug: event-coverage

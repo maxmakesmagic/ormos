@@ -2,7 +2,6 @@
 id: 6h24z9fa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-21-round-16-pairings
 title: Round 16 Pairings
 published: '2007-04-21'
 column_slug: event-coverage

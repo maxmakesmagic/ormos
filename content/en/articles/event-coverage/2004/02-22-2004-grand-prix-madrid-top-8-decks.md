@@ -2,7 +2,6 @@
 id: nke4tsbk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-22-2004-grand-prix-madrid-top-8-decks
 title: 2004 Grand Prix Madrid Top 8 Decks
 published: '2004-02-22'
 column_slug: event-coverage

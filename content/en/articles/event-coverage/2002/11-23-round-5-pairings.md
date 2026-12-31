@@ -2,7 +2,6 @@
 id: ffyvwjxn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-23-round-5-pairings
 title: Round 5 Pairings
 published: '2002-11-23'
 column_slug: event-coverage

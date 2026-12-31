@@ -2,7 +2,6 @@
 id: esqxf3vv
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/10-22-magic-online-bug-blog-october-22-2015
 title: Magic Online Bug Blog October 22, 2015
 published: '2015-10-22'
 column_slug: magiconline

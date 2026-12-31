@@ -2,7 +2,6 @@
 id: s0jgnvs8
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-16-archenemy-nicol-bolas-release-notes
 title: 'Archenemy: Nicol Bolas Release Notes'
 published: '2017-06-16'
 column_slug: feature

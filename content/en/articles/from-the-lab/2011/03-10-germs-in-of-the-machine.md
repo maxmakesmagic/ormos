@@ -2,7 +2,6 @@
 id: 0yk51m2c
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/03-10-germs-in-of-the-machine
 title: Germs In/Of the Machine
 published: '2011-03-10'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: 0ddnscn5
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/08-10-cutting-things-short
 title: Cutting Things Short
 published: '2004-08-10'
 column_slug: seriousfun

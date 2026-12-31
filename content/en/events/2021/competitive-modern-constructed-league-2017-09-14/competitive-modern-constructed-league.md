@@ -2,7 +2,6 @@
 id: mrgyqkc9
 kind: event
 lang: en
-path: /en/events/2021/competitive-modern-constructed-league-2017-09-14/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2017-09-14'
 column_slug: null

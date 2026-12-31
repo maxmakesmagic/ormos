@@ -2,7 +2,6 @@
 id: rb67x9he
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/sideboard-headline-2002-10-18-2002-10-26
 title: SideBoard Headline [2002/10/18 - 2002/10/26]
 published: null
 column_slug: event-coverage

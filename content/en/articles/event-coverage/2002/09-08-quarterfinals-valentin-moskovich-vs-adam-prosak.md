@@ -2,7 +2,6 @@
 id: 5dq7k16y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-quarterfinals-valentin-moskovich-vs-adam-prosak
 title: 'Quarterfinals: Valentin Moskovich vs. Adam Prosak'
 published: '2002-09-08'
 column_slug: event-coverage

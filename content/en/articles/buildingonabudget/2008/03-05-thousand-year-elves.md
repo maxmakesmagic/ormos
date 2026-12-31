@@ -2,7 +2,6 @@
 id: dsvqbevg
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/03-05-thousand-year-elves
 title: Thousand-Year Elves
 published: '2008-03-05'
 column_slug: buildingonabudget

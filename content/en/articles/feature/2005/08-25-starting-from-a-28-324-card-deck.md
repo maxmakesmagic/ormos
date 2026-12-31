@@ -2,7 +2,6 @@
 id: t0dh2eca
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-25-starting-from-a-28-324-card-deck
 title: Starting From A 28,324-Card Deck
 published: '2005-08-25'
 column_slug: feature

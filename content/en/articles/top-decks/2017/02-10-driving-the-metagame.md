@@ -2,7 +2,6 @@
 id: zqfn3cap
 kind: article
 lang: en
-path: /en/articles/top-decks/2017/02-10-driving-the-metagame
 title: Driving the Metagame
 published: '2017-02-10'
 column_slug: top-decks

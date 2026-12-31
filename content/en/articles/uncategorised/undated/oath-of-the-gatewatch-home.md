@@ -2,7 +2,6 @@
 id: y21ztk95
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/oath-of-the-gatewatch-home
 title: Oath of the Gatewatch home
 published: null
 column_slug: uncategorised

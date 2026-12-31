@@ -2,7 +2,6 @@
 id: nveds0zt
 kind: event
 lang: nob
-path: /nob/events/2008/gpphi08/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pe5gyred
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/feature
 title: 'Feature: 四日目総括、導かれし者たち'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2b8mr4ga
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/05-29-top-8-player-profiles
 title: TOP 8 PLAYER PROFILES
 published: '2016-05-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: whm3rpwy
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/07-31-final-standings
 title: Final Standings
 published: '2005-07-31'
 column_slug: event-coverage

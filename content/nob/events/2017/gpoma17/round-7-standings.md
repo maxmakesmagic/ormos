@@ -2,7 +2,6 @@
 id: h9rg4mh4
 kind: event
 lang: nob
-path: /nob/events/2017/gpoma17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-06-03'
 column_slug: null

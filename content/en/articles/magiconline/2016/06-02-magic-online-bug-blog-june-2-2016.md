@@ -2,7 +2,6 @@
 id: b2kegdsh
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/06-02-magic-online-bug-blog-june-2-2016
 title: Magic Online Bug Blog June 2, 2016
 published: '2016-06-02'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: hebz0bym
 kind: event
 lang: en
-path: /en/events/2016/gpind16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-08-27'
 column_slug: null

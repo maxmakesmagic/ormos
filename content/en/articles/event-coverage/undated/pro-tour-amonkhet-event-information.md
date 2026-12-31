@@ -2,7 +2,6 @@
 id: vxbj74wa
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-amonkhet-event-information
 title: Pro Tour Amonkhet Event Information
 published: null
 column_slug: event-coverage

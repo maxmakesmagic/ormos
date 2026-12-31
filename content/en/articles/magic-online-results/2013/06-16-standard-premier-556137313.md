@@ -2,7 +2,6 @@
 id: kabe5kag
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/06-16-standard-premier-556137313
 title: 'Standard Premier #556137313'
 published: '2013-06-16'
 column_slug: magic-online-results

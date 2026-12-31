@@ -2,7 +2,6 @@
 id: 82w7eheh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-3-yellow-standings
 title: Grand Prix Philadelphia Round 3 Yellow Standings
 published: '2012-10-27'
 column_slug: event-coverage

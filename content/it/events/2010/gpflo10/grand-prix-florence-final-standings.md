@@ -2,7 +2,6 @@
 id: 1n8atw00
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-final-standings
 title: Grand Prix-Florence Final Standings
 published: '2010-11-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pejnk78x
 kind: event
 lang: en
-path: /en/events/2005/mi05/kai-wins-european-ballot
 title: Kai Wins European Ballot
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nakzna36
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-04-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n7yq0a3n
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

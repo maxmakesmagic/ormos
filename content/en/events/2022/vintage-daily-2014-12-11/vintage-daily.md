@@ -2,7 +2,6 @@
 id: akabz2af
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2014-12-11/vintage-daily
 title: Vintage Daily
 published: '2014-12-11'
 column_slug: null

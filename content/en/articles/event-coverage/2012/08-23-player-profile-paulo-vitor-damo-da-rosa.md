@@ -2,7 +2,6 @@
 id: zgat9sww
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-23-player-profile-paulo-vitor-damo-da-rosa
 title: 'Player Profile: Paulo Vitor Damo da Rosa'
 published: '2012-08-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dvwxddtq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/03-31-this-land-is-my-land
 title: This Land is My Land
 published: '2003-03-31'
 column_slug: makingmagic

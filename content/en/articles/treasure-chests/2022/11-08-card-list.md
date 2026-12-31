@@ -2,7 +2,6 @@
 id: rw53q72f
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2022/11-08-card-list
 title: 'Magic Online Treasure Chests: November 8, 2022'
 column_slug: treasure-chests
 column: Treasure Chests

@@ -2,7 +2,6 @@
 id: 2e1ecqcx
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2017/07-13-card-list
 title: 'Magic Online Treasure Chests: July 13, 2017'
 column_slug: treasure-chests
 column: Treasure Chests

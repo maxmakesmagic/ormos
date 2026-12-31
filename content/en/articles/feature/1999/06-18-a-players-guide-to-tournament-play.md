@@ -2,7 +2,6 @@
 id: s562t712
 kind: article
 lang: en
-path: /en/articles/feature/1999/06-18-a-players-guide-to-tournament-play
 title: A Player's Guide to Tournament Play
 published: '1999-06-18'
 column_slug: feature

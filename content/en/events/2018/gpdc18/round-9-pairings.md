@@ -2,7 +2,6 @@
 id: s12wh951
 kind: event
 lang: en
-path: /en/events/2018/gpdc18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-05-24'
 column_slug: null

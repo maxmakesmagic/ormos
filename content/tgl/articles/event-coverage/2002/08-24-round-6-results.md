@@ -2,7 +2,6 @@
 id: waz5dj05
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-24-round-6-results
 title: Round 6 Results
 published: '2002-08-24'
 column_slug: event-coverage

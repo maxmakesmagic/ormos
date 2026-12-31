@@ -2,7 +2,6 @@
 id: dbr942rp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-round-11-pairings
 title: Round 11 Pairings
 published: '2010-05-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 53v83n21
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/08-30-vanguard-avatar-changes
 title: Vanguard Avatar Changes
 published: '2007-08-30'
 column_slug: magiconline

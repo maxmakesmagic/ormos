@@ -2,7 +2,6 @@
 id: 7v2tej68
 kind: event
 lang: cat
-path: /cat/events/2014/gpbar14/grand-prix-barcelona-coverage-round-13-pairings
 title: Grand Prix Barcelona Coverage Round 13 Pairings
 published: '2014-03-02'
 column_slug: null

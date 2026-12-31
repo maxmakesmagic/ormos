@@ -2,7 +2,6 @@
 id: eg1289z1
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-23-grand-prix-new-jersey-2002-trials
 title: Grand Prix - New Jersey 2002 Trials
 published: '2002-04-23'
 column_slug: feature

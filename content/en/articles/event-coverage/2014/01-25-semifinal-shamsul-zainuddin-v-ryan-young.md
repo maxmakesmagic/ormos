@@ -2,7 +2,6 @@
 id: gsvnytd4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-25-semifinal-shamsul-zainuddin-v-ryan-young
 title: Semifinal – Shamsul Zainuddin v. Ryan Young
 published: '2014-01-25'
 column_slug: event-coverage

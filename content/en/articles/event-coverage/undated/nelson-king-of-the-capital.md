@@ -2,7 +2,6 @@
 id: q16n9deq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/nelson-king-of-the-capital
 title: Nelson King of the Capital!
 published: null
 column_slug: event-coverage

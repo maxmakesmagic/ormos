@@ -2,7 +2,6 @@
 id: 8scba280
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/01-21-vintage-super-league-returns-for-season-2
 title: Vintage Super League Returns for Season 2
 published: '2015-01-21'
 column_slug: magiconline

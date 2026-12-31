@@ -2,7 +2,6 @@
 id: x3arrh3d
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/06-24-alchemy-horizons-baldurs-gate-card-image-gallery
 title: 'Alchemy Horizons: Baldur''s Gate Card Image Gallery'
 published: '2022-06-24'
 column_slug: card-image-gallery

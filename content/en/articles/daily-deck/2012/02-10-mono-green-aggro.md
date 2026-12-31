@@ -2,7 +2,6 @@
 id: 833sad5m
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/02-10-mono-green-aggro
 title: Mono Green Aggro
 published: '2012-02-10'
 column_slug: daily-deck

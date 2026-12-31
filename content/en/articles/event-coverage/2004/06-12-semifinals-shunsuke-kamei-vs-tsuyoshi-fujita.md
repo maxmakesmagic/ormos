@@ -2,7 +2,6 @@
 id: mz3787a7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-12-semifinals-shunsuke-kamei-vs-tsuyoshi-fujita
 title: 'Semifinals: Shunsuke Kamei vs. Tsuyoshi Fujita'
 published: '2004-06-12'
 column_slug: event-coverage

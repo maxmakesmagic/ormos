@@ -2,7 +2,6 @@
 id: bwj9g9k7
 kind: article
 lang: en
-path: /en/articles/arcana/2004/06-11-wallpaper-of-the-week-mirari
 title: 'Wallpaper of the Week: Mirari'
 published: '2004-06-11'
 column_slug: arcana

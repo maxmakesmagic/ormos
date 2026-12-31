@@ -2,7 +2,6 @@
 id: a1ccgmmf
 kind: article
 lang: en
-path: /en/articles/arcana/2002/12-19-dirty-medallions
 title: Dirty Medallions
 published: '2002-12-19'
 column_slug: arcana

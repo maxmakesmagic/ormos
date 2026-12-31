@@ -2,7 +2,6 @@
 id: jw0gcpgm
 kind: event
 lang: en
-path: /en/events/2020/legacy-league-2020-11-28/legacy-league
 title: Legacy League
 published: '2020-11-28'
 column_slug: null

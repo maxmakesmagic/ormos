@@ -2,7 +2,6 @@
 id: xz16s3xt
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/04-06-round-2-pairings
 title: Round 2 Pairings
 published: '2002-04-06'
 column_slug: event-coverage

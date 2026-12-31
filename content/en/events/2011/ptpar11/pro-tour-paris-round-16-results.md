@@ -2,7 +2,6 @@
 id: 4r8n03zz
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/pro-tour-paris-round-16-results
 title: Pro Tour Paris Round 16 Results
 published: '2011-02-11'
 column_slug: null

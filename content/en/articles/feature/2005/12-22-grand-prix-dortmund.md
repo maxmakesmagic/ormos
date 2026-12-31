@@ -2,7 +2,6 @@
 id: cg7gc66j
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-22-grand-prix-dortmund
 title: Grand Prix - Dortmund
 published: '2005-12-22'
 column_slug: feature

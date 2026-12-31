@@ -2,7 +2,6 @@
 id: fkepqdmr
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/04-09-the-hand-that-feeds
 title: The Hand That Feeds
 published: '2010-04-09'
 column_slug: latestdevelopments

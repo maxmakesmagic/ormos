@@ -2,7 +2,6 @@
 id: 7t3d016m
 kind: event
 lang: pt
-path: /pt/events/2004/gpmad04/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

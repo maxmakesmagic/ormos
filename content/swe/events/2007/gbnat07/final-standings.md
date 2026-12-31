@@ -2,7 +2,6 @@
 id: m8ztgn0w
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/final-standings
 title: Final Standings
 published: null
 column_slug: null

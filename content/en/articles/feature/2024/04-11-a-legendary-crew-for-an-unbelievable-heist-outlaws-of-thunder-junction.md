@@ -2,7 +2,6 @@
 id: c7xgb3qq
 kind: article
 lang: en
-path: /en/articles/feature/2024/04-11-a-legendary-crew-for-an-unbelievable-heist-outlaws-of-thunder-junction
 title: 'A Legendary Crew for an Unbelievable Heist: Outlaws of Thunder Junction'
 published: '2024-04-11'
 column_slug: feature

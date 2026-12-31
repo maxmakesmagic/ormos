@@ -2,7 +2,6 @@
 id: t0tkrmce
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/09-15-michaels-mono-red
 title: Michael's Mono-red
 published: '2008-09-15'
 column_slug: daily-deck

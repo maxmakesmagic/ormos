@@ -2,7 +2,6 @@
 id: 9v78hdd6
 kind: article
 lang: en
-path: /en/articles/inside-magic-online/2004/03-23-loose-ends
 title: Loose Ends
 published: '2004-03-23'
 column_slug: inside-magic-online

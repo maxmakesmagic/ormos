@@ -2,7 +2,6 @@
 id: 6zzzazt3
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2000/01-01-round-7-results
 title: Round 7 Results
 published: '2000-01-01'
 column_slug: event-coverage

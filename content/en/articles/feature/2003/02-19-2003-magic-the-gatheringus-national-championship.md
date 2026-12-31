@@ -2,7 +2,6 @@
 id: djvkwb40
 kind: article
 lang: en
-path: /en/articles/feature/2003/02-19-2003-magic-the-gatheringus-national-championship
 title: '2003 Magic: The GatheringUS National Championship'
 published: '2003-02-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: b503g82v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-16-round-6-feature-match-ashiok-ing-victory
 title: 'Round 6 Feature Match: Ashiok-ing Victory'
 published: '2014-05-16'
 column_slug: event-coverage

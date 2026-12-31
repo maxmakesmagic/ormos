@@ -2,7 +2,6 @@
 id: d3sm4htg
 kind: event
 lang: it
-path: /it/events/2008/gprim08/results-round-7
 title: Results Round 7
 published: '2008-09-13'
 column_slug: null

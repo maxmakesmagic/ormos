@@ -2,7 +2,6 @@
 id: edmm3mcv
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-02-saturday-4-30-p-m-eternally-supportive
 title: Saturday, 4:30 p.m. – Eternally Supportive
 published: '2013-11-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4gscpgwq
 kind: article
 lang: en
-path: /en/articles/feature/2003/12-03-mirrodin-online-contest-winners
 title: Mirrodin Online Contest Winners
 published: '2003-12-03'
 column_slug: feature

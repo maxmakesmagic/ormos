@@ -2,7 +2,6 @@
 id: p2hcg81d
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/quarterfinal
 title: Quarterfinal
 published: null
 column_slug: null

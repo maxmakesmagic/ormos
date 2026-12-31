@@ -2,7 +2,6 @@
 id: zht0c4sx
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-25-liliana-vess
 title: Liliana Vess
 published: '2008-07-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: d9a9vsx6
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-01-28'
 column_slug: null

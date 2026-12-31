@@ -2,7 +2,6 @@
 id: kpvzqpjx
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-08-round-12-results
 title: Round 12 Results
 published: '2008-03-08'
 column_slug: event-coverage

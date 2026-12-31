@@ -2,7 +2,6 @@
 id: 3hhn85hk
 kind: event
 lang: en
-path: /en/events/2021/vintage-preliminary-2021-04-15/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-04-15'
 column_slug: null

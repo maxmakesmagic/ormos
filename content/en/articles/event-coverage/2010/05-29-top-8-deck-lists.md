@@ -2,7 +2,6 @@
 id: gm5ms5dq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-29-top-8-deck-lists
 title: Top 8 Deck Lists
 published: '2010-05-29'
 column_slug: event-coverage

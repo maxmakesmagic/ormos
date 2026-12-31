@@ -2,7 +2,6 @@
 id: v3rz4svj
 kind: event
 lang: jav
-path: /jav/events/2003/gpban03/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

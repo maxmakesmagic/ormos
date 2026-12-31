@@ -2,7 +2,6 @@
 id: 16a5c624
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/05-06-round-4-results
 title: Round 4 Results
 published: '2005-05-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c0kcj3pc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/03-08-legacy-reanimator
 title: Legacy Reanimator
 published: '2010-03-08'
 column_slug: daily-deck

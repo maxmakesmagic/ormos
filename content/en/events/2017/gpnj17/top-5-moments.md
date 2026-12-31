@@ -2,7 +2,6 @@
 id: 54v4q9d2
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/top-5-moments
 title: Top 5 Moments
 published: '2017-03-12'
 column_slug: null

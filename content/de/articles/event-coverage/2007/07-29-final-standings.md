@@ -2,7 +2,6 @@
 id: rd2fjmja
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/07-29-final-standings
 title: Final Standings
 published: '2007-07-29'
 column_slug: event-coverage

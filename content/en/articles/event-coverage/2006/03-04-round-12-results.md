@@ -2,7 +2,6 @@
 id: e8y2e435
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-round-12-results
 title: 'Round 12: Results'
 published: '2006-03-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9jzptz6j
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/08-30-enlightened-tutor
 title: Enlightened Tutor
 published: '2013-08-30'
 column_slug: theweekthatwas

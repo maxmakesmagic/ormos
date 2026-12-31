@@ -2,7 +2,6 @@
 id: cam96j2m
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-gamelord-lodz-poland
 title: 'Zendikar Game Day: GameLord, Lodz, Poland'
 published: null
 column_slug: null

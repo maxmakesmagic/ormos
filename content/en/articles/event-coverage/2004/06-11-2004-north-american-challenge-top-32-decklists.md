@@ -2,7 +2,6 @@
 id: rbka6k2q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-11-2004-north-american-challenge-top-32-decklists
 title: 2004 North American Challenge Top 32 Decklists
 published: '2004-06-11'
 column_slug: event-coverage

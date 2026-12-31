@@ -2,7 +2,6 @@
 id: 504pxc83
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

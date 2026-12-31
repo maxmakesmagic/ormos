@@ -2,7 +2,6 @@
 id: r2kdk1e8
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-of-grand-prix-singapore-2018-r2kdk1e8
 title: Trial Winning Decklists of Grand Prix Singapore 2018
 published: 2018-06-23
 event_code: null

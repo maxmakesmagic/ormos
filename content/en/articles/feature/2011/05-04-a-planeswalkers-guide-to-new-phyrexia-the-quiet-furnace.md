@@ -2,7 +2,6 @@
 id: dcmsjgtw
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-04-a-planeswalkers-guide-to-new-phyrexia-the-quiet-furnace
 title: 'A Planeswalker''s Guide to New Phyrexia: The Quiet Furnace'
 published: '2011-05-04'
 column_slug: feature

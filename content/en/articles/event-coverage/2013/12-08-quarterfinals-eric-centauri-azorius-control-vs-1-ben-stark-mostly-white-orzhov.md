@@ -2,7 +2,6 @@
 id: zc2ggpr8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-08-quarterfinals-eric-centauri-azorius-control-vs-1-ben-stark-mostly-white-orzhov
 title: QUARTERFINALS - Eric Centauri (Azorius Control) vs. (1) Ben Stark (Mostly White
   Orzhov Aggro)
 published: '2013-12-08'

@@ -2,7 +2,6 @@
 id: z47fmehs
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/pairings-round-7
 title: Pairings Round 7
 published: '2008-09-13'
 column_slug: null

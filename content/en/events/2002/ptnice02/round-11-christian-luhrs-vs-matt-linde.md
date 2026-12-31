@@ -2,7 +2,6 @@
 id: dmvkmrd6
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-11-christian-luhrs-vs-matt-linde
 title: 'Round 11: Christian Luhrs vs. Matt Linde'
 published: null
 column_slug: null

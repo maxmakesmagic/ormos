@@ -2,7 +2,6 @@
 id: 8np9mqnv
 kind: event
 lang: de
-path: /de/events/2010/usnat10/round-10-pairings
 title: Round 10 Pairings
 published: '2010-08-21'
 column_slug: null

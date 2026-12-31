@@ -2,7 +2,6 @@
 id: ckfh1w98
 kind: event
 lang: ja
-path: /ja/events/2004/nagoya04/grand-prix-nagoya-byes
 title: グランプリ名古屋バイリスト
 published: null
 column_slug: null

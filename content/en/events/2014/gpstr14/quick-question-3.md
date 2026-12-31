@@ -2,7 +2,6 @@
 id: cnda1ak7
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/quick-question-3
 title: 'QUICK QUESTION #3'
 published: '2014-11-29'
 column_slug: null

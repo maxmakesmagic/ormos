@@ -2,7 +2,6 @@
 id: phaj0h9h
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/12-01-magic-online-announcements-december-1-2020
 title: Magic Online Announcements, December 1, 2020
 published: '2020-12-01'
 column_slug: magiconline

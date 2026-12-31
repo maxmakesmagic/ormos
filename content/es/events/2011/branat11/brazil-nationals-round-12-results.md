@@ -2,7 +2,6 @@
 id: 8wsepsva
 kind: event
 lang: es
-path: /es/events/2011/branat11/brazil-nationals-round-12-results
 title: Brazil Nationals Round 12 Results
 published: '2011-09-18'
 column_slug: null

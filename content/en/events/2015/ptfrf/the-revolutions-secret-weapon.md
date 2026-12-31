@@ -2,7 +2,6 @@
 id: ya5byep3
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/the-revolutions-secret-weapon
 title: The Revolution's Secret Weapon
 published: '2015-02-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q38hztz0
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-12-raphael-levy-vs-1-owen-turtenwald-2
 title: 'ROUND 12: RAPHAËL LÉVY VS. (1) OWEN TURTENWALD'
 published: '2014-12-03'
 column_slug: null

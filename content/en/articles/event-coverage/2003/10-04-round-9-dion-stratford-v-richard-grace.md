@@ -2,7 +2,6 @@
 id: d2evahqs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-04-round-9-dion-stratford-v-richard-grace
 title: 'Round 9: Dion Stratford v Richard Grace'
 published: '2003-10-04'
 column_slug: event-coverage

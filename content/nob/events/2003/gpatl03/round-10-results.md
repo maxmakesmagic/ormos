@@ -2,7 +2,6 @@
 id: trn36f6y
 kind: event
 lang: nob
-path: /nob/events/2003/gpatl03/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

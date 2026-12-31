@@ -2,7 +2,6 @@
 id: yzvkm9be
 kind: event
 lang: tgl
-path: /tgl/events/2020/2017natjp/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-09-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qv268b5e
 kind: event
 lang: en
-path: /en/events/2014/gpmad14/round-7-feature-match
 title: ROUND 7 FEATURE MATCH
 published: '2014-11-15'
 column_slug: null

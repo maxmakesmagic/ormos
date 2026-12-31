@@ -2,7 +2,6 @@
 id: tdqgrczs
 kind: event
 lang: en
-path: /en/events/2015/gpkob15/catching-up-with-ryoichi-tamada
 title: Catching Up with Ryoichi Tamada
 published: '2015-11-21'
 column_slug: null

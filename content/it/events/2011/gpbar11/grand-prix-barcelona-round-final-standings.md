@@ -2,7 +2,6 @@
 id: wmg311ea
 kind: event
 lang: it
-path: /it/events/2011/gpbar11/grand-prix-barcelona-round-final-standings
 title: Grand Prix Barcelona Round Final Standings
 published: '2011-03-27'
 column_slug: null

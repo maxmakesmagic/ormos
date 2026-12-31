@@ -2,7 +2,6 @@
 id: a5gpkxhg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-day-1-attendance-statistics
 title: Day 1 Attendance Statistics
 published: '2015-09-02'
 column_slug: event-coverage

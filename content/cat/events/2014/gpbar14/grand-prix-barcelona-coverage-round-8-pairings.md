@@ -2,7 +2,6 @@
 id: 7pjjzq8t
 kind: event
 lang: cat
-path: /cat/events/2014/gpbar14/grand-prix-barcelona-coverage-round-8-pairings
 title: Grand Prix Barcelona Coverage Round 8 Pairings
 published: '2014-03-01'
 column_slug: null

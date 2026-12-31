@@ -2,7 +2,6 @@
 id: hd5p6ca7
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/08-11-magic-online-announcements-august-11-2020
 title: Magic Online Announcements, August 11, 2020
 published: '2020-08-11'
 column_slug: magiconline

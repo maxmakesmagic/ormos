@@ -2,7 +2,6 @@
 id: bc3zz4w3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-feature-learning-from-the-grinders
 title: 'Feature: Learning From the Grinders'
 published: '2007-07-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hk7kv72f
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-hk7kv72f
 title: Top 8 Decklists
 published: 2015-07-27
 event_code: null

@@ -2,7 +2,6 @@
 id: kymw3e29
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-20-video-deck-tech-elemental-combo-with-gerry-thompson
 title: 'Video Deck Tech: Elemental Combo with Gerry Thompson'
 published: '2012-10-20'
 column_slug: feature

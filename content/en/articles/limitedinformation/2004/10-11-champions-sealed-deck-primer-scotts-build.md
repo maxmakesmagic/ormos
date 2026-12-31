@@ -2,7 +2,6 @@
 id: p6vx8mzr
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/10-11-champions-sealed-deck-primer-scotts-build
 title: 'Champions Sealed Deck Primer: Scott’s Build'
 published: '2004-10-11'
 column_slug: limitedinformation

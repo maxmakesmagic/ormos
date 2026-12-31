@@ -2,7 +2,6 @@
 id: cwkyxxf0
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/01-25-randys-mailbag
 title: Randy's Mailbag
 published: '2002-01-25'
 column_slug: latestdevelopments

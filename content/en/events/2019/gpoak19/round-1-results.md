@@ -2,7 +2,6 @@
 id: 5t954fea
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-1-results
 title: Round 1 Results
 published: '2019-01-03'
 column_slug: null

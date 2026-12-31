@@ -2,7 +2,6 @@
 id: 4xqx67rv
 kind: event
 lang: en
-path: /en/events/2013/gptor13/grand-prix-toronto-2013-round-15-results
 title: Grand Prix Toronto 2013 Round 15 Results
 published: '2013-12-01'
 column_slug: null

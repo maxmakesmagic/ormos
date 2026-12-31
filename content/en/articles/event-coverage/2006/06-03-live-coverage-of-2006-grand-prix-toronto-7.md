@@ -2,7 +2,6 @@
 id: krfv63n5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-03-live-coverage-of-2006-grand-prix-toronto-7
 title: Live Coverage of 2006 Grand Prix-Toronto
 published: '2006-06-03'
 column_slug: event-coverage

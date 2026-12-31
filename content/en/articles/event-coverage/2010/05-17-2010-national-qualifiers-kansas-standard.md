@@ -2,7 +2,6 @@
 id: npxj02q5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-17-2010-national-qualifiers-kansas-standard
 title: '2010 National Qualifiers: Kansas, Standard'
 published: '2010-05-17'
 column_slug: event-coverage

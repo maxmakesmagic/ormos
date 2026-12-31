@@ -2,7 +2,6 @@
 id: 7v91ryp2
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-4-standings-blue-bracket
 title: 'Round 4: Standings (Blue Bracket)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mp43ewd6
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/10-04-tim-shifted
 title: Tim Shifted
 published: '2006-10-04'
 column_slug: houseofcards

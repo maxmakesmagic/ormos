@@ -2,7 +2,6 @@
 id: fv3rbc85
 kind: event
 lang: nob
-path: /nob/events/2020/gpsc18/round-2-standings
 title: Round 2 Standings
 published: '2018-01-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zxt0cz1b
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/02-07-party-rock-magic
 title: Party Rock Magic
 published: '2012-02-07'
 column_slug: seriousfun

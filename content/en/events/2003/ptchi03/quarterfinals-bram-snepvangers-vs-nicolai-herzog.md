@@ -2,7 +2,6 @@
 id: 12teyat7
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/quarterfinals-bram-snepvangers-vs-nicolai-herzog
 title: 'Quarterfinals: Bram Snepvangers vs. Nicolai Herzog'
 published: null
 column_slug: null

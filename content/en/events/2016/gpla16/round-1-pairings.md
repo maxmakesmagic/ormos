@@ -2,7 +2,6 @@
 id: mjhfdsev
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-05-21'
 column_slug: null

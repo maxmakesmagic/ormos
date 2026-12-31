@@ -2,7 +2,6 @@
 id: r8ps4ms9
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/round-1-chris-benafel-vs-gary-wise-2
 title: 'Round 1: Chris Benafel vs. Gary Wise'
 published: null
 column_slug: null

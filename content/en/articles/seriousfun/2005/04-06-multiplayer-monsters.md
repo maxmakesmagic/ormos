@@ -2,7 +2,6 @@
 id: 6maksaxc
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/04-06-multiplayer-monsters
 title: Multiplayer Monsters
 published: '2005-04-06'
 column_slug: seriousfun

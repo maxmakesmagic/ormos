@@ -2,7 +2,6 @@
 id: 0zx4zbb0
 kind: event
 lang: en
-path: /en/events/2015/gpnag16/catching-up-and-deckbuilding-with-tzu-ching-kuo
 title: Catching Up and Deckbuilding with Tzu Ching Kuo
 published: '2016-01-29'
 column_slug: null

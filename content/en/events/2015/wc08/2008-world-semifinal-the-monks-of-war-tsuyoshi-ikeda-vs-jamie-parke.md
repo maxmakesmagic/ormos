@@ -2,7 +2,6 @@
 id: herpnw5c
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-world-semifinal-the-monks-of-war-tsuyoshi-ikeda-vs-jamie-parke
 title: '2008 WORLD SEMIFINAL: THE MONKS OF WAR - TSUYOSHI IKEDA VS JAMIE PARKE'
 published: '2014-12-14'
 column_slug: null

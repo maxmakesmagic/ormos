@@ -2,7 +2,6 @@
 id: wb6wh7vv
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/08-13-ixalan-rptq-decklists-bellevue
 title: Ixalan RPTQ Decklists Bellevue
 published: '2017-08-13'
 column_slug: rptq-top-8-decklists

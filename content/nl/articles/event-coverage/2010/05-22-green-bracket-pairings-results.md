@@ -2,7 +2,6 @@
 id: dc0aj0t8
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/05-22-green-bracket-pairings-results
 title: Green Bracket - Pairings & Results
 published: '2010-05-22'
 column_slug: event-coverage

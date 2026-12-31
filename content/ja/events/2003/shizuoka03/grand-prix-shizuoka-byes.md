@@ -2,7 +2,6 @@
 id: s7351wq6
 kind: event
 lang: ja
-path: /ja/events/2003/shizuoka03/grand-prix-shizuoka-byes
 title: グランプリ静岡バイリスト
 published: null
 column_slug: null

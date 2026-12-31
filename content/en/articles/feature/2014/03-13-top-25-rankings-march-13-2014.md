@@ -2,7 +2,6 @@
 id: 4309kpe5
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-13-top-25-rankings-march-13-2014
 title: 'Top 25 Rankings: March 13, 2014'
 published: '2014-03-13'
 column_slug: feature

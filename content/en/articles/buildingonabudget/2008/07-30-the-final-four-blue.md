@@ -2,7 +2,6 @@
 id: aj9qps9v
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/07-30-the-final-four-blue
 title: 'The Final Four: Blue!'
 published: '2008-07-30'
 column_slug: buildingonabudget

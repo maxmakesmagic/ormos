@@ -2,7 +2,6 @@
 id: 9zm4rkk8
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-10-round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2014-03-10'
 column_slug: feature

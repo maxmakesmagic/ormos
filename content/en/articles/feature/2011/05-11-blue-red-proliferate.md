@@ -2,7 +2,6 @@
 id: envvjeva
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-11-blue-red-proliferate
 title: Blue-Red Proliferate
 published: '2011-05-11'
 column_slug: feature

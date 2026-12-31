@@ -2,7 +2,6 @@
 id: 4wn9t6km
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/01-28-round-6-results-green-bracket
 title: 'Round 6: Results (Green Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

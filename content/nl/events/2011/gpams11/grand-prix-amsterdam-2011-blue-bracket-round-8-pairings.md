@@ -2,7 +2,6 @@
 id: yh2018vy
 kind: event
 lang: nl
-path: /nl/events/2011/gpams11/grand-prix-amsterdam-2011-blue-bracket-round-8-pairings
 title: Grand Prix Amsterdam 2011 Blue Bracket Round 8 Pairings
 published: '2011-10-15'
 column_slug: null

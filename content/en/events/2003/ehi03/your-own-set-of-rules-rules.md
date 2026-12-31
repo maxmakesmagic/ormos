@@ -2,7 +2,6 @@
 id: w62cvwyz
 kind: event
 lang: en
-path: /en/events/2003/ehi03/your-own-set-of-rules-rules
 title: Your Own Set of Rules Rules
 published: null
 column_slug: null

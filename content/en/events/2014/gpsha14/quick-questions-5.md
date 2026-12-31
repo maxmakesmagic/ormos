@@ -2,7 +2,6 @@
 id: ab9wdpwp
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/quick-questions-5
 title: 'QUICK QUESTIONS #5'
 published: '2014-10-05'
 column_slug: null

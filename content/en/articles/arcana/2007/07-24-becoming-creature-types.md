@@ -2,7 +2,6 @@
 id: b8pb2daq
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-24-becoming-creature-types
 title: Becoming Creature Types
 published: '2007-07-24'
 column_slug: arcana

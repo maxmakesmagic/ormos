@@ -2,7 +2,6 @@
 id: 8nrwvrc1
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/05-15-the-horror
 title: The Horror
 published: '2014-05-15'
 column_slug: perilous-research

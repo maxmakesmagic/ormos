@@ -2,7 +2,6 @@
 id: k5yh3thq
 kind: event
 lang: it
-path: /it/events/2008/gprim08/results-round-2
 title: Results Round 2
 published: '2008-09-13'
 column_slug: null

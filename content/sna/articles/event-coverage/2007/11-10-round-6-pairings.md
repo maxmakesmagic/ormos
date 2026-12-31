@@ -2,7 +2,6 @@
 id: 2srk4hg2
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/11-10-round-6-pairings
 title: Round 6 Pairings
 published: '2007-11-10'
 column_slug: event-coverage

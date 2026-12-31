@@ -2,7 +2,6 @@
 id: efvre084
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/05-20-out-of-the-inbox-3
 title: Out of the Inbox
 published: '2010-05-20'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: 2gs6985c
 kind: article
 lang: en
-path: /en/articles/magic10/2003/06-09-magic-the-gathering-celebrates-its-10th-anniversary-and-we-need-you-to-make-it-a
 title: 'Magic: The Gathering® celebrates its 10th Anniversary and we need you to make
   it a success!'
 published: '2003-06-09'

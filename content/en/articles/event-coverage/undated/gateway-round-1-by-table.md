@@ -2,7 +2,6 @@
 id: w144n30j
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-1-by-table
 title: Gateway Round 1 (By Table)
 published: null
 column_slug: event-coverage

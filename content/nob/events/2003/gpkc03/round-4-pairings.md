@@ -2,7 +2,6 @@
 id: awgd07j1
 kind: event
 lang: nob
-path: /nob/events/2003/gpkc03/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

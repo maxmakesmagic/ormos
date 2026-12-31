@@ -2,7 +2,6 @@
 id: sp7wtd7j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-needs-to-do-well
 title: Needs to Do Well
 published: '2015-12-16'
 column_slug: event-coverage

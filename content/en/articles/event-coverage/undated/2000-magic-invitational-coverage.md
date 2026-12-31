@@ -2,7 +2,6 @@
 id: 2hxbtq9v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-magic-invitational-coverage
 title: 2000 Magic Invitational Coverage
 published: null
 column_slug: event-coverage

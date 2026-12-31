@@ -2,7 +2,6 @@
 id: w2ntxc4v
 kind: event
 lang: de
-path: /de/events/2012/gplil12/grand-prix-lille-round-8-results-green-bracket
 title: Grand Prix Lille Round 8 Results Green Bracket
 published: '2012-03-03'
 column_slug: null

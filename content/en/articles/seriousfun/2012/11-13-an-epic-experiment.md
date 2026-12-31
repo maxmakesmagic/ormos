@@ -2,7 +2,6 @@
 id: knc46ecg
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/11-13-an-epic-experiment
 title: An Epic Experiment
 published: '2012-11-13'
 column_slug: seriousfun

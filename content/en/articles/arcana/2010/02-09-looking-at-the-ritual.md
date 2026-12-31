@@ -2,7 +2,6 @@
 id: 9bhepfqt
 kind: article
 lang: en
-path: /en/articles/arcana/2010/02-09-looking-at-the-ritual
 title: Looking at the Ritual
 published: '2010-02-09'
 column_slug: arcana

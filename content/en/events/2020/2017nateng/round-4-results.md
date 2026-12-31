@@ -2,7 +2,6 @@
 id: r6eqftjh
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-09-16'
 column_slug: null

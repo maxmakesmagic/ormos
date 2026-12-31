@@ -2,7 +2,6 @@
 id: 6ffa61gj
 kind: event
 lang: en
-path: /en/events/2009/gppra09/grand-prix-prague-2009-round-4-results-green-bracket
 title: 'Grand Prix Prague 2009: Round 4 Results, Green Bracket'
 published: '2009-09-05'
 column_slug: null

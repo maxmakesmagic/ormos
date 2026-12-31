@@ -2,7 +2,6 @@
 id: ea8zh8j0
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-7-results
 title: ROUND 7 RESULTS
 published: '2014-11-01'
 column_slug: null

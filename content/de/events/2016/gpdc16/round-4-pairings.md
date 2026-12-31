@@ -2,7 +2,6 @@
 id: w0kmegeg
 kind: event
 lang: de
-path: /de/events/2016/gpdc16/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-03-13'
 column_slug: null

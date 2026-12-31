@@ -2,7 +2,6 @@
 id: 0ws10vpg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-20-pro-toursan-diego-round-12-results
 title: Pro Tour–San Diego Round 12 Results
 published: '2010-02-20'
 column_slug: event-coverage

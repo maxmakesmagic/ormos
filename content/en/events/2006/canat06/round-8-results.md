@@ -2,7 +2,6 @@
 id: q7z3krws
 kind: event
 lang: en
-path: /en/events/2006/canat06/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 60w2s8yb
 kind: event
 lang: en
-path: /en/events/2022/standard-champ-qual-2016-02-26/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-02-26'
 column_slug: null

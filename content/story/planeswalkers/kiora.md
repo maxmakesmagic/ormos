@@ -2,7 +2,6 @@
 id: q36x09a8
 kind: story
 lang: en
-path: /story/planeswalkers/kiora
 title: KIORA
 published: null
 authors: []

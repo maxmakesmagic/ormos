@@ -2,7 +2,6 @@
 id: nm6b9c87
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/09-14-auctions-cubes-and-winstons-oh-my
 title: Auctions, Cubes, and Winstons...Oh My!
 published: '2007-09-14'
 column_slug: theweekthatwas

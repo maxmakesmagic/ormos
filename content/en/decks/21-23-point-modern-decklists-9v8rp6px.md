@@ -2,7 +2,6 @@
 id: 9v8rp6px
 kind: deck
 lang: en
-path: /en/decks/21-23-point-modern-decklists-9v8rp6px
 title: 21-23 Point Modern Decklists
 published: 2018-02-03
 event_code: null

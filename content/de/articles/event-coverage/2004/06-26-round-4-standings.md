@@ -2,7 +2,6 @@
 id: wnqzgm1x
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/06-26-round-4-standings
 title: Round 4 Standings
 published: '2004-06-26'
 column_slug: event-coverage

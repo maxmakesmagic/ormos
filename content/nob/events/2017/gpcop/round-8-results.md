@@ -2,7 +2,6 @@
 id: f3zq96qg
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-05-27'
 column_slug: null

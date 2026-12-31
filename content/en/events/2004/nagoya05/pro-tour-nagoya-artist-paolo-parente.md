@@ -2,7 +2,6 @@
 id: az0zp74v
 kind: event
 lang: en
-path: /en/events/2004/nagoya05/pro-tour-nagoya-artist-paolo-parente
 title: Pro Tour Nagoya Artist - Paolo Parente
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 14gmj8fq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-quarterfinals-patrick-mello-vs-anton-jonsson
 title: 'Quarterfinals: Patrick Mello vs. Anton Jonsson'
 published: '2002-12-01'
 column_slug: event-coverage

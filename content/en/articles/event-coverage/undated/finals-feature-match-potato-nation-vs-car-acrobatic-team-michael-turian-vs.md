@@ -2,7 +2,6 @@
 id: 4fsmrg40
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-feature-match-potato-nation-vs-car-acrobatic-team-michael-turian-vs
 title: 'Finals Feature Match: Potato Nation vs. Car Acrobatic Team: Michael Turian
   vs. Andrew Cuneo'
 published: null

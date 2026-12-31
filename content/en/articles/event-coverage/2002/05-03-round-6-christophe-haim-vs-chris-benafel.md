@@ -2,7 +2,6 @@
 id: 5x7802a2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-6-christophe-haim-vs-chris-benafel
 title: 'Round 6: Christophe Haim vs. Chris Benafel'
 published: '2002-05-03'
 column_slug: event-coverage

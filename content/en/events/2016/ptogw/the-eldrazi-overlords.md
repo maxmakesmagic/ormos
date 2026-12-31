@@ -2,7 +2,6 @@
 id: rgsqmhfz
 kind: event
 lang: en
-path: /en/events/2016/ptogw/the-eldrazi-overlords
 title: The Eldrazi Overlords
 published: '2016-02-06'
 column_slug: null

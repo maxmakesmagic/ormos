@@ -2,7 +2,6 @@
 id: gtd1ecmc
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-09-02'
 column_slug: null

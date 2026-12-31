@@ -2,7 +2,6 @@
 id: 25djvwmm
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-09-03'
 column_slug: null

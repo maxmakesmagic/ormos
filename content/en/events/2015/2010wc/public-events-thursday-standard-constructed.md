@@ -2,7 +2,6 @@
 id: dyemkfvc
 kind: event
 lang: en
-path: /en/events/2015/2010wc/public-events-thursday-standard-constructed
 title: 'Public Events: Thursday Standard Constructed'
 published: '2010-12-12'
 column_slug: null

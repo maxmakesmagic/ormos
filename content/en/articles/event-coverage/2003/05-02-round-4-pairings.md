@@ -2,7 +2,6 @@
 id: mkvq77g2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-02-round-4-pairings
 title: Round 4 Pairings
 published: '2003-05-02'
 column_slug: event-coverage

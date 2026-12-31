@@ -2,7 +2,6 @@
 id: qr26zht8
 kind: deck
 lang: en
-path: /en/decks/21-23-point-standard-decklists-qr26zht8
 title: 21-23 Point Standard Decklists
 published: 2017-02-04
 event_code: null

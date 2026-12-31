@@ -2,7 +2,6 @@
 id: 4806tfc7
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-goodbye-england-hello-onslaught
 title: Wise Words - Goodbye England, Hello Onslaught
 published: '2002-10-11'
 column_slug: null

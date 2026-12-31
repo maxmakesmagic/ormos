@@ -2,7 +2,6 @@
 id: 2z8de3cx
 kind: event
 lang: jav
-path: /jav/events/2005/worlds05/round-17-standings
 title: Round 17 Standings
 published: null
 column_slug: null

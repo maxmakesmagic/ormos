@@ -2,7 +2,6 @@
 id: qxbt0d7z
 kind: event
 lang: en
-path: /en/events/2002/gpham02/round-9-feature-match-wolfgang-eder-vs-peer-kroger
 title: 'Round 9 Feature Match: Wolfgang Eder vs Peer Kröger'
 published: null
 column_slug: null

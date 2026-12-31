@@ -2,7 +2,6 @@
 id: rzd0vxkp
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/standings-round-7
 title: Standings Round 7
 published: '2008-11-21'
 column_slug: null

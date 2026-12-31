@@ -2,7 +2,6 @@
 id: 3r7hb3w9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-03-round-3-chris-allen-vs-andrew-gordon
 title: 'Round 3: Chris Allen vs. Andrew Gordon'
 published: '2003-10-03'
 column_slug: event-coverage

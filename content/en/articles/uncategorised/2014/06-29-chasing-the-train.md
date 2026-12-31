@@ -2,7 +2,6 @@
 id: ket88czk
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-29-chasing-the-train
 title: CHASING THE TRAIN
 published: '2014-06-29'
 column_slug: uncategorised

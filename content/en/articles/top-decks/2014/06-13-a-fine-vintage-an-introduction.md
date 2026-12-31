@@ -2,7 +2,6 @@
 id: 61spdv2h
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/06-13-a-fine-vintage-an-introduction
 title: 'A Fine Vintage: An Introduction'
 published: '2014-06-13'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: 1x2r9ffs
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-22-round-6-feature-match-david-ochoa-vs-william-greer
 title: ROUND 6 FEATURE MATCH - DAVID OCHOA VS. WILLIAM GREER
 published: '2014-03-22'
 column_slug: feature

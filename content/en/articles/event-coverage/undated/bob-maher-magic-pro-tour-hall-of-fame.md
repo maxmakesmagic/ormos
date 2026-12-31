@@ -2,7 +2,6 @@
 id: 2r2my6xd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/bob-maher-magic-pro-tour-hall-of-fame
 title: 'Bob Maher : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

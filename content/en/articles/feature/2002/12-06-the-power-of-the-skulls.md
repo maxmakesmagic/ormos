@@ -2,7 +2,6 @@
 id: gqnfge7m
 kind: article
 lang: en
-path: /en/articles/feature/2002/12-06-the-power-of-the-skulls
 title: The Power of the Skulls
 published: '2002-12-06'
 column_slug: feature

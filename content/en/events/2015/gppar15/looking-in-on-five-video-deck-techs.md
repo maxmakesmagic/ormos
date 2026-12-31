@@ -2,7 +2,6 @@
 id: g0n4q5vf
 kind: event
 lang: en
-path: /en/events/2015/gppar15/looking-in-on-five-video-deck-techs
 title: Looking in on Five Video Deck Techs
 published: '2015-05-10'
 column_slug: null

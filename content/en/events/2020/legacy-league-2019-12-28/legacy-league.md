@@ -2,7 +2,6 @@
 id: y2a1j6cd
 kind: event
 lang: en
-path: /en/events/2020/legacy-league-2019-12-28/legacy-league
 title: Legacy League
 published: '2019-12-28'
 column_slug: null

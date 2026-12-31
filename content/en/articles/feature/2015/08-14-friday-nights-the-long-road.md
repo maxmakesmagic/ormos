@@ -2,7 +2,6 @@
 id: 95a5zwr6
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-14-friday-nights-the-long-road
 title: 'Friday Nights: The Long Road'
 published: '2015-08-14'
 column_slug: feature

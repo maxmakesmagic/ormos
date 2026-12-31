@@ -2,7 +2,6 @@
 id: y39dteb1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-round-14-its-all-about-timing
 title: 'Round 14: It''s All About Timing'
 published: '2006-06-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hcf677bh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-22-grand-prix-prague-round-13-pairings
 title: Grand Prix Prague Round 13 Pairings
 published: '2011-05-22'
 column_slug: event-coverage

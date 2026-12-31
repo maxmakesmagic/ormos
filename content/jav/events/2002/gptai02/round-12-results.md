@@ -2,7 +2,6 @@
 id: tb3nhmrw
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

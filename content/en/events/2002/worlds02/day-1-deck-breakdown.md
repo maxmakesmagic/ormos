@@ -2,7 +2,6 @@
 id: 62wc3f3v
 kind: event
 lang: en
-path: /en/events/2002/worlds02/day-1-deck-breakdown
 title: Day 1 Deck Breakdown
 published: null
 column_slug: null

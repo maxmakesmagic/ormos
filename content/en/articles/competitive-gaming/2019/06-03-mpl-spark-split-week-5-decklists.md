@@ -2,7 +2,6 @@
 id: gtszg22n
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/06-03-mpl-spark-split-week-5-decklists
 title: MPL Spark Split Week 5 Decklists
 published: '2019-06-03'
 column_slug: competitive-gaming

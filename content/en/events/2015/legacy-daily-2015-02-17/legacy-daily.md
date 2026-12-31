@@ -2,7 +2,6 @@
 id: tyw4qq6k
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-02-17/legacy-daily
 title: Legacy Daily
 published: '2015-02-17'
 column_slug: null

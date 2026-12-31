@@ -2,7 +2,6 @@
 id: 7bj5pjmq
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/09-05-wallpaper-of-the-week-vraska-the-unseen
 title: 'Wallpaper of the Week: Vraska the Unseen'
 published: '2012-09-05'
 column_slug: wallpapers

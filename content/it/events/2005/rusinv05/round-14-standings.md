@@ -2,7 +2,6 @@
 id: f1n41qnn
 kind: event
 lang: it
-path: /it/events/2005/rusinv05/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

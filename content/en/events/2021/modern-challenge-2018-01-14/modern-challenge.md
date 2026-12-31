@@ -2,7 +2,6 @@
 id: msjskabz
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2018-01-14/modern-challenge
 title: Modern Challenge
 published: '2018-01-14'
 column_slug: null

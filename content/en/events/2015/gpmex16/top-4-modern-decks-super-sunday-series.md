@@ -2,7 +2,6 @@
 id: vbnrv8wv
 kind: event
 lang: en
-path: /en/events/2015/gpmex16/top-4-modern-decks-super-sunday-series
 title: Top 4 Modern decks – Super Sunday Series
 published: '2016-01-31'
 column_slug: null

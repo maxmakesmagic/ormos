@@ -2,7 +2,6 @@
 id: zwwbb5pj
 kind: event
 lang: it
-path: /it/events/2013/gpwas13/grand-prix-washington-d-c-2013-round-9-results
 title: Grand Prix Washington D.C. 2013 Round 9 Results
 published: '2013-11-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t9a05ha7
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/03-18-various-victuals
 title: Various Victuals
 published: '2006-03-18'
 column_slug: saturdayschool

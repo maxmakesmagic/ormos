@@ -2,7 +2,6 @@
 id: v39f3tea
 kind: event
 lang: cat
-path: /cat/events/2005/ptatl05/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

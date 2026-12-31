@@ -2,7 +2,6 @@
 id: 6ndc58ap
 kind: event
 lang: en
-path: /en/events/2014/ptm15/deck-tech-with-patrick-cox-naya-aggro
 title: DECK TECH WITH PATRICK COX - "NAYA AGGRO"
 published: '2014-08-02'
 column_slug: null

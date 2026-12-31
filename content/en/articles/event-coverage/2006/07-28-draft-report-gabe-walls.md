@@ -2,7 +2,6 @@
 id: q9k9fa1s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-28-draft-report-gabe-walls
 title: 'Draft Report: Gabe Walls'
 published: '2006-07-28'
 column_slug: event-coverage

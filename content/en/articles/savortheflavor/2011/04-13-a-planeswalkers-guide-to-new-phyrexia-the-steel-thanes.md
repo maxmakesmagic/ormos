@@ -2,7 +2,6 @@
 id: 7b9dwed9
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/04-13-a-planeswalkers-guide-to-new-phyrexia-the-steel-thanes
 title: 'A Planeswalker''s Guide to New Phyrexia: The Steel Thanes'
 published: '2011-04-13'
 column_slug: savortheflavor

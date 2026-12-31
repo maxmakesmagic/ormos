@@ -2,7 +2,6 @@
 id: re69nmm0
 kind: article
 lang: en
-path: /en/articles/announcements/2023/07-20-a-tale-of-a-non-tournament-legal-counterspell
 title: A Tale of a Non-Tournament Legal Counterspell
 published: '2023-07-20'
 column_slug: announcements

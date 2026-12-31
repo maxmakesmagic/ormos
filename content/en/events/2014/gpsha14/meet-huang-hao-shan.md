@@ -2,7 +2,6 @@
 id: xhpsq956
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/meet-huang-hao-shan
 title: MEET HUANG HAO SHAN
 published: '2014-10-04'
 column_slug: null

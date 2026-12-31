@@ -2,7 +2,6 @@
 id: pzvtynek
 kind: event
 lang: en
-path: /en/events/2016/draft-bfz-block-champs-2015-11-30/draft-bfz-block-champs
 title: Draft BFZ Block Champs
 published: '2015-11-30'
 column_slug: null

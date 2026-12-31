@@ -2,7 +2,6 @@
 id: c6r8w7y1
 kind: article
 lang: en
-path: /en/articles/feature/2006/10-03-2006-world-championships-travel-information
 title: 2006 World Championships Travel Information
 published: '2006-10-03'
 column_slug: feature

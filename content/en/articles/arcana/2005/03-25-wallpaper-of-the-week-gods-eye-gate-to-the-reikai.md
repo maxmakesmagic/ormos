@@ -2,7 +2,6 @@
 id: 8sywr8hv
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-25-wallpaper-of-the-week-gods-eye-gate-to-the-reikai
 title: 'Wallpaper of the Week: Gods'' Eye, Gate to the Reikai'
 published: '2005-03-25'
 column_slug: arcana

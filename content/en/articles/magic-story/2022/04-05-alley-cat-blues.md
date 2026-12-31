@@ -2,7 +2,6 @@
 id: mpxejyb1
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/04-05-alley-cat-blues
 title: Alley Cat Blues
 published: '2022-04-05'
 column_slug: magic-story

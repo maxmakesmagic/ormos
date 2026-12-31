@@ -2,7 +2,6 @@
 id: wkkp4kd6
 kind: article
 lang: en
-path: /en/articles/arcana/2013/03-12-in-praise-of-the-unguilded
 title: In Praise of the Unguilded
 published: '2013-03-12'
 column_slug: arcana

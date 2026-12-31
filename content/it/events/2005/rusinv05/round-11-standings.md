@@ -2,7 +2,6 @@
 id: entgn9zv
 kind: event
 lang: it
-path: /it/events/2005/rusinv05/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

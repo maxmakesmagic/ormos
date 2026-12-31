@@ -2,7 +2,6 @@
 id: 26gmf4r7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-02-grand-prix-melbourne-coverage-round-14-pairings
 title: Grand Prix Melbourne Coverage Round 14 Pairings
 published: '2014-03-02'
 column_slug: daily-deck

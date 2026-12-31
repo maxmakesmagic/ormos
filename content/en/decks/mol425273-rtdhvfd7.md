@@ -2,7 +2,6 @@
 id: rtdhvfd7
 kind: deck
 lang: en
-path: /en/decks/mol425273-rtdhvfd7
 title: Magic Online Premier Event Top 8 Decklists (mol425273)
 published: null
 event_code: null

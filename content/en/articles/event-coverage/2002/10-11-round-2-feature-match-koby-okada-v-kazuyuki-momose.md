@@ -2,7 +2,6 @@
 id: 16z94hzx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-11-round-2-feature-match-koby-okada-v-kazuyuki-momose
 title: 'Round 2 Feature Match: Koby Okada v. Kazuyuki Momose'
 published: '2002-10-11'
 column_slug: event-coverage

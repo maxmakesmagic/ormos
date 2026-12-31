@@ -2,7 +2,6 @@
 id: q4wzhnr5
 kind: event
 lang: en
-path: /en/events/2014/gputr14/magic-everywhere
 title: MAGIC EVERYWHERE
 published: '2014-08-09'
 column_slug: null

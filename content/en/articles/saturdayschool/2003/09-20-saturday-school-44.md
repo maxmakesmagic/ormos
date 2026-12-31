@@ -2,7 +2,6 @@
 id: jfnrf8vs
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/09-20-saturday-school-44
 title: 'Saturday School #44'
 published: '2003-09-20'
 column_slug: saturdayschool

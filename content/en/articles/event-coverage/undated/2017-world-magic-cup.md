@@ -2,7 +2,6 @@
 id: ash0b7s0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2017-world-magic-cup
 title: 2017 WORLD MAGIC CUP
 published: null
 column_slug: event-coverage

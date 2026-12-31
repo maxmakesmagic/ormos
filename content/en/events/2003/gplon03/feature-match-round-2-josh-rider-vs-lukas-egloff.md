@@ -2,7 +2,6 @@
 id: gc4h9w97
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-2-josh-rider-vs-lukas-egloff
 title: 'Feature Match Round 2: Josh Rider vs. Lukas Egloff'
 published: null
 column_slug: null

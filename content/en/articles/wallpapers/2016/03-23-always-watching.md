@@ -2,7 +2,6 @@
 id: memwxen7
 kind: article
 lang: en
-path: /en/articles/wallpapers/2016/03-23-always-watching
 title: Always Watching
 published: '2016-03-23'
 column_slug: wallpapers

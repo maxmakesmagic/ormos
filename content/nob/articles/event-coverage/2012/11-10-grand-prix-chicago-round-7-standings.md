@@ -2,7 +2,6 @@
 id: qhwcw70z
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/11-10-grand-prix-chicago-round-7-standings
 title: Grand Prix Chicago Round 7 Standings
 published: '2012-11-10'
 column_slug: event-coverage

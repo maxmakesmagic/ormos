@@ -2,7 +2,6 @@
 id: jnwdv3n1
 kind: deck
 lang: en
-path: /en/decks/mol360239-jnwdv3n1
 title: Magic Online Premier Event Top 8 Decklists (mol360239)
 published: null
 event_code: null

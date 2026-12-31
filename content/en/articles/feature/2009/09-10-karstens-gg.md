@@ -2,7 +2,6 @@
 id: t9a6b7va
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-10-karstens-gg
 title: Karsten's GG
 published: '2009-09-10'
 column_slug: feature

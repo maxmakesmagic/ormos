@@ -2,7 +2,6 @@
 id: 8tj95xvz
 kind: event
 lang: en
-path: /en/events/2004/gppor04/barberos-brutes-beat-down-brazil
 title: Barbero's Brutes Beat Down Brazil!
 published: null
 column_slug: null

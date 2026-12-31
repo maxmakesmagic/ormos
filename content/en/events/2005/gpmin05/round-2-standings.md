@@ -2,7 +2,6 @@
 id: pnmv4ar9
 kind: event
 lang: en
-path: /en/events/2005/gpmin05/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

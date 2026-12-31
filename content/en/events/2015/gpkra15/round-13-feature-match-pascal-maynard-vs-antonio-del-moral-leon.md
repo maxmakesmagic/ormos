@@ -2,7 +2,6 @@
 id: cqe2zaxd
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-13-feature-match-pascal-maynard-vs-antonio-del-moral-leon
 title: 'Round 13 Feature Match: Pascal Maynard vs. Antonio Del Moral León'
 published: '2015-04-19'
 column_slug: null

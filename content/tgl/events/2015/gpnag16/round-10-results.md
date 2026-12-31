@@ -2,7 +2,6 @@
 id: 96a54cad
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-01-31'
 column_slug: null

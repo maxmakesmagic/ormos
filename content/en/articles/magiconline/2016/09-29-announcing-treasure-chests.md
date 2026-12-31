@@ -2,7 +2,6 @@
 id: 1wcbkww5
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/09-29-announcing-treasure-chests
 title: Announcing Treasure Chests
 published: '2016-09-29'
 column_slug: magiconline

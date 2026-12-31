@@ -2,7 +2,6 @@
 id: 1ag20r1t
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/06-07-hour-of-devastation-rptq-decklists-toronto
 title: Hour of Devastation RPTQ Decklists Toronto
 published: '2017-06-07'
 column_slug: rptq-top-8-decklists

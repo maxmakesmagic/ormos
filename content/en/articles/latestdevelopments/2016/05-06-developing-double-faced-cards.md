@@ -2,7 +2,6 @@
 id: 1wp40803
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/05-06-developing-double-faced-cards
 title: Developing Double-Faced Cards
 published: '2016-05-06'
 column_slug: latestdevelopments

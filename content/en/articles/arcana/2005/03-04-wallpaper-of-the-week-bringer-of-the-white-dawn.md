@@ -2,7 +2,6 @@
 id: aymczhze
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-04-wallpaper-of-the-week-bringer-of-the-white-dawn
 title: 'Wallpaper of the Week: Bringer of the White Dawn'
 published: '2005-03-04'
 column_slug: arcana
