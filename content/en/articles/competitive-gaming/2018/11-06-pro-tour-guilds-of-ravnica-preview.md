@@ -2,7 +2,6 @@
 id: spm3d6fv
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2018/11-06-pro-tour-guilds-of-ravnica-preview
 title: Pro Tour Guilds of Ravnica Preview
 published: '2018-11-06'
 column_slug: competitive-gaming

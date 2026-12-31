@@ -2,7 +2,6 @@
 id: 9rsk47ky
 kind: deck
 lang: en
-path: /en/decks/decklists-9-16-9rsk47ky
 title: DECKLISTS 9-16
 published: 2014-08-10
 event_code: null

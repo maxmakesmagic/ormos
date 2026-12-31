@@ -2,7 +2,6 @@
 id: j20bwmay
 kind: article
 lang: en
-path: /en/articles/feature/2005/04-04-magic-the-puzzling-betrayers-edition
 title: 'Magic: The Puzzling - Betrayers Edition'
 published: '2005-04-04'
 column_slug: feature

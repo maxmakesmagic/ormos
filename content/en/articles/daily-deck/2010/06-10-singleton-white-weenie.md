@@ -2,7 +2,6 @@
 id: kqc8evgt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/06-10-singleton-white-weenie
 title: Singleton White Weenie
 published: '2010-06-10'
 column_slug: daily-deck

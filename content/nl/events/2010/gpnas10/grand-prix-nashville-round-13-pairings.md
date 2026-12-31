@@ -2,7 +2,6 @@
 id: 91x1tabj
 kind: event
 lang: nl
-path: /nl/events/2010/gpnas10/grand-prix-nashville-round-13-pairings
 title: Grand Prix-Nashville Round 13 Pairings
 published: '2010-11-20'
 column_slug: null

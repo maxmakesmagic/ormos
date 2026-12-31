@@ -2,7 +2,6 @@
 id: a60pctvv
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/11-27-100-card-singleton-challenge-180668210
 title: '100 Card Singleton Challenge #180668210'
 published: '2010-11-27'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: fr55a604
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-07-18'
 column_slug: null

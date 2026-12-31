@@ -2,7 +2,6 @@
 id: qvnk8mvz
 kind: event
 lang: en
-path: /en/events/2020/gplyo17/grand-prix-lyon-day-1-highlights
 title: Grand Prix Lyon Day 1 Highlights
 published: '2017-11-25'
 column_slug: null

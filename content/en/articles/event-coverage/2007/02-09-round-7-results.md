@@ -2,7 +2,6 @@
 id: vx0jsecs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-09-round-7-results
 title: Round 7 Results
 published: '2007-02-09'
 column_slug: event-coverage

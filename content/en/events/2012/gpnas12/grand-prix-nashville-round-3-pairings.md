@@ -2,7 +2,6 @@
 id: q5z8je3b
 kind: event
 lang: en
-path: /en/events/2012/gpnas12/grand-prix-nashville-round-3-pairings
 title: Grand Prix Nashville Round 3 Pairings
 published: '2012-03-17'
 column_slug: null

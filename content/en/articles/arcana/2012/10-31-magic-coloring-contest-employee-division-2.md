@@ -2,7 +2,6 @@
 id: x0714z3z
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-31-magic-coloring-contest-employee-division-2
 title: 'Magic Coloring Contest: Employee Division'
 published: '2012-10-31'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 78snvay1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-feature-match-sigurd-eskeland-norway-vs-igor-frayman-usa
 title: 'Round 3 Feature Match: Sigurd Eskeland (Norway) vs. Igor Frayman (USA)'
 published: null
 column_slug: event-coverage

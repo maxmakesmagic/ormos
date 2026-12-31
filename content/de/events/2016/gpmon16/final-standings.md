@@ -2,7 +2,6 @@
 id: n14bghw7
 kind: event
 lang: de
-path: /de/events/2016/gpmon16/final-standings
 title: Final Standings
 published: '2016-08-01'
 column_slug: null

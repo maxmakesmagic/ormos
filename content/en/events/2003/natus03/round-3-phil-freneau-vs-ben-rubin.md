@@ -2,7 +2,6 @@
 id: jtjwabt3
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-3-phil-freneau-vs-ben-rubin
 title: 'Round 3: Phil Freneau vs. Ben Rubin'
 published: null
 column_slug: null

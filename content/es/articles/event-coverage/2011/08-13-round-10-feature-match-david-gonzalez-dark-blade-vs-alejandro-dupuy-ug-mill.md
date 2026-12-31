@@ -2,7 +2,6 @@
 id: rsfye8gb
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-13-round-10-feature-match-david-gonzalez-dark-blade-vs-alejandro-dupuy-ug-mill
 title: 'Round 10: Feature Match - David González (Dark Blade) vs. Alejandro Dupuy
   (UG Mill)'
 published: '2011-08-13'

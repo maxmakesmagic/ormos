@@ -2,7 +2,6 @@
 id: psvf4bfg
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/feature
 title: 'Feature:'
 published: null
 column_slug: null

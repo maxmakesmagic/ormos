@@ -2,7 +2,6 @@
 id: eb9a1q83
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphiro06/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

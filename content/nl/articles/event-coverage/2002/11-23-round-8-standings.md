@@ -2,7 +2,6 @@
 id: hfas3fbh
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/11-23-round-8-standings
 title: Round 8 Standings
 published: '2002-11-23'
 column_slug: event-coverage

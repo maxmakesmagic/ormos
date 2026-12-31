@@ -2,7 +2,6 @@
 id: 66fk6855
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/03-03-grand-prix-lille-round-9-pairings-blue-bracket
 title: Grand Prix Lille Round 9 Pairings Blue Bracket
 published: '2012-03-03'
 column_slug: event-coverage

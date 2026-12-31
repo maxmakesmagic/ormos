@@ -2,7 +2,6 @@
 id: wka4qg7b
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-ten-feature-match-tim-aten-vs-jonathan-sonne
 title: 'Round Ten Feature Match: Tim Aten vs. Jonathan Sonne'
 published: null
 column_slug: null

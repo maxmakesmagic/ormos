@@ -2,7 +2,6 @@
 id: tc633df4
 kind: event
 lang: ja
-path: /ja/events/2012/ptrtr12jp/1-stanislav-cifka-vs
 title: 決勝：１日で一番大切な食事 Stanislav Cifka(チェコ) vs. 渡辺 雄也(日本)
 published: '2012-10-21'
 column_slug: null

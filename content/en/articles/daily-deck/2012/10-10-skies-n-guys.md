@@ -2,7 +2,6 @@
 id: mkk57ttz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/10-10-skies-n-guys
 title: Skies N' Guys
 published: '2012-10-10'
 column_slug: daily-deck

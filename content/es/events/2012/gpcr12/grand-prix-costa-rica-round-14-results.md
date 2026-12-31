@@ -2,7 +2,6 @@
 id: b5apmytm
 kind: event
 lang: es
-path: /es/events/2012/gpcr12/grand-prix-costa-rica-round-14-results
 title: Grand Prix Costa Rica Round 14 Results
 published: '2012-09-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qh5fh1wg
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/06-21-round-10-results
 title: Round 10 Results
 published: '2003-06-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9mdw0fgh
 kind: article
 lang: en
-path: /en/articles/feature/2007/04-30-magic-now-with-g5-27-attachment
 title: Magic, Now With G5-27 Attachment!
 published: '2007-04-30'
 column_slug: feature

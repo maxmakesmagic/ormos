@@ -2,7 +2,6 @@
 id: sc84zc2v
 kind: event
 lang: nl
-path: /nl/events/2012/gpchi12/grand-prix-chicago-round-14-results
 title: Grand Prix Chicago Round 14 Results
 published: '2012-11-11'
 column_slug: null

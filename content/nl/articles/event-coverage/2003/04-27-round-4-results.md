@@ -2,7 +2,6 @@
 id: srjdrsb7
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/04-27-round-4-results
 title: Round 4 Results
 published: '2003-04-27'
 column_slug: event-coverage

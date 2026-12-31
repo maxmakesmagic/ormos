@@ -2,7 +2,6 @@
 id: gj6w902q
 kind: event
 lang: en
-path: /en/events/2020/legacy-preliminary-2020-12-23/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-12-23'
 column_slug: null

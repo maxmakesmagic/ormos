@@ -2,7 +2,6 @@
 id: 9zcww850
 kind: event
 lang: it
-path: /it/events/2008/itnat08/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

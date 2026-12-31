@@ -2,7 +2,6 @@
 id: ajhfymsr
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-12-03'
 column_slug: null

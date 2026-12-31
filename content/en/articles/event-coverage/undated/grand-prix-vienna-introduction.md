@@ -2,7 +2,6 @@
 id: wnwea54q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-vienna-introduction
 title: Grand Prix Vienna Introduction
 published: null
 column_slug: event-coverage

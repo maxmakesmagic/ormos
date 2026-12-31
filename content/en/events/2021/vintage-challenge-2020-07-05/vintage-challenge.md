@@ -2,7 +2,6 @@
 id: s1v60phc
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2020-07-05/vintage-challenge
 title: Vintage Challenge
 published: '2020-07-05'
 column_slug: null

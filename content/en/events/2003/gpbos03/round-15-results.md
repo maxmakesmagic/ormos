@@ -2,7 +2,6 @@
 id: emg2m05f
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

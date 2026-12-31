@@ -2,7 +2,6 @@
 id: wkxxqpvb
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/voice-raises-wescoe-above-all-at-pro-tour
 title: Voice Raises Wescoe Above All at Pro Tour
 published: '2013-05-19'
 column_slug: null

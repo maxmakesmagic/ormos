@@ -2,7 +2,6 @@
 id: we37vp7s
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-09-01'
 column_slug: null

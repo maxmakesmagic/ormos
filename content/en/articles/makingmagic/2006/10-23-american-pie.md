@@ -2,7 +2,6 @@
 id: jm55tfc0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/10-23-american-pie
 title: American Pie
 published: '2006-10-23'
 column_slug: makingmagic

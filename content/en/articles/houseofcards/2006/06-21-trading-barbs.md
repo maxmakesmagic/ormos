@@ -2,7 +2,6 @@
 id: ydwxxyn4
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/06-21-trading-barbs
 title: Trading Barbs
 published: '2006-06-21'
 column_slug: houseofcards

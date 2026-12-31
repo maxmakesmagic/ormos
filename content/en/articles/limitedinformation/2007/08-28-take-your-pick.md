@@ -2,7 +2,6 @@
 id: taabh3j8
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/08-28-take-your-pick
 title: Take Your Pick
 published: '2007-08-28'
 column_slug: limitedinformation

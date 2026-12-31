@@ -2,7 +2,6 @@
 id: 7yvsxr1e
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-10-pairings-by-table
 title: Round 10 Pairings (by Table)
 published: null
 column_slug: feature

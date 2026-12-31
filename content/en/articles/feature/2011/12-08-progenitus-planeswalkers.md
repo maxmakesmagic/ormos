@@ -2,7 +2,6 @@
 id: 39n563qn
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-08-progenitus-planeswalkers
 title: Progenitus Planeswalkers
 published: '2011-12-08'
 column_slug: feature

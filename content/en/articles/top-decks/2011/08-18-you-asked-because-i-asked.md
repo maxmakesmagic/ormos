@@ -2,7 +2,6 @@
 id: hkqfgh9v
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/08-18-you-asked-because-i-asked
 title: You Asked... Because I Asked
 published: '2011-08-18'
 column_slug: top-decks

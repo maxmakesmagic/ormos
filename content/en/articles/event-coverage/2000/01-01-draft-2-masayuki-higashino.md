@@ -2,7 +2,6 @@
 id: mfat2g17
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-2-masayuki-higashino
 title: 'Draft 2: Masayuki Higashino'
 published: '2000-01-01'
 column_slug: event-coverage

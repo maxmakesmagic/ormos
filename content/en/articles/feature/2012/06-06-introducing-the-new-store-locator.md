@@ -2,7 +2,6 @@
 id: 9g76bqer
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-06-introducing-the-new-store-locator
 title: Introducing the New Store Locator
 published: '2012-06-06'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 5fve0ye3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-photo-essay-seeing-the-sights-pro-tour-style
 title: 'Photo Essay: Seeing the Sights, Pro Tour Style'
 published: '2008-05-24'
 column_slug: event-coverage

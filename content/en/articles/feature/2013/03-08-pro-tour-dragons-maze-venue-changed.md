@@ -2,7 +2,6 @@
 id: 2tmh36rw
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-08-pro-tour-dragons-maze-venue-changed
 title: Pro Tour Dragon's Maze Venue Changed
 published: '2013-03-08'
 column_slug: feature

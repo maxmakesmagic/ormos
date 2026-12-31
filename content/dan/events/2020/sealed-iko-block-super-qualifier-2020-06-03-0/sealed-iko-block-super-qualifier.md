@@ -2,7 +2,6 @@
 id: 7d88grd5
 kind: event
 lang: dan
-path: /dan/events/2020/sealed-iko-block-super-qualifier-2020-06-03-0/sealed-iko-block-super-qualifier
 title: Sealed IKO Block Super Qualifier
 published: '2020-06-03'
 column_slug: null

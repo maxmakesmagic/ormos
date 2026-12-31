@@ -2,7 +2,6 @@
 id: 3f5369d8
 kind: article
 lang: en
-path: /en/articles/duelist-features/1995/06-how-magic-was-born
 title: How Magic Was Born
 published: '1995'
 column_slug: duelist-features

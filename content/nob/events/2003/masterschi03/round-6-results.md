@@ -2,7 +2,6 @@
 id: fzr2djt2
 kind: event
 lang: nob
-path: /nob/events/2003/masterschi03/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

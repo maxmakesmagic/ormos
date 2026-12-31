@@ -2,7 +2,6 @@
 id: 5vn3r31q
 kind: event
 lang: en
-path: /en/events/2016/gppra16/quick-question-the-rise-of-eldrazi
 title: 'Quick Question: The Rise of Eldrazi'
 published: '2016-06-12'
 column_slug: null

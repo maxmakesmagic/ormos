@@ -2,7 +2,6 @@
 id: e2r9g10c
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-19-grand-prix-sacramento-2014-quick-questions-3
 title: 'Grand Prix Sacramento 2014 - Quick Questions #3'
 published: '2014-01-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: yg5jdds5
 kind: event
 lang: nob
-path: /nob/events/2012/gpatl12/grand-prix-atlanta-round-2-standings
 title: Grand Prix Atlanta Round 2 Standings
 published: '2012-06-30'
 column_slug: null

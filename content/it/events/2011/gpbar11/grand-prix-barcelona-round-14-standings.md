@@ -2,7 +2,6 @@
 id: kc4k5fr2
 kind: event
 lang: it
-path: /it/events/2011/gpbar11/grand-prix-barcelona-round-14-standings
 title: Grand Prix Barcelona Round 14 Standings
 published: '2011-03-27'
 column_slug: null

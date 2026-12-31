@@ -2,7 +2,6 @@
 id: 65e5e9wf
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-26-welcome-to-the-new-magicthegathering-com
 title: Welcome to the New Magicthegathering.com!
 published: '2008-08-26'
 column_slug: feature

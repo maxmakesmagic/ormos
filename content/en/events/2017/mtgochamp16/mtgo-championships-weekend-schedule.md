@@ -2,7 +2,6 @@
 id: 0a4ak5sg
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/mtgo-championships-weekend-schedule
 title: MTGO Championship's Weekend Schedule
 published: '2017-03-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5xdnpks3
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/03-26-forlorn-merchant-of-melancholy
 title: Forlorn Merchant of Melancholy
 published: '2015-03-26'
 column_slug: uncategorised

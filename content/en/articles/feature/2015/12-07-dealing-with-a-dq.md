@@ -2,7 +2,6 @@
 id: qaphpf0x
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-dealing-with-a-dq
 title: Dealing with a DQ
 published: '2015-12-07'
 column_slug: feature

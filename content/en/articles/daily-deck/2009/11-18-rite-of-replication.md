@@ -2,7 +2,6 @@
 id: dyjfkqz3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/11-18-rite-of-replication
 title: Rite of Replication
 published: '2009-11-18'
 column_slug: daily-deck

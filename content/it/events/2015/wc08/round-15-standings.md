@@ -2,7 +2,6 @@
 id: 54et0kb5
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2008-12-12'
 column_slug: null

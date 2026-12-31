@@ -2,7 +2,6 @@
 id: h5cbbtf4
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2006/08-25-the-great-designer-search-begins
 title: The Great Designer Search Begins!
 published: '2006-08-25'
 column_slug: greatdesignersearch

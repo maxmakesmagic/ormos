@@ -2,7 +2,6 @@
 id: zt6yyvdz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-23-magic-online-championship-final-standings
 title: Magic Online Championship Final Standings
 published: '2013-02-23'
 column_slug: event-coverage

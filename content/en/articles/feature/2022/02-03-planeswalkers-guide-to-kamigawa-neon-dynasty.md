@@ -2,7 +2,6 @@
 id: 2mjjtjj7
 kind: article
 lang: en
-path: /en/articles/feature/2022/02-03-planeswalkers-guide-to-kamigawa-neon-dynasty
 title: 'Planeswalkers Guide to Kamigawa: Neon Dynasty'
 published: '2022-02-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ar5jthxv
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-10-28'
 column_slug: null

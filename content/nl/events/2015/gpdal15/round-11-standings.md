@@ -2,7 +2,6 @@
 id: r55mjd8v
 kind: event
 lang: nl
-path: /nl/events/2015/gpdal15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-07-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8grk6hjk
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/11-10-grand-prix-chicago-round-5-standings
 title: Grand Prix Chicago Round 5 Standings
 published: '2012-11-10'
 column_slug: event-coverage

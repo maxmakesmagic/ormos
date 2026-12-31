@@ -2,7 +2,6 @@
 id: tq4yjgp1
 kind: event
 lang: nob
-path: /nob/events/2015/gpdet15/round-8-green-standings
 title: ROUND 8 GREEN STANDINGS
 published: '2015-08-15'
 column_slug: null

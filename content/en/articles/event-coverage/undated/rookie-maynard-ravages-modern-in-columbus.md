@@ -2,7 +2,6 @@
 id: g3bjr54h
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/rookie-maynard-ravages-modern-in-columbus
 title: Rookie Maynard Ravages Modern in Columbus
 published: null
 column_slug: event-coverage

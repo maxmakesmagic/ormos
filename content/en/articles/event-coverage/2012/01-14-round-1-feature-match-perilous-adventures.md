@@ -2,7 +2,6 @@
 id: qne2x0fs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/01-14-round-1-feature-match-perilous-adventures
 title: 'Round 1 Feature Match: Perilous Adventures'
 published: '2012-01-14'
 column_slug: event-coverage

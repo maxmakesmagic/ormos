@@ -2,7 +2,6 @@
 id: vxx1cj63
 kind: article
 lang: en
-path: /en/articles/card-preview/2023/06-09-the-tokens-of-the-lord-of-the-rings-tales-of-middle-earthtm
 title: 'The Tokens of The Lord of the Rings: Tales of Middle-earth™'
 published: '2023-06-09'
 column_slug: card-preview

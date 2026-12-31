@@ -2,7 +2,6 @@
 id: 1k5trnns
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-ryan-fuller-vs-bjorn-jocumsen
 title: 'Round 13: Ryan Fuller vs. Bjorn Jocumsen'
 published: '2000-01-01'
 column_slug: event-coverage

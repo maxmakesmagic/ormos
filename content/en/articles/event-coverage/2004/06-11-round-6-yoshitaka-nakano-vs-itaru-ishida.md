@@ -2,7 +2,6 @@
 id: cym5qdrj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-11-round-6-yoshitaka-nakano-vs-itaru-ishida
 title: 'Round 6: Yoshitaka Nakano vs. Itaru Ishida'
 published: '2004-06-11'
 column_slug: event-coverage

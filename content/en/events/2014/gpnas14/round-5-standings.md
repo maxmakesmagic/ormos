@@ -2,7 +2,6 @@
 id: 4kw0t0f0
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2014-11-02'
 column_slug: null

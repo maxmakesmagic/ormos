@@ -2,7 +2,6 @@
 id: sarrf046
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-09-super-sunday-series-championship-final-standings
 title: Super Sunday Series Championship Final Standings
 published: '2014-02-09'
 column_slug: event-coverage

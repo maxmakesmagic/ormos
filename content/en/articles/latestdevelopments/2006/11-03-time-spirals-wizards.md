@@ -2,7 +2,6 @@
 id: 2e4e9te8
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/11-03-time-spirals-wizards
 title: Time Spiral’s Wizards
 published: '2006-11-03'
 column_slug: latestdevelopments

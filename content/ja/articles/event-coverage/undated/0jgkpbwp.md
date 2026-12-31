@@ -2,7 +2,6 @@
 id: 0jgkpbwp
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/0jgkpbwp
 title: 「カード流出が何だって？」
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: k3fsynzn
 kind: event
 lang: en
-path: /en/events/2016/gpsao16/no-batutinha
 title: No Batutinha
 published: '2016-07-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gkvvrjgm
 kind: article
 lang: en
-path: /en/articles/feature/undated/il-draft-di-raffaele-lo-moro
 title: Il Draft di Raffaele Lo Moro
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: h7c8fhjk
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2021-05-27/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-05-27'
 column_slug: null

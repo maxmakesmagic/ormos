@@ -2,7 +2,6 @@
 id: xz2mxs1m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-draft-2-brian-kibler-paul-rietzl-and-david-humpherys
 title: 'Draft 2: Brian Kibler, Paul Rietzl, and David Humpherys'
 published: '2003-06-28'
 column_slug: event-coverage

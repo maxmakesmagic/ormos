@@ -2,7 +2,6 @@
 id: 14ncn18c
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/09-20-ixalan-comes-to-magic-online-on-september-25
 title: Ixalan Comes to Magic Online on September 25!
 published: '2017-09-20'
 column_slug: magiconline

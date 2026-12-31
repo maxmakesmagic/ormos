@@ -2,7 +2,6 @@
 id: 2yfcvwen
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/semifinals-matt-linde-vs-joshua-wagener
 title: 'Semifinals: Matt Linde vs. Joshua Wagener'
 published: null
 column_slug: null

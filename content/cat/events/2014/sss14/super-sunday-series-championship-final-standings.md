@@ -2,7 +2,6 @@
 id: m07jhb2n
 kind: event
 lang: cat
-path: /cat/events/2014/sss14/super-sunday-series-championship-final-standings
 title: Super Sunday Series Championship Final Standings
 published: '2014-02-09'
 column_slug: null

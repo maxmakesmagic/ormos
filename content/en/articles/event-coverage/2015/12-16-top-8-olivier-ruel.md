@@ -2,7 +2,6 @@
 id: qsjxbspz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-olivier-ruel
 title: 'Top 8: Olivier Ruel'
 published: '2015-12-16'
 column_slug: event-coverage

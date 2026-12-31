@@ -2,7 +2,6 @@
 id: mf1s21s3
 kind: event
 lang: en
-path: /en/events/2017/ptakh/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-05-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bv8x7y07
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/05-19-modernchantress
 title: Modernchantress
 published: '2015-05-19'
 column_slug: reconstructed

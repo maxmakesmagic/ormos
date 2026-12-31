@@ -2,7 +2,6 @@
 id: p5jmf2t9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-introduction-to-pro-tour-chicago
 title: Introduction to Pro Tour Chicago
 published: '2000-01-01'
 column_slug: event-coverage

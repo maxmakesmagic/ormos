@@ -2,7 +2,6 @@
 id: 52z3zssw
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2017/07-06-first-pass-at-hour-of-devastation
 title: First Pass at Hour of Devastation
 published: '2017-07-06'
 column_slug: how-to-play-limited

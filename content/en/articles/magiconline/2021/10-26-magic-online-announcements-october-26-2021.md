@@ -2,7 +2,6 @@
 id: d5gy0xxm
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/10-26-magic-online-announcements-october-26-2021
 title: Magic Online Announcements, October 26, 2021
 published: '2021-10-26'
 column_slug: magiconline

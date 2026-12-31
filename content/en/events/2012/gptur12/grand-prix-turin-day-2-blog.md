@@ -2,7 +2,6 @@
 id: 0gns6c8f
 kind: event
 lang: en
-path: /en/events/2012/gptur12/grand-prix-turin-day-2-blog
 title: Grand Prix Turin Day 2 Blog
 published: '2012-04-01'
 column_slug: null

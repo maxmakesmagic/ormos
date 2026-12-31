@@ -2,7 +2,6 @@
 id: x6sq6t90
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-10-pairings-by-table
 title: Round 10 Pairings (by Table)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9ch66bv7
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/round-8-fifteen-minutes-of-fame
 title: 'Round 8: Fifteen Minutes of Fame'
 published: '2011-09-02'
 column_slug: null

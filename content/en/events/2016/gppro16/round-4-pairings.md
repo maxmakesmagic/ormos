@@ -2,7 +2,6 @@
 id: kv5c7ygn
 kind: event
 lang: en
-path: /en/events/2016/gppro16/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-10-22'
 column_slug: null

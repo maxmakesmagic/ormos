@@ -2,7 +2,6 @@
 id: trg9n4wv
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-29-wallpapers
 title: Wallpapers
 published: '2010-06-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ge62ew96
 kind: event
 lang: en
-path: /en/events/2012/atlanticcity13/grand-prix-atlantic-city-event-information
 title: Grand Prix Atlantic City Event Information
 published: null
 column_slug: null

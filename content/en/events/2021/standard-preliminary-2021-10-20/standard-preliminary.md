@@ -2,7 +2,6 @@
 id: j6s4wbma
 kind: event
 lang: en
-path: /en/events/2021/standard-preliminary-2021-10-20/standard-preliminary
 title: Standard Preliminary
 published: '2021-10-20'
 column_slug: null

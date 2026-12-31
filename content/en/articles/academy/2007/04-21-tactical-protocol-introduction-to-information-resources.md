@@ -2,7 +2,6 @@
 id: vxc321pq
 kind: article
 lang: en
-path: /en/articles/academy/2007/04-21-tactical-protocol-introduction-to-information-resources
 title: 'Tactical Protocol: Introduction to Information & Resources'
 published: '2007-04-21'
 column_slug: academy

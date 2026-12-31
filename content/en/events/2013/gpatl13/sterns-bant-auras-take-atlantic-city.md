@@ -2,7 +2,6 @@
 id: 2pqt8whg
 kind: event
 lang: en
-path: /en/events/2013/gpatl13/sterns-bant-auras-take-atlantic-city
 title: Stern’s Bant Auras Take Atlantic City
 published: '2013-01-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gzpwdth4
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/semifinals-tom-martell-vs-aryeh-witnitzer
 title: 'Semifinals: Tom Martell vs. Aryeh Witnitzer'
 published: '2015-11-16'
 column_slug: null

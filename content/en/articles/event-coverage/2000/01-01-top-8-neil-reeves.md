@@ -2,7 +2,6 @@
 id: r5540y8y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-neil-reeves
 title: 'Top 8: Neil Reeves'
 published: '2000-01-01'
 column_slug: event-coverage

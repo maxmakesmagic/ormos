@@ -2,7 +2,6 @@
 id: jzj21mxh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-5-brian-hegstad-vs-brad-swan
 title: 'Round 5: Brian Hegstad vs. Brad Swan'
 published: '2002-05-31'
 column_slug: event-coverage

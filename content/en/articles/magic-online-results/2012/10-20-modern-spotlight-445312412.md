@@ -2,7 +2,6 @@
 id: fxw341ar
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/10-20-modern-spotlight-445312412
 title: 'Modern Spotlight #445312412'
 published: '2012-10-20'
 column_slug: magic-online-results

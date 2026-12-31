@@ -2,7 +2,6 @@
 id: h5y89hjk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-17-round-1-standings
 title: Round 1 Standings
 published: '2009-07-17'
 column_slug: event-coverage

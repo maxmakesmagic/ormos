@@ -2,7 +2,6 @@
 id: 19jz0hpz
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/04-05-the-trouble-with-tribals
 title: The Trouble with Tribals
 published: '2006-04-05'
 column_slug: houseofcards

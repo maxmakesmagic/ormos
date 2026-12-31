@@ -2,7 +2,6 @@
 id: kx9hc5m8
 kind: event
 lang: en
-path: /en/events/2007/ennat06/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

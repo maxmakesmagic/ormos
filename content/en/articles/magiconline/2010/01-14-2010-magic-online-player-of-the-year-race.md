@@ -2,7 +2,6 @@
 id: zvzm1snx
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/01-14-2010-magic-online-player-of-the-year-race
 title: 2010 Magic Online Player of the Year Race
 published: '2010-01-14'
 column_slug: magiconline

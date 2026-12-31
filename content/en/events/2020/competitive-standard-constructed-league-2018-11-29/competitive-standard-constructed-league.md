@@ -2,7 +2,6 @@
 id: jrrphcv1
 kind: event
 lang: en
-path: /en/events/2020/competitive-standard-constructed-league-2018-11-29/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2018-11-29'
 column_slug: null

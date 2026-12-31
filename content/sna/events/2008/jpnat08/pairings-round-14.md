@@ -2,7 +2,6 @@
 id: zaxvv7kh
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/pairings-round-14
 title: Pairings Round 14
 published: '2008-09-13'
 column_slug: null

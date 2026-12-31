@@ -2,7 +2,6 @@
 id: nztdde4z
 kind: event
 lang: es
-path: /es/events/2013/gpsnt13/grand-prix-santiago-2013-round-4-results
 title: Grand Prix Santiago 2013 Round 4 Results
 published: '2013-11-02'
 column_slug: null

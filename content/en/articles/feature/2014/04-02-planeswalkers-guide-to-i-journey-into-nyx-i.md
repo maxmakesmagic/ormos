@@ -2,7 +2,6 @@
 id: zr2scfbw
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-02-planeswalkers-guide-to-i-journey-into-nyx-i
 title: Planeswalker's Guide to <i>Journey into Nyx</i>
 published: '2014-04-02'
 column_slug: feature

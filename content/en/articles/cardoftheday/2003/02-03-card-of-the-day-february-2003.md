@@ -2,7 +2,6 @@
 id: jgd2mmq2
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2003/02-03-card-of-the-day-february-2003
 title: Card of the Day - February, 2003
 published: '2003-02-03'
 column_slug: cardoftheday

@@ -2,7 +2,6 @@
 id: vynrazq2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-trial-tournament-series-3
 title: Grand Prix Trial Tournament Series
 published: null
 column_slug: event-coverage

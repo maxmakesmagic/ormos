@@ -2,7 +2,6 @@
 id: 5mve98nc
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/top-4-team-profiles
 title: Top 4 Team Profiles
 published: '2007-07-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wa1pb1a5
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-18-recap-day-1-venerdi-booster-draft
 title: Recap Day 1 - Venerdi - Booster Draft
 published: '2015-12-18'
 column_slug: event-coverage

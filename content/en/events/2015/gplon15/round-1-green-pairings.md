@@ -2,7 +2,6 @@
 id: vpse5fb5
 kind: event
 lang: en
-path: /en/events/2015/gplon15/round-1-green-pairings
 title: ROUND 1 GREEN PAIRINGS
 published: '2015-08-15'
 column_slug: null

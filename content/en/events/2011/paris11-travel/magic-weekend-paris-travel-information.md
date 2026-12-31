@@ -2,7 +2,6 @@
 id: 2vx486jt
 kind: event
 lang: en
-path: /en/events/2011/paris11-travel/magic-weekend-paris-travel-information
 title: Magic Weekend Paris Travel Information
 published: null
 column_slug: null

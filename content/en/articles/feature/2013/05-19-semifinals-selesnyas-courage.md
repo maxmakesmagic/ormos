@@ -2,7 +2,6 @@
 id: css2dfes
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-19-semifinals-selesnyas-courage
 title: 'Semifinals: Selesnya''s Courage'
 published: '2013-05-19'
 column_slug: feature

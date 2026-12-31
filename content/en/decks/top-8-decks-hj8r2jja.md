@@ -2,7 +2,6 @@
 id: hj8r2jja
 kind: deck
 lang: en
-path: /en/decks/top-8-decks-hj8r2jja
 title: TOP 8 DECKS
 published: 2015-01-25
 event_code: null

@@ -2,7 +2,6 @@
 id: z2geam0t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2016-magic-online-championship
 title: 2016 MAGIC ONLINE CHAMPIONSHIP
 published: null
 column_slug: event-coverage

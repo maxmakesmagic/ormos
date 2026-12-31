@@ -2,7 +2,6 @@
 id: h27r0g9t
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/02-21-modern-living
 title: Modern Living
 published: '2014-02-21'
 column_slug: latestdevelopments

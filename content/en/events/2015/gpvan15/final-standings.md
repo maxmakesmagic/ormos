@@ -2,7 +2,6 @@
 id: pfkdzsy3
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/final-standings
 title: FINAL STANDINGS
 published: '2015-02-23'
 column_slug: null

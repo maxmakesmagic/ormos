@@ -2,7 +2,6 @@
 id: 0f7xyec7
 kind: event
 lang: en
-path: /en/events/2013/gpque13/grand-prix-quebec-city-round-3-results
 title: Grand Prix Quebec City Round 3 Results
 published: '2013-02-23'
 column_slug: null

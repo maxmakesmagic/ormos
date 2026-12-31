@@ -2,7 +2,6 @@
 id: h4zqrpp5
 kind: deck
 lang: en
-path: /en/decks/mol93856-h4zqrpp5
 title: Magic Online Premiere Event Top 8 Decklists (mol93856)
 published: null
 event_code: null

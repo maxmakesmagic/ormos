@@ -2,7 +2,6 @@
 id: v792rg6c
 kind: event
 lang: jav
-path: /jav/events/2004/gphk04/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

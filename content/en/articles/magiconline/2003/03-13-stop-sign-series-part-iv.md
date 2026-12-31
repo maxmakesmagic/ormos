@@ -2,7 +2,6 @@
 id: q03qcdcz
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/03-13-stop-sign-series-part-iv
 title: Stop Sign Series Part IV
 published: '2003-03-13'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: x5t5j7kd
 kind: event
 lang: nl
-path: /nl/events/2004/ptkob04/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

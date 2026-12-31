@@ -2,7 +2,6 @@
 id: 5vxah06s
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-04-17'
 column_slug: null

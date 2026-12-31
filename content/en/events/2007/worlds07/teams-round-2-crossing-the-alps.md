@@ -2,7 +2,6 @@
 id: x8hfqh4k
 kind: event
 lang: en
-path: /en/events/2007/worlds07/teams-round-2-crossing-the-alps
 title: 'Teams Round 2: Crossing the Alps'
 published: null
 column_slug: null

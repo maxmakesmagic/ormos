@@ -2,7 +2,6 @@
 id: q8t25676
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-29-five-ways-to-fantastic
 title: Five Ways to Fantastic
 published: '2010-05-29'
 column_slug: event-coverage

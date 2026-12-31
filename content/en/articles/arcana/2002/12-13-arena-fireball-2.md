@@ -2,7 +2,6 @@
 id: w5zqzv12
 kind: article
 lang: en
-path: /en/articles/arcana/2002/12-13-arena-fireball-2
 title: Arena Fireball
 published: '2002-12-13'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: kcm9a8ym
 kind: article
 lang: en
-path: /en/articles/arcana/2005/02-22-whenever-ogre-marauder-attacks
 title: Whenever Ogre Marauder Attacks
 published: '2005-02-22'
 column_slug: arcana

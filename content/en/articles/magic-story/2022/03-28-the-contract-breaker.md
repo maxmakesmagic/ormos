@@ -2,7 +2,6 @@
 id: 84pj8jmy
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/03-28-the-contract-breaker
 title: The Contract Breaker
 published: '2022-03-28'
 column_slug: magic-story

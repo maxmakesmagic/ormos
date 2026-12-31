@@ -2,7 +2,6 @@
 id: 6dt5dtj2
 kind: article
 lang: en
-path: /en/articles/arcana/2013/07-05-san-diego-comiccon-2013
 title: San Diego ComicCon 2013
 published: '2013-07-05'
 column_slug: arcana

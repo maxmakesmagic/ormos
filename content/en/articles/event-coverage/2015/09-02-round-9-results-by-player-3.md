@@ -2,7 +2,6 @@
 id: zsm9t9p4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-9-results-by-player-3
 title: Round 9 Results (By Player)
 published: '2015-09-02'
 column_slug: event-coverage

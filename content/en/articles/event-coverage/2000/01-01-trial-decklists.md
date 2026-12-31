@@ -2,7 +2,6 @@
 id: a7c69ec5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-trial-decklists
 title: Trial Decklists
 published: '2000-01-01'
 column_slug: event-coverage

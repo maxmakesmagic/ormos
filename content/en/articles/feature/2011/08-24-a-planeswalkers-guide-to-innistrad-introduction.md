@@ -2,7 +2,6 @@
 id: grt3qsw8
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-24-a-planeswalkers-guide-to-innistrad-introduction
 title: 'A Planeswalker''s Guide to Innistrad: Introduction'
 published: '2011-08-24'
 column_slug: feature

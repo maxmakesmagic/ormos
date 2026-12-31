@@ -2,7 +2,6 @@
 id: 7hcyywzv
 kind: article
 lang: en
-path: /en/articles/feature/2004/04-26-public-speaking-for-judges-part-one
 title: Public Speaking for Judges (Part One)
 published: '2004-04-26'
 column_slug: feature

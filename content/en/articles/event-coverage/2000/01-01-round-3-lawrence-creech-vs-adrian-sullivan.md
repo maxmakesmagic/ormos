@@ -2,7 +2,6 @@
 id: 6g86sf61
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-lawrence-creech-vs-adrian-sullivan
 title: 'Round 3: Lawrence Creech vs. Adrian Sullivan'
 published: '2000-01-01'
 column_slug: event-coverage

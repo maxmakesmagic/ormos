@@ -2,7 +2,6 @@
 id: 81eakh85
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/04-11-interlude-hidden-gems-in-betrayers
 title: 'Interlude: Hidden Gems in Betrayers'
 published: '2005-04-11'
 column_slug: buildingonabudget

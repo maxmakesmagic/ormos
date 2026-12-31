@@ -2,7 +2,6 @@
 id: wntngre7
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/round-15-the-cascade-shopping-network
 title: 'Round 15: The Cascade Shopping Network'
 published: '2012-10-20'
 column_slug: null

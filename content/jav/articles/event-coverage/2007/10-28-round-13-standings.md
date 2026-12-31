@@ -2,7 +2,6 @@
 id: r9y3jgwx
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/10-28-round-13-standings
 title: Round 13 Standings
 published: '2007-10-28'
 column_slug: event-coverage

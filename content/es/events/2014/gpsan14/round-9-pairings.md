@@ -2,7 +2,6 @@
 id: h9jvtkj6
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2014-11-01'
 column_slug: null

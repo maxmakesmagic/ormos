@@ -2,7 +2,6 @@
 id: bahrdtev
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-15-even-the-pros-make-mistakes
 title: 'Round 15: Even the Pros Make Mistakes'
 published: null
 column_slug: null

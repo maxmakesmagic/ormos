@@ -2,7 +2,6 @@
 id: m3twwf32
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2010/07-02-round-4-pairings
 title: Round 4 Pairings
 published: '2010-07-02'
 column_slug: event-coverage

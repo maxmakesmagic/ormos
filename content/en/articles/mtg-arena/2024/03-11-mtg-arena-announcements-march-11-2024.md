@@ -2,7 +2,6 @@
 id: 735kxamm
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/03-11-mtg-arena-announcements-march-11-2024
 title: MTG Arena Announcements – March 11, 2024
 published: '2024-03-11'
 column_slug: mtg-arena

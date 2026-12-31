@@ -2,7 +2,6 @@
 id: y16nzhn4
 kind: event
 lang: en
-path: /en/events/2006/usnat06/feature-grinding-to-respectability
 title: 'Feature: Grinding To Respectability'
 published: null
 column_slug: null

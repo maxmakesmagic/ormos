@@ -2,7 +2,6 @@
 id: wjtsjfn2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/10-29-second-draft-pods
 title: Second Draft Pods
 published: '2000-10-29'
 column_slug: event-coverage

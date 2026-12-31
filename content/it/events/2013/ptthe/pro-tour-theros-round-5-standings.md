@@ -2,7 +2,6 @@
 id: 5x8rycbd
 kind: event
 lang: it
-path: /it/events/2013/ptthe/pro-tour-theros-round-5-standings
 title: Pro Tour Theros Round 5 Standings
 published: '2013-10-11'
 column_slug: null

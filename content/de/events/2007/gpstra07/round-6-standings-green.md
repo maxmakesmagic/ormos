@@ -2,7 +2,6 @@
 id: 20gejzab
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-6-standings-green
 title: Round 6 Standings (Green)
 published: null
 column_slug: null

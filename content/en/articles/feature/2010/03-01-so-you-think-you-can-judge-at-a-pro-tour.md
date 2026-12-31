@@ -2,7 +2,6 @@
 id: harpq4eg
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-01-so-you-think-you-can-judge-at-a-pro-tour
 title: So You Think You Can Judge at a Pro Tour?
 published: '2010-03-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4hptcfa1
 kind: deck
 lang: en
-path: /en/decks/grand-prix-toronto-2017-tournament-results-decklists-4hptcfa1
 title: Top 8 Decklists
 published: 2017-07-24
 event_code: null

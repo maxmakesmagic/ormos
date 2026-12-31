@@ -2,7 +2,6 @@
 id: 1x65j65n
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/02-11-incursion-zones
 title: Incursion Zones
 published: '2009-02-11'
 column_slug: savortheflavor

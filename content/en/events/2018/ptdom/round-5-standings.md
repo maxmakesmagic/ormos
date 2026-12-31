@@ -2,7 +2,6 @@
 id: j5js1p2f
 kind: event
 lang: en
-path: /en/events/2018/ptdom/round-5-standings
 title: Round 5 Standings
 published: '2018-05-30'
 column_slug: null

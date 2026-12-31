@@ -2,7 +2,6 @@
 id: te490m50
 kind: event
 lang: en
-path: /en/events/2013/gpgua13/coverage-of-grand-prix-guadalajara-day-1
 title: Coverage of Grand Prix Guadalajara Day 1
 published: '2013-05-25'
 column_slug: null

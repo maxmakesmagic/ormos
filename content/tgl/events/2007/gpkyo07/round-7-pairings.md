@@ -2,7 +2,6 @@
 id: 0y2xfhab
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkyo07/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

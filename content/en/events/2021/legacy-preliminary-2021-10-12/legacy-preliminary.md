@@ -2,7 +2,6 @@
 id: xs7pt53c
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-10-12/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-10-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ygkawe7x
 kind: event
 lang: cym
-path: /cym/events/2008/gpvie08/round-1-results-green
 title: Round 1 Results (Green)
 published: null
 column_slug: null

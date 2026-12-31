@@ -2,7 +2,6 @@
 id: vcv74n2d
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2011/05-02-draft-simulator-05-02-2011
 title: 'Draft Simulator: 05/02/2011'
 published: '2011-05-02'
 column_slug: draft-simulator

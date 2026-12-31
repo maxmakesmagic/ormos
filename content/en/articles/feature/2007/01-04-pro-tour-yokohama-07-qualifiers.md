@@ -2,7 +2,6 @@
 id: xphya4px
 kind: article
 lang: en
-path: /en/articles/feature/2007/01-04-pro-tour-yokohama-07-qualifiers
 title: Pro Tour Yokohama '07 - Qualifiers
 published: '2007-01-04'
 column_slug: feature

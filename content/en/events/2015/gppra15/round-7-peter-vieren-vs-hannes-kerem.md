@@ -2,7 +2,6 @@
 id: 206dgm7c
 kind: event
 lang: en
-path: /en/events/2015/gppra15/round-7-peter-vieren-vs-hannes-kerem
 title: 'Round 7: Peter Vieren vs. Hannes Kerem'
 published: '2015-08-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2z50bf3k
 kind: event
 lang: en
-path: /en/events/2010/gplyon10/grand-prixlyon-day-1-archive
 title: 'Grand Prix–Lyon: Day 1 Archive'
 published: '2010-05-08'
 column_slug: null

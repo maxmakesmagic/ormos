@@ -2,7 +2,6 @@
 id: y1h9dtr7
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-13-standings
 title: Round 13 Standings
 published: '2018-09-19'
 column_slug: null

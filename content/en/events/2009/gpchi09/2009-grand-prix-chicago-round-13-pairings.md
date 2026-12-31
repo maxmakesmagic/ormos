@@ -2,7 +2,6 @@
 id: 0ysa9509
 kind: event
 lang: en
-path: /en/events/2009/gpchi09/2009-grand-prix-chicago-round-13-pairings
 title: '2009 Grand Prix Chicago: Round 13 Pairings'
 published: '2009-03-07'
 column_slug: null

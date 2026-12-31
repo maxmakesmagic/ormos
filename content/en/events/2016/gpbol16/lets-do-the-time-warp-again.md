@@ -2,7 +2,6 @@
 id: 2kefgzb8
 kind: event
 lang: en
-path: /en/events/2016/gpbol16/lets-do-the-time-warp-again
 title: Let's Do the Time Warp. Again.
 published: '2016-03-05'
 column_slug: null

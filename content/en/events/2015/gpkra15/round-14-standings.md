@@ -2,7 +2,6 @@
 id: 4br7hppn
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-04-19'
 column_slug: null

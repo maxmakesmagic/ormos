@@ -2,7 +2,6 @@
 id: v4wv2pmf
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-top-8-profiles
 title: Top 8 Profiles
 published: '2014-06-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rz3xnp70
 kind: event
 lang: en
-path: /en/events/2002/gptam02/round-7-ed-fear-vs-alex-borteh
 title: 'Round 7: Ed Fear vs. Alex Borteh'
 published: null
 column_slug: null

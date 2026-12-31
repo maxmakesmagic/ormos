@@ -2,7 +2,6 @@
 id: 93nx55h8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-08-feature-hoaen-back-in-black
 title: 'Feature: Hoaen Back in Black'
 published: '2005-07-08'
 column_slug: event-coverage

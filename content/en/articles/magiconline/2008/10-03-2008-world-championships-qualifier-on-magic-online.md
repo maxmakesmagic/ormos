@@ -2,7 +2,6 @@
 id: 90gmrv6s
 kind: article
 lang: en
-path: /en/articles/magiconline/2008/10-03-2008-world-championships-qualifier-on-magic-online
 title: 2008 World Championships Qualifier on Magic Online
 published: '2008-10-03'
 column_slug: magiconline

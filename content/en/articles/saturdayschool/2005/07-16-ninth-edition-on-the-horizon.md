@@ -2,7 +2,6 @@
 id: bj2ra5tm
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/07-16-ninth-edition-on-the-horizon
 title: Ninth Edition on the Horizon
 published: '2005-07-16'
 column_slug: saturdayschool

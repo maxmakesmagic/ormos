@@ -2,7 +2,6 @@
 id: zxcp4hbp
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-08-round-9-standings
 title: Round 9 Standings
 published: '2008-03-08'
 column_slug: event-coverage

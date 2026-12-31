@@ -2,7 +2,6 @@
 id: tpxqq4g2
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-1-dirk-baberowski-vs-martin-beck
 title: 'Round 1: Dirk Baberowski vs. Martin Beck'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: khn96tzx
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-15-mtgrelaunch-planeswalker-garruk
 title: mtgrelaunch_planeswalker_garruk
 published: '2008-07-15'
 column_slug: feature

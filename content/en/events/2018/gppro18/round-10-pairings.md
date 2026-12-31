@@ -2,7 +2,6 @@
 id: 8bzkjtjz
 kind: event
 lang: en
-path: /en/events/2018/gppro18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-08-17'
 column_slug: null

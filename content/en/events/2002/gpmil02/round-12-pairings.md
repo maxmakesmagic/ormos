@@ -2,7 +2,6 @@
 id: 6e85vb3k
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

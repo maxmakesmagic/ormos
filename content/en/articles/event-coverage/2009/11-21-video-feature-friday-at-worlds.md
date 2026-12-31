@@ -2,7 +2,6 @@
 id: 6ya9p655
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-video-feature-friday-at-worlds
 title: 'Video Feature: Friday at Worlds'
 published: '2009-11-21'
 column_slug: event-coverage

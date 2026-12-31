@@ -2,7 +2,6 @@
 id: yfb3d5gy
 kind: event
 lang: it
-path: /it/events/2017/gpmex17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-04-08'
 column_slug: null

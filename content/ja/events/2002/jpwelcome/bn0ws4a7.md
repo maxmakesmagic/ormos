@@ -2,7 +2,6 @@
 id: bn0ws4a7
 kind: event
 lang: ja
-path: /ja/events/2002/jpwelcome/bn0ws4a7
 title: Untitled document
 published: null
 column_slug: null

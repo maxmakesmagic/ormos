@@ -2,7 +2,6 @@
 id: trnm6khv
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2002/06-01-feature-match-round-12-vs
 title: Feature Match Round 12 平林和哉 vs. 阿部和史
 published: '2002-06-01'
 column_slug: event-coverage

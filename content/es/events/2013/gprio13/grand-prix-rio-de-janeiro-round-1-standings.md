@@ -2,7 +2,6 @@
 id: p651mgpy
 kind: event
 lang: es
-path: /es/events/2013/gprio13/grand-prix-rio-de-janeiro-round-1-standings
 title: Grand Prix Rio De Janeiro Round 1 Standings
 published: '2013-03-09'
 column_slug: null

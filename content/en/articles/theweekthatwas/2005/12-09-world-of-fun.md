@@ -2,7 +2,6 @@
 id: nxqygde1
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/12-09-world-of-fun
 title: World of Fun
 published: '2005-12-09'
 column_slug: theweekthatwas

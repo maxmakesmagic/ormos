@@ -2,7 +2,6 @@
 id: atr4aafx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/raphael-levy-hall-of-fame-top-players
 title: RAPHAËL LÉVY - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

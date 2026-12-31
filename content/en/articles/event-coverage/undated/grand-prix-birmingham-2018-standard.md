@@ -2,7 +2,6 @@
 id: yh4qcc97
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-birmingham-2018-standard
 title: Grand Prix Birmingham 2018 (Standard)
 published: null
 column_slug: event-coverage

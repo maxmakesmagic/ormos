@@ -2,7 +2,6 @@
 id: yw2mybz0
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/09-09-round-4-standings
 title: Round 4 Standings
 published: '2006-09-09'
 column_slug: event-coverage

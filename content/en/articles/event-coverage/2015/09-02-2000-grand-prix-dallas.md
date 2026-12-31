@@ -2,7 +2,6 @@
 id: 5gewahcq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-2000-grand-prix-dallas
 title: 2000 Grand Prix Dallas
 published: '2015-09-02'
 column_slug: event-coverage

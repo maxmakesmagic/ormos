@@ -2,7 +2,6 @@
 id: r3mvpf7q
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-06-20'
 column_slug: null

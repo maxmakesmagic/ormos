@@ -2,7 +2,6 @@
 id: s2t5ecay
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/12-07-dominaria-remastered-card-image-gallery
 title: Dominaria Remastered Card Image Gallery
 published: '2022-12-07'
 column_slug: card-image-gallery

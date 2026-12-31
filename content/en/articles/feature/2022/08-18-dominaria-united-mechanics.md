@@ -2,7 +2,6 @@
 id: tt1ppg63
 kind: article
 lang: en
-path: /en/articles/feature/2022/08-18-dominaria-united-mechanics
 title: Dominaria United Mechanics
 published: '2022-08-18'
 column_slug: feature

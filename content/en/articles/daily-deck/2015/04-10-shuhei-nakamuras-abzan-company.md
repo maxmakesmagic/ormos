@@ -2,7 +2,6 @@
 id: gbb1xce0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/04-10-shuhei-nakamuras-abzan-company
 title: Shuhei Nakamura's Abzan Company
 published: '2015-04-10'
 column_slug: daily-deck

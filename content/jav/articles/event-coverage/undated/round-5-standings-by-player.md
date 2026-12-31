@@ -2,7 +2,6 @@
 id: ftdayq9z
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-5-standings-by-player
 title: Round 5 Standings (by Player)
 published: null
 column_slug: event-coverage

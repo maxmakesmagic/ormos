@@ -2,7 +2,6 @@
 id: frp959xj
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-09-shards-of-alara-wallpaper-2
 title: Shards of Alara Wallpaper 2
 published: '2008-09-09'
 column_slug: feature

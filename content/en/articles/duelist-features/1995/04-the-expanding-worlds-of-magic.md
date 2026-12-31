@@ -2,7 +2,6 @@
 id: 9dba84bc
 kind: article
 lang: en
-path: /en/articles/duelist-features/1995/04-the-expanding-worlds-of-magic
 title: 'The Expanding Worlds of Magic: The Gathering'
 published: '1995'
 column_slug: duelist-features

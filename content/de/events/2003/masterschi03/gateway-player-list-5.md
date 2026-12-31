@@ -2,7 +2,6 @@
 id: qw0pnrvf
 kind: event
 lang: de
-path: /de/events/2003/masterschi03/gateway-player-list-5
 title: Gateway Player List
 published: null
 column_slug: null

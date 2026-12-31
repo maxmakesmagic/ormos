@@ -2,7 +2,6 @@
 id: s03re8ka
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/9-roc-herms-vs
 title: 'ラウンド 9: Roc Herms vs. 吉川祐輔'
 published: null
 column_slug: null

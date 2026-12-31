@@ -2,7 +2,6 @@
 id: v5y59tns
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-17-eyeing-that-flying-eel
 title: Eyeing that Flying Eel
 published: '2013-07-17'
 column_slug: feature

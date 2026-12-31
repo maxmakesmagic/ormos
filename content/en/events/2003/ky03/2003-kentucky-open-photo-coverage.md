@@ -2,7 +2,6 @@
 id: t54kwz6d
 kind: event
 lang: en
-path: /en/events/2003/ky03/2003-kentucky-open-photo-coverage
 title: 2003 Kentucky Open Photo Coverage
 published: null
 column_slug: null

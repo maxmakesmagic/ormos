@@ -2,7 +2,6 @@
 id: 6gpnrn7t
 kind: event
 lang: de
-path: /de/events/2002/gpcop02/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

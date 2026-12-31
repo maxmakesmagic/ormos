@@ -2,7 +2,6 @@
 id: tgg75tvv
 kind: event
 lang: en
-path: /en/events/2016/gprot16/team-sealed-deck-construction-with-stark-3-turtenwald-5-duke
 title: Team Sealed Deck Construction with Stark, (3) Turtenwald, (5) Duke
 published: '2016-11-12'
 column_slug: null

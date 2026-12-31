@@ -2,7 +2,6 @@
 id: k9ayda6g
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/11-28-2017-world-magic-cup-faq-and-modern-decks
 title: 2017 World Magic Cup FAQ and Modern Decks
 published: '2017-11-28'
 column_slug: organized-play

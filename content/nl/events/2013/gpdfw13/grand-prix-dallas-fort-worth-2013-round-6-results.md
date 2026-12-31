@@ -2,7 +2,6 @@
 id: dq6q3q1r
 kind: event
 lang: nl
-path: /nl/events/2013/gpdfw13/grand-prix-dallas-fort-worth-2013-round-6-results
 title: Grand Prix Dallas-Fort Worth 2013 Round 6 Results
 published: '2013-12-07'
 column_slug: null

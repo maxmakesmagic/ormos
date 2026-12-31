@@ -2,7 +2,6 @@
 id: c6ncd3rh
 kind: event
 lang: en
-path: /en/events/2013/ptths13/pro-tour-theros-round-12-pairings
 title: Pro Tour Theros Round 12 Pairings
 published: '2013-10-12'
 column_slug: null

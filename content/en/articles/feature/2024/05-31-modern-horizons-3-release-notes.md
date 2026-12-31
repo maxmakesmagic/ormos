@@ -2,7 +2,6 @@
 id: e2j3xnsp
 kind: article
 lang: en
-path: /en/articles/feature/2024/05-31-modern-horizons-3-release-notes
 title: Modern Horizons 3 Release Notes
 published: '2024-05-31'
 column_slug: feature

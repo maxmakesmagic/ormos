@@ -2,7 +2,6 @@
 id: 6qe76yg6
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/01-18-aether-or
 title: Aether/Or
 published: '2017-01-18'
 column_slug: magiconline

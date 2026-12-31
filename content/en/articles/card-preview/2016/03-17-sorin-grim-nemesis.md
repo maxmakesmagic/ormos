@@ -2,7 +2,6 @@
 id: 4qjnx34n
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/03-17-sorin-grim-nemesis
 title: Sorin, Grim Nemesis
 published: '2016-03-17'
 column_slug: card-preview

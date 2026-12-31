@@ -2,7 +2,6 @@
 id: zdpr44g5
 kind: event
 lang: en
-path: /en/events/2004/osaka05/grand-prix-osaka-artist-dave-dorman
 title: Grand Prix Osaka Artist - Dave Dorman
 published: null
 column_slug: null

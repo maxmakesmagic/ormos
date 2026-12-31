@@ -2,7 +2,6 @@
 id: hymthhk7
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-09-6-kamiel-cornelissen-vs
 title: 'ラウンド 6: Kamiel Cornelissen vs. 石田格'
 published: '2003-05-09'
 column_slug: event-coverage

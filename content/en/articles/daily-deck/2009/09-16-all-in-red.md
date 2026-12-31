@@ -2,7 +2,6 @@
 id: chhb9bxx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/09-16-all-in-red
 title: All-In Red
 published: '2009-09-16'
 column_slug: daily-deck

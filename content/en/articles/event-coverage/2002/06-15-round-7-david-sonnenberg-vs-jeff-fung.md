@@ -2,7 +2,6 @@
 id: y52s8qv6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-15-round-7-david-sonnenberg-vs-jeff-fung
 title: 'Round 7: David Sonnenberg vs. Jeff Fung'
 published: '2002-06-15'
 column_slug: event-coverage

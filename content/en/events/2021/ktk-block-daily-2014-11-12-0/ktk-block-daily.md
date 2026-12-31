@@ -2,7 +2,6 @@
 id: x7hvhj1v
 kind: event
 lang: en
-path: /en/events/2021/ktk-block-daily-2014-11-12-0/ktk-block-daily
 title: KTK Block Daily
 published: '2014-11-12'
 column_slug: null

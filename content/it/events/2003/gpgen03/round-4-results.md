@@ -2,7 +2,6 @@
 id: 3sz06e30
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

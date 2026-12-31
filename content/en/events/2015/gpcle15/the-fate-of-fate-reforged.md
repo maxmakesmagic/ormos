@@ -2,7 +2,6 @@
 id: 95sbh2q0
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/the-fate-of-fate-reforged
 title: THE FATE OF FATE REFORGED
 published: '2015-03-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w08zm2dz
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-10-round-3-pairings
 title: Round 3 Pairings
 published: '2004-06-10'
 column_slug: event-coverage

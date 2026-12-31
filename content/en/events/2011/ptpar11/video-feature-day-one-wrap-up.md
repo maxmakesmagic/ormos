@@ -2,7 +2,6 @@
 id: tg01bp73
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/video-feature-day-one-wrap-up
 title: 'Video Feature: Day One Wrap-up'
 published: '2011-02-10'
 column_slug: null

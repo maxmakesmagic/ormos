@@ -2,7 +2,6 @@
 id: edks9djv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-20-quick-question-3-most-surprising-card-deck-you-saw-so-far
 title: 'Quick Question #3: Most Surprising Card/Deck You Saw So Far?'
 published: '2014-01-20'
 column_slug: event-coverage

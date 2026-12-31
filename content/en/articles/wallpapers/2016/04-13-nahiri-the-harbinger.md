@@ -2,7 +2,6 @@
 id: czmsme05
 kind: article
 lang: en
-path: /en/articles/wallpapers/2016/04-13-nahiri-the-harbinger
 title: Nahiri, the Harbinger
 published: '2016-04-13'
 column_slug: wallpapers

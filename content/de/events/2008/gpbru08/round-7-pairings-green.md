@@ -2,7 +2,6 @@
 id: mfqa1kap
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-7-pairings-green
 title: Round 7 Pairings (Green)
 published: null
 column_slug: null

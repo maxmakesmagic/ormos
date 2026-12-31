@@ -2,7 +2,6 @@
 id: 3k38s460
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-25-round-5-standings-2
 title: Round 5 Standings
 published: '2006-03-25'
 column_slug: event-coverage

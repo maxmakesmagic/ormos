@@ -2,7 +2,6 @@
 id: kjrk93d8
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-2-pairings-blue-bracket
 title: 'Round 2: Pairings (Blue Bracket)'
 published: null
 column_slug: null

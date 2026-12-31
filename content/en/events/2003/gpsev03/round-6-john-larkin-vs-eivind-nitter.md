@@ -2,7 +2,6 @@
 id: mjzpt3fy
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/round-6-john-larkin-vs-eivind-nitter
 title: 'Round 6: John Larkin vs. Eivind Nitter'
 published: null
 column_slug: null

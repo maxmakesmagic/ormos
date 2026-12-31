@@ -2,7 +2,6 @@
 id: 6thzfg9a
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/11-01-pauper-premier-65058209
 title: 'Pauper Premier #65058209'
 published: '2009-11-01'
 column_slug: magic-online-results

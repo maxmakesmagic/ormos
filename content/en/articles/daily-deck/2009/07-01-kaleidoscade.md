@@ -2,7 +2,6 @@
 id: hd3qjswz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/07-01-kaleidoscade
 title: Kaleidoscade
 published: '2009-07-01'
 column_slug: daily-deck

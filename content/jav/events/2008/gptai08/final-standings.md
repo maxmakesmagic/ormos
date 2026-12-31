@@ -2,7 +2,6 @@
 id: m45sa45f
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/final-standings
 title: Final Standings
 published: '2008-11-27'
 column_slug: null

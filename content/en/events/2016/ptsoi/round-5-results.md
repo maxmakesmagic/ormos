@@ -2,7 +2,6 @@
 id: 16pttyvv
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-04-22'
 column_slug: null

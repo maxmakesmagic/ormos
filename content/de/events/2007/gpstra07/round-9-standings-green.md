@@ -2,7 +2,6 @@
 id: 0qg4j737
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-9-standings-green
 title: Round 9 Standings (Green)
 published: null
 column_slug: null

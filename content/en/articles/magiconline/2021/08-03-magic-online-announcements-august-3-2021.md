@@ -2,7 +2,6 @@
 id: 6d9ryzac
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/08-03-magic-online-announcements-august-3-2021
 title: Magic Online Announcements, August 3, 2021
 published: '2021-08-03'
 column_slug: magiconline

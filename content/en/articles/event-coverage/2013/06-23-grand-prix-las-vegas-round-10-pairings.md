@@ -2,7 +2,6 @@
 id: mnpwv791
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-23-grand-prix-las-vegas-round-10-pairings
 title: Grand Prix Las Vegas Round 10 Pairings
 published: '2013-06-23'
 column_slug: event-coverage

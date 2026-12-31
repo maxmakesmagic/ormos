@@ -2,7 +2,6 @@
 id: 160ad7z0
 kind: event
 lang: es
-path: /es/events/2008/gpmad08/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

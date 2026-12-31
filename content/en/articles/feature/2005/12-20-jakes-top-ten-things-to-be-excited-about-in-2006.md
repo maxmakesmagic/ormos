@@ -2,7 +2,6 @@
 id: m2e8r45m
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-20-jakes-top-ten-things-to-be-excited-about-in-2006
 title: Jake’s Top Ten Things to Be Excited about in 2006
 published: '2005-12-20'
 column_slug: feature

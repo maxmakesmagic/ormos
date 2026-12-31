@@ -2,7 +2,6 @@
 id: rnx9nvw9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-christian-luhrs-vs-darwin-kastle
 title: 'Round 7: Christian Lührs vs. Darwin Kastle'
 published: '2000-01-01'
 column_slug: event-coverage

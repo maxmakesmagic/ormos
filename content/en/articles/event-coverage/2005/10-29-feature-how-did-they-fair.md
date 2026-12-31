@@ -2,7 +2,6 @@
 id: ta77nxqp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-feature-how-did-they-fair
 title: 'Feature: How Did They Fair?'
 published: '2005-10-29'
 column_slug: event-coverage

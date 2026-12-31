@@ -2,7 +2,6 @@
 id: rk8xy39n
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2023/05-02-march-of-the-machine-the-aftermath-variant-card-image-gallery
 title: 'March of the Machine: The Aftermath Variant Card Image Gallery'
 published: '2023-05-02'
 column_slug: card-image-gallery

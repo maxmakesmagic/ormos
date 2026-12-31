@@ -2,7 +2,6 @@
 id: a7p1kr29
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-10-22'
 column_slug: null

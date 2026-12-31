@@ -2,7 +2,6 @@
 id: 1yay6sk9
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/round-13-draw-two
 title: 'Round 13: Draw Two'
 published: '2009-02-28'
 column_slug: null

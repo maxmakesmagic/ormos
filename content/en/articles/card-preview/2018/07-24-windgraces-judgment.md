@@ -2,7 +2,6 @@
 id: j390j4mf
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/07-24-windgraces-judgment
 title: Windgrace's Judgment
 published: '2018-07-24'
 column_slug: card-preview

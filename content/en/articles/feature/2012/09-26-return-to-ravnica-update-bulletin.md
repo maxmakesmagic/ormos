@@ -2,7 +2,6 @@
 id: b6d406cg
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-26-return-to-ravnica-update-bulletin
 title: Return to Ravnica Update Bulletin
 published: '2012-09-26'
 column_slug: feature

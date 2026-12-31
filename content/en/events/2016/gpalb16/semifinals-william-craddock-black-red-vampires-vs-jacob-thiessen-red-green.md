@@ -2,7 +2,6 @@
 id: eax4racm
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/semifinals-william-craddock-black-red-vampires-vs-jacob-thiessen-red-green
 title: 'Semifinals: William Craddock (Black-Red Vampires) vs. Jacob Thiessen (Red-Green
   Werewolves)'
 published: '2016-04-18'

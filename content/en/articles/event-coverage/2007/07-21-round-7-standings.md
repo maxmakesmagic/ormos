@@ -2,7 +2,6 @@
 id: c45tw3wy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-21-round-7-standings
 title: Round 7 Standings
 published: '2007-07-21'
 column_slug: event-coverage

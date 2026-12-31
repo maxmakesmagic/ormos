@@ -2,7 +2,6 @@
 id: naj58y3w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-22-one-minute-with-justin-west
 title: One Minute With Justin West
 published: '2002-11-22'
 column_slug: event-coverage

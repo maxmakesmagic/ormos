@@ -2,7 +2,6 @@
 id: 3ryyjfey
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-christoph-lippert-vs-bram-snepvangers
 title: 'Round 11: Christoph Lippert vs. Bram Snepvangers'
 published: null
 column_slug: event-coverage

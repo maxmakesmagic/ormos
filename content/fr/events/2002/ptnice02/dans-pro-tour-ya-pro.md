@@ -2,7 +2,6 @@
 id: f1hspkn3
 kind: event
 lang: fr
-path: /fr/events/2002/ptnice02/dans-pro-tour-ya-pro
 title: Dans Pro Tour, y’a Pro...
 published: null
 column_slug: null

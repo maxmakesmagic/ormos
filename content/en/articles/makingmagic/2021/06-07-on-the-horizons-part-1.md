@@ -2,7 +2,6 @@
 id: 68c8se6g
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/06-07-on-the-horizons-part-1
 title: On the Horizons, Part 1
 published: '2021-06-07'
 column_slug: makingmagic

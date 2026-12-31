@@ -2,7 +2,6 @@
 id: em17nhc2
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-4-chris-clapton-vs-stuart-wright
 title: 'Round 4: Chris Clapton vs. Stuart Wright'
 published: null
 column_slug: null

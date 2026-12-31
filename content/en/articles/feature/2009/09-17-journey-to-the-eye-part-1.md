@@ -2,7 +2,6 @@
 id: y9kwa4a1
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-17-journey-to-the-eye-part-1
 title: Journey to the Eye, Part 1
 published: '2009-09-17'
 column_slug: feature

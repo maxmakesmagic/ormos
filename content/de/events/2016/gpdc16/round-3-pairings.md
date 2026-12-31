@@ -2,7 +2,6 @@
 id: xkgf8btc
 kind: event
 lang: de
-path: /de/events/2016/gpdc16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-03-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 01z994ns
 kind: article
 lang: en
-path: /en/articles/arcana/2012/06-14-duels-of-the-planeswalkers-2013-promos
 title: Duels of the Planeswalkers 2013 Promos
 published: '2012-06-14'
 column_slug: arcana

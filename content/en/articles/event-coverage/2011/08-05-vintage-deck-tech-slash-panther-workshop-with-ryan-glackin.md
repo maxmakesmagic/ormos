@@ -2,7 +2,6 @@
 id: 5xzp55r5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-05-vintage-deck-tech-slash-panther-workshop-with-ryan-glackin
 title: Vintage Deck Tech – Slash Panther -Workshop with Ryan Glackin
 published: '2011-08-05'
 column_slug: event-coverage

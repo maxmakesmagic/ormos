@@ -2,7 +2,6 @@
 id: as8vg96z
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-18-grand-prix-sacramento-2014-round-15-pairings
 title: Grand Prix Sacramento 2014 Round 15 Pairings
 published: '2014-01-18'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: k2p4q3v8
 kind: event
 lang: it
-path: /it/events/2003/natfra03/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

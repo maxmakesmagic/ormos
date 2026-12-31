@@ -2,7 +2,6 @@
 id: 7j82e7ts
 kind: event
 lang: en
-path: /en/events/2019/gpatl18/round-11-results
 title: Round 11 Results
 published: '2018-10-31'
 column_slug: null

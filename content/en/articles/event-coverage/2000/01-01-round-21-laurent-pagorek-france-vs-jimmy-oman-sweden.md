@@ -2,7 +2,6 @@
 id: 1xkeqaym
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-21-laurent-pagorek-france-vs-jimmy-oman-sweden
 title: 'Round 21: Laurent Pagorek (France) vs. Jimmy Oman (Sweden)'
 published: '2000-01-01'
 column_slug: event-coverage

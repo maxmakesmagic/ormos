@@ -2,7 +2,6 @@
 id: 5ebwvbac
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/khans-of-tarkir-sample-sealed-pool
 title: KHANS OF TARKIR – SAMPLE SEALED POOL
 published: '2014-11-29'
 column_slug: null

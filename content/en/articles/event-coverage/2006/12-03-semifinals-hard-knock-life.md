@@ -2,7 +2,6 @@
 id: 43ks6x85
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-03-semifinals-hard-knock-life
 title: 'Semifinals: Hard-Knock Life'
 published: '2006-12-03'
 column_slug: event-coverage

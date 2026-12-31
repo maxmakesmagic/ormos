@@ -2,7 +2,6 @@
 id: gsw36zaz
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2002/07-14-quartas-de-final-raphael-fontana-gunther-vs-luis-sergio-massaro
 title: 'Quartas de Final: Raphael Fontana Günther vs. Luis Sérgio Massaro'
 published: '2002-07-14'
 column_slug: event-coverage

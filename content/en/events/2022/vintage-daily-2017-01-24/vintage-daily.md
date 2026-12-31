@@ -2,7 +2,6 @@
 id: 00arxzmw
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2017-01-24/vintage-daily
 title: Vintage Daily
 published: '2017-01-24'
 column_slug: null

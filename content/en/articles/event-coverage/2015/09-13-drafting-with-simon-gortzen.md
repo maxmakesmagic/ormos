@@ -2,7 +2,6 @@
 id: d20m9myt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-drafting-with-simon-gortzen
 title: Drafting with Simon Görtzen
 published: '2015-09-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y4zbdwh2
 kind: event
 lang: en
-path: /en/events/2014/washingtondc14/grand-prix-washington-d-c-2014-event-information
 title: Grand Prix Washington D.C. 2014 Event Information
 published: null
 column_slug: null

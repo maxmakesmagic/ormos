@@ -2,7 +2,6 @@
 id: 2cadsbmt
 kind: article
 lang: en
-path: /en/articles/feature/2021/11-18-heads-i-win-tails-you-lose-commander-decklist
 title: Heads I Win, Tails You Lose Commander Decklist
 published: '2021-11-18'
 column_slug: feature

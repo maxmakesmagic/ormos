@@ -2,7 +2,6 @@
 id: y5xthsjv
 kind: event
 lang: pt
-path: /pt/events/2008/gpmad08/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

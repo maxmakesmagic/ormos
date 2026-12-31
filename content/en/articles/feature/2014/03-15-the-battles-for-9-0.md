@@ -2,7 +2,6 @@
 id: vk4dfpxr
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-15-the-battles-for-9-0
 title: THE BATTLES FOR 9-0
 published: '2014-03-15'
 column_slug: feature

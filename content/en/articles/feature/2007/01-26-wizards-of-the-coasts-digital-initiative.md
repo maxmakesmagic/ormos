@@ -2,7 +2,6 @@
 id: 8feydmeh
 kind: article
 lang: en
-path: /en/articles/feature/2007/01-26-wizards-of-the-coasts-digital-initiative
 title: Wizards of the Coast's Digital Initiative
 published: '2007-01-26'
 column_slug: feature

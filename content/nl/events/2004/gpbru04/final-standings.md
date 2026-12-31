@@ -2,7 +2,6 @@
 id: w1gmw5c3
 kind: event
 lang: nl
-path: /nl/events/2004/gpbru04/final-standings
 title: Final Standings
 published: null
 column_slug: null

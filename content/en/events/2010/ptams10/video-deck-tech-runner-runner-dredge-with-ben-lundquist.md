@@ -2,7 +2,6 @@
 id: 0avy5mxv
 kind: event
 lang: en
-path: /en/events/2010/ptams10/video-deck-tech-runner-runner-dredge-with-ben-lundquist
 title: 'Video Deck Tech: Runner Runner Dredge with Ben Lundquist'
 published: '2010-09-03'
 column_slug: null

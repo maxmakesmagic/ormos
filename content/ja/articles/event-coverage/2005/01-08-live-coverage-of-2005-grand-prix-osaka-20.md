@@ -2,7 +2,6 @@
 id: mzqk10nh
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/01-08-live-coverage-of-2005-grand-prix-osaka-20
 title: Live Coverage of 2005 Grand Prix Osaka
 published: '2005-01-08'
 column_slug: event-coverage

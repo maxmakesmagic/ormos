@@ -2,7 +2,6 @@
 id: scayt93s
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/03-11-changes-to-mtgo-ptq-and-mocs-schedules
 title: Changes to MTGO PTQ and MOCS schedules
 published: '2014-03-11'
 column_slug: magiconline

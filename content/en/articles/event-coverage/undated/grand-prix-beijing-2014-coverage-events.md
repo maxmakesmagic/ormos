@@ -2,7 +2,6 @@
 id: vvsbe030
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-beijing-2014-coverage-events
 title: GRAND PRIX BEIJING 2014 - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

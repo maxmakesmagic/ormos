@@ -2,7 +2,6 @@
 id: jwpnm8ve
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-12-results
 title: Round 12 Results
 published: '2019-01-03'
 column_slug: null

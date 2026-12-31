@@ -2,7 +2,6 @@
 id: y1yrj3vd
 kind: story
 lang: en
-path: /story/planes/shandalar
 title: SHANDALAR
 published: null
 authors: []

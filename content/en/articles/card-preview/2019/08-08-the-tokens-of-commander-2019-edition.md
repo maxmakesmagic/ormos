@@ -2,7 +2,6 @@
 id: jfb5nxyv
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/08-08-the-tokens-of-commander-2019-edition
 title: The Tokens of Commander (2019 Edition)
 published: '2019-08-08'
 column_slug: card-preview

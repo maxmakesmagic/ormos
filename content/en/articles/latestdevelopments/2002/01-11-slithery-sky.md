@@ -2,7 +2,6 @@
 id: 6k5bhzav
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/01-11-slithery-sky
 title: Slithery Sky
 published: '2002-01-11'
 column_slug: latestdevelopments

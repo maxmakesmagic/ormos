@@ -2,7 +2,6 @@
 id: 6vv8wa71
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

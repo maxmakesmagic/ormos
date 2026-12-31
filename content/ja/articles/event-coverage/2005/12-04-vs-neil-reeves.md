@@ -2,7 +2,6 @@
 id: r4ajjndd
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-04-vs-neil-reeves
 title: '団体戦決勝: 大礒 正嗣(広島) vs. Neil Reeves(アメリカ)'
 published: '2005-12-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ez4r1847
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/02-28-sharing-the-wealth
 title: Sharing the Wealth
 published: '2002-02-28'
 column_slug: houseofcards

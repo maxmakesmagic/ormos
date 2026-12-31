@@ -2,7 +2,6 @@
 id: a892sve4
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/round-10-pierre-malherbaud-vs-mattias-jorstedt
 title: 'Round 10: Pierre Malherbaud vs. Mattias Jorstedt'
 published: null
 column_slug: null

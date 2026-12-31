@@ -2,7 +2,6 @@
 id: e2ax85e7
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/09-05-big-hulk-big-problem
 title: Big Hulk, Big Problem
 published: '2006-09-05'
 column_slug: limitedinformation

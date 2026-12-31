@@ -2,7 +2,6 @@
 id: apjvnv3t
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/05-12-the-big-guys
 title: The Big Guys
 published: '2011-05-12'
 column_slug: top-decks

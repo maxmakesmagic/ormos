@@ -2,7 +2,6 @@
 id: aqqwsvyf
 kind: event
 lang: en
-path: /en/events/2022/competitive-commander-constructed-league-2017-12-20/competitive-commander-constructed-league
 title: Competitive Commander Constructed League
 published: '2017-12-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fg4wn9ca
 kind: event
 lang: en
-path: /en/events/2016/vintage-daily-2016-09-04/vintage-daily
 title: Vintage Daily
 published: '2016-09-04'
 column_slug: null

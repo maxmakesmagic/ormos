@@ -2,7 +2,6 @@
 id: e9hncmpa
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/the-specialty-of-each-clan
 title: THE SPECIALTY OF EACH CLAN
 published: '2014-10-04'
 column_slug: null

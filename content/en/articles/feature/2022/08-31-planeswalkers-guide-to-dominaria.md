@@ -2,7 +2,6 @@
 id: 1qk3xnx2
 kind: article
 lang: en
-path: /en/articles/feature/2022/08-31-planeswalkers-guide-to-dominaria
 title: Planeswalker's Guide to Dominaria
 published: '2022-08-31'
 column_slug: feature

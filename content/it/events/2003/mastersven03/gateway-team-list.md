@@ -2,7 +2,6 @@
 id: 8z2tywp4
 kind: event
 lang: it
-path: /it/events/2003/mastersven03/gateway-team-list
 title: Gateway Team List
 published: null
 column_slug: null

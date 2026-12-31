@@ -2,7 +2,6 @@
 id: pjsf4sve
 kind: event
 lang: en
-path: /en/events/2021/pauper-showcase-challenge-2021-11-07/pauper-showcase-challenge
 title: Pauper Showcase Challenge
 published: '2021-11-07'
 column_slug: null

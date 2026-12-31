@@ -2,7 +2,6 @@
 id: c9zx1fs3
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2025/07-25-card-list
 title: 'Magic Online Treasure Chests: July 25, 2025'
 column_slug: treasure-chests
 column: Treasure Chests

@@ -2,7 +2,6 @@
 id: vvw06td9
 kind: event
 lang: jav
-path: /jav/events/2015/gphk15/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-08-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ts4702en
 kind: article
 lang: en
-path: /en/articles/arcana/2014/09-05-the-khans-of-tarkir-tri-lands
 title: The Khans of Tarkir Tri-Lands
 published: '2014-09-05'
 column_slug: arcana

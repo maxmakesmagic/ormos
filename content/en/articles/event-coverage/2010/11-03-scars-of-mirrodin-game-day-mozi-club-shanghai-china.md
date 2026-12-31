@@ -2,7 +2,6 @@
 id: b3b58gt9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-mozi-club-shanghai-china
 title: 'Scars of Mirrodin Game Day: Mozi Club, Shanghai, China'
 published: '2010-11-03'
 column_slug: event-coverage

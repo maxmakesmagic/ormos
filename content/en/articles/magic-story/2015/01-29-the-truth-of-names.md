@@ -2,7 +2,6 @@
 id: 9q0btfrk
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/01-29-the-truth-of-names
 title: The Truth of Names
 published: '2015-01-29'
 column_slug: magic-story

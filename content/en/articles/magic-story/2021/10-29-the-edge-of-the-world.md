@@ -2,7 +2,6 @@
 id: cqaabpv5
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/10-29-the-edge-of-the-world
 title: The Edge of the World
 published: '2021-10-29'
 column_slug: magic-story

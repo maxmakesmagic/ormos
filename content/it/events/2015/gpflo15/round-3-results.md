@@ -2,7 +2,6 @@
 id: 4x5hatky
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-05-16'
 column_slug: null

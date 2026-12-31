@@ -2,7 +2,6 @@
 id: crb366vx
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-22-commander-2017-edition-synergiesin-graphics
 title: Commander (2017 Edition) Synergies—In Graphics
 published: '2017-08-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2cqesxb3
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/grand-prix-trial-winners
 title: Grand Prix Trial Winners
 published: '2015-02-21'
 column_slug: null

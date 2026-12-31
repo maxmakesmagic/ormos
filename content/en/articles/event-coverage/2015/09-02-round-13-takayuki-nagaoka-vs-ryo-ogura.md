@@ -2,7 +2,6 @@
 id: xyktz30e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-13-takayuki-nagaoka-vs-ryo-ogura
 title: 'Round 13: Takayuki Nagaoka vs. Ryo Ogura'
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: f8034t2f
 kind: event
 lang: es
-path: /es/articles/event-coverage/2000/01-01-draft-1-alex-shvartsman
 title: 'Draft 1: Alex Shvartsman'
 published: '2000-01-01'
 column_slug: event-coverage

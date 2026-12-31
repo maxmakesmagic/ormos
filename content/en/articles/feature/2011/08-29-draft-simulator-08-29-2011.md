@@ -2,7 +2,6 @@
 id: 812ngbeq
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-29-draft-simulator-08-29-2011
 title: 'Draft Simulator: 08/29/2011'
 published: '2011-08-29'
 column_slug: feature

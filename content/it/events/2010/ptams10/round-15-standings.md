@@ -2,7 +2,6 @@
 id: 31ejkcnt
 kind: event
 lang: it
-path: /it/events/2010/ptams10/round-15-standings
 title: Round 15 Standings
 published: '2010-09-04'
 column_slug: null

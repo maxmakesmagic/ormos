@@ -2,7 +2,6 @@
 id: 2cdahqqs
 kind: event
 lang: en
-path: /en/events/2003/ptno03/day-2-recap
 title: Day 2 Recap
 published: null
 column_slug: null

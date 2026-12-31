@@ -2,7 +2,6 @@
 id: nydegq62
 kind: event
 lang: jav
-path: /jav/events/2003/kyoto03/grand-prix-kyoto-trial-schedule
 title: Grand Prix - Kyoto Trial Schedule
 published: null
 column_slug: null

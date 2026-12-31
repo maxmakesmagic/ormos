@@ -2,7 +2,6 @@
 id: tswqbfqd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-chi-fai-teddy-ng-vs-chung-yin-bruno-lam
 title: 'Round 12: Chi Fai Teddy Ng vs. Chung Yin Bruno Lam'
 published: '2000-01-01'
 column_slug: event-coverage

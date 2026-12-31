@@ -2,7 +2,6 @@
 id: k2bcm8rm
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-19-eighth-edition-rollout-stronghold
 title: Eighth Edition Rollout - Stronghold
 published: '2003-06-19'
 column_slug: eighthedition

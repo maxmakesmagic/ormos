@@ -2,7 +2,6 @@
 id: gk8s3vza
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-28-grand-prixbrussels-round-16-pairings
 title: 'Grand Prix–Brussels: Round 16 Pairings'
 published: '2010-03-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tyyge7yh
 kind: event
 lang: en
-path: /en/events/2014/ptm15/a-photo-essay
 title: A PHOTO ESSAY
 published: '2014-08-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6k8cxtxz
 kind: event
 lang: nl
-path: /nl/events/2015/gpcle15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-03-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ejac8mgy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/its-pardee-time
 title: It's Pardee Time!
 published: null
 column_slug: event-coverage

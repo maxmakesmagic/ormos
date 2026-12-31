@@ -2,7 +2,6 @@
 id: gkqq4n12
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-7-gerry-thompson-u-b-control-vs-josh-utter-leyton-u-b-control
 title: 'Round 7: Gerry Thompson (U/B Control) vs. Josh Utter-Leyton (U/B Control)'
 published: '2017-10-06'
 column_slug: null

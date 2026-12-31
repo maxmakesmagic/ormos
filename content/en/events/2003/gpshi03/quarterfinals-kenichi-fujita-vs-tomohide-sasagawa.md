@@ -2,7 +2,6 @@
 id: 254dtj8s
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/quarterfinals-kenichi-fujita-vs-tomohide-sasagawa
 title: 'Quarterfinals: Ken''ichi Fujita vs. Tomohide Sasagawa'
 published: null
 column_slug: null

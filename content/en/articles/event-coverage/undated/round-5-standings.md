@@ -2,7 +2,6 @@
 id: 4451da3m
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: event-coverage

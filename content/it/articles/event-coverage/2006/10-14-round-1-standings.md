@@ -2,7 +2,6 @@
 id: 7953xxhr
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/10-14-round-1-standings
 title: Round 1 Standings
 published: '2006-10-14'
 column_slug: event-coverage

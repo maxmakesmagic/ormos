@@ -2,7 +2,6 @@
 id: sdnepy55
 kind: event
 lang: en
-path: /en/events/2021/sealed-stx-block-champ-qual-2021-05-17/sealed-stx-block-champ-qual
 title: Sealed STX Block Champ Qual
 published: '2021-05-17'
 column_slug: null

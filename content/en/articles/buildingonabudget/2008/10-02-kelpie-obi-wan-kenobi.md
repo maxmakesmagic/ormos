@@ -2,7 +2,6 @@
 id: efz3h6hm
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/10-02-kelpie-obi-wan-kenobi
 title: Kelpie, Obi-Wan Kenobi...
 published: '2008-10-02'
 column_slug: buildingonabudget

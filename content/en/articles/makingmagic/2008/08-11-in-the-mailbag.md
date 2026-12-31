@@ -2,7 +2,6 @@
 id: rcww1waf
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/08-11-in-the-mailbag
 title: In the Mailbag
 published: '2008-08-11'
 column_slug: makingmagic

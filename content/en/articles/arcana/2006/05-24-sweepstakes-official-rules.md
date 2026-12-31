@@ -2,7 +2,6 @@
 id: 5reyhfp6
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-24-sweepstakes-official-rules
 title: Sweepstakes Official Rules
 published: '2006-05-24'
 column_slug: arcana

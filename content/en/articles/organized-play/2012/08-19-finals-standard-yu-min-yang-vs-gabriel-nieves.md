@@ -2,7 +2,6 @@
 id: nv2ppa6n
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-19-finals-standard-yu-min-yang-vs-gabriel-nieves
 title: 'Finals Standard: Yu Min Yang vs Gabriel Nieves'
 published: '2012-08-19'
 column_slug: organized-play

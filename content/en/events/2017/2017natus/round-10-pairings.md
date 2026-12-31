@@ -2,7 +2,6 @@
 id: j3vrabbr
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-10-15'
 column_slug: null

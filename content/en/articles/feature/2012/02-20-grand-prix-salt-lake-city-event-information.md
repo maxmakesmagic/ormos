@@ -2,7 +2,6 @@
 id: aa76bkdc
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-20-grand-prix-salt-lake-city-event-information
 title: Grand Prix Salt Lake City Event Information
 published: '2012-02-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 5qsb24f1
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/07-31-round-4-green-standings
 title: Round 4 Green Standings
 published: '2010-07-31'
 column_slug: event-coverage

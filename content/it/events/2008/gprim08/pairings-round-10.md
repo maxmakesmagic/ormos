@@ -2,7 +2,6 @@
 id: pvba5r9k
 kind: event
 lang: it
-path: /it/events/2008/gprim08/pairings-round-10
 title: Pairings Round 10
 published: '2008-09-13'
 column_slug: null

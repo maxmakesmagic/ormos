@@ -2,7 +2,6 @@
 id: x8dg3t1g
 kind: deck
 lang: en
-path: /en/decks/grand-prix-shizuoka-2018-legacy-day-1-8-0-decklists-x8dg3t1g
 title: Grand Prix Shizuoka 2018 Legacy Day 1 8-0 Decklists
 published: 2018-12-01
 event_code: null

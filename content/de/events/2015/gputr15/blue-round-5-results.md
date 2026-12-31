@@ -2,7 +2,6 @@
 id: xtarz20r
 kind: event
 lang: de
-path: /de/events/2015/gputr15/blue-round-5-results
 title: BLUE ROUND 5 RESULTS
 published: '2015-05-30'
 column_slug: null

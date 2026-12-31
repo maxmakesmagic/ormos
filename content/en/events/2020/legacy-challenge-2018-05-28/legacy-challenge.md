@@ -2,7 +2,6 @@
 id: n10zz2bp
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2018-05-28/legacy-challenge
 title: Legacy Challenge
 published: '2018-05-28'
 column_slug: null

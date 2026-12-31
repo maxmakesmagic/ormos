@@ -2,7 +2,6 @@
 id: zrh5tbzt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-08-grand-prixlyon-round-10-green-pairings
 title: 'Grand Prix–Lyon: Round 10 Green Pairings'
 published: '2010-05-08'
 column_slug: event-coverage

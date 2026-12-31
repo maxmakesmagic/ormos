@@ -2,7 +2,6 @@
 id: pkh36qcp
 kind: event
 lang: en
-path: /en/events/2020/gpokc17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-12-09'
 column_slug: null

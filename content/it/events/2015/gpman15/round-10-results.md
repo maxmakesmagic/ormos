@@ -2,7 +2,6 @@
 id: ddrxxj71
 kind: event
 lang: it
-path: /it/events/2015/gpman15/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-01-04'
 column_slug: null

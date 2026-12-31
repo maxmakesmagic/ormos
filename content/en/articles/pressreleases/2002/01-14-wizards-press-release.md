@@ -2,7 +2,6 @@
 id: r5478mgg
 kind: article
 lang: en
-path: /en/articles/pressreleases/2002/01-14-wizards-press-release
 title: Wizards Press Release
 published: '2002-01-14'
 column_slug: pressreleases

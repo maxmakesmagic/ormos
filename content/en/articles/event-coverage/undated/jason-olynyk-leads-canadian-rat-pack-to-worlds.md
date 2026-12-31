@@ -2,7 +2,6 @@
 id: a1t90zhk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/jason-olynyk-leads-canadian-rat-pack-to-worlds
 title: Jason Olynyk Leads Canadian Rat Pack to Worlds!
 published: null
 column_slug: event-coverage

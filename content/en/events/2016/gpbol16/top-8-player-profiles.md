@@ -2,7 +2,6 @@
 id: 7az48dnh
 kind: event
 lang: en
-path: /en/events/2016/gpbol16/top-8-player-profiles
 title: TOP 8 PLAYER PROFILES
 published: '2016-03-06'
 column_slug: null

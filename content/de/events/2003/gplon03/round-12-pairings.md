@@ -2,7 +2,6 @@
 id: 6a4n1m5t
 kind: event
 lang: de
-path: /de/events/2003/gplon03/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

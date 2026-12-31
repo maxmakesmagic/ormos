@@ -2,7 +2,6 @@
 id: wntk63sa
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/final-standings
 title: Final Standings
 published: null
 column_slug: null

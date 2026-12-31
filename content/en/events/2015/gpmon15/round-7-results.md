@@ -2,7 +2,6 @@
 id: zrb1wefj
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-07-04'
 column_slug: null

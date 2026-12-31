@@ -2,7 +2,6 @@
 id: 6j0phaxc
 kind: event
 lang: en
-path: /en/events/2004/gpmad04/round-five-feature-match
 title: 'Round Five Feature Match:'
 published: null
 column_slug: null

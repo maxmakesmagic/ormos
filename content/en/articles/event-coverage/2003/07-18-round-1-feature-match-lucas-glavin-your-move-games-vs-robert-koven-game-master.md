@@ -2,7 +2,6 @@
 id: a5fzfct5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-18-round-1-feature-match-lucas-glavin-your-move-games-vs-robert-koven-game-master
 title: 'Round 1 Feature Match: Lucas Glavin (Your Move Games) vs. Robert Koven (Game
   Master)'
 published: '2003-07-18'

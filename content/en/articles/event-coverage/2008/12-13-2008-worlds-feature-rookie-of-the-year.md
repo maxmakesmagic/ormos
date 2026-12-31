@@ -2,7 +2,6 @@
 id: 5xq1j7en
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-2008-worlds-feature-rookie-of-the-year
 title: '2008 Worlds Feature: Rookie of the Year'
 published: '2008-12-13'
 column_slug: event-coverage

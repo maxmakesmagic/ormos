@@ -2,7 +2,6 @@
 id: az5x68qx
 kind: event
 lang: nl
-path: /nl/events/2012/gpvan12/grand-prix-vancouver-round-12-standings
 title: Grand Prix Vancouver Round 12 Standings
 published: '2012-06-24'
 column_slug: null

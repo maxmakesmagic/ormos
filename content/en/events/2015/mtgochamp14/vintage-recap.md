@@ -2,7 +2,6 @@
 id: w377hjr0
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/vintage-recap
 title: Vintage Recap
 published: '2015-05-15'
 column_slug: null

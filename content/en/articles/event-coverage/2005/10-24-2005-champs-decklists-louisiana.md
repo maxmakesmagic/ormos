@@ -2,7 +2,6 @@
 id: rj2ywdrr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-24-2005-champs-decklists-louisiana
 title: '2005 Champs Decklists: Louisiana'
 published: '2005-10-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b2hq0f3w
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-8-23-brad-nelson-r-g-goggle-ramp-vs-petr-sochurek-jund
 title: 'Round 8: (23) Brad Nelson (R/G Goggle Ramp) vs. Petr Sochůrek (Jund)'
 published: '2016-04-22'
 column_slug: null

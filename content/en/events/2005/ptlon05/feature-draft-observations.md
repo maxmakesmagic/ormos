@@ -2,7 +2,6 @@
 id: xhw74rmc
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/feature-draft-observations
 title: 'Feature: Draft Observations'
 published: null
 column_slug: null

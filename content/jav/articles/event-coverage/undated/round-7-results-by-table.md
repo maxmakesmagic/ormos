@@ -2,7 +2,6 @@
 id: xgvmypnb
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-7-results-by-table
 title: Round 7 Results by Table
 published: null
 column_slug: event-coverage

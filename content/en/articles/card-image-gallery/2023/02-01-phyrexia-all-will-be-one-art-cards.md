@@ -2,7 +2,6 @@
 id: 3wbb5bg4
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2023/02-01-phyrexia-all-will-be-one-art-cards
 title: 'Phyrexia: All Will Be One Art Cards'
 published: '2023-02-01'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: 7nbvyrem
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/07-16-magic-online-sneak-peek-available-now
 title: Magic Online Sneak Peek Available Now!
 published: '2012-07-16'
 column_slug: magiconline

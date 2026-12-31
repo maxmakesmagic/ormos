@@ -2,7 +2,6 @@
 id: b22e3gjr
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2022-07-14/pioneer-league
 title: Pioneer League
 published: '2022-07-14'
 column_slug: null

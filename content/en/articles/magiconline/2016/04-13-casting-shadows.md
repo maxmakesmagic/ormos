@@ -2,7 +2,6 @@
 id: vk350d3q
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/04-13-casting-shadows
 title: Casting Shadows
 published: '2016-04-13'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: vkqkzy0t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/12-03-abzan-at-gp-madrid
 title: Abzan at GP Madrid
 published: '2014-12-03'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: v2g4fqbz
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-01-29'
 column_slug: null

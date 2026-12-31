@@ -2,7 +2,6 @@
 id: n2mj1235
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-play-the-game-read-the-story-syracuse-new-york
 title: 'Worldwake Game Day: Play the Game Read the Story, Syracuse, New York'
 published: null
 column_slug: null

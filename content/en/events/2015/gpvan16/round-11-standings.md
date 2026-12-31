@@ -2,7 +2,6 @@
 id: n9n7n4bk
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-01-31'
 column_slug: null

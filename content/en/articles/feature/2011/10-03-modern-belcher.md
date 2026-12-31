@@ -2,7 +2,6 @@
 id: rmyqw2ws
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-03-modern-belcher
 title: Modern Belcher
 published: '2011-10-03'
 column_slug: feature

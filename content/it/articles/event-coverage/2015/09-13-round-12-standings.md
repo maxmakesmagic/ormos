@@ -2,7 +2,6 @@
 id: aem0dms2
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/09-13-round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-09-13'
 column_slug: event-coverage

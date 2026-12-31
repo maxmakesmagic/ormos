@@ -2,7 +2,6 @@
 id: zmvck0j2
 kind: event
 lang: it
-path: /it/events/2008/gprim08/standings-round-6
 title: Standings Round 6
 published: '2008-09-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nrv2sb59
 kind: event
 lang: en
-path: /en/events/2016/gppra17/finals-8-paulo-vitor-damo-da-rosa-vs-yusuf-kemal-vefa
 title: 'Finals: (8) Paulo Vitor Damo da Rosa vs. Yusuf Kemal Vefa'
 published: '2017-01-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 02qfw6wn
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/05-07-im-in-ur-column-tasting-ur-magic
 title: I'M IN UR COLUMN, TASTING UR MAGIC
 published: '2008-05-07'
 column_slug: savortheflavor

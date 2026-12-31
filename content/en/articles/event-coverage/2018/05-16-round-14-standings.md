@@ -2,7 +2,6 @@
 id: g6yy7s7y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-16-round-14-standings
 title: Round 14 Standings
 published: '2018-05-16'
 column_slug: event-coverage

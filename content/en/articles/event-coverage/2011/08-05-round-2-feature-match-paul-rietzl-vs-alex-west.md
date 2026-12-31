@@ -2,7 +2,6 @@
 id: 8ayvx605
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-05-round-2-feature-match-paul-rietzl-vs-alex-west
 title: 'Round 2: Feature Match – Paul Rietzl vs. Alex West'
 published: '2011-08-05'
 column_slug: event-coverage

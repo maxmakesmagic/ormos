@@ -2,7 +2,6 @@
 id: s19ghp6y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-05-2005-champs-decklists-okinawa
 title: '2005 Champs Decklists: Okinawa'
 published: '2005-11-05'
 column_slug: event-coverage

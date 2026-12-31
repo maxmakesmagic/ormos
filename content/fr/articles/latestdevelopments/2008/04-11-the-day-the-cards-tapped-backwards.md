@@ -2,7 +2,6 @@
 id: wm6704y3
 kind: article
 lang: fr
-path: /fr/articles/latestdevelopments/2008/04-11-the-day-the-cards-tapped-backwards
 title: Le jour où les cartes s’engagèrent à l’envers
 published: '2008-04-11'
 column_slug: latestdevelopments

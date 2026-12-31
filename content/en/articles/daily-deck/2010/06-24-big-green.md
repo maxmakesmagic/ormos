@@ -2,7 +2,6 @@
 id: zbe1zbk2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/06-24-big-green
 title: Big Green
 published: '2010-06-24'
 column_slug: daily-deck

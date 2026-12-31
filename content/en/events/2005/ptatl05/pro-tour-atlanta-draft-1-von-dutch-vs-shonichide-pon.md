@@ -2,7 +2,6 @@
 id: 606fbbsb
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-draft-1-von-dutch-vs-shonichide-pon
 title: 'Pro Tour Atlanta Draft 1: Von Dutch vs. Shonichide Pon'
 published: null
 column_slug: null

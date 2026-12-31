@@ -2,7 +2,6 @@
 id: h1jsh81a
 kind: article
 lang: en
-path: /en/articles/arcana/2011/02-18-wallpaper-of-the-week-silverskin-armor
 title: 'Wallpaper of the Week: Silverskin Armor'
 published: '2011-02-18'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 6xyf1sxr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/12-06-odds-ends-innistrad-crimson-vow-part-1
 title: 'Odds & Ends – Innistrad: Crimson Vow, Part 1'
 published: '2021-12-06'
 column_slug: makingmagic

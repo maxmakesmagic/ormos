@@ -2,7 +2,6 @@
 id: hczx2jvv
 kind: event
 lang: en
-path: /en/events/2015/gpflo15/the-undefeated-teams-decklists
 title: The Undefeated Team's Decklists
 published: '2015-05-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p3wk6cvx
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-10-23'
 column_slug: null

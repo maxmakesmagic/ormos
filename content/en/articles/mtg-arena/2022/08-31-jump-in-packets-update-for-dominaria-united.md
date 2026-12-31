@@ -2,7 +2,6 @@
 id: yse2rx2p
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/08-31-jump-in-packets-update-for-dominaria-united
 title: Jump In! Packets Update for Dominaria United
 published: '2022-08-31'
 column_slug: mtg-arena

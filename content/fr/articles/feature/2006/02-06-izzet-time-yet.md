@@ -2,7 +2,6 @@
 id: 21r98qqm
 kind: article
 lang: fr
-path: /fr/articles/feature/2006/02-06-izzet-time-yet
 title: Izzet Time Yet?
 published: '2006-02-06'
 column_slug: feature

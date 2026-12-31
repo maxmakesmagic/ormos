@@ -2,7 +2,6 @@
 id: fjbx0zba
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/03-10-round-1-results
 title: Round 1 Results
 published: '2007-03-10'
 column_slug: event-coverage

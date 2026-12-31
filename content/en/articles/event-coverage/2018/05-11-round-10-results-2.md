@@ -2,7 +2,6 @@
 id: k8m348ra
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-11-round-10-results-2
 title: Round 10 Results
 published: '2018-05-11'
 column_slug: event-coverage

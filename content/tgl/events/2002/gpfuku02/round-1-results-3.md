@@ -2,7 +2,6 @@
 id: pg2j0paj
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpfuku02/round-1-results-3
 title: Round 1 Results
 published: null
 column_slug: null

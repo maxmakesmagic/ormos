@@ -2,7 +2,6 @@
 id: v8eqx815
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-29-set-on
 title: Set On...
 published: '2014-05-29'
 column_slug: arcana

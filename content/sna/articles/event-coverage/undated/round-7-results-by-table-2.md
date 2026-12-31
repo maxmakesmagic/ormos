@@ -2,7 +2,6 @@
 id: jf6d24vn
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-7-results-by-table-2
 title: Round 7 Results (by Table)
 published: null
 column_slug: event-coverage

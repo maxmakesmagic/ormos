@@ -2,7 +2,6 @@
 id: 2e269trj
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-08-24'
 column_slug: null

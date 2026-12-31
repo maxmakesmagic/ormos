@@ -2,7 +2,6 @@
 id: 09xw7kc5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-feature-the-view-from-the-top
 title: 'Feature: The View from the Top'
 published: '2007-07-28'
 column_slug: event-coverage

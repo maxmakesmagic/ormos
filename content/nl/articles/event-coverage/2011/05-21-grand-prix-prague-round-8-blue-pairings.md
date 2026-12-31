@@ -2,7 +2,6 @@
 id: 0kk3mvk6
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/05-21-grand-prix-prague-round-8-blue-pairings
 title: Grand Prix Prague Round 8 Blue Pairings
 published: '2011-05-21'
 column_slug: event-coverage

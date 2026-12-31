@@ -2,7 +2,6 @@
 id: r00dh5fr
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/01-28-episode-4-into-the-demons-realm
 title: 'Episode 4: Into the Demons'' Realm'
 published: '2021-01-28'
 column_slug: magic-story

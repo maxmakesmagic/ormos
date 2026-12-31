@@ -2,7 +2,6 @@
 id: y9f8fmvz
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-10-standings
 title: Round 10 Standings
 published: '2018-02-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pz2m246d
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/deck-tech-shota-yasookas-raptor-ascendency
 title: 'Deck Tech: Shota Yasooka''s Raptor Ascendency'
 published: '2015-05-16'
 column_slug: null

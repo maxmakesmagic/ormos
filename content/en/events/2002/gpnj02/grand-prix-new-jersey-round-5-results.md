@@ -2,7 +2,6 @@
 id: 43rzxhdy
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-5-results
 title: Grand Prix New Jersey Round 5 Results
 published: null
 column_slug: null

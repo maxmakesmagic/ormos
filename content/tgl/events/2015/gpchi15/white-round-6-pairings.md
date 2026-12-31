@@ -2,7 +2,6 @@
 id: ngqjmhrh
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/white-round-6-pairings
 title: WHITE ROUND 6 PAIRINGS
 published: '2015-05-30'
 column_slug: null

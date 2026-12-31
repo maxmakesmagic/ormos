@@ -2,7 +2,6 @@
 id: zymnk582
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-8-standings-by-score-4
 title: Round 8 Standings (by Score)
 published: null
 column_slug: event-coverage

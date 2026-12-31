@@ -2,7 +2,6 @@
 id: txs6anx4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-28-king-of-bant
 title: King of Bant
 published: '2014-02-28'
 column_slug: daily-deck

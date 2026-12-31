@@ -2,7 +2,6 @@
 id: bah207j2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-17-grand-prix-nashville-round-3-standings
 title: Grand Prix Nashville Round 3 Standings
 published: '2012-03-17'
 column_slug: event-coverage

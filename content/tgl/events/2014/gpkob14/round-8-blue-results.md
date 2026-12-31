@@ -2,7 +2,6 @@
 id: brftf5ss
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-8-blue-results
 title: ROUND 8 BLUE RESULTS
 published: '2014-08-23'
 column_slug: null

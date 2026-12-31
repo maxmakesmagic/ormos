@@ -2,7 +2,6 @@
 id: sjy9ba3c
 kind: event
 lang: ja
-path: /ja/events/2002/gpnagoya02/3-derapin-vs-p-s-2
 title: 'ラウンド 3: Derapin vs. P.S.2'
 published: null
 column_slug: null

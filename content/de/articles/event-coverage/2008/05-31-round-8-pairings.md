@@ -2,7 +2,6 @@
 id: c59n8q9t
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/05-31-round-8-pairings
 title: Round 8 Pairings
 published: '2008-05-31'
 column_slug: event-coverage

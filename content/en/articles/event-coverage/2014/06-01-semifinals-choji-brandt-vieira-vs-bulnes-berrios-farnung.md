@@ -2,7 +2,6 @@
 id: 3wt6nj2h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-01-semifinals-choji-brandt-vieira-vs-bulnes-berrios-farnung
 title: Semifinals – Choji/Brandt/Vieira vs. Bulnes/Berrios/Farnung
 published: '2014-06-01'
 column_slug: event-coverage

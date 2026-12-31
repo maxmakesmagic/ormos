@@ -2,7 +2,6 @@
 id: efjnvm1n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-marcio-carvalho-vs-tiago-chan
 title: 'Round 3: Marcio Carvalho vs. Tiago Chan'
 published: '2000-01-01'
 column_slug: event-coverage

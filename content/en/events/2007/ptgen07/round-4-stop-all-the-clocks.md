@@ -2,7 +2,6 @@
 id: 3ch1e3w7
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/round-4-stop-all-the-clocks
 title: 'Round 4: Stop All the Clocks'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bn58t8z5
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/06-11-blasting-bridges
 title: Blasting Bridges
 published: '2013-06-11'
 column_slug: reconstructed

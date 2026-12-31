@@ -2,7 +2,6 @@
 id: wmbfqw5s
 kind: event
 lang: en
-path: /en/events/2017/pthou/the-endless-stakes-of-the-weekend
 title: The Endless Stakes of the Weekend
 published: '2017-07-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4fsjr4zc
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/01-09-the-fathom-edict
 title: The Fathom Edict
 published: '2013-01-09'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 76yrsstg
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/07-07-mtg-arena-announcements-july-7-2021
 title: MTG Arena Announcements, July 7, 2021
 published: '2021-07-07'
 column_slug: mtg-arena

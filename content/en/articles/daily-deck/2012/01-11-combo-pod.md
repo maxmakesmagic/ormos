@@ -2,7 +2,6 @@
 id: aga84tvn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-11-combo-pod
 title: Combo Pod
 published: '2012-01-11'
 column_slug: daily-deck

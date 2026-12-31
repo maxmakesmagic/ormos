@@ -2,7 +2,6 @@
 id: b3wae8x4
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/round-5-feature-match
 title: ROUND 5 FEATURE MATCH
 published: '2014-10-25'
 column_slug: null

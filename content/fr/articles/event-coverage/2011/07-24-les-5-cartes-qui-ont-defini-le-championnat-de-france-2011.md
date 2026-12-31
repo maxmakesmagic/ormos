@@ -2,7 +2,6 @@
 id: a2c3ww3e
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2011/07-24-les-5-cartes-qui-ont-defini-le-championnat-de-france-2011
 title: Les 5 cartes qui ont défini le Championnat de France 2011
 published: '2011-07-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jmbsa1pp
 kind: event
 lang: it
-path: /it/events/2008/gpvie08/round-6-standings-green
 title: Round 6 Standings (Green)
 published: null
 column_slug: null

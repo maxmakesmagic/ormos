@@ -2,7 +2,6 @@
 id: t13x0n2b
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-11-11'
 column_slug: null

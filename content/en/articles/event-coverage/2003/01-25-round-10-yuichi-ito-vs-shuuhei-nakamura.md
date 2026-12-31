@@ -2,7 +2,6 @@
 id: qbhjknx2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-25-round-10-yuichi-ito-vs-shuuhei-nakamura
 title: 'Round 10: Yuichi Ito vs. Shuuhei Nakamura'
 published: '2003-01-25'
 column_slug: event-coverage

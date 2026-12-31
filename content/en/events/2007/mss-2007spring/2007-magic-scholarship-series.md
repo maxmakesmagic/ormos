@@ -2,7 +2,6 @@
 id: j8ca153c
 kind: event
 lang: en
-path: /en/events/2007/mss-2007spring/2007-magic-scholarship-series
 title: 2007 Magic Scholarship Series
 published: null
 column_slug: null

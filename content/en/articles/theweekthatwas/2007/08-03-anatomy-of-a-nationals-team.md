@@ -2,7 +2,6 @@
 id: 23m927zn
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/08-03-anatomy-of-a-nationals-team
 title: Anatomy of a Nationals Team
 published: '2007-08-03'
 column_slug: theweekthatwas

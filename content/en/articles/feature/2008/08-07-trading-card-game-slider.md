@@ -2,7 +2,6 @@
 id: 9mnazhse
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-07-trading-card-game-slider
 title: Trading Card Game Slider
 published: '2008-08-07'
 column_slug: feature

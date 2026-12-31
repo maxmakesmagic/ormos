@@ -2,7 +2,6 @@
 id: w29r1f6m
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/01-10-lets-talk-about-stops
 title: Let's Talk About Stops
 published: '2003-01-10'
 column_slug: magiconline

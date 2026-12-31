@@ -2,7 +2,6 @@
 id: 7rmwt5y8
 kind: event
 lang: en
-path: /en/events/2014/gptai14/quick-questions-5
 title: 'Quick Questions #5'
 published: '2014-07-27'
 column_slug: null

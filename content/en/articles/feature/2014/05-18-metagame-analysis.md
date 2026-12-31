@@ -2,7 +2,6 @@
 id: ax72kbvm
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-18-metagame-analysis
 title: METAGAME ANALYSIS
 published: '2014-05-18'
 column_slug: feature

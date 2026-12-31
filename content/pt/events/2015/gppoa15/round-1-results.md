@@ -2,7 +2,6 @@
 id: sxe6hgs3
 kind: event
 lang: pt
-path: /pt/events/2015/gppoa15/round-1-results
 title: Round 1 Results
 published: '2015-10-31'
 column_slug: null

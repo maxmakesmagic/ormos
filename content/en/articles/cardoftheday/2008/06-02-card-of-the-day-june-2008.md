@@ -2,7 +2,6 @@
 id: 5hvhydvp
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2008/06-02-card-of-the-day-june-2008
 title: Card of the Day - June, 2008
 published: '2008-06-02'
 column_slug: cardoftheday

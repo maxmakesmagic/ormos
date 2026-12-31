@@ -2,7 +2,6 @@
 id: bz07hs0y
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/01-26-almost-there-temur-dinosaurs
 title: 'Almost There: Temur Dinosaurs'
 published: '2018-01-26'
 column_slug: how-to-build

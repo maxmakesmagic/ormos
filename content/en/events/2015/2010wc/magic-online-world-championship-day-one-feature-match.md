@@ -2,7 +2,6 @@
 id: 4ewhapga
 kind: event
 lang: en
-path: /en/events/2015/2010wc/magic-online-world-championship-day-one-feature-match
 title: Magic Online World Championship Day One Feature Match
 published: '2010-12-09'
 column_slug: null

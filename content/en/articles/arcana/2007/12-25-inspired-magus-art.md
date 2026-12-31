@@ -2,7 +2,6 @@
 id: xdc076m8
 kind: article
 lang: en
-path: /en/articles/arcana/2007/12-25-inspired-magus-art
 title: Inspired Magus Art
 published: '2007-12-25'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 02kzqtvq
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-round-3-united-states-vs-scotland
 title: 'Team Round 3: United States vs. Scotland'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ztzctr1t
 kind: event
 lang: en
-path: /en/events/2003/natjp03/top-8-profile-makihito-mihara
 title: 'Top 8 Profile: Makihito Mihara'
 published: null
 column_slug: null

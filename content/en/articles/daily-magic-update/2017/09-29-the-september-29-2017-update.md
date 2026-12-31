@@ -2,7 +2,6 @@
 id: seqr45yv
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/09-29-the-september-29-2017-update
 title: The September 29, 2017 Update
 published: '2017-09-29'
 column_slug: daily-magic-update

@@ -2,7 +2,6 @@
 id: etfn6e5q
 kind: article
 lang: en
-path: /en/articles/decks/2016/01-04-grixis-undead-ubr
 title: Grixis Undead (UBR)
 published: '2016-01-04'
 column_slug: decks

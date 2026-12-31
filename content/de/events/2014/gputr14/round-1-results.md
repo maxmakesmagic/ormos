@@ -2,7 +2,6 @@
 id: ck80t52h
 kind: event
 lang: de
-path: /de/events/2014/gputr14/round-1-results
 title: ROUND 1 RESULTS
 published: '2014-08-09'
 column_slug: null

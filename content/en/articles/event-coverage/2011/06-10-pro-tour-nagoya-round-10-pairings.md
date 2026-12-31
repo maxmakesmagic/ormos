@@ -2,7 +2,6 @@
 id: 8j8tegay
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-pro-tour-nagoya-round-10-pairings
 title: Pro Tour Nagoya Round 10 Pairings
 published: '2011-06-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ecvrq452
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/how-did-they-do
 title: How did they do?
 published: null
 column_slug: null

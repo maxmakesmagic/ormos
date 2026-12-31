@@ -2,7 +2,6 @@
 id: hh90xt2y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-09-super-sunday-series-championship-round-9-results
 title: Super Sunday Series Championship Round 9 Results
 published: '2014-02-09'
 column_slug: daily-deck

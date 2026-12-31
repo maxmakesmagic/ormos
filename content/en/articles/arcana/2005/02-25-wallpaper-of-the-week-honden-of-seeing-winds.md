@@ -2,7 +2,6 @@
 id: s3rsacrr
 kind: article
 lang: en
-path: /en/articles/arcana/2005/02-25-wallpaper-of-the-week-honden-of-seeing-winds
 title: 'Wallpaper of the Week: Honden of Seeing Winds'
 published: '2005-02-25'
 column_slug: arcana

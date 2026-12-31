@@ -2,7 +2,6 @@
 id: jdq8pdhx
 kind: article
 lang: en
-path: /en/articles/feature/2008/05-30-how-to-sneak-overpowered-cards-past-development
 title: How to Sneak Overpowered Cards past Development
 published: '2008-05-30'
 column_slug: feature

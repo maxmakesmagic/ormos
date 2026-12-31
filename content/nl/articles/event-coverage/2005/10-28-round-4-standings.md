@@ -2,7 +2,6 @@
 id: j242ntsb
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/10-28-round-4-standings
 title: Round 4 Standings
 published: '2005-10-28'
 column_slug: event-coverage

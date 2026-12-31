@@ -2,7 +2,6 @@
 id: kh6j9882
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/stage-1-round-2-france-vs-united-states
 title: 'Stage 1, Round 2: France vs. United States'
 published: '2016-11-19'
 column_slug: null

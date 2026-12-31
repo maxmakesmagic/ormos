@@ -2,7 +2,6 @@
 id: 4ec0ww8c
 kind: event
 lang: de
-path: /de/events/2002/gpcop02/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

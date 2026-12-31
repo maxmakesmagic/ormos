@@ -2,7 +2,6 @@
 id: qm2ff2mk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/04-16-esper
 title: Esper!
 published: '2009-04-16'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: gx969day
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/01-14-the-secrecy-of-aliens
 title: The Secrecy of Aliens
 published: '2009-01-14'
 column_slug: savortheflavor

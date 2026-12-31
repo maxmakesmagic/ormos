@@ -2,7 +2,6 @@
 id: 9xq51hz2
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpgua16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-08-22'
 column_slug: null

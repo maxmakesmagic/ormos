@@ -2,7 +2,6 @@
 id: 5wtf9a7v
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-blue-round-5-standings
 title: Grand Prix Bochum Blue Round 5 Standings
 published: '2012-11-17'
 column_slug: null

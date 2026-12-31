@@ -2,7 +2,6 @@
 id: b1896vcs
 kind: deck
 lang: en
-path: /en/decks/all-2017-wmc-decklists-part-2-b1896vcs
 title: All 2017 WMC Decklists Part 2
 published: 2017-12-02
 event_code: null

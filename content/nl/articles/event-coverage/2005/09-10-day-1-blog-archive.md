@@ -2,7 +2,6 @@
 id: 8t7pyrcs
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/09-10-day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2005-09-10'
 column_slug: event-coverage

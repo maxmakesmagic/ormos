@@ -2,7 +2,6 @@
 id: vtxmjwnj
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/02-20-magic-online-announcements-february-20-2018
 title: Magic Online Announcements, February 20, 2018
 published: '2018-02-20'
 column_slug: magiconline

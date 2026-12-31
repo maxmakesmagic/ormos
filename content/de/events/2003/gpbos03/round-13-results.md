@@ -2,7 +2,6 @@
 id: 5en02bnc
 kind: event
 lang: de
-path: /de/events/2003/gpbos03/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3bqqb3ce
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-6-green-results
 title: Grand Prix Lyon Round 6 Green Results
 published: '2012-11-03'
 column_slug: null

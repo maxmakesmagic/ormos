@@ -2,7 +2,6 @@
 id: 53e85jnh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-10-results-by-table
 title: Round 10 Results (by Table)
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8txyq9xn
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-10-saitos-journey-into-nyx
 title: SAITO'S JOURNEY INTO NYX
 published: '2014-05-10'
 column_slug: feature

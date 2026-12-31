@@ -2,7 +2,6 @@
 id: tfc77t9g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-warren-marsh-vs-scott-johns
 title: 'Round 4: Warren Marsh vs. Scott Johns'
 published: '2000-01-01'
 column_slug: event-coverage

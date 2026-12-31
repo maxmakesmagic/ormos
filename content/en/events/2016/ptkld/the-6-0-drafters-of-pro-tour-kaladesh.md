@@ -2,7 +2,6 @@
 id: 92sm83kw
 kind: event
 lang: en
-path: /en/events/2016/ptkld/the-6-0-drafters-of-pro-tour-kaladesh
 title: The 6-0 Drafters of Pro Tour Kaladesh
 published: '2016-10-15'
 column_slug: null

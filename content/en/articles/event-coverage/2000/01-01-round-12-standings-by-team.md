@@ -2,7 +2,6 @@
 id: 00nn1kac
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-standings-by-team
 title: Round 12 Standings (by Team)
 published: '2000-01-01'
 column_slug: event-coverage

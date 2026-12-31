@@ -2,7 +2,6 @@
 id: kybq9tpp
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/semifinals-brad-nelson-abzan-control-vs-jack-fogle-sultai-control
 title: 'Semifinals: Brad Nelson (Abzan Control) vs. Jack Fogle (Sultai Control)'
 published: '2015-02-22'
 column_slug: null

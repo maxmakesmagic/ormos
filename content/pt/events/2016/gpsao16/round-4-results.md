@@ -2,7 +2,6 @@
 id: 31jbgpsd
 kind: event
 lang: pt
-path: /pt/events/2016/gpsao16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-07-02'
 column_slug: null

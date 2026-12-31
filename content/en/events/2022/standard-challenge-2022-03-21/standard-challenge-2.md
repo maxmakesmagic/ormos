@@ -2,7 +2,6 @@
 id: q7z1bme4
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2022-03-21/standard-challenge-2
 title: Standard Challenge
 published: '2022-03-21'
 column_slug: null

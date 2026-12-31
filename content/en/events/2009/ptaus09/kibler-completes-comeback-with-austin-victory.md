@@ -2,7 +2,6 @@
 id: s7ynyv24
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/kibler-completes-comeback-with-austin-victory
 title: Kibler Completes Comeback with Austin Victory
 published: '2009-10-18'
 column_slug: null

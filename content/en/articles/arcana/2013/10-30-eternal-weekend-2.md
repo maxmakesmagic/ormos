@@ -2,7 +2,6 @@
 id: svkw943r
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-30-eternal-weekend-2
 title: Eternal Weekend!
 published: '2013-10-30'
 column_slug: arcana

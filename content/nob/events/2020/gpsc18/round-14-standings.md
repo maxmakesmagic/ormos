@@ -2,7 +2,6 @@
 id: v7vmr0hy
 kind: event
 lang: nob
-path: /nob/events/2020/gpsc18/round-14-standings
 title: Round 14 Standings
 published: '2018-01-04'
 column_slug: null

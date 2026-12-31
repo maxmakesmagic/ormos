@@ -2,7 +2,6 @@
 id: xa67sn1e
 kind: deck
 lang: en
-path: /en/decks/legacy-last-chance-trial-undefeated-decklists-xa67sn1e
 title: Legacy Last Chance Trial Undefeated Decklists
 published: 2017-06-15
 event_code: null

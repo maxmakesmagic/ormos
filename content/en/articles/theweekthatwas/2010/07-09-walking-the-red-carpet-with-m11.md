@@ -2,7 +2,6 @@
 id: 9n464mzs
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/07-09-walking-the-red-carpet-with-m11
 title: Walking the Red Carpet with M11
 published: '2010-07-09'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 6qt7gf5v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-16-grand-prix-fukuoka-photos
 title: Grand Prix Fukuoka Photos
 published: '2002-02-16'
 column_slug: event-coverage

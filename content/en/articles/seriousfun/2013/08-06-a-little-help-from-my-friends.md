@@ -2,7 +2,6 @@
 id: njcbzefd
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/08-06-a-little-help-from-my-friends
 title: A Little Help From My Friends
 published: '2013-08-06'
 column_slug: seriousfun

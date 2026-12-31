@@ -2,7 +2,6 @@
 id: 1qwkmwht
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2004/11-04-2004-champs-okayama-ken
 title: '2004 Champs: Okayama-ken'
 published: '2004-11-04'
 column_slug: event-coverage

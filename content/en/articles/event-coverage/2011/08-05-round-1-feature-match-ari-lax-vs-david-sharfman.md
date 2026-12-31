@@ -2,7 +2,6 @@
 id: 2ddxs09x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-05-round-1-feature-match-ari-lax-vs-david-sharfman
 title: 'Round 1: Feature Match – Ari Lax vs. David Sharfman'
 published: '2011-08-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6t5zvqf6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-john-ormerod-vs-ben-ronaldson
 title: 'Round 8: John Ormerod vs. Ben Ronaldson'
 published: '2000-01-01'
 column_slug: event-coverage

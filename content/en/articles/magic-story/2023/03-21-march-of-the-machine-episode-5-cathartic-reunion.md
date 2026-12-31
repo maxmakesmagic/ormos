@@ -2,7 +2,6 @@
 id: fav1f7db
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/03-21-march-of-the-machine-episode-5-cathartic-reunion
 title: 'March of the Machine | Episode 5: Cathartic Reunion'
 published: '2023-03-21'
 column_slug: magic-story

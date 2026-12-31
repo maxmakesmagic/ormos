@@ -2,7 +2,6 @@
 id: 6q4542ff
 kind: deck
 lang: en
-path: /en/decks/8-pack-sealed-decklists-6q4542ff
 title: 8-PACK SEALED DECKLISTS
 published: 2014-09-13
 event_code: null

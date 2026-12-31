@@ -2,7 +2,6 @@
 id: t58hz3zc
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/07-11-draft-uz-uz-ul-boosters-champs-139585210
 title: 'Draft UZ UZ UL Boosters Champs #139585210'
 published: '2010-07-11'
 column_slug: magic-online-results

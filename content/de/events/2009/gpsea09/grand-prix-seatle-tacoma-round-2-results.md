@@ -2,7 +2,6 @@
 id: y1qx3tv7
 kind: event
 lang: de
-path: /de/events/2009/gpsea09/grand-prix-seatle-tacoma-round-2-results
 title: 'Grand-Prix Seatle-Tacoma: Round 2 Results'
 published: '2009-05-30'
 column_slug: null

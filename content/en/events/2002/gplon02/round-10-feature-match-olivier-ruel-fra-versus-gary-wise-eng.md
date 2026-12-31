@@ -2,7 +2,6 @@
 id: 8qw2pr7f
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-10-feature-match-olivier-ruel-fra-versus-gary-wise-eng
 title: 'Round 10 Feature Match: Olivier Ruel (FRA) versus Gary Wise (ENG)'
 published: null
 column_slug: null

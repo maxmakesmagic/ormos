@@ -2,7 +2,6 @@
 id: hbrvr16g
 kind: article
 lang: en
-path: /en/articles/feature/2002/01-10-torment-prerelease
 title: Torment Prerelease
 published: '2002-01-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: h4hedv10
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-pairing-19
 title: Finals Pairing
 published: null
 column_slug: event-coverage

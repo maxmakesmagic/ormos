@@ -2,7 +2,6 @@
 id: 51t1gs12
 kind: event
 lang: nob
-path: /nob/events/2007/usnat07/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

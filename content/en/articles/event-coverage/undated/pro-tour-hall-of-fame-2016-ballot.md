@@ -2,7 +2,6 @@
 id: 57e4f65v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hall-of-fame-2016-ballot
 title: PRO TOUR HALL OF FAME 2016 BALLOT
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rjpye6mm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-26-grand-prix-boston-round-16-pairings
 title: Grand Prix Boston Round 16 Pairings
 published: '2012-08-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 17x6sk06
 kind: event
 lang: de
-path: /de/events/2014/gpmin14/grand-prix-minneapolis-2014-coverage-round-6-pairings
 title: Grand Prix Minneapolis 2014 Coverage Round 6 Pairings
 published: '2014-05-10'
 column_slug: null

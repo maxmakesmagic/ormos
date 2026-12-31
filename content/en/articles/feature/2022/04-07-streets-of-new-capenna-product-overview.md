@@ -2,7 +2,6 @@
 id: ysb8ab6e
 kind: article
 lang: en
-path: /en/articles/feature/2022/04-07-streets-of-new-capenna-product-overview
 title: Streets of New Capenna Product Overview
 published: '2022-04-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: f9hf73xh
 kind: event
 lang: jav
-path: /jav/events/2004/ptkob04/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

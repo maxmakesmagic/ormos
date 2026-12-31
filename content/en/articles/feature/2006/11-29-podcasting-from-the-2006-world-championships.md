@@ -2,7 +2,6 @@
 id: kd5m3nsd
 kind: article
 lang: en
-path: /en/articles/feature/2006/11-29-podcasting-from-the-2006-world-championships
 title: Podcasting from the 2006 World Championships
 published: '2006-11-29'
 column_slug: feature

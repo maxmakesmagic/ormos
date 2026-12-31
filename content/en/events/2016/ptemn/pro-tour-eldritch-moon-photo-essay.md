@@ -2,7 +2,6 @@
 id: re5pxc6g
 kind: event
 lang: en
-path: /en/events/2016/ptemn/pro-tour-eldritch-moon-photo-essay
 title: Pro Tour Eldritch Moon Photo Essay
 published: '2016-08-07'
 column_slug: null

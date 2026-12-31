@@ -2,7 +2,6 @@
 id: 0fkqjq9k
 kind: event
 lang: en
-path: /en/events/2005/usnat05/feature-drafting-with-adam-chambers
 title: 'Feature: Drafting with Adam Chambers'
 published: null
 column_slug: null

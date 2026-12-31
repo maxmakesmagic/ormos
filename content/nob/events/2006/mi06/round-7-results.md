@@ -2,7 +2,6 @@
 id: dftz7ktm
 kind: event
 lang: nob
-path: /nob/events/2006/mi06/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

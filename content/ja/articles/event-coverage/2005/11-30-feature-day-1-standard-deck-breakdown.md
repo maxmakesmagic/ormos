@@ -2,7 +2,6 @@
 id: 9z9nbf8x
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-30-feature-day-1-standard-deck-breakdown
 title: 'Feature: Day 1 Standard Deck Breakdown'
 published: '2005-11-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rsn0d15k
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-modern-masters-booster-draft-2-packs
 title: 'Modern Masters Booster Draft 2: Packs'
 published: '2013-07-31'
 column_slug: feature

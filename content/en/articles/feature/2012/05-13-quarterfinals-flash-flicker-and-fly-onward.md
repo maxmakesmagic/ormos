@@ -2,7 +2,6 @@
 id: 839ht6p2
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-13-quarterfinals-flash-flicker-and-fly-onward
 title: 'Quarterfinals: Flash, Flicker, and Fly Onward'
 published: '2012-05-13'
 column_slug: feature

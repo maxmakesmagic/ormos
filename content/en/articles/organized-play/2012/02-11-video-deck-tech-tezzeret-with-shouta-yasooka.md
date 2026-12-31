@@ -2,7 +2,6 @@
 id: 5ty6t97n
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-11-video-deck-tech-tezzeret-with-shouta-yasooka
 title: 'Video Deck Tech: Tezzeret with Shouta Yasooka'
 published: '2012-02-11'
 column_slug: organized-play

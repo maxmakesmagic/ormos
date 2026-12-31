@@ -2,7 +2,6 @@
 id: ydkh0z76
 kind: event
 lang: en
-path: /en/events/2004/seattle04/2004-pro-tour-seattle-artist-martina-pilcerova
 title: '2004 Pro Tour Seattle Artist: Martina Pilcerova'
 published: null
 column_slug: null

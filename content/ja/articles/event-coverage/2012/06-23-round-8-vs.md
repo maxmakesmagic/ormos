@@ -2,7 +2,6 @@
 id: 4t4173dj
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/06-23-round-8-vs
 title: 'Round 8: 渡辺 雄也(神奈川) vs. 宮島 淳一(新潟)'
 published: '2012-06-23'
 column_slug: event-coverage

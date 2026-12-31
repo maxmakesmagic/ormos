@@ -2,7 +2,6 @@
 id: v072tecq
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/03-15-intotheaether-versus-the-evil-chicken
 title: IntoTheAether Versus The Evil Chicken
 published: '2005-03-15'
 column_slug: intotheaether

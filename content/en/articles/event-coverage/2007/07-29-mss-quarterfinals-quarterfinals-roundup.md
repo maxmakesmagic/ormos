@@ -2,7 +2,6 @@
 id: nv69ckyh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-29-mss-quarterfinals-quarterfinals-roundup
 title: 'MSS Quarterfinals: Quarterfinals Roundup'
 published: '2007-07-29'
 column_slug: event-coverage

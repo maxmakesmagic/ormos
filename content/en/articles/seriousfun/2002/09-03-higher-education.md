@@ -2,7 +2,6 @@
 id: pymwj1y1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/09-03-higher-education
 title: Higher Education
 published: '2002-09-03'
 column_slug: seriousfun

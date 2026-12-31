@@ -2,7 +2,6 @@
 id: mbh03myk
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-3-one-of-these-days-sadin
 title: 'Round 3: One of These Days, Sadin…'
 published: null
 column_slug: null

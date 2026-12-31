@@ -2,7 +2,6 @@
 id: 0713yt86
 kind: article
 lang: en
-path: /en/articles/askthepro/2007/05-01-ask-the-pro-may
 title: 'Ask the Pro: May'
 published: '2007-05-01'
 column_slug: askthepro

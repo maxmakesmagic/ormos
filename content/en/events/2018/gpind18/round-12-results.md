@@ -2,7 +2,6 @@
 id: jpefx8jb
 kind: event
 lang: en
-path: /en/events/2018/gpind18/round-12-results
 title: Round 12 Results
 published: '2018-01-17'
 column_slug: null

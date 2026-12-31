@@ -2,7 +2,6 @@
 id: nx9gw87y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-23-round-4-white-pairings
 title: Round 4 White Pairings
 published: '2010-10-23'
 column_slug: event-coverage

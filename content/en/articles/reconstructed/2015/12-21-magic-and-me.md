@@ -2,7 +2,6 @@
 id: n4r6y602
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/12-21-magic-and-me
 title: Magic and Me
 published: '2015-12-21'
 column_slug: reconstructed

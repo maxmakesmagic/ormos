@@ -2,7 +2,6 @@
 id: agsg9617
 kind: article
 lang: en
-path: /en/articles/feature/2006/10-23-grand-prixyamagata
 title: Grand Prix–Yamagata
 published: '2006-10-23'
 column_slug: feature

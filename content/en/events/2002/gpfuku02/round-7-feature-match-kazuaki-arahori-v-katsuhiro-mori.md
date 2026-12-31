@@ -2,7 +2,6 @@
 id: rn8h6j2b
 kind: event
 lang: en
-path: /en/events/2002/gpfuku02/round-7-feature-match-kazuaki-arahori-v-katsuhiro-mori
 title: 'Round 7 Feature Match: Kazuaki Arahori v. Katsuhiro Mori'
 published: null
 column_slug: null

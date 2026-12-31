@@ -2,7 +2,6 @@
 id: nj6ymv55
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/10-20-draft-ths-ths-ths-ptq-611801113
 title: 'Draft THS THS THS PTQ #611801113'
 published: '2013-10-20'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: hthg7t14
 kind: event
 lang: fr
-path: /fr/events/2007/07gameday/le-game-day-magic-the-gathering
 title: 'Le Game Day Magic: The Gathering'
 published: null
 column_slug: null

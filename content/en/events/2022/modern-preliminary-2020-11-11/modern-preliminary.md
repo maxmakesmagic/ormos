@@ -2,7 +2,6 @@
 id: 0gb6xjd1
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2020-11-11/modern-preliminary
 title: Modern Preliminary
 published: '2020-11-11'
 column_slug: null

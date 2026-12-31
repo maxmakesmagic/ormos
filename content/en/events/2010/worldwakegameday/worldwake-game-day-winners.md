@@ -2,7 +2,6 @@
 id: vfh8ypzw
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-winners
 title: Worldwake Game Day Winners
 published: null
 column_slug: null

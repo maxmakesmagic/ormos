@@ -2,7 +2,6 @@
 id: sa7pfs06
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/12results-magic-pro-tour-hall-of-fame
 title: '12results : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vx8etyxb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-16-round-15-angelic-action
 title: 'Round 15: Angelic Action'
 published: '2013-02-16'
 column_slug: event-coverage

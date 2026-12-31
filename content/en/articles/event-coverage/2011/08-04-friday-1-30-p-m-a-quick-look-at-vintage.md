@@ -2,7 +2,6 @@
 id: 0c9sz5y2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-04-friday-1-30-p-m-a-quick-look-at-vintage
 title: Friday, 1:30 p.m. – A Quick Look at Vintage
 published: '2011-08-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4y33bhav
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-10-2016-grand-prix-updates
 title: 2016 Grand Prix Updates
 published: '2015-09-10'
 column_slug: feature

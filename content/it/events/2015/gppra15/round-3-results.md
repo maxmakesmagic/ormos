@@ -2,7 +2,6 @@
 id: 0drqrhk4
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-08-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y5vzqpmd
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/12-04-world-magic-cup-2015-event-coverage-round-table
 title: World Magic Cup 2015 Event Coverage Round Table
 published: '2015-12-04'
 column_slug: theweekthatwas

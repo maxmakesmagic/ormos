@@ -2,7 +2,6 @@
 id: t4sm1z10
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/08-19-elf-help
 title: Elf Help
 published: '2008-08-19'
 column_slug: seriousfun

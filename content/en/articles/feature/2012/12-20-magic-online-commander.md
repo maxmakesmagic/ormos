@@ -2,7 +2,6 @@
 id: kkk87m5s
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-20-magic-online-commander
 title: Magic Online Commander
 published: '2012-12-20'
 column_slug: feature

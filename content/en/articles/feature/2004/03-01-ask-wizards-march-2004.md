@@ -2,7 +2,6 @@
 id: m63436cw
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-01-ask-wizards-march-2004
 title: Ask Wizards - March, 2004
 published: '2004-03-01'
 column_slug: feature

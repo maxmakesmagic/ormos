@@ -2,7 +2,6 @@
 id: yrswxcbv
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/12-01-almost-there-grixis-energy
 title: 'Almost There: Grixis Energy'
 published: '2017-12-01'
 column_slug: how-to-build

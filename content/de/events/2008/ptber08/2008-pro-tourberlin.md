@@ -2,7 +2,6 @@
 id: nbhpyxy9
 kind: event
 lang: de
-path: /de/events/2008/ptber08/2008-pro-tourberlin
 title: 2008 Pro Tour–Berlin
 published: '2008-10-31'
 column_slug: null

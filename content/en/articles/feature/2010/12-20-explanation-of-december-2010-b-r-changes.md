@@ -2,7 +2,6 @@
 id: ddx761n2
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-20-explanation-of-december-2010-b-r-changes
 title: Explanation of December 2010 B&R Changes
 published: '2010-12-20'
 column_slug: feature

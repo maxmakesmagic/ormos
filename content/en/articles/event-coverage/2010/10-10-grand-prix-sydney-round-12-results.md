@@ -2,7 +2,6 @@
 id: zpg1dt9f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-10-grand-prix-sydney-round-12-results
 title: 'Grand-Prix Sydney: Round 12 Results'
 published: '2010-10-10'
 column_slug: event-coverage

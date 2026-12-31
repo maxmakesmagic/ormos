@@ -2,7 +2,6 @@
 id: m86dmdr8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-11-pro-tour-atlanta-feature-team-synergy
 title: 'Pro Tour Atlanta Feature: Team Synergy'
 published: '2005-03-11'
 column_slug: event-coverage

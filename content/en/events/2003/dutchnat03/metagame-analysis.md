@@ -2,7 +2,6 @@
 id: van0vqx0
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/metagame-analysis
 title: Metagame Analysis
 published: null
 column_slug: null

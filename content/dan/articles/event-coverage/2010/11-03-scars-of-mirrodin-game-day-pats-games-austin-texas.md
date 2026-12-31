@@ -2,7 +2,6 @@
 id: j1xb4e8e
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-pats-games-austin-texas
 title: 'Scars of Mirrodin Game Day: Pat''s Games, Austin, Texas'
 published: '2010-11-03'
 column_slug: event-coverage

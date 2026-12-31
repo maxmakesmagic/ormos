@@ -2,7 +2,6 @@
 id: 9517bzec
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/draft-report
 title: 'Draft Report: それぞれの勝負駆け'
 published: null
 column_slug: null

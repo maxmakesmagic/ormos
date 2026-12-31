@@ -2,7 +2,6 @@
 id: qfe2q2tm
 kind: article
 lang: en
-path: /en/articles/arcana/2015/11-30-teaming-up
 title: Teaming Up
 published: '2015-11-30'
 column_slug: arcana

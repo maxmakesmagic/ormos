@@ -2,7 +2,6 @@
 id: f05z5yfz
 kind: article
 lang: en
-path: /en/articles/arcana/2002/01-17-avenge-richard-garfield
 title: Avenge Richard Garfield!
 published: '2002-01-17'
 column_slug: arcana

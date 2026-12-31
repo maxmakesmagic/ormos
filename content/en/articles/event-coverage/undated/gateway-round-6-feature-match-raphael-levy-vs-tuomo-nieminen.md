@@ -2,7 +2,6 @@
 id: er214xch
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-6-feature-match-raphael-levy-vs-tuomo-nieminen
 title: 'Gateway Round 6 Feature Match: Raphael Levy vs. Tuomo Nieminen'
 published: null
 column_slug: event-coverage

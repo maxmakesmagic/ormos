@@ -2,7 +2,6 @@
 id: bk2s1qhn
 kind: article
 lang: en
-path: /en/articles/arcana/2015/12-02-the-exemplar-program
 title: The Exemplar Program
 published: '2015-12-02'
 column_slug: arcana

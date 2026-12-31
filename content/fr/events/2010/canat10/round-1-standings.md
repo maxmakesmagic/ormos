@@ -2,7 +2,6 @@
 id: yahpt46k
 kind: event
 lang: fr
-path: /fr/events/2010/canat10/round-1-standings
 title: Round 1 Standings
 published: '2010-07-24'
 column_slug: null

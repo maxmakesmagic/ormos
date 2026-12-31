@@ -2,7 +2,6 @@
 id: 6jq5v0zd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-las-vegas-2018-standard
 title: Grand Prix Las Vegas 2018 (Standard)
 published: null
 column_slug: event-coverage

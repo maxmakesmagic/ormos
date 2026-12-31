@@ -2,7 +2,6 @@
 id: 16s3gzsx
 kind: article
 lang: en
-path: /en/articles/arcana/2012/09-17-return-to-ravnica-event-decks
 title: Return to Ravnica Event Decks
 published: '2012-09-17'
 column_slug: arcana

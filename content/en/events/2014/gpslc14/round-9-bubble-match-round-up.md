@@ -2,7 +2,6 @@
 id: ye8gxp6p
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-9-bubble-match-round-up
 title: ROUND 9 BUBBLE MATCH ROUND-UP
 published: '2014-09-07'
 column_slug: null

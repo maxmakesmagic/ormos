@@ -2,7 +2,6 @@
 id: fqs1m5b9
 kind: event
 lang: nl
-path: /nl/events/2010/gpnas10/grand-prix-nashville-round-5-white-results
 title: Grand Prix-Nashville Round 5 White Results
 published: '2010-11-20'
 column_slug: null

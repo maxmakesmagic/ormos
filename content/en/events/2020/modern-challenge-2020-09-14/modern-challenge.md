@@ -2,7 +2,6 @@
 id: 5mc382zr
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2020-09-14/modern-challenge
 title: Modern Challenge
 published: '2020-09-14'
 column_slug: null

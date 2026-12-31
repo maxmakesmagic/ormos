@@ -2,7 +2,6 @@
 id: msd2f9ct
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-11-updating-planeswalkerpoints-com-for-magic-2014
 title: Updating PlaneswalkerPoints.com for Magic 2014
 published: '2013-06-11'
 column_slug: feature

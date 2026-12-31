@@ -2,7 +2,6 @@
 id: 6k92zhb1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-semifinals-loic-dobrigna-vs-noah-boeken
 title: 'Semifinals: Loic Dobrigna vs. Noah Boeken'
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yfyzzz8d
 kind: event
 lang: en
-path: /en/events/2020/vintage-showcase-challenge-2020-07-12/vintage-showcase-challenge
 title: Vintage Showcase Challenge
 published: '2020-07-12'
 column_slug: null

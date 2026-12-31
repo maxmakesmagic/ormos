@@ -2,7 +2,6 @@
 id: w94b2sab
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-the-magic-colony-at-pro-tour-osaka
 title: The Magic Colony at Pro Tour Osaka
 published: '2002-03-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b5n5ynvt
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/11-17-super-league-championship-playoffs
 title: Super League Championship Playoffs
 published: '2015-11-17'
 column_slug: magiconline

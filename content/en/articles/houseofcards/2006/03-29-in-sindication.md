@@ -2,7 +2,6 @@
 id: jts0yj37
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/03-29-in-sindication
 title: In Sindication
 published: '2006-03-29'
 column_slug: houseofcards

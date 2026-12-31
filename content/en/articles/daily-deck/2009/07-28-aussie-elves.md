@@ -2,7 +2,6 @@
 id: 4d00hmpn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/07-28-aussie-elves
 title: Aussie Elves
 published: '2009-07-28'
 column_slug: daily-deck

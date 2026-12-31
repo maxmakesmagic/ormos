@@ -2,7 +2,6 @@
 id: m8xf2etn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-feature-match-potato-nation-vs-car-acrobatic-team-gary-wise-vs-aaron
 title: 'Finals Feature Match: Potato Nation vs. Car Acrobatic Team: Gary Wise vs.
   Aaron Forsythe'
 published: null

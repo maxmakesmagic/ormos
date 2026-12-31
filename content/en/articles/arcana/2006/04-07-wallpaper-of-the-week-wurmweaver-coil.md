@@ -2,7 +2,6 @@
 id: dsb0hag9
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-07-wallpaper-of-the-week-wurmweaver-coil
 title: 'Wallpaper of the Week: Wurmweaver Coil'
 published: '2006-04-07'
 column_slug: arcana

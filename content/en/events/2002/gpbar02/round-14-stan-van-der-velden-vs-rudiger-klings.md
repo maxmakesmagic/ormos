@@ -2,7 +2,6 @@
 id: v7pwwj3p
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/round-14-stan-van-der-velden-vs-rudiger-klings
 title: 'Round 14: Stan van der Velden vs. Rüdiger Klings'
 published: null
 column_slug: null

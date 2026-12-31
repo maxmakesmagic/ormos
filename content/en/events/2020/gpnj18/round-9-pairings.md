@@ -2,7 +2,6 @@
 id: 2xk270jh
 kind: event
 lang: en
-path: /en/events/2020/gpnj18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-10-25'
 column_slug: null

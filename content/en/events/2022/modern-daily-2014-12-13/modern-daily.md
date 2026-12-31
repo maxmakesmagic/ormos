@@ -2,7 +2,6 @@
 id: q2k6c65e
 kind: event
 lang: en
-path: /en/events/2022/modern-daily-2014-12-13/modern-daily
 title: Modern Daily
 published: '2014-12-13'
 column_slug: null

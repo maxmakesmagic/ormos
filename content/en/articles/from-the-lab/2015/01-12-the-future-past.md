@@ -2,7 +2,6 @@
 id: v0y7xk84
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2015/01-12-the-future-past
 title: The Future Past
 published: '2015-01-12'
 column_slug: from-the-lab

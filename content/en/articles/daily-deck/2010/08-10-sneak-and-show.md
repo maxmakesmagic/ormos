@@ -2,7 +2,6 @@
 id: zbmf4dad
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/08-10-sneak-and-show
 title: Sneak and Show
 published: '2010-08-10'
 column_slug: daily-deck

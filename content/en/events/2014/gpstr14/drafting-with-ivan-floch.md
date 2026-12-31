@@ -2,7 +2,6 @@
 id: x3k9e58h
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/drafting-with-ivan-floch
 title: DRAFTING WITH IVAN FLOCH
 published: '2014-11-30'
 column_slug: null

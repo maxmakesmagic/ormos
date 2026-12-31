@@ -2,7 +2,6 @@
 id: f0zsxq8a
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2020-05-31/standard-challenge
 title: Standard Challenge
 published: '2020-05-31'
 column_slug: null

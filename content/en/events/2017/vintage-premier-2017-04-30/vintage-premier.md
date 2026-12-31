@@ -2,7 +2,6 @@
 id: j9mgnbx4
 kind: event
 lang: en
-path: /en/events/2017/vintage-premier-2017-04-30/vintage-premier
 title: Vintage Premier
 published: '2017-04-30'
 column_slug: null

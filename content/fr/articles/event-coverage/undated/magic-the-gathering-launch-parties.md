@@ -2,7 +2,6 @@
 id: 9np4dsfr
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/magic-the-gathering-launch-parties
 title: 'Launch Party Magic: The Gathering'
 published: null
 column_slug: event-coverage

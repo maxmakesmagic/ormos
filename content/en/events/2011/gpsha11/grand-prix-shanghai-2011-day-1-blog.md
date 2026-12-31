@@ -2,7 +2,6 @@
 id: 0akgkf81
 kind: event
 lang: en
-path: /en/events/2011/gpsha11/grand-prix-shanghai-2011-day-1-blog
 title: Grand Prix Shanghai 2011 - Day 1 Blog
 published: '2011-08-20'
 column_slug: null

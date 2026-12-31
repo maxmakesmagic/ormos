@@ -2,7 +2,6 @@
 id: vkhk1jg8
 kind: event
 lang: ja
-path: /ja/events/2003/jpfin02/vkhk1jg8
 title: 彼らはどこへ？
 published: null
 column_slug: null

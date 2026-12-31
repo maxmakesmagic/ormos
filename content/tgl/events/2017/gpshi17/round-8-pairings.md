@@ -2,7 +2,6 @@
 id: 0mpztr01
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-03-18'
 column_slug: null

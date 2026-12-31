@@ -2,7 +2,6 @@
 id: 7dwyc2c1
 kind: article
 lang: en
-path: /en/articles/feature/2008/04-22-pro-tourberlin-2008-qualifiers
 title: Pro Tour–Berlin 2008 Qualifiers
 published: '2008-04-22'
 column_slug: feature

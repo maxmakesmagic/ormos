@@ -2,7 +2,6 @@
 id: 7tq8mpwx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-feature-match-jon-finkel-usa-vs-robert-dougherty-usa
 title: 'Round 9 Feature Match: Jon Finkel (USA) vs. Robert Dougherty (USA)'
 published: null
 column_slug: event-coverage

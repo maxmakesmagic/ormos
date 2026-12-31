@@ -2,7 +2,6 @@
 id: 3kyvnx5m
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-9-pairings-by-player
 title: Round 9 Pairings (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dxv0bd24
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-feature-match-gary-wise-vs-antoine-ruel
 title: 'Round 1 Feature Match: Gary Wise vs. Antoine Ruel'
 published: null
 column_slug: event-coverage

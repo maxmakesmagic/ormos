@@ -2,7 +2,6 @@
 id: 4z049ygh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/06-12-metamorphosis-2-0
 title: Metamorphosis 2.0
 published: '2017-06-12'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: fnqwpfrt
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-3-sigurd-eskeland-vs-warren-marsh-accelerated-blue-vs-replenish
 title: 'Round 3: Sigurd Eskeland vs. Warren Marsh Accelerated Blue vs. Replenish'
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 36k6hs8t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/11-22-noland-control
 title: Noland Control
 published: '2010-11-22'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 1t5m2rs4
 kind: event
 lang: en
-path: /en/events/2002/masters/masters-series
 title: Masters Series
 published: null
 column_slug: null

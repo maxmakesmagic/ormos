@@ -2,7 +2,6 @@
 id: q1edh72n
 kind: event
 lang: en
-path: /en/events/2015/gpden15/metagame-breakdown
 title: METAGAME BREAKDOWN
 published: '2015-01-04'
 column_slug: null

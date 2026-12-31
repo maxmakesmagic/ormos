@@ -2,7 +2,6 @@
 id: tbh2qe1b
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-08-who-are-dci-judges-a-rules-advisors-point-of-view
 title: Who are DCI Judges? A Rules Advisor's Point of View
 published: '2008-12-08'
 column_slug: feature

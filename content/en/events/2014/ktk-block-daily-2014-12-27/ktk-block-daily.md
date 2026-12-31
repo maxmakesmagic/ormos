@@ -2,7 +2,6 @@
 id: 1zcvegsn
 kind: event
 lang: en
-path: /en/events/2014/ktk-block-daily-2014-12-27/ktk-block-daily
 title: KTK Block Daily
 published: '2014-12-27'
 column_slug: null

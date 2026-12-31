@@ -2,7 +2,6 @@
 id: 3a0dysa7
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2020-03-21/legacy-league
 title: Legacy League
 published: '2020-03-21'
 column_slug: null

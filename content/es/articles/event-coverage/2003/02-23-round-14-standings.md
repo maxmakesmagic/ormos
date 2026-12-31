@@ -2,7 +2,6 @@
 id: pxzetmy4
 kind: event
 lang: es
-path: /es/articles/event-coverage/2003/02-23-round-14-standings
 title: Round 14 Standings
 published: '2003-02-23'
 column_slug: event-coverage

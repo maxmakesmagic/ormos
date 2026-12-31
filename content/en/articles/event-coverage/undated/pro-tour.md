@@ -2,7 +2,6 @@
 id: 4pzzr04e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour
 title: Pro Tour
 published: null
 column_slug: event-coverage

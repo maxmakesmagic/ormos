@@ -2,7 +2,6 @@
 id: y6g7v431
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-texas
 title: '2005 Champs Decklists: Texas'
 published: null
 column_slug: null

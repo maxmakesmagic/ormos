@@ -2,7 +2,6 @@
 id: 3n52y474
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/11-10-worthy-of-legend
 title: Worthy of Legend
 published: '2015-11-10'
 column_slug: magiconline

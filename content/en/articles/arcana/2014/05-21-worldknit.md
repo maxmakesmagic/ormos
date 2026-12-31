@@ -2,7 +2,6 @@
 id: xntvc763
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-21-worldknit
 title: Worldknit
 published: '2014-05-21'
 column_slug: arcana

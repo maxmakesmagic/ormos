@@ -2,7 +2,6 @@
 id: htm2nphw
 kind: event
 lang: en
-path: /en/events/2020/gphou18/round-12-results
 title: Round 12 Results
 published: '2018-01-25'
 column_slug: null

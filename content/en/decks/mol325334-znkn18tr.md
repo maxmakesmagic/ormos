@@ -2,7 +2,6 @@
 id: znkn18tr
 kind: deck
 lang: en
-path: /en/decks/mol325334-znkn18tr
 title: Magic Online Premier Event Top 8 Decklists (mol325334)
 published: null
 event_code: null

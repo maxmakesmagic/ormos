@@ -2,7 +2,6 @@
 id: 8x3v97ba
 kind: event
 lang: en
-path: /en/events/2015/gppro15/semifinals-sky-mason-red-green-devotion-v-pedro-carvalho-four-color-whip
 title: 'Semifinals: Sky Mason (Red-Green Devotion) v. Pedro Carvalho (Four-Color Whip)'
 published: '2015-06-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1fnggdx6
 kind: deck
 lang: en
-path: /en/decks/mol261282-1fnggdx6
 title: Magic Online Premier Event Top 8 Decklists (mol261282)
 published: null
 event_code: null

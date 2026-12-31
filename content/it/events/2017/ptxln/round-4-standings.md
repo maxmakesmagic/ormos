@@ -2,7 +2,6 @@
 id: f9253krs
 kind: event
 lang: it
-path: /it/events/2017/ptxln/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-11-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5zkjfjaw
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-13-wallpaper-of-the-week-sorin-lord-of-innistrad
 title: 'Wallpaper of the Week: Sorin, Lord of Innistrad'
 published: '2012-01-13'
 column_slug: arcana

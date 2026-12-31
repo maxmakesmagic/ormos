@@ -2,7 +2,6 @@
 id: 1rtr3kds
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-07-2006-vintage-championship-fact-sheet
 title: 2006 Vintage Championship Fact Sheet
 published: '2006-04-07'
 column_slug: event-coverage

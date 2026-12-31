@@ -2,7 +2,6 @@
 id: xy2525f0
 kind: article
 lang: en
-path: /en/articles/feature/2006/09-22-time-of-my-life
 title: Time of My Life
 published: '2006-09-22'
 column_slug: feature

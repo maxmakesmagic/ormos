@@ -2,7 +2,6 @@
 id: 5a8wcrxq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-18-semifinals-adam-chambers-lenox-sports-cards-vs-jeremy-freedman-savage-games
 title: 'Semifinals: Adam Chambers (Lenox Sports Cards) vs. Jeremy Freedman (Savage
   Games)'
 published: '2003-07-18'

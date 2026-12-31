@@ -2,7 +2,6 @@
 id: gbqzhtd0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/top-level-2016-17-team-series
 title: Top Level | 2016-17 Team Series
 published: null
 column_slug: event-coverage

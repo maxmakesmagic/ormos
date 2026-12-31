@@ -2,7 +2,6 @@
 id: nq5xae53
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/12-21-magic-onlines-holiday-week
 title: Magic Online's Holiday Week
 published: '2012-12-21'
 column_slug: magiconline

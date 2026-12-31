@@ -2,7 +2,6 @@
 id: ns66h3x4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/10-31-grand-prix-hiroshima-winner
 title: Grand Prix Hiroshima Winner
 published: '2011-10-31'
 column_slug: daily-deck

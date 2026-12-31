@@ -2,7 +2,6 @@
 id: s2ntgdzt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-03-grand-prix-lille-day-2-blog
 title: Grand Prix Lille Day 2 Blog
 published: '2012-03-03'
 column_slug: event-coverage

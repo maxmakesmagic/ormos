@@ -2,7 +2,6 @@
 id: 9kd3589b
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/03-06-magic-online-report-conduct
 title: 'Magic Online: Report Conduct'
 published: '2015-03-06'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: h7zdz8e0
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/video-deck-tech-wolf-run-ramp-with-eric-froehlich
 title: 'Video Deck Tech: Wolf-Run Ramp with Eric Froehlich'
 published: '2012-02-09'
 column_slug: null

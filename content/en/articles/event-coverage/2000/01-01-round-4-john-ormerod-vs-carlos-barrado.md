@@ -2,7 +2,6 @@
 id: tn6rbpgf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-john-ormerod-vs-carlos-barrado
 title: 'Round 4: John Ormerod vs. Carlos Barrado'
 published: '2000-01-01'
 column_slug: event-coverage

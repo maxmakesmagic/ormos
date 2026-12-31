@@ -2,7 +2,6 @@
 id: 7rjg5ehg
 kind: event
 lang: nob
-path: /nob/events/2009/gpbos09/round-6-pairings-green-bracket-grand-prixboston-2009
 title: Round 6 Pairings - Green Bracket - Grand Prix–Boston 2009
 published: '2009-08-01'
 column_slug: null

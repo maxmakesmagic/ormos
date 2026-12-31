@@ -2,7 +2,6 @@
 id: f5te2y0n
 kind: event
 lang: it
-path: /it/events/2013/ptthe/pro-tour-theros-round-6-pairings
 title: Pro Tour Theros Round 6 Pairings
 published: '2013-10-11'
 column_slug: null

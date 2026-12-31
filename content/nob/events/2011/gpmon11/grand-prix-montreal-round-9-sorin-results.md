@@ -2,7 +2,6 @@
 id: 7y8eg494
 kind: event
 lang: nob
-path: /nob/events/2011/gpmon11/grand-prix-montreal-round-9-sorin-results
 title: Grand Prix Montreal Round 9 "Sorin" Results
 published: '2011-09-17'
 column_slug: null

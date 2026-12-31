@@ -2,7 +2,6 @@
 id: r2bpjzsc
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-16-alexander-blumke-becomes-1995-magic-world-champion
 title: Alexander Blumke Becomes 1995 Magic World Champion
 published: '2009-02-16'
 column_slug: feature

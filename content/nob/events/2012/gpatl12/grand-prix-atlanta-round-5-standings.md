@@ -2,7 +2,6 @@
 id: 376n1hyc
 kind: event
 lang: nob
-path: /nob/events/2012/gpatl12/grand-prix-atlanta-round-5-standings
 title: Grand Prix Atlanta Round 5 Standings
 published: '2012-06-30'
 column_slug: null

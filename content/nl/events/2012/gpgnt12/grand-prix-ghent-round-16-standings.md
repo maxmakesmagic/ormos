@@ -2,7 +2,6 @@
 id: 9n5fzsxc
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-round-16-standings
 title: Grand Prix Ghent Round 16 Standings
 published: '2012-07-22'
 column_slug: null

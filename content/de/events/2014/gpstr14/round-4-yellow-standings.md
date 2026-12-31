@@ -2,7 +2,6 @@
 id: 3gmrsmrb
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-4-yellow-standings
 title: ROUND 4 YELLOW STANDINGS
 published: '2014-11-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8z6q8r9j
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/pro-tour-charleston-preview-first-steps
 title: 'Pro Tour-Charleston Preview: First Steps'
 published: null
 column_slug: null

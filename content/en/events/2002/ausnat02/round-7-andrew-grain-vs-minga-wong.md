@@ -2,7 +2,6 @@
 id: x0ycxwwk
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/round-7-andrew-grain-vs-minga-wong
 title: 'Round 7: Andrew Grain vs. Minga Wong'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: asedvm0k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-round-3-standings
 title: Round 3 Standings
 published: '2002-03-14'
 column_slug: event-coverage

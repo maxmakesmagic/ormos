@@ -2,7 +2,6 @@
 id: 9wenmc22
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-round-eight-feature-match
 title: 'Round Eight Feature Match:'
 published: '2003-12-13'
 column_slug: event-coverage

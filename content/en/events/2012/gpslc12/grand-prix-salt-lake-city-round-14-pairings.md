@@ -2,7 +2,6 @@
 id: 4w5eecz2
 kind: event
 lang: en
-path: /en/events/2012/gpslc12/grand-prix-salt-lake-city-round-14-pairings
 title: Grand Prix Salt Lake City Round 14 Pairings
 published: '2012-04-01'
 column_slug: null

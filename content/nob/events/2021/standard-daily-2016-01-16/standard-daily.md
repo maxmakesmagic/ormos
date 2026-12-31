@@ -2,7 +2,6 @@
 id: rxz8ty38
 kind: event
 lang: nob
-path: /nob/events/2021/standard-daily-2016-01-16/standard-daily
 title: Standard Daily
 published: '2016-01-16'
 column_slug: null

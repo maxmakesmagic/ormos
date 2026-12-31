@@ -2,7 +2,6 @@
 id: 6d5g283j
 kind: event
 lang: en
-path: /en/events/2015/gpmex2015/round-9-feature-match-axel-martinez-vs-erik-trejo-garcia
 title: 'Round 9 Feature Match: Axel Martinez vs. Erik Trejo Garcia'
 published: '2015-01-31'
 column_slug: null

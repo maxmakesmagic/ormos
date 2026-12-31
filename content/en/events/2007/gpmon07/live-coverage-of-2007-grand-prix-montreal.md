@@ -2,7 +2,6 @@
 id: 4qbrk34f
 kind: event
 lang: en
-path: /en/events/2007/gpmon07/live-coverage-of-2007-grand-prix-montreal
 title: Live Coverage of 2007 Grand Prix Montreal!
 published: null
 column_slug: null

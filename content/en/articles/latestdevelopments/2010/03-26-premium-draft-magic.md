@@ -2,7 +2,6 @@
 id: 891pty4r
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/03-26-premium-draft-magic
 title: Premium Draft Magic
 published: '2010-03-26'
 column_slug: latestdevelopments

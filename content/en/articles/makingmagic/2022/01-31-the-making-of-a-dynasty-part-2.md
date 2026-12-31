@@ -2,7 +2,6 @@
 id: rj94xfez
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/01-31-the-making-of-a-dynasty-part-2
 title: The Making of a Dynasty, Part 2
 published: '2022-01-31'
 column_slug: makingmagic

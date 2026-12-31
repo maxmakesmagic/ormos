@@ -2,7 +2,6 @@
 id: 4jj346kp
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-27-from-the-lab-1
 title: 'FROM THE LAB #1'
 published: '2008-08-27'
 column_slug: feature

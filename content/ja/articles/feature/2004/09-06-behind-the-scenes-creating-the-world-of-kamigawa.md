@@ -2,7 +2,6 @@
 id: g4dexffw
 kind: article
 lang: ja
-path: /ja/articles/feature/2004/09-06-behind-the-scenes-creating-the-world-of-kamigawa
 title: 舞台裏から：神河世界の創造
 published: '2004-09-06'
 column_slug: feature

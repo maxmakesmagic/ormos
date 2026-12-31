@@ -2,7 +2,6 @@
 id: a3fjaa94
 kind: article
 lang: en
-path: /en/articles/feature/2018/03-07-a-promising-beginning
 title: A Promising Beginning
 published: '2018-03-07'
 column_slug: feature

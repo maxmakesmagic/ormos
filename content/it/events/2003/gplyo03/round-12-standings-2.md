@@ -2,7 +2,6 @@
 id: gbp7zgte
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-12-standings-2
 title: Round 12 Standings
 published: null
 column_slug: null

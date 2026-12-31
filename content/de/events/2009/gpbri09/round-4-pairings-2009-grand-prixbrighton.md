@@ -2,7 +2,6 @@
 id: 28yvhpmp
 kind: event
 lang: de
-path: /de/events/2009/gpbri09/round-4-pairings-2009-grand-prixbrighton
 title: 'Round 4 Pairings: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: null

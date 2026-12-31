@@ -2,7 +2,6 @@
 id: n0ty4vky
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-pink-round-5-standings
 title: PINK ROUND 5 STANDINGS
 published: '2014-03-09'
 column_slug: feature

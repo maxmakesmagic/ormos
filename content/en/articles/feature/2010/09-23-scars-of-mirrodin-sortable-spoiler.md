@@ -2,7 +2,6 @@
 id: bj4jfkqz
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-23-scars-of-mirrodin-sortable-spoiler
 title: Scars of Mirrodin Sortable Spoiler
 published: '2010-09-23'
 column_slug: feature

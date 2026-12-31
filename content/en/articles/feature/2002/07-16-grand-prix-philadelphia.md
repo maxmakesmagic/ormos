@@ -2,7 +2,6 @@
 id: 08w67qce
 kind: article
 lang: en
-path: /en/articles/feature/2002/07-16-grand-prix-philadelphia
 title: Grand Prix - Philadelphia
 published: '2002-07-16'
 column_slug: feature

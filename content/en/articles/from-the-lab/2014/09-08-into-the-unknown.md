@@ -2,7 +2,6 @@
 id: fagb34nq
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/09-08-into-the-unknown
 title: Into the Unknown
 published: '2014-09-08'
 column_slug: from-the-lab

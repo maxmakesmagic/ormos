@@ -2,7 +2,6 @@
 id: f6tmxgev
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-22-feature-match-round-8-dirk-baberowski-vs-tommi-hovi
 title: 'Feature Match Round 8: Dirk Baberowski vs Tommi Hovi'
 published: '2003-11-22'
 column_slug: event-coverage

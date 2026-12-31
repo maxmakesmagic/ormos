@@ -2,7 +2,6 @@
 id: nw93jdsd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-20-video-feature-draft-dilemma-follow-up
 title: 'Video Feature: Draft Dilemma Follow-up'
 published: '2009-11-20'
 column_slug: event-coverage

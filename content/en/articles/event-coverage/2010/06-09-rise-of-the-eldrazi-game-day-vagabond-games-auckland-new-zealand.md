@@ -2,7 +2,6 @@
 id: 7r0ppyxh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-09-rise-of-the-eldrazi-game-day-vagabond-games-auckland-new-zealand
 title: 'Rise of the Eldrazi Game Day: Vagabond Games, Auckland, New Zealand'
 published: '2010-06-09'
 column_slug: event-coverage

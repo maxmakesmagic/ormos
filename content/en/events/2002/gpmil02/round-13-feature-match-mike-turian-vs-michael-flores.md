@@ -2,7 +2,6 @@
 id: x0g7a9rn
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-13-feature-match-mike-turian-vs-michael-flores
 title: Round 13 Feature Match - Mike Turian vs. Michael Flores
 published: null
 column_slug: null

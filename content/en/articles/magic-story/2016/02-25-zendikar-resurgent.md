@@ -2,7 +2,6 @@
 id: rkf7m0r0
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/02-25-zendikar-resurgent
 title: Zendikar Resurgent
 published: '2016-02-25'
 column_slug: magic-story

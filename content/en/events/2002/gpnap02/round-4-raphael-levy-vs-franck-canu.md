@@ -2,7 +2,6 @@
 id: aeafnyzb
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/round-4-raphael-levy-vs-franck-canu
 title: 'Round 4: Raphaël Lévy vs. Franck Canu'
 published: null
 column_slug: null

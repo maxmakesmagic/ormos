@@ -2,7 +2,6 @@
 id: rf3cts3k
 kind: event
 lang: en
-path: /en/events/2018/gplon18/round-9-standings
 title: Round 9 Standings
 published: '2018-01-25'
 column_slug: null

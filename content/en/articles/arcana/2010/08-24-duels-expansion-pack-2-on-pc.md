@@ -2,7 +2,6 @@
 id: v020yr2w
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-24-duels-expansion-pack-2-on-pc
 title: Duels Expansion Pack 2 on PC
 published: '2010-08-24'
 column_slug: arcana

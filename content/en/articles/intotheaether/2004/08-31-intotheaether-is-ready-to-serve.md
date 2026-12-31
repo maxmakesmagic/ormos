@@ -2,7 +2,6 @@
 id: 9qdrnhvv
 kind: article
 lang: en
-path: /en/articles/intotheaether/2004/08-31-intotheaether-is-ready-to-serve
 title: IntoTheAether Is Ready to Serve
 published: '2004-08-31'
 column_slug: intotheaether

@@ -2,7 +2,6 @@
 id: tmkpwqfm
 kind: event
 lang: en
-path: /en/events/2008/losangeles09/grand-prixlos-angeles
 title: Grand Prix–Los Angeles
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ad1j4fyf
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-4-results-by-player-2
 title: Round 4 Results (by Player)
 published: null
 column_slug: event-coverage

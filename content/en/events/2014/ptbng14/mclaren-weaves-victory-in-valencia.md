@@ -2,7 +2,6 @@
 id: pz733wej
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/mclaren-weaves-victory-in-valencia
 title: McLaren Weaves Victory in Valencia
 published: '2014-02-23'
 column_slug: null

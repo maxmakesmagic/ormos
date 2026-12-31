@@ -2,7 +2,6 @@
 id: hxax3ccp
 kind: event
 lang: jav
-path: /jav/events/2017/gpbei17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-05-06'
 column_slug: null

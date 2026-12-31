@@ -2,7 +2,6 @@
 id: hg0yd28v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-27-2009-pro-tourkyoto-round-8-pairings
 title: '2009 Pro Tour–Kyoto: Round 8 Pairings'
 published: '2009-02-27'
 column_slug: event-coverage

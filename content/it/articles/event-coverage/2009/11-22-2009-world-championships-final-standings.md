@@ -2,7 +2,6 @@
 id: 485y7jkc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/11-22-2009-world-championships-final-standings
 title: '2009 World Championships: Final Standings'
 published: '2009-11-22'
 column_slug: event-coverage

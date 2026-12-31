@@ -2,7 +2,6 @@
 id: nzvk7k28
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-1-results-5
 title: Round 1 Results
 published: null
 column_slug: null

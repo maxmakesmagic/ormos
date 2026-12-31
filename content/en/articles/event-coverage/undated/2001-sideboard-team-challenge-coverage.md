@@ -2,7 +2,6 @@
 id: 46rst0ek
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-sideboard-team-challenge-coverage
 title: 2001 Sideboard Team Challenge Coverage
 published: null
 column_slug: event-coverage

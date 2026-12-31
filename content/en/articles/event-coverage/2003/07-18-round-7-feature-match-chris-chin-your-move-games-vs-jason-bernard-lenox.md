@@ -2,7 +2,6 @@
 id: 3k6z391r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-18-round-7-feature-match-chris-chin-your-move-games-vs-jason-bernard-lenox
 title: 'Round 7 Feature Match: Chris Chin (Your Move Games) vs. Jason Bernard (Lenox
   Sportscards)'
 published: '2003-07-18'

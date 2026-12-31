@@ -2,7 +2,6 @@
 id: q9k80tnp
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/01-12-grand-prix-singapore-round-3-pairings
 title: Grand Prix Singapore Round 3 Pairings
 published: '2013-01-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pvwt4b2t
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-12-masterpiece-series-kaladesh-inventions
 title: 'Masterpiece Series: Kaladesh Inventions'
 published: '2016-09-12'
 column_slug: feature

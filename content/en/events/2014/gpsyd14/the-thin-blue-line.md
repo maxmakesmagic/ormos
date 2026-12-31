@@ -2,7 +2,6 @@
 id: 0t0kxnzs
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/the-thin-blue-line
 title: THE THIN BLUE LINE
 published: '2014-08-23'
 column_slug: null

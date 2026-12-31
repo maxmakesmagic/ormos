@@ -2,7 +2,6 @@
 id: hcd96y4p
 kind: event
 lang: ind
-path: /ind/events/2002/gpkl02/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

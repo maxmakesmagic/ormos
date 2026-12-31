@@ -2,7 +2,6 @@
 id: qgcg540r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-gamerz-greenwood-indiana
 title: 'Rise of the Eldrazi Game Day: Gamerz, Greenwood, Indiana'
 published: '2010-05-26'
 column_slug: event-coverage

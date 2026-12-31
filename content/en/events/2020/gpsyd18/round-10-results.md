@@ -2,7 +2,6 @@
 id: t53fdnss
 kind: event
 lang: en
-path: /en/events/2020/gpsyd18/round-10-results
 title: Round 10 Results
 published: '2018-04-13'
 column_slug: null

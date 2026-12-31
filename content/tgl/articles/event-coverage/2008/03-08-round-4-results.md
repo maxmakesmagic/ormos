@@ -2,7 +2,6 @@
 id: 1wwwfdxr
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-08-round-4-results
 title: Round 4 Results
 published: '2008-03-08'
 column_slug: event-coverage

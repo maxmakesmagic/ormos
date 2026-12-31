@@ -2,7 +2,6 @@
 id: 0jac0fk8
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2005/10-12-going-going-gone-hey-thats-alliteration
 title: '"Going, Going, Gone!" Hey, That''s Alliteration!'
 published: '2005-10-12'
 column_slug: savortheflavor

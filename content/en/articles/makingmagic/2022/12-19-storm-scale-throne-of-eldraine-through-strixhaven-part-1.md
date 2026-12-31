@@ -2,7 +2,6 @@
 id: ec4d2ddf
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/12-19-storm-scale-throne-of-eldraine-through-strixhaven-part-1
 title: 'Storm Scale: Throne of Eldraine through Strixhaven, Part 1'
 published: '2022-12-19'
 column_slug: makingmagic

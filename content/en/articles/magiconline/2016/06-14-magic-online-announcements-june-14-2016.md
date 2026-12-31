@@ -2,7 +2,6 @@
 id: 8371txkp
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/06-14-magic-online-announcements-june-14-2016
 title: Magic Online Announcements June 14, 2016
 published: '2016-06-14'
 column_slug: magiconline

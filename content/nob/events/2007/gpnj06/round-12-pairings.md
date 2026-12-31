@@ -2,7 +2,6 @@
 id: ce3xebyk
 kind: event
 lang: nob
-path: /nob/events/2007/gpnj06/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 92fyj8er
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/09-28-dueling-in-dominaria
 title: Dueling in Dominaria
 published: '2006-09-28'
 column_slug: savortheflavor

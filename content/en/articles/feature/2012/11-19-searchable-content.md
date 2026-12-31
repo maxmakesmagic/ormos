@@ -2,7 +2,6 @@
 id: 9enyy76c
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-19-searchable-content
 title: searchable content
 published: '2012-11-19'
 column_slug: feature

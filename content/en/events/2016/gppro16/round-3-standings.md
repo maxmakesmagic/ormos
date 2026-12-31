@@ -2,7 +2,6 @@
 id: 8dab9xj0
 kind: event
 lang: en
-path: /en/events/2016/gppro16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-10-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a3ajpff8
 kind: event
 lang: en
-path: /en/events/2003/natjp03/2003-japan-national-championships
 title: 2003 Japan National Championships
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dcjfpzbd
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/jace-round-8-standings
 title: JACE ROUND 8 STANDINGS
 published: '2015-05-31'
 column_slug: null

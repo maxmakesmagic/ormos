@@ -2,7 +2,6 @@
 id: hvt2r0ga
 kind: event
 lang: en
-path: /en/events/2017/gpbar17/top-5-moments-of-grand-prix-barcelona-2017
 title: Top 5 Moments of Grand Prix Barcelona 2017
 published: '2017-03-12'
 column_slug: null

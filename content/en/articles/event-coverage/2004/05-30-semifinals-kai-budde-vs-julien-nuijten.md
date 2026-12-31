@@ -2,7 +2,6 @@
 id: meyz17bt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-30-semifinals-kai-budde-vs-julien-nuijten
 title: 'Semifinals: Kai Budde vs. Julien Nuijten'
 published: '2004-05-30'
 column_slug: event-coverage

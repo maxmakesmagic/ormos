@@ -2,7 +2,6 @@
 id: jbftns2y
 kind: event
 lang: it
-path: /it/events/2016/gpsao16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-07-03'
 column_slug: null

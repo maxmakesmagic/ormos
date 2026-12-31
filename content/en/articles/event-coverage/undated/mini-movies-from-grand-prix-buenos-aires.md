@@ -2,7 +2,6 @@
 id: x7dbd3zq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mini-movies-from-grand-prix-buenos-aires
 title: Mini-Movies from Grand Prix Buenos Aires
 published: null
 column_slug: event-coverage

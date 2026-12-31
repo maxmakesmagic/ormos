@@ -2,7 +2,6 @@
 id: bmex8w9t
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/09-29-amateur-standings
 title: Amateur Standings
 published: '2002-09-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: j29h98p6
 kind: event
 lang: nl
-path: /nl/events/2015/gplon15/final-standings
 title: Final Standings
 published: '2015-08-17'
 column_slug: null

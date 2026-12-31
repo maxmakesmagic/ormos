@@ -2,7 +2,6 @@
 id: mbhyv0sy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-08-finals-kenji-tsumura-vs-gadiel-szleifer-10-000-gifts-given-and-a-title-received
 title: 'Finals: Kenji Tsumura vs. Gadiel Szleifer ($10,000): Gifts Given and a Title
   Received'
 published: '2005-05-08'

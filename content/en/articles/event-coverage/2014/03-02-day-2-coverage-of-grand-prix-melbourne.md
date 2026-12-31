@@ -2,7 +2,6 @@
 id: 5kc21m5w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-02-day-2-coverage-of-grand-prix-melbourne
 title: Day 2 Coverage of Grand Prix Melbourne
 published: '2014-03-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tktdftkf
 kind: event
 lang: ind
-path: /ind/events/2016/gpbei16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-04-17'
 column_slug: null

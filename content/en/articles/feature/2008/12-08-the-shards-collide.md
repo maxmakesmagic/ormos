@@ -2,7 +2,6 @@
 id: e7y750ws
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-08-the-shards-collide
 title: The Shards Collide
 published: '2008-12-08'
 column_slug: feature

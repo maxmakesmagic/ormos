@@ -2,7 +2,6 @@
 id: 19af19b4
 kind: story
 lang: en
-path: /story/planeswalkers/tevesh-szat
 title: Tevesh Szat
 published: null
 authors: []

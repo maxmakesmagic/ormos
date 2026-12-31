@@ -2,7 +2,6 @@
 id: t8wtkhrb
 kind: event
 lang: en
-path: /en/events/2013/ptthe/semifinals-waves-collide
 title: 'Semifinals: Waves Collide'
 published: '2013-10-13'
 column_slug: null

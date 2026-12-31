@@ -2,7 +2,6 @@
 id: nc252760
 kind: event
 lang: en
-path: /en/events/2022/standard-champ-qual-2014-12-11-19/standard-champ-qual
 title: Standard Champ Qual
 published: '2014-11-26'
 column_slug: null

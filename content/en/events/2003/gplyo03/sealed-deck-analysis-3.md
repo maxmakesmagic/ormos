@@ -2,7 +2,6 @@
 id: vwzn2cch
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/sealed-deck-analysis-3
 title: Sealed Deck Analysis
 published: null
 column_slug: null

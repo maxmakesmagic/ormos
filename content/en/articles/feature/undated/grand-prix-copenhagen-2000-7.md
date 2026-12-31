@@ -2,7 +2,6 @@
 id: je8kxp16
 kind: article
 lang: en
-path: /en/articles/feature/undated/grand-prix-copenhagen-2000-7
 title: Grand Prix Copenhagen 2000
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: pw3a6340
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-01-03'
 column_slug: null

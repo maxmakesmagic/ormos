@@ -2,7 +2,6 @@
 id: 7bwa58cq
 kind: event
 lang: en
-path: /en/events/2003/ptno03/finals
 title: Finals
 published: null
 column_slug: null

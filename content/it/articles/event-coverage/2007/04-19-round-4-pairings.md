@@ -2,7 +2,6 @@
 id: mh7tjn0g
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/04-19-round-4-pairings
 title: Round 4 Pairings
 published: '2007-04-19'
 column_slug: event-coverage

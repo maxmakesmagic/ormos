@@ -2,7 +2,6 @@
 id: tjme452r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-25-2004-champs-wiltshire
 title: '2004 Champs: Wiltshire'
 published: '2004-10-25'
 column_slug: event-coverage

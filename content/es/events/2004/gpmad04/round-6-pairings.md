@@ -2,7 +2,6 @@
 id: fxnh3dbj
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

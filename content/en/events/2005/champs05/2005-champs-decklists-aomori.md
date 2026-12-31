@@ -2,7 +2,6 @@
 id: 1p157300
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-aomori
 title: '2005 Champs Decklists: Aomori'
 published: null
 column_slug: null

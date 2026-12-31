@@ -2,7 +2,6 @@
 id: 45tfxk00
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

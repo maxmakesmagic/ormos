@@ -2,7 +2,6 @@
 id: h1m2yk6d
 kind: event
 lang: pt
-path: /pt/events/2002/gpbar02/tugas-em-barcelona
 title: Tugas em Barcelona
 published: null
 column_slug: null

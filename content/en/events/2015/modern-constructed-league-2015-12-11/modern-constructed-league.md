@@ -2,7 +2,6 @@
 id: v1dxwmer
 kind: event
 lang: en
-path: /en/events/2015/modern-constructed-league-2015-12-11/modern-constructed-league
 title: Modern Constructed League
 published: '2015-12-11'
 column_slug: null

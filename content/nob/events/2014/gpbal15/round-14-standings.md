@@ -2,7 +2,6 @@
 id: gdqv4v4z
 kind: event
 lang: nob
-path: /nob/events/2014/gpbal15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2014-12-14'
 column_slug: null

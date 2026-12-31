@@ -2,7 +2,6 @@
 id: 5qz0xwb1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-05-round-1-results
 title: Round 1 Results
 published: '2018-04-05'
 column_slug: event-coverage

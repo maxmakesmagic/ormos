@@ -2,7 +2,6 @@
 id: kw849hym
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-26-round-14-pairings
 title: Round 14 Pairings
 published: '2006-08-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fvsf8ywk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-11-live-coverage-of-2004-pro-tour-seattle-8
 title: Live Coverage of 2004 Pro Tour Seattle
 published: '2004-07-11'
 column_slug: event-coverage

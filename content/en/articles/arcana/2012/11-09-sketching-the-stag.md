@@ -2,7 +2,6 @@
 id: nyggkesq
 kind: article
 lang: en
-path: /en/articles/arcana/2012/11-09-sketching-the-stag
 title: Sketching the Stag
 published: '2012-11-09'
 column_slug: arcana

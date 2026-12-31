@@ -2,7 +2,6 @@
 id: zn6wsdvd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-30-round-9-two-minus-three-equals-negative-fun
 title: 'Round 9: Two Minus Three Equals Negative Fun'
 published: '2007-06-30'
 column_slug: event-coverage

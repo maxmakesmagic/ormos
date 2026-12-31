@@ -2,7 +2,6 @@
 id: 8g19t95x
 kind: event
 lang: jav
-path: /jav/events/2005/worlds05/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

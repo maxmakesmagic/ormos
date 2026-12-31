@@ -2,7 +2,6 @@
 id: 9kmk0pjc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-19-interview-chris-pikula-part-1
 title: 'Interview: Chris Pikula Part 1'
 published: '2002-06-19'
 column_slug: event-coverage

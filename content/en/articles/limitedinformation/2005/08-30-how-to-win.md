@@ -2,7 +2,6 @@
 id: 7053fc4j
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/08-30-how-to-win
 title: How to Win
 published: '2005-08-30'
 column_slug: limitedinformation

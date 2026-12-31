@@ -2,7 +2,6 @@
 id: 8tqbsjyx
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-magic-2014-booster-draft-1-packs
 title: 'Magic 2014 Booster Draft 1: Packs'
 published: '2013-08-01'
 column_slug: feature

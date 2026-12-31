@@ -2,7 +2,6 @@
 id: qztjrv8d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-14-play-in-game-tickets-are-punched-but-whos-on-the-team-jonathan-sonne-vs-michael
 title: 'Play-in Game: Tickets are Punched, but Who''s on the Team?Jonathan Sonne vs.
   Michael Patnik'
 published: '2005-08-14'

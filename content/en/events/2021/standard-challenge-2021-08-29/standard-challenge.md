@@ -2,7 +2,6 @@
 id: 288mvmb8
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-08-29/standard-challenge
 title: Standard Challenge
 published: '2021-08-29'
 column_slug: null

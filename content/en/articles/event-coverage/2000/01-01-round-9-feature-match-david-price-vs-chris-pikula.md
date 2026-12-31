@@ -2,7 +2,6 @@
 id: an754ftm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-david-price-vs-chris-pikula
 title: 'Round 9 Feature Match: David Price vs. Chris Pikula'
 published: '2000-01-01'
 column_slug: event-coverage

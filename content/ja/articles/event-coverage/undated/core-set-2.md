@@ -2,7 +2,6 @@
 id: gpwy5fzy
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/core-set-2
 title: Core Set －帰ってきたカード達－ 第一回
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6xkvq7bg
 kind: article
 lang: en
-path: /en/articles/feature/2005/02-03-grand-prix-singapore-byes
 title: Grand Prix Singapore Byes
 published: '2005-02-03'
 column_slug: feature

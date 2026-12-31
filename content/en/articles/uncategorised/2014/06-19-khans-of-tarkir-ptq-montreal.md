@@ -2,7 +2,6 @@
 id: wxg8njp6
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-19-khans-of-tarkir-ptq-montreal
 title: Khans of Tarkir PTQ Montreal
 published: '2014-06-19'
 column_slug: uncategorised

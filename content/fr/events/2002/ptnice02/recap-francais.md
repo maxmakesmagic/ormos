@@ -2,7 +2,6 @@
 id: gce8wayv
 kind: event
 lang: fr
-path: /fr/events/2002/ptnice02/recap-francais
 title: Recap français
 published: null
 column_slug: null

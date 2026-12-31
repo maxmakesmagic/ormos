@@ -2,7 +2,6 @@
 id: 82z044gw
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-09-03'
 column_slug: null

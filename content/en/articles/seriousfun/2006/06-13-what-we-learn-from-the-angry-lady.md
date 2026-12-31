@@ -2,7 +2,6 @@
 id: vmeptvba
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/06-13-what-we-learn-from-the-angry-lady
 title: What We Learn From The Angry Lady
 published: '2006-06-13'
 column_slug: seriousfun

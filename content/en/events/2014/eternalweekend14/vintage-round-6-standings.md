@@ -2,7 +2,6 @@
 id: vjse8q5j
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/vintage-round-6-standings
 title: VINTAGE ROUND 6 STANDINGS
 published: '2014-10-26'
 column_slug: null

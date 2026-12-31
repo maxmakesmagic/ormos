@@ -2,7 +2,6 @@
 id: ywqd35fd
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-06-29'
 column_slug: null

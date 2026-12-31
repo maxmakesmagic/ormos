@@ -2,7 +2,6 @@
 id: apv1mc6f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-11-feature-match-philip-freneau-vs-chad-ellis
 title: 'Round 11 Feature Match: Philip Freneau vs. Chad Ellis'
 published: '2015-12-18'
 column_slug: event-coverage

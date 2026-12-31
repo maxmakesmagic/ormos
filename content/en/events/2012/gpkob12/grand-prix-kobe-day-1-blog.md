@@ -2,7 +2,6 @@
 id: becq7mjw
 kind: event
 lang: en
-path: /en/events/2012/gpkob12/grand-prix-kobe-day-1-blog
 title: Grand Prix Kobe - Day 1 Blog
 published: '2012-02-18'
 column_slug: null

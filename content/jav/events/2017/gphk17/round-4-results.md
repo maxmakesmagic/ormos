@@ -2,7 +2,6 @@
 id: 26cwec7w
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-10-28'
 column_slug: null

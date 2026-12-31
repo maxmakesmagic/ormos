@@ -2,7 +2,6 @@
 id: ep1ah0ps
 kind: article
 lang: en
-path: /en/articles/feature/2016/08-10-conspiracy-take-the-crown-packaging
 title: 'Conspiracy: Take the Crown Packaging'
 published: '2016-08-10'
 column_slug: feature

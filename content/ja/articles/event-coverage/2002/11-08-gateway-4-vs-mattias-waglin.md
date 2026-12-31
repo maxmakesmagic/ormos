@@ -2,7 +2,6 @@
 id: yrrdx04s
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-08-gateway-4-vs-mattias-waglin
 title: 'Gateway ラウンド 4: 石田格 vs. Mattias Waglin'
 published: '2002-11-08'
 column_slug: event-coverage

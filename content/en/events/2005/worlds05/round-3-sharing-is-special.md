@@ -2,7 +2,6 @@
 id: 4h6t39ff
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-3-sharing-is-special
 title: 'Round 3: Sharing is Special'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2tew496p
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-17-magic-online-community-cup
 title: MAGIC ONLINE COMMUNITY CUP
 published: '2013-09-17'
 column_slug: feature

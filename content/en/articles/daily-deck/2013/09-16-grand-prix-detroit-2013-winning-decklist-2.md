@@ -2,7 +2,6 @@
 id: jbyyq87r
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/09-16-grand-prix-detroit-2013-winning-decklist-2
 title: Grand Prix Detroit 2013 Winning Decklist
 published: '2013-09-16'
 column_slug: daily-deck

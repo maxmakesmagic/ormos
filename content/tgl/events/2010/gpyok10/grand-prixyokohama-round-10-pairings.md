@@ -2,7 +2,6 @@
 id: mxbx2b4b
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpyok10/grand-prixyokohama-round-10-pairings
 title: 'Grand Prix–Yokohama: Round 10 Pairings'
 published: '2010-03-21'
 column_slug: null

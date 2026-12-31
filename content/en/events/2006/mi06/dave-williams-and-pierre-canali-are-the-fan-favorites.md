@@ -2,7 +2,6 @@
 id: 06736yvp
 kind: event
 lang: en
-path: /en/events/2006/mi06/dave-williams-and-pierre-canali-are-the-fan-favorites
 title: Dave Williams and Pierre Canali are the Fan Favorites!
 published: null
 column_slug: null

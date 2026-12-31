@@ -2,7 +2,6 @@
 id: fr9wca3n
 kind: event
 lang: en
-path: /en/events/2018/gpchi18/a-tribute-to-japans-grand-prix-history
 title: A Tribute to Japan's Grand Prix History
 published: '2018-07-22'
 column_slug: null

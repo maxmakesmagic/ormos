@@ -2,7 +2,6 @@
 id: yt8r3f1c
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-01-top-8-decklists
 title: TOP 8 DECKLISTS
 published: '2014-06-01'
 column_slug: feature

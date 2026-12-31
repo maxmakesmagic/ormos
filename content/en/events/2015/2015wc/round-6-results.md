@@ -2,7 +2,6 @@
 id: jchgc51q
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-08-27'
 column_slug: null

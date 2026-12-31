@@ -2,7 +2,6 @@
 id: jrnnyahk
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/02-02-renewal
 title: Renewal
 published: '2017-02-02'
 column_slug: magic-story

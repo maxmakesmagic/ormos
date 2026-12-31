@@ -2,7 +2,6 @@
 id: sxb3pk2b
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-14-peter-myrvig-vs-markus-joebstl
 title: 'Round 14: Peter Myrvig vs. Markus Joebstl'
 published: null
 column_slug: null

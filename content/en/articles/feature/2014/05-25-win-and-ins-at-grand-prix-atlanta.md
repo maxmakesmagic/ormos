@@ -2,7 +2,6 @@
 id: j8a4b325
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-25-win-and-ins-at-grand-prix-atlanta
 title: WIN AND INS AT GRAND PRIX ATLANTA
 published: '2014-05-25'
 column_slug: feature

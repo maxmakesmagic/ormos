@@ -2,7 +2,6 @@
 id: fzkzes78
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-09-journey-into-nyx-promos
 title: Journey into Nyx Promos
 published: '2014-04-09'
 column_slug: arcana

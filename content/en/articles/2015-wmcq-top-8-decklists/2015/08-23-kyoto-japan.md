@@ -2,7 +2,6 @@
 id: ve6bde16
 kind: article
 lang: en
-path: /en/articles/2015-wmcq-top-8-decklists/2015/08-23-kyoto-japan
 title: Kyoto, Japan
 published: '2015-08-23'
 column_slug: 2015-wmcq-top-8-decklists

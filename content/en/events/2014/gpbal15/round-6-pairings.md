@@ -2,7 +2,6 @@
 id: rxtjb74h
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2014-12-14'
 column_slug: null

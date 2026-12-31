@@ -2,7 +2,6 @@
 id: 2bweswff
 kind: article
 lang: en
-path: /en/articles/feature/2021/06-23-where-to-find-adventures-in-the-forgotten-realms-previews
 title: Where to Find Adventures in the Forgotten Realms Previews
 published: '2021-06-23'
 column_slug: feature

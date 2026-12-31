@@ -2,7 +2,6 @@
 id: p12g52hz
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2020-06-11/pioneer-league
 title: Pioneer League
 published: '2020-06-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jf47gm0f
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2022-10-16/legacy-challenge
 title: Legacy Challenge
 published: '2022-10-16'
 column_slug: null

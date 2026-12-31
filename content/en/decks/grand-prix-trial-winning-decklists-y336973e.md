@@ -2,7 +2,6 @@
 id: y336973e
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-y336973e
 title: Grand Prix Trial Winning Decklists
 published: 2016-05-21
 event_code: null

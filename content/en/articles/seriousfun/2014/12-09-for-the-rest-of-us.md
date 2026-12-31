@@ -2,7 +2,6 @@
 id: 8ka4s8fz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/12-09-for-the-rest-of-us
 title: For the Rest of Us!
 published: '2014-12-09'
 column_slug: seriousfun

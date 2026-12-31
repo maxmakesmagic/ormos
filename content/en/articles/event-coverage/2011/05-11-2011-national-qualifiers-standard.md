@@ -2,7 +2,6 @@
 id: qj6d41m3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-11-2011-national-qualifiers-standard
 title: '2011 National Qualifiers: Standard'
 published: '2011-05-11'
 column_slug: event-coverage

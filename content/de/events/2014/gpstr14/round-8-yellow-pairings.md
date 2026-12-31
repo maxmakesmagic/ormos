@@ -2,7 +2,6 @@
 id: w4bb6n0s
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-8-yellow-pairings
 title: ROUND 8 YELLOW PAIRINGS
 published: '2014-11-29'
 column_slug: null

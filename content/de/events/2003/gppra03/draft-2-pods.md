@@ -2,7 +2,6 @@
 id: 8hwyegwt
 kind: event
 lang: de
-path: /de/events/2003/gppra03/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

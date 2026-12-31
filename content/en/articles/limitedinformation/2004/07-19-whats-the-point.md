@@ -2,7 +2,6 @@
 id: kp92ahc7
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/07-19-whats-the-point
 title: What's the Point?
 published: '2004-07-19'
 column_slug: limitedinformation

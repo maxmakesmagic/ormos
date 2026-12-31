@@ -2,7 +2,6 @@
 id: b7ac1njv
 kind: event
 lang: en
-path: /en/events/2002/sb20010403a/analyzing-pro-tour-tokyo-8
 title: Analyzing Pro Tour Tokyo
 published: null
 column_slug: null

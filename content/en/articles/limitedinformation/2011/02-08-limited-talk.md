@@ -2,7 +2,6 @@
 id: n14dyes3
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/02-08-limited-talk
 title: Limited Talk
 published: '2011-02-08'
 column_slug: limitedinformation

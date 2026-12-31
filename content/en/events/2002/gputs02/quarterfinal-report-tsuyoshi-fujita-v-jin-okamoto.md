@@ -2,7 +2,6 @@
 id: mb7gsent
 kind: event
 lang: en
-path: /en/events/2002/gputs02/quarterfinal-report-tsuyoshi-fujita-v-jin-okamoto
 title: 'Quarterfinal Report: Tsuyoshi Fujita v. Jin Okamoto'
 published: null
 column_slug: null

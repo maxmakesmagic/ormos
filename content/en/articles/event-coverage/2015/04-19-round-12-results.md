@@ -2,7 +2,6 @@
 id: 9522hpy8
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/04-19-round-12-results
 title: ROUND 12 RESULTS
 published: '2015-04-19'
 column_slug: event-coverage

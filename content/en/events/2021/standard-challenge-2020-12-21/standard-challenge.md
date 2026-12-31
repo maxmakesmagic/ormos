@@ -2,7 +2,6 @@
 id: 7pqvzpbw
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2020-12-21/standard-challenge
 title: Standard Challenge
 published: '2020-12-21'
 column_slug: null

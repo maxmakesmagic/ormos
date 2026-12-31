@@ -2,7 +2,6 @@
 id: fn47jmmq
 kind: event
 lang: ja
-path: /ja/events/2003/ptno03ja/8-vs-raphael-levy
 title: 'ラウンド 8: 藤田 剛史 vs. Raphael Levy'
 published: null
 column_slug: null

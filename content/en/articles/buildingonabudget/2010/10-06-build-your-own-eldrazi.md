@@ -2,7 +2,6 @@
 id: bfd4c5ye
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/10-06-build-your-own-eldrazi
 title: Build Your Own Eldrazi
 published: '2010-10-06'
 column_slug: buildingonabudget

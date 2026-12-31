@@ -2,7 +2,6 @@
 id: mwa31gbz
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/round-12-oh-the-humanity
 title: 'Round 12: Oh the Humanity!'
 published: '2013-02-16'
 column_slug: null

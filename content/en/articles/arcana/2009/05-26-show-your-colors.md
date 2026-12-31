@@ -2,7 +2,6 @@
 id: qpd19nf6
 kind: article
 lang: en
-path: /en/articles/arcana/2009/05-26-show-your-colors
 title: Show Your Colors
 published: '2009-05-26'
 column_slug: arcana

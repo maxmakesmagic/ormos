@@ -2,7 +2,6 @@
 id: 5mxygavh
 kind: event
 lang: en
-path: /en/events/2021/commander-1-v-1-challenge-2018-07-08/commander-1-v-1-challenge
 title: Commander (1 v 1) Challenge
 published: '2018-07-08'
 column_slug: null

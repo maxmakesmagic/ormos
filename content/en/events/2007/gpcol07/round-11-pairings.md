@@ -2,7 +2,6 @@
 id: 815ft9x0
 kind: event
 lang: en
-path: /en/events/2007/gpcol07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

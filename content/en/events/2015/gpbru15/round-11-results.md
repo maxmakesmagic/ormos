@@ -2,7 +2,6 @@
 id: 5pa65gwb
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-11-15'
 column_slug: null

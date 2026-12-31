@@ -2,7 +2,6 @@
 id: ny5th2xx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-feature-match-satoshi-nakamura
 title: 'Draft 1 Feature Match: Satoshi Nakamura'
 published: '2000-01-01'
 column_slug: event-coverage

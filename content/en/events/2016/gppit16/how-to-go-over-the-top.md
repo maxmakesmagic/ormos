@@ -2,7 +2,6 @@
 id: r4tr1wmm
 kind: event
 lang: en
-path: /en/events/2016/gppit16/how-to-go-over-the-top
 title: How to Go Over the Top
 published: '2016-06-25'
 column_slug: null

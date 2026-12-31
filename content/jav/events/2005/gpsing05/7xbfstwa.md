@@ -2,7 +2,6 @@
 id: 7xbfstwa
 kind: event
 lang: jav
-path: /jav/events/2005/gpsing05/7xbfstwa
 title: Untitled document
 published: null
 column_slug: null

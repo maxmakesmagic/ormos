@@ -2,7 +2,6 @@
 id: aw3t5fcc
 kind: article
 lang: en
-path: /en/articles/feature/2005/05-31-grand-prix-salt-lake-city-byes
 title: Grand Prix Salt Lake City Byes
 published: '2005-05-31'
 column_slug: feature

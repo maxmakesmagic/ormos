@@ -2,7 +2,6 @@
 id: 307ya3v6
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/standings-round-5
 title: Standings Round 5
 published: '2008-09-13'
 column_slug: null

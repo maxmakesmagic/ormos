@@ -2,7 +2,6 @@
 id: 79a85t00
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-04-dream-playtests
 title: Dream Playtests
 published: '2014-03-04'
 column_slug: arcana

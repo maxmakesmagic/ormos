@@ -2,7 +2,6 @@
 id: j3z3401c
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/01-23-the-back-up-plan
 title: The Back-Up Plan
 published: '2015-01-23'
 column_slug: theweekthatwas

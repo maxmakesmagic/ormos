@@ -2,7 +2,6 @@
 id: 0ppchc2k
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-los-angeles-2000third-draft-pictures
 title: Pro Tour-Los Angeles 2000Third Draft Pictures
 published: '2000-01-01'
 column_slug: feature

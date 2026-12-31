@@ -2,7 +2,6 @@
 id: 90dhmx83
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-05-pro-tour-honolulu-2009-qualifiers
 title: Pro Tour Honolulu 2009 - Qualifiers
 published: '2009-01-05'
 column_slug: feature

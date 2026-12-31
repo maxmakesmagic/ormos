@@ -2,7 +2,6 @@
 id: 1fsvfw0y
 kind: event
 lang: nob
-path: /nob/events/2018/gpbru18/round-10-results
 title: Round 10 Results
 published: '2018-08-10'
 column_slug: null

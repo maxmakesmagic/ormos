@@ -2,7 +2,6 @@
 id: 7gkrr9e0
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-chiba-shi-min-kaikan-chiba-japan
 title: 'Zendikar Game Day: Chiba Shi-min Kaikan, Chiba, Japan'
 published: null
 column_slug: null

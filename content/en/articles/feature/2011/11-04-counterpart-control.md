@@ -2,7 +2,6 @@
 id: 4wbq1cv1
 kind: article
 lang: en
-path: /en/articles/feature/2011/11-04-counterpart-control
 title: Counterpart Control
 published: '2011-11-04'
 column_slug: feature

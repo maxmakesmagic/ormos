@@ -2,7 +2,6 @@
 id: 75k5b2nm
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/12-01-gds2-design-challenge-2-contestants-submissions
 title: 'GDS2 Design Challenge #2: Contestants'' Submissions'
 published: '2010-12-01'
 column_slug: greatdesignersearch2

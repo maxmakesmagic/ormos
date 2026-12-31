@@ -2,7 +2,6 @@
 id: ewf2q9gk
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/06-04-wallpaper-of-the-week-kruphix-god-of-horizons
 title: Wallpaper of the Week:Kruphix, God of Horizons
 published: '2014-06-04'
 column_slug: wallpapers

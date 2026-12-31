@@ -2,7 +2,6 @@
 id: 3629h9ca
 kind: event
 lang: en
-path: /en/events/2004/seattle04/2004-pro-tourseattle
 title: 2004 Pro Tour–Seattle
 published: null
 column_slug: null

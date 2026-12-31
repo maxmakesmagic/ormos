@@ -2,7 +2,6 @@
 id: q16h06q4
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/vs-2
 title: 準々決勝 東野将幸 vs. 三津家和彦
 published: '2002-06-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7nj1mt2g
 kind: event
 lang: nl
-path: /nl/events/2011/gpden11/grand-prix-denver-round-7-mirran-results
 title: Grand Prix Denver Round 7 Mirran Results
 published: '2011-02-19'
 column_slug: null

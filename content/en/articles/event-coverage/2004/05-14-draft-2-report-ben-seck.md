@@ -2,7 +2,6 @@
 id: fyqa2cv1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-14-draft-2-report-ben-seck
 title: 'Draft 2 Report: Ben Seck'
 published: '2004-05-14'
 column_slug: event-coverage

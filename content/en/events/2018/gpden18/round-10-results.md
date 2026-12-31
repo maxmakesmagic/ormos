@@ -2,7 +2,6 @@
 id: q3g518yv
 kind: event
 lang: en
-path: /en/events/2018/gpden18/round-10-results
 title: Round 10 Results
 published: '2018-10-11'
 column_slug: null

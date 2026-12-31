@@ -2,7 +2,6 @@
 id: 1jp0j5wb
 kind: article
 lang: en
-path: /en/articles/tastethemagic/2006/10-05-theyre-back-and-bigger-than-ever-3
 title: They’re Back, and Bigger Than Ever
 published: '2006-10-05'
 column_slug: tastethemagic

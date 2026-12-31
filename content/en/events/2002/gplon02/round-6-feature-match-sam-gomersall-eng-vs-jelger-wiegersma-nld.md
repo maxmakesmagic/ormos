@@ -2,7 +2,6 @@
 id: r2q61y2j
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-6-feature-match-sam-gomersall-eng-vs-jelger-wiegersma-nld
 title: 'Round 6 Feature Match: Sam Gomersall (ENG) vs Jelger Wiegersma (NLD)'
 published: null
 column_slug: null

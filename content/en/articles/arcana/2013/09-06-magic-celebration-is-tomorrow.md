@@ -2,7 +2,6 @@
 id: 7j0cjb03
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-06-magic-celebration-is-tomorrow
 title: Magic Celebration is Tomorrow!
 published: '2013-09-06'
 column_slug: arcana

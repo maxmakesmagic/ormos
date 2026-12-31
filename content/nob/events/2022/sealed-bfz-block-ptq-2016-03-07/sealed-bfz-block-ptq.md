@@ -2,7 +2,6 @@
 id: 67n0mwya
 kind: event
 lang: nob
-path: /nob/events/2022/sealed-bfz-block-ptq-2016-03-07/sealed-bfz-block-ptq
 title: Sealed BFZ Block PTQ
 published: '2016-03-07'
 column_slug: null

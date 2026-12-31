@@ -2,7 +2,6 @@
 id: hwbxm5hz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-11-round-5-results
 title: Round 5 Results
 published: '2005-03-11'
 column_slug: event-coverage

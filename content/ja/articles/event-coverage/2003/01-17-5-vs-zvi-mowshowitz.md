@@ -2,7 +2,6 @@
 id: xyp5jhz1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-17-5-vs-zvi-mowshowitz
 title: 'ラウンド 5 : 藤田剛史 vs. Zvi Mowshowitz'
 published: '2003-01-17'
 column_slug: event-coverage

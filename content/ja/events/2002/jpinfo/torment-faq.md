@@ -2,7 +2,6 @@
 id: dhk46gk0
 kind: event
 lang: ja
-path: /ja/events/2002/jpinfo/torment-faq
 title: Torment FAQ（質問集）
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8m2cktk6
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/12-01-round-10-results
 title: Round 10 Results
 published: '2005-12-01'
 column_slug: event-coverage

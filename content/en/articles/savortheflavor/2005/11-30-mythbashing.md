@@ -2,7 +2,6 @@
 id: qxbzpmcp
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2005/11-30-mythbashing
 title: Mythbashing
 published: '2005-11-30'
 column_slug: savortheflavor

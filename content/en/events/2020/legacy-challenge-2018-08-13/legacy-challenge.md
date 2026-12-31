@@ -2,7 +2,6 @@
 id: phyhajam
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2018-08-13/legacy-challenge
 title: Legacy Challenge
 published: '2018-08-13'
 column_slug: null

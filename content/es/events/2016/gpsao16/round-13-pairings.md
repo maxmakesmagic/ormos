@@ -2,7 +2,6 @@
 id: 9nptkkj3
 kind: event
 lang: es
-path: /es/events/2016/gpsao16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-07-03'
 column_slug: null

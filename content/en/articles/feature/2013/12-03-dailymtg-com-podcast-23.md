@@ -2,7 +2,6 @@
 id: wvfyhs8z
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-03-dailymtg-com-podcast-23
 title: 'DailyMTG.com Podcast #23'
 published: '2013-12-03'
 column_slug: feature

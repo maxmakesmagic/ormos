@@ -2,7 +2,6 @@
 id: s7h99ks5
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/08-27-how-to-design-a-hellion-and-more
 title: How to Design a Hellion and More!
 published: '2008-08-27'
 column_slug: savortheflavor

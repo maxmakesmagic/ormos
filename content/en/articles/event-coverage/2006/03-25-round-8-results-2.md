@@ -2,7 +2,6 @@
 id: gtpdyzq1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-25-round-8-results-2
 title: Round 8 Results
 published: '2006-03-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1mvy7wzm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-08-round-6-pairings
 title: Round 6 Pairings
 published: '2006-04-08'
 column_slug: event-coverage

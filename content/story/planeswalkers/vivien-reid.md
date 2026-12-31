@@ -2,7 +2,6 @@
 id: 21ddd8d8
 kind: story
 lang: en
-path: /story/planeswalkers/vivien-reid
 title: Vivien Reid
 published: null
 authors: []

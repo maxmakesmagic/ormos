@@ -2,7 +2,6 @@
 id: 47ndgbsx
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/02-15-enough-is-enough
 title: Enough is Enough
 published: '2011-02-15'
 column_slug: limitedinformation

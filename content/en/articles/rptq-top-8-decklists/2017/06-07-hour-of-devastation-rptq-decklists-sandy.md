@@ -2,7 +2,6 @@
 id: y0anp7hh
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/06-07-hour-of-devastation-rptq-decklists-sandy
 title: Hour of Devastation RPTQ Decklists Sandy
 published: '2017-06-07'
 column_slug: rptq-top-8-decklists

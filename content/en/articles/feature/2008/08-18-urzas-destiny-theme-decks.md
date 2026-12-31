@@ -2,7 +2,6 @@
 id: xq88bdes
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-urzas-destiny-theme-decks
 title: Urza's Destiny Theme Decks
 published: '2008-08-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: naj4gjc8
 kind: event
 lang: nob
-path: /nob/events/2016/gpind16/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2016-08-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 256eq0rn
 kind: article
 lang: en
-path: /en/articles/viewers-guide/2014/10-24-jam-packed
 title: Jam-Packed
 published: '2014-10-24'
 column_slug: viewers-guide

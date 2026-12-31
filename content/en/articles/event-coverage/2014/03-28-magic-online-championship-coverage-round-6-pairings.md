@@ -2,7 +2,6 @@
 id: bt73y84r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-28-magic-online-championship-coverage-round-6-pairings
 title: Magic Online Championship Coverage Round 6 Pairings
 published: '2014-03-28'
 column_slug: event-coverage

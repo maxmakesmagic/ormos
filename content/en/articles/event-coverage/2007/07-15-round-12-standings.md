@@ -2,7 +2,6 @@
 id: jr5eamfj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-15-round-12-standings
 title: Round 12 Standings
 published: '2007-07-15'
 column_slug: event-coverage

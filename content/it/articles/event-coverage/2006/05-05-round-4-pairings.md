@@ -2,7 +2,6 @@
 id: m8twgjcm
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/05-05-round-4-pairings
 title: Round 4 Pairings
 published: '2006-05-05'
 column_slug: event-coverage

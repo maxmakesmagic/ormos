@@ -2,7 +2,6 @@
 id: q5ms6n0r
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/round-9-chang-chua-vs-ben-seck
 title: 'Round 9: Chang Chua vs. Ben Seck'
 published: null
 column_slug: null

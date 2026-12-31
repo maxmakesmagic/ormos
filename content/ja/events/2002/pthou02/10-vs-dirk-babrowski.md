@@ -2,7 +2,6 @@
 id: 519ef7we
 kind: event
 lang: ja
-path: /ja/events/2002/pthou02/10-vs-dirk-babrowski
 title: 'ラウンド 10: 石田格 vs. Dirk Babrowski'
 published: null
 column_slug: null

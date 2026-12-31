@@ -2,7 +2,6 @@
 id: vkd3qre2
 kind: event
 lang: en
-path: /en/events/2015/gpind15/shaking-up-standard
 title: Shaking up Standard
 published: '2015-10-31'
 column_slug: null

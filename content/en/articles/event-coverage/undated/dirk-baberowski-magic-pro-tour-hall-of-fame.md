@@ -2,7 +2,6 @@
 id: pchbc9ms
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dirk-baberowski-magic-pro-tour-hall-of-fame
 title: 'Dirk Baberowski : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

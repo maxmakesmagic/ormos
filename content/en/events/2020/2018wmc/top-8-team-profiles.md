@@ -2,7 +2,6 @@
 id: ymm7nvnv
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/top-8-team-profiles
 title: Top 8 Team Profiles
 published: '2018-12-15'
 column_slug: null

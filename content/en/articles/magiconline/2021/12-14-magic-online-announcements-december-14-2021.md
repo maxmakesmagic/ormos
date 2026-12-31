@@ -2,7 +2,6 @@
 id: nkwev8wd
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/12-14-magic-online-announcements-december-14-2021
 title: Magic Online Announcements, December 14, 2021
 published: '2021-12-14'
 column_slug: magiconline

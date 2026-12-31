@@ -2,7 +2,6 @@
 id: hsbn6ckh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-30-2003-grand-prix-singapore-final-standings
 title: 2003 Grand Prix Singapore Final Standings
 published: '2003-03-30'
 column_slug: event-coverage

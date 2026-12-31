@@ -2,7 +2,6 @@
 id: fa5a57g2
 kind: event
 lang: en
-path: /en/events/2016/gppra16/quick-question-the-rise-of-miracles
 title: 'Quick Question: The Rise of Miracles'
 published: '2016-06-11'
 column_slug: null

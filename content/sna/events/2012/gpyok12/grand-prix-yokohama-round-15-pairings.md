@@ -2,7 +2,6 @@
 id: 7atcvxrh
 kind: event
 lang: sna
-path: /sna/events/2012/gpyok12/grand-prix-yokohama-round-15-pairings
 title: Grand Prix Yokohama Round 15 Pairings
 published: '2012-06-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 50p3fmcb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-11-round-9-results
 title: Round 9 Results
 published: '2006-05-11'
 column_slug: event-coverage

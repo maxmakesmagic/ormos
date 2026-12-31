@@ -2,7 +2,6 @@
 id: prma67dx
 kind: article
 lang: en
-path: /en/articles/arcana/2014/09-04-khans-of-tarkir-promos
 title: Khans of Tarkir Promos
 published: '2014-09-04'
 column_slug: arcana

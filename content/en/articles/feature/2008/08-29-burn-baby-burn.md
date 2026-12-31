@@ -2,7 +2,6 @@
 id: wjb078jd
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-29-burn-baby-burn
 title: Burn Baby Burn!
 published: '2008-08-29'
 column_slug: feature

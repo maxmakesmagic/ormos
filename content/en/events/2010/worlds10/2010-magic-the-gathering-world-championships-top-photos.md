@@ -2,7 +2,6 @@
 id: y75ekvr3
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-top-photos
 title: '2010 Magic: The Gathering World Championships Top Photos'
 published: '2010-12-11'
 column_slug: null

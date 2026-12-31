@@ -2,7 +2,6 @@
 id: f3w1m6wj
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/07-16-bauble-masters
 title: Bauble Masters
 published: '2004-07-16'
 column_slug: buildingonabudget

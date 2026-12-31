@@ -2,7 +2,6 @@
 id: 9vxsvaa8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-2-pairings
 title: Round 2 Pairings
 published: '2002-05-31'
 column_slug: event-coverage

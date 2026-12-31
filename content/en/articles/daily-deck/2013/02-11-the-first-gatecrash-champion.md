@@ -2,7 +2,6 @@
 id: x6xzfqmk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/02-11-the-first-gatecrash-champion
 title: The First Gatecrash Champion
 published: '2013-02-11'
 column_slug: daily-deck

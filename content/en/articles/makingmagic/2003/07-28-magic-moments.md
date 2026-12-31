@@ -2,7 +2,6 @@
 id: wcebmnqw
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/07-28-magic-moments
 title: Magic Moments
 published: '2003-07-28'
 column_slug: makingmagic

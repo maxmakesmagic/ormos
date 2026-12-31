@@ -2,7 +2,6 @@
 id: qcyfjy8d
 kind: event
 lang: de
-path: /de/events/2003/gpmun03/viertelfinale-stefan-schwaiger-gegen-tobias-kroll
 title: 'Viertelfinale: Stefan Schwaiger gegen Tobias Kroll'
 published: null
 column_slug: null

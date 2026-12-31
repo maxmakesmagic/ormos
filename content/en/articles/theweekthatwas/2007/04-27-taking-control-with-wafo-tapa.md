@@ -2,7 +2,6 @@
 id: 5s9vn56k
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/04-27-taking-control-with-wafo-tapa
 title: Taking Control with Wafo-Tapa
 published: '2007-04-27'
 column_slug: theweekthatwas

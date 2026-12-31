@@ -2,7 +2,6 @@
 id: xhbfpv95
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2018-04-09/legacy-challenge
 title: Legacy Challenge
 published: '2018-04-09'
 column_slug: null

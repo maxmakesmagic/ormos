@@ -2,7 +2,6 @@
 id: hjfqeds2
 kind: event
 lang: ja
-path: /ja/events/2004/ptkob04ja/day-2-introduction
 title: Day 2 Introduction
 published: null
 column_slug: null

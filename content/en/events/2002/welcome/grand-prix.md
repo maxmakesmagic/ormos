@@ -2,7 +2,6 @@
 id: 5m75cchc
 kind: event
 lang: en
-path: /en/events/2002/welcome/grand-prix
 title: Grand Prix
 published: null
 column_slug: null

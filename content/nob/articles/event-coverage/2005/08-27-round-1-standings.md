@@ -2,7 +2,6 @@
 id: wcfz2x9b
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2005/08-27-round-1-standings
 title: Round 1 Standings
 published: '2005-08-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vks4y21z
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/08-01-round-14-results
 title: Round 14 Results
 published: '2010-08-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mpshd8c5
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/masters-brackets
 title: Masters Brackets
 published: null
 column_slug: event-coverage

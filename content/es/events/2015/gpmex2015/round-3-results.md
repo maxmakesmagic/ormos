@@ -2,7 +2,6 @@
 id: 1wm019np
 kind: event
 lang: es
-path: /es/events/2015/gpmex2015/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-01-31'
 column_slug: null

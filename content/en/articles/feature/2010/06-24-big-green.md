@@ -2,7 +2,6 @@
 id: 4w3mz23x
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-24-big-green
 title: Big Green
 published: '2010-06-24'
 column_slug: feature

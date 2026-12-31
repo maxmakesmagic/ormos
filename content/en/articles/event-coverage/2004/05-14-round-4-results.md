@@ -2,7 +2,6 @@
 id: 7pq6xbt5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-14-round-4-results
 title: Round 4 Results
 published: '2004-05-14'
 column_slug: event-coverage

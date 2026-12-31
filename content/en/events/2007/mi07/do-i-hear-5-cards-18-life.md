@@ -2,7 +2,6 @@
 id: 0gc00b01
 kind: event
 lang: en
-path: /en/events/2007/mi07/do-i-hear-5-cards-18-life
 title: Do I Hear 5 Cards, 18 Life?
 published: null
 column_slug: null

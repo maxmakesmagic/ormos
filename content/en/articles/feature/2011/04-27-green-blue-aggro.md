@@ -2,7 +2,6 @@
 id: 6defsd5q
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-27-green-blue-aggro
 title: Green-Blue Aggro
 published: '2011-04-27'
 column_slug: feature

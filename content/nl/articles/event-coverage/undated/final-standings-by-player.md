@@ -2,7 +2,6 @@
 id: nesjn027
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/final-standings-by-player
 title: Final Standings (By Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rhty8a8v
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/feature-2-2
 title: 'Feature: 日本勢のエクステンデッド・デッキ選択'
 published: null
 column_slug: null

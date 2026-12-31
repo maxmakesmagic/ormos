@@ -2,7 +2,6 @@
 id: f3kw7v30
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-9-feature-match-masayuki-higashino-vs-kazuyuki-momose
 title: 'Round 9 Feature Match: Masayuki Higashino vs. Kazuyuki Momose'
 published: '2015-12-16'
 column_slug: event-coverage

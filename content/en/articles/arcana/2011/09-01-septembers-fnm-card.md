@@ -2,7 +2,6 @@
 id: 1abe8z5m
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-01-septembers-fnm-card
 title: September's FNM Card
 published: '2011-09-01'
 column_slug: arcana

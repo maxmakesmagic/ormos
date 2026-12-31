@@ -2,7 +2,6 @@
 id: vv8p9h3d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2008-pro-tour-player-of-the-year
 title: 2008 Pro Tour Player of the Year
 published: null
 column_slug: event-coverage

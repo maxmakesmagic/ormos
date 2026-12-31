@@ -2,7 +2,6 @@
 id: 45rbbcpd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-23-grand-prix-quebec-city-round-1-results
 title: Grand Prix Quebec City Round 1 Results
 published: '2013-02-23'
 column_slug: event-coverage

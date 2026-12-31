@@ -2,7 +2,6 @@
 id: wjp2h03z
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-05-03'
 column_slug: null

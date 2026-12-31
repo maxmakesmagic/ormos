@@ -2,7 +2,6 @@
 id: 27kp83dv
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-01-your-first-tournament
 title: Your First Tournament
 published: '2012-01-01'
 column_slug: feature

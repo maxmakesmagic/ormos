@@ -2,7 +2,6 @@
 id: 0erdbqtd
 kind: event
 lang: de
-path: /de/events/2012/gpsj12/grand-prix-san-jose-round-8-pairings
 title: Grand Prix San Jose Round 8 Pairings
 published: '2012-10-13'
 column_slug: null

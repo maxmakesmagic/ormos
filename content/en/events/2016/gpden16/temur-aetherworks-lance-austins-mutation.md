@@ -2,7 +2,6 @@
 id: w0vdww3r
 kind: event
 lang: en
-path: /en/events/2016/gpden16/temur-aetherworks-lance-austins-mutation
 title: Temur Aetherworks – Lance Austin’s Mutation
 published: '2016-12-04'
 column_slug: null

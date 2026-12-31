@@ -2,7 +2,6 @@
 id: bmhrvq8f
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-20-round-10-pairings
 title: Round 10 Pairings
 published: '2005-11-20'
 column_slug: event-coverage

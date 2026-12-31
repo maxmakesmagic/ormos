@@ -2,7 +2,6 @@
 id: 6dmnmqq5
 kind: event
 lang: en
-path: /en/events/2002/mi02/online-extended-recap
 title: Online Extended Recap
 published: null
 column_slug: null

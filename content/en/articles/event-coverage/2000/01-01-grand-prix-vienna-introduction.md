@@ -2,7 +2,6 @@
 id: 5w4ycnk7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-grand-prix-vienna-introduction
 title: Grand Prix Vienna Introduction
 published: '2000-01-01'
 column_slug: event-coverage

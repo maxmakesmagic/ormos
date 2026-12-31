@@ -2,7 +2,6 @@
 id: 3ghgvt8z
 kind: event
 lang: en
-path: /en/events/2021/sealed-khm-block-champ-qual-2021-02-14/sealed-khm-block-champ-qual
 title: Sealed KHM Block Champ Qual
 published: '2021-02-14'
 column_slug: null

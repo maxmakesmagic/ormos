@@ -2,7 +2,6 @@
 id: yg9jzr1h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-1700-standings
 title: Round 8 1700 Standings
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4cpc68hf
 kind: article
 lang: en
-path: /en/articles/arcana/2003/12-16-jinxed-artifacts
 title: Jinxed artifacts
 published: '2003-12-16'
 column_slug: arcana

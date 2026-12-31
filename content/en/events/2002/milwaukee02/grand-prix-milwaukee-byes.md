@@ -2,7 +2,6 @@
 id: 3x4nzknp
 kind: event
 lang: en
-path: /en/events/2002/milwaukee02/grand-prix-milwaukee-byes
 title: Grand Prix Milwaukee Byes
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2ex8yqv4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-round-7-andrew-pacifico-vs-michael-mikey-p-pustilnik
 title: 'Round 7: Andrew Pacifico vs. Michael "Mikey P" Pustilnik'
 published: '2002-10-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yz3a3pga
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/06-18-when-decks-go-bad
 title: When Decks Go Bad
 published: '2002-06-18'
 column_slug: seriousfun

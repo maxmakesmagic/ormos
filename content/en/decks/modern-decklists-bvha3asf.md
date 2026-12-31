@@ -2,7 +2,6 @@
 id: bvha3asf
 kind: deck
 lang: en
-path: /en/decks/modern-decklists-bvha3asf
 title: Modern Decklists
 published: 2016-05-11
 event_code: null

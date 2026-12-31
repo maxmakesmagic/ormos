@@ -2,7 +2,6 @@
 id: t5hs4bpw
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/12-27-some-thoughts-on-defensive-deck-speed
 title: Some Thoughts on Defensive Deck Speed
 published: '2007-12-27'
 column_slug: swimmingwithsharks

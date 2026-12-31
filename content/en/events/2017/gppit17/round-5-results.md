@@ -2,7 +2,6 @@
 id: sypbj8cc
 kind: event
 lang: en
-path: /en/events/2017/gppit17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-02-11'
 column_slug: null

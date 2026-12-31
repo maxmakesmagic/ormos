@@ -2,7 +2,6 @@
 id: mfyg5hja
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-17-raphael-levy-vs-cole-swannack
 title: 'Round 17: Raphael Levy vs. Cole Swannack'
 published: null
 column_slug: null

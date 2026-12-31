@@ -2,7 +2,6 @@
 id: sw54ypyd
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-05-13'
 column_slug: null

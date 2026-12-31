@@ -2,7 +2,6 @@
 id: c00n6fts
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-2002-grand-prix-philadelphia-top-8-draft
 title: 2002 Grand Prix Philadelphia Top 8 Draft
 published: '2002-10-27'
 column_slug: event-coverage

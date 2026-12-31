@@ -2,7 +2,6 @@
 id: w56mb4na
 kind: article
 lang: en
-path: /en/articles/feature/2003/11-22-grand-prix-goteborg
 title: Grand Prix - Göteborg
 published: '2003-11-22'
 column_slug: feature

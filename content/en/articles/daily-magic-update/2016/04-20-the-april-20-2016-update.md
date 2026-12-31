@@ -2,7 +2,6 @@
 id: ntyjq4ww
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/04-20-the-april-20-2016-update
 title: The April 20, 2016 Update
 published: '2016-04-20'
 column_slug: daily-magic-update

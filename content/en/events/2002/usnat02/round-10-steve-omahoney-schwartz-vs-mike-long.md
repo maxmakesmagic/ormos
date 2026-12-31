@@ -2,7 +2,6 @@
 id: brwty9vx
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-10-steve-omahoney-schwartz-vs-mike-long
 title: 'Round 10: Steve O''Mahoney-Schwartz vs. Mike Long'
 published: null
 column_slug: null

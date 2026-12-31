@@ -2,7 +2,6 @@
 id: 55h85yw9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-05-round-9-results
 title: 'Round 9: Results'
 published: '2006-02-05'
 column_slug: event-coverage

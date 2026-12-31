@@ -2,7 +2,6 @@
 id: cacz7rdm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-shadows-over-innistrad
 title: PRO TOUR SHADOWS OVER INNISTRAD
 published: null
 column_slug: event-coverage

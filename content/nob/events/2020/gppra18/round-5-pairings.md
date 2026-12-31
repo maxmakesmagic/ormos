@@ -2,7 +2,6 @@
 id: 031j5wnk
 kind: event
 lang: nob
-path: /nob/events/2020/gppra18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-08-24'
 column_slug: null

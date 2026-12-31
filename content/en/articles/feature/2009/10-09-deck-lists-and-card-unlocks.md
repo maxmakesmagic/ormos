@@ -2,7 +2,6 @@
 id: fj8w37me
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-09-deck-lists-and-card-unlocks
 title: Deck Lists and Card Unlocks
 published: '2009-10-09'
 column_slug: feature

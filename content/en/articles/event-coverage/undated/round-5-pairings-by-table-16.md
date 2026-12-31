@@ -2,7 +2,6 @@
 id: qspgkews
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-pairings-by-table-16
 title: Round 5 Pairings (by Table)
 published: null
 column_slug: event-coverage

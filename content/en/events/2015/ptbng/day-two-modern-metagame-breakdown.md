@@ -2,7 +2,6 @@
 id: kza90v3m
 kind: event
 lang: en
-path: /en/events/2015/ptbng/day-two-modern-metagame-breakdown
 title: Day Two Modern Metagame Breakdown
 published: '2014-02-22'
 column_slug: null

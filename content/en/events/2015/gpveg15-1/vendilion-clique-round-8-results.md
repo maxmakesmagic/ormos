@@ -2,7 +2,6 @@
 id: sss6fc4q
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/vendilion-clique-round-8-results
 title: VENDILION CLIQUE ROUND 8 RESULTS
 published: '2015-05-31'
 column_slug: null

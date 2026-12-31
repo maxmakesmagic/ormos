@@ -2,7 +2,6 @@
 id: dxh7xxb2
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/11-23-round-12-standings
 title: Round 12 Standings
 published: '2003-11-23'
 column_slug: event-coverage

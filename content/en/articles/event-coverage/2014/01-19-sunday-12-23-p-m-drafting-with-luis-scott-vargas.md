@@ -2,7 +2,6 @@
 id: c070hkdg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-19-sunday-12-23-p-m-drafting-with-luis-scott-vargas
 title: Sunday, 12:23 p.m. - Drafting with Luis-Scott Vargas
 published: '2014-01-19'
 column_slug: event-coverage

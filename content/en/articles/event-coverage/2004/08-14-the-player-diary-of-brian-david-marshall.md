@@ -2,7 +2,6 @@
 id: bhkf9b8t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-14-the-player-diary-of-brian-david-marshall
 title: The Player Diary of Brian David-Marshall
 published: '2004-08-14'
 column_slug: event-coverage

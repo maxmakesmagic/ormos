@@ -2,7 +2,6 @@
 id: pftpvg35
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-10-birds-of-the-sprawl
 title: Birds of the Sprawl
 published: '2006-05-10'
 column_slug: arcana

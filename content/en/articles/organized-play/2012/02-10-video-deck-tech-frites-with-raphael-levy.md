@@ -2,7 +2,6 @@
 id: b9wgk5m3
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-10-video-deck-tech-frites-with-raphael-levy
 title: 'Video Deck Tech: Frites with Raphael Levy'
 published: '2012-02-10'
 column_slug: organized-play

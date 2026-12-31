@@ -2,7 +2,6 @@
 id: 14rn97xw
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-2-results
 title: Round 2 Results
 published: '2010-12-09'
 column_slug: null

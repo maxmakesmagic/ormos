@@ -2,7 +2,6 @@
 id: 0tpfpz3z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-29-2007-pro-tour-san-diego-blog
 title: 2007 Pro Tour San Diego Blog
 published: '2007-06-29'
 column_slug: event-coverage

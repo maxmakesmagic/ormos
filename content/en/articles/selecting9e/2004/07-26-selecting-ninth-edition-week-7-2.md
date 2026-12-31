@@ -2,7 +2,6 @@
 id: q41r7406
 kind: article
 lang: en
-path: /en/articles/selecting9e/2004/07-26-selecting-ninth-edition-week-7-2
 title: Selecting Ninth Edition Week 7
 published: '2004-07-26'
 column_slug: selecting9e

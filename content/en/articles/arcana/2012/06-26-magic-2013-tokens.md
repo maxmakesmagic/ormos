@@ -2,7 +2,6 @@
 id: x5v4tm6n
 kind: article
 lang: en
-path: /en/articles/arcana/2012/06-26-magic-2013-tokens
 title: Magic 2013 Tokens
 published: '2012-06-26'
 column_slug: arcana

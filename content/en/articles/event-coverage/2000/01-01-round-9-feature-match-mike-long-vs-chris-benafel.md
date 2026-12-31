@@ -2,7 +2,6 @@
 id: vn9m3paq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-mike-long-vs-chris-benafel
 title: 'Round 9 Feature Match: Mike Long vs. Chris Benafel'
 published: '2000-01-01'
 column_slug: event-coverage

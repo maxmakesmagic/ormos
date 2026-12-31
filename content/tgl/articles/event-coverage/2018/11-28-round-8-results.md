@@ -2,7 +2,6 @@
 id: jcpmb9w1
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2018/11-28-round-8-results
 title: Round 8 Results
 published: '2018-11-28'
 column_slug: event-coverage

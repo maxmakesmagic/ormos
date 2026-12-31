@@ -2,7 +2,6 @@
 id: 4sgzy6cs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-18-round-9-pairings
 title: Round 9 Pairings
 published: '2005-05-18'
 column_slug: event-coverage

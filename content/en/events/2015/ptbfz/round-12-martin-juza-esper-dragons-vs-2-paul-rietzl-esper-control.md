@@ -2,7 +2,6 @@
 id: df126g0k
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-12-martin-juza-esper-dragons-vs-2-paul-rietzl-esper-control
 title: 'Round 12: Martin Jůza (Esper Dragons) vs. (2) Paul Rietzl (Esper Control)'
 published: '2015-10-17'
 column_slug: null

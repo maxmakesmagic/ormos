@@ -2,7 +2,6 @@
 id: b05hngae
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphiro06/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

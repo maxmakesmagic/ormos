@@ -2,7 +2,6 @@
 id: etqfa4xx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-18-battle-of-champions-masaya-kitayama-vs-katsuhiro-mori
 title: Battle of Champions – Masaya Kitayama vs. Katsuhiro Mori
 published: '2011-07-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1f9ts64a
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/11-02-eternal-championships-2013-round-4-pairings
 title: Eternal Championships 2013 Round 4 Pairings
 published: '2013-11-02'
 column_slug: event-coverage

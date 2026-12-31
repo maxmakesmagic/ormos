@@ -2,7 +2,6 @@
 id: ycvjvqrf
 kind: event
 lang: en
-path: /en/events/2017/ptaer/pro-tour-aether-revolt-day-two-standard-metagame-breakdown
 title: Pro Tour Aether Revolt Day Two Standard Metagame Breakdown
 published: '2017-02-04'
 column_slug: null

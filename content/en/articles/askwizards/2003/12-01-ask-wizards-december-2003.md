@@ -2,7 +2,6 @@
 id: qsp5hrps
 kind: article
 lang: en
-path: /en/articles/askwizards/2003/12-01-ask-wizards-december-2003
 title: Ask Wizards - December, 2003
 published: '2003-12-01'
 column_slug: askwizards

@@ -2,7 +2,6 @@
 id: 1jkrn2jx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-28-decklists-4-0-ravnica-booster-draft
 title: 'Decklists: 4-0 Ravnica Booster Draft'
 published: '2006-07-28'
 column_slug: event-coverage

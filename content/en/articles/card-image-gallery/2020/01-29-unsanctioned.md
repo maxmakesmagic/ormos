@@ -2,7 +2,6 @@
 id: thrh4tnt
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2020/01-29-unsanctioned
 title: Unsanctioned
 published: '2020-01-29'
 column_slug: card-image-gallery

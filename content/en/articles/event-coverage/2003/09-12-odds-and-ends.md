@@ -2,7 +2,6 @@
 id: p1jwk8js
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-12-odds-and-ends
 title: Odds and Ends
 published: '2003-09-12'
 column_slug: event-coverage

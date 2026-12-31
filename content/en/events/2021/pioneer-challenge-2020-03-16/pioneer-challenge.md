@@ -2,7 +2,6 @@
 id: n437xcfb
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2020-03-16/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-03-16'
 column_slug: null

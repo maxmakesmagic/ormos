@@ -2,7 +2,6 @@
 id: nyzt2tgk
 kind: event
 lang: nl
-path: /nl/events/2015/gpmem15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-02-23'
 column_slug: null

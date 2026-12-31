@@ -2,7 +2,6 @@
 id: gchcr1kp
 kind: event
 lang: en
-path: /en/events/2018/pt25a/semifinals-wu-hull-orange-vs-gregoir-neirynck-van-der-paelt
 title: 'Semifinals: Wu/Hull/Orange vs. Gregoir/Neirynck/Van Der Paelt'
 published: '2018-08-05'
 column_slug: null

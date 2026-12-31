@@ -2,7 +2,6 @@
 id: 1grb5ktj
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/12-15-building-on-a-budget-wild-desire
 title: Building On A Budget - Wild Desire
 published: '2003-12-15'
 column_slug: buildingonabudget

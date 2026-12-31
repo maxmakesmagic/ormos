@@ -2,7 +2,6 @@
 id: 20fst41y
 kind: event
 lang: nob
-path: /nob/events/2003/mastersyok03/gateway-round-3-results
 title: Gateway Round 3 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mrzpvdh2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-22-magic-the-gathering-4
 title: '| MAGIC: THE GATHERING'
 published: '2005-11-22'
 column_slug: event-coverage

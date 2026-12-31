@@ -2,7 +2,6 @@
 id: avta0s49
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-10-what-is-better-than-ajani-mentor-of-heroes
 title: WHAT IS BETTER THAN AJANI, MENTOR OF HEROES?
 published: '2014-05-10'
 column_slug: feature

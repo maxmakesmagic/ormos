@@ -2,7 +2,6 @@
 id: dfxpq0rp
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/final-standings
 title: Final Standings
 published: '2010-08-16'
 column_slug: null

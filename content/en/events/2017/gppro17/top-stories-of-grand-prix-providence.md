@@ -2,7 +2,6 @@
 id: k5yxfn4c
 kind: event
 lang: en
-path: /en/events/2017/gppro17/top-stories-of-grand-prix-providence
 title: Top Stories of Grand Prix Providence
 published: '2017-10-01'
 column_slug: null

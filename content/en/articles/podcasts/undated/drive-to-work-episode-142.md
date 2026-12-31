@@ -2,7 +2,6 @@
 id: snemcshg
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-142
 title: 'Drive to Work: Episode 142'
 published: null
 column_slug: podcasts

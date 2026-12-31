@@ -2,7 +2,6 @@
 id: h6ajrfd3
 kind: event
 lang: ja
-path: /ja/events/2004/gpnag04ja/6-vs
 title: 'ラウンド 6: 藤田 修 vs. 鍛冶 友浩'
 published: null
 column_slug: null

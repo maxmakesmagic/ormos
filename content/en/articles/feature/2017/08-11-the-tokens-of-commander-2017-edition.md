@@ -2,7 +2,6 @@
 id: 6njc8x8k
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-11-the-tokens-of-commander-2017-edition
 title: The Tokens of Commander (2017 Edition)
 published: '2017-08-11'
 column_slug: feature

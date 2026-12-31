@@ -2,7 +2,6 @@
 id: d28wqg9m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-04-the-brian-kibler-world-championships-experience-part-1
 title: The Brian Kibler World Championships Experience - Part 1
 published: '2002-09-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kx2f7tsc
 kind: event
 lang: en
-path: /en/events/2002/usnat02/deck-tech-deep-dog
 title: 'Deck Tech: Deep Dog'
 published: null
 column_slug: null

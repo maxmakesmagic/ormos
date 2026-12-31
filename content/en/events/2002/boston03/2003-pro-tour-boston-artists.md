@@ -2,7 +2,6 @@
 id: t5sp9vta
 kind: event
 lang: en
-path: /en/events/2002/boston03/2003-pro-tour-boston-artists
 title: 2003 Pro Tour Boston Artists
 published: null
 column_slug: null

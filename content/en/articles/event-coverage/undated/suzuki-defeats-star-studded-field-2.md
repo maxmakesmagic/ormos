@@ -2,7 +2,6 @@
 id: 0c526ccv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/suzuki-defeats-star-studded-field-2
 title: Suzuki Defeats Star-Studded Field
 published: null
 column_slug: event-coverage

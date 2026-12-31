@@ -2,7 +2,6 @@
 id: 9zf0yrmv
 kind: event
 lang: en
-path: /en/events/2010/ptams10/there-are-always-more-goblins
 title: There Are Always More Goblins
 published: '2010-09-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nht7yhkx
 kind: article
 lang: en
-path: /en/articles/arcana/2006/11-15-sketches-ith-high-arcanist
 title: 'Sketches: Ith, High Arcanist'
 published: '2006-11-15'
 column_slug: arcana

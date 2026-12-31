@@ -2,7 +2,6 @@
 id: mj7xah1c
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/11-08-live-coverage-of-2003-grand-prix-shizuoka
 title: Live Coverage of 2003 Grand Prix Shizuoka
 published: '2003-11-08'
 column_slug: event-coverage

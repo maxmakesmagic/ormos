@@ -2,7 +2,6 @@
 id: 5bt0zmem
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-23-legions-card-preview-goblin-goon
 title: 'Legions Card Preview: Goblin Goon'
 published: '2003-01-23'
 column_slug: event-coverage

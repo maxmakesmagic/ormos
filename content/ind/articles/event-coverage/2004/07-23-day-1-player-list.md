@@ -2,7 +2,6 @@
 id: abdayy2k
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2004/07-23-day-1-player-list
 title: Day 1 Player List
 published: '2004-07-23'
 column_slug: event-coverage

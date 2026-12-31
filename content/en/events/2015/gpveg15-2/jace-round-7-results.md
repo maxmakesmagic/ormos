@@ -2,7 +2,6 @@
 id: csabzsh3
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/jace-round-7-results
 title: JACE ROUND 7 RESULTS
 published: '2015-05-30'
 column_slug: null

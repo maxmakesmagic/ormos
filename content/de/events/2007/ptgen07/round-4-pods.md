@@ -2,7 +2,6 @@
 id: ewd33s3k
 kind: event
 lang: de
-path: /de/events/2007/ptgen07/round-4-pods
 title: Round 4 Pods
 published: null
 column_slug: null

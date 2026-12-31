@@ -2,7 +2,6 @@
 id: kj0v9ahv
 kind: event
 lang: es
-path: /es/articles/event-coverage/2002/07-13-round-7-results
 title: Round 7 Results
 published: '2002-07-13'
 column_slug: event-coverage

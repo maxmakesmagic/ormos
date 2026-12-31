@@ -2,7 +2,6 @@
 id: m99tbj8z
 kind: event
 lang: swe
-path: /swe/events/2017/competitive-standard-constructed-league-2017-07-26/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2017-07-26'
 column_slug: null

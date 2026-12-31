@@ -2,7 +2,6 @@
 id: 5yg8g2pe
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-26-pro-touraustin-metagame-breakdown
 title: Pro Tour–Austin Metagame Breakdown
 published: '2009-10-26'
 column_slug: feature

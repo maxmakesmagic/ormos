@@ -2,7 +2,6 @@
 id: m8gg10jg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/08-20-piggybacking
 title: Piggybacking
 published: '2012-08-20'
 column_slug: makingmagic

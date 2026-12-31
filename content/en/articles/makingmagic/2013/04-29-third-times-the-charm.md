@@ -2,7 +2,6 @@
 id: p473yyrj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/04-29-third-times-the-charm
 title: Third Time's the Charm
 published: '2013-04-29'
 column_slug: makingmagic

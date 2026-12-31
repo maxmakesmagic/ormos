@@ -2,7 +2,6 @@
 id: nwe98m8z
 kind: event
 lang: jav
-path: /jav/events/2017/gpbei17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-05-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gve73741
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/06-13-modern-rakdos
 title: Modern Rakdos
 published: '2012-06-13'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 04v6s4xw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-13-feature-match-david-price-usa-vs-olle-rade-sweden
 title: 'Round 13 Feature Match: David Price (USA) vs. Olle Rade (Sweden)'
 published: '2015-12-16'
 column_slug: event-coverage

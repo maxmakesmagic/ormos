@@ -2,7 +2,6 @@
 id: kkp5v3k0
 kind: event
 lang: it
-path: /it/events/2015/gpauc15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-03-13'
 column_slug: null

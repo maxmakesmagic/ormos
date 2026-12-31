@@ -2,7 +2,6 @@
 id: 8hgq5zat
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2014-08-02'
 column_slug: null

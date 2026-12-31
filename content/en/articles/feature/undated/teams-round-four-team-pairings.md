@@ -2,7 +2,6 @@
 id: zbw5w344
 kind: article
 lang: en
-path: /en/articles/feature/undated/teams-round-four-team-pairings
 title: Teams Round Four Team Pairings
 published: null
 column_slug: feature

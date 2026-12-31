@@ -2,7 +2,6 @@
 id: 94z8gyc4
 kind: event
 lang: es
-path: /es/events/2010/gpman10/grand-prix-manila-round-7-pairings
 title: Grand Prix-Manila Round 7 Pairings
 published: '2010-06-12'
 column_slug: null

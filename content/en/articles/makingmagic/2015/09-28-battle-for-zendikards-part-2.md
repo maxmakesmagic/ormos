@@ -2,7 +2,6 @@
 id: yhy7xea9
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/09-28-battle-for-zendikards-part-2
 title: Battle for Zendikards, Part 2
 published: '2015-09-28'
 column_slug: makingmagic

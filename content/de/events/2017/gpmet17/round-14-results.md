@@ -2,7 +2,6 @@
 id: 1eq3ma1t
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-08-27'
 column_slug: null

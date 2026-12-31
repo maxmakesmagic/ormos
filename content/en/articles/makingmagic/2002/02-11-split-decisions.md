@@ -2,7 +2,6 @@
 id: wpw7jnka
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/02-11-split-decisions
 title: Split Decisions
 published: '2002-02-11'
 column_slug: makingmagic

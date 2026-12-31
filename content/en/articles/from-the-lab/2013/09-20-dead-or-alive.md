@@ -2,7 +2,6 @@
 id: mm0qx44w
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/09-20-dead-or-alive
 title: Dead or Alive?
 published: '2013-09-20'
 column_slug: from-the-lab

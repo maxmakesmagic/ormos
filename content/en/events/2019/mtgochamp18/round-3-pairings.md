@@ -2,7 +2,6 @@
 id: brtbsapg
 kind: event
 lang: en
-path: /en/events/2019/mtgochamp18/round-3-pairings
 title: Round 3 Pairings
 published: '2019-05-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: amyt9069
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: kmw33vq6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-feature-match-alexander-blumke-vs-bram-snepvangers
 title: 'Round 8 Feature Match: Alexander Blumke vs. Bram Snepvangers'
 published: null
 column_slug: event-coverage

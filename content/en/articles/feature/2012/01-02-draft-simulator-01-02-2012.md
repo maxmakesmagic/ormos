@@ -2,7 +2,6 @@
 id: 38859hpq
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-02-draft-simulator-01-02-2012
 title: 'Draft Simulator: 01/02/2012'
 published: '2012-01-02'
 column_slug: feature

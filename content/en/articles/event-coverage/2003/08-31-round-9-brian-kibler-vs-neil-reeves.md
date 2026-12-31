@@ -2,7 +2,6 @@
 id: 00ac0cd8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-round-9-brian-kibler-vs-neil-reeves
 title: 'Round 9: Brian Kibler vs. Neil Reeves'
 published: '2003-08-31'
 column_slug: event-coverage

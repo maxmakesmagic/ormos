@@ -2,7 +2,6 @@
 id: w31dsbn8
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/09-02-round-16-standings-by-score
 title: Round 16 Standings (by Score)
 published: '2015-09-02'
 column_slug: event-coverage

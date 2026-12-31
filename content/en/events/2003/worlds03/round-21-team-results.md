@@ -2,7 +2,6 @@
 id: w0xzd8hb
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-21-team-results
 title: Round 21 Team Results
 published: null
 column_slug: null

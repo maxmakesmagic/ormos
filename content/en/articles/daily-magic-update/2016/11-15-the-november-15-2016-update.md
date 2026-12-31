@@ -2,7 +2,6 @@
 id: byqmxc9s
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/11-15-the-november-15-2016-update
 title: The November 15, 2016 Update
 published: '2016-11-15'
 column_slug: daily-magic-update

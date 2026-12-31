@@ -2,7 +2,6 @@
 id: c8wvf9xk
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/09-14-legacy-cube-update
 title: Legacy Cube Update
 published: '2015-09-14'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 1aj55m1s
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-11-16'
 column_slug: null

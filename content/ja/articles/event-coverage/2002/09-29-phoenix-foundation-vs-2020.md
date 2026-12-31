@@ -2,7 +2,6 @@
 id: 026794tm
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/09-29-phoenix-foundation-vs-2020
 title: '決勝: Phoenix Foundation vs. 2020'
 published: '2002-09-29'
 column_slug: event-coverage

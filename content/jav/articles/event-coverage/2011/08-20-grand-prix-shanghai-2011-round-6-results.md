@@ -2,7 +2,6 @@
 id: 9e306h6f
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-round-6-results
 title: Grand Prix Shanghai 2011 - Round 6 Results
 published: '2011-08-20'
 column_slug: event-coverage

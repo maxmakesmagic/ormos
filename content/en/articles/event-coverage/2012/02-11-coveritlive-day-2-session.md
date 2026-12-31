@@ -2,7 +2,6 @@
 id: fq6ewgb3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-11-coveritlive-day-2-session
 title: 'CoverItLive: Day 2 Session'
 published: '2012-02-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5m76q56a
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/03-11-confessions-in-an-armory
 title: Confessions in an Armory
 published: '2011-03-11'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: d481vrg1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-15-round-10-feature-match-2
 title: 'Round 10 Feature Match:'
 published: '2004-05-15'
 column_slug: event-coverage

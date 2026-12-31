@@ -2,7 +2,6 @@
 id: b0pf4x2g
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/round-8-results
 title: ROUND 8 RESULTS
 published: '2018-02-28'
 column_slug: null

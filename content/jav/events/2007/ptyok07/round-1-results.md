@@ -2,7 +2,6 @@
 id: 9y4katv8
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

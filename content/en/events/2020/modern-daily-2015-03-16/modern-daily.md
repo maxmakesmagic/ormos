@@ -2,7 +2,6 @@
 id: 9yyyjzb5
 kind: event
 lang: en
-path: /en/events/2020/modern-daily-2015-03-16/modern-daily
 title: Modern Daily
 published: '2015-03-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m6fe4evn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/12-19-the-good-the-bad-and-the-ugly-truth
 title: The Good, The Bad and the Ugly Truth
 published: '2005-12-19'
 column_slug: makingmagic

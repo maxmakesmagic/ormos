@@ -2,7 +2,6 @@
 id: 32t8h7s4
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/03-14-yodels-inc
 title: Yodels, Inc.
 published: '2007-03-14'
 column_slug: houseofcards

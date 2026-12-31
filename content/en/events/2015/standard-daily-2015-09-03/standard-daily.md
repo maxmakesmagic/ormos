@@ -2,7 +2,6 @@
 id: kdp2x3xh
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-09-03/standard-daily
 title: Standard Daily
 published: '2015-09-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j6h13qjq
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/deck-tech-elves-with-andrew-baeckstrom-and-matt-nass
 title: 'Deck Tech: Elves with Andrew Baeckstrom and Matt Nass'
 published: '2016-03-06'
 column_slug: null

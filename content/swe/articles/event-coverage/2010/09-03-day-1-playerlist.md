@@ -2,7 +2,6 @@
 id: 0bvs4v27
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2010/09-03-day-1-playerlist
 title: Day 1 Playerlist
 published: '2010-09-03'
 column_slug: event-coverage

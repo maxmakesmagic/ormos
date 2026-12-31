@@ -2,7 +2,6 @@
 id: 3mk690t1
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/12-08-fun-with-foils
 title: Fun with Foils
 published: '2004-12-08'
 column_slug: swimmingwithsharks

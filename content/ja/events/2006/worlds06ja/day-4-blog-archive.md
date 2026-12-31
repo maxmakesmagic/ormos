@@ -2,7 +2,6 @@
 id: jphyyd7p
 kind: event
 lang: ja
-path: /ja/events/2006/worlds06ja/day-4-blog-archive
 title: Day 4 Blog Archive
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: w25egrng
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/01-31-color-pairs-in-limitedborn-of-the-gods-edition
 title: Color Pairs in Limited—Born of the Gods Edition
 published: '2014-01-31'
 column_slug: latestdevelopments

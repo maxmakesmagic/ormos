@@ -2,7 +2,6 @@
 id: q6zcqjw7
 kind: event
 lang: nob
-path: /nob/events/2016/gpind16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-08-27'
 column_slug: null

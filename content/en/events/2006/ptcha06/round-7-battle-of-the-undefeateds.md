@@ -2,7 +2,6 @@
 id: 18v2y30y
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-7-battle-of-the-undefeateds
 title: 'Round 7: Battle of the Undefeateds'
 published: null
 column_slug: null

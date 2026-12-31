@@ -2,7 +2,6 @@
 id: tc44zj9r
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-29-a-quick-chat-with-makihito-mihara
 title: A QUICK CHAT WITH MAKIHITO MIHARA
 published: '2014-03-29'
 column_slug: feature

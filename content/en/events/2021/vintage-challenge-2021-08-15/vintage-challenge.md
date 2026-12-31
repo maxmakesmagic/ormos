@@ -2,7 +2,6 @@
 id: 49wbw5bz
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2021-08-15/vintage-challenge
 title: Vintage Challenge
 published: '2021-08-15'
 column_slug: null

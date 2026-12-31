@@ -2,7 +2,6 @@
 id: 0v8xqxc3
 kind: event
 lang: en
-path: /en/events/2003/gppra03/finals-raphael-levy-vs-stefan-jedlicka
 title: 'Finals: Raphael Levy vs. Stefan Jedlicka'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: f6eqmth7
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2014-11-16'
 column_slug: null

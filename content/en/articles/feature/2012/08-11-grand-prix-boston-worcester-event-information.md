@@ -2,7 +2,6 @@
 id: ckheda5n
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-11-grand-prix-boston-worcester-event-information
 title: Grand Prix Boston-Worcester Event Information
 published: '2012-08-11'
 column_slug: feature

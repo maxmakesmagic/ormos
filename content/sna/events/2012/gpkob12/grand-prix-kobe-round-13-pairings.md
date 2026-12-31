@@ -2,7 +2,6 @@
 id: 5fa2983x
 kind: event
 lang: sna
-path: /sna/events/2012/gpkob12/grand-prix-kobe-round-13-pairings
 title: Grand Prix Kobe Round 13 Pairings
 published: '2012-02-19'
 column_slug: null

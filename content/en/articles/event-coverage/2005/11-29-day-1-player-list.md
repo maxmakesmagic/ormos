@@ -2,7 +2,6 @@
 id: x7y1w3qd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-29-day-1-player-list
 title: Day 1 Player List
 published: '2005-11-29'
 column_slug: event-coverage

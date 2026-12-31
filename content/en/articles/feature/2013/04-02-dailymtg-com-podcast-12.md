@@ -2,7 +2,6 @@
 id: qtamcy2q
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-02-dailymtg-com-podcast-12
 title: 'DailyMTG.com Podcast #12'
 published: '2013-04-02'
 column_slug: feature

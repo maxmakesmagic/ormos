@@ -2,7 +2,6 @@
 id: e5e6vgf0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-feature-match-michael-pustilnik-vs-svend-geertsen
 title: 'Round 12 Feature Match: Michael Pustilnik vs. Svend Geertsen'
 published: null
 column_slug: event-coverage

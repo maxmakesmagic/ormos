@@ -2,7 +2,6 @@
 id: 095d45kv
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-01-magic-online-championship-series-2010-season-6
 title: Magic Online Championship Series - 2010 Season 6
 published: '2010-07-01'
 column_slug: feature

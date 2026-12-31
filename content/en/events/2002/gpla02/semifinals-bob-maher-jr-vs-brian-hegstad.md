@@ -2,7 +2,6 @@
 id: bv68am3k
 kind: event
 lang: en
-path: /en/events/2002/gpla02/semifinals-bob-maher-jr-vs-brian-hegstad
 title: 'Semifinals: Bob Maher, Jr. vs. Brian Hegstad'
 published: null
 column_slug: null

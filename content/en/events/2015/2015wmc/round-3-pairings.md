@@ -2,7 +2,6 @@
 id: tdf35zr9
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-12-11'
 column_slug: null

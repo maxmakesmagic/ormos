@@ -2,7 +2,6 @@
 id: s83r4kdf
 kind: event
 lang: it
-path: /it/events/2005/rusinv05/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rgxy4g0g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-08-round-9-results
 title: Round 9 Results
 published: '2006-04-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: a0kkbz6e
 kind: event
 lang: de
-path: /de/events/2003/gppra03/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

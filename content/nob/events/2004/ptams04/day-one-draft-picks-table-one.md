@@ -2,7 +2,6 @@
 id: jzy01p2t
 kind: event
 lang: nob
-path: /nob/events/2004/ptams04/day-one-draft-picks-table-one
 title: Day One - Draft Picks - Table One
 published: null
 column_slug: null

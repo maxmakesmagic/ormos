@@ -2,7 +2,6 @@
 id: z234eq5p
 kind: event
 lang: nl
-path: /nl/events/2009/gppar09/grand-prix-paris-2009-round-16-results
 title: 'Grand Prix Paris 2009: Round 16 Results'
 published: '2009-11-07'
 column_slug: null

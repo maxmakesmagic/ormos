@@ -2,7 +2,6 @@
 id: prcnz5zc
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/06-07-magic-pro-tour-hall-of-fame-results
 title: Magic Pro Tour Hall of Fame Results
 published: '2005-06-07'
 column_slug: event-coverage

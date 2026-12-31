@@ -2,7 +2,6 @@
 id: k7bxnvtf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-18-grand-prix-nashville-round-15-standings
 title: Grand Prix Nashville Round 15 Standings
 published: '2012-03-18'
 column_slug: event-coverage

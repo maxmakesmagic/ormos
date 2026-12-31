@@ -2,7 +2,6 @@
 id: y1cb2brg
 kind: event
 lang: en
-path: /en/events/2017/gpams17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-06-04'
 column_slug: null

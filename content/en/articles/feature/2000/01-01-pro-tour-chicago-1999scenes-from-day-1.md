@@ -2,7 +2,6 @@
 id: gdgc4rm7
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-chicago-1999scenes-from-day-1
 title: Pro Tour-Chicago 1999Scenes from Day 1
 published: '2000-01-01'
 column_slug: feature

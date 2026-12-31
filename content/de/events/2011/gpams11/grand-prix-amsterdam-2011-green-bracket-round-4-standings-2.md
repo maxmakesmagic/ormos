@@ -2,7 +2,6 @@
 id: h4fg1xv3
 kind: event
 lang: de
-path: /de/events/2011/gpams11/grand-prix-amsterdam-2011-green-bracket-round-4-standings-2
 title: Grand Prix Amsterdam 2011 Green Bracket Round 4 Standings
 published: '2011-10-22'
 column_slug: null

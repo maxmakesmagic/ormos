@@ -2,7 +2,6 @@
 id: f022bycs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-30-round-11-rob-nadebaum-vs-wei-san-ng
 title: 'Round 11: Rob Nadebaum vs. Wei San Ng'
 published: '2003-03-30'
 column_slug: event-coverage

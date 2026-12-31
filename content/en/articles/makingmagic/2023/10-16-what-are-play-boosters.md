@@ -2,7 +2,6 @@
 id: c9fqc0s0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/10-16-what-are-play-boosters
 title: What Are Play Boosters?
 published: '2023-10-16'
 column_slug: makingmagic

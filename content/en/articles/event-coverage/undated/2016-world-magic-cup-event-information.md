@@ -2,7 +2,6 @@
 id: r138v76k
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2016-world-magic-cup-event-information
 title: 2016 World Magic Cup Event Information
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: p40hj8w2
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/results-round-13
 title: Results Round 13
 published: '2008-11-21'
 column_slug: null

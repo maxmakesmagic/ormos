@@ -2,7 +2,6 @@
 id: hyaxm29g
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/06-15-round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-06-15'
 column_slug: event-coverage

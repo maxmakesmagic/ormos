@@ -2,7 +2,6 @@
 id: hswcr22w
 kind: event
 lang: nl
-path: /nl/events/2005/gpdetr05/grand-prix-detroit-05-round-9-standings
 title: Grand Prix Detroit 05 - Round 9 Standings
 published: null
 column_slug: null

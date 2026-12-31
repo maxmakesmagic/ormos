@@ -2,7 +2,6 @@
 id: 6yw619ej
 kind: article
 lang: en
-path: /en/articles/feature/2002/09-18-onslaught-story-summary
 title: Onslaught Story Summary
 published: '2002-09-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: fk7y5nst
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/03-27-storm-scale-innistrad-and-shadows-over-innistrad
 title: 'Storm Scale: Innistrad and Shadows over Innistrad'
 published: '2017-03-27'
 column_slug: makingmagic

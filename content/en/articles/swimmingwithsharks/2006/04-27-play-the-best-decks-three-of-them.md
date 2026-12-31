@@ -2,7 +2,6 @@
 id: gj9cxe9n
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/04-27-play-the-best-decks-three-of-them
 title: Play the Best Decks… Three of Them
 published: '2006-04-27'
 column_slug: swimmingwithsharks

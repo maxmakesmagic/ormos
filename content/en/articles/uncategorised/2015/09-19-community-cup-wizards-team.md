@@ -2,7 +2,6 @@
 id: srcpkc3z
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/09-19-community-cup-wizards-team
 title: 'Community Cup: Wizards Team'
 published: '2015-09-19'
 column_slug: uncategorised

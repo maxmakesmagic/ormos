@@ -2,7 +2,6 @@
 id: bcgjhvhc
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-26-coldsnap-q-a
 title: Coldsnap Q&A
 published: '2005-10-26'
 column_slug: feature

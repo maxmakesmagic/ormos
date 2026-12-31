@@ -2,7 +2,6 @@
 id: 4xm782fd
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-12-the-mimeoplasm-commander
 title: The Mimeoplasm Commander
 published: '2012-01-12'
 column_slug: feature

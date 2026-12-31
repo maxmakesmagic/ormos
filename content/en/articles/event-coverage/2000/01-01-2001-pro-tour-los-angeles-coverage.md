@@ -2,7 +2,6 @@
 id: 3jxe7pfp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-pro-tour-los-angeles-coverage
 title: 2001 Pro Tour Los Angeles Coverage
 published: '2000-01-01'
 column_slug: event-coverage

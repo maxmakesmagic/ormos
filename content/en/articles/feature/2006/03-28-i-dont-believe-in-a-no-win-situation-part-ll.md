@@ -2,7 +2,6 @@
 id: 57w6zw5k
 kind: article
 lang: en
-path: /en/articles/feature/2006/03-28-i-dont-believe-in-a-no-win-situation-part-ll
 title: I Don’t Believe in a No Win Situation Part ll
 published: '2006-03-28'
 column_slug: feature

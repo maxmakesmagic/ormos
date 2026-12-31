@@ -2,7 +2,6 @@
 id: 4gngef2z
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/11-03-announcing-dragons-of-tarkir
 title: Announcing Dragons of Tarkir
 published: '2014-11-03'
 column_slug: uncategorised

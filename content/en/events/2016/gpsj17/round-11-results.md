@@ -2,7 +2,6 @@
 id: ywbn6dy7
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-01-29'
 column_slug: null

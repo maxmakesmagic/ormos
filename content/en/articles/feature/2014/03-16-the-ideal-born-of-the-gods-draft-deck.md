@@ -2,7 +2,6 @@
 id: h617059m
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-the-ideal-born-of-the-gods-draft-deck
 title: THE IDEAL BORN OF THE GODS DRAFT DECK
 published: '2014-03-16'
 column_slug: feature

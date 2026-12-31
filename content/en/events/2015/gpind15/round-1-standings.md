@@ -2,7 +2,6 @@
 id: 4sbfkj3n
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-1-standings
 title: Round 1 Standings
 published: '2015-10-31'
 column_slug: null

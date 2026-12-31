@@ -2,7 +2,6 @@
 id: bq5r7ksj
 kind: event
 lang: de
-path: /de/events/2002/pthou02/round-13-results-2
 title: Round 13 Results
 published: null
 column_slug: null

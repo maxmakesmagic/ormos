@@ -2,7 +2,6 @@
 id: zpajbk1x
 kind: deck
 lang: en
-path: /en/decks/mol132787-zpajbk1x
 title: Magic Online Premier Event Top 8 Decklists (mol132787)
 published: null
 event_code: null

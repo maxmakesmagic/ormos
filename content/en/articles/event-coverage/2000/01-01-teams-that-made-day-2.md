@@ -2,7 +2,6 @@
 id: nsbnjrqc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-teams-that-made-day-2
 title: Teams That Made Day 2
 published: '2000-01-01'
 column_slug: event-coverage

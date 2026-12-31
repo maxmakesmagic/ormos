@@ -2,7 +2,6 @@
 id: 5a6mxajt
 kind: event
 lang: en
-path: /en/events/2009/pthon09/deck-lists-block-constructed-lists-i-n
 title: 'Deck Lists: Block Constructed Lists I-N'
 published: '2009-06-07'
 column_slug: null

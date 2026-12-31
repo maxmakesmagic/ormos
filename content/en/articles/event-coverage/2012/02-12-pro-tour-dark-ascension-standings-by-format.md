@@ -2,7 +2,6 @@
 id: qzawhzwn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-12-pro-tour-dark-ascension-standings-by-format
 title: Pro Tour Dark Ascension Standings by Format
 published: '2012-02-12'
 column_slug: event-coverage

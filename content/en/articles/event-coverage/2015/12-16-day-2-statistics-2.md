@@ -2,7 +2,6 @@
 id: zk2mhccs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-day-2-statistics-2
 title: Day 2 Statistics
 published: '2015-12-16'
 column_slug: event-coverage

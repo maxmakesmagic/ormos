@@ -2,7 +2,6 @@
 id: bb1fnxfb
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-3-noah-boeken-vs-jan-doise
 title: 'Round 3: Noah Boeken vs. Jan Doise'
 published: null
 column_slug: null

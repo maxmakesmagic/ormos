@@ -2,7 +2,6 @@
 id: bzw2krrq
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/06-26-back-under-the-sea
 title: Back Under the Sea
 published: '2008-06-26'
 column_slug: houseofcards

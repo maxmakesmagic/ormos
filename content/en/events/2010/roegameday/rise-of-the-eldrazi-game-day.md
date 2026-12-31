@@ -2,7 +2,6 @@
 id: h84s72qg
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day
 title: Rise of the Eldrazi Game Day
 published: null
 column_slug: null

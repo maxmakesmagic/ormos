@@ -2,7 +2,6 @@
 id: 2v7ehs9k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-07-round-14-feature-match
 title: 'Round 14 Feature Match:'
 published: '2004-03-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4hrqpcdn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/10-09-grand-prix-sydney-round-8-standings
 title: 'Grand-Prix Sydney: Round 8 Standings'
 published: '2010-10-09'
 column_slug: event-coverage

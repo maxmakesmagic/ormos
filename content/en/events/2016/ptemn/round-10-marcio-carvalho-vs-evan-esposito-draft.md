@@ -2,7 +2,6 @@
 id: s172ps3g
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-10-marcio-carvalho-vs-evan-esposito-draft
 title: 'Round 10: Márcio Carvalho vs. Evan Esposito (Draft)'
 published: '2016-08-06'
 column_slug: null

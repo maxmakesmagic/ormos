@@ -2,7 +2,6 @@
 id: mc8m6dge
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-02-quarterfinals-andrew-ranks-vs-blake-quelle
 title: 'Quarterfinals: Andrew Ranks vs. Blake Quelle'
 published: '2002-06-02'
 column_slug: event-coverage

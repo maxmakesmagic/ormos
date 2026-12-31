@@ -2,7 +2,6 @@
 id: rb850ck9
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-12-results-by-player
 title: Round 12 Results by Player
 published: null
 column_slug: event-coverage

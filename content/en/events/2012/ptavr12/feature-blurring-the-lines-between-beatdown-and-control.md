@@ -2,7 +2,6 @@
 id: 7d9qexss
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/feature-blurring-the-lines-between-beatdown-and-control
 title: 'Feature: Blurring the Lines Between Beatdown and Control'
 published: '2012-05-11'
 column_slug: null

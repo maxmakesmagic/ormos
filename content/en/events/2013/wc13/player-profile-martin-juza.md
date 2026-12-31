@@ -2,7 +2,6 @@
 id: h63cmbta
 kind: event
 lang: en
-path: /en/events/2013/wc13/player-profile-martin-juza
 title: 'Player Profile: Martin Jůza'
 published: null
 column_slug: null

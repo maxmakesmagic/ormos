@@ -2,7 +2,6 @@
 id: cy94hbcj
 kind: event
 lang: es
-path: /es/events/2017/gpsan17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-05-21'
 column_slug: null

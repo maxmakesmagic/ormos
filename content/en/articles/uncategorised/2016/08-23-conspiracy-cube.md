@@ -2,7 +2,6 @@
 id: w6cj54ch
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/08-23-conspiracy-cube
 title: Conspiracy...Cube!
 published: '2016-08-23'
 column_slug: uncategorised

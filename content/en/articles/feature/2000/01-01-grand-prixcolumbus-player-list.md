@@ -2,7 +2,6 @@
 id: 564450fh
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prixcolumbus-player-list
 title: "Grand Prix\x96Columbus Player List"
 published: '2000-01-01'
 column_slug: feature

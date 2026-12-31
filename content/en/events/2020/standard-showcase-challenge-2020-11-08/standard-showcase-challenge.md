@@ -2,7 +2,6 @@
 id: 5z467pnz
 kind: event
 lang: en
-path: /en/events/2020/standard-showcase-challenge-2020-11-08/standard-showcase-challenge
 title: Standard Showcase Challenge
 published: '2020-11-08'
 column_slug: null

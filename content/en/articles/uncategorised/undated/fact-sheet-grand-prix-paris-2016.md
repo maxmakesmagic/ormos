@@ -2,7 +2,6 @@
 id: fxy4nzr1
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/fact-sheet-grand-prix-paris-2016
 title: FACT SHEET GRAND PRIX PARIS 2016
 published: null
 column_slug: uncategorised

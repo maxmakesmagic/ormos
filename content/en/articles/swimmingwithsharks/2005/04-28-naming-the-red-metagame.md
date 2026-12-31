@@ -2,7 +2,6 @@
 id: ct66zykj
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/04-28-naming-the-red-metagame
 title: Naming the Red Metagame
 published: '2005-04-28'
 column_slug: swimmingwithsharks

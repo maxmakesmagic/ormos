@@ -2,7 +2,6 @@
 id: jrb5v3r6
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-09-proto-storm
 title: Proto-Storm
 published: '2010-02-09'
 column_slug: feature

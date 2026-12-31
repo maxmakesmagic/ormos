@@ -2,7 +2,6 @@
 id: cjqw7shc
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-08-26'
 column_slug: null

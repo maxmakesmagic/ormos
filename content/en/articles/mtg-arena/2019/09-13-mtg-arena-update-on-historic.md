@@ -2,7 +2,6 @@
 id: h2nsgnv4
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/09-13-mtg-arena-update-on-historic
 title: MTG Arena Update on Historic
 published: '2019-09-13'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: gkab0hvd
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/12-06-a-month-of-sundays
 title: A Month of Sundays
 published: '2013-12-06'
 column_slug: theweekthatwas

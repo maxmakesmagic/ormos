@@ -2,7 +2,6 @@
 id: 1a0b4kpa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-19-mirrodin-card-preview-promise-of-power
 title: 'Mirrodin Card Preview: Promise of Power'
 published: '2003-09-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4vfh6235
 kind: deck
 lang: en
-path: /en/decks/21-23-point-standard-decklists-4vfh6235
 title: 21-23 Point Standard Decklists
 published: 2016-10-16
 event_code: null

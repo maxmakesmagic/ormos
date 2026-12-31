@@ -2,7 +2,6 @@
 id: dwv12z7b
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/vs-6
 title: '準々決勝 : 栗原 伸豪（東京） vs. 片山 英典（大阪）'
 published: null
 column_slug: null

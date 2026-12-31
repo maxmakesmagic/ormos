@@ -2,7 +2,6 @@
 id: 1w8cvkyn
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2015-12-19/legacy-daily
 title: Legacy Daily
 published: '2015-12-19'
 column_slug: null

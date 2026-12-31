@@ -2,7 +2,6 @@
 id: f2t87cv6
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/10-20-the-color-out-of-space
 title: The Color out of Space
 published: '2015-10-20'
 column_slug: my-favorite-flavor

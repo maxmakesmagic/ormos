@@ -2,7 +2,6 @@
 id: ymt74ayy
 kind: article
 lang: en
-path: /en/articles/feature/2021/11-15-innistrad-double-feature-product-overview
 title: 'Innistrad: Double Feature Product Overview'
 published: '2021-11-15'
 column_slug: feature

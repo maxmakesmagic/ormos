@@ -2,7 +2,6 @@
 id: 2eh1a2c8
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2016/02-03-what-the-pros-think-of-oath-of-the-gatewatch-limited
 title: What the Pros Think of Oath of the Gatewatch Limited
 published: '2016-02-03'
 column_slug: how-to-play-limited

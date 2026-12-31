@@ -2,7 +2,6 @@
 id: f8qx5b5y
 kind: event
 lang: de
-path: /de/events/2012/ptavr12/pro-tour-avacyn-restored-barcelona-round-15-standings
 title: Pro Tour Avacyn Restored Barcelona Round 15 Standings
 published: '2012-05-12'
 column_slug: null

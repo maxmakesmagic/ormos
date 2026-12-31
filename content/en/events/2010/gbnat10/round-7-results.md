@@ -2,7 +2,6 @@
 id: hqe458za
 kind: event
 lang: en
-path: /en/events/2010/gbnat10/round-7-results
 title: Round 7 Results
 published: '2010-08-20'
 column_slug: null

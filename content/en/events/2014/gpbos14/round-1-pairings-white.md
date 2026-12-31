@@ -2,7 +2,6 @@
 id: c6eydjqr
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-1-pairings-white
 title: ROUND 1 PAIRINGS - WHITE
 published: '2014-07-26'
 column_slug: null

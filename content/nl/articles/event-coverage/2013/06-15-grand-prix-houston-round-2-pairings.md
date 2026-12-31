@@ -2,7 +2,6 @@
 id: 6mpr167b
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/06-15-grand-prix-houston-round-2-pairings
 title: Grand Prix Houston Round 2 Pairings
 published: '2013-06-15'
 column_slug: event-coverage

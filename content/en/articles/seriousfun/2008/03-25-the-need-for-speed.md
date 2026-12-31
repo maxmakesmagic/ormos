@@ -2,7 +2,6 @@
 id: 61cwf558
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/03-25-the-need-for-speed
 title: The Need for Speed
 published: '2008-03-25'
 column_slug: seriousfun

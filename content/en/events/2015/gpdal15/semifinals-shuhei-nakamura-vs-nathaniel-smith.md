@@ -2,7 +2,6 @@
 id: j79px2p7
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/semifinals-shuhei-nakamura-vs-nathaniel-smith
 title: 'Semifinals: Shuhei Nakamura vs. Nathaniel Smith'
 published: '2015-07-27'
 column_slug: null

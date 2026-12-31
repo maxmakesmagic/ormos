@@ -2,7 +2,6 @@
 id: x57kvbae
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/super-sunday-series-championship-2015
 title: SUPER SUNDAY SERIES CHAMPIONSHIP 2015
 published: null
 column_slug: event-coverage

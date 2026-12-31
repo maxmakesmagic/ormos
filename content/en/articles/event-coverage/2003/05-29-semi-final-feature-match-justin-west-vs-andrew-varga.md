@@ -2,7 +2,6 @@
 id: 1y2amdqw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-semi-final-feature-match-justin-west-vs-andrew-varga
 title: 'Semi Final Feature Match: Justin West vs Andrew Varga'
 published: '2003-05-29'
 column_slug: event-coverage

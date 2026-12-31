@@ -2,7 +2,6 @@
 id: sbca3fqy
 kind: event
 lang: es
-path: /es/events/2004/portoalegre04/grand-prix-porto-alegre-trial-byes
 title: Grand Prix - Porto Alegre Trial Byes
 published: null
 column_slug: null

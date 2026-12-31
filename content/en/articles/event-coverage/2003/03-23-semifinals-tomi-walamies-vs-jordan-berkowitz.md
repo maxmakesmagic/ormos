@@ -2,7 +2,6 @@
 id: hr4j32wq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-23-semifinals-tomi-walamies-vs-jordan-berkowitz
 title: 'Semifinals: Tomi Walamies vs. Jordan Berkowitz'
 published: '2003-03-23'
 column_slug: event-coverage

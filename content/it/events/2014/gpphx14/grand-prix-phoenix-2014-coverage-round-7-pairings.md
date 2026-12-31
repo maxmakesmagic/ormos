@@ -2,7 +2,6 @@
 id: sg22q8wn
 kind: event
 lang: it
-path: /it/events/2014/gpphx14/grand-prix-phoenix-2014-coverage-round-7-pairings
 title: Grand Prix Phoenix 2014 Coverage Round 7 Pairings
 published: '2014-04-05'
 column_slug: null

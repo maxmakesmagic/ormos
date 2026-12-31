@@ -2,7 +2,6 @@
 id: w4z597n2
 kind: event
 lang: en
-path: /en/events/2001/mi/magic-invitational-report-david-price
 title: 'Magic Invitational Report: David Price'
 published: '2003-01-07'
 column_slug: null

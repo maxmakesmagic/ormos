@@ -2,7 +2,6 @@
 id: 4wm2g5v2
 kind: event
 lang: nl
-path: /nl/events/2007/gpmelb05/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

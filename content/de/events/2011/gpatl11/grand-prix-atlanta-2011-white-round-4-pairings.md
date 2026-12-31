@@ -2,7 +2,6 @@
 id: q2jqvz0x
 kind: event
 lang: de
-path: /de/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-4-pairings
 title: Grand Prix Atlanta 2011 White Round 4 Pairings
 published: '2011-01-22'
 column_slug: null

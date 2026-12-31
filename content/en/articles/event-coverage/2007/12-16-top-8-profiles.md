@@ -2,7 +2,6 @@
 id: p9y68gya
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/12-16-top-8-profiles
 title: Top 8 Profiles
 published: '2007-12-16'
 column_slug: event-coverage

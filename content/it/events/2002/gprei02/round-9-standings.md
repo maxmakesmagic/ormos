@@ -2,7 +2,6 @@
 id: 44x7kdg1
 kind: event
 lang: it
-path: /it/events/2002/gprei02/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

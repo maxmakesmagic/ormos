@@ -2,7 +2,6 @@
 id: kpd109k7
 kind: event
 lang: en
-path: /en/events/2003/gpana03/two-week-tech
 title: 'Two-Week Tech:'
 published: null
 column_slug: null

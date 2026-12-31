@@ -2,7 +2,6 @@
 id: fd7twbdx
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/01-18-release-stories
 title: Release Stories
 published: '2016-01-18'
 column_slug: magic-lifestyle

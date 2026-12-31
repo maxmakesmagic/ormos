@@ -2,7 +2,6 @@
 id: enrft4cs
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-06-draft-simulator-8-6-2012
 title: 'Draft Simulator: 8/6/2012'
 published: '2012-08-06'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: szyspxs3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-standings
 title: Round 12 Standings
 published: '2000-01-01'
 column_slug: event-coverage

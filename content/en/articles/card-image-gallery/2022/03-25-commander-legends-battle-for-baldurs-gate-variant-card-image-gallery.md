@@ -2,7 +2,6 @@
 id: cbk477g1
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/03-25-commander-legends-battle-for-baldurs-gate-variant-card-image-gallery
 title: 'Commander Legends: Battle for Baldur''s Gate Variant Card Image Gallery'
 published: '2022-03-25'
 column_slug: card-image-gallery

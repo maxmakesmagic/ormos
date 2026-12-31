@@ -2,7 +2,6 @@
 id: ff81bsad
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/08-18-what-they-think-youre-thinking
 title: What They Think You're Thinking
 published: '2009-08-18'
 column_slug: limitedinformation

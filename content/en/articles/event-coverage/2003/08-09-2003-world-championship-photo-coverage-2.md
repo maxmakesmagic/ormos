@@ -2,7 +2,6 @@
 id: n6n3kytn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-09-2003-world-championship-photo-coverage-2
 title: 2003 World Championship Photo Coverage
 published: '2003-08-09'
 column_slug: event-coverage

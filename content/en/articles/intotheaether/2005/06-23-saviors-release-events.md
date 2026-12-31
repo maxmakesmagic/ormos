@@ -2,7 +2,6 @@
 id: 2hkph37b
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/06-23-saviors-release-events
 title: Saviors Release Events
 published: '2005-06-23'
 column_slug: intotheaether

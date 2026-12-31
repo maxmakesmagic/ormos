@@ -2,7 +2,6 @@
 id: 413wbhdf
 kind: event
 lang: en
-path: /en/events/2006/gpbarc06/day-1-country-breakdown-green-bracket
 title: Day 1 Country Breakdown (Green Bracket)
 published: null
 column_slug: null

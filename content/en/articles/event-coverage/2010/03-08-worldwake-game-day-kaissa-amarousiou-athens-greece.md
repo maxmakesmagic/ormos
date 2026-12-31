@@ -2,7 +2,6 @@
 id: qbjevzad
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-08-worldwake-game-day-kaissa-amarousiou-athens-greece
 title: 'Worldwake Game Day: Kaissa Amarousiou, Athens, Greece'
 published: '2010-03-08'
 column_slug: event-coverage

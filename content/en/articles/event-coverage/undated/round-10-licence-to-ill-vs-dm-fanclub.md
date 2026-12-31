@@ -2,7 +2,6 @@
 id: 4spqfj4q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-licence-to-ill-vs-dm-fanclub
 title: 'Round 10: Licence to Ill vs. DM Fanclub'
 published: null
 column_slug: event-coverage

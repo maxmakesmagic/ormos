@@ -2,7 +2,6 @@
 id: aqya9cb9
 kind: event
 lang: en
-path: /en/events/2010/ptams10/pro-touramsterdam-extended-decks-m-r
 title: Pro Tour–Amsterdam Extended Decks M-R
 published: '2010-09-05'
 column_slug: null

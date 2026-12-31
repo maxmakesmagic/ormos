@@ -2,7 +2,6 @@
 id: k9tphzw9
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

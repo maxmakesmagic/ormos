@@ -2,7 +2,6 @@
 id: 6m7rsmx6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/canadian-nationals-2000-coverage
 title: CANADIAN NATIONALS 2000 COVERAGE
 published: null
 column_slug: event-coverage

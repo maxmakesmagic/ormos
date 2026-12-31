@@ -2,7 +2,6 @@
 id: z0b0753q
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/07-09-a-legendary-land
 title: A Legendary Land
 published: '2014-07-09'
 column_slug: daily-deck

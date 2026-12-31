@@ -2,7 +2,6 @@
 id: 1j2z65fb
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/feature-match-round-3-mauro-stivoli-vs-stefano-fiore
 title: 'Feature Match Round 3: Mauro Stivoli vs. Stefano Fiore'
 published: null
 column_slug: null

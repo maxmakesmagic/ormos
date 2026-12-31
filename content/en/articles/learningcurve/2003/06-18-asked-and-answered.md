@@ -2,7 +2,6 @@
 id: 8v8pkmvw
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/06-18-asked-and-answered
 title: Asked and Answered
 published: '2003-06-18'
 column_slug: learningcurve

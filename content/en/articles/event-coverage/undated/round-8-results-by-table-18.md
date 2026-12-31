@@ -2,7 +2,6 @@
 id: ybsrfg8h
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-results-by-table-18
 title: Round 8 Results (by Table)
 published: null
 column_slug: event-coverage

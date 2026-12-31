@@ -2,7 +2,6 @@
 id: v02m8167
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-02-2012-vintage-championship-event-information
 title: 2012 Vintage Championship Event Information
 published: '2011-06-02'
 column_slug: feature

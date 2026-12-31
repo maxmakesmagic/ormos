@@ -2,7 +2,6 @@
 id: egg07w3p
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/06-06-commander-legends-battle-for-baldurs-gate-vision-design-handoff
 title: 'Commander Legends: Battle for Baldur''s Gate Vision Design Handoff'
 published: '2022-06-06'
 column_slug: makingmagic

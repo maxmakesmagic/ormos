@@ -2,7 +2,6 @@
 id: egjze605
 kind: event
 lang: en
-path: /en/events/2003/mastersven03/quarterfinal-draft-panzer-hunters-vs-phoenix-foundation
 title: 'Quarterfinal Draft: Panzer Hunters vs. Phoenix Foundation'
 published: null
 column_slug: null

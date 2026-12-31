@@ -2,7 +2,6 @@
 id: eedjfsv6
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-05-the-almost-different-back
 title: The Almost Different Back
 published: '2002-08-05'
 column_slug: arcana

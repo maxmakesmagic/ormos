@@ -2,7 +2,6 @@
 id: 3vf85mt2
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-25-elves
 title: ELVES!
 published: '2013-12-25'
 column_slug: feature

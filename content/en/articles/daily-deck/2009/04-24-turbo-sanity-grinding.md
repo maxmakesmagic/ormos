@@ -2,7 +2,6 @@
 id: a5vmkat6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/04-24-turbo-sanity-grinding
 title: Turbo Sanity Grinding
 published: '2009-04-24'
 column_slug: daily-deck

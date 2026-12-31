@@ -2,7 +2,6 @@
 id: kwnwndwf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-19-round-7-standings
 title: Round 7 Standings
 published: '2002-10-19'
 column_slug: event-coverage

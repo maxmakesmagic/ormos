@@ -2,7 +2,6 @@
 id: rw0fczdr
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/01-16-intruder-alert-part-1-of-2
 title: Intruder Alert (Part 1 of 2)
 published: '2008-01-16'
 column_slug: buildingonabudget

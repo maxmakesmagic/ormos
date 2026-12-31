@@ -2,7 +2,6 @@
 id: 2sp5fdvr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-24-day-1-coverage
 title: Day 1 Coverage
 published: '2010-10-24'
 column_slug: event-coverage

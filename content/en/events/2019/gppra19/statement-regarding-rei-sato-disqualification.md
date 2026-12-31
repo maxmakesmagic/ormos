@@ -2,7 +2,6 @@
 id: ab20yem6
 kind: event
 lang: en
-path: /en/events/2019/gppra19/statement-regarding-rei-sato-disqualification
 title: Statement Regarding Rei Sato Disqualification
 published: '2019-01-12'
 column_slug: null

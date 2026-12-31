@@ -2,7 +2,6 @@
 id: jp8990sx
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/standings-round-1
 title: Standings Round 1
 published: '2008-11-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d338f395
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-6-stephen-cassell-vs-kyle-hadfield
 title: 'Round 6: Stephen Cassell vs. Kyle Hadfield'
 published: null
 column_slug: null

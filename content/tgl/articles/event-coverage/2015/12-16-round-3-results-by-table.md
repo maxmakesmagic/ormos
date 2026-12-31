@@ -2,7 +2,6 @@
 id: n86ey9fr
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/12-16-round-3-results-by-table
 title: Round 3 Results (By Table)
 published: '2015-12-16'
 column_slug: event-coverage

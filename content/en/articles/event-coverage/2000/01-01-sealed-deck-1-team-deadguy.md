@@ -2,7 +2,6 @@
 id: 62c0ftgy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-sealed-deck-1-team-deadguy
 title: 'Sealed Deck #1: Team Deadguy'
 published: '2000-01-01'
 column_slug: event-coverage

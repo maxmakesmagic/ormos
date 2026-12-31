@@ -2,7 +2,6 @@
 id: stnba94t
 kind: event
 lang: fr
-path: /fr/events/2010/chnat10/round-12-pairings
 title: Round 12 Pairings
 published: '2010-08-16'
 column_slug: null

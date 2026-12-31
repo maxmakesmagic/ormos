@@ -2,7 +2,6 @@
 id: 1gy1vnzk
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-round-10-results
 title: Grand Prix Ghent Round 10 Results
 published: '2012-07-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dv5hfam2
 kind: article
 lang: en
-path: /en/articles/arcana/2008/06-18-eventide-theme-decks
 title: Eventide Theme Decks
 published: '2008-06-18'
 column_slug: arcana

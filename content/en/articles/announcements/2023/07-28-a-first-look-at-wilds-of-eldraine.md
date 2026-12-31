@@ -2,7 +2,6 @@
 id: 69f3de32
 kind: article
 lang: en
-path: /en/articles/announcements/2023/07-28-a-first-look-at-wilds-of-eldraine
 title: A First Look at Wilds of Eldraine
 published: '2023-07-28'
 column_slug: announcements

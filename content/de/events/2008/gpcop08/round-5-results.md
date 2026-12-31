@@ -2,7 +2,6 @@
 id: zw9g18vr
 kind: event
 lang: de
-path: /de/events/2008/gpcop08/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6je3v91e
 kind: event
 lang: en
-path: /en/events/2019/modern-finals-2019-02-25/modern-finals
 title: Modern Finals
 published: '2019-02-25'
 column_slug: null

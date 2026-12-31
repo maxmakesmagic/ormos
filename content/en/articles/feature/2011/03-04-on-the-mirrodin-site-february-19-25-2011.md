@@ -2,7 +2,6 @@
 id: jmpjf4rm
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-04-on-the-mirrodin-site-february-19-25-2011
 title: 'On the Mirrodin Site: February 19-25, 2011'
 published: '2011-03-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: stytx3xn
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/04-21-ub-trippin
 title: UB Trippin’
 published: '2005-04-21'
 column_slug: swimmingwithsharks

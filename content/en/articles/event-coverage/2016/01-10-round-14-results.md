@@ -2,7 +2,6 @@
 id: 9fk6xed6
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/01-10-round-14-results
 title: ROUND 14 RESULTS
 published: '2016-01-10'
 column_slug: event-coverage

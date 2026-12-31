@@ -2,7 +2,6 @@
 id: 0sgk50zk
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2014-12-14'
 column_slug: null

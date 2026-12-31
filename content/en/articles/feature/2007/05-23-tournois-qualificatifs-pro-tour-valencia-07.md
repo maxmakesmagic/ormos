@@ -2,7 +2,6 @@
 id: ge1mmk9y
 kind: article
 lang: en
-path: /en/articles/feature/2007/05-23-tournois-qualificatifs-pro-tour-valencia-07
 title: Tournois Qualificatifs Pro Tour Valencia 07
 published: '2007-05-23'
 column_slug: feature

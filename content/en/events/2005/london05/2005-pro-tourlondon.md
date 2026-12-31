@@ -2,7 +2,6 @@
 id: v2396a08
 kind: event
 lang: en
-path: /en/events/2005/london05/2005-pro-tourlondon
 title: 2005 Pro Tour–London
 published: null
 column_slug: null

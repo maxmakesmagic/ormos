@@ -2,7 +2,6 @@
 id: ar29psjz
 kind: event
 lang: it
-path: /it/events/2020/gpmon18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-10-04'
 column_slug: null

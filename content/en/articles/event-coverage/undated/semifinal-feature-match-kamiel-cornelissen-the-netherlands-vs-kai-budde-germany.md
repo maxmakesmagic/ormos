@@ -2,7 +2,6 @@
 id: hhf0338w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-feature-match-kamiel-cornelissen-the-netherlands-vs-kai-budde-germany
 title: 'Semifinal Feature Match: Kamiel Cornelissen (The Netherlands) vs. Kai Budde
   (Germany)'
 published: null

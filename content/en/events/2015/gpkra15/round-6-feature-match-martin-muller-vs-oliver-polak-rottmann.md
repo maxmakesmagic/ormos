@@ -2,7 +2,6 @@
 id: n6cg7bfb
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-6-feature-match-martin-muller-vs-oliver-polak-rottmann
 title: 'Round 6 Feature Match: Martin Müller vs. Oliver Polak-Rottmann'
 published: '2015-04-18'
 column_slug: null

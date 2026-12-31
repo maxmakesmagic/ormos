@@ -2,7 +2,6 @@
 id: 1n4e29gm
 kind: event
 lang: en
-path: /en/events/2019/modern-challenge-2019-04-14/modern-challenge
 title: Modern Challenge
 published: '2019-04-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h065j5sp
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-26-pro-touramsterdam-champions-challenge
 title: Pro Tour–Amsterdam Champions Challenge
 published: '2010-08-26'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gcb73ba7
 kind: article
 lang: en
-path: /en/articles/magic-story/2020/09-23-episode-4-of-haunting-songs-and-whispered-warnings
 title: 'Episode 4: Of Haunting Songs and Whispered Warnings'
 published: '2020-09-23'
 column_slug: magic-story

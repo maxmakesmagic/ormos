@@ -2,7 +2,6 @@
 id: 5q35y52p
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/06-11-men-of-mana
 title: Men of Mana
 published: '2004-06-11'
 column_slug: buildingonabudget

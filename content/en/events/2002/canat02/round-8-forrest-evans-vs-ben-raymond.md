@@ -2,7 +2,6 @@
 id: xv0w065d
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-8-forrest-evans-vs-ben-raymond
 title: 'Round 8: Forrest Evans vs. Ben Raymond'
 published: null
 column_slug: null

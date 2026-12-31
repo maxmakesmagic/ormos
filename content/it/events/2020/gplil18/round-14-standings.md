@@ -2,7 +2,6 @@
 id: 737bbmjy
 kind: event
 lang: it
-path: /it/events/2020/gplil18/round-14-standings
 title: Round 14 Standings
 published: '2018-10-25'
 column_slug: null

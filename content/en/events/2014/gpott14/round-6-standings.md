@@ -2,7 +2,6 @@
 id: sk2gktkc
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2014-11-23'
 column_slug: null

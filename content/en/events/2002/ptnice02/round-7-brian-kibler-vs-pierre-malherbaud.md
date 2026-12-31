@@ -2,7 +2,6 @@
 id: fw637bfy
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-7-brian-kibler-vs-pierre-malherbaud
 title: 'Round 7: Brian Kibler vs. Pierre Malherbaud'
 published: null
 column_slug: null

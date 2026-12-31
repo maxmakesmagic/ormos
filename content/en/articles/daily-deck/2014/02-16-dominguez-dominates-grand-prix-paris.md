@@ -2,7 +2,6 @@
 id: y5csz5vq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-16-dominguez-dominates-grand-prix-paris
 title: Dominguez Dominates Grand Prix Paris
 published: '2014-02-16'
 column_slug: daily-deck

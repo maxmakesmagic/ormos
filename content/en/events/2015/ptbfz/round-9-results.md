@@ -2,7 +2,6 @@
 id: bb4tc6my
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-10-17'
 column_slug: null

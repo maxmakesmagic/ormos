@@ -2,7 +2,6 @@
 id: 99ex45e1
 kind: event
 lang: nl
-path: /nl/events/2005/ptlon05/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

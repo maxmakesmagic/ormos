@@ -2,7 +2,6 @@
 id: rwcs9wvw
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/07-07-promise-of-power
 title: Promise of Power
 published: '2004-07-07'
 column_slug: singlecardstrategies

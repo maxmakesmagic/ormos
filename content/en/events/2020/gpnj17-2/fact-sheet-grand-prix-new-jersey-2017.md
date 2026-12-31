@@ -2,7 +2,6 @@
 id: pp4c57vp
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/fact-sheet-grand-prix-new-jersey-2017
 title: FACT SHEET GRAND PRIX NEW JERSEY 2017
 published: null
 column_slug: null

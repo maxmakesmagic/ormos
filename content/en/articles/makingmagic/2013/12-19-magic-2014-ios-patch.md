@@ -2,7 +2,6 @@
 id: at56afn4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-19-magic-2014-ios-patch
 title: Magic 2014 iOS Patch
 published: '2013-12-19'
 column_slug: makingmagic

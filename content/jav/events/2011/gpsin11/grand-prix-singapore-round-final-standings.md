@@ -2,7 +2,6 @@
 id: 9qcd6pzd
 kind: event
 lang: jav
-path: /jav/events/2011/gpsin11/grand-prix-singapore-round-final-standings
 title: Grand Prix Singapore Round Final Standings
 published: '2011-06-05'
 column_slug: null

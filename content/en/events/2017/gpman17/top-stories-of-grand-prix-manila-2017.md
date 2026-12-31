@@ -2,7 +2,6 @@
 id: 4kv9f53n
 kind: event
 lang: en
-path: /en/events/2017/gpman17/top-stories-of-grand-prix-manila-2017
 title: Top Stories of Grand Prix Manila 2017
 published: '2017-06-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6fdezpkc
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-10-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vhpmsjtj
 kind: event
 lang: en
-path: /en/events/2004/ptams04/final-draft-top-8-packlist
 title: 'Final Draft: Top 8 Packlist'
 published: null
 column_slug: null

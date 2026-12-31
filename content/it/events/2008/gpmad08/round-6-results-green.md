@@ -2,7 +2,6 @@
 id: xq8qeqdc
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-6-results-green
 title: Round 6 Results (Green)
 published: null
 column_slug: null

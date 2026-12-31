@@ -2,7 +2,6 @@
 id: b17tc033
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/round-13-tobey-tamber-vs-shih-chien-chan
 title: 'Round 13: Tobey Tamber vs. Shih Chien Chan'
 published: null
 column_slug: null

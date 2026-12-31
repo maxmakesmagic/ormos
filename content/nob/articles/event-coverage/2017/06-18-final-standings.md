@@ -2,7 +2,6 @@
 id: 0g68x4x4
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2017/06-18-final-standings
 title: Final Standings
 published: '2017-06-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wxebd96f
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/01-14-magic-online-announcements-january-14-2020
 title: Magic Online Announcements, January 14, 2020
 published: '2020-01-14'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: aymrqawz
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2015/02-23-temur-plus
 title: Temur Plus
 published: '2015-02-23'
 column_slug: from-the-lab

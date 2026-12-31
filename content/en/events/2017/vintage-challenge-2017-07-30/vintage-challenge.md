@@ -2,7 +2,6 @@
 id: x5yeezw7
 kind: event
 lang: en
-path: /en/events/2017/vintage-challenge-2017-07-30/vintage-challenge
 title: Vintage Challenge
 published: '2017-07-30'
 column_slug: null

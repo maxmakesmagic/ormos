@@ -2,7 +2,6 @@
 id: 4n45sqa6
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-best-of-five
 title: Best of Five
 published: '2013-08-01'
 column_slug: feature

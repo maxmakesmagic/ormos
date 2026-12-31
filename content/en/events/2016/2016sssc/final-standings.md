@@ -2,7 +2,6 @@
 id: r3twqdt1
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/final-standings
 title: FINAL STANDINGS
 published: '2016-01-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mdw11a58
 kind: article
 lang: en
-path: /en/articles/arcana/2015/08-17-duel-decks-zendikar-vs-eldrazi
 title: 'Duel Decks: Zendikar vs. Eldrazi'
 published: '2015-08-17'
 column_slug: arcana

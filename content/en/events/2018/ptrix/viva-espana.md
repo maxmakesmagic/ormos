@@ -2,7 +2,6 @@
 id: erxcmb72
 kind: event
 lang: en
-path: /en/events/2018/ptrix/viva-espana
 title: Viva España
 published: '2018-02-02'
 column_slug: null

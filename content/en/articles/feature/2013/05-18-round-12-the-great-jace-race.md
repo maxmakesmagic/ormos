@@ -2,7 +2,6 @@
 id: 3zsx80r4
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-18-round-12-the-great-jace-race
 title: 'Round 12: The Great Jace Race'
 published: '2013-05-18'
 column_slug: feature

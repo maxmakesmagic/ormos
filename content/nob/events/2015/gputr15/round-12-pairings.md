@@ -2,7 +2,6 @@
 id: 4vs5cs6e
 kind: event
 lang: nob
-path: /nob/events/2015/gputr15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-05-31'
 column_slug: null

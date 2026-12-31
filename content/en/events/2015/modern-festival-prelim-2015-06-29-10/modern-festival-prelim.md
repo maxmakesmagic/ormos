@@ -2,7 +2,6 @@
 id: hpytrb53
 kind: event
 lang: en
-path: /en/events/2015/modern-festival-prelim-2015-06-29-10/modern-festival-prelim
 title: Modern Festival Prelim
 published: '2015-06-29'
 column_slug: null

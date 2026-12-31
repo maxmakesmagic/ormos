@@ -2,7 +2,6 @@
 id: 3dqh4q8j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/02-02-grand-prix-san-jose-winning-decklists
 title: Grand Prix San Jose Winning Decklists
 published: '2015-02-02'
 column_slug: daily-deck

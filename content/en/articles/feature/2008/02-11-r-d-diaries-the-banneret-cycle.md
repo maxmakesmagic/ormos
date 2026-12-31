@@ -2,7 +2,6 @@
 id: 8qmsph1t
 kind: article
 lang: en
-path: /en/articles/feature/2008/02-11-r-d-diaries-the-banneret-cycle
 title: 'R&D Diaries: The Banneret Cycle'
 published: '2008-02-11'
 column_slug: feature

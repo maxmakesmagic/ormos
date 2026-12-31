@@ -2,7 +2,6 @@
 id: m2q47sev
 kind: article
 lang: en
-path: /en/articles/feature/2005/05-09-saving-grace-taking-a-last-look-at-kamigawa
 title: Saving Grace - Taking a Last Look at Kamigawa?
 published: '2005-05-09'
 column_slug: feature

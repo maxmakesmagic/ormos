@@ -2,7 +2,6 @@
 id: 17cc0mze
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/04-16-wallpaper-of-the-week-journey-into-nyx-key-art
 title: 'Wallpaper of the Week: Journey into Nyx Key Art'
 published: '2014-04-16'
 column_slug: wallpapers

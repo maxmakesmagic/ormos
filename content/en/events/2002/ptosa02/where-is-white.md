@@ -2,7 +2,6 @@
 id: bbpzzqcm
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/where-is-white
 title: Where is White?
 published: null
 column_slug: null

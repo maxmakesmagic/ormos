@@ -2,7 +2,6 @@
 id: m6qw9vmw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-4-jon-finkel-and-alan-comer
 title: 'Draft 4: Jon Finkel and Alan Comer'
 published: '2000-01-01'
 column_slug: event-coverage

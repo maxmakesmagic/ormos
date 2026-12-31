@@ -2,7 +2,6 @@
 id: h3dfzgth
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-ghentgreen-bracket-round-9-standings
 title: Grand Prix GhentGreen Bracket Round 9 Standings
 published: '2012-07-21'
 column_slug: event-coverage

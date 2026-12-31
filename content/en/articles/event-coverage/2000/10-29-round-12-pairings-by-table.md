@@ -2,7 +2,6 @@
 id: 8sbjw55x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/10-29-round-12-pairings-by-table
 title: Round 12 Pairings (By Table)
 published: '2000-10-29'
 column_slug: event-coverage

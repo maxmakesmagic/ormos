@@ -2,7 +2,6 @@
 id: aqxws36e
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-03-wizards-asks-3-3-2009
 title: 'Wizards Asks: 3/3/2009'
 published: '2009-03-03'
 column_slug: feature

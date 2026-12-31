@@ -2,7 +2,6 @@
 id: rvrx6amw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/02-15-caw-go
 title: Caw Go
 published: '2011-02-15'
 column_slug: daily-deck

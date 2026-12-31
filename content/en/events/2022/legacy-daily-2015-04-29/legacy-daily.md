@@ -2,7 +2,6 @@
 id: akf5pxan
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2015-04-29/legacy-daily
 title: Legacy Daily
 published: '2015-04-29'
 column_slug: null

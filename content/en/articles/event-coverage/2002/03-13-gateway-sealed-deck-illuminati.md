@@ -2,7 +2,6 @@
 id: gkyb8j1n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-13-gateway-sealed-deck-illuminati
 title: 'Gateway Sealed Deck: Illuminati'
 published: '2002-03-13'
 column_slug: event-coverage

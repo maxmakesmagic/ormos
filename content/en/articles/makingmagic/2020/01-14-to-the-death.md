@@ -2,7 +2,6 @@
 id: jpk1y1e3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/01-14-to-the-death
 title: To the Death
 published: '2020-01-14'
 column_slug: makingmagic

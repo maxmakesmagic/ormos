@@ -2,7 +2,6 @@
 id: 0r7ncvjt
 kind: event
 lang: en
-path: /en/events/2003/gpno03/deck-tech-oath-of-beasts
 title: 'Deck Tech: Oath of Beasts'
 published: null
 column_slug: null

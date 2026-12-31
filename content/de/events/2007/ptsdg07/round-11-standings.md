@@ -2,7 +2,6 @@
 id: 2d5bx32a
 kind: event
 lang: de
-path: /de/events/2007/ptsdg07/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

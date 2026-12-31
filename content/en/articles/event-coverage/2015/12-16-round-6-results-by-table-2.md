@@ -2,7 +2,6 @@
 id: 5r33tdyg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-6-results-by-table-2
 title: Round 6 Results (By Table)
 published: '2015-12-16'
 column_slug: event-coverage

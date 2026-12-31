@@ -2,7 +2,6 @@
 id: qaq0n6sa
 kind: event
 lang: jav
-path: /jav/events/2014/gpsha14/round-3-results
 title: ROUND 3 RESULTS
 published: '2014-10-04'
 column_slug: null

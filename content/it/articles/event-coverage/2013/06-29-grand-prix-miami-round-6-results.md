@@ -2,7 +2,6 @@
 id: bqjnv0nc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/06-29-grand-prix-miami-round-6-results
 title: Grand Prix Miami Round 6 Results
 published: '2013-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 741vqr32
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/interview-carlos-romao-part-1
 title: 'Interview: Carlos Romao - Part 1'
 published: null
 column_slug: event-coverage

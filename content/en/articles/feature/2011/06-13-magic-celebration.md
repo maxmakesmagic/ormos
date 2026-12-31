@@ -2,7 +2,6 @@
 id: 1ttx0b0d
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-13-magic-celebration
 title: Magic Celebration
 published: '2011-06-13'
 column_slug: feature

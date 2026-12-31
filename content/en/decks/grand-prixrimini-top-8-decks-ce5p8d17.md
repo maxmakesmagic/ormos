@@ -2,7 +2,6 @@
 id: ce5p8d17
 kind: deck
 lang: en
-path: /en/decks/grand-prixrimini-top-8-decks-ce5p8d17
 title: Grand Prix–Rimini Top 8 Decks
 published: null
 event_code: null

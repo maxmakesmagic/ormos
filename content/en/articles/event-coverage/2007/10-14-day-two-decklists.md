@@ -2,7 +2,6 @@
 id: pc8qvv72
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-14-day-two-decklists
 title: Day Two Decklists
 published: '2007-10-14'
 column_slug: event-coverage

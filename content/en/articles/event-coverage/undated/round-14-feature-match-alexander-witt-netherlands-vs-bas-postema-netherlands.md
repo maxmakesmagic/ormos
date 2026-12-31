@@ -2,7 +2,6 @@
 id: 48wb0d82
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-14-feature-match-alexander-witt-netherlands-vs-bas-postema-netherlands
 title: 'Round 14 Feature Match: Alexander Witt (Netherlands) vs. Bas Postema (Netherlands)'
 published: null
 column_slug: event-coverage

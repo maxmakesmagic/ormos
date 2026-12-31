@@ -2,7 +2,6 @@
 id: r50w63t7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-02-saturday-6-30-p-m-mono-colored-mania
 title: Saturday, 6:30 p.m. - Mono-colored Mania
 published: '2011-07-02'
 column_slug: event-coverage

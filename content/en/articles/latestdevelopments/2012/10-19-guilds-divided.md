@@ -2,7 +2,6 @@
 id: b76ksnxs
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/10-19-guilds-divided
 title: Guilds Divided
 published: '2012-10-19'
 column_slug: latestdevelopments

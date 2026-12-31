@@ -2,7 +2,6 @@
 id: g6hc6pk9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-19-dragonmaster-jund
 title: Dragonmaster Jund
 published: '2013-07-19'
 column_slug: daily-deck

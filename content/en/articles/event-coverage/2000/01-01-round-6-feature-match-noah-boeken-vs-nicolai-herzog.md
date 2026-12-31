@@ -2,7 +2,6 @@
 id: 2h5tpgw5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-feature-match-noah-boeken-vs-nicolai-herzog
 title: 'Round 6 Feature Match: Noah Boeken vs. Nicolai Herzog'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xq75e1tv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/09-27-revelation-space
 title: Revelation Space
 published: '2013-09-27'
 column_slug: daily-deck

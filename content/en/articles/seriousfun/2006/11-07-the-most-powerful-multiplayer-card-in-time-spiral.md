@@ -2,7 +2,6 @@
 id: gmxecskw
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/11-07-the-most-powerful-multiplayer-card-in-time-spiral
 title: The Most Powerful Multiplayer Card in Time Spiral
 published: '2006-11-07'
 column_slug: seriousfun

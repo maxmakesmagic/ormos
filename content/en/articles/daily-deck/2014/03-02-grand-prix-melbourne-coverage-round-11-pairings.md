@@ -2,7 +2,6 @@
 id: 6gs8jqcv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-02-grand-prix-melbourne-coverage-round-11-pairings
 title: Grand Prix Melbourne Coverage Round 11 Pairings
 published: '2014-03-02'
 column_slug: daily-deck

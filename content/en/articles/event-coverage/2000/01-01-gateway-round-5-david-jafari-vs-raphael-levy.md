@@ -2,7 +2,6 @@
 id: tvaqbj7h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-5-david-jafari-vs-raphael-levy
 title: 'Gateway Round 5: David Jafari vs. Raphael Levy'
 published: '2000-01-01'
 column_slug: event-coverage

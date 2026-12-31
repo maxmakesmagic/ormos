@@ -2,7 +2,6 @@
 id: 5qqx301r
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-us-nationals-2000-round-11-results
 title: US Nationals 2000 Round 11 Results
 published: '2000-01-01'
 column_slug: feature

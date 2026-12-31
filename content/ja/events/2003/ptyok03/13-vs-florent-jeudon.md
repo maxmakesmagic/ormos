@@ -2,7 +2,6 @@
 id: gvptvq39
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/13-vs-florent-jeudon
 title: 'ラウンド 13: 大礒正嗣 vs Florent Jeudon'
 published: null
 column_slug: null

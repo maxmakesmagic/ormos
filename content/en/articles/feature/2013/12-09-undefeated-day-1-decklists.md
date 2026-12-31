@@ -2,7 +2,6 @@
 id: k03zdx9s
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-undefeated-day-1-decklists
 title: UNDEFEATED DAY 1 DECKLISTS
 published: '2013-12-09'
 column_slug: feature

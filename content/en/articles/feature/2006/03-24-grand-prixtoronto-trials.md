@@ -2,7 +2,6 @@
 id: zhttzj88
 kind: article
 lang: en
-path: /en/articles/feature/2006/03-24-grand-prixtoronto-trials
 title: Grand Prix–Toronto Trials
 published: '2006-03-24'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: tjx0epn1
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-20-feature-populating-an-idea
 title: 'Feature: Populating an Idea'
 published: '2012-10-20'
 column_slug: feature

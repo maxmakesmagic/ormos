@@ -2,7 +2,6 @@
 id: 81qh4wkm
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/03-22-cage-match-with-the-stars
 title: Cage Match With The Stars
 published: '2006-03-22'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: x3f3x28h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-08-round-10-results
 title: Round 10 Results
 published: '2006-04-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0tk8yvp3
 kind: event
 lang: jav
-path: /jav/events/2004/gpkl04/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

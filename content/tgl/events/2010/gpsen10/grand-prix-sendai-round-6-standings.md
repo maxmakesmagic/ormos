@@ -2,7 +2,6 @@
 id: 5qnew4xj
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpsen10/grand-prix-sendai-round-6-standings
 title: Grand Prix-Sendai Round 6 Standings
 published: '2010-06-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 86bt3g7e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-05-philippines-world-magic-cup
 title: Philippines World Magic Cup
 published: '2014-09-05'
 column_slug: daily-deck

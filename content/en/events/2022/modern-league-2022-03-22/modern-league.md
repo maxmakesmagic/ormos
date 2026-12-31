@@ -2,7 +2,6 @@
 id: 9vvafmfb
 kind: event
 lang: en
-path: /en/events/2022/modern-league-2022-03-22/modern-league
 title: Modern League
 published: '2022-03-22'
 column_slug: null

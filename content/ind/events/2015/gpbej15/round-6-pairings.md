@@ -2,7 +2,6 @@
 id: c4qarp7r
 kind: event
 lang: ind
-path: /ind/events/2015/gpbej15/round-6-pairings
 title: Round 6 Pairings
 published: '2015-10-24'
 column_slug: null

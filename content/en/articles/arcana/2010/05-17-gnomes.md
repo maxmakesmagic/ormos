@@ -2,7 +2,6 @@
 id: g0mmeckt
 kind: article
 lang: en
-path: /en/articles/arcana/2010/05-17-gnomes
 title: Gnomes
 published: '2010-05-17'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 1yrqp3pk
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-masters-vs-david-humpherys
 title: 'Masters 準々決勝: 藤田剛史 vs. David Humpherys'
 published: '2000-01-01'
 column_slug: event-coverage

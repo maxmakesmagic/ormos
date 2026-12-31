@@ -2,7 +2,6 @@
 id: 59w3v9vf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-08-day-1-coverage-of-super-sunday-series-championship
 title: Day 1 Coverage of Super Sunday Series Championship
 published: '2014-02-08'
 column_slug: daily-deck

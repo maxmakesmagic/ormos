@@ -2,7 +2,6 @@
 id: a2m4v9nx
 kind: article
 lang: en
-path: /en/articles/announcements/2020/04-13-april-13-2020-banned-and-restricted-announcement
 title: April 13, 2020 Banned and Restricted Announcement
 published: '2020-04-13'
 column_slug: announcements

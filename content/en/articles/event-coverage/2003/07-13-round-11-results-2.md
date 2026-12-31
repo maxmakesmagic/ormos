@@ -2,7 +2,6 @@
 id: xnxa9ea8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-round-11-results-2
 title: Round 11 Results
 published: '2003-07-13'
 column_slug: event-coverage

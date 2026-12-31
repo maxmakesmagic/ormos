@@ -2,7 +2,6 @@
 id: 60sewqv6
 kind: event
 lang: en
-path: /en/events/2006/charleston06/2006-pro-tourcharleston
 title: 2006 Pro Tour–Charleston
 published: null
 column_slug: null

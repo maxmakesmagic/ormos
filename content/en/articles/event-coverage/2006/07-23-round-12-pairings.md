@@ -2,7 +2,6 @@
 id: fk1jtbce
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-23-round-12-pairings
 title: Round 12 Pairings
 published: '2006-07-23'
 column_slug: event-coverage

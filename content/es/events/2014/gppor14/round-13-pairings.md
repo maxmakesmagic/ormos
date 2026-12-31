@@ -2,7 +2,6 @@
 id: gp5bzqyn
 kind: event
 lang: es
-path: /es/events/2014/gppor14/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2014-08-10'
 column_slug: null

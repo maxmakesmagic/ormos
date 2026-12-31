@@ -2,7 +2,6 @@
 id: jahd8zps
 kind: article
 lang: en
-path: /en/articles/feature/2016/11-23-messages-from-the-consulate
 title: Messages from the Consulate
 published: '2016-11-23'
 column_slug: feature

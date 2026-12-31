@@ -2,7 +2,6 @@
 id: 7nry4xj2
 kind: event
 lang: nob
-path: /nob/events/2015/gpcop15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-06-20'
 column_slug: null

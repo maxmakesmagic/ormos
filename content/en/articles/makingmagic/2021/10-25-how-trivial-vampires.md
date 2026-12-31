@@ -2,7 +2,6 @@
 id: gp421a10
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/10-25-how-trivial-vampires
 title: How Trivial – Vampires
 published: '2021-10-25'
 column_slug: makingmagic

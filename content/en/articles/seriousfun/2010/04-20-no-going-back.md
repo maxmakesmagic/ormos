@@ -2,7 +2,6 @@
 id: 63m8ftph
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/04-20-no-going-back
 title: No Going Back
 published: '2010-04-20'
 column_slug: seriousfun

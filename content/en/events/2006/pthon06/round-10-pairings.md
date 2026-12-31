@@ -2,7 +2,6 @@
 id: y31pveeh
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-10-pairings
 title: 'Round 10: Pairings'
 published: null
 column_slug: null

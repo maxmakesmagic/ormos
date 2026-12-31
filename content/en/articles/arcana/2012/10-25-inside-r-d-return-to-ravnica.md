@@ -2,7 +2,6 @@
 id: 27kb6s9t
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-25-inside-r-d-return-to-ravnica
 title: 'Inside R&D: Return to Ravnica'
 published: '2012-10-25'
 column_slug: arcana

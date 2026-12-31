@@ -2,7 +2,6 @@
 id: xqne4a57
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/09-12-jack-of-all-tezz
 title: Jack of all Tezz
 published: '2012-09-12'
 column_slug: daily-deck

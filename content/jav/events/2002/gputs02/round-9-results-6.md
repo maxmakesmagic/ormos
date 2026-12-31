@@ -2,7 +2,6 @@
 id: c3x210ae
 kind: event
 lang: jav
-path: /jav/events/2002/gputs02/round-9-results-6
 title: Round 9 Results
 published: null
 column_slug: null

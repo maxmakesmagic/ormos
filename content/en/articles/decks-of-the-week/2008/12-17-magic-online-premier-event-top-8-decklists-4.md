@@ -2,7 +2,6 @@
 id: ypps3jss
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2008/12-17-magic-online-premier-event-top-8-decklists-4
 title: Magic Online Premier Event Top 8 Decklists
 published: '2008-12-17'
 column_slug: decks-of-the-week

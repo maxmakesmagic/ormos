@@ -2,7 +2,6 @@
 id: sz0ae5rk
 kind: deck
 lang: en
-path: /en/decks/mol425364-sz0ae5rk
 title: Magic Online Premier Event Top 8 Decklists (mol425364)
 published: null
 event_code: null

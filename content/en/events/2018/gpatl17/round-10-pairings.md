@@ -2,7 +2,6 @@
 id: dgspef1q
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-11-12'
 column_slug: null

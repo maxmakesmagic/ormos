@@ -2,7 +2,6 @@
 id: gxwdvrar
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2021-09-26/pioneer-challenge
 title: Pioneer Challenge
 published: '2021-09-26'
 column_slug: null

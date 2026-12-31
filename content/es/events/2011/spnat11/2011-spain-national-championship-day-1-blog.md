@@ -2,7 +2,6 @@
 id: j0xxmdnd
 kind: event
 lang: es
-path: /es/events/2011/spnat11/2011-spain-national-championship-day-1-blog
 title: 2011 Spain National Championship - Day 1 Blog
 published: '2011-08-13'
 column_slug: null

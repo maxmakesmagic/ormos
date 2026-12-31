@@ -2,7 +2,6 @@
 id: 8cs23ezz
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/10-26-round-12-results
 title: Round 12 Results
 published: '2015-10-26'
 column_slug: event-coverage

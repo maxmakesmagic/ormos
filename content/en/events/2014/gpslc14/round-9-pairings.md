@@ -2,7 +2,6 @@
 id: 0thhb8vb
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2014-09-07'
 column_slug: null

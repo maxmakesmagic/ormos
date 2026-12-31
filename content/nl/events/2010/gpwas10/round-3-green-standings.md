@@ -2,7 +2,6 @@
 id: wknt3g2d
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-3-green-standings
 title: Round 3 Green Standings
 published: '2010-05-22'
 column_slug: null

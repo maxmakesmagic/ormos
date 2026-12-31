@@ -2,7 +2,6 @@
 id: cnh4dww0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-27-return-of-an-old-favorite-2
 title: Return of an Old Favorite
 published: '2014-02-27'
 column_slug: daily-deck

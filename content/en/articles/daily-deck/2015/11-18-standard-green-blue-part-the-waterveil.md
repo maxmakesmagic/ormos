@@ -2,7 +2,6 @@
 id: 6ygd41we
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/11-18-standard-green-blue-part-the-waterveil
 title: Standard Green-Blue Part the Waterveil
 published: '2015-11-18'
 column_slug: daily-deck

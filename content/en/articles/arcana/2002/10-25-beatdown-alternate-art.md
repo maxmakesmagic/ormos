@@ -2,7 +2,6 @@
 id: q0dj8pxz
 kind: article
 lang: en
-path: /en/articles/arcana/2002/10-25-beatdown-alternate-art
 title: Beatdown alternate art
 published: '2002-10-25'
 column_slug: arcana

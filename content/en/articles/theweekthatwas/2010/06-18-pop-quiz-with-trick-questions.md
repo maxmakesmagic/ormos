@@ -2,7 +2,6 @@
 id: 1kdqzha9
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/06-18-pop-quiz-with-trick-questions
 title: Pop Quiz with Trick Questions
 published: '2010-06-18'
 column_slug: theweekthatwas

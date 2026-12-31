@@ -2,7 +2,6 @@
 id: wfr4gdd4
 kind: article
 lang: en
-path: /en/articles/play-design/2018/01-05-block-monsters-and-how-we-avoid-them
 title: Block Monsters and How We Avoid Them
 published: '2018-01-05'
 column_slug: play-design

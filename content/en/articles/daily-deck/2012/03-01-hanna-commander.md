@@ -2,7 +2,6 @@
 id: y5pkezpc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/03-01-hanna-commander
 title: Hanna Commander
 published: '2012-03-01'
 column_slug: daily-deck

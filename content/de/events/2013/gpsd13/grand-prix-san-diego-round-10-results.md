@@ -2,7 +2,6 @@
 id: q8mehz3c
 kind: event
 lang: de
-path: /de/events/2013/gpsd13/grand-prix-san-diego-round-10-results
 title: Grand Prix San Diego Round 10 Results
 published: '2013-03-17'
 column_slug: null

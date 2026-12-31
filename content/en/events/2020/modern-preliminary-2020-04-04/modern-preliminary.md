@@ -2,7 +2,6 @@
 id: xm648sgq
 kind: event
 lang: en
-path: /en/events/2020/modern-preliminary-2020-04-04/modern-preliminary
 title: Modern Preliminary
 published: '2020-04-04'
 column_slug: null

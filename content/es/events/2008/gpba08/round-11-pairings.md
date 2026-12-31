@@ -2,7 +2,6 @@
 id: q9b2y562
 kind: event
 lang: es
-path: /es/events/2008/gpba08/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

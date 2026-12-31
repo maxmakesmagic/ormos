@@ -2,7 +2,6 @@
 id: qg5wejyb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-18-world-magic-cup-2012stage-2-round-2-pairings
 title: World Magic Cup 2012Stage 2 Round 2 Pairings
 published: '2012-08-18'
 column_slug: event-coverage

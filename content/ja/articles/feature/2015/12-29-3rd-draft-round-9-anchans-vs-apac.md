@@ -2,7 +2,6 @@
 id: 3dcghkth
 kind: article
 lang: ja
-path: /ja/articles/feature/2015/12-29-3rd-draft-round-9-anchans-vs-apac
 title: '3rd Draft (Round 9): Anchans VS APAC'
 published: '2015-12-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rpqr85ne
 kind: article
 lang: en
-path: /en/articles/arcana/2004/01-06-pro-tour-amsterdam-2
 title: Pro Tour Amsterdam
 published: '2004-01-06'
 column_slug: arcana

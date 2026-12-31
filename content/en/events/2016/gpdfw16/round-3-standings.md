@@ -2,7 +2,6 @@
 id: pzytr17r
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-11-05'
 column_slug: null

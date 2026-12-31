@@ -2,7 +2,6 @@
 id: 22vvf86q
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/08-31-5-jon-finkel-vs
 title: 第５回戦：いつも手元に「薬瓶」をJon Finkel（アメリカ） vs. 八十岡翔太（日本）
 published: '2012-08-31'
 column_slug: event-coverage

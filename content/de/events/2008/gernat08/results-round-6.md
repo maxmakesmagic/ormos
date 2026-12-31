@@ -2,7 +2,6 @@
 id: 6p86pbdr
 kind: event
 lang: de
-path: /de/events/2008/gernat08/results-round-6
 title: Results Round 6
 published: '2008-08-29'
 column_slug: null

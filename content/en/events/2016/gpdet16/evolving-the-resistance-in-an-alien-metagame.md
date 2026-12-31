@@ -2,7 +2,6 @@
 id: 11v1r25f
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/evolving-the-resistance-in-an-alien-metagame
 title: Evolving the Resistance in an Alien Metagame
 published: '2016-03-06'
 column_slug: null

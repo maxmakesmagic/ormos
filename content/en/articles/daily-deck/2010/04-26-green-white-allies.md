@@ -2,7 +2,6 @@
 id: pzzqxceq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/04-26-green-white-allies
 title: Green-White Allies
 published: '2010-04-26'
 column_slug: daily-deck

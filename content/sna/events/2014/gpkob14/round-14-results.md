@@ -2,7 +2,6 @@
 id: zm1xmd55
 kind: event
 lang: sna
-path: /sna/events/2014/gpkob14/round-14-results
 title: ROUND 14 RESULTS
 published: '2014-08-23'
 column_slug: null

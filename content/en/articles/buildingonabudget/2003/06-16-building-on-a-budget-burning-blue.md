@@ -2,7 +2,6 @@
 id: v32fa9pv
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/06-16-building-on-a-budget-burning-blue
 title: 'Building On A Budget: Burning Blue'
 published: '2003-06-16'
 column_slug: buildingonabudget

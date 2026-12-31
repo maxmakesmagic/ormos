@@ -2,7 +2,6 @@
 id: 0j9ehrpg
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-10-16'
 column_slug: null

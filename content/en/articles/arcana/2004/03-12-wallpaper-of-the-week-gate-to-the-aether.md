@@ -2,7 +2,6 @@
 id: m2sd2rpk
 kind: article
 lang: en
-path: /en/articles/arcana/2004/03-12-wallpaper-of-the-week-gate-to-the-aether
 title: 'Wallpaper of the Week: Gate to the Aether'
 published: '2004-03-12'
 column_slug: arcana

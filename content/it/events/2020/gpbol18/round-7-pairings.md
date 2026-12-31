@@ -2,7 +2,6 @@
 id: va3wdmeq
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-04-24'
 column_slug: null

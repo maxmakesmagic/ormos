@@ -2,7 +2,6 @@
 id: mdctp4s2
 kind: event
 lang: de
-path: /de/events/2004/ptams04/player-list
 title: Player List
 published: null
 column_slug: null

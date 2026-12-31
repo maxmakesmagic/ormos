@@ -2,7 +2,6 @@
 id: 1109wzec
 kind: event
 lang: it
-path: /it/events/2007/worlds07/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

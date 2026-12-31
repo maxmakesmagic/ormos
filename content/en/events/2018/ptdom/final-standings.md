@@ -2,7 +2,6 @@
 id: dm9gmssw
 kind: event
 lang: en
-path: /en/events/2018/ptdom/final-standings
 title: Final Standings
 published: '2018-06-03'
 column_slug: null

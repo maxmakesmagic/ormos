@@ -2,7 +2,6 @@
 id: hmswwv21
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-22-round-thirteen-feature-match-3
 title: 'Round Thirteen Feature Match:'
 published: '2004-02-22'
 column_slug: event-coverage

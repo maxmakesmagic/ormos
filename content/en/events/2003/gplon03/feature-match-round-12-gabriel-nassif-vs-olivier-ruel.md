@@ -2,7 +2,6 @@
 id: rcve2q5x
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-12-gabriel-nassif-vs-olivier-ruel
 title: 'Feature Match Round 12: Gabriel Nassif vs. Olivier Ruel'
 published: null
 column_slug: null

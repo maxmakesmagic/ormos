@@ -2,7 +2,6 @@
 id: ea245pt2
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-17-colorless-kicker
 title: Colorless kicker
 published: '2003-03-17'
 column_slug: arcana

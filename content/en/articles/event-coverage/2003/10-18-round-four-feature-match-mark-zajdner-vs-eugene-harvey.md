@@ -2,7 +2,6 @@
 id: 75em90d9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-18-round-four-feature-match-mark-zajdner-vs-eugene-harvey
 title: 'Round Four Feature Match: Mark Zajdner vs. Eugene Harvey'
 published: '2003-10-18'
 column_slug: event-coverage

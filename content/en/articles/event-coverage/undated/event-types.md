@@ -2,7 +2,6 @@
 id: dyvdj8me
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/event-types
 title: EVENT TYPES
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6dpxeakh
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-28-wallpaper-of-the-week-kentaro-the-smiling-cat
 title: 'Wallpaper of the Week: Kentaro, the Smiling Cat'
 published: '2005-01-28'
 column_slug: arcana

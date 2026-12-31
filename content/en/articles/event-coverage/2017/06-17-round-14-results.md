@@ -2,7 +2,6 @@
 id: xyp3sw59
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-17-round-14-results
 title: ROUND 14 RESULTS
 published: '2017-06-17'
 column_slug: event-coverage

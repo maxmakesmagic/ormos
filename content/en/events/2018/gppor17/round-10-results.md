@@ -2,7 +2,6 @@
 id: ewbqasra
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-11-19'
 column_slug: null

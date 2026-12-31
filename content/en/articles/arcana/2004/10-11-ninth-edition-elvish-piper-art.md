@@ -2,7 +2,6 @@
 id: 5y93a88h
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-11-ninth-edition-elvish-piper-art
 title: Ninth Edition Elvish Piper Art
 published: '2004-10-11'
 column_slug: arcana

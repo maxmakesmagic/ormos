@@ -2,7 +2,6 @@
 id: dqbr0yk4
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-16-grand-prix-nagoya-event-information
 title: Grand Prix Nagoya Event Information
 published: '2012-10-16'
 column_slug: feature

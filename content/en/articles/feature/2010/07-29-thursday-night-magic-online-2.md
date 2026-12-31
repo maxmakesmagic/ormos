@@ -2,7 +2,6 @@
 id: 61s9p5ce
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-29-thursday-night-magic-online-2
 title: Thursday Night Magic Online
 published: '2010-07-29'
 column_slug: feature

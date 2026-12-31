@@ -2,7 +2,6 @@
 id: a1x01jch
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-30-round-6-standings
 title: Round 6 Standings
 published: '2005-11-30'
 column_slug: event-coverage

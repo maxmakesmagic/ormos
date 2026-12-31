@@ -2,7 +2,6 @@
 id: 7nbd500q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-feature-match-satoshi-nakamura-vs-andre-konstanczer
 title: 'Round 3 Feature Match: Satoshi Nakamura vs. Andre Konstanczer'
 published: null
 column_slug: event-coverage

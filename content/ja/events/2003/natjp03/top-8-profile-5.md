@@ -2,7 +2,6 @@
 id: q1mnc434
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/top-8-profile-5
 title: Top 8 Profile：大塚高太郎
 published: null
 column_slug: null

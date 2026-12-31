@@ -2,7 +2,6 @@
 id: z45xvqyc
 kind: article
 lang: en
-path: /en/articles/feature/2005/07-11-countdown-to-ninth-edition-3
 title: Countdown to Ninth Edition 3
 published: '2005-07-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: waqyhp7j
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2012/03-24-grand-prix-kuala-lumpur-round-8-pairings
 title: Grand Prix Kuala Lumpur Round 8 Pairings
 published: '2012-03-24'
 column_slug: event-coverage

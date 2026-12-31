@@ -2,7 +2,6 @@
 id: 1a4dqkyf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-31-round-2-blue-pairings
 title: Round 2 Blue Pairings
 published: '2010-07-31'
 column_slug: event-coverage

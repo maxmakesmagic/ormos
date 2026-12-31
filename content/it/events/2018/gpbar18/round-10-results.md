@@ -2,7 +2,6 @@
 id: r9ycd1qb
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-10-results
 title: Round 10 Results
 published: '2018-06-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7kf02dzd
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/03-16-keeping-with-a-plan
 title: Keeping with a Plan
 published: '2010-03-16'
 column_slug: limitedinformation

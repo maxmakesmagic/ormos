@@ -2,7 +2,6 @@
 id: gjk7zcgb
 kind: event
 lang: en
-path: /en/events/2003/mastersyok03/gateway-round-5-pete-guevin-vs-jeff-cunningham
 title: 'Gateway Round 5: Pete Guevin vs. Jeff Cunningham'
 published: null
 column_slug: null

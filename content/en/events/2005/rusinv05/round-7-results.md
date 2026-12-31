@@ -2,7 +2,6 @@
 id: 6tvtce9q
 kind: event
 lang: en
-path: /en/events/2005/rusinv05/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

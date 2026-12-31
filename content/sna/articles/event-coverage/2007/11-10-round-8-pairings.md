@@ -2,7 +2,6 @@
 id: p0cjcy5x
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/11-10-round-8-pairings
 title: Round 8 Pairings
 published: '2007-11-10'
 column_slug: event-coverage

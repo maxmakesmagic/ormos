@@ -2,7 +2,6 @@
 id: rtaqe49c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-22-pro-tour-born-of-the-gods-round-11-results
 title: Pro Tour Born of the Gods Round 11 Results
 published: '2014-02-22'
 column_slug: event-coverage

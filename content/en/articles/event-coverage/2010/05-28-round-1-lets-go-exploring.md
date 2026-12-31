@@ -2,7 +2,6 @@
 id: 01378fj7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-28-round-1-lets-go-exploring
 title: 'Round 1: Let''s Go Exploring!'
 published: '2010-05-28'
 column_slug: event-coverage

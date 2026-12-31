@@ -2,7 +2,6 @@
 id: 5x9kqyk0
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/round-5-feature-match-ding-jia-xu-vs-saito-tsumura-takahashi
 title: 'Round 5 Feature Match: Ding/Jia/Xu vs. Saito/Tsumura/Takahashi'
 published: '2015-10-24'
 column_slug: null

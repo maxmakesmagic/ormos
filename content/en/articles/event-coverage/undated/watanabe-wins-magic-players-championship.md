@@ -2,7 +2,6 @@
 id: jfr0tkgd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/watanabe-wins-magic-players-championship
 title: Watanabe Wins Magic Players Championship
 published: null
 column_slug: event-coverage

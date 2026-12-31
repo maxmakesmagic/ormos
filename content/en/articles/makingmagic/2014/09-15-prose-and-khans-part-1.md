@@ -2,7 +2,6 @@
 id: fate46wm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/09-15-prose-and-khans-part-1
 title: Prose and Khans, Part 1
 published: '2014-09-15'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: sdha9tgn
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-12-grand-prix-minneapolis-winning-decklist
 title: Grand Prix Minneapolis Winning Decklist
 published: '2014-05-12'
 column_slug: feature

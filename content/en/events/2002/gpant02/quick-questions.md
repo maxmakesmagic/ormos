@@ -2,7 +2,6 @@
 id: x93kh2gk
 kind: event
 lang: en
-path: /en/events/2002/gpant02/quick-questions
 title: Quick Questions
 published: null
 column_slug: null

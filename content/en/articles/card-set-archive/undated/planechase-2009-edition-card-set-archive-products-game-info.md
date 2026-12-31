@@ -2,7 +2,6 @@
 id: k53tnked
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/planechase-2009-edition-card-set-archive-products-game-info
 title: PLANECHASE (2009 EDITION) - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

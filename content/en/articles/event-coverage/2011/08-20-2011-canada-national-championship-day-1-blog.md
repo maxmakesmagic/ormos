@@ -2,7 +2,6 @@
 id: reyaj53k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-2011-canada-national-championship-day-1-blog
 title: 2011 Canada National Championship - Day 1 Blog
 published: '2011-08-20'
 column_slug: event-coverage

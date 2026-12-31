@@ -2,7 +2,6 @@
 id: srb5jrab
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-05-27'
 column_slug: null

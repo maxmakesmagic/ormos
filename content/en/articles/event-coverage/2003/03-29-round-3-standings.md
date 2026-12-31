@@ -2,7 +2,6 @@
 id: wvph77ed
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-round-3-standings
 title: Round 3 Standings
 published: '2003-03-29'
 column_slug: event-coverage

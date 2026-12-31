@@ -2,7 +2,6 @@
 id: jk68q2jv
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-12-order-in-the-court
 title: 'Round 12: Order in the Court'
 published: null
 column_slug: null

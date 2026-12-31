@@ -2,7 +2,6 @@
 id: 3e95afea
 kind: event
 lang: ja
-path: /ja/events/2009/austin09-japan/pro-tour-austin-2009-qualifiers
 title: Pro Tour Austin 2009 - Qualifiers
 published: null
 column_slug: null

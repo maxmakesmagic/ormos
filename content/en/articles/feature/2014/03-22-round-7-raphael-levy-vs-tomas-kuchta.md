@@ -2,7 +2,6 @@
 id: nj2v1750
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-22-round-7-raphael-levy-vs-tomas-kuchta
 title: 'ROUND 7: RAPHAEL LEVY VS. TOMAS KUCHTA'
 published: '2014-03-22'
 column_slug: feature

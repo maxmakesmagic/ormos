@@ -2,7 +2,6 @@
 id: 8c8v2e9c
 kind: event
 lang: ja
-path: /ja/events/2005/mi05/fujitas-genius-shines-through
 title: 2005 Magic Invitational Resident Genius Ballot
 published: null
 column_slug: null

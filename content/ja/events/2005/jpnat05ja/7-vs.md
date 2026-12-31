@@ -2,7 +2,6 @@
 id: qycmhepw
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/7-vs
 title: 'ラウンド 7: 彌永 淳也 vs. 信下 淳'
 published: '2005-09-02'
 column_slug: null

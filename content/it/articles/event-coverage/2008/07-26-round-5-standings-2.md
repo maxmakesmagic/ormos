@@ -2,7 +2,6 @@
 id: mcqdcmtw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-26-round-5-standings-2
 title: Round 5 Standings
 published: '2008-07-26'
 column_slug: event-coverage

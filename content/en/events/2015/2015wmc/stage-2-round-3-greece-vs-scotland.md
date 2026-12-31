@@ -2,7 +2,6 @@
 id: ydk76tkn
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/stage-2-round-3-greece-vs-scotland
 title: 'Stage 2 Round 3: Greece vs. Scotland'
 published: '2015-12-12'
 column_slug: null

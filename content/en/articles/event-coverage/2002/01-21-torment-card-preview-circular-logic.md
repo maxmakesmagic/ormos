@@ -2,7 +2,6 @@
 id: ftvjcrjh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/01-21-torment-card-preview-circular-logic
 title: 'Torment Card Preview: Circular Logic'
 published: '2002-01-21'
 column_slug: event-coverage

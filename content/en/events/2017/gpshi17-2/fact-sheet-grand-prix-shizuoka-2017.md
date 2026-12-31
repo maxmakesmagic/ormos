@@ -2,7 +2,6 @@
 id: tvgk7se7
 kind: event
 lang: en
-path: /en/events/2017/gpshi17-2/fact-sheet-grand-prix-shizuoka-2017
 title: FACT SHEET GRAND PRIX SHIZUOKA 2017
 published: null
 column_slug: null

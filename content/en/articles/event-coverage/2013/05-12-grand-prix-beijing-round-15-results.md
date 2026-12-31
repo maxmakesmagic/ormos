@@ -2,7 +2,6 @@
 id: w4bqg289
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-12-grand-prix-beijing-round-15-results
 title: Grand Prix Beijing Round 15 Results
 published: '2013-05-12'
 column_slug: event-coverage

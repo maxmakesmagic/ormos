@@ -2,7 +2,6 @@
 id: qv5wd95j
 kind: event
 lang: sna
-path: /sna/events/2007/jpnat07/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

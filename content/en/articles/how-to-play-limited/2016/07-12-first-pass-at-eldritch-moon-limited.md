@@ -2,7 +2,6 @@
 id: dmq4xqsa
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2016/07-12-first-pass-at-eldritch-moon-limited
 title: First Pass at Eldritch Moon Limited
 published: '2016-07-12'
 column_slug: how-to-play-limited

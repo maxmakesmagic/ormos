@@ -2,7 +2,6 @@
 id: kjg4h32y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-19-lcq-standard-qualifying-decklists
 title: LCQ Standard Qualifying Decklists
 published: '2011-08-19'
 column_slug: event-coverage

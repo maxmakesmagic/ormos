@@ -2,7 +2,6 @@
 id: 9nb5rpps
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/quarterfinals-mike-turian-vs-mark-herberholz
 title: 'Quarterfinals: Mike Turian vs. Mark Herberholz'
 published: null
 column_slug: null

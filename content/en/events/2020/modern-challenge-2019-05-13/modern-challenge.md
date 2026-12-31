@@ -2,7 +2,6 @@
 id: txtbnptd
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2019-05-13/modern-challenge
 title: Modern Challenge
 published: '2019-05-13'
 column_slug: null

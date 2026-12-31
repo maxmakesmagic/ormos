@@ -2,7 +2,6 @@
 id: 69rnwr69
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/07-12-magic-online-bug-blog-july-12-2018
 title: Magic Online Bug Blog July 12, 2018
 published: '2018-07-12'
 column_slug: magiconline

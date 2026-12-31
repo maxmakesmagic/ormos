@@ -2,7 +2,6 @@
 id: 44djr75m
 kind: event
 lang: en
-path: /en/events/2003/natfra03/round-9-antoine-menard-vs-olivier-ruel
 title: 'Round 9: Antoine Menard vs. Olivier Ruel'
 published: null
 column_slug: null

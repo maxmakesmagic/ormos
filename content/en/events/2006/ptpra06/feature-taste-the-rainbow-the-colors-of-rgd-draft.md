@@ -2,7 +2,6 @@
 id: 45h84g2n
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/feature-taste-the-rainbow-the-colors-of-rgd-draft
 title: 'Feature: Taste the Rainbow: The Colors of RGD Draft'
 published: null
 column_slug: null

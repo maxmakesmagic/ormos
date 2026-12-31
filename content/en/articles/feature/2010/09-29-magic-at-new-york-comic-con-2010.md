@@ -2,7 +2,6 @@
 id: 4ca6c9y4
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-29-magic-at-new-york-comic-con-2010
 title: Magic at New York Comic Con 2010
 published: '2010-09-29'
 column_slug: feature

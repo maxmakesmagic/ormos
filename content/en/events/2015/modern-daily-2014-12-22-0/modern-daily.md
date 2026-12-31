@@ -2,7 +2,6 @@
 id: bytfkx2v
 kind: event
 lang: en
-path: /en/events/2015/modern-daily-2014-12-22-0/modern-daily
 title: Modern Daily
 published: '2014-12-22'
 column_slug: null

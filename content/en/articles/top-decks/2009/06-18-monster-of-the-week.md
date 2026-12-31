@@ -2,7 +2,6 @@
 id: 2nsf8gnw
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/06-18-monster-of-the-week
 title: Monster of the Week
 published: '2009-06-18'
 column_slug: top-decks

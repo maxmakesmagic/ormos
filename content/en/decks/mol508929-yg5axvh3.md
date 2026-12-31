@@ -2,7 +2,6 @@
 id: yg5axvh3
 kind: deck
 lang: en
-path: /en/decks/mol508929-yg5axvh3
 title: Magic Online Premier Event Top 8 Decklists (mol508929)
 published: null
 event_code: null

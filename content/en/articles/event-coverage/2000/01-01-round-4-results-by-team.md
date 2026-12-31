@@ -2,7 +2,6 @@
 id: n5hz9eyb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-results-by-team
 title: Round 4 Results (by Team)
 published: '2000-01-01'
 column_slug: event-coverage

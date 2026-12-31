@@ -2,7 +2,6 @@
 id: 97d9990n
 kind: event
 lang: en
-path: /en/events/2014/gpsac14/grand-prix-sacramento-day-2-coverage
 title: Grand Prix Sacramento Day 2 Coverage
 published: '2014-01-18'
 column_slug: null

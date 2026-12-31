@@ -2,7 +2,6 @@
 id: 95dqr5tc
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/12-09-uncovering-extended
 title: Uncovering Extended
 published: '2010-12-09'
 column_slug: top-decks

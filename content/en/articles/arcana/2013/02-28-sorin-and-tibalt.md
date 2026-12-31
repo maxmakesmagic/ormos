@@ -2,7 +2,6 @@
 id: 35ktf589
 kind: article
 lang: en
-path: /en/articles/arcana/2013/02-28-sorin-and-tibalt
 title: Sorin and Tibalt
 published: '2013-02-28'
 column_slug: arcana

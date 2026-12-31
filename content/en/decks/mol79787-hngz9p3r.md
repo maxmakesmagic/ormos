@@ -2,7 +2,6 @@
 id: hngz9p3r
 kind: deck
 lang: en
-path: /en/decks/mol79787-hngz9p3r
 title: Magic Online Premiere Event Top 8 Decklists (mol79787)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: m5pqsd4m
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/03-28-ninjutsu-talons-truth-and-throwing-stars
 title: 'Ninjutsu: Talons, Truth and Throwing Stars'
 published: '2005-03-28'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: 4jpk6yba
 kind: article
 lang: en
-path: /en/articles/play-design/2017/12-01-from-player-to-play-designer
 title: From Player to Play Designer
 published: '2017-12-01'
 column_slug: play-design

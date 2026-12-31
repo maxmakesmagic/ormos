@@ -2,7 +2,6 @@
 id: 2fsqrx8b
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/07-24-exalting-on-a-budget
 title: Exalting on a Budget
 published: '2012-07-24'
 column_slug: reconstructed

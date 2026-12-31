@@ -2,7 +2,6 @@
 id: f81hrn7k
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/video-deck-tech-frites-with-raphael-levy
 title: 'Video Deck Tech: Frites with Raphael Levy'
 published: '2012-02-11'
 column_slug: null

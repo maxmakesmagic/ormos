@@ -2,7 +2,6 @@
 id: 2z6cs1wz
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-2z6cs1wz
 title: Top 8 Decklists
 published: 2018-07-22
 event_code: null

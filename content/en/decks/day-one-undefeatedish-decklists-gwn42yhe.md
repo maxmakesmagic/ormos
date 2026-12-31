@@ -2,7 +2,6 @@
 id: gwn42yhe
 kind: deck
 lang: en
-path: /en/decks/day-one-undefeatedish-decklists-gwn42yhe
 title: Day One Undefeatedish Decklists
 published: 2015-03-15
 event_code: null

@@ -2,7 +2,6 @@
 id: 1eyggdgs
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-13-the-clean-sweep
 title: 'Round 13: The Clean Sweep'
 published: null
 column_slug: null

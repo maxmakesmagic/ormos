@@ -2,7 +2,6 @@
 id: p74esghs
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/feature-2005
 title: 'Feature: 2005年度日本代表チーム'
 published: '2005-09-02'
 column_slug: null

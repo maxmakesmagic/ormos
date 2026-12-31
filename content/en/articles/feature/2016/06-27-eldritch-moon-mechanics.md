@@ -2,7 +2,6 @@
 id: 8py65cb0
 kind: article
 lang: en
-path: /en/articles/feature/2016/06-27-eldritch-moon-mechanics
 title: Eldritch Moon Mechanics
 published: '2016-06-27'
 column_slug: feature

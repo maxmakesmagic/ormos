@@ -2,7 +2,6 @@
 id: 05p1qqaf
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/06-01-mirrodin-block-md5-sealed-deck-tournament-ii
 title: Mirrodin Block (MD5) Sealed Deck Tournament II
 published: '2009-06-01'
 column_slug: magiconline

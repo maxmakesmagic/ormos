@@ -2,7 +2,6 @@
 id: s7zntm49
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-2003-grand-prix-genova-country-breakdown
 title: 2003 Grand Prix Genova Country Breakdown
 published: '2003-09-13'
 column_slug: event-coverage

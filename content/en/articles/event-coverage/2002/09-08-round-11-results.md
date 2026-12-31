@@ -2,7 +2,6 @@
 id: ngw2qer3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-round-11-results
 title: Round 11 Results
 published: '2002-09-08'
 column_slug: event-coverage

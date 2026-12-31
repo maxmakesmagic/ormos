@@ -2,7 +2,6 @@
 id: p98bgr4v
 kind: event
 lang: ind
-path: /ind/events/2011/gpsha11/grand-prix-shanghai-2011-round-14-pairings
 title: Grand Prix Shanghai 2011 - Round 14 Pairings
 published: '2011-08-21'
 column_slug: null

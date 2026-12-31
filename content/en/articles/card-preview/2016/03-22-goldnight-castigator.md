@@ -2,7 +2,6 @@
 id: 2gcpx973
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/03-22-goldnight-castigator
 title: Goldnight Castigator
 published: '2016-03-22'
 column_slug: card-preview

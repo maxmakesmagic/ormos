@@ -2,7 +2,6 @@
 id: 4fh4hytp
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-11-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dpmn7c1g
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-23-living-in-synergy
 title: Living in Synergy
 published: '2013-12-23'
 column_slug: makingmagic

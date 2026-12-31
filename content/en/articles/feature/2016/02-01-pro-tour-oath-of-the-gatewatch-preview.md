@@ -2,7 +2,6 @@
 id: 1517gy71
 kind: article
 lang: en
-path: /en/articles/feature/2016/02-01-pro-tour-oath-of-the-gatewatch-preview
 title: Pro Tour Oath of the Gatewatch Preview
 published: '2016-02-01'
 column_slug: feature

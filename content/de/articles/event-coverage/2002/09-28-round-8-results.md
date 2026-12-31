@@ -2,7 +2,6 @@
 id: yyka00v2
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/09-28-round-8-results
 title: Round 8 Results
 published: '2002-09-28'
 column_slug: event-coverage

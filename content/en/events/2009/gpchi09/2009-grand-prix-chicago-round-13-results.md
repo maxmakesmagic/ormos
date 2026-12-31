@@ -2,7 +2,6 @@
 id: 9258rnhf
 kind: event
 lang: en
-path: /en/events/2009/gpchi09/2009-grand-prix-chicago-round-13-results
 title: '2009 Grand Prix Chicago: Round 13 Results'
 published: '2009-03-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2gyctaxm
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2009/08-01-round-1-pairings-blue-bracket-grand-prixboston
 title: Round 1 Pairings - Blue Bracket - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y82keft4
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-11-a-new-year-a-new-dailymtg
 title: A New Year, a New DailyMTG
 published: '2016-01-11'
 column_slug: feature

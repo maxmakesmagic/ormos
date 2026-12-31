@@ -2,7 +2,6 @@
 id: r1862c1y
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-01-round-5-feature-match-patrick-pepper-vs-jun-young-park
 title: ROUND 5 FEATURE MATCH - PATRICK PEPPER VS. JUN YOUNG PARK
 published: '2014-03-01'
 column_slug: feature

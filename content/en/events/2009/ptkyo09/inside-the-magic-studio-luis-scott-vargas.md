@@ -2,7 +2,6 @@
 id: x6a8r1vp
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/inside-the-magic-studio-luis-scott-vargas
 title: 'Inside the Magic Studio: Luis Scott-Vargas'
 published: '2009-02-28'
 column_slug: null

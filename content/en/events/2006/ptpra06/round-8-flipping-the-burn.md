@@ -2,7 +2,6 @@
 id: 9b49wfbb
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/round-8-flipping-the-burn
 title: 'Round 8: Flipping the Burn'
 published: null
 column_slug: null

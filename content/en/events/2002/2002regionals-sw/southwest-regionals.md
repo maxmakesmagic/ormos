@@ -2,7 +2,6 @@
 id: avd59g5m
 kind: event
 lang: en
-path: /en/events/2002/2002regionals-sw/southwest-regionals
 title: Southwest Regionals
 published: null
 column_slug: null

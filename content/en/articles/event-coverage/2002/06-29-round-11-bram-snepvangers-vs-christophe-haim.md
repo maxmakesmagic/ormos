@@ -2,7 +2,6 @@
 id: hcwsejkv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-11-bram-snepvangers-vs-christophe-haim
 title: 'Round 11: Bram Snepvangers vs. Christophe Haim'
 published: '2002-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2sr87qw2
 kind: article
 lang: en
-path: /en/articles/media/undated/fan-kits
 title: FAN KITS
 published: null
 column_slug: media

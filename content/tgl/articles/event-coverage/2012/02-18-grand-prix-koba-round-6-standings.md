@@ -2,7 +2,6 @@
 id: y1qnnhp9
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2012/02-18-grand-prix-koba-round-6-standings
 title: Grand Prix Koba Round 6 Standings
 published: '2012-02-18'
 column_slug: event-coverage

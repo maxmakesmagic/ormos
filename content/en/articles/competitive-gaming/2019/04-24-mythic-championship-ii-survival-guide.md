@@ -2,7 +2,6 @@
 id: etbd5qfc
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/04-24-mythic-championship-ii-survival-guide
 title: Mythic Championship II Survival Guide
 published: '2019-04-24'
 column_slug: competitive-gaming

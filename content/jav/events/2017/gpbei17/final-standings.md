@@ -2,7 +2,6 @@
 id: g0fr9818
 kind: event
 lang: jav
-path: /jav/events/2017/gpbei17/final-standings
 title: Final Standings
 published: '2017-05-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rexdvht7
 kind: article
 lang: en
-path: /en/articles/arcana/2008/11-13-ask-wizards
 title: Ask Wizards?
 published: '2008-11-13'
 column_slug: arcana

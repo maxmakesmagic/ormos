@@ -2,7 +2,6 @@
 id: m9fnnyj1
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/05-25-modern-design-modern-mastery
 title: Modern Design, Modern Mastery
 published: '2015-05-25'
 column_slug: magiconline

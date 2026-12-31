@@ -2,7 +2,6 @@
 id: tgtyn24e
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-11-fiery-fate
 title: Fiery Fate
 published: '2014-03-11'
 column_slug: feature

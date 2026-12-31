@@ -2,7 +2,6 @@
 id: ttp34beh
 kind: deck
 lang: en
-path: /en/decks/mol575443-ttp34beh
 title: Magic Online Premier Event Top 8 Decklists (mol575443)
 published: null
 event_code: null

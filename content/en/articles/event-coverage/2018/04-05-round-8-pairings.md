@@ -2,7 +2,6 @@
 id: fz5kvph9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-05-round-8-pairings
 title: Round 8 Pairings
 published: '2018-04-05'
 column_slug: event-coverage

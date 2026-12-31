@@ -2,7 +2,6 @@
 id: qbt3wreg
 kind: event
 lang: en
-path: /en/events/2021/modern-daily-2015-01-21/modern-daily
 title: Modern Daily
 published: '2015-01-21'
 column_slug: null

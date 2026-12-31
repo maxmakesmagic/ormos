@@ -2,7 +2,6 @@
 id: hqnvr94z
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/04-24-exploding-wurms-part-1
 title: Exploding Wurms (Part 1)
 published: '2006-04-24'
 column_slug: buildingonabudget

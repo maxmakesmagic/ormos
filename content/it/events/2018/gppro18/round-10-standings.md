@@ -2,7 +2,6 @@
 id: ejd6k1nd
 kind: event
 lang: it
-path: /it/events/2018/gppro18/round-10-standings
 title: Round 10 Standings
 published: '2018-08-17'
 column_slug: null

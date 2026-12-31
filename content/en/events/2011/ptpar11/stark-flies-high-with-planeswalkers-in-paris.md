@@ -2,7 +2,6 @@
 id: ty7h7bcr
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris
 title: Stark Flies High with Planeswalkers in Paris
 published: '2011-02-13'
 column_slug: null

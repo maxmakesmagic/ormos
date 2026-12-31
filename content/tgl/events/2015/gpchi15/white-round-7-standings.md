@@ -2,7 +2,6 @@
 id: 2csah97r
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/white-round-7-standings
 title: WHITE ROUND 7 STANDINGS
 published: '2015-05-30'
 column_slug: null

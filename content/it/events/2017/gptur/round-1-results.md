@@ -2,7 +2,6 @@
 id: jz8rwkk9
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-09-02'
 column_slug: null

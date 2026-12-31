@@ -2,7 +2,6 @@
 id: 2xc6rgwa
 kind: event
 lang: nl
-path: /nl/events/2007/gprich06/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

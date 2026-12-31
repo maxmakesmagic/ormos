@@ -2,7 +2,6 @@
 id: 630cd180
 kind: article
 lang: en
-path: /en/articles/duelist-deck-clinic/1998/28-deck-clinic
 title: Deck Clinic
 published: '1998'
 column_slug: duelist-deck-clinic

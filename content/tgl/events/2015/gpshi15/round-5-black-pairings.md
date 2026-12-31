@@ -2,7 +2,6 @@
 id: 3gge4fvy
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-5-black-pairings
 title: ROUND 5 BLACK PAIRINGS
 published: '2015-01-10'
 column_slug: null

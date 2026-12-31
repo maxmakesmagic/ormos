@@ -2,7 +2,6 @@
 id: 83tgjd3r
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/01-05-making-the-rest-of-your-deck-better
 title: Making the Rest of your Deck Better
 published: '2010-01-05'
 column_slug: limitedinformation

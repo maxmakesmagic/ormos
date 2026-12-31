@@ -2,7 +2,6 @@
 id: f2kzs0cs
 kind: event
 lang: nob
-path: /nob/events/2015/gpcop15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-06-20'
 column_slug: null

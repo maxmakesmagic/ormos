@@ -2,7 +2,6 @@
 id: 04t6mn54
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-6-pairings
 title: Round 6 Pairings
 published: '2002-05-31'
 column_slug: event-coverage

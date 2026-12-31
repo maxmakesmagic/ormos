@@ -2,7 +2,6 @@
 id: f54sqgcn
 kind: article
 lang: en
-path: /en/articles/decks/2015/05-10-christian-calcano
 title: Christian Calcano
 published: '2015-05-10'
 column_slug: decks

@@ -2,7 +2,6 @@
 id: kqegf97d
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/04-19-so-crazy-it-just-might-work
 title: So Crazy It Just Might Work
 published: '2013-04-19'
 column_slug: theweekthatwas

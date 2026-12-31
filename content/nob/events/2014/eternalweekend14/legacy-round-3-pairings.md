@@ -2,7 +2,6 @@
 id: xswkra72
 kind: event
 lang: nob
-path: /nob/events/2014/eternalweekend14/legacy-round-3-pairings
 title: LEGACY ROUND 3 PAIRINGS
 published: '2014-10-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3esmct3e
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/01-11-intotheaether-is-flipping-crazy
 title: IntoTheAether is Flipping Crazy
 published: '2005-01-11'
 column_slug: intotheaether

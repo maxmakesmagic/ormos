@@ -2,7 +2,6 @@
 id: 6nh0qpnc
 kind: event
 lang: it
-path: /it/events/2008/gpvie08/round-8-standings-green
 title: Round 8 Standings (Green)
 published: null
 column_slug: null

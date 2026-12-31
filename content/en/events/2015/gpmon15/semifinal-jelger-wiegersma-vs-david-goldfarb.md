@@ -2,7 +2,6 @@
 id: ezv6d8ma
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/semifinal-jelger-wiegersma-vs-david-goldfarb
 title: 'Semifinal: Jelger Wiegersma vs. David Goldfarb'
 published: '2015-07-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wzheqrgp
 kind: article
 lang: de
-path: /de/articles/makingmagic/2008/06-02-the-year-of-living-changerously
 title: Das Jahr, in dem sich alles änderte
 published: '2008-06-02'
 column_slug: makingmagic

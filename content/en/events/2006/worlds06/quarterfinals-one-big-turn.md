@@ -2,7 +2,6 @@
 id: vv79bz0b
 kind: event
 lang: en
-path: /en/events/2006/worlds06/quarterfinals-one-big-turn
 title: 'Quarterfinals: One Big Turn'
 published: null
 column_slug: null

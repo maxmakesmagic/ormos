@@ -2,7 +2,6 @@
 id: jdw3sa7a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-28-round-1-pairings
 title: Round 1 Pairings
 published: '2003-03-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3d7v28s0
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/01-12-mtg-arena-mad-science-event
 title: MTG Arena Mad Science Event
 published: '2022-01-12'
 column_slug: mtg-arena

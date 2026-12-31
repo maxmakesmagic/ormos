@@ -2,7 +2,6 @@
 id: qj5xgbe6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-04-team-finals-the-brawl-to-settle-it-all
 title: 'Team Finals: The Brawl to Settle it All'
 published: '2005-12-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 97gjfw9g
 kind: event
 lang: de
-path: /de/events/2010/gpcol10/round-15-standings
 title: Round 15 Standings
 published: '2010-08-01'
 column_slug: null

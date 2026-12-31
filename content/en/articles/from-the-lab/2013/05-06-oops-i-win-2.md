@@ -2,7 +2,6 @@
 id: t7jjeygh
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/05-06-oops-i-win-2
 title: Oops, I Win
 published: '2013-05-06'
 column_slug: from-the-lab

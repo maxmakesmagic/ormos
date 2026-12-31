@@ -2,7 +2,6 @@
 id: 5624cm2y
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/01-26-shards-of-alara-nix-tix-sealed-deck-championship-series
 title: Shards of Alara Nix Tix Sealed Deck Championship Series
 published: '2009-01-26'
 column_slug: magiconline

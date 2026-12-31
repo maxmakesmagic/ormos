@@ -2,7 +2,6 @@
 id: p4rfcne1
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-kentucky
 title: '2004 Champs: Kentucky'
 published: null
 column_slug: null

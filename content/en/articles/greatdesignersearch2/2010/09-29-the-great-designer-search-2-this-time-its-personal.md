@@ -2,7 +2,6 @@
 id: h0cre6je
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/09-29-the-great-designer-search-2-this-time-its-personal
 title: 'The Great Designer Search 2: "This Time It''s Personal"'
 published: '2010-09-29'
 column_slug: greatdesignersearch2

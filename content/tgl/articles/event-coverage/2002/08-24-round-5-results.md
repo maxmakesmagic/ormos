@@ -2,7 +2,6 @@
 id: 7nrps1t8
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-24-round-5-results
 title: Round 5 Results
 published: '2002-08-24'
 column_slug: event-coverage

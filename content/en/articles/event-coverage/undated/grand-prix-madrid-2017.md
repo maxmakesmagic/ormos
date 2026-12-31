@@ -2,7 +2,6 @@
 id: 7060pgk4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-madrid-2017
 title: Grand Prix Madrid 2017
 published: null
 column_slug: event-coverage

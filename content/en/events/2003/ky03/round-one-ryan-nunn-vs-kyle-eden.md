@@ -2,7 +2,6 @@
 id: c4a4hf6m
 kind: event
 lang: en
-path: /en/events/2003/ky03/round-one-ryan-nunn-vs-kyle-eden
 title: 'Round One: Ryan Nunn vs. Kyle Eden'
 published: null
 column_slug: null

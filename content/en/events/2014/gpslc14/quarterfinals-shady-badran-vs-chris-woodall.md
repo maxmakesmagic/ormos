@@ -2,7 +2,6 @@
 id: 147b0m2w
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/quarterfinals-shady-badran-vs-chris-woodall
 title: 'QUARTERFINALS: SHADY BADRAN VS. CHRIS WOODALL'
 published: '2014-09-08'
 column_slug: null

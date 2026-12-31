@@ -2,7 +2,6 @@
 id: 3bha616e
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2020/08-13-amonkhet-remastered
 title: Amonkhet Remastered
 published: '2020-08-13'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: mk5425p2
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/pro-tour-return-to-ravnica-top-8-modern
 title: Pro Tour Return to Ravnica Top 8 Modern
 published: '2012-10-20'
 column_slug: null

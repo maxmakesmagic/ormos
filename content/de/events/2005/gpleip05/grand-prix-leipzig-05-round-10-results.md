@@ -2,7 +2,6 @@
 id: 110xgsws
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-10-results
 title: Grand Prix Leipzig 05 - Round 10 Results
 published: null
 column_slug: null

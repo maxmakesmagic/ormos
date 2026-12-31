@@ -2,7 +2,6 @@
 id: 3s1vtk1r
 kind: article
 lang: en
-path: /en/articles/arcana/2003/12-09-mirage-guildmages
 title: Mirage guildmages
 published: '2003-12-09'
 column_slug: arcana

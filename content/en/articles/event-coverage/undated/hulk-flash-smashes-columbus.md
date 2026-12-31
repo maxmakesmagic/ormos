@@ -2,7 +2,6 @@
 id: 4c8x04gs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hulk-flash-smashes-columbus
 title: Hulk Flash Smashes Columbus!
 published: null
 column_slug: event-coverage

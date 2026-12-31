@@ -2,7 +2,6 @@
 id: x4prmz1c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-17-pro-tour-journey-into-nyx-2014-coverage-round-13-standings
 title: Pro Tour Journey into Nyx 2014 Coverage Round 13 Standings
 published: '2014-05-17'
 column_slug: event-coverage

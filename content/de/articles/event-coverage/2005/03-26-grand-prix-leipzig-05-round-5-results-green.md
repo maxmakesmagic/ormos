@@ -2,7 +2,6 @@
 id: jkaqn4xm
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/03-26-grand-prix-leipzig-05-round-5-results-green
 title: Grand Prix Leipzig 05 - Round 5 Results (Green)
 published: '2005-03-26'
 column_slug: event-coverage

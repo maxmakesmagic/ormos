@@ -2,7 +2,6 @@
 id: ryaqse29
 kind: event
 lang: nl
-path: /nl/events/2013/gpsyd13/grand-prix-sydney-round-3-pairings
 title: Grand Prix Sydney Round 3 Pairings
 published: '2013-01-19'
 column_slug: null

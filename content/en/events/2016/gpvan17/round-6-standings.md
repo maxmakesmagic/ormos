@@ -2,7 +2,6 @@
 id: fv1r42bx
 kind: event
 lang: en
-path: /en/events/2016/gpvan17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-02-18'
 column_slug: null

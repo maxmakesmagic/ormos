@@ -2,7 +2,6 @@
 id: xas8xe82
 kind: event
 lang: en
-path: /en/events/2003/gppra03/quarterfinals-gabriel-nassif-vs-david-jensen
 title: 'Quarterfinals: Gabriel Nassif vs. David Jensen'
 published: null
 column_slug: null

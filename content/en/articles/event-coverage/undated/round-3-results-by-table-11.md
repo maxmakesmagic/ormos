@@ -2,7 +2,6 @@
 id: gnrbrrg3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-results-by-table-11
 title: Round 3 Results (by Table)
 published: null
 column_slug: event-coverage

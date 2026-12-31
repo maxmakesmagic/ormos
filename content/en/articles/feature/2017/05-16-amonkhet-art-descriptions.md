@@ -2,7 +2,6 @@
 id: zasa2n6d
 kind: article
 lang: en
-path: /en/articles/feature/2017/05-16-amonkhet-art-descriptions
 title: Amonkhet Art Descriptions
 published: '2017-05-16'
 column_slug: feature

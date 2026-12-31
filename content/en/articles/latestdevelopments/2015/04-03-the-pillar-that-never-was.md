@@ -2,7 +2,6 @@
 id: 2dn95h44
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/04-03-the-pillar-that-never-was
 title: The Pillar That Never Was
 published: '2015-04-03'
 column_slug: latestdevelopments

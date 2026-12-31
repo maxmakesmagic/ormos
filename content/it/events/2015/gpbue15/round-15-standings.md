@@ -2,7 +2,6 @@
 id: mxyy4n06
 kind: event
 lang: it
-path: /it/events/2015/gpbue15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-06-28'
 column_slug: null

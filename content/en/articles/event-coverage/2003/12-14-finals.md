@@ -2,7 +2,6 @@
 id: 1wvc5a48
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-finals
 title: 'Finals:'
 published: '2003-12-14'
 column_slug: event-coverage

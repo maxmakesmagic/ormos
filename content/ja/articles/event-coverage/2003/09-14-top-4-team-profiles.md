@@ -2,7 +2,6 @@
 id: pqqsd9ra
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-14-top-4-team-profiles
 title: Top 4 Team Profiles
 published: '2003-09-14'
 column_slug: event-coverage

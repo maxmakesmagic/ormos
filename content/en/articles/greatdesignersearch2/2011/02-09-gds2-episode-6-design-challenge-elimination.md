@@ -2,7 +2,6 @@
 id: wfppt43w
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2011/02-09-gds2-episode-6-design-challenge-elimination
 title: 'GDS2, Episode 6: Design Challenge Elimination'
 published: '2011-02-09'
 column_slug: greatdesignersearch2

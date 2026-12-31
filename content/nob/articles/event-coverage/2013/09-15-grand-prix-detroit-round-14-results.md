@@ -2,7 +2,6 @@
 id: a2fa541w
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/09-15-grand-prix-detroit-round-14-results
 title: Grand Prix Detroit Round 14 Results
 published: '2013-09-15'
 column_slug: event-coverage

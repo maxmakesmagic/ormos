@@ -2,7 +2,6 @@
 id: 87mhs998
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/12-26-clash-of-the-empires
 title: Clash of the Empires
 published: '2002-12-26'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: tn3r2jzp
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-11-rich-hoaen-vs-20-mike-sigrist
 title: 'Round 11: Rich Hoaen vs. (20) Mike Sigrist'
 published: '2015-08-01'
 column_slug: null

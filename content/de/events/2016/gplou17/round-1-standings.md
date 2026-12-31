@@ -2,7 +2,6 @@
 id: y2bffw8v
 kind: event
 lang: de
-path: /de/events/2016/gplou17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-01-07'
 column_slug: null

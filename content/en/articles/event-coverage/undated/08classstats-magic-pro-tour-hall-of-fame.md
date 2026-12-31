@@ -2,7 +2,6 @@
 id: fddh963v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/08classstats-magic-pro-tour-hall-of-fame
 title: '08classstats : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

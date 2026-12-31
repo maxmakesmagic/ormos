@@ -2,7 +2,6 @@
 id: ak0qg5t8
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-1-pairings
 title: Round 1 Pairings
 published: '2019-02-19'
 column_slug: null

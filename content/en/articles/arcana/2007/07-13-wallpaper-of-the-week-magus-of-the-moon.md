@@ -2,7 +2,6 @@
 id: gtbvbz2z
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-13-wallpaper-of-the-week-magus-of-the-moon
 title: 'Wallpaper of the Week: Magus of the Moon'
 published: '2007-07-13'
 column_slug: arcana

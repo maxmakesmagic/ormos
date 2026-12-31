@@ -2,7 +2,6 @@
 id: er3kbyxh
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/03-19-the-oracle-of-ephara
 title: The Oracle of Ephara
 published: '2014-03-19'
 column_slug: magic-story

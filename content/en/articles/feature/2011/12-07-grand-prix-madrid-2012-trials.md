@@ -2,7 +2,6 @@
 id: qfbva6p5
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-07-grand-prix-madrid-2012-trials
 title: Grand Prix Madrid 2012 Trials
 published: '2011-12-07'
 column_slug: feature

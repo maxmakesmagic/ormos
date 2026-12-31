@@ -2,7 +2,6 @@
 id: tqap806k
 kind: event
 lang: nl
-path: /nl/events/2008/gppar08/green-bracket-pairings-round-9
 title: 'Green Bracket: Pairings Round 9'
 published: '2008-10-18'
 column_slug: null

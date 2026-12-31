@@ -2,7 +2,6 @@
 id: b8x9frpj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-quarterfinals-sim-han-how-vs-mark-ziegner
 title: 'Quarterfinals: Sim Han How vs. Mark Ziegner'
 published: '2002-08-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5fkn0fms
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-11-pairings
 title: Grand Prix Oakland Round 11 Pairings
 published: '2013-08-24'
 column_slug: event-coverage

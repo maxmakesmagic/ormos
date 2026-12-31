@@ -2,7 +2,6 @@
 id: dr56esjd
 kind: event
 lang: en
-path: /en/events/2003/ky03/round-three-glenn-wallace-vs-joshua-beal
 title: 'Round Three: Glenn Wallace vs. Joshua Beal'
 published: null
 column_slug: null

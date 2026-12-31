@@ -2,7 +2,6 @@
 id: 0afyktdy
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-7-results
 title: ROUND 7 RESULTS
 published: '2016-08-24'
 column_slug: null

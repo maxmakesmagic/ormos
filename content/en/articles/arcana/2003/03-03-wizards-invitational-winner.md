@@ -2,7 +2,6 @@
 id: dnx92qb0
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-03-wizards-invitational-winner
 title: Wizards Invitational Winner
 published: '2003-03-03'
 column_slug: arcana

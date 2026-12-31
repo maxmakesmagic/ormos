@@ -2,7 +2,6 @@
 id: jd5dh7yz
 kind: event
 lang: nl
-path: /nl/events/2013/gpkc13/grand-prix-kansas-city-round-2-standings
 title: Grand Prix Kansas City Round 2 Standings
 published: '2013-07-06'
 column_slug: null

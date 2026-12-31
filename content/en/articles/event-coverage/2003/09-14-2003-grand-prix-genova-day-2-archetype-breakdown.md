@@ -2,7 +2,6 @@
 id: dz1xrdct
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-14-2003-grand-prix-genova-day-2-archetype-breakdown
 title: 2003 Grand Prix Genova Day 2 Archetype Breakdown
 published: '2003-09-14'
 column_slug: event-coverage

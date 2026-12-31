@@ -2,7 +2,6 @@
 id: ch17n4nh
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-dragons-lair-stockholm-sweden
 title: 'Scars of Mirrodin Game Day: Dragons Lair, Stockholm, Sweden'
 published: null
 column_slug: null

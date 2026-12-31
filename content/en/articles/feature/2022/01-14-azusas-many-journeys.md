@@ -2,7 +2,6 @@
 id: 53c00vh3
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-14-azusas-many-journeys
 title: Azusa's Many Journeys
 published: '2022-01-14'
 column_slug: feature

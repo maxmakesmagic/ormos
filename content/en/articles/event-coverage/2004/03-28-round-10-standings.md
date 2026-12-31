@@ -2,7 +2,6 @@
 id: bmabkjhe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-round-10-standings
 title: Round 10 Standings
 published: '2004-03-28'
 column_slug: event-coverage

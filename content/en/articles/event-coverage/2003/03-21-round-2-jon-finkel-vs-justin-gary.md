@@ -2,7 +2,6 @@
 id: v3nwks38
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-round-2-jon-finkel-vs-justin-gary
 title: 'Round 2: Jon Finkel vs. Justin Gary'
 published: '2003-03-21'
 column_slug: event-coverage

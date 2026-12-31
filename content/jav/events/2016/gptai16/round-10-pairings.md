@@ -2,7 +2,6 @@
 id: gm2kmt8w
 kind: event
 lang: jav
-path: /jav/events/2016/gptai16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-06-26'
 column_slug: null

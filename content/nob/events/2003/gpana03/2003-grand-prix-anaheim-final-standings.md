@@ -2,7 +2,6 @@
 id: 98xyhqnn
 kind: event
 lang: nob
-path: /nob/events/2003/gpana03/2003-grand-prix-anaheim-final-standings
 title: 2003 Grand Prix Anaheim Final Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 19b5gk5w
 kind: event
 lang: nl
-path: /nl/events/2013/gpdfw13/grand-prix-dallas-fort-worth-2013-round-1-pairings
 title: Grand Prix Dallas-Fort Worth 2013 Round 1 Pairings
 published: '2013-12-07'
 column_slug: null

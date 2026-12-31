@@ -2,7 +2,6 @@
 id: w5s6ag9v
 kind: event
 lang: en
-path: /en/events/2007/aunat06/australian-champ-repeats
 title: Australian Champ Repeats!
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xwt3y7aw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-blue-bracket-pairings
 title: Blue Bracket - Pairings
 published: '2010-11-20'
 column_slug: event-coverage

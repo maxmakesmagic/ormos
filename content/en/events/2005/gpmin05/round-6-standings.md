@@ -2,7 +2,6 @@
 id: xkm6ayp8
 kind: event
 lang: en
-path: /en/events/2005/gpmin05/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

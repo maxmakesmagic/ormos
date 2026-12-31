@@ -2,7 +2,6 @@
 id: 1t9c65y2
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-11-vs
 title: 'Round 11: 荒堀和明 vs. 足立崇嗣'
 published: '2000-01-01'
 column_slug: event-coverage

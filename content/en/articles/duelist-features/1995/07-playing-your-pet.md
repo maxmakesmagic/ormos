@@ -2,7 +2,6 @@
 id: d6e037f0
 kind: article
 lang: en
-path: /en/articles/duelist-features/1995/07-playing-your-pet
 title: 'Playing Your Pet: Rough-Testing a Magic Deck'
 published: '1995'
 column_slug: duelist-features

@@ -2,7 +2,6 @@
 id: 061n5n5x
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-25-modern-goblins
 title: Modern Goblins
 published: '2012-01-25'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: n2vffmex
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/11-03-ezuris-predation
 title: Ezuri's Predation
 published: '2015-11-03'
 column_slug: my-favorite-flavor

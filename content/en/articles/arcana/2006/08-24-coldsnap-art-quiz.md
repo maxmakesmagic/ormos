@@ -2,7 +2,6 @@
 id: 5rzc8wyg
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-24-coldsnap-art-quiz
 title: Coldsnap Art Quiz
 published: '2006-08-24'
 column_slug: arcana

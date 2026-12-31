@@ -2,7 +2,6 @@
 id: pe39ekzw
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-18-round-2-standings
 title: Round 2 Standings
 published: '2006-08-18'
 column_slug: event-coverage

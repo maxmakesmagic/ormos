@@ -2,7 +2,6 @@
 id: hpp9j9zw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-14-quarterfinals-something-to-mull-over
 title: 'Quarterfinals: Something to Mull Over'
 published: '2007-10-14'
 column_slug: event-coverage

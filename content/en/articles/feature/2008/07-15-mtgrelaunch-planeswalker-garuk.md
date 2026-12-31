@@ -2,7 +2,6 @@
 id: fhncg2k4
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-15-mtgrelaunch-planeswalker-garuk
 title: mtgrelaunch_planeswalker_garuk
 published: '2008-07-15'
 column_slug: feature

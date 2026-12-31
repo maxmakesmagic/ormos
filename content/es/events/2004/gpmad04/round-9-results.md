@@ -2,7 +2,6 @@
 id: d33r3a53
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: z5802nhg
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-03-15'
 column_slug: null

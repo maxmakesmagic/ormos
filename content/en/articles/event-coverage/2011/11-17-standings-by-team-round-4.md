@@ -2,7 +2,6 @@
 id: kf6gr27n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-standings-by-team-round-4
 title: 'Standings by Team: Round 4'
 published: '2011-11-17'
 column_slug: event-coverage

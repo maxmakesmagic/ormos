@@ -2,7 +2,6 @@
 id: x1ayhcfh
 kind: event
 lang: es
-path: /es/articles/event-coverage/2012/08-17-x1ayhcfh
 title: ワールド・マジック・カップ 参加チーム紹介
 published: '2012-08-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w9rvmwy8
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/12-18-round-13-standings
 title: Round 13 Standings
 published: '2005-12-18'
 column_slug: event-coverage

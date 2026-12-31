@@ -2,7 +2,6 @@
 id: 1dwvm6ts
 kind: event
 lang: en
-path: /en/events/2002/gpla02/round-13-robert-bayardo-vs-nick-eisel
 title: 'Round 13: Robert Bayardo vs. Nick Eisel'
 published: null
 column_slug: null

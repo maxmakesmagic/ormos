@@ -2,7 +2,6 @@
 id: tfvxm23e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-21-grand-prix-hanover-round-10-results
 title: 'Grand-Prix Hanover: Round 10 Results'
 published: '2009-02-21'
 column_slug: event-coverage

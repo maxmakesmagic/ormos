@@ -2,7 +2,6 @@
 id: xm8c17jt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-19-onslaught-rochester-draft-decks
 title: Onslaught Rochester Draft Decks
 published: '2002-10-19'
 column_slug: event-coverage

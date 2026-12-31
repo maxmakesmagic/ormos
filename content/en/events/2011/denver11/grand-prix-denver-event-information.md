@@ -2,7 +2,6 @@
 id: 0trvrn87
 kind: event
 lang: en
-path: /en/events/2011/denver11/grand-prix-denver-event-information
 title: Grand Prix Denver Event Information
 published: '2011-01-13'
 column_slug: null

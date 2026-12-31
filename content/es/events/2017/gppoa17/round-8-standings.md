@@ -2,7 +2,6 @@
 id: d01v6512
 kind: event
 lang: es
-path: /es/events/2017/gppoa17/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-03-18'
 column_slug: null

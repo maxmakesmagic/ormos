@@ -2,7 +2,6 @@
 id: 2t2fgktf
 kind: event
 lang: en
-path: /en/events/2017/ptakh/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-05-12'
 column_slug: null

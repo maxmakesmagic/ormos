@@ -2,7 +2,6 @@
 id: jegnmaxx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-11-the-fates-will-decide-2
 title: The Fates Will Decide
 published: '2014-03-11'
 column_slug: daily-deck

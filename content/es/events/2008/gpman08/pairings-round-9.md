@@ -2,7 +2,6 @@
 id: 89w1fmct
 kind: event
 lang: es
-path: /es/events/2008/gpman08/pairings-round-9
 title: Pairings Round 9
 published: '2008-08-29'
 column_slug: null

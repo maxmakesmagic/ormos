@@ -2,7 +2,6 @@
 id: wpwk61yc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/08-20-boros-landfall
 title: Boros Landfall
 published: '2010-08-20'
 column_slug: daily-deck

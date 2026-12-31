@@ -2,7 +2,6 @@
 id: cc3hffn5
 kind: article
 lang: en
-path: /en/articles/feature/2022/11-23-jumpstart-2022-booster-themes-and-card-lists
 title: Jumpstart 2022 Booster Themes and Card Lists
 published: '2022-11-23'
 column_slug: feature

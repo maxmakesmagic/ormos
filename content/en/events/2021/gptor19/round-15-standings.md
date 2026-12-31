@@ -2,7 +2,6 @@
 id: jg8qbm3g
 kind: event
 lang: en
-path: /en/events/2021/gptor19/round-15-standings
 title: Round 15 Standings
 published: '2019-02-07'
 column_slug: null

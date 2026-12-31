@@ -2,7 +2,6 @@
 id: f57h4amq
 kind: article
 lang: en
-path: /en/articles/feature/2015/11-06-commander-2015-edition-decklists-2
 title: Commander (2015 Edition) Decklists
 published: '2015-11-06'
 column_slug: feature

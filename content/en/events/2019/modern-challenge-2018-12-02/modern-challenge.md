@@ -2,7 +2,6 @@
 id: 2jad74xd
 kind: event
 lang: en
-path: /en/events/2019/modern-challenge-2018-12-02/modern-challenge
 title: Modern Challenge
 published: '2018-12-02'
 column_slug: null

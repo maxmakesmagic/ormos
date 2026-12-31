@@ -2,7 +2,6 @@
 id: h86z0vvg
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-18-round-7-results-green-bracket
 title: 'Round 7: Results (Green Bracket)'
 published: '2006-02-18'
 column_slug: event-coverage

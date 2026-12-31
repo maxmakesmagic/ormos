@@ -2,7 +2,6 @@
 id: vx7v7gk2
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/magic-duels-magic-the-gathering
 title: 'Magic Duels | MAGIC: THE GATHERING'
 published: null
 column_slug: uncategorised

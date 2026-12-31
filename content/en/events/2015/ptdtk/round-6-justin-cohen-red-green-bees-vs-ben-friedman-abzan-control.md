@@ -2,7 +2,6 @@
 id: ksgy98my
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-6-justin-cohen-red-green-bees-vs-ben-friedman-abzan-control
 title: 'Round 6: Justin Cohen (Red-Green Bees) vs. Ben Friedman (Abzan Control)'
 published: '2015-04-10'
 column_slug: null

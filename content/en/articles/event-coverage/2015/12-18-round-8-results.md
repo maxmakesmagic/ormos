@@ -2,7 +2,6 @@
 id: 4d3m1znx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-8-results
 title: Round 8 Results
 published: '2015-12-18'
 column_slug: event-coverage

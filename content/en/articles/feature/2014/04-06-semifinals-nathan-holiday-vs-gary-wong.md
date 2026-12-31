@@ -2,7 +2,6 @@
 id: 24hmgjaj
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-06-semifinals-nathan-holiday-vs-gary-wong
 title: 'SEMIFINALS: NATHAN HOLIDAY VS. GARY WONG'
 published: '2014-04-06'
 column_slug: feature

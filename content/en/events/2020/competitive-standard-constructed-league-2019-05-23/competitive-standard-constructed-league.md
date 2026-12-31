@@ -2,7 +2,6 @@
 id: xk33a58a
 kind: event
 lang: en
-path: /en/events/2020/competitive-standard-constructed-league-2019-05-23/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2019-05-23'
 column_slug: null

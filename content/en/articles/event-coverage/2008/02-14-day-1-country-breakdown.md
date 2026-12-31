@@ -2,7 +2,6 @@
 id: 0qyf66h1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-14-day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: '2008-02-14'
 column_slug: event-coverage

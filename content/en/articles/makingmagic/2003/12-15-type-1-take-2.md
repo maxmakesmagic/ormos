@@ -2,7 +2,6 @@
 id: z8b1xngg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/12-15-type-1-take-2
 title: Type 1, Take 2
 published: '2003-12-15'
 column_slug: makingmagic

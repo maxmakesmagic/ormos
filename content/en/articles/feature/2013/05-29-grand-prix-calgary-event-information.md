@@ -2,7 +2,6 @@
 id: 4rbzyvhr
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-29-grand-prix-calgary-event-information
 title: Grand Prix Calgary Event Information
 published: '2013-05-29'
 column_slug: feature

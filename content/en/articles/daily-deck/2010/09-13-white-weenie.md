@@ -2,7 +2,6 @@
 id: pvseh3jr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/09-13-white-weenie
 title: White Weenie
 published: '2010-09-13'
 column_slug: daily-deck

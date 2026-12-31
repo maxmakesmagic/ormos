@@ -2,7 +2,6 @@
 id: mzb1fvrj
 kind: event
 lang: en
-path: /en/events/2004/seattle04/2004-pro-tour-seattle-artist-rob-alexander
 title: '2004 Pro Tour Seattle Artist: Rob Alexander'
 published: null
 column_slug: null

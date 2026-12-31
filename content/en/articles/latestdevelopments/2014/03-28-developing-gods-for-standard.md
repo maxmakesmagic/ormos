@@ -2,7 +2,6 @@
 id: 7484gjxf
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/03-28-developing-gods-for-standard
 title: Developing Gods for Standard
 published: '2014-03-28'
 column_slug: latestdevelopments

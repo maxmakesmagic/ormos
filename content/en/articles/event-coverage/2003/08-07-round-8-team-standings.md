@@ -2,7 +2,6 @@
 id: 1qmcbcm0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-07-round-8-team-standings
 title: Round 8 Team Standings
 published: '2003-08-07'
 column_slug: event-coverage

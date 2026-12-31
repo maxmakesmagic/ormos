@@ -2,7 +2,6 @@
 id: pncxz7t5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-24-round-6-results
 title: Round 6 Results
 published: '2007-02-24'
 column_slug: event-coverage

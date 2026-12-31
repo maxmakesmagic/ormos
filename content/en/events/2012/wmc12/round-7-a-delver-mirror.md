@@ -2,7 +2,6 @@
 id: 3fhwkhwt
 kind: event
 lang: en
-path: /en/events/2012/wmc12/round-7-a-delver-mirror
 title: 'Round 7: A Delver Mirror'
 published: '2012-08-17'
 column_slug: null

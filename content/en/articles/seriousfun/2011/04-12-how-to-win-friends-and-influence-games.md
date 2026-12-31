@@ -2,7 +2,6 @@
 id: w74nre4m
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/04-12-how-to-win-friends-and-influence-games
 title: How to Win Friends and Influence Games
 published: '2011-04-12'
 column_slug: seriousfun

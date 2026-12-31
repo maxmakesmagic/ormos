@@ -2,7 +2,6 @@
 id: zhymwyh9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/06-14-round-15-results-2
 title: Round 15 Results
 published: '2018-06-14'
 column_slug: event-coverage

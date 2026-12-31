@@ -2,7 +2,6 @@
 id: 00wwymfg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-10-team-finals-draft-finland-vs-usa
 title: 'Team Finals Draft: Finland vs. USA'
 published: '2003-08-10'
 column_slug: event-coverage

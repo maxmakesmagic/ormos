@@ -2,7 +2,6 @@
 id: s18kqcez
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/live-coverage-of-2002-grand-prix-reims
 title: Live Coverage of 2002 Grand Prix Reims
 published: null
 column_slug: event-coverage

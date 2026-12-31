@@ -2,7 +2,6 @@
 id: zp1f91d3
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/top-5-cards
 title: TOP 5 CARDS
 published: '2015-02-08'
 column_slug: null

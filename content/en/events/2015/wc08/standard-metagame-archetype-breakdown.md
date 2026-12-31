@@ -2,7 +2,6 @@
 id: xc9hfgvq
 kind: event
 lang: en
-path: /en/events/2015/wc08/standard-metagame-archetype-breakdown
 title: Standard Metagame Archetype Breakdown
 published: '2008-12-13'
 column_slug: null

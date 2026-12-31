@@ -2,7 +2,6 @@
 id: z9b7pb5h
 kind: event
 lang: jav
-path: /jav/events/2009/gpsin09/2009-grand-prix-singapore-round-1-results
 title: '2009 Grand Prix Singapore: Round 1 Results'
 published: '2009-03-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5eamhmhh
 kind: event
 lang: es
-path: /es/events/2009/pthon09/pro-tourhonolulu-player-list-day-2
 title: 'Pro Tour–Honolulu Player List: Day 2'
 published: '2009-06-06'
 column_slug: null

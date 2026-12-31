@@ -2,7 +2,6 @@
 id: f12815n0
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/01-30-a-deck-for-doctorjay
 title: A Deck for doctorjay
 published: '2003-01-30'
 column_slug: houseofcards

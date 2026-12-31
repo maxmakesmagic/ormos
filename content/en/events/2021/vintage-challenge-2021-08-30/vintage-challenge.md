@@ -2,7 +2,6 @@
 id: ynwm5cme
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2021-08-30/vintage-challenge
 title: Vintage Challenge
 published: '2021-08-30'
 column_slug: null

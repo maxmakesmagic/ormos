@@ -2,7 +2,6 @@
 id: hjw1jb7m
 kind: event
 lang: en
-path: /en/events/2016/draft-soi-block-mocs-2016-05-22/draft-soi-block-mocs
 title: Draft SOI Block MOCS
 published: '2016-05-22'
 column_slug: null

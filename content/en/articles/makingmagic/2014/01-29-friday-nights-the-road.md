@@ -2,7 +2,6 @@
 id: 7qyqg9br
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/01-29-friday-nights-the-road
 title: 'Friday Nights: “The Road”'
 published: '2014-01-29'
 column_slug: makingmagic

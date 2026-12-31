@@ -2,7 +2,6 @@
 id: tksfvspg
 kind: event
 lang: en
-path: /en/events/2017/gpshi17-2/grand-prix-shizuoka-autumn-2017-day-1-highlights
 title: Grand Prix Shizuoka (Autumn) 2017 Day 1 Highlights
 published: '2017-09-30'
 column_slug: null

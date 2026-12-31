@@ -2,7 +2,6 @@
 id: cn93q1ys
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-03-wax-on-wax-off
 title: Wax On, Wax Off
 published: '2013-12-03'
 column_slug: feature

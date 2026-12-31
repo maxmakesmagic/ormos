@@ -2,7 +2,6 @@
 id: 80mabast
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/04-29-grand-prix-london-round-6-green-pairings
 title: Grand Prix London Round 6 Green Pairings
 published: '2011-04-29'
 column_slug: event-coverage

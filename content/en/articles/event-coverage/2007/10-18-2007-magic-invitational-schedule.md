@@ -2,7 +2,6 @@
 id: zt8ztgf9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-18-2007-magic-invitational-schedule
 title: 2007 Magic Invitational Schedule
 published: '2007-10-18'
 column_slug: event-coverage

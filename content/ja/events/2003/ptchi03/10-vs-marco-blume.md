@@ -2,7 +2,6 @@
 id: q38pf9sm
 kind: event
 lang: ja
-path: /ja/events/2003/ptchi03/10-vs-marco-blume
 title: 'ラウンド 10: 石田格 vs. Marco Blume'
 published: null
 column_slug: null

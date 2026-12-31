@@ -2,7 +2,6 @@
 id: sf2rwt8z
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2012/06-01-card-of-the-day-june-2012
 title: Card of the Day - June, 2012
 published: '2012-06-01'
 column_slug: cardoftheday

@@ -2,7 +2,6 @@
 id: e7sm3r8p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-round-14-results
 title: Round 14 Results
 published: '2003-12-07'
 column_slug: event-coverage

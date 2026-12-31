@@ -2,7 +2,6 @@
 id: d3r1fw9r
 kind: event
 lang: es
-path: /es/events/2011/gpsan11/grand-prix-santiago-2011-round-4-standings
 title: Grand Prix Santiago 2011 Round 4 Standings
 published: '2011-10-22'
 column_slug: null

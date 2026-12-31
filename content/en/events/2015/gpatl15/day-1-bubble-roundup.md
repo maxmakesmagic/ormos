@@ -2,7 +2,6 @@
 id: j6xy5vcc
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/day-1-bubble-roundup
 title: Day 1 Bubble Roundup
 published: '2015-11-14'
 column_slug: null

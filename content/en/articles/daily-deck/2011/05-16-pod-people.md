@@ -2,7 +2,6 @@
 id: 761ytc2c
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/05-16-pod-people
 title: Pod People
 published: '2011-05-16'
 column_slug: daily-deck

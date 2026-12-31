@@ -2,7 +2,6 @@
 id: a3h8wt7k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-3
 title: Gateway Round 3
 published: '2000-01-01'
 column_slug: event-coverage

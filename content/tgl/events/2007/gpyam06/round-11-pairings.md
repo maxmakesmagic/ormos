@@ -2,7 +2,6 @@
 id: 0mq260ya
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

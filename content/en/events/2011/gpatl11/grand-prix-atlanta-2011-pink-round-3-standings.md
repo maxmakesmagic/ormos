@@ -2,7 +2,6 @@
 id: b1ev5kqn
 kind: event
 lang: en
-path: /en/events/2011/gpatl11/grand-prix-atlanta-2011-pink-round-3-standings
 title: Grand Prix Atlanta 2011 Pink Round 3 Standings
 published: '2011-01-22'
 column_slug: null

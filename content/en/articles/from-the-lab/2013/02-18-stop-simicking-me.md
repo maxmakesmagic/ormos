@@ -2,7 +2,6 @@
 id: je3vcrm9
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/02-18-stop-simicking-me
 title: Stop Simicking Me
 published: '2013-02-18'
 column_slug: from-the-lab

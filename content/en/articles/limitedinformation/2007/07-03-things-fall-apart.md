@@ -2,7 +2,6 @@
 id: 7snpa5r0
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/07-03-things-fall-apart
 title: Things Fall Apart
 published: '2007-07-03'
 column_slug: limitedinformation

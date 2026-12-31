@@ -2,7 +2,6 @@
 id: qqhgf752
 kind: article
 lang: en
-path: /en/articles/feature/2020/01-16-theros-beyond-death-mastery-system
 title: Theros Beyond Death Mastery System
 published: '2020-01-16'
 column_slug: feature

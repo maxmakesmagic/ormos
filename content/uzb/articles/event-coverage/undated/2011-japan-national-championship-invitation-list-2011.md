@@ -2,7 +2,6 @@
 id: 9gsm0m8d
 kind: event
 lang: uzb
-path: /uzb/articles/event-coverage/undated/2011-japan-national-championship-invitation-list-2011
 title: 2011 Japan National Championship Invitation List ２０１１年度日本選手権招待選手一覧
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qxh7h750
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpkyo03/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

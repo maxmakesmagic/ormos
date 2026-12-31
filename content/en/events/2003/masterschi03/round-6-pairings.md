@@ -2,7 +2,6 @@
 id: 9ae5vmkw
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

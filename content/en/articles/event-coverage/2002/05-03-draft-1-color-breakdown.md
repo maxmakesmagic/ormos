@@ -2,7 +2,6 @@
 id: 3j7jwwn3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-draft-1-color-breakdown
 title: Draft 1 Color Breakdown
 published: '2002-05-03'
 column_slug: event-coverage

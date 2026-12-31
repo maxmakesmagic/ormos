@@ -2,7 +2,6 @@
 id: sx3hcsnv
 kind: article
 lang: en
-path: /en/articles/announcements/2024/05-10-modern-horizons-3-commander-decklists
 title: Modern Horizons 3 Commander Decklists
 published: '2024-05-10'
 column_slug: announcements

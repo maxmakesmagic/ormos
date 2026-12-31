@@ -2,7 +2,6 @@
 id: r6knkkcr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-13-round-14-results
 title: Round 14 Results
 published: '2004-05-13'
 column_slug: event-coverage

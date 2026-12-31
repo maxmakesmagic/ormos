@@ -2,7 +2,6 @@
 id: 26pvprz7
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/round-10-florent-jeudon-vs-xavier-petit
 title: 'Round 10: Florent Jeudon vs. Xavier Petit'
 published: null
 column_slug: null

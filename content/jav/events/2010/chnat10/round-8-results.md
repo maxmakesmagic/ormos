@@ -2,7 +2,6 @@
 id: hrf2x2xg
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-8-results
 title: Round 8 Results
 published: '2010-08-16'
 column_slug: null

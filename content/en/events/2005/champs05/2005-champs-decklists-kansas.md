@@ -2,7 +2,6 @@
 id: 7d8wkqnh
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-kansas
 title: '2005 Champs Decklists: Kansas'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6wcfg3p9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-11-round-7-feature-match
 title: Round 7 Feature Match
 published: '2013-10-11'
 column_slug: event-coverage

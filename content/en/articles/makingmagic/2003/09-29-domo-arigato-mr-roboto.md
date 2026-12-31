@@ -2,7 +2,6 @@
 id: 357r1bfn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/09-29-domo-arigato-mr-roboto
 title: Domo Arigato, Mr. Roboto
 published: '2003-09-29'
 column_slug: makingmagic

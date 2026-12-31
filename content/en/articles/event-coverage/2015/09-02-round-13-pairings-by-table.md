@@ -2,7 +2,6 @@
 id: cdf1czj9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-13-pairings-by-table
 title: Round 13 Pairings (By Table)
 published: '2015-09-02'
 column_slug: event-coverage

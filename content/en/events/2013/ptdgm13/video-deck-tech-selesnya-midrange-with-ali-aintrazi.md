@@ -2,7 +2,6 @@
 id: kvk5b0k0
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/video-deck-tech-selesnya-midrange-with-ali-aintrazi
 title: 'Video Deck Tech: Selesnya Midrange with Ali Aintrazi'
 published: '2013-05-17'
 column_slug: null

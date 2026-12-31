@@ -2,7 +2,6 @@
 id: bz4vdpx6
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

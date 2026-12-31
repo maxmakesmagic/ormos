@@ -2,7 +2,6 @@
 id: v8pxr2w3
 kind: event
 lang: en
-path: /en/events/2002/gptam02/quarterfinals-jeff-cunningham-vs-antonino-de-rosa
 title: 'Quarterfinals: Jeff Cunningham vs. Antonino De Rosa'
 published: null
 column_slug: null

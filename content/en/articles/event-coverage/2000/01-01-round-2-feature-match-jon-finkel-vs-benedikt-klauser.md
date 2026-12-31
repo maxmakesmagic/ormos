@@ -2,7 +2,6 @@
 id: qw0hdwhc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-jon-finkel-vs-benedikt-klauser
 title: 'Round 2 Feature Match: Jon Finkel vs. Benedikt Klauser'
 published: '2000-01-01'
 column_slug: event-coverage

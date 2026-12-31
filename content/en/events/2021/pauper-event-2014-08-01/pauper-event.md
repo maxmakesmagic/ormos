@@ -2,7 +2,6 @@
 id: en5npq2v
 kind: event
 lang: en
-path: /en/events/2021/pauper-event-2014-08-01/pauper-event
 title: Pauper Event
 published: '2014-08-01'
 column_slug: null

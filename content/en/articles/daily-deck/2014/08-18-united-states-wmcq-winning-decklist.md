@@ -2,7 +2,6 @@
 id: x1avghey
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-18-united-states-wmcq-winning-decklist
 title: United States WMCQ Winning Decklist
 published: '2014-08-18'
 column_slug: daily-deck

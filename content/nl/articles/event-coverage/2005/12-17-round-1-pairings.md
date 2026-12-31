@@ -2,7 +2,6 @@
 id: pt6a3rjm
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/12-17-round-1-pairings
 title: Round 1 Pairings
 published: '2005-12-17'
 column_slug: event-coverage

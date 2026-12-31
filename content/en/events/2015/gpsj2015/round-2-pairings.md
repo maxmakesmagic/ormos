@@ -2,7 +2,6 @@
 id: 6d248qr4
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-01-31'
 column_slug: null

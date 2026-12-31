@@ -2,7 +2,6 @@
 id: d4r57z26
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-feature-match-tobey-tamber-vs-morgan-ramanchandram
 title: 'Round 5 Feature Match: Tobey Tamber vs. Morgan Ramanchandram'
 published: null
 column_slug: event-coverage

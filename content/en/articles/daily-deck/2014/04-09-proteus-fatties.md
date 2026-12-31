@@ -2,7 +2,6 @@
 id: 4zb20tnp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/04-09-proteus-fatties
 title: Proteus Fatties
 published: '2014-04-09'
 column_slug: daily-deck

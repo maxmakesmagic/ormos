@@ -2,7 +2,6 @@
 id: bbnbqr9t
 kind: event
 lang: nl
-path: /nl/events/2021/gpghent19/grand-prix-ghent-2019-final-standings
 title: Grand Prix Ghent 2019 Final Standings
 published: '2019-09-16'
 column_slug: null

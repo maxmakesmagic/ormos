@@ -2,7 +2,6 @@
 id: 4r5rfm29
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/05-01-saito-zoo
 title: Saito Zoo
 published: '2009-05-01'
 column_slug: daily-deck

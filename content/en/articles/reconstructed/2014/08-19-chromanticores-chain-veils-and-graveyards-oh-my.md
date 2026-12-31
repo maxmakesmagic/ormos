@@ -2,7 +2,6 @@
 id: fr81mefq
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/08-19-chromanticores-chain-veils-and-graveyards-oh-my
 title: Chromanticores, Chain Veils, and Graveyards, Oh My!
 published: '2014-08-19'
 column_slug: reconstructed

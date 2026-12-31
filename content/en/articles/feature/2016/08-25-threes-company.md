@@ -2,7 +2,6 @@
 id: 5qdhagxq
 kind: article
 lang: en
-path: /en/articles/feature/2016/08-25-threes-company
 title: Three's Company
 published: '2016-08-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: kb9bnef1
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/round-4-joe-connolly-vs-justin-west
 title: 'Round 4: Joe Connolly vs. Justin West'
 published: null
 column_slug: null

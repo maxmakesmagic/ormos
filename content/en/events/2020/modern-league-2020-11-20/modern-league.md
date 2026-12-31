@@ -2,7 +2,6 @@
 id: 8nrv19mg
 kind: event
 lang: en
-path: /en/events/2020/modern-league-2020-11-20/modern-league
 title: Modern League
 published: '2020-11-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: r9ng3za0
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/finals-ben-seck-vs-tristan-gall
 title: 'Finals: Ben Seck vs. Tristan Gall'
 published: null
 column_slug: null

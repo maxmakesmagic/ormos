@@ -2,7 +2,6 @@
 id: 50s6nqh0
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-11-sketches-higure-the-still-wind
 title: 'Sketches: Higure, the Still Wind'
 published: '2005-01-11'
 column_slug: arcana

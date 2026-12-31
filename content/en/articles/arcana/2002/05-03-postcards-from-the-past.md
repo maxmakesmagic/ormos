@@ -2,7 +2,6 @@
 id: 6kpxtmzd
 kind: article
 lang: en
-path: /en/articles/arcana/2002/05-03-postcards-from-the-past
 title: Postcards from the past
 published: '2002-05-03'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: gf1aeh53
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-06-quarterfinals-jussi-salovaara-vs-thomas-shaw
 title: 'Quarterfinals: Jussi Salovaara vs. Thomas Shaw'
 published: '2003-07-06'
 column_slug: event-coverage

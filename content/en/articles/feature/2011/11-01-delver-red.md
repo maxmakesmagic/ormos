@@ -2,7 +2,6 @@
 id: xppn1j71
 kind: article
 lang: en
-path: /en/articles/feature/2011/11-01-delver-red
 title: Delver Red
 published: '2011-11-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: swh6h5c5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-my-sealed-deck-alex-shvartsman
 title: My Sealed Deck - Alex Shvartsman
 published: '2015-12-16'
 column_slug: event-coverage

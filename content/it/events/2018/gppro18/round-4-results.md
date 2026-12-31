@@ -2,7 +2,6 @@
 id: 3sr3e23n
 kind: event
 lang: it
-path: /it/events/2018/gppro18/round-4-results
 title: Round 4 Results
 published: '2018-08-17'
 column_slug: null

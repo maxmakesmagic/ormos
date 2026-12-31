@@ -2,7 +2,6 @@
 id: rtqsn48f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-deck-building
 title: Deck Building
 published: '2000-01-01'
 column_slug: event-coverage

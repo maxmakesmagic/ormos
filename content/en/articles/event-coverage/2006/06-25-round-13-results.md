@@ -2,7 +2,6 @@
 id: g6xd0yt4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-25-round-13-results
 title: Round 13 Results
 published: '2006-06-25'
 column_slug: event-coverage

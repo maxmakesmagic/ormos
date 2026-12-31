@@ -2,7 +2,6 @@
 id: z0m4dker
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-6-results
 title: Round 6 Results
 published: null
 column_slug: event-coverage

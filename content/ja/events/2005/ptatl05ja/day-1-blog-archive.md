@@ -2,7 +2,6 @@
 id: 6xkx2ywb
 kind: event
 lang: ja
-path: /ja/events/2005/ptatl05ja/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

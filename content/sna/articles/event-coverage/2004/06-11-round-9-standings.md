@@ -2,7 +2,6 @@
 id: bxxpqqjt
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-11-round-9-standings
 title: Round 9 Standings
 published: '2004-06-11'
 column_slug: event-coverage

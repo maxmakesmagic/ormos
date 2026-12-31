@@ -2,7 +2,6 @@
 id: 822fzgry
 kind: event
 lang: es
-path: /es/events/2016/gpmad16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-12-03'
 column_slug: null

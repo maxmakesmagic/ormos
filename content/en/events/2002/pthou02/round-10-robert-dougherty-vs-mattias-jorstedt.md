@@ -2,7 +2,6 @@
 id: jzbqx6xb
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-10-robert-dougherty-vs-mattias-jorstedt
 title: 'Round 10: Robert Dougherty vs. Mattias Jorstedt'
 published: null
 column_slug: null

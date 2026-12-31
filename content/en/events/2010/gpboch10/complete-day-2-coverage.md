@@ -2,7 +2,6 @@
 id: amv0vrjq
 kind: event
 lang: en
-path: /en/events/2010/gpboch10/complete-day-2-coverage
 title: Complete Day 2 Coverage
 published: '2010-10-31'
 column_slug: null

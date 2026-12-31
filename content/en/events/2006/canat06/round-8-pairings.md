@@ -2,7 +2,6 @@
 id: 0e1d2v2p
 kind: event
 lang: en
-path: /en/events/2006/canat06/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

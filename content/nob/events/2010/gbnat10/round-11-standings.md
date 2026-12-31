@@ -2,7 +2,6 @@
 id: wnks98m5
 kind: event
 lang: nob
-path: /nob/events/2010/gbnat10/round-11-standings
 title: Round 11 Standings
 published: '2010-08-21'
 column_slug: null

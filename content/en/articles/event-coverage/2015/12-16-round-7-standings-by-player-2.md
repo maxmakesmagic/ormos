@@ -2,7 +2,6 @@
 id: rvwbmdqn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-7-standings-by-player-2
 title: Round 7 Standings (by Player)
 published: '2015-12-16'
 column_slug: event-coverage

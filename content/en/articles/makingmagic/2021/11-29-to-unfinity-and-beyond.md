@@ -2,7 +2,6 @@
 id: qw9cxdds
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/11-29-to-unfinity-and-beyond
 title: To Unfinity and Beyond
 published: '2021-11-29'
 column_slug: makingmagic

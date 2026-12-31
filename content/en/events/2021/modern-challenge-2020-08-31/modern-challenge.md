@@ -2,7 +2,6 @@
 id: t3kr36ez
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2020-08-31/modern-challenge
 title: Modern Challenge
 published: '2020-08-31'
 column_slug: null

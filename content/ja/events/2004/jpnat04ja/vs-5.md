@@ -2,7 +2,6 @@
 id: x4wwxm95
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/vs-5
 title: '準々決勝: 中村 修平 vs. 覚前 輝也'
 published: null
 column_slug: null

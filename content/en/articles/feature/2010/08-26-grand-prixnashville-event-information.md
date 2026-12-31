@@ -2,7 +2,6 @@
 id: wn83cjay
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-26-grand-prixnashville-event-information
 title: Grand Prix–Nashville Event Information
 published: '2010-08-26'
 column_slug: feature

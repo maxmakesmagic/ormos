@@ -2,7 +2,6 @@
 id: yfkz119n
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/06-22-great-online-gaming-experiences-start-with-you-part-1
 title: Great Online Gaming Experiences Start With You! (Part 1)
 published: '2011-06-22'
 column_slug: magiconline

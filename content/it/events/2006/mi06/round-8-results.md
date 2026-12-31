@@ -2,7 +2,6 @@
 id: z0qwa4td
 kind: event
 lang: it
-path: /it/events/2006/mi06/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

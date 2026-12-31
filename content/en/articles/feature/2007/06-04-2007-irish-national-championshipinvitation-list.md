@@ -2,7 +2,6 @@
 id: 71z0x1b5
 kind: article
 lang: en
-path: /en/articles/feature/2007/06-04-2007-irish-national-championshipinvitation-list
 title: 2007 Irish National ChampionshipInvitation List
 published: '2007-06-04'
 column_slug: feature

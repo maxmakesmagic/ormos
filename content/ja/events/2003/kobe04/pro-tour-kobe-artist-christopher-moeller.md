@@ -2,7 +2,6 @@
 id: gch5e7kc
 kind: event
 lang: ja
-path: /ja/events/2003/kobe04/pro-tour-kobe-artist-christopher-moeller
 title: 'Pro Tour Kobe Artist: Christopher Moeller（クリストファー・モーラー）'
 published: null
 column_slug: null

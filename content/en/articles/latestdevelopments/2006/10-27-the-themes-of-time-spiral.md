@@ -2,7 +2,6 @@
 id: p5xwax92
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/10-27-the-themes-of-time-spiral
 title: The Themes of Time Spiral
 published: '2006-10-27'
 column_slug: latestdevelopments

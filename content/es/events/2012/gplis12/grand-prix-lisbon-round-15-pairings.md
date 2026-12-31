@@ -2,7 +2,6 @@
 id: hky7v5cy
 kind: event
 lang: es
-path: /es/events/2012/gplis12/grand-prix-lisbon-round-15-pairings
 title: Grand Prix Lisbon Round 15 Pairings
 published: '2012-12-02'
 column_slug: null

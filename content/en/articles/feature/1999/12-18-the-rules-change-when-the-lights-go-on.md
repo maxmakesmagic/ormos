@@ -2,7 +2,6 @@
 id: 4gx12jnt
 kind: article
 lang: en
-path: /en/articles/feature/1999/12-18-the-rules-change-when-the-lights-go-on
 title: The Rules Change When the Lights Go On
 published: '1999-12-18'
 column_slug: feature

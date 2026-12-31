@@ -2,7 +2,6 @@
 id: ybj0q18p
 kind: article
 lang: en
-path: /en/articles/askwizards/2007/06-01-ask-wizards-june-2007
 title: Ask Wizards - June, 2007
 published: '2007-06-01'
 column_slug: askwizards

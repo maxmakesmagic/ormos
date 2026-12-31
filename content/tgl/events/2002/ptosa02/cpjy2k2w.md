@@ -2,7 +2,6 @@
 id: cpjy2k2w
 kind: event
 lang: tgl
-path: /tgl/events/2002/ptosa02/cpjy2k2w
 title: クイック・インタビュー
 published: null
 column_slug: null

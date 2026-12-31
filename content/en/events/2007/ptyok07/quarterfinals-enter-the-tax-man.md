@@ -2,7 +2,6 @@
 id: yfks2nc3
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/quarterfinals-enter-the-tax-man
 title: 'Quarterfinals: Enter the Tax Man'
 published: null
 column_slug: null

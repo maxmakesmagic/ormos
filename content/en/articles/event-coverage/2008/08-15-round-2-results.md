@@ -2,7 +2,6 @@
 id: 87cft7ed
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-15-round-2-results
 title: Round 2 Results
 published: '2008-08-15'
 column_slug: event-coverage

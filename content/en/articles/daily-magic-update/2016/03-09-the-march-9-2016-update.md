@@ -2,7 +2,6 @@
 id: 3mafk4qq
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/03-09-the-march-9-2016-update
 title: The March 9, 2016 Update
 published: '2016-03-09'
 column_slug: daily-magic-update

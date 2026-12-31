@@ -2,7 +2,6 @@
 id: vhexzfn9
 kind: event
 lang: en
-path: /en/events/2022/competitive-standard-constructed-league-2019-02-21/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2019-02-21'
 column_slug: null

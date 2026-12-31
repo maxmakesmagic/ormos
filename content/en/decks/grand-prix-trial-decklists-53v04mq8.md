@@ -2,7 +2,6 @@
 id: 53v04mq8
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-decklists-53v04mq8
 title: Grand Prix Trial Decklists
 published: 2015-05-16
 event_code: null

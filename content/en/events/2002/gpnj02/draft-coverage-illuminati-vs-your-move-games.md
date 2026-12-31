@@ -2,7 +2,6 @@
 id: 7q3cg9bw
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/draft-coverage-illuminati-vs-your-move-games
 title: Draft Coverage - Illuminati vs. Your Move Games
 published: null
 column_slug: null

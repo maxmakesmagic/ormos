@@ -2,7 +2,6 @@
 id: 8crtah8m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-29-quarterfinals-richard-oleksak-vs-sam-stein
 title: 'Quarterfinals: Richard Oleksak vs. Sam Stein'
 published: '2003-06-29'
 column_slug: event-coverage

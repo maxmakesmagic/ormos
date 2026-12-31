@@ -2,7 +2,6 @@
 id: vr95zz2q
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-10-06'
 column_slug: null

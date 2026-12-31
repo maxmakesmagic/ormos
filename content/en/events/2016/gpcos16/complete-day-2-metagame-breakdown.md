@@ -2,7 +2,6 @@
 id: db375gqv
 kind: event
 lang: en
-path: /en/events/2016/gpcos16/complete-day-2-metagame-breakdown
 title: Complete Day 2 Metagame Breakdown
 published: '2016-06-05'
 column_slug: null

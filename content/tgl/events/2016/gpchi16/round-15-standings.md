@@ -2,7 +2,6 @@
 id: 8wb5v5rk
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpchi16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-11-27'
 column_slug: null

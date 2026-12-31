@@ -2,7 +2,6 @@
 id: t8h2w4hk
 kind: event
 lang: en
-path: /en/events/2012/quebeccity12/grand-prix-quebec-city-2013-trials
 title: Grand Prix Quebec City 2013 Trials
 published: null
 column_slug: null

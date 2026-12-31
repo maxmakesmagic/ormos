@@ -2,7 +2,6 @@
 id: h9d4vxts
 kind: event
 lang: en
-path: /en/events/2018/modern-challenge-2018-02-18/modern-challenge
 title: Modern Challenge
 published: '2018-02-18'
 column_slug: null

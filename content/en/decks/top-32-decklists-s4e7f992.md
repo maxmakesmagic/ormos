@@ -2,7 +2,6 @@
 id: s4e7f992
 kind: deck
 lang: en
-path: /en/decks/top-32-decklists-s4e7f992
 title: Top 32 Decklists
 published: 2015-06-29
 event_code: null

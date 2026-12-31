@@ -2,7 +2,6 @@
 id: pgkeda0x
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/grand-prix-sydney-semifinals-1-seth-manfield-vs-scott-lipp
 title: 'Grand Prix Sydney Semifinals: (1) Seth Manfield vs. Scott Lipp'
 published: '2016-07-31'
 column_slug: null

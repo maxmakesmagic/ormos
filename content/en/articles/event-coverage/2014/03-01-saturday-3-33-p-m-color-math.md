@@ -2,7 +2,6 @@
 id: dt0j41xz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-01-saturday-3-33-p-m-color-math
 title: Saturday, 3:33 p.m. – Color Math
 published: '2014-03-01'
 column_slug: event-coverage

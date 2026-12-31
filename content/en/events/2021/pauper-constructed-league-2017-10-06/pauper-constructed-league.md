@@ -2,7 +2,6 @@
 id: depdhv9m
 kind: event
 lang: en
-path: /en/events/2021/pauper-constructed-league-2017-10-06/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-10-06'
 column_slug: null

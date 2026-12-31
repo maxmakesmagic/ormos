@@ -2,7 +2,6 @@
 id: y9vfmsaz
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-10-23/legacy-league
 title: Legacy League
 published: '2021-10-23'
 column_slug: null

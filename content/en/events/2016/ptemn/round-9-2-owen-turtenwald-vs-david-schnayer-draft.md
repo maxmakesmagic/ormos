@@ -2,7 +2,6 @@
 id: 6hsg4k7w
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-9-2-owen-turtenwald-vs-david-schnayer-draft
 title: 'Round 9: (2) Owen Turtenwald vs. David Schnayer (Draft)'
 published: '2016-08-06'
 column_slug: null

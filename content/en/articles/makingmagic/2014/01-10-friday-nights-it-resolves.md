@@ -2,7 +2,6 @@
 id: 7zfn9rn5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/01-10-friday-nights-it-resolves
 title: 'Friday Nights: "It Resolves"'
 published: '2014-01-10'
 column_slug: makingmagic

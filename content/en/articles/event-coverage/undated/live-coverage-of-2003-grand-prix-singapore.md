@@ -2,7 +2,6 @@
 id: 5cqj4k4q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2003-grand-prix-singapore
 title: Live Coverage of 2003 Grand Prix Singapore
 published: null
 column_slug: event-coverage

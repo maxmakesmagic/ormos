@@ -2,7 +2,6 @@
 id: tcjems0y
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-26-round-6-results
 title: Round 6 Results
 published: '2008-07-26'
 column_slug: event-coverage

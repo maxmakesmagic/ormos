@@ -2,7 +2,6 @@
 id: ey94c6pj
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

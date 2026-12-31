@@ -2,7 +2,6 @@
 id: gvss8ck2
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/05-31-round-2-pairings
 title: Round 2 Pairings
 published: '2002-05-31'
 column_slug: event-coverage

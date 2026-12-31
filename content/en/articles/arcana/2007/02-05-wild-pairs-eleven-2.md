@@ -2,7 +2,6 @@
 id: cfpn897m
 kind: article
 lang: en
-path: /en/articles/arcana/2007/02-05-wild-pairs-eleven-2
 title: Wild Pair’s Eleven
 published: '2007-02-05'
 column_slug: arcana

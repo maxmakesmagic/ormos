@@ -2,7 +2,6 @@
 id: 9cgk18pb
 kind: event
 lang: en
-path: /en/events/2002/milwaukee02/grand-prix-milwaukee-2002-trials
 title: Grand Prix - Milwaukee 2002 Trials
 published: null
 column_slug: null

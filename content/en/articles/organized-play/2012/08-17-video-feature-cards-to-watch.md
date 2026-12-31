@@ -2,7 +2,6 @@
 id: 9vzr4e23
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-17-video-feature-cards-to-watch
 title: 'Video Feature: Cards to Watch'
 published: '2012-08-17'
 column_slug: organized-play

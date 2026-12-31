@@ -2,7 +2,6 @@
 id: zsbts8a1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-16-round-7-standings
 title: Round 7 Standings
 published: '2005-07-16'
 column_slug: event-coverage

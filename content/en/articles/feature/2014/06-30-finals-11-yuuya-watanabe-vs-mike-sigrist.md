@@ -2,7 +2,6 @@
 id: 9c964dse
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-30-finals-11-yuuya-watanabe-vs-mike-sigrist
 title: 'FINALS: (11) YUUYA WATANABE VS. MIKE SIGRIST'
 published: '2014-06-30'
 column_slug: feature

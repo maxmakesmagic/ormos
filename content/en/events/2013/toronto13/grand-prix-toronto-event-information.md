@@ -2,7 +2,6 @@
 id: mbrpssd3
 kind: event
 lang: en
-path: /en/events/2013/toronto13/grand-prix-toronto-event-information
 title: Grand Prix Toronto Event Information
 published: null
 column_slug: null

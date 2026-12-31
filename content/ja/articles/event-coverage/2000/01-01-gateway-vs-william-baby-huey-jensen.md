@@ -2,7 +2,6 @@
 id: jt7c27xd
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-gateway-vs-william-baby-huey-jensen
 title: 'Gateway 準決勝: 石田格 vs. William "Baby Huey" Jensen'
 published: '2000-01-01'
 column_slug: event-coverage

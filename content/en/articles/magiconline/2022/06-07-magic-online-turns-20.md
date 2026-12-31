@@ -2,7 +2,6 @@
 id: 3h3gch9m
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/06-07-magic-online-turns-20
 title: Magic Online Turns 20!
 published: '2022-06-07'
 column_slug: magiconline

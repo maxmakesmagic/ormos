@@ -2,7 +2,6 @@
 id: 2w5v6ctn
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/08-02-round-15-pairings
 title: Round 15 Pairings
 published: '2008-08-02'
 column_slug: event-coverage

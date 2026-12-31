@@ -2,7 +2,6 @@
 id: pdknms42
 kind: event
 lang: en
-path: /en/events/2015/gppar15/semifinals-kyoungsoo-kim-red-aggro-vs-zan-syed-green-white-company
 title: Semifinals - Kyoungsoo Kim (Red Aggro) vs. Zan Syed (Green/White Company)
 published: '2015-05-10'
 column_slug: null

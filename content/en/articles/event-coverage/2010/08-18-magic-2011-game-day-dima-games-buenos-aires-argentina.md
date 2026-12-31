@@ -2,7 +2,6 @@
 id: 65s1trhv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-18-magic-2011-game-day-dima-games-buenos-aires-argentina
 title: 'Magic 2011 Game Day: Dima Games, Buenos Aires, Argentina'
 published: '2010-08-18'
 column_slug: event-coverage

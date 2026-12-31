@@ -2,7 +2,6 @@
 id: ma78c0f5
 kind: event
 lang: en
-path: /en/events/2017/gpman17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-06-04'
 column_slug: null

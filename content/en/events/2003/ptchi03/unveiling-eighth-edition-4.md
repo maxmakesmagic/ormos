@@ -2,7 +2,6 @@
 id: pzs2r1ke
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/unveiling-eighth-edition-4
 title: Unveiling Eighth Edition
 published: '2003-01-17'
 column_slug: null

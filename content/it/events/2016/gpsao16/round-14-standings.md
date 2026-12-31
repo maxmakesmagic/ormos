@@ -2,7 +2,6 @@
 id: 5ysz86an
 kind: event
 lang: it
-path: /it/events/2016/gpsao16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-07-03'
 column_slug: null

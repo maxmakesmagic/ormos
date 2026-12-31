@@ -2,7 +2,6 @@
 id: m8styg4x
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpkob12/grand-prix-koba-round-6-pairings
 title: Grand Prix Koba Round 6 Pairings
 published: '2012-02-18'
 column_slug: null

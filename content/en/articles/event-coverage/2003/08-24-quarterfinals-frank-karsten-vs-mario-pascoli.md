@@ -2,7 +2,6 @@
 id: hxmzv6b4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-quarterfinals-frank-karsten-vs-mario-pascoli
 title: 'Quarterfinals: Frank Karsten vs. Mario Pascoli'
 published: '2003-08-24'
 column_slug: event-coverage

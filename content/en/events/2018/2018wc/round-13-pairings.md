@@ -2,7 +2,6 @@
 id: avg3gwsn
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-13-pairings
 title: Round 13 Pairings
 published: '2018-09-19'
 column_slug: null

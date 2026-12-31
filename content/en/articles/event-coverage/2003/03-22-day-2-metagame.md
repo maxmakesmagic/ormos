@@ -2,7 +2,6 @@
 id: 65cwvxwc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-22-day-2-metagame
 title: Day 2 Metagame
 published: '2003-03-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: afvaxr9d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-interesting-m14-team-sealed-decklists-2
 title: Interesting M14 Team Sealed Decklists
 published: '2013-08-02'
 column_slug: event-coverage

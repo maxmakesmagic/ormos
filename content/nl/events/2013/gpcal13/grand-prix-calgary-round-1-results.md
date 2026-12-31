@@ -2,7 +2,6 @@
 id: fb69x5pm
 kind: event
 lang: nl
-path: /nl/events/2013/gpcal13/grand-prix-calgary-round-1-results
 title: Grand Prix Calgary Round 1 Results
 published: '2013-07-27'
 column_slug: null

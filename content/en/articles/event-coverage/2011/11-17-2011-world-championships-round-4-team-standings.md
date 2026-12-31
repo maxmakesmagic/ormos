@@ -2,7 +2,6 @@
 id: n3hv6dd2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-2011-world-championships-round-4-team-standings
 title: 2011 World Championships Round 4 Team Standings
 published: '2011-11-17'
 column_slug: event-coverage

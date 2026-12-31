@@ -2,7 +2,6 @@
 id: 0qycnbxy
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/06-22-vintage-cube-update
 title: Vintage Cube Update
 published: '2016-06-22'
 column_slug: magiconline

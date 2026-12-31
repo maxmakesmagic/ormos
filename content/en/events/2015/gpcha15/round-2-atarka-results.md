@@ -2,7 +2,6 @@
 id: jmxf7r8g
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-2-atarka-results
 title: ROUND 2 ATARKA RESULTS
 published: '2015-06-13'
 column_slug: null

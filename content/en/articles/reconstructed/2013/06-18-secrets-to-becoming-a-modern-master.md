@@ -2,7 +2,6 @@
 id: nnj7qaf4
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/06-18-secrets-to-becoming-a-modern-master
 title: Secrets to Becoming a Modern Master
 published: '2013-06-18'
 column_slug: reconstructed

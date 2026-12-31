@@ -2,7 +2,6 @@
 id: ymzzmy5m
 kind: event
 lang: en
-path: /en/events/2011/gpmon11/grand-prix-montreal-round-2-sorin-standings
 title: Grand Prix Montreal Round 2 "Sorin" Standings
 published: '2011-09-17'
 column_slug: null

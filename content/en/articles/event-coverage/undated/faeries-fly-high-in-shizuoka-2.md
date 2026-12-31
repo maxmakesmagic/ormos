@@ -2,7 +2,6 @@
 id: qdg9qp7x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/faeries-fly-high-in-shizuoka-2
 title: Faeries Fly High in Shizuoka!
 published: null
 column_slug: event-coverage

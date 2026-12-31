@@ -2,7 +2,6 @@
 id: fxn3e87g
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-10-unanswered-questions-innistrad
 title: 'Unanswered Questions: Innistrad'
 published: '2011-10-10'
 column_slug: feature

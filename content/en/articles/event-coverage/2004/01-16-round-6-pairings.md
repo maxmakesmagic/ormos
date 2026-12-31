@@ -2,7 +2,6 @@
 id: 45nzd8n8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-16-round-6-pairings
 title: Round 6 Pairings
 published: '2004-01-16'
 column_slug: event-coverage

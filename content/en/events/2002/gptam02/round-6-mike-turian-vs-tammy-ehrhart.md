@@ -2,7 +2,6 @@
 id: 7pkhwxxm
 kind: event
 lang: en
-path: /en/events/2002/gptam02/round-6-mike-turian-vs-tammy-ehrhart
 title: 'Round 6: Mike Turian vs. Tammy Ehrhart'
 published: null
 column_slug: null

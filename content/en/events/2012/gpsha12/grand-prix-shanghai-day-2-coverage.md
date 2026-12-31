@@ -2,7 +2,6 @@
 id: t5q5xs15
 kind: event
 lang: en
-path: /en/events/2012/gpsha12/grand-prix-shanghai-day-2-coverage
 title: Grand Prix Shanghai Day 2 Coverage
 published: '2012-07-29'
 column_slug: null

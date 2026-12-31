@@ -2,7 +2,6 @@
 id: 1smpwyxk
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/09-25-the-magic-online-cube-returns
 title: The Magic Online Cube Returns!
 published: '2012-09-25'
 column_slug: magiconline

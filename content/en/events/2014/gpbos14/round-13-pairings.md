@@ -2,7 +2,6 @@
 id: 8e274nnn
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2014-07-27'
 column_slug: null

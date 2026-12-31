@@ -2,7 +2,6 @@
 id: 3k8d04qh
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-24-wallpaper-of-the-week-archdemon-of-unx
 title: 'Wallpaper of the Week: Archdemon of Unx'
 published: '2008-10-24'
 column_slug: feature

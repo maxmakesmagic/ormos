@@ -2,7 +2,6 @@
 id: yvc7nadc
 kind: event
 lang: de
-path: /de/events/2008/gernat08/pairings-round-3
 title: Pairings Round 3
 published: '2008-08-29'
 column_slug: null

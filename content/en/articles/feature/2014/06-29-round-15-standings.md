@@ -2,7 +2,6 @@
 id: 8yqmkyft
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-round-15-standings
 title: ROUND 15 STANDINGS
 published: '2014-06-29'
 column_slug: feature

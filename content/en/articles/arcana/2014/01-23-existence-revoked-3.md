@@ -2,7 +2,6 @@
 id: eskydvze
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-23-existence-revoked-3
 title: Existence Revoked
 published: '2014-01-23'
 column_slug: arcana

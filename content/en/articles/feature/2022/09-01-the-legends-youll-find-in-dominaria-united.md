@@ -2,7 +2,6 @@
 id: 2x27z5dp
 kind: article
 lang: en
-path: /en/articles/feature/2022/09-01-the-legends-youll-find-in-dominaria-united
 title: The Legends You'll Find in Dominaria United
 published: '2022-09-01'
 column_slug: feature

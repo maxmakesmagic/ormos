@@ -2,7 +2,6 @@
 id: bnqwa2xq
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-final-standings-by-score
 title: Final Standings (By Score)
 published: '2015-09-02'
 column_slug: event-coverage

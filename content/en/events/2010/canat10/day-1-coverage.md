@@ -2,7 +2,6 @@
 id: 8gyw9z9m
 kind: event
 lang: en
-path: /en/events/2010/canat10/day-1-coverage
 title: Day 1 Coverage
 published: '2010-07-24'
 column_slug: null

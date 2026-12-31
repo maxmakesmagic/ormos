@@ -2,7 +2,6 @@
 id: 23za3x36
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/spotlight-on-team-scottsdale-foundation
 title: Spotlight on Team Scottsdale Foundation
 published: '2016-03-13'
 column_slug: null

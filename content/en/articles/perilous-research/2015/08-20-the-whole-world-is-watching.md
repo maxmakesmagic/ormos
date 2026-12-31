@@ -2,7 +2,6 @@
 id: qhpnarxj
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/08-20-the-whole-world-is-watching
 title: The Whole World Is Watching
 published: '2015-08-20'
 column_slug: perilous-research

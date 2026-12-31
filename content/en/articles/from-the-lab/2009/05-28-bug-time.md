@@ -2,7 +2,6 @@
 id: 3xdhh798
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/05-28-bug-time
 title: Bug Time
 published: '2009-05-28'
 column_slug: from-the-lab

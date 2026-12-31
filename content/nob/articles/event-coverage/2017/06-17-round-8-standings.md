@@ -2,7 +2,6 @@
 id: 5me41rnt
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2017/06-17-round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-06-17'
 column_slug: event-coverage

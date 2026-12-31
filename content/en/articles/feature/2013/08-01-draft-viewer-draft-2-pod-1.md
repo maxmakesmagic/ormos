@@ -2,7 +2,6 @@
 id: 8dy64c42
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-draft-viewer-draft-2-pod-1
 title: 'DRAFT VIEWER: DRAFT 2, POD 1'
 published: '2013-08-01'
 column_slug: feature

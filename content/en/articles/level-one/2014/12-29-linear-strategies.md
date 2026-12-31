@@ -2,7 +2,6 @@
 id: gy32m8ne
 kind: article
 lang: en
-path: /en/articles/level-one/2014/12-29-linear-strategies
 title: Linear Strategies
 published: '2014-12-29'
 column_slug: level-one

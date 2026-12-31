@@ -2,7 +2,6 @@
 id: g04kpd7e
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/09-28-last-chance-qualifier
 title: Last Chance Qualifier
 published: '2002-09-28'
 column_slug: event-coverage

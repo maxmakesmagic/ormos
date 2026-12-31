@@ -2,7 +2,6 @@
 id: zq1hb062
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-31-wallpaper-of-the-week-hellkite-overlord
 title: 'Wallpaper of the Week: Hellkite Overlord'
 published: '2008-10-31'
 column_slug: feature

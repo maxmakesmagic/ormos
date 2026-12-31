@@ -2,7 +2,6 @@
 id: 1cgb63yp
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/09-14-grand-prix-detroit-round-9-standings
 title: Grand Prix Detroit Round 9 Standings
 published: '2013-09-14'
 column_slug: event-coverage

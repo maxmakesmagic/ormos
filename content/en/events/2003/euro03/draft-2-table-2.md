@@ -2,7 +2,6 @@
 id: ghe1dzwj
 kind: event
 lang: en
-path: /en/events/2003/euro03/draft-2-table-2
 title: 'Draft 2: Table 2'
 published: null
 column_slug: null

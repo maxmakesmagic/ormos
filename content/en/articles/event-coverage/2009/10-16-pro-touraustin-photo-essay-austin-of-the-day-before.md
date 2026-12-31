@@ -2,7 +2,6 @@
 id: 1v4m2vwe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-16-pro-touraustin-photo-essay-austin-of-the-day-before
 title: 'Pro Tour–Austin Photo Essay: Austin of the Day Before'
 published: '2009-10-16'
 column_slug: event-coverage

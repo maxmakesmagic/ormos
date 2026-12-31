@@ -2,7 +2,6 @@
 id: f72hp24a
 kind: event
 lang: en
-path: /en/events/2002/canat02/draft-2-matt-vienneau
 title: 'Draft 2: Matt Vienneau'
 published: null
 column_slug: null

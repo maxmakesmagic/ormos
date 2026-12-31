@@ -2,7 +2,6 @@
 id: zc3zrrnp
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/09-24-savage-punch
 title: Savage Punch
 published: '2014-09-24'
 column_slug: wallpapers

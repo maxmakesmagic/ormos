@@ -2,7 +2,6 @@
 id: pk9ph72t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-standings-by-score-10
 title: Round 5 Standings (by Score)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g5tzvcs8
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-13-eighth-edition-rollout-invasion
 title: Eighth Edition Rollout - Invasion
 published: '2003-06-13'
 column_slug: eighthedition

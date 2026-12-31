@@ -2,7 +2,6 @@
 id: 957dmbq7
 kind: article
 lang: en
-path: /en/articles/podcasts/2007/02-17-pro-tour-geneva-in-review
 title: Pro Tour-Geneva in Review
 published: '2007-02-17'
 column_slug: podcasts

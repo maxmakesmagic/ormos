@@ -2,7 +2,6 @@
 id: qys99tmp
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/01-24-meat-cute-a-necromantic-comedy-2
 title: 'Meat Cute: A Necromantic Comedy'
 published: '2014-01-24'
 column_slug: theweekthatwas

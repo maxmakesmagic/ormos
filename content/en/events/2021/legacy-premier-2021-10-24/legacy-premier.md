@@ -2,7 +2,6 @@
 id: jsc5sk7p
 kind: event
 lang: en
-path: /en/events/2021/legacy-premier-2021-10-24/legacy-premier
 title: Legacy Premier
 published: '2021-10-24'
 column_slug: null

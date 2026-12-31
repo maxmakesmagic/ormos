@@ -2,7 +2,6 @@
 id: 9186v1tf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/katsuhiro-conquers-in-yokohama
 title: Katsuhiro Conquers in Yokohama
 published: null
 column_slug: event-coverage

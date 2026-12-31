@@ -2,7 +2,6 @@
 id: 57e8s2vm
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/03-23-march-of-the-machine-episode-6-the-last-to-leave
 title: 'March of the Machine | Episode 6: The Last to Leave'
 published: '2023-03-23'
 column_slug: magic-story

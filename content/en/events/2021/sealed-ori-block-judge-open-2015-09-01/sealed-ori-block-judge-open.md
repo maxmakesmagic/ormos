@@ -2,7 +2,6 @@
 id: 5v96n0ys
 kind: event
 lang: en
-path: /en/events/2021/sealed-ori-block-judge-open-2015-09-01/sealed-ori-block-judge-open
 title: Sealed ORI Block Judge Open
 published: '2015-09-01'
 column_slug: null

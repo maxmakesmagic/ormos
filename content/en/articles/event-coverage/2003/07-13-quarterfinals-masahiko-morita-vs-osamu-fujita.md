@@ -2,7 +2,6 @@
 id: xdzhy2zt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-quarterfinals-masahiko-morita-vs-osamu-fujita
 title: 'Quarterfinals: Masahiko Morita vs. Osamu Fujita'
 published: '2003-07-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h55sddd0
 kind: event
 lang: de
-path: /de/events/2013/gpant13/grand-prix-antwerp-2013-round-11-results
 title: Grand Prix Antwerp 2013 Round 11 Results
 published: '2013-10-27'
 column_slug: null

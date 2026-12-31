@@ -2,7 +2,6 @@
 id: 9fynwhv4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-antoine-ruel-vs-jan-doise
 title: 'Quarterfinal Feature Match: Antoine Ruel vs. Jan Doise'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: egw38xn9
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-02-06'
 column_slug: null

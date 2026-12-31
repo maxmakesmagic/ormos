@@ -2,7 +2,6 @@
 id: zwg4mk1n
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/finals-the-most-important-meal-of-the-day
 title: 'Finals: The Most Important Meal of the Day'
 published: '2012-10-21'
 column_slug: null

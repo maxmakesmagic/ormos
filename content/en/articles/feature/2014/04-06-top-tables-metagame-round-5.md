@@ -2,7 +2,6 @@
 id: ey4jp2jk
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-06-top-tables-metagame-round-5
 title: TOP TABLES METAGAME - ROUND 5
 published: '2014-04-06'
 column_slug: feature

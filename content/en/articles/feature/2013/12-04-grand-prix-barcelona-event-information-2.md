@@ -2,7 +2,6 @@
 id: jqwh3896
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-04-grand-prix-barcelona-event-information-2
 title: Grand Prix Barcelona Event Information
 published: '2013-12-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: yj91v90m
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/02-05-straight-to-video
 title: Straight to Video
 published: '2015-02-05'
 column_slug: command-tower

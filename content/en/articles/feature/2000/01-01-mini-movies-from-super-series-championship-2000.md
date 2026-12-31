@@ -2,7 +2,6 @@
 id: fq0zdz0c
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-mini-movies-from-super-series-championship-2000
 title: Mini-Movies from Super Series Championship 2000
 published: '2000-01-01'
 column_slug: feature

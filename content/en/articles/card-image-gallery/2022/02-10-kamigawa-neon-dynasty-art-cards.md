@@ -2,7 +2,6 @@
 id: fbeaebx7
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/02-10-kamigawa-neon-dynasty-art-cards
 title: 'Kamigawa: Neon Dynasty Art Cards'
 published: '2022-02-10'
 column_slug: card-image-gallery

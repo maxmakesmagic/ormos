@@ -2,7 +2,6 @@
 id: 9ndwmd51
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-25-round-11-brock-parker-vs-jeff-garza
 title: 'Round 11: Brock Parker vs. Jeff Garza'
 published: '2004-07-25'
 column_slug: event-coverage

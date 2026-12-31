@@ -2,7 +2,6 @@
 id: 4pbmekay
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/05-07-smashing-the-mirror
 title: Smashing the Mirror
 published: '2015-05-07'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: qe27kps0
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/04-10-off-and-on
 title: Off and On
 published: '2002-04-10'
 column_slug: uncommonknowledge

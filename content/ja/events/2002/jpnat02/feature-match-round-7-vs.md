@@ -2,7 +2,6 @@
 id: r7jmka2n
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/feature-match-round-7-vs
 title: Feature Match Round 7 藤田憲一 vs. 岡本尋
 published: '2002-06-01'
 column_slug: null

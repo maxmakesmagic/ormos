@@ -2,7 +2,6 @@
 id: rjjct2wd
 kind: event
 lang: en
-path: /en/events/2015/gplyo15/dead-mans-hand-a-puzzle-with-allies-and-eldrazi
 title: 'Dead Man''s Hand: A Puzzle with Allies and Eldrazi'
 published: '2015-10-31'
 column_slug: null

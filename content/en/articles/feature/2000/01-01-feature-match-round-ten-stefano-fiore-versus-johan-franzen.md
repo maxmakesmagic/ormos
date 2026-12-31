@@ -2,7 +2,6 @@
 id: 5dga6900
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-feature-match-round-ten-stefano-fiore-versus-johan-franzen
 title: Feature Match Round Ten - Stefano Fiore versus Johan Franzen
 published: '2000-01-01'
 column_slug: feature

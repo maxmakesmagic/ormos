@@ -2,7 +2,6 @@
 id: tkvns9ya
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/05-27-once-more-unto-the-mailbox-dear-friends
 title: Once More Unto the Mailbox, Dear Friends
 published: '2009-05-27'
 column_slug: savortheflavor

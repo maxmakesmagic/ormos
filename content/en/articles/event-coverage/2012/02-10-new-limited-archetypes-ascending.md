@@ -2,7 +2,6 @@
 id: cn830020
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-new-limited-archetypes-ascending
 title: New Limited Archetypes Ascending
 published: '2012-02-10'
 column_slug: event-coverage

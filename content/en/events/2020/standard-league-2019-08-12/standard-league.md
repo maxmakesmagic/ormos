@@ -2,7 +2,6 @@
 id: 7rmx7zde
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2019-08-12/standard-league
 title: Standard League
 published: '2019-08-12'
 column_slug: null

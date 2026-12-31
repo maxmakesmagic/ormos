@@ -2,7 +2,6 @@
 id: b7r7f0en
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/11-05-law-of-the-sword
 title: Law of the Sword
 published: '2004-11-05'
 column_slug: buildingonabudget

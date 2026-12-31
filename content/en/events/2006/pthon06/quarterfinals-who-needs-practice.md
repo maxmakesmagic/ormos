@@ -2,7 +2,6 @@
 id: te63btse
 kind: event
 lang: en
-path: /en/events/2006/pthon06/quarterfinals-who-needs-practice
 title: 'Quarterfinals: Who Needs Practice?'
 published: null
 column_slug: null

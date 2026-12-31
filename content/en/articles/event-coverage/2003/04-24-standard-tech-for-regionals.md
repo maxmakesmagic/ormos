@@ -2,7 +2,6 @@
 id: evx89qje
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-24-standard-tech-for-regionals
 title: Standard Tech for Regionals
 published: '2003-04-24'
 column_slug: event-coverage

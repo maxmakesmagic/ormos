@@ -2,7 +2,6 @@
 id: r1yaf5r7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/09-02-big-boros-brew
 title: Big Boros Brew
 published: '2013-09-02'
 column_slug: daily-deck

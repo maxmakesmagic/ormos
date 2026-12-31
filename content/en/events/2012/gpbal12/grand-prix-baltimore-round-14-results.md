@@ -2,7 +2,6 @@
 id: 0dy9yydy
 kind: event
 lang: en
-path: /en/events/2012/gpbal12/grand-prix-baltimore-round-14-results
 title: Grand Prix Baltimore Round 14 Results
 published: '2012-02-25'
 column_slug: null

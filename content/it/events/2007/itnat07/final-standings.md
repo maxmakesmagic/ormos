@@ -2,7 +2,6 @@
 id: 1xxgd2d3
 kind: event
 lang: it
-path: /it/events/2007/itnat07/final-standings
 title: Final Standings
 published: null
 column_slug: null

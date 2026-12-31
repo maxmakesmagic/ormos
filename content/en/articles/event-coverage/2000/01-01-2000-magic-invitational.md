@@ -2,7 +2,6 @@
 id: vde7kpcn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2000-magic-invitational
 title: 2000 Magic Invitational
 published: '2000-01-01'
 column_slug: event-coverage

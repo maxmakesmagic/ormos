@@ -2,7 +2,6 @@
 id: 3h7jgj9q
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-13-vs
 title: 'Round 13: 安藤玲二 vs. 森勝洋'
 published: '2000-01-01'
 column_slug: event-coverage

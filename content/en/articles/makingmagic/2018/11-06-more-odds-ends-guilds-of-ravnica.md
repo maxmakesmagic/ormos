@@ -2,7 +2,6 @@
 id: h942neym
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/11-06-more-odds-ends-guilds-of-ravnica
 title: 'More Odds & Ends: Guilds of Ravnica'
 published: '2018-11-06'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: gcjwwqyz
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-tokyo-to
 title: '2004 Champs: Tokyo-to'
 published: null
 column_slug: null

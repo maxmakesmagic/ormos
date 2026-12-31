@@ -2,7 +2,6 @@
 id: 7e8m1yqj
 kind: event
 lang: en
-path: /en/events/2014/gpmad14/delving-with-ivan-floch
 title: DELVING WITH IVAN FLOCH
 published: '2014-11-16'
 column_slug: null

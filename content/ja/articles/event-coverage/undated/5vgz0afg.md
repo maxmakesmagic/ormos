@@ -2,7 +2,6 @@
 id: 5vgz0afg
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/5vgz0afg
 title: オンスロート談義 第四回 赤
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9rh7keqg
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-9-pairings
 title: Round 9 Pairings
 published: '2019-01-03'
 column_slug: null

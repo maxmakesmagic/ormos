@@ -2,7 +2,6 @@
 id: bnkr0mdf
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winners-decklists-bnkr0mdf
 title: Grand Prix Trial Winners' Decklists
 published: 2015-05-09
 event_code: null

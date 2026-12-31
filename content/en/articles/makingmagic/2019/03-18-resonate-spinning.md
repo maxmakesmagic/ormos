@@ -2,7 +2,6 @@
 id: 5kck5txe
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/03-18-resonate-spinning
 title: Resonate Spinning
 published: '2019-03-18'
 column_slug: makingmagic

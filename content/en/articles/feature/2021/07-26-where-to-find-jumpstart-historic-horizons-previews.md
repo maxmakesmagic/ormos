@@ -2,7 +2,6 @@
 id: 4jyydz0e
 kind: article
 lang: en
-path: /en/articles/feature/2021/07-26-where-to-find-jumpstart-historic-horizons-previews
 title: 'Where to Find Jumpstart: Historic Horizons Previews'
 published: '2021-07-26'
 column_slug: feature

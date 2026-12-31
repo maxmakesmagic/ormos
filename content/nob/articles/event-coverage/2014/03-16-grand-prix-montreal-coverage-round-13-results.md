@@ -2,7 +2,6 @@
 id: 29xxpx8s
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2014/03-16-grand-prix-montreal-coverage-round-13-results
 title: Grand Prix Montreal Coverage Round 13 Results
 published: '2014-03-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6q2877dz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-english
 title: Draft 1 (English)
 published: '2000-01-01'
 column_slug: event-coverage

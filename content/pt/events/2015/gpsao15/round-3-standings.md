@@ -2,7 +2,6 @@
 id: sm0tysy4
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-05-02'
 column_slug: null

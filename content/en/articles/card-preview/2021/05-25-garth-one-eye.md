@@ -2,7 +2,6 @@
 id: x91f806g
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/05-25-garth-one-eye
 title: Garth One-Eye
 published: '2021-05-25'
 column_slug: card-preview

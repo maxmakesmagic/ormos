@@ -2,7 +2,6 @@
 id: qpvpjbqp
 kind: event
 lang: en
-path: /en/events/2005/usnat05/play-in-game-tickets-are-punched-but-whos-on-the-team-jonathan-sonne-vs-michael
 title: 'Play-in Game: Tickets are Punched, but Who''s on the Team? Jonathan Sonne
   vs. Michael Patnik'
 published: null

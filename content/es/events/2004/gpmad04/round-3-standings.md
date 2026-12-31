@@ -2,7 +2,6 @@
 id: m7nhevvx
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

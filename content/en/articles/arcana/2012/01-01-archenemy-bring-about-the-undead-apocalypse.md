@@ -2,7 +2,6 @@
 id: 06hc08q4
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-01-archenemy-bring-about-the-undead-apocalypse
 title: 'Archenemy: Bring About the Undead Apocalypse'
 published: '2012-01-01'
 column_slug: arcana

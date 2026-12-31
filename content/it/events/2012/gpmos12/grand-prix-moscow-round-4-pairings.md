@@ -2,7 +2,6 @@
 id: 3vbpfenw
 kind: event
 lang: it
-path: /it/events/2012/gpmos12/grand-prix-moscow-round-4-pairings
 title: Grand Prix Moscow Round 4 Pairings
 published: '2012-09-15'
 column_slug: null

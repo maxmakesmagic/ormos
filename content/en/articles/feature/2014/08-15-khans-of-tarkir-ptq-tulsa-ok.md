@@ -2,7 +2,6 @@
 id: 3gp1z95x
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-15-khans-of-tarkir-ptq-tulsa-ok
 title: Khans of Tarkir PTQ Tulsa, OK
 published: '2014-08-15'
 column_slug: feature

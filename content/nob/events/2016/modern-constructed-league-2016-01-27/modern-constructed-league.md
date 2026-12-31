@@ -2,7 +2,6 @@
 id: 5rvy8qj8
 kind: event
 lang: nob
-path: /nob/events/2016/modern-constructed-league-2016-01-27/modern-constructed-league
 title: Modern Constructed League
 published: '2016-01-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fevm5p3z
 kind: event
 lang: nob
-path: /nob/events/2022/pioneer-league-2020-03-19/pioneer-league
 title: Pioneer League
 published: '2020-03-19'
 column_slug: null

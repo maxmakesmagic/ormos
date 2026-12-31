@@ -2,7 +2,6 @@
 id: 90ak8rmw
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/01-13-phage-against-the-machine
 title: Phage Against the Machine
 published: '2003-01-13'
 column_slug: makingmagic

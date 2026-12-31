@@ -2,7 +2,6 @@
 id: n6803wk9
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-2-pairings-3
 title: Round 2 Pairings
 published: null
 column_slug: null

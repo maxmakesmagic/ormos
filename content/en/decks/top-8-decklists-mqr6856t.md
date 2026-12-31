@@ -2,7 +2,6 @@
 id: mqr6856t
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-mqr6856t
 title: Top 8 Decklists
 published: 2017-03-19
 event_code: null

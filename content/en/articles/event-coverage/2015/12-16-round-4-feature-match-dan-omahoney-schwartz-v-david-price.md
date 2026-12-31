@@ -2,7 +2,6 @@
 id: c774yapn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-4-feature-match-dan-omahoney-schwartz-v-david-price
 title: 'Round 4 Feature Match: Dan O''Mahoney-Schwartz v. David Price'
 published: '2015-12-16'
 column_slug: event-coverage

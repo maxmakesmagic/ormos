@@ -2,7 +2,6 @@
 id: nqgvxfab
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-08-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sqd4wmke
 kind: event
 lang: it
-path: /it/events/2011/itnat11/i-falchi-di-calvetto-ghermiscono-il-titolo
 title: I Falchi Di Calvetto Ghermiscono Il Titolo!
 published: '2011-07-31'
 column_slug: null

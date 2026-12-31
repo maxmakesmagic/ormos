@@ -2,7 +2,6 @@
 id: qkxfd1nc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/01-02-playing-by-their-own-rules
 title: Playing By Their Own Rules
 published: '2012-01-02'
 column_slug: makingmagic

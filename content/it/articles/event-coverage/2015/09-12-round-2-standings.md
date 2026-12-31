@@ -2,7 +2,6 @@
 id: tg6dgyg2
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/09-12-round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-09-12'
 column_slug: event-coverage

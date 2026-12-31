@@ -2,7 +2,6 @@
 id: 6x72ebyx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-07-u-s-national-championship-finals-ali-aintrazi-vs-david-ochoa
 title: U.S. National Championship Finals – Ali Aintrazi vs. David Ochoa
 published: '2011-08-07'
 column_slug: event-coverage

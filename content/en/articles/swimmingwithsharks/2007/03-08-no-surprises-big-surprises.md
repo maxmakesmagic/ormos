@@ -2,7 +2,6 @@
 id: 38fr2nqm
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/03-08-no-surprises-big-surprises
 title: No Surprises... Big Surprises?
 published: '2007-03-08'
 column_slug: swimmingwithsharks

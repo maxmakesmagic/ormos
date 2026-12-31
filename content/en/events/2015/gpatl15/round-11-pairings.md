@@ -2,7 +2,6 @@
 id: sps5s6m8
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-11-15'
 column_slug: null

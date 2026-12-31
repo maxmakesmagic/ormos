@@ -2,7 +2,6 @@
 id: taks417r
 kind: event
 lang: pt
-path: /pt/events/2017/gppoa17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-03-18'
 column_slug: null

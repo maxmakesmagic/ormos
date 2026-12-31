@@ -2,7 +2,6 @@
 id: b9z9kfvq
 kind: event
 lang: en
-path: /en/events/2007/gpnott05/day-2-blog-archive
 title: Day 2 Blog Archive
 published: null
 column_slug: null

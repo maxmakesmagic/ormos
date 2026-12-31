@@ -2,7 +2,6 @@
 id: kzjft0vj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-round-18-wrong-time-for-a-bad-matchup
 title: 'Round 18: Wrong Time for a Bad Matchup'
 published: '2005-12-02'
 column_slug: event-coverage

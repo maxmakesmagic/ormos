@@ -2,7 +2,6 @@
 id: g4723hbj
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/06-08-last-minute-thoughts
 title: Last-Minute Thoughts
 published: '2007-06-08'
 column_slug: theweekthatwas

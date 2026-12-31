@@ -2,7 +2,6 @@
 id: dn2fedg7
 kind: event
 lang: en
-path: /en/events/2022/standard-mocs-2017-11-12/standard-mocs
 title: Standard MOCS
 published: '2017-11-12'
 column_slug: null

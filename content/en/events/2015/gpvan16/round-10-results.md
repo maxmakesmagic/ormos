@@ -2,7 +2,6 @@
 id: htxvfhth
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-01-31'
 column_slug: null

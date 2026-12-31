@@ -2,7 +2,6 @@
 id: 99dwmff4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-15-grand-prix-minneapolis-round-14-results
 title: 'Grand Prix Minneapolis: Round 14 Results'
 published: '2009-11-15'
 column_slug: event-coverage

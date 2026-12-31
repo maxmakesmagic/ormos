@@ -2,7 +2,6 @@
 id: kfjdst13
 kind: event
 lang: en
-path: /en/events/2007/ptval07/top-8-profiles
 title: Top 8 Profiles
 published: null
 column_slug: null

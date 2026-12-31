@@ -2,7 +2,6 @@
 id: 93gyza8e
 kind: event
 lang: de
-path: /de/events/2010/ptsd10/pro-toursan-diego-round-13-pairings
 title: Pro Tour–San Diego Round 13 Pairings
 published: '2010-02-20'
 column_slug: null

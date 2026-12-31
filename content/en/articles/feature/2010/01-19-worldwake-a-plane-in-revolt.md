@@ -2,7 +2,6 @@
 id: r475m4g0
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-19-worldwake-a-plane-in-revolt
 title: 'Worldwake: A Plane in Revolt'
 published: '2010-01-19'
 column_slug: feature

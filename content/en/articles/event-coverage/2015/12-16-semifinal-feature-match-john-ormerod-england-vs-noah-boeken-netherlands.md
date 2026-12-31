@@ -2,7 +2,6 @@
 id: neypq1n1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-semifinal-feature-match-john-ormerod-england-vs-noah-boeken-netherlands
 title: 'Semifinal Feature Match: John Ormerod (England) vs. Noah Boeken (Netherlands)'
 published: '2015-12-16'
 column_slug: event-coverage

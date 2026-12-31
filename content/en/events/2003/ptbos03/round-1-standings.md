@@ -2,7 +2,6 @@
 id: ad123yx7
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

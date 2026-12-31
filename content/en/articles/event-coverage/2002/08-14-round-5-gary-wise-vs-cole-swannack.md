@@ -2,7 +2,6 @@
 id: 0840m4h5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-round-5-gary-wise-vs-cole-swannack
 title: 'Round 5: Gary Wise vs. Cole Swannack'
 published: '2002-08-14'
 column_slug: event-coverage

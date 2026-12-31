@@ -2,7 +2,6 @@
 id: mr25cgqz
 kind: event
 lang: en
-path: /en/articles/event-coverage/1998/04-26-grand-prix-antwerp-1998
 title: Grand Prix Antwerp 1998
 published: '1998-04-26'
 column_slug: event-coverage

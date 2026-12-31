@@ -2,7 +2,6 @@
 id: f04k2nbt
 kind: event
 lang: en
-path: /en/events/2003/worlds03/draft-2-table-1
 title: 'Draft 2: Table 1'
 published: null
 column_slug: null

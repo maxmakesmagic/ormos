@@ -2,7 +2,6 @@
 id: mf2xedtn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/05-14-round-1-pods
 title: Round 1 Pods
 published: '2004-05-14'
 column_slug: event-coverage

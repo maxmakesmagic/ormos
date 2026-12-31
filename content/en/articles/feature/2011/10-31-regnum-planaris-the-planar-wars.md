@@ -2,7 +2,6 @@
 id: 9q9jqnze
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-31-regnum-planaris-the-planar-wars
 title: Regnum Planaris – The Planar Wars
 published: '2011-10-31'
 column_slug: feature

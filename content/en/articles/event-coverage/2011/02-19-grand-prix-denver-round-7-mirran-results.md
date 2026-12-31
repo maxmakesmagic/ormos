@@ -2,7 +2,6 @@
 id: cj82spqe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-19-grand-prix-denver-round-7-mirran-results
 title: Grand Prix Denver Round 7 Mirran Results
 published: '2011-02-19'
 column_slug: event-coverage

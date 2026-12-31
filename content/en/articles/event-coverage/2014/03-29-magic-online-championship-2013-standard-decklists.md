@@ -2,7 +2,6 @@
 id: evfvdqsf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-29-magic-online-championship-2013-standard-decklists
 title: Magic Online Championship 2013 Standard Decklists
 published: '2014-03-29'
 column_slug: event-coverage

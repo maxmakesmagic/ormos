@@ -2,7 +2,6 @@
 id: fgmjfqx7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-let-the-spirit-guide-you
 title: Round 13:Let the Spirit Guide You
 published: null
 column_slug: event-coverage

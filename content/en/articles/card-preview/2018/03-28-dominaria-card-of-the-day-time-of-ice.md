@@ -2,7 +2,6 @@
 id: pc4gx6yf
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/03-28-dominaria-card-of-the-day-time-of-ice
 title: 'Dominaria Card of the Day: Time of Ice'
 published: '2018-03-28'
 column_slug: card-preview

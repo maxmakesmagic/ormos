@@ -2,7 +2,6 @@
 id: 4kme6b53
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/01-07-at-deaths-door-part-2
 title: At Death's Door, Part 2
 published: '2020-01-07'
 column_slug: makingmagic

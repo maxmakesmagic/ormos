@@ -2,7 +2,6 @@
 id: 4ebxbnry
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-draft-2-neil-reeves
 title: 'Draft 2: Neil Reeves'
 published: '2003-06-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w3zjffma
 kind: event
 lang: en
-path: /en/events/2017/pauper-challenge-2017-08-21/pauper-challenge
 title: Pauper Challenge
 published: '2017-08-21'
 column_slug: null

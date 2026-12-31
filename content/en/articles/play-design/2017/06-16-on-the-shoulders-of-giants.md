@@ -2,7 +2,6 @@
 id: qd5ksvv0
 kind: article
 lang: en
-path: /en/articles/play-design/2017/06-16-on-the-shoulders-of-giants
 title: On the Shoulders of Giants
 published: '2017-06-16'
 column_slug: play-design

@@ -2,7 +2,6 @@
 id: w7ssk642
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/05-09-blue-round-3-results
 title: Blue Round 3 Results
 published: '2010-05-09'
 column_slug: event-coverage

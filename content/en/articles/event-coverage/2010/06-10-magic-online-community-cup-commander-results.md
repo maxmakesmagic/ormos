@@ -2,7 +2,6 @@
 id: 0y2jk7fm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-10-magic-online-community-cup-commander-results
 title: 'Magic Online Community Cup: Commander Results'
 published: '2010-06-10'
 column_slug: event-coverage

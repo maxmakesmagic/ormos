@@ -2,7 +2,6 @@
 id: k0rbkvk7
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/11-07-standard-singleton-premier-66483009
 title: 'Standard Singleton Premier #66483009'
 published: '2009-11-07'
 column_slug: magic-online-results

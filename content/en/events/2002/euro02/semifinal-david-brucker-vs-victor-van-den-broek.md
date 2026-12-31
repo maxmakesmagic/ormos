@@ -2,7 +2,6 @@
 id: gpgdtwe5
 kind: event
 lang: en
-path: /en/events/2002/euro02/semifinal-david-brucker-vs-victor-van-den-broek
 title: 'Semifinal: David Brucker vs. Victor van den Broek'
 published: null
 column_slug: null

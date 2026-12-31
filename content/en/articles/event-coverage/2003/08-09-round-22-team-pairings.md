@@ -2,7 +2,6 @@
 id: t5r27j7g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-09-round-22-team-pairings
 title: Round 22 Team Pairings
 published: '2003-08-09'
 column_slug: event-coverage

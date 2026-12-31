@@ -2,7 +2,6 @@
 id: 1v6hx9t4
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/round-8-feature-match-andreas-ganz-vs-14-jacob-wilson
 title: 'ROUND 8 FEATURE MATCH: ANDREAS GANZ VS. (14)JACOB WILSON'
 published: '2014-12-13'
 column_slug: null

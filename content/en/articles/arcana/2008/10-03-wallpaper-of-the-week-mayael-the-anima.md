@@ -2,7 +2,6 @@
 id: 2fewm7h1
 kind: article
 lang: en
-path: /en/articles/arcana/2008/10-03-wallpaper-of-the-week-mayael-the-anima
 title: 'Wallpaper of the Week: Mayael the Anima'
 published: '2008-10-03'
 column_slug: arcana

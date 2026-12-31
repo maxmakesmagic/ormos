@@ -2,7 +2,6 @@
 id: aqpw477s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-12-grand-prix-paris-round-2-green-results
 title: Grand Prix Paris Round 2 Green Results
 published: '2011-02-12'
 column_slug: event-coverage

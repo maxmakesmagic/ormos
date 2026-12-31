@@ -2,7 +2,6 @@
 id: 6w5gc6z2
 kind: event
 lang: en
-path: /en/events/2003/worlds03/extended-metagame-breakdown
 title: Extended Metagame Breakdown
 published: null
 column_slug: null

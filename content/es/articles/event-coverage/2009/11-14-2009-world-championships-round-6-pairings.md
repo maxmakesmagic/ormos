@@ -2,7 +2,6 @@
 id: 8gg0sa1x
 kind: event
 lang: es
-path: /es/articles/event-coverage/2009/11-14-2009-world-championships-round-6-pairings
 title: '2009 World Championships: Round 6 Pairings'
 published: '2009-11-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 087mzte0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-21-round-8-standings
 title: Round 8 Standings
 published: '2010-08-21'
 column_slug: event-coverage

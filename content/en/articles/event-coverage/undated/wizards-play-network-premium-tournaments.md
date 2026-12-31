@@ -2,7 +2,6 @@
 id: e7qtfeyn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/wizards-play-network-premium-tournaments
 title: Wizards Play Network - Premium Tournaments
 published: null
 column_slug: event-coverage

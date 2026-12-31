@@ -2,7 +2,6 @@
 id: 6evg3x1m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-25-round-11-results
 title: Round 11 Results
 published: '2007-02-25'
 column_slug: event-coverage

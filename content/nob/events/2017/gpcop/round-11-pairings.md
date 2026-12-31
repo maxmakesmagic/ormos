@@ -2,7 +2,6 @@
 id: pn97a20w
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-05-28'
 column_slug: null

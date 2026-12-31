@@ -2,7 +2,6 @@
 id: jv9ztv0q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-feature-match-mitchell-tamblyn-vs-ian-bennett
 title: 'Round 4 Feature Match: Mitchell Tamblyn vs. Ian Bennett'
 published: '2000-01-01'
 column_slug: event-coverage

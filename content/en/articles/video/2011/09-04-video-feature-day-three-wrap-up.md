@@ -2,7 +2,6 @@
 id: vam2d23w
 kind: article
 lang: en
-path: /en/articles/video/2011/09-04-video-feature-day-three-wrap-up
 title: 'Video Feature: Day Three Wrap-up'
 published: '2011-09-04'
 column_slug: video

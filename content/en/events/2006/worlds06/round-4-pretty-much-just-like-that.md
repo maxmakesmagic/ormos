@@ -2,7 +2,6 @@
 id: 64f739rt
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-4-pretty-much-just-like-that
 title: 'Round 4: "Pretty Much Just Like That"'
 published: null
 column_slug: null

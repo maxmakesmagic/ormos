@@ -2,7 +2,6 @@
 id: bx225szt
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/12-15-standard-daily-77020009
 title: 'Standard Daily #77020009'
 published: '2009-12-15'
 column_slug: magic-online-results

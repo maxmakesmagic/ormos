@@ -2,7 +2,6 @@
 id: ap502t17
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-lau-sam-lei-kang-vs-onoda-michihisa
 title: 'Round 5 Feature Match: Lau, Sam Lei Kang vs. Onoda, Michihisa'
 published: '2000-01-01'
 column_slug: event-coverage

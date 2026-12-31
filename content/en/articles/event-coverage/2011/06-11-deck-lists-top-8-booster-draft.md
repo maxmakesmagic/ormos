@@ -2,7 +2,6 @@
 id: w3mj0wna
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-deck-lists-top-8-booster-draft
 title: 'Deck Lists: Top 8 Booster Draft'
 published: '2011-06-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: f6j90zt1
 kind: event
 lang: nl
-path: /nl/events/2010/gpsyd10/grand-prix-sydney-round-7-standings
 title: 'Grand-Prix Sydney: Round 7 Standings'
 published: '2010-10-09'
 column_slug: null

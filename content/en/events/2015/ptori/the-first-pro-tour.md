@@ -2,7 +2,6 @@
 id: z6zw74zf
 kind: event
 lang: en
-path: /en/events/2015/ptori/the-first-pro-tour
 title: The First Pro Tour
 published: '2015-07-31'
 column_slug: null

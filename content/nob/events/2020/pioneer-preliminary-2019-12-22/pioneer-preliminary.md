@@ -2,7 +2,6 @@
 id: 172rzxkv
 kind: event
 lang: nob
-path: /nob/events/2020/pioneer-preliminary-2019-12-22/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2019-12-22'
 column_slug: null

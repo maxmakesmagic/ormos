@@ -2,7 +2,6 @@
 id: mt5eh6mh
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-5-results-sultai
 title: ROUND 5 RESULTS - SULTAI
 published: '2014-11-16'
 column_slug: null

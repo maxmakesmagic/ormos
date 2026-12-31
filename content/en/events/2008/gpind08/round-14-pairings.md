@@ -2,7 +2,6 @@
 id: fpmdrneg
 kind: event
 lang: en
-path: /en/events/2008/gpind08/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

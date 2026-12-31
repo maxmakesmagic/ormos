@@ -2,7 +2,6 @@
 id: 00d6r4bq
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2015/12-18-round-9-standings-by-score
 title: Round 9 Standings by Score
 published: '2015-12-18'
 column_slug: event-coverage

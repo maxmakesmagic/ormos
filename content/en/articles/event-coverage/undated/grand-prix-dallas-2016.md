@@ -2,7 +2,6 @@
 id: rv0jgvjn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-dallas-2016
 title: GRAND PRIX DALLAS 2016
 published: null
 column_slug: event-coverage

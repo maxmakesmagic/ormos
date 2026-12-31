@@ -2,7 +2,6 @@
 id: c6cendnn
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/11-07-selesnya-united-the-emperors-new-groove
 title: 'Selesnya United: The Emperor’s New Groove'
 published: '2005-11-07'
 column_slug: buildingonabudget

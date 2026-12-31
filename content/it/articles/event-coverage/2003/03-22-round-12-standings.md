@@ -2,7 +2,6 @@
 id: ycpm2me5
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/03-22-round-12-standings
 title: Round 12 Standings
 published: '2003-03-22'
 column_slug: event-coverage

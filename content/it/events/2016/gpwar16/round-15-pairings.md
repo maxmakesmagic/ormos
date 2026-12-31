@@ -2,7 +2,6 @@
 id: 7v45mppp
 kind: event
 lang: it
-path: /it/events/2016/gpwar16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-10-26'
 column_slug: null

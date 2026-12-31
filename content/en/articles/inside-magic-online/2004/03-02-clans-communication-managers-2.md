@@ -2,7 +2,6 @@
 id: jmkbcpg9
 kind: article
 lang: en
-path: /en/articles/inside-magic-online/2004/03-02-clans-communication-managers-2
 title: Clans & Communication Managers
 published: '2004-03-02'
 column_slug: inside-magic-online

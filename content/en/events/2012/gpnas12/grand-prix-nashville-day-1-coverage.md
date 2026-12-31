@@ -2,7 +2,6 @@
 id: zdt4w7ka
 kind: event
 lang: en
-path: /en/events/2012/gpnas12/grand-prix-nashville-day-1-coverage
 title: Grand Prix Nashville Day 1 Coverage
 published: '2012-03-17'
 column_slug: null

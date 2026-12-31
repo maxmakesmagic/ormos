@@ -2,7 +2,6 @@
 id: ba164qsq
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/09-07-round-8-pairings
 title: Round 8 Pairings
 published: '2002-09-07'
 column_slug: event-coverage

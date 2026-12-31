@@ -2,7 +2,6 @@
 id: qs1zvfny
 kind: event
 lang: nl
-path: /nl/events/2010/frnat10/round-1-pairings
 title: Round 1 Pairings
 published: '2010-07-23'
 column_slug: null

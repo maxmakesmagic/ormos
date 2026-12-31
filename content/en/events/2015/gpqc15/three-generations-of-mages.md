@@ -2,7 +2,6 @@
 id: gez1dw2c
 kind: event
 lang: en
-path: /en/events/2015/gpqc15/three-generations-of-mages
 title: Three Generations of Mages
 published: '2015-10-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4x3y07ht
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/04-03-modern-masterpieces
 title: Modern Masterpieces
 published: '2015-04-03'
 column_slug: top-decks

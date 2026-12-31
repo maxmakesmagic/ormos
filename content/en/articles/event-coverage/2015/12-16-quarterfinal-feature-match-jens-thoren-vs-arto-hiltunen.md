@@ -2,7 +2,6 @@
 id: dj8ykte7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinal-feature-match-jens-thoren-vs-arto-hiltunen
 title: 'Quarterfinal Feature Match: Jens Thoren vs. Arto Hiltunen'
 published: '2015-12-16'
 column_slug: event-coverage

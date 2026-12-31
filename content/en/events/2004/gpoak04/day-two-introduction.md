@@ -2,7 +2,6 @@
 id: pp0y7a3a
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/day-two-introduction
 title: 'Day Two: Introduction'
 published: null
 column_slug: null

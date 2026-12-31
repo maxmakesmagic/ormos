@@ -2,7 +2,6 @@
 id: 7z2pjqde
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-14-eventos-publicos-en-las-terracitas
 title: Eventos públicos, ¡en las terracitas!
 published: '2011-08-14'
 column_slug: event-coverage

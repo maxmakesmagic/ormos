@@ -2,7 +2,6 @@
 id: m4aqjnhe
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-7-vs
 title: 'Round 7: 堂山剛志 vs. 森勝洋'
 published: null
 column_slug: event-coverage

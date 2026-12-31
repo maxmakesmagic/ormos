@@ -2,7 +2,6 @@
 id: yh7ass3p
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-18-vs-bob-maher-jr
 title: 'ラウンド 18: 岡本尋 VS Bob Maher, Jr.'
 published: '2000-01-01'
 column_slug: event-coverage

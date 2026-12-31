@@ -2,7 +2,6 @@
 id: 6xy4ktae
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-5-results
 title: Japan National Championship Round 5 Results
 published: '2011-07-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ds5vsg3e
 kind: event
 lang: en
-path: /en/events/2022/pauper-constructed-league-2017-06-21/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-06-21'
 column_slug: null

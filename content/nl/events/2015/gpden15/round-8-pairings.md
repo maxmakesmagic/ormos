@@ -2,7 +2,6 @@
 id: 477qdme8
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-01-04'
 column_slug: null

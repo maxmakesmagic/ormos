@@ -2,7 +2,6 @@
 id: k9xjqk32
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-top-8-draft
 title: Top 8 Draft
 published: '2002-04-07'
 column_slug: event-coverage

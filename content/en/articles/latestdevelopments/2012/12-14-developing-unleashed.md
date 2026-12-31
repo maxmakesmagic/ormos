@@ -2,7 +2,6 @@
 id: gq011msd
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/12-14-developing-unleashed
 title: Developing, UNLEASHED
 published: '2012-12-14'
 column_slug: latestdevelopments

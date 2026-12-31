@@ -2,7 +2,6 @@
 id: 5rxhk3pw
 kind: event
 lang: en
-path: /en/events/2013/pittsburgh13/grand-prix-pittsburgh-event-information
 title: Grand Prix Pittsburgh Event Information
 published: null
 column_slug: null

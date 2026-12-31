@@ -2,7 +2,6 @@
 id: 9txw0gxr
 kind: event
 lang: nob
-path: /nob/events/2020/gppra18/round-5-standings
 title: Round 5 Standings
 published: '2018-08-24'
 column_slug: null

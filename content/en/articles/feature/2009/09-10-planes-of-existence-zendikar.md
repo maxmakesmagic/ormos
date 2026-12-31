@@ -2,7 +2,6 @@
 id: mjbrrdsb
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-10-planes-of-existence-zendikar
 title: 'Planes of Existence: Zendikar'
 published: '2009-09-10'
 column_slug: feature

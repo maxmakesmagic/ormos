@@ -2,7 +2,6 @@
 id: 7764dkpn
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-29-mtg-digital-dotp-faq
 title: mtg_digital_dotp_faq
 published: '2009-01-29'
 column_slug: feature

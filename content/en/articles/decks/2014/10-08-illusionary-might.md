@@ -2,7 +2,6 @@
 id: 36k1xf80
 kind: article
 lang: en
-path: /en/articles/decks/2014/10-08-illusionary-might
 title: ILLUSIONARY MIGHT
 published: '2014-10-08'
 column_slug: decks

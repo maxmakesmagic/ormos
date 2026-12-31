@@ -2,7 +2,6 @@
 id: cnwq3sbc
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-13-standings
 title: Round 13 Standings
 published: '2010-12-11'
 column_slug: null

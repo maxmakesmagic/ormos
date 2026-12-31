@@ -2,7 +2,6 @@
 id: b87b7617
 kind: article
 lang: en
-path: /en/articles/duelist-deck-deconstruction/1999/36-necro-extends-its-grasp
 title: 'Necro Extends Its Grasp: The Power of Necropotence Rises Again'
 published: '1999'
 column_slug: duelist-deck-deconstruction

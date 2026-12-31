@@ -2,7 +2,6 @@
 id: d5dweeh7
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2017/10-25-mtg-arena-closed-beta-incoming
 title: MTG Arena Closed Beta Incoming
 published: '2017-10-25'
 column_slug: mtg-arena

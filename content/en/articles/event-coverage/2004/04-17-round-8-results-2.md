@@ -2,7 +2,6 @@
 id: gt77waj0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-round-8-results-2
 title: Round 8 Results
 published: '2004-04-17'
 column_slug: event-coverage

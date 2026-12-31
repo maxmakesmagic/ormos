@@ -2,7 +2,6 @@
 id: f71575ba
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2014-08-01'
 column_slug: null

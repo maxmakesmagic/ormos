@@ -2,7 +2,6 @@
 id: j8ygpgth
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-photo-essay-the-day-the-round-clock-stood-still
 title: 'Photo Essay: The Day the Round Clock Stood Still'
 published: '2007-07-28'
 column_slug: event-coverage

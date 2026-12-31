@@ -2,7 +2,6 @@
 id: 7ms3tqge
 kind: article
 lang: en
-path: /en/articles/arcana/2009/04-10-wallpapers-of-the-week-akroma-lord-of-the-pit-and-nicol-bolas-planeswalker
 title: 'Wallpapers of the Week: Akroma/Lord of the Pit and Nicol Bolas, Planeswalker!'
 published: '2009-04-10'
 column_slug: arcana

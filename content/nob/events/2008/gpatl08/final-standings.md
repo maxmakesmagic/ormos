@@ -2,7 +2,6 @@
 id: nxy2a1tq
 kind: event
 lang: nob
-path: /nob/events/2008/gpatl08/final-standings
 title: Final Standings
 published: '2008-10-18'
 column_slug: null

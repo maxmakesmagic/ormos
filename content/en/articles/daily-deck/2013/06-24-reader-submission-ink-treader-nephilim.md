@@ -2,7 +2,6 @@
 id: nmwc2c5b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/06-24-reader-submission-ink-treader-nephilim
 title: 'Reader Submission: Ink-Treader Nephilim'
 published: '2013-06-24'
 column_slug: daily-deck

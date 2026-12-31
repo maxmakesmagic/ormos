@@ -2,7 +2,6 @@
 id: 3nkqy0c5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2014-magic-online-championship
 title: 2014 MAGIC ONLINE CHAMPIONSHIP
 published: null
 column_slug: event-coverage

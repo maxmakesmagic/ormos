@@ -2,7 +2,6 @@
 id: y5504s5s
 kind: event
 lang: nob
-path: /nob/events/2007/usnat07/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

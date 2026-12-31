@@ -2,7 +2,6 @@
 id: 3xykb6mt
 kind: event
 lang: en
-path: /en/events/2020/gpmel18/top-stories-of-grand-prix-melbourne-2018
 title: Top Stories of Grand Prix Melbourne 2018
 published: '2018-11-18'
 column_slug: null

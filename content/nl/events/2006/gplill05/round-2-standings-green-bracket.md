@@ -2,7 +2,6 @@
 id: hybw5pg6
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-2-standings-green-bracket
 title: Round 2 Standings (Green Bracket)
 published: null
 column_slug: null

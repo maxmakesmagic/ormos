@@ -2,7 +2,6 @@
 id: 0r0t9vaw
 kind: event
 lang: fr
-path: /fr/events/2003/gplyo03/info-sur-la-vie-des-lausannois
 title: INFO sur la vie des Lausannois !!
 published: null
 column_slug: null

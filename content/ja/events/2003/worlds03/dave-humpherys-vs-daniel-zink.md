@@ -2,7 +2,6 @@
 id: ydq4xkb2
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/dave-humpherys-vs-daniel-zink
 title: '準決勝: Dave Humpherys vs. Daniel Zink'
 published: null
 column_slug: null

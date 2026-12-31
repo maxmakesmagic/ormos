@@ -2,7 +2,6 @@
 id: spttcj60
 kind: event
 lang: en
-path: /en/events/2021/standard-preliminary-2021-04-02/standard-preliminary
 title: Standard Preliminary
 published: '2021-04-02'
 column_slug: null

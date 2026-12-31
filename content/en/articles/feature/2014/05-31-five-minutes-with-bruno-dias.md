@@ -2,7 +2,6 @@
 id: 04vrf0yz
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-31-five-minutes-with-bruno-dias
 title: FIVE MINUTES WITH BRUNO DIAS
 published: '2014-05-31'
 column_slug: feature

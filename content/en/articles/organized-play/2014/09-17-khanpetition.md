@@ -2,7 +2,6 @@
 id: gq733npa
 kind: article
 lang: en
-path: /en/articles/organized-play/2014/09-17-khanpetition
 title: Khanpetition
 published: '2014-09-17'
 column_slug: organized-play

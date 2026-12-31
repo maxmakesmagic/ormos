@@ -2,7 +2,6 @@
 id: pdqz013h
 kind: event
 lang: en
-path: /en/events/2015/wc08/round-1-team-pairings
 title: Round 1 Team Pairings
 published: '2008-12-13'
 column_slug: null

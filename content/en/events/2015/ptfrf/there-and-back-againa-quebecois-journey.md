@@ -2,7 +2,6 @@
 id: sjy3qg0h
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/there-and-back-againa-quebecois-journey
 title: There and Back Again—A Québécois' Journey
 published: '2015-02-06'
 column_slug: null

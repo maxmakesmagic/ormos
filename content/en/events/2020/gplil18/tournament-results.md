@@ -2,7 +2,6 @@
 id: wjyk3a1p
 kind: event
 lang: en
-path: /en/events/2020/gplil18/tournament-results
 title: Tournament Results
 published: null
 column_slug: null

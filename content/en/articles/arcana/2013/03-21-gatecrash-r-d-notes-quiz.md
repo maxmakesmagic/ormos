@@ -2,7 +2,6 @@
 id: fzrq7grs
 kind: article
 lang: en
-path: /en/articles/arcana/2013/03-21-gatecrash-r-d-notes-quiz
 title: Gatecrash R&D Notes Quiz
 published: '2013-03-21'
 column_slug: arcana

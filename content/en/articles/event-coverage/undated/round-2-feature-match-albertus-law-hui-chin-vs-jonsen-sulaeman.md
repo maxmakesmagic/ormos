@@ -2,7 +2,6 @@
 id: agfxtsjd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-feature-match-albertus-law-hui-chin-vs-jonsen-sulaeman
 title: 'Round 2 Feature Match: Albertus Law Hui Chin vs. Jonsen Sulaeman'
 published: null
 column_slug: event-coverage

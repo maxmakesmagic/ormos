@@ -2,7 +2,6 @@
 id: 8htm81wf
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-3-standings
 title: Round 3 Standings
 published: '2018-09-19'
 column_slug: null

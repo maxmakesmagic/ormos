@@ -2,7 +2,6 @@
 id: wkhjzdvq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/12-11-the-dark-side-of-green
 title: The Dark Side of Green
 published: '2012-12-11'
 column_slug: daily-deck

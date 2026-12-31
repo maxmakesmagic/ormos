@@ -2,7 +2,6 @@
 id: 4xm5xqwm
 kind: article
 lang: en
-path: /en/articles/wallpapers/2010/10-08-all-is-dust
 title: All Is Dust
 published: '2010-10-08'
 column_slug: wallpapers

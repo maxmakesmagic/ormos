@@ -2,7 +2,6 @@
 id: 6rzpa59r
 kind: event
 lang: nl
-path: /nl/events/2002/gpmel02/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

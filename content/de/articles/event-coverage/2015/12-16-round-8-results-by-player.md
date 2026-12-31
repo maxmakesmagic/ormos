@@ -2,7 +2,6 @@
 id: afkrbw2y
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/12-16-round-8-results-by-player
 title: Round 8 Results by Player
 published: '2015-12-16'
 column_slug: event-coverage

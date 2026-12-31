@@ -2,7 +2,6 @@
 id: hvqh6ph4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/11-30-naya-lightsaber
 title: Naya Lightsaber
 published: '2009-11-30'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: bqg6zj97
 kind: event
 lang: de
-path: /de/events/2015/gpcle15/final-standings
 title: FINAL STANDINGS
 published: '2015-03-17'
 column_slug: null

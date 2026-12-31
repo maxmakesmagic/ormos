@@ -2,7 +2,6 @@
 id: we63kcb4
 kind: event
 lang: en
-path: /en/events/2002/gpsp02/top-8-deck-lists
 title: Top 8 Deck Lists
 published: null
 column_slug: null

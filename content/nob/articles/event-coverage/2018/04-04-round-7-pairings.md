@@ -2,7 +2,6 @@
 id: w6k6ck5c
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2018/04-04-round-7-pairings
 title: Round 7 Pairings
 published: '2018-04-04'
 column_slug: event-coverage

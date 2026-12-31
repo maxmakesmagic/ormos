@@ -2,7 +2,6 @@
 id: a7hexksz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-17-door-prizes-from-the-ky-open
 title: Door prizes from the KY Open
 published: '2003-08-17'
 column_slug: event-coverage

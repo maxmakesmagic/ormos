@@ -2,7 +2,6 @@
 id: c4tp33sh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-the-2004-japan-nationals
 title: Live Coverage of the 2004 Japan Nationals
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x6r7zvq7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-19-pro-toursan-diego-round-8-results
 title: Pro Tour–San Diego Round 8 Results
 published: '2010-02-19'
 column_slug: event-coverage

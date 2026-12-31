@@ -2,7 +2,6 @@
 id: ybsdzqa3
 kind: event
 lang: es
-path: /es/events/2009/spnat09/round-10-pairings
 title: Round 10 Pairings
 published: '2009-07-18'
 column_slug: null

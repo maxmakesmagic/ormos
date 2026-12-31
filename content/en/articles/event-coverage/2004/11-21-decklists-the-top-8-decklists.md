@@ -2,7 +2,6 @@
 id: apjv66tg
 kind: article
 lang: en
-path: /en/articles/event-coverage/2004/11-21-decklists-the-top-8-decklists
 title: 'Decklists: The Top 8 Decklists'
 published: '2004-11-21'
 column_slug: event-coverage

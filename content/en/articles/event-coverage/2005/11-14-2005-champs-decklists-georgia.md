@@ -2,7 +2,6 @@
 id: gzs2z871
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-14-2005-champs-decklists-georgia
 title: '2005 Champs Decklists: Georgia'
 published: '2005-11-14'
 column_slug: event-coverage

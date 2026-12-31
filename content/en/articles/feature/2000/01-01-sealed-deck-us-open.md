@@ -2,7 +2,6 @@
 id: py864zgk
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-sealed-deck-us-open
 title: Sealed Deck US Open
 published: '2000-01-01'
 column_slug: feature

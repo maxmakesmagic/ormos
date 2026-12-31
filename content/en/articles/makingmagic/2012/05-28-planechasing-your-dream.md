@@ -2,7 +2,6 @@
 id: 8wx5ybhb
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/05-28-planechasing-your-dream
 title: Planechasing Your Dream
 published: '2012-05-28'
 column_slug: makingmagic

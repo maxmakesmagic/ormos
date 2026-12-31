@@ -2,7 +2,6 @@
 id: md1ceep8
 kind: event
 lang: en
-path: /en/events/2020/pauper-league-2020-03-25/pauper-league
 title: Pauper League
 published: '2020-03-25'
 column_slug: null

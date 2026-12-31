@@ -2,7 +2,6 @@
 id: kz7z0qsc
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/05-13-the-battle-of-fort-keff
 title: The Battle of Fort Keff
 published: '2024-05-13'
 column_slug: magic-story

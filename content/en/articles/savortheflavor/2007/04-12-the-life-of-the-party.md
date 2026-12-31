@@ -2,7 +2,6 @@
 id: ed5fc81k
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/04-12-the-life-of-the-party
 title: The Life of the Party
 published: '2007-04-12'
 column_slug: savortheflavor

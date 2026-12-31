@@ -2,7 +2,6 @@
 id: tsb9e0sc
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-05-03'
 column_slug: null

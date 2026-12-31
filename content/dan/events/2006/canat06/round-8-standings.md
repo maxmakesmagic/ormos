@@ -2,7 +2,6 @@
 id: my2794te
 kind: event
 lang: dan
-path: /dan/events/2006/canat06/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

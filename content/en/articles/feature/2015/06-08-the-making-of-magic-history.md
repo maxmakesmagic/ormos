@@ -2,7 +2,6 @@
 id: 7fajv7ga
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-08-the-making-of-magic-history
 title: The Making of Magic History
 published: '2015-06-08'
 column_slug: feature

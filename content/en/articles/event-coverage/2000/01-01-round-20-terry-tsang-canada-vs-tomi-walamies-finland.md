@@ -2,7 +2,6 @@
 id: 5zg81q4t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-20-terry-tsang-canada-vs-tomi-walamies-finland
 title: 'Round 20: Terry Tsang (Canada) vs. Tomi Walamies (Finland)'
 published: '2000-01-01'
 column_slug: event-coverage

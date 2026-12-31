@@ -2,7 +2,6 @@
 id: rkez62y2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-alan-comer-vs-trey-van-cleave
 title: 'Round 7: Alan Comer vs. Trey Van Cleave'
 published: '2000-01-01'
 column_slug: event-coverage

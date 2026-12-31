@@ -2,7 +2,6 @@
 id: 1bwq4akn
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/final
 title: 'Final:'
 published: null
 column_slug: null

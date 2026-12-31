@@ -2,7 +2,6 @@
 id: zey026ee
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpkyo18/round-2-results
 title: Round 2 Results
 published: '2018-03-15'
 column_slug: null

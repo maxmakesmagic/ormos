@@ -2,7 +2,6 @@
 id: b0xbapf8
 kind: article
 lang: en
-path: /en/articles/feature/2022/06-07-june-7-2022-banned-and-restricted-announcement
 title: June 7, 2022 Banned and Restricted Announcement
 published: '2022-06-07'
 column_slug: feature

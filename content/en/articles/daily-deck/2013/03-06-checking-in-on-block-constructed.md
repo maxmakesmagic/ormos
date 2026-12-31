@@ -2,7 +2,6 @@
 id: jfdq3d5d
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/03-06-checking-in-on-block-constructed
 title: Checking in on Block Constructed
 published: '2013-03-06'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: c1z3tvyg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/junior-super-series-championship
 title: Junior Super Series Championship
 published: null
 column_slug: event-coverage

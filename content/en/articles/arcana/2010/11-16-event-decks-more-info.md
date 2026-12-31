@@ -2,7 +2,6 @@
 id: 589hqnkh
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-16-event-decks-more-info
 title: 'Event Decks: More Info'
 published: '2010-11-16'
 column_slug: arcana

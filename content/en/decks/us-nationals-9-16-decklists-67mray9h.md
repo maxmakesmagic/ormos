@@ -2,7 +2,6 @@
 id: 67mray9h
 kind: deck
 lang: en
-path: /en/decks/us-nationals-9-16-decklists-67mray9h
 title: US Nationals 9-16 Decklists
 published: 2017-10-15
 event_code: null

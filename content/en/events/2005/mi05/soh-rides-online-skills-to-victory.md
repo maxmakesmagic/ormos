@@ -2,7 +2,6 @@
 id: bgyk8h3z
 kind: event
 lang: en
-path: /en/events/2005/mi05/soh-rides-online-skills-to-victory
 title: Soh Rides Online Skills to Victory
 published: null
 column_slug: null

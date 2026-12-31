@@ -2,7 +2,6 @@
 id: 62ztbtph
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-22-the-one-percent
 title: THE ONE PERCENT
 published: '2014-02-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: aws0cnz3
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/round-4-masahiko-morita-vs-shuuhei-nakamura
 title: 'Round 4: Masahiko Morita vs. Shuuhei Nakamura'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: av42a9f9
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-feature-top-8-decklists
 title: 'Pro Tour–Berlin Feature: Top 8 Decklists'
 published: null
 column_slug: null

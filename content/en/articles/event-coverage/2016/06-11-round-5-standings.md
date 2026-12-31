@@ -2,7 +2,6 @@
 id: vw0ee4de
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-11-round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-06-11'
 column_slug: event-coverage

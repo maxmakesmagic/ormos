@@ -2,7 +2,6 @@
 id: 6bf8ttp0
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/10-03-magic-online-announcements-october-3-2017
 title: Magic Online Announcements October 3, 2017
 published: '2017-10-03'
 column_slug: magiconline

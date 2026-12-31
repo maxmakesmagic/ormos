@@ -2,7 +2,6 @@
 id: ah596rgv
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/01-11-mo-magic-mo-fun
 title: Mo' Magic, Mo' Fun
 published: '2011-01-11'
 column_slug: seriousfun

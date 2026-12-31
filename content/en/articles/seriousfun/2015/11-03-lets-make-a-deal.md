@@ -2,7 +2,6 @@
 id: 7t93k13j
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/11-03-lets-make-a-deal
 title: Let's Make a Deal
 published: '2015-11-03'
 column_slug: seriousfun

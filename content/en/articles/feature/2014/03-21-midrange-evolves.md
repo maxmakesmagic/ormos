@@ -2,7 +2,6 @@
 id: 6g5zbt85
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-21-midrange-evolves
 title: Midrange Evolves
 published: '2014-03-21'
 column_slug: feature

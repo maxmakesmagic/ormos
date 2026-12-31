@@ -2,7 +2,6 @@
 id: 2zszdkgz
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/05-01-collisions-in-multiverse-part-1
 title: Collisions in Multiverse, Part 1
 published: '2009-05-01'
 column_slug: latestdevelopments

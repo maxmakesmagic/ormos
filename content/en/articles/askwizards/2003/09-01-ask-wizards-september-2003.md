@@ -2,7 +2,6 @@
 id: a4gny2k6
 kind: article
 lang: en
-path: /en/articles/askwizards/2003/09-01-ask-wizards-september-2003
 title: Ask Wizards - September, 2003
 published: '2003-09-01'
 column_slug: askwizards

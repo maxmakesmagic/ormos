@@ -2,7 +2,6 @@
 id: qxpw3tdp
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/prepare-for-trouble-make-it-triple
 title: Prepare for Trouble, Make It Triple
 published: '2015-10-24'
 column_slug: null

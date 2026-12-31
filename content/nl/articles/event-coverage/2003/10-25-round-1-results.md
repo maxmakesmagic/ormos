@@ -2,7 +2,6 @@
 id: 4wzp7e23
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/10-25-round-1-results
 title: Round 1 Results
 published: '2003-10-25'
 column_slug: event-coverage

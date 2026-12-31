@@ -2,7 +2,6 @@
 id: 3a4bv4c2
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/03-22-round-8-results
 title: Round 8 Results
 published: '2003-03-22'
 column_slug: event-coverage

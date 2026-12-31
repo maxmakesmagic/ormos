@@ -2,7 +2,6 @@
 id: 6m93cdhx
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/03-17-reject-rare-draft-3
 title: Reject Rare Draft 3
 published: '2005-03-17'
 column_slug: houseofcards

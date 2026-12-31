@@ -2,7 +2,6 @@
 id: 36jwdb8b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-16-pro-touraustin-blog-day-1
 title: 'Pro Tour–Austin Blog: Day 1'
 published: '2009-10-16'
 column_slug: event-coverage

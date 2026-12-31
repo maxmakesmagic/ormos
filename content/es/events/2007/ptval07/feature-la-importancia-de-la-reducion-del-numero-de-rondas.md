@@ -2,7 +2,6 @@
 id: xr2xsxyj
 kind: event
 lang: es
-path: /es/events/2007/ptval07/feature-la-importancia-de-la-reducion-del-numero-de-rondas
 title: 'Feature: La Importancia de la Redución del Número de Rondas'
 published: null
 column_slug: null

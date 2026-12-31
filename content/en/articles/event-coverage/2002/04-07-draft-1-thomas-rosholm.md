@@ -2,7 +2,6 @@
 id: 2h5hh4v6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-draft-1-thomas-rosholm
 title: 'Draft 1: Thomas Rosholm'
 published: '2002-04-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2vw1c2tv
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2018/05-16-round-2-results
 title: Round 2 Results
 published: '2018-05-16'
 column_slug: event-coverage

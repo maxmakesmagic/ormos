@@ -2,7 +2,6 @@
 id: 51xr1mpg
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-4-farid-meraghni-vs-tom-van-de-logt
 title: 'Round 4: Farid Meraghni vs. Tom van de Logt'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 63rm1vs1
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-video-feature-day-one-wrap
 title: 'Video Feature: Day One Wrap'
 published: '2012-10-19'
 column_slug: feature

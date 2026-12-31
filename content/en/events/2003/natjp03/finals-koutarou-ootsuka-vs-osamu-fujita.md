@@ -2,7 +2,6 @@
 id: 56n1sc3m
 kind: event
 lang: en
-path: /en/events/2003/natjp03/finals-koutarou-ootsuka-vs-osamu-fujita
 title: 'Finals: Koutarou Ootsuka vs. Osamu Fujita'
 published: null
 column_slug: null

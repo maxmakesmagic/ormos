@@ -2,7 +2,6 @@
 id: 58w5h0sp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-16-round-8-results
 title: Round 8 Results
 published: '2010-08-16'
 column_slug: event-coverage

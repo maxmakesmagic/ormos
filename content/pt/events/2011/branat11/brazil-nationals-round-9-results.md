@@ -2,7 +2,6 @@
 id: 02x3hppf
 kind: event
 lang: pt
-path: /pt/events/2011/branat11/brazil-nationals-round-9-results
 title: Brazil Nationals Round 9 Results
 published: '2011-09-18'
 column_slug: null

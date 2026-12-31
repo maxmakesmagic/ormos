@@ -2,7 +2,6 @@
 id: r8h8w2a4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-santiago-2014-coverage-events
 title: GRAND PRIX SANTIAGO 2014 - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

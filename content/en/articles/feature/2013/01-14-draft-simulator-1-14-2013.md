@@ -2,7 +2,6 @@
 id: fc5m4ncb
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-14-draft-simulator-1-14-2013
 title: 'Draft Simulator: 1/14/2013'
 published: '2013-01-14'
 column_slug: feature

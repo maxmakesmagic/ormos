@@ -2,7 +2,6 @@
 id: ssmrhrc4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-canadian-nationals-preview
 title: Canadian Nationals Preview
 published: '2015-09-02'
 column_slug: event-coverage

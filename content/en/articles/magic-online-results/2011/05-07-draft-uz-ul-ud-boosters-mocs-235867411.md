@@ -2,7 +2,6 @@
 id: feqtjh5c
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/05-07-draft-uz-ul-ud-boosters-mocs-235867411
 title: 'Draft UZ UL UD Boosters MOCS #235867411'
 published: '2011-05-07'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: 9bn3r7kw
 kind: event
 lang: fr
-path: /fr/events/2002/gprei02/une-bien-etrange-recolte-sylvain-lauriol-vs-bram-snepvanger
 title: 'Une bien étrange récolte: Sylvain Lauriol vs Bram Snepvanger'
 published: null
 column_slug: null

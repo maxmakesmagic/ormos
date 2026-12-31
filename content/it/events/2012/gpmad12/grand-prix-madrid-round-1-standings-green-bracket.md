@@ -2,7 +2,6 @@
 id: sd2xkj8g
 kind: event
 lang: it
-path: /it/events/2012/gpmad12/grand-prix-madrid-round-1-standings-green-bracket
 title: Grand Prix Madrid Round 1 Standings Green Bracket
 published: '2012-02-25'
 column_slug: null

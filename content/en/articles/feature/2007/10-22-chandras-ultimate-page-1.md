@@ -2,7 +2,6 @@
 id: 3464ns4y
 kind: article
 lang: en
-path: /en/articles/feature/2007/10-22-chandras-ultimate-page-1
 title: Chandra's Ultimate Page 1
 published: '2007-10-22'
 column_slug: feature

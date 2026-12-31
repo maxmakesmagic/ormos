@@ -2,7 +2,6 @@
 id: aa6f2pps
 kind: deck
 lang: en
-path: /en/decks/mol126868-aa6f2pps
 title: Magic Online Premier Event Top 8 Decklists (mol126868)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: tsbvkevz
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/07-05-round-12-standings
 title: Round 12 Standings
 published: '2003-07-05'
 column_slug: event-coverage

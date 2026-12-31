@@ -2,7 +2,6 @@
 id: 140mnnf6
 kind: event
 lang: swe
-path: /swe/events/2012/gpsj12/grand-prix-san-jose-round-11-results
 title: Grand Prix San Jose Round 11 Results
 published: '2012-10-13'
 column_slug: null

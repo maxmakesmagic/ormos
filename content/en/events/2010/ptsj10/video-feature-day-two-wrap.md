@@ -2,7 +2,6 @@
 id: 8a5azsjv
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/video-feature-day-two-wrap
 title: 'Video Feature: Day Two Wrap'
 published: '2010-05-29'
 column_slug: null

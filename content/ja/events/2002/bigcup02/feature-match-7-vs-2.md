@@ -2,7 +2,6 @@
 id: 8exhzhzv
 kind: event
 lang: ja
-path: /ja/events/2002/bigcup02/feature-match-7-vs-2
 title: 'Feature Match ラウンド 7: 大塚高太郎 vs 吉岡祐樹'
 published: null
 column_slug: null

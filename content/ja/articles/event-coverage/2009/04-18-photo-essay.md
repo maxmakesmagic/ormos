@@ -2,7 +2,6 @@
 id: edj0vky6
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2009/04-18-photo-essay
 title: 'Photo Essay : 神戸国際展示場より ― 土曜日編'
 published: '2009-04-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gqrc235s
 kind: event
 lang: en
-path: /en/events/2017/gpoma17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-06-04'
 column_slug: null

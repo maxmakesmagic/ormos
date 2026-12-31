@@ -2,7 +2,6 @@
 id: nbynpyn6
 kind: event
 lang: en
-path: /en/events/2008/gpmad08/day-one-blog-2008-grand-prixmadrid
 title: Day One Blog - 2008 Grand Prix–Madrid!
 published: null
 column_slug: null

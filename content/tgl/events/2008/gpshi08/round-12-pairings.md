@@ -2,7 +2,6 @@
 id: pgc1v2np
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpshi08/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

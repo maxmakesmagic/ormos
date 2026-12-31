@@ -2,7 +2,6 @@
 id: 2sefrrdr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-round-11-results
 title: Round 11 Results
 published: '2004-01-17'
 column_slug: event-coverage

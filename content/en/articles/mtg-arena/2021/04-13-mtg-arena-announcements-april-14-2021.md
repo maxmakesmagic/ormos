@@ -2,7 +2,6 @@
 id: axtktj9a
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/04-13-mtg-arena-announcements-april-14-2021
 title: MTG Arena Announcements, April 14, 2021
 published: '2021-04-13'
 column_slug: mtg-arena

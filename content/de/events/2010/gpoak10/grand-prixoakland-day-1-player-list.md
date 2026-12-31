@@ -2,7 +2,6 @@
 id: n5vwfxkv
 kind: event
 lang: de
-path: /de/events/2010/gpoak10/grand-prixoakland-day-1-player-list
 title: 'Grand Prix–Oakland: Day 1 Player List'
 published: '2010-02-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: asyhmh1r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/05-31-grand-prix-seatle-tacoma-round-13-pairings
 title: 'Grand-Prix Seatle-Tacoma: Round 13 Pairings'
 published: '2009-05-31'
 column_slug: event-coverage

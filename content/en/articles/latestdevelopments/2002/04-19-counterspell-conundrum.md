@@ -2,7 +2,6 @@
 id: eyv28h3c
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/04-19-counterspell-conundrum
 title: Counterspell Conundrum
 published: '2002-04-19'
 column_slug: latestdevelopments

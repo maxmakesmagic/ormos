@@ -2,7 +2,6 @@
 id: ms1hs628
 kind: event
 lang: en
-path: /en/events/2011/worlds11/top-8-decklists
 title: Top 8 Decklists
 published: '2011-11-19'
 column_slug: null

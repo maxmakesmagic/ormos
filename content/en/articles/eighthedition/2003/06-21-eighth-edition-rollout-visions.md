@@ -2,7 +2,6 @@
 id: 02tpx9wd
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-21-eighth-edition-rollout-visions
 title: Eighth Edition Rollout - Visions
 published: '2003-06-21'
 column_slug: eighthedition

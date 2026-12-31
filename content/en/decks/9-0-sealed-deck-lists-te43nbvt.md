@@ -2,7 +2,6 @@
 id: te43nbvt
 kind: deck
 lang: en
-path: /en/decks/9-0-sealed-deck-lists-te43nbvt
 title: 9-0 Sealed Deck Lists
 published: 2018-01-28
 event_code: null

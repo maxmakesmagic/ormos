@@ -2,7 +2,6 @@
 id: n4tnk3cm
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/03-22-saturday-school-20
 title: 'Saturday School #20'
 published: '2003-03-22'
 column_slug: saturdayschool

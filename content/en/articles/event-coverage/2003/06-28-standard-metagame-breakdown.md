@@ -2,7 +2,6 @@
 id: cg6992fj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-standard-metagame-breakdown
 title: Standard Metagame Breakdown
 published: '2003-06-28'
 column_slug: event-coverage

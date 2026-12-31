@@ -2,7 +2,6 @@
 id: b7my36fj
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-chatting-with-the-winner-of-judge
 title: '2010 Magic: The Gathering World Championships - Chatting with the Winner of
   Judge Article of the Year'
 published: '2010-12-11'

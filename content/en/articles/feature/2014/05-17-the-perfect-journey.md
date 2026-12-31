@@ -2,7 +2,6 @@
 id: epvzzbhj
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-17-the-perfect-journey
 title: THE PERFECT JOURNEY
 published: '2014-05-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: jt65bag9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-23-2003-venice-masters-finals-decks
 title: 2003 Venice Masters Finals Decks
 published: '2003-03-23'
 column_slug: event-coverage

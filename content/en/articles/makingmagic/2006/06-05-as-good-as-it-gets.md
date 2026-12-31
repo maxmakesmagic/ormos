@@ -2,7 +2,6 @@
 id: 5nhfp3xv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/06-05-as-good-as-it-gets
 title: As Good As It Gets
 published: '2006-06-05'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: mbskd4ev
 kind: event
 lang: en
-path: /en/events/2002/gprei02/2002-grand-prix-reims-recap
 title: 2002 Grand Prix Reims Recap
 published: null
 column_slug: null

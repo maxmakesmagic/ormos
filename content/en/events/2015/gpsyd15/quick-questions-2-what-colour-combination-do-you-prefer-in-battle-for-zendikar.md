@@ -2,7 +2,6 @@
 id: 8c76vbhb
 kind: event
 lang: en
-path: /en/events/2015/gpsyd15/quick-questions-2-what-colour-combination-do-you-prefer-in-battle-for-zendikar
 title: 'Quick Questions #2: What colour combination do you prefer in Battle for Zendikar
   draft?'
 published: '2015-10-11'

@@ -2,7 +2,6 @@
 id: 6s6jt6w9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-31-round-6-feature-match-sam-gomersall-eng-vs-jelger-wiegersma-nld
 title: 'Round 6 Feature Match: Sam Gomersall (ENG) vs Jelger Wiegersma (NLD)'
 published: '2002-08-31'
 column_slug: event-coverage

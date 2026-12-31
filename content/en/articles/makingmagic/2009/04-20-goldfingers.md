@@ -2,7 +2,6 @@
 id: wr6my3de
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/04-20-goldfingers
 title: Goldfingers
 published: '2009-04-20'
 column_slug: makingmagic

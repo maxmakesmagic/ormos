@@ -2,7 +2,6 @@
 id: ry1qwnfk
 kind: event
 lang: en
-path: /en/events/2014/ptktk/standings-by-format
 title: STANDINGS BY FORMAT
 published: '2014-10-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8xxs32hp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-24-grand-prix-tampa-2009-round-2-standings
 title: 'Grand Prix Tampa 2009: Round 2 Standings'
 published: '2009-10-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8p337z0y
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/10-08-the-fall-of-land
 title: The Fall of Land
 published: '2009-10-08'
 column_slug: from-the-lab

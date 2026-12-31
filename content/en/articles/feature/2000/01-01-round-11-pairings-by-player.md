@@ -2,7 +2,6 @@
 id: 23parkr7
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-11-pairings-by-player
 title: Round 11 Pairings (by Player)
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3vmc4g9x
 kind: article
 lang: en
-path: /en/articles/feature/2019/12-13-theros-beyond-death-collector-booster-contents
 title: Theros Beyond Death Collector Booster Contents
 published: '2019-12-13'
 column_slug: feature

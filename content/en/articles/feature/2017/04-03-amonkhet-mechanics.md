@@ -2,7 +2,6 @@
 id: bezystgw
 kind: article
 lang: en
-path: /en/articles/feature/2017/04-03-amonkhet-mechanics
 title: Amonkhet Mechanics
 published: '2017-04-03'
 column_slug: feature

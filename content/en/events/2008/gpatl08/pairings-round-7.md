@@ -2,7 +2,6 @@
 id: vrpcpvz6
 kind: event
 lang: en
-path: /en/events/2008/gpatl08/pairings-round-7
 title: Pairings Round 7
 published: '2008-10-18'
 column_slug: null

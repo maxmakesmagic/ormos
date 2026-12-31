@@ -2,7 +2,6 @@
 id: d24mvwz6
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/friday-night-magic-participating-stores
 title: Friday Night Magic Participating Stores
 published: null
 column_slug: event-coverage

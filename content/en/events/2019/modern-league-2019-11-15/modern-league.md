@@ -2,7 +2,6 @@
 id: bhqwbag7
 kind: event
 lang: en
-path: /en/events/2019/modern-league-2019-11-15/modern-league
 title: Modern League
 published: '2019-11-15'
 column_slug: null

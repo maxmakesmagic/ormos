@@ -2,7 +2,6 @@
 id: vmrrar6a
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/traveling-with-friends-no-matter-how-far-away
 title: Traveling With Friends – No Matter How Far Away
 published: '2015-05-30'
 column_slug: null

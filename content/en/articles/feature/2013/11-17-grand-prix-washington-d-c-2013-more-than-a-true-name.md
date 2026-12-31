@@ -2,7 +2,6 @@
 id: a7ea43dj
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-17-grand-prix-washington-d-c-2013-more-than-a-true-name
 title: Grand Prix Washington D.C. 2013 - More Than a True-Name
 published: '2013-11-17'
 column_slug: feature

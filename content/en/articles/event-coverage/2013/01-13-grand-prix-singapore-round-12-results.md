@@ -2,7 +2,6 @@
 id: ctye0625
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-13-grand-prix-singapore-round-12-results
 title: Grand Prix Singapore Round 12 Results
 published: '2013-01-13'
 column_slug: event-coverage

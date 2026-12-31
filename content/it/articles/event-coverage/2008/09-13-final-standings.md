@@ -2,7 +2,6 @@
 id: t6vb1s5x
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/09-13-final-standings
 title: Final Standings
 published: '2008-09-13'
 column_slug: event-coverage

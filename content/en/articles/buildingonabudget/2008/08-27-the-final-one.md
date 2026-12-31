@@ -2,7 +2,6 @@
 id: 5ek6nqwp
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/08-27-the-final-one
 title: The Final One
 published: '2008-08-27'
 column_slug: buildingonabudget

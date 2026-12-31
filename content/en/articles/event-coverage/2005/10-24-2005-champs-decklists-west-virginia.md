@@ -2,7 +2,6 @@
 id: eh0ej2mj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-24-2005-champs-decklists-west-virginia
 title: '2005 Champs Decklists: West Virginia'
 published: '2005-10-24'
 column_slug: event-coverage

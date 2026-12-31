@@ -2,7 +2,6 @@
 id: xjr0wz9q
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/08-09-wins-above-replacement
 title: Wins Above Replacement
 published: '2011-08-09'
 column_slug: limitedinformation

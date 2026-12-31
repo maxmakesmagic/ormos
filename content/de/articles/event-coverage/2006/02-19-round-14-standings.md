@@ -2,7 +2,6 @@
 id: knny7q17
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-19-round-14-standings
 title: 'Round 14: Standings'
 published: '2006-02-19'
 column_slug: event-coverage

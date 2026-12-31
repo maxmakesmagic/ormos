@@ -2,7 +2,6 @@
 id: tvpmn3bn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-round-12-standings
 title: Round 12 Standings
 published: '2004-08-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7g94ndvc
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-31-round-2-feature-match
 title: ROUND 2 FEATURE MATCH
 published: '2014-05-31'
 column_slug: feature

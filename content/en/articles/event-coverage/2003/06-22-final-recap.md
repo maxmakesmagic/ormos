@@ -2,7 +2,6 @@
 id: tnndg11p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-22-final-recap
 title: Final Recap
 published: '2003-06-22'
 column_slug: event-coverage

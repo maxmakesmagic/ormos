@@ -2,7 +2,6 @@
 id: jw9mamnd
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-04-card-of-the-day-january-2010
 title: Card of the Day - January, 2010
 published: '2010-01-04'
 column_slug: feature

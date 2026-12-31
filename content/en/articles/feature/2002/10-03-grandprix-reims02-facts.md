@@ -2,7 +2,6 @@
 id: kx8yp8c0
 kind: article
 lang: en
-path: /en/articles/feature/2002/10-03-grandprix-reims02-facts
 title: grandprix_reims02_facts
 published: '2002-10-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3fzpwj51
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-fast-facts
 title: Fast Facts
 published: '2015-12-16'
 column_slug: event-coverage

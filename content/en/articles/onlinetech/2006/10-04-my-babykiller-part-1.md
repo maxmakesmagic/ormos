@@ -2,7 +2,6 @@
 id: ym64devn
 kind: article
 lang: en
-path: /en/articles/onlinetech/2006/10-04-my-babykiller-part-1
 title: My BabyKiller, Part 1
 published: '2006-10-04'
 column_slug: onlinetech

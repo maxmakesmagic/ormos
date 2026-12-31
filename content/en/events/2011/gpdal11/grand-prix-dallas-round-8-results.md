@@ -2,7 +2,6 @@
 id: c3n8zd8m
 kind: event
 lang: en
-path: /en/events/2011/gpdal11/grand-prix-dallas-round-8-results
 title: Grand Prix Dallas Round 8 Results
 published: '2011-04-09'
 column_slug: null

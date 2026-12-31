@@ -2,7 +2,6 @@
 id: gxxdcyky
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/12-08-extendeds-d-day-in-france
 title: Extended’s D-Day in France
 published: '2006-12-08'
 column_slug: latestdevelopments

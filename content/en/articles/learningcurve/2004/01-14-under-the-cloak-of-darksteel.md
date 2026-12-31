@@ -2,7 +2,6 @@
 id: nrj13h7q
 kind: article
 lang: en
-path: /en/articles/learningcurve/2004/01-14-under-the-cloak-of-darksteel
 title: Under The Cloak Of Darksteel
 published: '2004-01-14'
 column_slug: learningcurve

@@ -2,7 +2,6 @@
 id: tg4dxmjk
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2006/07-18-2006-champs-limited
 title: '2006 Champs: Limited'
 published: '2006-07-18'
 column_slug: event-coverage

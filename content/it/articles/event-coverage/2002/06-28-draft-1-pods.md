@@ -2,7 +2,6 @@
 id: jnbv9tzw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/06-28-draft-1-pods
 title: Draft 1 Pods
 published: '2002-06-28'
 column_slug: event-coverage

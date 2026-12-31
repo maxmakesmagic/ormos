@@ -2,7 +2,6 @@
 id: t9pgj2x9
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/07-08-what-core-can-i-say-part-2
 title: What Core Can I Say? – Part 2
 published: '2019-07-08'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: gyqg47ys
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-1-franck-canu
 title: 'Draft 1: Franck Canu'
 published: null
 column_slug: event-coverage

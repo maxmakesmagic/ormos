@@ -2,7 +2,6 @@
 id: 8v7mszdd
 kind: event
 lang: en
-path: /en/events/2013/calgary13/grand-prix-calgary-event-information
 title: Grand Prix Calgary Event Information
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7xfqb3az
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/phoenix-foundation-vs-car-acrobatic-team
 title: '準決勝: Phoenix Foundation vs. Car Acrobatic Team'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cspbccrb
 kind: event
 lang: nob
-path: /nob/events/2013/gpden13/grand-prix-denver-round-6-standings
 title: Grand Prix Denver Round 6 Standings
 published: '2013-01-05'
 column_slug: null

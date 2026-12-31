@@ -2,7 +2,6 @@
 id: my720d9h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-jay-elarar-vs-jeff-fung
 title: 'Round 9: Jay Elarar vs. Jeff Fung'
 published: '2000-01-01'
 column_slug: event-coverage

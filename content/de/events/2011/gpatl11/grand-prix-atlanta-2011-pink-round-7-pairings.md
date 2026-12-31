@@ -2,7 +2,6 @@
 id: r5ncyywp
 kind: event
 lang: de
-path: /de/events/2011/gpatl11/grand-prix-atlanta-2011-pink-round-7-pairings
 title: Grand Prix Atlanta 2011 Pink Round 7 Pairings
 published: '2011-01-22'
 column_slug: null

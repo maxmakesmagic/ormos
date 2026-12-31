@@ -2,7 +2,6 @@
 id: sqwxajp1
 kind: event
 lang: en
-path: /en/events/2018/gplon18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-01-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jx06t05p
 kind: event
 lang: en
-path: /en/events/2013/gppra14/grand-prix-prague-2014-round-13-results
 title: Grand Prix Prague 2014 Round 13 Results
 published: '2014-01-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sn8smesc
 kind: event
 lang: en
-path: /en/events/2014/ths-block-daily-2014-06-20/ths-block-daily
 title: THS Block Daily
 published: '2014-06-20'
 column_slug: null

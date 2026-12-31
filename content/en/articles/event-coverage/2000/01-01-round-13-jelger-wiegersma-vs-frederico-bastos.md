@@ -2,7 +2,6 @@
 id: 60de5ekg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-jelger-wiegersma-vs-frederico-bastos
 title: 'Round 13: Jelger Wiegersma vs. Frederico Bastos'
 published: '2000-01-01'
 column_slug: event-coverage

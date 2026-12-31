@@ -2,7 +2,6 @@
 id: vzeat474
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-los-angeles-1999-saturday-coverage
 title: Pro Tour-Los Angeles 1999 Saturday Coverage
 published: '2000-01-01'
 column_slug: feature

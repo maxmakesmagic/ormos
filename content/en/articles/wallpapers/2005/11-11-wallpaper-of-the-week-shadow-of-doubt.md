@@ -2,7 +2,6 @@
 id: s0dkgy0y
 kind: article
 lang: en
-path: /en/articles/wallpapers/2005/11-11-wallpaper-of-the-week-shadow-of-doubt
 title: 'Wallpaper of the Week: Shadow of Doubt'
 published: '2005-11-11'
 column_slug: wallpapers

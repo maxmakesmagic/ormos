@@ -2,7 +2,6 @@
 id: bw34dy70
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-looking-at-draft-two
 title: Looking at Draft Two
 published: '2003-02-23'
 column_slug: event-coverage

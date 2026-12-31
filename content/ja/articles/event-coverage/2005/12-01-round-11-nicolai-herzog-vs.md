@@ -2,7 +2,6 @@
 id: 41dxffvd
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-01-round-11-nicolai-herzog-vs
 title: 'Round 11: Nicolai Herzog(ノルウェー) vs. 中村 修平(大阪)'
 published: '2005-12-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g795pqk3
 kind: event
 lang: nob
-path: /nob/events/2003/mastersyok03/gateway-round-3-pairings
 title: Gateway Round 3 Pairings
 published: null
 column_slug: null

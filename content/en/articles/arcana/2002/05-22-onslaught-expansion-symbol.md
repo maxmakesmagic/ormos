@@ -2,7 +2,6 @@
 id: f7pvqxw4
 kind: article
 lang: en
-path: /en/articles/arcana/2002/05-22-onslaught-expansion-symbol
 title: Onslaught expansion symbol
 published: '2002-05-22'
 column_slug: arcana

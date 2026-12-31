@@ -2,7 +2,6 @@
 id: 7skqdsjb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-23-round-7-vision
 title: 'Round 7: Vision'
 published: '2008-05-23'
 column_slug: event-coverage

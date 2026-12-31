@@ -118,12 +118,14 @@ def test_flash_marker_embeds_in_place_and_links_back(tmp_path: Path) -> None:
             "original_urls": ["http://wizards.com/mtg/images/daily/stf/stf84_eye.swf"],
         }
     )
-    source = tmp_path / "fort-keff.md"
+    source = (
+        tmp_path / "en/articles/savortheflavor/2010/03-31-the-battle-of-fort-keff.md"
+    )
+    source.parent.mkdir(parents=True)
     source.write_text(
         f"""---
 id: gz3z68ec
 kind: article
-path: /en/articles/savortheflavor/2010/03-31-the-battle-of-fort-keff
 title: The Battle of Fort Keff
 ---
 A world that lured planeswalkers, then killed them in any number of gruesome ways.
@@ -136,7 +138,9 @@ Chandra wasn't a woman who would appreciate his protectiveness.
     )
     library = FlashLibrary((eye,))
     site = Site(tmp_path / "site")
-    document, _ = render_document((source, site.output), flash=library.references())
+    document, _ = render_document(
+        source, tmp_path, site.output, flash=library.references()
+    )
     site.add_document(document)
     library.write_pages(site)
 
@@ -185,13 +189,13 @@ def test_flash_uses_source_links_for_unplaced_movies(tmp_path: Path) -> None:
         }
     )
     flash = FlashLibrary((recovered, linked, unrelated)).references()
-    source = tmp_path / "article.md"
+    source = tmp_path / "en/articles/example.md"
+    source.parent.mkdir(parents=True)
     source.write_text(
         """---
 id: example
 kind: article
 title: Article with Flash
-path: /en/articles/example
 archive_source:
   url: https://magic.wizards.com/en/articles/example
 render_recovery:
@@ -215,7 +219,7 @@ The **original body** is still here.
         encoding="utf-8",
     )
     output = tmp_path / "output"
-    document, _ = render_document((source, output), flash=flash)
+    document, _ = render_document(source, tmp_path, output, flash=flash)
     article = site_file(output, document.path).read_text(encoding="utf-8")
 
     assert document.flash_ids == (linked.id, unrelated.id)

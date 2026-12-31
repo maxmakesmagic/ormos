@@ -2,7 +2,6 @@
 id: gaa4me0h
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/premium-deck-series-graveborn-card-set-archive-products-game-info
 title: 'PREMIUM DECK SERIES: GRAVEBORN - CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
 column_slug: card-set-archive

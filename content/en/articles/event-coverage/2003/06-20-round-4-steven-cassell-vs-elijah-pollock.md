@@ -2,7 +2,6 @@
 id: n47wzqew
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-round-4-steven-cassell-vs-elijah-pollock
 title: 'Round 4: Steven Cassell vs. Elijah Pollock'
 published: '2003-06-20'
 column_slug: event-coverage

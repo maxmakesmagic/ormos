@@ -2,7 +2,6 @@
 id: 5frjz0zp
 kind: event
 lang: de
-path: /de/events/2016/gpsto16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-07-08'
 column_slug: null

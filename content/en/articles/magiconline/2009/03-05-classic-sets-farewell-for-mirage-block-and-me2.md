@@ -2,7 +2,6 @@
 id: a26qba7y
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/03-05-classic-sets-farewell-for-mirage-block-and-me2
 title: Classic Sets Farewell for Mirage Block and ME2
 published: '2009-03-05'
 column_slug: magiconline

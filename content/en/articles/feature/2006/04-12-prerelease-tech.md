@@ -2,7 +2,6 @@
 id: wq8nsf48
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-12-prerelease-tech
 title: Prerelease Tech
 published: '2006-04-12'
 column_slug: feature

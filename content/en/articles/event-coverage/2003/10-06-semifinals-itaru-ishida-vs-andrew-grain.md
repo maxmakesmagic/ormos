@@ -2,7 +2,6 @@
 id: 9wekph3e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-06-semifinals-itaru-ishida-vs-andrew-grain
 title: 'Semifinals: Itaru Ishida vs. Andrew Grain'
 published: '2003-10-06'
 column_slug: event-coverage

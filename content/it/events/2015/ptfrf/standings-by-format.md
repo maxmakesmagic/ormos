@@ -2,7 +2,6 @@
 id: 2v1msyah
 kind: event
 lang: it
-path: /it/events/2015/ptfrf/standings-by-format
 title: STANDINGS BY FORMAT
 published: '2015-02-07'
 column_slug: null

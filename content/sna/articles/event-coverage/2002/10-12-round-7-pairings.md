@@ -2,7 +2,6 @@
 id: esaqnh6s
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2002/10-12-round-7-pairings
 title: Round 7 Pairings
 published: '2002-10-12'
 column_slug: event-coverage

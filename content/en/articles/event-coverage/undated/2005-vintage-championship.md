@@ -2,7 +2,6 @@
 id: 59f9n8mv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2005-vintage-championship
 title: 2005 Vintage Championship
 published: null
 column_slug: event-coverage

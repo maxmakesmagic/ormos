@@ -2,7 +2,6 @@
 id: 2zg2aejb
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-18-grand-prix-sacramento-2014-round-8-pairings
 title: Grand Prix Sacramento 2014 Round 8 Pairings
 published: '2014-01-18'
 column_slug: feature

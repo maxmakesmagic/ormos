@@ -2,7 +2,6 @@
 id: 3xxfrzqz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/03-28-stompy
 title: Stompy
 published: '2013-03-28'
 column_slug: daily-deck

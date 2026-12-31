@@ -2,7 +2,6 @@
 id: rc751hc6
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-22-draft-simulator-10-22-2012
 title: 'Draft Simulator: 10/22/2012'
 published: '2012-10-22'
 column_slug: feature

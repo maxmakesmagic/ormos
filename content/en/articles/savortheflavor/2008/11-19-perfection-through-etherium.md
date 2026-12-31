@@ -2,7 +2,6 @@
 id: x2zr5pf1
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/11-19-perfection-through-etherium
 title: Perfection through Etherium
 published: '2008-11-19'
 column_slug: savortheflavor

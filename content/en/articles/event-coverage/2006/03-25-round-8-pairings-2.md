@@ -2,7 +2,6 @@
 id: 7c53yrpq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-25-round-8-pairings-2
 title: Round 8 Pairings
 published: '2006-03-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 97zna28v
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2013/03-01-card-of-the-day-march-2013
 title: Card of the Day - March, 2013
 published: '2013-03-01'
 column_slug: cardoftheday

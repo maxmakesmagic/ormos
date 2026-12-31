@@ -2,7 +2,6 @@
 id: g5qnyksd
 kind: event
 lang: es
-path: /es/events/2012/gpcr12/grand-prix-costa-rica-round-11-pairings
 title: Grand Prix Costa Rica Round 11 Pairings
 published: '2012-09-16'
 column_slug: null

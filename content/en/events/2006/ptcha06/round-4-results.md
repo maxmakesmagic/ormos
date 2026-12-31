@@ -2,7 +2,6 @@
 id: sgd98e44
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

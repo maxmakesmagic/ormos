@@ -2,7 +2,6 @@
 id: t53tp404
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-round-4-results-by-table
 title: Round 4 Results by Table
 published: '2015-12-16'
 column_slug: event-coverage

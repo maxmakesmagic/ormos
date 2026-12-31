@@ -2,7 +2,6 @@
 id: dtsn7ydk
 kind: event
 lang: en
-path: /en/events/2015/ptori/quarterfinals-joel-larsson-red-aggro-vs-stephen-neal-red-aggro
 title: 'Quarterfinals: Joel Larsson (Red Aggro) vs. Stephen Neal (Red Aggro)'
 published: '2015-08-02'
 column_slug: null

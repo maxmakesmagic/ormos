@@ -2,7 +2,6 @@
 id: vpv6xz4x
 kind: event
 lang: jav
-path: /jav/events/2009/ptkyo09/2009-pro-tourkyoto-round-11-pairings
 title: '2009 Pro Tour–Kyoto: Round 11 Pairings'
 published: '2009-02-27'
 column_slug: null

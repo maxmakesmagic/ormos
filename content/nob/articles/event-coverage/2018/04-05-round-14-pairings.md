@@ -2,7 +2,6 @@
 id: 2fbqmtse
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2018/04-05-round-14-pairings
 title: Round 14 Pairings
 published: '2018-04-05'
 column_slug: event-coverage

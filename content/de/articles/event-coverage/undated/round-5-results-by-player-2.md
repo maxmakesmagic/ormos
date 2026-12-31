@@ -2,7 +2,6 @@
 id: 615et2f6
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-5-results-by-player-2
 title: Round 5 Results (by Player)
 published: null
 column_slug: event-coverage

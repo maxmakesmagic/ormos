@@ -2,7 +2,6 @@
 id: vrkfmm7g
 kind: event
 lang: en
-path: /en/events/2013/ptthe/sideboarding-in-theros-limited
 title: Sideboarding in Theros Limited
 published: '2013-10-12'
 column_slug: null

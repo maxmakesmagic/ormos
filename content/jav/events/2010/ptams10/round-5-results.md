@@ -2,7 +2,6 @@
 id: dhnast0x
 kind: event
 lang: jav
-path: /jav/events/2010/ptams10/round-5-results
 title: Round 5 Results
 published: '2010-09-03'
 column_slug: null

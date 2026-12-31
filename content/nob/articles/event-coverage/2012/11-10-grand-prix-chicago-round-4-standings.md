@@ -2,7 +2,6 @@
 id: m8dr11am
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/11-10-grand-prix-chicago-round-4-standings
 title: Grand Prix Chicago Round 4 Standings
 published: '2012-11-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4b6716pj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/08-30-round-3-results
 title: Round 3 Results
 published: '2018-08-30'
 column_slug: event-coverage

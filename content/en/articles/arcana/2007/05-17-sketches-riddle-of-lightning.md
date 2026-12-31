@@ -2,7 +2,6 @@
 id: 3w5vzxfa
 kind: article
 lang: en
-path: /en/articles/arcana/2007/05-17-sketches-riddle-of-lightning
 title: 'Sketches: Riddle of Lightning'
 published: '2007-05-17'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 50y1awwh
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/05-22-a-sliver-of-direction
 title: A Sliver of Direction
 published: '2019-05-22'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: j7efk3h4
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2007/10-15-card-of-the-day-week-of-october-15-2007
 title: Card of the Day - Week of October 15, 2007
 published: '2007-10-15'
 column_slug: cardoftheday

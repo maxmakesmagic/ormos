@@ -2,7 +2,6 @@
 id: z6rg9q20
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-day-1-introduction-2
 title: Day 1 Introduction
 published: '2004-04-17'
 column_slug: event-coverage

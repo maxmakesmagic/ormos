@@ -2,7 +2,6 @@
 id: hgfky7c0
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/11-02-eternal-championships-2013-round-7-results
 title: Eternal Championships 2013 Round 7 Results
 published: '2013-11-02'
 column_slug: event-coverage

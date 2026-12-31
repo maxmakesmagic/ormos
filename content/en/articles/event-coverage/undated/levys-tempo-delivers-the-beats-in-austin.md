@@ -2,7 +2,6 @@
 id: hwp8jk7e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/levys-tempo-delivers-the-beats-in-austin
 title: Levy's Tempo Delivers the Beats in Austin
 published: null
 column_slug: event-coverage

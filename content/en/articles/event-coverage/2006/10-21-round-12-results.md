@@ -2,7 +2,6 @@
 id: 4rvwvrd0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-21-round-12-results
 title: Round 12 Results
 published: '2006-10-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rh0np0gs
 kind: event
 lang: es
-path: /es/articles/event-coverage/2013/03-10-grand-prix-rio-de-janeiro-round-15-results
 title: Grand Prix Rio De Janeiro Round 15 Results
 published: '2013-03-10'
 column_slug: event-coverage

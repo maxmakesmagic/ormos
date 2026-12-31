@@ -2,7 +2,6 @@
 id: p5p5ha8m
 kind: event
 lang: en
-path: /en/events/2018/gpmex18/top-8-profiles-of-grand-prix-mexico-city-2018
 title: Top 8 Profiles of Grand Prix Mexico City 2018
 published: '2018-10-07'
 column_slug: null

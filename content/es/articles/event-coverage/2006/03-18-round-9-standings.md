@@ -2,7 +2,6 @@
 id: 38gtad5k
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/03-18-round-9-standings
 title: Round 9 Standings
 published: '2006-03-18'
 column_slug: event-coverage

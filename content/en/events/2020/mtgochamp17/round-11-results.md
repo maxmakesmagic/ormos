@@ -2,7 +2,6 @@
 id: xk3epd1k
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/round-11-results
 title: ROUND 11 RESULTS
 published: '2018-02-28'
 column_slug: null

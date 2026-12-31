@@ -2,7 +2,6 @@
 id: z5hw9jxq
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/02-11-february-and-further
 title: February and Further
 published: '2015-02-11'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: b51tk419
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/11-02-true-allies
 title: True Allies
 published: '2009-11-02'
 column_slug: makingmagic

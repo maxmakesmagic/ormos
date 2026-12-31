@@ -2,7 +2,6 @@
 id: ezg4f483
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-round-14-feature-match-craig-chapman-vs-hao-shan-huang
 title: ROUND 14 FEATURE MATCH - CRAIG CHAPMAN VS. HAO-SHAN HUANG
 published: '2014-03-02'
 column_slug: feature

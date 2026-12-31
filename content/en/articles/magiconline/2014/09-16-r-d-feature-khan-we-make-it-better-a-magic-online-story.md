@@ -2,7 +2,6 @@
 id: 3p0045xf
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/09-16-r-d-feature-khan-we-make-it-better-a-magic-online-story
 title: 'R&D Feature: “Khan We Make It Better?” A Magic Online Story'
 published: '2014-09-16'
 column_slug: magiconline

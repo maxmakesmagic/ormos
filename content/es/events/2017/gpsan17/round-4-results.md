@@ -2,7 +2,6 @@
 id: tv0drkdy
 kind: event
 lang: es
-path: /es/events/2017/gpsan17/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-05-20'
 column_slug: null

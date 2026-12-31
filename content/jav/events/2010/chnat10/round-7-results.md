@@ -2,7 +2,6 @@
 id: ejnn2cbd
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-7-results
 title: Round 7 Results
 published: '2010-08-14'
 column_slug: null

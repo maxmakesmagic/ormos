@@ -2,7 +2,6 @@
 id: v1y3kzwv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/01-23-the-phyrexian-crusade
 title: The Phyrexian Crusade
 published: '2013-01-23'
 column_slug: daily-deck

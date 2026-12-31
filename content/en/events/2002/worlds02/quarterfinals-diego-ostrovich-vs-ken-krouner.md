@@ -2,7 +2,6 @@
 id: zr9dfk9y
 kind: event
 lang: en
-path: /en/events/2002/worlds02/quarterfinals-diego-ostrovich-vs-ken-krouner
 title: 'Quarterfinals: Diego Ostrovich vs. Ken Krouner'
 published: null
 column_slug: null

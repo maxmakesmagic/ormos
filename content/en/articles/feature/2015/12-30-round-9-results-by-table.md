@@ -2,7 +2,6 @@
 id: sz079nf4
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-9-results-by-table
 title: Round 9 Results (by Table)
 published: '2015-12-30'
 column_slug: feature

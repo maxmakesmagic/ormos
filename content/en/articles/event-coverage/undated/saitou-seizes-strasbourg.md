@@ -2,7 +2,6 @@
 id: gnrkb5wm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/saitou-seizes-strasbourg
 title: Saitou Seizes Strasbourg!
 published: null
 column_slug: event-coverage

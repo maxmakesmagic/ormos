@@ -2,7 +2,6 @@
 id: wb74wvca
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/09-13-results-round-14
 title: Results Round 14
 published: '2008-09-13'
 column_slug: event-coverage

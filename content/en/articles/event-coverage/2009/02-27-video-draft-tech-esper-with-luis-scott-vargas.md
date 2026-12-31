@@ -2,7 +2,6 @@
 id: 4nh2zm3r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-27-video-draft-tech-esper-with-luis-scott-vargas
 title: 'Video Draft Tech: Esper with Luis Scott-Vargas'
 published: '2009-02-27'
 column_slug: event-coverage

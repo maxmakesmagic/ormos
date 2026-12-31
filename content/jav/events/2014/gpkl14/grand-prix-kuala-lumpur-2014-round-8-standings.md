@@ -2,7 +2,6 @@
 id: 3ce266n4
 kind: event
 lang: jav
-path: /jav/events/2014/gpkl14/grand-prix-kuala-lumpur-2014-round-8-standings
 title: Grand Prix Kuala Lumpur 2014 Round 8 Standings
 published: '2014-01-25'
 column_slug: null

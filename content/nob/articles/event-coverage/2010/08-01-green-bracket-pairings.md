@@ -2,7 +2,6 @@
 id: 8a5r4ptc
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/08-01-green-bracket-pairings
 title: Green Bracket - Pairings
 published: '2010-08-01'
 column_slug: event-coverage

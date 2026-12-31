@@ -2,7 +2,6 @@
 id: 8wdtamz0
 kind: event
 lang: es
-path: /es/events/2012/gpsp12/grand-prix-sao-paulo-round-15-results
 title: Grand Prix São Paulo Round 15 Results
 published: '2012-07-22'
 column_slug: null

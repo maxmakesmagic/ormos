@@ -2,7 +2,6 @@
 id: abrkd3bs
 kind: event
 lang: jav
-path: /jav/events/2012/gpana12/grand-prix-anaheim-round-15-pairings
 title: Grand Prix Anaheim Round 15 Pairings
 published: '2012-05-27'
 column_slug: null

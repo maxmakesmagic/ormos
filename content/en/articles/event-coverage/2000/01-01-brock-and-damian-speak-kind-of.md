@@ -2,7 +2,6 @@
 id: vkykxjdf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-brock-and-damian-speak-kind-of
 title: Brock and Damian Speak (Kind Of...)
 published: '2000-01-01'
 column_slug: event-coverage

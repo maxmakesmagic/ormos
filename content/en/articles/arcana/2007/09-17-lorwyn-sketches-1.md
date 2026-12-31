@@ -2,7 +2,6 @@
 id: gjb24bnc
 kind: article
 lang: en
-path: /en/articles/arcana/2007/09-17-lorwyn-sketches-1
 title: 'Lorwyn Sketches #1'
 published: '2007-09-17'
 column_slug: arcana

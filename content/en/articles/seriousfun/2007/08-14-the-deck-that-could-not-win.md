@@ -2,7 +2,6 @@
 id: 48wzxpp0
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/08-14-the-deck-that-could-not-win
 title: The Deck That Could Not Win
 published: '2007-08-14'
 column_slug: seriousfun

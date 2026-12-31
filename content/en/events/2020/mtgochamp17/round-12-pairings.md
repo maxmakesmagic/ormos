@@ -2,7 +2,6 @@
 id: ssxzba51
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2018-02-28'
 column_slug: null

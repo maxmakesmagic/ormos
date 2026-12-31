@@ -2,7 +2,6 @@
 id: f4tfs8qs
 kind: event
 lang: nl
-path: /nl/events/2015/vintagechamp15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-08-23'
 column_slug: null

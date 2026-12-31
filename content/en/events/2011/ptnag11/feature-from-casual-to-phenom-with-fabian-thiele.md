@@ -2,7 +2,6 @@
 id: pp78fxf9
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/feature-from-casual-to-phenom-with-fabian-thiele
 title: 'Feature: From Casual to Phenom with Fabian Thiele'
 published: '2011-06-11'
 column_slug: null

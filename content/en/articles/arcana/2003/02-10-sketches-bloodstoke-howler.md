@@ -2,7 +2,6 @@
 id: 4rxmyj9k
 kind: article
 lang: en
-path: /en/articles/arcana/2003/02-10-sketches-bloodstoke-howler
 title: 'Sketches: Bloodstoke Howler'
 published: '2003-02-10'
 column_slug: arcana

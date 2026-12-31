@@ -2,7 +2,6 @@
 id: 6b1vrhn9
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/10-17-make-war-not-love
 title: Make War, Not Love
 published: '2013-10-17'
 column_slug: top-decks

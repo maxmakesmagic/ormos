@@ -2,7 +2,6 @@
 id: w2hxqffj
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2022-04-30/modern-preliminary
 title: Modern Preliminary
 published: '2022-04-30'
 column_slug: null

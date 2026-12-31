@@ -2,7 +2,6 @@
 id: fz5hayza
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-may-2004-season
 title: Grand Prix May 2004 Season
 published: null
 column_slug: event-coverage

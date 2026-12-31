@@ -2,7 +2,6 @@
 id: 72e9kq5t
 kind: event
 lang: it
-path: /it/events/2014/ptktk/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2014-10-11'
 column_slug: null

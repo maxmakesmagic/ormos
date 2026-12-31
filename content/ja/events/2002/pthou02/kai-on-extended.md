@@ -2,7 +2,6 @@
 id: jj38eg0p
 kind: event
 lang: ja
-path: /ja/events/2002/pthou02/kai-on-extended
 title: Kai on Extended
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: akmsethv
 kind: article
 lang: en
-path: /en/articles/arcana/2009/12-23-the-lowest-dci-number
 title: The Lowest DCI Number
 published: '2009-12-23'
 column_slug: arcana

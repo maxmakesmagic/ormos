@@ -2,7 +2,6 @@
 id: qt114mmt
 kind: event
 lang: fr
-path: /fr/events/2010/canat10/round-7-pairings
 title: Round 7 Pairings
 published: '2010-07-24'
 column_slug: null

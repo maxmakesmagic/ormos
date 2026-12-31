@@ -2,7 +2,6 @@
 id: ktgyhtmt
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-4-pairings-by-player-2
 title: Round 4 Pairings (by Player)
 published: null
 column_slug: event-coverage

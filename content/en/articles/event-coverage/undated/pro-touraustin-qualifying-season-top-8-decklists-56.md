@@ -2,7 +2,6 @@
 id: sc4g0vg0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-touraustin-qualifying-season-top-8-decklists-56
 title: 'Pro Tour–Austin Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: event-coverage

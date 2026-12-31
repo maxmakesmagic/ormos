@@ -2,7 +2,6 @@
 id: 6y07qrhp
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-8-yellow-results
 title: ROUND 8 YELLOW RESULTS
 published: '2014-11-29'
 column_slug: null

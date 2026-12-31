@@ -2,7 +2,6 @@
 id: mdt2w6dm
 kind: event
 lang: dan
-path: /dan/events/2016/standard-daily-2015-12-31/standard-daily
 title: Standard Daily
 published: '2015-12-31'
 column_slug: null

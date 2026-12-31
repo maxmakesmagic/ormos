@@ -2,7 +2,6 @@
 id: yjdn7abz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-01-coverage-of-grand-prix-manchester
 title: Coverage of Grand Prix Manchester
 published: '2014-06-01'
 column_slug: event-coverage

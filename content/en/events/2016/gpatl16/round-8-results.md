@@ -2,7 +2,6 @@
 id: k2gzb4m0
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-10-08'
 column_slug: null

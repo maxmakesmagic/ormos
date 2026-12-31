@@ -2,7 +2,6 @@
 id: 5cstj731
 kind: article
 lang: en
-path: /en/articles/arcana/2014/10-06-duel-decks-anthology-unboxing
 title: 'Duel Decks: Anthology Unboxing'
 published: '2014-10-06'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ecp72g4s
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/03-17-myr-superion-and-this-weekends-mocs-monthly-event
 title: Myr Superion and This Weekend's MOCS Monthly Event
 published: '2016-03-17'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: xjt5h9tt
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/03-15-round-2-standings-green
 title: Round 2 Standings (Green)
 published: '2008-03-15'
 column_slug: event-coverage

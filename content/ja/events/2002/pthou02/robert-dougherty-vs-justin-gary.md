@@ -2,7 +2,6 @@
 id: 92sdnehd
 kind: event
 lang: ja
-path: /ja/events/2002/pthou02/robert-dougherty-vs-justin-gary
 title: '決勝: Robert Dougherty vs. Justin Gary'
 published: null
 column_slug: null

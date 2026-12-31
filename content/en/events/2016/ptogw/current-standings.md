@@ -2,7 +2,6 @@
 id: g44cny4x
 kind: event
 lang: en
-path: /en/events/2016/ptogw/current-standings
 title: CURRENT STANDINGS
 published: '2016-02-05'
 column_slug: null

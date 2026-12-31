@@ -2,7 +2,6 @@
 id: rvzzh0qw
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/10-28-golgari-query
 title: Golgari Query
 published: '2005-10-28'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: xcj72x6w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-13-round-15-feature-match-zvi-mowshowitz-vs-mattias-jorstedt
 title: 'Round 15 Feature Match: Zvi Mowshowitz vs. Mattias Jorstedt'
 published: '2004-05-13'
 column_slug: event-coverage

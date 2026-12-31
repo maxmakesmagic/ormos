@@ -2,7 +2,6 @@
 id: stp1m4af
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-two-feature-match-tim-aten-vs-gabe-milos
 title: 'Round Two Feature Match: Tim Aten vs. Gabe Milos'
 published: null
 column_slug: null

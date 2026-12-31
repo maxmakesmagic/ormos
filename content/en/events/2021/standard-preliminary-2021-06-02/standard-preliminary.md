@@ -2,7 +2,6 @@
 id: ake9jrxp
 kind: event
 lang: en
-path: /en/events/2021/standard-preliminary-2021-06-02/standard-preliminary
 title: Standard Preliminary
 published: '2021-06-02'
 column_slug: null

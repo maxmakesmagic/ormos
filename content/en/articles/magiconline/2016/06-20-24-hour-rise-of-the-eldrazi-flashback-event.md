@@ -2,7 +2,6 @@
 id: 106tab08
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/06-20-24-hour-rise-of-the-eldrazi-flashback-event
 title: 24-Hour Rise of the Eldrazi Flashback Event
 published: '2016-06-20'
 column_slug: magiconline

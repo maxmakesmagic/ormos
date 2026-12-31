@@ -2,7 +2,6 @@
 id: 6yjpm1km
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-18-round-12-standings
 title: Round 12 Standings
 published: '2009-07-18'
 column_slug: event-coverage

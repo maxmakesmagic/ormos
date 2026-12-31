@@ -2,7 +2,6 @@
 id: hsyty8ep
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/iona-round-9-results
 title: IONA ROUND 9 RESULTS
 published: '2015-05-31'
 column_slug: null

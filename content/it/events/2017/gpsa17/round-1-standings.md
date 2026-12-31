@@ -2,7 +2,6 @@
 id: xm1je366
 kind: event
 lang: it
-path: /it/events/2017/gpsa17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-04-01'
 column_slug: null

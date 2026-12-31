@@ -2,7 +2,6 @@
 id: 5ze8r5y4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-15-osaka-masters-series
 title: Osaka Masters Series
 published: '2002-02-15'
 column_slug: event-coverage

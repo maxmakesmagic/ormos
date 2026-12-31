@@ -2,7 +2,6 @@
 id: q2358pbh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-draft-2-tom-van-de-logt
 title: 'Draft 2: Tom van de Logt'
 published: '2002-06-29'
 column_slug: event-coverage

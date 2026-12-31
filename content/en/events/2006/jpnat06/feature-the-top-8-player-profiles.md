@@ -2,7 +2,6 @@
 id: d6fvxzaj
 kind: event
 lang: en
-path: /en/events/2006/jpnat06/feature-the-top-8-player-profiles
 title: 'Feature: The Top 8 Player Profiles'
 published: null
 column_slug: null

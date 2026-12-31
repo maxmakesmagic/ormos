@@ -2,7 +2,6 @@
 id: 20xpfez2
 kind: article
 lang: fr
-path: /fr/articles/feature/2008/04-23-milk-and-cookies-with-jesper-ejsing
 title: Du Lait et des Biscuits Avec Jesper Ejsing
 published: '2008-04-23'
 column_slug: feature

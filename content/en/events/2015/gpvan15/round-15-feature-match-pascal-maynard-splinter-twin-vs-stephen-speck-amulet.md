@@ -2,7 +2,6 @@
 id: bw3tfy6h
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/round-15-feature-match-pascal-maynard-splinter-twin-vs-stephen-speck-amulet
 title: Round 15 Feature Match Pascal Maynard (Splinter Twin) vs. Stephen Speck (Amulet
   Bloom)
 published: '2015-02-22'

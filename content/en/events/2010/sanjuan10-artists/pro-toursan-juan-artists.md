@@ -2,7 +2,6 @@
 id: 322s8ga0
 kind: event
 lang: en
-path: /en/events/2010/sanjuan10-artists/pro-toursan-juan-artists
 title: Pro Tour–San Juan Artists
 published: null
 column_slug: null

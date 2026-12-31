@@ -2,7 +2,6 @@
 id: xnfm3as0
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2021-01-20/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-01-20'
 column_slug: null

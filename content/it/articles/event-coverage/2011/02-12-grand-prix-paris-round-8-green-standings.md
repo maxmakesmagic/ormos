@@ -2,7 +2,6 @@
 id: cv9t17gy
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/02-12-grand-prix-paris-round-8-green-standings
 title: Grand Prix Paris Round 8 Green Standings
 published: '2011-02-12'
 column_slug: event-coverage

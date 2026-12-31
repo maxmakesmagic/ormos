@@ -2,7 +2,6 @@
 id: jzweebez
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-22-regional-pro-tour-qualifier-changes-in-south-korea-and-china
 title: Regional Pro Tour Qualifier Changes in South Korea and China
 published: '2015-06-22'
 column_slug: feature

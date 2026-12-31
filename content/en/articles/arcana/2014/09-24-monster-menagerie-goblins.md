@@ -2,7 +2,6 @@
 id: g627n10s
 kind: article
 lang: en
-path: /en/articles/arcana/2014/09-24-monster-menagerie-goblins
 title: 'Monster Menagerie: Goblins'
 published: '2014-09-24'
 column_slug: arcana

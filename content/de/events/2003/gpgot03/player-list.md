@@ -2,7 +2,6 @@
 id: wk8yespc
 kind: event
 lang: de
-path: /de/events/2003/gpgot03/player-list
 title: Player List
 published: null
 column_slug: null

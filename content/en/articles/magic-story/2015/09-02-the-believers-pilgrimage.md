@@ -2,7 +2,6 @@
 id: cx9qmz9h
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/09-02-the-believers-pilgrimage
 title: The Believers' Pilgrimage
 published: '2015-09-02'
 column_slug: magic-story

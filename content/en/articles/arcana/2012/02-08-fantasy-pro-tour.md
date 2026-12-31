@@ -2,7 +2,6 @@
 id: pn3tm7zd
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-08-fantasy-pro-tour
 title: Fantasy Pro Tour
 published: '2012-02-08'
 column_slug: arcana

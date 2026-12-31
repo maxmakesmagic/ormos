@@ -2,7 +2,6 @@
 id: mvd51xzx
 kind: event
 lang: en
-path: /en/events/2012/gplin12/bronson-magnan-grand-prix-lincoln-champion
 title: Bronson Magnan Grand Prix Lincoln Champion!
 published: '2012-02-19'
 column_slug: null

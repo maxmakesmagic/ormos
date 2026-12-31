@@ -2,7 +2,6 @@
 id: ary18d6s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-20-feature-the-top-43
 title: 'Feature: The Top 43'
 published: '2007-04-20'
 column_slug: event-coverage

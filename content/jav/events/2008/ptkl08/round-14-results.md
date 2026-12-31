@@ -2,7 +2,6 @@
 id: 8tf1zmrq
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

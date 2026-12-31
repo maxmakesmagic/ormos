@@ -2,7 +2,6 @@
 id: v6rv4w2m
 kind: event
 lang: en
-path: /en/events/2010/m11gameday/magic-2011-game-day-401-games-toronto-ontario
 title: 'Magic 2011 Game Day: 401 Games, Toronto, Ontario'
 published: null
 column_slug: null

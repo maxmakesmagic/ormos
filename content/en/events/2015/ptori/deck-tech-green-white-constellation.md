@@ -2,7 +2,6 @@
 id: ntv9stkk
 kind: event
 lang: en
-path: /en/events/2015/ptori/deck-tech-green-white-constellation
 title: 'Deck Tech: Green-White Constellation'
 published: '2015-08-02'
 column_slug: null

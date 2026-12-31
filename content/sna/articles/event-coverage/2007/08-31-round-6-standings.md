@@ -2,7 +2,6 @@
 id: kbppk27b
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/08-31-round-6-standings
 title: Round 6 Standings
 published: '2007-08-31'
 column_slug: event-coverage

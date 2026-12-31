@@ -2,7 +2,6 @@
 id: ez96q41v
 kind: event
 lang: nob
-path: /nob/events/2002/gptam02/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

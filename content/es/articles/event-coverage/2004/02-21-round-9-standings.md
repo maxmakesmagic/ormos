@@ -2,7 +2,6 @@
 id: m7pdrvex
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/02-21-round-9-standings
 title: Round 9 Standings
 published: '2004-02-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xv09db1w
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/08-22-the-third-big-idea
 title: The Third Big Idea
 published: '2006-08-22'
 column_slug: seriousfun

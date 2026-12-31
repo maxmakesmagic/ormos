@@ -2,7 +2,6 @@
 id: beact4gz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-11-2010-magic-the-gathering-world-championships-team-4-standings
 title: '2010 Magic: The Gathering World Championships Team 4 Standings'
 published: '2010-12-11'
 column_slug: event-coverage

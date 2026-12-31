@@ -2,7 +2,6 @@
 id: 51nfcjh0
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/02-19-back-to-the-rak-sideboardin-time-part-2-of-2
 title: 'Back to the Rak: Sideboardin’ Time! (Part 2 of 2)'
 published: '2007-02-19'
 column_slug: buildingonabudget

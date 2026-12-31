@@ -2,7 +2,6 @@
 id: 81qyg0qy
 kind: event
 lang: nl
-path: /nl/events/2012/gpind13/grand-prix-indianapolis-round-5-pairings
 title: Grand Prix Indianapolis Round 5 Pairings
 published: '2012-12-22'
 column_slug: null

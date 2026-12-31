@@ -2,7 +2,6 @@
 id: w2x6ry85
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/kiki-jiki-round-1-standings
 title: KIKI-JIKI ROUND 1 STANDINGS
 published: '2015-05-30'
 column_slug: null

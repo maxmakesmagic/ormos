@@ -2,7 +2,6 @@
 id: bfe5xppt
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

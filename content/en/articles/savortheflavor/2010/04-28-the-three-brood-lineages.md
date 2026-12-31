@@ -2,7 +2,6 @@
 id: 47tsnhky
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/04-28-the-three-brood-lineages
 title: The Three Brood Lineages
 published: '2010-04-28'
 column_slug: savortheflavor

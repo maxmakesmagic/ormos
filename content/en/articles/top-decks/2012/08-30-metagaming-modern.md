@@ -2,7 +2,6 @@
 id: 1cfk0x6x
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/08-30-metagaming-modern
 title: Metagaming Modern
 published: '2012-08-30'
 column_slug: top-decks

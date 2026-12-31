@@ -2,7 +2,6 @@
 id: mnhhvqfd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-feature-match-round-5-melissa-detora-vs-mike-turian
 title: Feature Match Round 5 - Melissa DeTora vs. Mike Turian
 published: '2002-05-11'
 column_slug: event-coverage

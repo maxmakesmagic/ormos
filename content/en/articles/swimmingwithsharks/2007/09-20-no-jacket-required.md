@@ -2,7 +2,6 @@
 id: kw8aavnz
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/09-20-no-jacket-required
 title: No Jacket Required
 published: '2007-09-20'
 column_slug: swimmingwithsharks

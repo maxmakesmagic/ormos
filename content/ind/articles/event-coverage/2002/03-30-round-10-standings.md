@@ -2,7 +2,6 @@
 id: tfp0fxr6
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2002/03-30-round-10-standings
 title: Round 10 Standings
 published: '2002-03-30'
 column_slug: event-coverage

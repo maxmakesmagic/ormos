@@ -2,7 +2,6 @@
 id: ka1xbqrd
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-20-december-20-2011-dci-banned-restricted-list-announcement
 title: December 20 2011 DCI Banned & Restricted List Announcement
 published: '2011-12-20'
 column_slug: feature

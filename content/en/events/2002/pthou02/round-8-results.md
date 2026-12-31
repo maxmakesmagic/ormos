@@ -2,7 +2,6 @@
 id: whs8n00e
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

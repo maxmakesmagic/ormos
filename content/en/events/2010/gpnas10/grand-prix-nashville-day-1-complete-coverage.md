@@ -2,7 +2,6 @@
 id: f26gp55a
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/grand-prix-nashville-day-1-complete-coverage
 title: Grand Prix-Nashville Day 1 Complete Coverage
 published: '2010-11-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g9ery48f
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/round-5-rich-hoaen-vs-antoine-ruel-flabbergasted-fatties
 title: 'Round 5: Rich Hoaen vs. Antoine Ruel: Flabbergasted Fatties'
 published: null
 column_slug: null

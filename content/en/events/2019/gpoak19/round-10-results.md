@@ -2,7 +2,6 @@
 id: msax6cym
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-10-results
 title: Round 10 Results
 published: '2019-01-03'
 column_slug: null

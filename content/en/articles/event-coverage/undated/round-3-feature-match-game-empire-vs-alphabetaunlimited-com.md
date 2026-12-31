@@ -2,7 +2,6 @@
 id: r67pwapv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-feature-match-game-empire-vs-alphabetaunlimited-com
 title: 'Round 3 Feature Match: Game Empire vs. AlphaBetaUnlimited.com'
 published: null
 column_slug: event-coverage

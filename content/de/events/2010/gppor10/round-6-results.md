@@ -2,7 +2,6 @@
 id: 4m2jka0v
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-6-results
 title: Round 6 Results
 published: '2010-09-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7qs9bjcx
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/07-22-new-build-arounds-with-eldritch-moon
 title: New Build-Arounds with Eldritch Moon
 published: '2016-07-22'
 column_slug: how-to-build

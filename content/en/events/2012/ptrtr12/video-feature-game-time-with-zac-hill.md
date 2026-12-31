@@ -2,7 +2,6 @@
 id: ty6t2sw8
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/video-feature-game-time-with-zac-hill
 title: 'Video Feature: Game Time with Zac Hill'
 published: '2012-10-20'
 column_slug: null

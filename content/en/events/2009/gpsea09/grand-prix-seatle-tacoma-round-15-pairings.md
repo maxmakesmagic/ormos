@@ -2,7 +2,6 @@
 id: eey5t9sd
 kind: event
 lang: en
-path: /en/events/2009/gpsea09/grand-prix-seatle-tacoma-round-15-pairings
 title: 'Grand-Prix Seatle-Tacoma: Round 15 Pairings'
 published: '2009-05-31'
 column_slug: null

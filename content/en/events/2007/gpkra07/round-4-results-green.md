@@ -2,7 +2,6 @@
 id: 4zr1fq0s
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/round-4-results-green
 title: Round 4 Results (Green)
 published: null
 column_slug: null

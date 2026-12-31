@@ -2,7 +2,6 @@
 id: 3121p2e8
 kind: event
 lang: en
-path: /en/events/2010/gptor10/round-3-blue-results
 title: Round 3 Blue Results
 published: '2010-10-23'
 column_slug: null

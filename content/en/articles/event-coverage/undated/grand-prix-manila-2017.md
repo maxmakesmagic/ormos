@@ -2,7 +2,6 @@
 id: 4x4d499f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-manila-2017
 title: Grand Prix Manila 2017
 published: null
 column_slug: event-coverage

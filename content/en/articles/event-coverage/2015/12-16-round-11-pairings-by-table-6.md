@@ -2,7 +2,6 @@
 id: vcfbnp5t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-11-pairings-by-table-6
 title: Round 11 Pairings (By Table)
 published: '2015-12-16'
 column_slug: event-coverage

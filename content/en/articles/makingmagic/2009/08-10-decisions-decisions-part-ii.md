@@ -2,7 +2,6 @@
 id: 6q3pkszh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/08-10-decisions-decisions-part-ii
 title: Decisions, Decisions, Part II
 published: '2009-08-10'
 column_slug: makingmagic

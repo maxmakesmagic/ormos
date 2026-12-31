@@ -2,7 +2,6 @@
 id: kv07jk5t
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/round-9-diego-mata-vs-sergio-parra
 title: 'Round 9: Diego Mata vs. Sergio Parra'
 published: null
 column_slug: null

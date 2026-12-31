@@ -2,7 +2,6 @@
 id: vm2qswj8
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/07-13-hours-grand-prix-goodness
 title: Hour's Grand Prix Goodness
 published: '2017-07-13'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: gng5nqhg
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/sealed-building-with-nass-and-pardee
 title: Sealed Building with Nass and Pardee
 published: '2016-12-10'
 column_slug: null

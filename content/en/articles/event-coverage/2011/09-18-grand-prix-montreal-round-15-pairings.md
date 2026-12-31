@@ -2,7 +2,6 @@
 id: mpbyhcy4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-grand-prix-montreal-round-15-pairings
 title: Grand Prix Montreal Round 15 Pairings
 published: '2011-09-18'
 column_slug: event-coverage

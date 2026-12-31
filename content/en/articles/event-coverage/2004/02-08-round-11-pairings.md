@@ -2,7 +2,6 @@
 id: e3qyhgyq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-08-round-11-pairings
 title: Round 11 Pairings
 published: '2004-02-08'
 column_slug: event-coverage

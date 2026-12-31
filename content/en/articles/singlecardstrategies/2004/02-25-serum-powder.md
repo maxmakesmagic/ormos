@@ -2,7 +2,6 @@
 id: szg91vtg
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/02-25-serum-powder
 title: Serum Powder
 published: '2004-02-25'
 column_slug: singlecardstrategies

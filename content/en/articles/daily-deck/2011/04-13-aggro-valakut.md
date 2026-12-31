@@ -2,7 +2,6 @@
 id: p4wxv85c
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/04-13-aggro-valakut
 title: Aggro Valakut
 published: '2011-04-13'
 column_slug: daily-deck

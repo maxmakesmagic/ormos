@@ -2,7 +2,6 @@
 id: cw1p5h5v
 kind: article
 lang: en
-path: /en/articles/announcements/2022/11-08-a-new-daily-mtg
 title: A New Daily(MTG)
 published: '2022-11-08'
 column_slug: announcements

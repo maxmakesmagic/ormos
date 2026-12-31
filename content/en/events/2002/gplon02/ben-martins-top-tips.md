@@ -2,7 +2,6 @@
 id: 3qdqx69d
 kind: event
 lang: en
-path: /en/events/2002/gplon02/ben-martins-top-tips
 title: Ben Martin’s Top Tips
 published: null
 column_slug: null

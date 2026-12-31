@@ -2,7 +2,6 @@
 id: 61d818a9
 kind: deck
 lang: en
-path: /en/decks/mythic-championship-iii-top-4-decklists-61d818a9
 title: Mythic Championship III Top 4 Decklists
 published: 2019-06-23
 event_code: null

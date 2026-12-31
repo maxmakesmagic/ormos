@@ -2,7 +2,6 @@
 id: 70a06ta3
 kind: deck
 lang: en
-path: /en/decks/finals-decklists-of-grand-prix-mexico-city-2017-70a06ta3
 title: Finals Decklists of Grand Prix Mexico City 2017
 published: 2017-04-10
 event_code: null

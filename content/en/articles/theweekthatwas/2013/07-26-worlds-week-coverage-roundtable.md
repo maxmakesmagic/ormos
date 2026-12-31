@@ -2,7 +2,6 @@
 id: h8zvy9xf
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/07-26-worlds-week-coverage-roundtable
 title: Worlds Week Coverage Roundtable
 published: '2013-07-26'
 column_slug: theweekthatwas

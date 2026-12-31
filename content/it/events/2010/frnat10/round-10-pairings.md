@@ -2,7 +2,6 @@
 id: qaywf0gb
 kind: event
 lang: it
-path: /it/events/2010/frnat10/round-10-pairings
 title: Round 10 Pairings
 published: '2010-07-23'
 column_slug: null

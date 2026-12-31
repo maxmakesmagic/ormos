@@ -2,7 +2,6 @@
 id: 6agarvtf
 kind: event
 lang: en
-path: /en/events/2002/gptam02/the-best-draft-format
 title: The Best Draft Format
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: s3r8ck91
 kind: event
 lang: es
-path: /es/events/2012/gplis12/grand-prix-lisbon-round-11-standings
 title: Grand Prix Lisbon Round 11 Standings
 published: '2012-12-02'
 column_slug: null

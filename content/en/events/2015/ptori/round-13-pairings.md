@@ -2,7 +2,6 @@
 id: 2kdcs32p
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-08-01'
 column_slug: null

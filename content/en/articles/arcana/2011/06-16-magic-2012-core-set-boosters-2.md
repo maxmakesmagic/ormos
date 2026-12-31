@@ -2,7 +2,6 @@
 id: 9c1a66vy
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-16-magic-2012-core-set-boosters-2
 title: Magic 2012 Core Set Boosters
 published: '2011-06-16'
 column_slug: arcana

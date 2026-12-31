@@ -2,7 +2,6 @@
 id: ke2c1pn1
 kind: event
 lang: de
-path: /de/events/2002/gpham02/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xzzhdkjv
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/standings-round-10
 title: Standings Round 10
 published: '2008-09-13'
 column_slug: null

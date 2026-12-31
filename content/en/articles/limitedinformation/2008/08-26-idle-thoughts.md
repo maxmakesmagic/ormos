@@ -2,7 +2,6 @@
 id: cbwerrkg
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/08-26-idle-thoughts
 title: Idle Thoughts
 published: '2008-08-26'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: gekt19dk
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/feature-match-round-14-tuomo-nieminen-vs-thomas-gundersen
 title: 'Feature Match Round 14: Tuomo Nieminen vs Thomas Gundersen'
 published: null
 column_slug: null

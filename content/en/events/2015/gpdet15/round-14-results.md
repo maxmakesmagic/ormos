@@ -2,7 +2,6 @@
 id: 0cn33qqz
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-08-16'
 column_slug: null

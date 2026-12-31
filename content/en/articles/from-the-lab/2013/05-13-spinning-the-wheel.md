@@ -2,7 +2,6 @@
 id: qecp1091
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/05-13-spinning-the-wheel
 title: Spinning the Wheel
 published: '2013-05-13'
 column_slug: from-the-lab

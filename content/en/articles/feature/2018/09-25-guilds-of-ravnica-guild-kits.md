@@ -2,7 +2,6 @@
 id: 1h3sneyv
 kind: article
 lang: en
-path: /en/articles/feature/2018/09-25-guilds-of-ravnica-guild-kits
 title: Guilds of Ravnica Guild Kits
 published: '2018-09-25'
 column_slug: feature

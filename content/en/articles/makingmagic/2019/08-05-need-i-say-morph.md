@@ -2,7 +2,6 @@
 id: d6n3heeh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/08-05-need-i-say-morph
 title: Need I Say Morph
 published: '2019-08-05'
 column_slug: makingmagic

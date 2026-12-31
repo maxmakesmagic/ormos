@@ -2,7 +2,6 @@
 id: qndrbqgn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-results-8
 title: Round 12 Results
 published: null
 column_slug: event-coverage

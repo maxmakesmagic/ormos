@@ -2,7 +2,6 @@
 id: bd93fkby
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-28-theros-credits
 title: Theros Credits
 published: '2013-08-28'
 column_slug: feature

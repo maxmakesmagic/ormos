@@ -2,7 +2,6 @@
 id: bs5rwnb5
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/03-30-top-4-decklists-modern
 title: TOP 4 DECKLISTS (MODERN)
 published: '2014-03-30'
 column_slug: magic-online-results

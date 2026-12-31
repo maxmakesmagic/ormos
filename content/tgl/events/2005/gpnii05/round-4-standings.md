@@ -2,7 +2,6 @@
 id: rfdhrb1e
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpnii05/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

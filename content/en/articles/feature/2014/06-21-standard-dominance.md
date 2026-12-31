@@ -2,7 +2,6 @@
 id: z5hv4rd3
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-21-standard-dominance
 title: Standard Dominance
 published: '2014-06-21'
 column_slug: feature

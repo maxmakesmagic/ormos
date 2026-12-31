@@ -2,7 +2,6 @@
 id: nkv5m205
 kind: event
 lang: en
-path: /en/events/2007/mi07/mark-herberholz-is-the-top-player-in-north-america
 title: Mark Herberholz is the Top Player in North America!
 published: '2007-08-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d7p0wxs9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-03-round-4-standings
 title: Round 4 Standings
 published: '2003-10-03'
 column_slug: event-coverage

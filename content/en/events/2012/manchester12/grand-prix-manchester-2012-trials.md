@@ -2,7 +2,6 @@
 id: v3nqw3bs
 kind: event
 lang: en
-path: /en/events/2012/manchester12/grand-prix-manchester-2012-trials
 title: Grand Prix Manchester 2012 Trials
 published: null
 column_slug: null

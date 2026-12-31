@@ -2,7 +2,6 @@
 id: aeyh6k3a
 kind: event
 lang: nl
-path: /nl/events/2012/gplil12/grand-prix-lille-round-3-results-green-bracket
 title: Grand Prix Lille Round 3 Results Green Bracket
 published: '2012-03-03'
 column_slug: null

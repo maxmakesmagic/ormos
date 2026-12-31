@@ -2,7 +2,6 @@
 id: y7xyr2ej
 kind: event
 lang: es
-path: /es/articles/event-coverage/2000/01-01-ronda-11-feature-match-carlos-mao-vs-julio-cesar-maciel
 title: 'Ronda 11 Feature Match: Carlos Mao vs. Julio Cesar Maciel'
 published: '2000-01-01'
 column_slug: event-coverage

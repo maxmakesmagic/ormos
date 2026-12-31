@@ -2,7 +2,6 @@
 id: p1jaxeq0
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2015/12-16-2000-grand-prix-helsinki-player-list
 title: 2000 Grand Prix Helsinki Player List
 published: '2015-12-16'
 column_slug: event-coverage

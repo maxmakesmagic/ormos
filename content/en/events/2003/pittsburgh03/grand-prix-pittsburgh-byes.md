@@ -2,7 +2,6 @@
 id: wwg2v23y
 kind: event
 lang: en
-path: /en/events/2003/pittsburgh03/grand-prix-pittsburgh-byes
 title: Grand Prix Pittsburgh Byes
 published: null
 column_slug: null

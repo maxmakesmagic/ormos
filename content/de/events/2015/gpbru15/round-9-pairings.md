@@ -2,7 +2,6 @@
 id: f3rfnjpz
 kind: event
 lang: de
-path: /de/events/2015/gpbru15/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-11-14'
 column_slug: null

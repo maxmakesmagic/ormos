@@ -2,7 +2,6 @@
 id: y4b465ay
 kind: article
 lang: en
-path: /en/articles/feature/2021/06-09-june-9-2021-banned-and-restricted-announcement
 title: June 9, 2021 Banned and Restricted Announcement
 published: '2021-06-09'
 column_slug: feature

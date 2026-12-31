@@ -2,7 +2,6 @@
 id: z0dgdvrp
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2013/12-21-grand-prix-shizuoka-2013-blue-round-8-standings
 title: Grand Prix Shizuoka 2013 Blue Round 8 Standings
 published: '2013-12-21'
 column_slug: event-coverage

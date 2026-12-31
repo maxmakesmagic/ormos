@@ -2,7 +2,6 @@
 id: 786kp5kd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-12-2008-worlds-round-10-the-punisher
 title: '2008 Worlds Round 10: The Punisher'
 published: '2008-12-12'
 column_slug: event-coverage

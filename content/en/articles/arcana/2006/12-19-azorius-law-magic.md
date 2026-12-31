@@ -2,7 +2,6 @@
 id: 4z2gy9j8
 kind: article
 lang: en
-path: /en/articles/arcana/2006/12-19-azorius-law-magic
 title: Azorius Law-Magic
 published: '2006-12-19'
 column_slug: arcana

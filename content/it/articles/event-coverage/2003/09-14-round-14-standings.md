@@ -2,7 +2,6 @@
 id: vffy3ctp
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/09-14-round-14-standings
 title: Round 14 Standings
 published: '2003-09-14'
 column_slug: event-coverage

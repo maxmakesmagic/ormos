@@ -2,7 +2,6 @@
 id: mw1j4t96
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-24-grand-prix-vancouverround-15-results
 title: Grand Prix VancouverRound 15 Results
 published: '2012-06-24'
 column_slug: event-coverage

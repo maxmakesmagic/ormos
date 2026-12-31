@@ -2,7 +2,6 @@
 id: h6g7hpr3
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2014-08-24'
 column_slug: null

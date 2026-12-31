@@ -2,7 +2,6 @@
 id: xrgdskmm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-19-video-draft-tech-inside-the-draft-viewer
 title: 'Video Draft Tech: Inside the Draft Viewer'
 published: '2010-02-19'
 column_slug: event-coverage

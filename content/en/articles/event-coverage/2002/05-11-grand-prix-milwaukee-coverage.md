@@ -2,7 +2,6 @@
 id: jjxy8q40
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-grand-prix-milwaukee-coverage
 title: Grand Prix Milwaukee Coverage
 published: '2002-05-11'
 column_slug: event-coverage

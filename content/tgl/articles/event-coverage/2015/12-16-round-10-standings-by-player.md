@@ -2,7 +2,6 @@
 id: w2a4pajc
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/12-16-round-10-standings-by-player
 title: Round 10 Standings (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

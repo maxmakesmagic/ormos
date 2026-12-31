@@ -2,7 +2,6 @@
 id: 4rdfe6f7
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/07-12-magic-online-magic-2012-prerelease-events
 title: Magic Online Magic 2012 Prerelease Events
 published: '2011-07-12'
 column_slug: magiconline

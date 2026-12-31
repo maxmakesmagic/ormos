@@ -2,7 +2,6 @@
 id: 8f1dqg97
 kind: event
 lang: es
-path: /es/articles/event-coverage/2010/08-08-round-11-results
 title: Round 11 Results
 published: '2010-08-08'
 column_slug: event-coverage

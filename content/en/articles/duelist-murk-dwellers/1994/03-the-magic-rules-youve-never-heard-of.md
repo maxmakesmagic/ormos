@@ -2,7 +2,6 @@
 id: 19f43766
 kind: article
 lang: en
-path: /en/articles/duelist-murk-dwellers/1994/03-the-magic-rules-youve-never-heard-of
 title: The Magic Rules You've Never Heard Of
 published: '1994'
 column_slug: duelist-murk-dwellers

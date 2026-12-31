@@ -2,7 +2,6 @@
 id: byp4bhcm
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-13-jeroen-remie-vs-tuomo-nieminen
 title: 'Round 13: Jeroen Remie vs. Tuomo Nieminen'
 published: null
 column_slug: null

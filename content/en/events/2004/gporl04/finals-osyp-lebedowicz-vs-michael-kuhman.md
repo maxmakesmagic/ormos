@@ -2,7 +2,6 @@
 id: gnn3n52y
 kind: event
 lang: en
-path: /en/events/2004/gporl04/finals-osyp-lebedowicz-vs-michael-kuhman
 title: 'Finals: Osyp Lebedowicz vs. Michael Kuhman'
 published: null
 column_slug: null

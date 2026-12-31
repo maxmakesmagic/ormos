@@ -2,7 +2,6 @@
 id: x617dakg
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-06-25'
 column_slug: null

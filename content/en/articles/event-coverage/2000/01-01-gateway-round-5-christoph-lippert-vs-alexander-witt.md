@@ -2,7 +2,6 @@
 id: rtbxj9ja
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-5-christoph-lippert-vs-alexander-witt
 title: 'Gateway Round 5: Christoph Lippert vs. Alexander Witt'
 published: '2000-01-01'
 column_slug: event-coverage

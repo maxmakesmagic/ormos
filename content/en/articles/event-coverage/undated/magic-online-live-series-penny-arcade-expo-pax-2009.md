@@ -2,7 +2,6 @@
 id: mwx3ww5q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-online-live-series-penny-arcade-expo-pax-2009
 title: Magic Online Live Series - Penny Arcade Expo (PAX) 2009
 published: null
 column_slug: event-coverage

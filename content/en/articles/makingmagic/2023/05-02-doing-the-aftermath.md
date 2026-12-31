@@ -2,7 +2,6 @@
 id: emz9tadd
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/05-02-doing-the-aftermath
 title: Doing the Aftermath
 published: '2023-05-02'
 column_slug: makingmagic

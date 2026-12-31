@@ -2,7 +2,6 @@
 id: 218h2b5d
 kind: event
 lang: nob
-path: /nob/events/2011/gpatl11/grand-prix-atlanta-2011-round-11-pairings
 title: Grand Prix Atlanta 2011 Round 11 Pairings
 published: '2011-01-23'
 column_slug: null

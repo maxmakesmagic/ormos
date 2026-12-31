@@ -2,7 +2,6 @@
 id: 85ktsbqe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-feature-match-round-10-jelger-wiegersma-vs-benjamin-caumes
 title: 'Feature Match Round 10: Jelger Wiegersma vs. Benjamin Caumes'
 published: '2003-08-24'
 column_slug: event-coverage

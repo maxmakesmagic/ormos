@@ -2,7 +2,6 @@
 id: k6znmc3k
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpkyo16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-09-11'
 column_slug: null

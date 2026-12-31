@@ -2,7 +2,6 @@
 id: 6043tzx8
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/08-21-whats-in-it-for-you
 title: What's In It For You?
 published: '2007-08-21'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: gkq29ac0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/02-06-enduring-ideal
 title: Enduring Ideal
 published: '2012-02-06'
 column_slug: daily-deck

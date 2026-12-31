@@ -2,7 +2,6 @@
 id: m2e4thg2
 kind: event
 lang: en
-path: /en/events/2017/pauper-challenge-2017-07-03/pauper-challenge
 title: Pauper Challenge
 published: '2017-07-03'
 column_slug: null

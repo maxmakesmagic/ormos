@@ -2,7 +2,6 @@
 id: afxzmv58
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/10-01-family-matters
 title: Family Matters
 published: '2014-10-01'
 column_slug: limitedinformation

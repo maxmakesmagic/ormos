@@ -2,7 +2,6 @@
 id: 5ek5npmx
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-16-pairings
 title: Round 16 Pairings
 published: null
 column_slug: null

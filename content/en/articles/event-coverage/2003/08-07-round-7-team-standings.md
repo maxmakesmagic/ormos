@@ -2,7 +2,6 @@
 id: jnw525et
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-07-round-7-team-standings
 title: Round 7 Team Standings
 published: '2003-08-07'
 column_slug: event-coverage

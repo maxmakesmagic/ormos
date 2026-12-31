@@ -2,7 +2,6 @@
 id: ctsmbw3q
 kind: event
 lang: nl
-path: /nl/events/2014/gpstr14/round-15-results
 title: ROUND 15 RESULTS
 published: '2014-11-30'
 column_slug: null

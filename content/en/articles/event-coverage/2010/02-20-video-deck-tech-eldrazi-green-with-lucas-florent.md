@@ -2,7 +2,6 @@
 id: hndg7y8h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-20-video-deck-tech-eldrazi-green-with-lucas-florent
 title: 'Video Deck Tech: Eldrazi Green with Lucas Florent'
 published: '2010-02-20'
 column_slug: event-coverage

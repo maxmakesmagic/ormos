@@ -2,7 +2,6 @@
 id: zr1f7w8k
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/country-breakdown
 title: Country Breakdown
 published: null
 column_slug: null

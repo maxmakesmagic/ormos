@@ -2,7 +2,6 @@
 id: 633m9zep
 kind: event
 lang: en
-path: /en/events/2010/amsterdam10-format/pro-touramsterdam-2010-format-schedule-and-prizes
 title: Pro Tour–Amsterdam 2010 Format, Schedule, and Prizes
 published: null
 column_slug: null

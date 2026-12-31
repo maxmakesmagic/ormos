@@ -2,7 +2,6 @@
 id: djqpdtay
 kind: article
 lang: en
-path: /en/articles/arcana/2009/07-10-wallpaper-of-the-week-alluring-siren
 title: 'Wallpaper of the Week: Alluring Siren'
 published: '2009-07-10'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 5e6fs01b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-feature-match-ben-stoll-vs-ben-stark
 title: 'Round 13 Feature Match: Ben Stoll vs. Ben Stark'
 published: '2000-01-01'
 column_slug: event-coverage

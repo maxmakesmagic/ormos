@@ -2,7 +2,6 @@
 id: vjzztpgv
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-01-mono-blue-prison
 title: Mono-Blue Prison
 published: '2010-04-01'
 column_slug: feature

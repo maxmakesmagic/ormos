@@ -2,7 +2,6 @@
 id: dg3mfgtf
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

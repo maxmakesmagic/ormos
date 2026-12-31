@@ -2,7 +2,6 @@
 id: d3vtj3wz
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-04-may-2011-update-bulletin-4
 title: May 2011 Update Bulletin
 published: '2011-05-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: n21pjtj0
 kind: event
 lang: nl
-path: /nl/events/2013/gpokc13/grand-prix-oklahoma-city-2013-round-14-standings
 title: Grand Prix Oklahoma City 2013 Round 14 Standings
 published: '2013-10-06'
 column_slug: null

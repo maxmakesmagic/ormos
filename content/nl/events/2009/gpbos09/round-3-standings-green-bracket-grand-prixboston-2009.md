@@ -2,7 +2,6 @@
 id: ggc9s1ac
 kind: event
 lang: nl
-path: /nl/events/2009/gpbos09/round-3-standings-green-bracket-grand-prixboston-2009
 title: Round 3 Standings - Green Bracket - Grand Prix–Boston 2009
 published: '2009-08-01'
 column_slug: null

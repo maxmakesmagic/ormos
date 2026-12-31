@@ -2,7 +2,6 @@
 id: 64kc6x7z
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-8-jon-finkel-infect-vs-martin-muller-abzan
 title: 'Round 8: Jon Finkel (Infect) vs. Martin Müller (Abzan)'
 published: '2015-02-06'
 column_slug: null

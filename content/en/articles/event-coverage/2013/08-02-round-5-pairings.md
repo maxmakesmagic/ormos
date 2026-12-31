@@ -2,7 +2,6 @@
 id: a0z8yh0r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-round-5-pairings
 title: Round 5 Pairings
 published: '2013-08-02'
 column_slug: event-coverage

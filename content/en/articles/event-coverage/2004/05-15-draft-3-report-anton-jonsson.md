@@ -2,7 +2,6 @@
 id: shc0sqak
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-15-draft-3-report-anton-jonsson
 title: 'Draft 3 Report: Anton Jonsson'
 published: '2004-05-15'
 column_slug: event-coverage

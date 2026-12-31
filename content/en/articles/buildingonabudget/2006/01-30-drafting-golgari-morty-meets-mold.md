@@ -2,7 +2,6 @@
 id: rs2qx74p
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/01-30-drafting-golgari-morty-meets-mold
 title: 'Drafting Golgari: Morty Meets Mold'
 published: '2006-01-30'
 column_slug: buildingonabudget

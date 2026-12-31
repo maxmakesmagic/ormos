@@ -2,7 +2,6 @@
 id: 4h4jk5wx
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-13-remoratog
 title: RemoraTog
 published: '2009-03-13'
 column_slug: feature

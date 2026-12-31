@@ -2,7 +2,6 @@
 id: xakhdz7x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-2-feature-dark-side-of-the-moon-vs-b-i-g
 title: 'Draft 2 Feature: Dark Side of the Moon vs. B.I.G.'
 published: '2000-01-01'
 column_slug: event-coverage

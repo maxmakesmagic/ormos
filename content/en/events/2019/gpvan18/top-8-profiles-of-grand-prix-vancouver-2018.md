@@ -2,7 +2,6 @@
 id: k7fec2p7
 kind: event
 lang: en
-path: /en/events/2019/gpvan18/top-8-profiles-of-grand-prix-vancouver-2018
 title: Top 8 Profiles of Grand Prix Vancouver 2018
 published: '2018-12-31'
 column_slug: null

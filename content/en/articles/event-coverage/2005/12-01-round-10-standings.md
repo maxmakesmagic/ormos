@@ -2,7 +2,6 @@
 id: mehdd3yq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-10-standings
 title: Round 10 Standings
 published: '2005-12-01'
 column_slug: event-coverage

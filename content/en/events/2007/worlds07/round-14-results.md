@@ -2,7 +2,6 @@
 id: pd4kdg7t
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

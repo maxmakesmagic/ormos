@@ -2,7 +2,6 @@
 id: 4rzngmqj
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/semifinals-bram-snepvangers-vs-brian-davis
 title: 'Semifinals: Bram Snepvangers vs. Brian Davis'
 published: null
 column_slug: null

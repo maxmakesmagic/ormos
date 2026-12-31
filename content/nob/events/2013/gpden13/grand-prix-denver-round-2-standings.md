@@ -2,7 +2,6 @@
 id: tkd72zy2
 kind: event
 lang: nob
-path: /nob/events/2013/gpden13/grand-prix-denver-round-2-standings
 title: Grand Prix Denver Round 2 Standings
 published: '2013-01-05'
 column_slug: null

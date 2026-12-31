@@ -2,7 +2,6 @@
 id: j5knrj6r
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/04-29-days-of-future-future-shadows-over-innistrad
 title: 'Days of Future Future: Shadows over Innistrad'
 published: '2016-04-29'
 column_slug: latestdevelopments

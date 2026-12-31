@@ -2,7 +2,6 @@
 id: 4pqkzgba
 kind: article
 lang: en
-path: /en/articles/feature/2004/06-30-grand-prix-orlando-trial-winners
 title: Grand Prix - Orlando Trial Winners
 published: '2004-06-30'
 column_slug: feature

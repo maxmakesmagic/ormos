@@ -2,7 +2,6 @@
 id: n99yq6m1
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2012/06-24-grand-prix-yokohamaround-10-pairings
 title: Grand Prix YokohamaRound 10 Pairings
 published: '2012-06-24'
 column_slug: event-coverage

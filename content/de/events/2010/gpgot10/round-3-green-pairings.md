@@ -2,7 +2,6 @@
 id: cz6qkvr4
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-3-green-pairings
 title: Round 3 Green Pairings
 published: '2010-08-28'
 column_slug: null

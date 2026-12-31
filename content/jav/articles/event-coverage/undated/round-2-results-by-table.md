@@ -2,7 +2,6 @@
 id: hxky9n8r
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-2-results-by-table
 title: Round 2 Results by Table
 published: null
 column_slug: event-coverage

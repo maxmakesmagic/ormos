@@ -2,7 +2,6 @@
 id: 8yqhrjvk
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

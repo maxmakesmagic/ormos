@@ -2,7 +2,6 @@
 id: hbvfe4dr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/09-21-battle-for-zendikards-part-one
 title: Battle for Zendikards, Part One
 published: '2015-09-21'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: fqt6rm8v
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2005/08-06-round-5-pairings
 title: Round 5 Pairings
 published: '2005-08-06'
 column_slug: event-coverage

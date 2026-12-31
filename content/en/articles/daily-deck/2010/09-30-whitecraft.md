@@ -2,7 +2,6 @@
 id: 5w4xdkzz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/09-30-whitecraft
 title: Whitecraft
 published: '2010-09-30'
 column_slug: daily-deck

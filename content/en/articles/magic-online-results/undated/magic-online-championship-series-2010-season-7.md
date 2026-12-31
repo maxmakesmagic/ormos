@@ -2,7 +2,6 @@
 id: q5d4mnng
 kind: article
 lang: en
-path: /en/articles/magic-online-results/undated/magic-online-championship-series-2010-season-7
 title: Magic Online Championship Series - 2010 Season 7
 published: null
 column_slug: magic-online-results

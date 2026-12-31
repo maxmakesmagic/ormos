@@ -2,7 +2,6 @@
 id: y42x40hk
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-6-pairings-by-player
 title: Round 6 Pairings by Player
 published: null
 column_slug: event-coverage

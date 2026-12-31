@@ -2,7 +2,6 @@
 id: qm1ssfrd
 kind: event
 lang: nob
-path: /nob/events/2007/usnat07/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

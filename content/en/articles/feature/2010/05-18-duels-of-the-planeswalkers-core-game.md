@@ -2,7 +2,6 @@
 id: gm6et2dj
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-18-duels-of-the-planeswalkers-core-game
 title: Duels of the Planeswalkers Core Game
 published: '2010-05-18'
 column_slug: feature

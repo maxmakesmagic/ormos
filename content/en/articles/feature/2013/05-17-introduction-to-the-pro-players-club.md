@@ -2,7 +2,6 @@
 id: 2q71sx3p
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-17-introduction-to-the-pro-players-club
 title: Introduction to the Pro Players Club
 published: '2013-05-17'
 column_slug: feature

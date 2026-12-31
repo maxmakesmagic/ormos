@@ -2,7 +2,6 @@
 id: 88gnw378
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-4-feature-match-masahiko-morita-vs-kazumasa-shiki
 title: 'Round 4 Feature Match: Masahiko Morita vs. Kazumasa Shiki'
 published: '2002-05-31'
 column_slug: event-coverage

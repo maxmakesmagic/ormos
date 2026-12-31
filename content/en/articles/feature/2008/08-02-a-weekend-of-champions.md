@@ -2,7 +2,6 @@
 id: sfqz8nc7
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-02-a-weekend-of-champions
 title: A Weekend of Champions
 published: '2008-08-02'
 column_slug: feature

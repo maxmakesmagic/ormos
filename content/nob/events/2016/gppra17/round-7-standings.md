@@ -2,7 +2,6 @@
 id: h42zwdv0
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-01-28'
 column_slug: null

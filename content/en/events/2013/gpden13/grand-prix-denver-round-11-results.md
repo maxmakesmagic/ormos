@@ -2,7 +2,6 @@
 id: eav266ry
 kind: event
 lang: en
-path: /en/events/2013/gpden13/grand-prix-denver-round-11-results
 title: Grand Prix Denver Round 11 Results
 published: '2013-01-06'
 column_slug: null

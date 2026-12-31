@@ -2,7 +2,6 @@
 id: 5fcvs02k
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/06-09-mtg-arena-announcements-june-9-2021
 title: MTG Arena Announcements, June 9, 2021
 published: '2021-06-09'
 column_slug: mtg-arena

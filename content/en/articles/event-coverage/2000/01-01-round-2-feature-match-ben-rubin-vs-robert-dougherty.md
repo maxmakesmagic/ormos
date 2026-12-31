@@ -2,7 +2,6 @@
 id: ks1pnnnn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-ben-rubin-vs-robert-dougherty
 title: 'Round 2 Feature Match: Ben Rubin vs. Robert Dougherty'
 published: '2000-01-01'
 column_slug: event-coverage

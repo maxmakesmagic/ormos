@@ -2,7 +2,6 @@
 id: r0darx41
 kind: event
 lang: en
-path: /en/events/2002/venice02/2003-pro-tourvenice-2
 title: 2003 Pro Tour–Venice
 published: '2003-02-20'
 column_slug: null

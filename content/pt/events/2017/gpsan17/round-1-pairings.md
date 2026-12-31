@@ -2,7 +2,6 @@
 id: aa6sprmh
 kind: event
 lang: pt
-path: /pt/events/2017/gpsan17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-05-20'
 column_slug: null

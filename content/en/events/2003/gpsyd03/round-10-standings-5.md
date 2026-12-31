@@ -2,7 +2,6 @@
 id: rbc9assj
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-10-standings-5
 title: Round 10 Standings
 published: null
 column_slug: null

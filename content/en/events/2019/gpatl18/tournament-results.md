@@ -2,7 +2,6 @@
 id: 96k61tn3
 kind: event
 lang: en
-path: /en/events/2019/gpatl18/tournament-results
 title: Tournament Results
 published: null
 column_slug: null

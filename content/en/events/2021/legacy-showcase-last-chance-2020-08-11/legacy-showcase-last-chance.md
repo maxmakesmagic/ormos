@@ -2,7 +2,6 @@
 id: jkjr6mdv
 kind: event
 lang: en
-path: /en/events/2021/legacy-showcase-last-chance-2020-08-11/legacy-showcase-last-chance
 title: Legacy Showcase Last Chance
 published: '2020-08-11'
 column_slug: null

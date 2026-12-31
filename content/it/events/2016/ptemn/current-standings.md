@@ -2,7 +2,6 @@
 id: y63njj0w
 kind: event
 lang: it
-path: /it/events/2016/ptemn/current-standings
 title: Current Standings
 published: '2016-08-06'
 column_slug: null

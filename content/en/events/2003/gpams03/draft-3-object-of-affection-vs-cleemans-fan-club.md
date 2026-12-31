@@ -2,7 +2,6 @@
 id: 93vjhdeq
 kind: event
 lang: en
-path: /en/events/2003/gpams03/draft-3-object-of-affection-vs-cleemans-fan-club
 title: 'Draft 3: Object of Affection vs. Cleeman’s Fan Club'
 published: null
 column_slug: null

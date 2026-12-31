@@ -2,7 +2,6 @@
 id: 7z0kd8ds
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-dominaria-event-information
 title: Pro Tour Dominaria Event Information
 published: null
 column_slug: event-coverage

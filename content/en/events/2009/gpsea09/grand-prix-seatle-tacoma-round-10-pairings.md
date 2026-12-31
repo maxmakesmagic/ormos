@@ -2,7 +2,6 @@
 id: raxqp5se
 kind: event
 lang: en
-path: /en/events/2009/gpsea09/grand-prix-seatle-tacoma-round-10-pairings
 title: 'Grand-Prix Seatle-Tacoma: Round 10 Pairings'
 published: '2009-05-30'
 column_slug: null

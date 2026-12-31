@@ -2,7 +2,6 @@
 id: hwnjre1z
 kind: article
 lang: en
-path: /en/articles/arcana/2009/04-02-alara-reborn-intro-pack-decklists
 title: Alara Reborn Intro Pack Decklists
 published: '2009-04-02'
 column_slug: arcana

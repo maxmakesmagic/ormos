@@ -2,7 +2,6 @@
 id: jex3p6eq
 kind: event
 lang: nob
-path: /nob/events/2019/gpnj19/round-8-pairings
 title: Round 8 Pairings
 published: '2019-01-24'
 column_slug: null

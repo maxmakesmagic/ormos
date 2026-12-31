@@ -2,7 +2,6 @@
 id: q1bh0a50
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-grand-prix-dallas-fort-worth-2013-round-8-feature-match
 title: GRAND PRIX DALLAS-FORT WORTH 2013 - ROUND 8 FEATURE MATCH
 published: '2013-12-08'
 column_slug: feature

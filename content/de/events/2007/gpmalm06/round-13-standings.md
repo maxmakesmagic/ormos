@@ -2,7 +2,6 @@
 id: ywqpcs67
 kind: event
 lang: de
-path: /de/events/2007/gpmalm06/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

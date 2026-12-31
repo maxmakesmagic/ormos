@@ -2,7 +2,6 @@
 id: cpjbtkyj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-12-feature-deck-tech-red-green-wolf-run-with-matthias-hunt
 title: 'Feature: Deck Tech Red-Green Wolf Run with Matthias Hunt'
 published: '2012-05-12'
 column_slug: event-coverage

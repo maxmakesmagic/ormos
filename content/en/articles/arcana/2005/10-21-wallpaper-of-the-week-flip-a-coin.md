@@ -2,7 +2,6 @@
 id: drkjg1gh
 kind: article
 lang: en
-path: /en/articles/arcana/2005/10-21-wallpaper-of-the-week-flip-a-coin
 title: 'Wallpaper of the Week: Flip a coin!'
 published: '2005-10-21'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 2acpnaet
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/12-24-extended-09-threats-and-opportunities
 title: 'Extended ''09: Threats and Opportunities'
 published: '2009-12-24'
 column_slug: top-decks

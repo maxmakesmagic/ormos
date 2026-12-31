@@ -2,7 +2,6 @@
 id: 5a5xg82r
 kind: article
 lang: en
-path: /en/articles/arcana/2011/07-20-where-is-warstorm-surge
 title: Where Is Warstorm Surge?
 published: '2011-07-20'
 column_slug: arcana

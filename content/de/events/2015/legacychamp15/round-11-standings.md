@@ -2,7 +2,6 @@
 id: 4vc1ydj6
 kind: event
 lang: de
-path: /de/events/2015/legacychamp15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-08-22'
 column_slug: null

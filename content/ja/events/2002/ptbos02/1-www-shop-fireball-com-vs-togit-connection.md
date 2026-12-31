@@ -2,7 +2,6 @@
 id: sq1ea7rf
 kind: event
 lang: ja
-path: /ja/events/2002/ptbos02/1-www-shop-fireball-com-vs-togit-connection
 title: 'ラウンド 1: www.shop-fireball.com vs. TOGIT Connection'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dtaxzvyw
 kind: article
 lang: en
-path: /en/articles/feature/2020/12-14-welcome-to-the-face-melting-world-of-kaldheim
 title: Welcome to the Face-Melting World of Kaldheim
 published: '2020-12-14'
 column_slug: feature

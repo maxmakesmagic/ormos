@@ -2,7 +2,6 @@
 id: 2yn3dpnh
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m9ghfbf3
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-11-ice-age
 title: Ice Age
 published: '2008-08-11'
 column_slug: feature

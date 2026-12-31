@@ -2,7 +2,6 @@
 id: s9bxjces
 kind: event
 lang: en
-path: /en/events/2016/gpman16/deck-tech-green-white-tokens-with-jasper-grimmer
 title: 'Deck Tech: Green-White Tokens with Jasper Grimmer'
 published: '2016-05-28'
 column_slug: null

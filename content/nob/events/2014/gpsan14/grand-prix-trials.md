@@ -2,7 +2,6 @@
 id: 9py2md52
 kind: event
 lang: nob
-path: /nob/events/2014/gpsan14/grand-prix-trials
 title: GRAND PRIX TRIALS
 published: '2014-11-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2qd3jav4
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-feature-match-round-three-eugeny-okin-russia-versus-yuri-markin-russia
 title: Feature Match Round Three - Eugeny Okin (Russia) versus Yuri Markin (Russia)
 published: '2000-01-01'
 column_slug: feature

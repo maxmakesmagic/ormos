@@ -2,7 +2,6 @@
 id: 47q6zzj7
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/11-30-how-could-you-be-so-heartless
 title: How Could You Be So Heartless?
 published: '2011-11-30'
 column_slug: buildingonabudget

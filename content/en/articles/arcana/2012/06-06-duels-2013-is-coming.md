@@ -2,7 +2,6 @@
 id: 4kh7kv4e
 kind: article
 lang: en
-path: /en/articles/arcana/2012/06-06-duels-2013-is-coming
 title: Duels 2013 Is Coming
 published: '2012-06-06'
 column_slug: arcana

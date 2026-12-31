@@ -2,7 +2,6 @@
 id: nb0ejq38
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/08-16-proclamation-by-adriana-captain-of-the-guard
 title: Proclamation by Adriana, Captain of the Guard
 published: '2016-08-16'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: hy4xvayd
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/10-25-development-attacks-attacking
 title: Development Attacks Attacking
 published: '2016-10-25'
 column_slug: card-preview

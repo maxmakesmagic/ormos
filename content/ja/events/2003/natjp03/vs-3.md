@@ -2,7 +2,6 @@
 id: k2ca8byv
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/vs-3
 title: '決勝戦: 大塚 高太郎 vs. 藤田 修'
 published: null
 column_slug: null

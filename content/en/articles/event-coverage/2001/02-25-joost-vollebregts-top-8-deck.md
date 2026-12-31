@@ -2,7 +2,6 @@
 id: 1ck46y19
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/02-25-joost-vollebregts-top-8-deck
 title: Joost Vollebregt's Top 8 Deck
 published: '2001-02-25'
 column_slug: event-coverage

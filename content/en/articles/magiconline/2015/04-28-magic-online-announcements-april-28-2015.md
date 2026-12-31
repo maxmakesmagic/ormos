@@ -2,7 +2,6 @@
 id: nfyrb83s
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/04-28-magic-online-announcements-april-28-2015
 title: Magic Online Announcements April 28, 2015
 published: '2015-04-28'
 column_slug: magiconline

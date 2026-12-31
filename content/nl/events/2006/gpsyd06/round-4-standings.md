@@ -2,7 +2,6 @@
 id: 7y0tzd1j
 kind: event
 lang: nl
-path: /nl/events/2006/gpsyd06/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

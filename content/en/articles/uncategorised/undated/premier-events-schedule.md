@@ -2,7 +2,6 @@
 id: 97yfsrbh
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/premier-events-schedule
 title: Premier Events Schedule
 published: null
 column_slug: uncategorised

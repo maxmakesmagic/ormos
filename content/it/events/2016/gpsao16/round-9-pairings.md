@@ -2,7 +2,6 @@
 id: cm445fxn
 kind: event
 lang: it
-path: /it/events/2016/gpsao16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-07-02'
 column_slug: null

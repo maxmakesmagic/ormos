@@ -2,7 +2,6 @@
 id: 3j0t86f9
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-7-john-larkin-vs-mattias-jorstedt
 title: 'Round 7: John Larkin vs. Mattias Jorstedt'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ppsdk8nm
 kind: event
 lang: en
-path: /en/events/2017/competitive-standard-constructed-league-2017-08-07/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2017-08-07'
 column_slug: null

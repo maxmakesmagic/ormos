@@ -2,7 +2,6 @@
 id: 8m9rbdv7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-07-round-11-team-standings
 title: Round 11 Team Standings
 published: '2003-08-07'
 column_slug: event-coverage

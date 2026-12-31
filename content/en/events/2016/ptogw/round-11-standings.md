@@ -2,7 +2,6 @@
 id: rjy5mek9
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-02-07'
 column_slug: null

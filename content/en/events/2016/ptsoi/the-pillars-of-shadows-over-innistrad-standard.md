@@ -2,7 +2,6 @@
 id: xkmp3d2p
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/the-pillars-of-shadows-over-innistrad-standard
 title: The Pillars of Shadows over Innistrad Standard
 published: '2016-04-23'
 column_slug: null

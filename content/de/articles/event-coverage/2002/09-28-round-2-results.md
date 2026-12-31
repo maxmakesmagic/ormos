@@ -2,7 +2,6 @@
 id: 0xchqzmz
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/09-28-round-2-results
 title: Round 2 Results
 published: '2002-09-28'
 column_slug: event-coverage

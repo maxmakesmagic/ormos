@@ -2,7 +2,6 @@
 id: x4b45ceq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-01-semifinals-a-tough-row-to-hoe
 title: 'Semifinals: A Tough Row to Hoe'
 published: '2007-07-01'
 column_slug: event-coverage

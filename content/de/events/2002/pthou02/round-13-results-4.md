@@ -2,7 +2,6 @@
 id: qma53xs6
 kind: event
 lang: de
-path: /de/events/2002/pthou02/round-13-results-4
 title: Round 13 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jb1y00hf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-29-grand-prix-london-round-1-blue-standings
 title: Grand Prix London Round 1 Blue Standings
 published: '2011-04-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8vpj1bza
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-15-round-3-results
 title: Round 3 Results
 published: '2008-08-15'
 column_slug: event-coverage

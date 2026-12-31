@@ -2,7 +2,6 @@
 id: 8ex2r232
 kind: article
 lang: en
-path: /en/articles/arcana/2012/04-10-avacyn-restored-promo-cards
 title: Avacyn Restored Promo Cards
 published: '2012-04-10'
 column_slug: arcana

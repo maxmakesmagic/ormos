@@ -2,7 +2,6 @@
 id: nzkjv3vt
 kind: event
 lang: es
-path: /es/events/2015/gpmex2015/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-01-31'
 column_slug: null

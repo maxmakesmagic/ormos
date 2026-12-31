@@ -2,7 +2,6 @@
 id: v2sj9byt
 kind: event
 lang: en
-path: /en/events/2011/gpatl11/grand-prix-atlanta-2011-day-2-coverage-2
 title: Grand Prix Atlanta 2011 Day 2 Coverage
 published: '2011-01-23'
 column_slug: null

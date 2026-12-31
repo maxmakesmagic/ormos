@@ -2,7 +2,6 @@
 id: pqqvy4yb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-ptq-1-top-8-decklist
 title: PTQ 大阪 1 次 Top 8 Decklist
 published: '2000-01-01'
 column_slug: event-coverage

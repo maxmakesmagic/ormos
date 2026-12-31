@@ -2,7 +2,6 @@
 id: dr3kbyy6
 kind: event
 lang: en
-path: /en/events/2016/gpbar16/9-0-decks-at-grand-prix-barcelona-2016
 title: 9-0 Decks at Grand Prix Barcelona 2016
 published: '2016-04-16'
 column_slug: null

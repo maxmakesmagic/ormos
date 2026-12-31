@@ -2,7 +2,6 @@
 id: 3jxpsw0s
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/07-29-new-extended-beatdown
 title: New Extended Beatdown
 published: '2010-07-29'
 column_slug: daily-deck

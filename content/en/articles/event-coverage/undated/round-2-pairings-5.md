@@ -2,7 +2,6 @@
 id: gav1svda
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-pairings-5
 title: Round 2 Pairings
 published: null
 column_slug: event-coverage

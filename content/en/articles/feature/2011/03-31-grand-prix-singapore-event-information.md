@@ -2,7 +2,6 @@
 id: rfm7ana2
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-31-grand-prix-singapore-event-information
 title: Grand Prix Singapore Event Information
 published: '2011-03-31'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: dx8wv34g
 kind: event
 lang: en
-path: /en/events/2021/vintage-preliminary-2021-03-04/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-03-04'
 column_slug: null

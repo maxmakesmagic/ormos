@@ -2,7 +2,6 @@
 id: 70tzpga1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-teams-round-three-results-sorted-by-team
 title: 'Teams: Round Three Results Sorted By Team'
 published: '2000-01-01'
 column_slug: feature

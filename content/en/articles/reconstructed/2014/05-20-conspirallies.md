@@ -2,7 +2,6 @@
 id: mej6bht5
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/05-20-conspirallies
 title: Conspirallies
 published: '2014-05-20'
 column_slug: reconstructed

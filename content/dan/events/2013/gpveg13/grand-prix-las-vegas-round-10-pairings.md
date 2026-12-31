@@ -2,7 +2,6 @@
 id: 478gcnnw
 kind: event
 lang: dan
-path: /dan/events/2013/gpveg13/grand-prix-las-vegas-round-10-pairings
 title: Grand Prix Las Vegas Round 10 Pairings
 published: '2013-06-23'
 column_slug: null

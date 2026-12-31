@@ -2,7 +2,6 @@
 id: pd4q0mmp
 kind: article
 lang: en
-path: /en/articles/on-the-mirrodin-site/2011/01-14-on-the-mirrodin-site-january-8-14-2011
 title: 'On the Mirrodin Site: January 8-14, 2011'
 published: '2011-01-14'
 column_slug: on-the-mirrodin-site

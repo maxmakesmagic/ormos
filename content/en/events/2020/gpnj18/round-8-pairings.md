@@ -2,7 +2,6 @@
 id: e6k4x9yh
 kind: event
 lang: en
-path: /en/events/2020/gpnj18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-10-25'
 column_slug: null

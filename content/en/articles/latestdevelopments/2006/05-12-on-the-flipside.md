@@ -2,7 +2,6 @@
 id: b4sh2kve
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/05-12-on-the-flipside
 title: On the Flipside
 published: '2006-05-12'
 column_slug: latestdevelopments

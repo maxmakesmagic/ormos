@@ -2,7 +2,6 @@
 id: 5qbsbabq
 kind: event
 lang: de
-path: /de/events/2012/gpsj12/grand-prix-san-jose-round-15-results
 title: Grand Prix San Jose Round 15 Results
 published: '2012-10-14'
 column_slug: null

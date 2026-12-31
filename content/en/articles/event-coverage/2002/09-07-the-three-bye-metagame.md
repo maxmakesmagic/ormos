@@ -2,7 +2,6 @@
 id: vj6c5hd2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-07-the-three-bye-metagame
 title: The Three-Bye Metagame
 published: '2002-09-07'
 column_slug: event-coverage

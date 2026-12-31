@@ -2,7 +2,6 @@
 id: jvjzpekf
 kind: event
 lang: es
-path: /es/events/2018/gpsao18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-07-05'
 column_slug: null

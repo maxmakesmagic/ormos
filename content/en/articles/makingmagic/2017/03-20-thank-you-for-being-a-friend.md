@@ -2,7 +2,6 @@
 id: 67mmg567
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/03-20-thank-you-for-being-a-friend
 title: Thank You for Being a Friend
 published: '2017-03-20'
 column_slug: makingmagic

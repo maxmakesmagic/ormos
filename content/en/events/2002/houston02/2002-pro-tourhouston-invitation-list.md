@@ -2,7 +2,6 @@
 id: d0hgnkgn
 kind: event
 lang: en
-path: /en/events/2002/houston02/2002-pro-tourhouston-invitation-list
 title: 2002 Pro Tour–Houston Invitation List
 published: '2002-10-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m6a4309v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-14-quarterfinals-right-off-the-top
 title: 'Quarterfinals: Right Off the Top'
 published: '2007-10-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zetmdw52
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

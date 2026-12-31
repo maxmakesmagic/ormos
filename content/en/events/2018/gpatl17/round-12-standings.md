@@ -2,7 +2,6 @@
 id: g2ejnf1e
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-11-12'
 column_slug: null

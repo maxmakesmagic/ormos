@@ -2,7 +2,6 @@
 id: y16sf0jt
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpfuku02/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

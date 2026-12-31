@@ -2,7 +2,6 @@
 id: ngds0qjt
 kind: event
 lang: en
-path: /en/events/2008/pthol08/quarterfinal-colossal-plays
 title: 'Quarterfinal: Colossal Plays'
 published: null
 column_slug: null

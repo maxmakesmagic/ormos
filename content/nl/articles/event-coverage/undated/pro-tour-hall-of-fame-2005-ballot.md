@@ -2,7 +2,6 @@
 id: dh8shzhh
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/pro-tour-hall-of-fame-2005-ballot
 title: PRO TOUR HALL OF FAME 2005 BALLOT
 published: null
 column_slug: event-coverage

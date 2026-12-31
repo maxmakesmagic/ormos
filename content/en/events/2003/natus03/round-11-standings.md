@@ -2,7 +2,6 @@
 id: xpbnxz7x
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

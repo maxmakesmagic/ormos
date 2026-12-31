@@ -2,7 +2,6 @@
 id: c9q0ext2
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/quarterfinals-charming
 title: 'Quarterfinals: Charming'
 published: '2013-02-17'
 column_slug: null

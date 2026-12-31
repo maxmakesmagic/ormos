@@ -2,7 +2,6 @@
 id: t1g8fx76
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-world-quarterfinals-bitter-enemies-paulo-vitor-damo-da-rose-vs-jamie-parke
 title: '2008 WORLD QUARTERFINALS: BITTER ENEMIES -PAULO VITOR DAMO DA ROSE VS JAMIE
   PARKE'
 published: '2008-12-14'

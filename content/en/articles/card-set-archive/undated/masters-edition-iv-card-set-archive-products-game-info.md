@@ -2,7 +2,6 @@
 id: d90jgg5r
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/masters-edition-iv-card-set-archive-products-game-info
 title: MASTERS EDITION IV - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

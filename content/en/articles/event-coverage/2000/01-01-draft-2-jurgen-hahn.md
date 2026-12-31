@@ -2,7 +2,6 @@
 id: z8xmxzr5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-2-jurgen-hahn
 title: 'Draft 2: Jürgen Hahn'
 published: '2000-01-01'
 column_slug: event-coverage

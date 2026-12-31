@@ -2,7 +2,6 @@
 id: k6m29177
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-20-video-feature-day-two-wrap-up
 title: 'Video Feature: Day Two Wrap-up'
 published: '2009-11-20'
 column_slug: event-coverage

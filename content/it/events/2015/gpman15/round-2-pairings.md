@@ -2,7 +2,6 @@
 id: 80qa2hs5
 kind: event
 lang: it
-path: /it/events/2015/gpman15/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-01-03'
 column_slug: null

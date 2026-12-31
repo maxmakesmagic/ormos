@@ -2,7 +2,6 @@
 id: qab89ahf
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/round-eight-feature-match
 title: 'Round Eight Feature Match:'
 published: null
 column_slug: null

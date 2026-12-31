@@ -2,7 +2,6 @@
 id: xx0jge3r
 kind: event
 lang: en
-path: /en/events/2012/wmc12/video-deck-tech-mono-green-infect-with-stjepan-sucic
 title: 'Video Deck Tech: Mono-Green Infect with Stjepan Sučić'
 published: '2012-08-18'
 column_slug: null

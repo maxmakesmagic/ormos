@@ -2,7 +2,6 @@
 id: b84x2wna
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 08zk0h67
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-08-06'
 column_slug: null

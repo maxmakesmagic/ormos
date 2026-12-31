@@ -2,7 +2,6 @@
 id: fxsv1750
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-27-magicthegathering-combos-champions-of-kamigawa-edition
 title: Magicthegathering .Combos - Champions of Kamigawa Edition
 published: '2004-09-27'
 column_slug: feature

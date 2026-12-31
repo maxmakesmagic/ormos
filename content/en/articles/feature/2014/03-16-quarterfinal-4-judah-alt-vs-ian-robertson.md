@@ -2,7 +2,6 @@
 id: vc4w2v98
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-quarterfinal-4-judah-alt-vs-ian-robertson
 title: QUARTERFINAL 4 - JUDAH ALT VS. IAN ROBERTSON
 published: '2014-03-16'
 column_slug: feature

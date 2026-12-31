@@ -2,7 +2,6 @@
 id: hbr61dqg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-pro-tour-nagoya-round-13-results
 title: Pro Tour Nagoya Round 13 Results
 published: '2011-06-10'
 column_slug: event-coverage

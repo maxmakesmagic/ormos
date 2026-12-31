@@ -2,7 +2,6 @@
 id: d539j3vr
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/05-23-last-years-zombie-deck
 title: Last Year's Zombie Deck
 published: '2003-05-23'
 column_slug: latestdevelopments

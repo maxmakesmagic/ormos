@@ -2,7 +2,6 @@
 id: rk4vpbp7
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-10-20/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-10-20'
 column_slug: null

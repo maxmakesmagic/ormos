@@ -2,7 +2,6 @@
 id: 1cc6b79w
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-8-results
 title: Japan National Championship Round 8 Results
 published: '2011-07-16'
 column_slug: null

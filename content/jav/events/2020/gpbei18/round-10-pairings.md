@@ -2,7 +2,6 @@
 id: wk9139k5
 kind: event
 lang: jav
-path: /jav/events/2020/gpbei18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-05-04'
 column_slug: null

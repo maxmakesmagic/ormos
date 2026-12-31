@@ -2,7 +2,6 @@
 id: cvs7wp2w
 kind: event
 lang: ind
-path: /ind/events/2016/gpgua16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-08-22'
 column_slug: null

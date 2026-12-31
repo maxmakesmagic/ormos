@@ -2,7 +2,6 @@
 id: nd81chzs
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-21-painted-stone
 title: Painted Stone
 published: '2011-01-21'
 column_slug: feature

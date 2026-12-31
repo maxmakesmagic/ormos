@@ -2,7 +2,6 @@
 id: mfa5sphg
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-13-the-sea-gods-labyrinth-part-1
 title: The Sea God's Labyrinth, Part 1
 published: '2013-11-13'
 column_slug: feature

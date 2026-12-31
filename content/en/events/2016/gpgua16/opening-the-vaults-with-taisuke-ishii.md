@@ -2,7 +2,6 @@
 id: q8216487
 kind: event
 lang: en
-path: /en/events/2016/gpgua16/opening-the-vaults-with-taisuke-ishii
 title: Opening the Vaults with Taisuke Ishii
 published: '2016-08-27'
 column_slug: null

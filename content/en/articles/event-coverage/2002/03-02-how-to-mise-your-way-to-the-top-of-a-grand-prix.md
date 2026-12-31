@@ -2,7 +2,6 @@
 id: cf00zghx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-02-how-to-mise-your-way-to-the-top-of-a-grand-prix
 title: How to Mise Your Way to the Top of a Grand Prix
 published: '2002-03-02'
 column_slug: event-coverage

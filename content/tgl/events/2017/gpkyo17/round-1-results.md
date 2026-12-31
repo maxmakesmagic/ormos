@@ -2,7 +2,6 @@
 id: rre7zk7g
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-07-22'
 column_slug: null

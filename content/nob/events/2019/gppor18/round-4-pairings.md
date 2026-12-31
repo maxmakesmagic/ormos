@@ -2,7 +2,6 @@
 id: h87p00j3
 kind: event
 lang: nob
-path: /nob/events/2019/gppor18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-12-06'
 column_slug: null

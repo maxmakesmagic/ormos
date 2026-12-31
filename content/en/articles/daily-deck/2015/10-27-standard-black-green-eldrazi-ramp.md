@@ -2,7 +2,6 @@
 id: 7av7y43r
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/10-27-standard-black-green-eldrazi-ramp
 title: Standard Black-Green Eldrazi Ramp
 published: '2015-10-27'
 column_slug: daily-deck

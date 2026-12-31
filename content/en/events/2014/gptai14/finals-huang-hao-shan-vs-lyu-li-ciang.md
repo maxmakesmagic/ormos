@@ -2,7 +2,6 @@
 id: f93vh2rq
 kind: event
 lang: en
-path: /en/events/2014/gptai14/finals-huang-hao-shan-vs-lyu-li-ciang
 title: 'Finals: Huang Hao-Shan vs. Lyu Li Ciang'
 published: '2014-07-27'
 column_slug: null

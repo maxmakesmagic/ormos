@@ -2,7 +2,6 @@
 id: ghq32pmy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/06-16-day-1-highlights-of-grand-prix-las-vegas-2018
 title: Day 1 Highlights of Grand Prix Las Vegas 2018
 published: '2018-06-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 94kcxrvk
 kind: event
 lang: en
-path: /en/events/2003/worlds03/judge-list
 title: Judge List
 published: null
 column_slug: null

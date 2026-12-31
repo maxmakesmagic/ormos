@@ -2,7 +2,6 @@
 id: 82c2dtyg
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-11-vs-jose-barbero
 title: '準々決勝: 大礒正嗣vs. Jose Barbero'
 published: '2003-05-11'
 column_slug: event-coverage

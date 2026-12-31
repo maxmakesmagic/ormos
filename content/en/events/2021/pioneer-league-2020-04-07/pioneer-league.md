@@ -2,7 +2,6 @@
 id: tva2qatj
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2020-04-07/pioneer-league
 title: Pioneer League
 published: '2020-04-07'
 column_slug: null

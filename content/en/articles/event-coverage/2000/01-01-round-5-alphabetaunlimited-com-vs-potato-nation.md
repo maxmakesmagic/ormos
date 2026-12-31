@@ -2,7 +2,6 @@
 id: 0ra1t866
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-alphabetaunlimited-com-vs-potato-nation
 title: 'Round 5: AlphaBetaUnlimited.com vs. Potato Nation'
 published: '2000-01-01'
 column_slug: event-coverage

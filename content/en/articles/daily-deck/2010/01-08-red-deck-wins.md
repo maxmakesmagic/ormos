@@ -2,7 +2,6 @@
 id: 603rggr3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/01-08-red-deck-wins
 title: Red Deck Wins
 published: '2010-01-08'
 column_slug: daily-deck

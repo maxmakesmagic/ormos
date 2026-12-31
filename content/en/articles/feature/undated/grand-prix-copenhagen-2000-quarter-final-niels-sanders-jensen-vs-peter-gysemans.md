@@ -2,7 +2,6 @@
 id: jndwncpp
 kind: article
 lang: en
-path: /en/articles/feature/undated/grand-prix-copenhagen-2000-quarter-final-niels-sanders-jensen-vs-peter-gysemans
 title: Grand Prix Copenhagen 2000 - Quarter-Final Niels Sanders Jensen vs. Peter Gysemans
 published: null
 column_slug: feature

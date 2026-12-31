@@ -2,7 +2,6 @@
 id: rgtcvm4p
 kind: article
 lang: en
-path: /en/articles/feature/2004/02-23-breaking-white-control
 title: Breaking White Control
 published: '2004-02-23'
 column_slug: feature

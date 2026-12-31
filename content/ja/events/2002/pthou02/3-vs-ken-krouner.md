@@ -2,7 +2,6 @@
 id: 7cq2j90c
 kind: event
 lang: ja
-path: /ja/events/2002/pthou02/3-vs-ken-krouner
 title: 'ラウンド 3 : 石田格 vs. Ken Krouner'
 published: null
 column_slug: null

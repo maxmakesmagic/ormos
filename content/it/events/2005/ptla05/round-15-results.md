@@ -2,7 +2,6 @@
 id: 5ve900dp
 kind: event
 lang: it
-path: /it/events/2005/ptla05/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: z7860e8c
 kind: event
 lang: en
-path: /en/events/2011/worlds11/world-championships-round-7-results
 title: World Championships Round 7 Results
 published: '2011-11-18'
 column_slug: null

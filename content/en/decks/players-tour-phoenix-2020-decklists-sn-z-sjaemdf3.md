@@ -2,7 +2,6 @@
 id: sjaemdf3
 kind: deck
 lang: en
-path: /en/decks/players-tour-phoenix-2020-decklists-sn-z-sjaemdf3
 title: Players Tour Phoenix 2020 Decklists Sn-Z
 published: null
 event_code: null

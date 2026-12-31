@@ -2,7 +2,6 @@
 id: 6h6rm7ms
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-05-14'
 column_slug: null

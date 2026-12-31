@@ -2,7 +2,6 @@
 id: dzfm1h9d
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-12-jace-beleren-wallpaper
 title: Jace Beleren Wallpaper
 published: '2008-08-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8pw1n3tk
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-8pw1n3tk
 title: 9-32 Decklists
 published: 2016-06-13
 event_code: null

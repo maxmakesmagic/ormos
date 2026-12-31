@@ -2,7 +2,6 @@
 id: ez12hype
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-evolution-of-miracle-grow
 title: The Evolution of Miracle Grow
 published: null
 column_slug: event-coverage

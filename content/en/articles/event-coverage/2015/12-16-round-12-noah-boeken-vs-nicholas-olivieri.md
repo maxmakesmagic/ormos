@@ -2,7 +2,6 @@
 id: 1w6m7dqg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-12-noah-boeken-vs-nicholas-olivieri
 title: 'Round 12: Noah Boeken vs. Nicholas Olivieri'
 published: '2015-12-16'
 column_slug: event-coverage

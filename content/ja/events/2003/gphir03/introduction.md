@@ -2,7 +2,6 @@
 id: vk3qxqye
 kind: event
 lang: ja
-path: /ja/events/2003/gphir03/introduction
 title: Introduction
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qga0me27
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-1-chris-pikula-vs-brian-kibler
 title: 'Round 1: Chris Pikula vs. Brian Kibler'
 published: '2015-09-02'
 column_slug: event-coverage

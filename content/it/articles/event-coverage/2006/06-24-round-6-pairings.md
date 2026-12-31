@@ -2,7 +2,6 @@
 id: 3wcpd41t
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/06-24-round-6-pairings
 title: Round 6 Pairings
 published: '2006-06-24'
 column_slug: event-coverage

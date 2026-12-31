@@ -2,7 +2,6 @@
 id: kg8vrckm
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-15-draft-simulator-7-15-2013
 title: 'Draft Simulator: 7/15/2013'
 published: '2013-07-15'
 column_slug: feature

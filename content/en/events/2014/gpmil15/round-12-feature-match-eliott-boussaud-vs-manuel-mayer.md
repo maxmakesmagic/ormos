@@ -2,7 +2,6 @@
 id: qebb460x
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/round-12-feature-match-eliott-boussaud-vs-manuel-mayer
 title: 'ROUND 12 FEATURE MATCH: ELIOTT BOUSSAUD VS. MANUEL MAYER'
 published: '2014-12-14'
 column_slug: null

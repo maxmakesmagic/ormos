@@ -2,7 +2,6 @@
 id: 08gr9xsb
 kind: event
 lang: de
-path: /de/events/2003/gplyo03/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

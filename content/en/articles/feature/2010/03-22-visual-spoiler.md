@@ -2,7 +2,6 @@
 id: fs9pvjcz
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-22-visual-spoiler
 title: Visual Spoiler
 published: '2010-03-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4rz84b28
 kind: event
 lang: nob
-path: /nob/events/2009/gpbri09/round-9-results-2009-grand-prixbrighton
 title: 'Round 9 Results: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: null

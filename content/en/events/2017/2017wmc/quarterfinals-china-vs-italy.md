@@ -2,7 +2,6 @@
 id: ywbngx8j
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/quarterfinals-china-vs-italy
 title: 'Quarterfinals: China vs. Italy'
 published: '2017-12-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h5bq2n65
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-19-grand-prix-kansas-city-round-10-pairings
 title: Grand Prix Kansas City Round 10 Pairings
 published: '2011-06-19'
 column_slug: event-coverage

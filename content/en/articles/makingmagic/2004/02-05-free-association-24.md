@@ -2,7 +2,6 @@
 id: acxjm2qp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-05-free-association-24
 title: "Free Association: The Empire Strikes Back"
 published: '2004-02-05'
 column_slug: makingmagic

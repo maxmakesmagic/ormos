@@ -2,7 +2,6 @@
 id: qq1370ff
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-02-semifinals-adam-chambers-vs-ross-anderson
 title: 'Semifinals: Adam Chambers vs. Ross Anderson'
 published: '2002-06-02'
 column_slug: event-coverage

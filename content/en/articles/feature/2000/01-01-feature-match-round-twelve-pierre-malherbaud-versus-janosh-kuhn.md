@@ -2,7 +2,6 @@
 id: tf446h8e
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-feature-match-round-twelve-pierre-malherbaud-versus-janosh-kuhn
 title: Feature Match Round Twelve - Pierre Malherbaud versus Janosh Kühn
 published: '2000-01-01'
 column_slug: feature

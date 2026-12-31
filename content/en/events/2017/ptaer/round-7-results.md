@@ -2,7 +2,6 @@
 id: 9cc4z4jv
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-02-03'
 column_slug: null

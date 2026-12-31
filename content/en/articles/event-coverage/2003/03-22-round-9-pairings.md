@@ -2,7 +2,6 @@
 id: a0d6p304
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-22-round-9-pairings
 title: Round 9 Pairings
 published: '2003-03-22'
 column_slug: event-coverage

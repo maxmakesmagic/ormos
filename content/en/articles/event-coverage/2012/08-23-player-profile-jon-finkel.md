@@ -2,7 +2,6 @@
 id: mx76vfkx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-23-player-profile-jon-finkel
 title: 'Player Profile: Jon Finkel'
 published: '2012-08-23'
 column_slug: event-coverage

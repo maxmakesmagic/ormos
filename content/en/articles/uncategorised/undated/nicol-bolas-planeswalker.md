@@ -2,7 +2,6 @@
 id: kh4yybxs
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/nicol-bolas-planeswalker
 title: Nicol Bolas, Planeswalker
 published: null
 column_slug: uncategorised

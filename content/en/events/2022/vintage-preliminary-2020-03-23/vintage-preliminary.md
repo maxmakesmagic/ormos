@@ -2,7 +2,6 @@
 id: axt1ak4t
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2020-03-23/vintage-preliminary
 title: Vintage Preliminary
 published: '2020-03-23'
 column_slug: null

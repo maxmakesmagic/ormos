@@ -2,7 +2,6 @@
 id: gd0g8y2t
 kind: event
 lang: en
-path: /en/events/2013/gpveg13/coverage-of-grand-prix-las-vegas-day-1
 title: Coverage of Grand Prix Las Vegas Day 1
 published: '2013-06-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: r0zcrz58
 kind: event
 lang: nl
-path: /nl/events/2015/gpvan15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-02-22'
 column_slug: null

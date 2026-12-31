@@ -2,7 +2,6 @@
 id: scxk9b50
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-13-pairings
 title: Round 13 Pairings
 published: '2002-05-04'
 column_slug: event-coverage

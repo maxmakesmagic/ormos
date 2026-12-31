@@ -2,7 +2,6 @@
 id: h1p91x6k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-gateway-round-2-results
 title: Gateway Round 2 Results
 published: '2003-05-08'
 column_slug: event-coverage

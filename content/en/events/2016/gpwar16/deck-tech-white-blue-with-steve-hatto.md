@@ -2,7 +2,6 @@
 id: 518apcsx
 kind: event
 lang: en
-path: /en/events/2016/gpwar16/deck-tech-white-blue-with-steve-hatto
 title: 'Deck Tech: White-Blue with Steve Hatto'
 published: '2016-10-29'
 column_slug: null

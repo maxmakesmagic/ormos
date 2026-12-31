@@ -2,7 +2,6 @@
 id: s1nvr5z8
 kind: event
 lang: en
-path: /en/events/2008/nethnat08/day-1-coverage
 title: Day 1 Coverage
 published: null
 column_slug: null

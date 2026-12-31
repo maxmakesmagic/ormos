@@ -2,7 +2,6 @@
 id: 8tp9e808
 kind: article
 lang: en
-path: /en/articles/arcana/2004/01-27-the-flavor-of-modular
 title: The flavor of modular
 published: '2004-01-27'
 column_slug: arcana

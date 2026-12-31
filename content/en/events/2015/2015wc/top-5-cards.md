@@ -2,7 +2,6 @@
 id: 0a4nb9ds
 kind: event
 lang: en
-path: /en/events/2015/2015wc/top-5-cards
 title: Top 5 Cards
 published: '2015-08-30'
 column_slug: null

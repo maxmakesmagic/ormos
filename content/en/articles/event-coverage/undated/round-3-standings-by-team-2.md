@@ -2,7 +2,6 @@
 id: t8e2aa4y
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-standings-by-team-2
 title: Round 3 Standings (by Team)
 published: null
 column_slug: event-coverage

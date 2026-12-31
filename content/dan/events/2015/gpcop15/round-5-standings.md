@@ -2,7 +2,6 @@
 id: 467x7dhn
 kind: event
 lang: dan
-path: /dan/events/2015/gpcop15/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-06-20'
 column_slug: null

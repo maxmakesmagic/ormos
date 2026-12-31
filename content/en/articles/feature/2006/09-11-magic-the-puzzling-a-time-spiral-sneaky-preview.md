@@ -2,7 +2,6 @@
 id: vkdfmerh
 kind: article
 lang: en
-path: /en/articles/feature/2006/09-11-magic-the-puzzling-a-time-spiral-sneaky-preview
 title: 'Magic: the Puzzling - A Time Spiral Sneaky Preview'
 published: '2006-09-11'
 column_slug: feature

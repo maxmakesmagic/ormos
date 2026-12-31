@@ -2,7 +2,6 @@
 id: m65m3hh3
 kind: event
 lang: en
-path: /en/events/2014/gpkob14/quick-questions-2
 title: 'QUICK QUESTIONS #2'
 published: '2014-08-23'
 column_slug: null

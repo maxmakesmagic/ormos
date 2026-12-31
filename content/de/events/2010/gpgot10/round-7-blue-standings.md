@@ -2,7 +2,6 @@
 id: 0xy7gx02
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-7-blue-standings
 title: Round 7 Blue Standings
 published: '2010-08-28'
 column_slug: null

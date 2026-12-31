@@ -2,7 +2,6 @@
 id: zzg90hpr
 kind: deck
 lang: en
-path: /en/decks/mol114396-zzg90hpr
 title: Magic Online Premier Event Top 8 Decklists (mol114396)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: 4gj057tp
 kind: event
 lang: en
-path: /en/events/2009/pax09/magic-at-pax
 title: Magic at PAX
 published: '2009-08-19'
 column_slug: null

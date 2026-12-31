@@ -2,7 +2,6 @@
 id: 2je1gbk3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-malta-national-championship
 title: 2011 Malta National Championship
 published: null
 column_slug: event-coverage

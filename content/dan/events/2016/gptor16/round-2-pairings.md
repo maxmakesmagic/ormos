@@ -2,7 +2,6 @@
 id: 1g3yss92
 kind: event
 lang: dan
-path: /dan/events/2016/gptor16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-04-30'
 column_slug: null

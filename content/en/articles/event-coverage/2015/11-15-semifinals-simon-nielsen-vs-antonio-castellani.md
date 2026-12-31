@@ -2,7 +2,6 @@
 id: 5zr5gwcj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/11-15-semifinals-simon-nielsen-vs-antonio-castellani
 title: 'Semifinals: Simon Nielsen vs. Antonio Castellani'
 published: '2015-11-15'
 column_slug: event-coverage

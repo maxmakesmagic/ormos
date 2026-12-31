@@ -2,7 +2,6 @@
 id: y32nv8m1
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/11-30-first-things-first
 title: First Things First
 published: '2005-11-30'
 column_slug: theplaysthething

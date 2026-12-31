@@ -2,7 +2,6 @@
 id: 4k1r218x
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/12-06-volt-charge-red
 title: Volt Charge Red
 published: '2011-12-06'
 column_slug: daily-deck

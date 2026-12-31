@@ -2,7 +2,6 @@
 id: 46y7fmb5
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-05-magicthegathering-coms-orb-of-insight
 title: Magicthegathering.com's Orb of Insight
 published: '2004-05-05'
 column_slug: feature

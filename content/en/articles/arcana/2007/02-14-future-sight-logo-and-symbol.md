@@ -2,7 +2,6 @@
 id: 4rq2c952
 kind: article
 lang: en
-path: /en/articles/arcana/2007/02-14-future-sight-logo-and-symbol
 title: Future Sight Logo and Symbol
 published: '2007-02-14'
 column_slug: arcana

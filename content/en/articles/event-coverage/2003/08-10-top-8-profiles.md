@@ -2,7 +2,6 @@
 id: an3ecj57
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-10-top-8-profiles
 title: Top 8 Profiles
 published: '2003-08-10'
 column_slug: event-coverage

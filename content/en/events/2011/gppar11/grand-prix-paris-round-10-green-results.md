@@ -2,7 +2,6 @@
 id: t6rv7enm
 kind: event
 lang: en
-path: /en/events/2011/gppar11/grand-prix-paris-round-10-green-results
 title: Grand Prix Paris Round 10 Green Results
 published: '2011-02-12'
 column_slug: null

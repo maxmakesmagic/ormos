@@ -2,7 +2,6 @@
 id: qzx9cmd1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-results-by-player-12
 title: Round 8 Results (by Player)
 published: null
 column_slug: event-coverage

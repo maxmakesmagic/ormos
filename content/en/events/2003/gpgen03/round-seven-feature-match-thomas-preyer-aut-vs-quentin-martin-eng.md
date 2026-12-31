@@ -2,7 +2,6 @@
 id: wqxc2w9x
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/round-seven-feature-match-thomas-preyer-aut-vs-quentin-martin-eng
 title: 'Round Seven Feature Match: Thomas Preyer (AUT) vs. Quentin Martin (ENG)'
 published: null
 column_slug: null

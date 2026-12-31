@@ -2,7 +2,6 @@
 id: 0ysr11qe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-draft-two-pods-by-player
 title: Draft Two Pods (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

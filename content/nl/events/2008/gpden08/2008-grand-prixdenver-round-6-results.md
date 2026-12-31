@@ -2,7 +2,6 @@
 id: tcyb2vsv
 kind: event
 lang: nl
-path: /nl/events/2008/gpden08/2008-grand-prixdenver-round-6-results
 title: 2008 Grand Prix–Denver Round 6 Results
 published: null
 column_slug: null

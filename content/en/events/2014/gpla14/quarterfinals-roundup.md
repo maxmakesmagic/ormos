@@ -2,7 +2,6 @@
 id: f1agf3cj
 kind: event
 lang: en
-path: /en/events/2014/gpla14/quarterfinals-roundup
 title: QUARTERFINALS ROUNDUP
 published: '2014-10-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 93yvrws5
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/an-american-to-in-liverpool
 title: An American TO in Liverpool
 published: '2015-03-08'
 column_slug: null

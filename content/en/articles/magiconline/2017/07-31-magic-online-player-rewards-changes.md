@@ -2,7 +2,6 @@
 id: 29q1fxas
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/07-31-magic-online-player-rewards-changes
 title: Magic Online Player Rewards Changes!
 published: '2017-07-31'
 column_slug: magiconline

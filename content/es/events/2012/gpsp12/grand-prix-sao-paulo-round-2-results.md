@@ -2,7 +2,6 @@
 id: grbmjsvh
 kind: event
 lang: es
-path: /es/events/2012/gpsp12/grand-prix-sao-paulo-round-2-results
 title: Grand Prix São Paulo Round 2 Results
 published: '2012-07-21'
 column_slug: null

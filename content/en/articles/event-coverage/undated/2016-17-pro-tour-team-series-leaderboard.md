@@ -2,7 +2,6 @@
 id: r1t5grqn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2016-17-pro-tour-team-series-leaderboard
 title: 2016-17 Pro Tour Team Series Leaderboard
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fpt1reh1
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-09-july-2008-update-bulletin-2
 title: July 2008 Update Bulletin
 published: '2008-07-09'
 column_slug: feature

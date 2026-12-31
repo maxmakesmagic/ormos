@@ -2,7 +2,6 @@
 id: 4z1v6h45
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-6-results-blue-bracket
 title: 'Round 6: Results (Blue Bracket)'
 published: null
 column_slug: null

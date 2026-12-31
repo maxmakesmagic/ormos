@@ -2,7 +2,6 @@
 id: 8spx7rjs
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-01-30'
 column_slug: null

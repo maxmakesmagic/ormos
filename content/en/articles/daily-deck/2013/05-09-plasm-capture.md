@@ -2,7 +2,6 @@
 id: gz1wnkp7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/05-09-plasm-capture
 title: Plasm Capture
 published: '2013-05-09'
 column_slug: daily-deck

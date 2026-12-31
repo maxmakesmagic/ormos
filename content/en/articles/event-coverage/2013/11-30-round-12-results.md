@@ -2,7 +2,6 @@
 id: xj8n4x0h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-30-round-12-results
 title: Round 12 Results
 published: '2013-11-30'
 column_slug: event-coverage

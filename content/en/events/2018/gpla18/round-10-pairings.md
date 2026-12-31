@@ -2,7 +2,6 @@
 id: 38a3pr61
 kind: event
 lang: en
-path: /en/events/2018/gpla18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-08-17'
 column_slug: null

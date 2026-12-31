@@ -2,7 +2,6 @@
 id: b0v9mm03
 kind: event
 lang: nl
-path: /nl/events/2013/gppor13/grand-prix-portland-round-2-standings
 title: Grand Prix Portland Round 2 Standings
 published: '2013-05-11'
 column_slug: null

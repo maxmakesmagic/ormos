@@ -2,7 +2,6 @@
 id: 9efd00b3
 kind: event
 lang: fr
-path: /fr/events/2003/natfra03/quarterfinals-olivier-ruel-vs-alexandre-peset
 title: 'Quarterfinals: Olivier Ruel vs. Alexandre Peset'
 published: null
 column_slug: null

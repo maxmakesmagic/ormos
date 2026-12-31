@@ -2,7 +2,6 @@
 id: he22yteb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-10-semifinals-john-larkin-vs-justin-gary
 title: 'Semifinals: John Larkin vs. Justin Gary'
 published: '2002-11-10'
 column_slug: event-coverage

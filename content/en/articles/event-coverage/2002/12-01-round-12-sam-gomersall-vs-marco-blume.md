@@ -2,7 +2,6 @@
 id: 5pfb5xqd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-round-12-sam-gomersall-vs-marco-blume
 title: 'Round 12: Sam Gomersall vs. Marco Blume'
 published: '2002-12-01'
 column_slug: event-coverage

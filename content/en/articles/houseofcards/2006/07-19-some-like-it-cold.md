@@ -2,7 +2,6 @@
 id: ctj1xah5
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/07-19-some-like-it-cold
 title: Some Like it Cold
 published: '2006-07-19'
 column_slug: houseofcards

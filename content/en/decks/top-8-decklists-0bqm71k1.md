@@ -2,7 +2,6 @@
 id: 0bqm71k1
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-0bqm71k1
 title: Top 8 Decklists
 published: 2016-01-31
 event_code: null

@@ -2,7 +2,6 @@
 id: 11knzjjy
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-19-grand-prix-sacramento-2014-drafting-with-reid-duke-mmm-bacon
 title: Grand Prix Sacramento 2014 - Drafting with Reid Duke "Mmm Bacon"
 published: '2014-01-19'
 column_slug: feature

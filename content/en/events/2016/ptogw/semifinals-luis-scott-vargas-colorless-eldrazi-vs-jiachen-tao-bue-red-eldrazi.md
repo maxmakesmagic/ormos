@@ -2,7 +2,6 @@
 id: qte1xdb9
 kind: event
 lang: en
-path: /en/events/2016/ptogw/semifinals-luis-scott-vargas-colorless-eldrazi-vs-jiachen-tao-bue-red-eldrazi
 title: 'Semifinals: Luis Scott-Vargas (Colorless Eldrazi) vs. Jiachen Tao (Bue-Red
   Eldrazi)'
 published: '2016-02-07'

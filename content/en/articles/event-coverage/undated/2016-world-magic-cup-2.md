@@ -2,7 +2,6 @@
 id: ywye3s0q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2016-world-magic-cup-2
 title: 2016 WORLD MAGIC CUP
 published: null
 column_slug: event-coverage

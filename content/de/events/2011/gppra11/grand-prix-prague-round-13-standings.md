@@ -2,7 +2,6 @@
 id: mnsqr9rp
 kind: event
 lang: de
-path: /de/events/2011/gppra11/grand-prix-prague-round-13-standings
 title: Grand Prix Prague Round 13 Standings
 published: '2011-05-22'
 column_slug: null

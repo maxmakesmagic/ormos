@@ -2,7 +2,6 @@
 id: hknafdat
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/10-23-round-6-blue-results
 title: Round 6 Blue Results
 published: '2010-10-23'
 column_slug: event-coverage

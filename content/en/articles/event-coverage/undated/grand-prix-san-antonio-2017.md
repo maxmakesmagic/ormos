@@ -2,7 +2,6 @@
 id: 95cmnp8g
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-san-antonio-2017
 title: GRAND PRIX SAN ANTONIO 2017
 published: null
 column_slug: event-coverage

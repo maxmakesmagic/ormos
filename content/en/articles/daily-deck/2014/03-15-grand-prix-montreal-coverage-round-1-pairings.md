@@ -2,7 +2,6 @@
 id: gjky3amc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-15-grand-prix-montreal-coverage-round-1-pairings
 title: Grand Prix Montreal Coverage Round 1 Pairings
 published: '2014-03-15'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: tdczc3tg
 kind: event
 lang: ja
-path: /ja/events/2007/ptsdg07/vs-chris-lachmannjacob-van-lunen
 title: '準決勝: 高橋優太・山本賢太郎 vs Chris Lachmann・Jacob van Lunen'
 published: null
 column_slug: null

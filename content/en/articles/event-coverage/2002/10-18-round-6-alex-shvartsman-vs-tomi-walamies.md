@@ -2,7 +2,6 @@
 id: xpjfsmwg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-18-round-6-alex-shvartsman-vs-tomi-walamies
 title: 'Round 6: Alex Shvartsman vs. Tomi Walamies'
 published: '2002-10-18'
 column_slug: event-coverage

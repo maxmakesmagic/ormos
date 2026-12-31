@@ -2,7 +2,6 @@
 id: c4wev08g
 kind: event
 lang: en
-path: /en/events/2008/citychamps2008/city-champs-2008-top-8-decklists-14
 title: 'City Champs 2008: Top 8 Decklists'
 published: null
 column_slug: null

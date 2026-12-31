@@ -2,7 +2,6 @@
 id: wnhhtre6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-michelle-bush-and-steven-omahoney-schwartz
 title: 'Draft 1: Michelle Bush and Steven O''Mahoney-Schwartz'
 published: '2000-01-01'
 column_slug: event-coverage

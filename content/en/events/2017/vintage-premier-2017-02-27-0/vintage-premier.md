@@ -2,7 +2,6 @@
 id: 6f4m2h9r
 kind: event
 lang: en
-path: /en/events/2017/vintage-premier-2017-02-27-0/vintage-premier
 title: Vintage Premier
 published: '2017-02-27'
 column_slug: null

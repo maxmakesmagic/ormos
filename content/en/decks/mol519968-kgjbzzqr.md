@@ -2,7 +2,6 @@
 id: kgjbzzqr
 kind: deck
 lang: en
-path: /en/decks/mol519968-kgjbzzqr
 title: Magic Online Premier Event Top 8 Decklists (mol519968)
 published: null
 event_code: null

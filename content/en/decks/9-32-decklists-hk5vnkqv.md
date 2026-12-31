@@ -2,7 +2,6 @@
 id: hk5vnkqv
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-hk5vnkqv
 title: 9-32 Decklists
 published: 2017-02-12
 event_code: null

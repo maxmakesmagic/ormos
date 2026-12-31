@@ -2,7 +2,6 @@
 id: vq0hp7f4
 kind: event
 lang: en
-path: /en/events/2020/gpliv18/the-8-0-decks-of-grand-prix-liverpool-2018
 title: The 8-0 Decks of Grand Prix Liverpool 2018
 published: '2018-12-09'
 column_slug: null

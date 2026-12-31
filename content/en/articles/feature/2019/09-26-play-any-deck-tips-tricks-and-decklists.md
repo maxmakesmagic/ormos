@@ -2,7 +2,6 @@
 id: ms23q7km
 kind: article
 lang: en
-path: /en/articles/feature/2019/09-26-play-any-deck-tips-tricks-and-decklists
 title: Play Any Deck - Tips, Tricks, and Decklists
 published: '2019-09-26'
 column_slug: feature

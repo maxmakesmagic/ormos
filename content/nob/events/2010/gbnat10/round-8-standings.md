@@ -2,7 +2,6 @@
 id: dkfxxza3
 kind: event
 lang: nob
-path: /nob/events/2010/gbnat10/round-8-standings
 title: Round 8 Standings
 published: '2010-08-21'
 column_slug: null

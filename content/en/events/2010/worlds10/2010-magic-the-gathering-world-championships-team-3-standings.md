@@ -2,7 +2,6 @@
 id: jecajfp1
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-team-3-standings
 title: '2010 Magic: The Gathering World Championships Team 3 Standings'
 published: '2010-12-11'
 column_slug: null

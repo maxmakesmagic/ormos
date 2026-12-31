@@ -2,7 +2,6 @@
 id: mkrm3z81
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-15-mtgrelaunch-planeswalker-tezzeret
 title: mtgrelaunch_planeswalker_tezzeret
 published: '2008-07-15'
 column_slug: feature

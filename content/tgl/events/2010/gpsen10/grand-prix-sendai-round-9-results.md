@@ -2,7 +2,6 @@
 id: 6tkaex8c
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpsen10/grand-prix-sendai-round-9-results
 title: Grand Prix-Sendai Round 9 Results
 published: '2010-06-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: njqz5q20
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/round-5-feature-match-masahiko-morita-vs-satoshi-nakamura
 title: 'Round 5 Feature Match: Masahiko Morita vs. Satoshi Nakamura'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: snxvks3m
 kind: event
 lang: en
-path: /en/events/2002/euro02/top-8-profile-roland-bode
 title: 'Top 8 Profile: Roland Bode'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: j09t6geq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-7-feature-match-eivind-nitter-norway-vs-svend-geertsen-denmark
 title: 'Round 7 Feature Match: Eivind Nitter (Norway) vs. Svend Geertsen (Denmark)'
 published: '2015-09-02'
 column_slug: event-coverage

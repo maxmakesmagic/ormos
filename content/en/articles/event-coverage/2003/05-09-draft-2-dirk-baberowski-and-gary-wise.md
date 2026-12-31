@@ -2,7 +2,6 @@
 id: 95j6zyjw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-draft-2-dirk-baberowski-and-gary-wise
 title: 'Draft 2: Dirk Baberowski and Gary Wise'
 published: '2003-05-09'
 column_slug: event-coverage

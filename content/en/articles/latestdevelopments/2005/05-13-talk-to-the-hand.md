@@ -2,7 +2,6 @@
 id: nwq9w32z
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/05-13-talk-to-the-hand
 title: Talk to the Hand
 published: '2005-05-13'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: shrcekq3
 kind: article
 lang: en
-path: /en/articles/arcana/2007/10-17-lorwyn-rules-cards
 title: Lorwyn Rules Cards
 published: '2007-10-17'
 column_slug: arcana

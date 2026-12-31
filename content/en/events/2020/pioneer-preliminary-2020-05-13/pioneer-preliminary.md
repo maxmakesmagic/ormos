@@ -2,7 +2,6 @@
 id: 2d229j1n
 kind: event
 lang: en
-path: /en/events/2020/pioneer-preliminary-2020-05-13/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2020-05-13'
 column_slug: null

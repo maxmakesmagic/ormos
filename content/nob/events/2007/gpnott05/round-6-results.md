@@ -2,7 +2,6 @@
 id: btr91c8f
 kind: event
 lang: nob
-path: /nob/events/2007/gpnott05/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

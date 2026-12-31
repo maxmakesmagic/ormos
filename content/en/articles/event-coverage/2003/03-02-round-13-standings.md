@@ -2,7 +2,6 @@
 id: mbvbpyvp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-02-round-13-standings
 title: Round 13 Standings
 published: '2003-03-02'
 column_slug: event-coverage

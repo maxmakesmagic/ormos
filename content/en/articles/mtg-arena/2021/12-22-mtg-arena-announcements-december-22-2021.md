@@ -2,7 +2,6 @@
 id: b2a44ste
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/12-22-mtg-arena-announcements-december-22-2021
 title: MTG Arena Announcements, December 22, 2021
 published: '2021-12-22'
 column_slug: mtg-arena

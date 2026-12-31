@@ -2,7 +2,6 @@
 id: c2hp48zg
 kind: event
 lang: nl
-path: /nl/events/2013/gpque13/grand-prix-quebec-city-round-4-standings
 title: Grand Prix Quebec City Round 4 Standings
 published: '2013-02-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zka4hxy9
 kind: event
 lang: en
-path: /en/events/2015/standard-ptq-2015-03-08/standard-ptq
 title: Standard PTQ
 published: '2015-03-08'
 column_slug: null

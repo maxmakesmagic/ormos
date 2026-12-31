@@ -2,7 +2,6 @@
 id: f2ek7fdv
 kind: event
 lang: nob
-path: /nob/events/2009/gpla09/grand-prix-los-angeles-round-7-pairings
 title: 'Grand-Prix Los Angeles: Round 7 Pairings'
 published: '2008-10-18'
 column_slug: null

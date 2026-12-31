@@ -2,7 +2,6 @@
 id: dm2fjm9j
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/06-07-modern-weaponsmiths
 title: Modern Weaponsmiths
 published: '2014-06-07'
 column_slug: theweekthatwas

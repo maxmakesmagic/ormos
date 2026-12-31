@@ -2,7 +2,6 @@
 id: hf08a7f6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-07-round-8-william-jensen-vs-wolfgang-eder
 title: 'Round 8: William Jensen vs. Wolfgang Eder'
 published: '2003-08-07'
 column_slug: event-coverage

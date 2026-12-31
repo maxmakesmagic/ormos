@@ -2,7 +2,6 @@
 id: 7rtm9dc8
 kind: event
 lang: nl
-path: /nl/events/2015/gplil15/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-07-04'
 column_slug: null

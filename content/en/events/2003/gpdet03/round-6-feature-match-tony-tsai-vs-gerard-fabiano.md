@@ -2,7 +2,6 @@
 id: 9611vkyy
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/round-6-feature-match-tony-tsai-vs-gerard-fabiano
 title: 'Round 6 Feature Match: Tony Tsai vs. Gerard Fabiano'
 published: null
 column_slug: null

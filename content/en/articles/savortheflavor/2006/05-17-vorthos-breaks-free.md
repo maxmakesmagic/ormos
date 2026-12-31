@@ -2,7 +2,6 @@
 id: rn2jptwa
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/05-17-vorthos-breaks-free
 title: Vorthos Breaks Free
 published: '2006-05-17'
 column_slug: savortheflavor

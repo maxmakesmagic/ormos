@@ -2,7 +2,6 @@
 id: km672ga2
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/04-04-how-to-build-vampires-with-shadows-over-innistrad
 title: How to Build Vampires with Shadows over Innistrad
 published: '2016-04-04'
 column_slug: how-to-build

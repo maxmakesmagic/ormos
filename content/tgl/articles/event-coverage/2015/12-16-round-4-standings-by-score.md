@@ -2,7 +2,6 @@
 id: dq5e4m9e
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/12-16-round-4-standings-by-score
 title: Round 4 Standings (By Score)
 published: '2015-12-16'
 column_slug: event-coverage

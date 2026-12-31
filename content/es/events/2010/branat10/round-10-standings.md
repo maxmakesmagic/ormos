@@ -2,7 +2,6 @@
 id: t8ekrqsz
 kind: event
 lang: es
-path: /es/events/2010/branat10/round-10-standings
 title: Round 10 Standings
 published: '2010-09-19'
 column_slug: null

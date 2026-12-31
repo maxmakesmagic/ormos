@@ -2,7 +2,6 @@
 id: xv55kadj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-25-its-a-trap
 title: It's a Trap!
 published: '2013-07-25'
 column_slug: daily-deck

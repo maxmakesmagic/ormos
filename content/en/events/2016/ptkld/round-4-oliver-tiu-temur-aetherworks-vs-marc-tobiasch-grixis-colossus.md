@@ -2,7 +2,6 @@
 id: gj6j773c
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-4-oliver-tiu-temur-aetherworks-vs-marc-tobiasch-grixis-colossus
 title: 'Round 4: Oliver Tiu (Temur Aetherworks) vs. Marc Tobiasch (Grixis Colossus)'
 published: '2016-10-15'
 column_slug: null

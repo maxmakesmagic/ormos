@@ -2,7 +2,6 @@
 id: t291d3ec
 kind: event
 lang: nl
-path: /nl/events/2010/gpcol10/round-4-green-results
 title: Round 4 Green Results
 published: '2010-07-31'
 column_slug: null

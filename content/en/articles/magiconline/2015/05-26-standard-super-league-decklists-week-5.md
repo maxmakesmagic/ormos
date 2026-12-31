@@ -2,7 +2,6 @@
 id: 6mgad0nj
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/05-26-standard-super-league-decklists-week-5
 title: 'Standard Super League Decklists: Week 5'
 published: '2015-05-26'
 column_slug: magiconline

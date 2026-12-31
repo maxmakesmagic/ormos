@@ -2,7 +2,6 @@
 id: 210tmscq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-12-grand-prix-portland-round-13-pairings
 title: Grand Prix Portland Round 13 Pairings
 published: '2013-05-12'
 column_slug: event-coverage

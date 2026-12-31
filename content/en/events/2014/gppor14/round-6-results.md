@@ -2,7 +2,6 @@
 id: hqk97e64
 kind: event
 lang: en
-path: /en/events/2014/gppor14/round-6-results
 title: ROUND 6 RESULTS
 published: '2014-08-10'
 column_slug: null

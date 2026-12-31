@@ -2,7 +2,6 @@
 id: 7h85j2rq
 kind: event
 lang: it
-path: /it/events/2004/gpoak04/round-1-player-list
 title: Round 1 Player List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: s1efxxqd
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-st-louis-finals-recap
 title: Grand Prix St. Louis Finals Recap
 published: '2000-01-01'
 column_slug: feature

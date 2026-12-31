@@ -2,7 +2,6 @@
 id: rrre089d
 kind: event
 lang: sna
-path: /sna/events/2014/gpkob14/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2014-08-24'
 column_slug: null

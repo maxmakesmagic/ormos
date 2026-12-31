@@ -2,7 +2,6 @@
 id: tpqepg4c
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-8-kai-budde-vs-yvind-degaard
 title: 'Round 8: Kai Budde vs. Øyvind Ødegaard'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jj874t3y
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/05-05-round-6-results
 title: Round 6 Results
 published: '2006-05-05'
 column_slug: event-coverage

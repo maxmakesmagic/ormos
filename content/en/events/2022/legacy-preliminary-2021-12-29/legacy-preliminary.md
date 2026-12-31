@@ -2,7 +2,6 @@
 id: rq8860hz
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2021-12-29/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-12-29'
 column_slug: null

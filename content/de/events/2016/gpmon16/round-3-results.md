@@ -2,7 +2,6 @@
 id: nene6s3z
 kind: event
 lang: de
-path: /de/events/2016/gpmon16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-07-30'
 column_slug: null

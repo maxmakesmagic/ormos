@@ -2,7 +2,6 @@
 id: j8ap0av9
 kind: article
 lang: en
-path: /en/articles/feature/2007/02-05-pro-touryokohama-2007
 title: Pro Tour–Yokohama 2007
 published: '2007-02-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3cq3gqdn
 kind: article
 lang: en
-path: /en/articles/arcana/2002/02-07-action-figures
 title: Action figures
 published: '2002-02-07'
 column_slug: arcana

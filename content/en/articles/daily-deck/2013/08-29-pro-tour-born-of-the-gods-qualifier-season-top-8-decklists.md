@@ -2,7 +2,6 @@
 id: 9xrjmggh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/08-29-pro-tour-born-of-the-gods-qualifier-season-top-8-decklists
 title: 'Pro Tour Born of the Gods Qualifier Season: Top 8 Decklists'
 published: '2013-08-29'
 column_slug: daily-deck

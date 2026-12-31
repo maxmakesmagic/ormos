@@ -2,7 +2,6 @@
 id: ygr8g7jc
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-08-o-kagachi-vengeful-kami
 title: O-Kagachi, Vengeful Kami
 published: '2017-08-08'
 column_slug: feature

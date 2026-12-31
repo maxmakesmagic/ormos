@@ -2,7 +2,6 @@
 id: nhe9hgyk
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-23-magic-phone-cards
 title: Magic phone cards
 published: '2003-06-23'
 column_slug: arcana

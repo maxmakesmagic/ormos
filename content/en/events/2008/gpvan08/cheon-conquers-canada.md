@@ -2,7 +2,6 @@
 id: trw91hpp
 kind: event
 lang: en
-path: /en/events/2008/gpvan08/cheon-conquers-canada
 title: Cheon Conquers Canada!
 published: null
 column_slug: null

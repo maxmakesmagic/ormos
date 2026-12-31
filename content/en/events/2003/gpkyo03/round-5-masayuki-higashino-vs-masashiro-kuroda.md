@@ -2,7 +2,6 @@
 id: ydxc1rtx
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/round-5-masayuki-higashino-vs-masashiro-kuroda
 title: 'Round 5: Masayuki Higashino vs. Masashiro Kuroda'
 published: null
 column_slug: null

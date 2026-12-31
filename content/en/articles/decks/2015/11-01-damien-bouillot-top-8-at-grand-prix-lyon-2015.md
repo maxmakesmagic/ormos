@@ -2,7 +2,6 @@
 id: zpj3pqg7
 kind: article
 lang: en
-path: /en/articles/decks/2015/11-01-damien-bouillot-top-8-at-grand-prix-lyon-2015
 title: Damien Bouillot, Top 8 at Grand Prix Lyon 2015
 published: '2015-11-01'
 column_slug: decks

@@ -2,7 +2,6 @@
 id: zz76fwqr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/09-01-2016-world-championship
 title: 2016 World Championship
 published: '2016-09-01'
 column_slug: event-coverage

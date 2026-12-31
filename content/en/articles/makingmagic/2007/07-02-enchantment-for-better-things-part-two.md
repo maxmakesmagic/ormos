@@ -2,7 +2,6 @@
 id: nsq14c0d
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/07-02-enchantment-for-better-things-part-two
 title: Enchantment For Better Things, Part Two
 published: '2007-07-02'
 column_slug: makingmagic

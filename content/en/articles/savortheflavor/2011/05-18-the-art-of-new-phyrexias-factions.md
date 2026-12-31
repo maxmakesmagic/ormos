@@ -2,7 +2,6 @@
 id: vkswntmq
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/05-18-the-art-of-new-phyrexias-factions
 title: The Art of New Phyrexia's Factions
 published: '2011-05-18'
 column_slug: savortheflavor

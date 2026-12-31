@@ -2,7 +2,6 @@
 id: 0bd1xwma
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-7-standings-by-team
 title: Round 7 Standings (by Team)
 published: null
 column_slug: feature

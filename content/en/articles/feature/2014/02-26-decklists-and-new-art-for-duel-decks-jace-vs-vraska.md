@@ -2,7 +2,6 @@
 id: m9d3m1rs
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-26-decklists-and-new-art-for-duel-decks-jace-vs-vraska
 title: 'Decklists and New Art for Duel Decks: Jace vs. Vraska'
 published: '2014-02-26'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ksw326yw
 kind: article
 lang: en
-path: /en/articles/rules-update/2002/01-01-archived-rulings
 title: Archived Rulings
 published: '2002-01-01'
 column_slug: rules-update

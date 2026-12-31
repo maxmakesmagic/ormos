@@ -2,7 +2,6 @@
 id: 2h4gzbey
 kind: event
 lang: nob
-path: /nob/events/2013/gplou13/grand-prix-louisville-2013-round-15-results
 title: Grand Prix Louisville 2013 Round 15 Results
 published: '2013-10-20'
 column_slug: null

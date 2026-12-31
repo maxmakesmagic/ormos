@@ -2,7 +2,6 @@
 id: zpdqnn9b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-06-round-2-alexander-witt-vs-alex-shvartsman
 title: 'Round 2: Alexander Witt vs. Alex Shvartsman'
 published: '2003-08-06'
 column_slug: event-coverage

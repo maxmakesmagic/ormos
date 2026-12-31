@@ -2,7 +2,6 @@
 id: 6zjeh8ch
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-analysis
 title: Draft 1 Analysis
 published: '2000-01-01'
 column_slug: event-coverage

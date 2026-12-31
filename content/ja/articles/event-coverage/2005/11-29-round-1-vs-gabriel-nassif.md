@@ -2,7 +2,6 @@
 id: zne20x0g
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-29-round-1-vs-gabriel-nassif
 title: 'Round 1: 石田 格（東京） vs. Gabriel Nassif（フランス）'
 published: '2005-11-29'
 column_slug: event-coverage

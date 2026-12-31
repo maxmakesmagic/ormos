@@ -2,7 +2,6 @@
 id: b1rjc9k5
 kind: article
 lang: en
-path: /en/articles/arcana/2015/01-15-fate-reforged-intro-pack-decklists
 title: Fate Reforged Intro Pack Decklists
 published: '2015-01-15'
 column_slug: arcana

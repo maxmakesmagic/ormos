@@ -2,7 +2,6 @@
 id: 8704dpys
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/06-21-eat-your-words
 title: Eat Your Words
 published: '2007-06-21'
 column_slug: savortheflavor

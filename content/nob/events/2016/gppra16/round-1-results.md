@@ -2,7 +2,6 @@
 id: y8gazgxd
 kind: event
 lang: nob
-path: /nob/events/2016/gppra16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-06-11'
 column_slug: null

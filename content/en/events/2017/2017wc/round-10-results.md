@@ -2,7 +2,6 @@
 id: js1g4h4r
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-10-07'
 column_slug: null

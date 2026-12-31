@@ -2,7 +2,6 @@
 id: 3gwkg6fg
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-canadian-nationals
 title: 'Wise Words: Canadian Nationals'
 published: '2003-06-20'
 column_slug: null

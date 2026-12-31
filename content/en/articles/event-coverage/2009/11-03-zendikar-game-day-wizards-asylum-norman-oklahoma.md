@@ -2,7 +2,6 @@
 id: 6zqsqbz4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-03-zendikar-game-day-wizards-asylum-norman-oklahoma
 title: 'Zendikar Game Day: Wizards Asylum, Norman, Oklahoma'
 published: '2009-11-03'
 column_slug: event-coverage

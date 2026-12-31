@@ -2,7 +2,6 @@
 id: jyavyw11
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-los-angeles-2000top-8-decks
 title: Pro Tour-Los Angeles 2000Top 8 Decks
 published: '2000-01-01'
 column_slug: feature

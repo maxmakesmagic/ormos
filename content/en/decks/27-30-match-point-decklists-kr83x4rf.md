@@ -2,7 +2,6 @@
 id: kr83x4rf
 kind: deck
 lang: en
-path: /en/decks/27-30-match-point-decklists-kr83x4rf
 title: 27-30 Match Point Decklists
 published: 2018-11-11
 event_code: null

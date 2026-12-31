@@ -2,7 +2,6 @@
 id: 3y37q2ap
 kind: event
 lang: it
-path: /it/events/2006/gptoul06/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

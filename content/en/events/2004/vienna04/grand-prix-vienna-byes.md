@@ -2,7 +2,6 @@
 id: jyfv0mra
 kind: event
 lang: en
-path: /en/events/2004/vienna04/grand-prix-vienna-byes
 title: Grand Prix Vienna Byes
 published: null
 column_slug: null

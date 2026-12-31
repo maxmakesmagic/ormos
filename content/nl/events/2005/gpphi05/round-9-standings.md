@@ -2,7 +2,6 @@
 id: beb6gz1h
 kind: event
 lang: nl
-path: /nl/events/2005/gpphi05/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

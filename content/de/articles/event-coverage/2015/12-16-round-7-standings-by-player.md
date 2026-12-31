@@ -2,7 +2,6 @@
 id: nz1wp2k9
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/12-16-round-7-standings-by-player
 title: Round 7 Standings (by Player)
 published: '2015-12-16'
 column_slug: event-coverage

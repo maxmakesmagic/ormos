@@ -2,7 +2,6 @@
 id: navkavzd
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/09-11-paradigm-shift
 title: Paradigm Shift
 published: '2002-09-11'
 column_slug: uncommonknowledge

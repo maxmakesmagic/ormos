@@ -2,7 +2,6 @@
 id: wnpe984t
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/round-four-feature-match-mario-pascoli-ita-vs-guy-joulin-fra
 title: 'Round Four Feature Match: Mario Pascoli (ITA) vs.Guy Joulin (FRA)'
 published: null
 column_slug: null

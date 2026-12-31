@@ -2,7 +2,6 @@
 id: jqew8fnt
 kind: article
 lang: en
-path: /en/articles/feature/2018/12-06-magic-esports-2019-10-million-up-for-grabs
 title: 'Magic Esports 2019: $10 Million Up for Grabs'
 published: '2018-12-06'
 column_slug: feature

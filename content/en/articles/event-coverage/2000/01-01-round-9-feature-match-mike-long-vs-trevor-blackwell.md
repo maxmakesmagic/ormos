@@ -2,7 +2,6 @@
 id: nzq2q7hp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-mike-long-vs-trevor-blackwell
 title: 'Round 9 Feature Match: Mike Long vs. Trevor Blackwell'
 published: '2000-01-01'
 column_slug: event-coverage

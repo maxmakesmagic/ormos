@@ -2,7 +2,6 @@
 id: psc9p0qm
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/05-19-the-may-19-2017-update
 title: The May 19, 2017 Update
 published: '2017-05-19'
 column_slug: daily-magic-update

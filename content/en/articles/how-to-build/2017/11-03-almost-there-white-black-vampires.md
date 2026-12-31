@@ -2,7 +2,6 @@
 id: hkwm6gb2
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/11-03-almost-there-white-black-vampires
 title: 'Almost There: White-Black Vampires'
 published: '2017-11-03'
 column_slug: how-to-build

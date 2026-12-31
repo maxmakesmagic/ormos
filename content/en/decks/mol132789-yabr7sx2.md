@@ -2,7 +2,6 @@
 id: yabr7sx2
 kind: deck
 lang: en
-path: /en/decks/mol132789-yabr7sx2
 title: Magic Online Premier Event Top 8 Decklists (mol132789)
 published: null
 event_code: null

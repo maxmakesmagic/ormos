@@ -2,7 +2,6 @@
 id: xbtwrq45
 kind: event
 lang: en
-path: /en/events/2016/2016wc/tough-picks-and-great-plays-in-the-draft-rounds
 title: Tough Picks and Great Plays in the Draft Rounds
 published: '2016-09-03'
 column_slug: null

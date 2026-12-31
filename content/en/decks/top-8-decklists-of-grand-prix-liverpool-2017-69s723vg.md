@@ -2,7 +2,6 @@
 id: 69s723vg
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-liverpool-2017-69s723vg
 title: Top 8 Decklists of Grand Prix Liverpool 2017
 published: 2017-10-29
 event_code: null

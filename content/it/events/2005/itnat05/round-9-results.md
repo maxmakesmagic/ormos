@@ -2,7 +2,6 @@
 id: kmh4b241
 kind: event
 lang: it
-path: /it/events/2005/itnat05/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

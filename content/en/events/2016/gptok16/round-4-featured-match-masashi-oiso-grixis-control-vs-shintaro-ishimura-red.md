@@ -2,7 +2,6 @@
 id: 4myv1w5x
 kind: event
 lang: en
-path: /en/events/2016/gptok16/round-4-featured-match-masashi-oiso-grixis-control-vs-shintaro-ishimura-red
 title: 'Round 4 Featured Match: Masashi Oiso (Grixis Control) vs. Shintaro Ishimura
   (Red-Green Ramp)'
 published: '2016-05-07'

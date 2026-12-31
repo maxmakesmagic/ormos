@@ -2,7 +2,6 @@
 id: wmcywx3z
 kind: event
 lang: fr
-path: /fr/events/2002/gpbar02/ze-french-touch-bis
 title: Ze French Touch (bis)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: km2wst6e
 kind: event
 lang: de
-path: /de/events/2020/gplyo17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-11-26'
 column_slug: null

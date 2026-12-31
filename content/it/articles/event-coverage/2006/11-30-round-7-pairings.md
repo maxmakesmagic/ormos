@@ -2,7 +2,6 @@
 id: cwea9rz9
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/11-30-round-7-pairings
 title: Round 7 Pairings
 published: '2006-11-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gs0bhp8f
 kind: event
 lang: de
-path: /de/events/2018/gpbru18/final-standings
 title: Final Standings
 published: '2018-08-13'
 column_slug: null

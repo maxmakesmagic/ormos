@@ -2,7 +2,6 @@
 id: 8mxt91cg
 kind: article
 lang: en
-path: /en/articles/announcements/2022/10-05-warhammer-40-000-commander-decks-card-placement-update
 title: Warhammer 40,000 Commander Decks Card Placement Update
 published: '2022-10-05'
 column_slug: announcements

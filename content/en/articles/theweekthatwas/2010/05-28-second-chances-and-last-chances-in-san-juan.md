@@ -2,7 +2,6 @@
 id: 5h938xnx
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/05-28-second-chances-and-last-chances-in-san-juan
 title: Second Chances and Last Chances in San Juan
 published: '2010-05-28'
 column_slug: theweekthatwas

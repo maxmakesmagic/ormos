@@ -2,7 +2,6 @@
 id: 112e0cn4
 kind: event
 lang: nl
-path: /nl/events/2011/gpmon11/grand-prix-montreal-round-11-pairings
 title: Grand Prix Montreal Round 11 Pairings
 published: '2011-09-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yydw0vcm
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-13-standings
 title: Round 13 Standings
 published: '2018-07-18'
 column_slug: null

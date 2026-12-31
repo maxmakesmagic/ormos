@@ -2,7 +2,6 @@
 id: 95c8gvh3
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-17-the-wild-son
 title: The Wild Son
 published: '2009-12-17'
 column_slug: feature

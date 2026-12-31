@@ -2,7 +2,6 @@
 id: wwzawspd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-round-9-draft-and-deck-building-2017-vs-bergerons
 title: 'Round 9 Draft and Deck Building: 2017 vs. Bergerons'
 published: '2002-06-30'
 column_slug: event-coverage

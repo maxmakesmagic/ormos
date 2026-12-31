@@ -2,7 +2,6 @@
 id: y64q90j3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-13-final-draft-report-nova-vs-we-add
 title: 'Final Draft Report: Nova vs. We Add'
 published: '2005-03-13'
 column_slug: event-coverage

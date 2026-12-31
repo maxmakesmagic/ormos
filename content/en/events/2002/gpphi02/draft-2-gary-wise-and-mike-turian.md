@@ -2,7 +2,6 @@
 id: eyadwp05
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/draft-2-gary-wise-and-mike-turian
 title: 'Draft 2: Gary Wise and Mike Turian'
 published: null
 column_slug: null

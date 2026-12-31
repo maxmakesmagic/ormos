@@ -2,7 +2,6 @@
 id: mn34cb7z
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-01-a-brief-history-of-masticores-2
 title: A Brief History of Masticores
 published: '2010-11-01'
 column_slug: arcana

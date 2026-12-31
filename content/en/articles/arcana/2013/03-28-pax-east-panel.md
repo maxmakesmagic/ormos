@@ -2,7 +2,6 @@
 id: vzgp1atz
 kind: article
 lang: en
-path: /en/articles/arcana/2013/03-28-pax-east-panel
 title: PAX East Panel
 published: '2013-03-28'
 column_slug: arcana

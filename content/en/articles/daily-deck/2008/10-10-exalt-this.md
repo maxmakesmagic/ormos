@@ -2,7 +2,6 @@
 id: s8shw1dv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/10-10-exalt-this
 title: Exalt THIS!
 published: '2008-10-10'
 column_slug: daily-deck

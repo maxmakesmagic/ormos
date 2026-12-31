@@ -2,7 +2,6 @@
 id: vye91hvk
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-1-pairings-green
 title: Round 1 Pairings (Green)
 published: null
 column_slug: null

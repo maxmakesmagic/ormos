@@ -2,7 +2,6 @@
 id: cdn1nh1n
 kind: event
 lang: en
-path: /en/events/2021/standard-daily-2014-06-09/standard-daily
 title: Standard Daily
 published: '2014-06-09'
 column_slug: null

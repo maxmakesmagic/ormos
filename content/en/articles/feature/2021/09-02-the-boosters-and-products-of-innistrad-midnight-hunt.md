@@ -2,7 +2,6 @@
 id: j3qkwy3m
 kind: article
 lang: en
-path: /en/articles/feature/2021/09-02-the-boosters-and-products-of-innistrad-midnight-hunt
 title: 'The Boosters and Products of Innistrad: Midnight Hunt'
 published: '2021-09-02'
 column_slug: feature

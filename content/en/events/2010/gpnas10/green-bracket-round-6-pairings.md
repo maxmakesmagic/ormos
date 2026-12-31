@@ -2,7 +2,6 @@
 id: g29gtbte
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/green-bracket-round-6-pairings
 title: GREEN BRACKET ROUND 6 PAIRINGS
 published: '2010-11-20'
 column_slug: null

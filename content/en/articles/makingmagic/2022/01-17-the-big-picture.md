@@ -2,7 +2,6 @@
 id: 2xh34613
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/01-17-the-big-picture
 title: The Big Picture
 published: '2022-01-17'
 column_slug: makingmagic

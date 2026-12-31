@@ -2,7 +2,6 @@
 id: t47t3p7n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-round-4-mike-turian-vs-jelger-wiegersma
 title: 'Round 4: Mike Turian vs. Jelger Wiegersma'
 published: '2002-11-09'
 column_slug: event-coverage

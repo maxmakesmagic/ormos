@@ -2,7 +2,6 @@
 id: vjasbszj
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2023/07-11-commander-masters-card-image-gallery
 title: Commander Masters Card Image Gallery
 published: '2023-07-11'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: mv5h336a
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/06-02-pyromancer-ascension
 title: Pyromancer Ascension
 published: '2011-06-02'
 column_slug: daily-deck

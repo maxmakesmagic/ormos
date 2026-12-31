@@ -2,7 +2,6 @@
 id: 8hrpr42v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-4-standings-by-score
 title: Round 4 Standings (by Score)
 published: '2015-12-16'
 column_slug: event-coverage

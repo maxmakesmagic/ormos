@@ -2,7 +2,6 @@
 id: 29kf0dsk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-round-8-ew
 title: 'Round 8: "Ew…."'
 published: '2007-02-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: q1nm378h
 kind: deck
 lang: en
-path: /en/decks/top-64-decklists-q1nm378h
 title: Top 64 Decklists
 published: 2016-10-30
 event_code: null

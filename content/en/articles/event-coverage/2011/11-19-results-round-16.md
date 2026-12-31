@@ -2,7 +2,6 @@
 id: jcf4yd2n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-results-round-16
 title: Results Round 16
 published: '2011-11-19'
 column_slug: event-coverage

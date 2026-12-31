@@ -2,7 +2,6 @@
 id: krpj61rs
 kind: event
 lang: it
-path: /it/events/2008/gprim08/pairings-round-12
 title: Pairings Round 12
 published: '2008-09-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d72g8kxc
 kind: event
 lang: en
-path: /en/events/2006/nethnat06/netherlands-champion-crowned
 title: Netherlands Champion Crowned!
 published: null
 column_slug: null

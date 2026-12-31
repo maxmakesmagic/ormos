@@ -2,7 +2,6 @@
 id: w7pqx5g1
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-6-black-pairings
 title: ROUND 6 BLACK PAIRINGS
 published: '2014-08-23'
 column_slug: null

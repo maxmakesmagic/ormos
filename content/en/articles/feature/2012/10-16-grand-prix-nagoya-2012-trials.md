@@ -2,7 +2,6 @@
 id: atapbscz
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-16-grand-prix-nagoya-2012-trials
 title: Grand Prix Nagoya 2012 Trials
 published: '2012-10-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: tkavaeep
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/05-21-praetor-cairn-maro
 title: prae·tor, cairn, Ma·ro
 published: '2002-05-21'
 column_slug: thelexicon

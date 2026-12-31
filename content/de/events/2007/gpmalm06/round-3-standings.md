@@ -2,7 +2,6 @@
 id: 8gkyqdss
 kind: event
 lang: de
-path: /de/events/2007/gpmalm06/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

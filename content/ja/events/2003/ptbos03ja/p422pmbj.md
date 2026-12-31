@@ -2,7 +2,6 @@
 id: p422pmbj
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/p422pmbj
 title: Untitled document
 published: null
 column_slug: null

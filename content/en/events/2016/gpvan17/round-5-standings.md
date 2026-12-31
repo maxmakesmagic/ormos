@@ -2,7 +2,6 @@
 id: 6kmwp3n1
 kind: event
 lang: en
-path: /en/events/2016/gpvan17/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-02-18'
 column_slug: null

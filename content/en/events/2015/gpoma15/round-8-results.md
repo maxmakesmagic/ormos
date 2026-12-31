@@ -2,7 +2,6 @@
 id: jjm6j5a8
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-01-10'
 column_slug: null

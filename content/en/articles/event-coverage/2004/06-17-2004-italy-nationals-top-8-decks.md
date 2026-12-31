@@ -2,7 +2,6 @@
 id: tfeswcmm
 kind: article
 lang: en
-path: /en/articles/event-coverage/2004/06-17-2004-italy-nationals-top-8-decks
 title: 2004 Italy Nationals Top 8 Decks
 published: '2004-06-17'
 column_slug: event-coverage

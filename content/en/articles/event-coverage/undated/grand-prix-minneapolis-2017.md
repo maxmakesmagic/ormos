@@ -2,7 +2,6 @@
 id: wcwbg1bm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-minneapolis-2017
 title: Grand Prix Minneapolis 2017
 published: null
 column_slug: event-coverage

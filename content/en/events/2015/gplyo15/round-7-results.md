@@ -2,7 +2,6 @@
 id: bvt3cqt4
 kind: event
 lang: en
-path: /en/events/2015/gplyo15/round-7-results
 title: Round 7 Results
 published: '2015-10-31'
 column_slug: null

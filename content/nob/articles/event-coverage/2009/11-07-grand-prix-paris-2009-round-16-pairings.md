@@ -2,7 +2,6 @@
 id: a2rd6t3r
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2009/11-07-grand-prix-paris-2009-round-16-pairings
 title: 'Grand Prix Paris 2009: Round 16 Pairings'
 published: '2009-11-07'
 column_slug: event-coverage

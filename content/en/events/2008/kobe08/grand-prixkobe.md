@@ -2,7 +2,6 @@
 id: gmvh6wsg
 kind: event
 lang: en
-path: /en/events/2008/kobe08/grand-prixkobe
 title: Grand Prix–Kobe
 published: null
 column_slug: null

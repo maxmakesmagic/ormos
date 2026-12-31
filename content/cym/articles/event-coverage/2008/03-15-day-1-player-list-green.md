@@ -2,7 +2,6 @@
 id: 2yxkzzkw
 kind: event
 lang: cym
-path: /cym/articles/event-coverage/2008/03-15-day-1-player-list-green
 title: Day 1 Player List (Green)
 published: '2008-03-15'
 column_slug: event-coverage

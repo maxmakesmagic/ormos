@@ -2,7 +2,6 @@
 id: fmrpqj60
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/01-16-mtg-arena-announcements-january-16-2023
 title: MTG Arena Announcements, January 16, 2023
 published: '2023-01-16'
 column_slug: mtg-arena

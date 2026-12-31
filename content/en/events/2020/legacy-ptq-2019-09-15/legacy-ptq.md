@@ -2,7 +2,6 @@
 id: d1gj6twa
 kind: event
 lang: en
-path: /en/events/2020/legacy-ptq-2019-09-15/legacy-ptq
 title: Legacy PTQ
 published: '2019-09-15'
 column_slug: null

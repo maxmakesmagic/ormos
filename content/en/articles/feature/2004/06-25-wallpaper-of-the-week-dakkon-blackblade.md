@@ -2,7 +2,6 @@
 id: hm9mjtve
 kind: article
 lang: en
-path: /en/articles/feature/2004/06-25-wallpaper-of-the-week-dakkon-blackblade
 title: 'Wallpaper of the Week: Dakkon Blackblade'
 published: '2004-06-25'
 column_slug: feature

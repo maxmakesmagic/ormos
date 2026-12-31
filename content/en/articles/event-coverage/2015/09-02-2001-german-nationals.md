@@ -2,7 +2,6 @@
 id: 7cmr0ggh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-2001-german-nationals
 title: 2001 German Nationals
 published: '2015-09-02'
 column_slug: event-coverage

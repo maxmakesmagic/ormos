@@ -2,7 +2,6 @@
 id: yg7fad0d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/09-02-day-2-blog-archive
 title: Day 2 Blog Archive
 published: '2007-09-02'
 column_slug: event-coverage

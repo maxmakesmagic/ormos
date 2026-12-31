@@ -2,7 +2,6 @@
 id: e4cwjk7d
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-11-pairings-3
 title: Round 11 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ex49fj32
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/12-14-magic-online-bug-blog-december-15-2016
 title: Magic Online Bug Blog December 15, 2016
 published: '2016-12-14'
 column_slug: magiconline

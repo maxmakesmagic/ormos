@@ -2,7 +2,6 @@
 id: vy6rrvzt
 kind: event
 lang: en
-path: /en/events/2002/mastershou02/top-32-draft-mike-turian-and-craig-krempals
 title: 'Top 32 Draft: Mike Turian and Craig Krempals'
 published: null
 column_slug: null

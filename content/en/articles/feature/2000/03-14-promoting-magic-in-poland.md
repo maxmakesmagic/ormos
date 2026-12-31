@@ -2,7 +2,6 @@
 id: emmm38zp
 kind: article
 lang: en
-path: /en/articles/feature/2000/03-14-promoting-magic-in-poland
 title: Promoting Magic in Poland
 published: '2000-03-14'
 column_slug: feature

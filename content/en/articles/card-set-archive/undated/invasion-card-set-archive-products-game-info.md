@@ -2,7 +2,6 @@
 id: y95w8a9a
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/invasion-card-set-archive-products-game-info
 title: INVASION - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

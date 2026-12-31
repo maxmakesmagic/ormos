@@ -2,7 +2,6 @@
 id: v4kh1svk
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-10-04'
 column_slug: null

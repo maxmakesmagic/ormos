@@ -2,7 +2,6 @@
 id: qv5yk6n8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/worldwake-buy-a-box-promotion
 title: Worldwake Buy a Box Promotion
 published: null
 column_slug: event-coverage

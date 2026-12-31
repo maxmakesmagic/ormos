@@ -2,7 +2,6 @@
 id: dkdwcrnp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-4-mike-pustilnik-vs-mike-turian
 title: 'Round 4: Mike Pustilnik vs. Mike Turian'
 published: '2002-05-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: p6xre3fz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-welcome-to-grand-prix-cologne
 title: Welcome to Grand Prix Cologne
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h4g5st36
 kind: event
 lang: en
-path: /en/events/2009/gpsao09/grand-prix-sao-paulo-day-1-blog
 title: 'Grand-Prix Sao Paulo: Day 1 Blog'
 published: '2009-06-13'
 column_slug: null

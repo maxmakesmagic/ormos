@@ -2,7 +2,6 @@
 id: na35sx4p
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/12-07-multiplayer-in-a-few-packs
 title: Multiplayer in a Few Packs
 published: '2010-12-07'
 column_slug: seriousfun

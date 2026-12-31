@@ -2,7 +2,6 @@
 id: k776v6f9
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-12-2014-world-championship-competitors-jeremy-dezani
 title: '2014 World Championship Competitors: Jérémy Dezani'
 published: '2014-11-12'
 column_slug: feature

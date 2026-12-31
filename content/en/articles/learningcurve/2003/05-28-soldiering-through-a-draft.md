@@ -2,7 +2,6 @@
 id: kkbtc5p2
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/05-28-soldiering-through-a-draft
 title: Soldiering Through A Draft
 published: '2003-05-28'
 column_slug: learningcurve

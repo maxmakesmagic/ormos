@@ -2,7 +2,6 @@
 id: 3h14c6k4
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-standard-metagame-overview-and-analysis
 title: Standard Metagame Overview and Analysis
 published: '2013-08-01'
 column_slug: feature

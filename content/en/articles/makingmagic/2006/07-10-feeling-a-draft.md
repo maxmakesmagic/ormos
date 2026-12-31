@@ -2,7 +2,6 @@
 id: 01zw945k
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/07-10-feeling-a-draft
 title: Feeling a Draft
 published: '2006-07-10'
 column_slug: makingmagic

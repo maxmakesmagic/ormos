@@ -2,7 +2,6 @@
 id: zfw27z1f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-16-round-11-pairings-2
 title: Round 11 Pairings
 published: '2008-03-16'
 column_slug: event-coverage

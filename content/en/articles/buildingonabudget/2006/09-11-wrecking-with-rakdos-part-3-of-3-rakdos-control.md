@@ -2,7 +2,6 @@
 id: bj8gs254
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/09-11-wrecking-with-rakdos-part-3-of-3-rakdos-control
 title: Wrecking With Rakdos (Part 3 of 3) - Rakdos Control!
 published: '2006-09-11'
 column_slug: buildingonabudget

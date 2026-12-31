@@ -2,7 +2,6 @@
 id: jnsddr4v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-country-breakdown
 title: Country Breakdown
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wvkv9x73
 kind: event
 lang: jav
-path: /jav/events/2011/gpsin11/grand-prix-singapore-round-12-results
 title: Grand Prix Singapore Round 12 Results
 published: '2011-06-05'
 column_slug: null

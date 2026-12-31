@@ -2,7 +2,6 @@
 id: n3470sy0
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/12-17-round-2-standings-blue-bracket
 title: Round 2 Standings (Blue Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

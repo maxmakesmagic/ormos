@@ -2,7 +2,6 @@
 id: 7s29125q
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

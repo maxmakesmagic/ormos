@@ -2,7 +2,6 @@
 id: 5yzabmb1
 kind: article
 lang: en
-path: /en/articles/feature/2018/06-07-creating-global-series-jiang-yanggu-mu-yanling
 title: 'Creating Global Series: Jiang Yanggu & Mu Yanling'
 published: '2018-06-07'
 column_slug: feature

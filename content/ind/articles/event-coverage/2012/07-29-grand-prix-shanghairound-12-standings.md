@@ -2,7 +2,6 @@
 id: 0ywa8gds
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2012/07-29-grand-prix-shanghairound-12-standings
 title: Grand Prix ShanghaiRound 12 Standings
 published: '2012-07-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 832d0djy
 kind: event
 lang: en
-path: /en/events/2016/gpsto16/magic-and-fatherhood
 title: Magic and Fatherhood
 published: '2016-07-30'
 column_slug: null

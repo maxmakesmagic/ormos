@@ -2,7 +2,6 @@
 id: g83zagnm
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/01-10-the-vanguard-metagame-and-magic-online-3-0-news
 title: The Vanguard Metagame and Magic Online 3.0 News
 published: '2007-01-10'
 column_slug: onlinetech

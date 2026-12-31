@@ -2,7 +2,6 @@
 id: gxt4mked
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-05-draft-simulator-8-5-2013
 title: 'Draft Simulator: 8/5/2013'
 published: '2013-08-05'
 column_slug: feature

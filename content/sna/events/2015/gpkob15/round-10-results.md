@@ -2,7 +2,6 @@
 id: m5q6ps20
 kind: event
 lang: sna
-path: /sna/events/2015/gpkob15/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-11-22'
 column_slug: null

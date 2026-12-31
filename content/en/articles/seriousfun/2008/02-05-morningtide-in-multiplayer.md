@@ -2,7 +2,6 @@
 id: b61kxha1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/02-05-morningtide-in-multiplayer
 title: Morningtide in Multiplayer
 published: '2008-02-05'
 column_slug: seriousfun

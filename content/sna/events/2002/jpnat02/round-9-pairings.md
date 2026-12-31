@@ -2,7 +2,6 @@
 id: 0hsydre9
 kind: event
 lang: sna
-path: /sna/events/2002/jpnat02/round-9-pairings
 title: Round 9 Pairings
 published: '2002-06-01'
 column_slug: null

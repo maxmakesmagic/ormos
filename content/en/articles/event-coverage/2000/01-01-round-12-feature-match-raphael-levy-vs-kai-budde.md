@@ -2,7 +2,6 @@
 id: v2g85rg4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-raphael-levy-vs-kai-budde
 title: 'Round 12 Feature Match: Raphaël Lévy vs. Kai Budde'
 published: '2000-01-01'
 column_slug: event-coverage

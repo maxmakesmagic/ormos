@@ -2,7 +2,6 @@
 id: bk6ws448
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-malaysia-national-championship
 title: 2009 Malaysia National Championship
 published: null
 column_slug: event-coverage

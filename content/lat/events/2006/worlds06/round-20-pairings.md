@@ -2,7 +2,6 @@
 id: 0stpd1ed
 kind: event
 lang: lat
-path: /lat/events/2006/worlds06/round-20-pairings
 title: Round 20 Pairings
 published: null
 column_slug: null

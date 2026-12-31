@@ -2,7 +2,6 @@
 id: xxjgz58s
 kind: event
 lang: de
-path: /de/events/2013/wc13/magic-world-championship-round-9-pairings
 title: Magic World Championship Round 9 Pairings
 published: '2013-08-01'
 column_slug: null

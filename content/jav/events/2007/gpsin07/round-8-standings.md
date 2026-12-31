@@ -2,7 +2,6 @@
 id: 6fg192hs
 kind: event
 lang: jav
-path: /jav/events/2007/gpsin07/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

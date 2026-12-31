@@ -2,7 +2,6 @@
 id: 1f3h9x0v
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-5-green-results
 title: Round 5 Green Results
 published: '2010-05-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vbvgg2f4
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-02-21'
 column_slug: null

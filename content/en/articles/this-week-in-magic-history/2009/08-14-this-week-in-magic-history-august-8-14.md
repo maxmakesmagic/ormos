@@ -2,7 +2,6 @@
 id: 59de196v
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2009/08-14-this-week-in-magic-history-august-8-14
 title: 'This Week in Magic History: August 8-14'
 published: '2009-08-14'
 column_slug: this-week-in-magic-history

@@ -2,7 +2,6 @@
 id: qmvp7h1n
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/02-04-magic-online-announcements-february-4-2020
 title: Magic Online Announcements, February 4, 2020
 published: '2020-02-04'
 column_slug: magiconline

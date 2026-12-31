@@ -2,7 +2,6 @@
 id: 5ftwg2f0
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2021-02-28/vintage-league
 title: Vintage League
 published: '2021-02-28'
 column_slug: null

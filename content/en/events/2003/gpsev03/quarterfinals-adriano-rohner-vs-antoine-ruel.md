@@ -2,7 +2,6 @@
 id: 95h9ja6y
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/quarterfinals-adriano-rohner-vs-antoine-ruel
 title: 'Quarterfinals: Adriano Rohner vs. Antoine Ruel'
 published: null
 column_slug: null

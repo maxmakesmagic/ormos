@@ -2,7 +2,6 @@
 id: wqyabrnp
 kind: article
 lang: en
-path: /en/articles/arcana/2015/03-18-magic-2015riddles-of-steel-card-pack
 title: Magic 2015—Riddles of Steel Card Pack
 published: '2015-03-18'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: z76esawf
 kind: event
 lang: dan
-path: /dan/events/2006/gpchar06/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

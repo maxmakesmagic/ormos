@@ -2,7 +2,6 @@
 id: 2gyxfwdc
 kind: deck
 lang: en
-path: /en/decks/mol126885-2gyxfwdc
 title: Magic Online Premier Event Top 8 Decklists (mol126885)
 published: null
 event_code: null

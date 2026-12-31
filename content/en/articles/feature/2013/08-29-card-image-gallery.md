@@ -2,7 +2,6 @@
 id: eetj7kg4
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-29-card-image-gallery
 title: Card Image Gallery
 published: '2013-08-29'
 column_slug: feature

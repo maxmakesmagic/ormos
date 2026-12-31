@@ -2,7 +2,6 @@
 id: j5xwds79
 kind: event
 lang: en
-path: /en/events/2008/regionals08/2008-regionals-37
 title: 2008 Regionals
 published: null
 column_slug: null

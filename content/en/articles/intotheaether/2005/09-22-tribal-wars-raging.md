@@ -2,7 +2,6 @@
 id: nwvjr13a
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/09-22-tribal-wars-raging
 title: Tribal Wars Raging
 published: '2005-09-22'
 column_slug: intotheaether

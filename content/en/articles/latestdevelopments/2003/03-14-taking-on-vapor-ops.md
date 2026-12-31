@@ -2,7 +2,6 @@
 id: 5tc5a069
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/03-14-taking-on-vapor-ops
 title: Taking on Vapor Ops
 published: '2003-03-14'
 column_slug: latestdevelopments

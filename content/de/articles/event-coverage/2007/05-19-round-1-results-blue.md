@@ -2,7 +2,6 @@
 id: tr46kkyk
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/05-19-round-1-results-blue
 title: Round 1 Results (Blue)
 published: '2007-05-19'
 column_slug: event-coverage

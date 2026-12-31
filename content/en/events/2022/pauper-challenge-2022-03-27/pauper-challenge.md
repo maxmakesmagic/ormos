@@ -2,7 +2,6 @@
 id: 1btg3rvs
 kind: event
 lang: en
-path: /en/events/2022/pauper-challenge-2022-03-27/pauper-challenge
 title: Pauper Challenge
 published: '2022-03-27'
 column_slug: null

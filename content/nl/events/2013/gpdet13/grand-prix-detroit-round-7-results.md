@@ -2,7 +2,6 @@
 id: r6w0m331
 kind: event
 lang: nl
-path: /nl/events/2013/gpdet13/grand-prix-detroit-round-7-results
 title: Grand Prix Detroit Round 7 Results
 published: '2013-09-14'
 column_slug: null

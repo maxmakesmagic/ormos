@@ -2,7 +2,6 @@
 id: 8d7k9z1k
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/pro-tour-hall-of-fame-2007-ballot
 title: PRO TOUR HALL OF FAME 2007 BALLOT
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s2v39nbw
 kind: article
 lang: en
-path: /en/articles/wallpapers/2008/01-04-wallpaper-of-the-week-planeswalkers
 title: 'Wallpaper of the Week: Planeswalkers'
 published: '2008-01-04'
 column_slug: wallpapers

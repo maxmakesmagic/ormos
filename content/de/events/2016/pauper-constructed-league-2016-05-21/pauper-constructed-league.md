@@ -2,7 +2,6 @@
 id: 2zp7wx23
 kind: event
 lang: de
-path: /de/events/2016/pauper-constructed-league-2016-05-21/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-05-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s2pn827d
 kind: event
 lang: en
-path: /en/events/2019/pauper-challenge-2019-05-14/pauper-challenge
 title: Pauper Challenge
 published: '2019-05-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e5kya8a7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/11-20-hunting-for-thragtusks
 title: Hunting for Thragtusks
 published: '2012-11-20'
 column_slug: daily-deck

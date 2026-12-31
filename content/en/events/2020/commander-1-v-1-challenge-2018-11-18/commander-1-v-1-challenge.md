@@ -2,7 +2,6 @@
 id: x5ravpsv
 kind: event
 lang: en
-path: /en/events/2020/commander-1-v-1-challenge-2018-11-18/commander-1-v-1-challenge
 title: Commander (1 v 1) Challenge
 published: '2018-11-18'
 column_slug: null

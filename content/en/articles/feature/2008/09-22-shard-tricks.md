@@ -2,7 +2,6 @@
 id: qyeq4dqg
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-22-shard-tricks
 title: Shard Tricks
 published: '2008-09-22'
 column_slug: feature

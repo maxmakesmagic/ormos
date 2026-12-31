@@ -2,7 +2,6 @@
 id: cwbeq2a9
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-gateway-top-4-chris-senhouse-vs-tony-dobson
 title: 'Gateway Top 4: Chris Senhouse vs. Tony Dobson'
 published: '2000-01-01'
 column_slug: feature

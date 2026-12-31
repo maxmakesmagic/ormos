@@ -2,7 +2,6 @@
 id: asm0n04b
 kind: event
 lang: pt
-path: /pt/events/2003/gpsev03/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

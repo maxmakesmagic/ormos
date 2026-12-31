@@ -2,7 +2,6 @@
 id: rczz1jfp
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-1-pairings-2
 title: Round 1 Pairings
 published: null
 column_slug: null

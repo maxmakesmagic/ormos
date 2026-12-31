@@ -2,7 +2,6 @@
 id: qbqmadc4
 kind: event
 lang: en
-path: /en/events/2003/okayama04/grand-prix-okayama-2
 title: Grand Prix - Okayama
 published: null
 column_slug: null

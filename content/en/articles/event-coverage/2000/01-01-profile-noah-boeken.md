@@ -2,7 +2,6 @@
 id: x4wznrgf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-profile-noah-boeken
 title: 'Profile: Noah Boeken'
 published: '2000-01-01'
 column_slug: event-coverage

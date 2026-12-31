@@ -2,7 +2,6 @@
 id: fsjd9g56
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/gateway-round-5-ben-stark-vs-antonio-de-rosa
 title: 'Gateway Round 5: Ben Stark vs. Antonio De Rosa'
 published: null
 column_slug: null

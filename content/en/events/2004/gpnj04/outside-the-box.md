@@ -2,7 +2,6 @@
 id: 9hpq09mc
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/outside-the-box
 title: Outside the Box
 published: null
 column_slug: null

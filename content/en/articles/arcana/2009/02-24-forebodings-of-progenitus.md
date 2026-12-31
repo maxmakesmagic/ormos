@@ -2,7 +2,6 @@
 id: yc2har7j
 kind: article
 lang: en
-path: /en/articles/arcana/2009/02-24-forebodings-of-progenitus
 title: Forebodings of Progenitus
 published: '2009-02-24'
 column_slug: arcana

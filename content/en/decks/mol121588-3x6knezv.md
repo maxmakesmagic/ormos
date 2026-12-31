@@ -2,7 +2,6 @@
 id: 3x6knezv
 kind: deck
 lang: en
-path: /en/decks/mol121588-3x6knezv
 title: Magic Online Premier Event Top 8 Decklists (mol121588)
 published: null
 event_code: null

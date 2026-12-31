@@ -2,7 +2,6 @@
 id: ze5h7yav
 kind: deck
 lang: en
-path: /en/decks/mol313862-ze5h7yav
 title: Magic Online Premier Event Top 8 Decklists (mol313862)
 published: null
 event_code: null

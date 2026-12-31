@@ -2,7 +2,6 @@
 id: 7m1bkqwk
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-11-06'
 column_slug: null

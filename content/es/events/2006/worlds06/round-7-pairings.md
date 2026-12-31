@@ -2,7 +2,6 @@
 id: x5x51ex9
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

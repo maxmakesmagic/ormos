@@ -2,7 +2,6 @@
 id: x2a48ct1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-23-2002-grand-prix-sapporo-coverage
 title: 2002 Grand Prix Sapporo Coverage
 published: '2002-08-23'
 column_slug: event-coverage

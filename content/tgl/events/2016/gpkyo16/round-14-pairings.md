@@ -2,7 +2,6 @@
 id: b5jpz1m7
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpkyo16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-09-11'
 column_slug: null

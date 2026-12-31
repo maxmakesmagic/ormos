@@ -2,7 +2,6 @@
 id: 5wvp0ywz
 kind: event
 lang: it
-path: /it/events/2015/gpbue15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-06-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hcwhsmm0
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-16-magic-origins-update-bulletinintro
 title: Magic Origins Update Bulletin—Intro
 published: '2015-07-16'
 column_slug: feature

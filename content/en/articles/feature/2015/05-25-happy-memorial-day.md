@@ -2,7 +2,6 @@
 id: wwcjxp8f
 kind: article
 lang: en
-path: /en/articles/feature/2015/05-25-happy-memorial-day
 title: Happy Memorial Day!
 published: '2015-05-25'
 column_slug: feature

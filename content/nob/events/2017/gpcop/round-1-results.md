@@ -2,7 +2,6 @@
 id: cs8pvgw0
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-05-27'
 column_slug: null

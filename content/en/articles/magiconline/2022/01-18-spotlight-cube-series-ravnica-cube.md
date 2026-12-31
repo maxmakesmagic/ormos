@@ -2,7 +2,6 @@
 id: m3k5j7ep
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/01-18-spotlight-cube-series-ravnica-cube
 title: Spotlight Cube Series – Ravnica Cube
 published: '2022-01-18'
 column_slug: magiconline

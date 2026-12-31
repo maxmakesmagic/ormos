@@ -2,7 +2,6 @@
 id: pb6x3s1c
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/03-01-amonkhet-rptq-decklists-toronto
 title: Amonkhet RPTQ Decklists Toronto
 published: '2017-03-01'
 column_slug: rptq-top-8-decklists

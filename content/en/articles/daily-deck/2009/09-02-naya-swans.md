@@ -2,7 +2,6 @@
 id: 4g1f7ge9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/09-02-naya-swans
 title: Naya Swans
 published: '2009-09-02'
 column_slug: daily-deck

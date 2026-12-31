@@ -2,7 +2,6 @@
 id: 79tjf60g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/04-12-day-1-coverage-of-grand-prix-nagoya
 title: Day 1 Coverage of Grand Prix Nagoya
 published: '2014-04-12'
 column_slug: event-coverage

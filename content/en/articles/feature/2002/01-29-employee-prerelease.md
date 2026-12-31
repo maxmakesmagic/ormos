@@ -2,7 +2,6 @@
 id: rwcbjzx6
 kind: article
 lang: en
-path: /en/articles/feature/2002/01-29-employee-prerelease
 title: Employee Prerelease
 published: '2002-01-29'
 column_slug: feature

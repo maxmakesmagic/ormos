@@ -2,7 +2,6 @@
 id: dm4m54n4
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/magic-2014-core-set-card-set-archive-products-game-info
 title: MAGIC 2014 CORE SET - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

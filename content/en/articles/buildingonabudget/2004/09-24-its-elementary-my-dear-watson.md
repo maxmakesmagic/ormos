@@ -2,7 +2,6 @@
 id: dprvvcaj
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/09-24-its-elementary-my-dear-watson
 title: It’s Elementary, my Dear Watson
 published: '2004-09-24'
 column_slug: buildingonabudget

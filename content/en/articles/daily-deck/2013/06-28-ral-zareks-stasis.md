@@ -2,7 +2,6 @@
 id: 8n065d9d
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/06-28-ral-zareks-stasis
 title: Ral Zarek's Stasis
 published: '2013-06-28'
 column_slug: daily-deck

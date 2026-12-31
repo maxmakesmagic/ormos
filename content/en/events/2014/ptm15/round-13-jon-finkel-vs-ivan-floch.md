@@ -2,7 +2,6 @@
 id: s5vwnfgd
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-13-jon-finkel-vs-ivan-floch
 title: 'ROUND 13: JON FINKEL VS. IVAN FLOCH'
 published: '2014-08-03'
 column_slug: null

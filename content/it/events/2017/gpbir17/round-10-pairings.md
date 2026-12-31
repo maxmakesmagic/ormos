@@ -2,7 +2,6 @@
 id: scaht3wk
 kind: event
 lang: it
-path: /it/events/2017/gpbir17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-08-13'
 column_slug: null

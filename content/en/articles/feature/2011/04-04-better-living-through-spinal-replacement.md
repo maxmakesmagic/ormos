@@ -2,7 +2,6 @@
 id: rvh0knjx
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-04-better-living-through-spinal-replacement
 title: Better Living Through Spinal Replacement
 published: '2011-04-04'
 column_slug: feature

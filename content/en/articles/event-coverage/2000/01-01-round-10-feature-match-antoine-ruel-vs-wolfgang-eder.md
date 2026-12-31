@@ -2,7 +2,6 @@
 id: 7m29fj2f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-feature-match-antoine-ruel-vs-wolfgang-eder
 title: 'Round 10 Feature Match: Antoine Ruel vs. Wolfgang Eder'
 published: '2000-01-01'
 column_slug: event-coverage

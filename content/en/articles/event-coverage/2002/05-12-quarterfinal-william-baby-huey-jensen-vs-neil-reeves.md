@@ -2,7 +2,6 @@
 id: 46m9jmth
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-quarterfinal-william-baby-huey-jensen-vs-neil-reeves
 title: Quarterfinal - William "Baby Huey" Jensen vs. Neil Reeves
 published: '2002-05-12'
 column_slug: event-coverage

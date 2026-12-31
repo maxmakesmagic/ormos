@@ -2,7 +2,6 @@
 id: fad574ey
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/04-09-100-card-singleton-challenge-110952010
 title: '100 Card Singleton Challenge #110952010'
 published: '2010-04-09'
 column_slug: magic-online-results

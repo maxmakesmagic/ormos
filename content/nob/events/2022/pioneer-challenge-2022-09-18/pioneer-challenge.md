@@ -2,7 +2,6 @@
 id: gcedd6xn
 kind: event
 lang: nob
-path: /nob/events/2022/pioneer-challenge-2022-09-18/pioneer-challenge
 title: Pioneer Challenge
 published: '2022-09-18'
 column_slug: null

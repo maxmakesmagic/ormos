@@ -2,7 +2,6 @@
 id: 7as4cjbw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/03-22-affinity
 title: Affinity
 published: '2011-03-22'
 column_slug: daily-deck

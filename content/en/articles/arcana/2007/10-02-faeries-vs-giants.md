@@ -2,7 +2,6 @@
 id: acw31h4r
 kind: article
 lang: en
-path: /en/articles/arcana/2007/10-02-faeries-vs-giants
 title: Faeries vs. Giants
 published: '2007-10-02'
 column_slug: arcana

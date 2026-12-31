@@ -2,7 +2,6 @@
 id: 5k01qmds
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/03-23-round-8-standings
 title: Round 8 Standings
 published: '2002-03-23'
 column_slug: event-coverage

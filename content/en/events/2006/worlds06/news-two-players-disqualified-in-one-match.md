@@ -2,7 +2,6 @@
 id: t5n9f04s
 kind: event
 lang: en
-path: /en/events/2006/worlds06/news-two-players-disqualified-in-one-match
 title: 'News: Two Players Disqualified in One Match'
 published: null
 column_slug: null

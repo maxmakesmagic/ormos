@@ -2,7 +2,6 @@
 id: kmj2t7c5
 kind: event
 lang: nl
-path: /nl/events/2009/gppar09/grand-prix-paris-2009-round-7-results-green
 title: 'Grand Prix Paris 2009: Round 7 Results Green'
 published: '2009-11-07'
 column_slug: null

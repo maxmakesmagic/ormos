@@ -2,7 +2,6 @@
 id: e945eq5k
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

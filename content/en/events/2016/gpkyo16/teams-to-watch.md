@@ -2,7 +2,6 @@
 id: 92drq8h7
 kind: event
 lang: en
-path: /en/events/2016/gpkyo16/teams-to-watch
 title: Teams to Watch
 published: '2016-09-10'
 column_slug: null

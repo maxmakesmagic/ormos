@@ -2,7 +2,6 @@
 id: av4azfkm
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/03-15-in-multiplayer-everyone-can-hear-your-play
 title: In Multiplayer, Everyone Can Hear Your Play
 published: '2011-03-15'
 column_slug: seriousfun

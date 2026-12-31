@@ -2,7 +2,6 @@
 id: ra4rgg50
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-4-standings
 title: Round 4 Standings
 published: '2010-08-14'
 column_slug: null

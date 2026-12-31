@@ -2,7 +2,6 @@
 id: jxz54779
 kind: article
 lang: en
-path: /en/articles/feature/2007/09-26-the-grand-creature-type-update
 title: The Grand Creature Type Update
 published: '2007-09-26'
 column_slug: feature

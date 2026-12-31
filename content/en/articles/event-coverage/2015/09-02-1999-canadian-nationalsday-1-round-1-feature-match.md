@@ -2,7 +2,6 @@
 id: 86sh6chf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-1999-canadian-nationalsday-1-round-1-feature-match
 title: 1999 Canadian NationalsDay 1 Round 1 Feature Match
 published: '2015-09-02'
 column_slug: event-coverage

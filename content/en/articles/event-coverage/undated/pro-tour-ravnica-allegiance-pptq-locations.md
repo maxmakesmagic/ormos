@@ -2,7 +2,6 @@
 id: fzpex7z9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-ravnica-allegiance-pptq-locations
 title: Pro Tour Ravnica Allegiance PPTQ Locations
 published: null
 column_slug: event-coverage

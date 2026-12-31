@@ -2,7 +2,6 @@
 id: r1q5k662
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-15-team-standings
 title: Round 15 Team Standings
 published: null
 column_slug: null

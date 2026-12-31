@@ -2,7 +2,6 @@
 id: ajncpj0k
 kind: event
 lang: pt
-path: /pt/events/2005/gplisb05/grand-prix-lisbon-05-round-3-pairings-blue
 title: Grand Prix Lisbon 05 - Round 3 Pairings (Blue)
 published: null
 column_slug: null

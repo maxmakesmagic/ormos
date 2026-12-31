@@ -2,7 +2,6 @@
 id: jbr7mxj0
 kind: deck
 lang: en
-path: /en/decks/finals-decklists-jbr7mxj0
 title: FINALS DECKLISTS
 published: 2014-11-03
 event_code: null

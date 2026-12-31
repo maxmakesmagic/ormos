@@ -2,7 +2,6 @@
 id: vth4pke0
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/03-27-grand-prixbrussels-round-1-green-standings
 title: 'Grand Prix–Brussels: Round 1 Green Standings'
 published: '2010-03-27'
 column_slug: event-coverage

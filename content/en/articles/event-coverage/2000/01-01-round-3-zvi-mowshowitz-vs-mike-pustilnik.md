@@ -2,7 +2,6 @@
 id: n74pdyq4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-zvi-mowshowitz-vs-mike-pustilnik
 title: 'Round 3: Zvi Mowshowitz vs. Mike Pustilnik'
 published: '2000-01-01'
 column_slug: event-coverage

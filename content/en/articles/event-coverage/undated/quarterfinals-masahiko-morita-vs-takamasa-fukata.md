@@ -2,7 +2,6 @@
 id: 01zyrf8z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-masahiko-morita-vs-takamasa-fukata
 title: 'Quarterfinals: Masahiko Morita vs. Takamasa Fukata'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1b58rnvc
 kind: event
 lang: jav
-path: /jav/events/2006/ptkob06/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

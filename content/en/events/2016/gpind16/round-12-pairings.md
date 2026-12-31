@@ -2,7 +2,6 @@
 id: 65gngc6n
 kind: event
 lang: en
-path: /en/events/2016/gpind16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-08-28'
 column_slug: null

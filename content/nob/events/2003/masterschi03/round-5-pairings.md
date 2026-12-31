@@ -2,7 +2,6 @@
 id: 46x65er8
 kind: event
 lang: nob
-path: /nob/events/2003/masterschi03/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

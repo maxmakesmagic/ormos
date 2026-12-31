@@ -2,7 +2,6 @@
 id: agcwqhrk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-08-2003-world-championships-top-8-decks
 title: 2003 World Championships Top 8 Decks
 published: '2003-08-08'
 column_slug: event-coverage

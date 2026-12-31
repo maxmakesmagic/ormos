@@ -2,7 +2,6 @@
 id: 96enm9b2
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/12-11-weatherlight-release-events
 title: Weatherlight Release Events
 published: '2007-12-11'
 column_slug: magiconline

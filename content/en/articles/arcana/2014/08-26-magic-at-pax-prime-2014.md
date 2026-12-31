@@ -2,7 +2,6 @@
 id: kdagh3a1
 kind: article
 lang: en
-path: /en/articles/arcana/2014/08-26-magic-at-pax-prime-2014
 title: Magic at PAX Prime 2014!
 published: '2014-08-26'
 column_slug: arcana

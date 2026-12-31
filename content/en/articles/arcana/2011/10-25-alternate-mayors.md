@@ -2,7 +2,6 @@
 id: 087pcnc9
 kind: article
 lang: en
-path: /en/articles/arcana/2011/10-25-alternate-mayors
 title: Alternate Mayors
 published: '2011-10-25'
 column_slug: arcana

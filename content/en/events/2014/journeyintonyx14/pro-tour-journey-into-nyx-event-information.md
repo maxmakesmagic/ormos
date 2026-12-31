@@ -2,7 +2,6 @@
 id: vtxg1aaj
 kind: event
 lang: en
-path: /en/events/2014/journeyintonyx14/pro-tour-journey-into-nyx-event-information
 title: Pro Tour Journey into Nyx Event Information
 published: null
 column_slug: null

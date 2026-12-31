@@ -2,7 +2,6 @@
 id: nq6ew2q2
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-nq6ew2q2
 title: Top 8 Decklists
 published: 2017-05-21
 event_code: null

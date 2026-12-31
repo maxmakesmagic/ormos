@@ -2,7 +2,6 @@
 id: c3xdmzps
 kind: article
 lang: en
-path: /en/articles/feature/2022/11-09-whats-new-on-the-list-for-the-brothers-war
 title: What's New on The List for The Brothers' War
 published: '2022-11-09'
 column_slug: feature

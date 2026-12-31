@@ -2,7 +2,6 @@
 id: htsk25jy
 kind: event
 lang: en
-path: /en/events/2022/pioneer-challenge-2022-03-20/pioneer-challenge
 title: Pioneer Challenge
 published: '2022-03-20'
 column_slug: null

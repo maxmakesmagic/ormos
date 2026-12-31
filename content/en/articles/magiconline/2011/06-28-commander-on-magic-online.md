@@ -2,7 +2,6 @@
 id: mxkvabq9
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/06-28-commander-on-magic-online
 title: Commander on Magic Online
 published: '2011-06-28'
 column_slug: magiconline

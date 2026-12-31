@@ -2,7 +2,6 @@
 id: d2gm59az
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-10-grand-prix-nagoya-photo-coverage
 title: Grand Prix Nagoya Photo Coverage
 published: '2002-05-10'
 column_slug: event-coverage

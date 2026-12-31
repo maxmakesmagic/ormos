@@ -2,7 +2,6 @@
 id: 0r42wa38
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/round-4-kelvin-chew-vs-anatoli-lightfoot
 title: 'ROUND 4: KELVIN CHEW VS. ANATOLI LIGHTFOOT'
 published: '2014-08-23'
 column_slug: null

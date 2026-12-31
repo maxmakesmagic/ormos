@@ -2,7 +2,6 @@
 id: mncget2q
 kind: event
 lang: de
-path: /de/events/2012/ptavr12/pro-tour-avacyn-restored-barcelona-round-4-standings
 title: Pro Tour Avacyn Restored Barcelona Round 4 Standings
 published: '2012-05-11'
 column_slug: null

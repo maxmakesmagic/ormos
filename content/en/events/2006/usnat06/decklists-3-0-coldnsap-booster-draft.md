@@ -2,7 +2,6 @@
 id: pyvt8e95
 kind: event
 lang: en
-path: /en/events/2006/usnat06/decklists-3-0-coldnsap-booster-draft
 title: 'Decklists: 3-0 Coldnsap Booster Draft'
 published: null
 column_slug: null

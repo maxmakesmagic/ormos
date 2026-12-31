@@ -2,7 +2,6 @@
 id: qgd826r8
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/stage-one-round-3-pairings
 title: Stage One Round 3 Pairings
 published: '2018-12-12'
 column_slug: null

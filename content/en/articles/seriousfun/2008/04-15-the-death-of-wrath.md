@@ -2,7 +2,6 @@
 id: dgeh8cav
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/04-15-the-death-of-wrath
 title: The Death of Wrath
 published: '2008-04-15'
 column_slug: seriousfun

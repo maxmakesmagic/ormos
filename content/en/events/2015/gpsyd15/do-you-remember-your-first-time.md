@@ -2,7 +2,6 @@
 id: 1e186c6g
 kind: event
 lang: en
-path: /en/events/2015/gpsyd15/do-you-remember-your-first-time
 title: Do You Remember Your First Time?
 published: '2015-10-10'
 column_slug: null

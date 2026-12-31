@@ -2,7 +2,6 @@
 id: y40rwe8e
 kind: event
 lang: en
-path: /en/events/2020/legacy-premier-2020-10-18-0/legacy-premier
 title: Legacy Premier
 published: '2020-10-18'
 column_slug: null

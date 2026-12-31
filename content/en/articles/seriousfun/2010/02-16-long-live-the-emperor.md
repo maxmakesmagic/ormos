@@ -2,7 +2,6 @@
 id: a45a5rjk
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/02-16-long-live-the-emperor
 title: Long Live the Emperor!
 published: '2010-02-16'
 column_slug: seriousfun

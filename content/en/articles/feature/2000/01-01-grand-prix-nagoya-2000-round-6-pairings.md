@@ -2,7 +2,6 @@
 id: py8syveq
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-nagoya-2000-round-6-pairings
 title: Grand Prix-Nagoya 2000 Round 6 Pairings
 published: '2000-01-01'
 column_slug: feature

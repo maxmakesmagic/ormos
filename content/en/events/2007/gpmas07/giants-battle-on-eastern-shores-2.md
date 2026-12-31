@@ -2,7 +2,6 @@
 id: hhbfd8hx
 kind: event
 lang: en
-path: /en/events/2007/gpmas07/giants-battle-on-eastern-shores-2
 title: Giants Battle on Eastern Shores!
 published: null
 column_slug: null

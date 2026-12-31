@@ -2,7 +2,6 @@
 id: erag3b1y
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/10-31-quick-hits-fwbw
 title: 'Quick Hits: FWBW'
 published: '2006-10-31'
 column_slug: limitedinformation

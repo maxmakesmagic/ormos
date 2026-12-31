@@ -2,7 +2,6 @@
 id: yr7ywqwj
 kind: event
 lang: nl
-path: /nl/events/2020/gphar18/final-standings
 title: Final Standings
 published: '2018-04-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: japf68c6
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2015-09-18/legacy-daily
 title: Legacy Daily
 published: '2015-09-18'
 column_slug: null

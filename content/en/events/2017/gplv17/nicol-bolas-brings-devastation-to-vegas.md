@@ -2,7 +2,6 @@
 id: 8d0kgjf2
 kind: event
 lang: en
-path: /en/events/2017/gplv17/nicol-bolas-brings-devastation-to-vegas
 title: Nicol Bolas Brings Devastation to Vegas
 published: '2017-06-16'
 column_slug: null

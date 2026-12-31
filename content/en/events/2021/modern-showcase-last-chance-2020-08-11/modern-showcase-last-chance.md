@@ -2,7 +2,6 @@
 id: 4z5e9x5p
 kind: event
 lang: en
-path: /en/events/2021/modern-showcase-last-chance-2020-08-11/modern-showcase-last-chance
 title: Modern Showcase Last Chance
 published: '2020-08-11'
 column_slug: null

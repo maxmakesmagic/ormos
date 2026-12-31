@@ -2,7 +2,6 @@
 id: e4ch5yfs
 kind: event
 lang: de
-path: /de/events/2016/gplou17/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-01-07'
 column_slug: null

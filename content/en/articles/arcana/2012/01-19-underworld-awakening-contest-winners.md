@@ -2,7 +2,6 @@
 id: 5d7vgvdf
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-19-underworld-awakening-contest-winners
 title: Underworld Awakening Contest Winners
 published: '2012-01-19'
 column_slug: arcana

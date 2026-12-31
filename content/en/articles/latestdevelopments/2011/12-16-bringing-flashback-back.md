@@ -2,7 +2,6 @@
 id: 3hbgyhhz
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/12-16-bringing-flashback-back
 title: Bringing Flashback Back
 published: '2011-12-16'
 column_slug: latestdevelopments

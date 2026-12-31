@@ -2,7 +2,6 @@
 id: b4htny7s
 kind: article
 lang: en
-path: /en/articles/feature/2004/11-12-wallpaper-of-the-week-city-of-ass
 title: 'Wallpaper of the Week: City of Ass'
 published: '2004-11-12'
 column_slug: feature

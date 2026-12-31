@@ -2,7 +2,6 @@
 id: mr4jbvna
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-8-feature-match-the-ancient-kavus-vs-raw-dogs
 title: 'Round 8 Feature Match: The Ancient Kavus vs. Raw Dogs'
 published: '2002-06-29'
 column_slug: event-coverage

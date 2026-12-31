@@ -2,7 +2,6 @@
 id: hy3fvkpk
 kind: article
 lang: en
-path: /en/articles/feature/2006/06-26-coming-in-from-the-cold
 title: Coming in from the Cold
 published: '2006-06-26'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: aeq9ryen
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-04-round-14-pairings
 title: Round 14 Pairings
 published: '2010-09-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 00e40rw9
 kind: event
 lang: en
-path: /en/events/2015/2010wc/video-feature-day-4-wrap-up
 title: 'Video Feature: Day 4 Wrap-up'
 published: '2010-12-12'
 column_slug: null

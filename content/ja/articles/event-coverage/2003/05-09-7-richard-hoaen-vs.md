@@ -2,7 +2,6 @@
 id: m04c40z0
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-09-7-richard-hoaen-vs
 title: 'ラウンド 7: Richard Hoaen vs. 池田 剛'
 published: '2003-05-09'
 column_slug: event-coverage

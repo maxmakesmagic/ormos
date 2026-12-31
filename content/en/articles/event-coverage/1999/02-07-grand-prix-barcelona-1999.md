@@ -2,7 +2,6 @@
 id: v4vgpaf4
 kind: event
 lang: en
-path: /en/articles/event-coverage/1999/02-07-grand-prix-barcelona-1999
 title: Grand Prix Barcelona 1999
 published: '1999-02-07'
 column_slug: event-coverage

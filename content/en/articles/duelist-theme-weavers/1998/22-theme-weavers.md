@@ -2,7 +2,6 @@
 id: 0fbfbaf5
 kind: article
 lang: en
-path: /en/articles/duelist-theme-weavers/1998/22-theme-weavers
 title: Theme Weavers
 published: '1998'
 column_slug: duelist-theme-weavers

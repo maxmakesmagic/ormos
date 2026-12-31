@@ -2,7 +2,6 @@
 id: at56tcfa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-24-round-10-takahiro-fukuchi-vs-itaru-ishida
 title: 'Round 10: Takahiro Fukuchi vs. Itaru Ishida'
 published: '2002-08-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pat1n640
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-20-2005-invitational-standings-by-format
 title: 2005 Invitational Standings by Format
 published: '2005-05-20'
 column_slug: event-coverage

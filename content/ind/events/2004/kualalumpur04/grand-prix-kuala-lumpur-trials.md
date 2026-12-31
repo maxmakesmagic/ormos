@@ -2,7 +2,6 @@
 id: b4xydb0q
 kind: event
 lang: ind
-path: /ind/events/2004/kualalumpur04/grand-prix-kuala-lumpur-trials
 title: Grand Prix - Kuala Lumpur Trials
 published: null
 column_slug: null

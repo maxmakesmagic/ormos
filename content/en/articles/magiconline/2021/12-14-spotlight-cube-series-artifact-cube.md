@@ -2,7 +2,6 @@
 id: hvze2kaw
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/12-14-spotlight-cube-series-artifact-cube
 title: Spotlight Cube Series – Artifact Cube
 published: '2021-12-14'
 column_slug: magiconline

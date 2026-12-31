@@ -2,7 +2,6 @@
 id: s5n04sje
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/08-23-making-memories
 title: Making Memories
 published: '2010-08-23'
 column_slug: makingmagic

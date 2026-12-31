@@ -2,7 +2,6 @@
 id: 78pkc8z7
 kind: article
 lang: en
-path: /en/articles/arcana/2007/08-09-the-look-of-mages
 title: The Look of Mages
 published: '2007-08-09'
 column_slug: arcana

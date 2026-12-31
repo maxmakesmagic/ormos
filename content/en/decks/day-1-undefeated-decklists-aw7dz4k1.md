@@ -2,7 +2,6 @@
 id: aw7dz4k1
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-aw7dz4k1
 title: DAY 1 UNDEFEATED DECKLISTS
 published: 2014-10-26
 event_code: null

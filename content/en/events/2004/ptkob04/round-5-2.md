@@ -2,7 +2,6 @@
 id: hbrkj4dp
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/round-5-2
 title: 'Round 5:'
 published: null
 column_slug: null

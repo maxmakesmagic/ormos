@@ -2,7 +2,6 @@
 id: dzr28hvw
 kind: event
 lang: en
-path: /en/events/2006/kobe06/2006-pro-tour-kobe-format-and-schedule
 title: 2006 Pro Tour-Kobe Format and Schedule
 published: null
 column_slug: null

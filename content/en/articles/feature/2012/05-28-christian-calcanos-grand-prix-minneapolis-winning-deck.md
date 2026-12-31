@@ -2,7 +2,6 @@
 id: hp9y2acp
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-28-christian-calcanos-grand-prix-minneapolis-winning-deck
 title: Christian Calcano's Grand Prix Minneapolis Winning Deck
 published: '2012-05-28'
 column_slug: feature

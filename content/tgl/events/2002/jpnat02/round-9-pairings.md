@@ -2,7 +2,6 @@
 id: w9ge06gr
 kind: event
 lang: tgl
-path: /tgl/events/2002/jpnat02/round-9-pairings
 title: Round 9 Pairings
 published: '2002-06-01'
 column_slug: null

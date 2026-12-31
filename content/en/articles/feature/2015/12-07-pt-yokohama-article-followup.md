@@ -2,7 +2,6 @@
 id: djdf547v
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-pt-yokohama-article-followup
 title: PT Yokohama Article Followup
 published: '2015-12-07'
 column_slug: feature

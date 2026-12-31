@@ -2,7 +2,6 @@
 id: zkkegr17
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/07-31-eighth-edition-release-events
 title: Eighth Edition Release Events
 published: '2003-07-31'
 column_slug: eighthedition

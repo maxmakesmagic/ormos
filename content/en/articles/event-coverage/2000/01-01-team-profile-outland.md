@@ -2,7 +2,6 @@
 id: 0tnj8y6g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-profile-outland
 title: Team Profile - Outland
 published: '2000-01-01'
 column_slug: event-coverage

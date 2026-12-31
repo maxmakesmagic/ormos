@@ -2,7 +2,6 @@
 id: btjy01at
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/06-07-4-way-solomon-draft-deck-lists
 title: 4-way Solomon Draft Deck Lists
 published: '2003-06-07'
 column_slug: event-coverage

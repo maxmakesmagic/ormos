@@ -2,7 +2,6 @@
 id: 5895tek0
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-11-results-by-player
 title: Round 11 Results (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

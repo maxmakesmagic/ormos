@@ -2,7 +2,6 @@
 id: ra9d5bm5
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/01-01-wandering-fumarole
 title: Wandering Fumarole
 published: '2016-01-01'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: qg3xnz42
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-21-gatecrash-prerelease-primer
 title: Gatecrash Prerelease Primer
 published: '2013-01-21'
 column_slug: feature

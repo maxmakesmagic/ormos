@@ -2,7 +2,6 @@
 id: 340jbqg6
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-340jbqg6
 title: Top 8 Decklists
 published: 2016-10-23
 event_code: null

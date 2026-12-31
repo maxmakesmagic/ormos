@@ -2,7 +2,6 @@
 id: x7tmw1b4
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/feature-match-round-nine-joe-connolly-vs-ben-fleming
 title: 'Feature Match Round Nine: Joe Connolly vs Ben Fleming'
 published: null
 column_slug: null

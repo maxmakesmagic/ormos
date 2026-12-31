@@ -2,7 +2,6 @@
 id: psebfj31
 kind: event
 lang: en
-path: /en/events/2005/ptla05/quarterfinal-dredging-toward-victory
 title: 'Quarterfinal: Dredging Toward Victory'
 published: null
 column_slug: null

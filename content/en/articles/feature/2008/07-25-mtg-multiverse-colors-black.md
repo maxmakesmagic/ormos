@@ -2,7 +2,6 @@
 id: 97f2q7bx
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-25-mtg-multiverse-colors-black
 title: mtg_multiverse_colors_black
 published: '2008-07-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9757xr9n
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-13-grand-prixcolumbus-event-information
 title: Grand Prix–Columbus Event Information
 published: '2010-04-13'
 column_slug: feature

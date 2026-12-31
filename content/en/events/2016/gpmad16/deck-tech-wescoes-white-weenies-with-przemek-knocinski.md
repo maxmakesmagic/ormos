@@ -2,7 +2,6 @@
 id: qqq16184
 kind: event
 lang: en
-path: /en/events/2016/gpmad16/deck-tech-wescoes-white-weenies-with-przemek-knocinski
 title: 'Deck Tech: Wescoe''s White Weenies with Przemek Knocinski'
 published: '2016-12-03'
 column_slug: null

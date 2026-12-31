@@ -2,7 +2,6 @@
 id: xgs5h4ft
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-decks-of-the-week-10-19-2012
 title: 'Decks of the Week: 10/19/2012'
 published: '2012-10-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: vgm15vp1
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-16-red-multiplayer-hall-of-fame
 title: RED - MULTIPLAYER HALL OF FAME
 published: '2014-10-16'
 column_slug: uncategorised

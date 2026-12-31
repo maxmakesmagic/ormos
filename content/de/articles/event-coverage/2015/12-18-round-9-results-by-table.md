@@ -2,7 +2,6 @@
 id: vhw94cmj
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/12-18-round-9-results-by-table
 title: Round 9 Results by Table
 published: '2015-12-18'
 column_slug: event-coverage

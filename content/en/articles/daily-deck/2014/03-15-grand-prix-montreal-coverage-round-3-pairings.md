@@ -2,7 +2,6 @@
 id: 1xvs14y5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-15-grand-prix-montreal-coverage-round-3-pairings
 title: Grand Prix Montreal Coverage Round 3 Pairings
 published: '2014-03-15'
 column_slug: daily-deck

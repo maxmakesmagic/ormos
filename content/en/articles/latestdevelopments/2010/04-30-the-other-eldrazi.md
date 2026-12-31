@@ -2,7 +2,6 @@
 id: ny32jsyq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/04-30-the-other-eldrazi
 title: The Other Eldrazi
 published: '2010-04-30'
 column_slug: latestdevelopments

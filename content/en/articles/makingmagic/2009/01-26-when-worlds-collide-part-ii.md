@@ -2,7 +2,6 @@
 id: hp2j9mnv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/01-26-when-worlds-collide-part-ii
 title: When Worlds Collide, Part II
 published: '2009-01-26'
 column_slug: makingmagic

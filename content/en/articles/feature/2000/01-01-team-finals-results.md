@@ -2,7 +2,6 @@
 id: h7gz9teh
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-team-finals-results
 title: Team Finals Results
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: h5r365s9
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-87
 title: 'Drive to Work: Episode 87'
 published: null
 column_slug: podcasts

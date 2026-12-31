@@ -2,7 +2,6 @@
 id: a6ss1xqm
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2004/03-27-round-7-pairings
 title: Round 7 Pairings
 published: '2004-03-27'
 column_slug: event-coverage

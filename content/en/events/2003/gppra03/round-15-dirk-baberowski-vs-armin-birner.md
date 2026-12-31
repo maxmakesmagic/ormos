@@ -2,7 +2,6 @@
 id: 56gztzhc
 kind: event
 lang: en
-path: /en/events/2003/gppra03/round-15-dirk-baberowski-vs-armin-birner
 title: 'Round 15: Dirk Baberowski vs. Armin Birner'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ff54hgnr
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-01-31'
 column_slug: null

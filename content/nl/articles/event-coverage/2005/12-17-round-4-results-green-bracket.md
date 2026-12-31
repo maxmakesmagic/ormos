@@ -2,7 +2,6 @@
 id: 64q6x30q
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/12-17-round-4-results-green-bracket
 title: Round 4 Results (Green Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4edwj063
 kind: event
 lang: en
-path: /en/events/2002/worlds02/2002-world-championships-judge-list
 title: 2002 World Championships Judge List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ed1tzqjh
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-16-grand-prix-milan-2014-trials
 title: Grand Prix Milan 2014 Trials
 published: '2014-01-16'
 column_slug: feature

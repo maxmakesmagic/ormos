@@ -2,7 +2,6 @@
 id: q30rd5vz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-9-results-green
 title: Round 9 Results (Green)
 published: '2007-11-03'
 column_slug: event-coverage

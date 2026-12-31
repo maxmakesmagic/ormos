@@ -2,7 +2,6 @@
 id: xbpk88g2
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2002/06-03-card-of-the-day-june-2002-2
 title: Card of the Day - June, 2002
 published: '2002-06-03'
 column_slug: cardoftheday

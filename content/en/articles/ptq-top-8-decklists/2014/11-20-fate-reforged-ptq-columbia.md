@@ -2,7 +2,6 @@
 id: wg49ap4m
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2014/11-20-fate-reforged-ptq-columbia
 title: Fate Reforged PTQ Columbia
 published: '2014-11-20'
 column_slug: ptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: 7etqqzxq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/02-15-five-color-reanimator
 title: Five-Color Reanimator
 published: '2012-02-15'
 column_slug: daily-deck

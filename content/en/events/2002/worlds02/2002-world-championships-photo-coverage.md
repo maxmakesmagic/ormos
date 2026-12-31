@@ -2,7 +2,6 @@
 id: j85y1apw
 kind: event
 lang: en
-path: /en/events/2002/worlds02/2002-world-championships-photo-coverage
 title: 2002 World Championships Photo Coverage
 published: null
 column_slug: null

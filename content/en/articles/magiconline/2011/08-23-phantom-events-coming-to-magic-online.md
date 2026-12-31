@@ -2,7 +2,6 @@
 id: ew17b6bj
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/08-23-phantom-events-coming-to-magic-online
 title: Phantom Events Coming to Magic Online
 published: '2011-08-23'
 column_slug: magiconline

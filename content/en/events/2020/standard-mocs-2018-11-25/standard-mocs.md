@@ -2,7 +2,6 @@
 id: 2pw1kym8
 kind: event
 lang: en
-path: /en/events/2020/standard-mocs-2018-11-25/standard-mocs
 title: Standard MOCS
 published: '2018-11-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kyrcm5ef
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2019-06-20/standard-league
 title: Standard League
 published: '2019-06-20'
 column_slug: null

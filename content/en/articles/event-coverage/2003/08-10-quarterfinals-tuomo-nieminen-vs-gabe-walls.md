@@ -2,7 +2,6 @@
 id: 3n2tge6s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-10-quarterfinals-tuomo-nieminen-vs-gabe-walls
 title: 'Quarterfinals: Tuomo Nieminen vs. Gabe Walls'
 published: '2003-08-10'
 column_slug: event-coverage

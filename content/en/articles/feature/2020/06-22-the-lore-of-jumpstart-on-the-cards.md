@@ -2,7 +2,6 @@
 id: 904dqw60
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-22-the-lore-of-jumpstart-on-the-cards
 title: The Lore of Jumpstart on the Cards
 published: '2020-06-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9mcanvry
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-06-28'
 column_slug: null

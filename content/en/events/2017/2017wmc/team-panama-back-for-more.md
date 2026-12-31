@@ -2,7 +2,6 @@
 id: h3xb2drj
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/team-panama-back-for-more
 title: Team Panamá Back for More
 published: '2017-12-01'
 column_slug: null

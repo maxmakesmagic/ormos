@@ -2,7 +2,6 @@
 id: s09pkqza
 kind: event
 lang: en
-path: /en/events/2011/worlds11/round-14-cloudy-with-a-chance-of-death
 title: 'Round 14: Cloudy with a Chance of Death'
 published: '2011-11-18'
 column_slug: null

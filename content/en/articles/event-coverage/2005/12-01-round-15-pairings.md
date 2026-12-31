@@ -2,7 +2,6 @@
 id: dyw5vqcn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-15-pairings
 title: Round 15 Pairings
 published: '2005-12-01'
 column_slug: event-coverage

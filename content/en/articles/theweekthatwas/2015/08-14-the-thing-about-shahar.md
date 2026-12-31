@@ -2,7 +2,6 @@
 id: 0hjzjypf
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/08-14-the-thing-about-shahar
 title: The Thing About Shahar
 published: '2015-08-14'
 column_slug: theweekthatwas

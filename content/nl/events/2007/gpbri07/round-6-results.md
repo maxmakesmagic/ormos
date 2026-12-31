@@ -2,7 +2,6 @@
 id: jn8ayzsv
 kind: event
 lang: nl
-path: /nl/events/2007/gpbri07/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

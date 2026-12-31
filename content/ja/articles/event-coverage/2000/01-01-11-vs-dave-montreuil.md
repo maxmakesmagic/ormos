@@ -2,7 +2,6 @@
 id: pbxb5yrx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-11-vs-dave-montreuil
 title: 'ラウンド 11: 板谷栄作 VS Dave Montreuil'
 published: '2000-01-01'
 column_slug: event-coverage

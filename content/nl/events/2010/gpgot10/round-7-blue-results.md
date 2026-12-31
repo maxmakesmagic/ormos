@@ -2,7 +2,6 @@
 id: 1nesefw5
 kind: event
 lang: nl
-path: /nl/events/2010/gpgot10/round-7-blue-results
 title: Round 7 Blue Results
 published: '2010-08-28'
 column_slug: null

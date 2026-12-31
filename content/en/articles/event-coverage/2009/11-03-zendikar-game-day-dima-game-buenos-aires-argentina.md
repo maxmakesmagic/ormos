@@ -2,7 +2,6 @@
 id: jh0k8j3d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-03-zendikar-game-day-dima-game-buenos-aires-argentina
 title: 'Zendikar Game Day: Dima Game, Buenos Aires, Argentina'
 published: '2009-11-03'
 column_slug: event-coverage

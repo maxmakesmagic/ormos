@@ -2,7 +2,6 @@
 id: 35swr140
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

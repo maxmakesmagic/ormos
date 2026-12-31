@@ -2,7 +2,6 @@
 id: cx3pra3h
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/round-9-serving-swift-justice
 title: 'Round 9: Serving Swift Justice'
 published: '2012-10-20'
 column_slug: null

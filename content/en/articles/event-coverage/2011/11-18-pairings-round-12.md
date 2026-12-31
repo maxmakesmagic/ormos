@@ -2,7 +2,6 @@
 id: erdq91r6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-pairings-round-12
 title: Pairings Round 12
 published: '2011-11-18'
 column_slug: event-coverage

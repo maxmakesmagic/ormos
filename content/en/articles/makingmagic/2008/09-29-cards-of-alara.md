@@ -2,7 +2,6 @@
 id: ax5zrn1b
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/09-29-cards-of-alara
 title: Cards of Alara
 published: '2008-09-29'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: ep9c3n19
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-17-grand-prix-charleston-round-11-results
 title: Grand Prix Charleston Round 11 Results
 published: '2012-11-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ztcr8yda
 kind: event
 lang: es
-path: /es/events/2017/gpman17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-06-04'
 column_slug: null

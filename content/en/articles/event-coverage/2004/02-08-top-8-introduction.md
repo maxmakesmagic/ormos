@@ -2,7 +2,6 @@
 id: q0d062hy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-08-top-8-introduction
 title: 'Top 8: Introduction'
 published: '2004-02-08'
 column_slug: event-coverage

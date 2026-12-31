@@ -2,7 +2,6 @@
 id: h322aegy
 kind: article
 lang: en
-path: /en/articles/feature/2016/10-25-the-basic-lands-of-commander-2016-edition
 title: The Basic Lands of Commander (2016 Edition)
 published: '2016-10-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: cd636qka
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/09-12-magic-online-bug-blog-september-12-2019
 title: Magic Online Bug Blog September 12, 2019
 published: '2019-09-12'
 column_slug: magiconline

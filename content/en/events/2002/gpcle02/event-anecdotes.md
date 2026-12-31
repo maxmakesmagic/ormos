@@ -2,7 +2,6 @@
 id: kpm5q395
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/event-anecdotes
 title: Event Anecdotes
 published: null
 column_slug: null

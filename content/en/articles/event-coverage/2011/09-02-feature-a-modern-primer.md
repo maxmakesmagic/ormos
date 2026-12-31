@@ -2,7 +2,6 @@
 id: m1qxfnkf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-02-feature-a-modern-primer
 title: 'Feature: A Modern Primer'
 published: '2011-09-02'
 column_slug: event-coverage

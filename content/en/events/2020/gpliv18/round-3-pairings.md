@@ -2,7 +2,6 @@
 id: h54b4p0y
 kind: event
 lang: en
-path: /en/events/2020/gpliv18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-12-06'
 column_slug: null

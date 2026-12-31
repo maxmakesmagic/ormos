@@ -2,7 +2,6 @@
 id: a0acnf0z
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-round-9-bittersweet-blossom
 title: 'Pro Tour–Berlin Round 9: Bittersweet Blossom'
 published: null
 column_slug: null

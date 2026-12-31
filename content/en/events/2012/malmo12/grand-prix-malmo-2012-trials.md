@@ -2,7 +2,6 @@
 id: 3hpzmaf7
 kind: event
 lang: en
-path: /en/events/2012/malmo12/grand-prix-malmo-2012-trials
 title: Grand Prix Malmo 2012 Trials
 published: null
 column_slug: null

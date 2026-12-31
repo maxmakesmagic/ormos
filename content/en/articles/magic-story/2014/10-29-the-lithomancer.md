@@ -2,7 +2,6 @@
 id: b7r05zfb
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/10-29-the-lithomancer
 title: The Lithomancer
 published: '2014-10-29'
 column_slug: magic-story

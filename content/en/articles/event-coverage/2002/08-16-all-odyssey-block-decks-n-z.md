@@ -2,7 +2,6 @@
 id: t0nqnx85
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-all-odyssey-block-decks-n-z
 title: All Odyssey Block Decks (N-Z)
 published: '2002-08-16'
 column_slug: event-coverage

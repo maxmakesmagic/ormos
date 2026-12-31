@@ -2,7 +2,6 @@
 id: 9mrvp5ar
 kind: event
 lang: de
-path: /de/events/2003/gpmun03/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

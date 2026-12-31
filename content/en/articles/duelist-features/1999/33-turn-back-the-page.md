@@ -2,7 +2,6 @@
 id: 6b1e50db
 kind: article
 lang: en
-path: /en/articles/duelist-features/1999/33-turn-back-the-page
 title: Turn Back the Page
 published: '1999'
 column_slug: duelist-features

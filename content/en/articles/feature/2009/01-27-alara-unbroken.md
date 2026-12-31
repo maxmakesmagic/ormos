@@ -2,7 +2,6 @@
 id: smpp1zn1
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-27-alara-unbroken
 title: Alara Unbroken
 published: '2009-01-27'
 column_slug: feature

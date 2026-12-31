@@ -2,7 +2,6 @@
 id: e12xezwx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-25-sideboard-headline-10-27-11-10
 title: SideBoard Headline [10/27-11/10]
 published: '2002-11-25'
 column_slug: event-coverage

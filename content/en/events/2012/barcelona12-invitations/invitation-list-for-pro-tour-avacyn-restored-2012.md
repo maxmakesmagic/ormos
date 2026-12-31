@@ -2,7 +2,6 @@
 id: 65wbx0xn
 kind: event
 lang: en
-path: /en/events/2012/barcelona12-invitations/invitation-list-for-pro-tour-avacyn-restored-2012
 title: Invitation List for Pro Tour Avacyn Restored 2012
 published: null
 column_slug: null

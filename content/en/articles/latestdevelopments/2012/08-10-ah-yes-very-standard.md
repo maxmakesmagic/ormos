@@ -2,7 +2,6 @@
 id: 2bq2m148
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/08-10-ah-yes-very-standard
 title: Ah Yes. Very Standard.
 published: '2012-08-10'
 column_slug: latestdevelopments

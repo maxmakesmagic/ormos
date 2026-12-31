@@ -2,7 +2,6 @@
 id: npe6y5jx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-round-10-results
 title: Round 10 Results
 published: '2003-04-13'
 column_slug: event-coverage

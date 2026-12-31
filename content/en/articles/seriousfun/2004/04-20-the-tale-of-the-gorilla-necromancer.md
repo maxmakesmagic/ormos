@@ -2,7 +2,6 @@
 id: w06j1p93
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/04-20-the-tale-of-the-gorilla-necromancer
 title: The Tale Of The Gorilla Necromancer
 published: '2004-04-20'
 column_slug: seriousfun

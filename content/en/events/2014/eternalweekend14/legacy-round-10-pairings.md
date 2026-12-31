@@ -2,7 +2,6 @@
 id: bhyatnqx
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/legacy-round-10-pairings
 title: LEGACY ROUND 10 PAIRINGS
 published: '2014-10-26'
 column_slug: null

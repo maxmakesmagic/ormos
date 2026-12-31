@@ -2,7 +2,6 @@
 id: tpgedfwf
 kind: deck
 lang: en
-path: /en/decks/9-0-sealed-deck-lists-tpgedfwf
 title: 9-0 Sealed Deck Lists
 published: 2017-05-07
 event_code: null

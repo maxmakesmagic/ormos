@@ -2,7 +2,6 @@
 id: 60tehva1
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/08-01-block-with-everything
 title: Block, with Everything
 published: '2007-08-01'
 column_slug: onlinetech

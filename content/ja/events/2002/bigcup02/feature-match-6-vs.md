@@ -2,7 +2,6 @@
 id: t633yx9x
 kind: event
 lang: ja
-path: /ja/events/2002/bigcup02/feature-match-6-vs
 title: 'Feature Match ラウンド 6: 加藤一貴 vs. 前田純'
 published: null
 column_slug: null

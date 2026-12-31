@@ -2,7 +2,6 @@
 id: 4zpqc1z0
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-01-25'
 column_slug: null

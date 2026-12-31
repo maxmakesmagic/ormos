@@ -2,7 +2,6 @@
 id: q8hg02ww
 kind: event
 lang: en
-path: /en/events/2012/indianapolis13/grand-prix-indianapolis-2013-trials
 title: Grand Prix Indianapolis 2013 Trials
 published: null
 column_slug: null

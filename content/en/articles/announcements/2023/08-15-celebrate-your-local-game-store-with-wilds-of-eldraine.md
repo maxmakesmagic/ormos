@@ -2,7 +2,6 @@
 id: j9nkne3j
 kind: article
 lang: en
-path: /en/articles/announcements/2023/08-15-celebrate-your-local-game-store-with-wilds-of-eldraine
 title: Celebrate Your Local Game Store with Wilds of Eldraine!
 published: '2023-08-15'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: htr682z7
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/archetype-exemplars-top-decks-of-grand-prix-charlotte
 title: 'Archetype Exemplars: Top Decks of Grand Prix Charlotte'
 published: '2015-06-15'
 column_slug: null

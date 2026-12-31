@@ -2,7 +2,6 @@
 id: k3mhgnrb
 kind: event
 lang: en
-path: /en/events/2021/vintage-preliminary-2020-08-15/vintage-preliminary
 title: Vintage Preliminary
 published: '2020-08-15'
 column_slug: null

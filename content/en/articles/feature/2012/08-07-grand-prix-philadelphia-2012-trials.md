@@ -2,7 +2,6 @@
 id: swdg1rkm
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-07-grand-prix-philadelphia-2012-trials
 title: Grand Prix Philadelphia 2012 Trials
 published: '2012-08-07'
 column_slug: feature

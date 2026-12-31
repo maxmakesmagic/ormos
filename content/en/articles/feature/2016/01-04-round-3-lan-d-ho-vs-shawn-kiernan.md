@@ -2,7 +2,6 @@
 id: sx9hajwb
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-3-lan-d-ho-vs-shawn-kiernan
 title: 'Round 3: Lan D. Ho vs. Shawn Kiernan'
 published: '2016-01-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: a6bsd4jd
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/09-07-magic-online-announcements-september-7-2021
 title: Magic Online Announcements, September 7, 2021
 published: '2021-09-07'
 column_slug: magiconline

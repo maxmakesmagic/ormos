@@ -2,7 +2,6 @@
 id: t8pt8fr9
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/7-noah-boeken-vs
 title: 'ラウンド 7: Noah Boeken vs. 森勝洋'
 published: null
 column_slug: null

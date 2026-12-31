@@ -2,7 +2,6 @@
 id: 5gs1hw0n
 kind: event
 lang: en
-path: /en/events/2011/gpdal11/grand-prix-dallas-round-9-pairings
 title: Grand Prix Dallas Round 9 Pairings
 published: '2011-04-09'
 column_slug: null

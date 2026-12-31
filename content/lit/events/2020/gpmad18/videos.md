@@ -2,7 +2,6 @@
 id: j8627fcs
 kind: event
 lang: lit
-path: /lit/events/2020/gpmad18/videos
 title: Videos
 published: null
 column_slug: null

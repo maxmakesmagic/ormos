@@ -2,7 +2,6 @@
 id: 9q6t7p20
 kind: event
 lang: jav
-path: /jav/events/2013/gphk13/grand-prix-hong-kong-2013-round-8-standings
 title: Grand Prix Hong Kong 2013 Round 8 Standings
 published: '2013-10-19'
 column_slug: null

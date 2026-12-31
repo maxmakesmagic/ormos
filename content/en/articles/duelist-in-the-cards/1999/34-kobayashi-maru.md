@@ -2,7 +2,6 @@
 id: 0e6f86ac
 kind: article
 lang: en
-path: /en/articles/duelist-in-the-cards/1999/34-kobayashi-maru
 title: 'Kobayashi Maru: Facing the "No Win" Scenario'
 published: '1999'
 column_slug: duelist-in-the-cards

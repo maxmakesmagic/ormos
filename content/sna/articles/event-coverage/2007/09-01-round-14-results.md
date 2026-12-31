@@ -2,7 +2,6 @@
 id: a4sf1vtk
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/09-01-round-14-results
 title: Round 14 Results
 published: '2007-09-01'
 column_slug: event-coverage

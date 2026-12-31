@@ -2,7 +2,6 @@
 id: q7m7qxar
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-two-new-decks
 title: Two New Decks
 published: '2003-07-12'
 column_slug: event-coverage

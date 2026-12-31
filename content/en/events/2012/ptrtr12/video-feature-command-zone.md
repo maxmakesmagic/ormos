@@ -2,7 +2,6 @@
 id: 26afe1a2
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/video-feature-command-zone
 title: 'Video Feature: Command Zone'
 published: '2012-10-20'
 column_slug: null

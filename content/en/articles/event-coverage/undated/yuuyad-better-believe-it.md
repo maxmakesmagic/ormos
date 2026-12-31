@@ -2,7 +2,6 @@
 id: qnr9yhfz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/yuuyad-better-believe-it
 title: Yuuya'd Better Believe It!
 published: null
 column_slug: event-coverage

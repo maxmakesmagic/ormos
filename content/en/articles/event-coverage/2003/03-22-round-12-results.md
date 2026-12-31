@@ -2,7 +2,6 @@
 id: wn6hy6nc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-22-round-12-results
 title: Round 12 Results
 published: '2003-03-22'
 column_slug: event-coverage

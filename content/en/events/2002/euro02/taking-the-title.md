@@ -2,7 +2,6 @@
 id: s7dy2r6c
 kind: event
 lang: en
-path: /en/events/2002/euro02/taking-the-title
 title: Taking the Title
 published: null
 column_slug: null

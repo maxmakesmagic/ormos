@@ -2,7 +2,6 @@
 id: cx3f0xdy
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-3-nicolas-labarre-vs-abraham-snepvangers
 title: 'Round 3: Nicolas Labarre vs. Abraham Snepvangers'
 published: null
 column_slug: null

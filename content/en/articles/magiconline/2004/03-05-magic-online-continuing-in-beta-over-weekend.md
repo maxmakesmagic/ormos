@@ -2,7 +2,6 @@
 id: 245wa0tw
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/03-05-magic-online-continuing-in-beta-over-weekend
 title: Magic Online Continuing In Beta Over Weekend
 published: '2004-03-05'
 column_slug: magiconline

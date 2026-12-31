@@ -2,7 +2,6 @@
 id: 92ktywmb
 kind: article
 lang: en
-path: /en/articles/announcements/2022/03-16-this-week-in-midweek-magic
 title: This Week in Midweek Magic
 published: '2022-03-16'
 column_slug: announcements

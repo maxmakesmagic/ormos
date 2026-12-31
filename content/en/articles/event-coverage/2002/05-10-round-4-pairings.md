@@ -2,7 +2,6 @@
 id: ptc4f61m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-10-round-4-pairings
 title: Round 4 Pairings
 published: '2002-05-10'
 column_slug: event-coverage

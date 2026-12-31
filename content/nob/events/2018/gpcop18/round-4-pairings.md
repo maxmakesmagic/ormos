@@ -2,7 +2,6 @@
 id: cqh33t2a
 kind: event
 lang: nob
-path: /nob/events/2018/gpcop18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-06-07'
 column_slug: null

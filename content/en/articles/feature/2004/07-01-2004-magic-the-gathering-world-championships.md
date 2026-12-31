@@ -2,7 +2,6 @@
 id: hm1zn5tv
 kind: article
 lang: en
-path: /en/articles/feature/2004/07-01-2004-magic-the-gathering-world-championships
 title: '2004 Magic: The Gathering® World Championships'
 published: '2004-07-01'
 column_slug: feature

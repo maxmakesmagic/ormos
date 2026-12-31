@@ -2,7 +2,6 @@
 id: nyxa60pv
 kind: event
 lang: en
-path: /en/events/2011/gpmon11/grand-prix-montreal-round-9-combined-standings
 title: Grand Prix Montreal Round 9 Combined Standings
 published: '2011-09-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cetkmyjs
 kind: article
 lang: en
-path: /en/articles/feature/2017/05-16-five-blue-cards-that-befuddled-players-at-pro-tour-amonkhet
 title: Five Blue Cards that Befuddled Players at Pro Tour Amonkhet
 published: '2017-05-16'
 column_slug: feature

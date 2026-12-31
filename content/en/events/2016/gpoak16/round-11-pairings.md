@@ -2,7 +2,6 @@
 id: a23haxjg
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-01-10'
 column_slug: null

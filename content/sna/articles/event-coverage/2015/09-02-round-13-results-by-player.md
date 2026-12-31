@@ -2,7 +2,6 @@
 id: w5a26q6z
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/09-02-round-13-results-by-player
 title: Round 13 Results (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

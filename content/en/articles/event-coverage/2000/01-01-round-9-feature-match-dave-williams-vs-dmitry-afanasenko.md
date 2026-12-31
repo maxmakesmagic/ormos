@@ -2,7 +2,6 @@
 id: s82sp962
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-dave-williams-vs-dmitry-afanasenko
 title: 'Round 9 Feature Match: Dave Williams vs. Dmitry Afanasenko'
 published: '2000-01-01'
 column_slug: event-coverage

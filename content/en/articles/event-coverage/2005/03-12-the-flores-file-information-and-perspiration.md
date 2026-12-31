@@ -2,7 +2,6 @@
 id: nmmc4dsx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-the-flores-file-information-and-perspiration
 title: 'The Flores File: Information and Perspiration'
 published: '2005-03-12'
 column_slug: event-coverage

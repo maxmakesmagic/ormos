@@ -2,7 +2,6 @@
 id: j2x9svc2
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/03-07-magic-online-announcements-march-7-2017
 title: Magic Online Announcements March 7, 2017
 published: '2017-03-07'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: mf5axvwk
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-19-grand-prix-charleston-winner
 title: Grand Prix Charleston Winner
 published: '2012-11-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3z5pfbkr
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/decklists-kobe-legacy-tournament-top-8
 title: 'Decklists: Kobe Legacy Tournament Top 8'
 published: null
 column_slug: null

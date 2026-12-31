@@ -2,7 +2,6 @@
 id: 5r796874
 kind: event
 lang: nob
-path: /nob/events/2020/gppra18/round-1-standings
 title: Round 1 Standings
 published: '2018-08-24'
 column_slug: null

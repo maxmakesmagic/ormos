@@ -2,7 +2,6 @@
 id: 6817wywb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-23-trial-winning-decklists
 title: TRIAL WINNING DECKLISTS
 published: '2014-11-23'
 column_slug: event-coverage

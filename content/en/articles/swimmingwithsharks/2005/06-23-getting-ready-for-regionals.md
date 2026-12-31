@@ -2,7 +2,6 @@
 id: p0xw4x5m
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/06-23-getting-ready-for-regionals
 title: Getting Ready for Regionals
 published: '2005-06-23'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: 9tkpj0mz
 kind: event
 lang: en
-path: /en/events/2012/gpcha12/grand-prix-charleston-round-14-standings
 title: Grand Prix Charleston Round 14 Standings
 published: '2012-11-17'
 column_slug: null

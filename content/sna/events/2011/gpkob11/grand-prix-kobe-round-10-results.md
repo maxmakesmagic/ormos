@@ -2,7 +2,6 @@
 id: jgz7fccr
 kind: event
 lang: sna
-path: /sna/events/2011/gpkob11/grand-prix-kobe-round-10-results
 title: Grand Prix Kobe Round 10 Results
 published: '2011-04-24'
 column_slug: null

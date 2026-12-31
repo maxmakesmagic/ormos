@@ -2,7 +2,6 @@
 id: 6s7p2exj
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-15-card-image-gallery
 title: Card Image Gallery
 published: '2011-04-15'
 column_slug: feature

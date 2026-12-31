@@ -2,7 +2,6 @@
 id: t14bhsv4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-feature-match-justin-schneider-vs-bob-maher
 title: 'Round 4 Feature Match: Justin Schneider vs. Bob Maher'
 published: '2000-01-01'
 column_slug: event-coverage

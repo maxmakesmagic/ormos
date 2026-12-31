@@ -2,7 +2,6 @@
 id: 6zmqa6t3
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/video-feature-day-three-wrap
 title: 'Video Feature: Day Three Wrap'
 published: '2010-02-21'
 column_slug: null

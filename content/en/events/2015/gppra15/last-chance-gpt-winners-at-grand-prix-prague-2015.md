@@ -2,7 +2,6 @@
 id: yy69nv8w
 kind: event
 lang: en
-path: /en/events/2015/gppra15/last-chance-gpt-winners-at-grand-prix-prague-2015
 title: Last-Chance GPT Winners at Grand Prix Prague 2015
 published: '2015-08-29'
 column_slug: null

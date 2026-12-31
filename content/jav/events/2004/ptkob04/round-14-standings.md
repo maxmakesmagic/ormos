@@ -2,7 +2,6 @@
 id: kc8zbc75
 kind: event
 lang: jav
-path: /jav/events/2004/ptkob04/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

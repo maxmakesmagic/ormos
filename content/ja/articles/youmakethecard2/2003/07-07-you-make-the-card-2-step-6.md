@@ -2,7 +2,6 @@
 id: 2h4hctek
 kind: article
 lang: ja
-path: /ja/articles/youmakethecard2/2003/07-07-you-make-the-card-2-step-6
 title: 第２回「カードを作るのは君だ！」
 published: '2003-07-07'
 column_slug: youmakethecard2

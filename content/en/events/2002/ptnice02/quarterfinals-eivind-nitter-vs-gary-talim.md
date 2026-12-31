@@ -2,7 +2,6 @@
 id: 67m1b3jm
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/quarterfinals-eivind-nitter-vs-gary-talim
 title: 'Quarterfinals: Eivind Nitter vs. Gary Talim'
 published: null
 column_slug: null

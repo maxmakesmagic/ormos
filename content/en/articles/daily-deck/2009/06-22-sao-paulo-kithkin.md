@@ -2,7 +2,6 @@
 id: bmmfw9fv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/06-22-sao-paulo-kithkin
 title: Sao Paulo Kithkin
 published: '2009-06-22'
 column_slug: daily-deck

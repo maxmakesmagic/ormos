@@ -2,7 +2,6 @@
 id: 24p5gs5w
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/round-2-feature-match-itaru-ishida-vs-tsuyoshi-fujita
 title: 'Round 2 Feature Match: Itaru Ishida vs. Tsuyoshi Fujita'
 published: '2002-05-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f3nvt6ap
 kind: event
 lang: en
-path: /en/events/2017/standard-regional-ptq-2017-03-13/standard-regional-ptq
 title: Standard Regional PTQ
 published: '2017-03-13'
 column_slug: null

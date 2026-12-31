@@ -2,7 +2,6 @@
 id: rd6gw4q7
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/game-simulators-media-articles
 title: GAME SIMULATORS - MEDIA - ARTICLES
 published: null
 column_slug: uncategorised

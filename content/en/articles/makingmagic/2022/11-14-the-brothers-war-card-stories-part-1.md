@@ -2,7 +2,6 @@
 id: 6f0h80rz
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/11-14-the-brothers-war-card-stories-part-1
 title: The Brothers' War Card Stories, Part 1
 published: '2022-11-14'
 column_slug: makingmagic

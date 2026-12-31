@@ -2,7 +2,6 @@
 id: wcdkkgd3
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-01-card-of-the-day-november-2013
 title: Card of the Day - November, 2013
 published: '2013-11-01'
 column_slug: feature

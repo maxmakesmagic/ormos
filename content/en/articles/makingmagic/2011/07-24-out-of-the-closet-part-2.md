@@ -2,7 +2,6 @@
 id: rkvfpzdc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/07-24-out-of-the-closet-part-2
 title: Out of the Closet, Part 2
 published: '2011-07-24'
 column_slug: makingmagic

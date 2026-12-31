@@ -2,7 +2,6 @@
 id: hsdvgd83
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-10-22'
 column_slug: null

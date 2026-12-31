@@ -2,7 +2,6 @@
 id: mwe4gt0j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-eight-pairings-solomon-draft
 title: Round Eight Pairings (Solomon Draft)
 published: '2000-01-01'
 column_slug: event-coverage

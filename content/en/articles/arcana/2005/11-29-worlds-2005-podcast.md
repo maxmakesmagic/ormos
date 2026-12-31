@@ -2,7 +2,6 @@
 id: 4da54bh3
 kind: article
 lang: en
-path: /en/articles/arcana/2005/11-29-worlds-2005-podcast
 title: Worlds 2005 Podcast
 published: '2005-11-29'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 5tyjrtf3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-11-it-is-fated
 title: It is Fated!
 published: '2014-03-11'
 column_slug: daily-deck

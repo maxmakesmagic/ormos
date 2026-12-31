@@ -2,7 +2,6 @@
 id: ttcywq2k
 kind: article
 lang: en
-path: /en/articles/arcana/2013/03-27-magic-2014-trailer
 title: Magic 2014 Trailer
 published: '2013-03-27'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 50m1grxf
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/03-15-dank-scenarios
 title: Dank Scenarios
 published: '2012-03-15'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: kwtstjry
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-feature-match-brian-davis-usa-vs-dan-clegg-usa
 title: 'Round 7 Feature Match: Brian Davis (USA) vs. Dan Clegg (USA)'
 published: '2000-01-01'
 column_slug: event-coverage

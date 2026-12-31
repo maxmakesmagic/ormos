@@ -2,7 +2,6 @@
 id: 1wj8jc44
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-02-watanabe-does-wonders
 title: Watanabe Does Wonders!
 published: '2014-04-02'
 column_slug: feature

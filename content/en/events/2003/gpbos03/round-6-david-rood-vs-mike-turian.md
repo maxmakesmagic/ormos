@@ -2,7 +2,6 @@
 id: gykbfq2h
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-6-david-rood-vs-mike-turian
 title: 'Round 6: David Rood vs. Mike Turian'
 published: null
 column_slug: null

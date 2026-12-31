@@ -2,7 +2,6 @@
 id: ewwgf26z
 kind: event
 lang: jav
-path: /jav/events/2014/gpsha14/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2014-10-05'
 column_slug: null

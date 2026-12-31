@@ -2,7 +2,6 @@
 id: cztmeaew
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2011/04-23-grand-prix-kobe-round-5-pairings
 title: Grand Prix Kobe Round 5 Pairings
 published: '2011-04-23'
 column_slug: event-coverage

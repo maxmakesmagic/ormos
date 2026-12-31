@@ -2,7 +2,6 @@
 id: 1pt67sa5
 kind: event
 lang: en
-path: /en/events/2003/ptven03/semifinals-tomi-walamies-vs-jordan-berkowitz
 title: 'Semifinals: Tomi Walamies vs. Jordan Berkowitz'
 published: null
 column_slug: null

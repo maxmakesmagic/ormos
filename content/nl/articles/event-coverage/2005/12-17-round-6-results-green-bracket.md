@@ -2,7 +2,6 @@
 id: 040gmca4
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/12-17-round-6-results-green-bracket
 title: Round 6 Results (Green Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0jrpr59n
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

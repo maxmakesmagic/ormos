@@ -2,7 +2,6 @@
 id: jmp34axf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-standings-round-15
 title: Standings Round 15
 published: '2011-11-19'
 column_slug: event-coverage

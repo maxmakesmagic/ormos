@@ -2,7 +2,6 @@
 id: 8mrbatkh
 kind: article
 lang: en
-path: /en/articles/magic-story/2012/07-18-krenko-mob-boss
 title: Krenko, Mob Boss
 published: '2012-07-18'
 column_slug: magic-story

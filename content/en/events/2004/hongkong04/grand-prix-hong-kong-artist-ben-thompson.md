@@ -2,7 +2,6 @@
 id: jdczkfjk
 kind: event
 lang: en
-path: /en/events/2004/hongkong04/grand-prix-hong-kong-artist-ben-thompson
 title: 'Grand Prix Hong Kong Artist: Ben Thompson'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: s4ncnb6s
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2012/06-23-grand-prix-yokohamaround-6-results
 title: Grand Prix YokohamaRound 6 Results
 published: '2012-06-23'
 column_slug: event-coverage

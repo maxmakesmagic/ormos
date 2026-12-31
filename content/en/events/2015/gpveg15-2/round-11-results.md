@@ -2,7 +2,6 @@
 id: 49evzbf2
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-05-31'
 column_slug: null

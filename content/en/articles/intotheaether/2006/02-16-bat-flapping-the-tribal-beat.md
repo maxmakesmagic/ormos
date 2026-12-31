@@ -2,7 +2,6 @@
 id: th66s731
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/02-16-bat-flapping-the-tribal-beat
 title: Bat Flapping the Tribal Beat
 published: '2006-02-16'
 column_slug: intotheaether

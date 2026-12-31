@@ -2,7 +2,6 @@
 id: b47yxt61
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/02-02-a-linguistic-look-at-besieged
 title: A Linguistic Look at Besieged
 published: '2011-02-02'
 column_slug: savortheflavor

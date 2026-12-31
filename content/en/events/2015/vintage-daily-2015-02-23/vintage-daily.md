@@ -2,7 +2,6 @@
 id: g59qa7bm
 kind: event
 lang: en
-path: /en/events/2015/vintage-daily-2015-02-23/vintage-daily
 title: Vintage Daily
 published: '2015-02-23'
 column_slug: null

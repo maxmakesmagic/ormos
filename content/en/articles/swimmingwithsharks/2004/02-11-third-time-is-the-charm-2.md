@@ -2,7 +2,6 @@
 id: w5p3eman
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/02-11-third-time-is-the-charm-2
 title: Third Time is the Charm
 published: '2004-02-11'
 column_slug: swimmingwithsharks

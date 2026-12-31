@@ -2,7 +2,6 @@
 id: jp618ejf
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-9-results-4
 title: Round 9 Results
 published: null
 column_slug: null

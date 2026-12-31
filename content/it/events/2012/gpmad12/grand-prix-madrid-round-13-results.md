@@ -2,7 +2,6 @@
 id: 9n1wt4yw
 kind: event
 lang: it
-path: /it/events/2012/gpmad12/grand-prix-madrid-round-13-results
 title: Grand Prix Madrid Round 13 Results
 published: '2012-02-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7nfc8n23
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/01-26-everything-will-make-sense-a-week-from-now
 title: Everything Will Make Sense a Week From Now
 published: '2006-01-26'
 column_slug: swimmingwithsharks

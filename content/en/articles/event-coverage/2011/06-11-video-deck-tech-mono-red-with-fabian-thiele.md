@@ -2,7 +2,6 @@
 id: t60v4q2m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-video-deck-tech-mono-red-with-fabian-thiele
 title: 'Video Deck Tech: Mono-Red with Fabian Thiele'
 published: '2011-06-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: he42ma0f
 kind: event
 lang: en
-path: /en/events/2003/regionals2003decks/2003-regionals-decklists-25
 title: 2003 Regionals Decklists
 published: null
 column_slug: null

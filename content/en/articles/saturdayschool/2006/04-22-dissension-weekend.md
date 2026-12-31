@@ -2,7 +2,6 @@
 id: 8n0vkcnm
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/04-22-dissension-weekend
 title: Dissension Weekend
 published: '2006-04-22'
 column_slug: saturdayschool

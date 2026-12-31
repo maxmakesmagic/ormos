@@ -2,7 +2,6 @@
 id: 3zfwhe39
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

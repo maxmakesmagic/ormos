@@ -2,7 +2,6 @@
 id: 1b16ypxe
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/quick-questions-whats-at-stake
 title: Quick Questions – What’s at Stake?
 published: '2016-07-30'
 column_slug: null

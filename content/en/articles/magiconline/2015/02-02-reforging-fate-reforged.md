@@ -2,7 +2,6 @@
 id: z2c12gn1
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/02-02-reforging-fate-reforged
 title: Reforging Fate Reforged
 published: '2015-02-02'
 column_slug: magiconline

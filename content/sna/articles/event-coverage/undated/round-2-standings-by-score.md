@@ -2,7 +2,6 @@
 id: tdgc9rc7
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-2-standings-by-score
 title: Round 2 Standings (by Score)
 published: null
 column_slug: event-coverage

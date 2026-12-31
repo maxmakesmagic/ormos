@@ -2,7 +2,6 @@
 id: pp6r0shn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-round-4-team-standings
 title: Round 4 Team Standings
 published: '2002-08-13'
 column_slug: event-coverage

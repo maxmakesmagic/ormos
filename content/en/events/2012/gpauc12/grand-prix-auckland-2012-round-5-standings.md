@@ -2,7 +2,6 @@
 id: xymvgt7e
 kind: event
 lang: en
-path: /en/events/2012/gpauc12/grand-prix-auckland-2012-round-5-standings
 title: Grand Prix Auckland 2012 Round 5 Standings
 published: '2012-11-02'
 column_slug: null

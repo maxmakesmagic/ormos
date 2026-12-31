@@ -2,7 +2,6 @@
 id: 96q3ka3v
 kind: event
 lang: en
-path: /en/events/2018/gpla18/round-14-results
 title: Round 14 Results
 published: '2018-08-17'
 column_slug: null

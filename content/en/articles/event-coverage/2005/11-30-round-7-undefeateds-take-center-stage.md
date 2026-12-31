@@ -2,7 +2,6 @@
 id: bhqwpfpq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-30-round-7-undefeateds-take-center-stage
 title: 'Round 7: Undefeateds Take Center Stage'
 published: '2005-11-30'
 column_slug: event-coverage

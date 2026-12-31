@@ -2,7 +2,6 @@
 id: rdvefgrz
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/regional-championships-2009
 title: Regional Championships 2009
 published: null
 column_slug: event-coverage

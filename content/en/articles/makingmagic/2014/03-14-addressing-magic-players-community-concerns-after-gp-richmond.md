@@ -2,7 +2,6 @@
 id: rj9gsmdk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/03-14-addressing-magic-players-community-concerns-after-gp-richmond
 title: Addressing Magic Players' Community Concerns after GP Richmond
 published: '2014-03-14'
 column_slug: makingmagic

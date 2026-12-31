@@ -2,7 +2,6 @@
 id: d23snmwv
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/round-5-lessons-of-mulliganing-or-not
 title: 'Round 5: Lessons of Mulliganing (or Not)'
 published: null
 column_slug: null

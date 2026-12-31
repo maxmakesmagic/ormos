@@ -2,7 +2,6 @@
 id: s18sh075
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-26-decks-of-the-week-01-26-2012
 title: 'Decks of the Week: 01/26/2012'
 published: '2012-01-26'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: jv8vc5ww
 kind: article
 lang: en
-path: /en/articles/on-the-mirrodin-site/2011/01-28-on-the-mirrodin-site-january-22-28-2011
 title: 'On the Mirrodin Site: January 22-28, 2011'
 published: '2011-01-28'
 column_slug: on-the-mirrodin-site

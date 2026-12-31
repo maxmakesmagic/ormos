@@ -2,7 +2,6 @@
 id: 3syehjdw
 kind: event
 lang: de
-path: /de/events/2011/gbnat11/2011-great-britain-national-championship-round-8-results
 title: 2011 Great Britain National Championship - Round 8 Results
 published: '2011-08-20'
 column_slug: null

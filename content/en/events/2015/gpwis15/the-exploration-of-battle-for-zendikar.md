@@ -2,7 +2,6 @@
 id: aknkxze0
 kind: event
 lang: en
-path: /en/events/2015/gpwis15/the-exploration-of-battle-for-zendikar
 title: The Exploration of Battle for Zendikar
 published: '2015-10-10'
 column_slug: null

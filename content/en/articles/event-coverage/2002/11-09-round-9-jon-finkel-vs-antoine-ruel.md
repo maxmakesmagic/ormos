@@ -2,7 +2,6 @@
 id: 3wzhb44n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-round-9-jon-finkel-vs-antoine-ruel
 title: Round 9 Jon Finkel vs. Antoine Ruel
 published: '2002-11-09'
 column_slug: event-coverage

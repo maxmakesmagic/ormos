@@ -2,7 +2,6 @@
 id: mg67c3n8
 kind: article
 lang: en
-path: /en/articles/feature/2018/11-05-announcing-ultimate-masters
 title: Announcing Ultimate Masters
 published: '2018-11-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: f5ahmjzg
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/feature-colonialism-and-magic
 title: 'Feature: Colonialism and Magic'
 published: null
 column_slug: null

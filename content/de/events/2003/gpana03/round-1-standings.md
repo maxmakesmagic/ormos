@@ -2,7 +2,6 @@
 id: p0qe9vfx
 kind: event
 lang: de
-path: /de/events/2003/gpana03/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

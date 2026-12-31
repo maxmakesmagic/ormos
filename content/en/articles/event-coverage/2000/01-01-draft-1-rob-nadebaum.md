@@ -2,7 +2,6 @@
 id: zayrcn76
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-rob-nadebaum
 title: 'Draft 1: Rob Nadebaum'
 published: '2000-01-01'
 column_slug: event-coverage

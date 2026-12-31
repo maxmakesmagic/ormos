@@ -2,7 +2,6 @@
 id: 238wvaav
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/04-28-defender-control
 title: Defender Control
 published: '2010-04-28'
 column_slug: buildingonabudget

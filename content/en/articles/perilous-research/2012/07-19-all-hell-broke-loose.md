@@ -2,7 +2,6 @@
 id: 5xn647d3
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/07-19-all-hell-broke-loose
 title: All Hell Broke Loose
 published: '2012-07-19'
 column_slug: perilous-research

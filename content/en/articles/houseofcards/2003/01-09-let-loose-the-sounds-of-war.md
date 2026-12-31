@@ -2,7 +2,6 @@
 id: fwf1f9b0
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/01-09-let-loose-the-sounds-of-war
 title: Let Loose the Sounds of War
 published: '2003-01-09'
 column_slug: houseofcards

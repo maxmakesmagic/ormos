@@ -2,7 +2,6 @@
 id: xqd7k7k9
 kind: article
 lang: en
-path: /en/articles/arcana/2009/06-22-magic-2010-intro-packs
 title: Magic 2010 Intro Packs
 published: '2009-06-22'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 6dpbff07
 kind: event
 lang: en
-path: /en/events/2009/honolulu09-asia/pro-tour-honolulu-2009-qualifiers
 title: Pro Tour Honolulu 2009 - Qualifiers
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qdtrp6sr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2006-06-17'
 column_slug: event-coverage

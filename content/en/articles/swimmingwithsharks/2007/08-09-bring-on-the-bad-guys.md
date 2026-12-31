@@ -2,7 +2,6 @@
 id: 5yweb47k
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/08-09-bring-on-the-bad-guys
 title: Bring on the Bad Guys
 published: '2007-08-09'
 column_slug: swimmingwithsharks

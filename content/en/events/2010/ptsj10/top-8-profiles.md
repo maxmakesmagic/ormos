@@ -2,7 +2,6 @@
 id: xzvsca7b
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/top-8-profiles
 title: Top 8 Profiles
 published: '2010-05-29'
 column_slug: null

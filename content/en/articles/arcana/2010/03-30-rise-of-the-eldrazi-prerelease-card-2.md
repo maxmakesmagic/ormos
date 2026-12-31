@@ -2,7 +2,6 @@
 id: bhr5ykq6
 kind: article
 lang: en
-path: /en/articles/arcana/2010/03-30-rise-of-the-eldrazi-prerelease-card-2
 title: Rise of the Eldrazi Prerelease Card
 published: '2010-03-30'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: f8vw2mk4
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-23-intro-packs
 title: Intro Packs
 published: '2014-04-23'
 column_slug: feature

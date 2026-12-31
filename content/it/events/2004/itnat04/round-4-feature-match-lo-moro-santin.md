@@ -2,7 +2,6 @@
 id: 59shjg8w
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-4-feature-match-lo-moro-santin
 title: 'Round 4: Feature Match Lo Moro - Santin'
 published: null
 column_slug: null

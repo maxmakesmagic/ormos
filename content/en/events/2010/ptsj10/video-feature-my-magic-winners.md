@@ -2,7 +2,6 @@
 id: bf23atxx
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/video-feature-my-magic-winners
 title: 'Video Feature: My Magic Winners'
 published: '2010-05-29'
 column_slug: null

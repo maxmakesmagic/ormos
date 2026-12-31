@@ -2,7 +2,6 @@
 id: mrh1mbqk
 kind: event
 lang: de
-path: /de/events/2006/gernat06/final-standings
 title: Final Standings
 published: null
 column_slug: null

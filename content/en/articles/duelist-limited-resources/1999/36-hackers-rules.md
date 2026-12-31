@@ -2,7 +2,6 @@
 id: 0da9a178
 kind: article
 lang: en
-path: /en/articles/duelist-limited-resources/1999/36-hackers-rules
 title: 'Hacker''s Rules: Five Rules for Building Killer Decks in Sealed Play'
 published: '1999'
 column_slug: duelist-limited-resources

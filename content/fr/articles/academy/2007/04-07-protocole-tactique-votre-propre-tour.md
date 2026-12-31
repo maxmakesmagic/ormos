@@ -2,7 +2,6 @@
 id: vmhndjcc
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/04-07-protocole-tactique-votre-propre-tour
 title: 'Protocole tactique : Votre propre tour'
 published: '2007-04-07'
 column_slug: academy

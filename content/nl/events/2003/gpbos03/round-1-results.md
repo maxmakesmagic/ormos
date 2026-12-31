@@ -2,7 +2,6 @@
 id: vb5e4xjy
 kind: event
 lang: nl
-path: /nl/events/2003/gpbos03/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

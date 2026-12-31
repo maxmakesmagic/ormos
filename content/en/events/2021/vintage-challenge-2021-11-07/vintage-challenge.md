@@ -2,7 +2,6 @@
 id: 532hamb9
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2021-11-07/vintage-challenge
 title: Vintage Challenge
 published: '2021-11-07'
 column_slug: null

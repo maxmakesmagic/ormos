@@ -2,7 +2,6 @@
 id: fk5cnnd1
 kind: event
 lang: ind
-path: /ind/events/2002/gpkl02/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

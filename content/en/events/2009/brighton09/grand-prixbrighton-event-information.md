@@ -2,7 +2,6 @@
 id: 96afkne6
 kind: event
 lang: en
-path: /en/events/2009/brighton09/grand-prixbrighton-event-information
 title: Grand Prix–Brighton Event Information
 published: null
 column_slug: null

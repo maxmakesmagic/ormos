@@ -2,7 +2,6 @@
 id: n0s0sje5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-11-feature-match-sam-ward-vs-matt-goodall
 title: 'Round 11 Feature Match: Sam Ward vs Matt Goodall'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: p7gjsw7p
 kind: article
 lang: en
-path: /en/articles/arcana/2002/07-02-movie-legends
 title: Movie Legends
 published: '2002-07-02'
 column_slug: arcana

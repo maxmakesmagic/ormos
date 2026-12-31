@@ -2,7 +2,6 @@
 id: x4vv710g
 kind: event
 lang: en
-path: /en/events/2021/vintage-daily-2015-11-23/vintage-daily
 title: Vintage Daily
 published: '2015-11-23'
 column_slug: null

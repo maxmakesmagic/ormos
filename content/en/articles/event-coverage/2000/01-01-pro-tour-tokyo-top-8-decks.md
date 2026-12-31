@@ -2,7 +2,6 @@
 id: e2xv06gh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-tokyo-top-8-decks
 title: Pro Tour Tokyo Top 8 Decks
 published: '2000-01-01'
 column_slug: event-coverage

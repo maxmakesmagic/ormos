@@ -2,7 +2,6 @@
 id: h65wkhpq
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-14-2-vs-gabriel-nassif
 title: 'ラウンド 2: 藤田剛史 vs Gabriel Nassif'
 published: '2002-08-14'
 column_slug: event-coverage

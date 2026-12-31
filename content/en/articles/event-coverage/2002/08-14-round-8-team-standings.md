@@ -2,7 +2,6 @@
 id: nfgbxh7a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-round-8-team-standings
 title: Round 8 Team Standings
 published: '2002-08-14'
 column_slug: event-coverage

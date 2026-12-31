@@ -2,7 +2,6 @@
 id: c54ytg66
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-9-feature-match-rob-swarowski-vs-joel-frank
 title: 'Round 9 Feature Match: Rob Swarowski vs. Joel Frank'
 published: '2015-12-16'
 column_slug: event-coverage

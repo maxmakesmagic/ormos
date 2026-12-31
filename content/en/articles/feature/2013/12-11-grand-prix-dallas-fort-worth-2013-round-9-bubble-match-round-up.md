@@ -2,7 +2,6 @@
 id: xzx78xjd
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-11-grand-prix-dallas-fort-worth-2013-round-9-bubble-match-round-up
 title: GRAND PRIX DALLAS-FORT WORTH 2013 - ROUND 9 BUBBLE-MATCH ROUND-UP
 published: '2013-12-11'
 column_slug: feature

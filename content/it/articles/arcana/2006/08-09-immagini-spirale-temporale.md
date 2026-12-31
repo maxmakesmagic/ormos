@@ -2,7 +2,6 @@
 id: z739h0ya
 kind: article
 lang: it
-path: /it/articles/arcana/2006/08-09-immagini-spirale-temporale
 title: Immagini Spirale Temporale
 published: '2006-08-09'
 column_slug: arcana

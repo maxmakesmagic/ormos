@@ -2,7 +2,6 @@
 id: 65rjkgd6
 kind: event
 lang: nl
-path: /nl/events/2014/gputr14/round-7-results
 title: ROUND 7 RESULTS
 published: '2014-08-09'
 column_slug: null

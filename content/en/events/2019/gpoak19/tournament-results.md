@@ -2,7 +2,6 @@
 id: 4bzafdjn
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/tournament-results
 title: Tournament Results
 published: null
 column_slug: null

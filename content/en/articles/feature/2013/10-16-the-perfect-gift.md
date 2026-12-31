@@ -2,7 +2,6 @@
 id: d2sxwhdy
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-16-the-perfect-gift
 title: The Perfect Gift
 published: '2013-10-16'
 column_slug: feature

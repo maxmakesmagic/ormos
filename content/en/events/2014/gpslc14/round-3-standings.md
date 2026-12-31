@@ -2,7 +2,6 @@
 id: 5r40989d
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2014-09-06'
 column_slug: null

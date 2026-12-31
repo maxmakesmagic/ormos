@@ -2,7 +2,6 @@
 id: dxems7ya
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-6-pairings
 title: Round 6 Pairings
 published: '2010-08-14'
 column_slug: null

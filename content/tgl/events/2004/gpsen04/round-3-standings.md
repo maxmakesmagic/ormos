@@ -2,7 +2,6 @@
 id: agat17fk
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpsen04/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

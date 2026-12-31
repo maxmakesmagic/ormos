@@ -2,7 +2,6 @@
 id: jmakx750
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/07-22-catching-up
 title: Catching Up
 published: '2015-07-22'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: s5yyn79f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-round-1-murray-evans-vs-steven-wolfman
 title: 'Round 1: Murray Evans vs. Steven Wolfman'
 published: '2003-06-20'
 column_slug: event-coverage

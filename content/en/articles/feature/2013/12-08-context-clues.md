@@ -2,7 +2,6 @@
 id: 0tm14ar8
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-context-clues
 title: Context Clues
 published: '2013-12-08'
 column_slug: feature

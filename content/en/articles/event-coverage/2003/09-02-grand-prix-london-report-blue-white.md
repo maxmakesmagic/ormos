@@ -2,7 +2,6 @@
 id: txjq3xw0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-02-grand-prix-london-report-blue-white
 title: Grand Prix-London Report – Blue-White
 published: '2003-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 57tdkeyq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-22-cube-decklists-red-pod
 title: 'Cube Decklists: Red Pod'
 published: '2013-03-22'
 column_slug: event-coverage

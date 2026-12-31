@@ -2,7 +2,6 @@
 id: x12dmz23
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/02-05-what-to-expect-at-the-pro-tour
 title: What to Expect at the Pro Tour
 published: '2016-02-05'
 column_slug: top-decks

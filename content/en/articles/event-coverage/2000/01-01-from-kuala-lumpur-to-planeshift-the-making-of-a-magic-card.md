@@ -2,7 +2,6 @@
 id: e0dj7eha
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-from-kuala-lumpur-to-planeshift-the-making-of-a-magic-card
 title: From Kuala Lumpur to Planeshift, the making of a Magic card
 published: '2000-01-01'
 column_slug: event-coverage

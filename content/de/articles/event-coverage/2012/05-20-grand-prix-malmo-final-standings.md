@@ -2,7 +2,6 @@
 id: zs9ypvfn
 kind: event
 lang: de
-path: /de/articles/event-coverage/2012/05-20-grand-prix-malmo-final-standings
 title: Grand Prix Malmo Final Standings
 published: '2012-05-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2t1haydf
 kind: article
 lang: en
-path: /en/articles/feature/2007/01-04-grand-prixamsterdam
 title: Grand Prix–Amsterdam
 published: '2007-01-04'
 column_slug: feature

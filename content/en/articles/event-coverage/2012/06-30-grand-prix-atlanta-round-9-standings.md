@@ -2,7 +2,6 @@
 id: 1mg9dgce
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-30-grand-prix-atlanta-round-9-standings
 title: Grand Prix Atlanta Round 9 Standings
 published: '2012-06-30'
 column_slug: event-coverage

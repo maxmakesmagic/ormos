@@ -2,7 +2,6 @@
 id: fr40ct9r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-25-round-10-results-2009-france-national-championship
 title: Round 10 Results 2009 France National Championship
 published: '2009-07-25'
 column_slug: event-coverage

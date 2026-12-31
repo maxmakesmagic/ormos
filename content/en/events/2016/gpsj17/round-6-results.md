@@ -2,7 +2,6 @@
 id: f65v4q75
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-01-28'
 column_slug: null

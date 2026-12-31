@@ -2,7 +2,6 @@
 id: edejzmzg
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/10-25-round-11-results
 title: Round 11 Results
 published: '2015-10-25'
 column_slug: event-coverage

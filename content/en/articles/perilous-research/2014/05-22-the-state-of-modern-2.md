@@ -2,7 +2,6 @@
 id: a80p7ws3
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/05-22-the-state-of-modern-2
 title: The State of Modern
 published: '2014-05-22'
 column_slug: perilous-research

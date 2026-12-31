@@ -2,7 +2,6 @@
 id: ct30gqgt
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/04-15-stop-thief
 title: Stop! Thief!
 published: '2014-04-15'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: bd2fr2bd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-standings-by-team
 title: Round 6 Standings (by Team)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: t7703h8t
 kind: event
 lang: it
-path: /it/events/2012/wmc12/feature-teams-of-the-world-magic-cup
 title: 'Feature: Teams of the World Magic Cup'
 published: '2012-08-18'
 column_slug: null

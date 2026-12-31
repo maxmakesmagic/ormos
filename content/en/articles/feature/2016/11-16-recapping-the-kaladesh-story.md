@@ -2,7 +2,6 @@
 id: 83h79ech
 kind: article
 lang: en
-path: /en/articles/feature/2016/11-16-recapping-the-kaladesh-story
 title: Recapping the Kaladesh Story
 published: '2016-11-16'
 column_slug: feature

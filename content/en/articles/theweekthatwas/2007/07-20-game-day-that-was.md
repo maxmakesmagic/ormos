@@ -2,7 +2,6 @@
 id: 0x0md3kc
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/07-20-game-day-that-was
 title: Game Day That Was
 published: '2007-07-20'
 column_slug: theweekthatwas

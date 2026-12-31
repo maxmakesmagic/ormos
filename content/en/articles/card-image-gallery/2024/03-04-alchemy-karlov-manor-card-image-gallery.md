@@ -2,7 +2,6 @@
 id: bv2tn9k8
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2024/03-04-alchemy-karlov-manor-card-image-gallery
 title: 'Alchemy: Karlov Manor Card Image Gallery'
 published: '2024-03-04'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: a838a4gz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/11-11-grand-prix-rotterdam
 title: Grand Prix Rotterdam
 published: '2016-11-11'
 column_slug: event-coverage

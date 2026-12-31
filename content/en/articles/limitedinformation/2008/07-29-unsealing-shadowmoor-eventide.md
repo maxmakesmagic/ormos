@@ -2,7 +2,6 @@
 id: 410sk0qb
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/07-29-unsealing-shadowmoor-eventide
 title: Unsealing Shadowmoor / Eventide
 published: '2008-07-29'
 column_slug: limitedinformation

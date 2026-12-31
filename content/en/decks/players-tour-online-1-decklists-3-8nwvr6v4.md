@@ -2,7 +2,6 @@
 id: 8nwvr6v4
 kind: deck
 lang: en
-path: /en/decks/players-tour-online-1-decklists-3-8nwvr6v4
 title: Players Tour Online 1 Decklists 3
 published: null
 event_code: null

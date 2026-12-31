@@ -2,7 +2,6 @@
 id: 5m7ej59x
 kind: article
 lang: fr
-path: /fr/articles/event-coverage/undated/encore-un-julien-en-vedette-francaise
 title: Encore un Julien en vedette française
 published: null
 column_slug: event-coverage

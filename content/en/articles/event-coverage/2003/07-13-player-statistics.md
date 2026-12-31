@@ -2,7 +2,6 @@
 id: hc8z5f0c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-player-statistics
 title: Player Statistics
 published: '2003-07-13'
 column_slug: event-coverage

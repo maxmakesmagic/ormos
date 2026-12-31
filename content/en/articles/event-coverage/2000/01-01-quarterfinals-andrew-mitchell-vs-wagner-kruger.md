@@ -2,7 +2,6 @@
 id: t33zesnp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-andrew-mitchell-vs-wagner-kruger
 title: 'Quarterfinals: Andrew Mitchell vs. Wagner Kruger'
 published: '2000-01-01'
 column_slug: event-coverage

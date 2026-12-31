@@ -2,7 +2,6 @@
 id: tym4cjwp
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-10-results
 title: Round 10 Results
 published: '2018-09-19'
 column_slug: null

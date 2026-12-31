@@ -2,7 +2,6 @@
 id: x8m51srh
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-x8m51srh
 title: 9-32 Decklists
 published: 2016-06-26
 event_code: null

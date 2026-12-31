@@ -2,7 +2,6 @@
 id: dz6anvnj
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/10-16-pro-tour-battle-for-zendikar-faq
 title: Pro Tour Battle for Zendikar FAQ
 published: '2015-10-16'
 column_slug: organized-play

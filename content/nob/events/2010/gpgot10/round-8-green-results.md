@@ -2,7 +2,6 @@
 id: bv9k4g68
 kind: event
 lang: nob
-path: /nob/events/2010/gpgot10/round-8-green-results
 title: Round 8 Green Results
 published: '2010-08-28'
 column_slug: null

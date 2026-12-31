@@ -2,7 +2,6 @@
 id: 42x3gjnm
 kind: article
 lang: en
-path: /en/articles/announcements/2023/08-03-commander-masters-update-bulletin
 title: Commander Masters Update Bulletin
 published: '2023-08-03'
 column_slug: announcements

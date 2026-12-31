@@ -2,7 +2,6 @@
 id: pvhyecbc
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-16-the-lore-of-core-set-2021-on-the-cards
 title: The Lore of Core Set 2021 on the Cards
 published: '2020-06-16'
 column_slug: feature

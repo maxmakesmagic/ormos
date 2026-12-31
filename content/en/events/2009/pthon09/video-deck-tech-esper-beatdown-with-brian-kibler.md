@@ -2,7 +2,6 @@
 id: cwrejf1k
 kind: event
 lang: en
-path: /en/events/2009/pthon09/video-deck-tech-esper-beatdown-with-brian-kibler
 title: 'Video Deck Tech: Esper Beatdown with Brian Kibler'
 published: '2009-06-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bb7fcbqe
 kind: event
 lang: fr
-path: /fr/events/2002/gprei02/que-font-nos-petits-gars
 title: Que font nos petits gars ?
 published: null
 column_slug: null

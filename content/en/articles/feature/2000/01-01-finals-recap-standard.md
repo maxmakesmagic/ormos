@@ -2,7 +2,6 @@
 id: t316ky8a
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-finals-recap-standard
 title: Finals Recap - Standard
 published: '2000-01-01'
 column_slug: feature

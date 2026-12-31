@@ -2,7 +2,6 @@
 id: shqc6ng9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-last-chance-qualifier-metagame
 title: Last Chance Qualifier Metagame
 published: '2002-11-08'
 column_slug: event-coverage

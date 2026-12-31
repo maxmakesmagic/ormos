@@ -2,7 +2,6 @@
 id: f3xtpj60
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/08-29-2005-vintage-championship-5
 title: 2005 Vintage Championship
 published: '2005-08-29'
 column_slug: event-coverage

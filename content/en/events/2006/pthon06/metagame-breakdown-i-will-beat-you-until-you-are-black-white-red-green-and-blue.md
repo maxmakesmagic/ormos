@@ -2,7 +2,6 @@
 id: t61y0g1f
 kind: event
 lang: en
-path: /en/events/2006/pthon06/metagame-breakdown-i-will-beat-you-until-you-are-black-white-red-green-and-blue
 title: 'Metagame Breakdown: I Will Beat You Until You Are Black, White, Red, Green,
   and Blue'
 published: null

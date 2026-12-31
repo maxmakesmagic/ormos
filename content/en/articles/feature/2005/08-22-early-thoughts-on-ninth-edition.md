@@ -2,7 +2,6 @@
 id: s8zpcmn6
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-22-early-thoughts-on-ninth-edition
 title: Early Thoughts on Ninth Edition
 published: '2005-08-22'
 column_slug: feature

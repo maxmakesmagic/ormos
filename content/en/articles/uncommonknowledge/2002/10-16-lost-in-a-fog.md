@@ -2,7 +2,6 @@
 id: 7xfv8bna
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/10-16-lost-in-a-fog
 title: Lost in a Fog
 published: '2002-10-16'
 column_slug: uncommonknowledge

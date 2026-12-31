@@ -2,7 +2,6 @@
 id: 0s821hh0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-09-auction-of-the-people-2002
 title: Auction of the People 2002
 published: '2002-10-09'
 column_slug: event-coverage

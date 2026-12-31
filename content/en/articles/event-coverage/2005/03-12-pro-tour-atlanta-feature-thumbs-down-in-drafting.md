@@ -2,7 +2,6 @@
 id: w7j2xzgx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-pro-tour-atlanta-feature-thumbs-down-in-drafting
 title: 'Pro Tour Atlanta Feature: Thumbs Down in Drafting'
 published: '2005-03-12'
 column_slug: event-coverage

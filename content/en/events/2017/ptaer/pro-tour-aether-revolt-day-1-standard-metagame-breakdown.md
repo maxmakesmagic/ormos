@@ -2,7 +2,6 @@
 id: jnnhergw
 kind: event
 lang: en
-path: /en/events/2017/ptaer/pro-tour-aether-revolt-day-1-standard-metagame-breakdown
 title: Pro Tour Aether Revolt Day 1 Standard Metagame Breakdown
 published: '2017-02-03'
 column_slug: null

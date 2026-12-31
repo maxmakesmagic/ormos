@@ -2,7 +2,6 @@
 id: gvyjnwj5
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/06-01-magus-of-the-bridge
 title: Magus of the Bridge
 published: '2021-06-01'
 column_slug: card-preview

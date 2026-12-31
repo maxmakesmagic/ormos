@@ -2,7 +2,6 @@
 id: cssx318m
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/07-31-wallpaper-of-the-week-elvish-mystic
 title: 'Wallpaper of the Week: Elvish Mystic'
 published: '2013-07-31'
 column_slug: wallpapers

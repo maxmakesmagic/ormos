@@ -2,7 +2,6 @@
 id: vhr539qq
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/04-16-this-aint-your-fathers-gregorian-chant
 title: This Ain't Your Father's Gregorian Chant
 published: '2013-04-16'
 column_slug: seriousfun

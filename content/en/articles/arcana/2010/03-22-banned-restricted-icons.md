@@ -2,7 +2,6 @@
 id: 5jjcy4x1
 kind: article
 lang: en
-path: /en/articles/arcana/2010/03-22-banned-restricted-icons
 title: Banned/Restricted Icons
 published: '2010-03-22'
 column_slug: arcana

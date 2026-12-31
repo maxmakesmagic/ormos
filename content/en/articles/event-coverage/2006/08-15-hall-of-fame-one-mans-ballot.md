@@ -2,7 +2,6 @@
 id: kvtkfag4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-15-hall-of-fame-one-mans-ballot
 title: 'Hall of Fame: One Man''s Ballot'
 published: '2006-08-15'
 column_slug: event-coverage

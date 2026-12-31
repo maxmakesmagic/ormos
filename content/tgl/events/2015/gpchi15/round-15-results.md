@@ -2,7 +2,6 @@
 id: 9t00tk8r
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-05-31'
 column_slug: null

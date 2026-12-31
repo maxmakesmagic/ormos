@@ -2,7 +2,6 @@
 id: z48jqe1a
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/12-05-introducing-the-new-magic-online-premier-play-program
 title: Introducing the New Magic Online Premier Play Program
 published: '2019-12-05'
 column_slug: magiconline

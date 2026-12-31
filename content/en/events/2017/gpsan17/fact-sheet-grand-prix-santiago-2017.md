@@ -2,7 +2,6 @@
 id: jttetzpn
 kind: event
 lang: en
-path: /en/events/2017/gpsan17/fact-sheet-grand-prix-santiago-2017
 title: FACT SHEET GRAND PRIX SANTIAGO 2017
 published: null
 column_slug: null

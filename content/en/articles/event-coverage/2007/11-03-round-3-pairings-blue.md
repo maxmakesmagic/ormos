@@ -2,7 +2,6 @@
 id: bgph3s80
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-3-pairings-blue
 title: Round 3 Pairings (Blue)
 published: '2007-11-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1tecank4
 kind: deck
 lang: en
-path: /en/decks/mol138832-1tecank4
 title: Magic Online Premier Event Top 8 Decklists (mol138832)
 published: null
 event_code: null

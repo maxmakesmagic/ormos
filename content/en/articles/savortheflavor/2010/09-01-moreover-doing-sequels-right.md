@@ -2,7 +2,6 @@
 id: b6b8b4n9
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/09-01-moreover-doing-sequels-right
 title: 'Moreover: Doing Sequels Right'
 published: '2010-09-01'
 column_slug: savortheflavor

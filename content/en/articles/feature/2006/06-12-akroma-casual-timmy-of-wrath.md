@@ -2,7 +2,6 @@
 id: 062mfhqp
 kind: article
 lang: en
-path: /en/articles/feature/2006/06-12-akroma-casual-timmy-of-wrath
 title: Akroma, Casual Timmy of Wrath
 published: '2006-06-12'
 column_slug: feature

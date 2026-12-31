@@ -2,7 +2,6 @@
 id: 1xrf7xqa
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/04-05-unhinged-or-no
 title: Unhinged or No?
 published: '2004-04-05'
 column_slug: makingmagic

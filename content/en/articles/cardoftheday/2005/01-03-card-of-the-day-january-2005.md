@@ -2,7 +2,6 @@
 id: fsynbk7x
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2005/01-03-card-of-the-day-january-2005
 title: Card of the Day - January, 2005
 published: '2005-01-03'
 column_slug: cardoftheday

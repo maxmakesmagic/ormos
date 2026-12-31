@@ -2,7 +2,6 @@
 id: 09f9qrse
 kind: event
 lang: it
-path: /it/events/2014/ptktk/round-16-standings
 title: ROUND 16 STANDINGS
 published: '2014-10-11'
 column_slug: null

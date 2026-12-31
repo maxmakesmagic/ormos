@@ -2,7 +2,6 @@
 id: qq497d94
 kind: event
 lang: nl
-path: /nl/events/2013/gplon13/grand-prix-london-round-5-pairings
 title: Grand Prix London Round 5 Pairings
 published: '2013-02-09'
 column_slug: null

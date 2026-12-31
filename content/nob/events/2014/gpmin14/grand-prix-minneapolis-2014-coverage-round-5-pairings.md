@@ -2,7 +2,6 @@
 id: t6fk0zdd
 kind: event
 lang: nob
-path: /nob/events/2014/gpmin14/grand-prix-minneapolis-2014-coverage-round-5-pairings
 title: Grand Prix Minneapolis 2014 Coverage Round 5 Pairings
 published: '2014-05-10'
 column_slug: null

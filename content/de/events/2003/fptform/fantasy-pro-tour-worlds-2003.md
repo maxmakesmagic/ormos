@@ -2,7 +2,6 @@
 id: d2sk4ajk
 kind: event
 lang: de
-path: /de/events/2003/fptform/fantasy-pro-tour-worlds-2003
 title: Fantasy Pro Tour Worlds 2003
 published: null
 column_slug: null

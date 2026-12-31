@@ -2,7 +2,6 @@
 id: gjd6473t
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03/2-vs
 title: 'ラウンド 2: 小宮 忠義 vs. 新国 文仁'
 published: null
 column_slug: null

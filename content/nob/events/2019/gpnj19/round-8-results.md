@@ -2,7 +2,6 @@
 id: n4cvjvsd
 kind: event
 lang: nob
-path: /nob/events/2019/gpnj19/round-8-results
 title: Round 8 Results
 published: '2019-01-24'
 column_slug: null

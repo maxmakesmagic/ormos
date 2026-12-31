@@ -2,7 +2,6 @@
 id: zz5qdyh2
 kind: article
 lang: en
-path: /en/articles/arcana/2015/12-08-ask-a-planeswalker
 title: Ask a Planeswalker
 published: '2015-12-08'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ay6s166p
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-funtainment-berlin
 title: 'Zendikar Game Day: FUNtainment, Berlin'
 published: null
 column_slug: null

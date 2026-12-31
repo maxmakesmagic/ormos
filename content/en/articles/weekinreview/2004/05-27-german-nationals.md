@@ -2,7 +2,6 @@
 id: jynwb5xm
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/05-27-german-nationals
 title: German Nationals
 published: '2004-05-27'
 column_slug: weekinreview

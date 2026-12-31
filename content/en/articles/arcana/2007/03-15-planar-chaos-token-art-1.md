@@ -2,7 +2,6 @@
 id: qp78gbb1
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-15-planar-chaos-token-art-1
 title: Planar Chaos Token Art 1
 published: '2007-03-15'
 column_slug: arcana

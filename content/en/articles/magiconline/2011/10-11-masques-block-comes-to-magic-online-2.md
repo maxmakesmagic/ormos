@@ -2,7 +2,6 @@
 id: b2ejzj7w
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/10-11-masques-block-comes-to-magic-online-2
 title: Masques Block Comes to Magic Online
 published: '2011-10-11'
 column_slug: magiconline

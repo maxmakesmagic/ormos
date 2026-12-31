@@ -2,7 +2,6 @@
 id: 827psyv4
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/12-vs-gabriel-nassif
 title: 'ラウンド 12: 浅原晃 vs. Gabriel Nassif'
 published: null
 column_slug: null

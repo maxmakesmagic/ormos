@@ -2,7 +2,6 @@
 id: 9y923569
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-22-video-day-four-wrap-up
 title: 'Video: Day Four Wrap-up'
 published: '2009-11-22'
 column_slug: event-coverage

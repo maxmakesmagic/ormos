@@ -2,7 +2,6 @@
 id: 5jsk817c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-kuniyoshi-ishii-vs-dirk-baberowski
 title: 'Round 7: Kuniyoshi Ishii vs. Dirk Baberowski'
 published: '2000-01-01'
 column_slug: event-coverage

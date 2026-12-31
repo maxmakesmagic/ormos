@@ -2,7 +2,6 @@
 id: thxkchvs
 kind: event
 lang: en
-path: /en/events/2009/aunat09/round-5-results
 title: Round 5 Results
 published: '2009-07-17'
 column_slug: null

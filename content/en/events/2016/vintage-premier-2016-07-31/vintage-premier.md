@@ -2,7 +2,6 @@
 id: fmx6awzq
 kind: event
 lang: en
-path: /en/events/2016/vintage-premier-2016-07-31/vintage-premier
 title: Vintage Premier
 published: '2016-07-31'
 column_slug: null

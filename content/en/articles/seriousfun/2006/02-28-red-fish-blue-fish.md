@@ -2,7 +2,6 @@
 id: s1np5tv6
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/02-28-red-fish-blue-fish
 title: Red Fish, Blue Fish
 published: '2006-02-28'
 column_slug: seriousfun

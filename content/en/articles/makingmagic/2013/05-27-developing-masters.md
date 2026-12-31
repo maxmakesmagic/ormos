@@ -2,7 +2,6 @@
 id: 4rv5w7ne
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/05-27-developing-masters
 title: Developing Masters
 published: '2013-05-27'
 column_slug: makingmagic

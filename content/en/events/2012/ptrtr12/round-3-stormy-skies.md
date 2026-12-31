@@ -2,7 +2,6 @@
 id: 2f74b4p4
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/round-3-stormy-skies
 title: 'Round 3: Stormy Skies'
 published: '2012-10-19'
 column_slug: null

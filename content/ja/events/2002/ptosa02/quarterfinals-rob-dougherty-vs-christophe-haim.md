@@ -2,7 +2,6 @@
 id: ry7nxvvw
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/quarterfinals-rob-dougherty-vs-christophe-haim
 title: '準々決勝: Robert Dougherty vs. Christophe Haim'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5pyqtp58
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/undated/round-7-pairings-by-table
 title: Round 7 Pairings (by Table)
 published: null
 column_slug: event-coverage

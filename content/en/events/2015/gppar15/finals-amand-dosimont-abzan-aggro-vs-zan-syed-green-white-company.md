@@ -2,7 +2,6 @@
 id: wgxrpf52
 kind: event
 lang: en
-path: /en/events/2015/gppar15/finals-amand-dosimont-abzan-aggro-vs-zan-syed-green-white-company
 title: Finals - Amand Dosimont (Abzan Aggro) vs. Zan Syed (Green/White Company)
 published: '2015-05-10'
 column_slug: null

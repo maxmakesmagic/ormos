@@ -2,7 +2,6 @@
 id: 3f1f84db
 kind: story
 lang: en
-path: /story/planeswalkers/urza
 title: Urza
 published: null
 authors: []

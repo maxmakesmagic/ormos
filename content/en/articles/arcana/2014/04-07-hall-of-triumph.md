@@ -2,7 +2,6 @@
 id: fr2k7xv5
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-07-hall-of-triumph
 title: Hall of Triumph
 published: '2014-04-07'
 column_slug: arcana

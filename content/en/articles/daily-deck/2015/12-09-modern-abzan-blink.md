@@ -2,7 +2,6 @@
 id: gtrc5t6x
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/12-09-modern-abzan-blink
 title: Modern Abzan Blink
 published: '2015-12-09'
 column_slug: daily-deck

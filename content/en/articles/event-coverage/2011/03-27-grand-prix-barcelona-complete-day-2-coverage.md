@@ -2,7 +2,6 @@
 id: 34j44p19
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/03-27-grand-prix-barcelona-complete-day-2-coverage
 title: Grand Prix Barcelona - Complete Day 2 Coverage
 published: '2011-03-27'
 column_slug: event-coverage

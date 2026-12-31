@@ -2,7 +2,6 @@
 id: d6pqxj1d
 kind: event
 lang: en
-path: /en/events/2012/wmc12/feature-the-fourth-man
 title: 'Feature: The Fourth Man'
 published: '2012-08-18'
 column_slug: null

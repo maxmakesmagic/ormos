@@ -2,7 +2,6 @@
 id: ydp7eatn
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-11-18'
 column_slug: null

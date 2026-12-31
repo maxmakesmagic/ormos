@@ -2,7 +2,6 @@
 id: 7tj5x750
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/feature-draft-skills-or-opens
 title: 'Feature: Draft Skills or Opens?'
 published: null
 column_slug: null

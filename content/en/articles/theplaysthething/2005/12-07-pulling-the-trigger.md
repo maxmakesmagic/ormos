@@ -2,7 +2,6 @@
 id: d8qcm64v
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/12-07-pulling-the-trigger
 title: Pulling the Trigger
 published: '2005-12-07'
 column_slug: theplaysthething

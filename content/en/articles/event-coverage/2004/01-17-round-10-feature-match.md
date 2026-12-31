@@ -2,7 +2,6 @@
 id: d4gr3fab
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-round-10-feature-match
 title: 'Round 10 Feature Match:'
 published: '2004-01-17'
 column_slug: event-coverage

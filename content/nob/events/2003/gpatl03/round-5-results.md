@@ -2,7 +2,6 @@
 id: z9jyy2hy
 kind: event
 lang: nob
-path: /nob/events/2003/gpatl03/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: paacz9pn
 kind: article
 lang: en
-path: /en/articles/arcana/2009/06-03-its-shoe-time
 title: It's Shoe Time!
 published: '2009-06-03'
 column_slug: arcana

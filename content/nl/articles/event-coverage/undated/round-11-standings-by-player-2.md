@@ -2,7 +2,6 @@
 id: jhgqwhyx
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-11-standings-by-player-2
 title: Round 11 Standings (by Player)
 published: null
 column_slug: event-coverage

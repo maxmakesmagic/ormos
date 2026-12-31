@@ -2,7 +2,6 @@
 id: y81d4z94
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/09-02-round-6-pairings-by-player
 title: Round 6 Pairings (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

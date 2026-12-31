@@ -2,7 +2,6 @@
 id: a7x7wtfa
 kind: event
 lang: en
-path: /en/events/2016/gppar16/fact-sheet-grand-prix-paris-2016
 title: FACT SHEET GRAND PRIX PARIS 2016
 published: null
 column_slug: null

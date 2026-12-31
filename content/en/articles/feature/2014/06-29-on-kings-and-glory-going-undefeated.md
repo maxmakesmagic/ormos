@@ -2,7 +2,6 @@
 id: h9nxeqfb
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-on-kings-and-glory-going-undefeated
 title: 'ON KINGS AND GLORY: GOING UNDEFEATED'
 published: '2014-06-29'
 column_slug: feature

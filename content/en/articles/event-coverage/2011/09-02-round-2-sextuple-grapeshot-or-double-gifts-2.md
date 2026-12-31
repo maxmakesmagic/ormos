@@ -2,7 +2,6 @@
 id: 51zaarh8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-02-round-2-sextuple-grapeshot-or-double-gifts-2
 title: 'Round 2: Sextuple Grapeshot or Double Gifts?'
 published: '2011-09-02'
 column_slug: event-coverage

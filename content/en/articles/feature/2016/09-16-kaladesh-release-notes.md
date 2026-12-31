@@ -2,7 +2,6 @@
 id: 8a0xqe8j
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-16-kaladesh-release-notes
 title: Kaladesh Release Notes
 published: '2016-09-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 04yarwz9
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/02-02-guildpact-release-avatars
 title: Guildpact Release Avatars
 published: '2006-02-02'
 column_slug: intotheaether

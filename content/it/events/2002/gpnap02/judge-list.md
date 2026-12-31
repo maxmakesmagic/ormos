@@ -2,7 +2,6 @@
 id: 7w0j6qwx
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/judge-list
 title: Judge List
 published: null
 column_slug: null

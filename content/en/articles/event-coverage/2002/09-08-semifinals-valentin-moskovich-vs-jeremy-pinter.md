@@ -2,7 +2,6 @@
 id: h2zgw8g8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-semifinals-valentin-moskovich-vs-jeremy-pinter
 title: 'Semifinals: Valentin Moskovich vs. Jeremy Pinter'
 published: '2002-09-08'
 column_slug: event-coverage

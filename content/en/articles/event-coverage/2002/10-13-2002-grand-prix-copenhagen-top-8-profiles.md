@@ -2,7 +2,6 @@
 id: 096610t3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-2002-grand-prix-copenhagen-top-8-profiles
 title: 2002 Grand Prix Copenhagen Top 8 Profiles
 published: '2002-10-13'
 column_slug: event-coverage

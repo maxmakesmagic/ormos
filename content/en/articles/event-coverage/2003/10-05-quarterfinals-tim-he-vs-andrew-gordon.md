@@ -2,7 +2,6 @@
 id: kbsbcfyw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-05-quarterfinals-tim-he-vs-andrew-gordon
 title: 'Quarterfinals: Tim He vs. Andrew Gordon'
 published: '2003-10-05'
 column_slug: event-coverage

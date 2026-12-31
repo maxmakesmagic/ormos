@@ -2,7 +2,6 @@
 id: yczrq5z5
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/05-06-round-12-results
 title: Round 12 Results
 published: '2006-05-06'
 column_slug: event-coverage

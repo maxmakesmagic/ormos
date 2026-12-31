@@ -2,7 +2,6 @@
 id: ga2c16hy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/facts-book
 title: Facts Book
 published: null
 column_slug: event-coverage

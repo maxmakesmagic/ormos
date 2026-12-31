@@ -2,7 +2,6 @@
 id: tvgh2eez
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2011/07-23-france-nationals-day-2-coverage
 title: 'France Nationals: Day 2 Coverage'
 published: '2011-07-23'
 column_slug: event-coverage

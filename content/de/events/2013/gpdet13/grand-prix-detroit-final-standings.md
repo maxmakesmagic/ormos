@@ -2,7 +2,6 @@
 id: mgpm6gzj
 kind: event
 lang: de
-path: /de/events/2013/gpdet13/grand-prix-detroit-final-standings
 title: Grand Prix Detroit Final Standings
 published: '2013-09-15'
 column_slug: null

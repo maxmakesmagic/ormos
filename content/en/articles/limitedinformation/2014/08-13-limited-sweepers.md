@@ -2,7 +2,6 @@
 id: 83zt1x6s
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/08-13-limited-sweepers
 title: Limited Sweepers
 published: '2014-08-13'
 column_slug: limitedinformation

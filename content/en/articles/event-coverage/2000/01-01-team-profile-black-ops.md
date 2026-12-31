@@ -2,7 +2,6 @@
 id: fzyps278
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-profile-black-ops
 title: Team Profile - Black Ops
 published: '2000-01-01'
 column_slug: event-coverage

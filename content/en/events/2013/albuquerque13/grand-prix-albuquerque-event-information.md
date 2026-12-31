@@ -2,7 +2,6 @@
 id: rtw7fspf
 kind: event
 lang: en
-path: /en/events/2013/albuquerque13/grand-prix-albuquerque-event-information
 title: Grand Prix Albuquerque Event Information
 published: null
 column_slug: null

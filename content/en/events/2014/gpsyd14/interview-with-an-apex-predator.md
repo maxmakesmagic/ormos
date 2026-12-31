@@ -2,7 +2,6 @@
 id: hyz2z8pc
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/interview-with-an-apex-predator
 title: INTERVIEW WITH AN APEX PREDATOR
 published: '2014-08-23'
 column_slug: null

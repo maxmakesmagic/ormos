@@ -2,7 +2,6 @@
 id: 2pm49tp8
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-08-scorch-the-villagers
 title: Scorch the Villagers
 published: '2012-03-08'
 column_slug: arcana

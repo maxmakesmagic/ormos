@@ -2,7 +2,6 @@
 id: 780gx8xz
 kind: deck
 lang: en
-path: /en/decks/modern-last-chance-trial-winning-decklists-780gx8xz
 title: Modern Last Chance Trial Winning Decklists
 published: 2018-12-08
 event_code: null

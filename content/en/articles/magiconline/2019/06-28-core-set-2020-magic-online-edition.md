@@ -2,7 +2,6 @@
 id: wwh9s1pe
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/06-28-core-set-2020-magic-online-edition
 title: 'Core Set 2020: Magic Online Edition'
 published: '2019-06-28'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 9xyht3qw
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-grand-prix-melbourne-2014-round-3-pairings
 title: GRAND PRIX MELBOURNE 2014 ROUND 3 PAIRINGS
 published: '2014-03-02'
 column_slug: feature

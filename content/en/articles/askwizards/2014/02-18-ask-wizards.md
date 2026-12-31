@@ -2,7 +2,6 @@
 id: r2krapk2
 kind: article
 lang: en
-path: /en/articles/askwizards/2014/02-18-ask-wizards
 title: Ask Wizards
 published: '2014-02-18'
 column_slug: askwizards

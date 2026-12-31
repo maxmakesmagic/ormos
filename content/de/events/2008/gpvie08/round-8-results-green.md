@@ -2,7 +2,6 @@
 id: 3q8s1qz5
 kind: event
 lang: de
-path: /de/events/2008/gpvie08/round-8-results-green
 title: Round 8 Results (Green)
 published: null
 column_slug: null

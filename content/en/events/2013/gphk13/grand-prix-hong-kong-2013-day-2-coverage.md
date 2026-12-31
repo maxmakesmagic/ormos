@@ -2,7 +2,6 @@
 id: 5r2k1wd9
 kind: event
 lang: en
-path: /en/events/2013/gphk13/grand-prix-hong-kong-2013-day-2-coverage
 title: Grand Prix Hong Kong 2013 Day 2 Coverage
 published: '2013-10-20'
 column_slug: null

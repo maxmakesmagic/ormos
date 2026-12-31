@@ -2,7 +2,6 @@
 id: 8m5tjqay
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/06-30-ten-mind-blowing-head-turning-bullets-on-chandra-the-firebrand
 title: Ten Mind-Blowing, Head-Turning Bullets on Chandra, the Firebrand
 published: '2011-06-30'
 column_slug: top-decks

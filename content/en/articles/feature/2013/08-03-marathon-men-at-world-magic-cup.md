@@ -2,7 +2,6 @@
 id: 2xe72k23
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-03-marathon-men-at-world-magic-cup
 title: Marathon Men at World Magic Cup
 published: '2013-08-03'
 column_slug: feature

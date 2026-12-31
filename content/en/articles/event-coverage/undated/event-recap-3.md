@@ -2,7 +2,6 @@
 id: 4affsgtr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/event-recap-3
 title: Event Recap
 published: null
 column_slug: event-coverage

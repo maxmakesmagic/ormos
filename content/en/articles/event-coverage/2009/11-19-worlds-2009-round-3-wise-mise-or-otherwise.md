@@ -2,7 +2,6 @@
 id: dj6nvp75
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-19-worlds-2009-round-3-wise-mise-or-otherwise
 title: 'Worlds 2009 Round 3: Wise, Mise, or Otherwise'
 published: '2009-11-19'
 column_slug: event-coverage

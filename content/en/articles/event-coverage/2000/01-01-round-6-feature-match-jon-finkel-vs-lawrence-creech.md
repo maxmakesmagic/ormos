@@ -2,7 +2,6 @@
 id: q4mmz6eb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-feature-match-jon-finkel-vs-lawrence-creech
 title: 'Round 6 Feature Match: Jon Finkel vs. Lawrence Creech'
 published: '2000-01-01'
 column_slug: event-coverage

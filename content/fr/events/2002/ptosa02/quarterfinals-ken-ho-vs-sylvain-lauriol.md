@@ -2,7 +2,6 @@
 id: b8hj12kn
 kind: event
 lang: fr
-path: /fr/events/2002/ptosa02/quarterfinals-ken-ho-vs-sylvain-lauriol
 title: Nicolas Olivieri contre Olivier Ruel
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: afazg9ta
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-10-29'
 column_slug: null

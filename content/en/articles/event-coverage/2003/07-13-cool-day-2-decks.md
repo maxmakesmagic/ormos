@@ -2,7 +2,6 @@
 id: d4a582kj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-cool-day-2-decks
 title: Cool Day 2 Decks
 published: '2003-07-13'
 column_slug: event-coverage

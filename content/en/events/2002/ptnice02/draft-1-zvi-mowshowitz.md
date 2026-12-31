@@ -2,7 +2,6 @@
 id: 81nasz2s
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/draft-1-zvi-mowshowitz
 title: 'Draft 1: Zvi Mowshowitz'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8k0c2tts
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/05-05-the-college-cup-is-here-for-strixhaven
 title: The College Cup Is Here for Strixhaven
 published: '2021-05-05'
 column_slug: mtg-arena

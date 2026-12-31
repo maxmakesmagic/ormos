@@ -2,7 +2,6 @@
 id: gwetdazw
 kind: event
 lang: en
-path: /en/events/2017/ptxln/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-11-03'
 column_slug: null

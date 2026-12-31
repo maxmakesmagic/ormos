@@ -2,7 +2,6 @@
 id: hy8rtk6z
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/06-21-the-walking-grave
 title: The Walking Grave
 published: '2013-06-21'
 column_slug: daily-deck

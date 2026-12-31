@@ -2,7 +2,6 @@
 id: 6vatxm6g
 kind: event
 lang: nl
-path: /nl/events/2008/gpind08/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

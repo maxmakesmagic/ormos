@@ -2,7 +2,6 @@
 id: fqwmhzwd
 kind: event
 lang: en
-path: /en/events/2020/pioneer-showcase-last-chance-2020-08-11/pioneer-showcase-last-chance
 title: Pioneer Showcase Last Chance
 published: '2020-08-11'
 column_slug: null

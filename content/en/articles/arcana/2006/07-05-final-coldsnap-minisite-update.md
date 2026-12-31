@@ -2,7 +2,6 @@
 id: ezqmyd54
 kind: article
 lang: en
-path: /en/articles/arcana/2006/07-05-final-coldsnap-minisite-update
 title: Final Coldsnap Minisite Update!
 published: '2006-07-05'
 column_slug: arcana

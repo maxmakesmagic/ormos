@@ -2,7 +2,6 @@
 id: ysth6hxd
 kind: event
 lang: en
-path: /en/events/2007/gpdal07/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

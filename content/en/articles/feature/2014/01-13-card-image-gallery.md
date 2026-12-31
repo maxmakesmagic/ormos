@@ -2,7 +2,6 @@
 id: mw3kfhct
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-13-card-image-gallery
 title: Card Image Gallery
 published: '2014-01-13'
 column_slug: feature

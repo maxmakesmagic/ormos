@@ -2,7 +2,6 @@
 id: 5kezwveh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-kai-budde-vs-bob-maher
 title: 'Round 2: Kai Budde vs. Bob Maher'
 published: '2000-01-01'
 column_slug: event-coverage

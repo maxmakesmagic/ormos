@@ -2,7 +2,6 @@
 id: t8rz1rj1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-29-block-constructed-deck-lists-of-top-8-competitors
 title: Block Constructed Deck Lists of Top 8 Competitors
 published: '2010-05-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ddjza4by
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-country-breakdown
 title: Country Breakdown
 published: '2003-05-08'
 column_slug: event-coverage

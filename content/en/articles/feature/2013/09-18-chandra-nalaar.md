@@ -2,7 +2,6 @@
 id: 6ctz2ahm
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-chandra-nalaar
 title: CHANDRA NALAAR
 published: '2013-09-18'
 column_slug: feature

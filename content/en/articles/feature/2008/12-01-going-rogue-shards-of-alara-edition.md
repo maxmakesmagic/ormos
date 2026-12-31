@@ -2,7 +2,6 @@
 id: a4gweenn
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-01-going-rogue-shards-of-alara-edition
 title: Going Rogue – Shards of Alara Edition
 published: '2008-12-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ydcbhg9y
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/07-05-friday-nights-prereleasing
 title: Friday Nights—"Prereleasing"
 published: '2013-07-05'
 column_slug: makingmagic

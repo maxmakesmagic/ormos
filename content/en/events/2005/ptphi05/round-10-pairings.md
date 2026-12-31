@@ -2,7 +2,6 @@
 id: 100e9104
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

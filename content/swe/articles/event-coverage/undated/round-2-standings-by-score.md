@@ -2,7 +2,6 @@
 id: wcja1a42
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/undated/round-2-standings-by-score
 title: Round 2 Standings (by Score)
 published: null
 column_slug: event-coverage

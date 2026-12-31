@@ -2,7 +2,6 @@
 id: ncvt51gf
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/01-09-standard-champs-659224214
 title: 'Standard Champs #659224214'
 published: '2014-01-09'
 column_slug: magic-online-results

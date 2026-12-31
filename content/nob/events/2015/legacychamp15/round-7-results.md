@@ -2,7 +2,6 @@
 id: 7nj2gemw
 kind: event
 lang: nob
-path: /nob/events/2015/legacychamp15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-08-22'
 column_slug: null

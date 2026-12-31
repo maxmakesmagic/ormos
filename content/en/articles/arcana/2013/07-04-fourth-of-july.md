@@ -2,7 +2,6 @@
 id: h4yx1nsy
 kind: article
 lang: en
-path: /en/articles/arcana/2013/07-04-fourth-of-july
 title: Fourth of July
 published: '2013-07-04'
 column_slug: arcana

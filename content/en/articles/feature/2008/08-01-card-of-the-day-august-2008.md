@@ -2,7 +2,6 @@
 id: d604f5a5
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-01-card-of-the-day-august-2008
 title: Card of the Day - August, 2008
 published: '2008-08-01'
 column_slug: feature

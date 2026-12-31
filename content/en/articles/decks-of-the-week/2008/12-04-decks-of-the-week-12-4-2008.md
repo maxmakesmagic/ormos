@@ -2,7 +2,6 @@
 id: eew0r6h1
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2008/12-04-decks-of-the-week-12-4-2008
 title: 'Decks of the Week: 12/4/2008'
 published: '2008-12-04'
 column_slug: decks-of-the-week

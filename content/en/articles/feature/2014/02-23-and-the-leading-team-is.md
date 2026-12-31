@@ -2,7 +2,6 @@
 id: p964d5av
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-23-and-the-leading-team-is
 title: AND THE LEADING TEAM IS...
 published: '2014-02-23'
 column_slug: feature

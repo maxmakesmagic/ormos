@@ -2,7 +2,6 @@
 id: 5req0qp1
 kind: article
 lang: en
-path: /en/articles/feature/2003/05-12-scourge-prerelease-primer
 title: Scourge Prerelease Primer
 published: '2003-05-12'
 column_slug: feature

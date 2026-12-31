@@ -2,7 +2,6 @@
 id: jar7k6gd
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/semifinals-2
 title: 'Semifinals:'
 published: null
 column_slug: null

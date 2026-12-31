@@ -2,7 +2,6 @@
 id: kd6dv8tc
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/evolving-four-color-rites-four-color-rites-with-josh-utter-leyton
 title: Evolving Four-Color Rites (Four-Color Rites with Josh Utter-Leyton)
 published: '2016-05-29'
 column_slug: null

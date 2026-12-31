@@ -2,7 +2,6 @@
 id: sgr1skq9
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-31-glimpsing-the-helvault
 title: Glimpsing the Helvault
 published: '2012-01-31'
 column_slug: arcana

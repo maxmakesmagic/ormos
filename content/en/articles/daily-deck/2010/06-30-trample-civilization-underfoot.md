@@ -2,7 +2,6 @@
 id: cdq7k2bz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/06-30-trample-civilization-underfoot
 title: Trample Civilization Underfoot
 published: '2010-06-30'
 column_slug: daily-deck

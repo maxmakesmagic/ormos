@@ -2,7 +2,6 @@
 id: mm4b76nk
 kind: event
 lang: en
-path: /en/events/2002/gpant02/top-63
 title: Top 63?
 published: null
 column_slug: null

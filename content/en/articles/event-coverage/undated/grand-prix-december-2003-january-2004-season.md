@@ -2,7 +2,6 @@
 id: 463j08hn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-december-2003-january-2004-season
 title: Grand Prix December 2003 - January 2004 Season
 published: null
 column_slug: event-coverage

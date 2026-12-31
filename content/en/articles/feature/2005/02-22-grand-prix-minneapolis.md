@@ -2,7 +2,6 @@
 id: axvhgymb
 kind: article
 lang: en
-path: /en/articles/feature/2005/02-22-grand-prix-minneapolis
 title: Grand Prix - Minneapolis
 published: '2005-02-22'
 column_slug: feature

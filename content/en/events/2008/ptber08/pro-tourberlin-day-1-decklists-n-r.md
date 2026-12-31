@@ -2,7 +2,6 @@
 id: gtcg59mr
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-day-1-decklists-n-r
 title: 'Pro Tour–Berlin Day 1 Decklists: N-R'
 published: null
 column_slug: null

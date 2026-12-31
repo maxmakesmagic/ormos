@@ -2,7 +2,6 @@
 id: 41chfz46
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-05-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1zrz40a3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-feature-match-raphael-levy-vs-steve-omahoney-schwartz
 title: 'Round 11 Feature Match: Raphael Levy vs. Steve O''Mahoney-Schwartz'
 published: null
 column_slug: event-coverage

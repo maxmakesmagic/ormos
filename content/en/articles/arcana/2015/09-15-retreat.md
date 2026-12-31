@@ -2,7 +2,6 @@
 id: k9xqravf
 kind: article
 lang: en
-path: /en/articles/arcana/2015/09-15-retreat
 title: Retreat!
 published: '2015-09-15'
 column_slug: arcana

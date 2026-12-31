@@ -2,7 +2,6 @@
 id: j44af6zp
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2005/10-29-day-2-player-list
 title: Day 2 Player List
 published: '2005-10-29'
 column_slug: event-coverage

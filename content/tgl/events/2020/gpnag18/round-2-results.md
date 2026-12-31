@@ -2,7 +2,6 @@
 id: gjj91weg
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpnag18/round-2-results
 title: Round 2 Results
 published: '2018-10-11'
 column_slug: null

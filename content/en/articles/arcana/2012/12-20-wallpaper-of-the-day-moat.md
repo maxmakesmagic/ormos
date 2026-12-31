@@ -2,7 +2,6 @@
 id: am17rapg
 kind: article
 lang: en
-path: /en/articles/arcana/2012/12-20-wallpaper-of-the-day-moat
 title: 'Wallpaper of the Day: Moat'
 published: '2012-12-20'
 column_slug: arcana

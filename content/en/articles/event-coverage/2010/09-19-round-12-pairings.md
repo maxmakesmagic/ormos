@@ -2,7 +2,6 @@
 id: axbzjc1v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-19-round-12-pairings
 title: Round 12 Pairings
 published: '2010-09-19'
 column_slug: event-coverage

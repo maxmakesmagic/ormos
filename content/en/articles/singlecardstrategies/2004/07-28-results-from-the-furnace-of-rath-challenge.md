@@ -2,7 +2,6 @@
 id: k4hrs31j
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/07-28-results-from-the-furnace-of-rath-challenge
 title: Results from the Furnace of Rath Challenge
 published: '2004-07-28'
 column_slug: singlecardstrategies

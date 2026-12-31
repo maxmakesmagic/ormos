@@ -2,7 +2,6 @@
 id: 9yj9jq4w
 kind: event
 lang: en
-path: /en/events/2012/saopaulo12/grand-prix-sao-paulo-2012-trials
 title: Grand Prix Sao Paulo 2012 Trials
 published: null
 column_slug: null

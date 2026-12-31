@@ -2,7 +2,6 @@
 id: fhg577qx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-28-feature-diversity-in-motion
 title: 'Feature: Diversity in Motion'
 published: '2006-07-28'
 column_slug: event-coverage

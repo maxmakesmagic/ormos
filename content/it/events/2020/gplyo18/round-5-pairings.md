@@ -2,7 +2,6 @@
 id: wq7gwe1n
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-02-14'
 column_slug: null

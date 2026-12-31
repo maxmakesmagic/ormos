@@ -2,7 +2,6 @@
 id: n4a97m01
 kind: article
 lang: en
-path: /en/articles/arcana/2009/10-01-gomazoa
 title: Gomazoa
 published: '2009-10-01'
 column_slug: arcana

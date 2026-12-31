@@ -2,7 +2,6 @@
 id: 70pnvgkw
 kind: event
 lang: en
-path: /en/events/2010/sandiego10-format/pro-toursan-diego-2010-format-schedule-and-prizes
 title: Pro Tour–San Diego 2010 Format, Schedule, and Prizes
 published: null
 column_slug: null

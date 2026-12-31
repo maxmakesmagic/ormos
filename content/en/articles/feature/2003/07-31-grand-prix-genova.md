@@ -2,7 +2,6 @@
 id: pbyn7w9z
 kind: article
 lang: en
-path: /en/articles/feature/2003/07-31-grand-prix-genova
 title: Grand Prix - Genova
 published: '2003-07-31'
 column_slug: feature

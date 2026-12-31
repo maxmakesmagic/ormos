@@ -2,7 +2,6 @@
 id: gdag0m1k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-round-1-standings
 title: Round 1 Standings
 published: '2003-12-13'
 column_slug: event-coverage

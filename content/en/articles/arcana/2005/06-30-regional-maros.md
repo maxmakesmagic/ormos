@@ -2,7 +2,6 @@
 id: 8fgqb30h
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-30-regional-maros
 title: Regional Maros
 published: '2005-06-30'
 column_slug: arcana

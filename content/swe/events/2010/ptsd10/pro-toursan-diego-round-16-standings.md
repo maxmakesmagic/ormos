@@ -2,7 +2,6 @@
 id: 980jr4yg
 kind: event
 lang: swe
-path: /swe/events/2010/ptsd10/pro-toursan-diego-round-16-standings
 title: Pro Tour–San Diego Round 16 Standings
 published: '2010-02-20'
 column_slug: null

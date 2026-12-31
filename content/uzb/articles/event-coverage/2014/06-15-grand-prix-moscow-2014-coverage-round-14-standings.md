@@ -2,7 +2,6 @@
 id: 81vt1q76
 kind: event
 lang: uzb
-path: /uzb/articles/event-coverage/2014/06-15-grand-prix-moscow-2014-coverage-round-14-standings
 title: Grand Prix Moscow 2014 Coverage Round 14 Standings
 published: '2014-06-15'
 column_slug: event-coverage

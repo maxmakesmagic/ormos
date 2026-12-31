@@ -2,7 +2,6 @@
 id: qas3ket6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-12-mirrodin-card-preview-arc-slogger
 title: 'Mirrodin Card Preview: Arc-Slogger'
 published: '2003-09-12'
 column_slug: event-coverage

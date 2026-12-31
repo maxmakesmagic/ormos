@@ -2,7 +2,6 @@
 id: wrgfvttp
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/10-11-standard-premier-165716610
 title: 'Standard Premier #165716610'
 published: '2010-10-11'
 column_slug: magic-online-results

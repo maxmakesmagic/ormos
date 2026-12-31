@@ -2,7 +2,6 @@
 id: p7hnd88f
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/round-4-standings-5
 title: Round 4 Standings
 published: null
 column_slug: null

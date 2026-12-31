@@ -2,7 +2,6 @@
 id: 0e60zbk5
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2009/06-13-grand-prix-sao-paulo-round-5-standings
 title: 'Grand-Prix Sao Paulo: Round 5 Standings'
 published: '2009-06-13'
 column_slug: event-coverage

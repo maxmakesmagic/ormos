@@ -2,7 +2,6 @@
 id: qawr2wtf
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/05-11-round-6-pairings
 title: Round 6 Pairings
 published: '2002-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0xasq2he
 kind: event
 lang: en
-path: /en/events/2003/worlds03/top-standard-decks
 title: Top Standard Decks
 published: null
 column_slug: null

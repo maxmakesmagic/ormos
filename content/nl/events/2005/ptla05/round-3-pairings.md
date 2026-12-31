@@ -2,7 +2,6 @@
 id: 34gvz2zj
 kind: event
 lang: nl
-path: /nl/events/2005/ptla05/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

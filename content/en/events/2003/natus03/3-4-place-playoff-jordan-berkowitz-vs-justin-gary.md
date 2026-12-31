@@ -2,7 +2,6 @@
 id: 1d2v7wxq
 kind: event
 lang: en
-path: /en/events/2003/natus03/3-4-place-playoff-jordan-berkowitz-vs-justin-gary
 title: '3/4-Place Playoff: Jordan Berkowitz vs. Justin Gary'
 published: null
 column_slug: null

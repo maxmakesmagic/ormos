@@ -2,7 +2,6 @@
 id: nbqjs7rj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-10-grand-prix-valencia-2013-tiago-chan-vs-jack-amy
 title: Grand Prix Valencia 2013 - Tiago Chan vs. Jack Amy
 published: '2013-11-10'
 column_slug: event-coverage

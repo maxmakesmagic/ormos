@@ -2,7 +2,6 @@
 id: 47yqhtx2
 kind: article
 lang: en
-path: /en/articles/on-the-mirrodin-site/2010/10-29-on-the-mirrodin-site-october-23-29
 title: 'On the Mirrodin Site: October 23-29'
 published: '2010-10-29'
 column_slug: on-the-mirrodin-site

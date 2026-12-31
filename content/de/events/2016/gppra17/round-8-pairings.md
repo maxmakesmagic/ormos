@@ -2,7 +2,6 @@
 id: ftp8jvbp
 kind: event
 lang: de
-path: /de/events/2016/gppra17/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-01-28'
 column_slug: null

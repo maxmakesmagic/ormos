@@ -2,7 +2,6 @@
 id: 3h01b4ab
 kind: event
 lang: en
-path: /en/events/2016/gplon16/sealed-deck-construction-with-neil-rigby
 title: Sealed Deck Construction with Neil Rigby
 published: '2016-10-08'
 column_slug: null

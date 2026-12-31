@@ -2,7 +2,6 @@
 id: h2n094tx
 kind: article
 lang: en
-path: /en/articles/feature/2005/04-15-the-10th-occurence
 title: The 10th Occurence
 published: '2005-04-15'
 column_slug: feature

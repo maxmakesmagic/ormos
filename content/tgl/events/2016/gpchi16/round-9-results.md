@@ -2,7 +2,6 @@
 id: ph0grk45
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpchi16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-11-26'
 column_slug: null

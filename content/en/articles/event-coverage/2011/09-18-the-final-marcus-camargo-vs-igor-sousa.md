@@ -2,7 +2,6 @@
 id: a6j21mjv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-the-final-marcus-camargo-vs-igor-sousa
 title: The Final - Marcus Camargo vs. Igor Sousa
 published: '2011-09-18'
 column_slug: event-coverage

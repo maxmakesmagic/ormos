@@ -2,7 +2,6 @@
 id: 53g0awbz
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/07-29-round-2-pairings
 title: Round 2 Pairings
 published: '2007-07-29'
 column_slug: event-coverage

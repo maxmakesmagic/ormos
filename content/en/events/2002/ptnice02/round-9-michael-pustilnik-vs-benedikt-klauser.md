@@ -2,7 +2,6 @@
 id: 354exkb0
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-9-michael-pustilnik-vs-benedikt-klauser
 title: 'Round 9: Michael Pustilnik vs. Benedikt Klauser'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: n12rqgsa
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/the-judges-champion-meet-philippe-monlevade
 title: The Judge’s Champion - Meet Philippe Monlevade
 published: '2015-06-28'
 column_slug: null

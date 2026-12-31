@@ -2,7 +2,6 @@
 id: e1vad373
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/07-10-wallpaper-of-the-week-jaces-mindseeker
 title: 'Wallpaper of the Week: Jace''s Mindseeker'
 published: '2013-07-10'
 column_slug: wallpapers

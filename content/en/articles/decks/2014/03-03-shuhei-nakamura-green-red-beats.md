@@ -2,7 +2,6 @@
 id: snbjqs2k
 kind: article
 lang: en
-path: /en/articles/decks/2014/03-03-shuhei-nakamura-green-red-beats
 title: Shuhei Nakamura - Green-Red Beats
 published: '2014-03-03'
 column_slug: decks

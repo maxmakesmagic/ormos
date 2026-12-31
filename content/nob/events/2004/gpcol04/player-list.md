@@ -2,7 +2,6 @@
 id: erh7a6e7
 kind: event
 lang: nob
-path: /nob/events/2004/gpcol04/player-list
 title: Player List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: k79dtsx0
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2003/09-19-scs-crystal-shard
 title: 'SCS: Crystal Shard'
 published: '2003-09-19'
 column_slug: singlecardstrategies

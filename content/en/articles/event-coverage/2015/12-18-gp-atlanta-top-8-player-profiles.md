@@ -2,7 +2,6 @@
 id: c3dtm7q6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-gp-atlanta-top-8-player-profiles
 title: GP Atlanta Top 8 Player Profiles
 published: '2015-12-18'
 column_slug: event-coverage

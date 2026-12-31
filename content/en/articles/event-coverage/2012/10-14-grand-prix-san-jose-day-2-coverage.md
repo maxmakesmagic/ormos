@@ -2,7 +2,6 @@
 id: ypwere5m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-14-grand-prix-san-jose-day-2-coverage
 title: Grand Prix San Jose Day 2 Coverage
 published: '2012-10-14'
 column_slug: event-coverage

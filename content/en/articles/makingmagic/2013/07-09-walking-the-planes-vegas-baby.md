@@ -2,7 +2,6 @@
 id: kbdc2mss
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/07-09-walking-the-planes-vegas-baby
 title: 'Walking the Planes: Vegas Baby'
 published: '2013-07-09'
 column_slug: makingmagic

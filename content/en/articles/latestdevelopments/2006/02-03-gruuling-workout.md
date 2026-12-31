@@ -2,7 +2,6 @@
 id: yrr79j3e
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/02-03-gruuling-workout
 title: Gruuling Workout
 published: '2006-02-03'
 column_slug: latestdevelopments

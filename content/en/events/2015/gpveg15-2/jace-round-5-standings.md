@@ -2,7 +2,6 @@
 id: p65w1gqt
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/jace-round-5-standings
 title: JACE ROUND 5 STANDINGS
 published: '2015-05-31'
 column_slug: null

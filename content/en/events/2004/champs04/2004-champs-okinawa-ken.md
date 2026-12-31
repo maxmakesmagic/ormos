@@ -2,7 +2,6 @@
 id: 2bfmme5a
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-okinawa-ken
 title: '2004 Champs: Okinawa-ken'
 published: null
 column_slug: null

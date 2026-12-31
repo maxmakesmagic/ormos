@@ -2,7 +2,6 @@
 id: 1wxpekcr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-color-breakdown
 title: Draft 1 Color Breakdown
 published: '2000-01-01'
 column_slug: event-coverage

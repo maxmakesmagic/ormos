@@ -2,7 +2,6 @@
 id: sytg4kw8
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/09-13-results-round-8
 title: Results Round 8
 published: '2008-09-13'
 column_slug: event-coverage

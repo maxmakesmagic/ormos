@@ -2,7 +2,6 @@
 id: pevzfttf
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-11-quarterfinal-captain-of-the-team-captains
 title: 'Quarterfinal: Captain of the Team Captains'
 published: '2012-02-11'
 column_slug: organized-play

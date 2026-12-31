@@ -2,7 +2,6 @@
 id: qyw4bafs
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-08-announcement-the-kamigawa-block-2
 title: 'Announcement: The Kamigawa Block'
 published: '2004-04-08'
 column_slug: arcana

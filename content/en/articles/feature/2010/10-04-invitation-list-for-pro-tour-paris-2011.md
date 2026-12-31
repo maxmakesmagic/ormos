@@ -2,7 +2,6 @@
 id: esv20w34
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-04-invitation-list-for-pro-tour-paris-2011
 title: Invitation List for Pro Tour Paris 2011
 published: '2010-10-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 0zyzzbww
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/09-01-up-on-the-rooftop
 title: Up on the Rooftop
 published: '2011-09-01'
 column_slug: from-the-lab

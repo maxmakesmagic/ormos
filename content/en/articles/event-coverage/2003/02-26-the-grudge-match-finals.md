@@ -2,7 +2,6 @@
 id: s855xfhw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-26-the-grudge-match-finals
 title: The Grudge Match Finals
 published: '2003-02-26'
 column_slug: event-coverage

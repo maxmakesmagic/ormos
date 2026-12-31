@@ -2,7 +2,6 @@
 id: a5qwmsht
 kind: deck
 lang: en
-path: /en/decks/mol274475-a5qwmsht
 title: Magic Online Premier Event Top 8 Decklists (mol274475)
 published: null
 event_code: null

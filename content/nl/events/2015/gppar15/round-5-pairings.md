@@ -2,7 +2,6 @@
 id: vbkhybh8
 kind: event
 lang: nl
-path: /nl/events/2015/gppar15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-05-09'
 column_slug: null

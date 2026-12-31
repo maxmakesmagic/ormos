@@ -2,7 +2,6 @@
 id: 45drk800
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-round-six-feature-match
 title: 'Round Six Feature Match:'
 published: '2003-12-13'
 column_slug: event-coverage

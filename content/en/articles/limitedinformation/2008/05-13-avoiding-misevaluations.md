@@ -2,7 +2,6 @@
 id: a06tvknb
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/05-13-avoiding-misevaluations
 title: Avoiding Misevaluations
 published: '2008-05-13'
 column_slug: limitedinformation

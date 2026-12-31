@@ -2,7 +2,6 @@
 id: jwygrd7f
 kind: event
 lang: en
-path: /en/events/2017/gpmin17/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-08-05'
 column_slug: null

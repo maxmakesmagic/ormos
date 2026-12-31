@@ -2,7 +2,6 @@
 id: h7vpzqmm
 kind: event
 lang: nl
-path: /nl/events/2015/gpoma15/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-01-10'
 column_slug: null

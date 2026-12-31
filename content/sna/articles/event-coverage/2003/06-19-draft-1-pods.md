@@ -2,7 +2,6 @@
 id: a91mz88j
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/06-19-draft-1-pods
 title: Draft 1 Pods
 published: '2003-06-19'
 column_slug: event-coverage

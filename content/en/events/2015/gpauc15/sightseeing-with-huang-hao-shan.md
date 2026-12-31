@@ -2,7 +2,6 @@
 id: 8j9pxp58
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/sightseeing-with-huang-hao-shan
 title: Sightseeing with Huang Hao-shan
 published: '2015-03-13'
 column_slug: null

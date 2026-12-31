@@ -2,7 +2,6 @@
 id: gvdkbh2e
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/10-20-standard-premier-611831913
 title: 'Standard Premier #611831913'
 published: '2013-10-20'
 column_slug: magic-online-results

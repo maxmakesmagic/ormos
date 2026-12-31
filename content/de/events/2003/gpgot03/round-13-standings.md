@@ -2,7 +2,6 @@
 id: 78kh30e4
 kind: event
 lang: de
-path: /de/events/2003/gpgot03/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rspn0bhc
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2015/02-26-dragons-of-tarkir-ptq-santa-clara
 title: Dragons of Tarkir PTQ Santa Clara
 published: '2015-02-26'
 column_slug: ptq-top-8-decklists

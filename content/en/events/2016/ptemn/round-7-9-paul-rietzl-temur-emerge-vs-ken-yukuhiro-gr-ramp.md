@@ -2,7 +2,6 @@
 id: e9xq1xzz
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-7-9-paul-rietzl-temur-emerge-vs-ken-yukuhiro-gr-ramp
 title: 'Round 7: (9) Paul Rietzl (Temur Emerge) vs. Ken Yukuhiro (GR Ramp)'
 published: '2016-08-05'
 column_slug: null

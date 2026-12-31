@@ -2,7 +2,6 @@
 id: p0efa7aa
 kind: event
 lang: de
-path: /de/events/2016/gpdc16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-03-14'
 column_slug: null

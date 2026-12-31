@@ -2,7 +2,6 @@
 id: encq0mwq
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-north-dakota
 title: '2005 Champs Decklists: North Dakota'
 published: null
 column_slug: null

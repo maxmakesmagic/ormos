@@ -2,7 +2,6 @@
 id: 9a9bn9bw
 kind: event
 lang: it
-path: /it/events/2003/ptven03/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

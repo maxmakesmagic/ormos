@@ -2,7 +2,6 @@
 id: zm9ewbnp
 kind: event
 lang: nob
-path: /nob/events/2019/gpatl18/round-14-standings
 title: Round 14 Standings
 published: '2018-10-31'
 column_slug: null

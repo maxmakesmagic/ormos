@@ -2,7 +2,6 @@
 id: zdacy6jr
 kind: article
 lang: en
-path: /en/articles/feature/2006/05-29-magicthegathering-combosdissension-edition
 title: Magicthegathering.Combos—Dissension Edition
 published: '2006-05-29'
 column_slug: feature

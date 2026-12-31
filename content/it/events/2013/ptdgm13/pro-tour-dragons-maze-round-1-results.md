@@ -2,7 +2,6 @@
 id: yvexzd4h
 kind: event
 lang: it
-path: /it/events/2013/ptdgm13/pro-tour-dragons-maze-round-1-results
 title: Pro Tour Dragon's Maze Round 1 Results
 published: '2013-05-17'
 column_slug: null

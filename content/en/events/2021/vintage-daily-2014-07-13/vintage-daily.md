@@ -2,7 +2,6 @@
 id: m2brmwed
 kind: event
 lang: en
-path: /en/events/2021/vintage-daily-2014-07-13/vintage-daily
 title: Vintage Daily
 published: '2014-07-13'
 column_slug: null

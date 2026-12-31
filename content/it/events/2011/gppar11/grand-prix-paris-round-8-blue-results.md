@@ -2,7 +2,6 @@
 id: dy63hq0e
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-8-blue-results
 title: Grand Prix Paris Round 8 Blue Results
 published: '2011-02-12'
 column_slug: null

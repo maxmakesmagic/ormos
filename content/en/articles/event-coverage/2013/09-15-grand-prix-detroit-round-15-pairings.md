@@ -2,7 +2,6 @@
 id: jgb93fd1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/09-15-grand-prix-detroit-round-15-pairings
 title: Grand Prix Detroit Round 15 Pairings
 published: '2013-09-15'
 column_slug: event-coverage

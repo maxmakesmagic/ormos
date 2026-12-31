@@ -2,7 +2,6 @@
 id: nkpaxt3s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-semifinals-dave-humpherys-vs-mark-ziegner
 title: 'Semifinals: Dave Humpherys vs. Mark Ziegner'
 published: '2002-08-17'
 column_slug: event-coverage

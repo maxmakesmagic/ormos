@@ -2,7 +2,6 @@
 id: cwm2zxrt
 kind: event
 lang: en
-path: /en/events/2009/regionals09/2009-regionals-19
 title: 2009 Regionals
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wta79mre
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/03-22-the-tokens-of-shadows-over-innistrad
 title: The Tokens of Shadows over Innistrad
 published: '2016-03-22'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: ggpwjdze
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/01-18-extended-blue-red-green
 title: Extended Blue-Red-Green
 published: '2011-01-18'
 column_slug: daily-deck

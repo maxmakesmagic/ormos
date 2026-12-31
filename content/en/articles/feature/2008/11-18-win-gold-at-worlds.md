@@ -2,7 +2,6 @@
 id: rg4pvy3e
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-18-win-gold-at-worlds
 title: Win Gold at Worlds
 published: '2008-11-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: wzehf03q
 kind: event
 lang: en
-path: /en/events/2016/legacy-daily-2016-02-02/legacy-daily
 title: Legacy Daily
 published: '2016-02-02'
 column_slug: null

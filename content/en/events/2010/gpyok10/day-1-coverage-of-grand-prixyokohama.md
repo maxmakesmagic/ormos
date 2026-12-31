@@ -2,7 +2,6 @@
 id: 6hpe2ep1
 kind: event
 lang: en
-path: /en/events/2010/gpyok10/day-1-coverage-of-grand-prixyokohama
 title: Day 1 Coverage of Grand Prix–Yokohama
 published: '2010-03-20'
 column_slug: null

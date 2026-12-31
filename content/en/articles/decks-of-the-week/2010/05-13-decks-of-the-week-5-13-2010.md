@@ -2,7 +2,6 @@
 id: d686rfas
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2010/05-13-decks-of-the-week-5-13-2010
 title: 'Decks of the Week: 5/13/2010'
 published: '2010-05-13'
 column_slug: decks-of-the-week

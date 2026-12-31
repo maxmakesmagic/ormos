@@ -2,7 +2,6 @@
 id: gg61m5zb
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/08-10-wizard-is-about-to-die
 title: Wizard Is About to Die
 published: '2017-08-10'
 column_slug: card-preview

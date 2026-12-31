@@ -2,7 +2,6 @@
 id: 6xyk029q
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-20-alara-reborn-sortable-spoiler
 title: Alara Reborn Sortable Spoiler
 published: '2009-04-20'
 column_slug: feature

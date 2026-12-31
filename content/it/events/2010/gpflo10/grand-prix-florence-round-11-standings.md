@@ -2,7 +2,6 @@
 id: g71pfn0v
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-11-standings
 title: Grand Prix-Florence Round 11 Standings
 published: '2010-11-28'
 column_slug: null

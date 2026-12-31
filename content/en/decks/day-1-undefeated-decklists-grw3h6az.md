@@ -2,7 +2,6 @@
 id: grw3h6az
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-grw3h6az
 title: Day 1 Undefeated Decklists
 published: 2017-07-23
 event_code: null

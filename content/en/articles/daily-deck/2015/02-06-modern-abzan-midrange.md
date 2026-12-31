@@ -2,7 +2,6 @@
 id: xyp87axs
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/02-06-modern-abzan-midrange
 title: Modern Abzan Midrange
 published: '2015-02-06'
 column_slug: daily-deck

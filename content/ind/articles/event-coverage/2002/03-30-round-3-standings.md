@@ -2,7 +2,6 @@
 id: 50y17mzq
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2002/03-30-round-3-standings
 title: Round 3 Standings
 published: '2002-03-30'
 column_slug: event-coverage

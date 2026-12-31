@@ -2,7 +2,6 @@
 id: qb7prb3t
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

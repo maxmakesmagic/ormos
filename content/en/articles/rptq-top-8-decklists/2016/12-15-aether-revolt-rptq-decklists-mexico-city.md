@@ -2,7 +2,6 @@
 id: be5yry56
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/12-15-aether-revolt-rptq-decklists-mexico-city
 title: Aether Revolt RPTQ Decklists Mexico City
 published: '2016-12-15'
 column_slug: rptq-top-8-decklists

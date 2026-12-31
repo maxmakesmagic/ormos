@@ -2,7 +2,6 @@
 id: g07qkwb7
 kind: event
 lang: ja
-path: /ja/events/2002/mastersnice02/masters-2-vs-nicolas-olivieri
 title: 'Masters ラウンド 2: 岡本尋 vs. Nicolas Olivieri'
 published: null
 column_slug: null

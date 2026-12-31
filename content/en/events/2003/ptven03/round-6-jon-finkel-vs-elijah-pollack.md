@@ -2,7 +2,6 @@
 id: 13v1qk4f
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-6-jon-finkel-vs-elijah-pollack
 title: 'Round 6: Jon Finkel vs. Elijah Pollack'
 published: null
 column_slug: null

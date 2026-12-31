@@ -2,7 +2,6 @@
 id: 6fy68ye1
 kind: event
 lang: en
-path: /en/events/2017/pauper-challenge-2017-10-30/pauper-challenge
 title: Pauper Challenge
 published: '2017-10-30'
 column_slug: null

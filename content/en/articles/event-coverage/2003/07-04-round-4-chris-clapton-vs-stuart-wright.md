@@ -2,7 +2,6 @@
 id: 14ck3add
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-04-round-4-chris-clapton-vs-stuart-wright
 title: 'Round 4: Chris Clapton vs. Stuart Wright'
 published: '2003-07-04'
 column_slug: event-coverage

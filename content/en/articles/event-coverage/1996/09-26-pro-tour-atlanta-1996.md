@@ -2,7 +2,6 @@
 id: mnn8n40y
 kind: event
 lang: en
-path: /en/articles/event-coverage/1996/09-26-pro-tour-atlanta-1996
 title: Pro Tour Atlanta 1996
 published: '1996-09-26'
 column_slug: event-coverage

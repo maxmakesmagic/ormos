@@ -2,7 +2,6 @@
 id: zfy5rxdc
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/09-24-mirrodin-weekend-recap
 title: Mirrodin Weekend Recap
 published: '2003-09-24'
 column_slug: learningcurve

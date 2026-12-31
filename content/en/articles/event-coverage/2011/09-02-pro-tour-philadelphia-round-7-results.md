@@ -2,7 +2,6 @@
 id: d93ncpge
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-02-pro-tour-philadelphia-round-7-results
 title: Pro Tour Philadelphia Round 7 Results
 published: '2011-09-02'
 column_slug: event-coverage

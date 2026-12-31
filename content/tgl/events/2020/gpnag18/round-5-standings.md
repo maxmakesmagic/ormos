@@ -2,7 +2,6 @@
 id: 36bzcs7x
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpnag18/round-5-standings
 title: Round 5 Standings
 published: '2018-10-11'
 column_slug: null

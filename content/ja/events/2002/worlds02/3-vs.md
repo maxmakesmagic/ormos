@@ -2,7 +2,6 @@
 id: mggbyvyh
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/3-vs
 title: '国別対抗戦ラウンド 3: 日本代表 vs. フランス代表'
 published: null
 column_slug: null

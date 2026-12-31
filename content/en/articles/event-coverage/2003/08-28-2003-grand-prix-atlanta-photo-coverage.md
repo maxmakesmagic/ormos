@@ -2,7 +2,6 @@
 id: r53mgqb3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-28-2003-grand-prix-atlanta-photo-coverage
 title: 2003 Grand Prix Atlanta Photo Coverage
 published: '2003-08-28'
 column_slug: event-coverage

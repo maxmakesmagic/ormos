@@ -2,7 +2,6 @@
 id: 11x8xr41
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-23-round-6-pairings
 title: Round 6 Pairings
 published: '2002-11-23'
 column_slug: event-coverage

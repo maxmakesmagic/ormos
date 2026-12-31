@@ -2,7 +2,6 @@
 id: v11vdhvv
 kind: deck
 lang: en
-path: /en/decks/mol168825-v11vdhvv
 title: Magic Online Premier Event Top 8 Decklists (mol168825)
 published: null
 event_code: null

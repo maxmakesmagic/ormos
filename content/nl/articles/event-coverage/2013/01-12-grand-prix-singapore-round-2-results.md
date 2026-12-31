@@ -2,7 +2,6 @@
 id: kf4rk4sf
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/01-12-grand-prix-singapore-round-2-results
 title: Grand Prix Singapore Round 2 Results
 published: '2013-01-12'
 column_slug: event-coverage

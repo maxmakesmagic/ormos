@@ -2,7 +2,6 @@
 id: 6nfr94yp
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-9-standings-by-score
 title: Round 9 Standings (by Score)
 published: '2000-01-01'
 column_slug: feature

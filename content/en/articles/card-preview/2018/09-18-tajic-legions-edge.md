@@ -2,7 +2,6 @@
 id: 4gc97r0n
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/09-18-tajic-legions-edge
 title: Tajic, Legion's Edge
 published: '2018-09-18'
 column_slug: card-preview

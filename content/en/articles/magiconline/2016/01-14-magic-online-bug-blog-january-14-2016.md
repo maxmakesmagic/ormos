@@ -2,7 +2,6 @@
 id: mj1radzv
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/01-14-magic-online-bug-blog-january-14-2016
 title: Magic Online Bug Blog January 14, 2016
 published: '2016-01-14'
 column_slug: magiconline

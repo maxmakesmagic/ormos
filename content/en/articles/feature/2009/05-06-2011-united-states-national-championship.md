@@ -2,7 +2,6 @@
 id: byvzbh48
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-06-2011-united-states-national-championship
 title: 2011 United States National Championship
 published: '2009-05-06'
 column_slug: feature

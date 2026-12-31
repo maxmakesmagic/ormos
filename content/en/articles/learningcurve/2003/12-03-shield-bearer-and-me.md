@@ -2,7 +2,6 @@
 id: q6dwe5s9
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/12-03-shield-bearer-and-me
 title: Shield Bearer and Me
 published: '2003-12-03'
 column_slug: learningcurve

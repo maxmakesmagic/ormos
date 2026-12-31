@@ -2,7 +2,6 @@
 id: 42y18w34
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-masaya-mori-vs-katsuhiro-mori
 title: 'Quarterfinals: Masaya Mori vs. Katsuhiro Mori'
 published: '2000-01-01'
 column_slug: event-coverage

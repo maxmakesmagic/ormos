@@ -2,7 +2,6 @@
 id: m000js15
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-13-spark
 title: Spark
 published: '2008-08-13'
 column_slug: feature

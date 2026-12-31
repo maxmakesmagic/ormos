@@ -2,7 +2,6 @@
 id: xvdzvtxe
 kind: event
 lang: nob
-path: /nob/events/2013/gpatl13/grand-prix-atlantic-city-round-9-standings
 title: Grand Prix Atlantic City Round 9 Standings
 published: '2013-01-12'
 column_slug: null

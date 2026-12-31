@@ -2,7 +2,6 @@
 id: 8her2ztt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-09-video-feature-a-look-at-commander
 title: 'Video Feature: A Look at Commander'
 published: '2010-12-09'
 column_slug: event-coverage

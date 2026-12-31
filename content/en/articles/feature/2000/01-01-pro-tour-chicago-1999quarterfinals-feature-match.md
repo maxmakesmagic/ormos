@@ -2,7 +2,6 @@
 id: szw7pw2a
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-chicago-1999quarterfinals-feature-match
 title: Pro Tour-Chicago 1999Quarterfinals Feature Match
 published: '2000-01-01'
 column_slug: feature

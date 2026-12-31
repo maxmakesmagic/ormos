@@ -2,7 +2,6 @@
 id: 5ev84ghj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-magic-the-gathering-invitational-2000round-8-solomon-selectionsjon-finkel-vs
 title: 'Magic: The Gathering Invitational 2000Round 8 Solomon SelectionsJon Finkel
   vs. Chris Pikula'
 published: '2015-12-18'

@@ -2,7 +2,6 @@
 id: 53p3mfcd
 kind: event
 lang: cat
-path: /cat/events/2002/gpant02/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

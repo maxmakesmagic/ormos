@@ -2,7 +2,6 @@
 id: fx75bgrj
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-03-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mey2jhs8
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-10-sample
 title: Sample
 published: '2013-09-10'
 column_slug: feature

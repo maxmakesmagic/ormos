@@ -2,7 +2,6 @@
 id: 0p3096qx
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/06-22-deck-challenge-iii
 title: Deck Challenge III!
 published: '2006-06-22'
 column_slug: intotheaether

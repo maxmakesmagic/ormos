@@ -2,7 +2,6 @@
 id: 680rz2gx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-albuquerque-2016
 title: GRAND PRIX ALBUQUERQUE 2016
 published: null
 column_slug: event-coverage

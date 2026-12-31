@@ -2,7 +2,6 @@
 id: swrj9e7m
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-5-standings-blue
 title: Round 5 Standings (Blue)
 published: null
 column_slug: null

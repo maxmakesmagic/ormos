@@ -2,7 +2,6 @@
 id: e890bfa5
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2000/01-01-round-6-pairings-by-player
 title: Round 6 Pairings (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

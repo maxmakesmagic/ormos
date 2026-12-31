@@ -2,7 +2,6 @@
 id: axbf3m0q
 kind: event
 lang: en
-path: /en/events/2003/gpana03/day-one-introduction
 title: Day One Introduction
 published: null
 column_slug: null

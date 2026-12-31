@@ -2,7 +2,6 @@
 id: yh1gend1
 kind: event
 lang: en
-path: /en/events/2004/seattle04/2004-pro-tour-seattle-artist-sam-wood
 title: '2004 Pro Tour Seattle Artist: Sam Wood'
 published: null
 column_slug: null

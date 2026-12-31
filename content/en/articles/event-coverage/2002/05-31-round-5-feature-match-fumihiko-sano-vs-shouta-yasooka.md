@@ -2,7 +2,6 @@
 id: 1m88nk17
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-5-feature-match-fumihiko-sano-vs-shouta-yasooka
 title: 'Round 5 Feature Match: Fumihiko Sano vs. Shouta Yasooka'
 published: '2002-05-31'
 column_slug: event-coverage

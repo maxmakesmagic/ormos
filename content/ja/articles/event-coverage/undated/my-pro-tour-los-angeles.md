@@ -2,7 +2,6 @@
 id: q7kjd2y7
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/my-pro-tour-los-angeles
 title: MY PRO TOUR -Los Angeles-
 published: null
 column_slug: event-coverage

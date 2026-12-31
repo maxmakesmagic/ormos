@@ -2,7 +2,6 @@
 id: 3qbsgw1c
 kind: event
 lang: jav
-path: /jav/events/2015/gphk15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-08-09'
 column_slug: null

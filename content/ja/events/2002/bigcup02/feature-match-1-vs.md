@@ -2,7 +2,6 @@
 id: 9axrddc8
 kind: event
 lang: ja
-path: /ja/events/2002/bigcup02/feature-match-1-vs
 title: 'Feature Match ラウンド 1: 林宏樹 vs. 藤田修'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7kzqkkqv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-08-round-17-results
 title: Round 17 Results
 published: '2003-08-08'
 column_slug: event-coverage

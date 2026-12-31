@@ -2,7 +2,6 @@
 id: btgwmv8a
 kind: event
 lang: dan
-path: /dan/events/2016/gptor16/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-04-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7tazcjx5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-16-worldwake-game-day-hiveworld-koln-germany
 title: 'Worldwake Game Day: Hiveworld, Köln, Germany'
 published: '2010-03-16'
 column_slug: event-coverage

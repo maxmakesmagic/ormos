@@ -2,7 +2,6 @@
 id: q1sfp7jq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-milwaukee-2016
 title: GRAND PRIX MILWAUKEE 2016
 published: null
 column_slug: event-coverage

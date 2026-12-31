@@ -2,7 +2,6 @@
 id: 4z6rme15
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/quarterfinal-antoine-ruel-vs-matt-henstra
 title: 'Quarterfinal: Antoine Ruel vs. Matt Henstra'
 published: null
 column_slug: event-coverage

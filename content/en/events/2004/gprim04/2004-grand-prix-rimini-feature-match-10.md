@@ -2,7 +2,6 @@
 id: j6qjbw1z
 kind: event
 lang: en
-path: /en/events/2004/gprim04/2004-grand-prix-rimini-feature-match-10
 title: 2004 Grand Prix Rimini Feature Match
 published: null
 column_slug: null

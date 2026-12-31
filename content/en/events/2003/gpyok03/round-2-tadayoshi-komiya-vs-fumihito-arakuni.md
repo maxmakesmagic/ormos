@@ -2,7 +2,6 @@
 id: b6g72vvt
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/round-2-tadayoshi-komiya-vs-fumihito-arakuni
 title: 'Round 2: Tadayoshi Komiya vs. Fumihito Arakuni'
 published: null
 column_slug: null

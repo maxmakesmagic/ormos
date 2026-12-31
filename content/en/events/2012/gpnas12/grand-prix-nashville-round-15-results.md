@@ -2,7 +2,6 @@
 id: sascs07k
 kind: event
 lang: en
-path: /en/events/2012/gpnas12/grand-prix-nashville-round-15-results
 title: Grand Prix Nashville Round 15 Results
 published: '2012-03-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qjt9x5z0
 kind: event
 lang: it
-path: /it/events/2013/gpatl13/grand-prix-atlantic-city-round-12-results
 title: Grand Prix Atlantic City Round 12 Results
 published: '2013-01-13'
 column_slug: null

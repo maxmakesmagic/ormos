@@ -2,7 +2,6 @@
 id: yd6mg7ra
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/round-14-results-3
 title: Round 14 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9c0xfer3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/11-12-walking-the-aeons
 title: Walking the Aeons
 published: '2013-11-12'
 column_slug: daily-deck

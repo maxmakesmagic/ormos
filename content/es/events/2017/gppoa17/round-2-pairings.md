@@ -2,7 +2,6 @@
 id: xhcz03wp
 kind: event
 lang: es
-path: /es/events/2017/gppoa17/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-03-18'
 column_slug: null

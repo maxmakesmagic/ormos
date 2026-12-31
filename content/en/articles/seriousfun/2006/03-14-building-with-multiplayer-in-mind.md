@@ -2,7 +2,6 @@
 id: 2g21w9e5
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/03-14-building-with-multiplayer-in-mind
 title: Building with Multiplayer in Mind
 published: '2006-03-14'
 column_slug: seriousfun

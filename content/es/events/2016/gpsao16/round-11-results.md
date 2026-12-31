@@ -2,7 +2,6 @@
 id: 2y3mtm3j
 kind: event
 lang: es
-path: /es/events/2016/gpsao16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-07-03'
 column_slug: null

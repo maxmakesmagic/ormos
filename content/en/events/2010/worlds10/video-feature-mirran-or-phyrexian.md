@@ -2,7 +2,6 @@
 id: th8qwjv0
 kind: event
 lang: en
-path: /en/events/2010/worlds10/video-feature-mirran-or-phyrexian
 title: 'Video Feature: Mirran or Phyrexian?'
 published: '2010-12-10'
 column_slug: null

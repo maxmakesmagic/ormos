@@ -2,7 +2,6 @@
 id: j629trc3
 kind: event
 lang: en
-path: /en/events/2017/gppho17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-10-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rdymkgmx
 kind: article
 lang: en
-path: /en/articles/feature/2006/12-18-grand-prixdallas-2007
 title: Grand Prix–Dallas 2007
 published: '2006-12-18'
 column_slug: feature

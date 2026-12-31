@@ -2,7 +2,6 @@
 id: dznvdmve
 kind: deck
 lang: en
-path: /en/decks/mol487789-dznvdmve
 title: Magic Online Premier Event Top 8 Decklists (mol487789)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: 9swcqm2t
 kind: event
 lang: de
-path: /de/events/2018/gpind18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-01-17'
 column_slug: null

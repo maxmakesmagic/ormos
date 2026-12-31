@@ -2,7 +2,6 @@
 id: gdj6wg2q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-quarterfinals-craig-wescoe-vs-brad-swan
 title: 'Quarterfinals: Craig Wescoe vs. Brad Swan'
 published: '2015-12-18'
 column_slug: event-coverage

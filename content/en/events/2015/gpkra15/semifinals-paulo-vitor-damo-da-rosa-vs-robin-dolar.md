@@ -2,7 +2,6 @@
 id: wzr3gx4x
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/semifinals-paulo-vitor-damo-da-rosa-vs-robin-dolar
 title: 'Semifinals: Paulo Vitor Damo da Rosa vs. Robin Dolar'
 published: '2015-04-19'
 column_slug: null

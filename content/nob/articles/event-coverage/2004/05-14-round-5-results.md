@@ -2,7 +2,6 @@
 id: 8ak6094x
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2004/05-14-round-5-results
 title: Round 5 Results
 published: '2004-05-14'
 column_slug: event-coverage

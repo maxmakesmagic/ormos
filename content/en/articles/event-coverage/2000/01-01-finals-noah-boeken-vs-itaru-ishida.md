@@ -2,7 +2,6 @@
 id: e9mpn2m1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-noah-boeken-vs-itaru-ishida
 title: 'Finals: Noah Boeken vs. Itaru Ishida'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kbyt2dvp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-feature-match-jelger-wiegersma-vs-chad-ellis
 title: 'Round 6 Feature Match: Jelger Wiegersma vs. Chad Ellis'
 published: '2000-01-01'
 column_slug: event-coverage

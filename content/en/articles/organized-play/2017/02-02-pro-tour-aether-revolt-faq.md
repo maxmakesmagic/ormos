@@ -2,7 +2,6 @@
 id: rb466br1
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/02-02-pro-tour-aether-revolt-faq
 title: Pro Tour Aether Revolt FAQ
 published: '2017-02-02'
 column_slug: organized-play

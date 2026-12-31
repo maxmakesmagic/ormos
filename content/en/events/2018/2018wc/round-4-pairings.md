@@ -2,7 +2,6 @@
 id: 6249vbh5
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-4-pairings
 title: Round 4 Pairings
 published: '2018-09-19'
 column_slug: null

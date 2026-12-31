@@ -2,7 +2,6 @@
 id: hsjr524d
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-25-round-5-results
 title: Round 5 Results
 published: '2006-08-25'
 column_slug: event-coverage

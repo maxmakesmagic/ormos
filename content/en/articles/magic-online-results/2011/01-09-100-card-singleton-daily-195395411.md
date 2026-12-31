@@ -2,7 +2,6 @@
 id: a2gqxjh2
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/01-09-100-card-singleton-daily-195395411
 title: '100 Card Singleton Daily #195395411'
 published: '2011-01-09'
 column_slug: magic-online-results

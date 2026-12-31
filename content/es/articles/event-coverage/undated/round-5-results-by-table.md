@@ -2,7 +2,6 @@
 id: ej7nswh2
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-5-results-by-table
 title: Round 5 Results (by Table)
 published: null
 column_slug: event-coverage

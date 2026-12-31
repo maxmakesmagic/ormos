@@ -2,7 +2,6 @@
 id: ek7k96zc
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/round-4-true-giants-of-the-pro-tour
 title: 'Round 4: True Giants of the Pro Tour'
 published: null
 column_slug: null

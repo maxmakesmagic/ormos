@@ -2,7 +2,6 @@
 id: nz89hvja
 kind: article
 lang: en
-path: /en/articles/arcana/2011/05-06-wallpaper-of-the-week-jin-gitaxias-core-augur
 title: 'Wallpaper of the Week: Jin-Gitaxias, Core Augur'
 published: '2011-05-06'
 column_slug: arcana

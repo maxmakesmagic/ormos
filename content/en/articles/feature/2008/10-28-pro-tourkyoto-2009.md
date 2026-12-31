@@ -2,7 +2,6 @@
 id: wzpwdqt8
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-28-pro-tourkyoto-2009
 title: Pro Tour–Kyoto 2009
 published: '2008-10-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: zd7tq7c7
 kind: event
 lang: de
-path: /de/events/2003/ptno03/round-16-results
 title: Round 16 Results
 published: null
 column_slug: null

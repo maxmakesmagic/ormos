@@ -2,7 +2,6 @@
 id: nam80z9e
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2020-08-31/standard-league
 title: Standard League
 published: '2020-08-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0mq1k6f0
 kind: article
 lang: en
-path: /en/articles/feature/2004/02-23-grand-prix-bochum-byes
 title: Grand Prix Bochum Byes
 published: '2004-02-23'
 column_slug: feature

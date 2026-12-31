@@ -2,7 +2,6 @@
 id: 5w3tzk6b
 kind: event
 lang: en
-path: /en/events/2019/gphk18/round-15-results
 title: Round 15 Results
 published: '2018-09-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s4nrk1zz
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/06-17-the-lowdown
 title: The Lowdown
 published: '2004-06-17'
 column_slug: houseofcards

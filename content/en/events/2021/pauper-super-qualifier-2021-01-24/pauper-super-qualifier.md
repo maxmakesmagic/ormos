@@ -2,7 +2,6 @@
 id: 7zz2gnz1
 kind: event
 lang: en
-path: /en/events/2021/pauper-super-qualifier-2021-01-24/pauper-super-qualifier
 title: Pauper Super Qualifier
 published: '2021-01-24'
 column_slug: null

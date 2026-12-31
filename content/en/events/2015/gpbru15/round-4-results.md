@@ -2,7 +2,6 @@
 id: wcdm6vca
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-11-14'
 column_slug: null

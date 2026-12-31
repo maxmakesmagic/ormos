@@ -2,7 +2,6 @@
 id: phw7qqp4
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/gideon-round-9-results
 title: GIDEON ROUND 9 RESULTS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ka22e5vn
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-14-darwin-kastle-vs-dario-mineri
 title: 'Round 14: Darwin Kastle vs. Dario Mineri'
 published: null
 column_slug: null

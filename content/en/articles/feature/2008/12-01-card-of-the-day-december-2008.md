@@ -2,7 +2,6 @@
 id: bzcmryjz
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-01-card-of-the-day-december-2008
 title: Card of the Day - December, 2008
 published: '2008-12-01'
 column_slug: feature

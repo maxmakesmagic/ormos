@@ -2,7 +2,6 @@
 id: ygq62vzc
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2009/11-20-this-week-in-magic-history-nov-14-20
 title: 'This Week in Magic History: Nov 14-20'
 published: '2009-11-20'
 column_slug: this-week-in-magic-history

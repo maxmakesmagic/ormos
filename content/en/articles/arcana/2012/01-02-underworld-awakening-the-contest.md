@@ -2,7 +2,6 @@
 id: 7j6pwbpp
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-02-underworld-awakening-the-contest
 title: 'Underworld Awakening: The Contest'
 published: '2012-01-02'
 column_slug: arcana

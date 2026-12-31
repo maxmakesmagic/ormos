@@ -2,7 +2,6 @@
 id: nd6tr09s
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-26-round-1-standings-green
 title: Round 1 Standings (Green)
 published: '2008-07-26'
 column_slug: event-coverage

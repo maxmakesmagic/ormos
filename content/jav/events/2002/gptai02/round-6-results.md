@@ -2,7 +2,6 @@
 id: f5f2c1r7
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

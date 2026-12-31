@@ -2,7 +2,6 @@
 id: rmz08zwt
 kind: event
 lang: en
-path: /en/events/2008/gpbru08/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

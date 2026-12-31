@@ -2,7 +2,6 @@
 id: zhgrghhz
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/gran-prix-napoli
 title: Gran Prix Napoli
 published: null
 column_slug: null

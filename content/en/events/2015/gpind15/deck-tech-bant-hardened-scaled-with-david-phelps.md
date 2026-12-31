@@ -2,7 +2,6 @@
 id: maeycvs5
 kind: event
 lang: en
-path: /en/events/2015/gpind15/deck-tech-bant-hardened-scaled-with-david-phelps
 title: 'Deck Tech: Bant Hardened Scaled with David Phelps'
 published: '2015-11-01'
 column_slug: null

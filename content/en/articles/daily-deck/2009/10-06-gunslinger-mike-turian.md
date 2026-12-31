@@ -2,7 +2,6 @@
 id: 1pfq0bnc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/10-06-gunslinger-mike-turian
 title: 'Gunslinger: Mike Turian'
 published: '2009-10-06'
 column_slug: daily-deck

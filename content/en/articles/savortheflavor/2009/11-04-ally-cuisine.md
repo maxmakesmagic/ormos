@@ -2,7 +2,6 @@
 id: fj1c1vd4
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/11-04-ally-cuisine
 title: Ally Cuisine
 published: '2009-11-04'
 column_slug: savortheflavor

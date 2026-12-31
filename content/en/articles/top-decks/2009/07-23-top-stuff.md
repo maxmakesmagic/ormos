@@ -2,7 +2,6 @@
 id: f8g3e831
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/07-23-top-stuff
 title: Top Stuff
 published: '2009-07-23'
 column_slug: top-decks

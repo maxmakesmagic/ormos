@@ -2,7 +2,6 @@
 id: mkqfdqf2
 kind: event
 lang: en
-path: /en/events/2015/gpman15/round-9-feature-match-ogie-jaro-vs-carl-louise-santos-almendarez
 title: 'ROUND 9 FEATURE MATCH: OGIE JARO VS. CARL LOUISE SANTOS ALMENDAREZ'
 published: '2015-01-03'
 column_slug: null

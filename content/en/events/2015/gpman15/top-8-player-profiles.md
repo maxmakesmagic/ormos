@@ -2,7 +2,6 @@
 id: 4bn367wr
 kind: event
 lang: en
-path: /en/events/2015/gpman15/top-8-player-profiles
 title: TOP 8 PLAYER PROFILES
 published: '2015-01-04'
 column_slug: null

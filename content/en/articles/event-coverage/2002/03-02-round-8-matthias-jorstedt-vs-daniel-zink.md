@@ -2,7 +2,6 @@
 id: ce4ggebs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-02-round-8-matthias-jorstedt-vs-daniel-zink
 title: 'Round 8: Matthias Jorstedt vs. Daniel Zink'
 published: '2002-03-02'
 column_slug: event-coverage

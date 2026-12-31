@@ -2,7 +2,6 @@
 id: vz837shr
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-02-gruul-ingenuity
 title: Gruul Ingenuity
 published: '2013-01-02'
 column_slug: feature

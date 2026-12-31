@@ -2,7 +2,6 @@
 id: cbxa9y0t
 kind: event
 lang: es
-path: /es/events/2002/gpbar02/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

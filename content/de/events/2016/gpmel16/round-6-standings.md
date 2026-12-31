@@ -2,7 +2,6 @@
 id: 7bnpc6fd
 kind: event
 lang: de
-path: /de/events/2016/gpmel16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-03-06'
 column_slug: null

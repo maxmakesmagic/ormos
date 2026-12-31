@@ -2,7 +2,6 @@
 id: hwm7mc9k
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-final-standings
 title: Grand Prix Lyon Final Standings
 published: '2012-11-04'
 column_slug: null

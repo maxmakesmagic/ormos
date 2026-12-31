@@ -2,7 +2,6 @@
 id: 5mpam7vz
 kind: event
 lang: nob
-path: /nob/events/2015/gplon15/round-7-green-pairings
 title: ROUND 7 GREEN PAIRINGS
 published: '2015-08-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6zep5nvg
 kind: event
 lang: nl
-path: /nl/events/2013/gpkc13/grand-prix-kansas-city-round-5-pairings
 title: Grand Prix Kansas City Round 5 Pairings
 published: '2013-07-06'
 column_slug: null

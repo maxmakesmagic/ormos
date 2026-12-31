@@ -2,7 +2,6 @@
 id: kr1jbzjz
 kind: event
 lang: jav
-path: /jav/events/2014/gpkl14/grand-prix-kuala-lumpur-2014-round-6-standings
 title: Grand Prix Kuala Lumpur 2014 Round 6 Standings
 published: '2014-01-25'
 column_slug: null

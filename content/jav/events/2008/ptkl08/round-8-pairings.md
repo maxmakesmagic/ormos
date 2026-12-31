@@ -2,7 +2,6 @@
 id: g9ep05mp
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

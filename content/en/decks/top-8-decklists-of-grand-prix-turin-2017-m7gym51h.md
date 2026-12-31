@@ -2,7 +2,6 @@
 id: m7gym51h
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-turin-2017-m7gym51h
 title: Top 8 Decklists of Grand Prix Turin 2017
 published: 2017-09-03
 event_code: null

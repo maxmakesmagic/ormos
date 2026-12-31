@@ -2,7 +2,6 @@
 id: zfffn1hc
 kind: article
 lang: en
-path: /en/articles/feature/2003/03-10-grand-prix-prague
 title: Grand Prix - Prague
 published: '2003-03-10'
 column_slug: feature

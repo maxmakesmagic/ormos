@@ -2,7 +2,6 @@
 id: t6ytr1e3
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-04-16'
 column_slug: null

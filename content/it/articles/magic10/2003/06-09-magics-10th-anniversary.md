@@ -2,7 +2,6 @@
 id: 0f848hsp
 kind: article
 lang: it
-path: /it/articles/magic10/2003/06-09-magics-10th-anniversary
 title: 10° Anniversario di Magic
 published: '2003-06-09'
 column_slug: magic10

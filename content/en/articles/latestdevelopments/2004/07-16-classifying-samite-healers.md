@@ -2,7 +2,6 @@
 id: nn9wstar
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/07-16-classifying-samite-healers
 title: Classifying Samite Healers
 published: '2004-07-16'
 column_slug: latestdevelopments

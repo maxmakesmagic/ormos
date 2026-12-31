@@ -2,7 +2,6 @@
 id: c3y61by2
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/03-18-on-the-road
 title: On The Road
 published: '2004-03-18'
 column_slug: weekinreview

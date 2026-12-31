@@ -2,7 +2,6 @@
 id: te2c1g9v
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/08-18-standard-super-league-episode-2
 title: Standard Super League Episode 2
 published: '2015-08-18'
 column_slug: magiconline

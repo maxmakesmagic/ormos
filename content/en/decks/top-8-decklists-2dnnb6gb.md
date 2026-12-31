@@ -2,7 +2,6 @@
 id: 2dnnb6gb
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-2dnnb6gb
 title: Top 8 Decklists
 published: 2015-03-15
 event_code: null

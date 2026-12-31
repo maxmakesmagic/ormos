@@ -2,7 +2,6 @@
 id: gmw3f3aj
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/05-15-mtg-arena-mythic-championship-qualifier-weekend-day-1-guide
 title: 'MTG Arena: Mythic Championship Qualifier Weekend - Day 1 Guide'
 published: '2019-05-15'
 column_slug: mtg-arena

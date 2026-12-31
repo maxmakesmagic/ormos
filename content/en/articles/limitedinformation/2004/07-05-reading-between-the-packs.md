@@ -2,7 +2,6 @@
 id: vpseg1ky
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/07-05-reading-between-the-packs
 title: Reading Between the Packs
 published: '2004-07-05'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: tnp63grm
 kind: event
 lang: en
-path: /en/events/2009/pthon09/feature-top-8-profiles
 title: 'Feature: Top 8 Profiles'
 published: '2009-06-06'
 column_slug: null

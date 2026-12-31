@@ -2,7 +2,6 @@
 id: 3mxz492j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-draft-2-patrick-mello-germany-and-edward-fear-usa
 title: Draft 2 - Patrick Mello (Germany) and Edward Fear (USA)
 published: '2015-12-16'
 column_slug: event-coverage

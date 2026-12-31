@@ -2,7 +2,6 @@
 id: g30kp6dk
 kind: article
 lang: en
-path: /en/articles/arcana/2004/05-04-auction-of-the-people-decks
 title: Auction of The People Decks
 published: '2004-05-04'
 column_slug: arcana

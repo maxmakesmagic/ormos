@@ -2,7 +2,6 @@
 id: v6b6xd5b
 kind: article
 lang: en
-path: /en/articles/feature/2016/12-22-an-oral-history-of-the-first-pro-tour
 title: An Oral History of the First Pro Tour
 published: '2016-12-22'
 column_slug: feature

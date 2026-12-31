@@ -2,7 +2,6 @@
 id: gda07svm
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/04-27-magic-online-shadows-over-innistrad-championship-event-details
 title: Magic Online Shadows over Innistrad Championship Event Details
 published: '2016-04-27'
 column_slug: magiconline

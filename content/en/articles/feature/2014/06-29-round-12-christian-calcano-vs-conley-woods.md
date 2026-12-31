@@ -2,7 +2,6 @@
 id: k4b7px7t
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-round-12-christian-calcano-vs-conley-woods
 title: 'ROUND 12: CHRISTIAN CALCANO VS. CONLEY WOODS'
 published: '2014-06-29'
 column_slug: feature

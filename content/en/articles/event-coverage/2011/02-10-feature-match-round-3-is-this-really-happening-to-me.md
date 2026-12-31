@@ -2,7 +2,6 @@
 id: ga8e2w6k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-10-feature-match-round-3-is-this-really-happening-to-me
 title: 'Feature Match Round 3: “Is This Really Happening to Me?”'
 published: '2011-02-10'
 column_slug: event-coverage

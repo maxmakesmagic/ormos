@@ -2,7 +2,6 @@
 id: fbrn5y6q
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-12-pro-tour-yokahama
 title: Pro Tour - Yokahama
 published: '2003-05-12'
 column_slug: arcana

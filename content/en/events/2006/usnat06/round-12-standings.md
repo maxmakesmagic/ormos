@@ -2,7 +2,6 @@
 id: d93hc83t
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

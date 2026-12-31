@@ -2,7 +2,6 @@
 id: gdyzed0k
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/06-03-norming-the-storms
 title: Norming the Storms
 published: '2003-06-03'
 column_slug: seriousfun

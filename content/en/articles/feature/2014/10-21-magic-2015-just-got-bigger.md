@@ -2,7 +2,6 @@
 id: 1fxnt8wb
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-21-magic-2015-just-got-bigger
 title: Magic 2015 Just Got Bigger
 published: '2014-10-21'
 column_slug: feature

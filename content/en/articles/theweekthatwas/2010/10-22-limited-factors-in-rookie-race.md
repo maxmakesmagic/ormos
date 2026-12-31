@@ -2,7 +2,6 @@
 id: ve11jze1
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/10-22-limited-factors-in-rookie-race
 title: Limited Factors in Rookie Race
 published: '2010-10-22'
 column_slug: theweekthatwas

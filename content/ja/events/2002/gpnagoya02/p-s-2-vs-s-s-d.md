@@ -2,7 +2,6 @@
 id: 3vgq2hgj
 kind: event
 lang: ja
-path: /ja/events/2002/gpnagoya02/p-s-2-vs-s-s-d
 title: '決勝戦: 森勝洋(P.S.2) vs. 中村修平(S.S.D.)'
 published: null
 column_slug: null

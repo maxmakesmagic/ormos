@@ -2,7 +2,6 @@
 id: vh53t0e7
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-30-top-4-decklists-standard
 title: TOP 4 DECKLISTS (STANDARD)
 published: '2014-03-30'
 column_slug: feature

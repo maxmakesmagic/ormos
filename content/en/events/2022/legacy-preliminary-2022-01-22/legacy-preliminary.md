@@ -2,7 +2,6 @@
 id: r64w2g67
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-01-22/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-01-22'
 column_slug: null

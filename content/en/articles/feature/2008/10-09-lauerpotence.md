@@ -2,7 +2,6 @@
 id: qskdfb32
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-09-lauerpotence
 title: Lauerpotence
 published: '2008-10-09'
 column_slug: feature

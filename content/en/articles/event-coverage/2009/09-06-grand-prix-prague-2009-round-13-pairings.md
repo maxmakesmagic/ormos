@@ -2,7 +2,6 @@
 id: k935jj0a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/09-06-grand-prix-prague-2009-round-13-pairings
 title: 'Grand Prix Prague 2009: Round 13 Pairings'
 published: '2009-09-06'
 column_slug: event-coverage

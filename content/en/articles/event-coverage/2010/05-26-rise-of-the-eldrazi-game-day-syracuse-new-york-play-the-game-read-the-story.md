@@ -2,7 +2,6 @@
 id: ma598fxs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-syracuse-new-york-play-the-game-read-the-story
 title: 'Rise of the Eldrazi Game Day: Syracuse, New York, Play The Game Read The Story'
 published: '2010-05-26'
 column_slug: event-coverage

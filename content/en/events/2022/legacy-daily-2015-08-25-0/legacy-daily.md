@@ -2,7 +2,6 @@
 id: feza17zj
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2015-08-25-0/legacy-daily
 title: Legacy Daily
 published: '2015-08-25'
 column_slug: null

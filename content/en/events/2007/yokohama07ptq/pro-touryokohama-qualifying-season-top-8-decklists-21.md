@@ -2,7 +2,6 @@
 id: kw64pyqz
 kind: event
 lang: en
-path: /en/events/2007/yokohama07ptq/pro-touryokohama-qualifying-season-top-8-decklists-21
 title: 'Pro Tour–Yokohama Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: null

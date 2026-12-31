@@ -2,7 +2,6 @@
 id: k5xxg2nj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/12-01-top-stories-of-grand-prix-shizuoka-legacy-2018
 title: Top Stories of Grand Prix Shizuoka (Legacy) 2018
 published: '2018-12-01'
 column_slug: event-coverage

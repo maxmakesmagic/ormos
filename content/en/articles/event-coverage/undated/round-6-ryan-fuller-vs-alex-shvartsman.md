@@ -2,7 +2,6 @@
 id: wff8jx08
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-ryan-fuller-vs-alex-shvartsman
 title: 'Round 6: Ryan Fuller vs. Alex Shvartsman'
 published: null
 column_slug: event-coverage

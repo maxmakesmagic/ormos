@@ -2,7 +2,6 @@
 id: ebz8smq0
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/11-04-theres-the-door
 title: There's the Door
 published: '2013-11-04'
 column_slug: from-the-lab

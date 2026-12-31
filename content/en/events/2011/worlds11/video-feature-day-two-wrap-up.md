@@ -2,7 +2,6 @@
 id: wcjm50sz
 kind: event
 lang: en
-path: /en/events/2011/worlds11/video-feature-day-two-wrap-up
 title: 'Video Feature: Day Two Wrap-up'
 published: '2011-11-18'
 column_slug: null

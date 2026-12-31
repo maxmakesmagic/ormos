@@ -2,7 +2,6 @@
 id: 49bcrpsq
 kind: article
 lang: en
-path: /en/articles/arcana/2006/09-21-time-spiral-theme-decks
 title: Time Spiral Theme Decks
 published: '2006-09-21'
 column_slug: arcana

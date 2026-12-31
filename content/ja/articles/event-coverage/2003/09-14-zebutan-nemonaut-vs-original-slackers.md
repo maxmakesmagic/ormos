@@ -2,7 +2,6 @@
 id: q890070n
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-14-zebutan-nemonaut-vs-original-slackers
 title: '準決勝 チームロチェスター: Zebutan Nemonaut vs. Original Slackers'
 published: '2003-09-14'
 column_slug: event-coverage

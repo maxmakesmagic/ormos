@@ -2,7 +2,6 @@
 id: 3rw0xsnp
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/11-04-calling-all-allies
 title: Calling All Allies
 published: '2009-11-04'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: 2gex8nws
 kind: event
 lang: it
-path: /it/events/2015/gpkra15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-04-19'
 column_slug: null

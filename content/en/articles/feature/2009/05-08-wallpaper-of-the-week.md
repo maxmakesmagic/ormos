@@ -2,7 +2,6 @@
 id: fgnwzbgb
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-08-wallpaper-of-the-week
 title: Wallpaper of the Week
 published: '2009-05-08'
 column_slug: feature

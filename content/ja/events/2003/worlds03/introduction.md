@@ -2,7 +2,6 @@
 id: pzqj586s
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/introduction
 title: Introduction
 published: null
 column_slug: null

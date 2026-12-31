@@ -2,7 +2,6 @@
 id: azz7wywx
 kind: event
 lang: en
-path: /en/events/2016/gprot16/team-karsten-vos-melis-deck-building-journal
 title: Team Karsten/Vos/Melis' Deck-Building Journal
 published: '2016-11-13'
 column_slug: null

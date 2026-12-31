@@ -2,7 +2,6 @@
 id: je3g76p5
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/04-06-spotlight-cube-series-mengucube
 title: Spotlight Cube Series – MenguCube
 published: '2021-04-06'
 column_slug: magiconline

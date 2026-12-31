@@ -2,7 +2,6 @@
 id: pgnpvete
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-07-7-eugene-harvey-vs-victor-van-den-broek
 title: 'ラウンド 7: Eugene Harvey vs. Victor van den Broek'
 published: '2003-08-07'
 column_slug: event-coverage

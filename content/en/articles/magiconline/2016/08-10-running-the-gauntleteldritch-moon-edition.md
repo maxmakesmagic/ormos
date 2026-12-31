@@ -2,7 +2,6 @@
 id: 52panav2
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/08-10-running-the-gauntleteldritch-moon-edition
 title: Running the Gauntlet—Eldritch Moon Edition
 published: '2016-08-10'
 column_slug: magiconline

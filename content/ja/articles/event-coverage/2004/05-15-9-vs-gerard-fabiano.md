@@ -2,7 +2,6 @@
 id: tjehajwp
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2004/05-15-9-vs-gerard-fabiano
 title: ラウンド 9：大礒 正嗣 vs. Gerard Fabiano
 published: '2004-05-15'
 column_slug: event-coverage

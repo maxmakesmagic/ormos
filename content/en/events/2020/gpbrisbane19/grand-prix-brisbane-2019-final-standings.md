@@ -2,7 +2,6 @@
 id: 9h3jetag
 kind: event
 lang: en
-path: /en/events/2020/gpbrisbane19/grand-prix-brisbane-2019-final-standings
 title: Grand Prix Brisbane 2019 Final Standings
 published: '2019-12-12'
 column_slug: null

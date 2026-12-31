@@ -2,7 +2,6 @@
 id: aa2sgt8e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-memphis-2015
 title: GRAND PRIX MEMPHIS 2015
 published: null
 column_slug: event-coverage

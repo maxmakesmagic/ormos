@@ -2,7 +2,6 @@
 id: s7ya1zwf
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/03-01-the-magic-pro-league-at-the-mythic-championship
 title: The Magic Pro League at the Mythic Championship
 published: '2019-03-01'
 column_slug: competitive-gaming

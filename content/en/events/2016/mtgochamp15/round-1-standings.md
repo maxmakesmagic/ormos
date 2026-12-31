@@ -2,7 +2,6 @@
 id: qqrfd2m7
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-05-13'
 column_slug: null

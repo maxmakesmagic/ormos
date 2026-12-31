@@ -2,7 +2,6 @@
 id: pfsrzjs0
 kind: event
 lang: nl
-path: /nl/events/2007/gpphx06/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

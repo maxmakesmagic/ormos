@@ -2,7 +2,6 @@
 id: 6q7je235
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/09-21-nightmare-recurring
 title: Nightmare Recurring
 published: '2005-09-21'
 column_slug: theplaysthething

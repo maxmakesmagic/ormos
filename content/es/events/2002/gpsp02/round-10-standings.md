@@ -2,7 +2,6 @@
 id: ep4kecy5
 kind: event
 lang: es
-path: /es/events/2002/gpsp02/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

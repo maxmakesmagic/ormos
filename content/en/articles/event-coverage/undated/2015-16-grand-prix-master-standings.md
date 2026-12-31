@@ -2,7 +2,6 @@
 id: bdbfzx6f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2015-16-grand-prix-master-standings
 title: 2015-16 Grand Prix Master Standings
 published: null
 column_slug: event-coverage

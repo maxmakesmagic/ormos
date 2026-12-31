@@ -2,7 +2,6 @@
 id: 6prnkgv4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/05-26-soldiers-of-fortune
 title: Soldiers of Fortune
 published: '2003-05-26'
 column_slug: makingmagic

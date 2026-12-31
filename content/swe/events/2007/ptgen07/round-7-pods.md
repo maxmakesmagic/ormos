@@ -2,7 +2,6 @@
 id: 9a0ar98k
 kind: event
 lang: swe
-path: /swe/events/2007/ptgen07/round-7-pods
 title: Round 7 Pods
 published: null
 column_slug: null

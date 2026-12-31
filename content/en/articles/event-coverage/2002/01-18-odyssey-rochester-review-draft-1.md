@@ -2,7 +2,6 @@
 id: 85g2g4rt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/01-18-odyssey-rochester-review-draft-1
 title: 'Odyssey Rochester Review: Draft 1'
 published: '2002-01-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: p324mnn9
 kind: article
 lang: en
-path: /en/articles/arcana/2009/12-11-wallpapers-of-the-week-holiday-cards
 title: 'Wallpapers of the Week: Holiday Cards!'
 published: '2009-12-11'
 column_slug: arcana

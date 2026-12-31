@@ -2,7 +2,6 @@
 id: p29cxx8z
 kind: event
 lang: en
-path: /en/articles/event-coverage/1997/03-24-grand-prix-amsterdam-1997
 title: Grand Prix Amsterdam 1997
 published: '1997-03-24'
 column_slug: event-coverage

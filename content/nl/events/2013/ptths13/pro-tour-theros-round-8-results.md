@@ -2,7 +2,6 @@
 id: 13whbv4f
 kind: event
 lang: nl
-path: /nl/events/2013/ptths13/pro-tour-theros-round-8-results
 title: Pro Tour Theros Round 8 Results
 published: '2013-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mdtmxwtd
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-28-new-phyrexia-leaks
 title: New Phyrexia Leaks
 published: '2011-04-28'
 column_slug: feature

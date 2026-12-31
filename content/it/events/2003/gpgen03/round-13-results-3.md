@@ -2,7 +2,6 @@
 id: estw09r5
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-13-results-3
 title: Round 13 Results
 published: null
 column_slug: null

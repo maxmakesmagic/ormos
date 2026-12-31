@@ -2,7 +2,6 @@
 id: mwzyajy8
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-02-27'
 column_slug: null

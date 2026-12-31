@@ -2,7 +2,6 @@
 id: qf7my707
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/magic-personalized
 title: Magic, Personalized
 published: '2015-05-31'
 column_slug: null

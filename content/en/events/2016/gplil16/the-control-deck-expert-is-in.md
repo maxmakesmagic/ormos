@@ -2,7 +2,6 @@
 id: n18a9es7
 kind: event
 lang: en
-path: /en/events/2016/gplil16/the-control-deck-expert-is-in
 title: The Control Deck Expert Is In
 published: '2016-08-27'
 column_slug: null

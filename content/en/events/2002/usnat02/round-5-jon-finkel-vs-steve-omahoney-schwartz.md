@@ -2,7 +2,6 @@
 id: pygtj1jd
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-5-jon-finkel-vs-steve-omahoney-schwartz
 title: 'Round 5: Jon Finkel vs. Steve O''Mahoney-Schwartz'
 published: null
 column_slug: null

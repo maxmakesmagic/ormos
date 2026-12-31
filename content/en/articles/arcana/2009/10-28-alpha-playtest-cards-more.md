@@ -2,7 +2,6 @@
 id: 0nhk5es1
 kind: article
 lang: en
-path: /en/articles/arcana/2009/10-28-alpha-playtest-cards-more
 title: 'Alpha Playtest Cards: More!'
 published: '2009-10-28'
 column_slug: arcana

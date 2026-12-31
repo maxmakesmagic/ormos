@@ -2,7 +2,6 @@
 id: 37yzj36s
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-03-card-of-the-day-may-2010
 title: Card of the Day - May, 2010
 published: '2010-05-03'
 column_slug: feature

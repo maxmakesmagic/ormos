@@ -2,7 +2,6 @@
 id: xcbckpph
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/01-27-limited-power-versus-consistency
 title: Limited Power Versus Consistency
 published: '2017-01-27'
 column_slug: latestdevelopments

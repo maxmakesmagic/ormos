@@ -2,7 +2,6 @@
 id: 09hxe36v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/kitayama-makes-opponents-pay-in-yokohama
 title: Kitayama Makes Opponents Pay in Yokohama!
 published: null
 column_slug: event-coverage

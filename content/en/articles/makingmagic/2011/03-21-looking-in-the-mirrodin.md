@@ -2,7 +2,6 @@
 id: 85xp294a
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/03-21-looking-in-the-mirrodin
 title: Looking in the Mirrodin
 published: '2011-03-21'
 column_slug: makingmagic

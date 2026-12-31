@@ -2,7 +2,6 @@
 id: ebxc42q0
 kind: event
 lang: es
-path: /es/events/2015/gpsao15/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-05-03'
 column_slug: null

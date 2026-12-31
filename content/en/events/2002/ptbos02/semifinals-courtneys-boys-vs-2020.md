@@ -2,7 +2,6 @@
 id: 143rrv3c
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/semifinals-courtneys-boys-vs-2020
 title: 'Semifinals: Courtney''s Boys vs. 2020'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jt2239jm
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/01-17-standard-build-arounds
 title: Standard Build-Arounds
 published: '2017-01-17'
 column_slug: how-to-build

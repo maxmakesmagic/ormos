@@ -2,7 +2,6 @@
 id: 0zbv7key
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-24-wallpaper-of-the-week-grim-flowering
 title: 'Wallpaper of the Week: Grim Flowering'
 published: '2012-02-24'
 column_slug: arcana

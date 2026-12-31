@@ -2,7 +2,6 @@
 id: nzy5xdcv
 kind: article
 lang: en
-path: /en/articles/feature/2002/10-07-grand-prix-bye-information
 title: Grand Prix Bye Information
 published: '2002-10-07'
 column_slug: feature

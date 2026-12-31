@@ -2,7 +2,6 @@
 id: 9mpck9pq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-draft-3-eugene-harvey
 title: 'Draft 3: Eugene Harvey'
 published: '2003-01-18'
 column_slug: event-coverage

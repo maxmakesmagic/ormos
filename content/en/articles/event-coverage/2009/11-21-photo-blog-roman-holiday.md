@@ -2,7 +2,6 @@
 id: k0pbm8j7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-photo-blog-roman-holiday
 title: 'Photo Blog: Roman Holiday'
 published: '2009-11-21'
 column_slug: event-coverage

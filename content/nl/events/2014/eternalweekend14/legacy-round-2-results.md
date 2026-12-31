@@ -2,7 +2,6 @@
 id: 7vek0720
 kind: event
 lang: nl
-path: /nl/events/2014/eternalweekend14/legacy-round-2-results
 title: LEGACY ROUND 2 RESULTS
 published: '2014-10-25'
 column_slug: null

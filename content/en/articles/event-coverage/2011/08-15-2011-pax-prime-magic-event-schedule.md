@@ -2,7 +2,6 @@
 id: wr0k2ae4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-15-2011-pax-prime-magic-event-schedule
 title: 2011 PAX Prime Magic Event Schedule
 published: '2011-08-15'
 column_slug: event-coverage

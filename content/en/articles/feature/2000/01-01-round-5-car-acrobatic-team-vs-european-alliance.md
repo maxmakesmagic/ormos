@@ -2,7 +2,6 @@
 id: 8sy4d8hv
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-5-car-acrobatic-team-vs-european-alliance
 title: 'Round 5: Car Acrobatic Team vs. European Alliance'
 published: '2000-01-01'
 column_slug: feature

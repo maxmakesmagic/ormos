@@ -2,7 +2,6 @@
 id: ct0syzex
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-ct0syzex
 title: Top 8 Decklists
 published: 2014-05-17
 event_code: null

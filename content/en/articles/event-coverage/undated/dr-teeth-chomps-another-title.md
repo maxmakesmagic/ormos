@@ -2,7 +2,6 @@
 id: 911s6fsx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dr-teeth-chomps-another-title
 title: Dr. Teeth Chomps Another Title!
 published: null
 column_slug: event-coverage

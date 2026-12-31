@@ -2,7 +2,6 @@
 id: 3dzerbet
 kind: event
 lang: it
-path: /it/events/2005/bologna05/grand-prix-bologna
 title: Grand Prix - Bologna
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vdqxjvqg
 kind: article
 lang: en
-path: /en/articles/arcana/2015/05-13-this-day-in-magic-before-the-insanity
 title: 'This Day in Magic: Before the Insanity'
 published: '2015-05-13'
 column_slug: arcana

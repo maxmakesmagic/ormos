@@ -2,7 +2,6 @@
 id: xmxs79rx
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-8-results-by-team
 title: Round 8 Results (by Team)
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 88rangjr
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2014/01-11-grand-prix-prague-2014-round-7-standings
 title: Grand Prix Prague 2014 Round 7 Standings
 published: '2014-01-11'
 column_slug: event-coverage

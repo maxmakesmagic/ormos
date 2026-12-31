@@ -2,7 +2,6 @@
 id: 61w284t2
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/09-21-magic-online-championship-series-2009-season-6-championship-coverage
 title: Magic Online Championship Series - 2009 Season 6 Championship Coverage
 published: '2009-09-21'
 column_slug: magic-online-results

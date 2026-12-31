@@ -2,7 +2,6 @@
 id: 8pw94smn
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-22-tokens
 title: Tokens
 published: '2014-01-22'
 column_slug: arcana

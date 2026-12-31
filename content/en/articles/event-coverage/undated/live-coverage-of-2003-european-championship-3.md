@@ -2,7 +2,6 @@
 id: 3ye44xrj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2003-european-championship-3
 title: Live Coverage of 2003 European Championship
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 31j5r5e9
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/quarterfinals-ben-stark-vs-jon-cassidy
 title: 'Quarterfinals: Ben Stark vs. Jon Cassidy'
 published: null
 column_slug: null

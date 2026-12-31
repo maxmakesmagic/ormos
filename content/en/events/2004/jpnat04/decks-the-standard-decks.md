@@ -2,7 +2,6 @@
 id: svkvy3np
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/decks-the-standard-decks
 title: 'Decks: The Standard Decks'
 published: null
 column_slug: null

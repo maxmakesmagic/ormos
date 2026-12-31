@@ -2,7 +2,6 @@
 id: 5mnn1xqk
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-11-iconic-masters-release-notes
 title: Iconic Masters Release Notes
 published: '2017-09-11'
 column_slug: feature

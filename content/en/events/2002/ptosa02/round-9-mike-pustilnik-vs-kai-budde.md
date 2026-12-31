@@ -2,7 +2,6 @@
 id: a3mfs22g
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-9-mike-pustilnik-vs-kai-budde
 title: 'Round 9: Mike Pustilnik vs. Kai Budde'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5kw9js2c
 kind: event
 lang: nl
-path: /nl/events/2002/gpant02/grand-prix-antwerp-2002
 title: Grand Prix Antwerp 2002
 published: null
 column_slug: null

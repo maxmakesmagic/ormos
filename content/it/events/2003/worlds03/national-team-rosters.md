@@ -2,7 +2,6 @@
 id: m2jt9fhk
 kind: event
 lang: it
-path: /it/events/2003/worlds03/national-team-rosters
 title: National Team Rosters
 published: null
 column_slug: null

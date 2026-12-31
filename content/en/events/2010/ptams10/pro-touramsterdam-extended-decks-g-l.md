@@ -2,7 +2,6 @@
 id: kb6yg3gm
 kind: event
 lang: en
-path: /en/events/2010/ptams10/pro-touramsterdam-extended-decks-g-l
 title: Pro Tour–Amsterdam Extended Decks G-L
 published: '2010-09-05'
 column_slug: null

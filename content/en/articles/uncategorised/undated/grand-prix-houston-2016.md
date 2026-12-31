@@ -2,7 +2,6 @@
 id: 4mz9nq0m
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/grand-prix-houston-2016
 title: GRAND PRIX HOUSTON 2016
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 1ngkfh5p
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-13-brian-kiblers-caw-go
 title: Brian Kibler's Caw-Go
 published: '2010-12-13'
 column_slug: feature

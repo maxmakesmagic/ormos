@@ -2,7 +2,6 @@
 id: 59s6nxpx
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2019-12-16/legacy-challenge
 title: Legacy Challenge
 published: '2019-12-16'
 column_slug: null

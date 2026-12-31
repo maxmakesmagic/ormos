@@ -2,7 +2,6 @@
 id: 7aw0wvbw
 kind: article
 lang: en
-path: /en/articles/arcana/2009/08-21-wallpaper-of-the-week-goblin-lackey
 title: 'Wallpaper of the Week: Goblin Lackey'
 published: '2009-08-21'
 column_slug: arcana

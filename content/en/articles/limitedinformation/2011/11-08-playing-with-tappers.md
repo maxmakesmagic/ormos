@@ -2,7 +2,6 @@
 id: zf20zdc1
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/11-08-playing-with-tappers
 title: Playing with Tappers
 published: '2011-11-08'
 column_slug: limitedinformation

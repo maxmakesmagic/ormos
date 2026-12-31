@@ -2,7 +2,6 @@
 id: 8be8w14z
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-28-standard-big-red
 title: Standard Big Red
 published: '2015-07-28'
 column_slug: daily-deck

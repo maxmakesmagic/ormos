@@ -2,7 +2,6 @@
 id: 4nfcwkjh
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-4-photos
 title: Round 4 Photos
 published: '2000-01-01'
 column_slug: feature

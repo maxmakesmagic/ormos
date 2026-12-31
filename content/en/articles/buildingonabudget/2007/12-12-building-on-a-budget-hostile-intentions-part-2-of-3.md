@@ -2,7 +2,6 @@
 id: 2qs9ed4e
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/12-12-building-on-a-budget-hostile-intentions-part-2-of-3
 title: 'Building on a Budget: Hostile Intentions (Part 2 of 3)'
 published: '2007-12-12'
 column_slug: buildingonabudget

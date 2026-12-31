@@ -2,7 +2,6 @@
 id: m3s0phpm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-23-round-1-results
 title: Round 1 Results
 published: '2002-02-23'
 column_slug: event-coverage

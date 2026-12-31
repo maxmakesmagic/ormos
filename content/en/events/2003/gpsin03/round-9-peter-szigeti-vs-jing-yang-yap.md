@@ -2,7 +2,6 @@
 id: 4wp7hzvc
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/round-9-peter-szigeti-vs-jing-yang-yap
 title: 'Round 9: Peter Szigeti vs. Jing Yang Yap'
 published: null
 column_slug: null

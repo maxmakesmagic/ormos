@@ -2,7 +2,6 @@
 id: jgbj2xjb
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2020-03-06/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-03-06'
 column_slug: null

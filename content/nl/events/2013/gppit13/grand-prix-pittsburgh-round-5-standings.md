@@ -2,7 +2,6 @@
 id: s24jfayk
 kind: event
 lang: nl
-path: /nl/events/2013/gppit13/grand-prix-pittsburgh-round-5-standings
 title: Grand Prix Pittsburgh Round 5 Standings
 published: '2013-03-23'
 column_slug: null

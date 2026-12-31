@@ -2,7 +2,6 @@
 id: pr2e0vwx
 kind: event
 lang: en
-path: /en/events/2020/gplyo18/round-15-results
 title: Round 15 Results
 published: '2018-02-14'
 column_slug: null

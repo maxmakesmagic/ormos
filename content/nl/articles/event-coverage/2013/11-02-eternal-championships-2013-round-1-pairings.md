@@ -2,7 +2,6 @@
 id: b5jam69m
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/11-02-eternal-championships-2013-round-1-pairings
 title: Eternal Championships 2013 Round 1 Pairings
 published: '2013-11-02'
 column_slug: event-coverage

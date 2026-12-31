@@ -2,7 +2,6 @@
 id: 11qyvk6v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-san-francisco-1997-results
 title: Grand Prix San Francisco 1997 Results
 published: null
 column_slug: event-coverage

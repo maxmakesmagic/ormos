@@ -2,7 +2,6 @@
 id: 9t6t66q4
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-03-draft-report-vs-3
 title: 'Draft Report: 日本代表 vs. ポルトガル代表'
 published: '2005-12-03'
 column_slug: event-coverage

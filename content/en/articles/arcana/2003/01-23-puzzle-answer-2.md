@@ -2,7 +2,6 @@
 id: h0awpybp
 kind: article
 lang: en
-path: /en/articles/arcana/2003/01-23-puzzle-answer-2
 title: Puzzle answer
 published: '2003-01-23'
 column_slug: arcana

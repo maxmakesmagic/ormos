@@ -2,7 +2,6 @@
 id: bqe7s1ed
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-11-results-by-player
 title: Round 11 Results (by Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2dn9kmnn
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/08-14-wrecking-with-rakdos-part-1-of-3
 title: Wrecking with Rakdos (Part 1 of 3)
 published: '2006-08-14'
 column_slug: buildingonabudget

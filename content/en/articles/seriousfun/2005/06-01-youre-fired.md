@@ -2,7 +2,6 @@
 id: d6j1ejnv
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/06-01-youre-fired
 title: You’re Fired!
 published: '2005-06-01'
 column_slug: seriousfun

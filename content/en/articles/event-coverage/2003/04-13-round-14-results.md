@@ -2,7 +2,6 @@
 id: 30g74kxq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-round-14-results
 title: Round 14 Results
 published: '2003-04-13'
 column_slug: event-coverage

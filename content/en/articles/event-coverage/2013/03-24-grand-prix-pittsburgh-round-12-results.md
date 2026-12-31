@@ -2,7 +2,6 @@
 id: ef9ht1kn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-24-grand-prix-pittsburgh-round-12-results
 title: Grand Prix Pittsburgh Round 12 Results
 published: '2013-03-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 03cxmw71
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2014-10-11'
 column_slug: null

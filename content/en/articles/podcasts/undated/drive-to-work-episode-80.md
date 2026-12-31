@@ -2,7 +2,6 @@
 id: vj1qettt
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-80
 title: 'Drive to Work: Episode 80'
 published: null
 column_slug: podcasts

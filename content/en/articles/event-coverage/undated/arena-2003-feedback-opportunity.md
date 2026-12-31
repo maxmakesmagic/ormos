@@ -2,7 +2,6 @@
 id: hbth4hxe
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/arena-2003-feedback-opportunity
 title: Arena 2003 Feedback Opportunity
 published: null
 column_slug: event-coverage

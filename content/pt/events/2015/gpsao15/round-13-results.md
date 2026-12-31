@@ -2,7 +2,6 @@
 id: 9j4w10va
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-05-03'
 column_slug: null

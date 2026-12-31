@@ -2,7 +2,6 @@
 id: 93rfytj9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-28-video-deck-tech-next-level-bant-with-tom-martell-standard
 title: 'Video Deck Tech: Next Level Bant with Tom Martell (Standard)'
 published: '2010-05-28'
 column_slug: event-coverage

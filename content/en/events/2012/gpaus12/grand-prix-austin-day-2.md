@@ -2,7 +2,6 @@
 id: 0aw1he0z
 kind: event
 lang: en
-path: /en/events/2012/gpaus12/grand-prix-austin-day-2
 title: Grand Prix Austin Day 2
 published: '2012-01-07'
 column_slug: null

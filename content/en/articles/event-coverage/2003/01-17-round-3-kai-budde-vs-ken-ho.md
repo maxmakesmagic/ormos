@@ -2,7 +2,6 @@
 id: x6yvvw4a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-3-kai-budde-vs-ken-ho
 title: 'Round 3: Kai Budde vs. Ken Ho'
 published: '2003-01-17'
 column_slug: event-coverage

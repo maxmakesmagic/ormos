@@ -2,7 +2,6 @@
 id: q0datya2
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/10-13-round-2-pairings
 title: Round 2 Pairings
 published: '2007-10-13'
 column_slug: event-coverage

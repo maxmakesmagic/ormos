@@ -2,7 +2,6 @@
 id: x7zf3nmq
 kind: event
 lang: it
-path: /it/events/2010/frnat10/round-3-pairings
 title: Round 3 Pairings
 published: '2010-07-23'
 column_slug: null

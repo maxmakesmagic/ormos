@@ -2,7 +2,6 @@
 id: p6yc4rqj
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-12-standings
 title: Round 12 Standings
 published: '2010-08-16'
 column_slug: null

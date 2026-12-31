@@ -2,7 +2,6 @@
 id: dy1vh3j2
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-09-standard-super-league-decklists-week-7
 title: 'Standard Super League Decklists: Week 7'
 published: '2015-06-09'
 column_slug: magiconline

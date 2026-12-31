@@ -2,7 +2,6 @@
 id: 5yfp0thp
 kind: event
 lang: en
-path: /en/events/2017/2017wc/team-series-finals-match-3-genesis-vs-musashi
 title: 'Team Series Finals Match #3: Genesis vs. Musashi'
 published: '2017-10-08'
 column_slug: null

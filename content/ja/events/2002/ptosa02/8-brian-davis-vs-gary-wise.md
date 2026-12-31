@@ -2,7 +2,6 @@
 id: p621ke2k
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/8-brian-davis-vs-gary-wise
 title: 'ラウンド 8: Brian Davis vs. Gary Wise'
 published: null
 column_slug: null

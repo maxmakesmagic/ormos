@@ -2,7 +2,6 @@
 id: s06e9ezf
 kind: event
 lang: en
-path: /en/events/2015/2010wc/national-team-profiles
 title: National Team Profiles
 published: '2010-11-12'
 column_slug: null

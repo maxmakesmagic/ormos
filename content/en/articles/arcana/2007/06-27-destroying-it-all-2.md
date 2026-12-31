@@ -2,7 +2,6 @@
 id: wccekrb0
 kind: article
 lang: en
-path: /en/articles/arcana/2007/06-27-destroying-it-all-2
 title: Destroying it All
 published: '2007-06-27'
 column_slug: arcana

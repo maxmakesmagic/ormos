@@ -2,7 +2,6 @@
 id: 1f5yjg78
 kind: article
 lang: en
-path: /en/articles/feature/2022/07-21-jumpstart-2022-releases-december-2-2022
 title: Jumpstart 2022 Releases December 2, 2022
 published: '2022-07-21'
 column_slug: feature

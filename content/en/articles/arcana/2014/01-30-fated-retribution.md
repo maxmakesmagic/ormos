@@ -2,7 +2,6 @@
 id: 0gpvdrtv
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-30-fated-retribution
 title: Fated Retribution
 published: '2014-01-30'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: c6yaa806
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/undated/khans-of-tarkir-launch-weekend
 title: Khans of Tarkir Launch Weekend
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1ke1qr9x
 kind: event
 lang: de
-path: /de/events/2007/gpmas07/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

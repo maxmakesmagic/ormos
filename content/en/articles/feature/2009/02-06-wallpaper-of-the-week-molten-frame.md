@@ -2,7 +2,6 @@
 id: 8qqmn95c
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-06-wallpaper-of-the-week-molten-frame
 title: 'Wallpaper of the Week: Molten Frame'
 published: '2009-02-06'
 column_slug: feature

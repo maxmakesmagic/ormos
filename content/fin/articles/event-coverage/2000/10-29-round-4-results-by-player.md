@@ -2,7 +2,6 @@
 id: 0f5n81dt
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-4-results-by-player
 title: Round 4 Results (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

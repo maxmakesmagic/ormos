@@ -2,7 +2,6 @@
 id: 534aneqb
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/08-10-grand-prix-warsaw-round-5-results
 title: Grand Prix Warsaw Round 5 Results
 published: '2013-08-10'
 column_slug: event-coverage

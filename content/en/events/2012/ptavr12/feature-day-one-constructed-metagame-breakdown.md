@@ -2,7 +2,6 @@
 id: gg6sa1hk
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/feature-day-one-constructed-metagame-breakdown
 title: 'Feature: Day One Constructed Metagame Breakdown'
 published: '2012-05-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cpdg8p55
 kind: event
 lang: en
-path: /en/events/2018/gpla18/highlights-of-grand-prix-los-angeles-day-2
 title: Highlights of Grand Prix Los Angeles Day 2
 published: '2018-08-20'
 column_slug: null

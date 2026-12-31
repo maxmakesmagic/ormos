@@ -2,7 +2,6 @@
 id: 6ma4w8h1
 kind: event
 lang: lat
-path: /lat/events/2004/seattle04/2004-pro-tourseattle-qualifiers
 title: 2004 Pro Tour–Seattle Qualifiers
 published: null
 column_slug: null

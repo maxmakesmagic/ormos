@@ -2,7 +2,6 @@
 id: ns6xq9sa
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/10-19-grand-prix-louisville-2013-round-7-pairings
 title: Grand Prix Louisville 2013 Round 7 Pairings
 published: '2013-10-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s9m495kv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-feature-match-mike-turian-vs-darwin-kastle
 title: Round 6 Feature Match - Mike Turian vs. Darwin Kastle
 published: '2000-01-01'
 column_slug: event-coverage

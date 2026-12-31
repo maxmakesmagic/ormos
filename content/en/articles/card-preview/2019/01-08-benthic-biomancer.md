@@ -2,7 +2,6 @@
 id: 20k08xgv
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/01-08-benthic-biomancer
 title: Benthic Biomancer
 published: '2019-01-08'
 column_slug: card-preview

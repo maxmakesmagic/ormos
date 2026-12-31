@@ -2,7 +2,6 @@
 id: tbsxmbt7
 kind: event
 lang: en
-path: /en/events/2003/kansascity03/grand-prix-kansas-city-trial-byes
 title: Grand Prix - Kansas City Trial Byes
 published: null
 column_slug: null

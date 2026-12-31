@@ -2,7 +2,6 @@
 id: kj8361wf
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-go-east
 title: Go East
 published: '2000-01-01'
 column_slug: feature

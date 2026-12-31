@@ -2,7 +2,6 @@
 id: k3vc19ec
 kind: event
 lang: en
-path: /en/events/2011/worlds11/world-championships-round-11-pairings
 title: World Championships Round 11 Pairings
 published: '2011-11-18'
 column_slug: null

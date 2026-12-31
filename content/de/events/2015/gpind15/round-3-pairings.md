@@ -2,7 +2,6 @@
 id: wdaeabd6
 kind: event
 lang: de
-path: /de/events/2015/gpind15/round-3-pairings
 title: Round 3 Pairings
 published: '2015-10-31'
 column_slug: null

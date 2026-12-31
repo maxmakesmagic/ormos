@@ -2,7 +2,6 @@
 id: 7xms5t5c
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/03-26-timmy-goes-to-venice
 title: Timmy Goes to Venice
 published: '2003-03-26'
 column_slug: learningcurve

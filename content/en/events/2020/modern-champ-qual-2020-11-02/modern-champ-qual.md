@@ -2,7 +2,6 @@
 id: ypdwqm98
 kind: event
 lang: en
-path: /en/events/2020/modern-champ-qual-2020-11-02/modern-champ-qual
 title: Modern Champ Qual
 published: '2020-11-02'
 column_slug: null

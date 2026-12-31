@@ -2,7 +2,6 @@
 id: 4szrxawn
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/08-11-six-caw-blade-one-aside-and-32-preordains
 title: Six Caw-Blade, One Aside, and 32 Preordains
 published: '2011-08-11'
 column_slug: top-decks

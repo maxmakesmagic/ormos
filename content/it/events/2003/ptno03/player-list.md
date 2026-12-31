@@ -2,7 +2,6 @@
 id: 460wjp9y
 kind: event
 lang: it
-path: /it/events/2003/ptno03/player-list
 title: Player List
 published: null
 column_slug: null

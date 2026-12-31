@@ -2,7 +2,6 @@
 id: nz42pnyp
 kind: event
 lang: en
-path: /en/events/2014/ptktk/quarterfinals-ondrej-strasky-vs-thiago-saporito
 title: 'QUARTERFINALS: ONDREJ STRASKY VS THIAGO SAPORITO'
 published: '2014-10-12'
 column_slug: null

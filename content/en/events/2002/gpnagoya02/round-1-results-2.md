@@ -2,7 +2,6 @@
 id: d5yk85ma
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/round-1-results-2
 title: Round 1 Results
 published: null
 column_slug: null

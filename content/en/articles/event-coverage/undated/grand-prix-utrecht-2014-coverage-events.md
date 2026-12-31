@@ -2,7 +2,6 @@
 id: d65a4ve5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-utrecht-2014-coverage-events
 title: GRAND PRIX UTRECHT 2014 - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

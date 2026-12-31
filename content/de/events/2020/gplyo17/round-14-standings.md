@@ -2,7 +2,6 @@
 id: 7wj6m65e
 kind: event
 lang: de
-path: /de/events/2020/gplyo17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-11-26'
 column_slug: null

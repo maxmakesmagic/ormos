@@ -2,7 +2,6 @@
 id: 61ra8c54
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/12-15-gds2-design-challenge-3-contestants-submissions
 title: 'GDS2 Design Challenge #3: Contestants'' Submissions'
 published: '2010-12-15'
 column_slug: greatdesignersearch2

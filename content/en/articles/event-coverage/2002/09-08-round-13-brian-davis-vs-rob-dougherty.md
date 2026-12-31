@@ -2,7 +2,6 @@
 id: cvansc83
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-round-13-brian-davis-vs-rob-dougherty
 title: 'Round 13: Brian Davis vs. Rob Dougherty'
 published: '2002-09-08'
 column_slug: event-coverage

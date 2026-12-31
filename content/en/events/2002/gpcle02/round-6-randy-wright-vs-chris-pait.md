@@ -2,7 +2,6 @@
 id: 9t126aem
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-6-randy-wright-vs-chris-pait
 title: 'Round 6: Randy Wright vs. Chris Pait'
 published: null
 column_slug: null

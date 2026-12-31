@@ -2,7 +2,6 @@
 id: pwyngbc3
 kind: event
 lang: es
-path: /es/events/2018/gpsao18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-07-05'
 column_slug: null

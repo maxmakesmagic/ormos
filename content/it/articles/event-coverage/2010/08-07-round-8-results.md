@@ -2,7 +2,6 @@
 id: rzh85ymx
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/08-07-round-8-results
 title: Round 8 Results
 published: '2010-08-07'
 column_slug: event-coverage

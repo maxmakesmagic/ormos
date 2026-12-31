@@ -2,7 +2,6 @@
 id: 64p11t2s
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/07-22-modern-magic-2015-mayhem
 title: Modern Magic 2015 Mayhem
 published: '2014-07-22'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: 29cd8w9q
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-26-mirrodin-logo
 title: Mirrodin logo
 published: '2003-03-26'
 column_slug: arcana

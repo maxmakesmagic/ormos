@@ -2,7 +2,6 @@
 id: 0f509wp0
 kind: event
 lang: nob
-path: /nob/events/2012/gpphi12/grand-prix-philadelphia-round-7-blue-pairings
 title: Grand Prix Philadelphia Round 7 Blue Pairings
 published: '2012-10-27'
 column_slug: null

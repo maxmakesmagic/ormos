@@ -2,7 +2,6 @@
 id: ear27m19
 kind: event
 lang: dan
-path: /dan/events/2010/gptor10/round-8-white-pairings
 title: Round 8 White Pairings
 published: '2010-10-23'
 column_slug: null

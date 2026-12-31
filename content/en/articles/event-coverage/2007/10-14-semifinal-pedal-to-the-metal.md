@@ -2,7 +2,6 @@
 id: vx3m3ake
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-14-semifinal-pedal-to-the-metal
 title: 'Semifinal: Pedal to the Metal'
 published: '2007-10-14'
 column_slug: event-coverage

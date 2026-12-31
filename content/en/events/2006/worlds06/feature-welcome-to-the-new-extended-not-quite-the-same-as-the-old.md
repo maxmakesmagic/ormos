@@ -2,7 +2,6 @@
 id: e4war11a
 kind: event
 lang: en
-path: /en/events/2006/worlds06/feature-welcome-to-the-new-extended-not-quite-the-same-as-the-old
 title: 'Feature: Welcome to the New Extended, Not Quite the Same As the Old'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: yen7n7za
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/11-23-selecting-a-weapon-for-the-standard-showdown
 title: Selecting a Weapon for the Standard Showdown
 published: '2016-11-23'
 column_slug: uncategorised

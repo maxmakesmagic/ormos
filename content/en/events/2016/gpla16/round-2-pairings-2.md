@@ -2,7 +2,6 @@
 id: f367s41n
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-2-pairings-2
 title: ROUND 2 PAIRINGS
 published: '2016-05-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n9wmj6wk
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/06-29-round-11-results
 title: Round 11 Results
 published: '2008-06-29'
 column_slug: event-coverage

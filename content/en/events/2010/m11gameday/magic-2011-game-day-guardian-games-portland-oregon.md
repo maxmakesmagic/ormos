@@ -2,7 +2,6 @@
 id: wfx04ahb
 kind: event
 lang: en
-path: /en/events/2010/m11gameday/magic-2011-game-day-guardian-games-portland-oregon
 title: 'Magic 2011 Game Day: Guardian Games, Portland, Oregon'
 published: null
 column_slug: null

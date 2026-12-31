@@ -2,7 +2,6 @@
 id: bptqcg9a
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/08-01-round-2-results
 title: Round 2 Results
 published: '2008-08-01'
 column_slug: event-coverage

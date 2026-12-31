@@ -2,7 +2,6 @@
 id: 5v4x9zw7
 kind: article
 lang: en
-path: /en/articles/arcana/2004/05-27-counting-your-opponents-in-fifth-dawn
 title: Counting Your Opponents in Fifth Dawn
 published: '2004-05-27'
 column_slug: arcana

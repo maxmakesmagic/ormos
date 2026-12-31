@@ -2,7 +2,6 @@
 id: ty1ymsqr
 kind: event
 lang: es
-path: /es/events/2011/branat11/brazil-nationals-round-5-pairings
 title: Brazil Nationals Round 5 Pairings
 published: '2011-09-17'
 column_slug: null

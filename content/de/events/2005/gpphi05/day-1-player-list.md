@@ -2,7 +2,6 @@
 id: 9n1fhnge
 kind: event
 lang: de
-path: /de/events/2005/gpphi05/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

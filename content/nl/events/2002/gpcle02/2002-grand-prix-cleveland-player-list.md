@@ -2,7 +2,6 @@
 id: ggrwzwk9
 kind: event
 lang: nl
-path: /nl/events/2002/gpcle02/2002-grand-prix-cleveland-player-list
 title: 2002 Grand Prix Cleveland Player List
 published: null
 column_slug: null

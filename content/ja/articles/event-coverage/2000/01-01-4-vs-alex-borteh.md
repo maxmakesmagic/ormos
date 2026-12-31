@@ -2,7 +2,6 @@
 id: cq82by4e
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-4-vs-alex-borteh
 title: 'ラウンド 4: 安藤玲二 vs. Alex Borteh'
 published: '2000-01-01'
 column_slug: event-coverage

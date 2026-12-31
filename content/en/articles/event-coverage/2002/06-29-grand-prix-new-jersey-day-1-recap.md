@@ -2,7 +2,6 @@
 id: fb2pcb5x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-grand-prix-new-jersey-day-1-recap
 title: Grand Prix New Jersey Day 1 Recap
 published: '2002-06-29'
 column_slug: event-coverage

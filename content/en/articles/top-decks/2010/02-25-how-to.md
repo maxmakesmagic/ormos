@@ -2,7 +2,6 @@
 id: nj9er81a
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/02-25-how-to
 title: How To
 published: '2010-02-25'
 column_slug: top-decks

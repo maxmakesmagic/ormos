@@ -2,7 +2,6 @@
 id: 8thv3919
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-19-frank-karsten-vs-eugene-harvey
 title: 'Round 19: Frank Karsten vs. Eugene Harvey'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wyk0ttmd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/09-02-round-4-standings
 title: Round 4 Standings
 published: '2006-09-02'
 column_slug: event-coverage

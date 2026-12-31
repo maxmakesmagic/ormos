@@ -2,7 +2,6 @@
 id: gx0m3cf4
 kind: event
 lang: jav
-path: /jav/events/2011/jpnat11/japan-national-championship-round-12-results
 title: Japan National Championship Round 12 Results
 published: '2011-07-16'
 column_slug: null

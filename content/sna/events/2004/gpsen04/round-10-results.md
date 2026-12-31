@@ -2,7 +2,6 @@
 id: t5562h3x
 kind: event
 lang: sna
-path: /sna/events/2004/gpsen04/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

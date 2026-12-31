@@ -2,7 +2,6 @@
 id: 26wa6dhx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-06-round-13-brit-beats-the-bluffs
 title: 'Round 13: Brit Beats the Bluffs'
 published: '2006-05-06'
 column_slug: event-coverage

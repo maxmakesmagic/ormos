@@ -2,7 +2,6 @@
 id: vjrjr56v
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/top-8-player-profiles
 title: TOP 8 PLAYER PROFILES
 published: '2015-01-25'
 column_slug: null

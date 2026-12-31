@@ -2,7 +2,6 @@
 id: 5mnq4yf3
 kind: event
 lang: en
-path: /en/events/2013/ptthe/disqualification-in-round-1
 title: Disqualification in Round 1
 published: '2013-10-11'
 column_slug: null

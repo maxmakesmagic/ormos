@@ -2,7 +2,6 @@
 id: mqyjdxrd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-hong-kong-national-championship
 title: 2009 Hong Kong National Championship
 published: null
 column_slug: event-coverage

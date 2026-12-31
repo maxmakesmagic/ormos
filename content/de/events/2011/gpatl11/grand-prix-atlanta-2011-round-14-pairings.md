@@ -2,7 +2,6 @@
 id: z9fnb2sp
 kind: event
 lang: de
-path: /de/events/2011/gpatl11/grand-prix-atlanta-2011-round-14-pairings
 title: Grand Prix Atlanta 2011 Round 14 Pairings
 published: '2011-01-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wdt8ymh1
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-18-results-stage-1-round-2
 title: Results Stage 1 Round 2
 published: '2012-08-18'
 column_slug: organized-play

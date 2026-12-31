@@ -2,7 +2,6 @@
 id: wa8my4ge
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/08-11-vintage-tezzerator
 title: Vintage Tezzerator
 published: '2009-08-11'
 column_slug: daily-deck

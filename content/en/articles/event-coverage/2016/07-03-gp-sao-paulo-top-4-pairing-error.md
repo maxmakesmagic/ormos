@@ -2,7 +2,6 @@
 id: 7shd7rqk
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/07-03-gp-sao-paulo-top-4-pairing-error
 title: GP Sao Paulo Top 4 Pairing Error
 published: '2016-07-03'
 column_slug: event-coverage

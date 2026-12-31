@@ -2,7 +2,6 @@
 id: 8yn46b89
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-quarterfinals-round-up
 title: QUARTERFINALS ROUND-UP
 published: '2014-03-09'
 column_slug: feature

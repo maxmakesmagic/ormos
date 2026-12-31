@@ -2,7 +2,6 @@
 id: z15sca87
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/06-15-but-wait-theres-core
 title: But Wait, There's Core
 published: '2020-06-15'
 column_slug: makingmagic

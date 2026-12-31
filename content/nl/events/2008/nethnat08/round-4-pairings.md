@@ -2,7 +2,6 @@
 id: g8t0q7gq
 kind: event
 lang: nl
-path: /nl/events/2008/nethnat08/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

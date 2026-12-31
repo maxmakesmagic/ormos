@@ -2,7 +2,6 @@
 id: 1nrph40w
 kind: event
 lang: en
-path: /en/events/2017/ptaer/drafting-3-0-at-pro-tour-aether-revolt
 title: Drafting 3-0 at Pro Tour Aether Revolt
 published: '2017-02-03'
 column_slug: null

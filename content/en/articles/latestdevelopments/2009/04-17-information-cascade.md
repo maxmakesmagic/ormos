@@ -2,7 +2,6 @@
 id: 2chz0v61
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/04-17-information-cascade
 title: Information Cascade
 published: '2009-04-17'
 column_slug: latestdevelopments

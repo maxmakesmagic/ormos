@@ -2,7 +2,6 @@
 id: 8df5j5qy
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/06-16-grand-prix-manilaround-9-pairings
 title: Grand Prix ManilaRound 9 Pairings
 published: '2012-06-16'
 column_slug: event-coverage

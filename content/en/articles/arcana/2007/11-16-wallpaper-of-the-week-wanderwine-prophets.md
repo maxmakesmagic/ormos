@@ -2,7 +2,6 @@
 id: yjp602q5
 kind: article
 lang: en
-path: /en/articles/arcana/2007/11-16-wallpaper-of-the-week-wanderwine-prophets
 title: 'Wallpaper of the Week: Wanderwine Prophets'
 published: '2007-11-16'
 column_slug: arcana

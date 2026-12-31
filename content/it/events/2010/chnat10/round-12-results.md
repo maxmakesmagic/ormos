@@ -2,7 +2,6 @@
 id: 2ehxswj8
 kind: event
 lang: it
-path: /it/events/2010/chnat10/round-12-results
 title: Round 12 Results
 published: '2010-08-16'
 column_slug: null

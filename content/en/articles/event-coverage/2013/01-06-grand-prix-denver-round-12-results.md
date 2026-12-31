@@ -2,7 +2,6 @@
 id: bdnqbqxa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-06-grand-prix-denver-round-12-results
 title: Grand Prix Denver Round 12 Results
 published: '2013-01-06'
 column_slug: event-coverage

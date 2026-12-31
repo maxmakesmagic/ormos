@@ -2,7 +2,6 @@
 id: 23t03kfb
 kind: event
 lang: en
-path: /en/events/2021/sealed-soi-block-champ-qual-2016-05-06-0/sealed-soi-block-champ-qual
 title: Sealed SOI Block Champ Qual
 published: '2016-05-06'
 column_slug: null

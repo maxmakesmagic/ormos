@@ -2,7 +2,6 @@
 id: 85fj4a1q
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-12-liliana-vess-wallpaper
 title: Liliana Vess Wallpaper
 published: '2008-08-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rnkbfpx6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-draft-report-www-toernooicentrum-nl-faal-and-team-mir
 title: 'Draft Report: www.toernooicentrum.nl/faal and Team $MIR'
 published: '2004-04-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: eht4n2cf
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/02-21-shadows-over-innistrad-rptq-decklists-santiago
 title: Shadows over Innistrad RPTQ Decklists Santiago
 published: '2016-02-21'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: atmerz4n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-feature-match-rob-nadebaum-vs-andrew-gordon
 title: 'Finals Feature Match: Rob Nadebaum vs. Andrew Gordon'
 published: '2000-01-01'
 column_slug: event-coverage

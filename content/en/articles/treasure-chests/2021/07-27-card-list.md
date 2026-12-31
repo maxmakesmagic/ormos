@@ -2,7 +2,6 @@
 id: wewyyyxw
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2021/07-27-card-list
 title: 'Magic Online Treasure Chests: July 27, 2021'
 column_slug: treasure-chests
 column: Treasure Chests

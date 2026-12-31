@@ -2,7 +2,6 @@
 id: dmyaqgn2
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/02-07-the-past-and-future-of-white
 title: The Past and Future of White
 published: '2003-02-07'
 column_slug: latestdevelopments

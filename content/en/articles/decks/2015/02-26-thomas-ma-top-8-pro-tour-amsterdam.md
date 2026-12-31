@@ -2,7 +2,6 @@
 id: xcpy3sb5
 kind: article
 lang: en
-path: /en/articles/decks/2015/02-26-thomas-ma-top-8-pro-tour-amsterdam
 title: Thomas Ma, Top 8 - Pro Tour Amsterdam
 published: '2015-02-26'
 column_slug: decks

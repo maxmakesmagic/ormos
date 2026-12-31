@@ -2,7 +2,6 @@
 id: 7emnpdzt
 kind: article
 lang: en
-path: /en/articles/youmakethecard2/2003/10-27-you-make-the-card-2-step-14
 title: You Make the Card 2 - Step 14
 published: '2003-10-27'
 column_slug: youmakethecard2

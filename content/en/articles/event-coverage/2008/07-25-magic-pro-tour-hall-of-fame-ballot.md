@@ -2,7 +2,6 @@
 id: kpx36msw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-25-magic-pro-tour-hall-of-fame-ballot
 title: Magic Pro Tour Hall of Fame Ballot
 published: '2008-07-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sbvqdfha
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-05-magic-online-championship-series-season-7-last-chance-qualifiers
 title: Magic Online Championship Series -- Season 7 Last Chance Qualifiers
 published: '2009-10-05'
 column_slug: feature

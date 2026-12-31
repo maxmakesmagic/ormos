@@ -2,7 +2,6 @@
 id: 0tx5yh66
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-katsuhiro-mori-vs-sam-lau
 title: 'Quarterfinal Feature Match: Katsuhiro Mori vs. Sam Lau'
 published: '2000-01-01'
 column_slug: event-coverage

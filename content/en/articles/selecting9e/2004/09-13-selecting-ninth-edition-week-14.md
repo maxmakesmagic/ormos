@@ -2,7 +2,6 @@
 id: 00dwan25
 kind: article
 lang: en
-path: /en/articles/selecting9e/2004/09-13-selecting-ninth-edition-week-14
 title: Selecting Ninth Edition Week 14
 published: '2004-09-13'
 column_slug: selecting9e

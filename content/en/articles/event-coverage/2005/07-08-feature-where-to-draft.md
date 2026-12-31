@@ -2,7 +2,6 @@
 id: w48tpb2n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-08-feature-where-to-draft
 title: 'Feature: Where to Draft?'
 published: '2005-07-08'
 column_slug: event-coverage

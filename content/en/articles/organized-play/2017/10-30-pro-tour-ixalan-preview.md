@@ -2,7 +2,6 @@
 id: 4amemsq9
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/10-30-pro-tour-ixalan-preview
 title: Pro Tour Ixalan Preview
 published: '2017-10-30'
 column_slug: organized-play

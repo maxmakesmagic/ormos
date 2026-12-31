@@ -2,7 +2,6 @@
 id: ea7vd87e
 kind: event
 lang: de
-path: /de/events/2002/gpmil02/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

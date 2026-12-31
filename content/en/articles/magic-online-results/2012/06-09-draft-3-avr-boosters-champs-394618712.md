@@ -2,7 +2,6 @@
 id: jkf09qra
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/06-09-draft-3-avr-boosters-champs-394618712
 title: 'Draft 3 AVR boosters Champs #394618712'
 published: '2012-06-09'
 column_slug: magic-online-results

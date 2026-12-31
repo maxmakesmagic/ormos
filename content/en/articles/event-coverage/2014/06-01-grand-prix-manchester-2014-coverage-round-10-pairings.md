@@ -2,7 +2,6 @@
 id: 1hxeqpex
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-01-grand-prix-manchester-2014-coverage-round-10-pairings
 title: Grand Prix Manchester 2014 Coverage Round 10 Pairings
 published: '2014-06-01'
 column_slug: event-coverage

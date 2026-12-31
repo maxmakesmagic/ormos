@@ -2,7 +2,6 @@
 id: f06andbr
 kind: event
 lang: en
-path: /en/events/2008/jpnat08/day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2008-09-18'
 column_slug: null

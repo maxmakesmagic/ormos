@@ -2,7 +2,6 @@
 id: bq1gb5c1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/04-17-hearts-aflutter
 title: Heart's Aflutter
 published: '2012-04-17'
 column_slug: seriousfun

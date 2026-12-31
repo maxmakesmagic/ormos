@@ -2,7 +2,6 @@
 id: d4x72enm
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-4-standings-green-bracket
 title: 'Grand-Prix Rotterdam: Round 4 Standings (Green Bracket)'
 published: '2009-02-21'
 column_slug: null

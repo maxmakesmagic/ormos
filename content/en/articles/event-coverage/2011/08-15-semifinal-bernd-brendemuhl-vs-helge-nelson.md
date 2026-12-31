@@ -2,7 +2,6 @@
 id: za64zc69
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-15-semifinal-bernd-brendemuhl-vs-helge-nelson
 title: Semifinal - Bernd Brendemühl vs. Helge Nelson
 published: '2011-08-15'
 column_slug: event-coverage

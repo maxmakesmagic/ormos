@@ -2,7 +2,6 @@
 id: t2y91j96
 kind: event
 lang: en
-path: /en/events/2006/gptoul06/tsumura-repeats-in-toulouse
 title: Tsumura Repeats in Toulouse!
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dztbwnx1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-30-feature-draft-watch-chris-lachmann-and-jacob-van-lunen
 title: 'Feature: Draft Watch – Chris Lachmann and Jacob van Lunen'
 published: '2007-06-30'
 column_slug: event-coverage

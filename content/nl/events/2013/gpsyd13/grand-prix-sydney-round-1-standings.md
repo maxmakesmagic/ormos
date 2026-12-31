@@ -2,7 +2,6 @@
 id: 6xj6gf1q
 kind: event
 lang: nl
-path: /nl/events/2013/gpsyd13/grand-prix-sydney-round-1-standings
 title: Grand Prix Sydney Round 1 Standings
 published: '2013-01-19'
 column_slug: null

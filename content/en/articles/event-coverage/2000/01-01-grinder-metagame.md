@@ -2,7 +2,6 @@
 id: 9zt5rkcn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-grinder-metagame
 title: Grinder Metagame
 published: '2000-01-01'
 column_slug: event-coverage

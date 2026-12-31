@@ -2,7 +2,6 @@
 id: fdv01fzv
 kind: event
 lang: de
-path: /de/events/2010/ptsd10/pro-toursan-diego-round-15-pairings
 title: Pro Tour–San Diego Round 15 Pairings
 published: '2010-02-20'
 column_slug: null

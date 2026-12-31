@@ -2,7 +2,6 @@
 id: ayd1gxpe
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-26-wallpaper-of-the-week-sundial-of-the-infinite
 title: 'Wallpaper of the Week: Sundial of the Infinite'
 published: '2011-08-26'
 column_slug: arcana

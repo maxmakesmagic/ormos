@@ -2,7 +2,6 @@
 id: gcsm6jyg
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2015/03-23-non-dragons-of-tarkir
 title: Non-Dragons of Tarkir
 published: '2015-03-23'
 column_slug: from-the-lab

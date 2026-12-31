@@ -2,7 +2,6 @@
 id: f4n0059j
 kind: article
 lang: en
-path: /en/articles/arcana/2007/06-12-green-king-of-kicker
 title: Green, King of Kicker
 published: '2007-06-12'
 column_slug: arcana

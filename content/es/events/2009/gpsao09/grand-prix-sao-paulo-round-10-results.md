@@ -2,7 +2,6 @@
 id: 5y3bsm1s
 kind: event
 lang: es
-path: /es/events/2009/gpsao09/grand-prix-sao-paulo-round-10-results
 title: 'Grand-Prix Sao Paulo: Round 10 Results'
 published: '2009-06-13'
 column_slug: null

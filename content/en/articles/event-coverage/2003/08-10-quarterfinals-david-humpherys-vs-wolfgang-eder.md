@@ -2,7 +2,6 @@
 id: g2e1cdst
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-10-quarterfinals-david-humpherys-vs-wolfgang-eder
 title: 'Quarterfinals: David Humpherys vs. Wolfgang Eder'
 published: '2003-08-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sx7r07en
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-10-16'
 column_slug: null

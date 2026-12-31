@@ -2,7 +2,6 @@
 id: vstz4wwr
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/11-29-pro-tourkuala-lumpur-qualifying-season-top-8-decklists
 title: 'Pro Tour–Kuala Lumpur Qualifying Season: Top 8 Decklists'
 published: '2007-11-29'
 column_slug: event-coverage

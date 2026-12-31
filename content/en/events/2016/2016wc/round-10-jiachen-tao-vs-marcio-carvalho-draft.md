@@ -2,7 +2,6 @@
 id: ebghmj6n
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-10-jiachen-tao-vs-marcio-carvalho-draft
 title: 'Round 10: Jiachen Tao vs. Márcio Carvalho (Draft)'
 published: '2016-09-03'
 column_slug: null

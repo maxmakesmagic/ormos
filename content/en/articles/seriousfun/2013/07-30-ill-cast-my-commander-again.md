@@ -2,7 +2,6 @@
 id: 3spk4sp2
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/07-30-ill-cast-my-commander-again
 title: '"I''ll Cast My Commander Again"'
 published: '2013-07-30'
 column_slug: seriousfun

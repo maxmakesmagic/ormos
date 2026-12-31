@@ -2,7 +2,6 @@
 id: vh80q0wy
 kind: event
 lang: nl
-path: /nl/events/2002/gpmil02/round-5-standings-3
 title: Round 5 Standings
 published: null
 column_slug: null

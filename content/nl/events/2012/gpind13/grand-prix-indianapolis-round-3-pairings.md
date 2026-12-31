@@ -2,7 +2,6 @@
 id: mkms65bj
 kind: event
 lang: nl
-path: /nl/events/2012/gpind13/grand-prix-indianapolis-round-3-pairings
 title: Grand Prix Indianapolis Round 3 Pairings
 published: '2012-12-22'
 column_slug: null

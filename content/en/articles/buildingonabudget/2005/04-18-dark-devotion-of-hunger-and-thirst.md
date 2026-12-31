@@ -2,7 +2,6 @@
 id: 3stkpkwq
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/04-18-dark-devotion-of-hunger-and-thirst
 title: 'Dark Devotion: Of Hunger and Thirst'
 published: '2005-04-18'
 column_slug: buildingonabudget

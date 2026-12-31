@@ -2,7 +2,6 @@
 id: 500kqgfx
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/08-25-making-a-precon-your-own
 title: Making a Precon Your Own
 published: '2017-08-25'
 column_slug: how-to-build

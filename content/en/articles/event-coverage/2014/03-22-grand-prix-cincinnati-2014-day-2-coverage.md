@@ -2,7 +2,6 @@
 id: cc80raqw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-22-grand-prix-cincinnati-2014-day-2-coverage
 title: Grand Prix Cincinnati 2014 Day 2 Coverage
 published: '2014-03-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qpgtbwzx
 kind: event
 lang: it
-path: /it/events/2017/ptakh/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-05-12'
 column_slug: null

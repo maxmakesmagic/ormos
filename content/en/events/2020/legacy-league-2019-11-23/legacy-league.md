@@ -2,7 +2,6 @@
 id: r060knpk
 kind: event
 lang: en
-path: /en/events/2020/legacy-league-2019-11-23/legacy-league
 title: Legacy League
 published: '2019-11-23'
 column_slug: null

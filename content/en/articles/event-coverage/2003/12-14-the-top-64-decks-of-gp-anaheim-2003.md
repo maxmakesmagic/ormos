@@ -2,7 +2,6 @@
 id: 6y2qyna6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-the-top-64-decks-of-gp-anaheim-2003
 title: The Top 64 Decks of GP Anaheim 2003
 published: '2003-12-14'
 column_slug: event-coverage

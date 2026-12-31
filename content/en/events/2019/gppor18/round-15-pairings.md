@@ -2,7 +2,6 @@
 id: dfzzf8rh
 kind: event
 lang: en
-path: /en/events/2019/gppor18/round-15-pairings
 title: Round 15 Pairings
 published: '2018-12-06'
 column_slug: null

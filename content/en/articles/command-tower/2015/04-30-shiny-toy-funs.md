@@ -2,7 +2,6 @@
 id: x4ef1vaa
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/04-30-shiny-toy-funs
 title: Shiny Toy Funs
 published: '2015-04-30'
 column_slug: command-tower

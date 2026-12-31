@@ -2,7 +2,6 @@
 id: ynnkpksz
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/02-16-almost-there-esper-ascend
 title: 'Almost There: Esper Ascend'
 published: '2018-02-16'
 column_slug: how-to-build

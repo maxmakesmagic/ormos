@@ -2,7 +2,6 @@
 id: y0xybwys
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-31-grand-prix-kuala-lumpur-top-8-decks
 title: Grand Prix Kuala Lumpur Top 8 Decks
 published: '2002-03-31'
 column_slug: event-coverage

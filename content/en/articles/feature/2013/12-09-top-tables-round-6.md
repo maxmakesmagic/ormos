@@ -2,7 +2,6 @@
 id: 23bjjgkr
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-top-tables-round-6
 title: 'TOP TABLES: ROUND 6'
 published: '2013-12-09'
 column_slug: feature

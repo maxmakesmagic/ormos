@@ -2,7 +2,6 @@
 id: 5300dvdx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-video-deck-tech-mono-green-with-todd-anderson
 title: 'Video Deck Tech: Mono-Green with Todd Anderson'
 published: '2012-02-10'
 column_slug: event-coverage

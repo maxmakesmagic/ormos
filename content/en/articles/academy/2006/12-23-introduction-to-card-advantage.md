@@ -2,7 +2,6 @@
 id: 7bnvkc90
 kind: article
 lang: en
-path: /en/articles/academy/2006/12-23-introduction-to-card-advantage
 title: Introduction to Card Advantage
 published: '2006-12-23'
 column_slug: academy

@@ -2,7 +2,6 @@
 id: eypmjmg6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-round-3-dave-price-vs-eric-taylor
 title: 'Round 3: Dave Price vs. Eric Taylor'
 published: '2002-10-26'
 column_slug: event-coverage

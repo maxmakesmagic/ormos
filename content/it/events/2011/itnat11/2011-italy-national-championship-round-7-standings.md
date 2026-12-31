@@ -2,7 +2,6 @@
 id: m7er40ne
 kind: event
 lang: it
-path: /it/events/2011/itnat11/2011-italy-national-championship-round-7-standings
 title: 2011 Italy National Championship - Round 7 Standings
 published: '2011-07-30'
 column_slug: null

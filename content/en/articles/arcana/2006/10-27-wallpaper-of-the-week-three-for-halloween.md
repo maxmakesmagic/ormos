@@ -2,7 +2,6 @@
 id: 775n5p88
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-27-wallpaper-of-the-week-three-for-halloween
 title: 'Wallpaper of the Week: Three for Halloween'
 published: '2006-10-27'
 column_slug: arcana

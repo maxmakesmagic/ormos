@@ -2,7 +2,6 @@
 id: zqdsam4d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/01-29-round-13-feature-match
 title: 'Round 13 Feature Match:'
 published: '2006-01-29'
 column_slug: event-coverage

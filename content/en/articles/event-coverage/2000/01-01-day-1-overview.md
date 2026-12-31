@@ -2,7 +2,6 @@
 id: trdq2fye
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-day-1-overview
 title: Day 1 Overview
 published: '2000-01-01'
 column_slug: event-coverage

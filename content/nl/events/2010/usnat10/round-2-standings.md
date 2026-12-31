@@ -2,7 +2,6 @@
 id: f96tzcax
 kind: event
 lang: nl
-path: /nl/events/2010/usnat10/round-2-standings
 title: Round 2 Standings
 published: '2010-08-20'
 column_slug: null

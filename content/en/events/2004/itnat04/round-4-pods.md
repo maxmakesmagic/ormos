@@ -2,7 +2,6 @@
 id: dps221wf
 kind: event
 lang: en
-path: /en/events/2004/itnat04/round-4-pods
 title: Round 4 Pods
 published: null
 column_slug: null

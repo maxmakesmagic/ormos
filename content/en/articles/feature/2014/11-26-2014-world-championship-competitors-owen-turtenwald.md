@@ -2,7 +2,6 @@
 id: wn35h425
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-26-2014-world-championship-competitors-owen-turtenwald
 title: '2014 World Championship Competitors: Owen Turtenwald'
 published: '2014-11-26'
 column_slug: feature

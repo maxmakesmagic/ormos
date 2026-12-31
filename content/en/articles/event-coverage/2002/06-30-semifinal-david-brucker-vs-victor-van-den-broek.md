@@ -2,7 +2,6 @@
 id: svrf7419
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-semifinal-david-brucker-vs-victor-van-den-broek
 title: 'Semifinal: David Brucker vs. Victor van den Broek'
 published: '2002-06-30'
 column_slug: event-coverage

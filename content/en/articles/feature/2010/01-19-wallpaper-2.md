@@ -2,7 +2,6 @@
 id: z0wsygka
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-19-wallpaper-2
 title: Wallpaper 2
 published: '2010-01-19'
 column_slug: feature

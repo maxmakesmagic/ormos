@@ -2,7 +2,6 @@
 id: x6vyak13
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/wise-words-adventures-in-sealed-deck
 title: 'Wise Words: Adventures in Sealed Deck'
 published: null
 column_slug: event-coverage

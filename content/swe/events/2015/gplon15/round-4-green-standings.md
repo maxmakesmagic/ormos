@@ -2,7 +2,6 @@
 id: x26bxetp
 kind: event
 lang: swe
-path: /swe/events/2015/gplon15/round-4-green-standings
 title: ROUND 4 GREEN STANDINGS
 published: '2015-08-15'
 column_slug: null

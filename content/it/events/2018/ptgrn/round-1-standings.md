@@ -2,7 +2,6 @@
 id: f4j8zy47
 kind: event
 lang: it
-path: /it/events/2018/ptgrn/round-1-standings
 title: Round 1 Standings
 published: '2018-11-07'
 column_slug: null

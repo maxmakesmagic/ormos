@@ -2,7 +2,6 @@
 id: jmh1n8xp
 kind: event
 lang: en
-path: /en/events/2002/euro02/all-night-magic-is-all-right-magic
 title: '"All Night Magic" is All Right Magic!'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: y0k0p02m
 kind: event
 lang: ja
-path: /ja/events/2002/gpsap02/2-vs
 title: 'ラウンド 2: 笹沼希予志 vs. 村瀬幸義'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: fmb65jjt
 kind: event
 lang: jav
-path: /jav/events/2004/gphk04/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

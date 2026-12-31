@@ -2,7 +2,6 @@
 id: agsq078t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-final-draft-shenanigans-vs-thaaaats-me
 title: 'Final Draft: Shenanigans vs. Thaaaat''s Me'
 published: '2004-04-18'
 column_slug: event-coverage

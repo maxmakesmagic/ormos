@@ -2,7 +2,6 @@
 id: 8qmx2dkc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quick-interviews
 title: Quick Interviews
 published: null
 column_slug: event-coverage

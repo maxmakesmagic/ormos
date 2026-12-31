@@ -2,7 +2,6 @@
 id: 9396gyfa
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/06-17-you-make-the-card-4-art-descriptions
 title: 'You Make the Card 4: Art Descriptions'
 published: '2013-06-17'
 column_slug: makingmagic

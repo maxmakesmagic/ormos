@@ -2,7 +2,6 @@
 id: rqjre5pz
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2007/05-01-card-of-the-day-may-2007-2
 title: Card of the Day - May, 2007
 published: '2007-05-01'
 column_slug: cardoftheday

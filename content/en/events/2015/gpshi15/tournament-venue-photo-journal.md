@@ -2,7 +2,6 @@
 id: 0thhpsya
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/tournament-venue-photo-journal
 title: TOURNAMENT VENUE PHOTO JOURNAL
 published: '2015-01-10'
 column_slug: null

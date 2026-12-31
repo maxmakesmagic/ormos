@@ -2,7 +2,6 @@
 id: bjw05yx6
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/round-3-omar-sagol-vs-florent-jeudon
 title: 'Round 3: Omar Sagol vs. Florent Jeudon'
 published: null
 column_slug: null

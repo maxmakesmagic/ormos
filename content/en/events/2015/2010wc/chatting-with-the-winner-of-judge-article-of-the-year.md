@@ -2,7 +2,6 @@
 id: g92a87w8
 kind: event
 lang: en
-path: /en/events/2015/2010wc/chatting-with-the-winner-of-judge-article-of-the-year
 title: Chatting with the Winner of Judge Article of the Year
 published: '2010-12-12'
 column_slug: null

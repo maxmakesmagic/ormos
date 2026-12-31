@@ -2,7 +2,6 @@
 id: kfwh3wj4
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-08-unhinged-arena-promos
 title: Unhinged Arena Promos
 published: '2005-12-08'
 column_slug: feature

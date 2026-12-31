@@ -2,7 +2,6 @@
 id: 492bdzyj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-2003-chicago-masters-decklists
 title: 2003 Chicago Masters Decklists
 published: '2003-01-17'
 column_slug: event-coverage

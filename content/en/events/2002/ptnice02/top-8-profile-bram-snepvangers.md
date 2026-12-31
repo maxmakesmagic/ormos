@@ -2,7 +2,6 @@
 id: 54z68wxs
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/top-8-profile-bram-snepvangers
 title: 'Top 8 Profile: Bram Snepvangers'
 published: null
 column_slug: null

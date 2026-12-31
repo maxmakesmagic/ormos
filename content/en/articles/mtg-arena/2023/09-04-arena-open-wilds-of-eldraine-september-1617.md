@@ -2,7 +2,6 @@
 id: v53p578m
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/09-04-arena-open-wilds-of-eldraine-september-1617
 title: 'Arena Open: Wilds of Eldraine September 16–17'
 published: '2023-09-04'
 column_slug: mtg-arena

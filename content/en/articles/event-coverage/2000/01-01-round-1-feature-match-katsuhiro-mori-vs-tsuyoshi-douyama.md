@@ -2,7 +2,6 @@
 id: 5vtvcgvb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-feature-match-katsuhiro-mori-vs-tsuyoshi-douyama
 title: 'Round 1 Feature Match: Katsuhiro Mori vs. Tsuyoshi Douyama'
 published: '2000-01-01'
 column_slug: event-coverage

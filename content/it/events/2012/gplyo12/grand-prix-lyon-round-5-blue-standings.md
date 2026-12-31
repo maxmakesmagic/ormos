@@ -2,7 +2,6 @@
 id: fj8sapt4
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-5-blue-standings
 title: Grand Prix Lyon Round 5 Blue Standings
 published: '2012-11-03'
 column_slug: null

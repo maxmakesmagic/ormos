@@ -2,7 +2,6 @@
 id: jek38qp8
 kind: event
 lang: fr
-path: /fr/events/2002/ptnice02/le-champion-de-france-contre-le-futur-champion-dangleterre
 title: Le Champion de France contre le futur Champion d’Angleterre...
 published: null
 column_slug: null

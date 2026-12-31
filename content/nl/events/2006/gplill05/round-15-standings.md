@@ -2,7 +2,6 @@
 id: g47q2r74
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

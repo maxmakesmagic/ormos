@@ -2,7 +2,6 @@
 id: zd9fkxgw
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-02-29'
 column_slug: null

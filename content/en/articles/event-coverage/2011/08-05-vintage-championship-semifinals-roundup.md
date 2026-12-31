@@ -2,7 +2,6 @@
 id: 6e4ha3m7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-05-vintage-championship-semifinals-roundup
 title: Vintage Championship Semifinals Roundup
 published: '2011-08-05'
 column_slug: event-coverage

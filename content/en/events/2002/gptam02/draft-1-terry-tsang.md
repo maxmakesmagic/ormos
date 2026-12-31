@@ -2,7 +2,6 @@
 id: 41sws7q0
 kind: event
 lang: en
-path: /en/events/2002/gptam02/draft-1-terry-tsang
 title: 'Draft 1: Terry Tsang'
 published: null
 column_slug: null

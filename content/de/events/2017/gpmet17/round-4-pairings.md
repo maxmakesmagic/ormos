@@ -2,7 +2,6 @@
 id: 80vpm7b9
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-08-26'
 column_slug: null

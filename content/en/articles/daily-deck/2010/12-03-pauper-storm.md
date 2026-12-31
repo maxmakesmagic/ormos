@@ -2,7 +2,6 @@
 id: frxsy671
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/12-03-pauper-storm
 title: Pauper Storm
 published: '2010-12-03'
 column_slug: daily-deck

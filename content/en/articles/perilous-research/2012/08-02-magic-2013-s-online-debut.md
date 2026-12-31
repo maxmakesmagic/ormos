@@ -2,7 +2,6 @@
 id: 003s696a
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/08-02-magic-2013-s-online-debut
 title: Magic 2013's Online Debut!
 published: '2012-08-02'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: 4cwf9rw3
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2020-12-03/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2020-12-03'
 column_slug: null

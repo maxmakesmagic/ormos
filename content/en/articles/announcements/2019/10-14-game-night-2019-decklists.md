@@ -2,7 +2,6 @@
 id: xg2dz7tc
 kind: article
 lang: en
-path: /en/articles/announcements/2019/10-14-game-night-2019-decklists
 title: Game Night 2019 Decklists
 published: '2019-10-14'
 column_slug: announcements

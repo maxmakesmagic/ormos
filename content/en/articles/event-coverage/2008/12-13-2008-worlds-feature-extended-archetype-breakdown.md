@@ -2,7 +2,6 @@
 id: 48561mvb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-2008-worlds-feature-extended-archetype-breakdown
 title: '2008 Worlds Feature: Extended Archetype Breakdown'
 published: '2008-12-13'
 column_slug: event-coverage

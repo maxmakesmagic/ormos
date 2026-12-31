@@ -2,7 +2,6 @@
 id: 5bp4ksae
 kind: event
 lang: en
-path: /en/events/2020/gpmon18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-10-04'
 column_slug: null

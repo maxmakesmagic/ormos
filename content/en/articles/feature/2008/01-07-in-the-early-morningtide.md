@@ -2,7 +2,6 @@
 id: 0nyscsa9
 kind: article
 lang: en
-path: /en/articles/feature/2008/01-07-in-the-early-morningtide
 title: In the Early Morningtide
 published: '2008-01-07'
 column_slug: feature

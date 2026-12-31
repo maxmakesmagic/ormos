@@ -2,7 +2,6 @@
 id: a6zzzb2h
 kind: event
 lang: en
-path: /en/events/2006/canat06/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

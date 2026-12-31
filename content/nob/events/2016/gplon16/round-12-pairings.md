@@ -2,7 +2,6 @@
 id: jfc053xt
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-10-09'
 column_slug: null

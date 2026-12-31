@@ -2,7 +2,6 @@
 id: zh20x0qa
 kind: article
 lang: en
-path: /en/articles/announcements/2021/08-24-on-the-lord-of-the-rings-tales-of-middle-earthtm-format-legality
 title: 'On The Lord of the Rings: Tales of Middle-earth™ Format Legality'
 published: '2021-08-24'
 column_slug: announcements

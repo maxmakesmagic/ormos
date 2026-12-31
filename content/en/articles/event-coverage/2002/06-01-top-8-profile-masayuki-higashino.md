@@ -2,7 +2,6 @@
 id: h5n9gcfm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-top-8-profile-masayuki-higashino
 title: 'Top 8 Profile: Masayuki Higashino'
 published: '2002-06-01'
 column_slug: event-coverage

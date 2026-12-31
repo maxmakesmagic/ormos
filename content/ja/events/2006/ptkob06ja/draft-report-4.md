@@ -2,7 +2,6 @@
 id: 3rwj8fjp
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/draft-report-4
 title: 'Draft Report : 第4ドラフト―鈴木 貴大'
 published: null
 column_slug: null

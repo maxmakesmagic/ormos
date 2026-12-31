@@ -2,7 +2,6 @@
 id: 3823f2zd
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/round-5-belgium-vs-chinese-taipei
 title: 'Round 5: Belgium vs. Chinese Taipei'
 published: '2016-11-18'
 column_slug: null

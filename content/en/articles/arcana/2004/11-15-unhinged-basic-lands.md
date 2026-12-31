@@ -2,7 +2,6 @@
 id: p6917kvm
 kind: article
 lang: en
-path: /en/articles/arcana/2004/11-15-unhinged-basic-lands
 title: Unhinged Basic Lands
 published: '2004-11-15'
 column_slug: arcana

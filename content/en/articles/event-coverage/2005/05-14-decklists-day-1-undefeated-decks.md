@@ -2,7 +2,6 @@
 id: tec4gxwf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-14-decklists-day-1-undefeated-decks
 title: 'Decklists: Day 1 Undefeated Decks'
 published: '2005-05-14'
 column_slug: event-coverage

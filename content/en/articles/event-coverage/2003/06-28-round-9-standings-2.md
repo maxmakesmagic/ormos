@@ -2,7 +2,6 @@
 id: rkjtqnxs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-9-standings-2
 title: Round 9 Standings
 published: '2003-06-28'
 column_slug: event-coverage

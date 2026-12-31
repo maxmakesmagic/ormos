@@ -2,7 +2,6 @@
 id: twf90rz9
 kind: event
 lang: en
-path: /en/events/2002/gpla02/draft-1-the-top-table
 title: 'Draft 1: The Top Table'
 published: null
 column_slug: null

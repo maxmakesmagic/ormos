@@ -2,7 +2,6 @@
 id: bm4d4sq1
 kind: article
 lang: en
-path: /en/articles/arcana/2002/01-04-mirage-wurm-swaps
 title: Mirage Wurm Swaps!
 published: '2002-01-04'
 column_slug: arcana

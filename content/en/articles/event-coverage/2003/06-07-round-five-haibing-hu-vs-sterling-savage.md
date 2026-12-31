@@ -2,7 +2,6 @@
 id: pbhacdqb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-five-haibing-hu-vs-sterling-savage
 title: 'Round five: Haibing Hu vs. Sterling Savage'
 published: '2003-06-07'
 column_slug: event-coverage

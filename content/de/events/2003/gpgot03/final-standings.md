@@ -2,7 +2,6 @@
 id: fe6x5hz1
 kind: event
 lang: de
-path: /de/events/2003/gpgot03/final-standings
 title: Final Standings
 published: null
 column_slug: null

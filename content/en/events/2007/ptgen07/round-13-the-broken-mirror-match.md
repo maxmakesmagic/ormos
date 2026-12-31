@@ -2,7 +2,6 @@
 id: 80csqbqt
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/round-13-the-broken-mirror-match
 title: 'Round 13: The Broken Mirror Match'
 published: null
 column_slug: null

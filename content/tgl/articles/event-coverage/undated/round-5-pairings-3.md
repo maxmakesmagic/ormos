@@ -2,7 +2,6 @@
 id: vwbfec89
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-5-pairings-3
 title: Round 5 Pairings
 published: null
 column_slug: event-coverage

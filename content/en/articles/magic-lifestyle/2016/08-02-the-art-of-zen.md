@@ -2,7 +2,6 @@
 id: kpt7d0hy
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/08-02-the-art-of-zen
 title: The Art of Zen
 published: '2016-08-02'
 column_slug: magic-lifestyle

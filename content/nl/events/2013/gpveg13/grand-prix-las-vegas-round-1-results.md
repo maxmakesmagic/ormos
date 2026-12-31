@@ -2,7 +2,6 @@
 id: t8vty0xn
 kind: event
 lang: nl
-path: /nl/events/2013/gpveg13/grand-prix-las-vegas-round-1-results
 title: Grand Prix Las Vegas Round 1 Results
 published: '2013-06-22'
 column_slug: null

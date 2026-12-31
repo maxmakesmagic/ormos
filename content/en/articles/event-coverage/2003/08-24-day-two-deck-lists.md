@@ -2,7 +2,6 @@
 id: g0k11x69
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-day-two-deck-lists
 title: Day Two Deck Lists
 published: '2003-08-24'
 column_slug: event-coverage

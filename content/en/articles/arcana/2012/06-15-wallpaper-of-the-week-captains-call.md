@@ -2,7 +2,6 @@
 id: btbxr20g
 kind: article
 lang: en
-path: /en/articles/arcana/2012/06-15-wallpaper-of-the-week-captains-call
 title: 'Wallpaper of the Week: Captain''s Call'
 published: '2012-06-15'
 column_slug: arcana

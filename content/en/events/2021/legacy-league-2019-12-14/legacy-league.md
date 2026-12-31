@@ -2,7 +2,6 @@
 id: nw1mcbyr
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2019-12-14/legacy-league
 title: Legacy League
 published: '2019-12-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wxqza0fm
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkob15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-11-22'
 column_slug: null

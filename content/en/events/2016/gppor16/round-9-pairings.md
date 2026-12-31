@@ -2,7 +2,6 @@
 id: 9cy9ac0f
 kind: event
 lang: en
-path: /en/events/2016/gppor16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-08-09'
 column_slug: null

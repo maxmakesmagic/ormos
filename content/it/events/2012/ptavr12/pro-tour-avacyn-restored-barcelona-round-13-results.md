@@ -2,7 +2,6 @@
 id: gb48qxnx
 kind: event
 lang: it
-path: /it/events/2012/ptavr12/pro-tour-avacyn-restored-barcelona-round-13-results
 title: Pro Tour Avacyn Restored Barcelona Round 13 Results
 published: '2012-05-12'
 column_slug: null

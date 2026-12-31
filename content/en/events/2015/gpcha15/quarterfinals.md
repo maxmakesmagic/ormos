@@ -2,7 +2,6 @@
 id: 7752hk4n
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/quarterfinals
 title: Quarterfinals
 published: '2015-06-14'
 column_slug: null

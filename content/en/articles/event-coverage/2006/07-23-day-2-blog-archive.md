@@ -2,7 +2,6 @@
 id: nt36rbg6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-23-day-2-blog-archive
 title: Day 2 Blog Archive
 published: '2006-07-23'
 column_slug: event-coverage

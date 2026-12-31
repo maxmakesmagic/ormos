@@ -2,7 +2,6 @@
 id: 0413f97m
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-23-grand-prixtoronto-event-information
 title: Grand Prix–Toronto Event Information
 published: '2010-07-23'
 column_slug: feature

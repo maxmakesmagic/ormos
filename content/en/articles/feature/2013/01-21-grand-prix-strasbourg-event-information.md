@@ -2,7 +2,6 @@
 id: qbyxkxan
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-21-grand-prix-strasbourg-event-information
 title: Grand Prix Strasbourg Event Information
 published: '2013-01-21'
 column_slug: feature

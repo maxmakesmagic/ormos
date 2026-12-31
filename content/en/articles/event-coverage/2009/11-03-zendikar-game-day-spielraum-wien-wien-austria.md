@@ -2,7 +2,6 @@
 id: w4s17erc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-03-zendikar-game-day-spielraum-wien-wien-austria
 title: 'Zendikar Game Day: SpielRaum Wien, Wien, Austria'
 published: '2009-11-03'
 column_slug: event-coverage

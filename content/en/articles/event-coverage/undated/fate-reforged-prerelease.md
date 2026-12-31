@@ -2,7 +2,6 @@
 id: 3skhrbfq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/fate-reforged-prerelease
 title: Fate Reforged Prerelease
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9jgmm3fe
 kind: event
 lang: jav
-path: /jav/events/2015/gpsha15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-05-16'
 column_slug: null

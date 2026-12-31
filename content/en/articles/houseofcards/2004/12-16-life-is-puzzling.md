@@ -2,7 +2,6 @@
 id: 5b2mjrzf
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/12-16-life-is-puzzling
 title: Life Is Puzzling
 published: '2004-12-16'
 column_slug: houseofcards

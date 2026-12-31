@@ -2,7 +2,6 @@
 id: s6cb5way
 kind: event
 lang: en
-path: /en/events/2015/gpwis15/the-lands-of-battle-for-zendikar
 title: The Lands of Battle for Zendikar
 published: '2015-10-10'
 column_slug: null

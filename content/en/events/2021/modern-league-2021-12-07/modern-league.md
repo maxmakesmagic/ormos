@@ -2,7 +2,6 @@
 id: qs52hy1j
 kind: event
 lang: en
-path: /en/events/2021/modern-league-2021-12-07/modern-league
 title: Modern League
 published: '2021-12-07'
 column_slug: null

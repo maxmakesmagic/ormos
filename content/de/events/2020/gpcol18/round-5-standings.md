@@ -2,7 +2,6 @@
 id: cb2hdgyy
 kind: event
 lang: de
-path: /de/events/2020/gpcol18/round-5-standings
 title: Round 5 Standings
 published: '2018-04-24'
 column_slug: null

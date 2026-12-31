@@ -2,7 +2,6 @@
 id: 5dcgrd2g
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/05-04-round-13-standings
 title: Round 13 Standings
 published: '2002-05-04'
 column_slug: event-coverage

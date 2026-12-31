@@ -2,7 +2,6 @@
 id: 89hetmdw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mythic-championship-ii-invitations
 title: Mythic Championship II Invitations
 published: null
 column_slug: event-coverage

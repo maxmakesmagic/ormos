@@ -2,7 +2,6 @@
 id: yt8py5aq
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-08-30/legacy-daily
 title: Legacy Daily
 published: '2015-08-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yrm1kks4
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/06-13-developmental-mistakes
 title: Developmental Mistakes
 published: '2014-06-13'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: ccq6f2zx
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-01-wallpaper-of-the-week-silhouette-premium
 title: 'Wallpaper of the Week: Silhouette Premium'
 published: '2005-04-01'
 column_slug: arcana

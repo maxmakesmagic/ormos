@@ -2,7 +2,6 @@
 id: gvfaan4r
 kind: event
 lang: en
-path: /en/events/2007/mi07/frank-karsten-is-the-2007-fanatic
 title: Frank Karsten is the 2007 Fanatic!
 published: '2007-06-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k1bz5t8x
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-01-grand-prix-strasbourg-2013-trials
 title: Grand Prix Strasbourg 2013 Trials
 published: '2012-11-01'
 column_slug: feature

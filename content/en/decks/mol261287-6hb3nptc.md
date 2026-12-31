@@ -2,7 +2,6 @@
 id: 6hb3nptc
 kind: deck
 lang: en
-path: /en/decks/mol261287-6hb3nptc
 title: Magic Online Premier Event Top 8 Decklists (mol261287)
 published: null
 event_code: null

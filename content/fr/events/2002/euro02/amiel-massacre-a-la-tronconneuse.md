@@ -2,7 +2,6 @@
 id: 2cyvsh1x
 kind: event
 lang: fr
-path: /fr/events/2002/euro02/amiel-massacre-a-la-tronconneuse
 title: Amiel massacré à la tronçonneuse
 published: null
 column_slug: null

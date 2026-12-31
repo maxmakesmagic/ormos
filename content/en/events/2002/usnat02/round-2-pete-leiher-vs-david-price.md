@@ -2,7 +2,6 @@
 id: j64mkzdb
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-2-pete-leiher-vs-david-price
 title: 'Round 2: Pete Leiher vs. David Price'
 published: null
 column_slug: null

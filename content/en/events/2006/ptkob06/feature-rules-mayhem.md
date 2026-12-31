@@ -2,7 +2,6 @@
 id: nejdtf7r
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/feature-rules-mayhem
 title: 'Feature: Rules Mayhem!'
 published: null
 column_slug: null

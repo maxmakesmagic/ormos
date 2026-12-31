@@ -2,7 +2,6 @@
 id: r93g7qsf
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-26-14-lee-ji-hoon-vs-kang-jisang
 title: 'ラウンド 14: Lee Ji-Hoon vs. Kang Jisang'
 published: '2003-01-26'
 column_slug: event-coverage

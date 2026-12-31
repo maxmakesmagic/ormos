@@ -2,7 +2,6 @@
 id: 8h96md82
 kind: event
 lang: es
-path: /es/events/2009/gpsao09/grand-prix-sao-paulo-round-2-results
 title: 'Grand-Prix Sao Paulo: Round 2 Results'
 published: '2009-06-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7j5x71ty
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-18-tuesday-at-the-2005-magic-invitational-2
 title: Tuesday at the 2005 Magic Invitational
 published: '2005-05-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r3act6jm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-feature-match-itadani-eisaku-vs-tomohide-sasakawa
 title: 'Round 12 Feature Match: Itadani Eisaku vs. Tomohide Sasakawa'
 published: null
 column_slug: event-coverage

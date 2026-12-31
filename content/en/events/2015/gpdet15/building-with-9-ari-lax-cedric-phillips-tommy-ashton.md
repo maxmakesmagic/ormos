@@ -2,7 +2,6 @@
 id: 31qnpms7
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/building-with-9-ari-lax-cedric-phillips-tommy-ashton
 title: Building With (9) Ari Lax/Cedric Phillips/Tommy Ashton
 published: '2015-08-15'
 column_slug: null

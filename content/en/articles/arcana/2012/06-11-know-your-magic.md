@@ -2,7 +2,6 @@
 id: dggkjp5k
 kind: article
 lang: en
-path: /en/articles/arcana/2012/06-11-know-your-magic
 title: Know Your Magic
 published: '2012-06-11'
 column_slug: arcana

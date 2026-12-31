@@ -2,7 +2,6 @@
 id: zffp2j8v
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-02-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8t7dd5ne
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-nathan-russell-vs-rod-ho
 title: 'Round 4: Nathan Russell vs. Rod Ho'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jawm43n2
 kind: article
 lang: en
-path: /en/articles/arcana/2008/04-28-shadowmoor-launch-party-promo
 title: Shadowmoor Launch Party Promo
 published: '2008-04-28'
 column_slug: arcana

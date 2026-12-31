@@ -2,7 +2,6 @@
 id: wppbgc6x
 kind: event
 lang: nl
-path: /nl/events/2012/gpphi12/grand-prix-philadelphia-round-6-yellow-pairings
 title: Grand Prix Philadelphia Round 6 Yellow Pairings
 published: '2012-10-27'
 column_slug: null

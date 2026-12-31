@@ -2,7 +2,6 @@
 id: q9h16r7f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-21-feature-the-prerelease-of-the-future
 title: 'Feature: The Prerelease of the Future'
 published: '2007-04-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sd0wff2m
 kind: event
 lang: swe
-path: /swe/events/2016/gpsyd16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-07-30'
 column_slug: null

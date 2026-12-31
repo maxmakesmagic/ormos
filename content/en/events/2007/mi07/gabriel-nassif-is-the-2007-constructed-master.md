@@ -2,7 +2,6 @@
 id: 4j24fegk
 kind: event
 lang: en
-path: /en/events/2007/mi07/gabriel-nassif-is-the-2007-constructed-master
 title: Gabriel Nassif is the 2007 Constructed Master!
 published: '2007-06-28'
 column_slug: null

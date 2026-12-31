@@ -2,7 +2,6 @@
 id: 2n94x0qm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-23-live-coverage-of-2002-grand-prix-los-angeles
 title: Live Coverage of 2002 Grand Prix Los Angeles
 published: '2002-11-23'
 column_slug: event-coverage

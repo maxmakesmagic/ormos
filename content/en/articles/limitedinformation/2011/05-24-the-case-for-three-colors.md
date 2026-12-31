@@ -2,7 +2,6 @@
 id: z265vm95
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/05-24-the-case-for-three-colors
 title: The Case for Three Colors
 published: '2011-05-24'
 column_slug: limitedinformation

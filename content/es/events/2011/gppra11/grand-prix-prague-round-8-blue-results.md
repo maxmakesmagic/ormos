@@ -2,7 +2,6 @@
 id: 4g9b1g4b
 kind: event
 lang: es
-path: /es/events/2011/gppra11/grand-prix-prague-round-8-blue-results
 title: Grand Prix Prague Round 8 Blue Results
 published: '2011-05-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 75xj9fk4
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2011/12-01-card-of-the-day-december-2011
 title: Card of the Day - December, 2011
 published: '2011-12-01'
 column_slug: cardoftheday

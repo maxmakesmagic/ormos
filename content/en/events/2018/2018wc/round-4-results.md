@@ -2,7 +2,6 @@
 id: t7armm2w
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-4-results
 title: Round 4 Results
 published: '2018-09-19'
 column_slug: null

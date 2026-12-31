@@ -2,7 +2,6 @@
 id: 56rpp5tk
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/11-01-round-11-results
 title: Round 11 Results
 published: '2015-11-01'
 column_slug: event-coverage

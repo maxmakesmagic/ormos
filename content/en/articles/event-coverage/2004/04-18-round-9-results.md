@@ -2,7 +2,6 @@
 id: kqsgt0b9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-round-9-results
 title: Round 9 Results
 published: '2004-04-18'
 column_slug: event-coverage

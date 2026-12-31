@@ -2,7 +2,6 @@
 id: ssv8q137
 kind: article
 lang: en
-path: /en/articles/play-design/2019/07-12-the-m-files-core-set-2020-white-blue-black
 title: 'The M-Files: Core Set 2020 – White, Blue, Black'
 published: '2019-07-12'
 column_slug: play-design

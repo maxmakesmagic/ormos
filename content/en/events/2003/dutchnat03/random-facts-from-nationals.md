@@ -2,7 +2,6 @@
 id: tn8c7zjn
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/random-facts-from-nationals
 title: Random Facts from Nationals
 published: null
 column_slug: null

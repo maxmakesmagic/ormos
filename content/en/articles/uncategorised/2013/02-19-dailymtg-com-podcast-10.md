@@ -2,7 +2,6 @@
 id: wtbryc6v
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/02-19-dailymtg-com-podcast-10
 title: 'DailyMTG.com Podcast #10'
 published: '2013-02-19'
 column_slug: uncategorised

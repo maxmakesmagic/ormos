@@ -2,7 +2,6 @@
 id: dasj3x89
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-22-round-8-pairings-yellow-bracket
 title: ROUND 8 PAIRINGS - YELLOW BRACKET
 published: '2014-06-22'
 column_slug: feature

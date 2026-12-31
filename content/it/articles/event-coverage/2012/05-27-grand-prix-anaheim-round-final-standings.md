@@ -2,7 +2,6 @@
 id: dw15jfzg
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/05-27-grand-prix-anaheim-round-final-standings
 title: Grand Prix Anaheim Round Final Standings
 published: '2012-05-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ensyf11a
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/12-03-hof-deck-wins
 title: HOF Deck Wins
 published: '2008-12-03'
 column_slug: daily-deck

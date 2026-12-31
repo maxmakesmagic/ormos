@@ -2,7 +2,6 @@
 id: wcx7xf0w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-round-7-results
 title: Round 7 Results
 published: '2003-05-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8pxnp1np
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-planeswalker-points-grand-prix-byes
 title: Planeswalker Points Grand Prix Byes
 published: '2016-01-04'
 column_slug: feature

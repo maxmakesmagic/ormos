@@ -2,7 +2,6 @@
 id: hwers2vb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-04-blue-red-control-in-obc
 title: Blue-Red Control in OBC
 published: '2003-08-04'
 column_slug: event-coverage

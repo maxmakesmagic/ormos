@@ -2,7 +2,6 @@
 id: qfxf2mxk
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/final-standings
 title: Final Standings
 published: '2016-02-01'
 column_slug: null

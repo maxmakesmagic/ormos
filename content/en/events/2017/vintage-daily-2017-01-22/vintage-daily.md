@@ -2,7 +2,6 @@
 id: nabxtrqm
 kind: event
 lang: en
-path: /en/events/2017/vintage-daily-2017-01-22/vintage-daily
 title: Vintage Daily
 published: '2017-01-22'
 column_slug: null

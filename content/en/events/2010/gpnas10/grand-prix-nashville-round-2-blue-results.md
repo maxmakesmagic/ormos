@@ -2,7 +2,6 @@
 id: 5e31p9ez
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/grand-prix-nashville-round-2-blue-results
 title: Grand Prix-Nashville Round 2 Blue Results
 published: '2010-11-20'
 column_slug: null

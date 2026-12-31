@@ -2,7 +2,6 @@
 id: x8y0m148
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-finals-feature-match-jonathan-chan-singapore-vs-sam-lau-singapore
 title: 'Finals Feature Match: Jonathan Chan (Singapore) vs. Sam Lau (Singapore)'
 published: '2015-12-16'
 column_slug: event-coverage

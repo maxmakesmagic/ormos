@@ -2,7 +2,6 @@
 id: y3y88ztf
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-01-photo-essay-interesting-brews
 title: 'PHOTO ESSAY: INTERESTING BREWS'
 published: '2014-03-01'
 column_slug: feature

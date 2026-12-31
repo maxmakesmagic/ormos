@@ -2,7 +2,6 @@
 id: cyf3931g
 kind: article
 lang: en
-path: /en/articles/arcana/2004/03-17-style-guide-mirrodins-interior
 title: 'Style guide: Mirrodin''s interior'
 published: '2004-03-17'
 column_slug: arcana

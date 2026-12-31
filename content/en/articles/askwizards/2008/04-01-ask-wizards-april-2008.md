@@ -2,7 +2,6 @@
 id: tx5fpn92
 kind: article
 lang: en
-path: /en/articles/askwizards/2008/04-01-ask-wizards-april-2008
 title: Ask Wizards - April, 2008
 published: '2008-04-01'
 column_slug: askwizards

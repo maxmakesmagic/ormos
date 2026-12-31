@@ -2,7 +2,6 @@
 id: d283my7b
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-7-yuri-kolomeyko-vs-tomi-walamies
 title: 'Round 7: Yuri Kolomeyko vs. Tomi Walamies'
 published: null
 column_slug: null

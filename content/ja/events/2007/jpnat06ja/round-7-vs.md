@@ -2,7 +2,6 @@
 id: wkgtbd82
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-7-vs
 title: 'Round 7: 平山 大輔(千葉) vs. 塩津 龍馬(愛知)'
 published: null
 column_slug: null

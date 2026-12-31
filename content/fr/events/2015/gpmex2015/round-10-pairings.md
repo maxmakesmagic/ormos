@@ -2,7 +2,6 @@
 id: hy2g4qeg
 kind: event
 lang: fr
-path: /fr/events/2015/gpmex2015/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-02-01'
 column_slug: null

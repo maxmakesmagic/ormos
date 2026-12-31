@@ -2,7 +2,6 @@
 id: 2dpg6jap
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-03-draft-card-list-final-team-draft
 title: 'Draft Card List: Final Team Draft'
 published: '2005-12-03'
 column_slug: event-coverage

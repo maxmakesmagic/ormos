@@ -2,7 +2,6 @@
 id: rjh06s23
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/08-26-standard-singleton
 title: Standard Singleton
 published: '2010-08-26'
 column_slug: daily-deck

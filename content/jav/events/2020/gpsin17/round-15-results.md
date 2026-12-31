@@ -2,7 +2,6 @@
 id: nb8wj76h
 kind: event
 lang: jav
-path: /jav/events/2020/gpsin17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-12-17'
 column_slug: null

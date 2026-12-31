@@ -2,7 +2,6 @@
 id: wc6sprcs
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/05-28-deck-tech-mono-blue-prison-with-martin-muller
 title: 'Deck Tech: Mono Blue Prison with Martin Müller'
 published: '2016-05-28'
 column_slug: event-coverage

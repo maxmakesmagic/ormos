@@ -2,7 +2,6 @@
 id: w3h449wj
 kind: event
 lang: de
-path: /de/events/2010/usnat10/day-1-playerlist
 title: Day 1 Playerlist
 published: '2010-08-20'
 column_slug: null

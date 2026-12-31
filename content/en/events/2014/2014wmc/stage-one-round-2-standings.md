@@ -2,7 +2,6 @@
 id: gmxmnzez
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/stage-one-round-2-standings
 title: STAGE ONE ROUND 2 STANDINGS
 published: '2014-12-06'
 column_slug: null

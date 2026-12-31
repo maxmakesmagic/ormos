@@ -2,7 +2,6 @@
 id: f3apvc7e
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/08-10-magic-online-bug-blog-august-10-2017
 title: Magic Online Bug Blog August 10, 2017
 published: '2017-08-10'
 column_slug: magiconline

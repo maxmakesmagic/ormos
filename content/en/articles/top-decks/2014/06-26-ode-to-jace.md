@@ -2,7 +2,6 @@
 id: 8h261tw5
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/06-26-ode-to-jace
 title: Ode to Jace
 published: '2014-06-26'
 column_slug: top-decks

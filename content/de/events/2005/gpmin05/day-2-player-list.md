@@ -2,7 +2,6 @@
 id: 3z0a91g1
 kind: event
 lang: de
-path: /de/events/2005/gpmin05/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

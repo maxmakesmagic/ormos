@@ -2,7 +2,6 @@
 id: v3552adx
 kind: event
 lang: it
-path: /it/events/2013/gpque13/grand-prix-quebec-city-round-1-standings
 title: Grand Prix Quebec City Round 1 Standings
 published: '2013-02-23'
 column_slug: null

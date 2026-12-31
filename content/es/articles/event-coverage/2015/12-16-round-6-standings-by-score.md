@@ -2,7 +2,6 @@
 id: tgwp4d6a
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-round-6-standings-by-score
 title: Round 6 Standings By Score
 published: '2015-12-16'
 column_slug: event-coverage

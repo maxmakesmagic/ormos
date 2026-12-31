@@ -2,7 +2,6 @@
 id: wvpww1np
 kind: event
 lang: nl
-path: /nl/events/2003/gplon03/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

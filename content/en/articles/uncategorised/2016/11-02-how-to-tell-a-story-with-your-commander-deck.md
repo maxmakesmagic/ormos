@@ -2,7 +2,6 @@
 id: k6rjx0bt
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/11-02-how-to-tell-a-story-with-your-commander-deck
 title: How to Tell a Story with Your Commander Deck
 published: '2016-11-02'
 column_slug: uncategorised

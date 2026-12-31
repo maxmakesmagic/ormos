@@ -2,7 +2,6 @@
 id: fc5a3kd5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-14-finals-reinhard-blech-ger-vs-jan-doise-bel
 title: 'Finals: Reinhard Blech(GER) vs. Jan Doise(BEL)'
 published: '2003-09-14'
 column_slug: event-coverage

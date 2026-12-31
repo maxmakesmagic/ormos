@@ -2,7 +2,6 @@
 id: 5h3fr27g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-1-standings
 title: Grand Prix Philadelphia Round 1 Standings
 published: '2012-10-27'
 column_slug: event-coverage

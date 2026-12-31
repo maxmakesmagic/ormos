@@ -2,7 +2,6 @@
 id: j7sz4w02
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-11-master-of-goblins
 title: Master of…Goblins?
 published: '2014-09-11'
 column_slug: daily-deck

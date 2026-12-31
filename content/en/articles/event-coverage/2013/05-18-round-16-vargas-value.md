@@ -2,7 +2,6 @@
 id: tyv6k2z1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-18-round-16-vargas-value
 title: 'Round 16: Vargas Value'
 published: '2013-05-18'
 column_slug: event-coverage

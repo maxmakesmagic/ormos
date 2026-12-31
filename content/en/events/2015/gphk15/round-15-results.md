@@ -2,7 +2,6 @@
 id: n04270h4
 kind: event
 lang: en
-path: /en/events/2015/gphk15/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-08-09'
 column_slug: null

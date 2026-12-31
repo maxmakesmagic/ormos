@@ -2,7 +2,6 @@
 id: x4hsvsea
 kind: article
 lang: en
-path: /en/articles/announcements/2005/12-01-december-2005-dci-banned-and-restricted-list-announcement
 title: December 2005 DCI Banned and Restricted List Announcement
 published: '2005-12-01'
 column_slug: announcements

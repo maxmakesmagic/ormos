@@ -2,7 +2,6 @@
 id: ndx0zxqe
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-19-abraham-snepvangers-vs-nicolai-herzog
 title: '準々決勝: Abraham Snepvangers vs. Nicolai Herzog'
 published: '2003-01-19'
 column_slug: event-coverage

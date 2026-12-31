@@ -2,7 +2,6 @@
 id: cmtqnrac
 kind: event
 lang: en
-path: /en/events/2020/gphou18/grand-prix-houston-2018-day-1-highlights
 title: Grand Prix Houston 2018 Day 1 Highlights
 published: '2018-01-28'
 column_slug: null

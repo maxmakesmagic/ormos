@@ -2,7 +2,6 @@
 id: zc1ms1hr
 kind: event
 lang: it
-path: /it/events/2008/gpvie08/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

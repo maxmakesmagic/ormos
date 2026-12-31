@@ -2,7 +2,6 @@
 id: hnw6vgp3
 kind: article
 lang: en
-path: /en/articles/feature/2003/10-23-grand-prix-anaheim-byes
 title: Grand Prix Anaheim Byes
 published: '2003-10-23'
 column_slug: feature

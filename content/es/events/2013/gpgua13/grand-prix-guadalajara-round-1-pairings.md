@@ -2,7 +2,6 @@
 id: 1dhaxfkz
 kind: event
 lang: es
-path: /es/events/2013/gpgua13/grand-prix-guadalajara-round-1-pairings
 title: Grand Prix Guadalajara Round 1 Pairings
 published: '2013-05-25'
 column_slug: null

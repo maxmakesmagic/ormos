@@ -2,7 +2,6 @@
 id: 16p8gac6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-08-grand-prix-richmond-coverage-round-3-white-pairings
 title: Grand Prix Richmond Coverage Round 3 White Pairings
 published: '2014-03-08'
 column_slug: daily-deck

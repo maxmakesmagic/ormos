@@ -2,7 +2,6 @@
 id: ct9rf1b9
 kind: event
 lang: ind
-path: /ind/events/2016/gpwar16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-10-26'
 column_slug: null

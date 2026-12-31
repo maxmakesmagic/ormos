@@ -2,7 +2,6 @@
 id: dsv5dkek
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-14-week-in-review-february-8-14-2002
 title: 'Week In Review: February 8-14, 2002'
 published: '2002-02-14'
 column_slug: event-coverage

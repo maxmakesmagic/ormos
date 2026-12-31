@@ -2,7 +2,6 @@
 id: a9x1avf9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-feature-match-round-9-2
 title: 'Feature Match - Round 9:'
 published: '2003-11-01'
 column_slug: event-coverage

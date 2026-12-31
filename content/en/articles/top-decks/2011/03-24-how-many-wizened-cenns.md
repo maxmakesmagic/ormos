@@ -2,7 +2,6 @@
 id: 771tv0zd
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/03-24-how-many-wizened-cenns
 title: How Many Wizened Cenns?
 published: '2011-03-24'
 column_slug: top-decks

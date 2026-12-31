@@ -2,7 +2,6 @@
 id: bs6t5ppk
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/08-05-offers-to-the-fire
 title: Offers to the Fire
 published: '2015-08-05'
 column_slug: magic-story

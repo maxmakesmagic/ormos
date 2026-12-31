@@ -2,7 +2,6 @@
 id: 3znh4s2y
 kind: article
 lang: en
-path: /en/articles/feature/2020/03-09-march-9-2020-banned-and-restricted-announcement
 title: March 9, 2020 Banned and Restricted Announcement
 published: '2020-03-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: tcc66fem
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-draft-1-usa-netherlands
 title: 'Team Draft 1: USA/Netherlands'
 published: '2000-01-01'
 column_slug: event-coverage

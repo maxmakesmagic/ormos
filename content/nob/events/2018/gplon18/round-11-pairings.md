@@ -2,7 +2,6 @@
 id: tm29evgq
 kind: event
 lang: nob
-path: /nob/events/2018/gplon18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-01-25'
 column_slug: null

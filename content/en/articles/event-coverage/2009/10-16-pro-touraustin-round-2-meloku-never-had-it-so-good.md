@@ -2,7 +2,6 @@
 id: df5m63pt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-16-pro-touraustin-round-2-meloku-never-had-it-so-good
 title: 'Pro Tour–Austin Round 2: Meloku Never Had It So Good'
 published: '2009-10-16'
 column_slug: event-coverage

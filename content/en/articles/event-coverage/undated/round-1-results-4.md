@@ -2,7 +2,6 @@
 id: hhgt99qs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-results-4
 title: Round 1 Results
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ryxv68s6
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2015/12-16-round-4-pairings-by-player
 title: Round 4 Pairings (by Player)
 published: '2015-12-16'
 column_slug: event-coverage

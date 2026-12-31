@@ -2,7 +2,6 @@
 id: yz7pbfpj
 kind: event
 lang: nl
-path: /nl/events/2002/gpmil02/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

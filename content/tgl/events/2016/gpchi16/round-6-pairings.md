@@ -2,7 +2,6 @@
 id: manfq0sq
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpchi16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-11-26'
 column_slug: null

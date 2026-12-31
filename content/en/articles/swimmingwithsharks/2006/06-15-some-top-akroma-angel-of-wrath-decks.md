@@ -2,7 +2,6 @@
 id: m7m8p6hw
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/06-15-some-top-akroma-angel-of-wrath-decks
 title: Some Top Akroma, Angel of Wrath Decks
 published: '2006-06-15'
 column_slug: swimmingwithsharks

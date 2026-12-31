@@ -2,7 +2,6 @@
 id: jz8c9gf5
 kind: article
 lang: en
-path: /en/articles/feature/2023/01-12-a-breakthrough-in-phyrexian-language-and-communications
 title: A Breakthrough in Phyrexian Language and Communications
 published: '2023-01-12'
 column_slug: feature

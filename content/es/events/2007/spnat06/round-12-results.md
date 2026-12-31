@@ -2,7 +2,6 @@
 id: qasgkymm
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

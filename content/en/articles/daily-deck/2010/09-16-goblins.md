@@ -2,7 +2,6 @@
 id: xrwyf87k
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/09-16-goblins
 title: Goblins
 published: '2010-09-16'
 column_slug: daily-deck

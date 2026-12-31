@@ -2,7 +2,6 @@
 id: 5fw2r6gm
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-20-wallpaper-of-the-week-helvault
 title: 'Wallpaper of the Week: Helvault'
 published: '2012-01-20'
 column_slug: arcana

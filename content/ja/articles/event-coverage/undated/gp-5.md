@@ -2,7 +2,6 @@
 id: hybbvrvr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/gp-5
 title: GP京都レポート
 published: null
 column_slug: event-coverage

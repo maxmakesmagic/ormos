@@ -2,7 +2,6 @@
 id: 7yqy06ge
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/the-6-0-drafters-at-mythic-championship-i
 title: The 6-0 Drafters at Mythic Championship I
 published: '2019-02-23'
 column_slug: null

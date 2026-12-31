@@ -2,7 +2,6 @@
 id: qdwrbv7j
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2007/10-25-pro-tourkuala-lumpur-qualifying-season-top-8-decklists
 title: 'Pro Tour–Kuala Lumpur Qualifying Season: Top 8 Decklists'
 published: '2007-10-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gp6987mh
 kind: event
 lang: en
-path: /en/events/2006/gptoro06/derosa-does-it-again
 title: DeRosa Does it Again!
 published: null
 column_slug: null

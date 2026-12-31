@@ -2,7 +2,6 @@
 id: 7bxp2fh4
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/07-02-magic-online-bug-blog-july-2-2015
 title: Magic Online Bug Blog July 2, 2015
 published: '2015-07-02'
 column_slug: magiconline

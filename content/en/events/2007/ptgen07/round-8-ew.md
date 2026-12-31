@@ -2,7 +2,6 @@
 id: nyvnv5k5
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/round-8-ew
 title: 'Round 8: "Ew…."'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rwfhb1r4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2014-magic-online-community-cup
 title: 2014 MAGIC ONLINE COMMUNITY CUP
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qz0a2fnj
 kind: event
 lang: nl
-path: /nl/events/2007/ptgen07/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

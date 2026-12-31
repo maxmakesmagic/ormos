@@ -2,7 +2,6 @@
 id: xeymxzyg
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-17-dinner-time
 title: Dinner time
 published: '2002-04-17'
 column_slug: arcana

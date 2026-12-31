@@ -2,7 +2,6 @@
 id: sdq08axn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-results-by-player-7
 title: Round 4 Results (by Player)
 published: null
 column_slug: event-coverage

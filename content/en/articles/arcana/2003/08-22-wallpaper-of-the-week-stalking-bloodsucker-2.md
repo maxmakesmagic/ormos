@@ -2,7 +2,6 @@
 id: ee06d7c0
 kind: article
 lang: en
-path: /en/articles/arcana/2003/08-22-wallpaper-of-the-week-stalking-bloodsucker-2
 title: 'Wallpaper of the Week: Stalking Bloodsucker'
 published: '2003-08-22'
 column_slug: arcana

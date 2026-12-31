@@ -2,7 +2,6 @@
 id: 5kkhgznc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/08-26-unpopular-cube
 title: Unpopular Cube
 published: '2013-08-26'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: sk1tjr8m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-round-11-draft-bottom-set-vs-original-slackers
 title: 'Round 11 Draft: Bottom Set vs. Original Slackers'
 published: '2003-09-13'
 column_slug: event-coverage

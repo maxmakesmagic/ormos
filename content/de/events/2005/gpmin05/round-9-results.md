@@ -2,7 +2,6 @@
 id: gbjfc9ea
 kind: event
 lang: de
-path: /de/events/2005/gpmin05/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

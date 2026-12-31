@@ -2,7 +2,6 @@
 id: txs50npw
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/quarterfinals-nathan-holiday-vs-eric-froehlich
 title: 'QUARTERFINALS: NATHAN HOLIDAY VS. ERIC FROEHLICH'
 published: '2014-09-08'
 column_slug: null

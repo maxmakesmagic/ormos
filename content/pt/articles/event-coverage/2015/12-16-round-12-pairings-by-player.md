@@ -2,7 +2,6 @@
 id: 25bp7mte
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2015/12-16-round-12-pairings-by-player
 title: Round 12 Pairings By Player
 published: '2015-12-16'
 column_slug: event-coverage

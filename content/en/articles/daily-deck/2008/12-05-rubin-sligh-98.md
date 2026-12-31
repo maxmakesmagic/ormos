@@ -2,7 +2,6 @@
 id: zsmkbmnf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/12-05-rubin-sligh-98
 title: Rubin Sligh '98
 published: '2008-12-05'
 column_slug: daily-deck

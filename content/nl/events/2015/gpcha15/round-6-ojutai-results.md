@@ -2,7 +2,6 @@
 id: 57ae01ze
 kind: event
 lang: nl
-path: /nl/events/2015/gpcha15/round-6-ojutai-results
 title: ROUND 6 OJUTAI RESULTS
 published: '2015-06-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zr1p0tte
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-profile-rolled-up-aces
 title: Team Profile - Rolled Up Aces
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wz3he5xr
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/coldsnap-card-set-archive-products-game-info
 title: COLDSNAP - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

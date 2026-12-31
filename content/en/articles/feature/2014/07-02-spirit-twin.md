@@ -2,7 +2,6 @@
 id: 5h47mpm2
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-02-spirit-twin
 title: Spirit Twin
 published: '2014-07-02'
 column_slug: feature

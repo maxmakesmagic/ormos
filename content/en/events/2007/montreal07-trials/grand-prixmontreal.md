@@ -2,7 +2,6 @@
 id: j5y0vfa5
 kind: event
 lang: en
-path: /en/events/2007/montreal07-trials/grand-prixmontreal
 title: Grand Prix–Montreal
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3q3kxsvk
 kind: event
 lang: nob
-path: /nob/events/2021/gptor19/round-2-pairings
 title: Round 2 Pairings
 published: '2019-02-07'
 column_slug: null

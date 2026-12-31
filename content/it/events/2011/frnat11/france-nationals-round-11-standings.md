@@ -2,7 +2,6 @@
 id: 13pkkxrp
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-11-standings
 title: 'France Nationals: Round 11 Standings'
 published: '2011-07-23'
 column_slug: null

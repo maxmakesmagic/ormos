@@ -2,7 +2,6 @@
 id: 7ey4kkyc
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/10-04-pro-tour-theros-coverage-roundtable
 title: Pro Tour Theros Coverage Roundtable
 published: '2013-10-04'
 column_slug: theweekthatwas

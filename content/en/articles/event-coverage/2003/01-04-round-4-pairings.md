@@ -2,7 +2,6 @@
 id: v35qmana
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-round-4-pairings
 title: Round 4 Pairings
 published: '2003-01-04'
 column_slug: event-coverage

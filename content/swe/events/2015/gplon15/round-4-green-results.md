@@ -2,7 +2,6 @@
 id: xbaez7dz
 kind: event
 lang: swe
-path: /swe/events/2015/gplon15/round-4-green-results
 title: ROUND 4 GREEN RESULTS
 published: '2015-08-15'
 column_slug: null

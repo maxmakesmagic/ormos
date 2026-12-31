@@ -2,7 +2,6 @@
 id: xjxbbpwe
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-02-identify-the-playtest-name
 title: Identify the Playtest Name
 published: '2014-01-02'
 column_slug: feature

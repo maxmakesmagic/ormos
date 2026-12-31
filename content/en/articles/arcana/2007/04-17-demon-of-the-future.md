@@ -2,7 +2,6 @@
 id: 6hc25bar
 kind: article
 lang: en
-path: /en/articles/arcana/2007/04-17-demon-of-the-future
 title: Demon of the Future
 published: '2007-04-17'
 column_slug: arcana

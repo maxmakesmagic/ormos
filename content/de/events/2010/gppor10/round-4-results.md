@@ -2,7 +2,6 @@
 id: xbe45f1c
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-4-results
 title: Round 4 Results
 published: '2010-09-11'
 column_slug: null

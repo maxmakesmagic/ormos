@@ -2,7 +2,6 @@
 id: vqfth1yv
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-03-reconstructed-archive
 title: ReConstructed Archive
 published: '2012-04-03'
 column_slug: feature

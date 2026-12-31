@@ -2,7 +2,6 @@
 id: 1gteb5gs
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/08-06-baltimore-bound
 title: Baltimore Bound
 published: '2005-08-06'
 column_slug: saturdayschool

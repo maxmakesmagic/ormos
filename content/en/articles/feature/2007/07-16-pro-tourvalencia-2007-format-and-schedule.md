@@ -2,7 +2,6 @@
 id: 0xs8172t
 kind: article
 lang: en
-path: /en/articles/feature/2007/07-16-pro-tourvalencia-2007-format-and-schedule
 title: Pro Tour–Valencia 2007 Format and Schedule
 published: '2007-07-16'
 column_slug: feature

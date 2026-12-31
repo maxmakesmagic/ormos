@@ -2,7 +2,6 @@
 id: tcye2h94
 kind: event
 lang: de
-path: /de/events/2017/gpams17/final-standings
 title: Final Standings
 published: '2017-06-04'
 column_slug: null

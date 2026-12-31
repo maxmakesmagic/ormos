@@ -2,7 +2,6 @@
 id: ns691epf
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/10-15-achievement-unlocked
 title: Achievement Unlocked
 published: '2015-10-15'
 column_slug: command-tower

@@ -2,7 +2,6 @@
 id: 6pez74ea
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2002/05-31-round-3-results
 title: Round 3 Results
 published: '2002-05-31'
 column_slug: event-coverage

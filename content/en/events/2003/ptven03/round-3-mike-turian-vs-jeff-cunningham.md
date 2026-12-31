@@ -2,7 +2,6 @@
 id: 9bt08m1m
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-3-mike-turian-vs-jeff-cunningham
 title: 'Round 3: Mike Turian vs. Jeff Cunningham'
 published: null
 column_slug: null

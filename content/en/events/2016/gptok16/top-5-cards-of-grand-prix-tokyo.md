@@ -2,7 +2,6 @@
 id: w953dfsv
 kind: event
 lang: en
-path: /en/events/2016/gptok16/top-5-cards-of-grand-prix-tokyo
 title: Top 5 Cards of Grand Prix Tokyo
 published: '2016-05-08'
 column_slug: null

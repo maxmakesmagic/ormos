@@ -2,7 +2,6 @@
 id: r7mfsxnr
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/09-21-recalibration
 title: Recalibration
 published: '2012-09-21'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: nj35jmtj
 kind: article
 lang: en
-path: /en/articles/feature/2005/07-08-wallpaper-of-the-week-masumaro-first-to-live
 title: 'Wallpaper of the Week: Masumaro, First to Live'
 published: '2005-07-08'
 column_slug: feature

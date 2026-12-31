@@ -2,7 +2,6 @@
 id: bbce93tn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-23-feature-match-round-10-wilfy-horig-vs-aaron-nicoll
 title: 'Feature Match - Round 10: Wilfy Horig vs Aaron Nicoll'
 published: '2011-07-23'
 column_slug: event-coverage

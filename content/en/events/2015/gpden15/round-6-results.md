@@ -2,7 +2,6 @@
 id: 1dan31s5
 kind: event
 lang: en
-path: /en/events/2015/gpden15/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-01-04'
 column_slug: null

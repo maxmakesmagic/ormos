@@ -2,7 +2,6 @@
 id: hzagvp4y
 kind: article
 lang: en
-path: /en/articles/feature/2006/01-06-welcome-to-the-team
 title: Welcome to the Team!
 published: '2006-01-06'
 column_slug: feature

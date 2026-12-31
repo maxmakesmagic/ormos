@@ -2,7 +2,6 @@
 id: 162k86p2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/giants-battle-on-eastern-shores
 title: Giants Battle on Eastern Shores!
 published: null
 column_slug: event-coverage

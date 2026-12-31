@@ -2,7 +2,6 @@
 id: b1bjk9qf
 kind: event
 lang: de
-path: /de/events/2015/ptori/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-08-01'
 column_slug: null

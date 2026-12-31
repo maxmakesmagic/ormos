@@ -2,7 +2,6 @@
 id: zgj41aem
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/organized-play-announcement-for-pro-tour-battle-for-zendikar
 title: Organized Play Announcement for Pro Tour Battle for Zendikar
 published: '2015-10-18'
 column_slug: null

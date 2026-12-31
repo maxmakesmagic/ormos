@@ -2,7 +2,6 @@
 id: 1ea8rbxv
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-03-domri-rade
 title: Domri Rade
 published: '2008-10-03'
 column_slug: feature

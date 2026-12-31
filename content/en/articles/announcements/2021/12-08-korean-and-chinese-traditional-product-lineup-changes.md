@@ -2,7 +2,6 @@
 id: seznar2b
 kind: article
 lang: en
-path: /en/articles/announcements/2021/12-08-korean-and-chinese-traditional-product-lineup-changes
 title: Korean and Chinese (Traditional) Product Lineup Changes
 published: '2021-12-08'
 column_slug: announcements

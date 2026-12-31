@@ -2,7 +2,6 @@
 id: mb3d1bn0
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-08-round-10-results
 title: Round 10 Results
 published: '2008-03-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4710kdax
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/12-23-the-plays-you-remember
 title: The Plays You Remember
 published: '2008-12-23'
 column_slug: seriousfun

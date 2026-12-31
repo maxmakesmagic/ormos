@@ -2,7 +2,6 @@
 id: rq4x7sr1
 kind: event
 lang: en
-path: /en/events/2016/ptkld/pro-tour-kaladesh-day-2-standard-metagame-breakdown
 title: Pro Tour Kaladesh Day 2 Standard Metagame Breakdown
 published: '2016-10-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tnnk6dw5
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/02-08-championship-round-9-standings
 title: Championship Round 9 Standings
 published: '2014-02-08'
 column_slug: uncategorised

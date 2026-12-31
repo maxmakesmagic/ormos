@@ -2,7 +2,6 @@
 id: ty4rn08r
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-02-06'
 column_slug: null

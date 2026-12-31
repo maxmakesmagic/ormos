@@ -2,7 +2,6 @@
 id: mtv70b7m
 kind: article
 lang: en
-path: /en/articles/feature/2023/10-09-magic-the-gathering-doctor-whotm-release-notes
 title: 'Magic: The Gathering® – Doctor Who™ Release Notes'
 published: '2023-10-09'
 column_slug: feature

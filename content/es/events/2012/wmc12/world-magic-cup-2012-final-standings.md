@@ -2,7 +2,6 @@
 id: f5x6j6ge
 kind: event
 lang: es
-path: /es/events/2012/wmc12/world-magic-cup-2012-final-standings
 title: World Magic Cup 2012 Final Standings
 published: '2012-08-18'
 column_slug: null

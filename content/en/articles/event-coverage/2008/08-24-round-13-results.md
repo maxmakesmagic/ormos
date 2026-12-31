@@ -2,7 +2,6 @@
 id: 3derjftk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-24-round-13-results
 title: Round 13 Results
 published: '2008-08-24'
 column_slug: event-coverage

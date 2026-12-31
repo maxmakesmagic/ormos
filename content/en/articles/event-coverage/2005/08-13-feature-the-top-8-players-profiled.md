@@ -2,7 +2,6 @@
 id: 4h0s7dgd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-13-feature-the-top-8-players-profiled
 title: 'Feature: The Top 8 Players Profiled'
 published: '2005-08-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z97jhcfn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-introduction-to-grand-prix-moscow
 title: Introduction to Grand Prix Moscow
 published: '2000-01-01'
 column_slug: event-coverage

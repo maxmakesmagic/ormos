@@ -2,7 +2,6 @@
 id: rxb6n3cr
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-round-4-shahar-shenhar-vs-jared-boettcher
 title: 'ROUND 4: SHAHAR SHENHAR VS. JARED BOETTCHER'
 published: '2014-06-28'
 column_slug: feature

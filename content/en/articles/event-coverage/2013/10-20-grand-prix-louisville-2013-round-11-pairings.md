@@ -2,7 +2,6 @@
 id: 6pjwjme8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-20-grand-prix-louisville-2013-round-11-pairings
 title: Grand Prix Louisville 2013 Round 11 Pairings
 published: '2013-10-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ns1x9aqd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-04-round-14-results
 title: Round 14 Results
 published: '2018-04-04'
 column_slug: event-coverage

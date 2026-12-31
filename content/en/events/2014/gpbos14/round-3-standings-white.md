@@ -2,7 +2,6 @@
 id: ghr4j899
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-3-standings-white
 title: ROUND 3 STANDINGS - WHITE
 published: '2014-07-26'
 column_slug: null

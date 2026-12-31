@@ -2,7 +2,6 @@
 id: 8njc0zme
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-13-wpn-championshipamsterdam
 title: WPN Championship–Amsterdam
 published: '2010-07-13'
 column_slug: feature

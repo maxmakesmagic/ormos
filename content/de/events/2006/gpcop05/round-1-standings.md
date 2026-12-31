@@ -2,7 +2,6 @@
 id: 2w1hrewa
 kind: event
 lang: de
-path: /de/events/2006/gpcop05/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

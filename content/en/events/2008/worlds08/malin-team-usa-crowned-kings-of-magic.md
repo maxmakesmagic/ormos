@@ -2,7 +2,6 @@
 id: kc5abfxt
 kind: event
 lang: en
-path: /en/events/2008/worlds08/malin-team-usa-crowned-kings-of-magic
 title: Malin, Team USA Crowned Kings of Magic
 published: '2008-12-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 32qd8w77
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/11-26-twenty-knights
 title: Twenty Knights
 published: '2008-11-26'
 column_slug: daily-deck

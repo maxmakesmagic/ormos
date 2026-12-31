@@ -2,7 +2,6 @@
 id: rbkjahyq
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/04-02-a-quintessence-of-power
 title: A Quintessence of Power
 published: '2015-04-02'
 column_slug: command-tower

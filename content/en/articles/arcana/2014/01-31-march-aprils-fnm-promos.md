@@ -2,7 +2,6 @@
 id: 2fwq532c
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-31-march-aprils-fnm-promos
 title: March & April's FNM Promos
 published: '2014-01-31'
 column_slug: arcana

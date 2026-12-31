@@ -2,7 +2,6 @@
 id: ttgp1n7g
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/03-19-nova-goes-super-and-the-lcq-finalists-2
 title: Nova Goes Super and the LCQ Finalists
 published: '2005-03-19'
 column_slug: saturdayschool

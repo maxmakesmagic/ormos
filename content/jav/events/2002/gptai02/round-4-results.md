@@ -2,7 +2,6 @@
 id: yf1twpfd
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

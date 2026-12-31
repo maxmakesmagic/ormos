@@ -2,7 +2,6 @@
 id: 12kxttcm
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/03-18-round-4-pairings
 title: Round 4 Pairings
 published: '2006-03-18'
 column_slug: event-coverage

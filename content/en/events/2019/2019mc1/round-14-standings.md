@@ -2,7 +2,6 @@
 id: 4mz551jm
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-14-standings
 title: Round 14 Standings
 published: '2019-02-19'
 column_slug: null

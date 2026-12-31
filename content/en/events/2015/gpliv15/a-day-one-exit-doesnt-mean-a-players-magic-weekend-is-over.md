@@ -2,7 +2,6 @@
 id: 413xcdjb
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/a-day-one-exit-doesnt-mean-a-players-magic-weekend-is-over
 title: A Day One Exit Doesn't Mean a Player's Magic Weekend is Over
 published: '2015-03-08'
 column_slug: null

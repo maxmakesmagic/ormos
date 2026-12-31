@@ -2,7 +2,6 @@
 id: shz3mdj6
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-19-magic-2014-announcements
 title: MAGIC 2014 ANNOUNCEMENTS
 published: '2013-09-19'
 column_slug: feature

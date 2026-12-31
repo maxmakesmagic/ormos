@@ -2,7 +2,6 @@
 id: 2t2z1daz
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/02-27-days-of-future-future-fate-reforged
 title: 'Days of Future Future: Fate Reforged'
 published: '2015-02-27'
 column_slug: latestdevelopments

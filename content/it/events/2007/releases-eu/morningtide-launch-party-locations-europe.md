@@ -2,7 +2,6 @@
 id: p91ycgsz
 kind: event
 lang: it
-path: /it/events/2007/releases-eu/morningtide-launch-party-locations-europe
 title: Morningtide Launch Party Locations - Europe
 published: null
 column_slug: null

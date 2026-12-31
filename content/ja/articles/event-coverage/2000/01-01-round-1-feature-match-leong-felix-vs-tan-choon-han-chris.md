@@ -2,7 +2,6 @@
 id: mmspy367
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-1-feature-match-leong-felix-vs-tan-choon-han-chris
 title: 'Round 1 Feature Match: Leong, Felix vs. Tan, Choon Han, Chris'
 published: '2000-01-01'
 column_slug: event-coverage

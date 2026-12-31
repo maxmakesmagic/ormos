@@ -2,7 +2,6 @@
 id: z2m3y3y9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-feature-match-masaei-miyamori-vs-keitaro-hattori
 title: 'Round 1 Feature Match: Masaei Miyamori vs. Keitaro Hattori'
 published: '2000-01-01'
 column_slug: event-coverage

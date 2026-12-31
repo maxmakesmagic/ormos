@@ -2,7 +2,6 @@
 id: crh0rsqh
 kind: event
 lang: en
-path: /en/events/2013/rimini-13/grand-prix-rimini-event-information
 title: Grand Prix Rimini Event Information
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rp1yjdyy
 kind: story
 lang: en
-path: /story/planeswalkers/teferi
 title: TEFERI
 published: null
 authors: []

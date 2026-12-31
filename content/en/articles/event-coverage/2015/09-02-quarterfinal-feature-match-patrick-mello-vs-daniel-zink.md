@@ -2,7 +2,6 @@
 id: vw4wvvdw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinal-feature-match-patrick-mello-vs-daniel-zink
 title: 'Quarterfinal Feature Match: Patrick Mello vs. Daniel Zink'
 published: '2015-09-02'
 column_slug: event-coverage

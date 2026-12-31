@@ -2,7 +2,6 @@
 id: 5k5dxev7
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/05-13-round-2-pairings
 title: Round 2 Pairings
 published: '2005-05-13'
 column_slug: event-coverage

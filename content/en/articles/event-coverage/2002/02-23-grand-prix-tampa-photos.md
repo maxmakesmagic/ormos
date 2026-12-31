@@ -2,7 +2,6 @@
 id: fmgsjc67
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-23-grand-prix-tampa-photos
 title: Grand Prix Tampa Photos
 published: '2002-02-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yntgtwa6
 kind: event
 lang: en
-path: /en/events/2014/gpmin14/parks-great-scape-in-minneapolis
 title: Park's Great Scape in Minneapolis
 published: '2014-05-11'
 column_slug: null

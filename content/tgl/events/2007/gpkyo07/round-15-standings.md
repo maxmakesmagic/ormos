@@ -2,7 +2,6 @@
 id: mh8mt8kj
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkyo07/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

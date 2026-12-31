@@ -2,7 +2,6 @@
 id: knz3tgve
 kind: event
 lang: en
-path: /en/events/2015/gplil15/legacy-for-the-uninitiated-part-3-the-spoilers
 title: 'Legacy for the Uninitiated, Part 3: The Spoilers'
 published: '2015-07-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pdfkne8r
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/11-03-round-7-standings-blue
 title: Round 7 Standings (Blue)
 published: '2007-11-03'
 column_slug: event-coverage

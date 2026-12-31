@@ -2,7 +2,6 @@
 id: jgks2d35
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/10-19-final-draft-picks
 title: Final Draft Picks
 published: '2003-10-19'
 column_slug: event-coverage

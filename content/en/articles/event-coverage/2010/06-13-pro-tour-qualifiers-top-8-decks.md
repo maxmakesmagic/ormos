@@ -2,7 +2,6 @@
 id: wcwsnenh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-13-pro-tour-qualifiers-top-8-decks
 title: Pro Tour Qualifiers Top 8 Decks
 published: '2010-06-13'
 column_slug: event-coverage

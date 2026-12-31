@@ -2,7 +2,6 @@
 id: 0a3wbr4g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/12-02-grand-prix-lisbon-round-14-pairings
 title: Grand Prix Lisbon Round 14 Pairings
 published: '2012-12-02'
 column_slug: event-coverage

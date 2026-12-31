@@ -2,7 +2,6 @@
 id: x92mwhfq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-nine-craig-wescoe-vs-doug-hanson
 title: Feature Match Round Nine - Craig Wescoe vs Doug Hanson
 published: null
 column_slug: event-coverage

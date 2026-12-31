@@ -2,7 +2,6 @@
 id: mz1xjsp6
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/vintage-round-3-results
 title: VINTAGE ROUND 3 RESULTS
 published: '2014-10-26'
 column_slug: null

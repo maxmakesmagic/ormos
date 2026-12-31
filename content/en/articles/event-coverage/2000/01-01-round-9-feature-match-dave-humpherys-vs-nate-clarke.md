@@ -2,7 +2,6 @@
 id: 00spbfa9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-dave-humpherys-vs-nate-clarke
 title: 'Round 9 Feature Match: Dave Humpherys vs. Nate Clarke'
 published: '2000-01-01'
 column_slug: event-coverage

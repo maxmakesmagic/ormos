@@ -2,7 +2,6 @@
 id: tevmtjth
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/round-4-results-by-player-2
 title: Round 4 Results (by Player)
 published: null
 column_slug: event-coverage

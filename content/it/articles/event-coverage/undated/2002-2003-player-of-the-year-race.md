@@ -2,7 +2,6 @@
 id: 9tzy7k50
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/2002-2003-player-of-the-year-race
 title: 2002-2003 Player of the Year Race
 published: null
 column_slug: event-coverage

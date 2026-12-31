@@ -2,7 +2,6 @@
 id: 89d4nfcw
 kind: article
 lang: en
-path: /en/articles/level-one/2015/09-21-glossary-of-terms
 title: Glossary of Terms
 published: '2015-09-21'
 column_slug: level-one

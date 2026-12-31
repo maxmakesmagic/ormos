@@ -2,7 +2,6 @@
 id: 9j9pvkby
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-07-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wc7yrnbt
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/05-28-pro-toursan-juan-round-8-results
 title: Pro Tour–San Juan Round 8 Results
 published: '2010-05-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h2trkvpk
 kind: article
 lang: en
-path: /en/articles/arcana/2010/04-20-archenemy-decks
 title: Archenemy Decks
 published: '2010-04-20'
 column_slug: arcana

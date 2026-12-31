@@ -2,7 +2,6 @@
 id: 7wrx289g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-09-2005-champs-decklists-fukuoka
 title: '2005 Champs Decklists: Fukuoka'
 published: '2005-11-09'
 column_slug: event-coverage

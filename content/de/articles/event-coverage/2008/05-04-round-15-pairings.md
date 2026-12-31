@@ -2,7 +2,6 @@
 id: v8mgs4ne
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/05-04-round-15-pairings
 title: Round 15 Pairings
 published: '2008-05-04'
 column_slug: event-coverage

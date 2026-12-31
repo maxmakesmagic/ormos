@@ -2,7 +2,6 @@
 id: zmmpw8g2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/11-20-grand-prix-new-jersey-2014-finals-decklist
 title: Grand Prix New Jersey 2014 Finals Decklist
 published: '2014-11-20'
 column_slug: daily-deck

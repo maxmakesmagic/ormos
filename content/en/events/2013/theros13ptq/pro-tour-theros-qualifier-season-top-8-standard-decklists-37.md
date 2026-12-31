@@ -2,7 +2,6 @@
 id: s7mc0kn0
 kind: event
 lang: en
-path: /en/events/2013/theros13ptq/pro-tour-theros-qualifier-season-top-8-standard-decklists-37
 title: 'Pro Tour Theros Qualifier Season: Top 8 Standard Decklists'
 published: null
 column_slug: null

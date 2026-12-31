@@ -2,7 +2,6 @@
 id: x754v4m6
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2013-08-01'
 column_slug: feature

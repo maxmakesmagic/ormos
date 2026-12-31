@@ -2,7 +2,6 @@
 id: fky39k91
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/2003-grand-prix-detroit-photo-coverage
 title: 2003 Grand Prix Detroit Photo Coverage
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2q7mfdf7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/04-04-grand-prixhouston-day-2-top-32-decklists
 title: 'Grand Prix–Houston: Day 2 Top 32 Decklists'
 published: '2010-04-04'
 column_slug: event-coverage

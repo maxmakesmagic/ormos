@@ -2,7 +2,6 @@
 id: 5qfevsnz
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/10-26-standard-daily-63654609
 title: 'Standard Daily #63654609'
 published: '2009-10-26'
 column_slug: magic-online-results

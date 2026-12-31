@@ -2,7 +2,6 @@
 id: xz9y40n6
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/05-30-high-fidelity-part-2
 title: High Fidelity part 2
 published: '2006-05-30'
 column_slug: olivierscorner

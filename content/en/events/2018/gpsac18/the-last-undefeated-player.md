@@ -2,7 +2,6 @@
 id: 8rtgnskp
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/the-last-undefeated-player
 title: The Last Undefeated Player
 published: '2018-07-22'
 column_slug: null

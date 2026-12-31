@@ -2,7 +2,6 @@
 id: 1yd39e2f
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/02-27-the-legacy-cube-returns-feb-28
 title: The Legacy Cube Returns Feb. 28
 published: '2018-02-27'
 column_slug: magiconline

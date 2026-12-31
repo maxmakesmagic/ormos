@@ -2,7 +2,6 @@
 id: 1rx5c3rk
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/04-02-beyond-strategy
 title: Beyond Strategy
 published: '2009-04-02'
 column_slug: top-decks

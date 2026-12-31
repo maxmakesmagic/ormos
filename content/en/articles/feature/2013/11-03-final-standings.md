@@ -2,7 +2,6 @@
 id: 9rj4ma0j
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-final-standings
 title: Final Standings
 published: '2013-11-03'
 column_slug: feature

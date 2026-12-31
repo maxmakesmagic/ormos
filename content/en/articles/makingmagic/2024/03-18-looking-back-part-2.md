@@ -2,7 +2,6 @@
 id: 9y13zek5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/03-18-looking-back-part-2
 title: Looking Back, Part 2
 published: '2024-03-18'
 column_slug: makingmagic

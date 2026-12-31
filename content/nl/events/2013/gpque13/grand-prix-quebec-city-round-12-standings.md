@@ -2,7 +2,6 @@
 id: s6yj0arf
 kind: event
 lang: nl
-path: /nl/events/2013/gpque13/grand-prix-quebec-city-round-12-standings
 title: Grand Prix Quebec City Round 12 Standings
 published: '2013-02-24'
 column_slug: null

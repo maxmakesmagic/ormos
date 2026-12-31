@@ -2,7 +2,6 @@
 id: bemm65aa
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/01-25-round-14-results
 title: Round 14 Results
 published: '2004-01-25'
 column_slug: event-coverage

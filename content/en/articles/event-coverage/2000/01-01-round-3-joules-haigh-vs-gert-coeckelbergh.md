@@ -2,7 +2,6 @@
 id: t3t32dyj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-joules-haigh-vs-gert-coeckelbergh
 title: 'Round 3: Joules Haigh vs. Gert Coeckelbergh'
 published: '2000-01-01'
 column_slug: event-coverage

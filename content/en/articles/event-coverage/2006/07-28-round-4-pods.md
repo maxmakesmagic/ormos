@@ -2,7 +2,6 @@
 id: 5fx4fv19
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-28-round-4-pods
 title: Round 4 Pods
 published: '2006-07-28'
 column_slug: event-coverage

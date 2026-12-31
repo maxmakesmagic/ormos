@@ -2,7 +2,6 @@
 id: rvpcmf07
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/08-22-the-august-22-2016-update
 title: The August 22, 2016 Update
 published: '2016-08-22'
 column_slug: daily-magic-update

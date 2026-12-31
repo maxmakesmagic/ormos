@@ -2,7 +2,6 @@
 id: 9xvrs6p5
 kind: article
 lang: en
-path: /en/articles/youmakethecard3/2005/02-15-you-make-the-card-3-step-3-card-mechanic
 title: You Make the Card 3 Step 3 - Card Mechanic
 published: '2005-02-15'
 column_slug: youmakethecard3

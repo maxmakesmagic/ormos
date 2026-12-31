@@ -2,7 +2,6 @@
 id: 5mfm2j2w
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8z43ghpj
 kind: event
 lang: jav
-path: /jav/events/2013/gphk13/grand-prix-hong-kong-2013-round-1-standings
 title: Grand Prix Hong Kong 2013 Round 1 Standings
 published: '2013-10-19'
 column_slug: null

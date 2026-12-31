@@ -2,7 +2,6 @@
 id: hyvrb1w0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-27-results-round-13
 title: Results Round 13
 published: '2008-11-27'
 column_slug: event-coverage

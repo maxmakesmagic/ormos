@@ -2,7 +2,6 @@
 id: zh901fr0
 kind: event
 lang: de
-path: /de/events/2008/gpind08/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

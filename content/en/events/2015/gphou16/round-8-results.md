@@ -2,7 +2,6 @@
 id: 2xg00w2f
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-02-27'
 column_slug: null

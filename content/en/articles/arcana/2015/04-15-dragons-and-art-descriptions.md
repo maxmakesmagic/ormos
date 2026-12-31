@@ -2,7 +2,6 @@
 id: tha096kv
 kind: article
 lang: en
-path: /en/articles/arcana/2015/04-15-dragons-and-art-descriptions
 title: Dragons and Art Descriptions
 published: '2015-04-15'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 0v8m00tc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-quarterfinals-diego-ostrovich-vs-ken-krouner
 title: 'Quarterfinals: Diego Ostrovich vs. Ken Krouner'
 published: '2002-08-17'
 column_slug: event-coverage

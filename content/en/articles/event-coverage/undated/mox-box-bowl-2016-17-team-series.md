@@ -2,7 +2,6 @@
 id: z4t6dv74
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mox-box-bowl-2016-17-team-series
 title: Mox Box Bowl | 2016-17 Team Series
 published: null
 column_slug: event-coverage

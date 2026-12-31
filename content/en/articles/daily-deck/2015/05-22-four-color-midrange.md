@@ -2,7 +2,6 @@
 id: tbv1jerj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/05-22-four-color-midrange
 title: Four-Color Midrange
 published: '2015-05-22'
 column_slug: daily-deck

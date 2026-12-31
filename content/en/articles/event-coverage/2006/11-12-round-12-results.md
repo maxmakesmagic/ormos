@@ -2,7 +2,6 @@
 id: 149hwzmp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-12-round-12-results
 title: Round 12 Results
 published: '2006-11-12'
 column_slug: event-coverage

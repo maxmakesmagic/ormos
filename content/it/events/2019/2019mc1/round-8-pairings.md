@@ -2,7 +2,6 @@
 id: z6hc3jg3
 kind: event
 lang: it
-path: /it/events/2019/2019mc1/round-8-pairings
 title: Round 8 Pairings
 published: '2019-02-19'
 column_slug: null

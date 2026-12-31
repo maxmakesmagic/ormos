@@ -2,7 +2,6 @@
 id: e09ww7x3
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/05-07-blast-from-the-past
 title: Blast from the Past
 published: '2010-05-07'
 column_slug: latestdevelopments

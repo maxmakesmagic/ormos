@@ -2,7 +2,6 @@
 id: gr3j9z70
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-05-22'
 column_slug: null

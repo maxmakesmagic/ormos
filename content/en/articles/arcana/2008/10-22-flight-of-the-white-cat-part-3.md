@@ -2,7 +2,6 @@
 id: 39g1pbry
 kind: article
 lang: en
-path: /en/articles/arcana/2008/10-22-flight-of-the-white-cat-part-3
 title: Flight of the White Cat, Part 3
 published: '2008-10-22'
 column_slug: arcana

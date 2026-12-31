@@ -2,7 +2,6 @@
 id: 4y1b9csp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-round-8-pairings
 title: Round 8 Pairings
 published: '2002-10-26'
 column_slug: event-coverage

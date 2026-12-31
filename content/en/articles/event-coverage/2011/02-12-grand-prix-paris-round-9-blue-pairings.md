@@ -2,7 +2,6 @@
 id: j20ae14h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-12-grand-prix-paris-round-9-blue-pairings
 title: Grand Prix Paris Round 9 Blue Pairings
 published: '2011-02-12'
 column_slug: event-coverage

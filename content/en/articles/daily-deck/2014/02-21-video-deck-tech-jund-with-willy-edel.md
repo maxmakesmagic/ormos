@@ -2,7 +2,6 @@
 id: 1f1dnvnr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-21-video-deck-tech-jund-with-willy-edel
 title: 'Video Deck Tech: Jund with Willy Edel'
 published: '2014-02-21'
 column_slug: daily-deck

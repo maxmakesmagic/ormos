@@ -2,7 +2,6 @@
 id: 7nx36w4c
 kind: article
 lang: en
-path: /en/articles/feature/2017/04-24-amonkhet-limited-synergiesin-graphics
 title: Amonkhet Limited Synergies—In Graphics
 published: '2017-04-24'
 column_slug: feature

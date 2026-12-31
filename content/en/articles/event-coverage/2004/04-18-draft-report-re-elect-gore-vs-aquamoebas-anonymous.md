@@ -2,7 +2,6 @@
 id: mkeahx22
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-draft-report-re-elect-gore-vs-aquamoebas-anonymous
 title: 'Draft Report: Re-Elect Gore vs. Aquamoebas Anonymous'
 published: '2004-04-18'
 column_slug: event-coverage

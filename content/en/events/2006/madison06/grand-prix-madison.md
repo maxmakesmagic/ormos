@@ -2,7 +2,6 @@
 id: ryq93m1n
 kind: event
 lang: en
-path: /en/events/2006/madison06/grand-prix-madison
 title: Grand Prix - Madison
 published: null
 column_slug: null

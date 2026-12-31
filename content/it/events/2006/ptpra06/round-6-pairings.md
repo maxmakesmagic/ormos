@@ -2,7 +2,6 @@
 id: 2pmjrdq8
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

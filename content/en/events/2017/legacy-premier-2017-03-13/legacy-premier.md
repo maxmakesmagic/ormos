@@ -2,7 +2,6 @@
 id: ytb12yen
 kind: event
 lang: en
-path: /en/events/2017/legacy-premier-2017-03-13/legacy-premier
 title: Legacy Premier
 published: '2017-03-13'
 column_slug: null

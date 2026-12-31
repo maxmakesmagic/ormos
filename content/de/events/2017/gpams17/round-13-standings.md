@@ -2,7 +2,6 @@
 id: z1ax8d3r
 kind: event
 lang: de
-path: /de/events/2017/gpams17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-06-04'
 column_slug: null

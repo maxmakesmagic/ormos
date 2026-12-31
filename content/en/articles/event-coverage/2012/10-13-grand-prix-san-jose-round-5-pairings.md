@@ -2,7 +2,6 @@
 id: jd5bff8m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-13-grand-prix-san-jose-round-5-pairings
 title: Grand Prix San Jose Round 5 Pairings
 published: '2012-10-13'
 column_slug: event-coverage

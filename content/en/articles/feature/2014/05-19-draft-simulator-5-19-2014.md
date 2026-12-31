@@ -2,7 +2,6 @@
 id: zkjys59b
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-19-draft-simulator-5-19-2014
 title: 'Draft Simulator: 5/19/2014'
 published: '2014-05-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: tt09jm3e
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-14-myr-sculptures-2
 title: Myr Sculptures
 published: '2004-12-14'
 column_slug: arcana

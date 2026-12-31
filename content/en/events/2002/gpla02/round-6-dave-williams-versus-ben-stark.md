@@ -2,7 +2,6 @@
 id: 4590xsd4
 kind: event
 lang: en
-path: /en/events/2002/gpla02/round-6-dave-williams-versus-ben-stark
 title: 'Round 6: Dave Williams versus Ben Stark'
 published: null
 column_slug: null

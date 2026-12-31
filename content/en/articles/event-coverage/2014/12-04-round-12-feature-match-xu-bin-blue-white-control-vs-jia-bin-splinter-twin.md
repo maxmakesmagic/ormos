@@ -2,7 +2,6 @@
 id: afby1wah
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/12-04-round-12-feature-match-xu-bin-blue-white-control-vs-jia-bin-splinter-twin
 title: 'Round 12: Feature Match – Xu Bin (Blue White Control) vs. Jia Bin (Splinter
   Twin)'
 published: '2014-12-04'

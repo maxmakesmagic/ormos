@@ -2,7 +2,6 @@
 id: h6v1g6ke
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-8-results-by-player
 title: Round 8 Results (by Player)
 published: null
 column_slug: event-coverage

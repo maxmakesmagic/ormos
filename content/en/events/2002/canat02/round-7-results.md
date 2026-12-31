@@ -2,7 +2,6 @@
 id: qxvyffkd
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

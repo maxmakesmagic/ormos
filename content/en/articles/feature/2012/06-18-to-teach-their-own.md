@@ -2,7 +2,6 @@
 id: rkgjm7wc
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-18-to-teach-their-own
 title: To Teach Their Own
 published: '2012-06-18'
 column_slug: feature

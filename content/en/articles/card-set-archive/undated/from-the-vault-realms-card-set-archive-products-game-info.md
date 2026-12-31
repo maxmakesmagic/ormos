@@ -2,7 +2,6 @@
 id: gcbdbmrb
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/from-the-vault-realms-card-set-archive-products-game-info
 title: 'FROM THE VAULT: REALMS - CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
 column_slug: card-set-archive

@@ -2,7 +2,6 @@
 id: vk43nbva
 kind: event
 lang: en
-path: /en/events/2002/boston02/2002-pro-tourboston-information-packet
 title: 2002 Pro Tour–Boston Information Packet
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cgz8m5gv
 kind: article
 lang: en
-path: /en/articles/feature/2006/06-01-thirty-common-mistakes-players-make
 title: Thirty Common Mistakes Players Make
 published: '2006-06-01'
 column_slug: feature

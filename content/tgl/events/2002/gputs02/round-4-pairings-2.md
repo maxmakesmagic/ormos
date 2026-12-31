@@ -2,7 +2,6 @@
 id: 5aernchk
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/round-4-pairings-2
 title: Round 4 Pairings
 published: null
 column_slug: null

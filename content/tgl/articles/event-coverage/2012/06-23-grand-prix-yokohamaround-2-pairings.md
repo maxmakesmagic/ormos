@@ -2,7 +2,6 @@
 id: j9cp1hpb
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2012/06-23-grand-prix-yokohamaround-2-pairings
 title: Grand Prix YokohamaRound 2 Pairings
 published: '2012-06-23'
 column_slug: event-coverage

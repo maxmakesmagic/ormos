@@ -2,7 +2,6 @@
 id: 7gcmxy6x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-27-2003-grand-prix-pittsburgh-photo-coverage
 title: 2003 Grand Prix Pittsburgh Photo Coverage
 published: '2003-05-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 71q2mbgj
 kind: event
 lang: en
-path: /en/events/2003/natfra03/round-10-gabriel-nassif-vs-farid-meraghni
 title: 'Round 10: Gabriel Nassif vs. Farid Meraghni'
 published: null
 column_slug: null

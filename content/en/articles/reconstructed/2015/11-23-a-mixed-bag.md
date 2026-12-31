@@ -2,7 +2,6 @@
 id: hqx21wq1
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/11-23-a-mixed-bag
 title: A Mixed Bag
 published: '2015-11-23'
 column_slug: reconstructed

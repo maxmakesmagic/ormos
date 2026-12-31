@@ -2,7 +2,6 @@
 id: fpg6f6jz
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-16-magic-story-podcast-dragons
 title: 'Magic Story Podcast: Dragons'
 published: '2017-08-16'
 column_slug: feature

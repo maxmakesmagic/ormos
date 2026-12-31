@@ -2,7 +2,6 @@
 id: s9vwwjpm
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-12-pairings
 title: Round 12 Pairings
 published: '2016-01-04'
 column_slug: feature

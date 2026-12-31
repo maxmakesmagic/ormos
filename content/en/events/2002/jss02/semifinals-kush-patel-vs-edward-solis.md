@@ -2,7 +2,6 @@
 id: g3sdpdj9
 kind: event
 lang: en
-path: /en/events/2002/jss02/semifinals-kush-patel-vs-edward-solis
 title: 'Semifinals: Kush Patel vs. Edward Solis'
 published: null
 column_slug: null

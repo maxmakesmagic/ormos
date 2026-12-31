@@ -2,7 +2,6 @@
 id: rmdh504t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-darwin-kastle-vs-david-williams
 title: 'Round 9: Darwin Kastle vs. David Williams'
 published: '2000-01-01'
 column_slug: event-coverage

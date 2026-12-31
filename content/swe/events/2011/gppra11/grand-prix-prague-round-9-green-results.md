@@ -2,7 +2,6 @@
 id: jna8dza6
 kind: event
 lang: swe
-path: /swe/events/2011/gppra11/grand-prix-prague-round-9-green-results
 title: Grand Prix Prague Round 9 Green Results
 published: '2011-05-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y4sw2829
 kind: event
 lang: swe
-path: /swe/events/2009/gpbri09/round-1-standings-2009-grand-prixbrighton
 title: 'Round 1 Standings: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: null

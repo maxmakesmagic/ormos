@@ -2,7 +2,6 @@
 id: 2g8gc7cy
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-teams-round-six-team-pairings
 title: Teams Round Six Team Pairings
 published: '2000-01-01'
 column_slug: feature

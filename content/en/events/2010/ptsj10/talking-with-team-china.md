@@ -2,7 +2,6 @@
 id: je8dtwxa
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/talking-with-team-china
 title: Talking with Team China
 published: '2010-05-29'
 column_slug: null

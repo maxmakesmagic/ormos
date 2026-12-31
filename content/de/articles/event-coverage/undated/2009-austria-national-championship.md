@@ -2,7 +2,6 @@
 id: tezbt336
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/2009-austria-national-championship
 title: 2009 Austria National Championship
 published: null
 column_slug: event-coverage

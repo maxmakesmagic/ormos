@@ -2,7 +2,6 @@
 id: c49z4has
 kind: event
 lang: en
-path: /en/events/2011/mtgoccup11/magic-online-community-cup-wednesday
 title: 'Magic Online Community Cup: Wednesday'
 published: '2011-06-15'
 column_slug: null

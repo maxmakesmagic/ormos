@@ -2,7 +2,6 @@
 id: mx6vsf6p
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/05-08-the-may-8-2017-update
 title: The May 8, 2017 Update
 published: '2017-05-08'
 column_slug: daily-magic-update

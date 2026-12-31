@@ -2,7 +2,6 @@
 id: ttnrmegm
 kind: event
 lang: en
-path: /en/events/2013/gpdfw13/day-2-coverage-of-grand-prix-dallas-fort-worth
 title: Day 2 Coverage of Grand Prix Dallas Fort Worth
 published: '2013-12-08'
 column_slug: null

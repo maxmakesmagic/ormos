@@ -2,7 +2,6 @@
 id: sp1ggg8s
 kind: event
 lang: en
-path: /en/events/2017/ptaer/top-8-profiles
 title: TOP 8 PROFILES
 published: '2017-02-04'
 column_slug: null

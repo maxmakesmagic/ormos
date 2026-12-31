@@ -2,7 +2,6 @@
 id: brzhkgca
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03/1-vs
 title: 'ラウンド 1: 野口 敬太 vs. 射場本 正巳'
 published: null
 column_slug: null

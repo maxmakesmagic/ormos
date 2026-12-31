@@ -2,7 +2,6 @@
 id: kvv7kvba
 kind: deck
 lang: en
-path: /en/decks/mol325302-kvv7kvba
 title: Magic Online Premier Event Top 8 Decklists (mol325302)
 published: null
 event_code: null

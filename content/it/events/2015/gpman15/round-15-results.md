@@ -2,7 +2,6 @@
 id: bbnjhqbp
 kind: event
 lang: it
-path: /it/events/2015/gpman15/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-01-04'
 column_slug: null

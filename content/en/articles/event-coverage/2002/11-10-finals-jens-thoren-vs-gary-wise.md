@@ -2,7 +2,6 @@
 id: ctnjmqj9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-10-finals-jens-thoren-vs-gary-wise
 title: 'Finals: Jens Thoren vs. Gary Wise'
 published: '2002-11-10'
 column_slug: event-coverage

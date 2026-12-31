@@ -2,7 +2,6 @@
 id: sxa041nc
 kind: event
 lang: en
-path: /en/events/2007/jpcoverage/event-coverage
 title: Event Coverage
 published: null
 column_slug: null

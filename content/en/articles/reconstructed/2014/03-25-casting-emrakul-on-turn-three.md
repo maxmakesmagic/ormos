@@ -2,7 +2,6 @@
 id: bfg0phw5
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/03-25-casting-emrakul-on-turn-three
 title: Casting Emrakul on Turn Three
 published: '2014-03-25'
 column_slug: reconstructed

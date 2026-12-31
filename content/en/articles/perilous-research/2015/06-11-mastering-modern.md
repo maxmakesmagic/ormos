@@ -2,7 +2,6 @@
 id: 8m5d66ck
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/06-11-mastering-modern
 title: Mastering Modern
 published: '2015-06-11'
 column_slug: perilous-research

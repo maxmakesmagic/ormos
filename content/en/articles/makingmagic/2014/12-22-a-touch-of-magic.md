@@ -2,7 +2,6 @@
 id: 27zedwam
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/12-22-a-touch-of-magic
 title: A Touch of Magic
 published: '2014-12-22'
 column_slug: makingmagic

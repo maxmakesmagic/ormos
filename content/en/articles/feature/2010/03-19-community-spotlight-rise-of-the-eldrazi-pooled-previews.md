@@ -2,7 +2,6 @@
 id: fx9tgq70
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-19-community-spotlight-rise-of-the-eldrazi-pooled-previews
 title: 'Community Spotlight: Rise of the Eldrazi Pooled Previews'
 published: '2010-03-19'
 column_slug: feature

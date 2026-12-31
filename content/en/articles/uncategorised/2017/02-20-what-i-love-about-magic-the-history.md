@@ -2,7 +2,6 @@
 id: wk9m1hdr
 kind: article
 lang: en
-path: /en/articles/uncategorised/2017/02-20-what-i-love-about-magic-the-history
 title: 'What I Love About Magic: The History'
 published: '2017-02-20'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 2ca6dckf
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

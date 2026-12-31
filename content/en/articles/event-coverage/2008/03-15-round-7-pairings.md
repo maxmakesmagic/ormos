@@ -2,7 +2,6 @@
 id: 1cp6baby
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-15-round-7-pairings
 title: Round 7 Pairings
 published: '2008-03-15'
 column_slug: event-coverage

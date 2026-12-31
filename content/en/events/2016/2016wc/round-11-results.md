@@ -2,7 +2,6 @@
 id: xwnxb2cd
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-09-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2yxg0ts3
 kind: article
 lang: en
-path: /en/articles/arcana/2003/01-16-behind-the-pit-fighters
 title: Behind the Pit-Fighters
 published: '2003-01-16'
 column_slug: arcana

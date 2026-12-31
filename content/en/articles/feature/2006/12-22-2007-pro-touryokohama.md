@@ -2,7 +2,6 @@
 id: fgw201jn
 kind: article
 lang: en
-path: /en/articles/feature/2006/12-22-2007-pro-touryokohama
 title: 2007 Pro Tour–Yokohama
 published: '2006-12-22'
 column_slug: feature

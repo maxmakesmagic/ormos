@@ -2,7 +2,6 @@
 id: 66kt0etd
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/04-04-medicine-cure-worse-more-medicine
 title: Medicine, Cure, (Worse?)… More Medicine
 published: '2013-04-04'
 column_slug: top-decks

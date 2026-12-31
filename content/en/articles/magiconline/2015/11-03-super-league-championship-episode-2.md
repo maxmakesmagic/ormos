@@ -2,7 +2,6 @@
 id: g70e343x
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/11-03-super-league-championship-episode-2
 title: Super League Championship Episode 2
 published: '2015-11-03'
 column_slug: magiconline

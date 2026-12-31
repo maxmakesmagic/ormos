@@ -2,7 +2,6 @@
 id: r2r58eem
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/02-26-its-time-for-il-advised-looting
 title: It's Time for il-Advised Looting
 published: '2021-02-26'
 column_slug: card-preview

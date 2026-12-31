@@ -2,7 +2,6 @@
 id: 96mhdrf6
 kind: event
 lang: en
-path: /en/events/2014/pauper-event-2014-07-22/pauper-event
 title: Pauper Event
 published: '2014-07-22'
 column_slug: null

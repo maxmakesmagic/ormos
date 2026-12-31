@@ -2,7 +2,6 @@
 id: t5vwbjeb
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-3-white-results
 title: ROUND 3 WHITE RESULTS
 published: '2015-01-03'
 column_slug: null

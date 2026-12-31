@@ -2,7 +2,6 @@
 id: nk9z7zph
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-australian-nationals-round-9-results
 title: Australian Nationals Round 9 Results
 published: '2000-01-01'
 column_slug: feature

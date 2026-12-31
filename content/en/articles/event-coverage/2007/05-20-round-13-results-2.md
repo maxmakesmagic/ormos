@@ -2,7 +2,6 @@
 id: hzra9233
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/05-20-round-13-results-2
 title: Round 13 Results
 published: '2007-05-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: atg4e7rc
 kind: story
 lang: en
-path: /story/planeswalkers/chandra-nalaar
 title: CHANDRA NALAAR
 published: null
 authors: []

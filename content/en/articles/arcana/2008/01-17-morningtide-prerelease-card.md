@@ -2,7 +2,6 @@
 id: dh660z8f
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-17-morningtide-prerelease-card
 title: Morningtide Prerelease Card
 published: '2008-01-17'
 column_slug: arcana

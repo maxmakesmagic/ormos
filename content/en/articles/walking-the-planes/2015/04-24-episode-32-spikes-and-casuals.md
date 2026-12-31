@@ -2,7 +2,6 @@
 id: s3e113x8
 kind: article
 lang: en
-path: /en/articles/walking-the-planes/2015/04-24-episode-32-spikes-and-casuals
 title: 'Episode 32: "Spikes and Casuals"'
 published: '2015-04-24'
 column_slug: walking-the-planes

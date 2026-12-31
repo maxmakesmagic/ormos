@@ -2,7 +2,6 @@
 id: hh7thnrm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/11-17-the-original
 title: The Original
 published: '2010-11-17'
 column_slug: daily-deck

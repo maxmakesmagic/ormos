@@ -2,7 +2,6 @@
 id: fh47yh7f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-30-round-9-chang-chua-vs-ben-seck
 title: 'Round 9: Chang Chua vs. Ben Seck'
 published: '2002-03-30'
 column_slug: event-coverage

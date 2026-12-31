@@ -2,7 +2,6 @@
 id: j1wy286f
 kind: event
 lang: it
-path: /it/events/2011/ptnag11/pro-tour-nagoya-final-standings
 title: Pro Tour Nagoya Final Standings
 published: '2011-06-12'
 column_slug: null

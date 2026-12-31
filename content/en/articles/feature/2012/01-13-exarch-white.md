@@ -2,7 +2,6 @@
 id: 2y73743h
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-13-exarch-white
 title: Exarch White
 published: '2012-01-13'
 column_slug: feature

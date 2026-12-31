@@ -2,7 +2,6 @@
 id: 5qv2t8gr
 kind: article
 lang: en
-path: /en/articles/arcana/2003/02-18-2003-arena-lands
 title: 2003 Arena Lands
 published: '2003-02-18'
 column_slug: arcana

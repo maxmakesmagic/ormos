@@ -2,7 +2,6 @@
 id: gn6kgk12
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/02-21-a-la-mode
 title: À La Mode
 published: '2014-02-21'
 column_slug: makingmagic

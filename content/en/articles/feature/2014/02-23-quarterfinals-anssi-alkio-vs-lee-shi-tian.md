@@ -2,7 +2,6 @@
 id: 6ek0sjx0
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-23-quarterfinals-anssi-alkio-vs-lee-shi-tian
 title: 'QUARTERFINALS: ANSSI ALKIO VS. LEE SHI TIAN'
 published: '2014-02-23'
 column_slug: feature

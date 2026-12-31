@@ -2,7 +2,6 @@
 id: 6nhx7v46
 kind: article
 lang: en
-path: /en/articles/feature/2007/10-22-chandras-ultimate-page-5
 title: Chandra's Ultimate Page 5
 published: '2007-10-22'
 column_slug: feature

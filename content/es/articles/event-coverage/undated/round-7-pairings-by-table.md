@@ -2,7 +2,6 @@
 id: a63g2cms
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-7-pairings-by-table
 title: Round 7 Pairings (by Table)
 published: null
 column_slug: event-coverage

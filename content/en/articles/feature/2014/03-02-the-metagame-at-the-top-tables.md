@@ -2,7 +2,6 @@
 id: jd8w0kkc
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-the-metagame-at-the-top-tables
 title: THE METAGAME AT THE TOP TABLES
 published: '2014-03-02'
 column_slug: feature

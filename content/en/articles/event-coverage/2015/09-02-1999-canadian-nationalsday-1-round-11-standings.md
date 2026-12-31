@@ -2,7 +2,6 @@
 id: qwz2mx0d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-1999-canadian-nationalsday-1-round-11-standings
 title: 1999 Canadian NationalsDay 1 Round 11 Standings
 published: '2015-09-02'
 column_slug: event-coverage

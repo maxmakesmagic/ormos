@@ -2,7 +2,6 @@
 id: q35ehadc
 kind: event
 lang: en
-path: /en/events/2021/legacy-challenge-2021-02-08/legacy-challenge-2
 title: Legacy Challenge
 published: '2021-02-08'
 column_slug: null

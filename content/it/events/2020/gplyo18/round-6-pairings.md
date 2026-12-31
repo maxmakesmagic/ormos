@@ -2,7 +2,6 @@
 id: gf5773rw
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-02-14'
 column_slug: null

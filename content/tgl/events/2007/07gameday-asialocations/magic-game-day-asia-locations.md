@@ -2,7 +2,6 @@
 id: yb0k5vh1
 kind: event
 lang: tgl
-path: /tgl/events/2007/07gameday-asialocations/magic-game-day-asia-locations
 title: 'Magic Game Day: Asia Locations'
 published: null
 column_slug: null

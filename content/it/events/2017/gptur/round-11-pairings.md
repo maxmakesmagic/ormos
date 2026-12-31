@@ -2,7 +2,6 @@
 id: p6gzrwvw
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-09-03'
 column_slug: null

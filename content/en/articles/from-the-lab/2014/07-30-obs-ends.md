@@ -2,7 +2,6 @@
 id: 6qf83t1k
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/07-30-obs-ends
 title: Obs & Ends
 published: '2014-07-30'
 column_slug: from-the-lab

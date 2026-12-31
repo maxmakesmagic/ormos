@@ -2,7 +2,6 @@
 id: e0agkvw8
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

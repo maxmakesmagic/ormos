@@ -2,7 +2,6 @@
 id: whwb49rx
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/03-22-return-to-dominaria-episode-2
 title: 'Return to Dominaria: Episode 2'
 published: '2018-03-22'
 column_slug: magic-story

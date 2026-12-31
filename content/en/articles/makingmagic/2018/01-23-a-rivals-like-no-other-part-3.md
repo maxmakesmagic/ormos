@@ -2,7 +2,6 @@
 id: 4ee59cw1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/01-23-a-rivals-like-no-other-part-3
 title: A Rivals Like No Other, Part 3
 published: '2018-01-23'
 column_slug: makingmagic

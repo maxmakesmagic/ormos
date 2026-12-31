@@ -2,7 +2,6 @@
 id: e9ter9ts
 kind: article
 lang: en
-path: /en/articles/arcana/2009/09-21-instigating-the-warrens
 title: Instigating the Warrens
 published: '2009-09-21'
 column_slug: arcana

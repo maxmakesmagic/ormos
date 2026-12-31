@@ -2,7 +2,6 @@
 id: bjhepfr7
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-us-nationals-2000-top-8-standard-decks
 title: US Nationals 2000 Top 8 Standard Decks
 published: '2000-01-01'
 column_slug: feature

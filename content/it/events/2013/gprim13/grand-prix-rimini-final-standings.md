@@ -2,7 +2,6 @@
 id: 4edsk4pd
 kind: event
 lang: it
-path: /it/events/2013/gprim13/grand-prix-rimini-final-standings
 title: Grand Prix Rimini Final Standings
 published: '2013-07-28'
 column_slug: null

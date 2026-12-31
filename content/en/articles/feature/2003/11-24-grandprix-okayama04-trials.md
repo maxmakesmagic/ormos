@@ -2,7 +2,6 @@
 id: 51xkb2ts
 kind: article
 lang: en
-path: /en/articles/feature/2003/11-24-grandprix-okayama04-trials
 title: grandprix_okayama04_trials
 published: '2003-11-24'
 column_slug: feature

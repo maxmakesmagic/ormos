@@ -2,7 +2,6 @@
 id: 7egwfg7y
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-5-pairings-temur
 title: ROUND 5 PAIRINGS - TEMUR
 published: '2014-11-15'
 column_slug: null

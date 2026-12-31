@@ -2,7 +2,6 @@
 id: 642dw4sp
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-05-duels-of-the-planeswalkers-price-announcement
 title: Duels of the Planeswalkers Price Announcement
 published: '2009-06-05'
 column_slug: feature

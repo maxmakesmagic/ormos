@@ -2,7 +2,6 @@
 id: d24bdhw0
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/07-07-the-hidden-page
 title: The Hidden Page
 published: '2021-07-07'
 column_slug: magic-story

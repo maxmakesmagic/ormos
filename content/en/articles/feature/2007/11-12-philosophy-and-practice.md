@@ -2,7 +2,6 @@
 id: gz8x1jsb
 kind: article
 lang: en
-path: /en/articles/feature/2007/11-12-philosophy-and-practice
 title: Philosophy and Practice
 published: '2007-11-12'
 column_slug: feature

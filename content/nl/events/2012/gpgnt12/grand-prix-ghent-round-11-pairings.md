@@ -2,7 +2,6 @@
 id: cjcz7djy
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-round-11-pairings
 title: Grand Prix Ghent Round 11 Pairings
 published: '2012-07-22'
 column_slug: null

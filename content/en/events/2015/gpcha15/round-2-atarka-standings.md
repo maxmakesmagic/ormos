@@ -2,7 +2,6 @@
 id: 9zkh33ca
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-2-atarka-standings
 title: ROUND 2 ATARKA STANDINGS
 published: '2015-06-13'
 column_slug: null

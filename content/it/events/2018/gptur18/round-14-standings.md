@@ -2,7 +2,6 @@
 id: 5p4bkjyg
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-14-standings
 title: Round 14 Standings
 published: '2018-07-26'
 column_slug: null

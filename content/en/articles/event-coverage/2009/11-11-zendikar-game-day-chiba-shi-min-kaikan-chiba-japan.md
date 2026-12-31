@@ -2,7 +2,6 @@
 id: tyet1shz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-11-zendikar-game-day-chiba-shi-min-kaikan-chiba-japan
 title: 'Zendikar Game Day: Chiba Shi-min Kaikan, Chiba, Japan'
 published: '2009-11-11'
 column_slug: event-coverage

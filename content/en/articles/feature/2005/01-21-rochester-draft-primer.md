@@ -2,7 +2,6 @@
 id: rxmmmxex
 kind: article
 lang: en
-path: /en/articles/feature/2005/01-21-rochester-draft-primer
 title: Rochester Draft Primer
 published: '2005-01-21'
 column_slug: feature

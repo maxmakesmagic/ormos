@@ -2,7 +2,6 @@
 id: fhg1zwj7
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/09-06-how-theros-got-its-scry-on
 title: How Theros Got Its Scry On
 published: '2013-09-06'
 column_slug: latestdevelopments

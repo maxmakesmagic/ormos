@@ -2,7 +2,6 @@
 id: 7zrcdf6r
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/02-21-banning-good-or-bad
 title: 'Banning: Good or Bad?'
 published: '2003-02-21'
 column_slug: latestdevelopments

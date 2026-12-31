@@ -2,7 +2,6 @@
 id: bzgsehgd
 kind: article
 lang: en
-path: /en/articles/arcana/2007/08-22-onslaught-environment-skirk-ridge
 title: 'Onslaught Environment: Skirk Ridge'
 published: '2007-08-22'
 column_slug: arcana

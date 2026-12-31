@@ -2,7 +2,6 @@
 id: 6mncy3wv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-29-2003-junior-super-series-final-standings
 title: 2003 Junior Super Series Final Standings
 published: '2003-06-29'
 column_slug: event-coverage

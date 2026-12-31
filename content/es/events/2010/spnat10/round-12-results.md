@@ -2,7 +2,6 @@
 id: t7fnnpkp
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-12-results
 title: Round 12 Results
 published: '2010-08-08'
 column_slug: null

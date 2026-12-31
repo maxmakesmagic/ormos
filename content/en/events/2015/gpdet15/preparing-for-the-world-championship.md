@@ -2,7 +2,6 @@
 id: 5spa4szq
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/preparing-for-the-world-championship
 title: Preparing for the World Championship
 published: '2015-08-16'
 column_slug: null

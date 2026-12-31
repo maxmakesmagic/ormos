@@ -2,7 +2,6 @@
 id: kzwdewjf
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-4-6-shaun-mclaren-abzan-control-vs-makihito-mihara-green-devotion
 title: 'ROUND 4: (6) SHAUN MCLAREN (ABZAN CONTROL) VS. MAKIHITO MIHARA (GREEN DEVOTION)'
 published: '2015-04-10'
 column_slug: null

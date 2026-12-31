@@ -2,7 +2,6 @@
 id: 8s374gk2
 kind: event
 lang: en
-path: /en/events/2002/venice02/2003-pro-tourvenice
 title: 2003 Pro Tour–Venice
 published: null
 column_slug: null

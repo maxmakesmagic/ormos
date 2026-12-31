@@ -2,7 +2,6 @@
 id: rnqepg6m
 kind: event
 lang: nl
-path: /nl/events/2014/gpsac14/grand-prix-sacramento-2014-round-2-results
 title: Grand Prix Sacramento 2014 Round 2 Results
 published: '2014-01-18'
 column_slug: null

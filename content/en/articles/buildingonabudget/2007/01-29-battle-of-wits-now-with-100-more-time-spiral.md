@@ -2,7 +2,6 @@
 id: 64b7k12c
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/01-29-battle-of-wits-now-with-100-more-time-spiral
 title: Battle of Wits, Now with 100% More Time Spiral!
 published: '2007-01-29'
 column_slug: buildingonabudget

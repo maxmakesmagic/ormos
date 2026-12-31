@@ -2,7 +2,6 @@
 id: 6gqaawr2
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/07-14-planeswalkers-signature-spells
 title: Planeswalkers' Signature Spells
 published: '2010-07-14'
 column_slug: savortheflavor

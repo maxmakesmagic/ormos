@@ -2,7 +2,6 @@
 id: xy4hxt1e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/12-21-magic-online-pro-tour-qualifiers-san-juan-2010
 title: 'Magic Online Pro Tour Qualifiers: San Juan 2010'
 published: '2009-12-21'
 column_slug: event-coverage

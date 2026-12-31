@@ -2,7 +2,6 @@
 id: ydhwf56d
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-06-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m88m7e7b
 kind: event
 lang: tgl
-path: /tgl/events/2011/gpkob11/grand-prix-kobe-round-2-standings
 title: Grand Prix Kobe Round 2 Standings
 published: '2011-04-23'
 column_slug: null

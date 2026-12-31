@@ -2,7 +2,6 @@
 id: 2w0mhbdz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-29-magic-online-championship-2013-theros-born-of-the-gods-decklists
 title: Magic Online Championship 2013 Theros/Born of the Gods Decklists
 published: '2014-03-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6c3wefb9
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-14-vs
 title: 'Round 14: 山田屋 耕平 vs 星野 裕亮'
 published: null
 column_slug: event-coverage

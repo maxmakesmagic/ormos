@@ -2,7 +2,6 @@
 id: y8zbx39e
 kind: event
 lang: en
-path: /en/events/2010/gpmad10/grand-prixmadrid-day-1-undefeated-decklists
 title: 'Grand Prix–Madrid: Day 1 Undefeated Decklists'
 published: '2010-02-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s7r965k4
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-judge-points-extended-03-part-1
 title: 'JUDGE POINTS: Extended ''03 Part 1'
 published: '2015-12-07'
 column_slug: feature

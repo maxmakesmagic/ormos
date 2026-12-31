@@ -2,7 +2,6 @@
 id: 98dr3qpz
 kind: event
 lang: it
-path: /it/events/2016/gpoak16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-01-10'
 column_slug: null

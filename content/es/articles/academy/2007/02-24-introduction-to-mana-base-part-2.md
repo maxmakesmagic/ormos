@@ -2,7 +2,6 @@
 id: zdg8wjzb
 kind: article
 lang: es
-path: /es/articles/academy/2007/02-24-introduction-to-mana-base-part-2
 title: Introducción a la base de maná, parte 2
 published: '2007-02-24'
 column_slug: academy

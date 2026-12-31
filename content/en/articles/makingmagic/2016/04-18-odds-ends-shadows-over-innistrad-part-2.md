@@ -2,7 +2,6 @@
 id: 5vdh09yv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/04-18-odds-ends-shadows-over-innistrad-part-2
 title: 'Odds & Ends: Shadows over Innistrad, Part 2'
 published: '2016-04-18'
 column_slug: makingmagic

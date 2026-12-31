@@ -2,7 +2,6 @@
 id: 2qr9k5rd
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-02-you-make-the-card-4-color
 title: 'You Make the Card 4: Color'
 published: '2013-04-02'
 column_slug: feature

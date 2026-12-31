@@ -2,7 +2,6 @@
 id: g1c8mee6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-23-grand-prix-albuquerque-2013-round-5-pairings
 title: Grand Prix Albuquerque 2013 Round 5 Pairings
 published: '2013-11-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 69znkzj2
 kind: event
 lang: nl
-path: /nl/events/2007/aunat06/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

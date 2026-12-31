@@ -2,7 +2,6 @@
 id: 53mgg8sr
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-53mgg8sr
 title: Day 1 Undefeated Decklists
 published: 2016-06-05
 event_code: null

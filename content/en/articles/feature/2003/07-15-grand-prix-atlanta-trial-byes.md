@@ -2,7 +2,6 @@
 id: pf6ndqhw
 kind: article
 lang: en
-path: /en/articles/feature/2003/07-15-grand-prix-atlanta-trial-byes
 title: Grand Prix - Atlanta Trial Byes
 published: '2003-07-15'
 column_slug: feature

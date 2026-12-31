@@ -2,7 +2,6 @@
 id: baf71e14
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/08-02-round-7-standings
 title: Round 7 Standings
 published: '2008-08-02'
 column_slug: event-coverage

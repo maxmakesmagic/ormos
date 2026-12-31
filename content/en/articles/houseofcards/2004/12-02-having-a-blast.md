@@ -2,7 +2,6 @@
 id: zqdw50m9
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/12-02-having-a-blast
 title: Having a Blast
 published: '2004-12-02'
 column_slug: houseofcards

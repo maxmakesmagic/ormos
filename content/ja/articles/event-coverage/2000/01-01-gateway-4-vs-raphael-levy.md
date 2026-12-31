@@ -2,7 +2,6 @@
 id: g33zvc0c
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-gateway-4-vs-raphael-levy
 title: 'Gateway ラウンド 4: 石田格 vs. Raphael Levy'
 published: '2000-01-01'
 column_slug: event-coverage

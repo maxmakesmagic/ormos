@@ -2,7 +2,6 @@
 id: 081ax0t2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-grinder-round-1-feature-match-jake-hart-vs-cris-vinall
 title: 'Grinder Round 1 Feature Match: Jake Hart vs. Cris Vinall'
 published: '2000-01-01'
 column_slug: event-coverage

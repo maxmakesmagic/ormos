@@ -2,7 +2,6 @@
 id: sfpqpxhm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-whos-who-at-the-invitational
 title: Who's Who at the Invitational
 published: '2000-01-01'
 column_slug: event-coverage

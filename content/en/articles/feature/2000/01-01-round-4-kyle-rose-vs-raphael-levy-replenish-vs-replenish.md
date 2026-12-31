@@ -2,7 +2,6 @@
 id: 71gpg4j4
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-4-kyle-rose-vs-raphael-levy-replenish-vs-replenish
 title: 'Round 4: Kyle Rose vs. Raphael Levy Replenish vs. Replenish'
 published: '2000-01-01'
 column_slug: feature

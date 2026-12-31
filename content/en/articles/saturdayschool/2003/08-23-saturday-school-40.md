@@ -2,7 +2,6 @@
 id: gd10k7rn
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/08-23-saturday-school-40
 title: 'Saturday School #40'
 published: '2003-08-23'
 column_slug: saturdayschool

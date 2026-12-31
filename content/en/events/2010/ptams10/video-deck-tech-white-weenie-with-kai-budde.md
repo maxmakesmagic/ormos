@@ -2,7 +2,6 @@
 id: wetshzks
 kind: event
 lang: en
-path: /en/events/2010/ptams10/video-deck-tech-white-weenie-with-kai-budde
 title: 'Video Deck Tech: White Weenie with Kai Budde'
 published: '2010-09-03'
 column_slug: null

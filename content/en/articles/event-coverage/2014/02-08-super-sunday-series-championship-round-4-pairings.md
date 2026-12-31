@@ -2,7 +2,6 @@
 id: ca387qfz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-08-super-sunday-series-championship-round-4-pairings
 title: Super Sunday Series Championship Round 4 Pairings
 published: '2014-02-08'
 column_slug: event-coverage

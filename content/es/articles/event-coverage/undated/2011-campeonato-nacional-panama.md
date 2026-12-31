@@ -2,7 +2,6 @@
 id: 2hrrbwn5
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/2011-campeonato-nacional-panama
 title: 2011 Campeonato Nacional Panama
 published: null
 column_slug: event-coverage

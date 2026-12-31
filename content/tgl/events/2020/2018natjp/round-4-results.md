@@ -2,7 +2,6 @@
 id: 41v44zqt
 kind: event
 lang: tgl
-path: /tgl/events/2020/2018natjp/round-4-results
 title: Round 4 Results
 published: '2018-09-07'
 column_slug: null

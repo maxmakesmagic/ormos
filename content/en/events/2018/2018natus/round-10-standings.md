@@ -2,7 +2,6 @@
 id: wpd3gy6b
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-10-standings
 title: Round 10 Standings
 published: '2018-06-29'
 column_slug: null

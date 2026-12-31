@@ -2,7 +2,6 @@
 id: h9qt01wh
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpmats05/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

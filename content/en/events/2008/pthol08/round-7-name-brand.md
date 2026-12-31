@@ -2,7 +2,6 @@
 id: vdx1rce0
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-7-name-brand
 title: 'Round 7: Name Brand'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5xkgxt3h
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2022-02-03/pioneer-league
 title: Pioneer League
 published: '2022-02-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: '50388723'
 kind: article
 lang: en
-path: /en/articles/duelist-features/1998/31-diary-of-a-deadguy-or-how-i-learned-to-stop-worrying-and-love-fireblast
 title: Diary of a Deadguy, or How I Learned to Stop Worrying and Love Fireblast
 published: '1998'
 column_slug: duelist-features

@@ -2,7 +2,6 @@
 id: jyry7vyc
 kind: event
 lang: en
-path: /en/events/2015/cc15/battle-for-zendikar-paper-sealed
 title: Battle for Zendikar Paper Sealed
 published: '2015-09-19'
 column_slug: null

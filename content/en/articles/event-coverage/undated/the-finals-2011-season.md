@@ -2,7 +2,6 @@
 id: pnedd1bp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-finals-2011-season
 title: The Finals 2011 Season
 published: null
 column_slug: event-coverage

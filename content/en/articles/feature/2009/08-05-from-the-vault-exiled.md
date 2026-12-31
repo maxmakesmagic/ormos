@@ -2,7 +2,6 @@
 id: b12pwr83
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-05-from-the-vault-exiled
 title: 'From the Vault: Exiled'
 published: '2009-08-05'
 column_slug: feature

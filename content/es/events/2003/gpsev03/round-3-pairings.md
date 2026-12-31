@@ -2,7 +2,6 @@
 id: qqwtpp4h
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

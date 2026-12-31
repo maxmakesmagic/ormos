@@ -2,7 +2,6 @@
 id: 4fm94qfw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/01-22-grand-prix-atlanta-2011-white-round-9-results
 title: Grand Prix Atlanta 2011 White Round 9 Results
 published: '2011-01-22'
 column_slug: event-coverage

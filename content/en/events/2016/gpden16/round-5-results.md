@@ -2,7 +2,6 @@
 id: 2nyamh71
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-12-03'
 column_slug: null

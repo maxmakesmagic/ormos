@@ -2,7 +2,6 @@
 id: ck4qmz5p
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hall-of-fame-2006-candidate-stats
 title: PRO TOUR HALL OF FAME 2006 CANDIDATE STATS
 published: null
 column_slug: event-coverage

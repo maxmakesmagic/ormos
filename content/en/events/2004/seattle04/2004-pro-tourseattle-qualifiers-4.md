@@ -2,7 +2,6 @@
 id: 8avf4918
 kind: event
 lang: en
-path: /en/events/2004/seattle04/2004-pro-tourseattle-qualifiers-4
 title: 2004 Pro Tour–Seattle Qualifiers
 published: null
 column_slug: null

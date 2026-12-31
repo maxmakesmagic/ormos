@@ -2,7 +2,6 @@
 id: c0vrawpx
 kind: event
 lang: tgl
-path: /tgl/events/2009/jpnat09/round-6-pairings
 title: Round 6 Pairings
 published: '2009-07-18'
 column_slug: null

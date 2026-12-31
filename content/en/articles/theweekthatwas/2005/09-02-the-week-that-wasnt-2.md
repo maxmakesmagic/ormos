@@ -2,7 +2,6 @@
 id: xkr211ay
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/09-02-the-week-that-wasnt-2
 title: The Week That Wasn’t
 published: '2005-09-02'
 column_slug: theweekthatwas

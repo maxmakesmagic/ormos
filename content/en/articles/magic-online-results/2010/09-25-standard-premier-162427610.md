@@ -2,7 +2,6 @@
 id: fhs97qvy
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/09-25-standard-premier-162427610
 title: 'Standard Premier #162427610'
 published: '2010-09-25'
 column_slug: magic-online-results

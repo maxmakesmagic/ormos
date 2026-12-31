@@ -2,7 +2,6 @@
 id: c5wf90cx
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-round-13-results
 title: Pro Tour–Berlin Round 13 Results
 published: null
 column_slug: null

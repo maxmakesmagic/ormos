@@ -2,7 +2,6 @@
 id: gk1n4q4z
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/04-13-into-the-aether-checks-in-with-the-e3-contest-champ
 title: Into The Aether Checks in With the E3 Contest Champ
 published: '2006-04-13'
 column_slug: intotheaether

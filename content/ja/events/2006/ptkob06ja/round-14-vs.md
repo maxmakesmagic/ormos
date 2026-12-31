@@ -2,7 +2,6 @@
 id: qkdwvw92
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-14-vs
 title: 'Round 14: 齋藤 友晴（東京） vs. 射場本 正巳（東京）'
 published: null
 column_slug: null

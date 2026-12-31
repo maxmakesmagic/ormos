@@ -2,7 +2,6 @@
 id: 8g0ypy6f
 kind: article
 lang: en
-path: /en/articles/play-design/2017/07-07-designing-hour-of-devastation-cards-to-meet-ffl-goals
 title: Designing Hour of Devastation Cards to Meet FFL Goals
 published: '2017-07-07'
 column_slug: play-design

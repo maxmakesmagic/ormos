@@ -2,7 +2,6 @@
 id: p91pth1m
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/12-27-state-of-design-2016
 title: State of Design 2016
 published: '2016-12-27'
 column_slug: makingmagic

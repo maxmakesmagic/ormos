@@ -2,7 +2,6 @@
 id: xkkd08w1
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/08-05-from-the-vault-twenty
 title: 'From the Vault: Twenty'
 published: '2013-08-05'
 column_slug: reconstructed

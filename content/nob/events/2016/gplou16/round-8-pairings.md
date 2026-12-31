@@ -2,7 +2,6 @@
 id: s7etn99a
 kind: event
 lang: nob
-path: /nob/events/2016/gplou16/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-09-10'
 column_slug: null

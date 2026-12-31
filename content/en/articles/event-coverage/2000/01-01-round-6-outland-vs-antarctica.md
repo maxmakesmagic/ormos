@@ -2,7 +2,6 @@
 id: 1dfcxv3j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-outland-vs-antarctica
 title: 'Round 6: Outland vs. Antarctica'
 published: '2000-01-01'
 column_slug: event-coverage

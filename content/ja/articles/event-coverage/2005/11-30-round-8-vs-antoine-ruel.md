@@ -2,7 +2,6 @@
 id: maqz58xs
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-30-round-8-vs-antoine-ruel
 title: 'Round 8: 鍛冶 友浩(埼玉) vs. Antoine Ruel(フランス)'
 published: '2005-11-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: axv064m7
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/03-03-yes-it-iz
 title: Yes It Iz
 published: '2006-03-03'
 column_slug: latestdevelopments

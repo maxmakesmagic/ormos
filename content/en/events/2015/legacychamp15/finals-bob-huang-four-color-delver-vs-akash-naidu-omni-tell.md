@@ -2,7 +2,6 @@
 id: 9yesw55w
 kind: event
 lang: en
-path: /en/events/2015/legacychamp15/finals-bob-huang-four-color-delver-vs-akash-naidu-omni-tell
 title: 'Finals: Bob Huang (Four-Color Delver) vs. Akash Naidu (Omni-Tell)'
 published: '2015-08-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6bf42511
 kind: article
 lang: en
-path: /en/articles/duelist-barcelona-diary/1999/35-barcelona-diary-part-2
 title: 'Barcelona Diary, Part 2: Top players adjust to Sixth Edition'
 published: '1999'
 column_slug: duelist-barcelona-diary

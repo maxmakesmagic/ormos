@@ -2,7 +2,6 @@
 id: 3rxfvfe6
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-7-results
 title: ROUND 7 RESULTS
 published: '2016-10-09'
 column_slug: null

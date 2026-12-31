@@ -2,7 +2,6 @@
 id: y9jb9e26
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-dissension-theme-decks
 title: Dissension Theme Decks
 published: '2008-08-18'
 column_slug: feature

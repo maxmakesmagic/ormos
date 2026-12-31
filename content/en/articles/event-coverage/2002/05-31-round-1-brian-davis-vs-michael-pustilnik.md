@@ -2,7 +2,6 @@
 id: 02zhv9a7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-1-brian-davis-vs-michael-pustilnik
 title: 'Round 1: Brian Davis vs. Michael Pustilnik'
 published: '2002-05-31'
 column_slug: event-coverage

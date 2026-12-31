@@ -2,7 +2,6 @@
 id: 4c3avg8e
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-22-planeswalkers-guide-to-part-1
 title: 'Planeswalker''s Guide to : Part 1'
 published: '2012-08-22'
 column_slug: feature

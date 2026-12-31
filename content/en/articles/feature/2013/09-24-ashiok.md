@@ -2,7 +2,6 @@
 id: 5m0a4p21
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-24-ashiok
 title: Ashiok
 published: '2013-09-24'
 column_slug: feature

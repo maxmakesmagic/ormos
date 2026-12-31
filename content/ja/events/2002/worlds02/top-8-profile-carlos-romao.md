@@ -2,7 +2,6 @@
 id: jvzapcnc
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/top-8-profile-carlos-romao
 title: 'Top 8 Profile: Carlos Romao'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vwqfg6t0
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-2-vs-gary-wise
 title: 'ラウンド 2: 東野将幸 vs. Gary Wise'
 published: '2000-01-01'
 column_slug: event-coverage

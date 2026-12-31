@@ -2,7 +2,6 @@
 id: w9ynvg35
 kind: event
 lang: nob
-path: /nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-9-standings
 title: Grand Prix Salt Lake City Round 9 Standings
 published: '2012-03-31'
 column_slug: null

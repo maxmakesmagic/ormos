@@ -2,7 +2,6 @@
 id: jgptb19c
 kind: event
 lang: de
-path: /de/events/2011/ptpar11/pro-tour-paris-round-7-pairings
 title: Pro Tour Paris Round 7 Pairings
 published: '2011-02-10'
 column_slug: null

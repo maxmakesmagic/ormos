@@ -2,7 +2,6 @@
 id: dzn1adhw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/06-22-dzn1adhw
 title: グランプリ横浜、押し寄せるプレイヤーと会場風景
 published: '2012-06-22'
 column_slug: event-coverage

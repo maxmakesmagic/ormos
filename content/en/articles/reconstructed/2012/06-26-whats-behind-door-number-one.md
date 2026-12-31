@@ -2,7 +2,6 @@
 id: b1aen15k
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/06-26-whats-behind-door-number-one
 title: What's Behind Door Number One?
 published: '2012-06-26'
 column_slug: reconstructed

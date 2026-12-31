@@ -2,7 +2,6 @@
 id: jg25a7xa
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-16-standings
 title: ROUND 16 STANDINGS
 published: '2016-10-15'
 column_slug: null

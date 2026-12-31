@@ -2,7 +2,6 @@
 id: 6h7esg7r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-round-2-michael-pustilnik-vs-itaru-ishida
 title: 'Round 2: Michael Pustilnik vs. Itaru Ishida'
 published: '2003-05-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: psz8zx0q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-22-giving-it-everything
 title: GIVING IT EVERYTHING
 published: '2014-11-22'
 column_slug: event-coverage

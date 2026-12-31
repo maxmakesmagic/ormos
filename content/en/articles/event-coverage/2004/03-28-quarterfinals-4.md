@@ -2,7 +2,6 @@
 id: ps603bjk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-quarterfinals-4
 title: 'Quarterfinals:'
 published: '2004-03-28'
 column_slug: event-coverage

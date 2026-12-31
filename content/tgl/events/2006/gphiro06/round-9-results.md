@@ -2,7 +2,6 @@
 id: mq5hgr54
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphiro06/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

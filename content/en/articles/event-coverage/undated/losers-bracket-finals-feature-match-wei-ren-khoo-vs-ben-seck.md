@@ -2,7 +2,6 @@
 id: y44gqzeg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/losers-bracket-finals-feature-match-wei-ren-khoo-vs-ben-seck
 title: 'Loser''s Bracket Finals Feature Match: Wei Ren Khoo vs. Ben Seck'
 published: null
 column_slug: event-coverage

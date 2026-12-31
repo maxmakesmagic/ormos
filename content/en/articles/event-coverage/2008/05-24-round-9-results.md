@@ -2,7 +2,6 @@
 id: cy95kem5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-round-9-results
 title: Round 9 Results
 published: '2008-05-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nb2qh01d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-18-video-draft-tech-with-craig-wescoe
 title: Video Draft Tech with Craig Wescoe
 published: '2013-05-18'
 column_slug: event-coverage

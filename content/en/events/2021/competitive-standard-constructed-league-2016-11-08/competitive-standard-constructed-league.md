@@ -2,7 +2,6 @@
 id: s204nwj6
 kind: event
 lang: en
-path: /en/events/2021/competitive-standard-constructed-league-2016-11-08/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2016-11-08'
 column_slug: null

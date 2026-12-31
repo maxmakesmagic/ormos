@@ -2,7 +2,6 @@
 id: 7gzkkmnb
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/2008-italy-national-championship-2
 title: 2008 Italy National Championship
 published: null
 column_slug: event-coverage

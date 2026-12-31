@@ -2,7 +2,6 @@
 id: drm4zkar
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/quarterfinals
 title: Quarterfinals
 published: null
 column_slug: null

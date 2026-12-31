@@ -2,7 +2,6 @@
 id: 3mrzn2s6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-20-round-9-pairings
 title: Round 9 Pairings
 published: '2006-10-20'
 column_slug: event-coverage

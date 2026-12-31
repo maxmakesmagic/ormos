@@ -2,7 +2,6 @@
 id: paqzcbs4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-10-pairings
 title: Grand Prix Philadelphia Round 10 Pairings
 published: '2012-10-27'
 column_slug: event-coverage

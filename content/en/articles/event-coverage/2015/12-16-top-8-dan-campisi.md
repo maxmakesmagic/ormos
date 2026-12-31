@@ -2,7 +2,6 @@
 id: gt4b9ey0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-dan-campisi
 title: 'Top 8: Dan Campisi'
 published: '2015-12-16'
 column_slug: event-coverage

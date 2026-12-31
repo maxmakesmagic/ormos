@@ -2,7 +2,6 @@
 id: zvsa1104
 kind: article
 lang: en
-path: /en/articles/feature/2015/02-18-pro-tour-fate-reforged-deck-diaries-matej-zatlkaj
 title: 'Pro Tour Fate Reforged Deck Diaries: Matej Zatlkaj'
 published: '2015-02-18'
 column_slug: feature

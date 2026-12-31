@@ -2,7 +2,6 @@
 id: gppp500e
 kind: article
 lang: ja
-path: /ja/articles/youmakethecard2/2003/08-05-you-make-the-card-2-step-8
 title: 第２回「カードを作るのは君だ！」
 published: '2003-08-05'
 column_slug: youmakethecard2

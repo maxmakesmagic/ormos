@@ -2,7 +2,6 @@
 id: yk4bevwy
 kind: article
 lang: en
-path: /en/articles/arcana/2015/03-26-ask-wizardswhat-came-first
 title: Ask Wizards—What Came First?
 published: '2015-03-26'
 column_slug: arcana

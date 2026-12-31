@@ -2,7 +2,6 @@
 id: k30v6kpn
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/12-14-no-rares-all-modern-combo
 title: No Rares, All Modern Combo
 published: '2015-12-14'
 column_slug: reconstructed

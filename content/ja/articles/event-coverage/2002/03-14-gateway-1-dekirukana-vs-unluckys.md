@@ -2,7 +2,6 @@
 id: 19j8xnvh
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/03-14-gateway-1-dekirukana-vs-unluckys
 title: 'Gateway ラウンド 1: Dekirukana? vs. Unlucky''s'
 published: '2002-03-14'
 column_slug: event-coverage

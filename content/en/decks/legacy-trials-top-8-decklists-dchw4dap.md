@@ -2,7 +2,6 @@
 id: dchw4dap
 kind: deck
 lang: en
-path: /en/decks/legacy-trials-top-8-decklists-dchw4dap
 title: LEGACY TRIALS TOP 8 DECKLISTS
 published: 2014-10-25
 event_code: null

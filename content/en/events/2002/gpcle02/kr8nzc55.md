@@ -2,7 +2,6 @@
 id: kr8nzc55
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/kr8nzc55
 title: Untitled document
 published: null
 column_slug: null

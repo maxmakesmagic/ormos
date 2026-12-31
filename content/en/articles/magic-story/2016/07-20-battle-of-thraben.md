@@ -2,7 +2,6 @@
 id: c1kr6nwq
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/07-20-battle-of-thraben
 title: Battle of Thraben
 published: '2016-07-20'
 column_slug: magic-story

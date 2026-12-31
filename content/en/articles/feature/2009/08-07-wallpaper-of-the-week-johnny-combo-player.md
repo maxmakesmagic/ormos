@@ -2,7 +2,6 @@
 id: 30htnr1a
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-07-wallpaper-of-the-week-johnny-combo-player
 title: 'Wallpaper of the Week: Johnny, Combo Player'
 published: '2009-08-07'
 column_slug: feature

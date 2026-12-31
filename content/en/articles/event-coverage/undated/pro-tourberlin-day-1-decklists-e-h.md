@@ -2,7 +2,6 @@
 id: 870sj9dm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tourberlin-day-1-decklists-e-h
 title: 'Pro Tour–Berlin Day 1 Decklists: E-H'
 published: null
 column_slug: event-coverage

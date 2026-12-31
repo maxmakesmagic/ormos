@@ -2,7 +2,6 @@
 id: c9q1dftn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-kohei-yamadaya-vs-masahiko-morita
 title: 'Finals: Kohei Yamadaya vs. Masahiko Morita'
 published: '2000-01-01'
 column_slug: event-coverage

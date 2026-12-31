@@ -2,7 +2,6 @@
 id: zxr0b0xa
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/quick-question-3
 title: 'QUICK QUESTION #3'
 published: '2014-10-25'
 column_slug: null

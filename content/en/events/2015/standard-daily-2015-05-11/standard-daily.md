@@ -2,7 +2,6 @@
 id: tnbxqc1c
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-05-11/standard-daily
 title: Standard Daily
 published: '2015-05-11'
 column_slug: null

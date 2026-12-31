@@ -2,7 +2,6 @@
 id: 3wgtatxv
 kind: event
 lang: sna
-path: /sna/events/2016/gpkyo16/final-standings
 title: FINAL STANDINGS
 published: '2016-09-12'
 column_slug: null

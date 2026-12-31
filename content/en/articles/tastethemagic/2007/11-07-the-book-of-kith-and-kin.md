@@ -2,7 +2,6 @@
 id: q47eh4s4
 kind: article
 lang: en
-path: /en/articles/tastethemagic/2007/11-07-the-book-of-kith-and-kin
 title: The Book of Kith and Kin
 published: '2007-11-07'
 column_slug: tastethemagic

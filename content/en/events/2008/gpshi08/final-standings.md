@@ -2,7 +2,6 @@
 id: y2b0z5rb
 kind: event
 lang: en
-path: /en/events/2008/gpshi08/final-standings
 title: Final Standings
 published: null
 column_slug: null

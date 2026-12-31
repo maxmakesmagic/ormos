@@ -2,7 +2,6 @@
 id: 524x52kg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/05-27-grand-prix-minneapolis
 title: Grand Prix Minneapolis
 published: '2016-05-27'
 column_slug: event-coverage

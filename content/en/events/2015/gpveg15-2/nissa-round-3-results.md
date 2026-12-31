@@ -2,7 +2,6 @@
 id: atxbvamr
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/nissa-round-3-results
 title: NISSA ROUND 3 RESULTS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 076c37kh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/10-01-norin-the-brave
 title: Norin the Brave
 published: '2013-10-01'
 column_slug: daily-deck

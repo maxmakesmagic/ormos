@@ -2,7 +2,6 @@
 id: 9xa6524n
 kind: event
 lang: de
-path: /de/events/2010/gernat10/round-12-standings
 title: Round 12 Standings
 published: '2010-08-21'
 column_slug: null

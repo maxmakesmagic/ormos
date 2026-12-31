@@ -2,7 +2,6 @@
 id: wmm4grc1
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/09-11-grand-prix-coverage-roundtable
 title: Grand Prix Coverage Roundtable
 published: '2009-09-11'
 column_slug: theweekthatwas

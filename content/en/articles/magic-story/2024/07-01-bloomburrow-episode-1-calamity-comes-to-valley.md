@@ -2,7 +2,6 @@
 id: ny0swtdz
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/07-01-bloomburrow-episode-1-calamity-comes-to-valley
 title: 'Bloomburrow | Episode 1: Calamity Comes to Valley'
 published: '2024-07-01'
 column_slug: magic-story

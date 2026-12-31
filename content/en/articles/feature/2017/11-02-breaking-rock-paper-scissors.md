@@ -2,7 +2,6 @@
 id: c8sdfmxt
 kind: article
 lang: en
-path: /en/articles/feature/2017/11-02-breaking-rock-paper-scissors
 title: Breaking Rock-Paper-Scissors
 published: '2017-11-02'
 column_slug: feature

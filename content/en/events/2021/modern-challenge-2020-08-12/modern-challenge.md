@@ -2,7 +2,6 @@
 id: gtb0apaj
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2020-08-12/modern-challenge
 title: Modern Challenge
 published: '2020-08-12'
 column_slug: null

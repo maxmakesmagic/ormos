@@ -2,7 +2,6 @@
 id: hq342cb4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-09-typhoon-haiyan-charity
 title: Typhoon Haiyan Charity
 published: '2013-12-09'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 3a96z1gk
 kind: event
 lang: nl
-path: /nl/events/2005/ptla05/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

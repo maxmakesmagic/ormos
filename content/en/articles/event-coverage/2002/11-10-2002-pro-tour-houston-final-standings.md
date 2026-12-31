@@ -2,7 +2,6 @@
 id: y76w4x42
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-10-2002-pro-tour-houston-final-standings
 title: 2002 Pro Tour Houston Final Standings
 published: '2002-11-10'
 column_slug: event-coverage

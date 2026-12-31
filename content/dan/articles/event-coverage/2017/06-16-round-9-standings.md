@@ -2,7 +2,6 @@
 id: xwcv6ram
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2017/06-16-round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-06-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: djmmsmq1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/11-11-planeswalkers
 title: Planeswalkers!
 published: '2008-11-11'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 6f5nk2g9
 kind: event
 lang: en
-path: /en/events/2022/competitive-standard-constructed-league-2018-11-20/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2018-11-20'
 column_slug: null

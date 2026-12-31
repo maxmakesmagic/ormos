@@ -2,7 +2,6 @@
 id: 28ksnrb7
 kind: article
 lang: en
-path: /en/articles/reconstructed/2016/01-04-kozileks-return
 title: Kozilek's Return
 published: '2016-01-04'
 column_slug: reconstructed

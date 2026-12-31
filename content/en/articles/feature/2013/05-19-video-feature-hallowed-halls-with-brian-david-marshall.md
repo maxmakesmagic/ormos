@@ -2,7 +2,6 @@
 id: 7230wg7c
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-19-video-feature-hallowed-halls-with-brian-david-marshall
 title: 'Video Feature: Hallowed Halls with Brian David-Marshall'
 published: '2013-05-19'
 column_slug: feature

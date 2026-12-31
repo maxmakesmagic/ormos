@@ -2,7 +2,6 @@
 id: nntzjcwd
 kind: deck
 lang: en
-path: /en/decks/mol238457-nntzjcwd
 title: Magic Online Premier Event Top 8 Decklists (mol238457)
 published: null
 event_code: null

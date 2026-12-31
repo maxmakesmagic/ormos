@@ -2,7 +2,6 @@
 id: 91pex6q5
 kind: event
 lang: en
-path: /en/events/2012/tpc12/decklists-modern
 title: 'Decklists: Modern'
 published: '2012-08-29'
 column_slug: null

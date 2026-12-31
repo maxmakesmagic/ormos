@@ -2,7 +2,6 @@
 id: 2vkzkzap
 kind: event
 lang: jav
-path: /jav/events/2015/gpbej15/round-1-results
 title: Round 1 Results
 published: '2015-10-21'
 column_slug: null

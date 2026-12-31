@@ -2,7 +2,6 @@
 id: qexm66k0
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-12-blue-black-tron
 title: Blue-Black Tron
 published: '2008-12-12'
 column_slug: feature

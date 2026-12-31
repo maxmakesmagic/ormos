@@ -2,7 +2,6 @@
 id: 93f88gw7
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-12-dark-ascension-intro-packs
 title: Dark Ascension Intro Packs
 published: '2012-01-12'
 column_slug: arcana

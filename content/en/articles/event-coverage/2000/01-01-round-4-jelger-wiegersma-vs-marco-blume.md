@@ -2,7 +2,6 @@
 id: 6xhew36t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-jelger-wiegersma-vs-marco-blume
 title: 'Round 4: Jelger Wiegersma vs. Marco Blume'
 published: '2000-01-01'
 column_slug: event-coverage

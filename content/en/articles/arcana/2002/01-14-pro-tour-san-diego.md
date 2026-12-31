@@ -2,7 +2,6 @@
 id: fjjarb6z
 kind: article
 lang: en
-path: /en/articles/arcana/2002/01-14-pro-tour-san-diego
 title: Pro Tour - San Diego
 published: '2002-01-14'
 column_slug: arcana

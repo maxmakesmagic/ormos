@@ -2,7 +2,6 @@
 id: mhb7yv33
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/08-01-round-8-pairings-blue-bracket-grand-prixboston
 title: Round 8 Pairings - Blue Bracket - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: event-coverage

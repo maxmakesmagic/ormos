@@ -2,7 +2,6 @@
 id: 3cqhfx6z
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/09-03-september-b-r-list-update
 title: September B&R List Update
 published: '2004-09-03'
 column_slug: latestdevelopments

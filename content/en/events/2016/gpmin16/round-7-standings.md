@@ -2,7 +2,6 @@
 id: fc80v1bc
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-05-29'
 column_slug: null

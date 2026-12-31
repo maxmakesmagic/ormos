@@ -2,7 +2,6 @@
 id: 50kz1p3s
 kind: event
 lang: nl
-path: /nl/events/2011/gplon11/grand-prix-london-round-9-blue-results
 title: Grand Prix London Round 9 Blue Results
 published: '2011-04-29'
 column_slug: null

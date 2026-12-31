@@ -2,7 +2,6 @@
 id: vv1tc43b
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-10-create-your-own-magic-fiction-winner-dylan-fay
 title: '"Create Your Own Magic" Fiction Winner Dylan Fay'
 published: '2006-08-10'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 0ffn5n0w
 kind: event
 lang: it
-path: /it/events/2015/gppoa15/final-standings
 title: FINAL STANDINGS
 published: '2015-11-02'
 column_slug: null

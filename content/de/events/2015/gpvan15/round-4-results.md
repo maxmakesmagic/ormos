@@ -2,7 +2,6 @@
 id: 9yr8bw10
 kind: event
 lang: de
-path: /de/events/2015/gpvan15/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xy1brwr1
 kind: event
 lang: nob
-path: /nob/events/2013/gpden13/grand-prix-denver-round-13-standings
 title: Grand Prix Denver Round 13 Standings
 published: '2013-01-06'
 column_slug: null

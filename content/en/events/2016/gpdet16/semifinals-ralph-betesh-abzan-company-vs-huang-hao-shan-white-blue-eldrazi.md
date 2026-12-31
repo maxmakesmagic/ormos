@@ -2,7 +2,6 @@
 id: 3qv21bkk
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/semifinals-ralph-betesh-abzan-company-vs-huang-hao-shan-white-blue-eldrazi
 title: 'Semifinals: Ralph Betesh (Abzan Company) vs. Huang Hao-Shan (White-Blue Eldrazi)'
 published: '2016-03-07'
 column_slug: null

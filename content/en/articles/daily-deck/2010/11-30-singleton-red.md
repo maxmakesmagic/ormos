@@ -2,7 +2,6 @@
 id: 76rn9rzq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/11-30-singleton-red
 title: Singleton Red
 published: '2010-11-30'
 column_slug: daily-deck

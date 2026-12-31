@@ -2,7 +2,6 @@
 id: 1kewgphf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/09-04-decklists-the-top-8-decklists
 title: 'Decklists: The Top 8 Decklists'
 published: '2005-09-04'
 column_slug: event-coverage

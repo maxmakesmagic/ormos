@@ -2,7 +2,6 @@
 id: gsdpn4pe
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/08-25-round-9-tung-yi-cheng-vs-gong-yin-mao
 title: 'ROUND 9: TUNG-YI CHENG VS. GONG YIN MAO'
 published: '2014-08-25'
 column_slug: uncategorised

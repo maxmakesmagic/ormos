@@ -2,7 +2,6 @@
 id: 7wgy167g
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/07-31-judgment-set-available-august-1st
 title: Judgment Set Available August 1st
 published: '2002-07-31'
 column_slug: magiconline

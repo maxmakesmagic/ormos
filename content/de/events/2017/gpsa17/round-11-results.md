@@ -2,7 +2,6 @@
 id: 8yysrxne
 kind: event
 lang: de
-path: /de/events/2017/gpsa17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-04-02'
 column_slug: null

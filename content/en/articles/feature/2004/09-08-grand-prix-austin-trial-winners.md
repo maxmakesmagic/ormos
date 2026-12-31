@@ -2,7 +2,6 @@
 id: 8jrwhwxq
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-08-grand-prix-austin-trial-winners
 title: Grand Prix - Austin Trial Winners
 published: '2004-09-08'
 column_slug: feature

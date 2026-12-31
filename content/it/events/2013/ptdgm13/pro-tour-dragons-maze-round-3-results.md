@@ -2,7 +2,6 @@
 id: kz96c8kf
 kind: event
 lang: it
-path: /it/events/2013/ptdgm13/pro-tour-dragons-maze-round-3-results
 title: Pro Tour Dragon's Maze Round 3 Results
 published: '2013-05-17'
 column_slug: null

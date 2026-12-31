@@ -2,7 +2,6 @@
 id: x5n8kfj2
 kind: event
 lang: pt
-path: /pt/events/2003/gpsev03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

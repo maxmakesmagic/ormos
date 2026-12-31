@@ -2,7 +2,6 @@
 id: ha422nsz
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/08-11-true-blue
 title: True Blue
 published: '2003-08-11'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: ewd1j39m
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/01-28-magic-online-announcements-january-28-2020
 title: Magic Online Announcements, January 28, 2020
 published: '2020-01-28'
 column_slug: magiconline

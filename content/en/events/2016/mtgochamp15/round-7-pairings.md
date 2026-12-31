@@ -2,7 +2,6 @@
 id: sp6ce0q0
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-05-13'
 column_slug: null

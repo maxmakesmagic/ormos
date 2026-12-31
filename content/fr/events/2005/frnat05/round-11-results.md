@@ -2,7 +2,6 @@
 id: nysb8m2v
 kind: event
 lang: fr
-path: /fr/events/2005/frnat05/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

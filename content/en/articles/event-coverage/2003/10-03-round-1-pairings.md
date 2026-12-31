@@ -2,7 +2,6 @@
 id: 840t3en4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-03-round-1-pairings
 title: Round 1 Pairings
 published: '2003-10-03'
 column_slug: event-coverage

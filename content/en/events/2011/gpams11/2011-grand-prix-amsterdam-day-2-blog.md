@@ -2,7 +2,6 @@
 id: 0krk9rww
 kind: event
 lang: en
-path: /en/events/2011/gpams11/2011-grand-prix-amsterdam-day-2-blog
 title: 2011 Grand Prix Amsterdam Day 2 Blog
 published: '2011-10-23'
 column_slug: null

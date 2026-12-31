@@ -2,7 +2,6 @@
 id: xkej2fsg
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/12-24-many-questions-and-one-proposal
 title: Many Questions and One Proposal
 published: '2005-12-24'
 column_slug: saturdayschool

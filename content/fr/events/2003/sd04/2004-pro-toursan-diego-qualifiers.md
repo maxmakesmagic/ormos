@@ -2,7 +2,6 @@
 id: vaqjw0d3
 kind: event
 lang: fr
-path: /fr/events/2003/sd04/2004-pro-toursan-diego-qualifiers
 title: 2004 Pro Tour–San Diego Qualifiers
 published: null
 column_slug: null

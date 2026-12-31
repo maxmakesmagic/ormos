@@ -2,7 +2,6 @@
 id: 32bwxz4d
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-round-3-results
 title: Team Round 3 Results
 published: null
 column_slug: null

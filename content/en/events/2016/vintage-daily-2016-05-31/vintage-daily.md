@@ -2,7 +2,6 @@
 id: faf59jfk
 kind: event
 lang: en
-path: /en/events/2016/vintage-daily-2016-05-31/vintage-daily
 title: Vintage Daily
 published: '2016-05-31'
 column_slug: null

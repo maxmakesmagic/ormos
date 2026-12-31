@@ -2,7 +2,6 @@
 id: grqsc90h
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2017-10-15/modern-challenge
 title: Modern Challenge
 published: '2017-10-15'
 column_slug: null

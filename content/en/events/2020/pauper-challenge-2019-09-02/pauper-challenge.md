@@ -2,7 +2,6 @@
 id: fdmtkyb0
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2019-09-02/pauper-challenge
 title: Pauper Challenge
 published: '2019-09-02'
 column_slug: null

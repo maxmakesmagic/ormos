@@ -2,7 +2,6 @@
 id: f230fczy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-17-highlight-on-game-support
 title: Highlight on Game Support
 published: '2013-12-17'
 column_slug: makingmagic

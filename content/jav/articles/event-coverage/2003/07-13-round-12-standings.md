@@ -2,7 +2,6 @@
 id: qzdp5fmy
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2003/07-13-round-12-standings
 title: Round 12 Standings
 published: '2003-07-13'
 column_slug: event-coverage

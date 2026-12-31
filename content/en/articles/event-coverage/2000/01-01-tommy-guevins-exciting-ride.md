@@ -2,7 +2,6 @@
 id: zctv7w36
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-tommy-guevins-exciting-ride
 title: Tommy Guevin's Exciting Ride
 published: '2000-01-01'
 column_slug: event-coverage

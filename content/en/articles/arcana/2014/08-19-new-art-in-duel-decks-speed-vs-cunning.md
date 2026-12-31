@@ -2,7 +2,6 @@
 id: 8r85qwa7
 kind: article
 lang: en
-path: /en/articles/arcana/2014/08-19-new-art-in-duel-decks-speed-vs-cunning
 title: 'New Art in Duel Decks: Speed vs. Cunning'
 published: '2014-08-19'
 column_slug: arcana

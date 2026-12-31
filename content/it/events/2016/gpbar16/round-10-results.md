@@ -2,7 +2,6 @@
 id: bta446zf
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-04-17'
 column_slug: null

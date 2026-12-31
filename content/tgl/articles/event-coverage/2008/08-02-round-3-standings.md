@@ -2,7 +2,6 @@
 id: 6d3374qj
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/08-02-round-3-standings
 title: Round 3 Standings
 published: '2008-08-02'
 column_slug: event-coverage

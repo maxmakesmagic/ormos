@@ -2,7 +2,6 @@
 id: 9h8xep7d
 kind: event
 lang: nob
-path: /nob/events/2018/gpcop18/round-8-results
 title: Round 8 Results
 published: '2018-06-07'
 column_slug: null

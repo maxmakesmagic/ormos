@@ -2,7 +2,6 @@
 id: nk646htm
 kind: event
 lang: en
-path: /en/events/2015/gpatcity15/top-8-profiles
 title: Top 8 Profiles
 published: '2015-05-10'
 column_slug: null

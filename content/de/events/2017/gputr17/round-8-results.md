@@ -2,7 +2,6 @@
 id: 5e90fedq
 kind: event
 lang: de
-path: /de/events/2017/gputr17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-02-25'
 column_slug: null

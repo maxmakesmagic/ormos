@@ -2,7 +2,6 @@
 id: 4f4h4z9x
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-6-i-so-would-have-won-that
 title: 'Round 6: “I So Would Have Won That”'
 published: null
 column_slug: null

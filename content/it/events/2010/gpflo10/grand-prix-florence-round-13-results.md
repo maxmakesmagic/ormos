@@ -2,7 +2,6 @@
 id: fk6t5gj0
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-13-results
 title: Grand Prix-Florence Round 13 Results
 published: '2010-11-28'
 column_slug: null

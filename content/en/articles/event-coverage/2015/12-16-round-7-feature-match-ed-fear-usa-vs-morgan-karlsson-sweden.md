@@ -2,7 +2,6 @@
 id: y5a9v51e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-7-feature-match-ed-fear-usa-vs-morgan-karlsson-sweden
 title: 'Round 7 Feature Match: Ed Fear (USA) vs. Morgan Karlsson (Sweden)'
 published: '2015-12-16'
 column_slug: event-coverage

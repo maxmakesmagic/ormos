@@ -2,7 +2,6 @@
 id: n2hph39n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/bram-snepvangers-magic-pro-tour-hall-of-fame
 title: 'Bram Snepvangers : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5xhdw2ye
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/06-12-day-2-blog-archive
 title: Day 2 Blog Archive
 published: '2005-06-12'
 column_slug: event-coverage

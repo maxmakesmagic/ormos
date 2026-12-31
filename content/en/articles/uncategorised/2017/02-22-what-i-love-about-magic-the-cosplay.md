@@ -2,7 +2,6 @@
 id: k8afpq3b
 kind: article
 lang: en
-path: /en/articles/uncategorised/2017/02-22-what-i-love-about-magic-the-cosplay
 title: 'What I Love About Magic: The Cosplay'
 published: '2017-02-22'
 column_slug: uncategorised

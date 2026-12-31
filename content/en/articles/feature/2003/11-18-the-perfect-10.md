@@ -2,7 +2,6 @@
 id: f5z3yx0g
 kind: article
 lang: en
-path: /en/articles/feature/2003/11-18-the-perfect-10
 title: The Perfect 10
 published: '2003-11-18'
 column_slug: feature

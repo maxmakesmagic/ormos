@@ -2,7 +2,6 @@
 id: 7vg6t96n
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-10-22'
 column_slug: null

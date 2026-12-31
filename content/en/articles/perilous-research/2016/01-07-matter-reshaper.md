@@ -2,7 +2,6 @@
 id: p9pekk90
 kind: article
 lang: en
-path: /en/articles/perilous-research/2016/01-07-matter-reshaper
 title: Matter Reshaper
 published: '2016-01-07'
 column_slug: perilous-research

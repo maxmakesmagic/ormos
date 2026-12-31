@@ -2,7 +2,6 @@
 id: hzhw3vf0
 kind: event
 lang: en
-path: /en/events/2018/gppit18/round-3-standings
 title: Round 3 Standings
 published: '2018-06-21'
 column_slug: null

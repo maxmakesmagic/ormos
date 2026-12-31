@@ -2,7 +2,6 @@
 id: 5ayc3d5v
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-10-28'
 column_slug: null

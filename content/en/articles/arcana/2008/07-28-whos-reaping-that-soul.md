@@ -2,7 +2,6 @@
 id: gmjvz3mx
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-28-whos-reaping-that-soul
 title: Who's Reaping That Soul?
 published: '2008-07-28'
 column_slug: arcana

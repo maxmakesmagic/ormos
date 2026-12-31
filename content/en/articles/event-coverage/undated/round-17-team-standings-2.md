@@ -2,7 +2,6 @@
 id: dv5n93ad
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-17-team-standings-2
 title: Round 17 Team Standings
 published: null
 column_slug: event-coverage

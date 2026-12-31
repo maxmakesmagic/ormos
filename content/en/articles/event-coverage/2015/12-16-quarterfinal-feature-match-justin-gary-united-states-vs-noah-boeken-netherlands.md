@@ -2,7 +2,6 @@
 id: gap5rgt9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinal-feature-match-justin-gary-united-states-vs-noah-boeken-netherlands
 title: 'Quarterfinal Feature Match: Justin Gary (United States) vs. Noah Boeken (Netherlands)'
 published: '2015-12-16'
 column_slug: event-coverage

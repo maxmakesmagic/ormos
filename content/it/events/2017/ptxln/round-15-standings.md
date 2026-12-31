@@ -2,7 +2,6 @@
 id: c9j9903x
 kind: event
 lang: it
-path: /it/events/2017/ptxln/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-11-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y3k1z9vq
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2009/02-27-2009-pro-tourkyoto-day-two-player-list
 title: '2009 Pro Tour–Kyoto: Day Two Player List'
 published: '2009-02-27'
 column_slug: event-coverage

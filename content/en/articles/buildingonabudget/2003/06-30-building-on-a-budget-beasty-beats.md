@@ -2,7 +2,6 @@
 id: 9kdvjkak
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/06-30-building-on-a-budget-beasty-beats
 title: Building on a Budget - Beasty Beats
 published: '2003-06-30'
 column_slug: buildingonabudget

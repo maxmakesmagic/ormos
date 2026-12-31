@@ -2,7 +2,6 @@
 id: vqjjfzs9
 kind: event
 lang: en
-path: /en/events/2012/wmc12/round-1-historic-firsts
 title: Round 1:Historic Firsts
 published: '2012-08-17'
 column_slug: null

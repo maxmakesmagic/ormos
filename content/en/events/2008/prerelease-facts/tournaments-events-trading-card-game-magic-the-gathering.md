@@ -2,7 +2,6 @@
 id: 1r9mfgxr
 kind: event
 lang: en
-path: /en/events/2008/prerelease-facts/tournaments-events-trading-card-game-magic-the-gathering
 title: 'Tournaments & Events : Trading Card Game : Magic: The Gathering'
 published: null
 column_slug: null

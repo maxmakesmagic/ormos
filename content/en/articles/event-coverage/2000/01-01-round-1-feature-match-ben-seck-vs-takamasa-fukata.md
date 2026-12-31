@@ -2,7 +2,6 @@
 id: nt7pjets
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-feature-match-ben-seck-vs-takamasa-fukata
 title: 'Round 1 Feature Match: Ben Seck vs. Takamasa Fukata'
 published: '2000-01-01'
 column_slug: event-coverage

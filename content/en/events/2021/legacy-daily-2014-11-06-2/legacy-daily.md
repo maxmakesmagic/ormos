@@ -2,7 +2,6 @@
 id: s3201wp7
 kind: event
 lang: en
-path: /en/events/2021/legacy-daily-2014-11-06-2/legacy-daily
 title: Legacy Daily
 published: '2014-11-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 09mc6pd6
 kind: article
 lang: en
-path: /en/articles/arcana/2012/06-18-magic-2013-boosters
 title: Magic 2013 Boosters
 published: '2012-06-18'
 column_slug: arcana

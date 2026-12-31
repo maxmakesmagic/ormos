@@ -2,7 +2,6 @@
 id: k2ptp7v5
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-24-slide
 title: Slide
 published: '2009-09-24'
 column_slug: feature

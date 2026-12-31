@@ -2,7 +2,6 @@
 id: 7ajqjbkb
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-10-wide-beta-update
 title: Wide Beta Update
 published: '2014-03-10'
 column_slug: feature

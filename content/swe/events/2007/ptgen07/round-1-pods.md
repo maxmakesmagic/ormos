@@ -2,7 +2,6 @@
 id: 58szvh7c
 kind: event
 lang: swe
-path: /swe/events/2007/ptgen07/round-1-pods
 title: Round 1 Pods
 published: null
 column_slug: null

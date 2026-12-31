@@ -2,7 +2,6 @@
 id: tvt1hw37
 kind: event
 lang: ja
-path: /ja/events/2016/legacy-constructed-league-2016-03-22/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-03-22'
 column_slug: null

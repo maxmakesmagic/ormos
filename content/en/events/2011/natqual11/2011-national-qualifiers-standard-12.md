@@ -2,7 +2,6 @@
 id: b8c88zty
 kind: event
 lang: en
-path: /en/events/2011/natqual11/2011-national-qualifiers-standard-12
 title: '2011 National Qualifiers: Standard'
 published: null
 column_slug: null

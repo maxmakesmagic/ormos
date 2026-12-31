@@ -2,7 +2,6 @@
 id: 4x0wa1jz
 kind: event
 lang: en
-path: /en/events/2018/gpdc18/top-moments-of-grand-prix-washington-d-c-2018
 title: Top Moments of Grand Prix Washington D.C. 2018
 published: '2018-05-28'
 column_slug: null

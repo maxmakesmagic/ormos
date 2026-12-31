@@ -2,7 +2,6 @@
 id: 559t8tck
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/06-06-magic-online-announcements-june-6-2017
 title: Magic Online Announcements June 6, 2017
 published: '2017-06-06'
 column_slug: magiconline

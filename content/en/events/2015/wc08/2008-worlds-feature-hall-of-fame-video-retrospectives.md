@@ -2,7 +2,6 @@
 id: 6fn39efr
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-worlds-feature-hall-of-fame-video-retrospectives
 title: '2008 Worlds Feature: Hall of Fame Video Retrospectives'
 published: '2008-12-13'
 column_slug: null

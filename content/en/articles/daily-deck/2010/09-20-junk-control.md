@@ -2,7 +2,6 @@
 id: ngf33dv6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/09-20-junk-control
 title: Junk Control
 published: '2010-09-20'
 column_slug: daily-deck

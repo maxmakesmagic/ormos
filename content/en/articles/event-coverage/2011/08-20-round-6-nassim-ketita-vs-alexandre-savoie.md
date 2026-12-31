@@ -2,7 +2,6 @@
 id: hxmndmj2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-round-6-nassim-ketita-vs-alexandre-savoie
 title: Round 6 - Nassim Ketita vs Alexandre Savoie
 published: '2011-08-20'
 column_slug: event-coverage

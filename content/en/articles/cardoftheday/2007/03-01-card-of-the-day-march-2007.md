@@ -2,7 +2,6 @@
 id: mdde8f6n
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2007/03-01-card-of-the-day-march-2007
 title: Card of the Day - March, 2007
 published: '2007-03-01'
 column_slug: cardoftheday

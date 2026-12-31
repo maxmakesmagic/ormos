@@ -2,7 +2,6 @@
 id: va01f61m
 kind: article
 lang: en
-path: /en/articles/arcana/2012/12-14-guild-update-2
 title: Guild Update
 published: '2012-12-14'
 column_slug: arcana

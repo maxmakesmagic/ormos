@@ -2,7 +2,6 @@
 id: 92k22bxy
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-02-the-helvault-and-prereleases
 title: The Helvault and Prereleases
 published: '2012-04-02'
 column_slug: feature

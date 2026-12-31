@@ -2,7 +2,6 @@
 id: 0hszet0q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-13-round-13-pairings
 title: Round 13 Pairings
 published: '2005-08-13'
 column_slug: event-coverage

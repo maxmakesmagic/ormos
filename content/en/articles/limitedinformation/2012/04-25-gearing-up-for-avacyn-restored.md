@@ -2,7 +2,6 @@
 id: 92adh2n2
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/04-25-gearing-up-for-avacyn-restored
 title: Gearing up for Avacyn Restored
 published: '2012-04-25'
 column_slug: limitedinformation

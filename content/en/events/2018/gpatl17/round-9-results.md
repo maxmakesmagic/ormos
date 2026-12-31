@@ -2,7 +2,6 @@
 id: ybm94vv2
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-11-11'
 column_slug: null

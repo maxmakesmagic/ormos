@@ -2,7 +2,6 @@
 id: xqfyfy58
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-feature-match-tobey-tamber-taiwan-vs-wen-jien-hwang-taiwan
 title: 'Round 13 Feature Match: Tobey Tamber (Taiwan) vs. Wen Jien Hwang (Taiwan)'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0tne4d77
 kind: article
 lang: en
-path: /en/articles/arcana/2002/06-17-fall-of-maraxus
 title: Fall of Maraxus
 published: '2002-06-17'
 column_slug: arcana

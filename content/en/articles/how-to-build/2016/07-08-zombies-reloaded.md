@@ -2,7 +2,6 @@
 id: gcaccag2
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/07-08-zombies-reloaded
 title: Zombies Reloaded
 published: '2016-07-08'
 column_slug: how-to-build

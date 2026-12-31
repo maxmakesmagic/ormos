@@ -2,7 +2,6 @@
 id: eetvjrm8
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/semifinals-jelger-wiegersma-vs-frank-van-de-hanenberg
 title: 'Semifinals: Jelger Wiegersma vs Frank van de Hanenberg'
 published: null
 column_slug: null

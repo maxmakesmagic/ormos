@@ -2,7 +2,6 @@
 id: tgxgttmh
 kind: event
 lang: dan
-path: /dan/events/2021/standard-league-2019-08-19/standard-league
 title: Standard League
 published: '2019-08-19'
 column_slug: null

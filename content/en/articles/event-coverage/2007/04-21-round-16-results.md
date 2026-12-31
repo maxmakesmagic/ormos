@@ -2,7 +2,6 @@
 id: qre5hh4n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-21-round-16-results
 title: Round 16 Results
 published: '2007-04-21'
 column_slug: event-coverage

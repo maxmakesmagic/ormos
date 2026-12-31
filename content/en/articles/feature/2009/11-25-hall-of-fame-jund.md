@@ -2,7 +2,6 @@
 id: g2na98q4
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-25-hall-of-fame-jund
 title: Hall of Fame Jund
 published: '2009-11-25'
 column_slug: feature

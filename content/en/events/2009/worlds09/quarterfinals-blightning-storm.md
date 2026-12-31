@@ -2,7 +2,6 @@
 id: 7p8fdhhp
 kind: event
 lang: en
-path: /en/events/2009/worlds09/quarterfinals-blightning-storm
 title: 'Quarterfinals: Blightning Storm'
 published: '2009-11-22'
 column_slug: null

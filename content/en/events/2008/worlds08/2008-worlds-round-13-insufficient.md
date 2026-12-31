@@ -2,7 +2,6 @@
 id: 98k8tqa0
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-round-13-insufficient
 title: '2008 Worlds Round 13: Insufficient'
 published: null
 column_slug: null

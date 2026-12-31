@@ -2,7 +2,6 @@
 id: kndncd2e
 kind: event
 lang: en
-path: /en/events/2022/sealed-vma-block-champ-qual-2014-08-17-5/sealed-vma-block-champ-qual
 title: Sealed VMA Block Champ Qual
 published: '2014-08-17'
 column_slug: null

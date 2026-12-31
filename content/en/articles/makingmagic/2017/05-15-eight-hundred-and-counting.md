@@ -2,7 +2,6 @@
 id: fwgkbj10
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/05-15-eight-hundred-and-counting
 title: Eight Hundred and Counting
 published: '2017-05-15'
 column_slug: makingmagic

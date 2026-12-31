@@ -2,7 +2,6 @@
 id: kszw4zj4
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/4-vs-kai-budde
 title: 'ラウンド 4: 大礒 正嗣 vs. Kai Budde'
 published: null
 column_slug: null

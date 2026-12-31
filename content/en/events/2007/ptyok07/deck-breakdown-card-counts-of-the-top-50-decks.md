@@ -2,7 +2,6 @@
 id: gcpfsq1q
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/deck-breakdown-card-counts-of-the-top-50-decks
 title: 'Deck Breakdown: Card Counts of the Top 50 Decks'
 published: null
 column_slug: null

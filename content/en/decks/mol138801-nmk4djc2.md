@@ -2,7 +2,6 @@
 id: nmk4djc2
 kind: deck
 lang: en
-path: /en/decks/mol138801-nmk4djc2
 title: Magic Online Premier Event Top 8 Decklists (mol138801)
 published: null
 event_code: null

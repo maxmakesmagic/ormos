@@ -2,7 +2,6 @@
 id: 07faetg0
 kind: event
 lang: en
-path: /en/events/2009/pthon09/quarterfinals-vengeful
 title: 'Quarterfinals: Vengeful'
 published: '2009-06-07'
 column_slug: null

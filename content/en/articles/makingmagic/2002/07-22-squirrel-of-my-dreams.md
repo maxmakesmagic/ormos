@@ -2,7 +2,6 @@
 id: ezs5rxq4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/07-22-squirrel-of-my-dreams
 title: Squirrel of My Dreams
 published: '2002-07-22'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: nfr1mv7t
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-12-results
 title: Round 12 Results
 published: '2015-11-01'
 column_slug: null

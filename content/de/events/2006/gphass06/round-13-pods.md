@@ -2,7 +2,6 @@
 id: dxz4p41m
 kind: event
 lang: de
-path: /de/events/2006/gphass06/round-13-pods
 title: 'Round 13: Pods'
 published: null
 column_slug: null

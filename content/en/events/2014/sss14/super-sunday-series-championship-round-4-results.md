@@ -2,7 +2,6 @@
 id: 342k5qe9
 kind: event
 lang: en
-path: /en/events/2014/sss14/super-sunday-series-championship-round-4-results
 title: Super Sunday Series Championship Round 4 Results
 published: '2014-02-08'
 column_slug: null

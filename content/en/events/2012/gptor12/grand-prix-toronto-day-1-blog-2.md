@@ -2,7 +2,6 @@
 id: 8y0j17fv
 kind: event
 lang: en
-path: /en/events/2012/gptor12/grand-prix-toronto-day-1-blog-2
 title: Grand Prix Toronto Day 1 Blog
 published: '2012-12-09'
 column_slug: null

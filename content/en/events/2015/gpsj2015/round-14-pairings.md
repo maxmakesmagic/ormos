@@ -2,7 +2,6 @@
 id: tawxggep
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-02-01'
 column_slug: null

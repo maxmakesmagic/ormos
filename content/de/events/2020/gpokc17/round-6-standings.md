@@ -2,7 +2,6 @@
 id: em4kfy1x
 kind: event
 lang: de
-path: /de/events/2020/gpokc17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-12-09'
 column_slug: null

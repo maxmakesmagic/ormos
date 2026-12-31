@@ -2,7 +2,6 @@
 id: edns424v
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-08-nissas-origin-home
 title: 'Nissa’s Origin: Home'
 published: '2015-07-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: sjk00r43
 kind: event
 lang: en
-path: /en/events/2016/gpkyo16/grand-prix-kyoto-2016-fact-sheet
 title: GRAND PRIX KYOTO 2016 FACT SHEET
 published: null
 column_slug: null

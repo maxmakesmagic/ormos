@@ -2,7 +2,6 @@
 id: b238psmw
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-12-ptq-white-weenie
 title: PTQ White Weenie
 published: '2009-03-12'
 column_slug: feature

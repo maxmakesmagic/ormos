@@ -2,7 +2,6 @@
 id: hbsbhgf5
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-columbusround-6-results
 title: Grand Prix ColumbusRound 6 Results
 published: '2012-07-21'
 column_slug: event-coverage

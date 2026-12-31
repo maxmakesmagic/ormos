@@ -2,7 +2,6 @@
 id: 4jm88323
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-3-carlos-romao-vs-giacomo-de-rocchi
 title: 'Round 3: Carlos Romao vs. Giacomo De Rocchi'
 published: '2000-01-01'
 column_slug: feature

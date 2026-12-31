@@ -2,7 +2,6 @@
 id: 2b27djk2
 kind: event
 lang: it
-path: /it/events/2006/gptoul06/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

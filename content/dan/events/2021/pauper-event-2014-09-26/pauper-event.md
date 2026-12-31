@@ -2,7 +2,6 @@
 id: 21arqdwv
 kind: event
 lang: dan
-path: /dan/events/2021/pauper-event-2014-09-26/pauper-event
 title: Pauper Event
 published: '2014-09-26'
 column_slug: null

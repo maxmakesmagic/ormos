@@ -2,7 +2,6 @@
 id: eznebnan
 kind: deck
 lang: en
-path: /en/decks/21-23-point-standard-decklists-eznebnan
 title: 21-23 Point Standard Decklists
 published: 2015-08-02
 event_code: null

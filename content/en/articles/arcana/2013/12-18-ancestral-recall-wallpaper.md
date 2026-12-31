@@ -2,7 +2,6 @@
 id: khh5vqn9
 kind: article
 lang: en
-path: /en/articles/arcana/2013/12-18-ancestral-recall-wallpaper
 title: Ancestral Recall Wallpaper
 published: '2013-12-18'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 1s26a0er
 kind: event
 lang: en
-path: /en/events/2017/vintage-challenge-2017-09-03/vintage-challenge
 title: Vintage Challenge
 published: '2017-09-03'
 column_slug: null

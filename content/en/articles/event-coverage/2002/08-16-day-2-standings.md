@@ -2,7 +2,6 @@
 id: tgcb21aj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-day-2-standings
 title: Day 2 Standings
 published: '2002-08-16'
 column_slug: event-coverage

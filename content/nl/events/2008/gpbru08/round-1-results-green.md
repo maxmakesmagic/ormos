@@ -2,7 +2,6 @@
 id: 58pf8qmk
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-1-results-green
 title: Round 1 Results (Green)
 published: null
 column_slug: null

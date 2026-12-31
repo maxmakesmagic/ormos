@@ -2,7 +2,6 @@
 id: 082kvkp0
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-08-flight-of-the-white-cat-part-i
 title: Flight of the White Cat Part I
 published: '2008-10-08'
 column_slug: feature

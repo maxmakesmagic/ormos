@@ -2,7 +2,6 @@
 id: qa6vj2yz
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/12-11-magical-mailbag
 title: Magical Mailbag
 published: '2015-12-11'
 column_slug: latestdevelopments

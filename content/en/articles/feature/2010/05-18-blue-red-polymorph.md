@@ -2,7 +2,6 @@
 id: f73d6sma
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-18-blue-red-polymorph
 title: Blue-Red Polymorph
 published: '2010-05-18'
 column_slug: feature

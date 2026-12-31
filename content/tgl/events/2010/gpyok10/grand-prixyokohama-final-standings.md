@@ -2,7 +2,6 @@
 id: jpwd875v
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpyok10/grand-prixyokohama-final-standings
 title: 'Grand Prix–Yokohama: Final Standings'
 published: '2010-03-21'
 column_slug: null

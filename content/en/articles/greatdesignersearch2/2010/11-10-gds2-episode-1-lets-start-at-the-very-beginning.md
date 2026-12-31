@@ -2,7 +2,6 @@
 id: nq3a7atw
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/11-10-gds2-episode-1-lets-start-at-the-very-beginning
 title: 'GDS2, Episode 1: "Let''s Start at the Very Beginning"'
 published: '2010-11-10'
 column_slug: greatdesignersearch2

@@ -2,7 +2,6 @@
 id: 9vebfrf9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-20-video-feature-magic-online-at-the-pt
 title: 'Video Feature: Magic Online at the PT'
 published: '2010-02-20'
 column_slug: event-coverage

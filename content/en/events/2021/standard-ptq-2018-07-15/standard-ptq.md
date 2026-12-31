@@ -2,7 +2,6 @@
 id: zsna1bvt
 kind: event
 lang: en
-path: /en/events/2021/standard-ptq-2018-07-15/standard-ptq
 title: Standard PTQ
 published: '2018-07-15'
 column_slug: null

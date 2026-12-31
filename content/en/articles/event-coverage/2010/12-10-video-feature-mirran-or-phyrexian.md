@@ -2,7 +2,6 @@
 id: 97hwr06f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-10-video-feature-mirran-or-phyrexian
 title: 'Video Feature: Mirran or Phyrexian?'
 published: '2010-12-10'
 column_slug: event-coverage

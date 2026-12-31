@@ -2,7 +2,6 @@
 id: rnvmahhp
 kind: event
 lang: en
-path: /en/events/2008/usnat08/feature-day-one-photo-essay
 title: 'Feature: Day One Photo Essay'
 published: null
 column_slug: null

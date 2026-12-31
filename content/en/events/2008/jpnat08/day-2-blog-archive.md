@@ -2,7 +2,6 @@
 id: h2xckc74
 kind: event
 lang: en
-path: /en/events/2008/jpnat08/day-2-blog-archive
 title: Day 2 Blog Archive
 published: '2008-09-18'
 column_slug: null

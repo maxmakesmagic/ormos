@@ -2,7 +2,6 @@
 id: fbp5e48m
 kind: article
 lang: en
-path: /en/articles/arcana/2012/12-11-magic-online-championship-series-season-11
 title: Magic Online Championship Series Season 11
 published: '2012-12-11'
 column_slug: arcana

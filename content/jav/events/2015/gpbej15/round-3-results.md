@@ -2,7 +2,6 @@
 id: f554nejt
 kind: event
 lang: jav
-path: /jav/events/2015/gpbej15/round-3-results
 title: Round 3 Results
 published: '2015-10-24'
 column_slug: null

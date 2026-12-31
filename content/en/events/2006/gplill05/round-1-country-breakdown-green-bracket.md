@@ -2,7 +2,6 @@
 id: dngt074w
 kind: event
 lang: en
-path: /en/events/2006/gplill05/round-1-country-breakdown-green-bracket
 title: Round 1 Country Breakdown (Green Bracket)
 published: null
 column_slug: null

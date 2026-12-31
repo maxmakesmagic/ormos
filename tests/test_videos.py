@@ -99,8 +99,8 @@ def test_video_links_and_playback(tmp_path: Path) -> None:
         "other": f"[Copy]({old})",
     }.items():
         write_new(
-            source / f"content/{name}.md",
-            f"---\nid: {name}\npath: /en/{name}\nkind: article\ntitle: {name}\n---\n{body}\n",
+            source / f"content/en/{name}.md",
+            f"---\nid: {name}\nkind: article\ntitle: {name}\n---\n{body}\n",
         )
     ArchiveBuilder(source, data, output, 1).build()
     overview = site_file(output, "/en/overview").read_text()

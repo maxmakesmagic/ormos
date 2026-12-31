@@ -2,7 +2,6 @@
 id: 8j6r6et8
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/11-23-round-3-pairings
 title: Round 3 Pairings
 published: '2002-11-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0fvntdzc
 kind: event
 lang: nob
-path: /nob/events/2019/gppra19/round-10-standings
 title: Round 10 Standings
 published: '2019-01-09'
 column_slug: null

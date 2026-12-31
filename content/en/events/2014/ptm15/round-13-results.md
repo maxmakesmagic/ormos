@@ -2,7 +2,6 @@
 id: ayk0y834
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-13-results
 title: ROUND 13 RESULTS
 published: '2014-08-03'
 column_slug: null

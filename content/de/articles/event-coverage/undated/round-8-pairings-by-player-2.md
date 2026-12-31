@@ -2,7 +2,6 @@
 id: ntvms1av
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-8-pairings-by-player-2
 title: Round 8 Pairings (by Player)
 published: null
 column_slug: event-coverage

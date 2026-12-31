@@ -2,7 +2,6 @@
 id: ggwjgp8q
 kind: event
 lang: en
-path: /en/events/2021/pauper-champs-2020-01-13/pauper-champs
 title: Pauper Champs
 published: '2020-01-13'
 column_slug: null

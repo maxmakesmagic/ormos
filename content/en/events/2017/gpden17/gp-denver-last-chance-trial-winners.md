@@ -2,7 +2,6 @@
 id: cq4j71vd
 kind: event
 lang: en
-path: /en/events/2017/gpden17/gp-denver-last-chance-trial-winners
 title: GP Denver Last-Chance Trial Winners
 published: '2017-08-19'
 column_slug: null

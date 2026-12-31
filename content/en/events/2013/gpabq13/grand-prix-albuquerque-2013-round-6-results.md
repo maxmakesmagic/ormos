@@ -2,7 +2,6 @@
 id: pnqghskp
 kind: event
 lang: en
-path: /en/events/2013/gpabq13/grand-prix-albuquerque-2013-round-6-results
 title: Grand Prix Albuquerque 2013 Round 6 Results
 published: '2013-11-23'
 column_slug: null

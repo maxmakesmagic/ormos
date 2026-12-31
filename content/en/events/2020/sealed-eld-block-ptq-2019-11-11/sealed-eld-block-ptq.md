@@ -2,7 +2,6 @@
 id: 0f9gd1bd
 kind: event
 lang: en
-path: /en/events/2020/sealed-eld-block-ptq-2019-11-11/sealed-eld-block-ptq
 title: Sealed ELD Block PTQ
 published: '2019-11-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zsjxe1b4
 kind: article
 lang: en
-path: /en/articles/feature/2004/01-15-grand-prix-sendai-trial-schedule
 title: Grand Prix - Sendai Trial Schedule
 published: '2004-01-15'
 column_slug: feature

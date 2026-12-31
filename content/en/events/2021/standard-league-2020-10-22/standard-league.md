@@ -2,7 +2,6 @@
 id: s3seza4b
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2020-10-22/standard-league
 title: Standard League
 published: '2020-10-22'
 column_slug: null

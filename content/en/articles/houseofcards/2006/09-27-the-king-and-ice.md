@@ -2,7 +2,6 @@
 id: awfx0dvq
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/09-27-the-king-and-ice
 title: The King and Ice
 published: '2006-09-27'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: 23v5hwyc
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/quick-question-3
 title: 'QUICK QUESTION #3'
 published: '2014-08-23'
 column_slug: null

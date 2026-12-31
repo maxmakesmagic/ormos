@@ -2,7 +2,6 @@
 id: nah7smr9
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-9-standings-by-player-2
 title: Round 9 Standings (by Player)
 published: null
 column_slug: event-coverage

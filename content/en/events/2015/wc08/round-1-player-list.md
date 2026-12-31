@@ -2,7 +2,6 @@
 id: 2vz9cc54
 kind: event
 lang: en
-path: /en/events/2015/wc08/round-1-player-list
 title: Round 1 Player List
 published: '2008-12-13'
 column_slug: null

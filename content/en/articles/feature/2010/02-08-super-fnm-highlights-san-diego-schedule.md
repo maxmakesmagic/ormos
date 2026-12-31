@@ -2,7 +2,6 @@
 id: sj0t80m8
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-08-super-fnm-highlights-san-diego-schedule
 title: Super FNM Highlights San Diego Schedule
 published: '2010-02-08'
 column_slug: feature

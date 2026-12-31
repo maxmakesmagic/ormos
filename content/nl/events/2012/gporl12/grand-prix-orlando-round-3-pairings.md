@@ -2,7 +2,6 @@
 id: 4404hrd8
 kind: event
 lang: nl
-path: /nl/events/2012/gporl12/grand-prix-orlando-round-3-pairings
 title: Grand Prix Orlando Round 3 Pairings
 published: '2012-01-14'
 column_slug: null

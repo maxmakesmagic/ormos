@@ -2,7 +2,6 @@
 id: t8pkp66a
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-1-pairings-blue-bracket
 title: Round 1 Pairings (Blue Bracket)
 published: null
 column_slug: null

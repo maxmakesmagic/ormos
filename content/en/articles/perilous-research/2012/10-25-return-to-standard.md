@@ -2,7 +2,6 @@
 id: wyjc3e3d
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/10-25-return-to-standard
 title: Return to Standard
 published: '2012-10-25'
 column_slug: perilous-research

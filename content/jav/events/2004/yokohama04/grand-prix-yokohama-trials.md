@@ -2,7 +2,6 @@
 id: wsp66xkc
 kind: event
 lang: jav
-path: /jav/events/2004/yokohama04/grand-prix-yokohama-trials
 title: Grand Prix - Yokohama Trials
 published: null
 column_slug: null

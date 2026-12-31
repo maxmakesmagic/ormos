@@ -2,7 +2,6 @@
 id: ybyb046c
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/06-18-june-18-2010-dci-banned-restricted-list-announcement
 title: June 18 2010 DCI Banned & Restricted List Announcement
 published: '2010-06-18'
 column_slug: magiconline

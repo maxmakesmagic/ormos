@@ -2,7 +2,6 @@
 id: qxx5svs2
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/12-03-worlds-weekend
 title: Worlds Weekend
 published: '2005-12-03'
 column_slug: saturdayschool

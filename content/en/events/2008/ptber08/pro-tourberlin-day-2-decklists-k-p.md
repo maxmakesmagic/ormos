@@ -2,7 +2,6 @@
 id: cmz4z1hc
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-day-2-decklists-k-p
 title: 'Pro Tour–Berlin Day 2 Decklists: K-P'
 published: null
 column_slug: null

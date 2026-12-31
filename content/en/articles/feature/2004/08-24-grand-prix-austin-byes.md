@@ -2,7 +2,6 @@
 id: 9p9z0ev9
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-24-grand-prix-austin-byes
 title: Grand Prix Austin Byes
 published: '2004-08-24'
 column_slug: feature

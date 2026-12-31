@@ -2,7 +2,6 @@
 id: edmmcjnp
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-02-orgg-vs-bob-from-accounting
 title: Orgg vs. Bob from Accounting
 published: '2004-12-02'
 column_slug: arcana

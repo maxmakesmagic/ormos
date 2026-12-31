@@ -2,7 +2,6 @@
 id: 37bh9wb7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/09-20-gp-montreal-champ
 title: GP Montreal Champ
 published: '2011-09-20'
 column_slug: daily-deck

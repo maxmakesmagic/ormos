@@ -2,7 +2,6 @@
 id: cgvzasyj
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-09-frequently-asked-questions
 title: Frequently Asked Questions
 published: '2013-07-09'
 column_slug: feature

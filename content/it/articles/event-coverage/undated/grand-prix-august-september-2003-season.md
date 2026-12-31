@@ -2,7 +2,6 @@
 id: 4mm1be5w
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/grand-prix-august-september-2003-season
 title: Grand Prix August-September 2003 Season
 published: null
 column_slug: event-coverage

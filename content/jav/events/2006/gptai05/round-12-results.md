@@ -2,7 +2,6 @@
 id: r5vexd77
 kind: event
 lang: jav
-path: /jav/events/2006/gptai05/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

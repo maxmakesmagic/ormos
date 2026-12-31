@@ -2,7 +2,6 @@
 id: 9svfc28p
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/12-17-ravnica-allegiance-promos-and-packaging
 title: Ravnica Allegiance Promos and Packaging
 published: '2018-12-17'
 column_slug: card-preview

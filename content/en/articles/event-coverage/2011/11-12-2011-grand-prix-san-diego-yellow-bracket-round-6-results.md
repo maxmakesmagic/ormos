@@ -2,7 +2,6 @@
 id: 1se9k1j0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-12-2011-grand-prix-san-diego-yellow-bracket-round-6-results
 title: 2011 Grand Prix San Diego Yellow Bracket Round 6 Results
 published: '2011-11-12'
 column_slug: event-coverage

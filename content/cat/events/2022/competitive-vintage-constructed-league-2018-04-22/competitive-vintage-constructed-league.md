@@ -2,7 +2,6 @@
 id: bbvfmp7b
 kind: event
 lang: cat
-path: /cat/events/2022/competitive-vintage-constructed-league-2018-04-22/competitive-vintage-constructed-league
 title: Competitive Vintage Constructed League
 published: '2018-04-22'
 column_slug: null

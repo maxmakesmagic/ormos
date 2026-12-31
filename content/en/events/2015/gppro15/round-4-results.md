@@ -2,7 +2,6 @@
 id: 5enshmab
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-06-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k5cdsc2z
 kind: event
 lang: en
-path: /en/events/2005/ptla05/final-psychatog-meloku-carry-ruel-to-victory
 title: 'Final: Psychatog , Meloku Carry Ruel to Victory'
 published: null
 column_slug: null

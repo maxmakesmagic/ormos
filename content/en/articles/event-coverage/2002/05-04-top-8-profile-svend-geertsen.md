@@ -2,7 +2,6 @@
 id: b53y4v5j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-top-8-profile-svend-geertsen
 title: 'Top 8 Profile: Svend Geertsen'
 published: '2002-05-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9mxq1k6c
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-29-v3-and-goblin-game-at-penny-arcade-expo
 title: V3 and “Goblin Game” at Penny Arcade Expo
 published: '2006-08-29'
 column_slug: arcana

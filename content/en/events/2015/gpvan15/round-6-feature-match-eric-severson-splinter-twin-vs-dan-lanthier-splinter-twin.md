@@ -2,7 +2,6 @@
 id: 6pf3ydm9
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/round-6-feature-match-eric-severson-splinter-twin-vs-dan-lanthier-splinter-twin
 title: Round 6 Feature Match Eric Severson (Splinter Twin) vs. Dan Lanthier (Splinter
   Twin)
 published: '2015-02-22'

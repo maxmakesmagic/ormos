@@ -2,7 +2,6 @@
 id: wtv58km3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2002-us-national-championship-coverage
 title: 2002 US National Championship Coverage
 published: null
 column_slug: event-coverage

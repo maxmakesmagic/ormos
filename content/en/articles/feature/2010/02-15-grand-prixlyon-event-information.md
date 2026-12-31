@@ -2,7 +2,6 @@
 id: 4bvvd6jt
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-15-grand-prixlyon-event-information
 title: Grand Prix–Lyon Event Information
 published: '2010-02-15'
 column_slug: feature

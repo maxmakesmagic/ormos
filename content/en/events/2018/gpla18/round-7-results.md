@@ -2,7 +2,6 @@
 id: 5w50v7d8
 kind: event
 lang: en
-path: /en/events/2018/gpla18/round-7-results
 title: Round 7 Results
 published: '2018-08-17'
 column_slug: null

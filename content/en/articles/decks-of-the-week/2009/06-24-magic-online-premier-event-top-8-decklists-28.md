@@ -2,7 +2,6 @@
 id: nfebzwpm
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/06-24-magic-online-premier-event-top-8-decklists-28
 title: Magic Online Premier Event Top 8 Decklists
 published: '2009-06-24'
 column_slug: decks-of-the-week

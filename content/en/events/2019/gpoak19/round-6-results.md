@@ -2,7 +2,6 @@
 id: gqnw2gh2
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-6-results
 title: Round 6 Results
 published: '2019-01-03'
 column_slug: null

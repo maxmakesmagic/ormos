@@ -2,7 +2,6 @@
 id: t0chnn5r
 kind: event
 lang: nl
-path: /nl/events/2003/gpbos03/round-3-results-5
 title: Round 3 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cgfc2tb8
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/08-25-so-okay-its-average
 title: So Okay It's Average
 published: '2009-08-25'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: g5r1rt3e
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/02-16-round-5-results
 title: Round 5 Results
 published: '2002-02-16'
 column_slug: event-coverage

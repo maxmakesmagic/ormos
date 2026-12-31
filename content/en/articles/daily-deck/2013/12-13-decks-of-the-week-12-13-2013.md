@@ -2,7 +2,6 @@
 id: j5ppptpx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-13-decks-of-the-week-12-13-2013
 title: 'Decks of the Week: 12/13/2013'
 published: '2013-12-13'
 column_slug: daily-deck

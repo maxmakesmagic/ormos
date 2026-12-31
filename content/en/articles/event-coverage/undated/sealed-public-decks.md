@@ -2,7 +2,6 @@
 id: mekw1f1q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/sealed-public-decks
 title: Sealed Public Decks
 published: null
 column_slug: event-coverage

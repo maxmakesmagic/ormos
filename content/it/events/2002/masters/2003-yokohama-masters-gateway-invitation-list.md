@@ -2,7 +2,6 @@
 id: g597ve75
 kind: event
 lang: it
-path: /it/events/2002/masters/2003-yokohama-masters-gateway-invitation-list
 title: 2003 Yokohama Masters Gateway Invitation List
 published: null
 column_slug: null

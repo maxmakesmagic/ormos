@@ -2,7 +2,6 @@
 id: m82t7pqt
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-08-keeping-it-current-2
 title: Keeping It Current
 published: '2002-04-08'
 column_slug: feature

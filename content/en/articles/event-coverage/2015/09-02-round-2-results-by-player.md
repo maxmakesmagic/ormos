@@ -2,7 +2,6 @@
 id: 85j954cn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-2-results-by-player
 title: Round 2 Results (By Player)
 published: '2015-09-02'
 column_slug: event-coverage

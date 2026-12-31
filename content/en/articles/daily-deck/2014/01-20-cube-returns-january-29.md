@@ -2,7 +2,6 @@
 id: y3r19stm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-20-cube-returns-january-29
 title: Cube Returns January 29
 published: '2014-01-20'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: fw7jqy40
 kind: event
 lang: de
-path: /de/events/2015/gpqc15/round-7-pairings
 title: Round 7 Pairings
 published: '2015-10-24'
 column_slug: null

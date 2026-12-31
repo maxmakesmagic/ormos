@@ -2,7 +2,6 @@
 id: 1tc6s5s4
 kind: article
 lang: en
-path: /en/articles/arcana/2015/10-05-sketches-battle-for-zendikar-basic-land-art
 title: 'Sketches: Battle for Zendikar Basic Land Art'
 published: '2015-10-05'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: raj8g8a9
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-28-grand-prix-sao-paulo-event-information
 title: Grand Prix São Paulo Event Information
 published: '2012-06-28'
 column_slug: feature

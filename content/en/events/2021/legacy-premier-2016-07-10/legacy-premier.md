@@ -2,7 +2,6 @@
 id: vbr5mdnh
 kind: event
 lang: en
-path: /en/events/2021/legacy-premier-2016-07-10/legacy-premier
 title: Legacy Premier
 published: '2016-07-10'
 column_slug: null

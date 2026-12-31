@@ -2,7 +2,6 @@
 id: m8c6garc
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2015-09-08/standard-daily
 title: Standard Daily
 published: '2015-09-08'
 column_slug: null

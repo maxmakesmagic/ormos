@@ -2,7 +2,6 @@
 id: je8v35ef
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/shuhei-nakamura-hall-of-fame-top-players
 title: SHUHEI NAKAMURA - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

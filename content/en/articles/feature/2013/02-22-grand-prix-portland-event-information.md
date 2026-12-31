@@ -2,7 +2,6 @@
 id: 76w282vp
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-22-grand-prix-portland-event-information
 title: Grand Prix Portland Event Information
 published: '2013-02-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: x75war97
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-6-feature-match-david-price-united-states-vs-richard-edbury-wales
 title: 'Round 6 Feature Match: David Price (United States) vs. Richard Edbury (Wales)'
 published: '2015-12-16'
 column_slug: event-coverage

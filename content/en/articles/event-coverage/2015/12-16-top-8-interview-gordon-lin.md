@@ -2,7 +2,6 @@
 id: 4s0785vx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-interview-gordon-lin
 title: 'Top 8 Interview: Gordon Lin'
 published: '2015-12-16'
 column_slug: event-coverage

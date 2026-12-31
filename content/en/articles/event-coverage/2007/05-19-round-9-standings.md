@@ -2,7 +2,6 @@
 id: tgragasd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/05-19-round-9-standings
 title: Round 9 Standings
 published: '2007-05-19'
 column_slug: event-coverage

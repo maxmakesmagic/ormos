@@ -2,7 +2,6 @@
 id: 9s7egzcd
 kind: event
 lang: sna
-path: /sna/events/2009/gpnii09/grand-prix-niigata-2009-round-14-results
 title: 'Grand Prix Niigata 2009: Round 14 Results'
 published: '2009-05-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bc4k12r9
 kind: event
 lang: en
-path: /en/events/2013/ptthe/pro-tour-theros-round-8-results
 title: Pro Tour Theros Round 8 Results
 published: '2013-10-11'
 column_slug: null

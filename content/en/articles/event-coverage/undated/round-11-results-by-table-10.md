@@ -2,7 +2,6 @@
 id: b4680qy5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-results-by-table-10
 title: Round 11 Results (by Table)
 published: null
 column_slug: event-coverage

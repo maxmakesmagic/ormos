@@ -2,7 +2,6 @@
 id: b6aqz3p1
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-07-achieving-zendikar-part-i
 title: Achieving Zendikar, Part I
 published: '2009-09-07'
 column_slug: feature

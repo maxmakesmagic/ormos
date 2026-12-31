@@ -2,7 +2,6 @@
 id: 684jb27e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/09-10-pax-prime-eldrazi-spellslinging
 title: PAX Prime Eldrazi Spellslinging
 published: '2015-09-10'
 column_slug: daily-deck

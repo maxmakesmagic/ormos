@@ -2,7 +2,6 @@
 id: d3rjvf9h
 kind: event
 lang: en
-path: /en/events/2013/wc13/2013-world-championship-statistics-career-by-format
 title: '2013 World Championship Statistics: Career by Format'
 published: null
 column_slug: null

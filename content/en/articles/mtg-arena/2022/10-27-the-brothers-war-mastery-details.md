@@ -2,7 +2,6 @@
 id: 2rq81x4j
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/10-27-the-brothers-war-mastery-details
 title: The Brothers' War Mastery Details
 published: '2022-10-27'
 column_slug: mtg-arena

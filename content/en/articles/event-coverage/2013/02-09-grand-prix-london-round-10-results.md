@@ -2,7 +2,6 @@
 id: q3j92e06
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-09-grand-prix-london-round-10-results
 title: Grand Prix London Round 10 Results
 published: '2013-02-09'
 column_slug: event-coverage

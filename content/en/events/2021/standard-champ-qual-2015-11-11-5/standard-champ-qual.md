@@ -2,7 +2,6 @@
 id: 444fexfh
 kind: event
 lang: en
-path: /en/events/2021/standard-champ-qual-2015-11-11-5/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-11-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k5t9dqh7
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-17-round-4-america-vs-team-america
 title: 'Round 4: America vs. Team America'
 published: '2012-08-17'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: 29pws6nc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-8-results-blue
 title: Round 8 Results (Blue)
 published: '2007-11-03'
 column_slug: event-coverage

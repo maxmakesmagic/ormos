@@ -2,7 +2,6 @@
 id: b5rzpkpr
 kind: event
 lang: en
-path: /en/events/2013/mocs12/magic-online-championship-round-5-results
 title: Magic Online Championship Round 5 Results
 published: '2013-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jkfk8z37
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-virginia
 title: '2005 Champs Decklists: Virginia'
 published: null
 column_slug: null

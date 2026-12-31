@@ -2,7 +2,6 @@
 id: wh6x3cjy
 kind: event
 lang: en
-path: /en/events/2013/wc13/semifinals-daybreak-dreams
 title: 'Semifinals: Daybreak Dreams'
 published: '2013-08-01'
 column_slug: null

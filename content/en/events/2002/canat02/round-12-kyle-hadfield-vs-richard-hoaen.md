@@ -2,7 +2,6 @@
 id: 7rhd35wg
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-12-kyle-hadfield-vs-richard-hoaen
 title: 'Round 12: Kyle Hadfield vs. Richard Hoaen'
 published: null
 column_slug: null

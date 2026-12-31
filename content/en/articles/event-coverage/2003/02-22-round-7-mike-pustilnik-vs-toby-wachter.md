@@ -2,7 +2,6 @@
 id: gwpn4fn3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-7-mike-pustilnik-vs-toby-wachter
 title: 'Round 7: Mike Pustilnik vs. Toby Wachter'
 published: '2003-02-22'
 column_slug: event-coverage

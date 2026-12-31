@@ -2,7 +2,6 @@
 id: xh5phhar
 kind: event
 lang: en
-path: /en/events/2011/gpbar11/grand-prix-barcelona-complete-day-2-coverage
 title: Grand Prix Barcelona - Complete Day 2 Coverage
 published: '2011-03-27'
 column_slug: null

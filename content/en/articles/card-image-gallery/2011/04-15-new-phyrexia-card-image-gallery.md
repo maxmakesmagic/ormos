@@ -2,7 +2,6 @@
 id: s1jj3vak
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2011/04-15-new-phyrexia-card-image-gallery
 title: New Phyrexia Card Image Gallery
 published: '2011-04-15'
 column_slug: card-image-gallery

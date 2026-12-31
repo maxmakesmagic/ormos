@@ -2,7 +2,6 @@
 id: r1r0m3ct
 kind: article
 lang: en
-path: /en/articles/arcana/2010/05-07-wallpaper-of-the-week-dawnglare-invoker
 title: 'Wallpaper of the Week: Dawnglare Invoker'
 published: '2010-05-07'
 column_slug: arcana

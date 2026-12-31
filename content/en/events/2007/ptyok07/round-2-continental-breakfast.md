@@ -2,7 +2,6 @@
 id: qaj7aykt
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/round-2-continental-breakfast
 title: 'Round 2: Continental Breakfast'
 published: null
 column_slug: null

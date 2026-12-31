@@ -2,7 +2,6 @@
 id: v1bpm3cn
 kind: event
 lang: nob
-path: /nob/events/2006/mi06/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

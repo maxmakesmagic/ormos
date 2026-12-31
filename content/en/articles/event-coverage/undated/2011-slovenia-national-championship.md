@@ -2,7 +2,6 @@
 id: pyq87dvq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-slovenia-national-championship
 title: 2011 Slovenia National Championship
 published: null
 column_slug: event-coverage

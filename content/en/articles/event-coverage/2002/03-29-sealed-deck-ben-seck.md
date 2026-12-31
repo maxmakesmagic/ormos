@@ -2,7 +2,6 @@
 id: mjd6qgzb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-29-sealed-deck-ben-seck
 title: 'Sealed Deck: Ben Seck'
 published: '2002-03-29'
 column_slug: event-coverage

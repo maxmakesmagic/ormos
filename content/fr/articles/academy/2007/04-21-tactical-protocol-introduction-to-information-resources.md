@@ -2,7 +2,6 @@
 id: rf6w5sgd
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/04-21-tactical-protocol-introduction-to-information-resources
 title: 'Protocole tactique : Introduction à l''information et aux ressources'
 published: '2007-04-21'
 column_slug: academy

@@ -2,7 +2,6 @@
 id: m7h1nn16
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-a-tale-of-two-grinders
 title: A Tale of Two Grinders
 published: '2000-01-01'
 column_slug: event-coverage

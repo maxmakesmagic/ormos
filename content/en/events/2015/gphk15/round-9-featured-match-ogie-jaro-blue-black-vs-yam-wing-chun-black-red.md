@@ -2,7 +2,6 @@
 id: d5c8dfm8
 kind: event
 lang: en
-path: /en/events/2015/gphk15/round-9-featured-match-ogie-jaro-blue-black-vs-yam-wing-chun-black-red
 title: 'Round 9 Featured Match: Ogie Jaro (Blue Black) VS. Yam Wing Chun (Black Red)'
 published: '2015-08-08'
 column_slug: null

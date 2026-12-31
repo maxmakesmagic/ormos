@@ -2,7 +2,6 @@
 id: 2fy4g95h
 kind: event
 lang: en
-path: /en/events/2019/modern-event-2019-05-08/modern-event
 title: Modern Event
 published: '2019-05-08'
 column_slug: null

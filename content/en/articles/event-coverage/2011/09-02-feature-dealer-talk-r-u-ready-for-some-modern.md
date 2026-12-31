@@ -2,7 +2,6 @@
 id: wq9j2qkm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-02-feature-dealer-talk-r-u-ready-for-some-modern
 title: 'Feature: Dealer Talk – R U ready for some Modern?'
 published: '2011-09-02'
 column_slug: event-coverage

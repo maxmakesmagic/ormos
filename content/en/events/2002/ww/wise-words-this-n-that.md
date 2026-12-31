@@ -2,7 +2,6 @@
 id: cyzap93s
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-this-n-that
 title: Wise Words - This 'n That
 published: null
 column_slug: null

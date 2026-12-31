@@ -2,7 +2,6 @@
 id: g12e0s8p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-26-standard-archetype-breakdown
 title: Standard Archetype Breakdown
 published: '2009-02-26'
 column_slug: event-coverage

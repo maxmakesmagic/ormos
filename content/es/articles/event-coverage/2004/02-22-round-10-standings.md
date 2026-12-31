@@ -2,7 +2,6 @@
 id: ckynyh5m
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/02-22-round-10-standings
 title: Round 10 Standings
 published: '2004-02-22'
 column_slug: event-coverage

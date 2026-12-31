@@ -2,7 +2,6 @@
 id: 78ak0nxc
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/09-03-mastery
 title: Mastery
 published: '2013-09-03'
 column_slug: reconstructed

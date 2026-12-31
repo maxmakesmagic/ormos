@@ -2,7 +2,6 @@
 id: tew9ty9a
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-2-pairings
 title: Round 2 Pairings
 published: '2018-06-29'
 column_slug: null

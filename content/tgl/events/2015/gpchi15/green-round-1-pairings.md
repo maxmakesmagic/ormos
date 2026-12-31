@@ -2,7 +2,6 @@
 id: rkjmj6zr
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/green-round-1-pairings
 title: GREEN ROUND 1 PAIRINGS
 published: '2015-05-30'
 column_slug: null

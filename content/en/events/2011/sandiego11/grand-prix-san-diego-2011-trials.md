@@ -2,7 +2,6 @@
 id: xf9baxpp
 kind: event
 lang: en
-path: /en/events/2011/sandiego11/grand-prix-san-diego-2011-trials
 title: Grand Prix San Diego 2011 Trials
 published: null
 column_slug: null

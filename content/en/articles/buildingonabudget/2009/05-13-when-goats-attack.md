@@ -2,7 +2,6 @@
 id: 2x8bnwvm
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/05-13-when-goats-attack
 title: When Goats Attack
 published: '2009-05-13'
 column_slug: buildingonabudget

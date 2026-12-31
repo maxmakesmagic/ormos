@@ -2,7 +2,6 @@
 id: t6ys2dmt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-01-day-2-coverage
 title: Day 2 Coverage
 published: '2010-08-01'
 column_slug: event-coverage

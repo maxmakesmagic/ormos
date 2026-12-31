@@ -2,7 +2,6 @@
 id: y9q3x103
 kind: event
 lang: nl
-path: /nl/events/2015/gplon15/round-2-green-results
 title: ROUND 2 GREEN RESULTS
 published: '2015-08-15'
 column_slug: null

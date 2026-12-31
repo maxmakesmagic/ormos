@@ -2,7 +2,6 @@
 id: 6qtyt4dr
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-9-vs
 title: 'Round 9: 鍛冶 友浩(埼玉) vs. 森 勝洋(東京)'
 published: null
 column_slug: null

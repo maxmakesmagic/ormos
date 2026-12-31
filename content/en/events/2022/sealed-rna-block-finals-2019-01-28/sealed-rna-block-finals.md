@@ -2,7 +2,6 @@
 id: p2s0tge0
 kind: event
 lang: en
-path: /en/events/2022/sealed-rna-block-finals-2019-01-28/sealed-rna-block-finals
 title: Sealed RNA Block Finals
 published: '2019-01-28'
 column_slug: null

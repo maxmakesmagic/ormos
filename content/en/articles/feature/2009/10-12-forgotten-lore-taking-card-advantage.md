@@ -2,7 +2,6 @@
 id: qhptvypc
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-12-forgotten-lore-taking-card-advantage
 title: 'Forgotten Lore: Taking Card Advantage'
 published: '2009-10-12'
 column_slug: feature

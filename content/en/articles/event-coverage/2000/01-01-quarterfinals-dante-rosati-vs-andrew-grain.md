@@ -2,7 +2,6 @@
 id: ev4wjxv8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-dante-rosati-vs-andrew-grain
 title: 'Quarterfinals: Dante Rosati vs. Andrew Grain'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4dhgfg71
 kind: event
 lang: en
-path: /en/events/2014/gpkob14/deck-tech-yuusei-gotous-no-affinity
 title: 'DECK TECH: YUUSEI GOTOU''S "NO AFFINITY"'
 published: '2014-08-24'
 column_slug: null

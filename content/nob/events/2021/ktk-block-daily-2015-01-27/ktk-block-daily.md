@@ -2,7 +2,6 @@
 id: 6993a2f6
 kind: event
 lang: nob
-path: /nob/events/2021/ktk-block-daily-2015-01-27/ktk-block-daily
 title: KTK Block Daily
 published: '2015-01-27'
 column_slug: null

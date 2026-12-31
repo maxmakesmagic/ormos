@@ -2,7 +2,6 @@
 id: 9m0fjhdp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-2002-world-championships-team-final-draft-packs
 title: 2002 World Championships Team Final Draft Packs
 published: '2002-08-17'
 column_slug: event-coverage

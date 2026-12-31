@@ -2,7 +2,6 @@
 id: q5rjksdq
 kind: event
 lang: en
-path: /en/events/2012/gplis12/grand-prix-lisbon-round-10-results
 title: Grand Prix Lisbon Round 10 Results
 published: '2012-12-02'
 column_slug: null

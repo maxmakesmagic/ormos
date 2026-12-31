@@ -2,7 +2,6 @@
 id: eek0m3d4
 kind: event
 lang: en
-path: /en/events/2018/gppho18/highlights-of-grand-prix-phoenix
 title: Highlights of Grand Prix Phoenix
 published: '2018-03-19'
 column_slug: null

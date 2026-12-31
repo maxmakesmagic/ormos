@@ -2,7 +2,6 @@
 id: 5me472t5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-12-round-2-results
 title: Round 2 Results
 published: '2003-09-12'
 column_slug: event-coverage

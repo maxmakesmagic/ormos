@@ -2,7 +2,6 @@
 id: bn3tmtgw
 kind: article
 lang: en
-path: /en/articles/arcana/2002/07-12-alpha-oops-v
 title: Alpha "Oops..." V
 published: '2002-07-12'
 column_slug: arcana

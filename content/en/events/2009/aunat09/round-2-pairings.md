@@ -2,7 +2,6 @@
 id: 8d6xt6jz
 kind: event
 lang: en
-path: /en/events/2009/aunat09/round-2-pairings
 title: Round 2 Pairings
 published: '2009-07-17'
 column_slug: null

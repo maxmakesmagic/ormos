@@ -2,7 +2,6 @@
 id: t9e85n1h
 kind: event
 lang: jav
-path: /jav/events/2020/gpbei18/round-12-results
 title: Round 12 Results
 published: '2018-05-04'
 column_slug: null

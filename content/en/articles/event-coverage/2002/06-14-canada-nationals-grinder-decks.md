@@ -2,7 +2,6 @@
 id: va5q5099
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-canada-nationals-grinder-decks
 title: Canada Nationals Grinder Decks
 published: '2002-06-14'
 column_slug: event-coverage

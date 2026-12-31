@@ -2,7 +2,6 @@
 id: qwz0ww76
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-19-pro-toursan-diego-round-2-rumors-of-my-death
 title: 'Pro Tour–San Diego Round 2: "Rumors of my Death ...."'
 published: '2010-02-19'
 column_slug: event-coverage

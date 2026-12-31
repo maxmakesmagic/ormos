@@ -2,7 +2,6 @@
 id: t5was672
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2012/01-11-sorins-homecoming
 title: Sorin's Homecoming
 published: '2012-01-11'
 column_slug: savortheflavor

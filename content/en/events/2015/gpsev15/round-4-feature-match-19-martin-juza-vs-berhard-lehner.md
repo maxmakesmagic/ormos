@@ -2,7 +2,6 @@
 id: 71mksg7a
 kind: event
 lang: en
-path: /en/events/2015/gpsev15/round-4-feature-match-19-martin-juza-vs-berhard-lehner
 title: 'Round 4 Feature Match: (19) Martin Jůza vs. Berhard Lehner'
 published: '2015-02-14'
 column_slug: null

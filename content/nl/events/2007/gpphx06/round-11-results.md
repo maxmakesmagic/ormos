@@ -2,7 +2,6 @@
 id: z3agkvh2
 kind: event
 lang: nl
-path: /nl/events/2007/gpphx06/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

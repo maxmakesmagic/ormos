@@ -2,7 +2,6 @@
 id: 0vgp4b9k
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/final-standings
 title: FINAL STANDINGS
 published: '2016-05-08'
 column_slug: null

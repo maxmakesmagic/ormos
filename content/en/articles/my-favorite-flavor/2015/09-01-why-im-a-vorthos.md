@@ -2,7 +2,6 @@
 id: v6cr3jxt
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/09-01-why-im-a-vorthos
 title: Why I'm A Vorthos
 published: '2015-09-01'
 column_slug: my-favorite-flavor

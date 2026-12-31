@@ -2,7 +2,6 @@
 id: ts21vhk6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-10-team-finals-draft-decklists
 title: Team Finals Draft Decklists
 published: '2003-08-10'
 column_slug: event-coverage

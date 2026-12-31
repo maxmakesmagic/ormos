@@ -2,7 +2,6 @@
 id: qe664jgx
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/undated/round-4-pairings-by-table
 title: Round 4 Pairings (by Table)
 published: null
 column_slug: event-coverage

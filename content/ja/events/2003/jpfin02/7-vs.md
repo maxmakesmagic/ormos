@@ -2,7 +2,6 @@
 id: pp3gms3x
 kind: event
 lang: ja
-path: /ja/events/2003/jpfin02/7-vs
 title: 'ラウンド 7: 中村修平 vs. 森勝洋'
 published: null
 column_slug: null

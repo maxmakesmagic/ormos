@@ -2,7 +2,6 @@
 id: 3rjpvy35
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/01-07-magic-online-bug-blog-january-7-2019
 title: Magic Online Bug Blog January 7, 2019
 published: '2019-01-07'
 column_slug: magiconline

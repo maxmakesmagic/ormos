@@ -2,7 +2,6 @@
 id: gyvcyj15
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/09-28-round-8-standings
 title: Round 8 Standings
 published: '2002-09-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xg2cy263
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-11-standings
 title: 'Grand-Prix Rotterdam: Round 11 Standings'
 published: '2009-02-21'
 column_slug: null

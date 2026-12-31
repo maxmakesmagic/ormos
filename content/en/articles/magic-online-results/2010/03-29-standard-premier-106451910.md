@@ -2,7 +2,6 @@
 id: vhtrmhk3
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/03-29-standard-premier-106451910
 title: 'Standard Premier #106451910'
 published: '2010-03-29'
 column_slug: magic-online-results

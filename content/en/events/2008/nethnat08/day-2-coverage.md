@@ -2,7 +2,6 @@
 id: fdbb39ba
 kind: event
 lang: en
-path: /en/events/2008/nethnat08/day-2-coverage
 title: Day 2 Coverage
 published: null
 column_slug: null

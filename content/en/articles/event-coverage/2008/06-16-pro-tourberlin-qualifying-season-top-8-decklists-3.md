@@ -2,7 +2,6 @@
 id: vngg3tvc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/06-16-pro-tourberlin-qualifying-season-top-8-decklists-3
 title: 'Pro Tour–Berlin Qualifying Season: Top 8 Decklists'
 published: '2008-06-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c0vy413s
 kind: event
 lang: jav
-path: /jav/events/2006/gptai05/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

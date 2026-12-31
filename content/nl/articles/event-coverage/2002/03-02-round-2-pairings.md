@@ -2,7 +2,6 @@
 id: hc9w7cs7
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/03-02-round-2-pairings
 title: Round 2 Pairings
 published: '2002-03-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 30az699b
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-21-new-phyrexia-boosters
 title: New Phyrexia Boosters
 published: '2011-04-21'
 column_slug: arcana

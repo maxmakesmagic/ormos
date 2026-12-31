@@ -2,7 +2,6 @@
 id: 4m6q60hb
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-03-18'
 column_slug: null

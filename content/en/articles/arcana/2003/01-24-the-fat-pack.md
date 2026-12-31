@@ -2,7 +2,6 @@
 id: 86gat7xy
 kind: article
 lang: en
-path: /en/articles/arcana/2003/01-24-the-fat-pack
 title: The Fat Pack
 published: '2003-01-24'
 column_slug: arcana

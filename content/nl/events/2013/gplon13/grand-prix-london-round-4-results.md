@@ -2,7 +2,6 @@
 id: eb4gpxd7
 kind: event
 lang: nl
-path: /nl/events/2013/gplon13/grand-prix-london-round-4-results
 title: Grand Prix London Round 4 Results
 published: '2013-02-09'
 column_slug: null

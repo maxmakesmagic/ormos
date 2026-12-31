@@ -2,7 +2,6 @@
 id: zxhg8sdr
 kind: event
 lang: en
-path: /en/events/2003/oakland04/grand-prix-oakland-trials
 title: Grand Prix - Oakland Trials
 published: null
 column_slug: null

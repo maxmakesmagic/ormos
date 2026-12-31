@@ -2,7 +2,6 @@
 id: 9th25xk2
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2015/09-02-round-11-vs
 title: 'Round 11: 長岡崇之 vs. 鈴木慧'
 published: '2015-09-02'
 column_slug: event-coverage

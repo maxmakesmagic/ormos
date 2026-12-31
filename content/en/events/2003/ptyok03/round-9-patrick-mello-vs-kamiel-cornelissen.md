@@ -2,7 +2,6 @@
 id: dxzak8hc
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-9-patrick-mello-vs-kamiel-cornelissen
 title: 'Round 9: Patrick Mello vs. Kamiel Cornelissen'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vsfwcwa8
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-12-eric-ziegler-vs-jens-thoren
 title: 'Round 12: Eric Ziegler vs. Jens Thoren'
 published: null
 column_slug: null

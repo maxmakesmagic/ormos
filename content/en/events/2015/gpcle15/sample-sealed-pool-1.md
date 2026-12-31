@@ -2,7 +2,6 @@
 id: d7g81cp6
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/sample-sealed-pool-1
 title: 'SAMPLE SEALED POOL #1'
 published: '2015-03-14'
 column_slug: null

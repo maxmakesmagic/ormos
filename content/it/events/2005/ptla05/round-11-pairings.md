@@ -2,7 +2,6 @@
 id: 5pwb56zz
 kind: event
 lang: it
-path: /it/events/2005/ptla05/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

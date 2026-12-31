@@ -2,7 +2,6 @@
 id: zmthy2rn
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/grand-prix-brisbane-finals-zen-takahashi-dredge-vs-oliver-oks-lantern-control
 title: Grand Prix Brisbane Finals – Zen Takahashi (Dredge) vs. Oliver Oks (Lantern
   Control)
 published: '2017-02-19'

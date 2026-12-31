@@ -2,7 +2,6 @@
 id: x39cbrma
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-11-11'
 column_slug: null

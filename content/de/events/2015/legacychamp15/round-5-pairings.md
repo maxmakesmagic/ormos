@@ -2,7 +2,6 @@
 id: vqv005a0
 kind: event
 lang: de
-path: /de/events/2015/legacychamp15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-08-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ps2xp48m
 kind: event
 lang: en
-path: /en/events/2006/worlds06/decklists-the-top-standard-decks
 title: 'Decklists: The Top Standard Decks'
 published: null
 column_slug: null

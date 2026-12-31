@@ -2,7 +2,6 @@
 id: bwm2msgm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/04-03-direct-mail
 title: Direct Mail
 published: '2006-04-03'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 1w9sk2y3
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/01-28-selective-memory
 title: Selective Memory
 published: '2010-01-28'
 column_slug: from-the-lab

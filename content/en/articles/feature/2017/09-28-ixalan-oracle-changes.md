@@ -2,7 +2,6 @@
 id: yd5sp8a4
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-28-ixalan-oracle-changes
 title: Ixalan Oracle Changes
 published: '2017-09-28'
 column_slug: feature

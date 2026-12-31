@@ -2,7 +2,6 @@
 id: kvejc0k4
 kind: event
 lang: en
-path: /en/events/2004/ptams04/round-7-results-2
 title: Round 7 Results
 published: null
 column_slug: null

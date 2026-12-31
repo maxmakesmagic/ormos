@@ -2,7 +2,6 @@
 id: jxcxxf5f
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-05-28'
 column_slug: null

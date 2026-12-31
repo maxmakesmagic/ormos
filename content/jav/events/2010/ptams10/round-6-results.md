@@ -2,7 +2,6 @@
 id: q23ardnj
 kind: event
 lang: jav
-path: /jav/events/2010/ptams10/round-6-results
 title: Round 6 Results
 published: '2010-09-03'
 column_slug: null

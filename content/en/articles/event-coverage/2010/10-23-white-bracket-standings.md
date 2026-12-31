@@ -2,7 +2,6 @@
 id: 0tvpzhaa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-23-white-bracket-standings
 title: White Bracket - Standings
 published: '2010-10-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z29jwt6j
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-touratlanta-preview
 title: Pro Tour–Atlanta Preview
 published: null
 column_slug: null

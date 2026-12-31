@@ -2,7 +2,6 @@
 id: xa6q6m37
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-15-energy-counter-token
 title: Energy Counter Token
 published: '2016-09-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: k81yhpzr
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2018/11-28-round-12-results
 title: Round 12 Results
 published: '2018-11-28'
 column_slug: event-coverage

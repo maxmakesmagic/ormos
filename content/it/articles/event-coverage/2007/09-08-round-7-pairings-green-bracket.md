@@ -2,7 +2,6 @@
 id: ah7rhm7h
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-round-7-pairings-green-bracket
 title: Round 7 Pairings (Green Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

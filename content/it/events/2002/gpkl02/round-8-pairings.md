@@ -2,7 +2,6 @@
 id: 2tv5p5zm
 kind: event
 lang: it
-path: /it/events/2002/gpkl02/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

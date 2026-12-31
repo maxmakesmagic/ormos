@@ -2,7 +2,6 @@
 id: f23w6803
 kind: event
 lang: en
-path: /en/events/2014/ptm15/jared-boettcher-2014-rookie-of-the-year
 title: JARED BOETTCHER, 2014 ROOKIE OF THE YEAR
 published: '2014-08-03'
 column_slug: null

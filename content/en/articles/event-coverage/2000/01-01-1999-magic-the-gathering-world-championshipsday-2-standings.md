@@ -2,7 +2,6 @@
 id: zxzmp2zj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-1999-magic-the-gathering-world-championshipsday-2-standings
 title: '1999 Magic: The Gathering World ChampionshipsDay 2 Standings'
 published: '2000-01-01'
 column_slug: event-coverage

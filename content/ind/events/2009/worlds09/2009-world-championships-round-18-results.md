@@ -2,7 +2,6 @@
 id: e1mq9abc
 kind: event
 lang: ind
-path: /ind/events/2009/worlds09/2009-world-championships-round-18-results
 title: '2009 World Championships: Round 18 Results'
 published: '2009-11-21'
 column_slug: null

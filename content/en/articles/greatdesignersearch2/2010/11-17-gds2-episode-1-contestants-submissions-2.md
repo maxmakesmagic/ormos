@@ -2,7 +2,6 @@
 id: pkj9e0fr
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/11-17-gds2-episode-1-contestants-submissions-2
 title: 'GDS2, Episode 1: Contestants'' Submissions'
 published: '2010-11-17'
 column_slug: greatdesignersearch2

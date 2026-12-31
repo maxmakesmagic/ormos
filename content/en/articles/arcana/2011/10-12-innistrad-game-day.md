@@ -2,7 +2,6 @@
 id: 4zhh2x6x
 kind: article
 lang: en
-path: /en/articles/arcana/2011/10-12-innistrad-game-day
 title: Innistrad Game Day
 published: '2011-10-12'
 column_slug: arcana

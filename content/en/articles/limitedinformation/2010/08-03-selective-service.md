@@ -2,7 +2,6 @@
 id: c7r4j7r0
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/08-03-selective-service
 title: Selective Service
 published: '2010-08-03'
 column_slug: limitedinformation

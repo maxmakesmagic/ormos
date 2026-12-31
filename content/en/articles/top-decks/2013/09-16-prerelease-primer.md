@@ -2,7 +2,6 @@
 id: 1nn45q1t
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/09-16-prerelease-primer
 title: Prerelease Primer
 published: '2013-09-16'
 column_slug: top-decks

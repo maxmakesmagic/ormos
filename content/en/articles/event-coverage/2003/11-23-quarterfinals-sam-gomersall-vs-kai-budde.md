@@ -2,7 +2,6 @@
 id: gx0bcvdr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-quarterfinals-sam-gomersall-vs-kai-budde
 title: 'Quarterfinals: Sam Gomersall vs. Kai Budde'
 published: '2003-11-23'
 column_slug: event-coverage

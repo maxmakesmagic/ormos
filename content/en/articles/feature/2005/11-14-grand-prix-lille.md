@@ -2,7 +2,6 @@
 id: dkg547yx
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-14-grand-prix-lille
 title: Grand Prix - Lille
 published: '2005-11-14'
 column_slug: feature

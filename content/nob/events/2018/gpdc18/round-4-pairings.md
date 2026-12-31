@@ -2,7 +2,6 @@
 id: ndkxkb5r
 kind: event
 lang: nob
-path: /nob/events/2018/gpdc18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-05-24'
 column_slug: null

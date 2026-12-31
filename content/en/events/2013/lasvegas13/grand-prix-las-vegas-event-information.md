@@ -2,7 +2,6 @@
 id: arbjrhr2
 kind: event
 lang: en
-path: /en/events/2013/lasvegas13/grand-prix-las-vegas-event-information
 title: Grand Prix Las Vegas Event Information
 published: '2013-06-03'
 column_slug: null

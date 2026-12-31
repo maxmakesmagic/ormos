@@ -2,7 +2,6 @@
 id: 9kpw12p3
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-5-bouncing-back
 title: 'Round 5: Bouncing Back'
 published: null
 column_slug: null

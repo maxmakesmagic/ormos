@@ -2,7 +2,6 @@
 id: 074xbfvt
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/02-10-gimme-five-or-four-or-three
 title: Gimme Five (or Four, or Three)
 published: '2009-02-10'
 column_slug: limitedinformation

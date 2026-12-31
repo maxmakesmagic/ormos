@@ -2,7 +2,6 @@
 id: vc7st86j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-25-grand-prix-oakland-round-10-results
 title: Grand Prix Oakland Round 10 Results
 published: '2013-08-25'
 column_slug: event-coverage

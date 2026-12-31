@@ -2,7 +2,6 @@
 id: 5eq83me1
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2007/03-17-round-3-standings
 title: Round 3 Standings
 published: '2007-03-17'
 column_slug: event-coverage

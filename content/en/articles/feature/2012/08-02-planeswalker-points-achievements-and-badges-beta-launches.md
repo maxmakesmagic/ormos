@@ -2,7 +2,6 @@
 id: 985s4rxv
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-02-planeswalker-points-achievements-and-badges-beta-launches
 title: Planeswalker Points Achievements and Badges Beta Launches!
 published: '2012-08-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2m00yeda
 kind: event
 lang: jav
-path: /jav/events/2011/jpnat11/japan-national-championship-round-14-results
 title: Japan National Championship Round 14 Results
 published: '2011-07-17'
 column_slug: null

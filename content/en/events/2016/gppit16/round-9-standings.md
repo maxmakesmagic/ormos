@@ -2,7 +2,6 @@
 id: 2c6q1wwm
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-06-25'
 column_slug: null

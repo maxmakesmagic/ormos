@@ -2,7 +2,6 @@
 id: 8k55xx38
 kind: event
 lang: dan
-path: /dan/events/2007/gpbri07/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

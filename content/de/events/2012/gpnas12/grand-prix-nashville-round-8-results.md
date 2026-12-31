@@ -2,7 +2,6 @@
 id: mx2vhtgs
 kind: event
 lang: de
-path: /de/events/2012/gpnas12/grand-prix-nashville-round-8-results
 title: Grand Prix Nashville Round 8 Results
 published: '2012-03-17'
 column_slug: null

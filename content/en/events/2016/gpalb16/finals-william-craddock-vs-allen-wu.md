@@ -2,7 +2,6 @@
 id: c50p34qf
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/finals-william-craddock-vs-allen-wu
 title: 'Finals: William Craddock vs. Allen Wu'
 published: '2016-04-18'
 column_slug: null

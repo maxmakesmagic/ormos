@@ -2,7 +2,6 @@
 id: 510znev5
 kind: article
 lang: en
-path: /en/articles/2015-wmcq-top-8-decklists/2015/09-19-montreal-canada
 title: Montreal, Canada
 published: '2015-09-19'
 column_slug: 2015-wmcq-top-8-decklists

@@ -2,7 +2,6 @@
 id: jqt2j0m6
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/the-magic-colony-at-pro-tour-osaka
 title: The Magic Colony at Pro Tour Osaka
 published: null
 column_slug: null

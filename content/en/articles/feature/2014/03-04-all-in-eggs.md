@@ -2,7 +2,6 @@
 id: zn72x3fc
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-04-all-in-eggs
 title: All-In Eggs
 published: '2014-03-04'
 column_slug: feature

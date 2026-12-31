@@ -2,7 +2,6 @@
 id: wsckfaf9
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/08-23-magic-online-bug-blog-august-23-2018
 title: Magic Online Bug Blog August 23, 2018
 published: '2018-08-23'
 column_slug: magiconline

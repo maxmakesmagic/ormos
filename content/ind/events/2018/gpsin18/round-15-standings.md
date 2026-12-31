@@ -2,7 +2,6 @@
 id: mct6jdhn
 kind: event
 lang: ind
-path: /ind/events/2018/gpsin18/round-15-standings
 title: Round 15 Standings
 published: '2018-06-21'
 column_slug: null

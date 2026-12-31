@@ -2,7 +2,6 @@
 id: g0nzsdh2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-nathan-russell-vs-dante-rosati
 title: 'Round 6: Nathan Russell vs. Dante Rosati'
 published: '2000-01-01'
 column_slug: event-coverage

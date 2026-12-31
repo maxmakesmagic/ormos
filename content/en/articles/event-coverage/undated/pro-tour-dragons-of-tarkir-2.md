@@ -2,7 +2,6 @@
 id: ec726gzv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-dragons-of-tarkir-2
 title: PRO TOUR DRAGONS OF TARKIR
 published: null
 column_slug: event-coverage

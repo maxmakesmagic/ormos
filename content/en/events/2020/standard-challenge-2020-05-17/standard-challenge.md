@@ -2,7 +2,6 @@
 id: bgkb6p31
 kind: event
 lang: en
-path: /en/events/2020/standard-challenge-2020-05-17/standard-challenge
 title: Standard Challenge
 published: '2020-05-17'
 column_slug: null

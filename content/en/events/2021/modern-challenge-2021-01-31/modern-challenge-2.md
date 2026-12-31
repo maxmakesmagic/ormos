@@ -2,7 +2,6 @@
 id: rq2np5j6
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2021-01-31/modern-challenge-2
 title: Modern Challenge
 published: '2021-01-31'
 column_slug: null

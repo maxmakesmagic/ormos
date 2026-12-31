@@ -2,7 +2,6 @@
 id: 6vge8vb3
 kind: event
 lang: en
-path: /en/events/2003/natus03/grinder-1-decklists
 title: Grinder 1 Decklists
 published: null
 column_slug: null

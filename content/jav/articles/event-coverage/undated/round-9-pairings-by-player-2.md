@@ -2,7 +2,6 @@
 id: w9sz2kp6
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-9-pairings-by-player-2
 title: Round 9 Pairings (by Player)
 published: null
 column_slug: event-coverage

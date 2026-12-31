@@ -2,7 +2,6 @@
 id: ff5eq1cf
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/09-02-round-11-standings-by-player
 title: Round 11 Standings (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

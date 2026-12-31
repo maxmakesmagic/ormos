@@ -2,7 +2,6 @@
 id: mpzr2sn2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-feature-match-round-13-sam-gomersall-vs-daniel-bertelsen
 title: 'Feature Match Round 13: Sam Gomersall vs. Daniel Bertelsen'
 published: '2003-11-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zq3hvws6
 kind: event
 lang: nob
-path: /nob/events/2018/gpmin18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-07-26'
 column_slug: null

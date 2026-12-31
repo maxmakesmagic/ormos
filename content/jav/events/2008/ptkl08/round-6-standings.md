@@ -2,7 +2,6 @@
 id: ex1d1fv3
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wxz4wnev
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/06-25-in-the-cards-part-1
 title: In the Cards, Part 1
 published: '2018-06-25'
 column_slug: makingmagic

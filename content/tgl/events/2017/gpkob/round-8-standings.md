@@ -2,7 +2,6 @@
 id: v3qtbpj2
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-05-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k6mz3rff
 kind: event
 lang: en
-path: /en/events/2017/gpoma17/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-06-03'
 column_slug: null

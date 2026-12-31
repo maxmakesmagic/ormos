@@ -2,7 +2,6 @@
 id: a0zhfpvq
 kind: article
 lang: en
-path: /en/articles/arcana/2012/06-07-some-perspective
 title: Some Perspective
 published: '2012-06-07'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: a0tabjja
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-5-results-by-table-3
 title: Round 5 Results (by Table)
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1xhc1qg4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-08-grand-prix-providence-round-10-results
 title: Grand Prix Providence Round 10 Results
 published: '2013-06-08'
 column_slug: event-coverage

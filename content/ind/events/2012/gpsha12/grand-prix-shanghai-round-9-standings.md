@@ -2,7 +2,6 @@
 id: rf54be0t
 kind: event
 lang: ind
-path: /ind/events/2012/gpsha12/grand-prix-shanghai-round-9-standings
 title: Grand Prix Shanghai Round 9 Standings
 published: '2012-07-28'
 column_slug: null

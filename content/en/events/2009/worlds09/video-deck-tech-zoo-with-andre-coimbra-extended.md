@@ -2,7 +2,6 @@
 id: 17yf4wdq
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-deck-tech-zoo-with-andre-coimbra-extended
 title: 'Video Deck Tech: Zoo with Andre Coimbra (Extended)'
 published: '2009-11-21'
 column_slug: null

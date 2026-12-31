@@ -2,7 +2,6 @@
 id: 1w9axv6d
 kind: event
 lang: ja
-path: /ja/events/2005/gposaka05ja/1w9axv6d
 title: 二年半ぶりのチーム・グランプリ
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jnj7mcts
 kind: event
 lang: en
-path: /en/events/2020/gpmon18/top-8-profiles-of-grand-prix-montreal-2018
 title: Top 8 Profiles of Grand Prix Montreal 2018
 published: '2018-10-07'
 column_slug: null

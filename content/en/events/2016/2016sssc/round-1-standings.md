@@ -2,7 +2,6 @@
 id: xjjbec7e
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-01-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6z0tsmq6
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2013/11-23-grand-prix-kyoto-2013-round-6-standings
 title: Grand Prix Kyoto 2013 Round 6 Standings
 published: '2013-11-23'
 column_slug: event-coverage

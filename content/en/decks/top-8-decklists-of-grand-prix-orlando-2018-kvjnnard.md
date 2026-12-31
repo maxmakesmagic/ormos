@@ -2,7 +2,6 @@
 id: kvjnnard
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-orlando-2018-kvjnnard
 title: Top 8 Decklists of Grand Prix Orlando 2018
 published: 2018-08-12
 event_code: null

@@ -2,7 +2,6 @@
 id: mrv44cre
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-05-28'
 column_slug: null

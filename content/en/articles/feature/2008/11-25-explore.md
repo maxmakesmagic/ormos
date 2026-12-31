@@ -2,7 +2,6 @@
 id: cgdyqcb5
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-25-explore
 title: Explore
 published: '2008-11-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: hw1gzrd0
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-07-round-12-standings
 title: Round 12 Standings
 published: '2003-08-07'
 column_slug: event-coverage

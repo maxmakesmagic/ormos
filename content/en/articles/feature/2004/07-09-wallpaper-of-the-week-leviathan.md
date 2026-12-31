@@ -2,7 +2,6 @@
 id: 3qxctz58
 kind: article
 lang: en
-path: /en/articles/feature/2004/07-09-wallpaper-of-the-week-leviathan
 title: 'Wallpaper of the Week: Leviathan'
 published: '2004-07-09'
 column_slug: feature

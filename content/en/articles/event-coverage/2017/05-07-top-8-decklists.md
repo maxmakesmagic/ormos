@@ -2,7 +2,6 @@
 id: v764fem7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/05-07-top-8-decklists
 title: Top 8 Decklists
 published: '2017-05-07'
 column_slug: event-coverage

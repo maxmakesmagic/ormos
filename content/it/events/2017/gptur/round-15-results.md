@@ -2,7 +2,6 @@
 id: mjrtd0zz
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-09-03'
 column_slug: null

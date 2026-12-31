@@ -2,7 +2,6 @@
 id: 4cs354rg
 kind: event
 lang: nl
-path: /nl/events/2008/gppar08/green-bracket-results-round-2
 title: 'Green Bracket: Results Round 2'
 published: '2008-10-18'
 column_slug: null

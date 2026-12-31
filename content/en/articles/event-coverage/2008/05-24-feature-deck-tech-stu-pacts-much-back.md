@@ -2,7 +2,6 @@
 id: 3h793md0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-feature-deck-tech-stu-pacts-much-back
 title: 'Feature: Deck Tech -- Stu Pacts Much Back?'
 published: '2008-05-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xexsyc23
 kind: event
 lang: nob
-path: /nob/events/2020/gpsc18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-01-04'
 column_slug: null

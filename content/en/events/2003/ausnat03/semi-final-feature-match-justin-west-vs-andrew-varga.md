@@ -2,7 +2,6 @@
 id: 0551z0m5
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/semi-final-feature-match-justin-west-vs-andrew-varga
 title: 'Semi Final Feature Match: Justin West vs Andrew Varga'
 published: null
 column_slug: null

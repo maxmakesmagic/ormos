@@ -2,7 +2,6 @@
 id: r4svge5h
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-01-23'
 column_slug: null

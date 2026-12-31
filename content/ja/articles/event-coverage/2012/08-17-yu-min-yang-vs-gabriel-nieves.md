@@ -2,7 +2,6 @@
 id: pejw41es
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/08-17-yu-min-yang-vs-gabriel-nieves
 title: 決勝・スタンダード：Yu Min Yang(台湾) vs. Gabriel Nieves(プエルトリコ)
 published: '2012-08-17'
 column_slug: event-coverage

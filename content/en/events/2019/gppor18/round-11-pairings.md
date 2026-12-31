@@ -2,7 +2,6 @@
 id: 9kd2dt6r
 kind: event
 lang: en
-path: /en/events/2019/gppor18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-12-06'
 column_slug: null

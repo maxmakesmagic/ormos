@@ -2,7 +2,6 @@
 id: txkrzb25
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2021-10-23/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-10-23'
 column_slug: null

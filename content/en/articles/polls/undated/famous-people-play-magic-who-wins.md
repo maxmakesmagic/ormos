@@ -2,7 +2,6 @@
 id: xmr7gs6e
 kind: article
 lang: en
-path: /en/articles/polls/undated/famous-people-play-magic-who-wins
 title: Famous People Play Magic, Who Wins?
 published: null
 column_slug: polls

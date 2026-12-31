@@ -2,7 +2,6 @@
 id: btq8e3qx
 kind: event
 lang: en
-path: /en/events/2015/2015wc/finals-standings
 title: FINALS STANDINGS
 published: '2015-08-31'
 column_slug: null

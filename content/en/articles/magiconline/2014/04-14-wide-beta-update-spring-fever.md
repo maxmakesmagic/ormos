@@ -2,7 +2,6 @@
 id: 777m36hz
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/04-14-wide-beta-update-spring-fever
 title: 'Wide Beta Update: Spring Fever'
 published: '2014-04-14'
 column_slug: magiconline

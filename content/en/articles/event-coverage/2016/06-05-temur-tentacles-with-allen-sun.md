@@ -2,7 +2,6 @@
 id: 972xe65q
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-05-temur-tentacles-with-allen-sun
 title: Temur Tentacles with Allen Sun
 published: '2016-06-05'
 column_slug: event-coverage

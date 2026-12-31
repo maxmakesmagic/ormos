@@ -2,7 +2,6 @@
 id: xg72h22v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-pro-tour-rookie-of-the-year-standings
 title: 2009 Pro Tour Rookie of the Year Standings
 published: null
 column_slug: event-coverage

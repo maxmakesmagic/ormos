@@ -2,7 +2,6 @@
 id: dyjr442b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-17-grand-prix-manilaround-15-pairings
 title: Grand Prix ManilaRound 15 Pairings
 published: '2012-06-17'
 column_slug: event-coverage

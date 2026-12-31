@@ -2,7 +2,6 @@
 id: 3hpjy2qg
 kind: event
 lang: en
-path: /en/events/2010/m11gameday/magic-2011-game-day-eternal-magic-selangor-malaysia
 title: 'Magic 2011 Game Day: Eternal Magic, Selangor, Malaysia'
 published: null
 column_slug: null

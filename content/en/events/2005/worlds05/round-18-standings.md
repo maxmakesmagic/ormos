@@ -2,7 +2,6 @@
 id: 1zatt2cw
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-18-standings
 title: Round 18 Standings
 published: null
 column_slug: null

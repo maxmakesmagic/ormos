@@ -2,7 +2,6 @@
 id: 0r3bnv6n
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/06-01-stairs-to-infinity
 title: Stairs to Infinity
 published: '2012-06-01'
 column_slug: wallpapers

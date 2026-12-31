@@ -2,7 +2,6 @@
 id: yj1kftdd
 kind: event
 lang: de
-path: /de/events/2008/gpkc08/pairings-round-14
 title: Pairings Round 14
 published: '2008-10-18'
 column_slug: null

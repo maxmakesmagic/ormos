@@ -2,7 +2,6 @@
 id: t1j27tdd
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-19-round-14-pairings
 title: 'Round 14: Pairings'
 published: '2006-02-19'
 column_slug: event-coverage

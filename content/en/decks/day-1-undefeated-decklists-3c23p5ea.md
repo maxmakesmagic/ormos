@@ -2,7 +2,6 @@
 id: 3c23p5ea
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-3c23p5ea
 title: DAY 1 UNDEFEATED DECKLISTS
 published: 2014-12-14
 event_code: null

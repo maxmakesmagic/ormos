@@ -2,7 +2,6 @@
 id: sv1ncdmv
 kind: event
 lang: en
-path: /en/events/2022/pioneer-challenge-2022-03-07/pioneer-challenge-2
 title: Pioneer Challenge
 published: '2022-03-07'
 column_slug: null

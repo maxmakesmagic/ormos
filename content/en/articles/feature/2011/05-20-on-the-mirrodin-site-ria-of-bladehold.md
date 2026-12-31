@@ -2,7 +2,6 @@
 id: va0dvanz
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-20-on-the-mirrodin-site-ria-of-bladehold
 title: 'On the Mirrodin Site: Ria of Bladehold'
 published: '2011-05-20'
 column_slug: feature

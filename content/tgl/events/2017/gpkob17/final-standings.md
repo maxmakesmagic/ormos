@@ -2,7 +2,6 @@
 id: 92ct3fhf
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob17/final-standings
 title: Final Standings
 published: '2017-05-30'
 column_slug: null

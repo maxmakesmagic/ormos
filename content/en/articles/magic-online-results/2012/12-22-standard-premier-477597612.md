@@ -2,7 +2,6 @@
 id: mrny2ts2
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/12-22-standard-premier-477597612
 title: 'Standard Premier #477597612'
 published: '2012-12-22'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: vef416hz
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/04-07-som-block-constructed-daily-225582211
 title: 'SOM Block Constructed Daily #225582211'
 published: '2011-04-07'
 column_slug: magic-online-results

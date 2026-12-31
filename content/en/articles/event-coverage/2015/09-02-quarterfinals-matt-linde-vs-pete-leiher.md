@@ -2,7 +2,6 @@
 id: 7y9xwhfy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinals-matt-linde-vs-pete-leiher
 title: 'Quarterfinals: Matt Linde vs. Pete Leiher'
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nfk6p15j
 kind: event
 lang: en
-path: /en/events/2004/default/cumulative-prize-money-awarded
 title: Cumulative Prize Money Awarded
 published: null
 column_slug: null

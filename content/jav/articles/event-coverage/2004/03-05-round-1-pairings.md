@@ -2,7 +2,6 @@
 id: 8v7expne
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2004/03-05-round-1-pairings
 title: Round 1 Pairings
 published: '2004-03-05'
 column_slug: event-coverage

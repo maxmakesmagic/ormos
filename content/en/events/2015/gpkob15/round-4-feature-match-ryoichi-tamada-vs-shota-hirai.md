@@ -2,7 +2,6 @@
 id: vfnf87vx
 kind: event
 lang: en
-path: /en/events/2015/gpkob15/round-4-feature-match-ryoichi-tamada-vs-shota-hirai
 title: 'Round 4 Feature Match: Ryoichi Tamada vs. Shota Hirai'
 published: '2015-11-20'
 column_slug: null

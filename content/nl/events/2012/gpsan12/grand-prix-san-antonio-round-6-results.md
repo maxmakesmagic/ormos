@@ -2,7 +2,6 @@
 id: dn3hc7wg
 kind: event
 lang: nl
-path: /nl/events/2012/gpsan12/grand-prix-san-antonio-round-6-results
 title: Grand Prix San Antonio Round 6 Results
 published: '2012-11-24'
 column_slug: null

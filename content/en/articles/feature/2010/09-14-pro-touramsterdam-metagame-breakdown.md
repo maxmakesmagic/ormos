@@ -2,7 +2,6 @@
 id: 7smabcb1
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-14-pro-touramsterdam-metagame-breakdown
 title: Pro Tour–Amsterdam Metagame Breakdown
 published: '2010-09-14'
 column_slug: feature

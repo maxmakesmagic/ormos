@@ -2,7 +2,6 @@
 id: 4wp9fm78
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpnii05/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

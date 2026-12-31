@@ -2,7 +2,6 @@
 id: vb2145n6
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/12-24-dear-stybsy-part-two
 title: Dear Stybsy, Part Two
 published: '2015-12-24'
 column_slug: command-tower

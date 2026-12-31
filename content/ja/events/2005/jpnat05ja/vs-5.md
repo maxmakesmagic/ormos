@@ -2,7 +2,6 @@
 id: wy6d9btx
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/vs-5
 title: '準々決勝: 三津家 和彦vs. 諸藤 拓馬'
 published: '2005-09-02'
 column_slug: null

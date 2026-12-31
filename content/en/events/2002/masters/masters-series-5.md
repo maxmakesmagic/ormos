@@ -2,7 +2,6 @@
 id: ss4458v5
 kind: event
 lang: en
-path: /en/events/2002/masters/masters-series-5
 title: Masters Series
 published: null
 column_slug: null

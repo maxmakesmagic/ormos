@@ -2,7 +2,6 @@
 id: ktby6vdj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-diego-ostrovich-orb-opposition-vs-gerardo-godinez-estrada-blue-white
 title: Round 7 - Diego Ostrovich (Orb Opposition) vs. Gerardo Godinez Estrada (Blue/White
   Control)
 published: null

@@ -2,7 +2,6 @@
 id: 9rhpf12d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-sunday-11-45-a-m-inside-the-contender-metagame-with-paulo-vitor-damo-da-rosa
 title: Sunday, 11:45 a.m. - Inside The Contender Metagame With Paulo Vitor Damo da
   Rosa
 published: '2011-09-18'

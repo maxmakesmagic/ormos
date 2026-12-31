@@ -2,7 +2,6 @@
 id: nr1j245f
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-25-into-the-core
 title: Into the Core
 published: '2011-01-25'
 column_slug: arcana

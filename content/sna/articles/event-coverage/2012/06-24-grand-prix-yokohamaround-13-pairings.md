@@ -2,7 +2,6 @@
 id: 8tqebn0h
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2012/06-24-grand-prix-yokohamaround-13-pairings
 title: Grand Prix YokohamaRound 13 Pairings
 published: '2012-06-24'
 column_slug: event-coverage

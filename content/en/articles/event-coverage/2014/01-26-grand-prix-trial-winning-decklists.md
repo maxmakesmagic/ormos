@@ -2,7 +2,6 @@
 id: mf3yyc18
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-26-grand-prix-trial-winning-decklists
 title: Grand Prix Trial Winning Decklists
 published: '2014-01-26'
 column_slug: event-coverage

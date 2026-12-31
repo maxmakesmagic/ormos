@@ -2,7 +2,6 @@
 id: wyfqb6y2
 kind: event
 lang: en
-path: /en/events/2007/ennat06/round-6-feature-match-revenge-of-the-saprolings
 title: 'Round 6 Feature Match: Revenge of the Saprolings'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: azfe7my4
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-15-how-to-choose-your-commander
 title: How to Choose Your Commander
 published: '2017-08-15'
 column_slug: feature

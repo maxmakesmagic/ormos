@@ -2,7 +2,6 @@
 id: ccj82vvh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-limits-2011-season
 title: The Limits 2011 Season
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rwp9s6a5
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/02-12-placing-9th-through-16th-at-pro-tour-oath-of-the-gatewatch
 title: Placing 9th through 16th at Pro Tour Oath of the Gatewatch
 published: '2016-02-12'
 column_slug: organized-play

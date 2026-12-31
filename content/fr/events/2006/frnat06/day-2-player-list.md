@@ -2,7 +2,6 @@
 id: q1ddefza
 kind: event
 lang: fr
-path: /fr/events/2006/frnat06/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

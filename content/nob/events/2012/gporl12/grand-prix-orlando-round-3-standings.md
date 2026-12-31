@@ -2,7 +2,6 @@
 id: 1nam57sk
 kind: event
 lang: nob
-path: /nob/events/2012/gporl12/grand-prix-orlando-round-3-standings
 title: Grand Prix Orlando Round 3 Standings
 published: '2012-01-14'
 column_slug: null

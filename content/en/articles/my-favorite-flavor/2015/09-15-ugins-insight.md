@@ -2,7 +2,6 @@
 id: btwtt9nr
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/09-15-ugins-insight
 title: Ugin's Insight
 published: '2015-09-15'
 column_slug: my-favorite-flavor

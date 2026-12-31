@@ -2,7 +2,6 @@
 id: d9tm5d8t
 kind: event
 lang: it
-path: /it/events/2020/gpliv18/final-standings
 title: Final Standings
 published: '2018-12-10'
 column_slug: null

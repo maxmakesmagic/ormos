@@ -2,7 +2,6 @@
 id: f9qsrccs
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/grand-prix-nashville-round-10-blue-pairings
 title: Grand Prix-Nashville Round 10 Blue Pairings
 published: '2010-11-20'
 column_slug: null

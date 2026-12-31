@@ -2,7 +2,6 @@
 id: 1ytzqfx8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-round-12-token-efforts
 title: 'Round 12: Token Efforts'
 published: '2008-05-24'
 column_slug: event-coverage

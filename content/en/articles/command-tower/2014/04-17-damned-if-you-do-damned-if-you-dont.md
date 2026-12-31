@@ -2,7 +2,6 @@
 id: cppd3nh6
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/04-17-damned-if-you-do-damned-if-you-dont
 title: Damned if You Do, Damned if You Don't
 published: '2014-04-17'
 column_slug: command-tower

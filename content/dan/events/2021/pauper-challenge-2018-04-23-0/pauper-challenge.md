@@ -2,7 +2,6 @@
 id: 3q2tzh38
 kind: event
 lang: dan
-path: /dan/events/2021/pauper-challenge-2018-04-23-0/pauper-challenge
 title: Pauper Challenge
 published: '2018-04-23'
 column_slug: null

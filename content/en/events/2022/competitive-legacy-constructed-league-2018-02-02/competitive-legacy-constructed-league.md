@@ -2,7 +2,6 @@
 id: nsbt1dhj
 kind: event
 lang: en
-path: /en/events/2022/competitive-legacy-constructed-league-2018-02-02/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2018-02-02'
 column_slug: null

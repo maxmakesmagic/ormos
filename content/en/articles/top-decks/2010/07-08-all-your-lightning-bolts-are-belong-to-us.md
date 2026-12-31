@@ -2,7 +2,6 @@
 id: h143ywt4
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/07-08-all-your-lightning-bolts-are-belong-to-us
 title: All Your Lightning Bolts Are Belong to Us
 published: '2010-07-08'
 column_slug: top-decks

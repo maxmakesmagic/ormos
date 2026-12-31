@@ -2,7 +2,6 @@
 id: 103tdhy8
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/04-28-red-remastered
 title: 'Red: Remastered'
 published: '2015-04-28'
 column_slug: reconstructed

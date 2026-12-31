@@ -2,7 +2,6 @@
 id: bxznq35b
 kind: event
 lang: en
-path: /en/events/2022/sealed-thb-block-super-qualifier-2020-04-17/sealed-thb-block-super-qualifier
 title: Sealed THB Block Super Qualifier
 published: '2020-04-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 096fqahd
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/01-05-enter-the-matrix
 title: Enter… The Matrix
 published: '2004-01-05'
 column_slug: makingmagic

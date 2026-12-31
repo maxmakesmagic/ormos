@@ -2,7 +2,6 @@
 id: 7210y2cx
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/11-17-2016-world-magic-cup-faq
 title: 2016 World Magic Cup FAQ
 published: '2016-11-17'
 column_slug: organized-play

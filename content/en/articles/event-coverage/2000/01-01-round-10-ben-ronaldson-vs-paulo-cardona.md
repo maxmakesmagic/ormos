@@ -2,7 +2,6 @@
 id: snnk9d76
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-ben-ronaldson-vs-paulo-cardona
 title: 'Round 10: Ben Ronaldson vs. Paulo Cardona'
 published: '2000-01-01'
 column_slug: event-coverage

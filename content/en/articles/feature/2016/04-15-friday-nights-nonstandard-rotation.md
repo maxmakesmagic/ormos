@@ -2,7 +2,6 @@
 id: 59aye64z
 kind: article
 lang: en
-path: /en/articles/feature/2016/04-15-friday-nights-nonstandard-rotation
 title: 'Friday Nights: Nonstandard Rotation'
 published: '2016-04-15'
 column_slug: feature

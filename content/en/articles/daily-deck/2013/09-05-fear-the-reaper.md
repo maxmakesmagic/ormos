@@ -2,7 +2,6 @@
 id: 8pfhb5ds
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/09-05-fear-the-reaper
 title: Fear the Reaper
 published: '2013-09-05'
 column_slug: daily-deck

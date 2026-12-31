@@ -2,7 +2,6 @@
 id: zhr16jn9
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-8-results-blue-bracket
 title: Round 8 Results (Blue Bracket)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: v3dw1b52
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/03-11-continuing-coverage-event-and-league-compensation
 title: 'Continuing Coverage: Event And League Compensation'
 published: '2004-03-11'
 column_slug: magiconline

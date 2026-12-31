@@ -2,7 +2,6 @@
 id: krnb9jah
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-12-finals-marlon-jacob-avila-gutierrez-orzhov-control-vs-william-huey-jensen
 title: 'Finals: Marlon Jacob Avila Gutierrez (Orzhov Control) vs. William “Huey” Jensen
   (Azorius Control)'
 published: '2013-12-12'

@@ -2,7 +2,6 @@
 id: bvvrx3r8
 kind: event
 lang: es
-path: /es/events/2009/gpsao09/grand-prix-sao-paulo-round-3-pairing
 title: 'Grand-Prix Sao Paulo: Round 3 Pairing'
 published: '2009-06-13'
 column_slug: null

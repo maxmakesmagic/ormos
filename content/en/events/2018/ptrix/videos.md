@@ -2,7 +2,6 @@
 id: 0q3vz304
 kind: event
 lang: en
-path: /en/events/2018/ptrix/videos
 title: Videos
 published: null
 column_slug: null

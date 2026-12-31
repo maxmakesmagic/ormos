@@ -2,7 +2,6 @@
 id: f6bf18np
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/draft-1
 title: Draft 1
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zrjp1fmp
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-08-july-2009-update-bulletin-5
 title: July 2009 Update Bulletin
 published: '2009-07-08'
 column_slug: feature

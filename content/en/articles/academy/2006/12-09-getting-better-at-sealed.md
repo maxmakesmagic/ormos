@@ -2,7 +2,6 @@
 id: 4ac06zxb
 kind: article
 lang: en
-path: /en/articles/academy/2006/12-09-getting-better-at-sealed
 title: Getting Better at Sealed
 published: '2006-12-09'
 column_slug: academy

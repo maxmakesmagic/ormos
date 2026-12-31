@@ -2,7 +2,6 @@
 id: 9pr07tb6
 kind: event
 lang: en
-path: /en/events/2004/gphk04/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

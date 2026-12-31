@@ -2,7 +2,6 @@
 id: rsyy4n0v
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/undated/round-12-standings-by-player
 title: Round 12 Standings (by Player)
 published: null
 column_slug: event-coverage

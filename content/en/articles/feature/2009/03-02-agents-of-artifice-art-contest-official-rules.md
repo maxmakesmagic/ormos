@@ -2,7 +2,6 @@
 id: 4yeafk23
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-02-agents-of-artifice-art-contest-official-rules
 title: Agents of Artifice Art Contest Official Rules
 published: '2009-03-02'
 column_slug: feature

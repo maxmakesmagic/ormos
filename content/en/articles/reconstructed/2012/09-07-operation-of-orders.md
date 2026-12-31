@@ -2,7 +2,6 @@
 id: c54bweqg
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/09-07-operation-of-orders
 title: Operation of Orders
 published: '2012-09-07'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: d81nc285
 kind: event
 lang: en
-path: /en/events/2015/pauper-daily-2015-03-17-0/pauper-daily
 title: Pauper Daily
 published: '2015-03-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fsg8cegq
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/02-22-first-timer-roundtable
 title: First Timer Roundtable
 published: '2013-02-22'
 column_slug: theweekthatwas

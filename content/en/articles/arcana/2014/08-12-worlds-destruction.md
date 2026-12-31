@@ -2,7 +2,6 @@
 id: 2c5jkgsc
 kind: article
 lang: en
-path: /en/articles/arcana/2014/08-12-worlds-destruction
 title: Worlds Destruction
 published: '2014-08-12'
 column_slug: arcana

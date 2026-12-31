@@ -2,7 +2,6 @@
 id: 56a3wrcc
 kind: event
 lang: fr
-path: /fr/events/2002/gprei02/un-gros-bebe
 title: Un gros bébé
 published: null
 column_slug: null

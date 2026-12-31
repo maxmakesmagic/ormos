@@ -2,7 +2,6 @@
 id: psp00ryt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/05-23-day-two-coverage-of-grand-prixbarcelona
 title: Day Two Coverage of Grand Prix–Barcelona
 published: '2009-05-23'
 column_slug: event-coverage

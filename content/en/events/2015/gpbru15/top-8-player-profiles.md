@@ -2,7 +2,6 @@
 id: 119hbask
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2015-11-15'
 column_slug: null

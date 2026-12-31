@@ -2,7 +2,6 @@
 id: 8k5hyf4s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-24-the-3-0s-speak
 title: The 3-0's Speak
 published: '2002-11-24'
 column_slug: event-coverage

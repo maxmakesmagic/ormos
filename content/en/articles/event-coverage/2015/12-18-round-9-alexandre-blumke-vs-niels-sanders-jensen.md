@@ -2,7 +2,6 @@
 id: 00zy4959
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-9-alexandre-blumke-vs-niels-sanders-jensen
 title: 'Round 9: Alexandre Blumke vs. Niels Sanders Jensen'
 published: '2015-12-18'
 column_slug: event-coverage

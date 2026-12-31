@@ -2,7 +2,6 @@
 id: za8wqckf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-31-standard-mono-red-aggro
 title: Standard Mono-Red Aggro
 published: '2015-07-31'
 column_slug: daily-deck

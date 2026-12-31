@@ -2,7 +2,6 @@
 id: rpvs18kf
 kind: event
 lang: en
-path: /en/events/2006/usnat06/feature-the-game-of-the-year-2
 title: 'Feature: The Game of the Year'
 published: null
 column_slug: null

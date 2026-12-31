@@ -2,7 +2,6 @@
 id: v4d5j1m8
 kind: article
 lang: en
-path: /en/articles/feature/2005/04-29-grand-prix-bologna
 title: Grand Prix - Bologna
 published: '2005-04-29'
 column_slug: feature

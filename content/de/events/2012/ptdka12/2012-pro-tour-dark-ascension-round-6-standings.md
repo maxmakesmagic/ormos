@@ -2,7 +2,6 @@
 id: 6dvdcvry
 kind: event
 lang: de
-path: /de/events/2012/ptdka12/2012-pro-tour-dark-ascension-round-6-standings
 title: 2012 Pro Tour Dark Ascension Round 6 Standings
 published: '2012-02-10'
 column_slug: null

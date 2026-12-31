@@ -2,7 +2,6 @@
 id: rh0223p9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-20-worlds-2009-round-8-allied-strategies
 title: 'Worlds 2009 Round 8: Allied Strategies'
 published: '2009-11-20'
 column_slug: event-coverage

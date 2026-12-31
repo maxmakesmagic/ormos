@@ -2,7 +2,6 @@
 id: y7wf370a
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-15-quarterfinals-roundup
 title: QUARTERFINALS ROUNDUP
 published: '2014-06-15'
 column_slug: feature

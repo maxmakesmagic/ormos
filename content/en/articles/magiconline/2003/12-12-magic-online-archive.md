@@ -2,7 +2,6 @@
 id: p8jq3wee
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/12-12-magic-online-archive
 title: Magic Online Archive
 published: '2003-12-12'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: r5c6rrf7
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2013/11-24-grand-prix-kyoto-2013-round-12-results
 title: Grand Prix Kyoto 2013 Round 12 Results
 published: '2013-11-24'
 column_slug: event-coverage

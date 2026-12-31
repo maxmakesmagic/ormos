@@ -2,7 +2,6 @@
 id: a86f3ex8
 kind: event
 lang: es
-path: /es/events/2015/gpmex2015/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-01-31'
 column_slug: null

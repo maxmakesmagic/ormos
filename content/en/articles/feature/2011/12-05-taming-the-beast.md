@@ -2,7 +2,6 @@
 id: wse4133p
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-05-taming-the-beast
 title: Taming the Beast
 published: '2011-12-05'
 column_slug: feature

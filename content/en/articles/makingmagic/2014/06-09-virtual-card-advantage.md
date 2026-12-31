@@ -2,7 +2,6 @@
 id: tbvycjv5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/06-09-virtual-card-advantage
 title: Virtual Card Advantage
 published: '2014-06-09'
 column_slug: makingmagic

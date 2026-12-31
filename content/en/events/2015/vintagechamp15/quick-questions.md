@@ -2,7 +2,6 @@
 id: rf1yjxrk
 kind: event
 lang: en
-path: /en/events/2015/vintagechamp15/quick-questions
 title: Quick Questions
 published: '2015-08-23'
 column_slug: null

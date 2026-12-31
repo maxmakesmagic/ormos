@@ -2,7 +2,6 @@
 id: pf4678z7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-16-round-12-ash-whoopin
 title: 'Round 12: Ash Whoopin'''
 published: '2008-02-16'
 column_slug: event-coverage

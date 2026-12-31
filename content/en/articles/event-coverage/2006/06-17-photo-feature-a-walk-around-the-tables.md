@@ -2,7 +2,6 @@
 id: q0y8f4qa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-photo-feature-a-walk-around-the-tables
 title: 'Photo Feature: A Walk Around the Tables'
 published: '2006-06-17'
 column_slug: event-coverage

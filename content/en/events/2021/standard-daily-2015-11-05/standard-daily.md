@@ -2,7 +2,6 @@
 id: atganhjb
 kind: event
 lang: en
-path: /en/events/2021/standard-daily-2015-11-05/standard-daily
 title: Standard Daily
 published: '2015-11-05'
 column_slug: null

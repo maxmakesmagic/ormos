@@ -2,7 +2,6 @@
 id: 45dgf0qf
 kind: deck
 lang: en
-path: /en/decks/top-16-decklists-45dgf0qf
 title: Top 16 Decklists
 published: 2015-08-16
 event_code: null

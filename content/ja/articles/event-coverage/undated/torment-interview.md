@@ -2,7 +2,6 @@
 id: 33v5kny1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/torment-interview
 title: Torment 雑感 Interview
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2jcxtyf5
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/2-vs
 title: 'ラウンド 2: 森田雅彦 vs. 鹿田暢亮'
 published: null
 column_slug: null

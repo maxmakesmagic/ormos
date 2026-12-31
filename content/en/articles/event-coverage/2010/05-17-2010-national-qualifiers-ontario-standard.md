@@ -2,7 +2,6 @@
 id: p0dksq8d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-17-2010-national-qualifiers-ontario-standard
 title: '2010 National Qualifiers: Ontario, Standard'
 published: '2010-05-17'
 column_slug: event-coverage

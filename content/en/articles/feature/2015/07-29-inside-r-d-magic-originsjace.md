@@ -2,7 +2,6 @@
 id: 9db8dj1r
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-29-inside-r-d-magic-originsjace
 title: 'Inside R&D: Magic Origins—Jace'
 published: '2015-07-29'
 column_slug: feature

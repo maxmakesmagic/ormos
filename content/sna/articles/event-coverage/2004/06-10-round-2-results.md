@@ -2,7 +2,6 @@
 id: 4m93p2c8
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-10-round-2-results
 title: Round 2 Results
 published: '2004-06-10'
 column_slug: event-coverage

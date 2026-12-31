@@ -2,7 +2,6 @@
 id: 48g7rzx7
 kind: event
 lang: en
-path: /en/events/2006/gphiro06/nakamura-freezes-all-opposition
 title: Nakamura Freezes All Opposition
 published: null
 column_slug: null

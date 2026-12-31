@@ -2,7 +2,6 @@
 id: eckkndr6
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/06-20-chronicle-of-bolas-the-first-lesson
 title: 'Chronicle of Bolas: The First Lesson'
 published: '2018-06-20'
 column_slug: magic-story

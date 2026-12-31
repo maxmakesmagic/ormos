@@ -2,7 +2,6 @@
 id: fg56513z
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/round-6-ah-ah-ah-you-didnt-say-the-magic-word
 title: 'Round 6: Ah, Ah, Ah… You Didn''t Say the Magic Word'
 published: null
 column_slug: null

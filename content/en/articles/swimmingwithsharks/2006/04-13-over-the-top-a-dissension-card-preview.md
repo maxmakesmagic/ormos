@@ -2,7 +2,6 @@
 id: 2tfbdmnj
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/04-13-over-the-top-a-dissension-card-preview
 title: 'Over the Top: A Dissension Card Preview'
 published: '2006-04-13'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: r6h1n1br
 kind: event
 lang: it
-path: /it/events/2005/ptlon05/round-10-pods
 title: Round 10 Pods
 published: null
 column_slug: null

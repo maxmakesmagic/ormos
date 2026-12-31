@@ -2,7 +2,6 @@
 id: nk7xgjw0
 kind: deck
 lang: en
-path: /en/decks/mol336715-nk7xgjw0
 title: Magic Online Premier Event Top 8 Decklists (mol336715)
 published: null
 event_code: null

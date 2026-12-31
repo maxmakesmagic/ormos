@@ -2,7 +2,6 @@
 id: x9nz3g8h
 kind: deck
 lang: en
-path: /en/decks/silver-showcase-decklists-x9nz3g8h
 title: Silver Showcase Decklists
 published: 2018-08-04
 event_code: null

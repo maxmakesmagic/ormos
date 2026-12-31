@@ -2,7 +2,6 @@
 id: kvaw86sp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-25-semi-finals
 title: 'Semi-Finals:'
 published: '2004-01-25'
 column_slug: event-coverage

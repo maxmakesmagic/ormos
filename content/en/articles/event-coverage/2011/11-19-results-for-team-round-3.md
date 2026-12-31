@@ -2,7 +2,6 @@
 id: wksem8jn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-results-for-team-round-3
 title: Results for Team Round 3
 published: '2011-11-19'
 column_slug: event-coverage

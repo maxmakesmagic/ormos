@@ -2,7 +2,6 @@
 id: 7gft1g1w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-20-2004-grand-prix-madrid-test-page
 title: 2004 Grand Prix Madrid Test Page
 published: '2004-02-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rte3ay33
 kind: event
 lang: nl
-path: /nl/events/2010/gptor10/round-14-pairings
 title: Round 14 Pairings
 published: '2010-10-23'
 column_slug: null

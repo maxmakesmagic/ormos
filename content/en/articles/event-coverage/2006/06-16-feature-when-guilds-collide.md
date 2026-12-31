@@ -2,7 +2,6 @@
 id: p28x300y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-16-feature-when-guilds-collide
 title: 'Feature: When Guilds Collide'
 published: '2006-06-16'
 column_slug: event-coverage

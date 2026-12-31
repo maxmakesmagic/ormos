@@ -2,7 +2,6 @@
 id: rc8t6r43
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-tokyo-multimedia-college-tokyo-japan
 title: 'Rise of the Eldrazi Game Day: Tokyo Multimedia College, Tokyo, Japan'
 published: null
 column_slug: null

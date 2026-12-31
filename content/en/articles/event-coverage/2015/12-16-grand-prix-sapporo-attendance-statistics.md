@@ -2,7 +2,6 @@
 id: 9x117cb4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-grand-prix-sapporo-attendance-statistics
 title: Grand Prix-Sapporo Attendance Statistics
 published: '2015-12-16'
 column_slug: event-coverage

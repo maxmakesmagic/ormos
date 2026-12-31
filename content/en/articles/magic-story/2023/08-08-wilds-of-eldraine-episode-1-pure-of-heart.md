@@ -2,7 +2,6 @@
 id: 8nhe6fb1
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/08-08-wilds-of-eldraine-episode-1-pure-of-heart
 title: 'Wilds of Eldraine | Episode 1: Pure of Heart'
 published: '2023-08-08'
 column_slug: magic-story

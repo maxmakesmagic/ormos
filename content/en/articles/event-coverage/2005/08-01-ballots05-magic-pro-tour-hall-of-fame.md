@@ -2,7 +2,6 @@
 id: y5rxxv1s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-01-ballots05-magic-pro-tour-hall-of-fame
 title: 'Ballots05 : Magic Pro Tour Hall of Fame'
 published: '2005-08-01'
 column_slug: event-coverage

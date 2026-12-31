@@ -2,7 +2,6 @@
 id: ba5kw411
 kind: event
 lang: de
-path: /de/events/2002/gpham02/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

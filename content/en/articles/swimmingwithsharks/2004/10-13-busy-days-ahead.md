@@ -2,7 +2,6 @@
 id: gd7zjfmz
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/10-13-busy-days-ahead
 title: Busy Days Ahead
 published: '2004-10-13'
 column_slug: swimmingwithsharks

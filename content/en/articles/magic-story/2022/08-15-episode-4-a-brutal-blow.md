@@ -2,7 +2,6 @@
 id: 451amk9y
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/08-15-episode-4-a-brutal-blow
 title: 'Episode 4: A Brutal Blow'
 published: '2022-08-15'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: 012hmkcz
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/deck-tech-dig-through-lightning-with-mikael-magnusson
 title: 'DECK TECH: DIG THROUGH LIGHTNING WITH MIKAEL MAGNUSSON'
 published: '2014-10-26'
 column_slug: null

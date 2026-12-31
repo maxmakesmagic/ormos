@@ -2,7 +2,6 @@
 id: 4c97nekz
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/10-13-draft-1-pods
 title: Draft 1 Pods
 published: '2002-10-13'
 column_slug: event-coverage

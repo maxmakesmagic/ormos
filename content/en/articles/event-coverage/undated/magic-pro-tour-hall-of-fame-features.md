@@ -2,7 +2,6 @@
 id: xqrra769
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-pro-tour-hall-of-fame-features
 title: Magic Pro Tour Hall of Fame Features
 published: null
 column_slug: event-coverage

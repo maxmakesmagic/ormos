@@ -2,7 +2,6 @@
 id: z8e29afa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-06-grand-prix-naples-introduction
 title: Grand Prix Naples Introduction
 published: '2002-04-06'
 column_slug: event-coverage

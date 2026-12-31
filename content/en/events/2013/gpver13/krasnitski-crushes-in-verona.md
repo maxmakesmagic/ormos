@@ -2,7 +2,6 @@
 id: ng3qet4s
 kind: event
 lang: en
-path: /en/events/2013/gpver13/krasnitski-crushes-in-verona
 title: Krasnitski Crushes in Verona
 published: '2013-03-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cfq0sk9e
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-18-round-1-standings
 title: Round 1 Standings
 published: '2006-08-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0bxym9tk
 kind: event
 lang: en
-path: /en/events/2018/gpla18/round-13-results
 title: Round 13 Results
 published: '2018-08-17'
 column_slug: null

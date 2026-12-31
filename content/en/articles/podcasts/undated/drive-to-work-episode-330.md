@@ -2,7 +2,6 @@
 id: wz5584bn
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-330
 title: 'Drive to Work: Episode 330'
 published: null
 column_slug: podcasts

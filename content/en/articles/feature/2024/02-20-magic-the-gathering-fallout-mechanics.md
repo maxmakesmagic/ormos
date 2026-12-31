@@ -2,7 +2,6 @@
 id: aan535h7
 kind: article
 lang: en
-path: /en/articles/feature/2024/02-20-magic-the-gathering-fallout-mechanics
 title: 'Magic: The Gathering® – Fallout® Mechanics'
 published: '2024-02-20'
 column_slug: feature

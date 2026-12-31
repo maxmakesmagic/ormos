@@ -2,7 +2,6 @@
 id: 2ecbmknr
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/final-standings
 title: Final Standings
 published: null
 column_slug: null

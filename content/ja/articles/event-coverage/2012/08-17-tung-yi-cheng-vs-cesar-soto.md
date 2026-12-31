@@ -2,7 +2,6 @@
 id: a77ven2g
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/08-17-tung-yi-cheng-vs-cesar-soto
 title: 決勝・ブロック構築Tung-Yi Cheng(台湾) vs. Cesar Soto(プエルトリコ)
 published: '2012-08-17'
 column_slug: event-coverage

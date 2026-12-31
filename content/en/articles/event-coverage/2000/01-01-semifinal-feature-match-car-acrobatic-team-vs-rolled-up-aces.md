@@ -2,7 +2,6 @@
 id: g1dy9e4m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-feature-match-car-acrobatic-team-vs-rolled-up-aces
 title: 'Semifinal Feature Match: Car Acrobatic Team vs. Rolled-Up Aces'
 published: '2000-01-01'
 column_slug: event-coverage

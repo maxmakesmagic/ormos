@@ -2,7 +2,6 @@
 id: 9grxk27y
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-05-on-the-mirrodin-site-october-30-november-5
 title: 'On the Mirrodin Site: October 30-November 5'
 published: '2010-11-05'
 column_slug: feature

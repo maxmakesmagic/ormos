@@ -2,7 +2,6 @@
 id: mzpt0h2d
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/grand-prix-kansas-city-photo-coverage
 title: Grand Prix Kansas City Photo Coverage
 published: null
 column_slug: null

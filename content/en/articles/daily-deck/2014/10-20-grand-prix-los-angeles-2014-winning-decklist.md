@@ -2,7 +2,6 @@
 id: hrfnm2zr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-20-grand-prix-los-angeles-2014-winning-decklist
 title: Grand Prix Los Angeles 2014 Winning Decklist
 published: '2014-10-20'
 column_slug: daily-deck

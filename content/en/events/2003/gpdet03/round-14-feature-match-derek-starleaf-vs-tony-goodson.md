@@ -2,7 +2,6 @@
 id: jqhs66j6
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/round-14-feature-match-derek-starleaf-vs-tony-goodson
 title: 'Round 14 Feature Match: Derek Starleaf vs. Tony Goodson'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6atx9cw7
 kind: event
 lang: en
-path: /en/events/2007/gpphx06/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

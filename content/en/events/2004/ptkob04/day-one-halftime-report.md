@@ -2,7 +2,6 @@
 id: 1mtzvmh2
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/day-one-halftime-report
 title: 'Day One: Halftime Report'
 published: null
 column_slug: null

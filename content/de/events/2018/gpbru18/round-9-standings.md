@@ -2,7 +2,6 @@
 id: ddq9fcn2
 kind: event
 lang: de
-path: /de/events/2018/gpbru18/round-9-standings
 title: Round 9 Standings
 published: '2018-08-10'
 column_slug: null

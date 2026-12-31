@@ -2,7 +2,6 @@
 id: 6tbqme72
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/08-23-the-great-eight
 title: The Great Eight
 published: '2011-08-23'
 column_slug: seriousfun

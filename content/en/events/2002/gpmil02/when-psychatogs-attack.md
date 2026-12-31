@@ -2,7 +2,6 @@
 id: xza29k5c
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/when-psychatogs-attack
 title: When Psychatogs Attack!
 published: null
 column_slug: null

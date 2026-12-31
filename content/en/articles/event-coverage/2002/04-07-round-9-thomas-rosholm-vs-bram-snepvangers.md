@@ -2,7 +2,6 @@
 id: hn4rxm0b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-round-9-thomas-rosholm-vs-bram-snepvangers
 title: 'Round 9: Thomas Rosholm vs. Bram Snepvangers'
 published: '2002-04-07'
 column_slug: event-coverage

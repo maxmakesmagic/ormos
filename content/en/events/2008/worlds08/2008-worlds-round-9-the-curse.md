@@ -2,7 +2,6 @@
 id: g31115gb
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-round-9-the-curse
 title: '2008 Worlds Round 9: The Curse'
 published: null
 column_slug: null

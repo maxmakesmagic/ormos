@@ -2,7 +2,6 @@
 id: 7daewjw4
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/11-24-2015-magic-online-championship-series
 title: 2015 Magic Online Championship Series
 published: '2014-11-24'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: bkmz184g
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-02-kaladesh-mechanics
 title: Kaladesh Mechanics
 published: '2016-09-02'
 column_slug: feature

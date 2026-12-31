@@ -2,7 +2,6 @@
 id: mxkpwyp9
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpsen10/grand-prix-sendai-round-10-standings
 title: Grand Prix-Sendai Round 10 Standings
 published: '2010-06-04'
 column_slug: null

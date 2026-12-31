@@ -2,7 +2,6 @@
 id: 49wvmnjq
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/12-11-heavyweights
 title: Heavyweights
 published: '2009-12-11'
 column_slug: theweekthatwas

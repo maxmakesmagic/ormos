@@ -2,7 +2,6 @@
 id: szb50d2z
 kind: event
 lang: en
-path: /en/events/2010/gencon10/gen-con-2010
 title: Gen Con 2010
 published: '2010-08-06'
 column_slug: null

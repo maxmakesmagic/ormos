@@ -2,7 +2,6 @@
 id: x2c1rpwz
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-4-ryou-ogura-vs-masashi-oiso
 title: 'Round 4: Ryou Ogura vs. Masashi Oiso'
 published: null
 column_slug: null

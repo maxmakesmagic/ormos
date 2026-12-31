@@ -2,7 +2,6 @@
 id: wpbcgw87
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-finals-marco-blume-vs-matt-linde
 title: 'Finals: Marco Blume vs. Matt Linde'
 published: '2003-08-31'
 column_slug: event-coverage

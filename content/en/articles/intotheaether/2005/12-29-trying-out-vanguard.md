@@ -2,7 +2,6 @@
 id: 5yved2b2
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/12-29-trying-out-vanguard
 title: Trying Out Vanguard
 published: '2005-12-29'
 column_slug: intotheaether

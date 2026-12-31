@@ -2,7 +2,6 @@
 id: ntz4b3cg
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-9-zev-gurwitz-vs-justin-gary
 title: 'Round 9: Zev Gurwitz vs. Justin Gary'
 published: null
 column_slug: null

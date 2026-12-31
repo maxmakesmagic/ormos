@@ -2,7 +2,6 @@
 id: 9xchqrnn
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-06-worldwide-prerelease-fact-sheet
 title: Worldwide Prerelease Fact Sheet
 published: '2005-12-06'
 column_slug: feature

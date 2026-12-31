@@ -2,7 +2,6 @@
 id: j9wkk981
 kind: event
 lang: en
-path: /en/events/2021/legacy-daily-2014-09-22/legacy-daily
 title: Legacy Daily
 published: '2014-09-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mjzfvz58
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/03-17-draft-1-jakub-slemr
 title: 'Draft 1: Jakub Slemr'
 published: '2001-03-17'
 column_slug: event-coverage

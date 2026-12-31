@@ -2,7 +2,6 @@
 id: 0qscd9qw
 kind: event
 lang: en
-path: /en/events/2014/ptktk/semifinals-shaun-mclaren-vs-mike-sigrist
 title: 'SEMIFINALS: SHAUN MCLAREN VS MIKE SIGRIST'
 published: '2014-10-12'
 column_slug: null

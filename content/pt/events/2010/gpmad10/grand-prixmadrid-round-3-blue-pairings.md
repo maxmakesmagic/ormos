@@ -2,7 +2,6 @@
 id: g51vgvsg
 kind: event
 lang: pt
-path: /pt/events/2010/gpmad10/grand-prixmadrid-round-3-blue-pairings
 title: 'Grand Prix–Madrid: Round 3 Blue Pairings'
 published: '2010-02-27'
 column_slug: null

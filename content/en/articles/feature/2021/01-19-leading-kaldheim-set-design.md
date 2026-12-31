@@ -2,7 +2,6 @@
 id: jyay8rhq
 kind: article
 lang: en
-path: /en/articles/feature/2021/01-19-leading-kaldheim-set-design
 title: Leading Kaldheim Set Design
 published: '2021-01-19'
 column_slug: feature

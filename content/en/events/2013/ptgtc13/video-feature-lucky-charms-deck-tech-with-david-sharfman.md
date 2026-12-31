@@ -2,7 +2,6 @@
 id: agnrkc7w
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/video-feature-lucky-charms-deck-tech-with-david-sharfman
 title: 'Video Feature: ''Lucky Charms'' Deck Tech with David Sharfman'
 published: '2013-02-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1hy7mkee
 kind: deck
 lang: en
-path: /en/decks/mol408908-1hy7mkee
 title: Magic Online Premier Event Top 8 Decklists (mol408908)
 published: null
 event_code: null

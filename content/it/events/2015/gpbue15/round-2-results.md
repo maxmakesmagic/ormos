@@ -2,7 +2,6 @@
 id: trs1cgrg
 kind: event
 lang: it
-path: /it/events/2015/gpbue15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-06-27'
 column_slug: null

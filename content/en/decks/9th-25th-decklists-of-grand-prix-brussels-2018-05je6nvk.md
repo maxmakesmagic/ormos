@@ -2,7 +2,6 @@
 id: 05je6nvk
 kind: deck
 lang: en
-path: /en/decks/9th-25th-decklists-of-grand-prix-brussels-2018-05je6nvk
 title: 9th-25th Decklists of Grand Prix Brussels 2018
 published: 2018-08-12
 event_code: null

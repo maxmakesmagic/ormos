@@ -2,7 +2,6 @@
 id: 5mvftqt0
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-27-kamigawa-neon-dynastys-booster-fun-lights-it-up
 title: 'Kamigawa: Neon Dynasty''s Booster Fun Lights It Up'
 published: '2022-01-27'
 column_slug: feature

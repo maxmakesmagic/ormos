@@ -2,7 +2,6 @@
 id: vbpfqt2b
 kind: event
 lang: it
-path: /it/events/2018/gpwar18/round-13-standings
 title: Round 13 Standings
 published: '2018-11-21'
 column_slug: null

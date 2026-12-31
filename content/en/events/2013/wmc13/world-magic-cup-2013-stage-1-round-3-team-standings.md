@@ -2,7 +2,6 @@
 id: x432r1q0
 kind: event
 lang: en
-path: /en/events/2013/wmc13/world-magic-cup-2013-stage-1-round-3-team-standings
 title: World Magic Cup 2013 Stage 1 Round 3 Team Standings
 published: '2013-08-03'
 column_slug: null

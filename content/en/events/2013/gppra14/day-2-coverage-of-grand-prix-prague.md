@@ -2,7 +2,6 @@
 id: ffpaen87
 kind: event
 lang: en
-path: /en/events/2013/gppra14/day-2-coverage-of-grand-prix-prague
 title: Day 2 Coverage of Grand Prix Prague
 published: '2014-01-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zw3gfyar
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-zw3gfyar
 title: Day 1 Undefeated Decklists
 published: 2016-07-31
 event_code: null

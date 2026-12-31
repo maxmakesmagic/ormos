@@ -2,7 +2,6 @@
 id: 6qxz549r
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/pro-tour-gatecrash-round-7-standings
 title: Pro Tour Gatecrash Round 7 Standings
 published: '2013-02-15'
 column_slug: null

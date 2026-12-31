@@ -2,7 +2,6 @@
 id: bbtz1tg0
 kind: article
 lang: en
-path: /en/articles/feature/2020/02-15-announcing-secret-lair-drop-series-theros-stargazing
 title: 'Announcing Secret Lair Drop Series: Theros Stargazing'
 published: '2020-02-15'
 column_slug: feature

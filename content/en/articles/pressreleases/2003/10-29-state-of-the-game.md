@@ -2,7 +2,6 @@
 id: ecz8kmvn
 kind: article
 lang: en
-path: /en/articles/pressreleases/2003/10-29-state-of-the-game
 title: State of the Game
 published: '2003-10-29'
 column_slug: pressreleases

@@ -2,7 +2,6 @@
 id: 3y22hg4e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/06-03-block-white-weenie
 title: Block White Weenie
 published: '2011-06-03'
 column_slug: daily-deck

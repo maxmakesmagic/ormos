@@ -2,7 +2,6 @@
 id: d7vgn5fw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/10-10-grand-prix-sydney-final-standings
 title: 'Grand-Prix Sydney: Final Standings'
 published: '2010-10-10'
 column_slug: event-coverage

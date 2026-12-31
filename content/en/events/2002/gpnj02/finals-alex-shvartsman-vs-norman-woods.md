@@ -2,7 +2,6 @@
 id: dd7w9kw0
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/finals-alex-shvartsman-vs-norman-woods
 title: 'Finals: Alex Shvartsman vs. Norman Woods'
 published: null
 column_slug: null

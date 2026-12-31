@@ -2,7 +2,6 @@
 id: 01n6qyha
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/09-22-my-favorite-draft-variant
 title: My Favorite Draft Variant
 published: '2015-09-22'
 column_slug: my-favorite-flavor

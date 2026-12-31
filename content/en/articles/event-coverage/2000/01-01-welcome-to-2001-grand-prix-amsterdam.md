@@ -2,7 +2,6 @@
 id: c6r31g8e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-welcome-to-2001-grand-prix-amsterdam
 title: Welcome to 2001 Grand Prix Amsterdam
 published: '2000-01-01'
 column_slug: event-coverage

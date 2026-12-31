@@ -2,7 +2,6 @@
 id: nanp0ymm
 kind: article
 lang: en
-path: /en/articles/feature/2016/03-01-changes-to-pro-tour-sunday-playoff-sideboarding
 title: Changes to Pro Tour Sunday Playoff Sideboarding
 published: '2016-03-01'
 column_slug: feature

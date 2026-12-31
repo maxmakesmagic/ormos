@@ -2,7 +2,6 @@
 id: sfkkpm5v
 kind: event
 lang: en
-path: /en/events/2015/gpchi15/semifinals-junya-iyanaga-vs-shougo-sunada
 title: 'Semifinals: Junya Iyanaga vs. Shougo Sunada'
 published: '2015-05-31'
 column_slug: null

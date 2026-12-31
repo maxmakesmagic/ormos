@@ -2,7 +2,6 @@
 id: trgkq5jy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-random-facts-from-nationals
 title: Random Facts from Nationals
 published: '2003-04-27'
 column_slug: event-coverage

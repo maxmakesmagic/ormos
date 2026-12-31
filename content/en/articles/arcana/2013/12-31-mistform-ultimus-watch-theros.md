@@ -2,7 +2,6 @@
 id: 11jn2mwt
 kind: article
 lang: en
-path: /en/articles/arcana/2013/12-31-mistform-ultimus-watch-theros
 title: 'Mistform Ultimus Watch: Theros'
 published: '2013-12-31'
 column_slug: arcana

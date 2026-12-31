@@ -2,7 +2,6 @@
 id: cgvw7xre
 kind: event
 lang: en
-path: /en/events/2013/wc13/magic-2014-draft-pod-1-recap
 title: Magic 2014 Draft Pod 1 Recap
 published: '2013-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fyje7cn6
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2021-02-18/standard-league
 title: Standard League
 published: '2021-02-18'
 column_slug: null

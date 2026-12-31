@@ -2,7 +2,6 @@
 id: 21182yj5
 kind: event
 lang: nob
-path: /nob/events/2013/gpden13/grand-prix-denver-round-2-pairings
 title: Grand Prix Denver Round 2 Pairings
 published: '2013-01-05'
 column_slug: null

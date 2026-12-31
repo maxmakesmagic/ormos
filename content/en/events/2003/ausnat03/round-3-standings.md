@@ -2,7 +2,6 @@
 id: r156ygw5
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

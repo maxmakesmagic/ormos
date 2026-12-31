@@ -2,7 +2,6 @@
 id: 4grrccmp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-4-sol-malka-vs-william-jensen
 title: 'Round 4: Sol Malka vs. William Jensen'
 published: '2002-05-31'
 column_slug: event-coverage

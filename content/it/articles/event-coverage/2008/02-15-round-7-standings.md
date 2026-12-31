@@ -2,7 +2,6 @@
 id: d54j808p
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/02-15-round-7-standings
 title: Round 7 Standings
 published: '2008-02-15'
 column_slug: event-coverage

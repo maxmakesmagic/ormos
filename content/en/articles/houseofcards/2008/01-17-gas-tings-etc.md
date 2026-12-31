@@ -2,7 +2,6 @@
 id: thnymjn1
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/01-17-gas-tings-etc
 title: Gas, 'Tings, Etc.
 published: '2008-01-17'
 column_slug: houseofcards

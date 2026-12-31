@@ -2,7 +2,6 @@
 id: 3tah929c
 kind: event
 lang: en
-path: /en/events/2021/competitive-standard-constructed-league-2016-09-25/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2016-09-25'
 column_slug: null

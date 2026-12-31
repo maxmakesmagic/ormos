@@ -2,7 +2,6 @@
 id: 2rrahx1r
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2008/06-29-quart-de-finale-olivier-ruel-vs-adrien-degaspare
 title: 'Quart de finale: Olivier Ruel vs Adrien Degaspare'
 published: '2008-06-29'
 column_slug: event-coverage

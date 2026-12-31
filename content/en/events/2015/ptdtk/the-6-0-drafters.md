@@ -2,7 +2,6 @@
 id: 8x0k8gtd
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/the-6-0-drafters
 title: The 6-0 Drafters
 published: '2015-04-11'
 column_slug: null

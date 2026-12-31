@@ -2,7 +2,6 @@
 id: y05w7m2p
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/semifinals-shunsuke-kamei-vs-tsuyoshi-fujita
 title: 'Semifinals: Shunsuke Kamei vs. Tsuyoshi Fujita'
 published: null
 column_slug: null

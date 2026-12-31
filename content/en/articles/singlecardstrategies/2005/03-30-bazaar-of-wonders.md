@@ -2,7 +2,6 @@
 id: 1qgkqsxn
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/03-30-bazaar-of-wonders
 title: Bazaar of Wonders
 published: '2005-03-30'
 column_slug: singlecardstrategies

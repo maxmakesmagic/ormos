@@ -2,7 +2,6 @@
 id: gm959qe4
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-ongkecos-hobby-shop-malate-manila-philippines
 title: 'Worldwake Game Day: Ongkeco''s Hobby Shop, Malate, Manila, Philippines'
 published: null
 column_slug: null

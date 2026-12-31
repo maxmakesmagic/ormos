@@ -2,7 +2,6 @@
 id: mx7qzher
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-01-tempt-with-vengeance
 title: Tempt with Vengeance
 published: '2013-11-01'
 column_slug: feature

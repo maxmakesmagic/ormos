@@ -2,7 +2,6 @@
 id: 3ffhp9vg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-duplicate-limited-deck-construction-ryan-fuller
 title: 'Duplicate Limited Deck Construction: Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

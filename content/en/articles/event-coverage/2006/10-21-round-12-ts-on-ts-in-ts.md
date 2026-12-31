@@ -2,7 +2,6 @@
 id: epjg3zms
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-21-round-12-ts-on-ts-in-ts
 title: 'Round 12: TS on TS in TS'
 published: '2006-10-21'
 column_slug: event-coverage

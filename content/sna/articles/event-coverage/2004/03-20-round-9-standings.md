@@ -2,7 +2,6 @@
 id: vfcx6vbn
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-20-round-9-standings
 title: Round 9 Standings
 published: '2004-03-20'
 column_slug: event-coverage

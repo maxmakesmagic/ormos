@@ -2,7 +2,6 @@
 id: we18xve0
 kind: event
 lang: jav
-path: /jav/events/2010/gpsyd10/grand-prix-sydney-round-12-results
 title: 'Grand-Prix Sydney: Round 12 Results'
 published: '2010-10-10'
 column_slug: null

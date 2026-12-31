@@ -2,7 +2,6 @@
 id: 5bgb5hf1
 kind: event
 lang: en
-path: /en/events/2012/gpslc12/grand-prix-salt-lake-city-round-9-pairings
 title: Grand Prix Salt Lake City Round 9 Pairings
 published: '2012-03-31'
 column_slug: null

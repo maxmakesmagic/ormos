@@ -2,7 +2,6 @@
 id: p4pccsm8
 kind: event
 lang: en
-path: /en/events/2013/ptths13/video-deck-tech-green-white-aggro-with-rob-dougherty
 title: 'Video Deck Tech: Green White Aggro with Rob Dougherty'
 published: '2013-10-11'
 column_slug: null

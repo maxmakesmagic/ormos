@@ -2,7 +2,6 @@
 id: 0rbw6enn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-solomon-draft-standings
 title: Solomon Draft Standings
 published: '2000-01-01'
 column_slug: event-coverage

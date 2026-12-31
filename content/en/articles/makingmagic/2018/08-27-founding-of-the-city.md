@@ -2,7 +2,6 @@
 id: aysgndr2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/08-27-founding-of-the-city
 title: Founding of the City
 published: '2018-08-27'
 column_slug: makingmagic

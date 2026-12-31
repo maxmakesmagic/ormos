@@ -2,7 +2,6 @@
 id: saz3dj2r
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-10-standings
 title: Round 10 Standings
 published: '2015-11-01'
 column_slug: null

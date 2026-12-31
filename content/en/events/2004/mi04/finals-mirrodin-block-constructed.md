@@ -2,7 +2,6 @@
 id: tfjwy6v6
 kind: event
 lang: en
-path: /en/events/2004/mi04/finals-mirrodin-block-constructed
 title: 'Finals: Mirrodin Block Constructed'
 published: null
 column_slug: null

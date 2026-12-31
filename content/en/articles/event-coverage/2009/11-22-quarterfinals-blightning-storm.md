@@ -2,7 +2,6 @@
 id: zzv2fb09
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-22-quarterfinals-blightning-storm
 title: 'Quarterfinals: Blightning Storm'
 published: '2009-11-22'
 column_slug: event-coverage

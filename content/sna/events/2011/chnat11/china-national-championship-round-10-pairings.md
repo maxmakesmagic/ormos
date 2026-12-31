@@ -2,7 +2,6 @@
 id: gy19tvq0
 kind: event
 lang: sna
-path: /sna/events/2011/chnat11/china-national-championship-round-10-pairings
 title: China National Championship Round 10 Pairings
 published: '2011-07-01'
 column_slug: null

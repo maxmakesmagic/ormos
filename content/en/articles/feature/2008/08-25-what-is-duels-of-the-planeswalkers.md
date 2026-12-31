@@ -2,7 +2,6 @@
 id: j5rfvg37
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-25-what-is-duels-of-the-planeswalkers
 title: What is Duels of the Planeswalkers?
 published: '2008-08-25'
 column_slug: feature

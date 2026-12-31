@@ -2,7 +2,6 @@
 id: f7g8vqdx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-10-peter-szigeti-vs-dirk-baberowski
 title: 'Round 10: Peter Szigeti vs. Dirk Baberowski'
 published: '2002-05-04'
 column_slug: event-coverage

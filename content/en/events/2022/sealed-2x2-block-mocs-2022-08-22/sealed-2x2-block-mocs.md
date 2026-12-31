@@ -2,7 +2,6 @@
 id: wkmt3g16
 kind: event
 lang: en
-path: /en/events/2022/sealed-2x2-block-mocs-2022-08-22/sealed-2x2-block-mocs
 title: Sealed 2X2 Block MOCS
 published: '2022-08-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f8mr8nj6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-round-8-tsuyoshi-ikeda-vs-matt-linde
 title: 'Round 8: Tsuyoshi Ikeda vs. Matt Linde'
 published: '2003-05-09'
 column_slug: event-coverage

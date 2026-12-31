@@ -2,7 +2,6 @@
 id: tcxcebf4
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/02-20-empyrial-tricks-of-the-trade
 title: Empyrial Tricks of the Trade
 published: '2014-02-20'
 column_slug: command-tower

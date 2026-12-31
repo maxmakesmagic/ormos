@@ -2,7 +2,6 @@
 id: 8z43cwvp
 kind: event
 lang: en
-path: /en/events/2006/kobe06/2006-pro-tourkobe-artists
 title: 2006 Pro Tour–Kobe Artists
 published: null
 column_slug: null

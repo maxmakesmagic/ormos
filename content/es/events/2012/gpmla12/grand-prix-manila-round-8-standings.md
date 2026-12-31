@@ -2,7 +2,6 @@
 id: jc0r74vc
 kind: event
 lang: es
-path: /es/events/2012/gpmla12/grand-prix-manila-round-8-standings
 title: Grand Prix Manila Round 8 Standings
 published: '2012-06-16'
 column_slug: null

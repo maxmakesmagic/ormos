@@ -2,7 +2,6 @@
 id: j03h79xz
 kind: event
 lang: en
-path: /en/events/2017/gppro17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-10-01'
 column_slug: null

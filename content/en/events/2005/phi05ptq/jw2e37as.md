@@ -2,7 +2,6 @@
 id: jw2e37as
 kind: event
 lang: en
-path: /en/events/2005/phi05ptq/jw2e37as
 title: Untitled document
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nzh73c9e
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-3-standings
 title: Grand Prix Bangkok Round 3 Standings
 published: '2013-06-22'
 column_slug: null

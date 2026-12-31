@@ -2,7 +2,6 @@
 id: v0vp23jw
 kind: deck
 lang: en
-path: /en/decks/day-one-undefeated-decklists-v0vp23jw
 title: Day One Undefeated Decklists
 published: 2016-03-06
 event_code: null

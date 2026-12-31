@@ -2,7 +2,6 @@
 id: sdt0xe68
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/06-05-team-spirit
 title: Team Spirit
 published: '2007-06-05'
 column_slug: limitedinformation

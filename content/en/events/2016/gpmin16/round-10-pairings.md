@@ -2,7 +2,6 @@
 id: 6hfvw0rx
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-05-29'
 column_slug: null

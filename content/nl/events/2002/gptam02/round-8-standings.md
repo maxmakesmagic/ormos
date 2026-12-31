@@ -2,7 +2,6 @@
 id: xcv66731
 kind: event
 lang: nl
-path: /nl/events/2002/gptam02/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

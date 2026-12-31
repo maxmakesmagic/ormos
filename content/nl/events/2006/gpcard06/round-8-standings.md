@@ -2,7 +2,6 @@
 id: hkm8war2
 kind: event
 lang: nl
-path: /nl/events/2006/gpcard06/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

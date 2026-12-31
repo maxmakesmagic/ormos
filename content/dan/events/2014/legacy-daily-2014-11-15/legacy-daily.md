@@ -2,7 +2,6 @@
 id: 9r47dj4w
 kind: event
 lang: dan
-path: /dan/events/2014/legacy-daily-2014-11-15/legacy-daily
 title: Legacy Daily
 published: '2014-11-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p5zy557s
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/10-01-house-of-commons-zendikar-edition
 title: 'House of Commons: Zendikar Edition!'
 published: '2009-10-01'
 column_slug: from-the-lab

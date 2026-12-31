@@ -2,7 +2,6 @@
 id: nr3dht9z
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-finals-poor-shark-vs-www-alphabetaunlimited-com
 title: 'Finals: Poor Shark vs. www.AlphaBetaUnlimited.com'
 published: '2000-01-01'
 column_slug: feature

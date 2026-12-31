@@ -2,7 +2,6 @@
 id: zmafjgmx
 kind: event
 lang: dan
-path: /dan/events/2004/gpboc04/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

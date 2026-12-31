@@ -2,7 +2,6 @@
 id: kmghr76q
 kind: event
 lang: en
-path: /en/events/2016/gplon16/grand-prix-london-2016-fact-sheet
 title: GRAND PRIX LONDON 2016 FACT SHEET
 published: null
 column_slug: null

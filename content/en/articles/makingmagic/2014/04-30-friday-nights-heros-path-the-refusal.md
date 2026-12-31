@@ -2,7 +2,6 @@
 id: 4nx0s10r
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/04-30-friday-nights-heros-path-the-refusal
 title: 'Friday Nights: Hero''s Path - "The Refusal"'
 published: '2014-04-30'
 column_slug: makingmagic

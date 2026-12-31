@@ -2,7 +2,6 @@
 id: 0gh9m52d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-09-pro-tour-dark-ascension-qualifier-season-top-8-booster-draft-deck-lists
 title: 'Pro Tour Dark Ascension Qualifier Season: Top 8 Booster Draft Deck Lists'
 published: '2011-11-09'
 column_slug: event-coverage

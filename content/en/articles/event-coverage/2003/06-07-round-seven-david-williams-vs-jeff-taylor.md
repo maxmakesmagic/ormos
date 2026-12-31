@@ -2,7 +2,6 @@
 id: 1na7fb3n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-seven-david-williams-vs-jeff-taylor
 title: 'Round seven: David Williams vs. Jeff Taylor'
 published: '2003-06-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yrwyhf3c
 kind: event
 lang: cat
-path: /cat/events/2002/gpant02/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

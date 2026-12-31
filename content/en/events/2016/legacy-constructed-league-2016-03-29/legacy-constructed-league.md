@@ -2,7 +2,6 @@
 id: zjftwca2
 kind: event
 lang: en
-path: /en/events/2016/legacy-constructed-league-2016-03-29/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-03-29'
 column_slug: null

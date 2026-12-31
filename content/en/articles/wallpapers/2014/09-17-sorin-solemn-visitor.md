@@ -2,7 +2,6 @@
 id: 85xcvyha
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/09-17-sorin-solemn-visitor
 title: Sorin, Solemn Visitor
 published: '2014-09-17'
 column_slug: wallpapers

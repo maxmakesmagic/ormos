@@ -2,7 +2,6 @@
 id: v7k3re30
 kind: event
 lang: dan
-path: /dan/events/2003/gpgot03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

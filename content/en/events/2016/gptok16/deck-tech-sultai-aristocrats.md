@@ -2,7 +2,6 @@
 id: 5mrdxfqx
 kind: event
 lang: en
-path: /en/events/2016/gptok16/deck-tech-sultai-aristocrats
 title: 'Deck Tech: Sultai Aristocrats'
 published: '2016-05-07'
 column_slug: null

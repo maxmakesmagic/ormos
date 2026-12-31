@@ -2,7 +2,6 @@
 id: x0xx5vms
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpgua16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-08-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qbdq9tw8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-results
 title: Round 9 Results
 published: '2000-01-01'
 column_slug: event-coverage

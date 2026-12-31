@@ -2,7 +2,6 @@
 id: 3fbyffkg
 kind: event
 lang: en
-path: /en/events/2016/gppor16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-08-09'
 column_slug: null

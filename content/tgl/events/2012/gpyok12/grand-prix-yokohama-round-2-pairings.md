@@ -2,7 +2,6 @@
 id: p6h0q3sg
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpyok12/grand-prix-yokohama-round-2-pairings
 title: Grand Prix Yokohama Round 2 Pairings
 published: '2012-06-23'
 column_slug: null

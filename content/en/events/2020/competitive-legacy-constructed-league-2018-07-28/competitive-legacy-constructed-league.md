@@ -2,7 +2,6 @@
 id: 2zt3tcag
 kind: event
 lang: en
-path: /en/events/2020/competitive-legacy-constructed-league-2018-07-28/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2018-07-28'
 column_slug: null

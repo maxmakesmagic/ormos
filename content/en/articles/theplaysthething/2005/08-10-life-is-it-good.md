@@ -2,7 +2,6 @@
 id: tbf1dgyy
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/08-10-life-is-it-good
 title: 'Life: Is it Good?'
 published: '2005-08-10'
 column_slug: theplaysthething

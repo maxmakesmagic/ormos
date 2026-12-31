@@ -2,7 +2,6 @@
 id: qm5bcqbv
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/04-17-safari-so-good
 title: Safari, So Good
 published: '2003-04-17'
 column_slug: houseofcards

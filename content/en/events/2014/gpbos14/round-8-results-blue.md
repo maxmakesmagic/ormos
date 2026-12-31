@@ -2,7 +2,6 @@
 id: mb6nh790
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-8-results-blue
 title: ROUND 8 RESULTS - BLUE
 published: '2014-07-27'
 column_slug: null

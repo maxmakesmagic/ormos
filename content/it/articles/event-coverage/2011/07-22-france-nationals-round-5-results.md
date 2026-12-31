@@ -2,7 +2,6 @@
 id: f18yjp88
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/07-22-france-nationals-round-5-results
 title: 'France Nationals: Round 5 Results'
 published: '2011-07-22'
 column_slug: event-coverage

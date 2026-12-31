@@ -2,7 +2,6 @@
 id: rtc9x17b
 kind: event
 lang: en
-path: /en/events/2011/gbnat11/2011-great-britain-national-championship-round-3-results
 title: 2011 Great Britain National Championship - Round 3 Results
 published: '2011-08-19'
 column_slug: null

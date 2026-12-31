@@ -2,7 +2,6 @@
 id: gq62f6d1
 kind: event
 lang: en
-path: /en/events/2010/gptor10/round-4-blue-standings
 title: Round 4 Blue Standings
 published: '2010-10-23'
 column_slug: null

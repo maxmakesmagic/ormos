@@ -2,7 +2,6 @@
 id: pc7t0274
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-13-a-maze-ing-cycle
 title: A-Maze-ing Cycle
 published: '2013-05-13'
 column_slug: feature

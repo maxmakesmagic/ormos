@@ -2,7 +2,6 @@
 id: pg8sdjs5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/06-06-mono-brown-urzatron-2
 title: Mono-Brown Urzatron
 published: '2013-06-06'
 column_slug: daily-deck

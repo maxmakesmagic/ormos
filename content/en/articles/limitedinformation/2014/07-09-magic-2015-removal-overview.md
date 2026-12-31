@@ -2,7 +2,6 @@
 id: 3tbt59yh
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/07-09-magic-2015-removal-overview
 title: Magic 2015 Removal Overview
 published: '2014-07-09'
 column_slug: limitedinformation

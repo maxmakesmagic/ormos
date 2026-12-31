@@ -2,7 +2,6 @@
 id: vfknkj73
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-7-results-3
 title: Round 7 Results
 published: null
 column_slug: null

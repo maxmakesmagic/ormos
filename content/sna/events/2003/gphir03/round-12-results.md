@@ -2,7 +2,6 @@
 id: 47sc1vnf
 kind: event
 lang: sna
-path: /sna/events/2003/gphir03/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

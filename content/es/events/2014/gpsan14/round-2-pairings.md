@@ -2,7 +2,6 @@
 id: 3eg5dzm2
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2014-11-01'
 column_slug: null

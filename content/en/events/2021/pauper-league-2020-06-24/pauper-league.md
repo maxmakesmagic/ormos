@@ -2,7 +2,6 @@
 id: d75kvn3c
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2020-06-24/pauper-league
 title: Pauper League
 published: '2020-06-24'
 column_slug: null

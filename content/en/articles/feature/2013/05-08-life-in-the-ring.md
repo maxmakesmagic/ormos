@@ -2,7 +2,6 @@
 id: 3w8pw8gy
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-08-life-in-the-ring
 title: Life in the Ring
 published: '2013-05-08'
 column_slug: feature

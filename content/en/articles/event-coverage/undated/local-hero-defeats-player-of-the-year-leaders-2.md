@@ -2,7 +2,6 @@
 id: qky33sej
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/local-hero-defeats-player-of-the-year-leaders-2
 title: Local Hero Defeats Player of the Year Leaders!
 published: null
 column_slug: event-coverage

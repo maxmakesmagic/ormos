@@ -2,7 +2,6 @@
 id: pcwc1mb4
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/07-22-grand-prix-columbusround-12-standings
 title: Grand Prix ColumbusRound 12 Standings
 published: '2012-07-22'
 column_slug: event-coverage

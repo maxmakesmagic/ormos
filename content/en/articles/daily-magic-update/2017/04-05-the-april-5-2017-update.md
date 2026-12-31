@@ -2,7 +2,6 @@
 id: sx8qh7j2
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/04-05-the-april-5-2017-update
 title: The April 5, 2017 Update
 published: '2017-04-05'
 column_slug: daily-magic-update

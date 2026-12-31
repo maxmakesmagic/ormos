@@ -2,7 +2,6 @@
 id: pgkhgnmr
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-14-chris-pikula-vs-olivier-ruel
 title: 'Round 14: Chris Pikula vs. Olivier Ruel'
 published: null
 column_slug: null

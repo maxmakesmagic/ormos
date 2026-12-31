@@ -2,7 +2,6 @@
 id: vn9b7fv1
 kind: event
 lang: it
-path: /it/events/2002/masters/masters-series
 title: Masters Series
 published: null
 column_slug: null

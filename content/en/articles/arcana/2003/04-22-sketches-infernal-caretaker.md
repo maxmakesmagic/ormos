@@ -2,7 +2,6 @@
 id: k2knbx4q
 kind: article
 lang: en
-path: /en/articles/arcana/2003/04-22-sketches-infernal-caretaker
 title: 'Sketches: Infernal Caretaker'
 published: '2003-04-22'
 column_slug: arcana

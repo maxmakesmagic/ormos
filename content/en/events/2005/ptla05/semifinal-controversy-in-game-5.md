@@ -2,7 +2,6 @@
 id: b72kwkbx
 kind: event
 lang: en
-path: /en/events/2005/ptla05/semifinal-controversy-in-game-5
 title: 'Semifinal: Controversy in Game 5'
 published: null
 column_slug: null

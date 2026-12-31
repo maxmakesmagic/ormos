@@ -2,7 +2,6 @@
 id: pkgtge6j
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-4-sol-malka-vs-william-jensen
 title: 'Round 4: Sol Malka vs. William Jensen'
 published: null
 column_slug: null

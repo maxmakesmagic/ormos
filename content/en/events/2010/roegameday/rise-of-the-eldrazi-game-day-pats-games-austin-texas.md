@@ -2,7 +2,6 @@
 id: kztpzb9z
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-pats-games-austin-texas
 title: 'Rise of the Eldrazi Game Day: Pat''s Games, Austin, Texas'
 published: null
 column_slug: null

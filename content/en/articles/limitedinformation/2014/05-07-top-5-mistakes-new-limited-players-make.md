@@ -2,7 +2,6 @@
 id: 0y9994et
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/05-07-top-5-mistakes-new-limited-players-make
 title: Top 5 Mistakes New Limited Players Make
 published: '2014-05-07'
 column_slug: limitedinformation

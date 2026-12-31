@@ -2,7 +2,6 @@
 id: zj8hq1h8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-16-round-4-swallow-this
 title: 'Round 4: Swallow This!'
 published: '2006-06-16'
 column_slug: event-coverage

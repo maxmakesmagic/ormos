@@ -2,7 +2,6 @@
 id: bv1rwnyj
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/11-23-2016-world-magic-cup-open-house
 title: 2016 World Magic Cup Open House
 published: '2016-11-23'
 column_slug: organized-play

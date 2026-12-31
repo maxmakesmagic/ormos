@@ -2,7 +2,6 @@
 id: 2stgm6mn
 kind: event
 lang: en
-path: /en/events/2020/ths-block-daily-2014-07-06/ths-block-daily
 title: THS Block Daily
 published: '2014-07-06'
 column_slug: null

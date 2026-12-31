@@ -2,7 +2,6 @@
 id: 15z0s47m
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2016/07-08-eldritch-moon
 title: Eldritch Moon
 published: '2016-07-08'
 column_slug: card-image-gallery

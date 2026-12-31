@@ -2,7 +2,6 @@
 id: bpwm0hd6
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-6-olivier-ruel-vs-rob-dougherty
 title: 'Round 6: Olivier Ruel vs. Rob Dougherty'
 published: null
 column_slug: null

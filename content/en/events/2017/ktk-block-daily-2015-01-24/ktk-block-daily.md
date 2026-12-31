@@ -2,7 +2,6 @@
 id: 8dch58fd
 kind: event
 lang: en
-path: /en/events/2017/ktk-block-daily-2015-01-24/ktk-block-daily
 title: KTK Block Daily
 published: '2015-01-24'
 column_slug: null

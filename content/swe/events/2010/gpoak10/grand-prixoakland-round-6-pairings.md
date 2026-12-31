@@ -2,7 +2,6 @@
 id: xkg3ey97
 kind: event
 lang: swe
-path: /swe/events/2010/gpoak10/grand-prixoakland-round-6-pairings
 title: 'Grand Prix–Oakland: Round 6 Pairings'
 published: '2010-02-13'
 column_slug: null

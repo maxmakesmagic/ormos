@@ -2,7 +2,6 @@
 id: d1fy7mpd
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/11-28-back-to-back
 title: Back to Back
 published: '2008-11-28'
 column_slug: theweekthatwas

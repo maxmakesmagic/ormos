@@ -2,7 +2,6 @@
 id: y7wffwxw
 kind: event
 lang: ja
-path: /ja/events/2004/nagoya04/grand-prix-nagoya
 title: グランプリ名古屋
 published: null
 column_slug: null

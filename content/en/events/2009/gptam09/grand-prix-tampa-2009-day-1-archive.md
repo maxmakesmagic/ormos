@@ -2,7 +2,6 @@
 id: 4kkvgf35
 kind: event
 lang: en
-path: /en/events/2009/gptam09/grand-prix-tampa-2009-day-1-archive
 title: 'Grand Prix Tampa 2009: Day 1 Archive'
 published: '2009-10-24'
 column_slug: null

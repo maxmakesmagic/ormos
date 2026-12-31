@@ -2,7 +2,6 @@
 id: 5sqx41gn
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-10-07'
 column_slug: null

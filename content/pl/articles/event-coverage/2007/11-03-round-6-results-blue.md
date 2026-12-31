@@ -2,7 +2,6 @@
 id: y9z1ygq5
 kind: event
 lang: pl
-path: /pl/articles/event-coverage/2007/11-03-round-6-results-blue
 title: Round 6 Results (Blue)
 published: '2007-11-03'
 column_slug: event-coverage

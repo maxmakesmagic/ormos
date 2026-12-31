@@ -2,7 +2,6 @@
 id: d5468bwg
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-05-28'
 column_slug: null

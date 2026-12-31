@@ -2,7 +2,6 @@
 id: 3pf1v7ka
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/01-14-take-the-oath-take-on-the-tour
 title: Take the Oath, Take On the Tour
 published: '2016-01-14'
 column_slug: organized-play

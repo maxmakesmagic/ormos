@@ -2,7 +2,6 @@
 id: 8y258zjj
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/interview-renaud-libralesso
 title: 'Interview: Renaud Libralesso'
 published: null
 column_slug: null

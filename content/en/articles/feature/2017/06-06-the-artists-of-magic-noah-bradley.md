@@ -2,7 +2,6 @@
 id: 9ze53ysc
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-06-the-artists-of-magic-noah-bradley
 title: 'The Artists of Magic: Noah Bradley'
 published: '2017-06-06'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gz3shqtr
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/08-09-10-on-a-scale-of-1-to-5
 title: 10, on a Scale of 1 to 5
 published: '2007-08-09'
 column_slug: savortheflavor

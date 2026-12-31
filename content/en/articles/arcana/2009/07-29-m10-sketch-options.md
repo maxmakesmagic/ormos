@@ -2,7 +2,6 @@
 id: x28cjs43
 kind: article
 lang: en
-path: /en/articles/arcana/2009/07-29-m10-sketch-options
 title: M10 Sketch Options
 published: '2009-07-29'
 column_slug: arcana

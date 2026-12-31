@@ -2,7 +2,6 @@
 id: bbf1mr7z
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/01-20-grand-prix-bilbao-round-10-pairings
 title: Grand Prix Bilbao Round 10 Pairings
 published: '2013-01-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m01sk1mj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-08-worldwake-game-day-the-games-club-london-england
 title: 'Worldwake Game Day: The Games Club, :London, England'
 published: '2010-03-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: v73jrrt2
 kind: event
 lang: en
-path: /en/events/2002/usnat02/the-decks-of-us-nationals-2002
 title: The Decks of US Nationals 2002
 published: null
 column_slug: null

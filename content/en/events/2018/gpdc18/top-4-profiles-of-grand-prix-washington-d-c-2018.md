@@ -2,7 +2,6 @@
 id: ypfc0eap
 kind: event
 lang: en
-path: /en/events/2018/gpdc18/top-4-profiles-of-grand-prix-washington-d-c-2018
 title: Top 4 Profiles of Grand Prix Washington D.C. 2018
 published: '2018-05-27'
 column_slug: null

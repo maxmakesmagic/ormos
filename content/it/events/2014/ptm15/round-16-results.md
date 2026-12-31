@@ -2,7 +2,6 @@
 id: bn8826cg
 kind: event
 lang: it
-path: /it/events/2014/ptm15/round-16-results
 title: ROUND 16 RESULTS
 published: '2014-08-02'
 column_slug: null

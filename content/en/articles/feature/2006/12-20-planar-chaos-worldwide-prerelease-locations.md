@@ -2,7 +2,6 @@
 id: 029mmyap
 kind: article
 lang: en
-path: /en/articles/feature/2006/12-20-planar-chaos-worldwide-prerelease-locations
 title: Planar Chaos Worldwide Prerelease Locations
 published: '2006-12-20'
 column_slug: feature

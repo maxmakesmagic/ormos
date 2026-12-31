@@ -2,7 +2,6 @@
 id: 8aanfs9v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-07-deck-building-with-ben-stark-2
 title: Deck Building With Ben Stark
 published: '2004-02-07'
 column_slug: event-coverage

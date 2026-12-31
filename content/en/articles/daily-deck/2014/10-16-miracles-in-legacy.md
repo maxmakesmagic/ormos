@@ -2,7 +2,6 @@
 id: tywrtzq4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-16-miracles-in-legacy
 title: Miracles in Legacy
 published: '2014-10-16'
 column_slug: daily-deck

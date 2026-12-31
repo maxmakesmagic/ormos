@@ -2,7 +2,6 @@
 id: r8jpatyp
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/quarti-di-finale-leonard-barbou-vs-bruno-panara
 title: 'QUARTI DI FINALE: Leonard BARBOU vs. Bruno PANARA'
 published: null
 column_slug: null

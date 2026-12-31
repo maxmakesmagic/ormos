@@ -2,7 +2,6 @@
 id: bmm96e37
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/03-28-round-1-results
 title: Round 1 Results
 published: '2003-03-28'
 column_slug: event-coverage

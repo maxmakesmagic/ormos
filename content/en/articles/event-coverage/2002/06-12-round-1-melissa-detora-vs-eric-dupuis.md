@@ -2,7 +2,6 @@
 id: xfs8d6c5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-12-round-1-melissa-detora-vs-eric-dupuis
 title: 'Round 1: Melissa Detora vs. Eric Dupuis'
 published: '2002-06-12'
 column_slug: event-coverage

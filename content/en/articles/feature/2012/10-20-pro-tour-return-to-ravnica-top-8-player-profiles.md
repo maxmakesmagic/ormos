@@ -2,7 +2,6 @@
 id: khc1hnvq
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-20-pro-tour-return-to-ravnica-top-8-player-profiles
 title: Pro Tour Return to Ravnica Top 8 Player Profiles
 published: '2012-10-20'
 column_slug: feature

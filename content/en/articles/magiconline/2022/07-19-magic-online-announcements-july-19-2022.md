@@ -2,7 +2,6 @@
 id: vqa75yj9
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/07-19-magic-online-announcements-july-19-2022
 title: Magic Online Announcements, July 19, 2022
 published: '2022-07-19'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 6pvh47fh
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-07-restoring-balance-to-modern
 title: Restoring Balance to Modern
 published: '2014-03-07'
 column_slug: feature

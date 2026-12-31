@@ -2,7 +2,6 @@
 id: n6cjqf5e
 kind: event
 lang: ja
-path: /ja/events/2003/gphir03/vs-3
 title: 'ファイナル: 藤田 修 vs 東 大陽'
 published: null
 column_slug: null

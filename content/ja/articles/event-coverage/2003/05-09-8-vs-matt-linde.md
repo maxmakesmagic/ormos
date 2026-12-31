@@ -2,7 +2,6 @@
 id: kxct2103
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-09-8-vs-matt-linde
 title: 'ラウンド 8: 池田剛 vs.Matt Linde'
 published: '2003-05-09'
 column_slug: event-coverage

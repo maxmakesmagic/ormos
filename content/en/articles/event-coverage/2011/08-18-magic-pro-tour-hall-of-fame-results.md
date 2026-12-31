@@ -2,7 +2,6 @@
 id: hq5ggym1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-18-magic-pro-tour-hall-of-fame-results
 title: Magic Pro Tour Hall of Fame Results
 published: '2011-08-18'
 column_slug: event-coverage

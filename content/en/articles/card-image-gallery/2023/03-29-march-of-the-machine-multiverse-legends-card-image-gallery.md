@@ -2,7 +2,6 @@
 id: cff2r2m3
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2023/03-29-march-of-the-machine-multiverse-legends-card-image-gallery
 title: March of the Machine Multiverse Legends Card Image Gallery
 published: '2023-03-29'
 column_slug: card-image-gallery

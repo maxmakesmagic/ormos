@@ -2,7 +2,6 @@
 id: r3c75fs3
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-10-07'
 column_slug: null

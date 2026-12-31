@@ -2,7 +2,6 @@
 id: q35f3c9a
 kind: event
 lang: es
-path: /es/articles/event-coverage/2007/10-14-round-11-results
 title: Round 11 Results
 published: '2007-10-14'
 column_slug: event-coverage

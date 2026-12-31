@@ -2,7 +2,6 @@
 id: 0w0zr6a2
 kind: event
 lang: en
-path: /en/events/2016/gppor16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-08-09'
 column_slug: null

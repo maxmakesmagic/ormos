@@ -2,7 +2,6 @@
 id: c4sm37m7
 kind: event
 lang: it
-path: /it/events/2012/tpc12/final-standings-by-format
 title: Final Standings by Format
 published: '2012-08-31'
 column_slug: null

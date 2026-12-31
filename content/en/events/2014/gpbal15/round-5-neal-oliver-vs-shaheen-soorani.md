@@ -2,7 +2,6 @@
 id: admv9bar
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-5-neal-oliver-vs-shaheen-soorani
 title: 'ROUND 5: NEAL OLIVER VS. SHAHEEN SOORANI'
 published: '2014-12-14'
 column_slug: null

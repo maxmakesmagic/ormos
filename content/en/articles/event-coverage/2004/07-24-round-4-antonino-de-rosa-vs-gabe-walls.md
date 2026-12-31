@@ -2,7 +2,6 @@
 id: ge4wz5n0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-24-round-4-antonino-de-rosa-vs-gabe-walls
 title: 'Round 4: Antonino De Rosa vs. Gabe Walls'
 published: '2004-07-24'
 column_slug: event-coverage

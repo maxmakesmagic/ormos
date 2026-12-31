@@ -2,7 +2,6 @@
 id: zbyaanz5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-28-round-5-angels-and-witches
 title: 'Round 5: Angels and Witches'
 published: '2010-05-28'
 column_slug: event-coverage

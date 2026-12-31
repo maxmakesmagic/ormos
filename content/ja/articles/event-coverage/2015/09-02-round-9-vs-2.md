@@ -2,7 +2,6 @@
 id: nqdtvf3e
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2015/09-02-round-9-vs-2
 title: 'Round 9: 森雅也 vs. 塩津龍馬'
 published: '2015-09-02'
 column_slug: event-coverage

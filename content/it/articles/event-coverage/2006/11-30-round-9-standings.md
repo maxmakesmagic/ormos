@@ -2,7 +2,6 @@
 id: c4we8hss
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/11-30-round-9-standings
 title: Round 9 Standings
 published: '2006-11-30'
 column_slug: event-coverage

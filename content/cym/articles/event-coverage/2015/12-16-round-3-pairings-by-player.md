@@ -2,7 +2,6 @@
 id: 7knsmrw2
 kind: event
 lang: cym
-path: /cym/articles/event-coverage/2015/12-16-round-3-pairings-by-player
 title: Round 3 Pairings By Player
 published: '2015-12-16'
 column_slug: event-coverage

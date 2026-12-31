@@ -2,7 +2,6 @@
 id: z2ehetf4
 kind: event
 lang: it
-path: /it/events/2018/ptdom/round-2-pairings
 title: Round 2 Pairings
 published: '2018-05-30'
 column_slug: null

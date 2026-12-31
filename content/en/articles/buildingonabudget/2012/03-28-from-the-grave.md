@@ -2,7 +2,6 @@
 id: 0a7j0kx0
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/03-28-from-the-grave
 title: From the Grave
 published: '2012-03-28'
 column_slug: buildingonabudget

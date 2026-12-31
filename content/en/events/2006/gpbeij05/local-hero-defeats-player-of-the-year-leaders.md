@@ -2,7 +2,6 @@
 id: 0kjptd25
 kind: event
 lang: en
-path: /en/events/2006/gpbeij05/local-hero-defeats-player-of-the-year-leaders
 title: Local Hero Defeats Player of the Year Leaders!
 published: null
 column_slug: null

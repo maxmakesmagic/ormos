@@ -2,7 +2,6 @@
 id: tqvaarx6
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/quarterfinals-beats-and-balloons
 title: 'Quarterfinals: Beats and Balloons'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jz3q1h28
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-21-round-14-standings
 title: Round 14 Standings
 published: '2004-03-21'
 column_slug: event-coverage

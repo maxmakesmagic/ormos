@@ -2,7 +2,6 @@
 id: nkjffm31
 kind: event
 lang: en
-path: /en/events/2015/modern-premier-2014-08-04/modern-premier
 title: Modern Premier
 published: '2014-08-04'
 column_slug: null

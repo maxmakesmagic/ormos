@@ -2,7 +2,6 @@
 id: hwbh0fmb
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/08-27-magic-online-bug-blog-august-27-2015
 title: Magic Online Bug Blog August 27, 2015
 published: '2015-08-27'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: aszx5whq
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/aszx5whq
 title: Untitled document
 published: null
 column_slug: null

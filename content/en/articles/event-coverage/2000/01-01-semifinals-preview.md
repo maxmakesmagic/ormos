@@ -2,7 +2,6 @@
 id: kn60svmq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-preview
 title: Semifinals Preview
 published: '2000-01-01'
 column_slug: event-coverage

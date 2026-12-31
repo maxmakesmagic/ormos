@@ -2,7 +2,6 @@
 id: 0ahwg5k5
 kind: event
 lang: it
-path: /it/events/2013/ptthe/pro-tour-theros-round-5-results
 title: Pro Tour Theros Round 5 Results
 published: '2013-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t2n758jw
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2014-09-07'
 column_slug: null

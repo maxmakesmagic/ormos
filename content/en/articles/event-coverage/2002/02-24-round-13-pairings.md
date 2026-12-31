@@ -2,7 +2,6 @@
 id: fhsw2n2p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-round-13-pairings
 title: Round 13 Pairings
 published: '2002-02-24'
 column_slug: event-coverage

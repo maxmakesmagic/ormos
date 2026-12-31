@@ -2,7 +2,6 @@
 id: 0sbw3kzc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-14-david-brucker-vs-fabio-reinhardt
 title: 'Round 14: David Brucker vs. Fabio Reinhardt'
 published: '2003-01-18'
 column_slug: event-coverage

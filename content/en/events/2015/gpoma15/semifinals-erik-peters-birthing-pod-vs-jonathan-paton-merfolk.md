@@ -2,7 +2,6 @@
 id: jrhz14t5
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/semifinals-erik-peters-birthing-pod-vs-jonathan-paton-merfolk
 title: 'Semifinals: Erik Peters (Birthing Pod) vs Jonathan Paton (Merfolk)'
 published: '2015-01-12'
 column_slug: null

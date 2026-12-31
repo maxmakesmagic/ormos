@@ -2,7 +2,6 @@
 id: dmxnp5fk
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/07-03-rules-interrupted
 title: Rules, Interrupted
 published: '2002-07-03'
 column_slug: uncommonknowledge

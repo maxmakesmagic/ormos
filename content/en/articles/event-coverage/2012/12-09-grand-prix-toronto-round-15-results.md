@@ -2,7 +2,6 @@
 id: 5tnhz8vp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/12-09-grand-prix-toronto-round-15-results
 title: Grand Prix Toronto Round 15 Results
 published: '2012-12-09'
 column_slug: event-coverage

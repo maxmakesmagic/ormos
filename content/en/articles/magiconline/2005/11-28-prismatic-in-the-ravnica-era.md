@@ -2,7 +2,6 @@
 id: nt1c3fyc
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/11-28-prismatic-in-the-ravnica-era
 title: Prismatic in the Ravnica Era
 published: '2005-11-28'
 column_slug: magiconline

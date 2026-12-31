@@ -2,7 +2,6 @@
 id: pwqhsyhr
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-12-top-8-decks
 title: Top 8 Decks
 published: '2012-02-12'
 column_slug: organized-play

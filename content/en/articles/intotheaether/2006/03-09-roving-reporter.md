@@ -2,7 +2,6 @@
 id: 3t2pp9pt
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/03-09-roving-reporter
 title: Roving Reporter
 published: '2006-03-09'
 column_slug: intotheaether

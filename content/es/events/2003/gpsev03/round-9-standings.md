@@ -2,7 +2,6 @@
 id: fa9wqxp8
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

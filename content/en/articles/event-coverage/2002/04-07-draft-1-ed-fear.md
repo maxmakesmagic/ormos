@@ -2,7 +2,6 @@
 id: mn2qxza3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-draft-1-ed-fear
 title: 'Draft 1: Ed Fear'
 published: '2002-04-07'
 column_slug: event-coverage

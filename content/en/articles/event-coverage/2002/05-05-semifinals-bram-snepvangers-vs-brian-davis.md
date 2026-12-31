@@ -2,7 +2,6 @@
 id: 1y2b3gy0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-05-semifinals-bram-snepvangers-vs-brian-davis
 title: 'Semifinals: Bram Snepvangers vs. Brian Davis'
 published: '2002-05-05'
 column_slug: event-coverage

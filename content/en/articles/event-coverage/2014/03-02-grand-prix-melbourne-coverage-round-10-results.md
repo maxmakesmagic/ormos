@@ -2,7 +2,6 @@
 id: pccx7kv9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-02-grand-prix-melbourne-coverage-round-10-results
 title: Grand Prix Melbourne Coverage Round 10 Results
 published: '2014-03-02'
 column_slug: event-coverage

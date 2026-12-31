@@ -2,7 +2,6 @@
 id: zxsqsn6c
 kind: event
 lang: nob
-path: /nob/events/2015/gpwis15/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-10-10'
 column_slug: null

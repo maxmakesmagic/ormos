@@ -2,7 +2,6 @@
 id: 1sg6esnx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/04-25-pt-kobe-champion
 title: PT Kobe Champion
 published: '2011-04-25'
 column_slug: daily-deck

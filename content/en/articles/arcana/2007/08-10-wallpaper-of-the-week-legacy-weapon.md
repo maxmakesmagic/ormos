@@ -2,7 +2,6 @@
 id: 1jn35x8j
 kind: article
 lang: en
-path: /en/articles/arcana/2007/08-10-wallpaper-of-the-week-legacy-weapon
 title: 'Wallpaper of the Week: Legacy Weapon'
 published: '2007-08-10'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: cpjdma1p
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/04-29-mtg-arena-announcements-april-29-2024
 title: MTG Arena Announcements – April 29, 2024
 published: '2024-04-29'
 column_slug: mtg-arena

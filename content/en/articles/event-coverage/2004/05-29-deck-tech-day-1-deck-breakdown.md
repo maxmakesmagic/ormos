@@ -2,7 +2,6 @@
 id: b1ag1avv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-29-deck-tech-day-1-deck-breakdown
 title: 'Deck Tech: Day 1 Deck Breakdown'
 published: '2004-05-29'
 column_slug: event-coverage

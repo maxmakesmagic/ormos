@@ -2,7 +2,6 @@
 id: czm7b3n2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/08-07-nauseating
 title: Nauseating
 published: '2012-08-07'
 column_slug: daily-deck

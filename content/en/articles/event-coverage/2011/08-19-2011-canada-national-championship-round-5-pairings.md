@@ -2,7 +2,6 @@
 id: wdfmqwvy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-19-2011-canada-national-championship-round-5-pairings
 title: 2011 Canada National Championship - Round 5 Pairings
 published: '2011-08-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 66k88e1t
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-17-round-7-a-delver-mirror
 title: 'Round 7: A Delver Mirror'
 published: '2012-08-17'
 column_slug: organized-play

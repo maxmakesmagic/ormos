@@ -2,7 +2,6 @@
 id: dampdxhx
 kind: event
 lang: en
-path: /en/events/2022/modern-daily-2014-06-09/modern-daily
 title: Modern Daily
 published: '2014-06-09'
 column_slug: null

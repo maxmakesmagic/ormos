@@ -2,7 +2,6 @@
 id: kth19aq5
 kind: event
 lang: en
-path: /en/events/2013/miami13/grand-prix-miami-2013-trials
 title: Grand Prix Miami 2013 Trials
 published: null
 column_slug: null

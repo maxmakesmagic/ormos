@@ -2,7 +2,6 @@
 id: ce4v0nba
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/01-12-the-jan-12-2016-update
 title: The Jan. 12, 2016 Update
 published: '2016-01-12'
 column_slug: daily-magic-update

@@ -2,7 +2,6 @@
 id: whc90dcr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/05-25-phy-sligh
 title: Phy Sligh
 published: '2011-05-25'
 column_slug: daily-deck

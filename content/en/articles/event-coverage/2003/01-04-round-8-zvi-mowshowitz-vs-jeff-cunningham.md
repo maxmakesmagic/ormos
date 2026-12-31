@@ -2,7 +2,6 @@
 id: fqqvydx2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-round-8-zvi-mowshowitz-vs-jeff-cunningham
 title: 'Round 8: Zvi Mowshowitz vs. Jeff Cunningham'
 published: '2003-01-04'
 column_slug: event-coverage

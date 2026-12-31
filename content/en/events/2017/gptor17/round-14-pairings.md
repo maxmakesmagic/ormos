@@ -2,7 +2,6 @@
 id: mk8d0nrd
 kind: event
 lang: en
-path: /en/events/2017/gptor17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-07-23'
 column_slug: null

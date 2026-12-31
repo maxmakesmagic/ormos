@@ -2,7 +2,6 @@
 id: 1jw69q3s
 kind: article
 lang: en
-path: /en/articles/feature/2002/09-25-preconstructed-to-constructed
 title: Preconstructed to Constructed
 published: '2002-09-25'
 column_slug: feature

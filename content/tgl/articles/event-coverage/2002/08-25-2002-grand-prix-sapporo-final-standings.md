@@ -2,7 +2,6 @@
 id: bzzd00t2
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-25-2002-grand-prix-sapporo-final-standings
 title: 2002 Grand Prix Sapporo Final Standings
 published: '2002-08-25'
 column_slug: event-coverage

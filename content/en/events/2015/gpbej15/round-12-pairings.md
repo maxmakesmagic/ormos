@@ -2,7 +2,6 @@
 id: v7za8nba
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/round-12-pairings
 title: Round 12 Pairings
 published: '2015-10-25'
 column_slug: null

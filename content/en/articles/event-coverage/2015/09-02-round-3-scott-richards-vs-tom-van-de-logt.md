@@ -2,7 +2,6 @@
 id: n0rmb8dk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-3-scott-richards-vs-tom-van-de-logt
 title: 'Round 3: Scott Richards vs. Tom van de Logt'
 published: '2015-09-02'
 column_slug: event-coverage

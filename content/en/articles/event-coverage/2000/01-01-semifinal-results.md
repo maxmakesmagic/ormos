@@ -2,7 +2,6 @@
 id: 6fe6gm12
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-results
 title: Semifinal Results
 published: '2000-01-01'
 column_slug: event-coverage

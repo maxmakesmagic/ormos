@@ -2,7 +2,6 @@
 id: 5z4pk3kd
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/05-18-i-am-avacyn
 title: I Am Avacyn
 published: '2016-05-18'
 column_slug: magic-story

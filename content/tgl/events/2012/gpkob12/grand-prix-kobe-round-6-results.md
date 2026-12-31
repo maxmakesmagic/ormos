@@ -2,7 +2,6 @@
 id: 9g9cchc1
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpkob12/grand-prix-kobe-round-6-results
 title: Grand Prix Kobe Round 6 Results
 published: '2012-02-18'
 column_slug: null

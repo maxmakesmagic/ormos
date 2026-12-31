@@ -2,7 +2,6 @@
 id: 0kazabec
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/06-01-flames-of-the-blood-hand
 title: Flames of the Blood Hand
 published: '2005-06-01'
 column_slug: singlecardstrategies

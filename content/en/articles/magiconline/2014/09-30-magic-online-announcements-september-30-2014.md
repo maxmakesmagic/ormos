@@ -2,7 +2,6 @@
 id: gc3zfesd
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/09-30-magic-online-announcements-september-30-2014
 title: Magic Online Announcements September 30, 2014
 published: '2014-09-30'
 column_slug: magiconline

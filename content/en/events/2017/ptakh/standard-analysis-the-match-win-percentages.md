@@ -2,7 +2,6 @@
 id: e7zdv67r
 kind: event
 lang: en
-path: /en/events/2017/ptakh/standard-analysis-the-match-win-percentages
 title: 'Standard Analysis: The Match-Win Percentages'
 published: '2017-05-14'
 column_slug: null

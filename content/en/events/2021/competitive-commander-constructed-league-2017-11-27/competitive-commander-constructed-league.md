@@ -2,7 +2,6 @@
 id: wxntch38
 kind: event
 lang: en
-path: /en/events/2021/competitive-commander-constructed-league-2017-11-27/competitive-commander-constructed-league
 title: Competitive Commander Constructed League
 published: '2017-11-27'
 column_slug: null

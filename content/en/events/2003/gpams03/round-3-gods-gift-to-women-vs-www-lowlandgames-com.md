@@ -2,7 +2,6 @@
 id: 5rm0pmdk
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-3-gods-gift-to-women-vs-www-lowlandgames-com
 title: 'Round 3: God''s Gift to Women vs. www.lowlandgames.com'
 published: null
 column_slug: null

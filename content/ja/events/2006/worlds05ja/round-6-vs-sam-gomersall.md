@@ -2,7 +2,6 @@
 id: vddrgmnr
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-6-vs-sam-gomersall
 title: 'Round 6: 黒田 正城（大阪）vs. Sam Gomersall（イングランド）'
 published: null
 column_slug: null

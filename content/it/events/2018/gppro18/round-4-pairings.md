@@ -2,7 +2,6 @@
 id: wkw2pa98
 kind: event
 lang: it
-path: /it/events/2018/gppro18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-08-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: c8y3qqe0
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-round-2-feature-match-julien-le-loeuff-vs-johan-franzen
 title: 'Round 2 Feature Match: Julien Le Loeuff vs. Johan Franzen'
 published: '2000-01-01'
 column_slug: event-coverage

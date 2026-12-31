@@ -2,7 +2,6 @@
 id: vb0peykx
 kind: event
 lang: jav
-path: /jav/events/2014/gpsha14/final-standings
 title: FINAL STANDINGS
 published: '2014-10-08'
 column_slug: null

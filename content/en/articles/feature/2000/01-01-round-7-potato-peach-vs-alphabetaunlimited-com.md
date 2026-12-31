@@ -2,7 +2,6 @@
 id: djkbcg9e
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-7-potato-peach-vs-alphabetaunlimited-com
 title: 'Round 7: Potato Peach vs. AlphaBetaUnlimited.com'
 published: '2000-01-01'
 column_slug: feature

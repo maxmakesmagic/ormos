@@ -2,7 +2,6 @@
 id: a4bdrwt4
 kind: event
 lang: en
-path: /en/events/2003/ptno03/ymgs-reign-of-fire
 title: YMG's Reign of Fire
 published: null
 column_slug: null

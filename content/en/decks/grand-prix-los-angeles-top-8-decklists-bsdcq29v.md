@@ -2,7 +2,6 @@
 id: bsdcq29v
 kind: deck
 lang: en
-path: /en/decks/grand-prix-los-angeles-top-8-decklists-bsdcq29v
 title: Grand Prix Los Angeles Top 8 Decklists
 published: 2018-08-20
 event_code: null

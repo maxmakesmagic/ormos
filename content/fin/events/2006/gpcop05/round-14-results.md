@@ -2,7 +2,6 @@
 id: 0gwge5rw
 kind: event
 lang: fin
-path: /fin/events/2006/gpcop05/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

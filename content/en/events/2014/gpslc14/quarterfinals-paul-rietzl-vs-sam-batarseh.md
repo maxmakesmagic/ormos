@@ -2,7 +2,6 @@
 id: 599a0jk2
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/quarterfinals-paul-rietzl-vs-sam-batarseh
 title: 'QUARTERFINALS: PAUL RIETZL VS. SAM BATARSEH'
 published: '2014-09-08'
 column_slug: null

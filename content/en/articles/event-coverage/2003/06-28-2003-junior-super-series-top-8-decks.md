@@ -2,7 +2,6 @@
 id: zp1h718z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-2003-junior-super-series-top-8-decks
 title: 2003 Junior Super Series Top 8 Decks
 published: '2003-06-28'
 column_slug: event-coverage

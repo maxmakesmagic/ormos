@@ -2,7 +2,6 @@
 id: z49mjm25
 kind: event
 lang: de
-path: /de/events/2014/gputr14/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2014-08-09'
 column_slug: null

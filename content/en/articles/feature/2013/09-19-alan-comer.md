@@ -2,7 +2,6 @@
 id: 9y6zza2k
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-19-alan-comer
 title: Alan Comer
 published: '2013-09-19'
 column_slug: feature

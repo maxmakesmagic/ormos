@@ -2,7 +2,6 @@
 id: fnhwhs37
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/06-01-san-juan-champ
 title: San Juan Champ
 published: '2010-06-01'
 column_slug: daily-deck

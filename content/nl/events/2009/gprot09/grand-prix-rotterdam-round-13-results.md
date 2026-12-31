@@ -2,7 +2,6 @@
 id: f927qpm0
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-13-results
 title: 'Grand-Prix Rotterdam: Round 13 Results'
 published: '2009-02-21'
 column_slug: null

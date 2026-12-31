@@ -2,7 +2,6 @@
 id: sjgv8z59
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-20-round-6-pairings
 title: Round 6 Pairings
 published: '2006-10-20'
 column_slug: event-coverage

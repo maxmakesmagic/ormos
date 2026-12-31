@@ -2,7 +2,6 @@
 id: 9fsn7njv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-01-june-1-2007-dci-banned-and-restricted-list-announcement-magic-the-gathering
 title: 'June 1, 2007 DCI Banned and Restricted List Announcement -- Magic: The Gathering'
 published: '2007-06-01'
 column_slug: event-coverage

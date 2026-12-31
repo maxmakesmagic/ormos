@@ -2,7 +2,6 @@
 id: qa4tbdbc
 kind: article
 lang: en
-path: /en/articles/feature/2021/02-16-black-is-magic-product-details
 title: Black Is Magic Product Details
 published: '2021-02-16'
 column_slug: feature

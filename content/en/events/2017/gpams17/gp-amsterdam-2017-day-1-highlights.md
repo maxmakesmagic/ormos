@@ -2,7 +2,6 @@
 id: fje6gy3p
 kind: event
 lang: en
-path: /en/events/2017/gpams17/gp-amsterdam-2017-day-1-highlights
 title: GP Amsterdam 2017 Day 1 Highlights
 published: '2017-06-03'
 column_slug: null

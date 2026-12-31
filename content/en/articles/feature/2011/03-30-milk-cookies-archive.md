@@ -2,7 +2,6 @@
 id: dcw2kwte
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-30-milk-cookies-archive
 title: Milk & Cookies Archive
 published: '2011-03-30'
 column_slug: feature

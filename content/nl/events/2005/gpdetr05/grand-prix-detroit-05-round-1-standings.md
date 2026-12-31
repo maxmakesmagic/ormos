@@ -2,7 +2,6 @@
 id: fys6grgr
 kind: event
 lang: nl
-path: /nl/events/2005/gpdetr05/grand-prix-detroit-05-round-1-standings
 title: Grand Prix Detroit 05 - Round 1 Standings
 published: null
 column_slug: null

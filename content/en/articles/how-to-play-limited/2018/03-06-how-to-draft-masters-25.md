@@ -2,7 +2,6 @@
 id: 80jbh58s
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2018/03-06-how-to-draft-masters-25
 title: How to Draft Masters 25
 published: '2018-03-06'
 column_slug: how-to-play-limited

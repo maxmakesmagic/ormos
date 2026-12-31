@@ -2,7 +2,6 @@
 id: qjxbb582
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-01-round-13-results
 title: Round 13 Results
 published: '2007-07-01'
 column_slug: event-coverage

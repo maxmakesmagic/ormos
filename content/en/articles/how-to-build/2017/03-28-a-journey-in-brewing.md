@@ -2,7 +2,6 @@
 id: fvd8f8t6
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/03-28-a-journey-in-brewing
 title: A Journey in Brewing
 published: '2017-03-28'
 column_slug: how-to-build

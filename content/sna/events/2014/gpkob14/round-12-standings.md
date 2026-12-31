@@ -2,7 +2,6 @@
 id: xdf7ka2t
 kind: event
 lang: sna
-path: /sna/events/2014/gpkob14/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2014-08-23'
 column_slug: null

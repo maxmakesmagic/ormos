@@ -2,7 +2,6 @@
 id: wz9gp2dk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-23-round-2-ive-felt-more-awkward-before
 title: 'Round 2: "I''ve Felt More Awkward Before"'
 published: '2008-05-23'
 column_slug: event-coverage

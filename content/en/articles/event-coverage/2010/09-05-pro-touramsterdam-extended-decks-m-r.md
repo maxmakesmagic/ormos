@@ -2,7 +2,6 @@
 id: 4ewf24ee
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-05-pro-touramsterdam-extended-decks-m-r
 title: Pro Tour–Amsterdam Extended Decks M-R
 published: '2010-09-05'
 column_slug: event-coverage

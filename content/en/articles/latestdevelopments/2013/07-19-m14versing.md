@@ -2,7 +2,6 @@
 id: 37sfpwt7
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/07-19-m14versing
 title: M14versing
 published: '2013-07-19'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: aw3f7am9
 kind: event
 lang: de
-path: /de/events/2011/gppra11/grand-prix-prague-round-11-standings
 title: Grand Prix Prague Round 11 Standings
 published: '2011-05-22'
 column_slug: null

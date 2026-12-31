@@ -2,7 +2,6 @@
 id: cwaspt4e
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-6-feature-match-gerard-fabiano-vs-ben-seck
 title: 'Round 6 Feature Match: Gerard Fabiano vs. Ben Seck'
 published: null
 column_slug: null

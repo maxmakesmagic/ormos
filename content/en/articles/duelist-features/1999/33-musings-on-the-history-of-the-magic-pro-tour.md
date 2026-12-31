@@ -2,7 +2,6 @@
 id: 891178df
 kind: article
 lang: en
-path: /en/articles/duelist-features/1999/33-musings-on-the-history-of-the-magic-pro-tour
 title: Musings on the History of the Magic Pro Tour
 published: '1999'
 column_slug: duelist-features

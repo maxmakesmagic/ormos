@@ -2,7 +2,6 @@
 id: xnnzntfq
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/06-26-round-2-pairings
 title: Round 2 Pairings
 published: '2004-06-26'
 column_slug: event-coverage

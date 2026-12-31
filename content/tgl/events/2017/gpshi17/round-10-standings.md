@@ -2,7 +2,6 @@
 id: p12hmn2w
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-03-19'
 column_slug: null

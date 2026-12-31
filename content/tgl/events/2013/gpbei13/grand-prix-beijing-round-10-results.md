@@ -2,7 +2,6 @@
 id: 3kq8v683
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpbei13/grand-prix-beijing-round-10-results
 title: Grand Prix Beijing Round 10 Results
 published: '2013-05-12'
 column_slug: null

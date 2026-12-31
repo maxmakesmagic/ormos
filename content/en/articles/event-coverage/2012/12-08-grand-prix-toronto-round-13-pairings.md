@@ -2,7 +2,6 @@
 id: jhwesft0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/12-08-grand-prix-toronto-round-13-pairings
 title: Grand Prix Toronto Round 13 Pairings
 published: '2012-12-08'
 column_slug: event-coverage

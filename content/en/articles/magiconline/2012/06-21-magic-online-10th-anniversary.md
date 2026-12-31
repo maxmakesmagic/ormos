@@ -2,7 +2,6 @@
 id: 7x03xw24
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/06-21-magic-online-10th-anniversary
 title: Magic Online 10th Anniversary
 published: '2012-06-21'
 column_slug: magiconline

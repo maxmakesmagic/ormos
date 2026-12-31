@@ -2,7 +2,6 @@
 id: syfyd6bs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-round-1-results-2
 title: Round 1 Results
 published: '2007-07-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dejp8wed
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-dejp8wed
 title: Grand Prix Trial Winning Decklists
 published: 2016-10-22
 event_code: null

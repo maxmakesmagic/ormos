@@ -2,7 +2,6 @@
 id: ksyvvqha
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-12-pairings-2
 title: Round 12 Pairings
 published: null
 column_slug: null

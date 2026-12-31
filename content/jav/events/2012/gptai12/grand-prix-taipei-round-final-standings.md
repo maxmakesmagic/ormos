@@ -2,7 +2,6 @@
 id: m2e40pmj
 kind: event
 lang: jav
-path: /jav/events/2012/gptai12/grand-prix-taipei-round-final-standings
 title: Grand Prix Taipei Round Final Standings
 published: '2012-11-25'
 column_slug: null

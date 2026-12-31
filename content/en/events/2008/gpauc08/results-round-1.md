@@ -2,7 +2,6 @@
 id: 8na6a3he
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/results-round-1
 title: Results Round 1
 published: '2008-11-21'
 column_slug: null

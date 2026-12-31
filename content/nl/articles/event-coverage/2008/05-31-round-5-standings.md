@@ -2,7 +2,6 @@
 id: myqdb3t6
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-31-round-5-standings
 title: Round 5 Standings
 published: '2008-05-31'
 column_slug: event-coverage

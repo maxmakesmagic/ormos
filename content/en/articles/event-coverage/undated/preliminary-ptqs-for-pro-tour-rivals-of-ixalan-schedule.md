@@ -2,7 +2,6 @@
 id: 21jayc8a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/preliminary-ptqs-for-pro-tour-rivals-of-ixalan-schedule
 title: Preliminary PTQs for Pro Tour Rivals of Ixalan Schedule
 published: null
 column_slug: event-coverage

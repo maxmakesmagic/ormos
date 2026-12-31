@@ -2,7 +2,6 @@
 id: msh16bvn
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2013/02-16-15-melissa-detora-vs-dave-shiels
 title: 第15回戦：天使の行動Melissa DeTora（アメリカ） vs Dave Shiels（アメリカ）
 published: '2013-02-16'
 column_slug: event-coverage

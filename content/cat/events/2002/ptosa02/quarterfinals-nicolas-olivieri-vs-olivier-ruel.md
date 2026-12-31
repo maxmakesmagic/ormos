@@ -2,7 +2,6 @@
 id: mfb29t71
 kind: event
 lang: cat
-path: /cat/events/2002/ptosa02/quarterfinals-nicolas-olivieri-vs-olivier-ruel
 title: 'Quarterfinals: Nicolas Olivieri vs. Olivier Ruel'
 published: null
 column_slug: null

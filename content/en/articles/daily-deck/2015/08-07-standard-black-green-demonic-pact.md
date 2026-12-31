@@ -2,7 +2,6 @@
 id: mdsjk27n
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/08-07-standard-black-green-demonic-pact
 title: Standard Black-Green Demonic Pact
 published: '2015-08-07'
 column_slug: daily-deck

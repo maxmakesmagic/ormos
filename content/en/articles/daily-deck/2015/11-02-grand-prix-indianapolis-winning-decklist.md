@@ -2,7 +2,6 @@
 id: dtwn2prt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/11-02-grand-prix-indianapolis-winning-decklist
 title: GRAND PRIX INDIANAPOLIS WINNING DECKLIST
 published: '2015-11-02'
 column_slug: daily-deck

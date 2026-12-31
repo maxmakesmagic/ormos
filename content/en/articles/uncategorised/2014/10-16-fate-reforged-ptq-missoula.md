@@ -2,7 +2,6 @@
 id: 49sj8krd
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-16-fate-reforged-ptq-missoula
 title: Fate Reforged PTQ Missoula
 published: '2014-10-16'
 column_slug: uncategorised

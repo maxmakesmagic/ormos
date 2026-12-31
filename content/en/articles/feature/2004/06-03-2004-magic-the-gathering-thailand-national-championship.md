@@ -2,7 +2,6 @@
 id: pzqs2war
 kind: article
 lang: en
-path: /en/articles/feature/2004/06-03-2004-magic-the-gathering-thailand-national-championship
 title: '2004 Magic: The Gathering Thailand National Championship'
 published: '2004-06-03'
 column_slug: feature

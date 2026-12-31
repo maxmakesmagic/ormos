@@ -2,7 +2,6 @@
 id: yrr330sw
 kind: article
 lang: en
-path: /en/articles/magic-story/2013/02-27-fblthp
 title: Fblthp
 published: '2013-02-27'
 column_slug: magic-story

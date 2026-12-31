@@ -2,7 +2,6 @@
 id: znh8n1tn
 kind: event
 lang: it
-path: /it/events/2010/gpmad10/grand-prixmadrid-round-5-blue-pairings
 title: 'Grand Prix–Madrid: Round 5 Blue Pairings'
 published: '2010-02-27'
 column_slug: null

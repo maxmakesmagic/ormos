@@ -2,7 +2,6 @@
 id: 1y9mmfkk
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/lessons-from-the-grinders
 title: Lessons from the Grinders
 published: '2015-11-14'
 column_slug: null

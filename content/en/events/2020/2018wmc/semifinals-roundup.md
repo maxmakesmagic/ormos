@@ -2,7 +2,6 @@
 id: srayg1k2
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/semifinals-roundup
 title: Semifinals Roundup
 published: '2018-12-16'
 column_slug: null

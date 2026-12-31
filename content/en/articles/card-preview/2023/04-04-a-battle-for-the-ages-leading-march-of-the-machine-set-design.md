@@ -2,7 +2,6 @@
 id: m2mkfm3q
 kind: article
 lang: en
-path: /en/articles/card-preview/2023/04-04-a-battle-for-the-ages-leading-march-of-the-machine-set-design
 title: 'A Battle for the Ages: Leading March of the Machine Set Design'
 published: '2023-04-04'
 column_slug: card-preview

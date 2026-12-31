@@ -2,7 +2,6 @@
 id: sa76aa57
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-07-round-8-gab-tsang-vs-kenny-hsiung
 title: 'Round 8: Gab Tsang vs. Kenny Hsiung'
 published: '2002-09-07'
 column_slug: event-coverage

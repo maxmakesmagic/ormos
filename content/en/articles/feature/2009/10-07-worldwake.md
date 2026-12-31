@@ -2,7 +2,6 @@
 id: k97tse10
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-07-worldwake
 title: Worldwake
 published: '2009-10-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: y2j5ypgm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-day-one-deck-breakdown
 title: Day One Deck Breakdown
 published: '2002-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: f1r43sbw
 kind: event
 lang: en
-path: /en/events/2009/worlds09/feature-top-8-player-profiles
 title: 'Feature: Top 8 Player Profiles'
 published: '2009-11-21'
 column_slug: null

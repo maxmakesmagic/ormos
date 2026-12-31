@@ -2,7 +2,6 @@
 id: nhq45qby
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2006/02-28-back-to-business
 title: Back to Business
 published: '2006-02-28'
 column_slug: theplaysthething

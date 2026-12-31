@@ -2,7 +2,6 @@
 id: ttzx8fh5
 kind: event
 lang: en
-path: /en/events/2018/2018wc/top-moments-of-the-2018-world-championship
 title: Top Moments of the 2018 World Championship
 published: '2018-09-24'
 column_slug: null

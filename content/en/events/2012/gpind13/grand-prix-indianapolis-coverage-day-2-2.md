@@ -2,7 +2,6 @@
 id: t9k8rdx0
 kind: event
 lang: en
-path: /en/events/2012/gpind13/grand-prix-indianapolis-coverage-day-2-2
 title: Grand Prix Indianapolis Coverage Day 2
 published: '2012-12-23'
 column_slug: null

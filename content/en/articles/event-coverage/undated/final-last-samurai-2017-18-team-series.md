@@ -2,7 +2,6 @@
 id: jm6na6rg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/final-last-samurai-2017-18-team-series
 title: Final Last Samurai | 2017-18 Team Series
 published: null
 column_slug: event-coverage

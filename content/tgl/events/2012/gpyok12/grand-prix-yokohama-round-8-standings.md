@@ -2,7 +2,6 @@
 id: nb63bs2b
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpyok12/grand-prix-yokohama-round-8-standings
 title: Grand Prix Yokohama Round 8 Standings
 published: '2012-06-23'
 column_slug: null

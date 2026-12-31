@@ -2,7 +2,6 @@
 id: 28cktpx3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/01-23-2016-super-sunday-series-championship
 title: 2016 SUPER SUNDAY SERIES CHAMPIONSHIP
 published: '2016-01-23'
 column_slug: event-coverage

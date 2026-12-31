@@ -2,7 +2,6 @@
 id: 9t2ms5n9
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-20-champions-of-kamigawa-card-list
 title: Champions of Kamigawa Card List
 published: '2004-09-20'
 column_slug: feature

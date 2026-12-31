@@ -2,7 +2,6 @@
 id: 9t0ttvka
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-24-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2012-07-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6q6tzekv
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/whats-in-a-name
 title: What's In A Name?
 published: null
 column_slug: null

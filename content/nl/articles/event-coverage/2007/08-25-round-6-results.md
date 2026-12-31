@@ -2,7 +2,6 @@
 id: caa9e2nh
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/08-25-round-6-results
 title: Round 6 Results
 published: '2007-08-25'
 column_slug: event-coverage

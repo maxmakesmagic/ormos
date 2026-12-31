@@ -2,7 +2,6 @@
 id: r5vqg76t
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-11-exodus
 title: Exodus
 published: '2008-08-11'
 column_slug: feature

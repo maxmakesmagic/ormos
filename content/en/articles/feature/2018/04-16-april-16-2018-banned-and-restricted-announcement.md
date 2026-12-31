@@ -2,7 +2,6 @@
 id: wc1vb4hw
 kind: article
 lang: en
-path: /en/articles/feature/2018/04-16-april-16-2018-banned-and-restricted-announcement
 title: April 16, 2018 Banned and Restricted Announcement
 published: '2018-04-16'
 column_slug: feature

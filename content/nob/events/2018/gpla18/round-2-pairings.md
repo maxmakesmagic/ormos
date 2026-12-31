@@ -2,7 +2,6 @@
 id: s8merdez
 kind: event
 lang: nob
-path: /nob/events/2018/gpla18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-08-17'
 column_slug: null

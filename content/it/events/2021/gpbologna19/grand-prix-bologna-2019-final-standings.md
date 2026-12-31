@@ -2,7 +2,6 @@
 id: 00xv23tc
 kind: event
 lang: it
-path: /it/events/2021/gpbologna19/grand-prix-bologna-2019-final-standings
 title: Grand Prix Bologna 2019 Final Standings
 published: '2019-12-04'
 column_slug: null

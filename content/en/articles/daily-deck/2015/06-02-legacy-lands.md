@@ -2,7 +2,6 @@
 id: 7zedcarm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-02-legacy-lands
 title: Legacy Lands
 published: '2015-06-02'
 column_slug: daily-deck

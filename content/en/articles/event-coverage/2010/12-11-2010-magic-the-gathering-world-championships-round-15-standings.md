@@ -2,7 +2,6 @@
 id: zg6kvz69
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-11-2010-magic-the-gathering-world-championships-round-15-standings
 title: '2010 Magic: The Gathering World Championships Round 15 Standings'
 published: '2010-12-11'
 column_slug: event-coverage

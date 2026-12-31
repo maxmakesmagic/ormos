@@ -2,7 +2,6 @@
 id: vg0hehyj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-standings-round-13
 title: Standings Round 13
 published: '2008-10-18'
 column_slug: event-coverage

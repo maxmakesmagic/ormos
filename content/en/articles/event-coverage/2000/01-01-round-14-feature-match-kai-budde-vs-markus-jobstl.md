@@ -2,7 +2,6 @@
 id: dr6wn8vp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-feature-match-kai-budde-vs-markus-jobstl
 title: 'Round 14 Feature Match: Kai Budde vs. Markus Jöbstl'
 published: '2000-01-01'
 column_slug: event-coverage

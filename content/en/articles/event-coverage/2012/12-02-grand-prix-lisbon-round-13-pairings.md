@@ -2,7 +2,6 @@
 id: kxay0h6a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/12-02-grand-prix-lisbon-round-13-pairings
 title: Grand Prix Lisbon Round 13 Pairings
 published: '2012-12-02'
 column_slug: event-coverage

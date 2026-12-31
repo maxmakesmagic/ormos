@@ -2,7 +2,6 @@
 id: 324bxvb6
 kind: event
 lang: it
-path: /it/events/2016/ptemn/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2016-08-05'
 column_slug: null

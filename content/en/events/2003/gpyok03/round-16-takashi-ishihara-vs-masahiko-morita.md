@@ -2,7 +2,6 @@
 id: baac421z
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/round-16-takashi-ishihara-vs-masahiko-morita
 title: 'Round 16: Takashi Ishihara vs. Masahiko Morita'
 published: null
 column_slug: null

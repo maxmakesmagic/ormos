@@ -2,7 +2,6 @@
 id: bcfnkn59
 kind: article
 lang: en
-path: /en/articles/savortheflavor/undated/the-seers-parables
 title: The Seer's Parables
 published: null
 column_slug: savortheflavor

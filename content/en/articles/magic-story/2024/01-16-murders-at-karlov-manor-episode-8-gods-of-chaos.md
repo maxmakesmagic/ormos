@@ -2,7 +2,6 @@
 id: qnh81s9b
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/01-16-murders-at-karlov-manor-episode-8-gods-of-chaos
 title: 'Murders at Karlov Manor | Episode 8: Gods of Chaos'
 published: '2024-01-16'
 column_slug: magic-story

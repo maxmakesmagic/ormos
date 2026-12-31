@@ -2,7 +2,6 @@
 id: ew3vz5qr
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/03-13-guild-guide-simic
 title: 'Guild Guide: Simic'
 published: '2013-03-13'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: va67rkx4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-30-round-11-standings
 title: Round 11 Standings
 published: '2004-05-30'
 column_slug: event-coverage

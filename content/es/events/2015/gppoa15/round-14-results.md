@@ -2,7 +2,6 @@
 id: jna62fr4
 kind: event
 lang: es
-path: /es/events/2015/gppoa15/round-14-results
 title: Round 14 Results
 published: '2015-11-02'
 column_slug: null

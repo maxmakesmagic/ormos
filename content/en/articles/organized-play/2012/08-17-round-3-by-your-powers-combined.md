@@ -2,7 +2,6 @@
 id: 42mh5fp3
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-17-round-3-by-your-powers-combined
 title: 'Round 3: By Your Powers Combined...'
 published: '2012-08-17'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: 6kd8yph9
 kind: event
 lang: ja
-path: /ja/events/2002/jpinfo/6kd8yph9
 title: 改定版・カード重版ポリシー
 published: null
 column_slug: null

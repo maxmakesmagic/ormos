@@ -2,7 +2,6 @@
 id: cwv09x9f
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-04-16'
 column_slug: null

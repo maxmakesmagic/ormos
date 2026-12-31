@@ -2,7 +2,6 @@
 id: rg2pbzmy
 kind: event
 lang: cat
-path: /cat/events/2002/gpbar02/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

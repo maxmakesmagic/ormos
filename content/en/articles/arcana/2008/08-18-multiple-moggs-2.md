@@ -2,7 +2,6 @@
 id: 7krck38j
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-18-multiple-moggs-2
 title: Multiple Moggs
 published: '2008-08-18'
 column_slug: arcana

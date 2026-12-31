@@ -2,7 +2,6 @@
 id: rx84fd1d
 kind: article
 lang: en
-path: /en/articles/decks/2014/11-04-javier-luna-blue-white-faeries
 title: 'Javier Luna: Blue-White Faeries'
 published: '2014-11-04'
 column_slug: decks

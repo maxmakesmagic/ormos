@@ -2,7 +2,6 @@
 id: 7bv565d6
 kind: article
 lang: en
-path: /en/articles/feature/2008/02-15-the-magic-is-back
 title: The Magic is Back!
 published: '2008-02-15'
 column_slug: feature

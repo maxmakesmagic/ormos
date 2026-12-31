@@ -2,7 +2,6 @@
 id: 5g3f1sg2
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-5g3f1sg2
 title: Top 8 Decklists
 published: 2019-02-03
 event_code: null

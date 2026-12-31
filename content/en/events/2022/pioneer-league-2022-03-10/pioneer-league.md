@@ -2,7 +2,6 @@
 id: 8253w1eb
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2022-03-10/pioneer-league
 title: Pioneer League
 published: '2022-03-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gwfyj7xz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-14-2005-champs-decklists-niigata
 title: '2005 Champs Decklists: Niigata'
 published: '2005-12-14'
 column_slug: event-coverage

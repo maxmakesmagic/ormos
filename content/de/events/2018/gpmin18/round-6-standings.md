@@ -2,7 +2,6 @@
 id: 7dahtx75
 kind: event
 lang: de
-path: /de/events/2018/gpmin18/round-6-standings
 title: Round 6 Standings
 published: '2018-07-26'
 column_slug: null

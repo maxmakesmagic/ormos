@@ -2,7 +2,6 @@
 id: 2emwh2fk
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/05-05-prague-prologue
 title: Prague Prologue
 published: '2006-05-05'
 column_slug: theweekthatwas

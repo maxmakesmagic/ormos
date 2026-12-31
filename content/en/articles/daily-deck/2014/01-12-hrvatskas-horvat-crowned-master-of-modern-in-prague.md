@@ -2,7 +2,6 @@
 id: c5p61hjy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-12-hrvatskas-horvat-crowned-master-of-modern-in-prague
 title: Hrvatska's Horvat Crowned Master of Modern in Prague
 published: '2014-01-12'
 column_slug: daily-deck

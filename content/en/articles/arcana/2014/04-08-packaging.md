@@ -2,7 +2,6 @@
 id: jsfxn59x
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-08-packaging
 title: Packaging
 published: '2014-04-08'
 column_slug: arcana

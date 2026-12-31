@@ -2,7 +2,6 @@
 id: h4vy4b7p
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/04-05-friday-nights-grinding
 title: Friday Nights—"Grinding"
 published: '2013-04-05'
 column_slug: makingmagic

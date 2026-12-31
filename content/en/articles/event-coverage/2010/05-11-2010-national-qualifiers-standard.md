@@ -2,7 +2,6 @@
 id: bqknm2ym
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-11-2010-national-qualifiers-standard
 title: '2010 National Qualifiers: Standard'
 published: '2010-05-11'
 column_slug: event-coverage

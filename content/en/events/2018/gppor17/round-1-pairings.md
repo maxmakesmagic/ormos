@@ -2,7 +2,6 @@
 id: 72mm5406
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-11-18'
 column_slug: null

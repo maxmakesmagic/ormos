@@ -2,7 +2,6 @@
 id: q73t3wbs
 kind: event
 lang: en
-path: /en/events/2015/gp15mon/round-5-feature-match-kar-yung-tom-vs-shuhei-nakamura
 title: 'Round 5 Feature Match: Kar Yung Tom vs Shuhei Nakamura'
 published: '2015-07-04'
 column_slug: null

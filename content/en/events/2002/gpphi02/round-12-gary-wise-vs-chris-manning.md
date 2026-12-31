@@ -2,7 +2,6 @@
 id: 3hhpkfq4
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-12-gary-wise-vs-chris-manning
 title: 'Round 12: Gary Wise vs. Chris Manning'
 published: null
 column_slug: null

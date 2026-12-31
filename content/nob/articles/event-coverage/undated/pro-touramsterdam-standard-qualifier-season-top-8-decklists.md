@@ -2,7 +2,6 @@
 id: p30c3j8e
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/pro-touramsterdam-standard-qualifier-season-top-8-decklists
 title: 'Pro Tour–Amsterdam Standard Qualifier Season: Top 8 Decklists'
 published: null
 column_slug: event-coverage

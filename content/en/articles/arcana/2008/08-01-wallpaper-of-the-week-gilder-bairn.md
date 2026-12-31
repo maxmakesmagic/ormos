@@ -2,7 +2,6 @@
 id: 8nsjbh0h
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-01-wallpaper-of-the-week-gilder-bairn
 title: 'Wallpaper of the Week: Gilder Bairn'
 published: '2008-08-01'
 column_slug: arcana

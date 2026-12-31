@@ -2,7 +2,6 @@
 id: 472w1ytp
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-9-rares-rares-rares
 title: 'Round 9: “Rares, Rares, Rares"'
 published: null
 column_slug: null

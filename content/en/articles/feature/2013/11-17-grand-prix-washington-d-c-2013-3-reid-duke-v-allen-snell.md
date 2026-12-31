@@ -2,7 +2,6 @@
 id: j7j0bz6v
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-17-grand-prix-washington-d-c-2013-3-reid-duke-v-allen-snell
 title: Grand Prix Washington D.C. 2013 - (3) Reid Duke v. Allen Snell
 published: '2013-11-17'
 column_slug: feature

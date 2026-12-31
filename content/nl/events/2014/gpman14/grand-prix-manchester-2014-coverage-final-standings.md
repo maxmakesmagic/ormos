@@ -2,7 +2,6 @@
 id: fefpnwrh
 kind: event
 lang: nl
-path: /nl/events/2014/gpman14/grand-prix-manchester-2014-coverage-final-standings
 title: Grand Prix Manchester 2014 Coverage Final Standings
 published: '2014-06-01'
 column_slug: null

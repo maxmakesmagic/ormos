@@ -2,7 +2,6 @@
 id: e09par1h
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/world-championship-deck-analysis-wake-dominates-world
 title: World Championship Deck Analysis - Wake Dominates World
 published: null
 column_slug: event-coverage

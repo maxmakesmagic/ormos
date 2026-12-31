@@ -2,7 +2,6 @@
 id: 8amydxpt
 kind: event
 lang: en
-path: /en/events/2002/taipei02/grand-prix-taipei-2002-trials
 title: Grand Prix - Taipei 2002 Trials
 published: null
 column_slug: null

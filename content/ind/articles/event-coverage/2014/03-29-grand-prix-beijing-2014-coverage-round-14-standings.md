@@ -2,7 +2,6 @@
 id: g238mbwt
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2014/03-29-grand-prix-beijing-2014-coverage-round-14-standings
 title: Grand Prix Beijing 2014 Coverage Round 14 Standings
 published: '2014-03-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9f1e91n4
 kind: event
 lang: en
-path: /en/events/2013/wmc13/levy-du-soleil-en-france
 title: Lévy du Soleil en France!
 published: '2013-08-04'
 column_slug: null

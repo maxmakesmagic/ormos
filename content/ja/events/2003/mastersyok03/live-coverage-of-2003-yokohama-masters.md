@@ -2,7 +2,6 @@
 id: gdzsh48q
 kind: event
 lang: ja
-path: /ja/events/2003/mastersyok03/live-coverage-of-2003-yokohama-masters
 title: Live Coverage of 2003 Yokohama Masters
 published: '2003-05-09'
 column_slug: null

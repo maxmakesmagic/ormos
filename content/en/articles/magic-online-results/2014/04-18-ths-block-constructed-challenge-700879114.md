@@ -2,7 +2,6 @@
 id: 3m68z3jw
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/04-18-ths-block-constructed-challenge-700879114
 title: 'THS Block Constructed Challenge #700879114'
 published: '2014-04-18'
 column_slug: magic-online-results

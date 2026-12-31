@@ -2,7 +2,6 @@
 id: 0edgd200
 kind: event
 lang: nob
-path: /nob/events/2002/gptam02/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: f83q0nme
 kind: event
 lang: en
-path: /en/events/2011/gpkob11/holy-cow-shouta-back-on-top
 title: Holy Cow! Shouta Back on Top!
 published: '2011-04-24'
 column_slug: null

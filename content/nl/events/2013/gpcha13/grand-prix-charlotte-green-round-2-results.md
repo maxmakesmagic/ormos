@@ -2,7 +2,6 @@
 id: 51141ern
 kind: event
 lang: nl
-path: /nl/events/2013/gpcha13/grand-prix-charlotte-green-round-2-results
 title: Grand Prix Charlotte Green Round 2 Results
 published: '2013-02-23'
 column_slug: null

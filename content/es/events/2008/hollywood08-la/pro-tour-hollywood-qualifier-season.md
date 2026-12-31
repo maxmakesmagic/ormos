@@ -2,7 +2,6 @@
 id: 62yqf779
 kind: event
 lang: es
-path: /es/events/2008/hollywood08-la/pro-tour-hollywood-qualifier-season
 title: Pro Tour Hollywood Qualifier Season
 published: null
 column_slug: null

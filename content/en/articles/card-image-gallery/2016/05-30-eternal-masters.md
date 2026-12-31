@@ -2,7 +2,6 @@
 id: pzfwdtmn
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2016/05-30-eternal-masters
 title: Eternal Masters
 published: '2016-05-30'
 column_slug: card-image-gallery

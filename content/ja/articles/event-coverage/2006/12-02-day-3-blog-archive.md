@@ -2,7 +2,6 @@
 id: mcenj5vy
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2006/12-02-day-3-blog-archive
 title: Day 3 Blog Archive
 published: '2006-12-02'
 column_slug: event-coverage

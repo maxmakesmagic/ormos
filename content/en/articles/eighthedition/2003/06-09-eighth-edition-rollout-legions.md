@@ -2,7 +2,6 @@
 id: 6tcp4apk
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-09-eighth-edition-rollout-legions
 title: Eighth Edition Rollout - Legions
 published: '2003-06-09'
 column_slug: eighthedition

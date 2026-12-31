@@ -2,7 +2,6 @@
 id: we3g64ba
 kind: article
 lang: en
-path: /en/articles/magicplayerrewards/undated/welcome-to-regionals
 title: Welcome to Regionals
 published: null
 column_slug: magicplayerrewards

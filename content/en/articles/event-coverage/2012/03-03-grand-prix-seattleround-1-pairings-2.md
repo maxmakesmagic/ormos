@@ -2,7 +2,6 @@
 id: a1jahp7j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-03-grand-prix-seattleround-1-pairings-2
 title: Grand Prix SeattleRound 1 Pairings
 published: '2012-03-03'
 column_slug: event-coverage

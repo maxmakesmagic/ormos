@@ -2,7 +2,6 @@
 id: 3s384r2y
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-ben-seck-vs-grant-van-dyk
 title: 'Finals: Ben Seck vs. Grant van Dyk'
 published: null
 column_slug: event-coverage

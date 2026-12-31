@@ -2,7 +2,6 @@
 id: dxcpam1v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-14-olivier-ruel-vs-christophe-haim
 title: 'Round 14: Olivier Ruel vs. Christophe Haim'
 published: '2002-06-29'
 column_slug: event-coverage

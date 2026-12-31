@@ -2,7 +2,6 @@
 id: ada44cd7
 kind: event
 lang: dan
-path: /dan/events/2021/pauper-event-2014-09-25/pauper-event
 title: Pauper Event
 published: '2014-09-25'
 column_slug: null

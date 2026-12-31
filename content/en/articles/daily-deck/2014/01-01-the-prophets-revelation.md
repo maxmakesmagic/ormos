@@ -2,7 +2,6 @@
 id: xrxm0kre
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-01-the-prophets-revelation
 title: The Prophet's Revelation
 published: '2014-01-01'
 column_slug: daily-deck

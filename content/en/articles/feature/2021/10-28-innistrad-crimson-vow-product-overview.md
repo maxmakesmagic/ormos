@@ -2,7 +2,6 @@
 id: s3ccwdtq
 kind: article
 lang: en
-path: /en/articles/feature/2021/10-28-innistrad-crimson-vow-product-overview
 title: 'Innistrad: Crimson Vow Product Overview'
 published: '2021-10-28'
 column_slug: feature

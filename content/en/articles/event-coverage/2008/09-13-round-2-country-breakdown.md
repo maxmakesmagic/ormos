@@ -2,7 +2,6 @@
 id: enx9gpv4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/09-13-round-2-country-breakdown
 title: Round 2 Country Breakdown
 published: '2008-09-13'
 column_slug: event-coverage

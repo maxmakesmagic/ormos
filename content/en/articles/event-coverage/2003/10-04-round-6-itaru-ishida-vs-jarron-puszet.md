@@ -2,7 +2,6 @@
 id: fkfjz7cv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-04-round-6-itaru-ishida-vs-jarron-puszet
 title: 'Round 6: Itaru Ishida vs. Jarron Puszet'
 published: '2003-10-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 34aq6srg
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/08-25-day-1-coverage-of-grand-prix-oakland
 title: Day 1 Coverage of Grand Prix Oakland
 published: '2013-08-25'
 column_slug: event-coverage

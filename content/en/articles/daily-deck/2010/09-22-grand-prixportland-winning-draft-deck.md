@@ -2,7 +2,6 @@
 id: 007svvkh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/09-22-grand-prixportland-winning-draft-deck
 title: Grand Prix–Portland Winning Draft Deck
 published: '2010-09-22'
 column_slug: daily-deck

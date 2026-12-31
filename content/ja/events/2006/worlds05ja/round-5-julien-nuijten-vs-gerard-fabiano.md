@@ -2,7 +2,6 @@
 id: vfv425cp
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-5-julien-nuijten-vs-gerard-fabiano
 title: 'Round 5: Julien Nuijten(オランダ) vs. Gerard Fabiano(アメリカ)'
 published: null
 column_slug: null

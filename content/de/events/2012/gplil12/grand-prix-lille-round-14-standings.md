@@ -2,7 +2,6 @@
 id: 4ka7k7qe
 kind: event
 lang: de
-path: /de/events/2012/gplil12/grand-prix-lille-round-14-standings
 title: Grand Prix Lille Round 14 Standings
 published: '2012-03-04'
 column_slug: null

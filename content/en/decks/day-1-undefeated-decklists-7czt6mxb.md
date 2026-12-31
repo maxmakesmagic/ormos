@@ -2,7 +2,6 @@
 id: 7czt6mxb
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-7czt6mxb
 title: DAY 1 UNDEFEATED DECKLISTS
 published: 2014-07-27
 event_code: null

@@ -2,7 +2,6 @@
 id: dx2vndgd
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/10-28-the-bolas-arc-part-1
 title: The Bolas Arc, Part 1
 published: '2019-10-28'
 column_slug: makingmagic

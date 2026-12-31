@@ -2,7 +2,6 @@
 id: xcbmxgp1
 kind: event
 lang: swe
-path: /swe/events/2010/ptsd10/pro-toursan-diego-round-8-standings
 title: Pro Tour–San Diego Round 8 Standings
 published: '2010-02-19'
 column_slug: null

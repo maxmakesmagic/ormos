@@ -2,7 +2,6 @@
 id: yzpj3pwa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-8-feature-match-your-move-games-vs-team-antarctica
 title: Round 8 Feature Match - Your Move Games vs. Team Antarctica
 published: '2015-12-18'
 column_slug: event-coverage

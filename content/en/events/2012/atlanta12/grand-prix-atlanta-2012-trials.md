@@ -2,7 +2,6 @@
 id: jyr40nv9
 kind: event
 lang: en
-path: /en/events/2012/atlanta12/grand-prix-atlanta-2012-trials
 title: Grand Prix Atlanta 2012 Trials
 published: null
 column_slug: null

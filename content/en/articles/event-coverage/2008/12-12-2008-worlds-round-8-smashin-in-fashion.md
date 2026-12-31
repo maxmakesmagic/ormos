@@ -2,7 +2,6 @@
 id: gph5ad0b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-12-2008-worlds-round-8-smashin-in-fashion
 title: '2008 Worlds Round 8: Smashin’ in Fashion'
 published: '2008-12-12'
 column_slug: event-coverage

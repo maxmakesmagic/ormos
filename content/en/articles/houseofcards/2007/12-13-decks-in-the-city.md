@@ -2,7 +2,6 @@
 id: dy9xrt9e
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/12-13-decks-in-the-city
 title: Decks in the City
 published: '2007-12-13'
 column_slug: houseofcards

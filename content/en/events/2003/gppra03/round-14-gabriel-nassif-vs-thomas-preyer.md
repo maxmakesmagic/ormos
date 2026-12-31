@@ -2,7 +2,6 @@
 id: eab4c8xx
 kind: event
 lang: en
-path: /en/events/2003/gppra03/round-14-gabriel-nassif-vs-thomas-preyer
 title: 'Round 14: Gabriel Nassif vs. Thomas Preyer'
 published: null
 column_slug: null

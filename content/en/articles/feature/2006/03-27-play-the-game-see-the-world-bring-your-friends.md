@@ -2,7 +2,6 @@
 id: 7yv1appx
 kind: article
 lang: en
-path: /en/articles/feature/2006/03-27-play-the-game-see-the-world-bring-your-friends
 title: Play the Game, See the World… Bring Your Friends
 published: '2006-03-27'
 column_slug: feature

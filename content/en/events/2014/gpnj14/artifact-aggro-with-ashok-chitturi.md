@@ -2,7 +2,6 @@
 id: msq4mqz5
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/artifact-aggro-with-ashok-chitturi
 title: ARTIFACT AGGRO WITH ASHOK CHITTURI
 published: '2014-11-16'
 column_slug: null

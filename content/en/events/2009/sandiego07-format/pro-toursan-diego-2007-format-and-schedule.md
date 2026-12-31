@@ -2,7 +2,6 @@
 id: nhcr6fa8
 kind: event
 lang: en
-path: /en/events/2009/sandiego07-format/pro-toursan-diego-2007-format-and-schedule
 title: Pro Tour–San Diego 2007 Format and Schedule
 published: null
 column_slug: null

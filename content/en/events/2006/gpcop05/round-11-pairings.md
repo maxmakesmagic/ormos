@@ -2,7 +2,6 @@
 id: gncez9yh
 kind: event
 lang: en
-path: /en/events/2006/gpcop05/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

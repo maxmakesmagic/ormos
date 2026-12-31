@@ -2,7 +2,6 @@
 id: 7ekj5tjn
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-6-neil-reeves-vs-alex-shvartsman
 title: 'Round 6: Neil Reeves vs. Alex Shvartsman'
 published: null
 column_slug: null

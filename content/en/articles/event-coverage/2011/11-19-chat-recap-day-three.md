@@ -2,7 +2,6 @@
 id: sf142bzm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-chat-recap-day-three
 title: 'Chat Recap: Day Three'
 published: '2011-11-19'
 column_slug: event-coverage

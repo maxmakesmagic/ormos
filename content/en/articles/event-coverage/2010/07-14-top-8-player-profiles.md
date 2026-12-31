@@ -2,7 +2,6 @@
 id: 9eggte37
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-14-top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2010-07-14'
 column_slug: event-coverage

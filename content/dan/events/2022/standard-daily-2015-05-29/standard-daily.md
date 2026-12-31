@@ -2,7 +2,6 @@
 id: 5byxqwxx
 kind: event
 lang: dan
-path: /dan/events/2022/standard-daily-2015-05-29/standard-daily
 title: Standard Daily
 published: '2015-05-29'
 column_slug: null

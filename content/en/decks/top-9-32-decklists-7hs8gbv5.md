@@ -2,7 +2,6 @@
 id: 7hs8gbv5
 kind: deck
 lang: en
-path: /en/decks/top-9-32-decklists-7hs8gbv5
 title: TOP 9-32 DECKLISTS
 published: 2016-06-12
 event_code: null

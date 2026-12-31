@@ -2,7 +2,6 @@
 id: vsnjzrtj
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2012/06-23-grand-prix-yokohamaround-9-standings
 title: Grand Prix YokohamaRound 9 Standings
 published: '2012-06-23'
 column_slug: event-coverage

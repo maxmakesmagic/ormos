@@ -2,7 +2,6 @@
 id: vkxjz3re
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-29-feature-draft-watch-jon-finkel-and-josh-ravitz
 title: 'Feature: Draft Watch – Jon Finkel and Josh Ravitz'
 published: '2007-06-29'
 column_slug: event-coverage

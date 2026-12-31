@@ -2,7 +2,6 @@
 id: w1kaw4hs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-08-round-6-somebodys-day-is-over
 title: 'Round 6: Somebody''s Day is Over'
 published: '2005-07-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8bm0he8q
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/deck-tech-cloudvine-with-eric-rill
 title: 'Deck Tech: CloudVine with Eric Rill'
 published: '2016-06-12'
 column_slug: null

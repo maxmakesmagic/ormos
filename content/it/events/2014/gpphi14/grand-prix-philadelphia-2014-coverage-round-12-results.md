@@ -2,7 +2,6 @@
 id: a5ey0qn5
 kind: event
 lang: it
-path: /it/events/2014/gpphi14/grand-prix-philadelphia-2014-coverage-round-12-results
 title: Grand Prix Philadelphia 2014 Coverage Round 12 Results
 published: '2014-04-13'
 column_slug: null

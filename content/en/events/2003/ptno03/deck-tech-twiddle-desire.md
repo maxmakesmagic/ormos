@@ -2,7 +2,6 @@
 id: th3snjj1
 kind: event
 lang: en
-path: /en/events/2003/ptno03/deck-tech-twiddle-desire
 title: 'Deck Tech: Twiddle Desire'
 published: null
 column_slug: null

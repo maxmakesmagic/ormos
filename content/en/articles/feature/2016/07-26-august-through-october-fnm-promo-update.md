@@ -2,7 +2,6 @@
 id: htzvrys9
 kind: article
 lang: en
-path: /en/articles/feature/2016/07-26-august-through-october-fnm-promo-update
 title: August Through October FNM Promo Update
 published: '2016-07-26'
 column_slug: feature

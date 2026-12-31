@@ -2,7 +2,6 @@
 id: g731v51d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-enter-the-dragon-brian-kibler
 title: 'Enter the Dragon: Brian Kibler'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ckjjcx7x
 kind: event
 lang: de
-path: /de/events/2006/gphass06/round-11-pairings
 title: 'Round 11: Pairings'
 published: null
 column_slug: null

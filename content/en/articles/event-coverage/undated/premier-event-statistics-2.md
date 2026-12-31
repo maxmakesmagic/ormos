@@ -2,7 +2,6 @@
 id: hbgr78ct
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/premier-event-statistics-2
 title: Premier Event Statistics
 published: null
 column_slug: event-coverage

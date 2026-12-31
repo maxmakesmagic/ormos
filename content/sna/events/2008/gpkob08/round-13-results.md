@@ -2,7 +2,6 @@
 id: x398ryct
 kind: event
 lang: sna
-path: /sna/events/2008/gpkob08/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2rxjk96g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-06-torment-limited-review-black
 title: 'Torment Limited Review: Black'
 published: '2002-03-06'
 column_slug: event-coverage

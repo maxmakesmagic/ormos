@@ -2,7 +2,6 @@
 id: 57z6azd8
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/06-11-magic-online-2014-essentials-content
 title: 'Magic Online: 2014 Essentials Content'
 published: '2014-06-11'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 3xz9m691
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-08-the-core-set-a-tour-of-the-planes
 title: 'The Core Set: A Tour of the Planes'
 published: '2006-03-08'
 column_slug: arcana

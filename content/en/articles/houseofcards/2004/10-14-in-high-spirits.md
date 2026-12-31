@@ -2,7 +2,6 @@
 id: f9mnbgmb
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/10-14-in-high-spirits
 title: In High Spirits
 published: '2004-10-14'
 column_slug: houseofcards

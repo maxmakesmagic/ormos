@@ -2,7 +2,6 @@
 id: mrdeyb4m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-10-grand-prix-rio-de-janeiro-round-13-pairings
 title: Grand Prix Rio De Janeiro Round 13 Pairings
 published: '2013-03-10'
 column_slug: event-coverage

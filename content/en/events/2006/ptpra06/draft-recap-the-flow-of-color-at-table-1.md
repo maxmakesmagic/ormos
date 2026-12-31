@@ -2,7 +2,6 @@
 id: mv1ckv0a
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/draft-recap-the-flow-of-color-at-table-1
 title: 'Draft Recap: The Flow of Color at Table 1'
 published: null
 column_slug: null

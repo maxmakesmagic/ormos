@@ -2,7 +2,6 @@
 id: xjdnqms1
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-31-wallpapers
 title: Wallpapers
 published: '2011-08-31'
 column_slug: feature

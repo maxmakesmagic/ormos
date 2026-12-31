@@ -2,7 +2,6 @@
 id: zyzay7v6
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/07-29-san-diego-splash-panel
 title: San Diego Splash Panel
 published: '2011-07-29'
 column_slug: theweekthatwas

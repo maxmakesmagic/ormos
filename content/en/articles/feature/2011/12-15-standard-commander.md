@@ -2,7 +2,6 @@
 id: rcq8vwv5
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-15-standard-commander
 title: Standard Commander
 published: '2011-12-15'
 column_slug: feature

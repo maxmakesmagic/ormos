@@ -2,7 +2,6 @@
 id: gbd5vwsa
 kind: event
 lang: it
-path: /it/events/2008/gprim08/results-round-15
 title: Results Round 15
 published: '2008-09-13'
 column_slug: null

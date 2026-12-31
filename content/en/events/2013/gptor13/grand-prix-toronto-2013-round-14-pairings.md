@@ -2,7 +2,6 @@
 id: d5z61r7w
 kind: event
 lang: en
-path: /en/events/2013/gptor13/grand-prix-toronto-2013-round-14-pairings
 title: Grand Prix Toronto 2013 Round 14 Pairings
 published: '2013-12-01'
 column_slug: null

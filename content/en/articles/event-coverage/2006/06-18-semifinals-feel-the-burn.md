@@ -2,7 +2,6 @@
 id: 3vkqm718
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-18-semifinals-feel-the-burn
 title: 'Semifinals: Feel the Burn'
 published: '2006-06-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1qtwa7mb
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/09-08-lords-of-artifice
 title: Lords of Artifice
 published: '2010-09-08'
 column_slug: buildingonabudget

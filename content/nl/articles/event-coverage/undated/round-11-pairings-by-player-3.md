@@ -2,7 +2,6 @@
 id: nzc92sjv
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-11-pairings-by-player-3
 title: Round 11 Pairings (by Player)
 published: null
 column_slug: event-coverage

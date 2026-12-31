@@ -2,7 +2,6 @@
 id: b1ftz26y
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-25-wallpaper-of-the-week-zendikar-fat-pack
 title: 'Wallpaper of the Week: Zendikar Fat Pack'
 published: '2009-09-25'
 column_slug: feature

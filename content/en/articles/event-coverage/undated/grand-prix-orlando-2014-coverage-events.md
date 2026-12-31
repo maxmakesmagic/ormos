@@ -2,7 +2,6 @@
 id: 179rscdr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-orlando-2014-coverage-events
 title: GRAND PRIX ORLANDO 2014 - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

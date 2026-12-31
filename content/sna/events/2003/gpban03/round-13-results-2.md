@@ -2,7 +2,6 @@
 id: zy30qvfp
 kind: event
 lang: sna
-path: /sna/events/2003/gpban03/round-13-results-2
 title: Round 13 Results
 published: null
 column_slug: null

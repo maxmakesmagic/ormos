@@ -2,7 +2,6 @@
 id: nape4a49
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-bob-maher-jr-vs-chris-benafel
 title: 'Round 4: Bob Maher, Jr. vs. Chris Benafel'
 published: '2000-01-01'
 column_slug: event-coverage

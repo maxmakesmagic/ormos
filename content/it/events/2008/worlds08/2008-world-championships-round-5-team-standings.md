@@ -2,7 +2,6 @@
 id: 1757r2f5
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-5-team-standings
 title: '2008 World Championships: Round 5 Team Standings'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1a0fyzzb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-14-round-11-elephants-ante-portas
 title: 'Round 11: Elephants Ante Portas'
 published: '2007-10-14'
 column_slug: event-coverage

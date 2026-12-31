@@ -2,7 +2,6 @@
 id: 2m6mabv3
 kind: event
 lang: en
-path: /en/events/2010/gpmad10/grand-prixmadrid-round-13-results
 title: 'Grand Prix–Madrid: Round 13 Results'
 published: '2010-02-28'
 column_slug: null

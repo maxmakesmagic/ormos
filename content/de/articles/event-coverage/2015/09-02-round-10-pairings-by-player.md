@@ -2,7 +2,6 @@
 id: mp1cdx6f
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-round-10-pairings-by-player
 title: Round 10 Pairings (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

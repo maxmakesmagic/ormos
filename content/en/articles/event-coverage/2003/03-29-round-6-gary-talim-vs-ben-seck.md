@@ -2,7 +2,6 @@
 id: hr9r9n1j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-round-6-gary-talim-vs-ben-seck
 title: 'Round 6: Gary Talim vs. Ben Seck'
 published: '2003-03-29'
 column_slug: event-coverage

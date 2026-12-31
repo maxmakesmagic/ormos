@@ -2,7 +2,6 @@
 id: qsbvrq20
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/05-08-saturday-school-77
 title: 'Saturday School #77'
 published: '2004-05-08'
 column_slug: saturdayschool

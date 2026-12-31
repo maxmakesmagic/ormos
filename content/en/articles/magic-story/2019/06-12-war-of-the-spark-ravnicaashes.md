@@ -2,7 +2,6 @@
 id: ah8ygyzz
 kind: article
 lang: en
-path: /en/articles/magic-story/2019/06-12-war-of-the-spark-ravnicaashes
 title: 'War of the Spark: Ravnica—Ashes'
 published: '2019-06-12'
 column_slug: magic-story

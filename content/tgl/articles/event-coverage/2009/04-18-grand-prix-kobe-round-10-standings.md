@@ -2,7 +2,6 @@
 id: npkga1yy
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2009/04-18-grand-prix-kobe-round-10-standings
 title: 'Grand-Prix Kobe: Round 10 Standings'
 published: '2009-04-18'
 column_slug: event-coverage

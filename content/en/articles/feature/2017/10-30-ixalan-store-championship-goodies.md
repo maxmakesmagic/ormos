@@ -2,7 +2,6 @@
 id: c14n5h6b
 kind: article
 lang: en
-path: /en/articles/feature/2017/10-30-ixalan-store-championship-goodies
 title: Ixalan Store Championship Goodies
 published: '2017-10-30'
 column_slug: feature

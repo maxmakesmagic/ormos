@@ -2,7 +2,6 @@
 id: cz4dek9p
 kind: article
 lang: en
-path: /en/articles/feature/2006/07-07-grand-prixphoenix
 title: Grand Prix–Phoenix
 published: '2006-07-07'
 column_slug: feature

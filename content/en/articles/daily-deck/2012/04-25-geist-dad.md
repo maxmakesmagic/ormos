@@ -2,7 +2,6 @@
 id: qts3k4w3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/04-25-geist-dad
 title: Geist Dad
 published: '2012-04-25'
 column_slug: daily-deck

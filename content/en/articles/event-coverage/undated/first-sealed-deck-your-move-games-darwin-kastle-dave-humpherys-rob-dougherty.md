@@ -2,7 +2,6 @@
 id: x8j9wz98
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/first-sealed-deck-your-move-games-darwin-kastle-dave-humpherys-rob-dougherty
 title: 'First Sealed Deck: Your Move Games (Darwin Kastle, Dave Humpherys, Rob Dougherty)'
 published: null
 column_slug: event-coverage

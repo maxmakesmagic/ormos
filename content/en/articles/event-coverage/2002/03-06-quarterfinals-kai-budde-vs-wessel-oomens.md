@@ -2,7 +2,6 @@
 id: 8zk2tetr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-06-quarterfinals-kai-budde-vs-wessel-oomens
 title: 'Quarterfinals: Kai Budde vs. Wessel Oomens'
 published: '2002-03-06'
 column_slug: event-coverage

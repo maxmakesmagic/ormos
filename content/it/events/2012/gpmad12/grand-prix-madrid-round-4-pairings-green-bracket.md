@@ -2,7 +2,6 @@
 id: 1dk47d3q
 kind: event
 lang: it
-path: /it/events/2012/gpmad12/grand-prix-madrid-round-4-pairings-green-bracket
 title: Grand Prix Madrid Round 4 Pairings Green Bracket
 published: '2012-02-25'
 column_slug: null

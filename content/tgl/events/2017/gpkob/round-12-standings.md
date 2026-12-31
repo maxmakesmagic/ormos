@@ -2,7 +2,6 @@
 id: 3a01jcek
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-05-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rdz2034c
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/09-26-the-september-26-2017-update
 title: The September 26, 2017 Update
 published: '2017-09-26'
 column_slug: daily-magic-update

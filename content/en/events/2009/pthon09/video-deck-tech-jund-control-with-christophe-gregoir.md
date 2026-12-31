@@ -2,7 +2,6 @@
 id: 197w0bj3
 kind: event
 lang: en
-path: /en/events/2009/pthon09/video-deck-tech-jund-control-with-christophe-gregoir
 title: 'Video Deck Tech: Jund Control with Christophe Gregoir'
 published: '2009-06-06'
 column_slug: null

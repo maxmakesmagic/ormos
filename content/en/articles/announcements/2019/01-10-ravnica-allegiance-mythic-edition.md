@@ -2,7 +2,6 @@
 id: ztynscya
 kind: article
 lang: en
-path: /en/articles/announcements/2019/01-10-ravnica-allegiance-mythic-edition
 title: Ravnica Allegiance Mythic Edition
 published: '2019-01-10'
 column_slug: announcements

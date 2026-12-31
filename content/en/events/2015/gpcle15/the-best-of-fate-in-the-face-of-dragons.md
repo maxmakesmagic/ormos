@@ -2,7 +2,6 @@
 id: d5bdmhhw
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/the-best-of-fate-in-the-face-of-dragons
 title: THE BEST OF FATE IN THE FACE OF DRAGONS
 published: '2015-03-15'
 column_slug: null

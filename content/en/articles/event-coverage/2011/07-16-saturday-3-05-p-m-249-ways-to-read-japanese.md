@@ -2,7 +2,6 @@
 id: hves3489
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-16-saturday-3-05-p-m-249-ways-to-read-japanese
 title: Saturday, 3:05 p.m. – 249 Ways To Read Japanese
 published: '2011-07-16'
 column_slug: event-coverage

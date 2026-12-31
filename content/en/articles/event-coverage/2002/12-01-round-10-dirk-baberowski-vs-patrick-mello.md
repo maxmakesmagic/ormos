@@ -2,7 +2,6 @@
 id: q8nerj8c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-round-10-dirk-baberowski-vs-patrick-mello
 title: 'Round 10: Dirk Baberowski vs. Patrick Mello'
 published: '2002-12-01'
 column_slug: event-coverage

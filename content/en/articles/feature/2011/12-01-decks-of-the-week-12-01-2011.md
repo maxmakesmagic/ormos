@@ -2,7 +2,6 @@
 id: hytq50pt
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-01-decks-of-the-week-12-01-2011
 title: 'Decks of the Week: 12/01/2011'
 published: '2011-12-01'
 column_slug: feature

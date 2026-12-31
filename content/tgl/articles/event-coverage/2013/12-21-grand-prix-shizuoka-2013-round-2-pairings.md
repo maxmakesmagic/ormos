@@ -2,7 +2,6 @@
 id: tw9nbwt4
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2013/12-21-grand-prix-shizuoka-2013-round-2-pairings
 title: Grand Prix Shizuoka 2013 Round 2 Pairings
 published: '2013-12-21'
 column_slug: event-coverage

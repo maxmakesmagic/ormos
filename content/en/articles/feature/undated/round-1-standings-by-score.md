@@ -2,7 +2,6 @@
 id: th70axqs
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-1-standings-by-score
 title: Round 1 Standings (by Score)
 published: null
 column_slug: feature

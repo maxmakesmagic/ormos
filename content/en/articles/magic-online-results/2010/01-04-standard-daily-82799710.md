@@ -2,7 +2,6 @@
 id: xkcrmkdm
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-04-standard-daily-82799710
 title: 'Standard Daily #82799710'
 published: '2010-01-04'
 column_slug: magic-online-results

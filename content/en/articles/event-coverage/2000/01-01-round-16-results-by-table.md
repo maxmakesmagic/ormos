@@ -2,7 +2,6 @@
 id: xq75dny0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-16-results-by-table
 title: Round 16 Results (by Table)
 published: '2000-01-01'
 column_slug: event-coverage

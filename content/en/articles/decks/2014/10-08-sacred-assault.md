@@ -2,7 +2,6 @@
 id: k8k4xz21
 kind: article
 lang: en
-path: /en/articles/decks/2014/10-08-sacred-assault
 title: SACRED ASSAULT
 published: '2014-10-08'
 column_slug: decks

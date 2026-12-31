@@ -2,7 +2,6 @@
 id: x8hf9nh1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/11-29-desperate-grixis
 title: Desperate Grixis
 published: '2011-11-29'
 column_slug: daily-deck

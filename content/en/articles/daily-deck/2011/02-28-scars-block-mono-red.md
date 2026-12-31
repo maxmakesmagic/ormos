@@ -2,7 +2,6 @@
 id: ag5fsmbw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/02-28-scars-block-mono-red
 title: Scars Block Mono-Red
 published: '2011-02-28'
 column_slug: daily-deck

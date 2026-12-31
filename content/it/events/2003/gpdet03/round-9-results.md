@@ -2,7 +2,6 @@
 id: t0ny316f
 kind: event
 lang: it
-path: /it/events/2003/gpdet03/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

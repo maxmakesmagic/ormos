@@ -2,7 +2,6 @@
 id: 1d7g90fb
 kind: event
 lang: es
-path: /es/events/2012/gplis12/grand-prix-lisbon-round-13-standings
 title: Grand Prix Lisbon Round 13 Standings
 published: '2012-12-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kpt6bh5h
 kind: event
 lang: en
-path: /en/events/2009/worlds09/team-finals-legacy-fishy-business
 title: 'Team Finals, Legacy: Fishy Business'
 published: '2009-11-22'
 column_slug: null

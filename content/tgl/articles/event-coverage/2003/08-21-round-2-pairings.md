@@ -2,7 +2,6 @@
 id: 4z3dfnsa
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/08-21-round-2-pairings
 title: Round 2 Pairings
 published: '2003-08-21'
 column_slug: event-coverage

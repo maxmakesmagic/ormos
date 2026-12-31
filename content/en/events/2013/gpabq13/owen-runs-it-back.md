@@ -2,7 +2,6 @@
 id: vz3m1thy
 kind: event
 lang: en
-path: /en/events/2013/gpabq13/owen-runs-it-back
 title: Owen Runs it Back!
 published: '2013-11-24'
 column_slug: null

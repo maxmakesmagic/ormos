@@ -2,7 +2,6 @@
 id: 7tf1ep5q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-second-draft-marcos-tanaka
 title: Second Draft - Marcos Tanaka
 published: '2000-01-01'
 column_slug: event-coverage

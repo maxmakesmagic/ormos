@@ -2,7 +2,6 @@
 id: x869jdm1
 kind: event
 lang: dan
-path: /dan/events/2022/modern-league-2022-04-08/modern-league
 title: Modern League
 published: '2022-04-08'
 column_slug: null

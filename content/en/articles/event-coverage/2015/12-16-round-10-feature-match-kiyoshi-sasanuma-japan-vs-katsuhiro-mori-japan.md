@@ -2,7 +2,6 @@
 id: 04z15mqz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-10-feature-match-kiyoshi-sasanuma-japan-vs-katsuhiro-mori-japan
 title: Round 10 Feature Match - Kiyoshi Sasanuma (Japan) Vs Katsuhiro Mori (Japan)
 published: '2015-12-16'
 column_slug: event-coverage

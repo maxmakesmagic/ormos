@@ -2,7 +2,6 @@
 id: wh5wmbkr
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-01-24'
 column_slug: null

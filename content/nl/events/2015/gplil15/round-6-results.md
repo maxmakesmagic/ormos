@@ -2,7 +2,6 @@
 id: 6y2n0v6m
 kind: event
 lang: nl
-path: /nl/events/2015/gplil15/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-07-04'
 column_slug: null

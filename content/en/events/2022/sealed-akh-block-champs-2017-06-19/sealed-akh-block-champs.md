@@ -2,7 +2,6 @@
 id: 1cy7e9gp
 kind: event
 lang: en
-path: /en/events/2022/sealed-akh-block-champs-2017-06-19/sealed-akh-block-champs
 title: Sealed AKH Block Champs
 published: '2017-06-19'
 column_slug: null

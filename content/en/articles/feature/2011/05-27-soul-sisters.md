@@ -2,7 +2,6 @@
 id: qt1rrph8
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-27-soul-sisters
 title: Soul Sisters
 published: '2011-05-27'
 column_slug: feature

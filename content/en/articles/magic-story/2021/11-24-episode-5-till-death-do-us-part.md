@@ -2,7 +2,6 @@
 id: ttkxe9qr
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/11-24-episode-5-till-death-do-us-part
 title: 'Episode 5: Till Death Do Us Part'
 published: '2021-11-24'
 column_slug: magic-story

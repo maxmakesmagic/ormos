@@ -2,7 +2,6 @@
 id: 4pqtxbvp
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/05-23-round-2-results
 title: Round 2 Results
 published: '2008-05-23'
 column_slug: event-coverage

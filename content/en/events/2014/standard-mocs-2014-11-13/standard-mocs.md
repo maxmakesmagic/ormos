@@ -2,7 +2,6 @@
 id: nb5qh3gt
 kind: event
 lang: en
-path: /en/events/2014/standard-mocs-2014-11-13/standard-mocs
 title: Standard MOCS
 published: '2014-11-13'
 column_slug: null

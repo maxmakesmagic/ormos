@@ -2,7 +2,6 @@
 id: 8y4h3gpd
 kind: event
 lang: uzb
-path: /uzb/articles/event-coverage/undated/final-standings-by-score
 title: Final Standings (By Score)
 published: null
 column_slug: event-coverage

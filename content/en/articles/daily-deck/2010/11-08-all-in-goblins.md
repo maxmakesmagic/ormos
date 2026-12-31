@@ -2,7 +2,6 @@
 id: rvrx2kdm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/11-08-all-in-goblins
 title: All-In Goblins
 published: '2010-11-08'
 column_slug: daily-deck

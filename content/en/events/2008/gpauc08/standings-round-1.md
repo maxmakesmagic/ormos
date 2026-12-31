@@ -2,7 +2,6 @@
 id: ycsmhve1
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/standings-round-1
 title: Standings Round 1
 published: '2008-11-21'
 column_slug: null

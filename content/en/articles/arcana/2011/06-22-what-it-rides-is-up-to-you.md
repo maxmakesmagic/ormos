@@ -2,7 +2,6 @@
 id: 6cxj63cb
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-22-what-it-rides-is-up-to-you
 title: What It Rides Is Up to You
 published: '2011-06-22'
 column_slug: arcana

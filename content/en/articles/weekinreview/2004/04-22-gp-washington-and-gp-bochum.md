@@ -2,7 +2,6 @@
 id: xycyhxet
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/04-22-gp-washington-and-gp-bochum
 title: GP Washington and GP Bochum
 published: '2004-04-22'
 column_slug: weekinreview

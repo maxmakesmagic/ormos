@@ -2,7 +2,6 @@
 id: f1fbdrsh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/03-06-jeskai-stoneblade-at-starcitygames-com-super-iq
 title: Jeskai Stoneblade at StarCityGames.com Super IQ
 published: '2015-03-06'
 column_slug: daily-deck

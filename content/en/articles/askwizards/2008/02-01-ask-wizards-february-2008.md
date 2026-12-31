@@ -2,7 +2,6 @@
 id: 13hy1rpw
 kind: article
 lang: en
-path: /en/articles/askwizards/2008/02-01-ask-wizards-february-2008
 title: Ask Wizards - February, 2008
 published: '2008-02-01'
 column_slug: askwizards

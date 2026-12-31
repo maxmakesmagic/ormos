@@ -2,7 +2,6 @@
 id: vwcn5mgp
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/finals-reinhard-blech-ger-vs-jan-doise-bel
 title: 'Finals: Reinhard Blech(GER) vs. Jan Doise(BEL)'
 published: null
 column_slug: null

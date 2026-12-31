@@ -2,7 +2,6 @@
 id: a2pzq7jw
 kind: event
 lang: en
-path: /en/events/2004/ennat04/a2pzq7jw
 title: Untitled document
 published: null
 column_slug: null

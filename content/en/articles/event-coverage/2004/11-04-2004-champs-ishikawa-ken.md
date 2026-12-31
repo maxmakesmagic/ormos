@@ -2,7 +2,6 @@
 id: x2nsq56m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-04-2004-champs-ishikawa-ken
 title: '2004 Champs: Ishikawa-ken'
 published: '2004-11-04'
 column_slug: event-coverage

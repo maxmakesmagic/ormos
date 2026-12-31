@@ -2,7 +2,6 @@
 id: g16x2b6n
 kind: event
 lang: nl
-path: /nl/events/2004/gpnj04/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

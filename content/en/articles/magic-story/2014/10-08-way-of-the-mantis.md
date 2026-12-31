@@ -2,7 +2,6 @@
 id: 550x6eha
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/10-08-way-of-the-mantis
 title: Way of the Mantis
 published: '2014-10-08'
 column_slug: magic-story

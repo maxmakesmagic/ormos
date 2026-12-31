@@ -2,7 +2,6 @@
 id: fmybwej8
 kind: article
 lang: en
-path: /en/articles/feature/2016/04-18-a-pro-tour-shadows-over-innistrad-preview
 title: A Pro Tour Shadows over Innistrad Preview
 published: '2016-04-18'
 column_slug: feature

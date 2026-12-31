@@ -2,7 +2,6 @@
 id: 0x5sg8z2
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/semifinal-tom-ross-vs-philipp-schonegger
 title: 'Semifinal: Tom Ross vs. Philipp Schönegger'
 published: '2014-11-16'
 column_slug: null

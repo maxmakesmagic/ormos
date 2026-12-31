@@ -2,7 +2,6 @@
 id: hhpsz8ca
 kind: article
 lang: en
-path: /en/articles/feature/2019/01-22-ravnica-allegiance-update-bulletin
 title: Ravnica Allegiance Update Bulletin
 published: '2019-01-22'
 column_slug: feature

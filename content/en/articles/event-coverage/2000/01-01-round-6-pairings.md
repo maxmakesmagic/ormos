@@ -2,7 +2,6 @@
 id: 44j7z2rz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-pairings
 title: Round 6 Pairings
 published: '2000-01-01'
 column_slug: event-coverage

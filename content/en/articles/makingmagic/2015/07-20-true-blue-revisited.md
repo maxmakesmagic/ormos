@@ -2,7 +2,6 @@
 id: eqwf8455
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/07-20-true-blue-revisited
 title: True Blue Revisited
 published: '2015-07-20'
 column_slug: makingmagic

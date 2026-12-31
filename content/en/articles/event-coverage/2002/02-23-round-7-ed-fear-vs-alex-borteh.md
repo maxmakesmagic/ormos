@@ -2,7 +2,6 @@
 id: 670knxm4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-23-round-7-ed-fear-vs-alex-borteh
 title: 'Round 7: Ed Fear vs. Alex Borteh'
 published: '2002-02-23'
 column_slug: event-coverage

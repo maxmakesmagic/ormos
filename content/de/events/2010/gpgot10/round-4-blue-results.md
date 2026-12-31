@@ -2,7 +2,6 @@
 id: qm34qha1
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-4-blue-results
 title: Round 4 Blue Results
 published: '2010-08-28'
 column_slug: null

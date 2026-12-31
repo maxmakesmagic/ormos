@@ -2,7 +2,6 @@
 id: 8rzgvwdy
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/06-05-starting-the-maze-over
 title: Starting the Maze Over
 published: '2013-06-05'
 column_slug: limitedinformation

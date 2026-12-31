@@ -2,7 +2,6 @@
 id: hb575wx2
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/11-23-som-block-constructed-daily-178396510
 title: 'SOM Block Constructed Daily #178396510'
 published: '2010-11-23'
 column_slug: magic-online-results

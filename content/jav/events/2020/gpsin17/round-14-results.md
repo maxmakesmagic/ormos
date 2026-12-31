@@ -2,7 +2,6 @@
 id: evt18fm6
 kind: event
 lang: jav
-path: /jav/events/2020/gpsin17/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-12-17'
 column_slug: null

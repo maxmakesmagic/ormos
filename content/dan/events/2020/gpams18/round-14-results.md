@@ -2,7 +2,6 @@
 id: j818q5d8
 kind: event
 lang: dan
-path: /dan/events/2020/gpams18/round-14-results
 title: Round 14 Results
 published: '2018-03-30'
 column_slug: null

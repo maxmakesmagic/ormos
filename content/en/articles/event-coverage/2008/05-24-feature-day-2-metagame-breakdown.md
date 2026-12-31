@@ -2,7 +2,6 @@
 id: 3nzw41a1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-feature-day-2-metagame-breakdown
 title: 'Feature: Day 2 Metagame Breakdown'
 published: '2008-05-24'
 column_slug: event-coverage

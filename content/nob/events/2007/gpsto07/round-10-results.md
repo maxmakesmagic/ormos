@@ -2,7 +2,6 @@
 id: bgxe1eya
 kind: event
 lang: nob
-path: /nob/events/2007/gpsto07/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

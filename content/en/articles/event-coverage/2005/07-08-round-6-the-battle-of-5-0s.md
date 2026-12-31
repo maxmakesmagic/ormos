@@ -2,7 +2,6 @@
 id: zfpqkqyb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-08-round-6-the-battle-of-5-0s
 title: 'Round 6: The Battle of 5-0s'
 published: '2005-07-08'
 column_slug: event-coverage

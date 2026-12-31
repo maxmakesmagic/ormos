@@ -2,7 +2,6 @@
 id: ae7z8g30
 kind: event
 lang: en
-path: /en/events/2004/webcast/magic-the-gathering-webcast-instructions
 title: 'Magic: The Gathering Webcast Instructions'
 published: null
 column_slug: null

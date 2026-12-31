@@ -2,7 +2,6 @@
 id: mpq491d1
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-24-borns-gods-2
 title: Born's Gods
 published: '2014-03-24'
 column_slug: arcana

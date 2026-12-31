@@ -2,7 +2,6 @@
 id: 0b8b3p1k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-round-1-results
 title: Round 1 Results
 published: '2003-05-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: awrz233n
 kind: article
 lang: en
-path: /en/articles/polls/undated/oh-no-mindslaver
 title: Oh no! Mindslaver!
 published: null
 column_slug: polls

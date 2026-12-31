@@ -2,7 +2,6 @@
 id: h53je7xv
 kind: article
 lang: en
-path: /en/articles/arcana/2008/12-15-2008-world-championships
 title: 2008 World Championships
 published: '2008-12-15'
 column_slug: arcana

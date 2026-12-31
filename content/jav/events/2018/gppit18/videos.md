@@ -2,7 +2,6 @@
 id: ajpvvnfa
 kind: event
 lang: jav
-path: /jav/events/2018/gppit18/videos
 title: Videos
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hw067kmq
 kind: event
 lang: en
-path: /en/events/2015/gpchi15/quarterfinals-roundup
 title: Quarterfinals Roundup
 published: '2015-05-31'
 column_slug: null

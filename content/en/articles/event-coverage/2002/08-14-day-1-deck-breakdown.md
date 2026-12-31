@@ -2,7 +2,6 @@
 id: bqzc5c9a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-day-1-deck-breakdown
 title: Day 1 Deck Breakdown
 published: '2002-08-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3rm7mh9x
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/11-27-pairings-round-1
 title: Pairings Round 1
 published: '2008-11-27'
 column_slug: event-coverage

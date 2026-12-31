@@ -2,7 +2,6 @@
 id: v9w26fqj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-30-round-5-pairings
 title: Round 5 Pairings
 published: '2005-11-30'
 column_slug: event-coverage

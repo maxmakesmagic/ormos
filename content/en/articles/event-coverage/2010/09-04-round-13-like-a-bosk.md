@@ -2,7 +2,6 @@
 id: pa1wnc3h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-04-round-13-like-a-bosk
 title: 'Round 13: Like a Bosk'
 published: '2010-09-04'
 column_slug: event-coverage

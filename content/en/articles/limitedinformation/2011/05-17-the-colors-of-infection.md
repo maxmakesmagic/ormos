@@ -2,7 +2,6 @@
 id: tekasfw3
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/05-17-the-colors-of-infection
 title: The Colors of Infection
 published: '2011-05-17'
 column_slug: limitedinformation

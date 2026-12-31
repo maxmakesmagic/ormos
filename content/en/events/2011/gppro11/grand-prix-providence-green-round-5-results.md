@@ -2,7 +2,6 @@
 id: 5bttdx37
 kind: event
 lang: en
-path: /en/events/2011/gppro11/grand-prix-providence-green-round-5-results
 title: Grand Prix Providence Green Round 5 Results
 published: '2011-05-28'
 column_slug: null

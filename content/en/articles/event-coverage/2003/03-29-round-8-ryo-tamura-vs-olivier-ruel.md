@@ -2,7 +2,6 @@
 id: yyd2ts5j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-round-8-ryo-tamura-vs-olivier-ruel
 title: 'Round 8: Ryo Tamura vs. Olivier Ruel'
 published: '2003-03-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z93ym2rp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/01-24-a-few-words-from-r-d
 title: A Few Words From R&D
 published: '2005-01-24'
 column_slug: makingmagic

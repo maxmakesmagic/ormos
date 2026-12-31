@@ -2,7 +2,6 @@
 id: b78w2jd3
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-11-11'
 column_slug: null

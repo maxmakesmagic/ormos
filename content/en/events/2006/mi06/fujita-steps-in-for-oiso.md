@@ -2,7 +2,6 @@
 id: dzr3rhev
 kind: event
 lang: en
-path: /en/events/2006/mi06/fujita-steps-in-for-oiso
 title: Fujita Steps in for Oiso
 published: '2006-02-17'
 column_slug: null

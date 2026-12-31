@@ -2,7 +2,6 @@
 id: 2f62njr2
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/11-01-ktk-block-constructed-daily-762046614
 title: 'KTK Block Constructed Daily #762046614'
 published: '2014-11-01'
 column_slug: magic-online-results

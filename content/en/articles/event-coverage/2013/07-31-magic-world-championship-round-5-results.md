@@ -2,7 +2,6 @@
 id: 7wg2crna
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-31-magic-world-championship-round-5-results
 title: Magic World Championship Round 5 Results
 published: '2013-07-31'
 column_slug: event-coverage

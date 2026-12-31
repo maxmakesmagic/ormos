@@ -2,7 +2,6 @@
 id: qgq1vafw
 kind: event
 lang: en
-path: /en/events/2007/07summerofmagic-aslocations/summer-of-magic-asia
 title: 'Summer of Magic: Asia'
 published: null
 column_slug: null

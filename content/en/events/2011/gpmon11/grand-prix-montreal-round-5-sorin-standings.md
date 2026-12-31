@@ -2,7 +2,6 @@
 id: r249r3hr
 kind: event
 lang: en
-path: /en/events/2011/gpmon11/grand-prix-montreal-round-5-sorin-standings
 title: Grand Prix Montreal Round 5 "Sorin" Standings
 published: '2011-09-17'
 column_slug: null

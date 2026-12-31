@@ -2,7 +2,6 @@
 id: ck3pssv0
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/07-28-pro-tour-magic-2015-preview
 title: Pro Tour Magic 2015 Preview
 published: '2014-07-28'
 column_slug: uncategorised

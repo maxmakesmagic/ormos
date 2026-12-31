@@ -2,7 +2,6 @@
 id: sh5wsya1
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-houston-2018-sh5wsya1
 title: Tournament Results & Decklists
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: jpyhd0jg
 kind: event
 lang: sna
-path: /sna/events/2015/gpshi15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-01-10'
 column_slug: null

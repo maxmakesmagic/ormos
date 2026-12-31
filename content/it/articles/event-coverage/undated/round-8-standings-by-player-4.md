@@ -2,7 +2,6 @@
 id: tm80b1bq
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-8-standings-by-player-4
 title: Round 8 Standings (by Player)
 published: null
 column_slug: event-coverage

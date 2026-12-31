@@ -2,7 +2,6 @@
 id: d9wbmk4b
 kind: event
 lang: de
-path: /de/events/2012/gpind12/grand-prix-indianapolis-round-10-pairings
 title: Grand Prix Indianapolis Round 10 Pairings
 published: '2012-03-11'
 column_slug: null

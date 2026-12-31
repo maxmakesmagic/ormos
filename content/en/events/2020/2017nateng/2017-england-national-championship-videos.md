@@ -2,7 +2,6 @@
 id: ps0m7me1
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/2017-england-national-championship-videos
 title: 2017 England National Championship Videos
 published: null
 column_slug: null

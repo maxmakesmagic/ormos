@@ -2,7 +2,6 @@
 id: adetd6yd
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/03-07-when-opposites-attract
 title: When Opposites Attract
 published: '2005-03-07'
 column_slug: limitedinformation

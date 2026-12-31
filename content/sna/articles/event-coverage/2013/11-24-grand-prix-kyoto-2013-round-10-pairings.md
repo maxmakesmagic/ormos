@@ -2,7 +2,6 @@
 id: rdwv829p
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2013/11-24-grand-prix-kyoto-2013-round-10-pairings
 title: Grand Prix Kyoto 2013 Round 10 Pairings
 published: '2013-11-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0ssk468f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-video-deck-tech-affinity-with-tzu-ching-kuo
 title: 'Video Deck Tech: Affinity with Tzu-Ching Kuo'
 published: '2012-08-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0jc1ccya
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-18-kill-or-die
 title: 'Round 18: Kill or Die'
 published: null
 column_slug: null

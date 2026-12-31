@@ -2,7 +2,6 @@
 id: daqbz6r1
 kind: event
 lang: en
-path: /en/events/2003/gppra03/round-4-dave-williams-vs-gabriel-nassif
 title: 'Round 4: Dave Williams vs. Gabriel Nassif'
 published: null
 column_slug: null

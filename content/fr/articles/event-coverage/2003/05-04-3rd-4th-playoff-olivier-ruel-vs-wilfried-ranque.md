@@ -2,7 +2,6 @@
 id: qvtqr47b
 kind: article
 lang: fr
-path: /fr/articles/event-coverage/2003/05-04-3rd-4th-playoff-olivier-ruel-vs-wilfried-ranque
 title: '3rd/4th Playoff: Olivier Ruel vs. Wilfried Ranque'
 published: '2003-05-04'
 column_slug: event-coverage

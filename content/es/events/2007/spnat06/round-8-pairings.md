@@ -2,7 +2,6 @@
 id: z056r146
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

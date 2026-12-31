@@ -2,7 +2,6 @@
 id: 1qhqj0ky
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-05-free-association-5
 title: "Free Association: Metaphors"
 published: '2004-02-05'
 column_slug: makingmagic

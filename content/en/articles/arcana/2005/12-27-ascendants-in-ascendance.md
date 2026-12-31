@@ -2,7 +2,6 @@
 id: tkqctx20
 kind: article
 lang: en
-path: /en/articles/arcana/2005/12-27-ascendants-in-ascendance
 title: Ascendants in Ascendance
 published: '2005-12-27'
 column_slug: arcana

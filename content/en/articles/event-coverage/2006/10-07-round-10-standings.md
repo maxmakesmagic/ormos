@@ -2,7 +2,6 @@
 id: gjsfa7np
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-07-round-10-standings
 title: Round 10 Standings
 published: '2006-10-07'
 column_slug: event-coverage

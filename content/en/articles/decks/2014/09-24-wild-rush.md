@@ -2,7 +2,6 @@
 id: dzzx9gn6
 kind: article
 lang: en
-path: /en/articles/decks/2014/09-24-wild-rush
 title: WILD RUSH
 published: '2014-09-24'
 column_slug: decks

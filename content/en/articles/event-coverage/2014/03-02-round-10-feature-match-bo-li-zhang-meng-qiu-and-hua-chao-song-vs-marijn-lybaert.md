@@ -2,7 +2,6 @@
 id: k8zash7a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-02-round-10-feature-match-bo-li-zhang-meng-qiu-and-hua-chao-song-vs-marijn-lybaert
 title: Round 10 Feature Match – Bo Li, Zhang Meng Qiu and Hua Chao Song vs. Marijn
   Lybaert, Christophe Gregoir and Zac Hill
 published: '2014-03-02'

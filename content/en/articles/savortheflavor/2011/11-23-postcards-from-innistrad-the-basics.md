@@ -2,7 +2,6 @@
 id: 67y45bxv
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/11-23-postcards-from-innistrad-the-basics
 title: 'Postcards from Innistrad: The Basics'
 published: '2011-11-23'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: c3frh2ba
 kind: event
 lang: en
-path: /en/events/2021/pauper-daily-2015-11-14/pauper-daily
 title: Pauper Daily
 published: '2015-11-14'
 column_slug: null

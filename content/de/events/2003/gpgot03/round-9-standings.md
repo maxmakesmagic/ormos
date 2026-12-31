@@ -2,7 +2,6 @@
 id: kt5mxypf
 kind: event
 lang: de
-path: /de/events/2003/gpgot03/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

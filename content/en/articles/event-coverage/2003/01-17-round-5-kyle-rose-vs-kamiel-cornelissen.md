@@ -2,7 +2,6 @@
 id: bsrehmga
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-5-kyle-rose-vs-kamiel-cornelissen
 title: 'Round 5: Kyle Rose vs. Kamiel Cornelissen'
 published: '2003-01-17'
 column_slug: event-coverage

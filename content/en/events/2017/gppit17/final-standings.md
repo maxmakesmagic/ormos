@@ -2,7 +2,6 @@
 id: e7p90s87
 kind: event
 lang: en
-path: /en/events/2017/gppit17/final-standings
 title: FINAL STANDINGS
 published: '2017-02-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 626zn2eq
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-5-standings-green
 title: Round 5 Standings (Green)
 published: null
 column_slug: null

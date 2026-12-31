@@ -2,7 +2,6 @@
 id: f2gybwxc
 kind: event
 lang: nob
-path: /nob/events/2018/gpcop18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-06-07'
 column_slug: null

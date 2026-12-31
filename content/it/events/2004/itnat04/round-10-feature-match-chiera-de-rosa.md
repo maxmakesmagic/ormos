@@ -2,7 +2,6 @@
 id: qay5ewxy
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-10-feature-match-chiera-de-rosa
 title: 'Round 10: Feature Match Chiera - De Rosa'
 published: null
 column_slug: null

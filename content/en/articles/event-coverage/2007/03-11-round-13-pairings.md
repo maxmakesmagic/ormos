@@ -2,7 +2,6 @@
 id: bw5ykgpq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-11-round-13-pairings
 title: Round 13 Pairings
 published: '2007-03-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 00pz02k7
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/undated/round-7-pairings-by-table
 title: Round 7 Pairings (by Table)
 published: null
 column_slug: event-coverage

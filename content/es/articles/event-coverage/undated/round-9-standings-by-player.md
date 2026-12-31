@@ -2,7 +2,6 @@
 id: nytypvmv
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-9-standings-by-player
 title: Round 9 Standings (by Player)
 published: null
 column_slug: event-coverage

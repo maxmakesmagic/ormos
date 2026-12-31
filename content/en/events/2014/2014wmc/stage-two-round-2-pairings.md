@@ -2,7 +2,6 @@
 id: 732x6bgg
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/stage-two-round-2-pairings
 title: STAGE TWO ROUND 2 PAIRINGS
 published: '2014-12-06'
 column_slug: null

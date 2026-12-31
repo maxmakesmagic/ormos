@@ -2,7 +2,6 @@
 id: 7ghva7m6
 kind: event
 lang: en
-path: /en/events/2015/gpsev15/quick-question-any-surprises-in-the-new-standard
 title: 'QUICK QUESTION: Any Surprises in the New Standard?'
 published: '2015-02-15'
 column_slug: null

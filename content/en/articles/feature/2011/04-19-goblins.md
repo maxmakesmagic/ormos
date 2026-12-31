@@ -2,7 +2,6 @@
 id: 8mk48m8t
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-19-goblins
 title: Goblins
 published: '2011-04-19'
 column_slug: feature

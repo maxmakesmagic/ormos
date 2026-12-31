@@ -2,7 +2,6 @@
 id: kbnmy7y6
 kind: deck
 lang: en
-path: /en/decks/mol79744-kbnmy7y6
 title: Magic Online Premiere Event Top 8 Decklists (mol79744)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: gjcy2f7z
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2010/03-13-grand-prixkuala-lumpur-round-4-pairings
 title: 'Grand Prix–Kuala Lumpur: Round 4 Pairings'
 published: '2010-03-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wa2e1ytq
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2015-04-06-2/vintage-daily
 title: Vintage Daily
 published: '2015-04-06'
 column_slug: null

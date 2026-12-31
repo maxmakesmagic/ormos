@@ -2,7 +2,6 @@
 id: 7xz96k4n
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/02-01-magic-online-dark-ascension-prerelease-events
 title: Magic Online Dark Ascension Prerelease Events
 published: '2012-02-01'
 column_slug: magiconline

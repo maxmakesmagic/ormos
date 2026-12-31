@@ -2,7 +2,6 @@
 id: r1w874b7
 kind: event
 lang: en
-path: /en/events/2018/gpind18/round-10-standings
 title: Round 10 Standings
 published: '2018-01-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 83xbnnby
 kind: event
 lang: de
-path: /de/events/2016/gpoak16/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-01-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yjr2s1w8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-2002-world-championships-standard-decks-g-m
 title: 2002 World Championships Standard Decks (G-M)
 published: '2002-08-14'
 column_slug: event-coverage

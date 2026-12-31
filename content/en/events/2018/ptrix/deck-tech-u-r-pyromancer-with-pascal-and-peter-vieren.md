@@ -2,7 +2,6 @@
 id: 90exnkgb
 kind: event
 lang: en
-path: /en/events/2018/ptrix/deck-tech-u-r-pyromancer-with-pascal-and-peter-vieren
 title: 'Deck Tech: U/R Pyromancer with Pascal and Peter Vieren'
 published: '2018-02-03'
 column_slug: null

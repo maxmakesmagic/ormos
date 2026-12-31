@@ -2,7 +2,6 @@
 id: j4p6rfjw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-feature-match-steven-omahoney-schwartz-vs-koby-kennison
 title: 'Round 7 Feature Match: Steven O''Mahoney-Schwartz vs. Koby Kennison'
 published: null
 column_slug: event-coverage

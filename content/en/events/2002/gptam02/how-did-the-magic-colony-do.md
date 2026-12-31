@@ -2,7 +2,6 @@
 id: jv0ybaca
 kind: event
 lang: en
-path: /en/events/2002/gptam02/how-did-the-magic-colony-do
 title: How did the Magic Colony do?
 published: null
 column_slug: null

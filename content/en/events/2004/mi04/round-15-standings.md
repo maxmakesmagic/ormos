@@ -2,7 +2,6 @@
 id: j2qmd8v2
 kind: event
 lang: en
-path: /en/events/2004/mi04/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

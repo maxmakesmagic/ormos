@@ -2,7 +2,6 @@
 id: nbaaxzfv
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/07-31-standard-premier-262835511
 title: 'Standard Premier #262835511'
 published: '2011-07-31'
 column_slug: magic-online-results

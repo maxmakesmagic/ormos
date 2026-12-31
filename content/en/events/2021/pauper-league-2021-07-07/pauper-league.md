@@ -2,7 +2,6 @@
 id: rqbgkafp
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2021-07-07/pauper-league
 title: Pauper League
 published: '2021-07-07'
 column_slug: null

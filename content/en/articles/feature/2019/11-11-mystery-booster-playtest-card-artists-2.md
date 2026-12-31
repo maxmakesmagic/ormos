@@ -2,7 +2,6 @@
 id: zkm0bb6m
 kind: article
 lang: en
-path: /en/articles/feature/2019/11-11-mystery-booster-playtest-card-artists-2
 title: Mystery Booster Playtest Card Artists
 published: '2019-11-11'
 column_slug: feature

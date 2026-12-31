@@ -2,7 +2,6 @@
 id: 61g67cxj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/08-04-big-naya
 title: Big Naya
 published: '2010-08-04'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 4990gv67
 kind: event
 lang: en
-path: /en/events/2003/engnat03/round-8-andrew-mitchel-vs-mark-wraith
 title: 'Round 8: Andrew Mitchel vs Mark Wraith'
 published: null
 column_slug: null

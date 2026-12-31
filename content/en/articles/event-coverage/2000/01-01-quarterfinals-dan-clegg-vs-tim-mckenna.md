@@ -2,7 +2,6 @@
 id: x6antpxy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-dan-clegg-vs-tim-mckenna
 title: Quarterfinals - Dan Clegg vs. Tim McKenna
 published: '2000-01-01'
 column_slug: event-coverage

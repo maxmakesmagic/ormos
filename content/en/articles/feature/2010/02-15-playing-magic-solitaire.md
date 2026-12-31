@@ -2,7 +2,6 @@
 id: mcb2bc5v
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-15-playing-magic-solitaire
 title: Playing Magic Solitaire
 published: '2010-02-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: z9x2se9j
 kind: event
 lang: en
-path: /en/events/2010/ptams10/feature-meet-ludvig
 title: 'Feature: Meet Ludvig'
 published: '2010-09-04'
 column_slug: null

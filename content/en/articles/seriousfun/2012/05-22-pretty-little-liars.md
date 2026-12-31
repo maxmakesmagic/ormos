@@ -2,7 +2,6 @@
 id: pjx50mhy
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/05-22-pretty-little-liars
 title: Pretty Little Liars
 published: '2012-05-22'
 column_slug: seriousfun

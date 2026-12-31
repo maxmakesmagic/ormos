@@ -2,7 +2,6 @@
 id: p68a6bw3
 kind: event
 lang: en
-path: /en/events/2010/aunat10/round-8-results
 title: Round 8 Results
 published: '2010-07-23'
 column_slug: null

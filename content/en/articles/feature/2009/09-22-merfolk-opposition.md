@@ -2,7 +2,6 @@
 id: 77tdy1gc
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-22-merfolk-opposition
 title: Merfolk Opposition
 published: '2009-09-22'
 column_slug: feature

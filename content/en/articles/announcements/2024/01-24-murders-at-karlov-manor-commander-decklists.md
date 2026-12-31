@@ -2,7 +2,6 @@
 id: g2kjzqfe
 kind: article
 lang: en
-path: /en/articles/announcements/2024/01-24-murders-at-karlov-manor-commander-decklists
 title: Murders at Karlov Manor Commander Decklists
 published: '2024-01-24'
 column_slug: announcements

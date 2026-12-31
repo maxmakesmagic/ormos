@@ -2,7 +2,6 @@
 id: ndqqpzk0
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-02-22/standard-challenge
 title: Standard Challenge
 published: '2021-02-22'
 column_slug: null

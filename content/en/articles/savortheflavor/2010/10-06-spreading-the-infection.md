@@ -2,7 +2,6 @@
 id: sh8kdaja
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/10-06-spreading-the-infection
 title: Spreading the Infection
 published: '2010-10-06'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: gbf4y5hp
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/4-vs
 title: 'ラウンド 4: 有田 隆一 vs. 真木 孝一郎'
 published: '2005-09-02'
 column_slug: null

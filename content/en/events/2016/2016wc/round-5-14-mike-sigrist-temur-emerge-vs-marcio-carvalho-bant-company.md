@@ -2,7 +2,6 @@
 id: 6qengx30
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-5-14-mike-sigrist-temur-emerge-vs-marcio-carvalho-bant-company
 title: 'Round 5: (14) Mike Sigrist (Temur Emerge) vs. Márcio Carvalho (Bant Company)'
 published: '2016-09-01'
 column_slug: null

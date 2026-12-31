@@ -2,7 +2,6 @@
 id: x607g4qe
 kind: event
 lang: it
-path: /it/events/2010/frnat10/round-5-pairings
 title: Round 5 Pairings
 published: '2010-07-23'
 column_slug: null

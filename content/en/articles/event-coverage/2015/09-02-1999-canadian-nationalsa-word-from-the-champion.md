@@ -2,7 +2,6 @@
 id: 0ef3058j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-1999-canadian-nationalsa-word-from-the-champion
 title: 1999 Canadian NationalsA Word from the Champion
 published: '2015-09-02'
 column_slug: event-coverage

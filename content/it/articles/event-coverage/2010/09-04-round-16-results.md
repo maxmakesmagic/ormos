@@ -2,7 +2,6 @@
 id: ncanstfd
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/09-04-round-16-results
 title: Round 16 Results
 published: '2010-09-04'
 column_slug: event-coverage

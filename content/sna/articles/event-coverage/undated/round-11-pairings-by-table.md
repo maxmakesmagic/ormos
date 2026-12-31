@@ -2,7 +2,6 @@
 id: qbfeazr0
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-11-pairings-by-table
 title: Round 11 Pairings (by Table)
 published: null
 column_slug: event-coverage

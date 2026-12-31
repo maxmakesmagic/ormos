@@ -2,7 +2,6 @@
 id: fnqyna0j
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-12-fnqyna0j
 title: ドラゴンの迷路発表
 published: '2012-11-12'
 column_slug: feature

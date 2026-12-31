@@ -2,7 +2,6 @@
 id: 0crtxc8h
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/11-09-extended-celebration
 title: Extended Celebration
 published: '2005-11-09'
 column_slug: magiconline

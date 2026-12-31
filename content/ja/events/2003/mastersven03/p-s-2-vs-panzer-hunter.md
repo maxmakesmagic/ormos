@@ -2,7 +2,6 @@
 id: q9hya5wf
 kind: event
 lang: ja
-path: /ja/events/2003/mastersven03/p-s-2-vs-panzer-hunter
 title: '準決勝: P.S.2 vs. Panzer Hunter'
 published: null
 column_slug: null

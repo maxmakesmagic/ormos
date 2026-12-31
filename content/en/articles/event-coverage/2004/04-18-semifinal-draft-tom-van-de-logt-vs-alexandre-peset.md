@@ -2,7 +2,6 @@
 id: 96y85km7
 kind: article
 lang: en
-path: /en/articles/event-coverage/2004/04-18-semifinal-draft-tom-van-de-logt-vs-alexandre-peset
 title: 'Semifinal Draft: Tom van de Logt vs. Alexandre Peset'
 published: '2004-04-18'
 column_slug: event-coverage

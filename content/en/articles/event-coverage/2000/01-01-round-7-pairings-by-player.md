@@ -2,7 +2,6 @@
 id: nq2tarme
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-pairings-by-player
 title: Round 7 Pairings (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4fre77ph
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/03-15-meet-the-mocs-2013-edition-part-2
 title: 'Meet The MOCS: 2013 Edition, Part 2'
 published: '2013-03-15'
 column_slug: theweekthatwas

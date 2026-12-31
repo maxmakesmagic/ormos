@@ -2,7 +2,6 @@
 id: 4vghrh0d
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/02-03-sultai-or-pepper-the-choice
 title: 'Sultai or Pepper: The Choice'
 published: '2015-02-03'
 column_slug: seriousfun

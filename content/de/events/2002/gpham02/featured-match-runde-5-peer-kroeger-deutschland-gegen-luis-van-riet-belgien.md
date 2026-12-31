@@ -2,7 +2,6 @@
 id: fz3ckzzv
 kind: event
 lang: de
-path: /de/events/2002/gpham02/featured-match-runde-5-peer-kroeger-deutschland-gegen-luis-van-riet-belgien
 title: 'Featured Match Runde 5: Peer Kroeger (Deutschland) gegen Luis van Riet (Belgien)'
 published: null
 column_slug: null

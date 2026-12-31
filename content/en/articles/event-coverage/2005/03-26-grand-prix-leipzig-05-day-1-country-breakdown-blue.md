@@ -2,7 +2,6 @@
 id: 5n302r96
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-26-grand-prix-leipzig-05-day-1-country-breakdown-blue
 title: Grand Prix Leipzig 05 - Day 1 Country Breakdown (Blue)
 published: '2005-03-26'
 column_slug: event-coverage

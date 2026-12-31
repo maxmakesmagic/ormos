@@ -2,7 +2,6 @@
 id: aq6cet8c
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/12-john-larkin-vs-cole-swannack
 title: 'ラウンド 12: John Larkin vs. Cole Swannack'
 published: null
 column_slug: null

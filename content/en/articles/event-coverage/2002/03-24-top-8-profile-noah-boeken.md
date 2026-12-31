@@ -2,7 +2,6 @@
 id: ntrnm48m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-top-8-profile-noah-boeken
 title: 'Top 8 Profile: Noah Boeken'
 published: '2002-03-24'
 column_slug: event-coverage

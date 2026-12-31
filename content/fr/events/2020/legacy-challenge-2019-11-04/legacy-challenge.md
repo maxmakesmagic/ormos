@@ -2,7 +2,6 @@
 id: km6xzy2x
 kind: event
 lang: fr
-path: /fr/events/2020/legacy-challenge-2019-11-04/legacy-challenge
 title: Legacy Challenge
 published: '2019-11-04'
 column_slug: null

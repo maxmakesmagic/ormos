@@ -2,7 +2,6 @@
 id: cs4cvwm1
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-27-grand-prix-rimini-round-7-results
 title: Grand Prix Rimini Round 7 Results
 published: '2013-07-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vk6anhd9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-24-day-1-coverage-of-grand-prix-atlanta
 title: Day 1 Coverage of Grand Prix Atlanta
 published: '2014-05-24'
 column_slug: event-coverage

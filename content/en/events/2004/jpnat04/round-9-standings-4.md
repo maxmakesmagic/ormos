@@ -2,7 +2,6 @@
 id: z8ek3b3f
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-9-standings-4
 title: Round 9 Standings
 published: null
 column_slug: null

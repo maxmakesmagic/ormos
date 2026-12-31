@@ -2,7 +2,6 @@
 id: fhm4y8dj
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-6-raphael-levy-vs-svend-geertsen
 title: 'Round 6: Raphaël Lévy vs. Svend Geertsen'
 published: null
 column_slug: null

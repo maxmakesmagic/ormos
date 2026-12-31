@@ -2,7 +2,6 @@
 id: jvw36wqf
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/all-in-the-family
 title: All in the Family
 published: '2016-03-12'
 column_slug: null

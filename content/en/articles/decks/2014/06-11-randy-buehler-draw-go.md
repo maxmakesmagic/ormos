@@ -2,7 +2,6 @@
 id: 0nbwbb9t
 kind: article
 lang: en
-path: /en/articles/decks/2014/06-11-randy-buehler-draw-go
 title: Randy Buehler – Draw-Go
 published: '2014-06-11'
 column_slug: decks

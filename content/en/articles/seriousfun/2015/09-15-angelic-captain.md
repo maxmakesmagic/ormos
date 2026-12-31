@@ -2,7 +2,6 @@
 id: 6xv5wxbt
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/09-15-angelic-captain
 title: Angelic Captain
 published: '2015-09-15'
 column_slug: seriousfun

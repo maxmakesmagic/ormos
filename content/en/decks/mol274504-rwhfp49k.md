@@ -2,7 +2,6 @@
 id: rwhfp49k
 kind: deck
 lang: en
-path: /en/decks/mol274504-rwhfp49k
 title: Magic Online Premier Event Top 8 Decklists (mol274504)
 published: null
 event_code: null

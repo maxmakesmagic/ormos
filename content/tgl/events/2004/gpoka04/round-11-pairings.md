@@ -2,7 +2,6 @@
 id: yc1k09ns
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpoka04/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

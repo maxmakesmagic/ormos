@@ -2,7 +2,6 @@
 id: dp7fb9eg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-round-5-pairings
 title: Round 5 Pairings
 published: '2002-08-13'
 column_slug: event-coverage

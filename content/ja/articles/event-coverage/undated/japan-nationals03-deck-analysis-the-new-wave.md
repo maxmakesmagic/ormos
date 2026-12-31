@@ -2,7 +2,6 @@
 id: s2y5sjnx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/japan-nationals03-deck-analysis-the-new-wave
 title: Japan Nationals'03 Deck Analysis - The New Wave
 published: null
 column_slug: event-coverage

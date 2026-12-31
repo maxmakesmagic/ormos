@@ -2,7 +2,6 @@
 id: 6ncv7zrw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-16-gp-vegas-legacy-top-8-profiles
 title: GP Vegas Legacy Top 8 Profiles
 published: '2017-06-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n9a1bacw
 kind: event
 lang: en
-path: /en/events/2010/gpsyd10/grand-prix-sydney-round-5-pairings
 title: 'Grand-Prix Sydney: Round 5 Pairings'
 published: '2010-10-09'
 column_slug: null

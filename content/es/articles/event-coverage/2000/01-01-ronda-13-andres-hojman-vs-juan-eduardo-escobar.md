@@ -2,7 +2,6 @@
 id: r1mkb5t7
 kind: event
 lang: es
-path: /es/articles/event-coverage/2000/01-01-ronda-13-andres-hojman-vs-juan-eduardo-escobar
 title: 'Ronda 13: Andres Hojman vs. Juan Eduardo Escobar'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ga5jc1yg
 kind: event
 lang: en
-path: /en/events/2016/2016wc/semifinals-18-oliver-tiu-turbo-emrakul-vs-marcio-carvalho-bant-company
 title: 'Semifinals: (18) Oliver Tiu (Turbo Emrakul) vs. Márcio Carvalho (Bant Company)'
 published: '2016-09-04'
 column_slug: null

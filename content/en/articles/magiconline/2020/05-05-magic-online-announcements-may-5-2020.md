@@ -2,7 +2,6 @@
 id: k3n92y87
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/05-05-magic-online-announcements-may-5-2020
 title: Magic Online Announcements, May 5, 2020
 published: '2020-05-05'
 column_slug: magiconline

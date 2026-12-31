@@ -2,7 +2,6 @@
 id: 2wm8e7ph
 kind: event
 lang: it
-path: /it/events/2018/gpwar18/final-standings
 title: Final Standings
 published: '2018-11-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g5zev970
 kind: event
 lang: nl
-path: /nl/events/2015/gpcle15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-03-16'
 column_slug: null

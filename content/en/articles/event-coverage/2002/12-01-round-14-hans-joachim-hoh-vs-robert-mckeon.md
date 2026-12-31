@@ -2,7 +2,6 @@
 id: d7m8kjjn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-round-14-hans-joachim-hoh-vs-robert-mckeon
 title: 'Round 14: Hans-Joachim Höh vs. Robert McKeon'
 published: '2002-12-01'
 column_slug: event-coverage

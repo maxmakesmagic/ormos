@@ -2,7 +2,6 @@
 id: b7z7j6c1
 kind: event
 lang: nl
-path: /nl/events/2003/dutchnat03/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

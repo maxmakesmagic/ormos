@@ -2,7 +2,6 @@
 id: sw75sjky
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/03-03-round-14-standings
 title: Round 14 Standings
 published: '2002-03-03'
 column_slug: event-coverage

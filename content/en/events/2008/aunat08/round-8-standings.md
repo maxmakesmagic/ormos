@@ -2,7 +2,6 @@
 id: def7w2g8
 kind: event
 lang: en
-path: /en/events/2008/aunat08/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

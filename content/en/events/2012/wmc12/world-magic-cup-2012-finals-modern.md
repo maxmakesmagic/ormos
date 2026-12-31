@@ -2,7 +2,6 @@
 id: 62n4jads
 kind: event
 lang: en
-path: /en/events/2012/wmc12/world-magic-cup-2012-finals-modern
 title: World Magic Cup 2012 Finals Modern
 published: '2012-08-19'
 column_slug: null

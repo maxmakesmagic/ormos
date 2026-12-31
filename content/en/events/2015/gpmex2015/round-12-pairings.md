@@ -2,7 +2,6 @@
 id: qh24ksz1
 kind: event
 lang: en
-path: /en/events/2015/gpmex2015/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-02-01'
 column_slug: null

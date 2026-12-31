@@ -2,7 +2,6 @@
 id: y4vp00wy
 kind: event
 lang: dan
-path: /dan/events/2006/canat06/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

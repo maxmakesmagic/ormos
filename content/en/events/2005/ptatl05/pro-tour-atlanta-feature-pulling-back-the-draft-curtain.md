@@ -2,7 +2,6 @@
 id: bf36pmz3
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-feature-pulling-back-the-draft-curtain
 title: 'Pro Tour Atlanta Feature: Pulling Back the Draft Curtain'
 published: null
 column_slug: null

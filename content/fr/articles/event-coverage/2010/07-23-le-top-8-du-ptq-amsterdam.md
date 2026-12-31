@@ -2,7 +2,6 @@
 id: n08drdv5
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2010/07-23-le-top-8-du-ptq-amsterdam
 title: Le top 8 du PTQ Amsterdam
 published: '2010-07-23'
 column_slug: event-coverage

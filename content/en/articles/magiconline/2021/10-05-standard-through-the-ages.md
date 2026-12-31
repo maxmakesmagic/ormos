@@ -2,7 +2,6 @@
 id: qxtsvqrf
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/10-05-standard-through-the-ages
 title: 'Standard: Through the Ages'
 published: '2021-10-05'
 column_slug: magiconline

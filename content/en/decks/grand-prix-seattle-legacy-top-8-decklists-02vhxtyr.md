@@ -2,7 +2,6 @@
 id: 02vhxtyr
 kind: deck
 lang: en
-path: /en/decks/grand-prix-seattle-legacy-top-8-decklists-02vhxtyr
 title: Grand Prix Seattle Legacy Top 8 Decklists
 published: 2018-04-08
 event_code: null

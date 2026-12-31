@@ -2,7 +2,6 @@
 id: dpvzvkhy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-30-mardu-midrange-at-grand-prix-la
 title: Mardu Midrange at Grand Prix LA
 published: '2014-10-30'
 column_slug: daily-deck

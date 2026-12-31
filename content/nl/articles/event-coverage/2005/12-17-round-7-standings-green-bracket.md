@@ -2,7 +2,6 @@
 id: y92dh0qn
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/12-17-round-7-standings-green-bracket
 title: Round 7 Standings (Green Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

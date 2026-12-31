@@ -2,7 +2,6 @@
 id: gfgd781n
 kind: article
 lang: en
-path: /en/articles/arcana/2014/06-23-win-the-ultimate-trophy
 title: Win the Ultimate Trophy
 published: '2014-06-23'
 column_slug: arcana

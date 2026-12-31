@@ -2,7 +2,6 @@
 id: b13j5vpg
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-08-jobs-at-wizards
 title: Jobs at Wizards
 published: '2014-01-08'
 column_slug: feature

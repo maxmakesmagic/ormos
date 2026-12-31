@@ -2,7 +2,6 @@
 id: p42ncpta
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/02-13-grand-prixoakland-round-8-pairings
 title: 'Grand Prix–Oakland: Round 8 Pairings'
 published: '2010-02-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m8dqjnb9
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/05-24-a-compleat-group-game
 title: A Compleat Group Game
 published: '2011-05-24'
 column_slug: seriousfun

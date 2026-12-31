@@ -2,7 +2,6 @@
 id: fd2djgfw
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-5-results-blue-bracket
 title: 'Round 5: Results (Blue Bracket)'
 published: null
 column_slug: null

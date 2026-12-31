@@ -2,7 +2,6 @@
 id: 8zeetsys
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-11-15'
 column_slug: null

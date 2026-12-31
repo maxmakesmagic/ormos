@@ -2,7 +2,6 @@
 id: qges5gvj
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-qges5gvj
 title: Trial-Winning Decklists
 published: 2017-02-18
 event_code: null

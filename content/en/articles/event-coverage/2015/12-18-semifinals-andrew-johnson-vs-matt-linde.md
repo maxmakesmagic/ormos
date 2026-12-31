@@ -2,7 +2,6 @@
 id: xzapdmk2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-semifinals-andrew-johnson-vs-matt-linde
 title: 'Semifinals: Andrew Johnson vs. Matt Linde'
 published: '2015-12-18'
 column_slug: event-coverage

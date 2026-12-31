@@ -2,7 +2,6 @@
 id: zbx7s04c
 kind: event
 lang: en
-path: /en/events/2005/usnat05/2005-us-national-championship-final-standings
 title: 2005 US National Championship Final Standings
 published: null
 column_slug: null

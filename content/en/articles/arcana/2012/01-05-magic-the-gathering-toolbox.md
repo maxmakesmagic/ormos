@@ -2,7 +2,6 @@
 id: e8g58s8d
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-05-magic-the-gathering-toolbox
 title: 'Magic: The Gathering Toolbox'
 published: '2012-01-05'
 column_slug: arcana

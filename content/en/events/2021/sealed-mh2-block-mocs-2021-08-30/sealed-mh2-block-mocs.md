@@ -2,7 +2,6 @@
 id: n6rzzz6x
 kind: event
 lang: en
-path: /en/events/2021/sealed-mh2-block-mocs-2021-08-30/sealed-mh2-block-mocs
 title: Sealed MH2 Block MOCS
 published: '2021-08-30'
 column_slug: null

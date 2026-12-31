@@ -2,7 +2,6 @@
 id: vyj1dqmq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-20-quarterfinal-aaron-lewis-vs-andy-voellmer
 title: Quarterfinal – Aaron Lewis vs. Andy Voellmer
 published: '2014-01-20'
 column_slug: event-coverage

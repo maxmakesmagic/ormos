@@ -2,7 +2,6 @@
 id: qbxg0m61
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-semifinals-zac-elsik-lantern-control-vs-andrew-sullano-elves
 title: 'Semifinals: Zac Elsik (Lantern Control) vs. Andrew Sullano (Elves)'
 published: '2015-09-13'
 column_slug: event-coverage

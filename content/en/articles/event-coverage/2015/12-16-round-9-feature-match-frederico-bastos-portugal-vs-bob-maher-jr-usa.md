@@ -2,7 +2,6 @@
 id: 01pp15hm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-9-feature-match-frederico-bastos-portugal-vs-bob-maher-jr-usa
 title: 'Round 9 Feature Match: Frederico Bastos (Portugal) vs. Bob Maher, Jr. (USA)'
 published: '2015-12-16'
 column_slug: event-coverage

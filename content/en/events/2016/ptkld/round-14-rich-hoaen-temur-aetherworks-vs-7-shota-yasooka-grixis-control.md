@@ -2,7 +2,6 @@
 id: xg60n3b9
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-14-rich-hoaen-temur-aetherworks-vs-7-shota-yasooka-grixis-control
 title: 'Round 14: Rich Hoaen (Temur Aetherworks) vs. [7] Shota Yasooka (Grixis Control)'
 published: '2016-10-15'
 column_slug: null

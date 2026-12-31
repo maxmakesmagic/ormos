@@ -2,7 +2,6 @@
 id: pj47r0r6
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-3-friendly-rivalry-fierce-battles
 title: 'Round 3: Friendly Rivalry, Fierce Battles'
 published: null
 column_slug: null

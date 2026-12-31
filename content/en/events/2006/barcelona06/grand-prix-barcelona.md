@@ -2,7 +2,6 @@
 id: b6mbpzrv
 kind: event
 lang: en
-path: /en/events/2006/barcelona06/grand-prix-barcelona
 title: Grand Prix - Barcelona
 published: null
 column_slug: null

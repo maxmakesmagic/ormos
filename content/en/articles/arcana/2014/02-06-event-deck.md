@@ -2,7 +2,6 @@
 id: rp687ezb
 kind: article
 lang: en
-path: /en/articles/arcana/2014/02-06-event-deck
 title: Event Deck
 published: '2014-02-06'
 column_slug: arcana

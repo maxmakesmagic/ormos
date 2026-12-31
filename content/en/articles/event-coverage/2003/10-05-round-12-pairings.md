@@ -2,7 +2,6 @@
 id: h0z3qa9z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-05-round-12-pairings
 title: Round 12 Pairings
 published: '2003-10-05'
 column_slug: event-coverage

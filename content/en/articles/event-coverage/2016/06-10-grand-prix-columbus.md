@@ -2,7 +2,6 @@
 id: tqdz9181
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/06-10-grand-prix-columbus
 title: Grand Prix Columbus
 published: '2016-06-10'
 column_slug: event-coverage

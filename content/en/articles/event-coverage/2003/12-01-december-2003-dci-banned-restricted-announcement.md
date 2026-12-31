@@ -2,7 +2,6 @@
 id: ntgpy4a0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-01-december-2003-dci-banned-restricted-announcement
 title: December 2003 DCI Banned/Restricted Announcement
 published: '2003-12-01'
 column_slug: event-coverage

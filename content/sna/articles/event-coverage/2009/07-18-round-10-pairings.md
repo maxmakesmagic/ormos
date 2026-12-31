@@ -2,7 +2,6 @@
 id: ac7e8dwy
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/07-18-round-10-pairings
 title: Round 10 Pairings
 published: '2009-07-18'
 column_slug: event-coverage

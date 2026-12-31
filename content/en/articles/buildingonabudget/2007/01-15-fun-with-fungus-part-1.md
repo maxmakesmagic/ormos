@@ -2,7 +2,6 @@
 id: 6tx3c8qx
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/01-15-fun-with-fungus-part-1
 title: Fun With Fungus (Part 1)
 published: '2007-01-15'
 column_slug: buildingonabudget

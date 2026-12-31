@@ -2,7 +2,6 @@
 id: y2bg32z5
 kind: event
 lang: en
-path: /en/events/2011/worlds11/video-deck-tech-bigger-zoo-with-richard-bland-modern
 title: 'Video Deck Tech: Bigger Zoo with Richard Bland (Modern)'
 published: '2011-11-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0ht9xkw1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-round-11-feature-match-ali-aintrazi-vs-wesley-wise
 title: 'Round 11: Feature Match – Ali Aintrazi vs. Wesley Wise'
 published: '2011-08-06'
 column_slug: event-coverage

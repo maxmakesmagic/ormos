@@ -2,7 +2,6 @@
 id: sfc3jzse
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/04-25-tempo-twin
 title: Tempo Twin
 published: '2014-04-25'
 column_slug: daily-deck

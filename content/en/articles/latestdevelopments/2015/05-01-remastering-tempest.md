@@ -2,7 +2,6 @@
 id: 7n2q8495
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/05-01-remastering-tempest
 title: Remastering Tempest
 published: '2015-05-01'
 column_slug: latestdevelopments

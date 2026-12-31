@@ -2,7 +2,6 @@
 id: swnxb6yk
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-05-31'
 column_slug: null

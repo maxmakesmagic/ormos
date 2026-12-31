@@ -2,7 +2,6 @@
 id: 01aw36v9
 kind: event
 lang: nob
-path: /nob/events/2002/usnat02/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

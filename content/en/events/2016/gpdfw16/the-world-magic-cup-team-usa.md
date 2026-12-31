@@ -2,7 +2,6 @@
 id: c4mrr1ww
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/the-world-magic-cup-team-usa
 title: The World Magic Cup Team USA
 published: '2016-11-05'
 column_slug: null

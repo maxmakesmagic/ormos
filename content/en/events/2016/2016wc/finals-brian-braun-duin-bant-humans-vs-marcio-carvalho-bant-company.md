@@ -2,7 +2,6 @@
 id: efe3s8z4
 kind: event
 lang: en
-path: /en/events/2016/2016wc/finals-brian-braun-duin-bant-humans-vs-marcio-carvalho-bant-company
 title: 'Finals: Brian Braun-Duin (Bant Humans) vs. Márcio Carvalho (Bant Company)'
 published: '2016-09-05'
 column_slug: null

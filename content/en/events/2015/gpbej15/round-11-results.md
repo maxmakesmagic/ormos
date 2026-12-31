@@ -2,7 +2,6 @@
 id: 0mfapjf5
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/round-11-results
 title: Round 11 Results
 published: '2015-10-25'
 column_slug: null

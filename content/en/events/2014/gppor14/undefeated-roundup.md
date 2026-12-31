@@ -2,7 +2,6 @@
 id: 7bp4rgc1
 kind: event
 lang: en
-path: /en/events/2014/gppor14/undefeated-roundup
 title: UNDEFEATED ROUNDUP
 published: '2014-08-10'
 column_slug: null

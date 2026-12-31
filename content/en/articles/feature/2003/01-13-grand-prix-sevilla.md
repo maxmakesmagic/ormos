@@ -2,7 +2,6 @@
 id: n5afjwvw
 kind: article
 lang: en
-path: /en/articles/feature/2003/01-13-grand-prix-sevilla
 title: Grand Prix - Sevilla
 published: '2003-01-13'
 column_slug: feature

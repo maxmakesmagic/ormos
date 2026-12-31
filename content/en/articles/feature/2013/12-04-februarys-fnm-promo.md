@@ -2,7 +2,6 @@
 id: qy9rf8rz
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-04-februarys-fnm-promo
 title: February's FNM Promo
 published: '2013-12-04'
 column_slug: feature

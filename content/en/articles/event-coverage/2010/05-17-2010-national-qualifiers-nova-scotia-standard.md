@@ -2,7 +2,6 @@
 id: kb1m4g57
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-17-2010-national-qualifiers-nova-scotia-standard
 title: '2010 National Qualifiers: Nova Scotia, Standard'
 published: '2010-05-17'
 column_slug: event-coverage

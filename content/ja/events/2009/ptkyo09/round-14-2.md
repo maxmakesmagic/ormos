@@ -2,7 +2,6 @@
 id: e2vjn1bs
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/round-14-2
 title: Round 14
 published: '2009-02-28'
 column_slug: null

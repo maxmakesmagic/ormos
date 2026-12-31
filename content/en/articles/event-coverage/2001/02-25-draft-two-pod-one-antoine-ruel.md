@@ -2,7 +2,6 @@
 id: fph7rdh4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/02-25-draft-two-pod-one-antoine-ruel
 title: 'Draft Two, Pod One: Antoine Ruel'
 published: '2001-02-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bkkm5qhp
 kind: event
 lang: en
-path: /en/events/2017/gptor17/top-8-profiles
 title: Top 8 Profiles
 published: '2017-07-24'
 column_slug: null

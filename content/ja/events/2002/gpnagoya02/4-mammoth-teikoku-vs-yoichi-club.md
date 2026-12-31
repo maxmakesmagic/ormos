@@ -2,7 +2,6 @@
 id: czc9vz6v
 kind: event
 lang: ja
-path: /ja/events/2002/gpnagoya02/4-mammoth-teikoku-vs-yoichi-club
 title: 'ラウンド 4: Mammoth Teikoku vs. Yoichi Club'
 published: null
 column_slug: null

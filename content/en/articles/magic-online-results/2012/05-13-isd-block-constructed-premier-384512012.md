@@ -2,7 +2,6 @@
 id: 5zg36x4h
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/05-13-isd-block-constructed-premier-384512012
 title: 'ISD Block Constructed Premier #384512012'
 published: '2012-05-13'
 column_slug: magic-online-results

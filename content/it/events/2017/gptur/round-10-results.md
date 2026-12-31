@@ -2,7 +2,6 @@
 id: 5tsckx3t
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-09-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5tfjv9fg
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/feature-24
 title: 'Feature: 第2ドラフト4番卓、という物語'
 published: '2005-09-02'
 column_slug: null

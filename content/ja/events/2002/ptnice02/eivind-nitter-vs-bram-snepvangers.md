@@ -2,7 +2,6 @@
 id: 91x906f1
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/eivind-nitter-vs-bram-snepvangers
 title: '決勝戦: Eivind Nitter vs. Bram Snepvangers'
 published: null
 column_slug: null

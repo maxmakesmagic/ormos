@@ -2,7 +2,6 @@
 id: y433jykd
 kind: article
 lang: en
-path: /en/articles/arcana/2004/06-30-sketches-grafted-wargear
 title: 'Sketches: Grafted Wargear'
 published: '2004-06-30'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: sgtqj3ad
 kind: event
 lang: en
-path: /en/events/2013/wc13/player-profile-david-ochoa
 title: 'Player Profile: David Ochoa'
 published: null
 column_slug: null

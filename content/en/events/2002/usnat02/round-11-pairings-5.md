@@ -2,7 +2,6 @@
 id: 9ypsxk24
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-11-pairings-5
 title: Round 11 Pairings
 published: null
 column_slug: null

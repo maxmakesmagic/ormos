@@ -2,7 +2,6 @@
 id: 2f6zh844
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/01-29-live-coverage-of-2005-pro-tour-nagoya
 title: Live Coverage of 2005 Pro Tour Nagoya
 published: '2005-01-29'
 column_slug: event-coverage

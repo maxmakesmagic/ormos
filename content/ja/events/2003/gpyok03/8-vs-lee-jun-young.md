@@ -2,7 +2,6 @@
 id: cjgn2b7q
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03/8-vs-lee-jun-young
 title: 'ラウンド 8: 中村 昌義 vs. Lee,Jun-Young'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: tt6shqpd
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-06-know-your-vedalken-2
 title: Know Your Vedalken
 published: '2010-12-06'
 column_slug: arcana

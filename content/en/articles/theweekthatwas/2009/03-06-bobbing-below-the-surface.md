@@ -2,7 +2,6 @@
 id: 5dwkhhnb
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/03-06-bobbing-below-the-surface
 title: Bobbing Below the Surface
 published: '2009-03-06'
 column_slug: theweekthatwas

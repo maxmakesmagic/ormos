@@ -2,7 +2,6 @@
 id: vq1v4763
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-24-2009-south-africa-national-championship
 title: 2009 South Africa National Championship
 published: '2009-06-24'
 column_slug: feature

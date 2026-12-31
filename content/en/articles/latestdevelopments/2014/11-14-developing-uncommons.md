@@ -2,7 +2,6 @@
 id: 5fp0x3s9
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/11-14-developing-uncommons
 title: Developing Uncommons
 published: '2014-11-14'
 column_slug: latestdevelopments

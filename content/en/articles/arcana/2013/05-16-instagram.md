@@ -2,7 +2,6 @@
 id: 7kjmw3wj
 kind: article
 lang: en
-path: /en/articles/arcana/2013/05-16-instagram
 title: Instagram
 published: '2013-05-16'
 column_slug: arcana

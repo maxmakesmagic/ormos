@@ -2,7 +2,6 @@
 id: zhq2s6js
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

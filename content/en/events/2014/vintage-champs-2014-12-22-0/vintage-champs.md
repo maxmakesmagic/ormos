@@ -2,7 +2,6 @@
 id: dcwww5xq
 kind: event
 lang: en
-path: /en/events/2014/vintage-champs-2014-12-22-0/vintage-champs
 title: Vintage Champs
 published: '2014-12-22'
 column_slug: null

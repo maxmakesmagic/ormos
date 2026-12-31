@@ -2,7 +2,6 @@
 id: ax8j10d3
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-09-runechanter-blue
 title: Runechanter Blue
 published: '2012-01-09'
 column_slug: feature

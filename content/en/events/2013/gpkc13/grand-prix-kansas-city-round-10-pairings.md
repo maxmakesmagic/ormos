@@ -2,7 +2,6 @@
 id: 5h6mpb80
 kind: event
 lang: en
-path: /en/events/2013/gpkc13/grand-prix-kansas-city-round-10-pairings
 title: Grand Prix Kansas City Round 10 Pairings
 published: '2013-07-07'
 column_slug: null

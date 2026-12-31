@@ -2,7 +2,6 @@
 id: tfa1rt5n
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-8-feature-match
 title: ROUND 8 FEATURE MATCH
 published: '2014-10-11'
 column_slug: null

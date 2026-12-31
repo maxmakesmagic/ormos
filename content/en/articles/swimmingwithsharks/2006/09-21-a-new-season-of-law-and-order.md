@@ -2,7 +2,6 @@
 id: ygq4z01h
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/09-21-a-new-season-of-law-and-order
 title: A New Season of Law and Order
 published: '2006-09-21'
 column_slug: swimmingwithsharks

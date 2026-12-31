@@ -2,7 +2,6 @@
 id: ez7de7sw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-tom-guevin-vs-jason-opalka
 title: 'Round 11: Tom Guevin vs. Jason Opalka'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1sy334mp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-round-11-results
 title: Round 11 Results
 published: '2003-09-13'
 column_slug: event-coverage

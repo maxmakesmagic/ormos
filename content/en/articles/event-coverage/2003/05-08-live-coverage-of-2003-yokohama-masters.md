@@ -2,7 +2,6 @@
 id: x4ja48q1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-live-coverage-of-2003-yokohama-masters
 title: Live Coverage of 2003 Yokohama Masters
 published: '2003-05-08'
 column_slug: event-coverage

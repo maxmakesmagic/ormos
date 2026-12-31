@@ -2,7 +2,6 @@
 id: c5r480wj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-10-day-2-recap
 title: Day 2 Recap
 published: '2003-05-10'
 column_slug: event-coverage

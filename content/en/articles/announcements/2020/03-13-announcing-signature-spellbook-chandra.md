@@ -2,7 +2,6 @@
 id: g4jgxsqx
 kind: article
 lang: en
-path: /en/articles/announcements/2020/03-13-announcing-signature-spellbook-chandra
 title: 'Announcing Signature Spellbook: Chandra'
 published: '2020-03-13'
 column_slug: announcements

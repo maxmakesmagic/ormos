@@ -2,7 +2,6 @@
 id: rqv6xk2j
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-23-metagame-analysis
 title: METAGAME ANALYSIS
 published: '2014-02-23'
 column_slug: feature

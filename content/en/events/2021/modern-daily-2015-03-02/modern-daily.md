@@ -2,7 +2,6 @@
 id: ytc8pa3p
 kind: event
 lang: en
-path: /en/events/2021/modern-daily-2015-03-02/modern-daily
 title: Modern Daily
 published: '2015-03-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kz0rqftw
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-14-the-names-bond-soulbond
 title: The Name's Bond, Soulbond
 published: '2012-05-14'
 column_slug: feature

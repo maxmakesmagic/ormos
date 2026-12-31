@@ -2,7 +2,6 @@
 id: c018pjn9
 kind: event
 lang: en
-path: /en/events/2005/gpmin05/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

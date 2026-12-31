@@ -2,7 +2,6 @@
 id: 2g5e0svf
 kind: event
 lang: en
-path: /en/events/2015/gpsyd15/top-5-cards
 title: Top 5 Cards
 published: '2015-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rex04tt4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-standings-by-score-11
 title: Round 7 Standings (by Score)
 published: null
 column_slug: event-coverage

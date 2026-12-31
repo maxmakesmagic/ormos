@@ -2,7 +2,6 @@
 id: mnekty99
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-10-results-by-table
 title: Round 10 Results (by Table)
 published: '2000-01-01'
 column_slug: feature

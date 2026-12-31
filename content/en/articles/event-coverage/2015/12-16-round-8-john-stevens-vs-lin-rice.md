@@ -2,7 +2,6 @@
 id: d96n5awt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-8-john-stevens-vs-lin-rice
 title: 'Round 8: John Stevens vs. Lin Rice'
 published: '2015-12-16'
 column_slug: event-coverage

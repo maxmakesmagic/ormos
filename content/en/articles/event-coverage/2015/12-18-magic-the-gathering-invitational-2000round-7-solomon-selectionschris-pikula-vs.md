@@ -2,7 +2,6 @@
 id: 8n1jma44
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-magic-the-gathering-invitational-2000round-7-solomon-selectionschris-pikula-vs
 title: 'Magic: The Gathering Invitational 2000Round 7 Solomon SelectionsChris Pikula
   vs. Koichiro Maki'
 published: '2015-12-18'

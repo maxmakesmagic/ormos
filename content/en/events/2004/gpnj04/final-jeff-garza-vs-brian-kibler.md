@@ -2,7 +2,6 @@
 id: 386x8dw4
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/final-jeff-garza-vs-brian-kibler
 title: 'Final: Jeff Garza vs. Brian Kibler'
 published: null
 column_slug: null

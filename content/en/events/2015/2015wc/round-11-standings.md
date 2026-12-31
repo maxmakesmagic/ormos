@@ -2,7 +2,6 @@
 id: 99jdxajv
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-08-28'
 column_slug: null

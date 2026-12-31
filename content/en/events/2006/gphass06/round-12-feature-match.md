@@ -2,7 +2,6 @@
 id: an6dc1b0
 kind: event
 lang: en
-path: /en/events/2006/gphass06/round-12-feature-match
 title: 'Round 12 Feature Match:'
 published: null
 column_slug: null

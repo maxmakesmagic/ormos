@@ -2,7 +2,6 @@
 id: eec264wb
 kind: event
 lang: en
-path: /en/events/2003/ptno03/feature-match-round-1
 title: 'Feature Match - Round 1:'
 published: null
 column_slug: null

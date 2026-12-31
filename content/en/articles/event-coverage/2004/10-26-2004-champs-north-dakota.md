@@ -2,7 +2,6 @@
 id: b0zc7zhz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-26-2004-champs-north-dakota
 title: '2004 Champs: North Dakota'
 published: '2004-10-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5vfxpxgk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-05-round-4-thinking-things-through
 title: 'Round 4: Thinking Things Through'
 published: '2006-05-05'
 column_slug: event-coverage

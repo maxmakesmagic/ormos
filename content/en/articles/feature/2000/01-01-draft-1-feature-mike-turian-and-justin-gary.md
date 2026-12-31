@@ -2,7 +2,6 @@
 id: qmgk7dhp
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-draft-1-feature-mike-turian-and-justin-gary
 title: Draft 1 Feature - Mike Turian and Justin Gary
 published: '2000-01-01'
 column_slug: feature

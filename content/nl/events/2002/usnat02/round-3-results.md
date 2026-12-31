@@ -2,7 +2,6 @@
 id: 5gjv4ym0
 kind: event
 lang: nl
-path: /nl/events/2002/usnat02/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

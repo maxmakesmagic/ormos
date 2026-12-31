@@ -2,7 +2,6 @@
 id: tb229agq
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpyok13/grand-prix-yokohama-round-16-standings
 title: Grand Prix Yokohama Round 16 Standings
 published: '2013-03-03'
 column_slug: null

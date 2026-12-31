@@ -2,7 +2,6 @@
 id: y70jmdb6
 kind: event
 lang: it
-path: /it/events/2005/frnat05/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

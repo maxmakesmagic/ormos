@@ -2,7 +2,6 @@
 id: 08mptnzx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/08-05-elf-rock
 title: Elf Rock
 published: '2009-08-05'
 column_slug: daily-deck

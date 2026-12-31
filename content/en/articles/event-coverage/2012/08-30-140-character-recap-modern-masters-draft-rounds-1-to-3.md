@@ -2,7 +2,6 @@
 id: mshcbh85
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-30-140-character-recap-modern-masters-draft-rounds-1-to-3
 title: '140 Character Recap: Modern Masters Draft Rounds 1 to 3'
 published: '2012-08-30'
 column_slug: event-coverage

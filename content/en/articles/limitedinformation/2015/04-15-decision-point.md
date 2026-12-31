@@ -2,7 +2,6 @@
 id: e95mq34v
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/04-15-decision-point
 title: Decision Point
 published: '2015-04-15'
 column_slug: limitedinformation

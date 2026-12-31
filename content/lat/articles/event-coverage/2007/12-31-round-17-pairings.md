@@ -2,7 +2,6 @@
 id: 4a3hgkqq
 kind: event
 lang: lat
-path: /lat/articles/event-coverage/2007/12-31-round-17-pairings
 title: Round 17 Pairings
 published: '2007-12-31'
 column_slug: event-coverage

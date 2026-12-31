@@ -2,7 +2,6 @@
 id: e1wjmq1z
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/06-06-hour-of-devastation-rptq-decklists-bellevue
 title: Hour of Devastation RPTQ Decklists Bellevue
 published: '2017-06-06'
 column_slug: rptq-top-8-decklists

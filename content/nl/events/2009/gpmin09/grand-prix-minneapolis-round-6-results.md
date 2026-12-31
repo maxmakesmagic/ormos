@@ -2,7 +2,6 @@
 id: 9avc8v09
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-6-results
 title: 'Grand Prix Minneapolis: Round 6 Results'
 published: '2009-11-14'
 column_slug: null

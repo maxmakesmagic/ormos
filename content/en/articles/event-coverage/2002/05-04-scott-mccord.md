@@ -2,7 +2,6 @@
 id: tr7xr2p2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-scott-mccord
 title: Scott McCord
 published: '2002-05-04'
 column_slug: event-coverage

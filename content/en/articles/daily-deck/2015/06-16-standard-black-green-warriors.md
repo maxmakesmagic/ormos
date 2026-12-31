@@ -2,7 +2,6 @@
 id: 172srsbf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-16-standard-black-green-warriors
 title: Standard Black-Green Warriors
 published: '2015-06-16'
 column_slug: daily-deck

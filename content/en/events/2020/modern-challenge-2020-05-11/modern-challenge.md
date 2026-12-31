@@ -2,7 +2,6 @@
 id: 206ak570
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2020-05-11/modern-challenge
 title: Modern Challenge
 published: '2020-05-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bm5cn9nm
 kind: event
 lang: en
-path: /en/events/2009/aunat09/round-7-results
 title: Round 7 Results
 published: '2009-07-17'
 column_slug: null

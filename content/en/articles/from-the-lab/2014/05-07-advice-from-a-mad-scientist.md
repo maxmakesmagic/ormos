@@ -2,7 +2,6 @@
 id: z0707yva
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/05-07-advice-from-a-mad-scientist
 title: Advice from a Mad Scientist
 published: '2014-05-07'
 column_slug: from-the-lab

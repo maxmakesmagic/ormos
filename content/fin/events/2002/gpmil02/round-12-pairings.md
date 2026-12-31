@@ -2,7 +2,6 @@
 id: a59trhwj
 kind: event
 lang: fin
-path: /fin/events/2002/gpmil02/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

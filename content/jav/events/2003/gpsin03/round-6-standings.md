@@ -2,7 +2,6 @@
 id: b70g733j
 kind: event
 lang: jav
-path: /jav/events/2003/gpsin03/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

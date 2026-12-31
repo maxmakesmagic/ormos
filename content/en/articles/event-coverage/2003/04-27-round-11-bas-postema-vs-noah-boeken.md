@@ -2,7 +2,6 @@
 id: gr8mf1hr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-round-11-bas-postema-vs-noah-boeken
 title: 'Round 11: Bas Postema vs Noah Boeken'
 published: '2003-04-27'
 column_slug: event-coverage

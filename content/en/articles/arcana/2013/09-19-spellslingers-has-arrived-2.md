@@ -2,7 +2,6 @@
 id: n0rhtmsc
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-19-spellslingers-has-arrived-2
 title: Spellslingers Has Arrived
 published: '2013-09-19'
 column_slug: arcana

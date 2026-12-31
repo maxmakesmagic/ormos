@@ -2,7 +2,6 @@
 id: ww863a7r
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/10-16-puzzling-environments
 title: Puzzling Environments
 published: '2015-10-16'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: e3ac1f92
 kind: event
 lang: en
-path: /en/events/2014/standard-daily-2014-08-17/standard-daily
 title: Standard Daily
 published: '2014-08-17'
 column_slug: null

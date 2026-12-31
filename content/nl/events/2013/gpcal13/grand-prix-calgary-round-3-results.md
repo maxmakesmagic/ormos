@@ -2,7 +2,6 @@
 id: bq576hhd
 kind: event
 lang: nl
-path: /nl/events/2013/gpcal13/grand-prix-calgary-round-3-results
 title: Grand Prix Calgary Round 3 Results
 published: '2013-07-27'
 column_slug: null

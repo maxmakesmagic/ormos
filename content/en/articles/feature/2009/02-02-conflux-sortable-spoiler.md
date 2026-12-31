@@ -2,7 +2,6 @@
 id: jsq7gtg0
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-02-conflux-sortable-spoiler
 title: Conflux Sortable Spoiler
 published: '2009-02-02'
 column_slug: feature

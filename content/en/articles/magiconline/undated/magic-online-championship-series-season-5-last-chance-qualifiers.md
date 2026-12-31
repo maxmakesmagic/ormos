@@ -2,7 +2,6 @@
 id: rvqmb6q2
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/magic-online-championship-series-season-5-last-chance-qualifiers
 title: Magic Online Championship Series -- Season 5 Last Chance Qualifiers
 published: null
 column_slug: magiconline

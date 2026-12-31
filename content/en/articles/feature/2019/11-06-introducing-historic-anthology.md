@@ -2,7 +2,6 @@
 id: qzy70kcc
 kind: article
 lang: en
-path: /en/articles/feature/2019/11-06-introducing-historic-anthology
 title: Introducing Historic Anthology
 published: '2019-11-06'
 column_slug: feature

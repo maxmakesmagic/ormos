@@ -2,7 +2,6 @@
 id: cv819y3m
 kind: event
 lang: it
-path: /it/events/2018/ptgrn/round-5-results
 title: Round 5 Results
 published: '2018-11-07'
 column_slug: null

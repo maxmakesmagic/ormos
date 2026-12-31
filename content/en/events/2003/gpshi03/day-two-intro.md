@@ -2,7 +2,6 @@
 id: w32j6934
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/day-two-intro
 title: Day Two Intro
 published: null
 column_slug: null

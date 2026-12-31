@@ -2,7 +2,6 @@
 id: 0r7fjnta
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-24-2003-grand-prix-hiroshima-photo-coverage
 title: 2003 Grand Prix Hiroshima Photo Coverage
 published: '2003-01-24'
 column_slug: event-coverage

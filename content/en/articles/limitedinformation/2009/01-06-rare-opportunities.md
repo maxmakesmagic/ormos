@@ -2,7 +2,6 @@
 id: qeg4e1ca
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/01-06-rare-opportunities
 title: Rare Opportunities
 published: '2009-01-06'
 column_slug: limitedinformation

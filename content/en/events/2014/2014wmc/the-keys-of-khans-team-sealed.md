@@ -2,7 +2,6 @@
 id: 7xnkxe4k
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/the-keys-of-khans-team-sealed
 title: THE KEYS OF KHANS TEAM SEALED
 published: '2014-12-05'
 column_slug: null

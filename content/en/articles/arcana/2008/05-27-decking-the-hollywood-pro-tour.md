@@ -2,7 +2,6 @@
 id: hdwr9gb8
 kind: article
 lang: en
-path: /en/articles/arcana/2008/05-27-decking-the-hollywood-pro-tour
 title: Decking the Hollywood Pro Tour
 published: '2008-05-27'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: s6fbnbny
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-10-vs
 title: 'Round 10: 森勝洋 Vs. 平林和哉'
 published: null
 column_slug: event-coverage

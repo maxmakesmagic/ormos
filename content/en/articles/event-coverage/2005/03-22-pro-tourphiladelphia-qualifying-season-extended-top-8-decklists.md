@@ -2,7 +2,6 @@
 id: 19j84xqd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-22-pro-tourphiladelphia-qualifying-season-extended-top-8-decklists
 title: 'Pro Tour–Philadelphia Qualifying Season: Extended Top 8 Decklists'
 published: '2005-03-22'
 column_slug: event-coverage

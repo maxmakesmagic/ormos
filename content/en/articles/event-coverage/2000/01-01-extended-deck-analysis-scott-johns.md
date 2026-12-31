@@ -2,7 +2,6 @@
 id: nx17dwmb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-extended-deck-analysis-scott-johns
 title: 'Extended Deck Analysis: Scott Johns'
 published: '2000-01-01'
 column_slug: event-coverage

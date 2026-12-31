@@ -2,7 +2,6 @@
 id: 9hynz118
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-19-kai-budde-vs-nicorai-herzog
 title: '決勝: Kai Budde vs. Nicorai Herzog'
 published: '2003-01-19'
 column_slug: event-coverage

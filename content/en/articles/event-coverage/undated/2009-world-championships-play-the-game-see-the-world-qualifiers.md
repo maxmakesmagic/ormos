@@ -2,7 +2,6 @@
 id: 65n1rsns
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-world-championships-play-the-game-see-the-world-qualifiers
 title: 2009 World Championships PLAY THE GAME, SEE THE WORLD Qualifiers
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 129v3q2x
 kind: event
 lang: es
-path: /es/events/2013/gpbil13/grand-prix-bilbao-round-15-pairings
 title: Grand Prix Bilbao Round 15 Pairings
 published: '2013-01-20'
 column_slug: null

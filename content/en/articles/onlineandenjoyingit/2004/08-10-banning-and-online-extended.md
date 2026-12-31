@@ -2,7 +2,6 @@
 id: ppkq6b09
 kind: article
 lang: en
-path: /en/articles/onlineandenjoyingit/2004/08-10-banning-and-online-extended
 title: Banning and Online Extended
 published: '2004-08-10'
 column_slug: onlineandenjoyingit

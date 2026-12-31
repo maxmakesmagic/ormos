@@ -2,7 +2,6 @@
 id: jdjk4mxp
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-new-hampshire
 title: '2005 Champs Decklists : New Hampshire'
 published: null
 column_slug: null

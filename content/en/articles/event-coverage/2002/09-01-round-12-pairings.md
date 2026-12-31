@@ -2,7 +2,6 @@
 id: x4sn3w60
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-round-12-pairings
 title: Round 12 Pairings
 published: '2002-09-01'
 column_slug: event-coverage

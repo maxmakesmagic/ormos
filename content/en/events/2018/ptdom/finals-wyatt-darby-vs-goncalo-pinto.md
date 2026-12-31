@@ -2,7 +2,6 @@
 id: fy00xp9j
 kind: event
 lang: en
-path: /en/events/2018/ptdom/finals-wyatt-darby-vs-goncalo-pinto
 title: 'Finals: Wyatt Darby vs Gonçalo Pinto'
 published: '2018-06-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sb3je787
 kind: event
 lang: es
-path: /es/events/2004/nagoya05/pro-tournagoya-05-qualifiers
 title: Pro Tour–Nagoya 05 Qualifiers
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6sp24dn5
 kind: event
 lang: en
-path: /en/events/2009/gppar09/trap-secures-rosadas-monument-in-paris
 title: Trap Secures Rosada’s Monument in Paris
 published: '2009-11-07'
 column_slug: null

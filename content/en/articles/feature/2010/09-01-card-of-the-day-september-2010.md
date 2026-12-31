@@ -2,7 +2,6 @@
 id: qgep4myj
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-01-card-of-the-day-september-2010
 title: Card of the Day - September, 2010
 published: '2010-09-01'
 column_slug: feature

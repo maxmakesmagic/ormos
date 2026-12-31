@@ -2,7 +2,6 @@
 id: akb3r0z4
 kind: event
 lang: en
-path: /en/events/2002/mi02/rochester-draft-pods
 title: Rochester Draft Pods
 published: null
 column_slug: null

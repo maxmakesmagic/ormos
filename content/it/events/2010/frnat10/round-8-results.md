@@ -2,7 +2,6 @@
 id: vv9rk53h
 kind: event
 lang: it
-path: /it/events/2010/frnat10/round-8-results
 title: Round 8 Results
 published: '2010-07-23'
 column_slug: null

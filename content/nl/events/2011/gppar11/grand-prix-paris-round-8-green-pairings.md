@@ -2,7 +2,6 @@
 id: phd6qzgj
 kind: event
 lang: nl
-path: /nl/events/2011/gppar11/grand-prix-paris-round-8-green-pairings
 title: Grand Prix Paris Round 8 Green Pairings
 published: '2011-02-12'
 column_slug: null

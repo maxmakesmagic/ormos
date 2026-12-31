@@ -2,7 +2,6 @@
 id: 0a12jpx4
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-26-mark-rosewaters-color-article-archive
 title: Mark Rosewater's Color Article Archive
 published: '2008-11-26'
 column_slug: feature

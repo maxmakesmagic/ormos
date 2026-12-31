@@ -2,7 +2,6 @@
 id: a5qnehkf
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/02-14-the-making-of-a-1-1-counter-culture
 title: The Making of a +1/+1 Counter Culture
 published: '2008-02-14'
 column_slug: houseofcards

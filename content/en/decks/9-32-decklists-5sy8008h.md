@@ -2,7 +2,6 @@
 id: 5sy8008h
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-5sy8008h
 title: 9-32 Decklists
 published: 2015-11-23
 event_code: null

@@ -2,7 +2,6 @@
 id: zsp1fwfe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-video-deck-tech-mono-blue-infect-with-sam-black-2
 title: 'Video Deck Tech: Mono-Blue Infect with Sam Black'
 published: '2011-09-03'
 column_slug: event-coverage

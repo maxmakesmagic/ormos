@@ -2,7 +2,6 @@
 id: nxhtv8fe
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-pairings-by-player-7
 title: Round 1 Pairings (by Player)
 published: null
 column_slug: event-coverage

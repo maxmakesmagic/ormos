@@ -2,7 +2,6 @@
 id: ry33abk7
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-10-ninth-edition-theme-deck-2
 title: 'Ninth Edition Theme Deck #2'
 published: '2005-03-10'
 column_slug: arcana

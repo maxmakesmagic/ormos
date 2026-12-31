@@ -2,7 +2,6 @@
 id: sxz6k4h8
 kind: event
 lang: it
-path: /it/events/2003/ptven03/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

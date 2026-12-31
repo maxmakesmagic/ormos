@@ -2,7 +2,6 @@
 id: nh9wtz6p
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/02-02-building-on-a-budget-robot-ninja-frogs
 title: Building On A Budget - Robot Ninja Frogs
 published: '2004-02-02'
 column_slug: buildingonabudget

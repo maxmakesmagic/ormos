@@ -2,7 +2,6 @@
 id: wxj91xfb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-30-grand-prix-miami-final-standings
 title: Grand Prix Miami Final Standings
 published: '2013-06-30'
 column_slug: event-coverage

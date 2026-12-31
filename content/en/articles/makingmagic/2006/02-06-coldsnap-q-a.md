@@ -2,7 +2,6 @@
 id: 41e39t3t
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/02-06-coldsnap-q-a
 title: Coldsnap Q&A
 published: '2006-02-06'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: p8xxe41s
 kind: article
 lang: en
-path: /en/articles/arcana/2013/11-08-what-is-a-catoblepas
 title: What is a Catoblepas?
 published: '2013-11-08'
 column_slug: arcana

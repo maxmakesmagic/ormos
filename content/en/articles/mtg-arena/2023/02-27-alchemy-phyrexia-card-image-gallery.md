@@ -2,7 +2,6 @@
 id: fd0664j1
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/02-27-alchemy-phyrexia-card-image-gallery
 title: 'Alchemy: Phyrexia Card Image Gallery'
 published: '2023-02-27'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: dccch49m
 kind: article
 lang: en
-path: /en/articles/feature/2019/06-03-the-london-mulligan
 title: The London Mulligan
 published: '2019-06-03'
 column_slug: feature

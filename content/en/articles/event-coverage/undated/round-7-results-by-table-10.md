@@ -2,7 +2,6 @@
 id: dexvmfdy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-results-by-table-10
 title: Round 7 Results (by Table)
 published: null
 column_slug: event-coverage

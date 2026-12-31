@@ -2,7 +2,6 @@
 id: 3r9x0gh2
 kind: event
 lang: en
-path: /en/events/2003/gppra03/quarterfinals-thomas-gundersen-vs-armin-birner
 title: 'Quarterfinals: Thomas Gundersen vs. Armin Birner'
 published: null
 column_slug: null

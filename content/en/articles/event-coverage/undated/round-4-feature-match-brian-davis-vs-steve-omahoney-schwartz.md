@@ -2,7 +2,6 @@
 id: hnw2p96c
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-feature-match-brian-davis-vs-steve-omahoney-schwartz
 title: 'Round 4 Feature Match: Brian Davis vs. Steve O''Mahoney-Schwartz'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: j9v8h04c
 kind: article
 lang: en
-path: /en/articles/feature/2018/01-05-all-about-ascend
 title: All About Ascend
 published: '2018-01-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: yehfmt3c
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/08-26-final-standings
 title: Final Standings
 published: '2007-08-26'
 column_slug: event-coverage

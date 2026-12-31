@@ -2,7 +2,6 @@
 id: fjqw411c
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-15-mike-gilmore-vs-jon-becker
 title: 'Round 15: Mike Gilmore vs. Jon Becker'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ed7wk8p6
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-8-what-do-you-do-when-you-tap-a-fallowsage
 title: 'Round 8: What Do You Do When You Tap a Fallowsage?'
 published: null
 column_slug: null

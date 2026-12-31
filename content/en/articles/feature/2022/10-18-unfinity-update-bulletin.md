@@ -2,7 +2,6 @@
 id: 0ff1p57t
 kind: article
 lang: en
-path: /en/articles/feature/2022/10-18-unfinity-update-bulletin
 title: Unfinity Update Bulletin
 published: '2022-10-18'
 column_slug: feature

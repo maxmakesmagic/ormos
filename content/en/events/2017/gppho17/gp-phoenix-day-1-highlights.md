@@ -2,7 +2,6 @@
 id: yj61rz1z
 kind: event
 lang: en
-path: /en/events/2017/gppho17/gp-phoenix-day-1-highlights
 title: GP Phoenix Day 1 Highlights
 published: '2017-10-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rbs0rzrh
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/04-10-state-of-magic-online-april-2020
 title: State of Magic Online – April 2020
 published: '2020-04-10'
 column_slug: magiconline

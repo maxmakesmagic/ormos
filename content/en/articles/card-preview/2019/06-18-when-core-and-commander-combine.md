@@ -2,7 +2,6 @@
 id: 7eb2e1dm
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/06-18-when-core-and-commander-combine
 title: When Core and Commander Combine
 published: '2019-06-18'
 column_slug: card-preview

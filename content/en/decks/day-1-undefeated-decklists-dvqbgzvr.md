@@ -2,7 +2,6 @@
 id: dvqbgzvr
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-dvqbgzvr
 title: Day 1 Undefeated Decklists
 published: 2016-01-31
 event_code: null

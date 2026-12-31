@@ -2,7 +2,6 @@
 id: x69y2a4n
 kind: event
 lang: en
-path: /en/events/2014/gpla14/friday-evening-standard-seminar
 title: FRIDAY EVENING STANDARD SEMINAR
 published: '2014-10-18'
 column_slug: null

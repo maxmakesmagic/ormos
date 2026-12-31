@@ -2,7 +2,6 @@
 id: 11sbec0c
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/tarmogoyf-round-7-standings
 title: TARMOGOYF ROUND 7 STANDINGS
 published: '2015-05-30'
 column_slug: null

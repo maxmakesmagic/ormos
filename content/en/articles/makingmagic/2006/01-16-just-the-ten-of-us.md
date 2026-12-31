@@ -2,7 +2,6 @@
 id: r27yxmy3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/01-16-just-the-ten-of-us
 title: Just The Ten of Us
 published: '2006-01-16'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: x0hh1tff
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/aether-revolt
 title: Aether Revolt
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 1jm9rn9r
 kind: event
 lang: nl
-path: /nl/events/2007/mi07/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

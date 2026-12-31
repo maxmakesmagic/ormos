@@ -2,7 +2,6 @@
 id: c4hb2rc0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-top-8-players
 title: Top 8 Players
 published: '2015-09-02'
 column_slug: event-coverage

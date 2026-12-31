@@ -2,7 +2,6 @@
 id: nk3qv6fh
 kind: event
 lang: en
-path: /en/events/2009/sanjuan10-qualifiers/pro-toursan-juan-2010-qualifiers
 title: Pro Tour–San Juan 2010 Qualifiers
 published: null
 column_slug: null

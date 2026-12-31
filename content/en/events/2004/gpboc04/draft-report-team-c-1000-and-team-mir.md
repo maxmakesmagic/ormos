@@ -2,7 +2,6 @@
 id: na8v53vm
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/draft-report-team-c-1000-and-team-mir
 title: 'Draft Report: Team C 1000 and Team $MIR'
 published: null
 column_slug: null

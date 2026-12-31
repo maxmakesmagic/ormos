@@ -2,7 +2,6 @@
 id: mvc28ve9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-spain-national-championship
 title: 2009 Spain National Championship
 published: null
 column_slug: event-coverage

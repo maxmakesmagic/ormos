@@ -2,7 +2,6 @@
 id: jrqzj0sm
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/11-20-final-standings
 title: Final Standings
 published: '2010-11-20'
 column_slug: event-coverage

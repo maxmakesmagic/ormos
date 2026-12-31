@@ -2,7 +2,6 @@
 id: bbst2hrc
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-24-round-11-pairings
 title: Round 11 Pairings
 published: '2002-08-24'
 column_slug: event-coverage

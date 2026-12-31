@@ -2,7 +2,6 @@
 id: jpabq9zp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-quarterfinals-jelger-wiegersma-vs-raphael-levy
 title: 'Quarterfinals: Jelger Wiegersma vs. Raphael Levy'
 published: '2003-04-13'
 column_slug: event-coverage

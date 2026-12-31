@@ -2,7 +2,6 @@
 id: ghy8bxhs
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-15-zendikar-sample-chapter
 title: 'Zendikar: Sample Chapter'
 published: '2010-05-15'
 column_slug: feature

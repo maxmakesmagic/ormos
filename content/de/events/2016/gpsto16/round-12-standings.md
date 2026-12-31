@@ -2,7 +2,6 @@
 id: wkpd77gk
 kind: event
 lang: de
-path: /de/events/2016/gpsto16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-07-08'
 column_slug: null

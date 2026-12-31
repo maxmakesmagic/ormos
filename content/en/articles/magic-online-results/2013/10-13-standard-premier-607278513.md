@@ -2,7 +2,6 @@
 id: 9fgpts20
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/10-13-standard-premier-607278513
 title: 'Standard Premier #607278513'
 published: '2013-10-13'
 column_slug: magic-online-results

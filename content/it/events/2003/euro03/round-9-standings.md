@@ -2,7 +2,6 @@
 id: d6njvz3r
 kind: event
 lang: it
-path: /it/events/2003/euro03/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

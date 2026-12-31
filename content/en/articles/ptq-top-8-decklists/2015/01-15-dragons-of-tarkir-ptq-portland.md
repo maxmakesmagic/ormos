@@ -2,7 +2,6 @@
 id: qn7aatfr
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2015/01-15-dragons-of-tarkir-ptq-portland
 title: Dragons of Tarkir PTQ Portland
 published: '2015-01-15'
 column_slug: ptq-top-8-decklists

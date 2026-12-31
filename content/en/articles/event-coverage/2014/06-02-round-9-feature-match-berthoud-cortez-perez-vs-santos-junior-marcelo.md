@@ -2,7 +2,6 @@
 id: c252mam4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-02-round-9-feature-match-berthoud-cortez-perez-vs-santos-junior-marcelo
 title: Round 9 Feature Match – Berthoud/Cortez/Perez vs. Santos/Junior/Marcelo
 published: '2014-06-02'
 column_slug: event-coverage

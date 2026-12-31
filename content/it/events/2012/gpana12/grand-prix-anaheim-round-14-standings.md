@@ -2,7 +2,6 @@
 id: gnj3a0wc
 kind: event
 lang: it
-path: /it/events/2012/gpana12/grand-prix-anaheim-round-14-standings
 title: Grand Prix Anaheim Round 14 Standings
 published: '2012-05-27'
 column_slug: null

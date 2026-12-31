@@ -2,7 +2,6 @@
 id: tw41t40e
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-15-catching-up-on-commander-changes
 title: Catching Up on Commander Changes
 published: '2017-08-15'
 column_slug: feature

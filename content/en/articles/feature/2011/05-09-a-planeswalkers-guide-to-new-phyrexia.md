@@ -2,7 +2,6 @@
 id: gvr2m0g9
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-09-a-planeswalkers-guide-to-new-phyrexia
 title: A Planeswalker's Guide to New Phyrexia
 published: '2011-05-09'
 column_slug: feature

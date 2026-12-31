@@ -2,7 +2,6 @@
 id: bvva9q42
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/the-top-12-cards-in-khans-of-tarkir-for-standard
 title: THE TOP 12 CARDS IN KHANS OF TARKIR FOR STANDARD
 published: '2014-10-25'
 column_slug: null

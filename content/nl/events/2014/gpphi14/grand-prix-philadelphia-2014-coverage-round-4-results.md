@@ -2,7 +2,6 @@
 id: fzkrmczp
 kind: event
 lang: nl
-path: /nl/events/2014/gpphi14/grand-prix-philadelphia-2014-coverage-round-4-results
 title: Grand Prix Philadelphia 2014 Coverage Round 4 Results
 published: '2014-04-12'
 column_slug: null

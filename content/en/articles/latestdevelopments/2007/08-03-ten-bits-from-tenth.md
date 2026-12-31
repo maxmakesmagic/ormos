@@ -2,7 +2,6 @@
 id: kvh83sdn
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/08-03-ten-bits-from-tenth
 title: Ten Bits from Tenth
 published: '2007-08-03'
 column_slug: latestdevelopments

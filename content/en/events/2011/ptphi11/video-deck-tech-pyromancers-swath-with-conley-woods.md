@@ -2,7 +2,6 @@
 id: 7htcje5j
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/video-deck-tech-pyromancers-swath-with-conley-woods
 title: 'Video Deck Tech: Pyromancer''s Swath with Conley Woods'
 published: '2011-09-02'
 column_slug: null

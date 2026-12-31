@@ -2,7 +2,6 @@
 id: 9y0t611j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-head-judge-interview-with-james-lee
 title: Head Judge Interview With James Lee
 published: '2002-05-12'
 column_slug: event-coverage

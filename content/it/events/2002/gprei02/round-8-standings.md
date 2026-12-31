@@ -2,7 +2,6 @@
 id: 28nw7dtw
 kind: event
 lang: it
-path: /it/events/2002/gprei02/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 264hh21w
 kind: article
 lang: en
-path: /en/articles/arcana/2003/01-14-blue-beasts
 title: Blue Beasts
 published: '2003-01-14'
 column_slug: arcana

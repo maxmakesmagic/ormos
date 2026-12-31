@@ -2,7 +2,6 @@
 id: qqj0hsfc
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-06-red-white-control
 title: Red-White Control
 published: '2012-01-06'
 column_slug: feature

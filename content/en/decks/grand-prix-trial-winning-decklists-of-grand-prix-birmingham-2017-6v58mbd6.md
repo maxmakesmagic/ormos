@@ -2,7 +2,6 @@
 id: 6v58mbd6
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-of-grand-prix-birmingham-2017-6v58mbd6
 title: Grand Prix Trial Winning Decklists of Grand Prix Birmingham 2017
 published: 2017-08-12
 event_code: null

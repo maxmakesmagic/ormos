@@ -2,7 +2,6 @@
 id: b86pw7vv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-round-6-pairings
 title: Round 6 Pairings
 published: '2002-08-14'
 column_slug: event-coverage

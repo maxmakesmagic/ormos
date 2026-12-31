@@ -2,7 +2,6 @@
 id: h41sbv85
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-round-3-standings-by-score
 title: Round 3 Standings by Score
 published: '2015-12-16'
 column_slug: event-coverage

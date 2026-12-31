@@ -2,7 +2,6 @@
 id: yf0543e0
 kind: event
 lang: nob
-path: /nob/events/2005/mi05/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

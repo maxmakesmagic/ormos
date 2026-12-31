@@ -2,7 +2,6 @@
 id: 2tnw1kp2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-every-day-2ers-worst-nightmare
 title: Every Day 2'ers Worst Nightmare
 published: '2003-09-13'
 column_slug: event-coverage

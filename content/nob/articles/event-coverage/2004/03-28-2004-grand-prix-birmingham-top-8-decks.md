@@ -2,7 +2,6 @@
 id: atn1dj5c
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2004/03-28-2004-grand-prix-birmingham-top-8-decks
 title: 2004 Grand Prix Birmingham Top 8 Decks
 published: '2004-03-28'
 column_slug: event-coverage

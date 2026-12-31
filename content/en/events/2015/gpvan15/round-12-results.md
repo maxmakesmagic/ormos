@@ -2,7 +2,6 @@
 id: w5ppq7gq
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-02-23'
 column_slug: null

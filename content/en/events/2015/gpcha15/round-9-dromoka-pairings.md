@@ -2,7 +2,6 @@
 id: ed7ads1f
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-9-dromoka-pairings
 title: ROUND 9 DROMOKA PAIRINGS
 published: '2015-06-13'
 column_slug: null

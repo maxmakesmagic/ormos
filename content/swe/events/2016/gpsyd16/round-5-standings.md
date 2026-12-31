@@ -2,7 +2,6 @@
 id: a6n4rv3b
 kind: event
 lang: swe
-path: /swe/events/2016/gpsyd16/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-07-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: b7ka9sr9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/02-18-red-white-devotion-in-standard
 title: Red-White Devotion in Standard
 published: '2015-02-18'
 column_slug: daily-deck

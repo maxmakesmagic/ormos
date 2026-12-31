@@ -2,7 +2,6 @@
 id: jc4a1psa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-15-round-3-better-lucky-than-good
 title: 'Round 3: Better Lucky than Good'
 published: '2008-02-15'
 column_slug: event-coverage

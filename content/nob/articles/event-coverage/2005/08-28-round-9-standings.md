@@ -2,7 +2,6 @@
 id: q935h7v6
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2005/08-28-round-9-standings
 title: Round 9 Standings
 published: '2005-08-28'
 column_slug: event-coverage

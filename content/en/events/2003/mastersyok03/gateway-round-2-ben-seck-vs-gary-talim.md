@@ -2,7 +2,6 @@
 id: gcbxnjjm
 kind: event
 lang: en
-path: /en/events/2003/mastersyok03/gateway-round-2-ben-seck-vs-gary-talim
 title: 'Gateway Round 2: Ben Seck vs. Gary Talim'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1v6ha7k9
 kind: event
 lang: cym
-path: /cym/articles/event-coverage/2008/03-15-round-1-pairings-green
 title: Round 1 Pairings (Green)
 published: '2008-03-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b0nakpzs
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-29-world-magic-cup-qualifier-england
 title: World Magic Cup Qualifier England
 published: '2014-08-29'
 column_slug: feature

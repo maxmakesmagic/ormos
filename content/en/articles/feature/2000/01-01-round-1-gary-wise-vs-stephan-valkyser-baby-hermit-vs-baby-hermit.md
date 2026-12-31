@@ -2,7 +2,6 @@
 id: k0zh6ejz
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-1-gary-wise-vs-stephan-valkyser-baby-hermit-vs-baby-hermit
 title: 'Round 1: Gary Wise vs. Stephan Valkyser Baby Hermit vs. Baby Hermit'
 published: '2000-01-01'
 column_slug: feature

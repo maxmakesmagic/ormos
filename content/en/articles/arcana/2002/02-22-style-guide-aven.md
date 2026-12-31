@@ -2,7 +2,6 @@
 id: 7kgnakmn
 kind: article
 lang: en
-path: /en/articles/arcana/2002/02-22-style-guide-aven
 title: 'Style Guide: Aven'
 published: '2002-02-22'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ha5pbwss
 kind: event
 lang: it
-path: /it/events/2008/ptber08/pro-tourberlin-round-1-results
 title: Pro Tour–Berlin Round 1 Results
 published: null
 column_slug: null

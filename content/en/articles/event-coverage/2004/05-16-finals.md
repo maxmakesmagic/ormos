@@ -2,7 +2,6 @@
 id: fp22xpff
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-16-finals
 title: 'Finals:'
 published: '2004-05-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 13bbthh5
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/12-29-a-gaze-blank-and-pitiless
 title: A Gaze Blank and Pitiless
 published: '2016-12-29'
 column_slug: magic-story

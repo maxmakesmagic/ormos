@@ -2,7 +2,6 @@
 id: tp34zscn
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/09-02-eldritch-moon-standard-retrospective
 title: Eldritch Moon Standard Retrospective
 published: '2016-09-02'
 column_slug: latestdevelopments

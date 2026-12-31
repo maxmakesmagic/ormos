@@ -2,7 +2,6 @@
 id: r7n5419c
 kind: event
 lang: it
-path: /it/events/2005/gpslc05/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

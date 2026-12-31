@@ -2,7 +2,6 @@
 id: xpg019qe
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-06-wallpaper-of-the-week-demonic
 title: 'Wallpaper of the Week: Demonic'
 published: '2009-03-06'
 column_slug: feature

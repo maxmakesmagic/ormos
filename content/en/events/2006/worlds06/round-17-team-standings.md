@@ -2,7 +2,6 @@
 id: 1daqadsa
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-17-team-standings
 title: Round 17 Team Standings
 published: null
 column_slug: null

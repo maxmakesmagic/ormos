@@ -2,7 +2,6 @@
 id: tr2yx0j8
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-23-finals-jadine-klomparens-vs-tyler-blum
 title: 'Finals: Jadine Klomparens vs. Tyler Blum'
 published: '2014-06-23'
 column_slug: feature

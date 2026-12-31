@@ -2,7 +2,6 @@
 id: 07txnvn9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-27-magic-pro-tour-hall-of-fame-results
 title: Magic Pro Tour Hall of Fame Results
 published: '2013-07-27'
 column_slug: event-coverage

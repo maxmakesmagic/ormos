@@ -2,7 +2,6 @@
 id: 30h8rxkz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-draft-pods
 title: Round 8 Draft Pods
 published: '2000-01-01'
 column_slug: event-coverage

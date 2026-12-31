@@ -2,7 +2,6 @@
 id: 3qhve3q1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-02-round-6-britt-fitch-vs-tony-patronick
 title: 'Round 6: Britt Fitch vs Tony Patronick'
 published: '2003-05-02'
 column_slug: event-coverage

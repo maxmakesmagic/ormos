@@ -2,7 +2,6 @@
 id: 3xwjg8pj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-16-intranational-intrigue
 title: 'Round 16: Intranational Intrigue'
 published: '2005-12-01'
 column_slug: event-coverage

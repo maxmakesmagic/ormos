@@ -2,7 +2,6 @@
 id: n3qhe747
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/11-17-judge-uniform-policy
 title: Judge Uniform Policy
 published: '2015-11-17'
 column_slug: uncategorised

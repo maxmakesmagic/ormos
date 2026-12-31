@@ -2,7 +2,6 @@
 id: 1wyckcjd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-13-feature-match-satoshi-nakamura-japan-vs-michael-doecke-australia
 title: 'Round 13 Feature Match: Satoshi Nakamura (Japan) vs. Michael Doecke (Australia)'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n7kd4gxe
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/round-9-big-story
 title: 'Round 9: Big Story'
 published: '2009-02-28'
 column_slug: null

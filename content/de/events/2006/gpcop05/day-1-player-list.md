@@ -2,7 +2,6 @@
 id: 1n60bewn
 kind: event
 lang: de
-path: /de/events/2006/gpcop05/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2cyxfwkd
 kind: event
 lang: ja
-path: /ja/events/2002/ptbos02/day-1-blurb
 title: Day 1 Blurb
 published: null
 column_slug: null

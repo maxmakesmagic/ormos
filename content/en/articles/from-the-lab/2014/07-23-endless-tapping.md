@@ -2,7 +2,6 @@
 id: xg4avmzk
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/07-23-endless-tapping
 title: Endless Tapping
 published: '2014-07-23'
 column_slug: from-the-lab

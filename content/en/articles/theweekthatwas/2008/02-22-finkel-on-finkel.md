@@ -2,7 +2,6 @@
 id: k9t06thw
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/02-22-finkel-on-finkel
 title: Finkel on Finkel
 published: '2008-02-22'
 column_slug: theweekthatwas

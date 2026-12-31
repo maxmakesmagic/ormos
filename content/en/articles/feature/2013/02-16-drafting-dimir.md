@@ -2,7 +2,6 @@
 id: k5s7hsgn
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-16-drafting-dimir
 title: Drafting Dimir
 published: '2013-02-16'
 column_slug: feature

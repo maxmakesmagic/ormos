@@ -2,7 +2,6 @@
 id: hwqvkvy2
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/english-nationals-day-1-highlights
 title: English Nationals Day 1 Highlights
 published: '2017-09-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6yz06v5e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-24-round-13-pairings
 title: Round 13 Pairings
 published: '2008-02-24'
 column_slug: event-coverage

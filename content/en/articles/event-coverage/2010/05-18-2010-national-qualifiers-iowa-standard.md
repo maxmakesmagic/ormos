@@ -2,7 +2,6 @@
 id: rxgaz0dm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-18-2010-national-qualifiers-iowa-standard
 title: '2010 National Qualifiers: Iowa, Standard'
 published: '2010-05-18'
 column_slug: event-coverage

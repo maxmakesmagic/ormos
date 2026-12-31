@@ -2,7 +2,6 @@
 id: k3spby32
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-18-pro-touraustin-extended-deck-lists-a-e-2
 title: 'Pro Tour–Austin: Extended Deck Lists A-E'
 published: '2009-10-18'
 column_slug: event-coverage

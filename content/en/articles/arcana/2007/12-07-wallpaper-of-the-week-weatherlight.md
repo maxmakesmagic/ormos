@@ -2,7 +2,6 @@
 id: 30vkrdnx
 kind: article
 lang: en
-path: /en/articles/arcana/2007/12-07-wallpaper-of-the-week-weatherlight
 title: 'Wallpaper of the Week: Weatherlight'
 published: '2007-12-07'
 column_slug: arcana

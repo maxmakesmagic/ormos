@@ -2,7 +2,6 @@
 id: pgrfv762
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-mini-movies-from-latin-america-championship-2000
 title: Mini-Movies from Latin America Championship 2000
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5gc8f2e2
 kind: event
 lang: it
-path: /it/events/2021/gplondon19/grand-prix-london-2019-final-standings
 title: Grand Prix London 2019 Final Standings
 published: '2019-05-06'
 column_slug: null

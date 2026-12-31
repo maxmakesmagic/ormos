@@ -2,7 +2,6 @@
 id: gr0t65xs
 kind: article
 lang: en
-path: /en/articles/feature/2004/11-11-ruling-by-intent
 title: Ruling by intent
 published: '2004-11-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 21vbg80v
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/06-12-modern-ptq-week-one-wrap-up
 title: Modern PTQ Week One Wrap-Up
 published: '2014-06-12'
 column_slug: perilous-research

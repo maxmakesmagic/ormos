@@ -2,7 +2,6 @@
 id: tgwesgqq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/08-19-ninth-times-a-charm-part-2
 title: 'Ninth Time’s a Charm: Part 2'
 published: '2005-08-19'
 column_slug: latestdevelopments

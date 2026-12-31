@@ -2,7 +2,6 @@
 id: 1yy4apwc
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/green-round-2-results
 title: Green Round 2 Results
 published: '2010-05-22'
 column_slug: null

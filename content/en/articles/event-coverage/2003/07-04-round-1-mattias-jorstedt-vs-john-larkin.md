@@ -2,7 +2,6 @@
 id: bsjvtsej
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-04-round-1-mattias-jorstedt-vs-john-larkin
 title: 'Round 1: Mattias Jorstedt vs. John Larkin'
 published: '2003-07-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vw9pjj9g
 kind: event
 lang: de
-path: /de/events/2017/gpsa17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-04-02'
 column_slug: null

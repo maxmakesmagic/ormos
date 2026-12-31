@@ -2,7 +2,6 @@
 id: 9tw3hv1v
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/05-28-bad-eggs
 title: Bad Eggs
 published: '2004-05-28'
 column_slug: buildingonabudget

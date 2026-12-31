@@ -2,7 +2,6 @@
 id: 9k2ayt9p
 kind: event
 lang: en
-path: /en/events/2005/mi05/past-invitational-winners-and-cards
 title: Past Invitational Winners and Cards
 published: null
 column_slug: null

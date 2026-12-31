@@ -2,7 +2,6 @@
 id: h64cp5ck
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-06-sketches-of-uyo
 title: Sketches of Uyo
 published: '2004-12-06'
 column_slug: arcana

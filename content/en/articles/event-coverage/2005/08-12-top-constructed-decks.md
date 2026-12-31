@@ -2,7 +2,6 @@
 id: x7v1n2vv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-12-top-constructed-decks
 title: Top Constructed Decks
 published: '2005-08-12'
 column_slug: event-coverage

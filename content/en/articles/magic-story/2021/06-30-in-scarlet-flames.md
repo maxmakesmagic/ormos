@@ -2,7 +2,6 @@
 id: gd01kgj0
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/06-30-in-scarlet-flames
 title: In Scarlet Flames
 published: '2021-06-30'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: 0y3pb099
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-22-morningtide-theme-decks
 title: Morningtide Theme Decks
 published: '2008-01-22'
 column_slug: arcana

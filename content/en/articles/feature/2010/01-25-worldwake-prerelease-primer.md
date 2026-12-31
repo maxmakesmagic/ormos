@@ -2,7 +2,6 @@
 id: 0hnzte99
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-25-worldwake-prerelease-primer
 title: Worldwake Prerelease Primer
 published: '2010-01-25'
 column_slug: feature

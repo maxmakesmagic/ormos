@@ -2,7 +2,6 @@
 id: hbgxt3e7
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/que-no-sabiais-que-el-pro-tour-barcelona-tenia-un-dia-cero
 title: ¿Qué no sabíais que el Pro-Tour Barcelona tenía un día CERO?
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kdsga276
 kind: event
 lang: ind
-path: /ind/events/2009/worlds09/2009-world-championships-round-16-results
 title: '2009 World Championships: Round 16 Results'
 published: '2009-11-21'
 column_slug: null

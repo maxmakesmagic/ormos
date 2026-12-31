@@ -2,7 +2,6 @@
 id: 5y98rwvf
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/04-10-guildgate-go
 title: Guildgate, Go
 published: '2013-04-10'
 column_slug: limitedinformation

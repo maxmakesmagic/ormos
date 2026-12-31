@@ -2,7 +2,6 @@
 id: 04w1cyxv
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/01-20-grand-prix-sydney-round-9-standings
 title: Grand Prix Sydney Round 9 Standings
 published: '2013-01-20'
 column_slug: event-coverage

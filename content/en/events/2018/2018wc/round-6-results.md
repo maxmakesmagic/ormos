@@ -2,7 +2,6 @@
 id: 8n8t9b85
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-6-results
 title: Round 6 Results
 published: '2018-09-19'
 column_slug: null

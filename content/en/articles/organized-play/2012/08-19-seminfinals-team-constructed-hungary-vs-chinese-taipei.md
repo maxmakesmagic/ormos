@@ -2,7 +2,6 @@
 id: 4hzsfqe2
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-19-seminfinals-team-constructed-hungary-vs-chinese-taipei
 title: 'Seminfinals Team Constructed: Hungary vs Chinese Taipei'
 published: '2012-08-19'
 column_slug: organized-play

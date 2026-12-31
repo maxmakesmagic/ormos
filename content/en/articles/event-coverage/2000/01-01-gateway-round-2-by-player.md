@@ -2,7 +2,6 @@
 id: wb62cfm2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-2-by-player
 title: Gateway Round 2 (By Player)
 published: '2000-01-01'
 column_slug: event-coverage

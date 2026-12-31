@@ -2,7 +2,6 @@
 id: dss4yxg4
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/quick-question-1
 title: 'QUICK QUESTION #1'
 published: '2014-07-26'
 column_slug: null

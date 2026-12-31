@@ -2,7 +2,6 @@
 id: eycb6ew7
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/black-round-5-standings
 title: BLACK ROUND 5 STANDINGS
 published: '2015-05-30'
 column_slug: null

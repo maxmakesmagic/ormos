@@ -2,7 +2,6 @@
 id: e4k1rd50
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2006/02-04-round-5-pairings
 title: 'Round 5: Pairings'
 published: '2006-02-04'
 column_slug: event-coverage

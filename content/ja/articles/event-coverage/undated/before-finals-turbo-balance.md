@@ -2,7 +2,6 @@
 id: 1rw4cr48
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/before-finals-turbo-balance
 title: Before Finals ～Turbo Balance～
 published: null
 column_slug: event-coverage

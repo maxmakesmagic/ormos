@@ -2,7 +2,6 @@
 id: r6syndz2
 kind: event
 lang: en
-path: /en/events/2007/gpath06/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

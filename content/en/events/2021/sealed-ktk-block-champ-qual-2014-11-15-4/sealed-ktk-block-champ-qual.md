@@ -2,7 +2,6 @@
 id: a8cp27k0
 kind: event
 lang: en
-path: /en/events/2021/sealed-ktk-block-champ-qual-2014-11-15-4/sealed-ktk-block-champ-qual
 title: Sealed KTK Block Champ Qual
 published: '2014-11-15'
 column_slug: null

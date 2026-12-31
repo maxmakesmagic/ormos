@@ -2,7 +2,6 @@
 id: 1e55svvw
 kind: article
 lang: en
-path: /en/articles/arcana/2006/11-06-timeshifted-cards-at-champs
 title: Timeshifted Cards at Champs
 published: '2006-11-06'
 column_slug: arcana

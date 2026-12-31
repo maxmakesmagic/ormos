@@ -2,7 +2,6 @@
 id: y72ppkpe
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkit07/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

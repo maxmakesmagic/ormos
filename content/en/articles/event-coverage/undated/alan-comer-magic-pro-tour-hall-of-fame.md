@@ -2,7 +2,6 @@
 id: d7ne0743
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/alan-comer-magic-pro-tour-hall-of-fame
 title: 'Alan Comer : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

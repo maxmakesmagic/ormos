@@ -2,7 +2,6 @@
 id: adefz6mc
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-1-pairings-by-player-2
 title: Round 1 Pairings (by Player)
 published: null
 column_slug: event-coverage

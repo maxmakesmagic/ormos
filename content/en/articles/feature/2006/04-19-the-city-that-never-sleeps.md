@@ -2,7 +2,6 @@
 id: 1g6cey5b
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-19-the-city-that-never-sleeps
 title: The City That Never Sleeps
 published: '2006-04-19'
 column_slug: feature

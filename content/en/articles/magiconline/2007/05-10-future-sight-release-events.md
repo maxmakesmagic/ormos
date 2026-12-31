@@ -2,7 +2,6 @@
 id: 8x4cf0hk
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/05-10-future-sight-release-events
 title: Future Sight Release Events
 published: '2007-05-10'
 column_slug: magiconline

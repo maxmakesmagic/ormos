@@ -2,7 +2,6 @@
 id: 0jp0h2f9
 kind: event
 lang: en
-path: /en/events/2014/sacramento14/grand-prix-sacramento-event-information
 title: Grand Prix Sacramento Event Information
 published: null
 column_slug: null

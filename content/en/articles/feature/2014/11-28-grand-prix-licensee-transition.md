@@ -2,7 +2,6 @@
 id: x9vqd5em
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-28-grand-prix-licensee-transition
 title: Grand Prix Licensee Transition
 published: '2014-11-28'
 column_slug: feature

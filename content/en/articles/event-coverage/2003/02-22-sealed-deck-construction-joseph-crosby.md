@@ -2,7 +2,6 @@
 id: jzc8n4b6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-sealed-deck-construction-joseph-crosby
 title: Sealed Deck Construction- Joseph Crosby
 published: '2003-02-22'
 column_slug: event-coverage

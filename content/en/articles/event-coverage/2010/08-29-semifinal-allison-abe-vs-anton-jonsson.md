@@ -2,7 +2,6 @@
 id: pvybt7de
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-29-semifinal-allison-abe-vs-anton-jonsson
 title: Semifinal – Allison Abe vs. Anton Jonsson
 published: '2010-08-29'
 column_slug: event-coverage

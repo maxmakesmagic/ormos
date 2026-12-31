@@ -2,7 +2,6 @@
 id: 1dzb68fy
 kind: event
 lang: de
-path: /de/events/2011/gpsd11/2011-grand-prix-san-diego-yellow-bracket-round-6-results
 title: 2011 Grand Prix San Diego Yellow Bracket Round 6 Results
 published: '2011-11-12'
 column_slug: null

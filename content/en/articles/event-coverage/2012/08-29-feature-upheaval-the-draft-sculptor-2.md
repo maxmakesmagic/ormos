@@ -2,7 +2,6 @@
 id: yy523vb4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-feature-upheaval-the-draft-sculptor-2
 title: 'Feature: Upheaval, the Draft Sculptor'
 published: '2012-08-29'
 column_slug: event-coverage

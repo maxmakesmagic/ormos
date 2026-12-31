@@ -2,7 +2,6 @@
 id: 56r0eye3
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-08-grand-prix-providence-round-2-results
 title: Grand Prix Providence Round 2 Results
 published: '2013-06-08'
 column_slug: event-coverage

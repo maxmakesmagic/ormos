@@ -2,7 +2,6 @@
 id: 95ndv8t5
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-judge-points-side-events
 title: 'JUDGE POINTS: Side Events'
 published: '2015-12-07'
 column_slug: feature

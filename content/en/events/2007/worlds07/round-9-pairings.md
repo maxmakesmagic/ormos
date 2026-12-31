@@ -2,7 +2,6 @@
 id: xp5rn21d
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

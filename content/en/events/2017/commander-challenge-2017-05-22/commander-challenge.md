@@ -2,7 +2,6 @@
 id: 37gt36v1
 kind: event
 lang: en
-path: /en/events/2017/commander-challenge-2017-05-22/commander-challenge
 title: Commander Challenge
 published: '2017-05-22'
 column_slug: null

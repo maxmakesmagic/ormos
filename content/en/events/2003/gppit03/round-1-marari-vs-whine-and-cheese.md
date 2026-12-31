@@ -2,7 +2,6 @@
 id: 5ck9mtz4
 kind: event
 lang: en
-path: /en/events/2003/gppit03/round-1-marari-vs-whine-and-cheese
 title: 'Round 1: Marari vs. Whine and Cheese'
 published: null
 column_slug: null

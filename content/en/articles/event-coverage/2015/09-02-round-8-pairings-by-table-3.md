@@ -2,7 +2,6 @@
 id: 6pyh4d6g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-8-pairings-by-table-3
 title: Round 8 Pairings (By Table)
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rr53nga6
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/video-feature-day-three-wrap-up
 title: 'Video Feature: Day Three Wrap-up'
 published: '2011-09-04'
 column_slug: null

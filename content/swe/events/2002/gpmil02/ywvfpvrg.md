@@ -2,7 +2,6 @@
 id: ywvfpvrg
 kind: event
 lang: swe
-path: /swe/events/2002/gpmil02/ywvfpvrg
 title: Untitled document
 published: null
 column_slug: null

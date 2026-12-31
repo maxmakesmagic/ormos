@@ -2,7 +2,6 @@
 id: j9h78b59
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-new-york-2000-round-7-pictures
 title: Pro Tour-New York 2000 Round 7 Pictures
 published: '2000-01-01'
 column_slug: feature

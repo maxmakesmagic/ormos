@@ -2,7 +2,6 @@
 id: 50dpvptn
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/08-23-round-7-pairings
 title: Round 7 Pairings
 published: '2008-08-23'
 column_slug: event-coverage

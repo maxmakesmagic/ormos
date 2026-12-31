@@ -2,7 +2,6 @@
 id: 33wvez0p
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/results-round-13
 title: Results Round 13
 published: '2008-11-21'
 column_slug: null

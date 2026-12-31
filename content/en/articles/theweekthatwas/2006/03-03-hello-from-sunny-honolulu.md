@@ -2,7 +2,6 @@
 id: 52fct4gj
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/03-03-hello-from-sunny-honolulu
 title: Hello from Sunny Honolulu
 published: '2006-03-03'
 column_slug: theweekthatwas

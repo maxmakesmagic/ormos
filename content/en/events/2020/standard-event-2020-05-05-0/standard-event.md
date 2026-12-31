@@ -2,7 +2,6 @@
 id: h5878dk2
 kind: event
 lang: en
-path: /en/events/2020/standard-event-2020-05-05-0/standard-event
 title: Standard Event
 published: '2020-05-05'
 column_slug: null

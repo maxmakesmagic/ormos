@@ -2,7 +2,6 @@
 id: 765627c1
 kind: article
 lang: en
-path: /en/articles/duelist-in-the-cards/1999/33-permission-wars
 title: 'Permission Wars: Controlling a Control Deck is Often a Battle of Attrition'
 published: '1999'
 column_slug: duelist-in-the-cards

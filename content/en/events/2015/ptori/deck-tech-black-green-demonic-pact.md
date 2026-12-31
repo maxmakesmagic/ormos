@@ -2,7 +2,6 @@
 id: 96xqt8qp
 kind: event
 lang: en
-path: /en/events/2015/ptori/deck-tech-black-green-demonic-pact
 title: 'Deck Tech: Black-Green Demonic Pact'
 published: '2015-08-01'
 column_slug: null

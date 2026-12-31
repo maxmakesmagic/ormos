@@ -2,7 +2,6 @@
 id: 8s15zybs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-round-3-pairings
 title: Round 3 Pairings
 published: '2002-09-27'
 column_slug: event-coverage

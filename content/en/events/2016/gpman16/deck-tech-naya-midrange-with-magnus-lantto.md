@@ -2,7 +2,6 @@
 id: 4f870znr
 kind: event
 lang: en
-path: /en/events/2016/gpman16/deck-tech-naya-midrange-with-magnus-lantto
 title: 'Deck Tech: Naya Midrange with Magnus Lantto'
 published: '2016-05-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zghjfwcs
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/05-04-kind-acts-of-randomness-3
 title: Kind Acts of Randomness
 published: '2009-05-04'
 column_slug: makingmagic

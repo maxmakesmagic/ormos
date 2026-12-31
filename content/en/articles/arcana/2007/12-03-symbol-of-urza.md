@@ -2,7 +2,6 @@
 id: 82p60jzr
 kind: article
 lang: en
-path: /en/articles/arcana/2007/12-03-symbol-of-urza
 title: Symbol of Urza
 published: '2007-12-03'
 column_slug: arcana

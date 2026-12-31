@@ -2,7 +2,6 @@
 id: vk8e8jfb
 kind: article
 lang: en
-path: /en/articles/feature/2004/07-05-demons-demons-d3m0nz-1
 title: Demons! Demons! D3m0nZ!!1!
 published: '2004-07-05'
 column_slug: feature

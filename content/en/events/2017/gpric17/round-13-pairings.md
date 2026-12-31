@@ -2,7 +2,6 @@
 id: bpdfd04h
 kind: event
 lang: en
-path: /en/events/2017/gpric17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-05-07'
 column_slug: null

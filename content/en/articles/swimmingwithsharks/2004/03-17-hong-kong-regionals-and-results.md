@@ -2,7 +2,6 @@
 id: tvzj5nqg
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/03-17-hong-kong-regionals-and-results
 title: Hong Kong Regionals and Results
 published: '2004-03-17'
 column_slug: swimmingwithsharks

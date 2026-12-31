@@ -2,7 +2,6 @@
 id: 1tqnfh9h
 kind: event
 lang: en
-path: /en/events/2010/worlds10/video-deck-tech-blue-green-genesis-wave-with-david-williams
 title: 'Video Deck Tech: Blue-green Genesis Wave with David Williams'
 published: '2010-12-09'
 column_slug: null

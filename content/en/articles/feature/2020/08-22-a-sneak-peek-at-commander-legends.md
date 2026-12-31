@@ -2,7 +2,6 @@
 id: v96ehtsm
 kind: article
 lang: en
-path: /en/articles/feature/2020/08-22-a-sneak-peek-at-commander-legends
 title: A Sneak Peek at Commander Legends
 published: '2020-08-22'
 column_slug: feature

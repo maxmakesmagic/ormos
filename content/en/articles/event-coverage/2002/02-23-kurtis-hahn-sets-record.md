@@ -2,7 +2,6 @@
 id: 2vtrvmkr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-23-kurtis-hahn-sets-record
 title: Kurtis Hahn Sets Record
 published: '2002-02-23'
 column_slug: event-coverage

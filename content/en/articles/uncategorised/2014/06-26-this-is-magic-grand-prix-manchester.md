@@ -2,7 +2,6 @@
 id: xx525w7x
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-26-this-is-magic-grand-prix-manchester
 title: 'This is Magic: Grand Prix Manchester'
 published: '2014-06-26'
 column_slug: uncategorised

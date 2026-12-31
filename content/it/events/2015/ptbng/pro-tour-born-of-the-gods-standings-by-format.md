@@ -2,7 +2,6 @@
 id: q8ha8x3x
 kind: event
 lang: it
-path: /it/events/2015/ptbng/pro-tour-born-of-the-gods-standings-by-format
 title: Pro Tour Born of the Gods Standings by Format
 published: '2014-02-23'
 column_slug: null

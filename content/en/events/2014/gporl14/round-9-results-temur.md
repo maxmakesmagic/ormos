@@ -2,7 +2,6 @@
 id: jxqavw1r
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-9-results-temur
 title: ROUND 9 RESULTS - TEMUR
 published: '2014-10-05'
 column_slug: null

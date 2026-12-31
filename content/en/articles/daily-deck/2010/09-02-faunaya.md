@@ -2,7 +2,6 @@
 id: 72kp1kqn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/09-02-faunaya
 title: FauNaya
 published: '2010-09-02'
 column_slug: daily-deck

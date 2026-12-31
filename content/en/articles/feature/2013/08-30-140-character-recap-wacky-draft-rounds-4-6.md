@@ -2,7 +2,6 @@
 id: qsst173x
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-30-140-character-recap-wacky-draft-rounds-4-6
 title: '140 Character Recap: Wacky Draft Rounds 4-6'
 published: '2013-08-30'
 column_slug: feature

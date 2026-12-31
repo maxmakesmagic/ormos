@@ -2,7 +2,6 @@
 id: 62q6mb2e
 kind: article
 lang: en
-path: /en/articles/walking-the-planes/2015/02-25-walking-the-planes-episode-31-run-the-numbers
 title: 'Walking the Planes, Episode 31: "Run the Numbers"'
 published: '2015-02-25'
 column_slug: walking-the-planes

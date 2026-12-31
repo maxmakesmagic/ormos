@@ -2,7 +2,6 @@
 id: x216yb5f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-29-round-1-japans-finest
 title: 'Round 1: Japan''s Finest'
 published: '2007-06-29'
 column_slug: event-coverage

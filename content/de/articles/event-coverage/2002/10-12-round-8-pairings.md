@@ -2,7 +2,6 @@
 id: t3qzgbr5
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/10-12-round-8-pairings
 title: Round 8 Pairings
 published: '2002-10-12'
 column_slug: event-coverage

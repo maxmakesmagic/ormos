@@ -2,7 +2,6 @@
 id: t09cbqsa
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-10-wizards-announces-duels-of-the-planeswalkers-expansion-2-2
 title: 'Wizards Announces Duels of the Planeswalkers Expansion #2'
 published: '2010-03-10'
 column_slug: feature

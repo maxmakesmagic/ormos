@@ -2,7 +2,6 @@
 id: fpxzad4s
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/vs-2
 title: '準決勝: 大塚 高太郎 vs 田中 久也'
 published: null
 column_slug: null

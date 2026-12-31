@@ -2,7 +2,6 @@
 id: fds272ga
 kind: event
 lang: de
-path: /de/events/2003/ptyok03/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

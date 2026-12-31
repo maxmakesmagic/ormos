@@ -2,7 +2,6 @@
 id: 1w2dyae8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/08-01-day-1-blog-archive-grand-prixboston
 title: Day 1 Blog Archive - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: event-coverage

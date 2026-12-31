@@ -2,7 +2,6 @@
 id: a8kxg64t
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/a8kxg64t
 title: 世界選手権プレヴュー：日本人出場選手紹介
 published: '2003-08-06'
 column_slug: null

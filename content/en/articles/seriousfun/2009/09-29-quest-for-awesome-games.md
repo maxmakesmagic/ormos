@@ -2,7 +2,6 @@
 id: 0pn574k3
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/09-29-quest-for-awesome-games
 title: Quest for Awesome Games
 published: '2009-09-29'
 column_slug: seriousfun

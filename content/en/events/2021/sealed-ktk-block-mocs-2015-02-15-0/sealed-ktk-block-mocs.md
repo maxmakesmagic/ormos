@@ -2,7 +2,6 @@
 id: 0b5jzpy0
 kind: event
 lang: en
-path: /en/events/2021/sealed-ktk-block-mocs-2015-02-15-0/sealed-ktk-block-mocs
 title: Sealed KTK Block MOCS
 published: '2015-02-15'
 column_slug: null

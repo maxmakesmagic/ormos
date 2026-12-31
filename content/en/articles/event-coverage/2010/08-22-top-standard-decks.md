@@ -2,7 +2,6 @@
 id: cwtppw1n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-22-top-standard-decks
 title: Top Standard Decks
 published: '2010-08-22'
 column_slug: event-coverage

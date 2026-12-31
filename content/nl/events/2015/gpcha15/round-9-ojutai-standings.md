@@ -2,7 +2,6 @@
 id: zb5wdsrp
 kind: event
 lang: nl
-path: /nl/events/2015/gpcha15/round-9-ojutai-standings
 title: ROUND 9 OJUTAI STANDINGS
 published: '2015-06-13'
 column_slug: null

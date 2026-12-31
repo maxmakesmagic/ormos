@@ -2,7 +2,6 @@
 id: 58vbq2dz
 kind: article
 lang: en
-path: /en/articles/arcana/2009/09-16-zendikar-prerelease-promos
 title: Zendikar Prerelease Promos
 published: '2009-09-16'
 column_slug: arcana

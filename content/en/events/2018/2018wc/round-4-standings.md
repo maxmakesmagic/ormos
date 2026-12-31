@@ -2,7 +2,6 @@
 id: rwtmxnxa
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-4-standings
 title: Round 4 Standings
 published: '2018-09-19'
 column_slug: null

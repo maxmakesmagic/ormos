@@ -2,7 +2,6 @@
 id: yx7pdk6m
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-12-round-11-pairings
 title: Round 11 Pairings
 published: '2006-08-12'
 column_slug: event-coverage

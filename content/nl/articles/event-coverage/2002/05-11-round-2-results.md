@@ -2,7 +2,6 @@
 id: vs0rb5b6
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/05-11-round-2-results
 title: Round 2 Results
 published: '2002-05-11'
 column_slug: event-coverage

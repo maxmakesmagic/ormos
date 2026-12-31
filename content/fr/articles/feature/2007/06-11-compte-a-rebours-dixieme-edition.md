@@ -2,7 +2,6 @@
 id: g6zg0ybf
 kind: article
 lang: fr
-path: /fr/articles/feature/2007/06-11-compte-a-rebours-dixieme-edition
 title: Compte à rebours Dixième édition
 published: '2007-06-11'
 column_slug: feature

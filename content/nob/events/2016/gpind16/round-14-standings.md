@@ -2,7 +2,6 @@
 id: 4tcqqek0
 kind: event
 lang: nob
-path: /nob/events/2016/gpind16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-08-28'
 column_slug: null

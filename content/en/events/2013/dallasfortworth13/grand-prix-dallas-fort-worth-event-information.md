@@ -2,7 +2,6 @@
 id: wx8qfzms
 kind: event
 lang: en
-path: /en/events/2013/dallasfortworth13/grand-prix-dallas-fort-worth-event-information
 title: Grand Prix Dallas/Fort Worth Event Information
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 981qa4k2
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-8-blue-standings
 title: ROUND 8 BLUE STANDINGS
 published: '2015-01-10'
 column_slug: null

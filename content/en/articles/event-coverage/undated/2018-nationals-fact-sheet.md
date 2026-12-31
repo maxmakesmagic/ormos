@@ -2,7 +2,6 @@
 id: ykk3mz00
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2018-nationals-fact-sheet
 title: 2018 Nationals Fact Sheet
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c071ebtg
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2010/02-14-grand-prixoakland-round-12-standings
 title: 'Grand Prix–Oakland: Round 12 Standings'
 published: '2010-02-14'
 column_slug: event-coverage

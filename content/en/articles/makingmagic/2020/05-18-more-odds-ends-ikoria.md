@@ -2,7 +2,6 @@
 id: k1cc0qjt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/05-18-more-odds-ends-ikoria
 title: 'More Odds & Ends: Ikoria'
 published: '2020-05-18'
 column_slug: makingmagic

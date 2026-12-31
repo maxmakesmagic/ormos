@@ -2,7 +2,6 @@
 id: kn76y5md
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-two-ticket-tuesdays-are-coming-in-november
 title: Two Ticket Tuesdays Are Coming in November
 published: '2013-12-08'
 column_slug: feature

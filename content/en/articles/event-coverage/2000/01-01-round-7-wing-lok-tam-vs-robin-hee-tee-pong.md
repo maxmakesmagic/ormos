@@ -2,7 +2,6 @@
 id: 6c60b2k4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-wing-lok-tam-vs-robin-hee-tee-pong
 title: 'Round 7: Wing Lok Tam vs. Robin Hee Tee Pong'
 published: '2000-01-01'
 column_slug: event-coverage

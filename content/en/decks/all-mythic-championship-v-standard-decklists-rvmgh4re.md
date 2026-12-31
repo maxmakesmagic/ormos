@@ -2,7 +2,6 @@
 id: rvmgh4re
 kind: deck
 lang: en
-path: /en/decks/all-mythic-championship-v-standard-decklists-rvmgh4re
 title: All Mythic Championship V Standard Decklists
 published: null
 event_code: null

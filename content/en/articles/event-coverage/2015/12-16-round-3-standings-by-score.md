@@ -2,7 +2,6 @@
 id: gs26gdc6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-3-standings-by-score
 title: Round 3 Standings (by Score)
 published: '2015-12-16'
 column_slug: event-coverage

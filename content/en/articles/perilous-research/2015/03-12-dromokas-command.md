@@ -2,7 +2,6 @@
 id: pke1tkzp
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/03-12-dromokas-command
 title: Dromoka's Command
 published: '2015-03-12'
 column_slug: perilous-research

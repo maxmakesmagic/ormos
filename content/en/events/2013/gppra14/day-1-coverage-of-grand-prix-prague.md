@@ -2,7 +2,6 @@
 id: 8mvtsy9c
 kind: event
 lang: en
-path: /en/events/2013/gppra14/day-1-coverage-of-grand-prix-prague
 title: Day 1 Coverage of Grand Prix Prague
 published: '2014-01-11'
 column_slug: null

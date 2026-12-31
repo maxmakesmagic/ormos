@@ -2,7 +2,6 @@
 id: s9h12nrk
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/09-24-waving-goodbye-to-lorwyn-and-shadowmoor
 title: Waving Goodbye to Lorwyn and Shadowmoor
 published: '2009-09-24'
 column_slug: from-the-lab

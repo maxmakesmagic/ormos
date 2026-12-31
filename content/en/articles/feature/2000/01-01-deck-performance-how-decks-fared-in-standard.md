@@ -2,7 +2,6 @@
 id: 2qmz8r4c
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-deck-performance-how-decks-fared-in-standard
 title: Deck Performance How decks fared in Standard
 published: '2000-01-01'
 column_slug: feature

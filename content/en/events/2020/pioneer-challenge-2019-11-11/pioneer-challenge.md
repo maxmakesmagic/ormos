@@ -2,7 +2,6 @@
 id: chmytsmz
 kind: event
 lang: en
-path: /en/events/2020/pioneer-challenge-2019-11-11/pioneer-challenge
 title: Pioneer Challenge
 published: '2019-11-11'
 column_slug: null

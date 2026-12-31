@@ -2,7 +2,6 @@
 id: 4v2n7f3y
 kind: event
 lang: dan
-path: /dan/events/2012/gpcol12/grand-prix-columbus-round-7-pairings
 title: Grand Prix Columbus Round 7 Pairings
 published: '2012-07-21'
 column_slug: null

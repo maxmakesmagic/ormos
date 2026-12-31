@@ -2,7 +2,6 @@
 id: chn1wv24
 kind: event
 lang: it
-path: /it/events/2017/ptakh/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-05-12'
 column_slug: null

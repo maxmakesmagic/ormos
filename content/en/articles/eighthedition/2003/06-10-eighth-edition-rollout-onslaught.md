@@ -2,7 +2,6 @@
 id: 05yvf35h
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-10-eighth-edition-rollout-onslaught
 title: Eighth Edition Rollout - Onslaught
 published: '2003-06-10'
 column_slug: eighthedition

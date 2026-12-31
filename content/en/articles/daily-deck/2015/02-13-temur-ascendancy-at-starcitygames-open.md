@@ -2,7 +2,6 @@
 id: x7984m0j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/02-13-temur-ascendancy-at-starcitygames-open
 title: Temur Ascendancy at StarCityGames Open
 published: '2015-02-13'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: z8qk9tmg
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-10-chains-of-mephistopheles
 title: Chains of Mephistopheles
 published: '2004-09-10'
 column_slug: feature

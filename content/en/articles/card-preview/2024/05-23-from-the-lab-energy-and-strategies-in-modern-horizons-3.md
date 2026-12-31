@@ -2,7 +2,6 @@
 id: fn8vjqts
 kind: article
 lang: en
-path: /en/articles/card-preview/2024/05-23-from-the-lab-energy-and-strategies-in-modern-horizons-3
 title: 'From the Lab: Energy and Strategies in Modern Horizons 3'
 published: '2024-05-23'
 column_slug: card-preview

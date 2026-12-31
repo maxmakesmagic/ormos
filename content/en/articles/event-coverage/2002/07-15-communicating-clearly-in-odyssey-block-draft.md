@@ -2,7 +2,6 @@
 id: g2m8hcf7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-15-communicating-clearly-in-odyssey-block-draft
 title: Communicating Clearly in Odyssey Block Draft
 published: '2002-07-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2yhnhts4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/02-28-just-the-artifacts-maam
 title: Just the Artifacts, Ma’am
 published: '2005-02-28'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: pvd88z9v
 kind: event
 lang: en
-path: /en/events/2007/mi07/vintage-decklists
 title: Vintage Decklists
 published: null
 column_slug: null

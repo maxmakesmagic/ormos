@@ -2,7 +2,6 @@
 id: pkqbbsw9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-nice-masters-round-2-jens-thoren-vs-chris-benafel
 title: 'Nice Masters Round 2: Jens Thoren vs. Chris Benafel'
 published: '2002-05-03'
 column_slug: event-coverage

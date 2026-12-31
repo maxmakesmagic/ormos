@@ -2,7 +2,6 @@
 id: r44f3vrx
 kind: event
 lang: en
-path: /en/events/2006/mi06/jose-barbero-is-the-latin-america-invitationalist
 title: Jose Barbero is the Latin America Invitationalist!
 published: '2006-02-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p8z5v4nk
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-08-01'
 column_slug: null

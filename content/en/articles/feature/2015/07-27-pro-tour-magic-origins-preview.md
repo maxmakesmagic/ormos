@@ -2,7 +2,6 @@
 id: wr0nn66n
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-27-pro-tour-magic-origins-preview
 title: Pro Tour Magic Origins Preview
 published: '2015-07-27'
 column_slug: feature

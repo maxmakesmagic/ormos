@@ -2,7 +2,6 @@
 id: tn8a3hy3
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-8-chris-clapton-vs-pierre-malherbaud
 title: 'Round 8: Chris Clapton vs. Pierre Malherbaud'
 published: null
 column_slug: null

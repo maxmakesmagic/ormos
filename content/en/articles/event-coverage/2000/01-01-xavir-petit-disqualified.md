@@ -2,7 +2,6 @@
 id: hjbs4rc1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-xavir-petit-disqualified
 title: Xavir Petit Disqualified
 published: '2000-01-01'
 column_slug: event-coverage

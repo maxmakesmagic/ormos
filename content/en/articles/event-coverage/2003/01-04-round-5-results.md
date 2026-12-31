@@ -2,7 +2,6 @@
 id: q28z6dbj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-round-5-results
 title: Round 5 Results
 published: '2003-01-04'
 column_slug: event-coverage

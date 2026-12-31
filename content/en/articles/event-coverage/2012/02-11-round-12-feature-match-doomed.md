@@ -2,7 +2,6 @@
 id: 3xk94rak
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-11-round-12-feature-match-doomed
 title: 'Round 12 Feature Match: Doomed'
 published: '2012-02-11'
 column_slug: event-coverage

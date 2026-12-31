@@ -2,7 +2,6 @@
 id: hpegr7jq
 kind: article
 lang: en
-path: /en/articles/feature/2018/01-18-know-your-audience
 title: Know Your Audience
 published: '2018-01-18'
 column_slug: feature

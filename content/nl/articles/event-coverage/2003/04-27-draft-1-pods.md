@@ -2,7 +2,6 @@
 id: waj6xdrx
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/04-27-draft-1-pods
 title: Draft 1 Pods
 published: '2003-04-27'
 column_slug: event-coverage

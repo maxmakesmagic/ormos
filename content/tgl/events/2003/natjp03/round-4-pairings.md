@@ -2,7 +2,6 @@
 id: ryf7kmet
 kind: event
 lang: tgl
-path: /tgl/events/2003/natjp03/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

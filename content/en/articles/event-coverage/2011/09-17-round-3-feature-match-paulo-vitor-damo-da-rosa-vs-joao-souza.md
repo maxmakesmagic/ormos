@@ -2,7 +2,6 @@
 id: a3p50ehb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-17-round-3-feature-match-paulo-vitor-damo-da-rosa-vs-joao-souza
 title: 'Round 3: Feature Match - Paulo Vitor Damo da Rosa vs. Joao Souza'
 published: '2011-09-17'
 column_slug: event-coverage

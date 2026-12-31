@@ -2,7 +2,6 @@
 id: ebk4jeav
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-results-by-table-3
 title: Round 1 Results (by Table)
 published: null
 column_slug: event-coverage

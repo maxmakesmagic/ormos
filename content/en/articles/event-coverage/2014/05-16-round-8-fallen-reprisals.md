@@ -2,7 +2,6 @@
 id: npxgzhzg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-16-round-8-fallen-reprisals
 title: 'Round 8: Fallen Reprisals'
 published: '2014-05-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5cwc5hhw
 kind: event
 lang: de
-path: /de/events/2020/gpmel18/round-3-standings
 title: Round 3 Standings
 published: '2018-11-15'
 column_slug: null

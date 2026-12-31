@@ -2,7 +2,6 @@
 id: 42scvg15
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/09-24-a-time-at-a-time
 title: A Time At A Time
 published: '2012-09-24'
 column_slug: from-the-lab

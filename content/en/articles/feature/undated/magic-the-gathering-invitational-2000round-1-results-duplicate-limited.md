@@ -2,7 +2,6 @@
 id: 5p3e5wd3
 kind: article
 lang: en
-path: /en/articles/feature/undated/magic-the-gathering-invitational-2000round-1-results-duplicate-limited
 title: 'Magic: The Gathering Invitational 2000Round 1 Results (Duplicate Limited)'
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 0jvk5dgw
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/01-13-hive-mind
 title: Hive Mind
 published: '2010-01-13'
 column_slug: buildingonabudget

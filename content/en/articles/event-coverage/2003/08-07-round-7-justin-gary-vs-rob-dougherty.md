@@ -2,7 +2,6 @@
 id: apwkcajp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-07-round-7-justin-gary-vs-rob-dougherty
 title: 'Round 7: Justin Gary vs. Rob Dougherty'
 published: '2003-08-07'
 column_slug: event-coverage

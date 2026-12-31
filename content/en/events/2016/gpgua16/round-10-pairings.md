@@ -2,7 +2,6 @@
 id: kd987a98
 kind: event
 lang: en
-path: /en/events/2016/gpgua16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-08-22'
 column_slug: null

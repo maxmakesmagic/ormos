@@ -2,7 +2,6 @@
 id: 522kd18y
 kind: event
 lang: jav
-path: /jav/events/2019/gphk18/round-11-standings
 title: Round 11 Standings
 published: '2018-09-11'
 column_slug: null

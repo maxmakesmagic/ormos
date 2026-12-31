@@ -2,7 +2,6 @@
 id: cvxnkx31
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/week-in-review-january-10-17-2002
 title: 'Week In Review: January 10 - 17, 2002'
 published: null
 column_slug: event-coverage

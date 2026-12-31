@@ -2,7 +2,6 @@
 id: rkmgt86s
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2016/04-20-the-turtenwald-monster
 title: The Turtenwald Monster
 published: '2016-04-20'
 column_slug: the-inkwell

@@ -2,7 +2,6 @@
 id: wm0bnaa7
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/03-02-round-7-results
 title: Round 7 Results
 published: '2002-03-02'
 column_slug: event-coverage

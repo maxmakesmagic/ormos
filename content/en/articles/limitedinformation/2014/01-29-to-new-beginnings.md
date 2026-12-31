@@ -2,7 +2,6 @@
 id: 315q91t4
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/01-29-to-new-beginnings
 title: To New Beginnings
 published: '2014-01-29'
 column_slug: limitedinformation

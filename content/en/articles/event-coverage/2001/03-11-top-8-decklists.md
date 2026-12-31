@@ -2,7 +2,6 @@
 id: bsrx877b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/03-11-top-8-decklists
 title: Top 8 Decklists
 published: '2001-03-11'
 column_slug: event-coverage

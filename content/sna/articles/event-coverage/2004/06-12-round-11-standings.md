@@ -2,7 +2,6 @@
 id: ytwmrs18
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-12-round-11-standings
 title: Round 11 Standings
 published: '2004-06-12'
 column_slug: event-coverage

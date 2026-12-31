@@ -2,7 +2,6 @@
 id: c4wdayxx
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-09-magic-cruise-blue
 title: Magic Cruise Blue
 published: '2009-02-09'
 column_slug: feature

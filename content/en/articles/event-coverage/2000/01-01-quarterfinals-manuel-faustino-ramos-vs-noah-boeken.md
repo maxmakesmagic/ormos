@@ -2,7 +2,6 @@
 id: kdav93ry
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-manuel-faustino-ramos-vs-noah-boeken
 title: 'Quarterfinals: Manuel Faustino Ramos vs. Noah Boeken'
 published: '2000-01-01'
 column_slug: event-coverage

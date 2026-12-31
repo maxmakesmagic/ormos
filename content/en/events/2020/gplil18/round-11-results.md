@@ -2,7 +2,6 @@
 id: fe9kzhyw
 kind: event
 lang: en
-path: /en/events/2020/gplil18/round-11-results
 title: Round 11 Results
 published: '2018-10-25'
 column_slug: null

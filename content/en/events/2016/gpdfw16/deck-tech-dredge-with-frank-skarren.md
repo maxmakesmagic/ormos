@@ -2,7 +2,6 @@
 id: 3m01zd53
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/deck-tech-dredge-with-frank-skarren
 title: 'Deck Tech: Dredge with Frank Skarren'
 published: '2016-11-05'
 column_slug: null

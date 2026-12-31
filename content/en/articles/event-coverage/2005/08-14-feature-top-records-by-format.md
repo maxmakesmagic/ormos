@@ -2,7 +2,6 @@
 id: es26a17e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-14-feature-top-records-by-format
 title: 'Feature: Top Records by Format'
 published: '2005-08-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: v90m82bp
 kind: event
 lang: en
-path: /en/events/2016/standard-champ-qual-2016-03-01-3/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-03-01'
 column_slug: null

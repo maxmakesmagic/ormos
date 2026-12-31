@@ -2,7 +2,6 @@
 id: 8yc18bgg
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-01-31'
 column_slug: null

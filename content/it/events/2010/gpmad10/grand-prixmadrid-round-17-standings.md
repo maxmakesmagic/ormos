@@ -2,7 +2,6 @@
 id: 69796pjm
 kind: event
 lang: it
-path: /it/events/2010/gpmad10/grand-prixmadrid-round-17-standings
 title: 'Grand Prix–Madrid: Round 17 Standings'
 published: '2010-02-28'
 column_slug: null

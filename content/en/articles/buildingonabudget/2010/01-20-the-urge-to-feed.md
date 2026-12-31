@@ -2,7 +2,6 @@
 id: bb7mpf36
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/01-20-the-urge-to-feed
 title: The Urge to Feed
 published: '2010-01-20'
 column_slug: buildingonabudget

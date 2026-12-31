@@ -2,7 +2,6 @@
 id: aw0ybrkr
 kind: article
 lang: en
-path: /en/articles/arcana/2004/01-19-style-guide-leonin
 title: Style Guide - Leonin
 published: '2004-01-19'
 column_slug: arcana

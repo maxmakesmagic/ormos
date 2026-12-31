@@ -2,7 +2,6 @@
 id: 8sxmdh17
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/11-23-turbo-fog
 title: Turbo Fog
 published: '2009-11-23'
 column_slug: daily-deck

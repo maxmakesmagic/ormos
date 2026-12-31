@@ -2,7 +2,6 @@
 id: j59s4zmb
 kind: event
 lang: de
-path: /de/events/2013/gpdet13/grand-prix-detroit-round-15-standings
 title: Grand Prix Detroit Round 15 Standings
 published: '2013-09-15'
 column_slug: null

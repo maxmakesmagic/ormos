@@ -2,7 +2,6 @@
 id: j1gs5avg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-01-day-1-coverage-of-grand-prix-melbourne
 title: Day 1 Coverage of Grand Prix Melbourne
 published: '2014-03-01'
 column_slug: event-coverage

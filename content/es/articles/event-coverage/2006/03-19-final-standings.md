@@ -2,7 +2,6 @@
 id: 19vrvdhm
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/03-19-final-standings
 title: Final Standings
 published: '2006-03-19'
 column_slug: event-coverage

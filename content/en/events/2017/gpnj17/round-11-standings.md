@@ -2,7 +2,6 @@
 id: 8azzjphn
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-03-12'
 column_slug: null

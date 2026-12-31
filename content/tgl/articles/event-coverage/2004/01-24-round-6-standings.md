@@ -2,7 +2,6 @@
 id: nnry53ng
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/01-24-round-6-standings
 title: Round 6 Standings
 published: '2004-01-24'
 column_slug: event-coverage

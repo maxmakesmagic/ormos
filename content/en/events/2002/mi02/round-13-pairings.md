@@ -2,7 +2,6 @@
 id: dc4ks6td
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

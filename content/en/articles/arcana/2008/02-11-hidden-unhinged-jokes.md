@@ -2,7 +2,6 @@
 id: wjnb7q17
 kind: article
 lang: en
-path: /en/articles/arcana/2008/02-11-hidden-unhinged-jokes
 title: Hidden Unhinged Jokes
 published: '2008-02-11'
 column_slug: arcana

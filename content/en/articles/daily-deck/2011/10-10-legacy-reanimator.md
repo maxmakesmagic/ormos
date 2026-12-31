@@ -2,7 +2,6 @@
 id: tz4jfgr7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/10-10-legacy-reanimator
 title: Legacy Reanimator
 published: '2011-10-10'
 column_slug: daily-deck

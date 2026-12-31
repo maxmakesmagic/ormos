@@ -2,7 +2,6 @@
 id: 2exewsj2
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-round-1-results
 title: ROUND 1 RESULTS
 published: '2014-06-28'
 column_slug: feature

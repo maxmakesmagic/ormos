@@ -2,7 +2,6 @@
 id: k2e2dj0e
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-21-examining-engineered-explosives
 title: Examining Engineered Explosives
 published: '2013-06-21'
 column_slug: feature

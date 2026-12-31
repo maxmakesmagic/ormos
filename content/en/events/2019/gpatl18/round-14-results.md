@@ -2,7 +2,6 @@
 id: cmb6mmqm
 kind: event
 lang: en
-path: /en/events/2019/gpatl18/round-14-results
 title: Round 14 Results
 published: '2018-10-31'
 column_slug: null

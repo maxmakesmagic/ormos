@@ -2,7 +2,6 @@
 id: jmyf1vw1
 kind: event
 lang: it
-path: /it/events/2015/gppoa15/round-5-results
 title: Round 5 Results
 published: '2015-11-01'
 column_slug: null

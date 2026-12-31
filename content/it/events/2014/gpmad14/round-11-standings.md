@@ -2,7 +2,6 @@
 id: vbxygb60
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2014-11-16'
 column_slug: null

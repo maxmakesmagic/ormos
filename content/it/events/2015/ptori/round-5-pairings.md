@@ -2,7 +2,6 @@
 id: f0f3zt6h
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-07-31'
 column_slug: null

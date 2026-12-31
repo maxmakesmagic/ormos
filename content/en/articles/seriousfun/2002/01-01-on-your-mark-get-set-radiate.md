@@ -2,7 +2,6 @@
 id: vt12atfm
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/01-01-on-your-mark-get-set-radiate
 title: On Your Mark... Get Set... Radiate!
 published: '2002-01-01'
 column_slug: seriousfun

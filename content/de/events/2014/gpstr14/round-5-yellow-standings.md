@@ -2,7 +2,6 @@
 id: b3rbjcfa
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-5-yellow-standings
 title: ROUND 5 YELLOW STANDINGS
 published: '2014-11-29'
 column_slug: null

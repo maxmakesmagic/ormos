@@ -2,7 +2,6 @@
 id: 9s0n1hqm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-11-feature-match-felix-schneiders-vs-mark-ziegner
 title: 'Round 11 Feature Match: Felix Schneiders vs. Mark Ziegner'
 published: '2015-09-02'
 column_slug: event-coverage

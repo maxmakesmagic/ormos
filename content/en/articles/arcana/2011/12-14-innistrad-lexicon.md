@@ -2,7 +2,6 @@
 id: 8jhc0wfb
 kind: article
 lang: en
-path: /en/articles/arcana/2011/12-14-innistrad-lexicon
 title: Innistrad Lexicon
 published: '2011-12-14'
 column_slug: arcana

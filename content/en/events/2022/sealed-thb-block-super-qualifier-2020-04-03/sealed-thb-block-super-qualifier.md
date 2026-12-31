@@ -2,7 +2,6 @@
 id: pbzpf5q0
 kind: event
 lang: en
-path: /en/events/2022/sealed-thb-block-super-qualifier-2020-04-03/sealed-thb-block-super-qualifier
 title: Sealed THB Block Super Qualifier
 published: '2020-04-03'
 column_slug: null

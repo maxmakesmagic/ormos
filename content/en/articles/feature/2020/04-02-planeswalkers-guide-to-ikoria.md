@@ -2,7 +2,6 @@
 id: 5d2e45yd
 kind: article
 lang: en
-path: /en/articles/feature/2020/04-02-planeswalkers-guide-to-ikoria
 title: Planeswalker's Guide to Ikoria
 published: '2020-04-02'
 column_slug: feature

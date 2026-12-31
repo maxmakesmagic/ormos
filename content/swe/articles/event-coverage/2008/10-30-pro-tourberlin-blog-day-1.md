@@ -2,7 +2,6 @@
 id: 0she5hzg
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2008/10-30-pro-tourberlin-blog-day-1
 title: 'Pro Tour–Berlin Blog: Day 1'
 published: '2008-10-30'
 column_slug: event-coverage

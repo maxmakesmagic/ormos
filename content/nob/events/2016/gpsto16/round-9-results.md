@@ -2,7 +2,6 @@
 id: 62qgj1d5
 kind: event
 lang: nob
-path: /nob/events/2016/gpsto16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-07-08'
 column_slug: null

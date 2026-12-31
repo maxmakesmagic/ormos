@@ -2,7 +2,6 @@
 id: gw3j48xp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-24-2005-champs-decklists-south-carolina
 title: '2005 Champs Decklists: South Carolina'
 published: '2005-10-24'
 column_slug: event-coverage

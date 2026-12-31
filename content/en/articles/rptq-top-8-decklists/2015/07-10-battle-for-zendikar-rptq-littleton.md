@@ -2,7 +2,6 @@
 id: 2ebrqfyd
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/07-10-battle-for-zendikar-rptq-littleton
 title: Battle for Zendikar RPTQ Littleton
 published: '2015-07-10'
 column_slug: rptq-top-8-decklists

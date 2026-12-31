@@ -2,7 +2,6 @@
 id: wgtswbd6
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2000/01-01-asia-pacific-championship-2000-invitation-list
 title: Asia Pacific Championship 2000 Invitation List
 published: '2000-01-01'
 column_slug: event-coverage

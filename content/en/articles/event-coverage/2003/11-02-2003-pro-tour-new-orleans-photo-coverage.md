@@ -2,7 +2,6 @@
 id: vtz3etzw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-02-2003-pro-tour-new-orleans-photo-coverage
 title: 2003 Pro Tour New Orleans Photo Coverage
 published: '2003-11-02'
 column_slug: event-coverage

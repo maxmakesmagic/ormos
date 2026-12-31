@@ -2,7 +2,6 @@
 id: zswrzmnc
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-03-06'
 column_slug: null

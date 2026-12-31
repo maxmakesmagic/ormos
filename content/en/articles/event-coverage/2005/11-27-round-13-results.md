@@ -2,7 +2,6 @@
 id: 7vy8tkhk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-27-round-13-results
 title: Round 13 Results
 published: '2005-11-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tjefxr97
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/03-14-standard-premier-215222211
 title: 'Standard Premier #215222211'
 published: '2011-03-14'
 column_slug: magic-online-results

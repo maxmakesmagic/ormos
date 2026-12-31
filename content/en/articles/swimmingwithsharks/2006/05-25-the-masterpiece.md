@@ -2,7 +2,6 @@
 id: hnm8agam
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/05-25-the-masterpiece
 title: The Masterpiece
 published: '2006-05-25'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: v5cwgyy9
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/03-21-the-first-standard-results-are-in
 title: The First Standard Results Are In!
 published: '2007-03-21'
 column_slug: onlinetech

@@ -2,7 +2,6 @@
 id: 75z1bybg
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/09-19-drink-up
 title: Drink Up
 published: '2008-09-19'
 column_slug: theweekthatwas

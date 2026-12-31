@@ -2,7 +2,6 @@
 id: gn40jq8a
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-7-darwin-kastle-vs-matthew-vienneau
 title: 'Round 7: Darwin Kastle vs. Matthew Vienneau'
 published: null
 column_slug: null

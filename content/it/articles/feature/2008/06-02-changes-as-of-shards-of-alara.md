@@ -2,7 +2,6 @@
 id: 10pqbmxh
 kind: article
 lang: it
-path: /it/articles/feature/2008/06-02-changes-as-of-shards-of-alara
 title: Modifiche a partire da Frammenti di Alara
 published: '2008-06-02'
 column_slug: feature

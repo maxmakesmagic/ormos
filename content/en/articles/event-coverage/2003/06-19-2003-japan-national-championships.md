@@ -2,7 +2,6 @@
 id: redbt3vx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-19-2003-japan-national-championships
 title: 2003 Japan National Championships
 published: '2003-06-19'
 column_slug: event-coverage

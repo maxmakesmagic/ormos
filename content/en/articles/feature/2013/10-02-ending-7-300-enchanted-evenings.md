@@ -2,7 +2,6 @@
 id: t7gq0a1d
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-02-ending-7-300-enchanted-evenings
 title: Ending 7,300 Enchanted Evenings
 published: '2013-10-02'
 column_slug: feature

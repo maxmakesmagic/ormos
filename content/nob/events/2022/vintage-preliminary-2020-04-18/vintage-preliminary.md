@@ -2,7 +2,6 @@
 id: vhcv327a
 kind: event
 lang: nob
-path: /nob/events/2022/vintage-preliminary-2020-04-18/vintage-preliminary
 title: Vintage Preliminary
 published: '2020-04-18'
 column_slug: null

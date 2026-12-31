@@ -2,7 +2,6 @@
 id: 3x48z8k2
 kind: event
 lang: en
-path: /en/events/2020/gpsyd18/top-4-profiles
 title: Top 4 Profiles
 published: '2018-04-15'
 column_slug: null

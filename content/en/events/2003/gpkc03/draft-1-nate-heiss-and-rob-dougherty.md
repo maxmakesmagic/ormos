@@ -2,7 +2,6 @@
 id: 2vsgy5ds
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/draft-1-nate-heiss-and-rob-dougherty
 title: 'Draft 1: Nate Heiss and Rob Dougherty'
 published: null
 column_slug: null

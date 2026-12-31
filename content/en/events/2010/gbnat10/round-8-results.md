@@ -2,7 +2,6 @@
 id: 2zdhqgwj
 kind: event
 lang: en
-path: /en/events/2010/gbnat10/round-8-results
 title: Round 8 Results
 published: '2010-08-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e303kzd5
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/blue-round-2-results
 title: Blue Round 2 Results
 published: '2010-05-22'
 column_slug: null

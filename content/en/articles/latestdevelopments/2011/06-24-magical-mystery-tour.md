@@ -2,7 +2,6 @@
 id: 8s3jdwwj
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/06-24-magical-mystery-tour
 title: Magical Mystery Tour
 published: '2011-06-24'
 column_slug: latestdevelopments

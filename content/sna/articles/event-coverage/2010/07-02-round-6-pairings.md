@@ -2,7 +2,6 @@
 id: vvp93wsp
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2010/07-02-round-6-pairings
 title: Round 6 Pairings
 published: '2010-07-02'
 column_slug: event-coverage

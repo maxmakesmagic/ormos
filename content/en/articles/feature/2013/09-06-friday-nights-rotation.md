@@ -2,7 +2,6 @@
 id: saed3ten
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-06-friday-nights-rotation
 title: Friday Nights – "Rotation"
 published: '2013-09-06'
 column_slug: feature

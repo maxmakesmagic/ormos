@@ -2,7 +2,6 @@
 id: zjvcfq7g
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-tricks-of-the-trade
 title: Tricks of the Trade
 published: '2015-12-07'
 column_slug: feature

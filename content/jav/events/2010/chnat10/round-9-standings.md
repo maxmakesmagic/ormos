@@ -2,7 +2,6 @@
 id: 2s8p88k7
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-9-standings
 title: Round 9 Standings
 published: '2010-08-16'
 column_slug: null

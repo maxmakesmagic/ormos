@@ -2,7 +2,6 @@
 id: ndrd9w3a
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/final-draft-analysis-3
 title: Final Draft Analysis： 池田剛
 published: null
 column_slug: null

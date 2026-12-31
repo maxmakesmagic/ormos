@@ -2,7 +2,6 @@
 id: nzyvb5kd
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/02-05-the-three-deuce
 title: The Three-Deuce
 published: '2009-02-05'
 column_slug: top-decks

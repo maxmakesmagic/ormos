@@ -2,7 +2,6 @@
 id: qkakhtn9
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/feature-match-round-11-johan-sadeghpour-vs-kai-budde
 title: 'Feature Match Round 11: Johan Sadeghpour vs. Kai Budde'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: q4wvp98m
 kind: article
 lang: en
-path: /en/articles/feature/2016/06-20-access-magic-eldritch-moonepisode-1
 title: 'Access Magic: Eldritch Moon—Episode 1'
 published: '2016-06-20'
 column_slug: feature

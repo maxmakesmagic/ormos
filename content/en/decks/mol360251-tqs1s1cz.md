@@ -2,7 +2,6 @@
 id: tqs1s1cz
 kind: deck
 lang: en
-path: /en/decks/mol360251-tqs1s1cz
 title: Magic Online Premier Event Top 8 Decklists (mol360251)
 published: null
 event_code: null

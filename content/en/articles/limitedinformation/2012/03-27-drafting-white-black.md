@@ -2,7 +2,6 @@
 id: vy3qqvpv
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/03-27-drafting-white-black
 title: Drafting White-Black
 published: '2012-03-27'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: m8qt0cvk
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-18-january-18-2016-banned-and-restricted-announcement
 title: January 18, 2016 Banned and Restricted Announcement
 published: '2016-01-18'
 column_slug: feature

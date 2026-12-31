@@ -2,7 +2,6 @@
 id: v4h00f2b
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-03-announcing-magic-2013
 title: Announcing Magic 2013
 published: '2012-01-03'
 column_slug: arcana

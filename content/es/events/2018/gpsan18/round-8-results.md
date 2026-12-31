@@ -2,7 +2,6 @@
 id: 6wrbqyac
 kind: event
 lang: es
-path: /es/events/2018/gpsan18/round-8-results
 title: Round 8 Results
 published: '2018-03-08'
 column_slug: null

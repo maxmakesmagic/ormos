@@ -2,7 +2,6 @@
 id: 6kvyjkr1
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/10-21-rising-star-from-down-under
 title: Rising Star from Down Under
 published: '2011-10-21'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: zbpbqbgn
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

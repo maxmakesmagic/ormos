@@ -2,7 +2,6 @@
 id: s6v458d9
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-s6v458d9
 title: TOP 8 DECKLISTS
 published: 2016-03-06
 event_code: null

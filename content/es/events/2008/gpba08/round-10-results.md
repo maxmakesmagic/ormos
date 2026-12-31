@@ -2,7 +2,6 @@
 id: cedk5ryp
 kind: event
 lang: es
-path: /es/events/2008/gpba08/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

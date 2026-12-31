@@ -2,7 +2,6 @@
 id: 6qty4pfy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-michael-pustilnik-vs-shannon-krumick
 title: Quarterfinals - Michael Pustilnik vs. Shannon Krumick
 published: '2000-01-01'
 column_slug: event-coverage

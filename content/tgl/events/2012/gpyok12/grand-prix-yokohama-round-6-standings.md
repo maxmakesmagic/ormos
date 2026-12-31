@@ -2,7 +2,6 @@
 id: 1bq3chyp
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpyok12/grand-prix-yokohama-round-6-standings
 title: Grand Prix Yokohama Round 6 Standings
 published: '2012-06-23'
 column_slug: null

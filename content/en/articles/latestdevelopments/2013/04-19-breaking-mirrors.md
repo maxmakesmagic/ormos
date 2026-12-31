@@ -2,7 +2,6 @@
 id: ytd8h1w5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/04-19-breaking-mirrors
 title: Breaking Mirrors
 published: '2013-04-19'
 column_slug: latestdevelopments

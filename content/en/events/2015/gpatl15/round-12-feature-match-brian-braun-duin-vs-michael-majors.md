@@ -2,7 +2,6 @@
 id: dcxy77cr
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-12-feature-match-brian-braun-duin-vs-michael-majors
 title: 'Round 12 Feature Match: Brian Braun-Duin vs. Michael Majors'
 published: '2015-11-15'
 column_slug: null

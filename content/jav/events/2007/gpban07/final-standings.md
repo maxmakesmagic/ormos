@@ -2,7 +2,6 @@
 id: 82r7vga5
 kind: event
 lang: jav
-path: /jav/events/2007/gpban07/final-standings
 title: Final Standings
 published: null
 column_slug: null

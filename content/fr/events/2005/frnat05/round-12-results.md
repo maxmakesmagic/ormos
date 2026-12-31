@@ -2,7 +2,6 @@
 id: w6khtz8r
 kind: event
 lang: fr
-path: /fr/events/2005/frnat05/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

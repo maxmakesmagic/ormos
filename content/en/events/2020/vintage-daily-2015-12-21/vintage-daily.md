@@ -2,7 +2,6 @@
 id: gk8mcrw0
 kind: event
 lang: en
-path: /en/events/2020/vintage-daily-2015-12-21/vintage-daily
 title: Vintage Daily
 published: '2015-12-21'
 column_slug: null

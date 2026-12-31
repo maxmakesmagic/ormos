@@ -2,7 +2,6 @@
 id: mn6ht23k
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-28-the-magic-2014-core-set-product-information
 title: The Magic 2014 Core Set Product Information
 published: '2013-01-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: zgsr2gxd
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/3-0-drafters-at-mythic-championship-ii
 title: 3-0 Drafters at Mythic Championship II
 published: '2019-04-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ddjpjh2k
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/01-07-announcing-the-magic-2014-core-set
 title: Announcing the Magic 2014 Core Set
 published: '2013-01-07'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: kr3kserb
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

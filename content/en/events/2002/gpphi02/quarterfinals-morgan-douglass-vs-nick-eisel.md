@@ -2,7 +2,6 @@
 id: vvq80aw7
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/quarterfinals-morgan-douglass-vs-nick-eisel
 title: 'Quarterfinals: Morgan Douglass vs. Nick Eisel'
 published: null
 column_slug: null

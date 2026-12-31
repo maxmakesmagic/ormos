@@ -2,7 +2,6 @@
 id: z6ma14vm
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2014-11-06-2/standard-daily
 title: Standard Daily
 published: '2014-11-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pmcq5r81
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/05-04-round-11-standings
 title: Round 11 Standings
 published: '2002-05-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w1m67tvs
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/08-13-dont-get-mad-get-glad
 title: Don't Get MAD, Get Glad
 published: '2013-08-13'
 column_slug: seriousfun

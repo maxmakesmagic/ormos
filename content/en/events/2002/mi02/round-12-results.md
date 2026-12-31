@@ -2,7 +2,6 @@
 id: 2fedcw9t
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

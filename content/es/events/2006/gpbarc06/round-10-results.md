@@ -2,7 +2,6 @@
 id: 5ay4e1p1
 kind: event
 lang: es
-path: /es/events/2006/gpbarc06/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3nd25x05
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-results-3
 title: Round 3 Results
 published: null
 column_slug: event-coverage

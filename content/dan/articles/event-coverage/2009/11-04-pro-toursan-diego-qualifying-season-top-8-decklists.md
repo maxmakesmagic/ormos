@@ -2,7 +2,6 @@
 id: bdfm1djh
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2009/11-04-pro-toursan-diego-qualifying-season-top-8-decklists
 title: 'Pro Tour–San Diego Qualifying Season: Top 8 Decklists'
 published: '2009-11-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: axszs27q
 kind: event
 lang: en
-path: /en/events/2010/gppor10/round-13-results
 title: Round 13 Results
 published: '2010-09-12'
 column_slug: null

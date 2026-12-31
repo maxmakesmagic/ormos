@@ -2,7 +2,6 @@
 id: 0c8ptnnz
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/01-04-intotheaethers-snippets-and-flippers
 title: IntoTheAether’s Snippets and Flippers
 published: '2005-01-04'
 column_slug: intotheaether

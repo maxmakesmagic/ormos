@@ -2,7 +2,6 @@
 id: 65h038jj
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-08-27'
 column_slug: null

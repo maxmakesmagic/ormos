@@ -2,7 +2,6 @@
 id: zb4af9p2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-18-round-4-results
 title: Round 4 Results
 published: '2008-07-18'
 column_slug: event-coverage

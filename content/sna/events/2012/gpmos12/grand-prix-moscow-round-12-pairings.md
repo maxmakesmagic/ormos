@@ -2,7 +2,6 @@
 id: qdqy40tb
 kind: event
 lang: sna
-path: /sna/events/2012/gpmos12/grand-prix-moscow-round-12-pairings
 title: Grand Prix Moscow Round 12 Pairings
 published: '2012-09-16'
 column_slug: null

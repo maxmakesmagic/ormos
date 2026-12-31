@@ -2,7 +2,6 @@
 id: gxhjv2q2
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-10-innistrad-from-the-top
 title: Innistrad From the Top
 published: '2011-10-10'
 column_slug: feature

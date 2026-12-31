@@ -2,7 +2,6 @@
 id: fc9jd65r
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/01-28-mtg-arena-on-mobile-faqs
 title: MTG Arena on Mobile FAQs
 published: '2021-01-28'
 column_slug: mtg-arena

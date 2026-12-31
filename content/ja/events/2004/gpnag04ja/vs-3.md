@@ -2,7 +2,6 @@
 id: cx25y8rq
 kind: event
 lang: ja
-path: /ja/events/2004/gpnag04ja/vs-3
 title: '準々決勝: 横井 正樹 vs. 岸 辰典'
 published: null
 column_slug: null

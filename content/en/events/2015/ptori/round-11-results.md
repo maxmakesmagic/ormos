@@ -2,7 +2,6 @@
 id: x1erv0pt
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-08-01'
 column_slug: null

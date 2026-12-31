@@ -2,7 +2,6 @@
 id: ztka1cte
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-05-round-1-breakfast-of-champions
 title: 'Round 1: Breakfast of Champions'
 published: '2006-05-05'
 column_slug: event-coverage

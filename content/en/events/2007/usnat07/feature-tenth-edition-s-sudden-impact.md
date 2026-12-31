@@ -2,7 +2,6 @@
 id: 9n2kvwpg
 kind: event
 lang: en
-path: /en/events/2007/usnat07/feature-tenth-edition-s-sudden-impact
 title: 'Feature: Tenth Edition ''s Sudden Impact'
 published: null
 column_slug: null

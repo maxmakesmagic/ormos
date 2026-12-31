@@ -2,7 +2,6 @@
 id: qgb2b9zz
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2020-09-24/standard-league
 title: Standard League
 published: '2020-09-24'
 column_slug: null

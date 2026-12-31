@@ -2,7 +2,6 @@
 id: ar8dwmay
 kind: event
 lang: de
-path: /de/events/2010/gpbru10/grand-prixbrussels-round-4-green-standings
 title: 'Grand Prix–Brussels: Round 4 Green Standings'
 published: '2010-03-27'
 column_slug: null

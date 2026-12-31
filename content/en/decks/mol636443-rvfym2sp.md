@@ -2,7 +2,6 @@
 id: rvfym2sp
 kind: deck
 lang: en
-path: /en/decks/mol636443-rvfym2sp
 title: Magic Online Premier Event Top 8 Decklists (mol636443)
 published: null
 event_code: null

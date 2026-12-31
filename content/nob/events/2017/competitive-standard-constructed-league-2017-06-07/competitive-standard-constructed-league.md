@@ -2,7 +2,6 @@
 id: 6y59a8e0
 kind: event
 lang: nob
-path: /nob/events/2017/competitive-standard-constructed-league-2017-06-07/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2017-06-07'
 column_slug: null

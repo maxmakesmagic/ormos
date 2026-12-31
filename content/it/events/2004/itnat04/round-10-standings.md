@@ -2,7 +2,6 @@
 id: hmrg14ns
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

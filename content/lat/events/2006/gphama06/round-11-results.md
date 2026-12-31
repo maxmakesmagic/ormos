@@ -2,7 +2,6 @@
 id: 2txg3742
 kind: event
 lang: lat
-path: /lat/events/2006/gphama06/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

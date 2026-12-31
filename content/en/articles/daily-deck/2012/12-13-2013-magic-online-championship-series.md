@@ -2,7 +2,6 @@
 id: bfcxngtp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/12-13-2013-magic-online-championship-series
 title: 2013 Magic Online Championship Series
 published: '2012-12-13'
 column_slug: daily-deck

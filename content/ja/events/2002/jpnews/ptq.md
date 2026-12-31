@@ -2,7 +2,6 @@
 id: z0znjhp5
 kind: event
 lang: ja
-path: /ja/events/2002/jpnews/ptq
 title: PTQ ヒューストン：東京一次予選
 published: '2002-08-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ske273zf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-10-standings
 title: Round 10 Standings
 published: '2015-12-18'
 column_slug: event-coverage

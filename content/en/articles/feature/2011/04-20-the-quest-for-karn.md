@@ -2,7 +2,6 @@
 id: hdanbn2a
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-20-the-quest-for-karn
 title: The Quest for Karn
 published: '2011-04-20'
 column_slug: feature

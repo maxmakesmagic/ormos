@@ -2,7 +2,6 @@
 id: 5pkq93jp
 kind: event
 lang: jav
-path: /jav/events/2014/gpkl14/grand-prix-kuala-lumpur-2014-round-7-results
 title: Grand Prix Kuala Lumpur 2014 Round 7 Results
 published: '2014-01-25'
 column_slug: null

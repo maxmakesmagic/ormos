@@ -2,7 +2,6 @@
 id: mkvxjfgd
 kind: event
 lang: en
-path: /en/events/2013/gpvie13/day-2-grand-prix-vienna-coverage
 title: Day 2 Grand Prix Vienna Coverage
 published: '2013-12-01'
 column_slug: null

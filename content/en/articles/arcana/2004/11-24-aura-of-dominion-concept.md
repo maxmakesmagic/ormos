@@ -2,7 +2,6 @@
 id: 06c6dsd5
 kind: article
 lang: en
-path: /en/articles/arcana/2004/11-24-aura-of-dominion-concept
 title: Aura of Dominion Concept
 published: '2004-11-24'
 column_slug: arcana

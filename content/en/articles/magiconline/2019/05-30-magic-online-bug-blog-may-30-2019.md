@@ -2,7 +2,6 @@
 id: n3vgs96m
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/05-30-magic-online-bug-blog-may-30-2019
 title: Magic Online Bug Blog May 30, 2019
 published: '2019-05-30'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: mcyzak1w
 kind: event
 lang: sna
-path: /sna/events/2017/gpshi17-2/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-09-30'
 column_slug: null

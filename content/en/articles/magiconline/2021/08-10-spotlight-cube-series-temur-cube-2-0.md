@@ -2,7 +2,6 @@
 id: a8cs78x2
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/08-10-spotlight-cube-series-temur-cube-2-0
 title: Spotlight Cube Series – Temur Cube 2.0
 published: '2021-08-10'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: avb3m8ab
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-24-round-12-mike-turian-vs-ed-fear
 title: 'Round 12: Mike Turian vs. Ed Fear'
 published: '2002-11-24'
 column_slug: event-coverage

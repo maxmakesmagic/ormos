@@ -2,7 +2,6 @@
 id: veexhvk2
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/06-26-round-3-standings
 title: Round 3 Standings
 published: '2004-06-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jjtr65cb
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-02-21'
 column_slug: null

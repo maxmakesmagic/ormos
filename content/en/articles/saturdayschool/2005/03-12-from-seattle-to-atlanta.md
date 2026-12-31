@@ -2,7 +2,6 @@
 id: q8vt6z6c
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/03-12-from-seattle-to-atlanta
 title: From Seattle to Atlanta
 published: '2005-03-12'
 column_slug: saturdayschool

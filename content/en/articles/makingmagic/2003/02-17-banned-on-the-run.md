@@ -2,7 +2,6 @@
 id: 930kz4fr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/02-17-banned-on-the-run
 title: Banned on the Run
 published: '2003-02-17'
 column_slug: makingmagic

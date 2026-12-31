@@ -2,7 +2,6 @@
 id: 376qcreq
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-09-duels-of-the-planeswalkers-2013-deck-pack-3
 title: Duels of the Planeswalkers 2013 Deck Pack 3
 published: '2013-01-09'
 column_slug: arcana

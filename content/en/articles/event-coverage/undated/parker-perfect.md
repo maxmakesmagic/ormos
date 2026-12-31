@@ -2,7 +2,6 @@
 id: f09mmhgh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/parker-perfect
 title: Parker Perfect!
 published: null
 column_slug: event-coverage

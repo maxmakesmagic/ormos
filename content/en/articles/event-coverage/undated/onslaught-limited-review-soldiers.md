@@ -2,7 +2,6 @@
 id: 3a4knd0s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/onslaught-limited-review-soldiers
 title: 'Onslaught Limited Review: Soldiers'
 published: null
 column_slug: event-coverage

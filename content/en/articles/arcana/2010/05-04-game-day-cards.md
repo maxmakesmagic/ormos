@@ -2,7 +2,6 @@
 id: q3pv564v
 kind: article
 lang: en
-path: /en/articles/arcana/2010/05-04-game-day-cards
 title: Game Day Cards
 published: '2010-05-04'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: kkp8h6v1
 kind: article
 lang: en
-path: /en/articles/level-one/2014/05-12-necropotence
 title: Necropotence
 published: '2014-05-12'
 column_slug: level-one

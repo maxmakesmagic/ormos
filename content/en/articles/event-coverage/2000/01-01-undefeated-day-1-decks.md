@@ -2,7 +2,6 @@
 id: 7fv5b63a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-undefeated-day-1-decks
 title: Undefeated Day 1 Decks
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 492ce934
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/08-08-goblin-mob
 title: Goblin Mob
 published: '2012-08-08'
 column_slug: daily-deck

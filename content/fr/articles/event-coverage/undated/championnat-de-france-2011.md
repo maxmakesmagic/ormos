@@ -2,7 +2,6 @@
 id: 4hmmz2x6
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/championnat-de-france-2011
 title: Championnat de France 2011
 published: null
 column_slug: event-coverage

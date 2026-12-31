@@ -2,7 +2,6 @@
 id: z5kc1x26
 kind: event
 lang: en
-path: /en/events/2010/ptams10/video-feature-assault-on-mirrodin-party
 title: 'Video Feature: Assault on Mirrodin Party'
 published: '2010-09-05'
 column_slug: null

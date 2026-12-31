@@ -2,7 +2,6 @@
 id: zfrkjm4y
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/round-2-ruud-warmenhoven-vs-jesse-cornelissen
 title: 'Round 2: Ruud Warmenhoven vs Jesse Cornelissen'
 published: null
 column_slug: null

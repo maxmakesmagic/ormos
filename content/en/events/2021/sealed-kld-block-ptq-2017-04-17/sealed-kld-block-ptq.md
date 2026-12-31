@@ -2,7 +2,6 @@
 id: nn65szm7
 kind: event
 lang: en
-path: /en/events/2021/sealed-kld-block-ptq-2017-04-17/sealed-kld-block-ptq
 title: Sealed KLD Block PTQ
 published: '2017-04-17'
 column_slug: null

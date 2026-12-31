@@ -2,7 +2,6 @@
 id: nh8egf3b
 kind: article
 lang: en
-path: /en/articles/youmakethecard/2002/07-10-you-make-the-card-step-16
 title: You Make The Card - Step 16
 published: '2002-07-10'
 column_slug: youmakethecard

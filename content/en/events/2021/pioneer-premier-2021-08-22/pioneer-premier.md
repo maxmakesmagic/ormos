@@ -2,7 +2,6 @@
 id: te8af8mp
 kind: event
 lang: en
-path: /en/events/2021/pioneer-premier-2021-08-22/pioneer-premier
 title: Pioneer Premier
 published: '2021-08-22'
 column_slug: null

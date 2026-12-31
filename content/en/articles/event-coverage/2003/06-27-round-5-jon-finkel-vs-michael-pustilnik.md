@@ -2,7 +2,6 @@
 id: gcm125rd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-round-5-jon-finkel-vs-michael-pustilnik
 title: 'Round 5: Jon Finkel vs. Michael Pustilnik'
 published: '2003-06-27'
 column_slug: event-coverage

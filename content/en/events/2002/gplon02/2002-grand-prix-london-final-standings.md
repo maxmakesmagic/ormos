@@ -2,7 +2,6 @@
 id: r12rejxd
 kind: event
 lang: en
-path: /en/events/2002/gplon02/2002-grand-prix-london-final-standings
 title: 2002 Grand Prix London Final Standings
 published: null
 column_slug: null

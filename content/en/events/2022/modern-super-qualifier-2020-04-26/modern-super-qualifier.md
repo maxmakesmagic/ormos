@@ -2,7 +2,6 @@
 id: kycmtv9f
 kind: event
 lang: en
-path: /en/events/2022/modern-super-qualifier-2020-04-26/modern-super-qualifier
 title: Modern Super Qualifier
 published: '2020-04-26'
 column_slug: null

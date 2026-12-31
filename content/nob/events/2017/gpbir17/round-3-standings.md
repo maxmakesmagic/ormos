@@ -2,7 +2,6 @@
 id: 6rzfw73b
 kind: event
 lang: nob
-path: /nob/events/2017/gpbir17/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-08-12'
 column_slug: null

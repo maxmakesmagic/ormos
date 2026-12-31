@@ -2,7 +2,6 @@
 id: ns7kq2nb
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/round-9-damn-damn-and-double-damn
 title: 'Round 9: Damn, Damn, and Double Damn!'
 published: null
 column_slug: null

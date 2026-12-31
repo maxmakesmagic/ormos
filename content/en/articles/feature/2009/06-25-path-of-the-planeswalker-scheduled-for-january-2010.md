@@ -2,7 +2,6 @@
 id: 72bj9txx
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-25-path-of-the-planeswalker-scheduled-for-january-2010
 title: Path of the Planeswalker Scheduled for January 2010
 published: '2009-06-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4qz1najc
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-15-the-first-head-double-the-fun
 title: 'The First Head: Double the Fun'
 published: '2005-08-15'
 column_slug: feature

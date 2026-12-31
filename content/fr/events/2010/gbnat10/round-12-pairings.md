@@ -2,7 +2,6 @@
 id: 6d0f2nhm
 kind: event
 lang: fr
-path: /fr/events/2010/gbnat10/round-12-pairings
 title: Round 12 Pairings
 published: '2010-08-21'
 column_slug: null

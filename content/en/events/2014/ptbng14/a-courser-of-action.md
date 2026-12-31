@@ -2,7 +2,6 @@
 id: 7ev7wcv7
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/a-courser-of-action
 title: A Courser of Action
 published: '2014-02-21'
 column_slug: null

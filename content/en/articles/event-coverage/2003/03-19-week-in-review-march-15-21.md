@@ -2,7 +2,6 @@
 id: es9t24ke
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-19-week-in-review-march-15-21
 title: 'Week in Review: March 15-21'
 published: '2003-03-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pe2xsbyw
 kind: event
 lang: dan
-path: /dan/events/2020/pauper-challenge-2017-11-20/pauper-challenge
 title: Pauper Challenge
 published: '2017-11-20'
 column_slug: null

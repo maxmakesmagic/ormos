@@ -2,7 +2,6 @@
 id: nrqs76x4
 kind: event
 lang: nl
-path: /nl/events/2003/gpbos03/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

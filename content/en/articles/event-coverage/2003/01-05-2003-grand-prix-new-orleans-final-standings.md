@@ -2,7 +2,6 @@
 id: 7q07jxa5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-05-2003-grand-prix-new-orleans-final-standings
 title: 2003 Grand Prix New Orleans Final Standings
 published: '2003-01-05'
 column_slug: event-coverage

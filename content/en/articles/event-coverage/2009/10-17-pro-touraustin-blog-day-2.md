@@ -2,7 +2,6 @@
 id: f0nsncm0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-17-pro-touraustin-blog-day-2
 title: 'Pro Tour–Austin Blog: Day 2'
 published: '2009-10-17'
 column_slug: event-coverage

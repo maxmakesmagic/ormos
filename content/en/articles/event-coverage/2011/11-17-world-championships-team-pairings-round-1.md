@@ -2,7 +2,6 @@
 id: x6s1a4rb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-world-championships-team-pairings-round-1
 title: World Championships Team Pairings Round 1
 published: '2011-11-17'
 column_slug: event-coverage

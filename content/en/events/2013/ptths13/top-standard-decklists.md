@@ -2,7 +2,6 @@
 id: xm8agrps
 kind: event
 lang: en
-path: /en/events/2013/ptths13/top-standard-decklists
 title: Top Standard Decklists
 published: '2013-10-13'
 column_slug: null

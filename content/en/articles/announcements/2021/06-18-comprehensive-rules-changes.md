@@ -2,7 +2,6 @@
 id: dfsn3581
 kind: article
 lang: en
-path: /en/articles/announcements/2021/06-18-comprehensive-rules-changes
 title: Comprehensive Rules Changes
 published: '2021-06-18'
 column_slug: announcements

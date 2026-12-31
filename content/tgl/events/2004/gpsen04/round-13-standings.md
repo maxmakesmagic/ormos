@@ -2,7 +2,6 @@
 id: cdkjjas4
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpsen04/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

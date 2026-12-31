@@ -2,7 +2,6 @@
 id: 3r5satg4
 kind: event
 lang: en
-path: /en/events/2017/standard-mocs-2017-03-11/standard-mocs
 title: Standard MOCS
 published: '2017-03-11'
 column_slug: null

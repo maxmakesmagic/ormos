@@ -2,7 +2,6 @@
 id: zzvtcedv
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/12-02-introducing-alchemy-a-new-way-to-play-mtg-arena
 title: 'Introducing Alchemy: A New Way to Play MTG Arena'
 published: '2021-12-02'
 column_slug: mtg-arena

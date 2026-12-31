@@ -2,7 +2,6 @@
 id: 754f1hse
 kind: event
 lang: en
-path: /en/events/2011/gppro11/grand-prix-providence-day-1-coverage
 title: Grand Prix Providence Day 1 Coverage
 published: '2011-05-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9crm5dfd
 kind: event
 lang: en
-path: /en/events/2022/sealed-ori-block-ptq-2015-09-07/sealed-ori-block-ptq
 title: Sealed ORI Block PTQ
 published: '2015-09-07'
 column_slug: null

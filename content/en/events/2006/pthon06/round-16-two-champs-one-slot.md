@@ -2,7 +2,6 @@
 id: 9a96qm7n
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-16-two-champs-one-slot
 title: 'Round 16: Two Champs, One Slot'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1r69bzfq
 kind: event
 lang: en
-path: /en/events/2003/gplon03/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7d3ba6h6
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-03-stage-2-round-1-feature-match-flashy-finales
 title: 'Stage 2 Round 1 Feature Match: Flashy Finales'
 published: '2013-08-03'
 column_slug: feature

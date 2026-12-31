@@ -2,7 +2,6 @@
 id: m4a4p4dd
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/draft-recap-walamies-finds-an-angle
 title: 'Draft Recap: Walamies Finds an Angle'
 published: null
 column_slug: null

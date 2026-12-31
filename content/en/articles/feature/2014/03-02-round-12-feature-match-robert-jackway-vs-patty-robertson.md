@@ -2,7 +2,6 @@
 id: 39mp106h
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-round-12-feature-match-robert-jackway-vs-patty-robertson
 title: ROUND 12 FEATURE MATCH - ROBERT JACKWAY VS. PATTY ROBERTSON
 published: '2014-03-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1pknep9k
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/02-27-wallpaper-of-the-week-wight-of-precinct-six
 title: 'Wallpaper of the Week: Wight of Precinct Six'
 published: '2013-02-27'
 column_slug: wallpapers

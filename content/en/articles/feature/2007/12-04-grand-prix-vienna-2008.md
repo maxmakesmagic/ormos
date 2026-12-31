@@ -2,7 +2,6 @@
 id: z1wb606r
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-04-grand-prix-vienna-2008
 title: Grand Prix Vienna 2008
 published: '2007-12-04'
 column_slug: feature

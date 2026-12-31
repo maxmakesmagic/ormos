@@ -2,7 +2,6 @@
 id: 6qfj9cc9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-round-10-pairings
 title: Round 10 Pairings
 published: '2008-05-24'
 column_slug: event-coverage

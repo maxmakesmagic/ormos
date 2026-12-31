@@ -2,7 +2,6 @@
 id: yyjg8dgs
 kind: event
 lang: fr
-path: /fr/events/2010/gptor10/round-10-blue-pairings
 title: Round 10 Blue Pairings
 published: '2010-10-23'
 column_slug: null

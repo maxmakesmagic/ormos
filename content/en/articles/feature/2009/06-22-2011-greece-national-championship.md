@@ -2,7 +2,6 @@
 id: 80r1j0mh
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-22-2011-greece-national-championship
 title: 2011 Greece National Championship
 published: '2009-06-22'
 column_slug: feature

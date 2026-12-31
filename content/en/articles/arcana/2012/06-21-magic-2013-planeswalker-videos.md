@@ -2,7 +2,6 @@
 id: 3xzfcb2z
 kind: article
 lang: en
-path: /en/articles/arcana/2012/06-21-magic-2013-planeswalker-videos
 title: Magic 2013 Planeswalker Videos
 published: '2012-06-21'
 column_slug: arcana

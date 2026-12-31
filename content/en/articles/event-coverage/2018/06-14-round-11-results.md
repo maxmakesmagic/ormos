@@ -2,7 +2,6 @@
 id: 2qns5cdw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/06-14-round-11-results
 title: Round 11 Results
 published: '2018-06-14'
 column_slug: event-coverage

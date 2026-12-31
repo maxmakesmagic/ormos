@@ -2,7 +2,6 @@
 id: bjk5kkx7
 kind: event
 lang: sna
-path: /sna/events/2005/gpmats05/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

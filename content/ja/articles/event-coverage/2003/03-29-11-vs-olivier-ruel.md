@@ -2,7 +2,6 @@
 id: trvytmxt
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/03-29-11-vs-olivier-ruel
 title: 'ラウンド 11: 林 眞右 vs. Olivier Ruel'
 published: '2003-03-29'
 column_slug: event-coverage

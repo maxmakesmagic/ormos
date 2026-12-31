@@ -2,7 +2,6 @@
 id: t83874nm
 kind: event
 lang: de
-path: /de/events/2014/gputr14/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2014-08-09'
 column_slug: null

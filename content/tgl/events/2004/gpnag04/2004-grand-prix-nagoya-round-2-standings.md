@@ -2,7 +2,6 @@
 id: jx11fk6q
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpnag04/2004-grand-prix-nagoya-round-2-standings
 title: 2004 Grand Prix Nagoya Round 2 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pa6pq1h4
 kind: article
 lang: en
-path: /en/articles/feature/2023/08-11-where-to-find-wilds-of-eldraine-previews
 title: Where to Find Wilds of Eldraine Previews
 published: '2023-08-11'
 column_slug: feature

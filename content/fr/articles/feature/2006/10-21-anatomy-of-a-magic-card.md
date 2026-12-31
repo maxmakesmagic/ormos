@@ -2,7 +2,6 @@
 id: rkn1w6e8
 kind: article
 lang: fr
-path: /fr/articles/feature/2006/10-21-anatomy-of-a-magic-card
 title: Anatomie d'une carte Magic
 published: '2006-07-25'
 column_slug: feature

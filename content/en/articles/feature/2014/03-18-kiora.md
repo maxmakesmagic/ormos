@@ -2,7 +2,6 @@
 id: 0wc0qpct
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-18-kiora
 title: Kiora
 published: '2014-03-18'
 column_slug: feature

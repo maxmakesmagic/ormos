@@ -2,7 +2,6 @@
 id: 9857ap0q
 kind: article
 lang: en
-path: /en/articles/feature/2015/10-09-battle-for-zendikar-update-bulletincomprehensive-rules-changes
 title: Battle for Zendikar Update Bulletin—Comprehensive Rules Changes
 published: '2015-10-09'
 column_slug: feature

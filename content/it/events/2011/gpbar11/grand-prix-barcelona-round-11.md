@@ -2,7 +2,6 @@
 id: qphvq7pg
 kind: event
 lang: it
-path: /it/events/2011/gpbar11/grand-prix-barcelona-round-11
 title: Grand Prix Barcelona Round 11
 published: '2011-03-27'
 column_slug: null

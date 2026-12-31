@@ -2,7 +2,6 @@
 id: b52qvec4
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/05-02-kiss-me-im-a-bureaucrat
 title: Kiss Me, I’m A Bureaucrat
 published: '2006-05-02'
 column_slug: seriousfun

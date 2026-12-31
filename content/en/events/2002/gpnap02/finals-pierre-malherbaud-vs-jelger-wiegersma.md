@@ -2,7 +2,6 @@
 id: wgvghzxj
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/finals-pierre-malherbaud-vs-jelger-wiegersma
 title: 'Finals: Pierre Malherbaud vs. Jelger Wiegersma'
 published: null
 column_slug: null

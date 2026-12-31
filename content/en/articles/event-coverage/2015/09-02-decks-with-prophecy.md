@@ -2,7 +2,6 @@
 id: k8p5qbn8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-decks-with-prophecy
 title: Decks with Prophecy
 published: '2015-09-02'
 column_slug: event-coverage

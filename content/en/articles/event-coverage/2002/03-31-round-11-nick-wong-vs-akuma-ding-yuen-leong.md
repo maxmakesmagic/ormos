@@ -2,7 +2,6 @@
 id: bray547e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-31-round-11-nick-wong-vs-akuma-ding-yuen-leong
 title: 'Round 11: Nick Wong vs. Akuma Ding Yuen Leong'
 published: '2002-03-31'
 column_slug: event-coverage

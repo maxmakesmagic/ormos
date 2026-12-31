@@ -2,7 +2,6 @@
 id: fvpzxxev
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-04-round-12-too-much-of-a-master
 title: 'Round 12: Too Much of a Master'
 published: '2010-09-04'
 column_slug: event-coverage

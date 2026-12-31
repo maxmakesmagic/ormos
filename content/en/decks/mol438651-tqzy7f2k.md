@@ -2,7 +2,6 @@
 id: tqzy7f2k
 kind: deck
 lang: en
-path: /en/decks/mol438651-tqzy7f2k
 title: Magic Online Premier Event Top 8 Decklists (mol438651)
 published: null
 event_code: null

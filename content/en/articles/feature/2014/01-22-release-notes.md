@@ -2,7 +2,6 @@
 id: 4wxbqe0y
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-22-release-notes
 title: Release Notes
 published: '2014-01-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: f9n8xm3q
 kind: event
 lang: nl
-path: /nl/events/2007/gpams07/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 712jfje6
 kind: event
 lang: en
-path: /en/events/2004/columbus05/2005-pro-tourcolumbus-invitation-list
 title: 2005 Pro Tour–Columbus Invitation List
 published: null
 column_slug: null

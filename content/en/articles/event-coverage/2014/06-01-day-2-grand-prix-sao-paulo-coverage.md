@@ -2,7 +2,6 @@
 id: ve396q6m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-01-day-2-grand-prix-sao-paulo-coverage
 title: Day 2 Grand Prix São Paulo Coverage
 published: '2014-06-01'
 column_slug: event-coverage

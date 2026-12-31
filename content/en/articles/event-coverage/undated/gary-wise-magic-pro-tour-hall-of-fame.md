@@ -2,7 +2,6 @@
 id: q9qesxkg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gary-wise-magic-pro-tour-hall-of-fame
 title: 'Gary Wise : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

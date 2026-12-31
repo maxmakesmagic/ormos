@@ -2,7 +2,6 @@
 id: byfr3d3r
 kind: event
 lang: en
-path: /en/events/2016/modern-constructed-league-2016-02-03/modern-constructed-league
 title: Modern Constructed League
 published: '2016-02-03'
 column_slug: null

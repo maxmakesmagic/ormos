@@ -2,7 +2,6 @@
 id: dk4bmct1
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/05-04-remastering-rath
 title: Remastering Rath
 published: '2015-05-04'
 column_slug: magiconline

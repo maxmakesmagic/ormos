@@ -2,7 +2,6 @@
 id: h7sbxx7c
 kind: event
 lang: nl
-path: /nl/events/2012/gpphi12/grand-prix-philadelphia-round-1-blue-pairings
 title: Grand Prix Philadelphia Round 1 Blue Pairings
 published: '2012-10-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pk3y6m0g
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-07-31'
 column_slug: null

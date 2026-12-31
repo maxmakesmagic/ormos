@@ -2,7 +2,6 @@
 id: hzwm7fh4
 kind: article
 lang: en
-path: /en/articles/feature/2018/03-08-masters-25-release-notes
 title: Masters 25 Release Notes
 published: '2018-03-08'
 column_slug: feature

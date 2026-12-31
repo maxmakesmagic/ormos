@@ -2,7 +2,6 @@
 id: 4gy8vsjq
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/05-22-round-14-results
 title: Round 14 Results
 published: '2010-05-22'
 column_slug: event-coverage

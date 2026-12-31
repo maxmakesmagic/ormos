@@ -2,7 +2,6 @@
 id: m9pt1hfq
 kind: article
 lang: en
-path: /en/articles/decks/2014/10-10-ravaging-swarm
 title: RAVAGING SWARM
 published: '2014-10-10'
 column_slug: decks

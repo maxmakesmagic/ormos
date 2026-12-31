@@ -2,7 +2,6 @@
 id: wwme8z5g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-12-round-2-3-x-1-1-1-vs-my-giants
 title: 'Round 2: (3 x 1)-1+1 vs. My Giants'
 published: '2003-09-12'
 column_slug: event-coverage

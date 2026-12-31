@@ -2,7 +2,6 @@
 id: sbzrxaj4
 kind: event
 lang: swe
-path: /swe/events/2007/ptgen07/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

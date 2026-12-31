@@ -2,7 +2,6 @@
 id: e2267mxr
 kind: event
 lang: en
-path: /en/events/2011/gpdal11/grand-prix-dallas-round-14-results
 title: Grand Prix Dallas Round 14 Results
 published: '2011-04-10'
 column_slug: null

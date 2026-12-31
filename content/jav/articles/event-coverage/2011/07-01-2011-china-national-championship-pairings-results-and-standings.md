@@ -2,7 +2,6 @@
 id: jy9fv5d3
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2011/07-01-2011-china-national-championship-pairings-results-and-standings
 title: 2011 China National Championship - Pairings, Results, and Standings
 published: '2011-07-01'
 column_slug: event-coverage

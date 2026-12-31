@@ -2,7 +2,6 @@
 id: dqbtgqwx
 kind: event
 lang: sna
-path: /sna/events/2017/gpshi17-2/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-09-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: x6zcnx2s
 kind: event
 lang: it
-path: /it/events/2010/aunat10/round-12-standings
 title: Round 12 Standings
 published: '2010-07-23'
 column_slug: null

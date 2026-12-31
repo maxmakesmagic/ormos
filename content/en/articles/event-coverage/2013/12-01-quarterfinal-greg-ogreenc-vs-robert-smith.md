@@ -2,7 +2,6 @@
 id: tw1a2jqv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-quarterfinal-greg-ogreenc-vs-robert-smith
 title: Quarterfinal - Greg Ogreenc vs. Robert Smith
 published: '2013-12-01'
 column_slug: event-coverage

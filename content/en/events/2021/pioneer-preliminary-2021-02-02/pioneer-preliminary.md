@@ -2,7 +2,6 @@
 id: 22dsvcwk
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2021-02-02/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-02-02'
 column_slug: null

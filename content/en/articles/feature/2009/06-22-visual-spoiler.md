@@ -2,7 +2,6 @@
 id: pj63249h
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-22-visual-spoiler
 title: Visual Spoiler
 published: '2009-06-22'
 column_slug: feature

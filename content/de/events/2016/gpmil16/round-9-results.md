@@ -2,7 +2,6 @@
 id: 4ppahk8p
 kind: event
 lang: de
-path: /de/events/2016/gpmil16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-12-10'
 column_slug: null

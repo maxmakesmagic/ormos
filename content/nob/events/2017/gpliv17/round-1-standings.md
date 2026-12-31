@@ -2,7 +2,6 @@
 id: xk1a1rag
 kind: event
 lang: nob
-path: /nob/events/2017/gpliv17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-10-28'
 column_slug: null

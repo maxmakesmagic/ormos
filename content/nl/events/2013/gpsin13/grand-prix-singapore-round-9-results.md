@@ -2,7 +2,6 @@
 id: w4zsr86j
 kind: event
 lang: nl
-path: /nl/events/2013/gpsin13/grand-prix-singapore-round-9-results
 title: Grand Prix Singapore Round 9 Results
 published: '2013-01-12'
 column_slug: null

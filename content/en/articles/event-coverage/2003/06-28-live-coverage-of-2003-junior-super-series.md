@@ -2,7 +2,6 @@
 id: 8pq09ff3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-live-coverage-of-2003-junior-super-series
 title: Live Coverage of 2003 Junior Super Series
 published: '2003-06-28'
 column_slug: event-coverage

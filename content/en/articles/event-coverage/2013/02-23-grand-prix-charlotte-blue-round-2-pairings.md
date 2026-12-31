@@ -2,7 +2,6 @@
 id: c1jmyjex
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-23-grand-prix-charlotte-blue-round-2-pairings
 title: Grand Prix Charlotte Blue Round 2 Pairings
 published: '2013-02-23'
 column_slug: event-coverage

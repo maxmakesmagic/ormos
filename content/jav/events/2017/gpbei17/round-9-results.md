@@ -2,7 +2,6 @@
 id: tdrezgyk
 kind: event
 lang: jav
-path: /jav/events/2017/gpbei17/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-05-06'
 column_slug: null

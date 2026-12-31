@@ -2,7 +2,6 @@
 id: k0sdkdd3
 kind: event
 lang: en
-path: /en/events/2016/gprim16/lukas-blohon-on-testing-tech-and-triumph
 title: Lukas Blohon on Testing, Tech, and Triumph
 published: '2016-08-13'
 column_slug: null

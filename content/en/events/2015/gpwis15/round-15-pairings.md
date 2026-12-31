@@ -2,7 +2,6 @@
 id: xwgvd0ae
 kind: event
 lang: en
-path: /en/events/2015/gpwis15/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2015-10-11'
 column_slug: null

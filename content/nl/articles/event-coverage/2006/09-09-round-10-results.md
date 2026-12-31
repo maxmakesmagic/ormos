@@ -2,7 +2,6 @@
 id: gsrtd0wc
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/09-09-round-10-results
 title: Round 10 Results
 published: '2006-09-09'
 column_slug: event-coverage

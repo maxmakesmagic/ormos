@@ -2,7 +2,6 @@
 id: 1sxaj4dd
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/07-27-round-5-standings
 title: Round 5 Standings
 published: '2007-07-27'
 column_slug: event-coverage

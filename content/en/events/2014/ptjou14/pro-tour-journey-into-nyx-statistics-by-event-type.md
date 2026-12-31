@@ -2,7 +2,6 @@
 id: f83nb6az
 kind: event
 lang: en
-path: /en/events/2014/ptjou14/pro-tour-journey-into-nyx-statistics-by-event-type
 title: 'Pro Tour Journey into Nyx Statistics: By Event Type'
 published: null
 column_slug: null

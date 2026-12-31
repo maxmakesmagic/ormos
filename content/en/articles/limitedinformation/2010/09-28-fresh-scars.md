@@ -2,7 +2,6 @@
 id: wk3x6bsr
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/09-28-fresh-scars
 title: Fresh Scars
 published: '2010-09-28'
 column_slug: limitedinformation

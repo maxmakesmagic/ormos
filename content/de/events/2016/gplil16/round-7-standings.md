@@ -2,7 +2,6 @@
 id: 5s7kpr9z
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-08-24'
 column_slug: null

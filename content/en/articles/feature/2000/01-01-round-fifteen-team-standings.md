@@ -2,7 +2,6 @@
 id: x1c3vcgh
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-fifteen-team-standings
 title: Round Fifteen Team Standings
 published: '2000-01-01'
 column_slug: feature

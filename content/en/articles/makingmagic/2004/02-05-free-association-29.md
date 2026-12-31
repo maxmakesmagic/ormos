@@ -2,7 +2,6 @@
 id: bvnx88zb
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-05-free-association-29
 title: "Free Association: Merfolk (alternate capture)"
 published: '2004-02-05'
 column_slug: makingmagic

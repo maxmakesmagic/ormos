@@ -2,7 +2,6 @@
 id: 0s62gy3m
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/07-15-que-siron-siron
 title: Que Siron Siron
 published: '2005-07-15'
 column_slug: theweekthatwas

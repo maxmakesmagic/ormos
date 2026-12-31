@@ -2,7 +2,6 @@
 id: q9bm1w8x
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpsap02/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3thd8y0g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-24-2002-pro-tour-boston-photo-coverage
 title: 2002 Pro Tour Boston Photo Coverage
 published: '2002-09-24'
 column_slug: event-coverage

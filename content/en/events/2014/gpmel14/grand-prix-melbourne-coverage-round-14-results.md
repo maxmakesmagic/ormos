@@ -2,7 +2,6 @@
 id: yv3z08hd
 kind: event
 lang: en
-path: /en/events/2014/gpmel14/grand-prix-melbourne-coverage-round-14-results
 title: Grand Prix Melbourne Coverage Round 14 Results
 published: '2014-03-02'
 column_slug: null

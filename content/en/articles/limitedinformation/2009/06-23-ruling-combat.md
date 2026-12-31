@@ -2,7 +2,6 @@
 id: wammjqvw
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/06-23-ruling-combat
 title: Ruling Combat
 published: '2009-06-23'
 column_slug: limitedinformation

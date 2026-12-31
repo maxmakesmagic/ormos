@@ -2,7 +2,6 @@
 id: j9w0javh
 kind: event
 lang: de
-path: /de/events/2007/gpmalm06/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

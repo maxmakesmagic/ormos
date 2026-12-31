@@ -2,7 +2,6 @@
 id: dbb1y8gr
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/02-25-under-the-masque
 title: Under the Masque
 published: '2005-02-25'
 column_slug: latestdevelopments

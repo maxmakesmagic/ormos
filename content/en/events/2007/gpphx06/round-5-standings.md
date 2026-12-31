@@ -2,7 +2,6 @@
 id: 5db5eggy
 kind: event
 lang: en
-path: /en/events/2007/gpphx06/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

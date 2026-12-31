@@ -2,7 +2,6 @@
 id: h1v4htg7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/12-26-a-roseanne-by-any-other-name
 title: A Roseanne By Any Other Name
 published: '2011-12-26'
 column_slug: makingmagic

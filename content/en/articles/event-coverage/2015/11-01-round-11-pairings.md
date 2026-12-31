@@ -2,7 +2,6 @@
 id: xarteq2n
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/11-01-round-11-pairings
 title: Round 11 Pairings
 published: '2015-11-01'
 column_slug: event-coverage

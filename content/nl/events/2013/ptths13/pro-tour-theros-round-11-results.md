@@ -2,7 +2,6 @@
 id: mzcw97ej
 kind: event
 lang: nl
-path: /nl/events/2013/ptths13/pro-tour-theros-round-11-results
 title: Pro Tour Theros Round 11 Results
 published: '2013-10-12'
 column_slug: null

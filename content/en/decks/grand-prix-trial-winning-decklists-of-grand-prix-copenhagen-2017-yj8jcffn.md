@@ -2,7 +2,6 @@
 id: yj8jcffn
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-of-grand-prix-copenhagen-2017-yj8jcffn
 title: Grand Prix Trial Winning Decklists of Grand Prix Copenhagen 2017
 published: 2017-05-27
 event_code: null

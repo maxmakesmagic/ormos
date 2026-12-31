@@ -2,7 +2,6 @@
 id: 7qe7knyq
 kind: event
 lang: en
-path: /en/events/2002/fpt/fantasy-pro-tour-for-worlds
 title: Fantasy Pro Tour for Worlds
 published: '2003-08-03'
 column_slug: null

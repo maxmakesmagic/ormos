@@ -2,7 +2,6 @@
 id: vc6wnjnz
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2020-12-14/pioneer-league
 title: Pioneer League
 published: '2020-12-14'
 column_slug: null

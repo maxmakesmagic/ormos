@@ -2,7 +2,6 @@
 id: 8gwpk1xe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-06-pro-tourhonolulu-round-16-an-old-fashioned-skipping-race
 title: 'Pro Tour–Honolulu Round 16: An Old-Fashioned Skipping Race'
 published: '2009-06-06'
 column_slug: event-coverage

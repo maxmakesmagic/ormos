@@ -2,7 +2,6 @@
 id: 21yafr0q
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-7-results-blue-bracket
 title: Round 7 Results (Blue Bracket)
 published: null
 column_slug: null

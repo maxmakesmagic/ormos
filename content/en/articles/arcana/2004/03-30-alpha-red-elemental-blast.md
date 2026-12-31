@@ -2,7 +2,6 @@
 id: 68fp8beq
 kind: article
 lang: en
-path: /en/articles/arcana/2004/03-30-alpha-red-elemental-blast
 title: Alpha Red Elemental Blast
 published: '2004-03-30'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: cwa3924e
 kind: event
 lang: en
-path: /en/events/2005/ptla05/round-15-wily-tog-vs-fresh-new-burn
 title: 'Round 15: Wily ‘Tog vs. Fresh New Burn'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rckxr7c1
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/09-08-the-difference-that-makes-the-difference
 title: The Difference That Makes the Difference
 published: '2011-09-08'
 column_slug: top-decks

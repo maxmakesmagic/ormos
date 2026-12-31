@@ -2,7 +2,6 @@
 id: tn1q7y02
 kind: event
 lang: en
-path: /en/events/2015/gppoa15/retreating-to-coralhelm-with-eduardo-borges
 title: Retreating to Coralhelm with Eduardo Borges
 published: '2015-11-01'
 column_slug: null

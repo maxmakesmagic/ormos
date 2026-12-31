@@ -2,7 +2,6 @@
 id: 95v23pfd
 kind: event
 lang: en
-path: /en/events/2017/gpams17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-06-04'
 column_slug: null

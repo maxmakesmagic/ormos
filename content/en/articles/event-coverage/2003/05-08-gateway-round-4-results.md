@@ -2,7 +2,6 @@
 id: qe022dvx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-gateway-round-4-results
 title: Gateway Round 4 Results
 published: '2003-05-08'
 column_slug: event-coverage

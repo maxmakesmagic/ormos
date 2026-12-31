@@ -2,7 +2,6 @@
 id: nzcrrdjh
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-18-scars-of-mirrodin
 title: Scars of Mirrodin
 published: '2010-05-18'
 column_slug: feature

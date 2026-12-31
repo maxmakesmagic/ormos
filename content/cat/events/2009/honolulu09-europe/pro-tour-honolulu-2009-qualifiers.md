@@ -2,7 +2,6 @@
 id: 03xjry7q
 kind: event
 lang: cat
-path: /cat/events/2009/honolulu09-europe/pro-tour-honolulu-2009-qualifiers
 title: Pro Tour Honolulu 2009 - Qualifiers
 published: null
 column_slug: null

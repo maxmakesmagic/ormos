@@ -2,7 +2,6 @@
 id: 2vgvgj72
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-3-standings
 title: Round 3 Standings
 published: '2010-08-14'
 column_slug: null

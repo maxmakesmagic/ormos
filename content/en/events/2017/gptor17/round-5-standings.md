@@ -2,7 +2,6 @@
 id: 7mrer52c
 kind: event
 lang: en
-path: /en/events/2017/gptor17/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-07-22'
 column_slug: null

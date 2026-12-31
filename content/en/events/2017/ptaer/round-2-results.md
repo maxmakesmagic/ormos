@@ -2,7 +2,6 @@
 id: 4pb3adw7
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-02-03'
 column_slug: null

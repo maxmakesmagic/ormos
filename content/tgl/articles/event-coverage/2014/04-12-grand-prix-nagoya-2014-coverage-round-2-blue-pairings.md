@@ -2,7 +2,6 @@
 id: 0jr2dpez
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2014/04-12-grand-prix-nagoya-2014-coverage-round-2-blue-pairings
 title: Grand Prix Nagoya 2014 Coverage Round 2 Blue Pairings
 published: '2014-04-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vw6pbcg4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-15-round-10-results
 title: Round 10 Results
 published: '2002-06-15'
 column_slug: event-coverage

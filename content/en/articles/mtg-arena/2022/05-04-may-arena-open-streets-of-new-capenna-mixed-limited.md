@@ -2,7 +2,6 @@
 id: 4r4wxa00
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/05-04-may-arena-open-streets-of-new-capenna-mixed-limited
 title: 'May Arena Open: Streets of New Capenna Mixed Limited'
 published: '2022-05-04'
 column_slug: mtg-arena

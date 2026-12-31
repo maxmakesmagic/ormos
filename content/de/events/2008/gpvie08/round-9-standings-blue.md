@@ -2,7 +2,6 @@
 id: 0f7w6st3
 kind: event
 lang: de
-path: /de/events/2008/gpvie08/round-9-standings-blue
 title: Round 9 Standings (Blue)
 published: null
 column_slug: null

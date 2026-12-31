@@ -2,7 +2,6 @@
 id: 97g8e624
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/05-22-running-for-the-borderposts
 title: Running for the Borderposts
 published: '2009-05-22'
 column_slug: latestdevelopments

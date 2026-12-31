@@ -2,7 +2,6 @@
 id: 0d00wvc7
 kind: event
 lang: en
-path: /en/events/2020/gphar18/round-12-results
 title: Round 12 Results
 published: '2018-04-13'
 column_slug: null

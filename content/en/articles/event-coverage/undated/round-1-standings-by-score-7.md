@@ -2,7 +2,6 @@
 id: exf7hytv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-standings-by-score-7
 title: Round 1 Standings (by Score)
 published: null
 column_slug: event-coverage

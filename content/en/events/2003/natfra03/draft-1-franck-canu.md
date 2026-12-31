@@ -2,7 +2,6 @@
 id: bdtakpjf
 kind: event
 lang: en
-path: /en/events/2003/natfra03/draft-1-franck-canu
 title: 'Draft 1: Franck Canu'
 published: null
 column_slug: null

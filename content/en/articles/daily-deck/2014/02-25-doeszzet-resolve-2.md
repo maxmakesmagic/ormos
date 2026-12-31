@@ -2,7 +2,6 @@
 id: hysh278q
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-25-doeszzet-resolve-2
 title: Doeszzet Resolve?
 published: '2014-02-25'
 column_slug: daily-deck

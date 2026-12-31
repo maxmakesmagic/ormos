@@ -2,7 +2,6 @@
 id: 5g08z5pc
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2006/03-14-the-hex-of-the-two-heads
 title: The Hex of the Two Heads
 published: '2006-03-14'
 column_slug: theplaysthething

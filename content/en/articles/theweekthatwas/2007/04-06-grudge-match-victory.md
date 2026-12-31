@@ -2,7 +2,6 @@
 id: 8nt0z4fn
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/04-06-grudge-match-victory
 title: Grudge Match Victory
 published: '2007-04-06'
 column_slug: theweekthatwas

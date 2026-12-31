@@ -2,7 +2,6 @@
 id: 4ntzsh5m
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/08-03-runeflare-combo
 title: Runeflare Combo
 published: '2010-08-03'
 column_slug: daily-deck

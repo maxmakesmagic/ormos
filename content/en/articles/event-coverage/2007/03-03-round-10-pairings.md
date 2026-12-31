@@ -2,7 +2,6 @@
 id: g9b9656s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-03-round-10-pairings
 title: Round 10 Pairings
 published: '2007-03-03'
 column_slug: event-coverage

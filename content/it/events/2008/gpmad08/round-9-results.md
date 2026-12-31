@@ -2,7 +2,6 @@
 id: 8hz4zknr
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

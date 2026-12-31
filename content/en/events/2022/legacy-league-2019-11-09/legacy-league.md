@@ -2,7 +2,6 @@
 id: pzrks2k1
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2019-11-09/legacy-league
 title: Legacy League
 published: '2019-11-09'
 column_slug: null

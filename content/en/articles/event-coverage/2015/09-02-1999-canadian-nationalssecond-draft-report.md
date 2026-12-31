@@ -2,7 +2,6 @@
 id: m99mayhn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-1999-canadian-nationalssecond-draft-report
 title: 1999 Canadian NationalsSecond Draft Report
 published: '2015-09-02'
 column_slug: event-coverage

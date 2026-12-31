@@ -2,7 +2,6 @@
 id: c7mpjakn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/09-01-vintage-grixis-thieves
 title: Vintage Grixis Thieves
 published: '2015-09-01'
 column_slug: daily-deck

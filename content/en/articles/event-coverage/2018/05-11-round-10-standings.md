@@ -2,7 +2,6 @@
 id: 2pvg9k81
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-11-round-10-standings
 title: Round 10 Standings
 published: '2018-05-11'
 column_slug: event-coverage

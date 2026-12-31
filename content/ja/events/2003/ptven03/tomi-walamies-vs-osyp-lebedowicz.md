@@ -2,7 +2,6 @@
 id: w5xtb370
 kind: event
 lang: ja
-path: /ja/events/2003/ptven03/tomi-walamies-vs-osyp-lebedowicz
 title: '決勝: Tomi Walamies vs Osyp Lebedowicz'
 published: null
 column_slug: null

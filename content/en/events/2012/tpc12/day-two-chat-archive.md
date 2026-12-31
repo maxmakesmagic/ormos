@@ -2,7 +2,6 @@
 id: 1a76473r
 kind: event
 lang: en
-path: /en/events/2012/tpc12/day-two-chat-archive
 title: Day Two Chat Archive
 published: '2012-08-30'
 column_slug: null

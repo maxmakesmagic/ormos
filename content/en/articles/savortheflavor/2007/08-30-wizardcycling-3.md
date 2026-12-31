@@ -2,7 +2,6 @@
 id: x08cyjxc
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/08-30-wizardcycling-3
 title: Wizardcycling 3
 published: '2007-08-30'
 column_slug: savortheflavor

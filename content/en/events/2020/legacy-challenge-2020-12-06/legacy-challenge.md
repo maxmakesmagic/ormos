@@ -2,7 +2,6 @@
 id: zsz8cznc
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2020-12-06/legacy-challenge
 title: Legacy Challenge
 published: '2020-12-06'
 column_slug: null

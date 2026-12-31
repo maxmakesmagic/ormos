@@ -2,7 +2,6 @@
 id: q7e2xgxg
 kind: event
 lang: en
-path: /en/events/2015/gptor15/quick-questions-2
 title: 'QUICK QUESTIONS #2'
 published: '2015-05-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jtw82v2d
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-11-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hm63hg5c
 kind: article
 lang: en
-path: /en/articles/feature/2022/06-13-where-to-find-double-masters-2022-previews
 title: Where to Find Double Masters 2022 Previews
 published: '2022-06-13'
 column_slug: feature

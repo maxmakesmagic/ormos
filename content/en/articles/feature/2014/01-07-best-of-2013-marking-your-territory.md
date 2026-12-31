@@ -2,7 +2,6 @@
 id: 1bx445c3
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-07-best-of-2013-marking-your-territory
 title: 'Best of 2013: Marking Your Territory'
 published: '2014-01-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xy90btq0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-2003-pro-tour-new-orleans-photo-coverage-2
 title: 2003 Pro Tour New Orleans Photo Coverage
 published: '2003-11-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b2tm31pw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/09-13-round-2-pairings
 title: Round 2 Pairings
 published: '2003-09-13'
 column_slug: event-coverage

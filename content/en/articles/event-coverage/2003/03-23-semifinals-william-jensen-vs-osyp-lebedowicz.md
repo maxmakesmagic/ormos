@@ -2,7 +2,6 @@
 id: p61r102z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-23-semifinals-william-jensen-vs-osyp-lebedowicz
 title: 'Semifinals: William Jensen vs. Osyp Lebedowicz'
 published: '2003-03-23'
 column_slug: event-coverage

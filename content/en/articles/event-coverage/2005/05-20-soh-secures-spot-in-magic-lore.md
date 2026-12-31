@@ -2,7 +2,6 @@
 id: ken53m7s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-20-soh-secures-spot-in-magic-lore
 title: Soh Secures Spot in Magic Lore
 published: '2005-05-20'
 column_slug: event-coverage

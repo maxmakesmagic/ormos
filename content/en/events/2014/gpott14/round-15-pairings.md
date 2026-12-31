@@ -2,7 +2,6 @@
 id: e3rge0q0
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2014-11-24'
 column_slug: null

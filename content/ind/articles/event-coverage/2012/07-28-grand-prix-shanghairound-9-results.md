@@ -2,7 +2,6 @@
 id: ry7qqws2
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2012/07-28-grand-prix-shanghairound-9-results
 title: Grand Prix ShanghaiRound 9 Results
 published: '2012-07-28'
 column_slug: event-coverage

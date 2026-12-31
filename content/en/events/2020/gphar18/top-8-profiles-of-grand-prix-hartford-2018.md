@@ -2,7 +2,6 @@
 id: hn17vax7
 kind: event
 lang: en
-path: /en/events/2020/gphar18/top-8-profiles-of-grand-prix-hartford-2018
 title: Top 8 Profiles of Grand Prix Hartford 2018
 published: '2018-04-15'
 column_slug: null

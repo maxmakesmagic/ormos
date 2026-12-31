@@ -2,7 +2,6 @@
 id: c5a088tn
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2021-10-24/vintage-challenge
 title: Vintage Challenge
 published: '2021-10-24'
 column_slug: null

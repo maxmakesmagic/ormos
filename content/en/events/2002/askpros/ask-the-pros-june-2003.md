@@ -2,7 +2,6 @@
 id: d9dz2kxg
 kind: event
 lang: en
-path: /en/events/2002/askpros/ask-the-pros-june-2003
 title: Ask the Pros - June, 2003
 published: null
 column_slug: null

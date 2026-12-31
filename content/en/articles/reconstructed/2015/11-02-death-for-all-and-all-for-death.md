@@ -2,7 +2,6 @@
 id: q73ggy5b
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/11-02-death-for-all-and-all-for-death
 title: Death for All and All for Death
 published: '2015-11-02'
 column_slug: reconstructed

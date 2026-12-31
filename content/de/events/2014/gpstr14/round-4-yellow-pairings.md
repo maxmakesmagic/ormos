@@ -2,7 +2,6 @@
 id: 3a57aeah
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-4-yellow-pairings
 title: ROUND 4 YELLOW PAIRINGS
 published: '2014-11-29'
 column_slug: null

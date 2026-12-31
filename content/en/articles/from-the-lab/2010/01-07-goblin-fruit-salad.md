@@ -2,7 +2,6 @@
 id: qpctsymz
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/01-07-goblin-fruit-salad
 title: Goblin Fruit Salad
 published: '2010-01-07'
 column_slug: from-the-lab

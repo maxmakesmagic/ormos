@@ -2,7 +2,6 @@
 id: 2xvq88b2
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/08-31-1-alexander-hayne-vs-luis-scott-vargas
 title: 第１回戦：燃え立つ悪夢Alexander Hayne(カナダ) vs. Luis Scott-Vargas(アメリカ)
 published: '2012-08-31'
 column_slug: event-coverage

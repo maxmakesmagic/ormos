@@ -2,7 +2,6 @@
 id: g8d4hmn8
 kind: event
 lang: nl
-path: /nl/events/2002/gpant02/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

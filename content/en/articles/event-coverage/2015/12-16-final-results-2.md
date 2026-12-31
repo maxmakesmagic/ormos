@@ -2,7 +2,6 @@
 id: z0te58zf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-final-results-2
 title: Final Results
 published: '2015-12-16'
 column_slug: event-coverage

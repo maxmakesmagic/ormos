@@ -2,7 +2,6 @@
 id: wd19ww5j
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/10-14-magic-the-gathering-xbla-expansion-released
 title: 'Magic: The Gathering XBLA Expansion Released'
 published: '2009-10-14'
 column_slug: magiconline

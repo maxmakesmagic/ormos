@@ -2,7 +2,6 @@
 id: 94rkppex
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-29-grand-prix-san-antonio-2014-round-2-pairings
 title: Grand Prix San Antonio 2014 Round 2 Pairings
 published: '2014-11-29'
 column_slug: event-coverage

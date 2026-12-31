@@ -2,7 +2,6 @@
 id: zhsnzev7
 kind: article
 lang: en
-path: /en/articles/arcana/2012/11-21-a-very-mtgo-thanksgiving
 title: A Very MTGO Thanksgiving
 published: '2012-11-21'
 column_slug: arcana

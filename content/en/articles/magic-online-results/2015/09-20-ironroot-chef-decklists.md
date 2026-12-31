@@ -2,7 +2,6 @@
 id: zqx5w9db
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2015/09-20-ironroot-chef-decklists
 title: Ironroot Chef Decklists
 published: '2015-09-20'
 column_slug: magic-online-results

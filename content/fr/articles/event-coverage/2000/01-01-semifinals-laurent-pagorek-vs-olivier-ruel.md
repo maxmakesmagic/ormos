@@ -2,7 +2,6 @@
 id: 3d94ap4e
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-semifinals-laurent-pagorek-vs-olivier-ruel
 title: Semifinals - Laurent Pagorek vs. Olivier Ruel
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fw7rgdrq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/03-28-shamans-intended-shamans-spontaneous
 title: Shamans Intended, Shamans Spontaneous
 published: '2008-03-28'
 column_slug: latestdevelopments

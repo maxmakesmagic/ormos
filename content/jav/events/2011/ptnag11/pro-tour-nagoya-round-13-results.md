@@ -2,7 +2,6 @@
 id: 05eqktkp
 kind: event
 lang: jav
-path: /jav/events/2011/ptnag11/pro-tour-nagoya-round-13-results
 title: Pro Tour Nagoya Round 13 Results
 published: '2011-06-11'
 column_slug: null

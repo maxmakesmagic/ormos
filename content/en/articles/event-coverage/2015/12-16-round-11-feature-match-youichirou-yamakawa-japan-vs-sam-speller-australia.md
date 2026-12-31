@@ -2,7 +2,6 @@
 id: g8k6z3nx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-11-feature-match-youichirou-yamakawa-japan-vs-sam-speller-australia
 title: 'Round 11 Feature Match: Youichirou Yamakawa (Japan) vs. Sam Speller (Australia)'
 published: '2015-12-16'
 column_slug: event-coverage

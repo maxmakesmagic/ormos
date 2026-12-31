@@ -2,7 +2,6 @@
 id: wrkg2tbx
 kind: deck
 lang: en
-path: /en/decks/shadows-over-innistrad-draft-decklists-wrkg2tbx
 title: Shadows over Innistrad Draft Decklists
 published: 2016-05-14
 event_code: null

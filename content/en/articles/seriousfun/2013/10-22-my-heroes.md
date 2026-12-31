@@ -2,7 +2,6 @@
 id: sy4k0rfz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/10-22-my-heroes
 title: My Heroes
 published: '2013-10-22'
 column_slug: seriousfun

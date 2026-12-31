@@ -2,7 +2,6 @@
 id: fjq26sm9
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/05-17-buying-time
 title: Buying Time
 published: '2006-05-17'
 column_slug: houseofcards

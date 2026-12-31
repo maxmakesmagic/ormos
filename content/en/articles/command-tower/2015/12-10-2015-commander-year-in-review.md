@@ -2,7 +2,6 @@
 id: 8db7csk4
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/12-10-2015-commander-year-in-review
 title: 2015 Commander Year in Review
 published: '2015-12-10'
 column_slug: command-tower

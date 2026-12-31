@@ -2,7 +2,6 @@
 id: 1apvv4s9
 kind: article
 lang: en
-path: /en/articles/uncategorised/2020/01-23-magic-eu-influencer-brawl
 title: Magic EU Influencer Brawl
 published: '2020-01-23'
 column_slug: uncategorised

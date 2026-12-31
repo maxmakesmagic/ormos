@@ -2,7 +2,6 @@
 id: nxnd1das
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/03-26-round-robin-part-1-thornbite-goblins-black-white-control
 title: 'Round Robin Part 1: Thornbite Goblins & Black-White Control'
 published: '2008-03-26'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: 2kymffpc
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2018/05-16-round-13-results
 title: Round 13 Results
 published: '2018-05-16'
 column_slug: event-coverage

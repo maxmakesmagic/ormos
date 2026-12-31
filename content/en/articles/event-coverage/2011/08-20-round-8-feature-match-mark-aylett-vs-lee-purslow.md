@@ -2,7 +2,6 @@
 id: ftxx119s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-round-8-feature-match-mark-aylett-vs-lee-purslow
 title: 'Round 8: Feature Match - Mark Aylett vs. Lee Purslow'
 published: '2011-08-20'
 column_slug: event-coverage

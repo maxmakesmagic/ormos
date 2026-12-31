@@ -2,7 +2,6 @@
 id: txgzj3yb
 kind: article
 lang: en
-path: /en/articles/arcana/2004/08-05-artists-around-since-the-ice-age
 title: Artists around since the Ice Age
 published: '2004-08-05'
 column_slug: arcana

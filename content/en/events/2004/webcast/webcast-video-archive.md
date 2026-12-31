@@ -2,7 +2,6 @@
 id: ykr2esyw
 kind: event
 lang: en
-path: /en/events/2004/webcast/webcast-video-archive
 title: Webcast Video Archive
 published: null
 column_slug: null

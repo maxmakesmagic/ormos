@@ -2,7 +2,6 @@
 id: n9tcq6c4
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-05-introducing-m15s-clash-pack
 title: Introducing M15's Clash Pack
 published: '2014-03-05'
 column_slug: arcana

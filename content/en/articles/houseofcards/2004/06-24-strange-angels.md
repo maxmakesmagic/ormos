@@ -2,7 +2,6 @@
 id: mcpb633p
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/06-24-strange-angels
 title: Strange Angels
 published: '2004-06-24'
 column_slug: houseofcards

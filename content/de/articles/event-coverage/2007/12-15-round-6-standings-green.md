@@ -2,7 +2,6 @@
 id: xs6sknrt
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/12-15-round-6-standings-green
 title: Round 6 Standings (Green)
 published: '2007-12-15'
 column_slug: event-coverage

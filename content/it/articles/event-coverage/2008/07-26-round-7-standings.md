@@ -2,7 +2,6 @@
 id: dektg1eq
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-26-round-7-standings
 title: Round 7 Standings
 published: '2008-07-26'
 column_slug: event-coverage

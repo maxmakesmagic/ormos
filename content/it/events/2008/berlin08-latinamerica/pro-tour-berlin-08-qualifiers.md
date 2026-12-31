@@ -2,7 +2,6 @@
 id: q9ck46zn
 kind: event
 lang: it
-path: /it/events/2008/berlin08-latinamerica/pro-tour-berlin-08-qualifiers
 title: Pro Tour Berlin '08 - Qualifiers
 published: null
 column_slug: null

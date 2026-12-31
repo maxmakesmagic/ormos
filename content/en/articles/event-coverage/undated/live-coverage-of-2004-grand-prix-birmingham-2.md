@@ -2,7 +2,6 @@
 id: 8vybatvx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2004-grand-prix-birmingham-2
 title: Live Coverage of 2004 Grand Prix Birmingham
 published: null
 column_slug: event-coverage

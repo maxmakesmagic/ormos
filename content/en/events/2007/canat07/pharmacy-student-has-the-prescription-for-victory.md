@@ -2,7 +2,6 @@
 id: rt9t63ck
 kind: event
 lang: en
-path: /en/events/2007/canat07/pharmacy-student-has-the-prescription-for-victory
 title: Pharmacy Student has the Prescription for Victory!
 published: null
 column_slug: null

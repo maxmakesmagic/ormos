@@ -2,7 +2,6 @@
 id: sab7x5py
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/over-the-moon
 title: OVER THE MOON
 published: '2015-06-13'
 column_slug: null

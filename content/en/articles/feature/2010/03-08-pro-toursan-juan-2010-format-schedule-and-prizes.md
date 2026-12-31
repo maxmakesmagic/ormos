@@ -2,7 +2,6 @@
 id: h7k8smd8
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-08-pro-toursan-juan-2010-format-schedule-and-prizes
 title: Pro Tour–San Juan 2010 Format, Schedule, and Prizes
 published: '2010-03-08'
 column_slug: feature

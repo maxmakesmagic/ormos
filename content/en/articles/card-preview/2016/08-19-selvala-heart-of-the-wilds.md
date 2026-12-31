@@ -2,7 +2,6 @@
 id: 7g4yc8ks
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/08-19-selvala-heart-of-the-wilds
 title: Selvala, Heart of the Wilds
 published: '2016-08-19'
 column_slug: card-preview

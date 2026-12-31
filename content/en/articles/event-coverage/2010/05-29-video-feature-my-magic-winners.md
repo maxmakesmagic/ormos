@@ -2,7 +2,6 @@
 id: edvvbxxg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-29-video-feature-my-magic-winners
 title: 'Video Feature: My Magic Winners'
 published: '2010-05-29'
 column_slug: event-coverage

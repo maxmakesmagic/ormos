@@ -2,7 +2,6 @@
 id: g2m7jcpe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-03-round-2-lee-copus-vs-mark-brown
 title: 'Round 2: Lee Copus vs. Mark Brown'
 published: '2003-10-03'
 column_slug: event-coverage

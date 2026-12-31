@@ -2,7 +2,6 @@
 id: sav9c643
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/01-12-phyrexia-all-will-be-one-cinders
 title: 'Phyrexia: All Will Be One | Cinders'
 published: '2023-01-12'
 column_slug: magic-story

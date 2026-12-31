@@ -2,7 +2,6 @@
 id: r1b8g768
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-country-breakdown-day-2
 title: Country Breakdown - Day 2
 published: '2003-12-07'
 column_slug: event-coverage

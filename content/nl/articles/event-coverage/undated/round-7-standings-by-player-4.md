@@ -2,7 +2,6 @@
 id: 9hftmfda
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-7-standings-by-player-4
 title: Round 7 Standings (by Player)
 published: null
 column_slug: event-coverage

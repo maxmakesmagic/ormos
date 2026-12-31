@@ -2,7 +2,6 @@
 id: jq4avysw
 kind: event
 lang: pt
-path: /pt/events/2018/gpmex18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-10-04'
 column_slug: null

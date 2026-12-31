@@ -2,7 +2,6 @@
 id: k001dfre
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-07-18'
 column_slug: null

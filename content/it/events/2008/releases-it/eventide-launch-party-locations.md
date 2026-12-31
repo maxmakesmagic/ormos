@@ -2,7 +2,6 @@
 id: s0pafh4y
 kind: event
 lang: it
-path: /it/events/2008/releases-it/eventide-launch-party-locations
 title: Eventide Launch Party Locations
 published: null
 column_slug: null

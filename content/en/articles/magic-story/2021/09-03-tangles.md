@@ -2,7 +2,6 @@
 id: yg6dv70j
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/09-03-tangles
 title: Tangles
 published: '2021-09-03'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: vf026ak6
 kind: event
 lang: nob
-path: /nob/events/2012/gpatl12/grand-prix-atlanta-round-6-standings
 title: Grand Prix Atlanta Round 6 Standings
 published: '2012-06-30'
 column_slug: null

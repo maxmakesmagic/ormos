@@ -2,7 +2,6 @@
 id: 9287vemn
 kind: event
 lang: en
-path: /en/events/2021/pauper-challenge-2021-09-26/pauper-challenge
 title: Pauper Challenge
 published: '2021-09-26'
 column_slug: null

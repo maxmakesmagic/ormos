@@ -2,7 +2,6 @@
 id: gw33pj7j
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/03-09-masters-edition-iii-farewell
 title: Masters Edition III Farewell
 published: '2010-03-09'
 column_slug: magiconline

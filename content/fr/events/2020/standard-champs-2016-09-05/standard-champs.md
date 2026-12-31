@@ -2,7 +2,6 @@
 id: 2p7fzygs
 kind: event
 lang: fr
-path: /fr/events/2020/standard-champs-2016-09-05/standard-champs
 title: Standard Champs
 published: '2016-09-05'
 column_slug: null

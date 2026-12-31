@@ -2,7 +2,6 @@
 id: qs8jm34x
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

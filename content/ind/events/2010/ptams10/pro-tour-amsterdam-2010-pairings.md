@@ -2,7 +2,6 @@
 id: 292vpb1f
 kind: event
 lang: ind
-path: /ind/events/2010/ptams10/pro-tour-amsterdam-2010-pairings
 title: PRO TOUR AMSTERDAM 2010 PAIRINGS
 published: '2010-09-04'
 column_slug: null

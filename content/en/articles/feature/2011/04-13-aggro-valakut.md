@@ -2,7 +2,6 @@
 id: jq78t9vp
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-13-aggro-valakut
 title: Aggro Valakut
 published: '2011-04-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 86fg9xv0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-27-a-cascade-of-equipment
 title: A Cascade of Equipment
 published: '2014-08-27'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 0257sqmb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-quarterfinal-marco-lombardi-vs-roland-bode
 title: 'Quarterfinal: Marco Lombardi vs. Roland Bode'
 published: '2002-06-30'
 column_slug: event-coverage

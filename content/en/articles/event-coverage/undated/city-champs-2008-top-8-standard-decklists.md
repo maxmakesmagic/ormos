@@ -2,7 +2,6 @@
 id: 7qthvgzt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/city-champs-2008-top-8-standard-decklists
 title: 'City Champs 2008: Top 8 Standard Decklists'
 published: null
 column_slug: event-coverage

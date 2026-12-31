@@ -2,7 +2,6 @@
 id: mf2n8e6v
 kind: event
 lang: de
-path: /de/events/2007/gpstl06/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

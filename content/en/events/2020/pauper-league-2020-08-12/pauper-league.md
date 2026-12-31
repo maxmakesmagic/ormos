@@ -2,7 +2,6 @@
 id: g64k7461
 kind: event
 lang: en
-path: /en/events/2020/pauper-league-2020-08-12/pauper-league
 title: Pauper League
 published: '2020-08-12'
 column_slug: null

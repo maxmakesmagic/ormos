@@ -2,7 +2,6 @@
 id: yf25mpev
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2004/05-15-10-vs-antoine-ruel
 title: ラウンド 10：大礒 正嗣 vs. Antoine Ruel
 published: '2004-05-15'
 column_slug: event-coverage

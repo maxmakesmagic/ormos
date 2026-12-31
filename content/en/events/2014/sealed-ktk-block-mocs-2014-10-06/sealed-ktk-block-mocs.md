@@ -2,7 +2,6 @@
 id: htg9mqmv
 kind: event
 lang: en
-path: /en/events/2014/sealed-ktk-block-mocs-2014-10-06/sealed-ktk-block-mocs
 title: Sealed KTK Block MOCS
 published: '2014-10-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g0vvd62s
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2003/06-27-best-instants-of-all-time
 title: Best Instants of All Time
 published: '2003-06-27'
 column_slug: uncommonknowledge

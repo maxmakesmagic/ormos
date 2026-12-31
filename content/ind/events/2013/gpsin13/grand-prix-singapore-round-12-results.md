@@ -2,7 +2,6 @@
 id: xwtv7yj8
 kind: event
 lang: ind
-path: /ind/events/2013/gpsin13/grand-prix-singapore-round-12-results
 title: Grand Prix Singapore Round 12 Results
 published: '2013-01-13'
 column_slug: null

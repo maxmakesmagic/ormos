@@ -2,7 +2,6 @@
 id: dsvq2p7v
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-22-planar-chaos-token-art-2
 title: Planar Chaos Token Art 2
 published: '2007-03-22'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: vxe1ype9
 kind: article
 lang: en
-path: /en/articles/magicthegathering-combos/2002/10-16-magicthegathering-combos
 title: MagicTheGathering.Combos
 published: '2002-10-16'
 column_slug: magicthegathering-combos

@@ -2,7 +2,6 @@
 id: wtjf8g2e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-08-day-2-introduction
 title: Day 2 Introduction
 published: '2005-05-08'
 column_slug: event-coverage

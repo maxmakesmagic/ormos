@@ -2,7 +2,6 @@
 id: st868qhg
 kind: article
 lang: en
-path: /en/articles/announcements/2023/08-07-secret-lairs-next-commander-deck-takes-flight
 title: Secret Lair's Next Commander Deck Takes Flight!
 published: '2023-08-07'
 column_slug: announcements

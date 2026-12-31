@@ -2,7 +2,6 @@
 id: myyv6zzm
 kind: event
 lang: en
-path: /en/events/2015/gptor15/quick-questions-3
 title: 'QUICK QUESTIONS #3'
 published: '2015-05-02'
 column_slug: null

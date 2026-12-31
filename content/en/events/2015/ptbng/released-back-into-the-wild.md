@@ -2,7 +2,6 @@
 id: bnn0h3xk
 kind: event
 lang: en
-path: /en/events/2015/ptbng/released-back-into-the-wild
 title: Released Back into the Wild
 published: '2014-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t3y1yppe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-grand-prix-nagoya-finals-s-s-d-vs-p-s-2
 title: 'Grand Prix Nagoya Finals: S.S.D. vs. P.S.2'
 published: '2002-05-12'
 column_slug: event-coverage

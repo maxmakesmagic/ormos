@@ -2,7 +2,6 @@
 id: r5jmwkzv
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/11-16-visualizing-the-world-magic-cup
 title: Visualizing the World Magic Cup
 published: '2016-11-16'
 column_slug: organized-play

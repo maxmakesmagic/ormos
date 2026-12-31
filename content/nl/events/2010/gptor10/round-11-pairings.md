@@ -2,7 +2,6 @@
 id: g6e2rcmy
 kind: event
 lang: nl
-path: /nl/events/2010/gptor10/round-11-pairings
 title: Round 11 Pairings
 published: '2010-10-23'
 column_slug: null

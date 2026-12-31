@@ -2,7 +2,6 @@
 id: d1xdbjjx
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/02-09-prerelease-unleashed
 title: Prerelease Unleashed
 published: '2010-02-09'
 column_slug: seriousfun

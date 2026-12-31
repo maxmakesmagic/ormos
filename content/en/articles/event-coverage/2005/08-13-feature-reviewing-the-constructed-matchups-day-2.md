@@ -2,7 +2,6 @@
 id: xpdp3m4f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-13-feature-reviewing-the-constructed-matchups-day-2
 title: 'Feature: Reviewing the Constructed Matchups, Day 2'
 published: '2005-08-13'
 column_slug: event-coverage

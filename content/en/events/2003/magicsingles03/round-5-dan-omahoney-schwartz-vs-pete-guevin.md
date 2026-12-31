@@ -2,7 +2,6 @@
 id: b8g1rm7d
 kind: event
 lang: en
-path: /en/events/2003/magicsingles03/round-5-dan-omahoney-schwartz-vs-pete-guevin
 title: 'Round 5: Dan O’Mahoney-Schwartz vs. Pete Guevin'
 published: null
 column_slug: null

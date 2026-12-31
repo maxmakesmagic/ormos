@@ -2,7 +2,6 @@
 id: pv6szpsk
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/05-04-day-2-player-list
 title: Day 2 Player List
 published: '2008-05-04'
 column_slug: event-coverage

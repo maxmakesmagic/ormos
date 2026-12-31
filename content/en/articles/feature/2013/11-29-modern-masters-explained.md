@@ -2,7 +2,6 @@
 id: da50dp22
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-29-modern-masters-explained
 title: Modern Masters Explained
 published: '2013-11-29'
 column_slug: feature

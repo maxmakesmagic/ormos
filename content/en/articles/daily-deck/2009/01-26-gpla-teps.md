@@ -2,7 +2,6 @@
 id: fh3agr41
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/01-26-gpla-teps
 title: GP–LA TEPS
 published: '2009-01-26'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: hsknnfsv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-29-finals-you-have-what-like-a-million-cards
 title: 'Finals: "You Have What, Like, a Million Cards?"'
 published: '2007-07-29'
 column_slug: event-coverage

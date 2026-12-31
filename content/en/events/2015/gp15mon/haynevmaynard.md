@@ -2,7 +2,6 @@
 id: 0qftta4y
 kind: event
 lang: en
-path: /en/events/2015/gp15mon/haynevmaynard
 title: '#HaynevMaynard'
 published: '2015-07-04'
 column_slug: null

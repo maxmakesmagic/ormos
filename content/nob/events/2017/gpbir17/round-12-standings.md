@@ -2,7 +2,6 @@
 id: b5kdhg3q
 kind: event
 lang: nob
-path: /nob/events/2017/gpbir17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-08-13'
 column_slug: null

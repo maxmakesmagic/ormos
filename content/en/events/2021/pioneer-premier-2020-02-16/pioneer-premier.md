@@ -2,7 +2,6 @@
 id: m0pqdx4m
 kind: event
 lang: en
-path: /en/events/2021/pioneer-premier-2020-02-16/pioneer-premier
 title: Pioneer Premier
 published: '2020-02-16'
 column_slug: null

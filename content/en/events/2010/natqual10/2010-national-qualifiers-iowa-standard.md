@@ -2,7 +2,6 @@
 id: gy85q39q
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-iowa-standard
 title: '2010 National Qualifiers: Iowa, Standard'
 published: null
 column_slug: null

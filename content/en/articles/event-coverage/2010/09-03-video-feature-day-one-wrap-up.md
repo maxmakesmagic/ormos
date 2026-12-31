@@ -2,7 +2,6 @@
 id: phavfbpy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-video-feature-day-one-wrap-up
 title: 'Video Feature: Day One Wrap-up'
 published: '2010-09-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xn8032fj
 kind: article
 lang: en
-path: /en/articles/level-one/2014/11-17-tempo-card-advantage-a-delicate-balance
 title: 'Tempo & Card Advantage: A Delicate Balance'
 published: '2014-11-17'
 column_slug: level-one

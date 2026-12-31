@@ -2,7 +2,6 @@
 id: ga3wx3bm
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/quarterfinals-thunder-and-fire
 title: 'Quarterfinals: Thunder and Fire'
 published: null
 column_slug: null

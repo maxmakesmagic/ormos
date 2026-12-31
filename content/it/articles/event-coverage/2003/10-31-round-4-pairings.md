@@ -2,7 +2,6 @@
 id: 75kqc0wn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-31-round-4-pairings
 title: Round 4 Pairings
 published: '2003-10-31'
 column_slug: event-coverage

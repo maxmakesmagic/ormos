@@ -2,7 +2,6 @@
 id: wn5dkzr2
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-08-gp-niigata-champ
 title: GP-Niigata Champ
 published: '2009-09-08'
 column_slug: feature

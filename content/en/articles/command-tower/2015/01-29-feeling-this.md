@@ -2,7 +2,6 @@
 id: 6cmk8rp3
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/01-29-feeling-this
 title: Feeling This
 published: '2015-01-29'
 column_slug: command-tower

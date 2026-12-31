@@ -2,7 +2,6 @@
 id: gxp0nnqd
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/01-18-rowen-patagium-cantivore
 title: row·en, pa·ta·gi·um, Can·ti·vore
 published: '2002-01-18'
 column_slug: thelexicon

@@ -2,7 +2,6 @@
 id: w9m0yp6b
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/08-21-2015-world-championship-coverage-roundtable
 title: 2015 World Championship Coverage Roundtable
 published: '2015-08-21'
 column_slug: theweekthatwas

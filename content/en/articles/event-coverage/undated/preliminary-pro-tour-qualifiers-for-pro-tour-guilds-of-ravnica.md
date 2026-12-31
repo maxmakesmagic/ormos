@@ -2,7 +2,6 @@
 id: 6cjc5kje
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/preliminary-pro-tour-qualifiers-for-pro-tour-guilds-of-ravnica
 title: Preliminary Pro Tour Qualifiers for Pro Tour Guilds of Ravnica
 published: null
 column_slug: event-coverage

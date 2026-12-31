@@ -2,7 +2,6 @@
 id: 7fjx4bpm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-10-round-4-results
 title: Round 4 Results
 published: '2006-05-10'
 column_slug: event-coverage

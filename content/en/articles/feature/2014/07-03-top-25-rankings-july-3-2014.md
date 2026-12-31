@@ -2,7 +2,6 @@
 id: g4fhqefr
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-03-top-25-rankings-july-3-2014
 title: 'Top 25 Rankings: July 3, 2014'
 published: '2014-07-03'
 column_slug: feature

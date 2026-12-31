@@ -2,7 +2,6 @@
 id: 86fg848b
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/10-18-round-4-pairings
 title: Round 4 Pairings
 published: '2003-10-18'
 column_slug: event-coverage

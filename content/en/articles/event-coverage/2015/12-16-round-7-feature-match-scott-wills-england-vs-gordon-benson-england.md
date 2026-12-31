@@ -2,7 +2,6 @@
 id: tvdjsp3j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-7-feature-match-scott-wills-england-vs-gordon-benson-england
 title: 'Round 7 Feature Match: Scott Wills (England) vs. Gordon Benson (England)'
 published: '2015-12-16'
 column_slug: event-coverage

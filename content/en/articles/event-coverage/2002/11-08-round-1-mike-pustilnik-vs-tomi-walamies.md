@@ -2,7 +2,6 @@
 id: m70p2cbs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-round-1-mike-pustilnik-vs-tomi-walamies
 title: 'Round 1: Mike Pustilnik vs. Tomi Walamies'
 published: '2002-11-08'
 column_slug: event-coverage

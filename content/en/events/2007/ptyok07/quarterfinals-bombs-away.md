@@ -2,7 +2,6 @@
 id: v04373yk
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/quarterfinals-bombs-away
 title: 'Quarterfinals: Bombs Away!'
 published: null
 column_slug: null

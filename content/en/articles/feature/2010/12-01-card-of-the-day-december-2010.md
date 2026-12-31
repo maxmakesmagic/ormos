@@ -2,7 +2,6 @@
 id: 9mghhj8q
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-01-card-of-the-day-december-2010
 title: Card of the Day - December, 2010
 published: '2010-12-01'
 column_slug: feature

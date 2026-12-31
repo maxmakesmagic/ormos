@@ -2,7 +2,6 @@
 id: mg961rjd
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/12-06-aether-revolt-rptq-decklists-columbus
 title: Aether Revolt RPTQ Decklists Columbus
 published: '2016-12-06'
 column_slug: rptq-top-8-decklists

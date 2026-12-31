@@ -2,7 +2,6 @@
 id: vegm205b
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-10-results-6
 title: Round 10 Results
 published: null
 column_slug: null

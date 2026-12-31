@@ -2,7 +2,6 @@
 id: 9jm4ymzw
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/shadows-over-innistrad
 title: Shadows over Innistrad
 published: null
 column_slug: uncategorised

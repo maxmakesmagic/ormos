@@ -2,7 +2,6 @@
 id: ch6kafxe
 kind: event
 lang: de
-path: /de/events/2014/gpvan14/grand-prix-vancouver-2014-round-8-pairings
 title: Grand Prix Vancouver 2014 Round 8 Pairings
 published: '2014-01-25'
 column_slug: null

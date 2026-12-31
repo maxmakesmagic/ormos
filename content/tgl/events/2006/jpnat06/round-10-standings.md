@@ -2,7 +2,6 @@
 id: 4p8r0zje
 kind: event
 lang: tgl
-path: /tgl/events/2006/jpnat06/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

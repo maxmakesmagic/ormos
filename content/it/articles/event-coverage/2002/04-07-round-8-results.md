@@ -2,7 +2,6 @@
 id: 8jm5vsdk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/04-07-round-8-results
 title: Round 8 Results
 published: '2002-04-07'
 column_slug: event-coverage

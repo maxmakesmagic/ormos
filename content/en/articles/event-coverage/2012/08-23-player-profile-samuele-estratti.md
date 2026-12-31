@@ -2,7 +2,6 @@
 id: hmcp8v69
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-23-player-profile-samuele-estratti
 title: 'Player Profile: Samuele Estratti'
 published: '2012-08-23'
 column_slug: event-coverage

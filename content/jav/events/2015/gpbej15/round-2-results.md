@@ -2,7 +2,6 @@
 id: 4vnznx2a
 kind: event
 lang: jav
-path: /jav/events/2015/gpbej15/round-2-results
 title: Round 2 Results
 published: '2015-10-24'
 column_slug: null

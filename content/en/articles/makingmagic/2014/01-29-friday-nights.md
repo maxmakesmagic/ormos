@@ -2,7 +2,6 @@
 id: 7mnft74f
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/01-29-friday-nights
 title: 'Friday Nights:'
 published: '2014-01-29'
 column_slug: makingmagic

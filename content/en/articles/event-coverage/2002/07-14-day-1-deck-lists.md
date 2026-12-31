@@ -2,7 +2,6 @@
 id: ptayge4w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-14-day-1-deck-lists
 title: Day 1 Deck Lists
 published: '2002-07-14'
 column_slug: event-coverage

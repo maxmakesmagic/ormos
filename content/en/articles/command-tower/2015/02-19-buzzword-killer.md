@@ -2,7 +2,6 @@
 id: yap4ezfa
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/02-19-buzzword-killer
 title: Buzzword Killer
 published: '2015-02-19'
 column_slug: command-tower

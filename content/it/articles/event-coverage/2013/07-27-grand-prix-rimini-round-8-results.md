@@ -2,7 +2,6 @@
 id: 1nch81kt
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-27-grand-prix-rimini-round-8-results
 title: Grand Prix Rimini Round 8 Results
 published: '2013-07-27'
 column_slug: event-coverage

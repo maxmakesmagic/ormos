@@ -2,7 +2,6 @@
 id: p84gwsxt
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/02-09-round-5-pairings
 title: Round 5 Pairings
 published: '2007-02-09'
 column_slug: event-coverage

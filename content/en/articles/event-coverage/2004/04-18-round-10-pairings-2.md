@@ -2,7 +2,6 @@
 id: rx2cq0fm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-round-10-pairings-2
 title: Round 10 Pairings
 published: '2004-04-18'
 column_slug: event-coverage

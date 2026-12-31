@@ -2,7 +2,6 @@
 id: 3ceg9ap0
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-12-dissension-minisite-update-simic
 title: 'Dissension Minisite Update: Simic'
 published: '2006-04-12'
 column_slug: arcana

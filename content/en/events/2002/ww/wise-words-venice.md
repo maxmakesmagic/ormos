@@ -2,7 +2,6 @@
 id: cjsxhzvr
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-venice
 title: 'Wise Words: Venice'
 published: '2003-03-28'
 column_slug: null

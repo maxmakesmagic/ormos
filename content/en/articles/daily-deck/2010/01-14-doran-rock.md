@@ -2,7 +2,6 @@
 id: dmbvvw7b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/01-14-doran-rock
 title: Doran Rock
 published: '2010-01-14'
 column_slug: daily-deck

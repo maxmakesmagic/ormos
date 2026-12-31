@@ -2,7 +2,6 @@
 id: nfe5w54g
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2021/11-10-card-list
 title: 'Magic Online Treasure Chests: November 10, 2021'
 column_slug: treasure-chests
 column: Treasure Chests

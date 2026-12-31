@@ -2,7 +2,6 @@
 id: 7s1xw0wx
 kind: event
 lang: de
-path: /de/events/2008/gpden08/2008-grand-prixdenver-round-11-pairings
 title: 2008 Grand Prix–Denver Round 11 Pairings
 published: null
 column_slug: null

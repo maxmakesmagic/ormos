@@ -2,7 +2,6 @@
 id: wfhkv6cy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-08-super-sunday-series-championship-round-3-standings
 title: Super Sunday Series Championship Round 3 Standings
 published: '2014-02-08'
 column_slug: event-coverage

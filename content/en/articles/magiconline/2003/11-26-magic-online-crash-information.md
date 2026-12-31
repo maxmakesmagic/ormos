@@ -2,7 +2,6 @@
 id: yp9txmbv
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/11-26-magic-online-crash-information
 title: Magic Online Crash Information
 published: '2003-11-26'
 column_slug: magiconline

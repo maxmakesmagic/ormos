@@ -2,7 +2,6 @@
 id: nhrshmrn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-23-grand-prix-albuquerque-2013-round-2-results
 title: Grand Prix Albuquerque 2013 Round 2 Results
 published: '2013-11-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 70hkt5hw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/03-06-manalith-ramp
 title: Manalith Ramp
 published: '2012-03-06'
 column_slug: daily-deck

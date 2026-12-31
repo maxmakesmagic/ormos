@@ -2,7 +2,6 @@
 id: 7f2t0cr2
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/01-11-the-flood
 title: The Flood
 published: '2018-01-11'
 column_slug: magic-story

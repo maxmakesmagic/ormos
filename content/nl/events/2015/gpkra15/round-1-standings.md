@@ -2,7 +2,6 @@
 id: ya4hn5ga
 kind: event
 lang: nl
-path: /nl/events/2015/gpkra15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-04-18'
 column_slug: null

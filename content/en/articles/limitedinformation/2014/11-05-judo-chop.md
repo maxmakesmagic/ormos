@@ -2,7 +2,6 @@
 id: 0hnyf7tc
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/11-05-judo-chop
 title: Judo Chop
 published: '2014-11-05'
 column_slug: limitedinformation

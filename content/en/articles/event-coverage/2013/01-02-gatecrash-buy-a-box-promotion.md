@@ -2,7 +2,6 @@
 id: g8czqt4p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-02-gatecrash-buy-a-box-promotion
 title: Gatecrash Buy a Box Promotion
 published: '2013-01-02'
 column_slug: event-coverage

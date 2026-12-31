@@ -2,7 +2,6 @@
 id: xg9td151
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/07-19-damage-control
 title: Damage Control
 published: '2011-07-19'
 column_slug: limitedinformation

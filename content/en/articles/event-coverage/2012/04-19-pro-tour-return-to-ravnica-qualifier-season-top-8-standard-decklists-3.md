@@ -2,7 +2,6 @@
 id: yt7ay7sa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/04-19-pro-tour-return-to-ravnica-qualifier-season-top-8-standard-decklists-3
 title: 'Pro Tour Return to Ravnica Qualifier Season: Top 8 Standard Decklists'
 published: '2012-04-19'
 column_slug: event-coverage

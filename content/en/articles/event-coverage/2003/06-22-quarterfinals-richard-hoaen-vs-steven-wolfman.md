@@ -2,7 +2,6 @@
 id: 9am0fev2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-22-quarterfinals-richard-hoaen-vs-steven-wolfman
 title: 'Quarterfinals: Richard Hoaen vs. Steven Wolfman'
 published: '2003-06-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1s5ef9a2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-lawrence-creech-vs-pete-leiher
 title: 'Round 2 Feature Match: Lawrence Creech vs. Pete Leiher'
 published: '2000-01-01'
 column_slug: event-coverage

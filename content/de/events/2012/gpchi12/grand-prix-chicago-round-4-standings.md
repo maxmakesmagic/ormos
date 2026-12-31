@@ -2,7 +2,6 @@
 id: 7j24dprp
 kind: event
 lang: de
-path: /de/events/2012/gpchi12/grand-prix-chicago-round-4-standings
 title: Grand Prix Chicago Round 4 Standings
 published: '2012-11-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: py9x8yb9
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/round-12-results
 title: ROUND 12 RESULTS
 published: '2014-12-14'
 column_slug: null

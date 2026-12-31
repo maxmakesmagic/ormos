@@ -2,7 +2,6 @@
 id: jpqtagtj
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/06-16-magic-online-announcements-june-16-2020
 title: Magic Online Announcements, June 16, 2020
 published: '2020-06-16'
 column_slug: magiconline

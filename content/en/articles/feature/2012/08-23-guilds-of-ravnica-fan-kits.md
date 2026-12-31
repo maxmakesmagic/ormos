@@ -2,7 +2,6 @@
 id: r7k26mtc
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-23-guilds-of-ravnica-fan-kits
 title: Guilds of Ravnica Fan Kits
 published: '2012-08-23'
 column_slug: feature

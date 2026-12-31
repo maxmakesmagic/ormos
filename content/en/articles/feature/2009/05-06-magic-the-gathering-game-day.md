@@ -2,7 +2,6 @@
 id: e30v0tk0
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-06-magic-the-gathering-game-day
 title: 'Magic: The Gathering Game Day'
 published: '2009-05-06'
 column_slug: feature

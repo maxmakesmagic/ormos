@@ -2,7 +2,6 @@
 id: 7cxqr45k
 kind: event
 lang: ja
-path: /ja/events/2007/worlds07/vs-christoph-huber
 title: '準々決勝: 大塚 高太郎(神奈川) vs. Christoph Huber(スイス)'
 published: null
 column_slug: null

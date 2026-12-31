@@ -2,7 +2,6 @@
 id: rwt242dx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/player-of-the-year-grabs-first-limited-victory
 title: Player of the Year Grabs First Limited Victory!
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8sk46am1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/12-04-stick-the-landing
 title: Stick the Landing
 published: '2007-12-04'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 447pwrnb
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/02-16-sardonic-sneakings
 title: Sardonic Sneakings
 published: '2012-02-16'
 column_slug: from-the-lab

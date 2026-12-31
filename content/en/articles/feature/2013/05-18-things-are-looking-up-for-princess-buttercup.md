@@ -2,7 +2,6 @@
 id: eacc104v
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-18-things-are-looking-up-for-princess-buttercup
 title: Things are Looking Up for Princess Buttercup
 published: '2013-05-18'
 column_slug: feature

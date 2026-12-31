@@ -2,7 +2,6 @@
 id: jbemqrz4
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/round-5-avenland-avengers-dortmund-vs-mir
 title: 'Round 5: Avenland Avengers Dortmund vs. $MIR'
 published: null
 column_slug: null

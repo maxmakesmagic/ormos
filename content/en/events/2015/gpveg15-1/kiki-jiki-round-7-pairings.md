@@ -2,7 +2,6 @@
 id: yw1decwp
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/kiki-jiki-round-7-pairings
 title: KIKI-JIKI ROUND 7 PAIRINGS
 published: '2015-05-30'
 column_slug: null

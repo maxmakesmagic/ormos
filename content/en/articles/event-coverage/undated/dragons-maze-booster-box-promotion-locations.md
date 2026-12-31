@@ -2,7 +2,6 @@
 id: 5bnansat
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dragons-maze-booster-box-promotion-locations
 title: Dragon's Maze Booster Box Promotion Locations
 published: null
 column_slug: event-coverage

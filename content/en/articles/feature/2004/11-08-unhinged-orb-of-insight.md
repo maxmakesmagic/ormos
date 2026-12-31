@@ -2,7 +2,6 @@
 id: 8k5e8dx7
 kind: article
 lang: en
-path: /en/articles/feature/2004/11-08-unhinged-orb-of-insight
 title: Unhinged Orb of Insight
 published: '2004-11-08'
 column_slug: feature

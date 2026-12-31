@@ -2,7 +2,6 @@
 id: yjyyxqch
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/01-03-the-developers-column
 title: The Developers' Column
 published: '2003-01-03'
 column_slug: magiconline

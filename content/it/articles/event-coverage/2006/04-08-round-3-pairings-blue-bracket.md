@@ -2,7 +2,6 @@
 id: zq93xrs3
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-08-round-3-pairings-blue-bracket
 title: Round 3 Pairings (Blue Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

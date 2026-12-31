@@ -2,7 +2,6 @@
 id: er2tdzmb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-20-standard-wrap-up
 title: Standard Wrap-Up
 published: '2002-10-20'
 column_slug: event-coverage

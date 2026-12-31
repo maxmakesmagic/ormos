@@ -2,7 +2,6 @@
 id: 9zx5jv4f
 kind: event
 lang: de
-path: /de/events/2003/gplyo03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4cpema9m
 kind: event
 lang: it
-path: /it/events/2007/itnat06/alvisi-wins-italian-championship
 title: Alvisi Wins Italian Championship
 published: null
 column_slug: null

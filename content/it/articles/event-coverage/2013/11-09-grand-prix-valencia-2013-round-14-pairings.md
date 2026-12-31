@@ -2,7 +2,6 @@
 id: j0cwrtez
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/11-09-grand-prix-valencia-2013-round-14-pairings
 title: Grand Prix Valencia 2013 Round 14 Pairings
 published: '2013-11-09'
 column_slug: event-coverage

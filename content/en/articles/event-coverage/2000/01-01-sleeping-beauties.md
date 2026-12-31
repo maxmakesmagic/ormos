@@ -2,7 +2,6 @@
 id: tbmbn7zn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-sleeping-beauties
 title: Sleeping Beauties
 published: '2000-01-01'
 column_slug: event-coverage

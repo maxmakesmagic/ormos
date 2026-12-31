@@ -2,7 +2,6 @@
 id: h0n4n19m
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/semifinals-22-ben-stark-white-red-aggro-vs-steve-rubin-abzan-control
 title: 'Semifinals: (22) Ben Stark (White-Red Aggro) vs. Steve Rubin (Abzan Control)'
 published: '2015-02-22'
 column_slug: null

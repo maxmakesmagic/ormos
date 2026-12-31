@@ -2,7 +2,6 @@
 id: b4j7wjb6
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-09-grand-prix-orlando-event-information
 title: Grand Prix Orlando Event Information
 published: '2012-01-09'
 column_slug: feature

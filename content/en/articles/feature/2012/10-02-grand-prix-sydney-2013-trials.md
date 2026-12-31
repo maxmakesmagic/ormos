@@ -2,7 +2,6 @@
 id: mahr8sh9
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-02-grand-prix-sydney-2013-trials
 title: Grand Prix Sydney 2013 Trials
 published: '2012-10-02'
 column_slug: feature

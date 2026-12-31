@@ -2,7 +2,6 @@
 id: dng96629
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-18-grand-prix-sacramento-2014-round-9-pairings
 title: Grand Prix Sacramento 2014 Round 9 Pairings
 published: '2014-01-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qg4vwpkf
 kind: event
 lang: it
-path: /it/events/2021/gpkrakow19/grand-prix-krakow-2019-final-standings
 title: Grand Prix Krakow 2019 Final Standings
 published: '2019-07-15'
 column_slug: null

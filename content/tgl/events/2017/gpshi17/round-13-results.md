@@ -2,7 +2,6 @@
 id: sxdjee6s
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-03-19'
 column_slug: null

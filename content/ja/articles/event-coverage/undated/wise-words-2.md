@@ -2,7 +2,6 @@
 id: 2v701cs5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/wise-words-2
 title: 'Wise Words: レギオン'
 published: null
 column_slug: event-coverage

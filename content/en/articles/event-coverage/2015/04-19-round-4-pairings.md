@@ -2,7 +2,6 @@
 id: 5d7crhnx
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/04-19-round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-04-19'
 column_slug: event-coverage

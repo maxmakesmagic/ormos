@@ -2,7 +2,6 @@
 id: zn5jsj77
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-14-finals-gabriel-felipe-vs-felipe-desiderati
 title: 'Finals: Gabriel Felipe vs. Felipe Desiderati'
 published: '2002-07-14'
 column_slug: event-coverage

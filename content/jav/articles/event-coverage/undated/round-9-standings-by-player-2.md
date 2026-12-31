@@ -2,7 +2,6 @@
 id: bq3jd5zm
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-9-standings-by-player-2
 title: Round 9 Standings by Player
 published: null
 column_slug: event-coverage

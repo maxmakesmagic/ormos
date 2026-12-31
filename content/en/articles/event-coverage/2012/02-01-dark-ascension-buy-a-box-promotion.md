@@ -2,7 +2,6 @@
 id: yhxs5x1k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-01-dark-ascension-buy-a-box-promotion
 title: Dark Ascension Buy a Box Promotion
 published: '2012-02-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c7ajwfe9
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2008/11-19-metalloids
 title: Metalloids
 published: '2008-11-19'
 column_slug: from-the-lab

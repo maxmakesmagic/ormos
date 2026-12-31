@@ -2,7 +2,6 @@
 id: 3knyj7ak
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/what-made-classic-oath-tick
 title: What Made Classic Oath Tick?
 published: null
 column_slug: event-coverage

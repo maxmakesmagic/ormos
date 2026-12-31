@@ -2,7 +2,6 @@
 id: 0547f019
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/rise-of-the-eldrazi-booster-box-promotion-locations
 title: Rise of the Eldrazi Booster Box Promotion Locations
 published: null
 column_slug: event-coverage

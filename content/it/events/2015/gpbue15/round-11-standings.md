@@ -2,7 +2,6 @@
 id: xgx312c0
 kind: event
 lang: it
-path: /it/events/2015/gpbue15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-06-28'
 column_slug: null

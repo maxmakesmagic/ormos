@@ -2,7 +2,6 @@
 id: cmzmx0ga
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-10-webcast-video-archive
 title: Webcast Video Archive
 published: '2005-01-10'
 column_slug: arcana

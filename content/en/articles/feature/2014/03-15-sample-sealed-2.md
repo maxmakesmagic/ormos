@@ -2,7 +2,6 @@
 id: jqfzhcj6
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-15-sample-sealed-2
 title: 'SAMPLE SEALED #2'
 published: '2014-03-15'
 column_slug: feature

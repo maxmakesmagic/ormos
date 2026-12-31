@@ -2,7 +2,6 @@
 id: 6y8srjr6
 kind: event
 lang: en
-path: /en/events/2020/gpmil18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-11-15'
 column_slug: null

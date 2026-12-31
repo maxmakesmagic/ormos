@@ -2,7 +2,6 @@
 id: fzb39c06
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-05-rise-of-the-eldrazi-art-preview-gallery
 title: Rise of the Eldrazi Art Preview Gallery
 published: '2010-04-05'
 column_slug: feature

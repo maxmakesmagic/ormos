@@ -2,7 +2,6 @@
 id: fdw8ca2d
 kind: event
 lang: en
-path: /en/events/2007/ennat06/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 53z203m1
 kind: article
 lang: en
-path: /en/articles/feature/2018/10-26-building-the-guilds-golgari-swarm
 title: Building the Guilds – Golgari Swarm
 published: '2018-10-26'
 column_slug: feature

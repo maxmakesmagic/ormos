@@ -2,7 +2,6 @@
 id: 9gqcgxa2
 kind: event
 lang: en
-path: /en/events/2009/worlds09/2009-world-championships-team-3-pairings
 title: '2009 World Championships: Team 3 Pairings'
 published: '2009-11-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y64wx6wt
 kind: article
 lang: en
-path: /en/articles/arcana/2013/04-09-dragons-maze-boosters-fat-packs
 title: Dragon's Maze Boosters & Fat Packs
 published: '2013-04-09'
 column_slug: arcana

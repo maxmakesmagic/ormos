@@ -56,7 +56,8 @@ class Duelist:
         """Resolve links from set sites before the builder renders the articles."""
         directory = source / "sites/the-duelist"
         path = directory / "index.md"
-        articles = sorted((source / "content/en/articles").glob("duelist-*/*/*.md"))
+        content = source / "content"
+        articles = sorted((content / "en/articles").glob("duelist-*/*/*.md"))
         if not directory.exists() and not articles:
             return cls([], {})
         archive, introduction = read_page(path)
@@ -102,7 +103,7 @@ class Duelist:
             issues.append(issue)
 
         for file in articles:
-            article = ArticleSource.read(file).document
+            article = ArticleSource.read(file, content).document
             if not article.duelist_issue:
                 raise ValueError(f"Missing Duelist issue on {file}")
             for url in article.source_urls:

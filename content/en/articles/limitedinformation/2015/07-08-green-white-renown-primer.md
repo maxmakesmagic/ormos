@@ -2,7 +2,6 @@
 id: rcg1n461
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/07-08-green-white-renown-primer
 title: Green White Renown Primer
 published: '2015-07-08'
 column_slug: limitedinformation

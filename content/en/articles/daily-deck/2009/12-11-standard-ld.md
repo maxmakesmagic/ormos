@@ -2,7 +2,6 @@
 id: n3c4xmy7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/12-11-standard-ld
 title: Standard LD
 published: '2009-12-11'
 column_slug: daily-deck

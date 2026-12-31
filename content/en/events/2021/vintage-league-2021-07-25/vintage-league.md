@@ -2,7 +2,6 @@
 id: xc2r4bpg
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2021-07-25/vintage-league
 title: Vintage League
 published: '2021-07-25'
 column_slug: null

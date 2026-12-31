@@ -2,7 +2,6 @@
 id: 2fbsv8jn
 kind: event
 lang: en
-path: /en/events/2022/standard-preliminary-2020-10-01/standard-preliminary
 title: Standard Preliminary
 published: '2020-10-01'
 column_slug: null

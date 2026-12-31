@@ -2,7 +2,6 @@
 id: exv3qptt
 kind: deck
 lang: en
-path: /en/decks/mol287830-exv3qptt
 title: Magic Online Premier Event Top 8 Decklists (mol287830)
 published: null
 event_code: null

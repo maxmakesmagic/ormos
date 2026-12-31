@@ -2,7 +2,6 @@
 id: trnmyafc
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/02-08-intotheaether-is-prismatastic-3
 title: IntotheAether is Prismatastic
 published: '2005-02-08'
 column_slug: intotheaether

@@ -2,7 +2,6 @@
 id: 5ezq3d5r
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-5-results-blue
 title: Round 5 Results (Blue)
 published: null
 column_slug: null

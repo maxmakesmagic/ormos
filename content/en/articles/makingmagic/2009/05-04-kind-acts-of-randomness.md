@@ -2,7 +2,6 @@
 id: fvtagc1g
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/05-04-kind-acts-of-randomness
 title: Kind Acts of Randomness
 published: '2009-05-04'
 column_slug: makingmagic

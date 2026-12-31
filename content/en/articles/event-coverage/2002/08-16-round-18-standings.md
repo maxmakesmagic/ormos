@@ -2,7 +2,6 @@
 id: nzejn282
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-round-18-standings
 title: Round 18 Standings
 published: '2002-08-16'
 column_slug: event-coverage

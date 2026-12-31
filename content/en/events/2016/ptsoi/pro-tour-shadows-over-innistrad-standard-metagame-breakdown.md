@@ -2,7 +2,6 @@
 id: pxmrjj64
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/pro-tour-shadows-over-innistrad-standard-metagame-breakdown
 title: Pro Tour Shadows over Innistrad Standard Metagame Breakdown
 published: '2016-04-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: faxg0fnz
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/05-15-how-to-lose-a-friend-in-ten-turns
 title: How to Lose a Friend in Ten Turns
 published: '2012-05-15'
 column_slug: reconstructed

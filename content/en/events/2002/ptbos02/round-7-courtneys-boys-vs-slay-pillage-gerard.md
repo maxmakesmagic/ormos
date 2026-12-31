@@ -2,7 +2,6 @@
 id: v6v4bt44
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/round-7-courtneys-boys-vs-slay-pillage-gerard
 title: 'Round 7: Courtney''s Boys vs. Slay Pillage Gerard'
 published: null
 column_slug: null

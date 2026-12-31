@@ -2,7 +2,6 @@
 id: 13wczjx1
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-9-tomi-walamies-vs-svend-geertsen
 title: 'Round 9: Tomi Walamies vs. Svend Geertsen'
 published: null
 column_slug: null

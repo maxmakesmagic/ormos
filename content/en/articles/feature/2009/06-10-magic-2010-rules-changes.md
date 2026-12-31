@@ -2,7 +2,6 @@
 id: 26sjjr4e
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-10-magic-2010-rules-changes
 title: Magic 2010 Rules Changes
 published: '2009-06-10'
 column_slug: feature

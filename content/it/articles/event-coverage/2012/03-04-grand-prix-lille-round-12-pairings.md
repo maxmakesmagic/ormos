@@ -2,7 +2,6 @@
 id: msr4h3vc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/03-04-grand-prix-lille-round-12-pairings
 title: Grand Prix Lille Round 12 Pairings
 published: '2012-03-04'
 column_slug: event-coverage

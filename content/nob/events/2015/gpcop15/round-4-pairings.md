@@ -2,7 +2,6 @@
 id: jbevakj0
 kind: event
 lang: nob
-path: /nob/events/2015/gpcop15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-06-20'
 column_slug: null

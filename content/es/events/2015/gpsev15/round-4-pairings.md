@@ -2,7 +2,6 @@
 id: 6zmy2n21
 kind: event
 lang: es
-path: /es/events/2015/gpsev15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-02-14'
 column_slug: null

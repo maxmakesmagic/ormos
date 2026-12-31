@@ -2,7 +2,6 @@
 id: 9s70h12c
 kind: event
 lang: en
-path: /en/events/2002/usnat02/us-nationals-grinder-2-decks
 title: US Nationals Grinder 2 Decks
 published: null
 column_slug: null

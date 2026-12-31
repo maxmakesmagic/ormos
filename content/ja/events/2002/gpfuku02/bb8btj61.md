@@ -2,7 +2,6 @@
 id: bb8btj61
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/bb8btj61
 title: クイックインタビュー
 published: null
 column_slug: null

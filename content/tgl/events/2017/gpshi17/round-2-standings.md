@@ -2,7 +2,6 @@
 id: m8e3dzg0
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-03-18'
 column_slug: null

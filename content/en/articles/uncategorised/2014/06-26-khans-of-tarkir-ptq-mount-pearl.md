@@ -2,7 +2,6 @@
 id: w9xwj02n
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-26-khans-of-tarkir-ptq-mount-pearl
 title: Khans of Tarkir PTQ Mount Pearl
 published: '2014-06-26'
 column_slug: uncategorised

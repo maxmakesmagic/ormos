@@ -2,7 +2,6 @@
 id: mfz1rcg7
 kind: event
 lang: en
-path: /en/events/2002/gpant02/draft-1-mattias-jorstedt
 title: 'Draft 1: Mattias Jorstedt'
 published: null
 column_slug: null

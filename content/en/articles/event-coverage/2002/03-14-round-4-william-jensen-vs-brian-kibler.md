@@ -2,7 +2,6 @@
 id: 4hcj6jb8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-round-4-william-jensen-vs-brian-kibler
 title: 'Round 4: William Jensen vs. Brian Kibler'
 published: '2002-03-14'
 column_slug: event-coverage

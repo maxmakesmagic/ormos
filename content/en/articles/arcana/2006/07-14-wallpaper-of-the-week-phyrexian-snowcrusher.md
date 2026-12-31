@@ -2,7 +2,6 @@
 id: 551nmc4s
 kind: article
 lang: en
-path: /en/articles/arcana/2006/07-14-wallpaper-of-the-week-phyrexian-snowcrusher
 title: 'Wallpaper of the Week: Phyrexian Snowcrusher'
 published: '2006-07-14'
 column_slug: arcana

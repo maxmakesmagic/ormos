@@ -2,7 +2,6 @@
 id: 6aevqdwb
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/01-08-2014-magic-goals
 title: 2014 Magic Goals
 published: '2014-01-08'
 column_slug: limitedinformation

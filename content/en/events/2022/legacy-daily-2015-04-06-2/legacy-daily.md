@@ -2,7 +2,6 @@
 id: nswdvp92
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2015-04-06-2/legacy-daily
 title: Legacy Daily
 published: '2015-04-06'
 column_slug: null

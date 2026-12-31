@@ -2,7 +2,6 @@
 id: qj8k347r
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-08-4-vs-christoph-haim
 title: 'ラウンド 4: 岡本尋 vs. Christoph Haim'
 published: '2002-11-08'
 column_slug: event-coverage

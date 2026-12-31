@@ -2,7 +2,6 @@
 id: jj5wwsge
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/article-8
 title: 'Article : 八十岡×川崎のスタンダードウォッチング プロツアー京都トップ8編'
 published: null
 column_slug: null

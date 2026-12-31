@@ -2,7 +2,6 @@
 id: ggcyc7sf
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-09-duel-decks-heroes-vs-monsters
 title: 'Duel Decks: Heroes vs. Monsters'
 published: '2013-09-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 09r6nnp1
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/pro-tour-battle-for-zendikar-day-two-standard-metagame-breakdown
 title: Pro Tour Battle for Zendikar Day Two Standard Metagame Breakdown
 published: '2015-10-17'
 column_slug: null

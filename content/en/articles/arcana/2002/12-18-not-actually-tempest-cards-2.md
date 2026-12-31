@@ -2,7 +2,6 @@
 id: rjzacsqw
 kind: article
 lang: en
-path: /en/articles/arcana/2002/12-18-not-actually-tempest-cards-2
 title: Not actually Tempest cards...
 published: '2002-12-18'
 column_slug: arcana

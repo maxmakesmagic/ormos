@@ -2,7 +2,6 @@
 id: 18v5jdsp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-round-5-in-harmony
 title: 'Round 5: In Harmony'
 published: '2007-07-27'
 column_slug: event-coverage

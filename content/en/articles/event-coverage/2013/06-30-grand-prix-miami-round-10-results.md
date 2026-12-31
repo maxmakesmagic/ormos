@@ -2,7 +2,6 @@
 id: tx8cmw8r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-30-grand-prix-miami-round-10-results
 title: Grand Prix Miami Round 10 Results
 published: '2013-06-30'
 column_slug: event-coverage

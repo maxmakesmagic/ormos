@@ -2,7 +2,6 @@
 id: sbz1d875
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-14-illuxcon-6-and-magic-artists
 title: IlluXCon 6 and Magic Artists
 published: '2013-08-14'
 column_slug: arcana

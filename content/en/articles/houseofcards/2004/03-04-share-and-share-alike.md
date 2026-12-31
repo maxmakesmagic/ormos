@@ -2,7 +2,6 @@
 id: 7sdqvd7s
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/03-04-share-and-share-alike
 title: Share and Share Alike
 published: '2004-03-04'
 column_slug: houseofcards

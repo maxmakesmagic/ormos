@@ -2,7 +2,6 @@
 id: 69ts6449
 kind: event
 lang: en
-path: /en/events/2020/pioneer-league-2020-04-23/pioneer-league
 title: Pioneer League
 published: '2020-04-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: edhmryje
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-07-10/legacy-league
 title: Legacy League
 published: '2021-07-10'
 column_slug: null

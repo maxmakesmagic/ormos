@@ -2,7 +2,6 @@
 id: 2gxrfze9
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-10-your-move-games-vs-rug-doctors
 title: 'Round 10: Your Move Games vs. Rug Doctors'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xaa76ewy
 kind: event
 lang: it
-path: /it/events/2006/gptoul06/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

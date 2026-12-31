@@ -2,7 +2,6 @@
 id: z7wp1d28
 kind: article
 lang: en
-path: /en/articles/feature/2006/01-23-guildpact-sortable-spoiler-3
 title: Guildpact Sortable Spoiler
 published: '2006-01-23'
 column_slug: feature

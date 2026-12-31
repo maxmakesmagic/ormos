@@ -2,7 +2,6 @@
 id: 0z9zfq7s
 kind: event
 lang: en
-path: /en/events/2015/ptori/pro-tour-magic-origins-standard-metagame-breakdown
 title: Pro Tour Magic Origins Standard Metagame Breakdown
 published: '2015-07-31'
 column_slug: null

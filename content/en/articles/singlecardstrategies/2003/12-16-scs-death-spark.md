@@ -2,7 +2,6 @@
 id: v2egj6c8
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2003/12-16-scs-death-spark
 title: 'SCS: Death Spark'
 published: '2003-12-16'
 column_slug: singlecardstrategies

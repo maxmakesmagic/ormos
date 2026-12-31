@@ -2,7 +2,6 @@
 id: mcv8kd45
 kind: event
 lang: es
-path: /es/events/2013/gpbil13/grand-prix-bilbao-round-14-results
 title: Grand Prix Bilbao Round 14 Results
 published: '2013-01-20'
 column_slug: null

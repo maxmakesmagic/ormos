@@ -2,7 +2,6 @@
 id: e47thv53
 kind: article
 lang: en
-path: /en/articles/feature/undated/quarterfinals-feature-match-mason-phelps-conoford-co-rebel-beatdown-josh-wagener
 title: Quarterfinals Feature Match - Mason Phelps (Conoford CO) Rebel Beatdown - Josh
   Wagener (Glen Burnie MD) Rebel Control
 published: null

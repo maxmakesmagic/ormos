@@ -2,7 +2,6 @@
 id: a9etqspn
 kind: article
 lang: en
-path: /en/articles/arcana/2007/10-29-the-hoarders-consequences
 title: The Hoarder's Consequences
 published: '2007-10-29'
 column_slug: arcana

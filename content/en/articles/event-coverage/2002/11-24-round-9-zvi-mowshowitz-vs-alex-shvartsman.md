@@ -2,7 +2,6 @@
 id: 2mppvz3a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-24-round-9-zvi-mowshowitz-vs-alex-shvartsman
 title: 'Round 9: Zvi Mowshowitz vs. Alex Shvartsman'
 published: '2002-11-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g1c8526c
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-16-grand-prix-salt-lake-city-2014-event-information
 title: Grand Prix Salt Lake City 2014 Event Information
 published: '2014-06-16'
 column_slug: feature

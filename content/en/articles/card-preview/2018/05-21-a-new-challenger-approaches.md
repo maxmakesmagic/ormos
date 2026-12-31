@@ -2,7 +2,6 @@
 id: zt7e9t37
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/05-21-a-new-challenger-approaches
 title: A New Challenger Approaches
 published: '2018-05-21'
 column_slug: card-preview

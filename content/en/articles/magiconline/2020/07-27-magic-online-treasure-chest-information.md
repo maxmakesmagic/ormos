@@ -2,7 +2,6 @@
 id: kdbwgn2n
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/07-27-magic-online-treasure-chest-information
 title: Magic Online Treasure Chest Information
 published: '2020-07-27'
 column_slug: magiconline

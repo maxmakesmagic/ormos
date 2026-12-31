@@ -2,7 +2,6 @@
 id: ejkarb9w
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/03-27-another-story-circle
 title: Another Story Circle
 published: '2014-03-27'
 column_slug: top-decks

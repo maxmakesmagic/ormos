@@ -2,7 +2,6 @@
 id: en3e6b3g
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-08-26'
 column_slug: null

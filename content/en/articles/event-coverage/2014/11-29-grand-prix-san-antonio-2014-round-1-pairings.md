@@ -2,7 +2,6 @@
 id: wqeg8rxp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-29-grand-prix-san-antonio-2014-round-1-pairings
 title: Grand Prix San Antonio 2014 Round 1 Pairings
 published: '2014-11-29'
 column_slug: event-coverage

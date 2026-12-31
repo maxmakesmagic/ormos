@@ -2,7 +2,6 @@
 id: b49sp5tk
 kind: event
 lang: en
-path: /en/events/2002/philadelphia02/grand-prix-philadelphia-trial-schedule
 title: Grand Prix - Philadelphia Trial Schedule
 published: null
 column_slug: null

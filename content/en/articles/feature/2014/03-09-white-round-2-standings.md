@@ -2,7 +2,6 @@
 id: e2c300e9
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-white-round-2-standings
 title: WHITE ROUND 2 STANDINGS
 published: '2014-03-09'
 column_slug: feature

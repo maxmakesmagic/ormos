@@ -2,7 +2,6 @@
 id: czv9pq84
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-23-guildpact-fact-sheet
 title: Guildpact Fact Sheet
 published: '2005-03-23'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: s38jwrfz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-01-magic-pro-tour-hall-of-fame-results-2
 title: Magic Pro Tour Hall of Fame Results
 published: '2005-08-01'
 column_slug: event-coverage

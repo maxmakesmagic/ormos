@@ -2,7 +2,6 @@
 id: 4gkvwmdp
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-6-frozen-over
 title: 'Round 6: Frozen Over'
 published: null
 column_slug: null

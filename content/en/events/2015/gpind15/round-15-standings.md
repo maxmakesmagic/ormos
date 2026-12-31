@@ -2,7 +2,6 @@
 id: 89500m3a
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-15-standings
 title: Round 15 Standings
 published: '2015-11-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mt7rd3mg
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-19-woods-aggro
 title: Woods Aggro
 published: '2009-06-19'
 column_slug: feature

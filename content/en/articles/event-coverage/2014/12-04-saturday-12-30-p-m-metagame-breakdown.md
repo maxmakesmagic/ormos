@@ -2,7 +2,6 @@
 id: fj0sfexd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/12-04-saturday-12-30-p-m-metagame-breakdown
 title: Saturday, 12:30 p.m. - Metagame Breakdown
 published: '2014-12-04'
 column_slug: event-coverage

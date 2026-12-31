@@ -2,7 +2,6 @@
 id: c5t6574a
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-06-26'
 column_slug: null

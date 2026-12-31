@@ -2,7 +2,6 @@
 id: qk9w387y
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-26-a-curious-kind-of-devotion
 title: A Curious Kind of Devotion
 published: '2013-11-26'
 column_slug: feature

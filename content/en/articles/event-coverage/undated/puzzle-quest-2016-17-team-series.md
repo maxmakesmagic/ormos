@@ -2,7 +2,6 @@
 id: qag3mdv7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/puzzle-quest-2016-17-team-series
 title: Puzzle Quest | 2016-17 Team Series
 published: null
 column_slug: event-coverage

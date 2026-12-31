@@ -2,7 +2,6 @@
 id: qnx5k5k1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/06-17-day-2-highlights-of-grand-prix-las-vegas-2018
 title: Day 2 Highlights of Grand Prix Las Vegas 2018
 published: '2018-06-17'
 column_slug: event-coverage

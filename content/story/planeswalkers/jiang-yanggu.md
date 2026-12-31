@@ -2,7 +2,6 @@
 id: 4b16c07f
 kind: story
 lang: en
-path: /story/planeswalkers/jiang-yanggu
 title: JIANG YANGGU
 published: null
 authors: []

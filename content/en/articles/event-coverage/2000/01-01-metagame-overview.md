@@ -2,7 +2,6 @@
 id: 7ns6r6gm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-metagame-overview
 title: Metagame Overview
 published: '2000-01-01'
 column_slug: event-coverage

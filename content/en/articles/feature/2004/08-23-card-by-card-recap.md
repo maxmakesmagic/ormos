@@ -2,7 +2,6 @@
 id: argbk9ds
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-23-card-by-card-recap
 title: Card-by-card Recap
 published: '2004-08-23'
 column_slug: feature

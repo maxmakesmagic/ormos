@@ -2,7 +2,6 @@
 id: pw8zdct6
 kind: event
 lang: en
-path: /en/events/2008/shizuoka08/grand-prixshizuoka
 title: Grand Prix–Shizuoka
 published: null
 column_slug: null

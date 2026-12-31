@@ -2,7 +2,6 @@
 id: aqvp5y35
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-round-13-feature-match-luis-guiterrez-vs-nicolas-de-nicola
 title: ROUND 13 FEATURE MATCH - LUIS GUITERREZ VS. NICOLAS DE NICOLA
 published: '2013-12-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3kvv1dh2
 kind: event
 lang: de
-path: /de/events/2017/gppho17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-10-28'
 column_slug: null

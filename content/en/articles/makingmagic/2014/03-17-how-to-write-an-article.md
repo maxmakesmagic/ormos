@@ -2,7 +2,6 @@
 id: nre9xm6x
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/03-17-how-to-write-an-article
 title: How To Write An Article
 published: '2014-03-17'
 column_slug: makingmagic

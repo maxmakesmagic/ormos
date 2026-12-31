@@ -2,7 +2,6 @@
 id: 02jj68s4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-19-grand-prix-louisville-2013-day-1-coverage
 title: Grand Prix Louisville 2013 Day 1 Coverage
 published: '2013-10-19'
 column_slug: event-coverage

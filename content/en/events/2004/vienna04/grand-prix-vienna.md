@@ -2,7 +2,6 @@
 id: mvdfhe0j
 kind: event
 lang: en
-path: /en/events/2004/vienna04/grand-prix-vienna
 title: Grand Prix - Vienna
 published: null
 column_slug: null

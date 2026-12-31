@@ -2,7 +2,6 @@
 id: bq2dt5hn
 kind: event
 lang: en
-path: /en/events/2003/ptno03/quarterfinals
 title: Quarterfinals
 published: null
 column_slug: null

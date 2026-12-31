@@ -2,7 +2,6 @@
 id: 6gfyqczh
 kind: event
 lang: nob
-path: /nob/events/2016/gpalb16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-04-16'
 column_slug: null

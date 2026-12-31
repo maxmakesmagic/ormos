@@ -2,7 +2,6 @@
 id: 1n8fasqx
 kind: event
 lang: ja
-path: /ja/events/2003/ptchi03/12-vs-hoelzl-johannes
 title: 'ラウンド 12: 真木孝一郎 vs. Hoelzl Johannes'
 published: null
 column_slug: null

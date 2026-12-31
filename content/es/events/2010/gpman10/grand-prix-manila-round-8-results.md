@@ -2,7 +2,6 @@
 id: 0xkenv22
 kind: event
 lang: es
-path: /es/events/2010/gpman10/grand-prix-manila-round-8-results
 title: Grand Prix-Manila Round 8 Results
 published: '2010-06-12'
 column_slug: null

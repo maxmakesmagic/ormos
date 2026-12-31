@@ -2,7 +2,6 @@
 id: 7d6t3t1g
 kind: event
 lang: nl
-path: /nl/events/2010/gpbru10/grand-prixbrussels-round-15-pairings
 title: 'Grand Prix–Brussels: Round 15 Pairings'
 published: '2010-03-28'
 column_slug: null

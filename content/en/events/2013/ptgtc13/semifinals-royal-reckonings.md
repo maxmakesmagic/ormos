@@ -2,7 +2,6 @@
 id: 080fabty
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/semifinals-royal-reckonings
 title: 'Semifinals: Royal Reckonings'
 published: '2013-02-17'
 column_slug: null

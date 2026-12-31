@@ -2,7 +2,6 @@
 id: d0pxt0a7
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-18-wallpaper-squirrel-token
 title: Wallpaper - Squirrel Token
 published: '2014-06-18'
 column_slug: feature

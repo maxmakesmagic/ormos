@@ -2,7 +2,6 @@
 id: zdt1v9f2
 kind: event
 lang: nob
-path: /nob/events/2017/gppho17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-10-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n8k75cq3
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/08-18-skyline-despot
 title: Skyline Despot
 published: '2016-08-18'
 column_slug: card-preview

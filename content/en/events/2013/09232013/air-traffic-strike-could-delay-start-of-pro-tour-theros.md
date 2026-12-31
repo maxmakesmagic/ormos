@@ -2,7 +2,6 @@
 id: ccmqa6mm
 kind: event
 lang: en
-path: /en/events/2013/09232013/air-traffic-strike-could-delay-start-of-pro-tour-theros
 title: Air Traffic Strike Could Delay Start of Pro Tour Theros
 published: '2013-09-23'
 column_slug: null

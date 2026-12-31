@@ -2,7 +2,6 @@
 id: mhetgd69
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-18-sealed-deck-construction-1-bob-maher-jr
 title: 'Sealed Deck Construction #1: Bob Maher, Jr.'
 published: '2003-10-18'
 column_slug: event-coverage

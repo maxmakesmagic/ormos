@@ -2,7 +2,6 @@
 id: c1vbzstf
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-04-19'
 column_slug: null

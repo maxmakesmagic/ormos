@@ -2,7 +2,6 @@
 id: qwgk0hwc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/09-22-next-level-blue
 title: Next-Level Blue
 published: '2011-09-22'
 column_slug: daily-deck

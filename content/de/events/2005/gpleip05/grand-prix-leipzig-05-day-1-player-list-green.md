@@ -2,7 +2,6 @@
 id: tdh5v5bn
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-day-1-player-list-green
 title: Grand Prix Leipzig 05 - Day 1 Player List (Green)
 published: null
 column_slug: null

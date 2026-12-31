@@ -2,7 +2,6 @@
 id: mrprn3gw
 kind: event
 lang: en
-path: /en/events/2016/legacy-constructed-league-2016-03-18/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-03-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7nd1geap
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-14-grand-prix-indianapolis-event-information
 title: Grand Prix Indianapolis Event Information
 published: '2012-11-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 95tys4ve
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-11-extended-white-weenie
 title: Extended White Weenie
 published: '2010-02-11'
 column_slug: feature

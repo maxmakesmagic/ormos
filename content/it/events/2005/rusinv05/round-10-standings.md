@@ -2,7 +2,6 @@
 id: b6yjb3d0
 kind: event
 lang: it
-path: /it/events/2005/rusinv05/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

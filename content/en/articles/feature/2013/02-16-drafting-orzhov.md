@@ -2,7 +2,6 @@
 id: s9p8ehr8
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-16-drafting-orzhov
 title: Drafting Orzhov
 published: '2013-02-16'
 column_slug: feature

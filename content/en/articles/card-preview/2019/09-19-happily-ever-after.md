@@ -2,7 +2,6 @@
 id: 5t10pj8z
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/09-19-happily-ever-after
 title: Happily Ever After
 published: '2019-09-19'
 column_slug: card-preview

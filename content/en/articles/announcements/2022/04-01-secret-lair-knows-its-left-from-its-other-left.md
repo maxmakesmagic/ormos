@@ -2,7 +2,6 @@
 id: d61sa7hg
 kind: article
 lang: en
-path: /en/articles/announcements/2022/04-01-secret-lair-knows-its-left-from-its-other-left
 title: Secret Lair Knows Its Left from Its Other Left
 published: '2022-04-01'
 column_slug: announcements

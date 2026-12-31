@@ -2,7 +2,6 @@
 id: xybtgn09
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/ptq-houston-top-8-decks
 title: PTQ Houston Top 8 Decks
 published: null
 column_slug: null

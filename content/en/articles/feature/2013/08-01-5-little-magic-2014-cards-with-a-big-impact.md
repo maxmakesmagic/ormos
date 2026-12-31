@@ -2,7 +2,6 @@
 id: 5jzdhwh8
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-5-little-magic-2014-cards-with-a-big-impact
 title: 5 Little Magic 2014 Cards with a Big Impact
 published: '2013-08-01'
 column_slug: feature

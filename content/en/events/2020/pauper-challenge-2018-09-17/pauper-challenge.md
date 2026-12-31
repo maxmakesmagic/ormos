@@ -2,7 +2,6 @@
 id: kjyq512k
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2018-09-17/pauper-challenge
 title: Pauper Challenge
 published: '2018-09-17'
 column_slug: null

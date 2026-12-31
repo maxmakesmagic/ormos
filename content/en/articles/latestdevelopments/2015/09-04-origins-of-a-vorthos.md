@@ -2,7 +2,6 @@
 id: t1pbtryv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/09-04-origins-of-a-vorthos
 title: Origins of a Vorthos
 published: '2015-09-04'
 column_slug: latestdevelopments

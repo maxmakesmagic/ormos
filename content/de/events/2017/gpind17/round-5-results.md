@@ -2,7 +2,6 @@
 id: 0n2ktgw5
 kind: event
 lang: de
-path: /de/events/2017/gpind17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-08-26'
 column_slug: null

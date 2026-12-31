@@ -2,7 +2,6 @@
 id: bvwk2zfx
 kind: article
 lang: en
-path: /en/articles/arcana/2007/02-14-logo-and-symbol
 title: Logo and Symbol
 published: '2007-02-14'
 column_slug: arcana

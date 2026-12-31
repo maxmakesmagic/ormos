@@ -2,7 +2,6 @@
 id: j9xfjgfq
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/02-20-pro-toursan-diego-top-8-decks
 title: Pro Tour–San Diego Top 8 Decks
 published: '2010-02-20'
 column_slug: event-coverage

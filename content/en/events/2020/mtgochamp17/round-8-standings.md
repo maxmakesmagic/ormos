@@ -2,7 +2,6 @@
 id: yrmr6nj3
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2018-02-28'
 column_slug: null

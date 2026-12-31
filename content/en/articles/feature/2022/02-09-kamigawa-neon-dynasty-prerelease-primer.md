@@ -2,7 +2,6 @@
 id: 2g3fp0y0
 kind: article
 lang: en
-path: /en/articles/feature/2022/02-09-kamigawa-neon-dynasty-prerelease-primer
 title: 'Kamigawa: Neon Dynasty Prerelease Primer'
 published: '2022-02-09'
 column_slug: feature

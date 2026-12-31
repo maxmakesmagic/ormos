@@ -2,7 +2,6 @@
 id: fm7n8bxe
 kind: article
 lang: en
-path: /en/articles/arcana/2009/02-05-the-gravity-feed
 title: The Gravity Feed
 published: '2009-02-05'
 column_slug: arcana

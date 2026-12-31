@@ -2,7 +2,6 @@
 id: 7fj817tz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/04-23-standing-still-in-front-of-the-mirari
 title: Standing Still in Front of the Mirari
 published: '2002-04-23'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 58sdprdq
 kind: article
 lang: en
-path: /en/articles/feature/2016/04-12-five-tips-for-advanced-sealed-deck-building
 title: Five Tips for Advanced Sealed Deck Building
 published: '2016-04-12'
 column_slug: feature

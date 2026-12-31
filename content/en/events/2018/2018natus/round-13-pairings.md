@@ -2,7 +2,6 @@
 id: jg5wbczd
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-13-pairings
 title: Round 13 Pairings
 published: '2018-07-01'
 column_slug: null

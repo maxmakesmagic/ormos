@@ -2,7 +2,6 @@
 id: 45c74ene
 kind: event
 lang: it
-path: /it/events/2004/itnat04/decks-deck-breakdown-2
 title: 'Decks: Deck Breakdown'
 published: null
 column_slug: null

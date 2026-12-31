@@ -2,7 +2,6 @@
 id: g8wjmf0w
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/04-20-announcing-community-super-league
 title: Announcing Community Super League
 published: '2016-04-20'
 column_slug: magiconline

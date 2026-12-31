@@ -2,7 +2,6 @@
 id: 2nxv2brt
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2015/09-02-2001-grand-prix-kobe-coverage
 title: 2001 Grand Prix Kobe Coverage
 published: '2015-09-02'
 column_slug: event-coverage

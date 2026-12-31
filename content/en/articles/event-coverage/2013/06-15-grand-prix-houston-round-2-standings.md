@@ -2,7 +2,6 @@
 id: 9fp1763w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-15-grand-prix-houston-round-2-standings
 title: Grand Prix Houston Round 2 Standings
 published: '2013-06-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9c3hfpdb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-gateway-round-4-dario-minieri-vs-ben-seck
 title: 'Gateway Round 4: Dario Minieri vs. Ben Seck'
 published: '2003-01-17'
 column_slug: event-coverage

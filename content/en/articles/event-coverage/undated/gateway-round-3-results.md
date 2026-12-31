@@ -2,7 +2,6 @@
 id: 4jkerv0a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-3-results
 title: Gateway Round 3 Results
 published: null
 column_slug: event-coverage

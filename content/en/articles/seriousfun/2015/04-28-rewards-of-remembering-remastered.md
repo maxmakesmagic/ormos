@@ -2,7 +2,6 @@
 id: 9xds7f4y
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/04-28-rewards-of-remembering-remastered
 title: Rewards of Remembering Remastered
 published: '2015-04-28'
 column_slug: seriousfun

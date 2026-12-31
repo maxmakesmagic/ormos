@@ -2,7 +2,6 @@
 id: 6fzfnbt6
 kind: event
 lang: en
-path: /en/events/2013/gpoak13/day-2-coverage-of-grand-prix-oakland
 title: Day 2 Coverage of Grand Prix Oakland
 published: '2013-08-25'
 column_slug: null

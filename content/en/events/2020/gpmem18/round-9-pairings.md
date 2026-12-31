@@ -2,7 +2,6 @@
 id: 3sf13hxt
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 62bt2kwc
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/illuminati-vs-les-plus-class
 title: '準決勝: Illuminati vs. Les Plus Class'
 published: null
 column_slug: event-coverage

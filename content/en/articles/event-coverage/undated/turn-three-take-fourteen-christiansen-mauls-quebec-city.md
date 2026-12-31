@@ -2,7 +2,6 @@
 id: hecbnxzj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/turn-three-take-fourteen-christiansen-mauls-quebec-city
 title: Turn Three, Take Fourteen! Christiansen Mauls Quebec City
 published: null
 column_slug: event-coverage

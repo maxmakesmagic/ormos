@@ -2,7 +2,6 @@
 id: 6vw9w8yd
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-18-round-7-pairings
 title: Round 7 Pairings
 published: '2015-12-18'
 column_slug: event-coverage

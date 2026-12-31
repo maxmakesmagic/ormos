@@ -2,7 +2,6 @@
 id: mv49n7ph
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/08-19-standard-jeskai-tempo
 title: Standard Jeskai Tempo
 published: '2015-08-19'
 column_slug: daily-deck

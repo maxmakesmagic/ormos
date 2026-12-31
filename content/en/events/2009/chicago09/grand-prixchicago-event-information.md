@@ -2,7 +2,6 @@
 id: 13r03j2a
 kind: event
 lang: en
-path: /en/events/2009/chicago09/grand-prixchicago-event-information
 title: Grand Prix–Chicago Event Information
 published: '2009-01-28'
 column_slug: null

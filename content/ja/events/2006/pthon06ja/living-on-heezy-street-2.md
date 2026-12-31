@@ -2,7 +2,6 @@
 id: 3r7s6r0d
 kind: event
 lang: ja
-path: /ja/events/2006/pthon06ja/living-on-heezy-street-2
 title: Living on Heezy Street
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: gyrw8px2
 kind: event
 lang: en
-path: /en/events/2012/gpmel12/grand-prix-melbourne-round-10-standings
 title: Grand Prix Melbourne Round 10 Standings
 published: '2012-03-30'
 column_slug: null

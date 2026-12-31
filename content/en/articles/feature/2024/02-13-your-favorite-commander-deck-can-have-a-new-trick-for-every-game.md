@@ -2,7 +2,6 @@
 id: m7fzwqr8
 kind: article
 lang: en
-path: /en/articles/feature/2024/02-13-your-favorite-commander-deck-can-have-a-new-trick-for-every-game
 title: Your Favorite Commander Deck Can Have a New Trick for Every Game
 published: '2024-02-13'
 column_slug: feature

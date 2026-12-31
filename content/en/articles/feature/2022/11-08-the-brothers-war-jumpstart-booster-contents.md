@@ -2,7 +2,6 @@
 id: pbr5s7dt
 kind: article
 lang: en
-path: /en/articles/feature/2022/11-08-the-brothers-war-jumpstart-booster-contents
 title: The Brothers' War Jumpstart Booster Contents
 published: '2022-11-08'
 column_slug: feature

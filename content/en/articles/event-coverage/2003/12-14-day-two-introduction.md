@@ -2,7 +2,6 @@
 id: cgk64vv1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-day-two-introduction
 title: Day Two Introduction
 published: '2003-12-14'
 column_slug: event-coverage

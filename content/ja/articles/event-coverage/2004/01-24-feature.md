@@ -2,7 +2,6 @@
 id: env2tr4w
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/01-24-feature
 title: Feature
 published: '2004-01-24'
 column_slug: event-coverage

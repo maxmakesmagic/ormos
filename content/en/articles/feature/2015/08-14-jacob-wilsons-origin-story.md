@@ -2,7 +2,6 @@
 id: mgg4h6ah
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-14-jacob-wilsons-origin-story
 title: Jacob Wilson's Origin Story
 published: '2015-08-14'
 column_slug: feature

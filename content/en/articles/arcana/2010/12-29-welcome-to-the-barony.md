@@ -2,7 +2,6 @@
 id: q182dhpv
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-29-welcome-to-the-barony
 title: Welcome to the Barony
 published: '2010-12-29'
 column_slug: arcana

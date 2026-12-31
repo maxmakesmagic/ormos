@@ -2,7 +2,6 @@
 id: btpw0gc6
 kind: deck
 lang: en
-path: /en/decks/standard-grand-prix-richmond-trial-decklists-btpw0gc6
 title: Standard Grand Prix Richmond Trial Decklists
 published: 2017-05-06
 event_code: null

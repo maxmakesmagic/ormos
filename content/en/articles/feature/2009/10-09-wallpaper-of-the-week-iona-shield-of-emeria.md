@@ -2,7 +2,6 @@
 id: 14cnp8e8
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-09-wallpaper-of-the-week-iona-shield-of-emeria
 title: 'Wallpaper of the Week: Iona, Shield of Emeria'
 published: '2009-10-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: crmw0z0h
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/06-28-making-history
 title: Making History
 published: '2013-06-28'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 2a8703hw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-12-round-4-results
 title: ROUND 4 RESULTS
 published: '2015-09-12'
 column_slug: event-coverage

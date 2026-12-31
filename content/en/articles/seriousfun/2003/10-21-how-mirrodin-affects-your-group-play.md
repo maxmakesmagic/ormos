@@ -2,7 +2,6 @@
 id: w6k5tb8v
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/10-21-how-mirrodin-affects-your-group-play
 title: How Mirrodin Affects Your Group Play
 published: '2003-10-21'
 column_slug: seriousfun

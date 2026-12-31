@@ -2,7 +2,6 @@
 id: caydcf1v
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-9-standings
 title: Round 9 Standings
 published: '2010-09-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8cmv1tzr
 kind: event
 lang: en
-path: /en/events/2005/usnat05/top-constructed-decks
 title: Top Constructed Decks
 published: '2005-08-12'
 column_slug: null

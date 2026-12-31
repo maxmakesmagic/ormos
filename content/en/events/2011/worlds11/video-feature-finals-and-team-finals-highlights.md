@@ -2,7 +2,6 @@
 id: y52a13e1
 kind: event
 lang: en
-path: /en/events/2011/worlds11/video-feature-finals-and-team-finals-highlights
 title: 'Video Feature: Finals and Team Finals Highlights'
 published: '2011-11-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mszf3wka
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-alphabetaunlimited-com-vs-potato-nation
 title: 'Round 5: AlphaBetaUnlimited.com vs. Potato Nation'
 published: null
 column_slug: event-coverage

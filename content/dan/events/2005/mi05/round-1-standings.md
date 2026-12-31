@@ -2,7 +2,6 @@
 id: y26e9991
 kind: event
 lang: dan
-path: /dan/events/2005/mi05/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: npkcsykd
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/5-vs
 title: 'ラウンド 5: 村上 裕樹 vs. 岡本 尋'
 published: null
 column_slug: null

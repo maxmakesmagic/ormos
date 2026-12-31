@@ -2,7 +2,6 @@
 id: vnjxax27
 kind: article
 lang: ja
-path: /ja/articles/feature/2000/01-01-draft-2-loafing-giants-vs-voice-of-soul
 title: 'Draft 2: Loafing Giants VS Voice of Soul'
 published: '2000-01-01'
 column_slug: feature

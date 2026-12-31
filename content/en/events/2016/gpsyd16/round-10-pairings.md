@@ -2,7 +2,6 @@
 id: hsf7714c
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-07-31'
 column_slug: null

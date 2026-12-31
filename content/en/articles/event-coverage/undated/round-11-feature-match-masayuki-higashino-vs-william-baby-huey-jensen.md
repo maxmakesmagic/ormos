@@ -2,7 +2,6 @@
 id: 7rr6x1cm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-feature-match-masayuki-higashino-vs-william-baby-huey-jensen
 title: 'Round 11 Feature Match: Masayuki Higashino vs. William "Baby Huey" Jensen'
 published: null
 column_slug: event-coverage

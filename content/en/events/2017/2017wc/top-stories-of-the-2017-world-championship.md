@@ -2,7 +2,6 @@
 id: 6mmwh2k0
 kind: event
 lang: en
-path: /en/events/2017/2017wc/top-stories-of-the-2017-world-championship
 title: Top Stories of the 2017 World Championship
 published: '2017-10-08'
 column_slug: null

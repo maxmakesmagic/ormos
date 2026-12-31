@@ -2,7 +2,6 @@
 id: 5wtx3bd7
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-10-04'
 column_slug: null

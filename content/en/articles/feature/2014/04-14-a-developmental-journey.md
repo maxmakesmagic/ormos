@@ -2,7 +2,6 @@
 id: v5rzycs7
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-14-a-developmental-journey
 title: A Developmental Journey
 published: '2014-04-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xn65j4hg
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-round-11-pairings-2
 title: ROUND 11 PAIRINGS
 published: '2013-08-01'
 column_slug: feature

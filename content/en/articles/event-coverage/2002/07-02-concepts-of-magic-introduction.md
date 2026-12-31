@@ -2,7 +2,6 @@
 id: ez1wcfq4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-02-concepts-of-magic-introduction
 title: 'Concepts of Magic: Introduction'
 published: '2002-07-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rnph0tef
 kind: event
 lang: es
-path: /es/events/2004/spnat04/live-coverage-of-2004-spain-nationals-43
 title: Live Coverage of 2004 Spain Nationals
 published: null
 column_slug: null

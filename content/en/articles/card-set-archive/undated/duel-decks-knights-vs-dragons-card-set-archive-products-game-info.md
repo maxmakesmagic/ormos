@@ -2,7 +2,6 @@
 id: 81bs4bcn
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/duel-decks-knights-vs-dragons-card-set-archive-products-game-info
 title: 'DUEL DECKS: KNIGHTS VS. DRAGONS - CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
 column_slug: card-set-archive

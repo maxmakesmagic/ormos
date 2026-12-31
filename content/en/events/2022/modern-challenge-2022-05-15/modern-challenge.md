@@ -2,7 +2,6 @@
 id: z1pavqk3
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2022-05-15/modern-challenge
 title: Modern Challenge
 published: '2022-05-15'
 column_slug: null

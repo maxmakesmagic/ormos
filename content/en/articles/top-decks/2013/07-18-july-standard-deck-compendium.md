@@ -2,7 +2,6 @@
 id: mst6byke
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/07-18-july-standard-deck-compendium
 title: July Standard Deck Compendium
 published: '2013-07-18'
 column_slug: top-decks

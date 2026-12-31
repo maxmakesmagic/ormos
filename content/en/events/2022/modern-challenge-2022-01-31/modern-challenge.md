@@ -2,7 +2,6 @@
 id: s8pvbmtd
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2022-01-31/modern-challenge
 title: Modern Challenge
 published: '2022-01-31'
 column_slug: null

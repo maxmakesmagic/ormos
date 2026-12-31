@@ -2,7 +2,6 @@
 id: j7fct1j0
 kind: event
 lang: en
-path: /en/events/2012/wmc12/world-magic-cup-2012-stage-1-round-3-team-standings
 title: World Magic Cup 2012 Stage 1 Round 3 Team Standings
 published: '2012-08-18'
 column_slug: null

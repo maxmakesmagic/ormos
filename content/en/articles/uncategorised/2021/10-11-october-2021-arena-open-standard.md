@@ -2,7 +2,6 @@
 id: 4pzjp4e8
 kind: article
 lang: en
-path: /en/articles/uncategorised/2021/10-11-october-2021-arena-open-standard
 title: 'October 2021 Arena Open: Standard'
 published: '2021-10-11'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: vpe20n1a
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/round-5-results
 title: ROUND 5 RESULTS
 published: '2018-02-28'
 column_slug: null

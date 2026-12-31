@@ -2,7 +2,6 @@
 id: 09sy6805
 kind: event
 lang: nob
-path: /nob/events/2008/gpatl08/standings-round-6
 title: Standings Round 6
 published: '2008-10-18'
 column_slug: null

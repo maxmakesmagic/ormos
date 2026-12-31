@@ -2,7 +2,6 @@
 id: wbmzz3jm
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/round-10-phoenix-foundation-vs-hobby-one
 title: 'Round 10: Phoenix Foundation vs. Hobby One'
 published: null
 column_slug: null

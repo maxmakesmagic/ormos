@@ -2,7 +2,6 @@
 id: 0taxkg4x
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2022-06-11/legacy-league
 title: Legacy League
 published: '2022-06-11'
 column_slug: null

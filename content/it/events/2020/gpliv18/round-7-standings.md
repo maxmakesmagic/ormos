@@ -2,7 +2,6 @@
 id: ywdfrryq
 kind: event
 lang: it
-path: /it/events/2020/gpliv18/round-7-standings
 title: Round 7 Standings
 published: '2018-12-06'
 column_slug: null

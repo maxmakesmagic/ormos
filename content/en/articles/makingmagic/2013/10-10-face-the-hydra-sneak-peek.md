@@ -2,7 +2,6 @@
 id: zgf4tn34
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/10-10-face-the-hydra-sneak-peek
 title: Face the Hydra Sneak Peek
 published: '2013-10-10'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: h4sce3xs
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-26-core-set-2021-mastery-details
 title: Core Set 2021 Mastery Details
 published: '2020-06-26'
 column_slug: feature

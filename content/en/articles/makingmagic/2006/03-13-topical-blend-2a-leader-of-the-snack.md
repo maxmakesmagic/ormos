@@ -2,7 +2,6 @@
 id: 7fc3z2af
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/03-13-topical-blend-2a-leader-of-the-snack
 title: 'Topical Blend #2a - Leader Of The Snack'
 published: '2006-03-13'
 column_slug: makingmagic

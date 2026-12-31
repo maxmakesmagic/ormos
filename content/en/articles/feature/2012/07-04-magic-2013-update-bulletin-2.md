@@ -2,7 +2,6 @@
 id: 8t8nehzx
 kind: article
 lang: en
-path: /en/articles/feature/2012/07-04-magic-2013-update-bulletin-2
 title: Magic 2013 Update Bulletin
 published: '2012-07-04'
 column_slug: feature

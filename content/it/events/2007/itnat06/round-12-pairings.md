@@ -2,7 +2,6 @@
 id: wmk3mte8
 kind: event
 lang: it
-path: /it/events/2007/itnat06/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6tj9nred
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-feature-match-alphabetaunlimited-com-vs-potato-nation
 title: 'Round 1 Feature Match: AlphaBetaUnlimited.com vs. Potato Nation'
 published: null
 column_slug: event-coverage

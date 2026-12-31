@@ -2,7 +2,6 @@
 id: gnwdbfzq
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/08-08-old-least-favourites
 title: Old Least Favourites
 published: '2007-08-08'
 column_slug: houseofcards

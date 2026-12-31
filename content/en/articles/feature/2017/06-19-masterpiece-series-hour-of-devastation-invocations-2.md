@@ -2,7 +2,6 @@
 id: ptd2ekj1
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-19-masterpiece-series-hour-of-devastation-invocations-2
 title: 'Masterpiece Series: Hour of Devastation Invocations'
 published: '2017-06-19'
 column_slug: feature

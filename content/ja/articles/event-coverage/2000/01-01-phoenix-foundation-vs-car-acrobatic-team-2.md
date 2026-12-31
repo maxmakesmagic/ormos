@@ -2,7 +2,6 @@
 id: q6y57k1n
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-phoenix-foundation-vs-car-acrobatic-team-2
 title: '準決勝ロチェスタードラフト: Phoenix Foundation vs. Car Acrobatic Team'
 published: '2000-01-01'
 column_slug: event-coverage

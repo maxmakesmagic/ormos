@@ -2,7 +2,6 @@
 id: pm2ddnfd
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/10-10-the-flavor-of-tribals
 title: The Flavor of Tribals
 published: '2007-10-10'
 column_slug: savortheflavor

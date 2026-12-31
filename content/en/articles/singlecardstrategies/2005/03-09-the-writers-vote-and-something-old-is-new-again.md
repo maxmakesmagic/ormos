@@ -2,7 +2,6 @@
 id: qk78vm8h
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/03-09-the-writers-vote-and-something-old-is-new-again
 title: The Writer’s Vote and Something Old is New Again
 published: '2005-03-09'
 column_slug: singlecardstrategies

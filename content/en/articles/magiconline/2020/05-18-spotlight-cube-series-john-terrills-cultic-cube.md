@@ -2,7 +2,6 @@
 id: aqpe89tr
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/05-18-spotlight-cube-series-john-terrills-cultic-cube
 title: Spotlight Cube Series – John Terrill's Cultic Cube
 published: '2020-05-18'
 column_slug: magiconline

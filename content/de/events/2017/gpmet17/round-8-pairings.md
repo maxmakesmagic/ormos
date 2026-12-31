@@ -2,7 +2,6 @@
 id: ndjcw9sn
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-08-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: re12sjkj
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/group-1-round-7-pairings
 title: GROUP 1, ROUND 7 PAIRINGS
 published: '2014-12-13'
 column_slug: null

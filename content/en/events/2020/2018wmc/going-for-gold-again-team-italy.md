@@ -2,7 +2,6 @@
 id: s6m8bkgy
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/going-for-gold-again-team-italy
 title: 'Going for Gold Again: Team Italy'
 published: '2018-12-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3g5en0yp
 kind: article
 lang: en
-path: /en/articles/arcana/2004/05-20-the-dealt-damage-deals
 title: The Dealt Damage Deals
 published: '2004-05-20'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: qzcxz81x
 kind: article
 lang: en
-path: /en/articles/feature/undated/magicthegathering-com-archives
 title: Magicthegathering.com Archives
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 43zmwb02
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/03-06-charge-of-the-boros-concerted-stubbornness
 title: 'Charge Of The Boros: Concerted Stubbornness'
 published: '2006-03-06'
 column_slug: buildingonabudget

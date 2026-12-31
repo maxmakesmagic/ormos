@@ -2,7 +2,6 @@
 id: ca5a467j
 kind: article
 lang: en
-path: /en/articles/arcana/2011/02-11-wallpaper-of-the-week-blightsteel-colossus
 title: 'Wallpaper of the Week: Blightsteel Colossus'
 published: '2011-02-11'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: xsfceq0m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-biasotti-vs-castro
 title: Round 12 Feature Match - Biasotti vs. Castro
 published: '2000-01-01'
 column_slug: event-coverage

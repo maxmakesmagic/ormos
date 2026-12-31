@@ -2,7 +2,6 @@
 id: gypssyn8
 kind: article
 lang: en
-path: /en/articles/wallpapers/2015/06-24-jace-vryns-prodigy
 title: Jace, Vryn's Prodigy
 published: '2015-06-24'
 column_slug: wallpapers

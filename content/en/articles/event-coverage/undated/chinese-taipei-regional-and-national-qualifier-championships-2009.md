@@ -2,7 +2,6 @@
 id: 9xsd8nw0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/chinese-taipei-regional-and-national-qualifier-championships-2009
 title: Chinese Taipei Regional and National Qualifier Championships 2009
 published: null
 column_slug: event-coverage

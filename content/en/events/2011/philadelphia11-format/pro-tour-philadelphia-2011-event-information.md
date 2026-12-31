@@ -2,7 +2,6 @@
 id: dmb5m283
 kind: event
 lang: en
-path: /en/events/2011/philadelphia11-format/pro-tour-philadelphia-2011-event-information
 title: Pro Tour Philadelphia 2011 Event Information
 published: null
 column_slug: null

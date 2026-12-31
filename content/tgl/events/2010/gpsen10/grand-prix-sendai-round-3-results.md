@@ -2,7 +2,6 @@
 id: pj3wtws2
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpsen10/grand-prix-sendai-round-3-results
 title: Grand Prix-Sendai Round 3 Results
 published: '2010-06-04'
 column_slug: null

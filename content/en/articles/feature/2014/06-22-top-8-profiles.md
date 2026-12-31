@@ -2,7 +2,6 @@
 id: 44gdj106
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-22-top-8-profiles
 title: Top 8 Profiles
 published: '2014-06-22'
 column_slug: feature

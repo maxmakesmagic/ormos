@@ -2,7 +2,6 @@
 id: 4q4srs6t
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2017-08-27'
 column_slug: null

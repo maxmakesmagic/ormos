@@ -2,7 +2,6 @@
 id: 661a16x5
 kind: event
 lang: en
-path: /en/events/2011/london11/grand-prix-london-2011-trials
 title: Grand Prix London 2011 Trials
 published: null
 column_slug: null

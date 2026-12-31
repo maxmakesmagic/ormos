@@ -2,7 +2,6 @@
 id: hmyf4v01
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/05-08-glittering-kavu
 title: Glittering Kavu
 published: '2013-05-08'
 column_slug: daily-deck

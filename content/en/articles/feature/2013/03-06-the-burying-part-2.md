@@ -2,7 +2,6 @@
 id: 60kvkzet
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-06-the-burying-part-2
 title: The Burying, Part 2
 published: '2013-03-06'
 column_slug: feature

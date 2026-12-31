@@ -2,7 +2,6 @@
 id: cmaejjxr
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/10-27-breeches-brazen-plunderer
 title: Breeches, Brazen Plunderer
 published: '2020-10-27'
 column_slug: card-preview

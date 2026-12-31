@@ -2,7 +2,6 @@
 id: q031e7tk
 kind: article
 lang: en
-path: /en/articles/feature/2006/06-12-coldsnap-worldwide-prerelease-locations-2
 title: Coldsnap Worldwide Prerelease Locations
 published: '2006-06-12'
 column_slug: feature

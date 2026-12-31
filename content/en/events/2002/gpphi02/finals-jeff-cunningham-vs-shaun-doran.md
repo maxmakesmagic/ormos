@@ -2,7 +2,6 @@
 id: kbq8571n
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/finals-jeff-cunningham-vs-shaun-doran
 title: 'Finals: Jeff Cunningham vs. Shaun Doran'
 published: null
 column_slug: null

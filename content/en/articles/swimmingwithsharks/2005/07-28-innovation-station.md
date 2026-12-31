@@ -2,7 +2,6 @@
 id: 3gxm06eq
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/07-28-innovation-station
 title: Innovation Station
 published: '2005-07-28'
 column_slug: swimmingwithsharks

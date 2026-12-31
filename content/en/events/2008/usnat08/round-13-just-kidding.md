@@ -2,7 +2,6 @@
 id: 3r1sw8ws
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-13-just-kidding
 title: 'Round 13: "Just Kidding."'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 16qhveaz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-13-grand-prix-atlantic-city-round-14-results
 title: Grand Prix Atlantic City Round 14 Results
 published: '2013-01-13'
 column_slug: event-coverage

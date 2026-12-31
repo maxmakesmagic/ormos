@@ -2,7 +2,6 @@
 id: d4tr4qks
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-19-round-2-bluff-master
 title: 'Round 2: "Bluff Master!"'
 published: '2006-10-19'
 column_slug: event-coverage

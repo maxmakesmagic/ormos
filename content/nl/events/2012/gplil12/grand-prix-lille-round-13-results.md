@@ -2,7 +2,6 @@
 id: m6gd2vn2
 kind: event
 lang: nl
-path: /nl/events/2012/gplil12/grand-prix-lille-round-13-results
 title: Grand Prix Lille Round 13 Results
 published: '2012-03-04'
 column_slug: null

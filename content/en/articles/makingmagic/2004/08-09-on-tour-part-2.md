@@ -2,7 +2,6 @@
 id: 8xqdgz66
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/08-09-on-tour-part-2
 title: On Tour, Part 2
 published: '2004-08-09'
 column_slug: makingmagic

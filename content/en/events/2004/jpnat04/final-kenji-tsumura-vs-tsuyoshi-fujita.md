@@ -2,7 +2,6 @@
 id: 0p0w7qqn
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/final-kenji-tsumura-vs-tsuyoshi-fujita
 title: 'Final: Kenji Tsumura vs. Tsuyoshi Fujita'
 published: null
 column_slug: null

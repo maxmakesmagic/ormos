@@ -2,7 +2,6 @@
 id: 6mgpw2k2
 kind: event
 lang: it
-path: /it/events/2009/ptaus09/2009-pro-touraustin-final-standings
 title: '2009 Pro Tour–Austin: Final Standings'
 published: '2009-10-17'
 column_slug: null

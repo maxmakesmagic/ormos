@@ -2,7 +2,6 @@
 id: bzfvj0pd
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-04-17'
 column_slug: null

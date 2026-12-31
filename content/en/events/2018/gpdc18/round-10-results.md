@@ -2,7 +2,6 @@
 id: 3w0h64z1
 kind: event
 lang: en
-path: /en/events/2018/gpdc18/round-10-results
 title: Round 10 Results
 published: '2018-05-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z3fcg65w
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/12-03-buy-one-get-one-free
 title: Buy One; Get One Free!
 published: '2012-12-03'
 column_slug: daily-deck

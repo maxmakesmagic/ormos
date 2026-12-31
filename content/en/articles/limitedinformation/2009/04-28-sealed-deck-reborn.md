@@ -2,7 +2,6 @@
 id: 19gbwn74
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/04-28-sealed-deck-reborn
 title: Sealed Deck Reborn
 published: '2009-04-28'
 column_slug: limitedinformation

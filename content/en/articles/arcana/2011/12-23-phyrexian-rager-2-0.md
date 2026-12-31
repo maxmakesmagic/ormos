@@ -2,7 +2,6 @@
 id: hf7fj2mt
 kind: article
 lang: en
-path: /en/articles/arcana/2011/12-23-phyrexian-rager-2-0
 title: Phyrexian Rager 2.0
 published: '2011-12-23'
 column_slug: arcana

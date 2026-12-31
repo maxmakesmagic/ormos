@@ -2,7 +2,6 @@
 id: 6s9k1hf9
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/06-28-round-5-pairings
 title: Round 5 Pairings
 published: '2008-06-28'
 column_slug: event-coverage

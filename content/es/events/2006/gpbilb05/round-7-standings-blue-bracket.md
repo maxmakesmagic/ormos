@@ -2,7 +2,6 @@
 id: w4394qdj
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-7-standings-blue-bracket
 title: Round 7 Standings (Blue Bracket)
 published: null
 column_slug: null

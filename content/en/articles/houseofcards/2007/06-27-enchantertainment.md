@@ -2,7 +2,6 @@
 id: vpckxs87
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/06-27-enchantertainment
 title: Enchantertainment
 published: '2007-06-27'
 column_slug: houseofcards

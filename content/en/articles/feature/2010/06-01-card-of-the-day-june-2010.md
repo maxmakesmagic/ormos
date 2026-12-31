@@ -2,7 +2,6 @@
 id: pvsjfkzj
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-01-card-of-the-day-june-2010
 title: Card of the Day - June, 2010
 published: '2010-06-01'
 column_slug: feature

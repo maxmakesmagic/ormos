@@ -2,7 +2,6 @@
 id: 5zffd2kz
 kind: event
 lang: en
-path: /en/events/2018/pt25a/round-1-results
 title: Round 1 Results
 published: '2018-08-02'
 column_slug: null

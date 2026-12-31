@@ -2,7 +2,6 @@
 id: jvnat4ev
 kind: event
 lang: es
-path: /es/articles/event-coverage/2009/11-20-2009-world-championships-round-7-pairings
 title: '2009 World Championships: Round 7 Pairings'
 published: '2009-11-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3122ttgm
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/01-28-ill-besieging-you-in-philly
 title: I'll Besieging You in Philly
 published: '2011-01-28'
 column_slug: theweekthatwas

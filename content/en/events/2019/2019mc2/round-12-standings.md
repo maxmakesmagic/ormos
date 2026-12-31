@@ -2,7 +2,6 @@
 id: y4psm47r
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/round-12-standings
 title: Round 12 Standings
 published: '2019-04-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 34xa1009
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-something-to-do-louisville-kentucky
 title: 'Scars of Mirrodin Game Day: Something To Do, Louisville, Kentucky'
 published: '2010-11-01'
 column_slug: event-coverage

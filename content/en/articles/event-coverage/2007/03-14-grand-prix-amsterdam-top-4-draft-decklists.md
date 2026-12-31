@@ -2,7 +2,6 @@
 id: 2jj4fnfe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-14-grand-prix-amsterdam-top-4-draft-decklists
 title: 'Grand Prix Amsterdam: Top 4 Draft Decklists'
 published: '2007-03-14'
 column_slug: event-coverage

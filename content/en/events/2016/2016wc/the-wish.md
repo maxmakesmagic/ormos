@@ -2,7 +2,6 @@
 id: gch1jxfw
 kind: event
 lang: en
-path: /en/events/2016/2016wc/the-wish
 title: The Wish
 published: '2016-09-01'
 column_slug: null

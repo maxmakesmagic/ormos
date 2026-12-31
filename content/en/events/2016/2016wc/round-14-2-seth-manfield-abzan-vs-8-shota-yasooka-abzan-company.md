@@ -2,7 +2,6 @@
 id: fsbstgpy
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-14-2-seth-manfield-abzan-vs-8-shota-yasooka-abzan-company
 title: 'Round 14: (2) Seth Manfield (Abzan) vs. (8) Shota Yasooka (Abzan Company)'
 published: '2016-09-03'
 column_slug: null

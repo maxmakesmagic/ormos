@@ -2,7 +2,6 @@
 id: 21j12vf4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-2-bob-maher-jr
 title: 'Draft 2: Bob Maher, Jr.'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: k0pvetf9
 kind: article
 lang: en
-path: /en/articles/feature/2000/06-04-tournaments-in-west-virginia-and-the-dci
 title: Tournaments in West Virginia and the DCI
 published: '2000-06-04'
 column_slug: feature

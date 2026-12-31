@@ -2,7 +2,6 @@
 id: 47xn6184
 kind: article
 lang: en
-path: /en/articles/arcana/2009/03-12-alara-reborn-fat-packaging
 title: Alara Reborn Fat Packaging
 published: '2009-03-12'
 column_slug: arcana

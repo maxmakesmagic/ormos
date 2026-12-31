@@ -2,7 +2,6 @@
 id: 7rm3day7
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/06-24-adventures-in-forgotten-realms-mastery-details
 title: Adventures in Forgotten Realms Mastery Details
 published: '2021-06-24'
 column_slug: mtg-arena

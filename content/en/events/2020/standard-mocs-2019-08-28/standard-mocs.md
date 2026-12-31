@@ -2,7 +2,6 @@
 id: 3sdn3eg6
 kind: event
 lang: en
-path: /en/events/2020/standard-mocs-2019-08-28/standard-mocs
 title: Standard MOCS
 published: '2019-08-28'
 column_slug: null

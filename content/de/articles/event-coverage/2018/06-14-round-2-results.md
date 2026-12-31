@@ -2,7 +2,6 @@
 id: w2w8qde6
 kind: event
 lang: de
-path: /de/articles/event-coverage/2018/06-14-round-2-results
 title: Round 2 Results
 published: '2018-06-14'
 column_slug: event-coverage

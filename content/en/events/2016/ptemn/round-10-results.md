@@ -2,7 +2,6 @@
 id: m40g5s0y
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-08-06'
 column_slug: null

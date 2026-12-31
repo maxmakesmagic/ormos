@@ -2,7 +2,6 @@
 id: r0m1p1rm
 kind: event
 lang: tgl
-path: /tgl/events/2003/jpfin02/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

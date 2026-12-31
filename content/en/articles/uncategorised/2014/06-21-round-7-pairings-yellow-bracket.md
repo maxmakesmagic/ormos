@@ -2,7 +2,6 @@
 id: gwhraf64
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-21-round-7-pairings-yellow-bracket
 title: ROUND 7 PAIRINGS - YELLOW BRACKET
 published: '2014-06-21'
 column_slug: uncategorised

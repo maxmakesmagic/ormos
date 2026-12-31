@@ -2,7 +2,6 @@
 id: mvaaqfp5
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-9-pairings-by-table
 title: Round 9 Pairings (by Table)
 published: null
 column_slug: event-coverage

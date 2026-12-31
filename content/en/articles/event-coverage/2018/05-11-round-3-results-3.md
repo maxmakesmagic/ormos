@@ -2,7 +2,6 @@
 id: zw1j1a2a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-11-round-3-results-3
 title: Round 3 Results
 published: '2018-05-11'
 column_slug: event-coverage

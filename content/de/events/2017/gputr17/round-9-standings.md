@@ -2,7 +2,6 @@
 id: ey39j7zn
 kind: event
 lang: de
-path: /de/events/2017/gputr17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-02-25'
 column_slug: null

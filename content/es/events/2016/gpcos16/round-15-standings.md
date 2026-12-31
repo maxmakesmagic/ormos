@@ -2,7 +2,6 @@
 id: 1x1qmed7
 kind: event
 lang: es
-path: /es/events/2016/gpcos16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-06-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zdw6fbbp
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

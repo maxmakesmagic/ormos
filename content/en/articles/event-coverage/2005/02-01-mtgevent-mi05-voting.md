@@ -2,7 +2,6 @@
 id: bw36gaag
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/02-01-mtgevent-mi05-voting
 title: mtgevent_mi05_voting
 published: '2005-02-01'
 column_slug: event-coverage

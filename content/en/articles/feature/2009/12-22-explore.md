@@ -2,7 +2,6 @@
 id: 882z2mwq
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-22-explore
 title: Explore
 published: '2009-12-22'
 column_slug: feature

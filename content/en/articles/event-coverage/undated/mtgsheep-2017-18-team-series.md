@@ -2,7 +2,6 @@
 id: qtfg4qd3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mtgsheep-2017-18-team-series
 title: MTGSheep | 2017-18 Team Series
 published: null
 column_slug: event-coverage

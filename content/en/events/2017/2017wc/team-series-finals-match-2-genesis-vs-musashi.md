@@ -2,7 +2,6 @@
 id: xg8m79e7
 kind: event
 lang: en
-path: /en/events/2017/2017wc/team-series-finals-match-2-genesis-vs-musashi
 title: 'Team Series Finals Match #2: Genesis vs. Musashi'
 published: '2017-10-08'
 column_slug: null

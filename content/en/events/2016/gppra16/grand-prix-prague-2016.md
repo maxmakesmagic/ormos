@@ -2,7 +2,6 @@
 id: 26hspndt
 kind: event
 lang: en
-path: /en/events/2016/gppra16/grand-prix-prague-2016
 title: GRAND PRIX PRAGUE 2016
 published: null
 column_slug: null

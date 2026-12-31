@@ -2,7 +2,6 @@
 id: 3tqzqk2s
 kind: event
 lang: es
-path: /es/events/2006/gpbeij05/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

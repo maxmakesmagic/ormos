@@ -2,7 +2,6 @@
 id: pycpzd6k
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gutierrez-seizes-victory-in-fort-worth
 title: Gutierrez Seizes Victory in Fort Worth!
 published: null
 column_slug: event-coverage

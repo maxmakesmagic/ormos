@@ -2,7 +2,6 @@
 id: gkr6fjtg
 kind: event
 lang: de
-path: /de/events/2005/gpmin05/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

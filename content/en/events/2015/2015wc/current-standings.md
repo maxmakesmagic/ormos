@@ -2,7 +2,6 @@
 id: x03sqy12
 kind: event
 lang: en
-path: /en/events/2015/2015wc/current-standings
 title: CURRENT STANDINGS
 published: '2015-08-27'
 column_slug: null

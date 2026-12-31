@@ -2,7 +2,6 @@
 id: j7rdp6ec
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-17-round-1-results
 title: ROUND 1 RESULTS
 published: '2017-06-17'
 column_slug: event-coverage

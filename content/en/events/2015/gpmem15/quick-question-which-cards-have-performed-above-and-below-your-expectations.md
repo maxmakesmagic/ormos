@@ -2,7 +2,6 @@
 id: tb2j8wpr
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/quick-question-which-cards-have-performed-above-and-below-your-expectations
 title: 'Quick Question: Which Cards Have Performed Above and Below Your Expectations?'
 published: '2015-02-22'
 column_slug: null

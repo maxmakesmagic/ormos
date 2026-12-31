@@ -2,7 +2,6 @@
 id: 1czs7jgx
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/06-19-round-4-pairings
 title: Round 4 Pairings
 published: '2003-06-19'
 column_slug: event-coverage

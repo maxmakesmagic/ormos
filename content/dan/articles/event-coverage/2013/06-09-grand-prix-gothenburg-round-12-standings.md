@@ -2,7 +2,6 @@
 id: 55v6ccek
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2013/06-09-grand-prix-gothenburg-round-12-standings
 title: Grand Prix Gothenburg Round 12 Standings
 published: '2013-06-09'
 column_slug: event-coverage

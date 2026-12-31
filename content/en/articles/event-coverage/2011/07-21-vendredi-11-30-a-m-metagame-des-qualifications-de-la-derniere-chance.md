@@ -2,7 +2,6 @@
 id: 40t3ge6n
 kind: article
 lang: en
-path: /en/articles/event-coverage/2011/07-21-vendredi-11-30-a-m-metagame-des-qualifications-de-la-derniere-chance
 title: Vendredi, 11:30 a.m. - Metagame des qualifications de la dernière chance
 published: '2011-07-21'
 column_slug: event-coverage

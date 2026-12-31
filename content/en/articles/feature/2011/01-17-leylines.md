@@ -2,7 +2,6 @@
 id: 3p5wbttr
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-17-leylines
 title: Leylines!
 published: '2011-01-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: aq55917n
 kind: event
 lang: sna
-path: /sna/events/2005/jpnat05/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

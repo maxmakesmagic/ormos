@@ -2,7 +2,6 @@
 id: egb1gf85
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2015/12-16-round-3-results-by-player
 title: Round 3 Results (by Player)
 published: '2015-12-16'
 column_slug: event-coverage

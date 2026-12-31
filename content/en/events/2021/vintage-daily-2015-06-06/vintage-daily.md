@@ -2,7 +2,6 @@
 id: gfs440m1
 kind: event
 lang: en
-path: /en/events/2021/vintage-daily-2015-06-06/vintage-daily
 title: Vintage Daily
 published: '2015-06-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q1vd9h70
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/05-24-the-whole-haul
 title: The Whole Haul
 published: '2005-05-24'
 column_slug: limitedinformation

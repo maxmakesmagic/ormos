@@ -2,7 +2,6 @@
 id: rgvg2ykh
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/round-8-feature-match-vasilis-fatouros-vs-stefano-fiore
 title: 'Round 8 Feature Match: Vasilis Fatouros vs. Stefano Fiore'
 published: null
 column_slug: null

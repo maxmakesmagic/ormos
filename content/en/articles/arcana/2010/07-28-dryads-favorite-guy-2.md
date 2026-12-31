@@ -2,7 +2,6 @@
 id: z4t57vdm
 kind: article
 lang: en
-path: /en/articles/arcana/2010/07-28-dryads-favorite-guy-2
 title: Dryad's Favorite Guy
 published: '2010-07-28'
 column_slug: arcana

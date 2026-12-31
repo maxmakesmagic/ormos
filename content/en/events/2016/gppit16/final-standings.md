@@ -2,7 +2,6 @@
 id: v54re1ab
 kind: event
 lang: en
-path: /en/events/2016/gppit16/final-standings
 title: FINAL STANDINGS
 published: '2016-06-27'
 column_slug: null

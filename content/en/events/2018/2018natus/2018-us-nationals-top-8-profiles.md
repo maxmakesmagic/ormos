@@ -2,7 +2,6 @@
 id: jnyfdajm
 kind: event
 lang: en
-path: /en/events/2018/2018natus/2018-us-nationals-top-8-profiles
 title: 2018 US Nationals Top 8 Profiles
 published: '2018-07-01'
 column_slug: null

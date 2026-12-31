@@ -2,7 +2,6 @@
 id: tywvby8t
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-11-grand-prix-montreal-event-information
 title: Grand Prix Montréal Event Information
 published: '2011-07-11'
 column_slug: feature

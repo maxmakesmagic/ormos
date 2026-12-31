@@ -2,7 +2,6 @@
 id: mnwresva
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/10-19-grand-prix-louisville-2013-round-2-standings
 title: Grand Prix Louisville 2013 Round 2 Standings
 published: '2013-10-19'
 column_slug: event-coverage

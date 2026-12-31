@@ -2,7 +2,6 @@
 id: m3j93kr7
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2005/10-16-round-8-pairings
 title: Round 8 Pairings
 published: '2005-10-16'
 column_slug: event-coverage

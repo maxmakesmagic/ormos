@@ -2,7 +2,6 @@
 id: takq1mjq
 kind: event
 lang: en
-path: /en/events/2005/mi05/soh-secures-spot-in-magic-lore
 title: Soh Secures Spot in Magic Lore
 published: null
 column_slug: null

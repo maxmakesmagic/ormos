@@ -2,7 +2,6 @@
 id: 8p7p7t7d
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-02-08/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-02-08'
 column_slug: null

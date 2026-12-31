@@ -2,7 +2,6 @@
 id: b7ezq8d6
 kind: event
 lang: en
-path: /en/events/2018/gpsao18/day-1-highlights-of-grand-prix-sao-paulo-2018
 title: Day 1 Highlights of Grand Prix São Paulo 2018
 published: '2018-07-08'
 column_slug: null

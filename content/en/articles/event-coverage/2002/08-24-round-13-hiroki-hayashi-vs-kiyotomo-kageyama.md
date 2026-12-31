@@ -2,7 +2,6 @@
 id: 7c4tnpj4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-24-round-13-hiroki-hayashi-vs-kiyotomo-kageyama
 title: 'Round 13: Hiroki Hayashi vs. Kiyotomo Kageyama'
 published: '2002-08-24'
 column_slug: event-coverage

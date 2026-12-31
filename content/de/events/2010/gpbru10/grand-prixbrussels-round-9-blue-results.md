@@ -2,7 +2,6 @@
 id: 5bbhnrq7
 kind: event
 lang: de
-path: /de/events/2010/gpbru10/grand-prixbrussels-round-9-blue-results
 title: 'Grand Prix–Brussels: Round 9 Blue Results'
 published: '2010-03-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 467x9xgh
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/round-14-results
 title: ROUND 14 RESULTS
 published: '2014-10-05'
 column_slug: null

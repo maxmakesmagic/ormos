@@ -2,7 +2,6 @@
 id: 3sz6bcdf
 kind: article
 lang: en
-path: /en/articles/decks/2014/03-26-pro-tour-born-of-the-gods-top-8-christian-seibold
 title: PRO TOUR BORN OF THE GODS TOP 8 - CHRISTIAN SEIBOLD
 published: '2014-03-26'
 column_slug: decks

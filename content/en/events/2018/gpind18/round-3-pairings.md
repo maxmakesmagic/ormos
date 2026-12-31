@@ -2,7 +2,6 @@
 id: 8ads9jr4
 kind: event
 lang: en
-path: /en/events/2018/gpind18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-01-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 19hyvnd7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-16-round-14-results
 title: Round 14 Results
 published: '2005-10-16'
 column_slug: event-coverage

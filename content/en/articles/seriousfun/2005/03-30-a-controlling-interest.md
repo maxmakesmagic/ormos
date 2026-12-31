@@ -2,7 +2,6 @@
 id: bp9d4dh8
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/03-30-a-controlling-interest
 title: A Controlling Interest
 published: '2005-03-30'
 column_slug: seriousfun

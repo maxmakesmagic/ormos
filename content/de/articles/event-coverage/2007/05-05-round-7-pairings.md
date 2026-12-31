@@ -2,7 +2,6 @@
 id: tt307x25
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/05-05-round-7-pairings
 title: Round 7 Pairings
 published: '2007-05-05'
 column_slug: event-coverage

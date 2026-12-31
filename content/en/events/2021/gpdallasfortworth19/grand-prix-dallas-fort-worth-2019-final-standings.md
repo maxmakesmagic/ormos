@@ -2,7 +2,6 @@
 id: wz8dpck4
 kind: event
 lang: en
-path: /en/events/2021/gpdallasfortworth19/grand-prix-dallas-fort-worth-2019-final-standings
 title: Grand Prix Dallas-Fort Worth 2019 Final Standings
 published: '2019-07-01'
 column_slug: null

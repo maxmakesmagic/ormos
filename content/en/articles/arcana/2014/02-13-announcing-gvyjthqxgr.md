@@ -2,7 +2,6 @@
 id: nctxhqdd
 kind: article
 lang: en
-path: /en/articles/arcana/2014/02-13-announcing-gvyjthqxgr
 title: Announcing GVYJTHQXGR
 published: '2014-02-13'
 column_slug: arcana

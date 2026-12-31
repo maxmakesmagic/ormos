@@ -2,7 +2,6 @@
 id: ckgws7px
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-17-video-feature-players-to-watch
 title: 'Video Feature: Players to Watch'
 published: '2012-08-17'
 column_slug: event-coverage

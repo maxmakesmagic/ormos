@@ -2,7 +2,6 @@
 id: eq4t3srv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-feature-match-jamie-parke-vs-andrew-diaz-matos
 title: 'Round 13 Feature Match: Jamie Parke vs. Andrew Diaz-Matos'
 published: '2000-01-01'
 column_slug: event-coverage

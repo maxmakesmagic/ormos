@@ -2,7 +2,6 @@
 id: c51qvvz2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-video-feature-inside-the-draft-with-sebastian-thaler
 title: 'Video Feature: Inside the Draft with Sebastian Thaler'
 published: '2011-09-03'
 column_slug: event-coverage

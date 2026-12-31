@@ -2,7 +2,6 @@
 id: 7m6pyad0
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-final-standings
 title: Grand Prix Ghent Final Standings
 published: '2012-07-22'
 column_slug: null

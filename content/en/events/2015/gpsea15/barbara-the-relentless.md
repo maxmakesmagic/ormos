@@ -2,7 +2,6 @@
 id: daw430bm
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/barbara-the-relentless
 title: Barbara the Relentless
 published: '2015-11-07'
 column_slug: null

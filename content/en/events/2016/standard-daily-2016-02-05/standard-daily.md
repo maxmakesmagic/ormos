@@ -2,7 +2,6 @@
 id: wghrgb3b
 kind: event
 lang: en
-path: /en/events/2016/standard-daily-2016-02-05/standard-daily
 title: Standard Daily
 published: '2016-02-05'
 column_slug: null

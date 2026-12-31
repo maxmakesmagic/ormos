@@ -2,7 +2,6 @@
 id: yebg2625
 kind: event
 lang: fr
-path: /fr/events/2009/frnat09/round-11-results-2009-france-national-championship
 title: Round 11 Results 2009 France National Championship
 published: '2009-07-25'
 column_slug: null

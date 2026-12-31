@@ -2,7 +2,6 @@
 id: w0g08sqr
 kind: event
 lang: es
-path: /es/articles/event-coverage/2013/11-10-grand-prix-valencia-2013-round-12-standings
 title: Grand Prix Valencia 2013 Round 12 Standings
 published: '2013-11-10'
 column_slug: event-coverage

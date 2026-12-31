@@ -2,7 +2,6 @@
 id: 2ep8z5cq
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-19-journey-into-nyx
 title: Journey into nyx
 published: '2013-09-19'
 column_slug: feature

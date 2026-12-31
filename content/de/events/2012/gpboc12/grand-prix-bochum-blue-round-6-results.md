@@ -2,7 +2,6 @@
 id: ramemrs8
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-blue-round-6-results
 title: Grand Prix Bochum Blue Round 6 Results
 published: '2012-11-17'
 column_slug: null

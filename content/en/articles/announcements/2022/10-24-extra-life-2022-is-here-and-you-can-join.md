@@ -2,7 +2,6 @@
 id: 84fa8mvx
 kind: article
 lang: en
-path: /en/articles/announcements/2022/10-24-extra-life-2022-is-here-and-you-can-join
 title: Extra Life 2022 Is Here and You Can Join
 published: '2022-10-24'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: 39rqmzgn
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/04-07-a-lesson-in-symmetry
 title: A Lesson in Symmetry
 published: '2005-04-07'
 column_slug: swimmingwithsharks

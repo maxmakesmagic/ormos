@@ -2,7 +2,6 @@
 id: ve5h4nsq
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-blue-round-8-results
 title: Grand Prix Bochum Blue Round 8 Results
 published: '2012-11-17'
 column_slug: null

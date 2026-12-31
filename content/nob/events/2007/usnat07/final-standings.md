@@ -2,7 +2,6 @@
 id: 86z23wdy
 kind: event
 lang: nob
-path: /nob/events/2007/usnat07/final-standings
 title: Final Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: s4ygapm5
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/06-20-round-8-standings
 title: Round 8 Standings
 published: '2003-06-20'
 column_slug: event-coverage

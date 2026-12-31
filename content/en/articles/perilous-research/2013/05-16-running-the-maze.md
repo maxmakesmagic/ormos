@@ -2,7 +2,6 @@
 id: be3ehpd4
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/05-16-running-the-maze
 title: Running the Maze
 published: '2013-05-16'
 column_slug: perilous-research

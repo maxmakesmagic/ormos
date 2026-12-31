@@ -2,7 +2,6 @@
 id: x05hcdcr
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/01-24-round-8-results
 title: Round 8 Results
 published: '2004-01-24'
 column_slug: event-coverage

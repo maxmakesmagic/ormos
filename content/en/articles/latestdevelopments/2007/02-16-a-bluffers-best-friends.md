@@ -2,7 +2,6 @@
 id: 38xk532j
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/02-16-a-bluffers-best-friends
 title: A Bluffer’s Best Friends
 published: '2007-02-16'
 column_slug: latestdevelopments

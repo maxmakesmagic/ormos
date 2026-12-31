@@ -2,7 +2,6 @@
 id: 15pzvw36
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/12-15-round-5-standings-blue
 title: Round 5 Standings (Blue)
 published: '2007-12-15'
 column_slug: event-coverage

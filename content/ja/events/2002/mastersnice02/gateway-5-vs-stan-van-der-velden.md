@@ -2,7 +2,6 @@
 id: 7ta9f2k3
 kind: event
 lang: ja
-path: /ja/events/2002/mastersnice02/gateway-5-vs-stan-van-der-velden
 title: 'Gateway ラウンド 5: 岡本尋 vs. Stan van der Velden'
 published: null
 column_slug: null

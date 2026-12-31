@@ -2,7 +2,6 @@
 id: vsatqyh3
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/01-30-pro-tour-fate-reforged-coverage-roundtable
 title: Pro Tour Fate Reforged Coverage Roundtable
 published: '2015-01-30'
 column_slug: theweekthatwas

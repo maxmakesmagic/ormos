@@ -2,7 +2,6 @@
 id: k4gchhdz
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/wafo-tapa-tops-them-all
 title: Wafo-Tapa Tops Them All!
 published: null
 column_slug: null

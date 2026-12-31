@@ -2,7 +2,6 @@
 id: 13bh8rpq
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/12-30-extra-pulp
 title: Extra Pulp
 published: '2004-12-30'
 column_slug: houseofcards

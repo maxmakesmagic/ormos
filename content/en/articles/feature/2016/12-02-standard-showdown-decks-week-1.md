@@ -2,7 +2,6 @@
 id: 9v070wey
 kind: article
 lang: en
-path: /en/articles/feature/2016/12-02-standard-showdown-decks-week-1
 title: Standard Showdown Decks, Week 1
 published: '2016-12-02'
 column_slug: feature

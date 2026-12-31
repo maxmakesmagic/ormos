@@ -2,7 +2,6 @@
 id: m974seg3
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/02-22-adjusting-the-nozzle
 title: Adjusting the Nozzle
 published: '2002-02-22'
 column_slug: latestdevelopments

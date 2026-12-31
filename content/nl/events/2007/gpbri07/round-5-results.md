@@ -2,7 +2,6 @@
 id: 27ejhcw3
 kind: event
 lang: nl
-path: /nl/events/2007/gpbri07/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

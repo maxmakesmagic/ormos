@@ -2,7 +2,6 @@
 id: fekp41vr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-16-2005-champs-decklists-indiana
 title: '2005 Champs Decklists: Indiana'
 published: '2005-11-16'
 column_slug: event-coverage

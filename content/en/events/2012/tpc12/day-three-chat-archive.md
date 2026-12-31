@@ -2,7 +2,6 @@
 id: n5jvf8e6
 kind: event
 lang: en
-path: /en/events/2012/tpc12/day-three-chat-archive
 title: Day Three Chat Archive
 published: '2012-08-31'
 column_slug: null

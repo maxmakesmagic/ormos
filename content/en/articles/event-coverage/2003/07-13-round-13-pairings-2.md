@@ -2,7 +2,6 @@
 id: rmr5q2wv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-round-13-pairings-2
 title: Round 13 Pairings
 published: '2003-07-13'
 column_slug: event-coverage

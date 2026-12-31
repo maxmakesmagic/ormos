@@ -2,7 +2,6 @@
 id: zmjh5fdx
 kind: article
 lang: en
-path: /en/articles/feature/2015/01-19-change-to-pro-tour-time-per-round
 title: Change to Pro Tour Time per Round
 published: '2015-01-19'
 column_slug: feature

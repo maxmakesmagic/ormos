@@ -2,7 +2,6 @@
 id: a1cvjs11
 kind: event
 lang: it
-path: /it/events/2003/ptven03/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

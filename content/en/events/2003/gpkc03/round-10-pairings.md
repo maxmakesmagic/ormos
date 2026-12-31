@@ -2,7 +2,6 @@
 id: 5y9vb8nb
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

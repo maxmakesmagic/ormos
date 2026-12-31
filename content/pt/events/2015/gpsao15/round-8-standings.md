@@ -2,7 +2,6 @@
 id: v0h0ejb2
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-05-02'
 column_slug: null

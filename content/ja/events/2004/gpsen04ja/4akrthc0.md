@@ -2,7 +2,6 @@
 id: 4akrthc0
 kind: event
 lang: ja
-path: /ja/events/2004/gpsen04ja/4akrthc0
 title: 準決勝
 published: null
 column_slug: null

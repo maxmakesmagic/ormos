@@ -2,7 +2,6 @@
 id: dvf6g16h
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-online-pro-tour-qualifiers-san-diego-2010
 title: 'Magic Online Pro Tour Qualifiers: San Diego 2010'
 published: null
 column_slug: event-coverage

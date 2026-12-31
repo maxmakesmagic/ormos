@@ -2,7 +2,6 @@
 id: qgmxte9b
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/08-03-magic-origins-championship-events
 title: Magic Origins Championship Events
 published: '2015-08-03'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 5d74wvjs
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2022-08-29/legacy-challenge
 title: Legacy Challenge
 published: '2022-08-29'
 column_slug: null

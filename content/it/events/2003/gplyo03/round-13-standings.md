@@ -2,7 +2,6 @@
 id: 1d3g0sds
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

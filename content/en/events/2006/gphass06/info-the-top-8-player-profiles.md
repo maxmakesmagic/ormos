@@ -2,7 +2,6 @@
 id: 3sv0q32s
 kind: event
 lang: en
-path: /en/events/2006/gphass06/info-the-top-8-player-profiles
 title: 'Info: The Top 8 Player Profiles'
 published: null
 column_slug: null

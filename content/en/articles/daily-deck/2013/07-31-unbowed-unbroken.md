@@ -2,7 +2,6 @@
 id: 9b6b3h12
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-31-unbowed-unbroken
 title: Unbowed, Unbroken
 published: '2013-07-31'
 column_slug: daily-deck

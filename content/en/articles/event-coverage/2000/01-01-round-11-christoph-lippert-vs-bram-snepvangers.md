@@ -2,7 +2,6 @@
 id: 8hngcjbx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-christoph-lippert-vs-bram-snepvangers
 title: 'Round 11: Christoph Lippert vs. Bram Snepvangers'
 published: '2000-01-01'
 column_slug: event-coverage

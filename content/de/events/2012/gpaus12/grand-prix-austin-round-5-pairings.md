@@ -2,7 +2,6 @@
 id: 7rv0s1pj
 kind: event
 lang: de
-path: /de/events/2012/gpaus12/grand-prix-austin-round-5-pairings
 title: Grand Prix Austin Round 5 Pairings
 published: '2012-01-07'
 column_slug: null

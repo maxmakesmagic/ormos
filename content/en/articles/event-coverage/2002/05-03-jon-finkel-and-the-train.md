@@ -2,7 +2,6 @@
 id: 5ebkv2jr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-jon-finkel-and-the-train
 title: Jon Finkel and the Train
 published: '2002-05-03'
 column_slug: event-coverage

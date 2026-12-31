@@ -2,7 +2,6 @@
 id: h05csvk3
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/round-16-standings
 title: Round 16 Standings
 published: '2019-04-24'
 column_slug: null

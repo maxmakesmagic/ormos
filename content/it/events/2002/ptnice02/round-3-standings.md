@@ -2,7 +2,6 @@
 id: s3xadpby
 kind: event
 lang: it
-path: /it/events/2002/ptnice02/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wkfw4hfh
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-04-body-language-of-a-leader
 title: Body Language of a Leader
 published: '2010-10-04'
 column_slug: feature

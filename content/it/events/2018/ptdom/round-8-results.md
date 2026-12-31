@@ -2,7 +2,6 @@
 id: w3bwcgrn
 kind: event
 lang: it
-path: /it/events/2018/ptdom/round-8-results
 title: Round 8 Results
 published: '2018-05-30'
 column_slug: null

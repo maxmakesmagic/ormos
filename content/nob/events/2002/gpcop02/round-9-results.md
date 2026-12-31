@@ -2,7 +2,6 @@
 id: 08nppbqw
 kind: event
 lang: nob
-path: /nob/events/2002/gpcop02/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

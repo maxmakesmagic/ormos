@@ -2,7 +2,6 @@
 id: ejbz5f2t
 kind: event
 lang: en
-path: /en/events/2017/gpden17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-08-20'
 column_slug: null

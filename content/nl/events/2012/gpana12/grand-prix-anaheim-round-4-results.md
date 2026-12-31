@@ -2,7 +2,6 @@
 id: 6pgs9z13
 kind: event
 lang: nl
-path: /nl/events/2012/gpana12/grand-prix-anaheim-round-4-results
 title: Grand Prix Anaheim Round 4 Results
 published: '2012-05-26'
 column_slug: null

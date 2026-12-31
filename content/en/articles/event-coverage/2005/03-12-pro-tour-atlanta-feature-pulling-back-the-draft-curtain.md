@@ -2,7 +2,6 @@
 id: x66gh3b3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-pro-tour-atlanta-feature-pulling-back-the-draft-curtain
 title: 'Pro Tour Atlanta Feature: Pulling Back the Draft Curtain'
 published: '2005-03-12'
 column_slug: event-coverage

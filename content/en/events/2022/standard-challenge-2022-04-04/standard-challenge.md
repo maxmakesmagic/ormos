@@ -2,7 +2,6 @@
 id: yz1fzgca
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2022-04-04/standard-challenge
 title: Standard Challenge
 published: '2022-04-04'
 column_slug: null

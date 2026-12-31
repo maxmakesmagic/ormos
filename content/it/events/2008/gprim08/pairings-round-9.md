@@ -2,7 +2,6 @@
 id: 4raz4bd5
 kind: event
 lang: it
-path: /it/events/2008/gprim08/pairings-round-9
 title: Pairings Round 9
 published: '2008-09-13'
 column_slug: null

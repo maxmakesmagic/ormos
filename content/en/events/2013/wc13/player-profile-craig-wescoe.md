@@ -2,7 +2,6 @@
 id: 00fmzawh
 kind: event
 lang: en
-path: /en/events/2013/wc13/player-profile-craig-wescoe
 title: 'Player Profile: Craig Wescoe'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 34nkb53y
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpkit13/grand-prix-kitakyushu-round-6-pairings
 title: Grand Prix Kitakyushu Round 6 Pairings
 published: '2013-08-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wt2w6817
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-round-2-results-2
 title: Round 2 Results
 published: '2002-11-08'
 column_slug: event-coverage

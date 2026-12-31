@@ -2,7 +2,6 @@
 id: bpf68pw1
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/10-22-gottliebs-fan-mail
 title: Gottlieb’s Fan Mail
 published: '2004-10-22'
 column_slug: latestdevelopments

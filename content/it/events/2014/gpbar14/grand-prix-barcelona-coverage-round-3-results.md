@@ -2,7 +2,6 @@
 id: axbz2h04
 kind: event
 lang: it
-path: /it/events/2014/gpbar14/grand-prix-barcelona-coverage-round-3-results
 title: Grand Prix Barcelona Coverage Round 3 Results
 published: '2014-03-01'
 column_slug: null

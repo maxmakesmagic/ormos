@@ -2,7 +2,6 @@
 id: cm6kgy6m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-07-round-10-team-standings
 title: Round 10 Team Standings
 published: '2003-08-07'
 column_slug: event-coverage

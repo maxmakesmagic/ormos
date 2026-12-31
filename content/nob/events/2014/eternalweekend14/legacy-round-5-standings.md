@@ -2,7 +2,6 @@
 id: pcep74p0
 kind: event
 lang: nob
-path: /nob/events/2014/eternalweekend14/legacy-round-5-standings
 title: LEGACY ROUND 5 STANDINGS
 published: '2014-10-25'
 column_slug: null

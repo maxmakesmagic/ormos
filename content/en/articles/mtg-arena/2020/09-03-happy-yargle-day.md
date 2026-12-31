@@ -2,7 +2,6 @@
 id: fj7hdfaj
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/09-03-happy-yargle-day
 title: Happy Yargle Day!
 published: '2020-09-03'
 column_slug: mtg-arena

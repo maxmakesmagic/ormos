@@ -2,7 +2,6 @@
 id: h83npcnb
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-11-magic-the-gatheringcommander-2017-edition-release-notes
 title: 'Magic: The Gathering—Commander (2017 Edition) Release Notes'
 published: '2017-08-11'
 column_slug: feature

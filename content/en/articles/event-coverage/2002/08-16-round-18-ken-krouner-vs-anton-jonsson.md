@@ -2,7 +2,6 @@
 id: z20xz2z3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-round-18-ken-krouner-vs-anton-jonsson
 title: 'Round 18: Ken Krouner vs. Anton Jonsson'
 published: '2002-08-16'
 column_slug: event-coverage

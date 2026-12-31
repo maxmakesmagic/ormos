@@ -2,7 +2,6 @@
 id: wcawd2pc
 kind: deck
 lang: en
-path: /en/decks/mol109902-wcawd2pc
 title: Magic Online Premier Event Top 8 Decklists (mol109902)
 published: null
 event_code: null

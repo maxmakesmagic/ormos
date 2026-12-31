@@ -2,7 +2,6 @@
 id: g6pva3mx
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2014-12-02'
 column_slug: null

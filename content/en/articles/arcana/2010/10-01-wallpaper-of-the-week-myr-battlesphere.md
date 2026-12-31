@@ -2,7 +2,6 @@
 id: gwy6pr1v
 kind: article
 lang: en
-path: /en/articles/arcana/2010/10-01-wallpaper-of-the-week-myr-battlesphere
 title: 'Wallpaper of the Week: Myr Battlesphere'
 published: '2010-10-01'
 column_slug: arcana

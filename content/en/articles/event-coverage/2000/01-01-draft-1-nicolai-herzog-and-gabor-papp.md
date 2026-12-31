@@ -2,7 +2,6 @@
 id: p25e93x5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-nicolai-herzog-and-gabor-papp
 title: 'Draft 1: Nicolaï Herzog and Gabor Papp'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xmr8a5cm
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-03-13'
 column_slug: null

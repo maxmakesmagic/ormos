@@ -2,7 +2,6 @@
 id: qc5mcanb
 kind: event
 lang: pt
-path: /pt/events/2010/gpmad10/grand-prixmadrid-round-1-blue-results
 title: 'Grand Prix–Madrid: Round 1 Blue Results'
 published: '2010-02-27'
 column_slug: null

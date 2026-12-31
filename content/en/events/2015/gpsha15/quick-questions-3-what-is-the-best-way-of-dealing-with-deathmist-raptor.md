@@ -2,7 +2,6 @@
 id: m989c33f
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/quick-questions-3-what-is-the-best-way-of-dealing-with-deathmist-raptor
 title: 'Quick Questions 3: What is the best way of dealing with Deathmist Raptor?'
 published: '2015-05-17'
 column_slug: null

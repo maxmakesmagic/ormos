@@ -2,7 +2,6 @@
 id: ys3b8mmj
 kind: article
 lang: en
-path: /en/articles/arcana/2013/05-10-bloodrush-art
 title: Bloodrush Art
 published: '2013-05-10'
 column_slug: arcana

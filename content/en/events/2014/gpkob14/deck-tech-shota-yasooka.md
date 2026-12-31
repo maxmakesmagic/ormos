@@ -2,7 +2,6 @@
 id: w4g74kzr
 kind: event
 lang: en
-path: /en/events/2014/gpkob14/deck-tech-shota-yasooka
 title: 'DECK TECH: SHOTA YASOOKA'
 published: '2014-08-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pt96zhgj
 kind: article
 lang: en
-path: /en/articles/feature/2006/10-16-the-look-of-time-spiral-6
 title: The Look of Time Spiral
 published: '2006-10-16'
 column_slug: feature

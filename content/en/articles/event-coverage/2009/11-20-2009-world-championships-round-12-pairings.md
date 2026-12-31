@@ -2,7 +2,6 @@
 id: m1m4bddn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-20-2009-world-championships-round-12-pairings
 title: '2009 World Championships: Round 12 Pairings'
 published: '2009-11-20'
 column_slug: event-coverage

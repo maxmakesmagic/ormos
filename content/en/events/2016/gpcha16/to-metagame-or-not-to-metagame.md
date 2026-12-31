@@ -2,7 +2,6 @@
 id: eb7bjqy8
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/to-metagame-or-not-to-metagame
 title: To Metagame or Not to Metagame
 published: '2016-05-21'
 column_slug: null

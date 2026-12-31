@@ -2,7 +2,6 @@
 id: db8wtmeg
 kind: event
 lang: jav
-path: /jav/events/2006/mi06/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

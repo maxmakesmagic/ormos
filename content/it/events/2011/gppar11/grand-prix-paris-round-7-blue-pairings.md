@@ -2,7 +2,6 @@
 id: jjh89mzt
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-7-blue-pairings
 title: Grand Prix Paris Round 7 Blue Pairings
 published: '2011-02-12'
 column_slug: null

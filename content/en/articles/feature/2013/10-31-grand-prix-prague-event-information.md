@@ -2,7 +2,6 @@
 id: g26mcfpn
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-31-grand-prix-prague-event-information
 title: Grand Prix Prague Event Information
 published: '2013-10-31'
 column_slug: feature

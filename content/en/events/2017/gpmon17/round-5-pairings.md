@@ -2,7 +2,6 @@
 id: h4p7qxen
 kind: event
 lang: en
-path: /en/events/2017/gpmon17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-05-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rfjnrmm2
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-1-standings-6
 title: Round 1 Standings
 published: null
 column_slug: null

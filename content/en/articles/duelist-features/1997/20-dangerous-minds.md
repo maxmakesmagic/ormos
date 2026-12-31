@@ -2,7 +2,6 @@
 id: e8bb9573
 kind: article
 lang: en
-path: /en/articles/duelist-features/1997/20-dangerous-minds
 title: 'Dangerous Minds: The Making of Tempest'
 published: '1997'
 column_slug: duelist-features

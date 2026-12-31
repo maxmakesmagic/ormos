@@ -2,7 +2,6 @@
 id: dkab720g
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/day-1-undefeated-decks-2
 title: Day 1 Undefeated Decks
 published: null
 column_slug: event-coverage

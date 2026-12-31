@@ -2,7 +2,6 @@
 id: zqh5jf9a
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/video-feature-day-three-wrap-up
 title: 'Video Feature: Day Three Wrap-up'
 published: '2011-06-11'
 column_slug: null

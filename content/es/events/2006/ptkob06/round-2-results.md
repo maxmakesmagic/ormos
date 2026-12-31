@@ -2,7 +2,6 @@
 id: zk27nhjx
 kind: event
 lang: es
-path: /es/events/2006/ptkob06/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

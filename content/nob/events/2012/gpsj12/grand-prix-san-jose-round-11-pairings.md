@@ -2,7 +2,6 @@
 id: 49pbtetm
 kind: event
 lang: nob
-path: /nob/events/2012/gpsj12/grand-prix-san-jose-round-11-pairings
 title: Grand Prix San Jose Round 11 Pairings
 published: '2012-10-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4ns55pma
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/05-27-army-of-ghosts
 title: Army of Ghosts
 published: '2014-05-27'
 column_slug: reconstructed

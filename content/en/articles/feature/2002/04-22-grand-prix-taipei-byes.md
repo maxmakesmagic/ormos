@@ -2,7 +2,6 @@
 id: rv5n74g0
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-22-grand-prix-taipei-byes
 title: Grand Prix Taipei Byes
 published: '2002-04-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: j123b1hf
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/10-03-treasure-mapping
 title: Treasure Mapping
 published: '2014-10-03'
 column_slug: top-decks

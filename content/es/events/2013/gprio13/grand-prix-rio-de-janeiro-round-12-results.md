@@ -2,7 +2,6 @@
 id: shncwy9k
 kind: event
 lang: es
-path: /es/events/2013/gprio13/grand-prix-rio-de-janeiro-round-12-results
 title: Grand Prix Rio De Janeiro Round 12 Results
 published: '2013-03-10'
 column_slug: null

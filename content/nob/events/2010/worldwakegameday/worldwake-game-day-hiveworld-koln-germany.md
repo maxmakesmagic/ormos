@@ -2,7 +2,6 @@
 id: 33phmdsn
 kind: event
 lang: nob
-path: /nob/events/2010/worldwakegameday/worldwake-game-day-hiveworld-koln-germany
 title: 'Worldwake Game Day: Hiveworld, Köln, Germany'
 published: null
 column_slug: null

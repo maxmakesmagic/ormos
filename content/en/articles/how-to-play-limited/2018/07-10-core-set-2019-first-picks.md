@@ -2,7 +2,6 @@
 id: 08yztfce
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2018/07-10-core-set-2019-first-picks
 title: Core Set 2019 First Picks
 published: '2018-07-10'
 column_slug: how-to-play-limited

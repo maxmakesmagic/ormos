@@ -2,7 +2,6 @@
 id: 2vevp5bm
 kind: event
 lang: en
-path: /en/events/2004/gppari04/pinkster-pummels-paris-2
 title: Pinkster Pummels Paris!
 published: null
 column_slug: null

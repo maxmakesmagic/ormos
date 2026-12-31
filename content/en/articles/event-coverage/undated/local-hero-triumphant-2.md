@@ -2,7 +2,6 @@
 id: 4c31bndd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/local-hero-triumphant-2
 title: Local Hero Triumphant!
 published: null
 column_slug: event-coverage

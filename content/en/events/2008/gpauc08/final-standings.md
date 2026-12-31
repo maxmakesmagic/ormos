@@ -2,7 +2,6 @@
 id: 35w8y3j3
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/final-standings
 title: Final Standings
 published: '2008-11-21'
 column_slug: null

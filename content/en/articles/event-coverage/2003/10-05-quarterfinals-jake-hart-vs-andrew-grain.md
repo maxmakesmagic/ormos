@@ -2,7 +2,6 @@
 id: zj5x0mqf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-05-quarterfinals-jake-hart-vs-andrew-grain
 title: 'Quarterfinals: Jake Hart vs. Andrew Grain'
 published: '2003-10-05'
 column_slug: event-coverage

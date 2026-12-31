@@ -2,7 +2,6 @@
 id: 9fakrn2p
 kind: article
 lang: en
-path: /en/articles/arcana/2009/11-25-wallpaper-of-the-week-khalni-heart-expedition
 title: 'Wallpaper of the Week: Khalni Heart Expedition'
 published: '2009-11-25'
 column_slug: arcana

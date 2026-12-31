@@ -2,7 +2,6 @@
 id: eak8vdm4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/10-15-nayamorphic
 title: Nayamorphic
 published: '2009-10-15'
 column_slug: daily-deck

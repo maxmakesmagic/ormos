@@ -2,7 +2,6 @@
 id: 9kbbtqxy
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-10-09'
 column_slug: null

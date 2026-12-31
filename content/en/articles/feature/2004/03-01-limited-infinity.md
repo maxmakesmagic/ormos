@@ -2,7 +2,6 @@
 id: jb9j75y6
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-01-limited-infinity
 title: Limited Infinity
 published: '2004-03-01'
 column_slug: feature

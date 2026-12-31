@@ -2,7 +2,6 @@
 id: s25v3607
 kind: event
 lang: dan
-path: /dan/events/2016/standard-champ-qual-2016-02-25-1/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-02-25'
 column_slug: null

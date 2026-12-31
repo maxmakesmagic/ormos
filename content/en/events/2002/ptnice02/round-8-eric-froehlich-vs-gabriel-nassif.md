@@ -2,7 +2,6 @@
 id: t9k2zjns
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-8-eric-froehlich-vs-gabriel-nassif
 title: 'Round 8: Eric Froehlich vs. Gabriel Nassif'
 published: null
 column_slug: null

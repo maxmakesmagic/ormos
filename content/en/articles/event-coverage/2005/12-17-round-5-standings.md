@@ -2,7 +2,6 @@
 id: sef3cfke
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-17-round-5-standings
 title: Round 5 Standings
 published: '2005-12-17'
 column_slug: event-coverage

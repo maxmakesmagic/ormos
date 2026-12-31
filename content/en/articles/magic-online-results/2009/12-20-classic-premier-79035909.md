@@ -2,7 +2,6 @@
 id: phq9k87h
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/12-20-classic-premier-79035909
 title: 'Classic Premier #79035909'
 published: '2009-12-20'
 column_slug: magic-online-results

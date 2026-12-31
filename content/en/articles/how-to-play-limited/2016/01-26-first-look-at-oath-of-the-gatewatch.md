@@ -2,7 +2,6 @@
 id: mr67zsnb
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2016/01-26-first-look-at-oath-of-the-gatewatch
 title: First Look at Oath of the Gatewatch
 published: '2016-01-26'
 column_slug: how-to-play-limited

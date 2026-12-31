@@ -2,7 +2,6 @@
 id: c99f8qpx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/my-pro-tour-paris
 title: MY PRO TOUR -Paris-
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g5mw9bec
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/07-28-friends-in-dark-places
 title: Friends in Dark Places
 published: '2015-07-28'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: q4ms79jg
 kind: deck
 lang: en
-path: /en/decks/24-27-point-standard-decklists-q4ms79jg
 title: 24-27 Point Standard Decklists
 published: 2015-08-02
 event_code: null

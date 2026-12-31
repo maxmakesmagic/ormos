@@ -2,7 +2,6 @@
 id: d1qs4ptn
 kind: event
 lang: en
-path: /en/events/2020/gpniagarafalls19/grand-prix-niagara-falls-2019-final-standings
 title: Grand Prix Niagara Falls 2019 Final Standings
 published: '2019-04-23'
 column_slug: null

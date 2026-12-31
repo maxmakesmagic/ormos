@@ -2,7 +2,6 @@
 id: j29adcr6
 kind: event
 lang: en
-path: /en/events/2008/pthol08/decklists-day-two-decklists
 title: 'Decklists: Day Two Decklists'
 published: null
 column_slug: null

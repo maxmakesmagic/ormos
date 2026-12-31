@@ -2,7 +2,6 @@
 id: xvf6s517
 kind: event
 lang: en
-path: /en/events/2014/bornofthegods13-invitations/pro-tour-born-of-the-gods-2014-invitations
 title: Pro Tour Born of the Gods 2014 Invitations
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: y5qqake4
 kind: article
 lang: en
-path: /en/articles/arcana/2012/11-13-working-in-the-lab
 title: Working in the Lab
 published: '2012-11-13'
 column_slug: arcana

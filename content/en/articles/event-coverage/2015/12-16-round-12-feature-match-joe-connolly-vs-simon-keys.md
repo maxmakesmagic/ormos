@@ -2,7 +2,6 @@
 id: cgxb2x3q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-12-feature-match-joe-connolly-vs-simon-keys
 title: 'Round 12 Feature Match: Joe Connolly vs. Simon Keys'
 published: '2015-12-16'
 column_slug: event-coverage

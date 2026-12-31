@@ -2,7 +2,6 @@
 id: e8sm9r7v
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-round-10-rats
 title: '2010 Magic: The Gathering World Championships Round 10: “Rats!”'
 published: '2010-12-10'
 column_slug: null

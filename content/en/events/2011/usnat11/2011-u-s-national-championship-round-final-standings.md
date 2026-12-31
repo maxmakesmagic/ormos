@@ -2,7 +2,6 @@
 id: xm7mxmf1
 kind: event
 lang: en
-path: /en/events/2011/usnat11/2011-u-s-national-championship-round-final-standings
 title: 2011 U.S. National Championship - Round Final Standings
 published: '2011-08-07'
 column_slug: null

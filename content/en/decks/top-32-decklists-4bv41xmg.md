@@ -2,7 +2,6 @@
 id: 4bv41xmg
 kind: deck
 lang: en
-path: /en/decks/top-32-decklists-4bv41xmg
 title: Top 32 Decklists
 published: 2017-08-06
 event_code: null

@@ -2,7 +2,6 @@
 id: 1ydjewxd
 kind: deck
 lang: en
-path: /en/decks/9th37th-decklists-of-grand-prix-lille-2018-1ydjewxd
 title: 9th–37th Decklists of Grand Prix Lille 2018
 published: 2018-10-28
 event_code: null

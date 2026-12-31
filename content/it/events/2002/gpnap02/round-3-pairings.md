@@ -2,7 +2,6 @@
 id: rg76wnk8
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

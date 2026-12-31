@@ -2,7 +2,6 @@
 id: epgjhj9e
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/draft-rounds-overview
 title: Draft Rounds Overview
 published: '2016-05-14'
 column_slug: null

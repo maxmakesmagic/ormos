@@ -2,7 +2,6 @@
 id: p708ffxm
 kind: event
 lang: en
-path: /en/events/2003/gpams03/semifinals-rankko-bongo-wheshiwheshi-vs-boston-tea-party
 title: 'Semifinals: Rankko Bongo Wheshiwheshi vs. Boston Tea Party'
 published: null
 column_slug: null

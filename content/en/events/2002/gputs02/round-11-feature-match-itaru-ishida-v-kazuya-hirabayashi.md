@@ -2,7 +2,6 @@
 id: mt3vs189
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-11-feature-match-itaru-ishida-v-kazuya-hirabayashi
 title: 'Round 11 Feature Match: Itaru Ishida v. Kazuya Hirabayashi'
 published: null
 column_slug: null

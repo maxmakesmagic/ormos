@@ -2,7 +2,6 @@
 id: t0vmk6yb
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-9-borteh-alex-vs-hegstad-brian
 title: 'Round 9: Borteh Alex vs. Hegstad Brian'
 published: '2000-01-01'
 column_slug: event-coverage

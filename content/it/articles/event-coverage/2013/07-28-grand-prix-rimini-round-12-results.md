@@ -2,7 +2,6 @@
 id: q1yn809n
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-28-grand-prix-rimini-round-12-results
 title: Grand Prix Rimini Round 12 Results
 published: '2013-07-28'
 column_slug: event-coverage

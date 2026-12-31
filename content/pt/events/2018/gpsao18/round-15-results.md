@@ -2,7 +2,6 @@
 id: j3j6tf5g
 kind: event
 lang: pt
-path: /pt/events/2018/gpsao18/round-15-results
 title: Round 15 Results
 published: '2018-07-05'
 column_slug: null

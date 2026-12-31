@@ -2,7 +2,6 @@
 id: sy0gk43h
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/02-07-round-16-results
 title: ROUND 16 RESULTS
 published: '2015-02-07'
 column_slug: event-coverage

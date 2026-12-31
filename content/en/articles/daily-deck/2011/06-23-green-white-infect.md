@@ -2,7 +2,6 @@
 id: 433n86ky
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/06-23-green-white-infect
 title: Green-White Infect
 published: '2011-06-23'
 column_slug: daily-deck

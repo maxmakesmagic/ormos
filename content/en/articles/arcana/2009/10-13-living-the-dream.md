@@ -2,7 +2,6 @@
 id: mnh0bfd3
 kind: article
 lang: en
-path: /en/articles/arcana/2009/10-13-living-the-dream
 title: Living the Dream
 published: '2009-10-13'
 column_slug: arcana

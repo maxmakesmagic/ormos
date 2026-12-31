@@ -2,7 +2,6 @@
 id: s1n6d3qf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-12-final-kenji-tsumura-vs-tsuyoshi-fujita
 title: 'Final: Kenji Tsumura vs. Tsuyoshi Fujita'
 published: '2004-06-12'
 column_slug: event-coverage

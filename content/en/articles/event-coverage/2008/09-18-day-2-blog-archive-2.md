@@ -2,7 +2,6 @@
 id: w54ax9qs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/09-18-day-2-blog-archive-2
 title: Day 2 Blog Archive
 published: '2008-09-18'
 column_slug: event-coverage

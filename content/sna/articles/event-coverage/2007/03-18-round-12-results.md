@@ -2,7 +2,6 @@
 id: 1th5sf71
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/03-18-round-12-results
 title: Round 12 Results
 published: '2007-03-18'
 column_slug: event-coverage

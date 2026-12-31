@@ -2,7 +2,6 @@
 id: 3kq06346
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/12-13-the-best-decks-in-the-worlds-2007
 title: The Best Decks in the Worlds – 2007
 published: '2007-12-13'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: 38kfg5ss
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-dragons-of-tarkir
 title: PRO TOUR DRAGONS OF TARKIR
 published: null
 column_slug: event-coverage

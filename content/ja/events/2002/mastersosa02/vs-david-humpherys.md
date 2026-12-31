@@ -2,7 +2,6 @@
 id: 0m2n8v0t
 kind: event
 lang: ja
-path: /ja/events/2002/mastersosa02/vs-david-humpherys
 title: '準々決勝: 石田 格 vs. David Humpherys'
 published: null
 column_slug: null

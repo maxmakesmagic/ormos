@@ -2,7 +2,6 @@
 id: kpmdrz1e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-round-12-pairings
 title: Round 12 Pairings
 published: '2006-06-17'
 column_slug: event-coverage

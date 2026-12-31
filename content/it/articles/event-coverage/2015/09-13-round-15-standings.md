@@ -2,7 +2,6 @@
 id: 4e0q04ke
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/09-13-round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-09-13'
 column_slug: event-coverage

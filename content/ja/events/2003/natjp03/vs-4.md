@@ -2,7 +2,6 @@
 id: rybgbv10
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/vs-4
 title: '準々決勝: 大塚 高太郎 vs. 志岐 和政'
 published: null
 column_slug: null

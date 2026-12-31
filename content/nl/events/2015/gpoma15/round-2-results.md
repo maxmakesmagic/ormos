@@ -2,7 +2,6 @@
 id: cax4ncnx
 kind: event
 lang: nl
-path: /nl/events/2015/gpoma15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-01-10'
 column_slug: null

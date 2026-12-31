@@ -2,7 +2,6 @@
 id: qg125w3q
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/draft-5-courtneys-boys-vs-www-star-maker-nl-lap
 title: 'Draft 5: Courtney''s Boys vs. www.star-maker.nl/lap'
 published: null
 column_slug: null

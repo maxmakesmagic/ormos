@@ -2,7 +2,6 @@
 id: tc1pdeqw
 kind: article
 lang: en
-path: /en/articles/feature/2020/04-14-ikoria-lair-of-behemoths-prerelease-primer
 title: 'Ikoria: Lair of Behemoths Prerelease Primer'
 published: '2020-04-14'
 column_slug: feature

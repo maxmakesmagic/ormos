@@ -2,7 +2,6 @@
 id: dvt2bzjc
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/round-8-feature-match
 title: ROUND 8 FEATURE MATCH
 published: '2014-11-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5gj9s3gd
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/09-11-challenges-of-revisiting-sets
 title: Challenges of Revisiting Sets
 published: '2015-09-11'
 column_slug: latestdevelopments

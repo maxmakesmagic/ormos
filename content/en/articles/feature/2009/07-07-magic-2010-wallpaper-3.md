@@ -2,7 +2,6 @@
 id: 06mfjtwe
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-07-magic-2010-wallpaper-3
 title: Magic 2010 Wallpaper 3
 published: '2009-07-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7kmgvgs0
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-23-semifinals-jeremy-dezani-vs-robert-jurkovic
 title: 'SEMIFINALS: JEREMY DEZANI VS. ROBERT JURKOVIC'
 published: '2014-03-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: j3pa8e8v
 kind: article
 lang: en
-path: /en/articles/feature/undated/top-8-decks
 title: Top 8 Decks
 published: null
 column_slug: feature

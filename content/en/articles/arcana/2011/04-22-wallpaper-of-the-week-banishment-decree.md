@@ -2,7 +2,6 @@
 id: s22csjnf
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-22-wallpaper-of-the-week-banishment-decree
 title: 'Wallpaper of the Week: Banishment Decree'
 published: '2011-04-22'
 column_slug: arcana

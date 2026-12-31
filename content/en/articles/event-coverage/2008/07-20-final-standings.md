@@ -2,7 +2,6 @@
 id: eny68a9z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-20-final-standings
 title: Final Standings
 published: '2008-07-20'
 column_slug: event-coverage

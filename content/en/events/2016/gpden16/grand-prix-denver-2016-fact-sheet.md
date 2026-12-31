@@ -2,7 +2,6 @@
 id: zt8de8xr
 kind: event
 lang: en
-path: /en/events/2016/gpden16/grand-prix-denver-2016-fact-sheet
 title: GRAND PRIX DENVER 2016 FACT SHEET
 published: null
 column_slug: null

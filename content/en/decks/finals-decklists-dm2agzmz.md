@@ -2,7 +2,6 @@
 id: dm2agzmz
 kind: deck
 lang: en
-path: /en/decks/finals-decklists-dm2agzmz
 title: Finals Decklists
 published: 2017-10-01
 event_code: null

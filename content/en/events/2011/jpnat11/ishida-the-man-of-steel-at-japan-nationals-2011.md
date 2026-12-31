@@ -2,7 +2,6 @@
 id: n87f64pz
 kind: event
 lang: en
-path: /en/events/2011/jpnat11/ishida-the-man-of-steel-at-japan-nationals-2011
 title: Ishida the Man of Steel at Japan Nationals 2011
 published: '2011-07-18'
 column_slug: null

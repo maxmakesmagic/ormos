@@ -2,7 +2,6 @@
 id: 5qf5hv2f
 kind: event
 lang: jav
-path: /jav/events/2007/gpban07/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

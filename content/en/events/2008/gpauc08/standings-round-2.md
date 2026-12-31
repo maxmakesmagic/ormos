@@ -2,7 +2,6 @@
 id: 2sh9zddh
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/standings-round-2
 title: Standings Round 2
 published: '2008-11-21'
 column_slug: null

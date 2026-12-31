@@ -2,7 +2,6 @@
 id: tk9tdq4m
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/01-26-turbo-land
 title: Turbo Land
 published: '2011-01-26'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: s4h9hmwq
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-10-koth-of-the-hammer
 title: Koth of the Hammer
 published: '2010-09-10'
 column_slug: feature

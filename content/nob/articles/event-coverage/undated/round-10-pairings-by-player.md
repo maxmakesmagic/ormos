@@ -2,7 +2,6 @@
 id: pkf6n6p1
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/round-10-pairings-by-player
 title: Round 10 Pairings (by Player)
 published: null
 column_slug: event-coverage

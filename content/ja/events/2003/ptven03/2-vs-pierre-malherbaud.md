@@ -2,7 +2,6 @@
 id: 6te5vq94
 kind: event
 lang: ja
-path: /ja/events/2003/ptven03/2-vs-pierre-malherbaud
 title: 'ラウンド 2: 藤田剛史 vs. Pierre Malherbaud'
 published: null
 column_slug: null

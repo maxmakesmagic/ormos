@@ -2,7 +2,6 @@
 id: e9v6mpse
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-02-14'
 column_slug: null

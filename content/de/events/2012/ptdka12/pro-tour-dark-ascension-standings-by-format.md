@@ -2,7 +2,6 @@
 id: hzg32b3e
 kind: event
 lang: de
-path: /de/events/2012/ptdka12/pro-tour-dark-ascension-standings-by-format
 title: Pro Tour Dark Ascension Standings by Format
 published: '2012-02-12'
 column_slug: null

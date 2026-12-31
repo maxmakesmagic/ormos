@@ -2,7 +2,6 @@
 id: 3zhzg0xk
 kind: event
 lang: nl
-path: /nl/events/2010/gpnas10/grand-prix-nashville-round-14-standings
 title: Grand Prix-Nashville Round 14 Standings
 published: '2010-11-20'
 column_slug: null

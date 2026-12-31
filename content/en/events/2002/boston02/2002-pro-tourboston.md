@@ -2,7 +2,6 @@
 id: 49xa2fje
 kind: event
 lang: en
-path: /en/events/2002/boston02/2002-pro-tourboston
 title: 2002 Pro Tour–Boston
 published: null
 column_slug: null

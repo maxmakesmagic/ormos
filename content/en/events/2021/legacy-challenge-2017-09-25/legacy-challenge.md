@@ -2,7 +2,6 @@
 id: 9pby3wvv
 kind: event
 lang: en
-path: /en/events/2021/legacy-challenge-2017-09-25/legacy-challenge
 title: Legacy Challenge
 published: '2017-09-25'
 column_slug: null

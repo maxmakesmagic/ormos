@@ -2,7 +2,6 @@
 id: gm67bv88
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/pro-tour-nice-masters-gateway-round-2-pairings
 title: Pro Tour Nice Masters Gateway Round 2 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: y45pcd5n
 kind: event
 lang: en
-path: /en/events/2013/gpsd13/grand-prix-san-diego-round-4-results
 title: Grand Prix San Diego Round 4 Results
 published: '2013-03-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nkb8gfs8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/03-15-friday-nights-the-return-2
 title: Friday Nights—"The Return"
 published: '2013-03-15'
 column_slug: makingmagic

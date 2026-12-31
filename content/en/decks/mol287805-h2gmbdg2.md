@@ -2,7 +2,6 @@
 id: h2gmbdg2
 kind: deck
 lang: en
-path: /en/decks/mol287805-h2gmbdg2
 title: Magic Online Premier Event Top 8 Decklists (mol287805)
 published: null
 event_code: null

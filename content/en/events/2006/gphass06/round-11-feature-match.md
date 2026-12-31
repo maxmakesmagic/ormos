@@ -2,7 +2,6 @@
 id: 7x40jfmk
 kind: event
 lang: en
-path: /en/events/2006/gphass06/round-11-feature-match
 title: 'Round 11 Feature Match:'
 published: null
 column_slug: null

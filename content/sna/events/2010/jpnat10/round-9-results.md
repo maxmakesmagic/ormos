@@ -2,7 +2,6 @@
 id: bxvkgk07
 kind: event
 lang: sna
-path: /sna/events/2010/jpnat10/round-9-results
 title: Round 9 Results
 published: '2010-07-03'
 column_slug: null

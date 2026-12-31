@@ -2,7 +2,6 @@
 id: jce6axwr
 kind: event
 lang: de
-path: /de/events/2013/mocs12/magic-online-championship-round-4-results
 title: Magic Online Championship Round 4 Results
 published: '2013-02-22'
 column_slug: null

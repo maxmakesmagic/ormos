@@ -2,7 +2,6 @@
 id: 7pyaehdd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/09-09-splinter-twin
 title: Splinter Twin
 published: '2010-09-09'
 column_slug: daily-deck

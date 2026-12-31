@@ -2,7 +2,6 @@
 id: c2ranb18
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/lifetime-winnings-leaders
 title: Lifetime Winnings Leaders
 published: null
 column_slug: event-coverage

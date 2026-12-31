@@ -2,7 +2,6 @@
 id: h1cbb490
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2020-12-24/standard-league
 title: Standard League
 published: '2020-12-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cvpft0n7
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-4-standings-by-player-4
 title: Round 4 Standings (by Player)
 published: null
 column_slug: event-coverage

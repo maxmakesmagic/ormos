@@ -2,7 +2,6 @@
 id: tbr01d31
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/down-to-the-wire-in-dallas
 title: Down to the Wire in Dallas
 published: '2015-07-25'
 column_slug: null

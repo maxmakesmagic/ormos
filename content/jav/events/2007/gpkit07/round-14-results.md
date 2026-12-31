@@ -2,7 +2,6 @@
 id: 2ysh9472
 kind: event
 lang: jav
-path: /jav/events/2007/gpkit07/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

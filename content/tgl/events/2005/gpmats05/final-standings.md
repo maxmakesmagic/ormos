@@ -2,7 +2,6 @@
 id: 8srdfb5e
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpmats05/final-standings
 title: Final Standings
 published: null
 column_slug: null

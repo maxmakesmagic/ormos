@@ -2,7 +2,6 @@
 id: 0d5bb9x9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-team-togit-vs-team-egghead-games
 title: 'Finals: Team TOGIT vs. Team Egghead Games'
 published: '2000-01-01'
 column_slug: event-coverage

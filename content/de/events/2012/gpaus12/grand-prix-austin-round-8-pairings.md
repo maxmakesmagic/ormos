@@ -2,7 +2,6 @@
 id: xb5h2x6k
 kind: event
 lang: de
-path: /de/events/2012/gpaus12/grand-prix-austin-round-8-pairings
 title: Grand Prix Austin Round 8 Pairings
 published: '2012-01-07'
 column_slug: null

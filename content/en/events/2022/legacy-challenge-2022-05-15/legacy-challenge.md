@@ -2,7 +2,6 @@
 id: z0w08qcb
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2022-05-15/legacy-challenge
 title: Legacy Challenge
 published: '2022-05-15'
 column_slug: null

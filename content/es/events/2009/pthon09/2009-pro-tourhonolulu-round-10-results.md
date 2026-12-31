@@ -2,7 +2,6 @@
 id: wwsyy3cr
 kind: event
 lang: es
-path: /es/events/2009/pthon09/2009-pro-tourhonolulu-round-10-results
 title: '2009 Pro Tour–Honolulu: Round 10 Results'
 published: '2009-06-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q38vcswz
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/q38vcswz
 title: Untitled document
 published: null
 column_slug: null

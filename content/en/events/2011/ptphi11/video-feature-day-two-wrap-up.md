@@ -2,7 +2,6 @@
 id: qjeq3mcf
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/video-feature-day-two-wrap-up
 title: 'Video Feature: Day Two Wrap-up'
 published: '2011-09-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6kpvvdzp
 kind: event
 lang: en
-path: /en/events/2006/champs06/2006-champs-decklists-8
 title: 2006 Champs Decklists
 published: null
 column_slug: null

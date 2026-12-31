@@ -2,7 +2,6 @@
 id: dvaqmhja
 kind: event
 lang: en
-path: /en/events/2021/pauper-daily-2015-09-12/pauper-daily
 title: Pauper Daily
 published: '2015-09-12'
 column_slug: null

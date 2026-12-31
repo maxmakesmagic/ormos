@@ -2,7 +2,6 @@
 id: axvs5yfw
 kind: event
 lang: en
-path: /en/events/2007/ptval07/feature-spreading-the-news
 title: 'Feature: Spreading the News'
 published: null
 column_slug: null

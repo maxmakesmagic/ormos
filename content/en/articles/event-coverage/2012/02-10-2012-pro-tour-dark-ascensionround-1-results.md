@@ -2,7 +2,6 @@
 id: 8c3w6p7g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-2012-pro-tour-dark-ascensionround-1-results
 title: 2012 Pro Tour Dark AscensionRound 1 Results
 published: '2012-02-10'
 column_slug: event-coverage

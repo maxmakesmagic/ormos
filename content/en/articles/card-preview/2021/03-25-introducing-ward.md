@@ -2,7 +2,6 @@
 id: st1pt8fm
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/03-25-introducing-ward
 title: Introducing Ward
 published: '2021-03-25'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: 8vwp83d4
 kind: article
 lang: en
-path: /en/articles/youmakethecard/2002/05-30-you-make-the-card-step-12
 title: You Make The Card - Step 12
 published: '2002-05-30'
 column_slug: youmakethecard

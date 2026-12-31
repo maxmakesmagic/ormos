@@ -2,7 +2,6 @@
 id: jffnrevd
 kind: article
 lang: en
-path: /en/articles/arcana/2014/08-25-building-blocks
 title: Building Blocks
 published: '2014-08-25'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 74zp1stn
 kind: event
 lang: en
-path: /en/events/2020/pioneer-preliminary-2020-09-19/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2020-09-19'
 column_slug: null

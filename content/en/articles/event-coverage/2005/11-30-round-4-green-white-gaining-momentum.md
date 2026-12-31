@@ -2,7 +2,6 @@
 id: hxkzkf50
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-30-round-4-green-white-gaining-momentum
 title: 'Round 4: Green-white Gaining Momentum'
 published: '2005-11-30'
 column_slug: event-coverage

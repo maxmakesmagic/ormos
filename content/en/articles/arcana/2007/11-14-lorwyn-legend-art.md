@@ -2,7 +2,6 @@
 id: crcmkywd
 kind: article
 lang: en
-path: /en/articles/arcana/2007/11-14-lorwyn-legend-art
 title: Lorwyn Legend Art
 published: '2007-11-14'
 column_slug: arcana

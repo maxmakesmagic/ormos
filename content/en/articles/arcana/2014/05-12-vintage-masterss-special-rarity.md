@@ -2,7 +2,6 @@
 id: crg8zehs
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-12-vintage-masterss-special-rarity
 title: Vintage Masters's Special Rarity
 published: '2014-05-12'
 column_slug: arcana

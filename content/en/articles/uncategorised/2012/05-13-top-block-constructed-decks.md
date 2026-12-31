@@ -2,7 +2,6 @@
 id: d4x401hs
 kind: article
 lang: en
-path: /en/articles/uncategorised/2012/05-13-top-block-constructed-decks
 title: Top Block Constructed Decks
 published: '2012-05-13'
 column_slug: uncategorised

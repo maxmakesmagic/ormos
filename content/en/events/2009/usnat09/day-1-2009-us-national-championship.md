@@ -2,7 +2,6 @@
 id: dsfq2svw
 kind: event
 lang: en
-path: /en/events/2009/usnat09/day-1-2009-us-national-championship
 title: 'Day 1: 2009 US National Championship'
 published: '2009-07-17'
 column_slug: null

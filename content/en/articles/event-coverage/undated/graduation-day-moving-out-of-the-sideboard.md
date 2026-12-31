@@ -2,7 +2,6 @@
 id: s346dc1v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/graduation-day-moving-out-of-the-sideboard
 title: 'Graduation Day: Moving Out of the Sideboard'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ecnrr3n0
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03ja/deck-tech-red-white
 title: Deck Tech:Red-White
 published: null
 column_slug: null

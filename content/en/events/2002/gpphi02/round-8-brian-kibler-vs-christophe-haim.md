@@ -2,7 +2,6 @@
 id: cce1s9eb
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-8-brian-kibler-vs-christophe-haim
 title: 'Round 8: Brian Kibler vs. Christophe Haim'
 published: null
 column_slug: null

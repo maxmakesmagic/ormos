@@ -2,7 +2,6 @@
 id: esq4pyr4
 kind: event
 lang: en
-path: /en/events/2020/ptphoenix2020/players-tour-phoenix-day-1-pioneer-metagame
 title: Players Tour Phoenix Day 1 Pioneer Metagame
 published: '2020-02-07'
 column_slug: null

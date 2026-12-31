@@ -2,7 +2,6 @@
 id: wj718y58
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/11-30-round-9-results
 title: Round 9 Results
 published: '2002-11-30'
 column_slug: event-coverage

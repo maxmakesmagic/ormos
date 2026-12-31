@@ -2,7 +2,6 @@
 id: 070x591s
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/04-09-saving-the-queen
 title: Saving the Queen
 published: '2008-04-09'
 column_slug: savortheflavor

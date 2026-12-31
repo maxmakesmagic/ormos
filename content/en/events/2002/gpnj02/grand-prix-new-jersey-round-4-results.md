@@ -2,7 +2,6 @@
 id: p2qbvsx5
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-4-results
 title: Grand Prix New Jersey Round 4 Results
 published: null
 column_slug: null

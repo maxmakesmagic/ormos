@@ -2,7 +2,6 @@
 id: 216pmz00
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/09-06-collective-bargaining
 title: Collective Bargaining
 published: '2012-09-06'
 column_slug: perilous-research

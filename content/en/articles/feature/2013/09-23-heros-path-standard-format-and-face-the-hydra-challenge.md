@@ -2,7 +2,6 @@
 id: er5gz9tg
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-23-heros-path-standard-format-and-face-the-hydra-challenge
 title: Hero's Path Standard Format and Face the Hydra Challenge
 published: '2013-09-23'
 column_slug: feature

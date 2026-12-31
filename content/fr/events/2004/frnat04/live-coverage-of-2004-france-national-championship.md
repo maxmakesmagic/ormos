@@ -2,7 +2,6 @@
 id: ce248652
 kind: event
 lang: fr
-path: /fr/events/2004/frnat04/live-coverage-of-2004-france-national-championship
 title: Live Coverage of 2004 France National Championship
 published: null
 column_slug: null

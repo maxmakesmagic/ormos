@@ -2,7 +2,6 @@
 id: 8ycq24ez
 kind: article
 lang: en
-path: /en/articles/media/undated/videos
 title: VIDEOS
 published: null
 column_slug: media

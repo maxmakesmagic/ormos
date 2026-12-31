@@ -2,7 +2,6 @@
 id: jd9ppgxm
 kind: event
 lang: ind
-path: /ind/events/2011/worlds11/2011-world-championships-round-8-team-standings
 title: 2011 World Championships Round 8 Team Standings
 published: '2011-11-18'
 column_slug: null

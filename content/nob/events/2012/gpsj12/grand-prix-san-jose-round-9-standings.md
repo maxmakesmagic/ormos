@@ -2,7 +2,6 @@
 id: qy0pakbt
 kind: event
 lang: nob
-path: /nob/events/2012/gpsj12/grand-prix-san-jose-round-9-standings
 title: Grand Prix San Jose Round 9 Standings
 published: '2012-10-13'
 column_slug: null

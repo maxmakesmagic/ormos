@@ -2,7 +2,6 @@
 id: 12331rwv
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/10-20-round-6-results
 title: Round 6 Results
 published: '2006-10-20'
 column_slug: event-coverage

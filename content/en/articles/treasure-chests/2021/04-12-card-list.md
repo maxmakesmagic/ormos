@@ -2,7 +2,6 @@
 id: z42p57sj
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2021/04-12-card-list
 title: 'Magic Online Treasure Chests: April 12, 2021'
 column_slug: treasure-chests
 column: Treasure Chests

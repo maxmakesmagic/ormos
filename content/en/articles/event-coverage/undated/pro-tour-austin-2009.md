@@ -2,7 +2,6 @@
 id: dzzkda83
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-austin-2009
 title: Pro Tour Austin 2009
 published: null
 column_slug: event-coverage

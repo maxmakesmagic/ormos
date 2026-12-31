@@ -2,7 +2,6 @@
 id: bbe7v3rx
 kind: article
 lang: en
-path: /en/articles/arcana/2004/03-31-quicksilver-behemoth-2
 title: Quicksilver Behemoth
 published: '2004-03-31'
 column_slug: arcana

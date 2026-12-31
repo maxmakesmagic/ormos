@@ -2,7 +2,6 @@
 id: hsx9rpdq
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/platinum-watch-montreal-edition
 title: Platinum Watch – Montreal Edition
 published: '2015-07-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h9pkcmpn
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

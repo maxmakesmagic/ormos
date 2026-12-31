@@ -2,7 +2,6 @@
 id: hvc77htw
 kind: event
 lang: de
-path: /de/events/2016/gpmel16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-03-07'
 column_slug: null

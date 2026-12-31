@@ -2,7 +2,6 @@
 id: y2x7kqzm
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/11-05-infection-spreads
 title: Infection Spreads
 published: '2010-11-05'
 column_slug: latestdevelopments

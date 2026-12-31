@@ -2,7 +2,6 @@
 id: 8w8rmrfj
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/10-31-tournament-prizes
 title: Tournament Prizes
 published: '2002-10-31'
 column_slug: magiconline

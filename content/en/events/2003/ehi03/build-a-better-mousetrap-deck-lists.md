@@ -2,7 +2,6 @@
 id: b4460j9a
 kind: event
 lang: en
-path: /en/events/2003/ehi03/build-a-better-mousetrap-deck-lists
 title: Build a Better Mousetrap Deck Lists
 published: null
 column_slug: null

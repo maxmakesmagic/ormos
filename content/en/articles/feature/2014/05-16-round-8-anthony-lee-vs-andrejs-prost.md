@@ -2,7 +2,6 @@
 id: njn1qsdr
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-16-round-8-anthony-lee-vs-andrejs-prost
 title: 'ROUND 8: ANTHONY LEE VS. ANDREJS PROST'
 published: '2014-05-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: tf5f3veh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-20-standard-deck-lists-4-2-or-better-record
 title: Standard Deck Lists, 4-2 or Better Record
 published: '2011-11-20'
 column_slug: event-coverage

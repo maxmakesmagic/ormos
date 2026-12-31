@@ -2,7 +2,6 @@
 id: kjyzw6fw
 kind: event
 lang: en
-path: /en/events/2014/gptai14/quarterfinals-huang-hao-shan-vs-joe-soh
 title: 'Quarterfinals: Huang Hao-Shan vs. Joe Soh'
 published: '2014-07-27'
 column_slug: null

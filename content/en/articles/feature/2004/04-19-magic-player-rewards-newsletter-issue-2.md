@@ -2,7 +2,6 @@
 id: xc6jqyac
 kind: article
 lang: en
-path: /en/articles/feature/2004/04-19-magic-player-rewards-newsletter-issue-2
 title: Magic Player Rewards Newsletter Issue 2
 published: '2004-04-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3557fvjp
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/02-04-value-clan-engage-sultai-week
 title: 'Value Clan Engage: Sultai Week'
 published: '2015-02-04'
 column_slug: limitedinformation

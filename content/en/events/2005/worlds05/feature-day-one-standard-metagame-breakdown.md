@@ -2,7 +2,6 @@
 id: 6zz9w9ev
 kind: event
 lang: en
-path: /en/events/2005/worlds05/feature-day-one-standard-metagame-breakdown
 title: 'Feature: Day One Standard Metagame Breakdown'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cdqp03rs
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-teams-round-2-landslide
 title: '2010 Magic: The Gathering World Championships Teams Round 2: Landslide'
 published: '2010-12-09'
 column_slug: null

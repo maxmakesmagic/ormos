@@ -2,7 +2,6 @@
 id: ry9p36qr
 kind: event
 lang: de
-path: /de/events/2016/gpoak16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-01-09'
 column_slug: null

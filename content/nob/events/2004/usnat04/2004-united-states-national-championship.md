@@ -2,7 +2,6 @@
 id: t73vm37k
 kind: event
 lang: nob
-path: /nob/events/2004/usnat04/2004-united-states-national-championship
 title: 2004 United States National Championship
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: kanrbpzy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-alex-shvartsmans-deck
 title: Alex Shvartsman's Deck
 published: '2000-01-01'
 column_slug: event-coverage

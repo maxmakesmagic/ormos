@@ -2,7 +2,6 @@
 id: bk1rwx72
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/07-16-the-hunter-cannot-pity
 title: The Hunter Cannot Pity
 published: '2014-07-16'
 column_slug: magic-story

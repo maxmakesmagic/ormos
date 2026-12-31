@@ -2,7 +2,6 @@
 id: 64q99az2
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-02-round-4-pairings
 title: Round 4 Pairings
 published: '2008-08-02'
 column_slug: event-coverage

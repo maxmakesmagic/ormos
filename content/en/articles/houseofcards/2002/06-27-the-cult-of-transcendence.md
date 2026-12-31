@@ -2,7 +2,6 @@
 id: m6bgz28t
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/06-27-the-cult-of-transcendence
 title: The Cult of Transcendence
 published: '2002-06-27'
 column_slug: houseofcards

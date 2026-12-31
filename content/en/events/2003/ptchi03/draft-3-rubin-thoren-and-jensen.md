@@ -2,7 +2,6 @@
 id: a5c2gvxj
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/draft-3-rubin-thoren-and-jensen
 title: 'Draft 3: Rubin, Thoren, and Jensen'
 published: null
 column_slug: null

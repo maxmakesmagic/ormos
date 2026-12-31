@@ -2,7 +2,6 @@
 id: 8zf0g854
 kind: event
 lang: tgl
-path: /tgl/events/2020/2018natjp/round-5-results
 title: Round 5 Results
 published: '2018-09-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t4hqknh1
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/jace-round-1-standings
 title: JACE ROUND 1 STANDINGS
 published: '2015-05-31'
 column_slug: null

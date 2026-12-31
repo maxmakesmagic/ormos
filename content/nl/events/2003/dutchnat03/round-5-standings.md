@@ -2,7 +2,6 @@
 id: j66qq6a5
 kind: event
 lang: nl
-path: /nl/events/2003/dutchnat03/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

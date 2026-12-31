@@ -2,7 +2,6 @@
 id: wf8kspnd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-round-17-results
 title: Round 17 Results
 published: '2002-08-16'
 column_slug: event-coverage

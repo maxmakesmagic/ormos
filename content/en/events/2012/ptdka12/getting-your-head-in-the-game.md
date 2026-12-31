@@ -2,7 +2,6 @@
 id: txx3ryn5
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/getting-your-head-in-the-game
 title: Getting Your Head in the Game
 published: '2012-02-10'
 column_slug: null

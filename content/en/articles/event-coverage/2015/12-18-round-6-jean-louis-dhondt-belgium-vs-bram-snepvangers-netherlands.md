@@ -2,7 +2,6 @@
 id: c84gsh3z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-6-jean-louis-dhondt-belgium-vs-bram-snepvangers-netherlands
 title: 'Round 6: Jean-Louis D''Hondt (Belgium) vs. Bram Snepvangers (Netherlands)'
 published: '2015-12-18'
 column_slug: event-coverage

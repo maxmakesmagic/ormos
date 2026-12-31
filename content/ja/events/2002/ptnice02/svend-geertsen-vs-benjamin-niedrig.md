@@ -2,7 +2,6 @@
 id: yd02m9n1
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/svend-geertsen-vs-benjamin-niedrig
 title: '準々決勝: Svend Geertsen vs. Benjamin Niedrig'
 published: null
 column_slug: null

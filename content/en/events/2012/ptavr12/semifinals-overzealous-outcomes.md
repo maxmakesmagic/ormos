@@ -2,7 +2,6 @@
 id: 9mzzthyh
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/semifinals-overzealous-outcomes
 title: 'Semifinals: Overzealous Outcomes'
 published: '2012-05-13'
 column_slug: null

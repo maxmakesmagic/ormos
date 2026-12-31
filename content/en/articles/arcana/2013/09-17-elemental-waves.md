@@ -2,7 +2,6 @@
 id: md07f7s1
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-17-elemental-waves
 title: Elemental Waves
 published: '2013-09-17'
 column_slug: arcana

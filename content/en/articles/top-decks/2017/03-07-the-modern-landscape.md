@@ -2,7 +2,6 @@
 id: whgcq1fn
 kind: article
 lang: en
-path: /en/articles/top-decks/2017/03-07-the-modern-landscape
 title: The Modern Landscape
 published: '2017-03-07'
 column_slug: top-decks

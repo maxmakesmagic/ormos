@@ -2,7 +2,6 @@
 id: 9cx21tae
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/04-23-magic-online-announcements-april-23-2019
 title: Magic Online Announcements, April 23, 2019
 published: '2019-04-23'
 column_slug: magiconline

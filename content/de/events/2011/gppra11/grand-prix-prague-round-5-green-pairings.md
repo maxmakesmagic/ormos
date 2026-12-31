@@ -2,7 +2,6 @@
 id: b5hv4ngz
 kind: event
 lang: de
-path: /de/events/2011/gppra11/grand-prix-prague-round-5-green-pairings
 title: Grand Prix Prague Round 5 Green Pairings
 published: '2011-05-21'
 column_slug: null

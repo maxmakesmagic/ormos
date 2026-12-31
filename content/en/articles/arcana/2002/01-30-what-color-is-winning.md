@@ -2,7 +2,6 @@
 id: e4g2vmsc
 kind: article
 lang: en
-path: /en/articles/arcana/2002/01-30-what-color-is-winning
 title: What Color Is Winning?
 published: '2002-01-30'
 column_slug: arcana

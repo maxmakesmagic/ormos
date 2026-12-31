@@ -2,7 +2,6 @@
 id: frgt1a5w
 kind: event
 lang: en
-path: /en/events/2022/pioneer-premier-2022-01-03/pioneer-premier
 title: Pioneer Premier
 published: '2022-01-03'
 column_slug: null

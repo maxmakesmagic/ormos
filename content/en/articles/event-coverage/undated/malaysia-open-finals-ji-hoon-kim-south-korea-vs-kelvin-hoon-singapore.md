@@ -2,7 +2,6 @@
 id: 3331q1rd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/malaysia-open-finals-ji-hoon-kim-south-korea-vs-kelvin-hoon-singapore
 title: 'Malaysia Open Finals: Ji-Hoon Kim (South Korea) vs. Kelvin Hoon (Singapore)'
 published: null
 column_slug: event-coverage

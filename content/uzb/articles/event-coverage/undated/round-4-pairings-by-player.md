@@ -2,7 +2,6 @@
 id: 1b2gwrgx
 kind: event
 lang: uzb
-path: /uzb/articles/event-coverage/undated/round-4-pairings-by-player
 title: Round 4 Pairings (by Player)
 published: null
 column_slug: event-coverage

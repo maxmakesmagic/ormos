@@ -2,7 +2,6 @@
 id: g8zgx8ka
 kind: event
 lang: de
-path: /de/events/2016/gpmon16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-07-30'
 column_slug: null

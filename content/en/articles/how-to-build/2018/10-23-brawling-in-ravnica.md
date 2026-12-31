@@ -2,7 +2,6 @@
 id: chfmj2j6
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/10-23-brawling-in-ravnica
 title: Brawling in Ravnica
 published: '2018-10-23'
 column_slug: how-to-build

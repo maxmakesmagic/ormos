@@ -2,7 +2,6 @@
 id: gabrt7fx
 kind: event
 lang: en
-path: /en/events/2008/gpatl08/coverage-of-grand-prixatlanta-2008-2
 title: Coverage of Grand Prix–Atlanta 2008
 published: '2008-11-15'
 column_slug: null

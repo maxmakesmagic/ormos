@@ -2,7 +2,6 @@
 id: j0j6ws53
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/10-15-grand-prix-amsterdam-2011-blue-bracket-round-5-results
 title: Grand Prix Amsterdam 2011 Blue Bracket Round 5 Results
 published: '2011-10-15'
 column_slug: event-coverage

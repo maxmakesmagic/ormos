@@ -2,7 +2,6 @@
 id: 0ktj5c0a
 kind: article
 lang: en
-path: /en/articles/card-preview/2024/04-05-the-tokens-of-outlaws-of-thunder-junction
 title: The Tokens of Outlaws of Thunder Junction
 published: '2024-04-05'
 column_slug: card-preview

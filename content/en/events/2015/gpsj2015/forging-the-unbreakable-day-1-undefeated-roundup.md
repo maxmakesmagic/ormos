@@ -2,7 +2,6 @@
 id: 8zyj5xdb
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/forging-the-unbreakable-day-1-undefeated-roundup
 title: 'Forging the Unbreakable: Day 1 Undefeated Roundup'
 published: '2015-01-31'
 column_slug: null

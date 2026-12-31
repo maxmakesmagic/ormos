@@ -2,7 +2,6 @@
 id: hfxe6j5a
 kind: event
 lang: en
-path: /en/events/2015/gpind15/finals-ray-perez-jr-esper-tokens-vs-brent-clawson-abzan
 title: 'Finals: Ray Perez, Jr. (Esper Tokens) vs. Brent Clawson (Abzan)'
 published: '2015-11-02'
 column_slug: null

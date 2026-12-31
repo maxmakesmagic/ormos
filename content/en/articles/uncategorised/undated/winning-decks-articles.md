@@ -2,7 +2,6 @@
 id: sxtdk10j
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/winning-decks-articles
 title: WINNING DECKS - ARTICLES
 published: null
 column_slug: uncategorised

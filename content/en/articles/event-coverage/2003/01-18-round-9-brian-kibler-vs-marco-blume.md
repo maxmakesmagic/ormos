@@ -2,7 +2,6 @@
 id: 6eevk6jb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-9-brian-kibler-vs-marco-blume
 title: 'Round 9: Brian Kibler vs. Marco Blume'
 published: '2003-01-18'
 column_slug: event-coverage

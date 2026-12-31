@@ -2,7 +2,6 @@
 id: 6p80gx99
 kind: event
 lang: en
-path: /en/events/2009/pthon09/pro-tourhonolulu-round-12-finger-on-the-pulse
 title: 'Pro Tour–Honolulu Round 12: Finger on the Pulse'
 published: '2009-06-06'
 column_slug: null

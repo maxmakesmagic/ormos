@@ -2,7 +2,6 @@
 id: bwk4vmnf
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/pro-tour-paris-round-13-pairings
 title: Pro Tour Paris Round 13 Pairings
 published: '2011-02-11'
 column_slug: null

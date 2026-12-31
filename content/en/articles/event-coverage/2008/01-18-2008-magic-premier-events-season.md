@@ -2,7 +2,6 @@
 id: 76bckgpg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/01-18-2008-magic-premier-events-season
 title: 2008 Magic Premier Events Season
 published: '2008-01-18'
 column_slug: event-coverage

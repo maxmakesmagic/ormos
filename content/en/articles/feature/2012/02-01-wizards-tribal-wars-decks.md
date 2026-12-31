@@ -2,7 +2,6 @@
 id: nhrvww0e
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-01-wizards-tribal-wars-decks
 title: Wizards Tribal Wars Decks
 published: '2012-02-01'
 column_slug: feature

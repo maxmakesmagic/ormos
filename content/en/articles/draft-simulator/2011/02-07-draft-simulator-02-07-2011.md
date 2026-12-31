@@ -2,7 +2,6 @@
 id: zmp25yqp
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2011/02-07-draft-simulator-02-07-2011
 title: 'Draft Simulator: 02/07/2011'
 published: '2011-02-07'
 column_slug: draft-simulator

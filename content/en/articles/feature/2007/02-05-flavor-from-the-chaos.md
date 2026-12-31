@@ -2,7 +2,6 @@
 id: kvcgeah7
 kind: article
 lang: en
-path: /en/articles/feature/2007/02-05-flavor-from-the-chaos
 title: Flavor From the Chaos
 published: '2007-02-05'
 column_slug: feature

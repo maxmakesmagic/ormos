@@ -2,7 +2,6 @@
 id: 5drfab16
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-10-16'
 column_slug: null

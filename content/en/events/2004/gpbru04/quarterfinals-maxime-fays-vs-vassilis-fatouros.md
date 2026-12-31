@@ -2,7 +2,6 @@
 id: 4y36b6s4
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/quarterfinals-maxime-fays-vs-vassilis-fatouros
 title: 'Quarterfinals: Maxime Fays vs. Vassilis Fatouros'
 published: null
 column_slug: null

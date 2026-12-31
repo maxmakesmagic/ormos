@@ -2,7 +2,6 @@
 id: pkqcfdr0
 kind: event
 lang: nl
-path: /nl/events/2012/gplil12/grand-prix-lille-round-14-pairings
 title: Grand Prix Lille Round 14 Pairings
 published: '2012-03-04'
 column_slug: null

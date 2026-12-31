@@ -2,7 +2,6 @@
 id: 1hkyj1tz
 kind: article
 lang: en
-path: /en/articles/faq/2005/05-18-saviors-of-kamigawa-frequently-asked-questions
 title: Saviors of Kamigawa Frequently Asked Questions
 published: '2005-05-18'
 column_slug: faq

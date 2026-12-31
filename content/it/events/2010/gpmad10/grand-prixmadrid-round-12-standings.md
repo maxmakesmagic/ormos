@@ -2,7 +2,6 @@
 id: cp70ew46
 kind: event
 lang: it
-path: /it/events/2010/gpmad10/grand-prixmadrid-round-12-standings
 title: 'Grand Prix–Madrid: Round 12 Standings'
 published: '2010-02-28'
 column_slug: null

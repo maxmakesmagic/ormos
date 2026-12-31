@@ -2,7 +2,6 @@
 id: ps8w1grx
 kind: article
 lang: de
-path: /de/articles/feature/2002/04-09-die-produktpalette
 title: Die Produktpalette
 published: '2002-04-09'
 column_slug: feature

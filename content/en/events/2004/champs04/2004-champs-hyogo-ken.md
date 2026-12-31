@@ -2,7 +2,6 @@
 id: h59v93y1
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-hyogo-ken
 title: '2004 Champs: Hyogo-ken'
 published: null
 column_slug: null

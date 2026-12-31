@@ -2,7 +2,6 @@
 id: h7nve1gb
 kind: event
 lang: it
-path: /it/events/2008/gpba08/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

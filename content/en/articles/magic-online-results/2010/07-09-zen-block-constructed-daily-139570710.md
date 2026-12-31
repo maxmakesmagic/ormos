@@ -2,7 +2,6 @@
 id: fnpebs48
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/07-09-zen-block-constructed-daily-139570710
 title: 'ZEN Block Constructed Daily #139570710'
 published: '2010-07-09'
 column_slug: magic-online-results

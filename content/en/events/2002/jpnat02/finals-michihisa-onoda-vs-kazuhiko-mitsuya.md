@@ -2,7 +2,6 @@
 id: r4wkekz2
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/finals-michihisa-onoda-vs-kazuhiko-mitsuya
 title: 'Finals: Michihisa Onoda vs. Kazuhiko Mitsuya'
 published: null
 column_slug: null

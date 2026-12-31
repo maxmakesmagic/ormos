@@ -2,7 +2,6 @@
 id: 005rze0r
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/round-3-results
 title: Round 3 Results
 published: '2018-05-04'
 column_slug: null

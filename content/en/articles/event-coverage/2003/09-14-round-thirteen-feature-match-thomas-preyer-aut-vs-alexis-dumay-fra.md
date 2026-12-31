@@ -2,7 +2,6 @@
 id: 3wwfse10
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-14-round-thirteen-feature-match-thomas-preyer-aut-vs-alexis-dumay-fra
 title: 'Round Thirteen Feature Match: Thomas Preyer (AUT) vs. Alexis Dumay (FRA)'
 published: '2003-09-14'
 column_slug: event-coverage

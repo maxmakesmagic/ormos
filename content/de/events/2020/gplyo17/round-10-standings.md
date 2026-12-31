@@ -2,7 +2,6 @@
 id: 189a81cj
 kind: event
 lang: de
-path: /de/events/2020/gplyo17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-11-26'
 column_slug: null

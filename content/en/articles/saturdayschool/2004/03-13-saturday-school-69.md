@@ -2,7 +2,6 @@
 id: bpq93wgr
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/03-13-saturday-school-69
 title: 'Saturday School #69'
 published: '2004-03-13'
 column_slug: saturdayschool

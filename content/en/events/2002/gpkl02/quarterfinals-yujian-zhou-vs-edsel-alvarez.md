@@ -2,7 +2,6 @@
 id: z10018qa
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/quarterfinals-yujian-zhou-vs-edsel-alvarez
 title: 'Quarterfinals: Yujian Zhou vs. Edsel Alvarez'
 published: null
 column_slug: null

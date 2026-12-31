@@ -2,7 +2,6 @@
 id: mj4rc2hy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/09-09-wait-theres-morph
 title: Wait, There's Morph
 published: '2002-09-09'
 column_slug: makingmagic

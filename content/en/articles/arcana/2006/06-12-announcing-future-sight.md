@@ -2,7 +2,6 @@
 id: gp898d9j
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-12-announcing-future-sight
 title: Announcing Future Sight
 published: '2006-06-12'
 column_slug: arcana

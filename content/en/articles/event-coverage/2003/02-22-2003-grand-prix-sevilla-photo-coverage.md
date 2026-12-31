@@ -2,7 +2,6 @@
 id: qzwfbrkg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-2003-grand-prix-sevilla-photo-coverage
 title: 2003 Grand Prix Sevilla Photo Coverage
 published: '2003-02-22'
 column_slug: event-coverage

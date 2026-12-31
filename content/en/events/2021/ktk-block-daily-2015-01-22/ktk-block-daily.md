@@ -2,7 +2,6 @@
 id: sa91n2cv
 kind: event
 lang: en
-path: /en/events/2021/ktk-block-daily-2015-01-22/ktk-block-daily
 title: KTK Block Daily
 published: '2015-01-22'
 column_slug: null

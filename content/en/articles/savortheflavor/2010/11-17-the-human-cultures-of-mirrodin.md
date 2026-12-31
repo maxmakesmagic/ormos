@@ -2,7 +2,6 @@
 id: 9g3hy32q
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/11-17-the-human-cultures-of-mirrodin
 title: The Human Cultures of Mirrodin
 published: '2010-11-17'
 column_slug: savortheflavor

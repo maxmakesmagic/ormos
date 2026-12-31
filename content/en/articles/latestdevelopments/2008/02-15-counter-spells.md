@@ -2,7 +2,6 @@
 id: 1jw0vwtf
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/02-15-counter-spells
 title: Counter Spells
 published: '2008-02-15'
 column_slug: latestdevelopments

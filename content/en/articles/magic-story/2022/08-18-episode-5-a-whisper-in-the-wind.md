@@ -2,7 +2,6 @@
 id: 8ekmpekd
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/08-18-episode-5-a-whisper-in-the-wind
 title: 'Episode 5: A Whisper in the Wind'
 published: '2022-08-18'
 column_slug: magic-story

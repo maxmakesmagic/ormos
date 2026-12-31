@@ -2,7 +2,6 @@
 id: qd25et2x
 kind: event
 lang: en
-path: /en/events/2010/mtgoccup10/magic-online-community-cup-commander-deck-lists
 title: 'Magic Online Community Cup: Commander Deck Lists'
 published: '2010-06-10'
 column_slug: null

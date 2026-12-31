@@ -2,7 +2,6 @@
 id: a73762x4
 kind: article
 lang: en
-path: /en/articles/arcana/2003/04-30-dragons-in-the-big-leagues-2
 title: Dragons in the big leagues
 published: '2003-04-30'
 column_slug: arcana

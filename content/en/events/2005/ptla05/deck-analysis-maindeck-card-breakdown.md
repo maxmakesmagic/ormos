@@ -2,7 +2,6 @@
 id: w6dcbf1j
 kind: event
 lang: en
-path: /en/events/2005/ptla05/deck-analysis-maindeck-card-breakdown
 title: 'Deck Analysis: Maindeck Card Breakdown'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mcckb4aj
 kind: event
 lang: en
-path: /en/events/2002/gptam02/round-10-brian-kibler-vs-antonino-de-rosa
 title: 'Round 10: Brian Kibler vs. Antonino De Rosa'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 02vmw9zn
 kind: event
 lang: nob
-path: /nob/events/2017/gppho17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-10-28'
 column_slug: null

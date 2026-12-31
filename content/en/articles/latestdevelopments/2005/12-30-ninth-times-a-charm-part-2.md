@@ -2,7 +2,6 @@
 id: zt0rvrgk
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/12-30-ninth-times-a-charm-part-2
 title: 'Ninth Time’s a Charm: Part 2'
 published: '2005-12-30'
 column_slug: latestdevelopments

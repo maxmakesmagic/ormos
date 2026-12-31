@@ -2,7 +2,6 @@
 id: jry384z3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-17-feature-journey-to-nyx-booster-drafta-developers-perspective
 title: 'Feature: Journey to Nyx Booster Draft—A Developer’s Perspective'
 published: '2014-05-17'
 column_slug: event-coverage

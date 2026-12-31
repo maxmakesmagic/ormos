@@ -2,7 +2,6 @@
 id: 4dh3n2xk
 kind: event
 lang: de
-path: /de/events/2010/gernat10/round-13-pairings
 title: Round 13 Pairings
 published: '2010-08-21'
 column_slug: null

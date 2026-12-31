@@ -2,7 +2,6 @@
 id: p5mdxfpy
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/07-05-round-10-pairings
 title: Round 10 Pairings
 published: '2003-07-05'
 column_slug: event-coverage

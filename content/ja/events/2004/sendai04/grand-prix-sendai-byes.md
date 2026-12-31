@@ -2,7 +2,6 @@
 id: tzhp56xq
 kind: event
 lang: ja
-path: /ja/events/2004/sendai04/grand-prix-sendai-byes
 title: グランプリ仙台バイリスト
 published: null
 column_slug: null

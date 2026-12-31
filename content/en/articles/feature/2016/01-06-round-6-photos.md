@@ -2,7 +2,6 @@
 id: 7fxt4q9y
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-06-round-6-photos
 title: Round 6 Photos
 published: '2016-01-06'
 column_slug: feature

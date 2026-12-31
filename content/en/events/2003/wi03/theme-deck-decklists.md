@@ -2,7 +2,6 @@
 id: fpqt16ww
 kind: event
 lang: en
-path: /en/events/2003/wi03/theme-deck-decklists
 title: Theme Deck Decklists
 published: null
 column_slug: null

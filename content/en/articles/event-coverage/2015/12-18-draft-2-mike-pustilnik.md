@@ -2,7 +2,6 @@
 id: nvqs8b6q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-draft-2-mike-pustilnik
 title: 'Draft 2: Mike Pustilnik'
 published: '2015-12-18'
 column_slug: event-coverage

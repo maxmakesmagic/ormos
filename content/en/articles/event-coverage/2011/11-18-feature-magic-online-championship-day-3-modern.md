@@ -2,7 +2,6 @@
 id: 15xfv2ca
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-feature-magic-online-championship-day-3-modern
 title: 'Feature: Magic Online Championship Day 3 - Modern'
 published: '2011-11-18'
 column_slug: event-coverage

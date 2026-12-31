@@ -2,7 +2,6 @@
 id: 39r98dx6
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2022-07-04/vintage-challenge
 title: Vintage Challenge
 published: '2022-07-04'
 column_slug: null

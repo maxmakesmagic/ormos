@@ -2,7 +2,6 @@
 id: q68f9jem
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-31-round-6-standings
 title: Round 6 Standings
 published: '2003-10-31'
 column_slug: event-coverage

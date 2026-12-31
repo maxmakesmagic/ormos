@@ -2,7 +2,6 @@
 id: 0m6trxpe
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/05-15-final-standings
 title: Final Standings
 published: '2005-05-15'
 column_slug: event-coverage

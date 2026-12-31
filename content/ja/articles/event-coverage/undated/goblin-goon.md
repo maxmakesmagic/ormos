@@ -2,7 +2,6 @@
 id: y16aabeb
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/goblin-goon
 title: レギオンカードプレヴュー：《ゴブリンのうすのろ/Goblin Goon》
 published: null
 column_slug: event-coverage

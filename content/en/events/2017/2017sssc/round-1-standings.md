@@ -2,7 +2,6 @@
 id: zmgy0m10
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-01-07'
 column_slug: null

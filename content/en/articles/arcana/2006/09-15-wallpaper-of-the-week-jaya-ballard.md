@@ -2,7 +2,6 @@
 id: 3t4wz0e2
 kind: article
 lang: en
-path: /en/articles/arcana/2006/09-15-wallpaper-of-the-week-jaya-ballard
 title: 'Wallpaper of the Week: Jaya Ballard'
 published: '2006-09-15'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: pjqxmy55
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

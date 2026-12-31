@@ -2,7 +2,6 @@
 id: knct8bp4
 kind: event
 lang: en
-path: /en/events/2016/ptkld/pro-tour-kaladesh-day-1-standard-metagame-breakdown
 title: Pro Tour Kaladesh Day 1 Standard Metagame Breakdown
 published: '2016-10-15'
 column_slug: null

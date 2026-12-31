@@ -2,7 +2,6 @@
 id: khqrvgfg
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-30-feature-player-of-the-year-race-final-lap
 title: 'Feature: Player of the Year Race Final Lap'
 published: '2005-11-30'
 column_slug: event-coverage

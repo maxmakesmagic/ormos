@@ -2,7 +2,6 @@
 id: 2s2619pf
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/12-18-revisiting-goblins
 title: Revisiting Goblins
 published: '2009-12-18'
 column_slug: latestdevelopments

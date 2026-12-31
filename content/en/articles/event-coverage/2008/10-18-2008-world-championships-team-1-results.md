@@ -2,7 +2,6 @@
 id: h9wbca9b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-2008-world-championships-team-1-results
 title: '2008 World Championships: Team 1 Results'
 published: '2008-10-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hjxc5b6b
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2014-11-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t6sxsbzb
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-09-03'
 column_slug: null

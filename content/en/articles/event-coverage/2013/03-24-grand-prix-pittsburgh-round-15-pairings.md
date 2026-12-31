@@ -2,7 +2,6 @@
 id: 8n0n8wk2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-24-grand-prix-pittsburgh-round-15-pairings
 title: Grand Prix Pittsburgh Round 15 Pairings
 published: '2013-03-24'
 column_slug: event-coverage

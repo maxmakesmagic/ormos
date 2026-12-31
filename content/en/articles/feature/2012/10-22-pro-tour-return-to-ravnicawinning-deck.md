@@ -2,7 +2,6 @@
 id: a2pnac1x
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-22-pro-tour-return-to-ravnicawinning-deck
 title: Pro Tour Return to RavnicaWinning Deck
 published: '2012-10-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: jvverkyh
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/10-25-the-brothers-war-chapter-3-nemesis
 title: 'The Brothers'' War | Chapter 3: Nemesis'
 published: '2022-10-25'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: e4r605a5
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/01-11-lowblood-pressure
 title: Lowblood Pressure
 published: '2005-01-11'
 column_slug: seriousfun

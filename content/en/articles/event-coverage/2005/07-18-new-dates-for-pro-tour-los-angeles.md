@@ -2,7 +2,6 @@
 id: e65cj0rz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-18-new-dates-for-pro-tour-los-angeles
 title: New Dates for Pro Tour-Los Angeles
 published: '2005-07-18'
 column_slug: event-coverage

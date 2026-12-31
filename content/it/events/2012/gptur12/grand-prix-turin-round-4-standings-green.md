@@ -2,7 +2,6 @@
 id: jpqdvt22
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-4-standings-green
 title: Grand Prix Turin Round 4 Standings (Green)
 published: '2012-03-31'
 column_slug: null

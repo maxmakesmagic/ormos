@@ -2,7 +2,6 @@
 id: mqrvy0jh
 kind: event
 lang: en
-path: /en/events/2007/ptval07/quarterfinal-i-have-the-nuts
 title: 'Quarterfinal: "I Have the Nuts"'
 published: null
 column_slug: null

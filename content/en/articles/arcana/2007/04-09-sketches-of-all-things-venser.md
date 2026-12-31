@@ -2,7 +2,6 @@
 id: 52622vy4
 kind: article
 lang: en
-path: /en/articles/arcana/2007/04-09-sketches-of-all-things-venser
 title: Sketches of all things Venser
 published: '2007-04-09'
 column_slug: arcana

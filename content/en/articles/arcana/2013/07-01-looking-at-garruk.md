@@ -2,7 +2,6 @@
 id: 01r4q18k
 kind: article
 lang: en
-path: /en/articles/arcana/2013/07-01-looking-at-garruk
 title: Looking at Garruk
 published: '2013-07-01'
 column_slug: arcana

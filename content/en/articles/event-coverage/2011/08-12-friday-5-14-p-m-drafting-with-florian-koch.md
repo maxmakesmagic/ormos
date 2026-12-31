@@ -2,7 +2,6 @@
 id: crry587s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-12-friday-5-14-p-m-drafting-with-florian-koch
 title: Friday, 5:14 p.m. – Drafting with Florian Koch
 published: '2011-08-12'
 column_slug: event-coverage

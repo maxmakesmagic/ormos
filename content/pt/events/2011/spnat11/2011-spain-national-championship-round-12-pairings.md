@@ -2,7 +2,6 @@
 id: vwyr5579
 kind: event
 lang: pt
-path: /pt/events/2011/spnat11/2011-spain-national-championship-round-12-pairings
 title: 2011 Spain National Championship - Round 12 Pairings
 published: '2011-08-13'
 column_slug: null

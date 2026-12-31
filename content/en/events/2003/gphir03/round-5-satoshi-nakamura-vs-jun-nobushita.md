@@ -2,7 +2,6 @@
 id: cktpdvwm
 kind: event
 lang: en
-path: /en/events/2003/gphir03/round-5-satoshi-nakamura-vs-jun-nobushita
 title: 'Round 5: Satoshi Nakamura vs. Jun Nobushita'
 published: null
 column_slug: null

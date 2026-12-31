@@ -2,7 +2,6 @@
 id: q3438rn1
 kind: event
 lang: en
-path: /en/events/2018/pt25a/25-years-of-archetype-evolution
 title: 25 Years of Archetype Evolution
 published: '2018-08-04'
 column_slug: null

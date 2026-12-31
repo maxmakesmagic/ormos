@@ -2,7 +2,6 @@
 id: 3gn60tc1
 kind: event
 lang: en
-path: /en/events/2022/sealed-neo-block-mocs-2022-04-25/sealed-neo-block-mocs
 title: Sealed NEO Block MOCS
 published: '2022-04-25'
 column_slug: null

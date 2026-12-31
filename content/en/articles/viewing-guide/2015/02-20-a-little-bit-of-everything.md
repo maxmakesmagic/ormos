@@ -2,7 +2,6 @@
 id: 11cqkp2x
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/02-20-a-little-bit-of-everything
 title: A Little Bit of Everything
 published: '2015-02-20'
 column_slug: viewing-guide

@@ -2,7 +2,6 @@
 id: q2xk5dpg
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-08-29'
 column_slug: null

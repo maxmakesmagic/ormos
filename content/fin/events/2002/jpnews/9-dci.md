@@ -2,7 +2,6 @@
 id: arczedh2
 kind: event
 lang: fin
-path: /fin/events/2002/jpnews/9-dci
 title: 9 月版 DCI 禁止/制限カードの発表
 published: null
 column_slug: null

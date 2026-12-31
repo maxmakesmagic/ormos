@@ -2,7 +2,6 @@
 id: y0x4k90d
 kind: deck
 lang: en
-path: /en/decks/grand-prix-new-jersey-day-1-9-0-decklists-y0x4k90d
 title: Grand Prix New Jersey Day 1 9-0 Decklists
 published: 2017-12-17
 event_code: null

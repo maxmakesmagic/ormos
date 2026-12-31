@@ -2,7 +2,6 @@
 id: 1ra3etb4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-06-round-3-pairings
 title: Round 3 Pairings
 published: '2006-10-06'
 column_slug: event-coverage

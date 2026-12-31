@@ -2,7 +2,6 @@
 id: sagvt4g8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-18-round-2-standings
 title: Round 2 Standings
 published: '2007-10-18'
 column_slug: event-coverage

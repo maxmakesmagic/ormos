@@ -2,7 +2,6 @@
 id: wcbdahwa
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/08-31-the-august-31-2016-update
 title: The August 31, 2016 Update
 published: '2016-08-31'
 column_slug: daily-magic-update

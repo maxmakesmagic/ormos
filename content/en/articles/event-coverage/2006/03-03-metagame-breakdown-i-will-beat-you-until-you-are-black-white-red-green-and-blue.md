@@ -2,7 +2,6 @@
 id: e8v2c848
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-03-metagame-breakdown-i-will-beat-you-until-you-are-black-white-red-green-and-blue
 title: 'Metagame Breakdown: I Will Beat You Until You Are Black, White, Red, Green,
   and Blue'
 published: '2006-03-03'

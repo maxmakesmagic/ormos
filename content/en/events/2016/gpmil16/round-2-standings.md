@@ -2,7 +2,6 @@
 id: js8ph659
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-12-10'
 column_slug: null

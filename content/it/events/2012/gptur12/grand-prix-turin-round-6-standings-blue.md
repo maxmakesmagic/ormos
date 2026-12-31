@@ -2,7 +2,6 @@
 id: a7wjj760
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-6-standings-blue
 title: Grand Prix Turin Round 6 Standings (Blue)
 published: '2012-03-31'
 column_slug: null

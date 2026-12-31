@@ -2,7 +2,6 @@
 id: 4f2m6r26
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/02-19-driving-the-truck-through-the-hole
 title: Driving the Truck Through the Hole
 published: '2008-02-19'
 column_slug: seriousfun

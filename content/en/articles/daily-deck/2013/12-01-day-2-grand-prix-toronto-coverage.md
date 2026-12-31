@@ -2,7 +2,6 @@
 id: mbxnnqgk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-01-day-2-grand-prix-toronto-coverage
 title: Day 2 Grand Prix Toronto Coverage
 published: '2013-12-01'
 column_slug: daily-deck

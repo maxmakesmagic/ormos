@@ -2,7 +2,6 @@
 id: 5gavkwc7
 kind: event
 lang: en
-path: /en/events/2015/ptori/quarterfinals-stephen-berrios-blue-red-ensoul-artifact-vs-paul-jackson-green-red
 title: 'Quarterfinals: Stephen Berrios (Blue-Red Ensoul Artifact) vs. Paul Jackson
   (Green-red Devotion)'
 published: '2015-08-02'

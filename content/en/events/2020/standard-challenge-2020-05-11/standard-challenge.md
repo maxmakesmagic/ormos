@@ -2,7 +2,6 @@
 id: wbk8yrvs
 kind: event
 lang: en
-path: /en/events/2020/standard-challenge-2020-05-11/standard-challenge
 title: Standard Challenge
 published: '2020-05-11'
 column_slug: null

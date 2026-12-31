@@ -2,7 +2,6 @@
 id: e8bk4ghc
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/round-5-the-brothers-war-part-deux
 title: 'Round 5: The Brothers’ War, Part Deux'
 published: '2009-02-27'
 column_slug: null

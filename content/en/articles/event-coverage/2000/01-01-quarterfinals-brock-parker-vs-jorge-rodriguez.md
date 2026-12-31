@@ -2,7 +2,6 @@
 id: zfdzqt5m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-brock-parker-vs-jorge-rodriguez
 title: 'Quarterfinals: Brock Parker vs. Jorge Rodriguez'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5edt5d3j
 kind: event
 lang: de
-path: /de/events/2017/ptxln/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-11-04'
 column_slug: null

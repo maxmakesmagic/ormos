@@ -2,7 +2,6 @@
 id: f089rszp
 kind: event
 lang: jav
-path: /jav/events/2004/gphk04/day-one-player-list
 title: Day One Player List
 published: null
 column_slug: null

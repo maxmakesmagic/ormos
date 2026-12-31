@@ -2,7 +2,6 @@
 id: x795xprz
 kind: event
 lang: en
-path: /en/events/2006/richmond06/grand-prix-richmond-2
 title: Grand Prix - Richmond
 published: null
 column_slug: null

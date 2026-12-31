@@ -2,7 +2,6 @@
 id: c02xwstb
 kind: article
 lang: en
-path: /en/articles/feature/2016/04-21-first-friday-shadows-over-innistrad-at-friday-night-magic
 title: 'First Friday: Shadows over Innistrad at Friday Night Magic'
 published: '2016-04-21'
 column_slug: feature

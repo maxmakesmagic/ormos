@@ -2,7 +2,6 @@
 id: ykgp81ac
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/12-25-you-con-du-it
 title: You Con Du It!
 published: '2003-12-25'
 column_slug: houseofcards

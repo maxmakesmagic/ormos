@@ -2,7 +2,6 @@
 id: ffb8q0xy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/08-17-grand-prix-london-winning-decklist
 title: Grand Prix London Winning Decklist
 published: '2015-08-17'
 column_slug: daily-deck

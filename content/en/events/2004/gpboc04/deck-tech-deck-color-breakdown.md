@@ -2,7 +2,6 @@
 id: 6n6apm56
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/deck-tech-deck-color-breakdown
 title: 'Deck Tech: Deck Color Breakdown'
 published: null
 column_slug: null

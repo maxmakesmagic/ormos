@@ -2,7 +2,6 @@
 id: pzpcp2zt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-16-final-standings
 title: Final Standings
 published: '2010-08-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: efdkx8kp
 kind: event
 lang: pt
-path: /pt/events/2005/gplisb05/grand-prix-lisbon-05-round-1-results-green
 title: Grand Prix Lisbon 05 - Round 1 Results (Green)
 published: null
 column_slug: null

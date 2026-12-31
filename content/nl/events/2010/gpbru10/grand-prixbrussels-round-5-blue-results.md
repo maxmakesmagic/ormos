@@ -2,7 +2,6 @@
 id: hfmjpz83
 kind: event
 lang: nl
-path: /nl/events/2010/gpbru10/grand-prixbrussels-round-5-blue-results
 title: 'Grand Prix–Brussels: Round 5 Blue Results'
 published: '2010-03-27'
 column_slug: null

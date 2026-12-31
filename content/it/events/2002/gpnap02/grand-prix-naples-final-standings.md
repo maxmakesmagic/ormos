@@ -2,7 +2,6 @@
 id: rhfb3vbq
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/grand-prix-naples-final-standings
 title: Grand Prix Naples Final Standings
 published: null
 column_slug: null

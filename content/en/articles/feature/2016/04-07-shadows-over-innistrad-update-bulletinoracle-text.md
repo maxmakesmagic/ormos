@@ -2,7 +2,6 @@
 id: 46xpyd25
 kind: article
 lang: en
-path: /en/articles/feature/2016/04-07-shadows-over-innistrad-update-bulletinoracle-text
 title: Shadows over Innistrad Update Bulletin—Oracle Text
 published: '2016-04-07'
 column_slug: feature

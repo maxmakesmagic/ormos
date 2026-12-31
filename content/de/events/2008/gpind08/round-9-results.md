@@ -2,7 +2,6 @@
 id: bm2s6fed
 kind: event
 lang: de
-path: /de/events/2008/gpind08/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

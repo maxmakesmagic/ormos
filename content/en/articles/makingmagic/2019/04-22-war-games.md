@@ -2,7 +2,6 @@
 id: ykzcmtk8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/04-22-war-games
 title: War Games
 published: '2019-04-22'
 column_slug: makingmagic

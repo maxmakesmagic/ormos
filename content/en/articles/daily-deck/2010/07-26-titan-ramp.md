@@ -2,7 +2,6 @@
 id: 39y3hvn7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/07-26-titan-ramp
 title: Titan Ramp
 published: '2010-07-26'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: axpd30n6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/01-20-jeskai-ascendancy-at-worlds
 title: Jeskai Ascendancy at Worlds
 published: '2015-01-20'
 column_slug: daily-deck

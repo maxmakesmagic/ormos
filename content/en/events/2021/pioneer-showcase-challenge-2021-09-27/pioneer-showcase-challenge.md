@@ -2,7 +2,6 @@
 id: v19561f5
 kind: event
 lang: en
-path: /en/events/2021/pioneer-showcase-challenge-2021-09-27/pioneer-showcase-challenge
 title: Pioneer Showcase Challenge
 published: '2021-09-27'
 column_slug: null

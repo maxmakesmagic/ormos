@@ -2,7 +2,6 @@
 id: kfnp6tgc
 kind: event
 lang: en
-path: /en/events/2020/gphou18/round-14-results
 title: Round 14 Results
 published: '2018-01-25'
 column_slug: null

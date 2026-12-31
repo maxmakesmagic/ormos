@@ -2,7 +2,6 @@
 id: 07awv9rs
 kind: event
 lang: sna
-path: /sna/events/2003/gphir03/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

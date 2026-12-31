@@ -2,7 +2,6 @@
 id: hq7p3r1v
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/draft-report-1
 title: 'Draft Report : 第1ドラフト―森 勝洋'
 published: null
 column_slug: null

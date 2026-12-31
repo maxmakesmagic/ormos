@@ -2,7 +2,6 @@
 id: 6y7zaf5x
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/11-03-episode-2-the-dolorous-weight-of-pleasantries
 title: 'Episode 2: The Dolorous Weight of Pleasantries'
 published: '2021-11-03'
 column_slug: magic-story

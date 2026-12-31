@@ -2,7 +2,6 @@
 id: mmngzkvp
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/06-08-illusory-angel
 title: Illusory Angel
 published: '2012-06-08'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: 4rdqes14
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/05-09-the-tussle-in-brussels
 title: The Tussle in Brussels
 published: '2008-05-09'
 column_slug: theweekthatwas

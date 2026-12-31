@@ -2,7 +2,6 @@
 id: dxykqy0f
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/04-29-more-war-games
 title: More War Games
 published: '2019-04-29'
 column_slug: makingmagic

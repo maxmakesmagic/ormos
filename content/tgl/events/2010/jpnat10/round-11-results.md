@@ -2,7 +2,6 @@
 id: fr2qay7z
 kind: event
 lang: tgl
-path: /tgl/events/2010/jpnat10/round-11-results
 title: Round 11 Results
 published: '2010-07-03'
 column_slug: null

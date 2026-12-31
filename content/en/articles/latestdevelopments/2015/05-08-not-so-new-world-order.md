@@ -2,7 +2,6 @@
 id: hmetpmmg
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/05-08-not-so-new-world-order
 title: Not-so-New World Order
 published: '2015-05-08'
 column_slug: latestdevelopments

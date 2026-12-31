@@ -2,7 +2,6 @@
 id: ezy8p562
 kind: event
 lang: it
-path: /it/events/2019/gppra19/round-12-pairings
 title: Round 12 Pairings
 published: '2019-01-09'
 column_slug: null

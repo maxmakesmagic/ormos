@@ -2,7 +2,6 @@
 id: s9659amz
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-20-the-mountains-win-again
 title: The Mountains Win Again
 published: '2014-06-20'
 column_slug: feature

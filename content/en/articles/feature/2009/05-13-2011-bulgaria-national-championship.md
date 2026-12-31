@@ -2,7 +2,6 @@
 id: yj0yf66r
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-13-2011-bulgaria-national-championship
 title: 2011 Bulgaria National Championship
 published: '2009-05-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: chfb1zt5
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-01-card-of-the-day-july-2013
 title: Card of the Day - July, 2013
 published: '2013-07-01'
 column_slug: feature

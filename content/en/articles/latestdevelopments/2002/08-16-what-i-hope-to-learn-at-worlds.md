@@ -2,7 +2,6 @@
 id: dmszz2rj
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/08-16-what-i-hope-to-learn-at-worlds
 title: What I Hope to Learn at Worlds
 published: '2002-08-16'
 column_slug: latestdevelopments

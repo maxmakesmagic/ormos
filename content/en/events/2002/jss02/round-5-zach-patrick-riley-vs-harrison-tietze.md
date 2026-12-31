@@ -2,7 +2,6 @@
 id: w204jmvh
 kind: event
 lang: en
-path: /en/events/2002/jss02/round-5-zach-patrick-riley-vs-harrison-tietze
 title: 'Round 5: Zach Patrick-Riley vs. Harrison Tietze'
 published: null
 column_slug: null

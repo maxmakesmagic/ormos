@@ -2,7 +2,6 @@
 id: x6ecn6yc
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-07-30'
 column_slug: null

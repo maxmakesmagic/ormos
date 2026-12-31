@@ -2,7 +2,6 @@
 id: j458hmjf
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-2-14-jared-boettcher-vs-5-owen-turtenwald
 title: 'ROUND 2: (14) JARED BOETTCHER VS. (5) OWEN TURTENWALD'
 published: '2014-08-01'
 column_slug: null

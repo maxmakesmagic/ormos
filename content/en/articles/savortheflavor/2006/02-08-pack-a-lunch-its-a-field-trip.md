@@ -2,7 +2,6 @@
 id: ffghzded
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/02-08-pack-a-lunch-its-a-field-trip
 title: Pack a Lunch, It’s a Field Trip!
 published: '2006-02-08'
 column_slug: savortheflavor

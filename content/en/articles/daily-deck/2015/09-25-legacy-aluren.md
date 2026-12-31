@@ -2,7 +2,6 @@
 id: 08v8xzq7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/09-25-legacy-aluren
 title: Legacy Aluren
 published: '2015-09-25'
 column_slug: daily-deck

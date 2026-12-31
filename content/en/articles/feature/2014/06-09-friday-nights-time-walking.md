@@ -2,7 +2,6 @@
 id: pcw9s6vs
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-09-friday-nights-time-walking
 title: 'Friday Nights: — "Time Walking"'
 published: '2014-06-09'
 column_slug: feature

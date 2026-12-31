@@ -2,7 +2,6 @@
 id: d8eyxdce
 kind: event
 lang: nob
-path: /nob/events/2017/gpdc/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-09-02'
 column_slug: null

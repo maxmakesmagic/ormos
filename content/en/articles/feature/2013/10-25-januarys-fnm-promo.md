@@ -2,7 +2,6 @@
 id: p9x88pkb
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-25-januarys-fnm-promo
 title: January's FNM Promo
 published: '2013-10-25'
 column_slug: feature

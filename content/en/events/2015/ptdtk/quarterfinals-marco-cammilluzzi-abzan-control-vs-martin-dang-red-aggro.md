@@ -2,7 +2,6 @@
 id: npmxjgwq
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/quarterfinals-marco-cammilluzzi-abzan-control-vs-martin-dang-red-aggro
 title: 'Quarterfinals: Marco Cammilluzzi (Abzan Control) vs. Martin Dang (Red Aggro)'
 published: '2015-04-12'
 column_slug: null

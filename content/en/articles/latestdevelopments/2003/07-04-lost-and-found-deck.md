@@ -2,7 +2,6 @@
 id: 1n5g4rpy
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/07-04-lost-and-found-deck
 title: Lost and Found Deck
 published: '2003-07-04'
 column_slug: latestdevelopments

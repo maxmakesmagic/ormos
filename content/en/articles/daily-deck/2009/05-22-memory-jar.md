@@ -2,7 +2,6 @@
 id: 31kbwxxf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/05-22-memory-jar
 title: Memory Jar
 published: '2009-05-22'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: emd9t10a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-semifinals-keith-mclaughlin-vs-marco-blume
 title: 'Semifinals: Keith McLaughlin vs. Marco Blume'
 published: '2003-08-31'
 column_slug: event-coverage

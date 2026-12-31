@@ -2,7 +2,6 @@
 id: 9e4q4ttd
 kind: event
 lang: en
-path: /en/events/2017/gptor17/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-07-22'
 column_slug: null

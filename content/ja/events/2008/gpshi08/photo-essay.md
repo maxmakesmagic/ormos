@@ -2,7 +2,6 @@
 id: 055gebv1
 kind: event
 lang: ja
-path: /ja/events/2008/gpshi08/photo-essay
 title: 'Photo Essay : 静岡のサイドイベント'
 published: null
 column_slug: null

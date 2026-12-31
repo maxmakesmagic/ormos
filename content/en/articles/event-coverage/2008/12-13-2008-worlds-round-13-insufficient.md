@@ -2,7 +2,6 @@
 id: d6dse900
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-2008-worlds-round-13-insufficient
 title: '2008 Worlds Round 13: Insufficient'
 published: '2008-12-13'
 column_slug: event-coverage

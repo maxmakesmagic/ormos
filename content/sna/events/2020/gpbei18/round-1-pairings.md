@@ -2,7 +2,6 @@
 id: enjwt5m7
 kind: event
 lang: sna
-path: /sna/events/2020/gpbei18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-05-04'
 column_slug: null

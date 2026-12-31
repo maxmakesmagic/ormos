@@ -2,7 +2,6 @@
 id: g9a1wtpm
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-09-video-feature-day-1-wrap-up
 title: 'Video Feature: Day 1 Wrap-up'
 published: '2012-02-09'
 column_slug: organized-play

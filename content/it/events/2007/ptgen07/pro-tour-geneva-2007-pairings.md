@@ -2,7 +2,6 @@
 id: dht0mwya
 kind: event
 lang: it
-path: /it/events/2007/ptgen07/pro-tour-geneva-2007-pairings
 title: PRO TOUR GENEVA 2007 PAIRINGS
 published: '2007-02-11'
 column_slug: null

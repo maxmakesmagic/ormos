@@ -2,7 +2,6 @@
 id: nam5v7f5
 kind: event
 lang: en
-path: /en/events/2006/prague06ptq/pro-tourprague-qualifying-season-top-8-decklists-32
 title: 'Pro Tour–Prague Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: null

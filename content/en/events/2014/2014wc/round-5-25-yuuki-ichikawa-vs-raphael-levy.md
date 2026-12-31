@@ -2,7 +2,6 @@
 id: 4tt671ga
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-5-25-yuuki-ichikawa-vs-raphael-levy
 title: 'ROUND 5: (25) YUUKI ICHIKAWA VS. RAPHAËL LÉVY'
 published: '2014-12-02'
 column_slug: null

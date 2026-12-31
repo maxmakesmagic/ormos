@@ -2,7 +2,6 @@
 id: 0ye1zb1p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-03-world-magic-cup-2013-stage-1-round-2-team-results
 title: World Magic Cup 2013 Stage 1 Round 2 Team Results
 published: '2013-08-03'
 column_slug: event-coverage

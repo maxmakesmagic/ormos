@@ -2,7 +2,6 @@
 id: e2bbgsqq
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/07-25-magic-online-announcements-july-25-2017
 title: Magic Online Announcements July 25, 2017
 published: '2017-07-25'
 column_slug: magiconline

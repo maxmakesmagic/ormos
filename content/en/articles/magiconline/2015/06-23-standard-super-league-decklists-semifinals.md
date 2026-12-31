@@ -2,7 +2,6 @@
 id: 1exm190g
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-23-standard-super-league-decklists-semifinals
 title: 'Standard Super League Decklists: Semifinals'
 published: '2015-06-23'
 column_slug: magiconline

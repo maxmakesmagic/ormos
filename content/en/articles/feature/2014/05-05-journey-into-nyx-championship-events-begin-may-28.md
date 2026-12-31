@@ -2,7 +2,6 @@
 id: vzfg5gb3
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-05-journey-into-nyx-championship-events-begin-may-28
 title: Journey into Nyx Championship Events Begin May 28!
 published: '2014-05-05'
 column_slug: feature

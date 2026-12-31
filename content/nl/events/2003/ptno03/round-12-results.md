@@ -2,7 +2,6 @@
 id: w87r4jgn
 kind: event
 lang: nl
-path: /nl/events/2003/ptno03/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

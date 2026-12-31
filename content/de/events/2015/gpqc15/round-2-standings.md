@@ -2,7 +2,6 @@
 id: gm180cdx
 kind: event
 lang: de
-path: /de/events/2015/gpqc15/round-2-standings
 title: Round 2 Standings
 published: '2015-10-25'
 column_slug: null

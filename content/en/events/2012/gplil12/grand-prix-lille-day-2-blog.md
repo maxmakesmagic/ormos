@@ -2,7 +2,6 @@
 id: 8pk0qc0n
 kind: event
 lang: en
-path: /en/events/2012/gplil12/grand-prix-lille-day-2-blog
 title: Grand Prix Lille Day 2 Blog
 published: '2012-03-03'
 column_slug: null

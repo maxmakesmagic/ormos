@@ -2,7 +2,6 @@
 id: 8qaarg7a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-john-balla-vs-adam-lane
 title: Semifinals - John Balla vs. Adam Lane
 published: '2000-01-01'
 column_slug: event-coverage

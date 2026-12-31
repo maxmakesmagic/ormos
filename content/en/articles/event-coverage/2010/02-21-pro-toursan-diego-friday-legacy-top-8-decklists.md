@@ -2,7 +2,6 @@
 id: 9ab23jj0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-21-pro-toursan-diego-friday-legacy-top-8-decklists
 title: Pro Tour–San Diego Friday Legacy Top 8 Decklists
 published: '2010-02-21'
 column_slug: event-coverage

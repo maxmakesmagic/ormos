@@ -2,7 +2,6 @@
 id: 9040bpyh
 kind: event
 lang: it
-path: /it/events/2018/gpwar18/round-8-standings
 title: Round 8 Standings
 published: '2018-11-21'
 column_slug: null

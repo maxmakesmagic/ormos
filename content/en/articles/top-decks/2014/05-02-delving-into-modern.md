@@ -2,7 +2,6 @@
 id: 4zsqdjnw
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/05-02-delving-into-modern
 title: Delving into Modern
 published: '2014-05-02'
 column_slug: top-decks

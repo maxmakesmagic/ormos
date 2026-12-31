@@ -2,7 +2,6 @@
 id: cma463y7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-12-flooding-postpones-start-of-pro-tour
 title: Flooding Postpones Start of Pro Tour
 published: '2007-10-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cqxa0b8q
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-7-brazil-nuts
 title: 'Round 7: Brazil Nuts'
 published: null
 column_slug: null

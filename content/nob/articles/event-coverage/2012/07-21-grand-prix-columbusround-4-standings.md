@@ -2,7 +2,6 @@
 id: ea58rqpk
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/07-21-grand-prix-columbusround-4-standings
 title: Grand Prix ColumbusRound 4 Standings
 published: '2012-07-21'
 column_slug: event-coverage

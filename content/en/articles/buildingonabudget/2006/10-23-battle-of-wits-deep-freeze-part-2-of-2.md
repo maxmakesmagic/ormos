@@ -2,7 +2,6 @@
 id: m6h3vcbk
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/10-23-battle-of-wits-deep-freeze-part-2-of-2
 title: 'Battle of Wits: Deep Freeze (Part 2 of 2)'
 published: '2006-10-23'
 column_slug: buildingonabudget

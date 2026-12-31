@@ -2,7 +2,6 @@
 id: pr27cgex
 kind: event
 lang: nl
-path: /nl/events/2011/gppro11/grand-prix-providence-blue-round-5-standings
 title: Grand Prix Providence Blue Round 5 Standings
 published: '2011-05-28'
 column_slug: null

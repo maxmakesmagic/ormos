@@ -2,7 +2,6 @@
 id: a8z5mtwh
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/04-25-dark-devotion-critters-and-critter-removal
 title: 'Dark Devotion: Critters and Critter Removal'
 published: '2005-04-25'
 column_slug: buildingonabudget

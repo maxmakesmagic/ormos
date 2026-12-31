@@ -2,7 +2,6 @@
 id: 2kmw1j7m
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-01-07'
 column_slug: null

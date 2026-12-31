@@ -2,7 +2,6 @@
 id: peh5eqt7
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2008/07-26-round-2-pairings
 title: Round 2 Pairings
 published: '2008-07-26'
 column_slug: event-coverage

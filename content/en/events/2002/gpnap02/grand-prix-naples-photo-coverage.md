@@ -2,7 +2,6 @@
 id: bnseqste
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/grand-prix-naples-photo-coverage
 title: Grand Prix Naples Photo Coverage
 published: null
 column_slug: null

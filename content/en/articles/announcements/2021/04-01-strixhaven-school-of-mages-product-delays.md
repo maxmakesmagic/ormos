@@ -2,7 +2,6 @@
 id: skg1vjh8
 kind: article
 lang: en
-path: /en/articles/announcements/2021/04-01-strixhaven-school-of-mages-product-delays
 title: 'Strixhaven: School of Mages Product Delays'
 published: '2021-04-01'
 column_slug: announcements

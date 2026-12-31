@@ -2,7 +2,6 @@
 id: fyzxmsxq
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpfuku02/finals-standings
 title: Finals Standings
 published: null
 column_slug: null

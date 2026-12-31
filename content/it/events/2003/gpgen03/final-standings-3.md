@@ -2,7 +2,6 @@
 id: pca0h4sm
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/final-standings-3
 title: Final Standings
 published: null
 column_slug: null

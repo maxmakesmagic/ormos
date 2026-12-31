@@ -2,7 +2,6 @@
 id: v4ekjrnn
 kind: article
 lang: it
-path: /it/articles/feature/2005/10-26-ondata-glaciale-q-a
 title: Ondata Glaciale Q&A
 published: '2005-10-26'
 column_slug: feature

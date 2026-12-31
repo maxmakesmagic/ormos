@@ -2,7 +2,6 @@
 id: g0t94css
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-10-cat-aggro
 title: Cat Aggro
 published: '2014-02-10'
 column_slug: feature

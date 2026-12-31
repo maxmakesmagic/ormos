@@ -2,7 +2,6 @@
 id: 6vaa99a6
 kind: event
 lang: de
-path: /de/events/2007/gpkra07/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

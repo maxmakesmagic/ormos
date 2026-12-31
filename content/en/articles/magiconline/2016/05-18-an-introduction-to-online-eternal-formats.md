@@ -2,7 +2,6 @@
 id: mr4p9y6h
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/05-18-an-introduction-to-online-eternal-formats
 title: An Introduction to Online Eternal Formats
 published: '2016-05-18'
 column_slug: magiconline

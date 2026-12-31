@@ -2,7 +2,6 @@
 id: a9sxv0tg
 kind: event
 lang: en
-path: /en/events/2014/ptm15/hail-hydra
 title: HAIL HYDRA!
 published: '2014-08-03'
 column_slug: null

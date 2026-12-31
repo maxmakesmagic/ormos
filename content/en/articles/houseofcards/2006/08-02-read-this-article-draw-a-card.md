@@ -2,7 +2,6 @@
 id: 26zsw4m9
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/08-02-read-this-article-draw-a-card
 title: Read this Article. Draw a card.
 published: '2006-08-02'
 column_slug: houseofcards

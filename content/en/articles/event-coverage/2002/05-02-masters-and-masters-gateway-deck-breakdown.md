@@ -2,7 +2,6 @@
 id: dsmw1sez
 kind: article
 lang: en
-path: /en/articles/event-coverage/2002/05-02-masters-and-masters-gateway-deck-breakdown
 title: Masters and Masters Gateway Deck Breakdown
 published: '2002-05-02'
 column_slug: event-coverage

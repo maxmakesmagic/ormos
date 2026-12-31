@@ -2,7 +2,6 @@
 id: 9km3ev06
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-video-deck-tech-commander-with-ken-nagle
 title: 'Video Deck Tech: Commander with Ken Nagle'
 published: '2011-06-11'
 column_slug: event-coverage

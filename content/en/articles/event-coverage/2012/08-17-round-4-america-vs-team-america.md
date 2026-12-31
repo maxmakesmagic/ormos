@@ -2,7 +2,6 @@
 id: je8d0pgt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-17-round-4-america-vs-team-america
 title: Round 4:America vs. Team America
 published: '2012-08-17'
 column_slug: event-coverage

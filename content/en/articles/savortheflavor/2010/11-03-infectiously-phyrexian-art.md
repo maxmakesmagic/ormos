@@ -2,7 +2,6 @@
 id: ep2zfg7z
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/11-03-infectiously-phyrexian-art
 title: Infectiously Phyrexian Art
 published: '2010-11-03'
 column_slug: savortheflavor

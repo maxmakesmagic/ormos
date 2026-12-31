@@ -2,7 +2,6 @@
 id: nh8wenky
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2021-08-23/vintage-challenge
 title: Vintage Challenge
 published: '2021-08-23'
 column_slug: null

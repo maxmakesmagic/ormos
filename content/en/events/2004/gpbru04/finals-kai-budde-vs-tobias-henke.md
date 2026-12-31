@@ -2,7 +2,6 @@
 id: sr0bwdr7
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/finals-kai-budde-vs-tobias-henke
 title: 'Finals: Kai Budde vs. Tobias Henke'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dfa35ney
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/final-standings-3
 title: Final Standings
 published: null
 column_slug: event-coverage

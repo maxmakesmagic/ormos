@@ -2,7 +2,6 @@
 id: jwje60z1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-ben-seck-vs-john-werner
 title: 'Round 2: Ben Seck vs. John Werner'
 published: '2000-01-01'
 column_slug: event-coverage

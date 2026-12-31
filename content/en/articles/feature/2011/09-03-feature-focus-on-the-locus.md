@@ -2,7 +2,6 @@
 id: se12neq4
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-03-feature-focus-on-the-locus
 title: 'Feature: Focus on the Locus'
 published: '2011-09-03'
 column_slug: feature

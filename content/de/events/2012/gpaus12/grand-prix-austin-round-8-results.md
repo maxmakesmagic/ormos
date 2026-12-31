@@ -2,7 +2,6 @@
 id: s5vrpp9v
 kind: event
 lang: de
-path: /de/events/2012/gpaus12/grand-prix-austin-round-8-results
 title: Grand Prix Austin Round 8 Results
 published: '2012-01-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0035xc9x
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/standings-round-6
 title: Standings Round 6
 published: '2008-11-27'
 column_slug: null

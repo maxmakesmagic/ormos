@@ -2,7 +2,6 @@
 id: 3x8wx5pg
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-6-standings
 title: Round 6 Standings
 published: '2018-02-14'
 column_slug: null

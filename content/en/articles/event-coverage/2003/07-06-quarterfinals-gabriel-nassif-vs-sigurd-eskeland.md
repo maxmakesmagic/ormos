@@ -2,7 +2,6 @@
 id: fdqzzgyj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-06-quarterfinals-gabriel-nassif-vs-sigurd-eskeland
 title: 'Quarterfinals: Gabriel Nassif vs. Sigurd Eskeland'
 published: '2003-07-06'
 column_slug: event-coverage

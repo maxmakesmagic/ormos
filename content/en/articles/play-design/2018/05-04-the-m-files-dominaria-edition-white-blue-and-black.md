@@ -2,7 +2,6 @@
 id: k0zakng9
 kind: article
 lang: en
-path: /en/articles/play-design/2018/05-04-the-m-files-dominaria-edition-white-blue-and-black
 title: 'The M-Files: Dominaria Edition – White, Blue, and Black'
 published: '2018-05-04'
 column_slug: play-design

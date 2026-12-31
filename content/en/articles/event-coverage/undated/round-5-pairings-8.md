@@ -2,7 +2,6 @@
 id: s1a1phfv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-pairings-8
 title: Round 5 Pairings
 published: null
 column_slug: event-coverage

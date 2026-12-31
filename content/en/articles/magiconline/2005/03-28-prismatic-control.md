@@ -2,7 +2,6 @@
 id: 7x1mxt3g
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/03-28-prismatic-control
 title: Prismatic Control
 published: '2005-03-28'
 column_slug: magiconline

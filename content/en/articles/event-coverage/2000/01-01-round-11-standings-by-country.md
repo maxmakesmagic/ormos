@@ -2,7 +2,6 @@
 id: f9m1pca7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-standings-by-country
 title: Round 11 Standings (by Country)
 published: '2000-01-01'
 column_slug: event-coverage

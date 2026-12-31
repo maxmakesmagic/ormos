@@ -2,7 +2,6 @@
 id: a4w5mqcg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-17-round-4-standings
 title: Round 4 Standings
 published: '2009-07-17'
 column_slug: event-coverage

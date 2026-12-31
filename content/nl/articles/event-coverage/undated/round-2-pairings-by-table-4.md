@@ -2,7 +2,6 @@
 id: w4x48xnv
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-2-pairings-by-table-4
 title: Round 2 Pairings (by Table)
 published: null
 column_slug: event-coverage

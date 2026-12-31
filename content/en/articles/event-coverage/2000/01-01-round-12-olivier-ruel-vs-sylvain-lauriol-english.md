@@ -2,7 +2,6 @@
 id: rdt6p4x2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-olivier-ruel-vs-sylvain-lauriol-english
 title: Round 12 - Olivier Ruel vs. Sylvain Lauriol (English)
 published: '2000-01-01'
 column_slug: event-coverage

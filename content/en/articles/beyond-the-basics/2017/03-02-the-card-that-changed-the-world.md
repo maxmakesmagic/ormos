@@ -2,7 +2,6 @@
 id: 5r7zvben
 kind: article
 lang: en
-path: /en/articles/beyond-the-basics/2017/03-02-the-card-that-changed-the-world
 title: The Card That Changed the World
 published: '2017-03-02'
 column_slug: beyond-the-basics

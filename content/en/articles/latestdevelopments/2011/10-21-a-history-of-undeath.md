@@ -2,7 +2,6 @@
 id: 880ftafw
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/10-21-a-history-of-undeath
 title: A History of Undeath
 published: '2011-10-21'
 column_slug: latestdevelopments

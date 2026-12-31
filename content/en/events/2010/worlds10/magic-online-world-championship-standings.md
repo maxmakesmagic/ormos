@@ -2,7 +2,6 @@
 id: qyx20m5e
 kind: event
 lang: en
-path: /en/events/2010/worlds10/magic-online-world-championship-standings
 title: Magic Online World Championship Standings
 published: '2010-12-08'
 column_slug: null

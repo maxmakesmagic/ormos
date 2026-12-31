@@ -2,7 +2,6 @@
 id: rmd5pv52
 kind: article
 lang: en
-path: /en/articles/arcana/2002/07-08-overlooked-cycle-2
 title: Overlooked cycle
 published: '2002-07-08'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: s5emp0xs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-31-pro-tour-new-orleans-extended-decklists
 title: Pro Tour New Orleans Extended Decklists
 published: '2003-10-31'
 column_slug: event-coverage

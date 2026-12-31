@@ -2,7 +2,6 @@
 id: c1pj82y7
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2021-01-17/pioneer-challenge
 title: Pioneer Challenge
 published: '2021-01-17'
 column_slug: null

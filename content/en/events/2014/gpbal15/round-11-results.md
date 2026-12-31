@@ -2,7 +2,6 @@
 id: 0bq4fkbq
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-11-results
 title: ROUND 11 RESULTS
 published: '2014-12-14'
 column_slug: null

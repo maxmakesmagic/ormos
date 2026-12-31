@@ -2,7 +2,6 @@
 id: 8m14xx7j
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/top-stories-of-the-2018-world-magic-cup
 title: Top Stories of the 2018 World Magic Cup
 published: '2018-12-16'
 column_slug: null

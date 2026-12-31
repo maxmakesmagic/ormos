@@ -2,7 +2,6 @@
 id: cr9j7457
 kind: event
 lang: it
-path: /it/events/2008/gppar08/results-round-15
 title: Results Round 15
 published: '2008-10-18'
 column_slug: null

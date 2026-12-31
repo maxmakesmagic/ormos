@@ -2,7 +2,6 @@
 id: jc2w2bh4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-11-the-lich-lord-rises
 title: The Lich Lord Rises
 published: '2013-07-11'
 column_slug: daily-deck

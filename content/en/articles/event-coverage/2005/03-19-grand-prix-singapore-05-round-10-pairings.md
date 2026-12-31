@@ -2,7 +2,6 @@
 id: 15z2nrwj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-19-grand-prix-singapore-05-round-10-pairings
 title: Grand Prix Singapore 05 - Round 10 Pairings
 published: '2005-03-19'
 column_slug: event-coverage

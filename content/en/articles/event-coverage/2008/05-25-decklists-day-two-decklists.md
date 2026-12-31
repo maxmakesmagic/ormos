@@ -2,7 +2,6 @@
 id: 5eaf1f0d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-25-decklists-day-two-decklists
 title: 'Decklists: Day Two Decklists'
 published: '2008-05-25'
 column_slug: event-coverage

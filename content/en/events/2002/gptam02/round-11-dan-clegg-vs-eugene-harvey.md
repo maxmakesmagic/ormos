@@ -2,7 +2,6 @@
 id: shj7jemz
 kind: event
 lang: en
-path: /en/events/2002/gptam02/round-11-dan-clegg-vs-eugene-harvey
 title: 'Round 11: Dan Clegg vs. Eugene Harvey'
 published: null
 column_slug: null

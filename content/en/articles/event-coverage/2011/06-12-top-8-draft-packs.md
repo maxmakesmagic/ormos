@@ -2,7 +2,6 @@
 id: r0qnk5pc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-12-top-8-draft-packs
 title: Top 8 Draft Packs
 published: '2011-06-12'
 column_slug: event-coverage

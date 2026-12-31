@@ -2,7 +2,6 @@
 id: eps89ga3
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-day-2-player-list
 title: Grand Prix Leipzig 05 - Day 2 Player List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: j6ggxnq9
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

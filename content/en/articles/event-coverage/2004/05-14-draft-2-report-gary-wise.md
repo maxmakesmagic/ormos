@@ -2,7 +2,6 @@
 id: gkre7sez
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-14-draft-2-report-gary-wise
 title: 'Draft 2 Report: Gary Wise'
 published: '2004-05-14'
 column_slug: event-coverage

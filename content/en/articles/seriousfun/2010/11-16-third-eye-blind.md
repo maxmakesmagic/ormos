@@ -2,7 +2,6 @@
 id: 2reyqstt
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/11-16-third-eye-blind
 title: Third Eye Blind
 published: '2010-11-16'
 column_slug: seriousfun

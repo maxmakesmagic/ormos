@@ -2,7 +2,6 @@
 id: r9ct77p5
 kind: article
 lang: en
-path: /en/articles/feature/2018/03-20-how-famous-cards-were-made
 title: How Famous Cards Were Made
 published: '2018-03-20'
 column_slug: feature

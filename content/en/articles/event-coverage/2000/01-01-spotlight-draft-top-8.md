@@ -2,7 +2,6 @@
 id: nnmtzf5c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-spotlight-draft-top-8
 title: 'Spotlight Draft: Top 8'
 published: '2000-01-01'
 column_slug: event-coverage

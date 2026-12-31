@@ -2,7 +2,6 @@
 id: f30cn7hc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-30-round-9-pairings
 title: Round 9 Pairings
 published: '2002-03-30'
 column_slug: event-coverage

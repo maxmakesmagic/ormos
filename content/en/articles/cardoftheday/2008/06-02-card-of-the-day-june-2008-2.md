@@ -2,7 +2,6 @@
 id: kx457ypq
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2008/06-02-card-of-the-day-june-2008-2
 title: Card of the Day - June, 2008
 published: '2008-06-02'
 column_slug: cardoftheday

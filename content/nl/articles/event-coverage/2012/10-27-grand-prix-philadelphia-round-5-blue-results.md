@@ -2,7 +2,6 @@
 id: 9sa60qae
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-5-blue-results
 title: Grand Prix Philadelphia Round 5 Blue Results
 published: '2012-10-27'
 column_slug: event-coverage

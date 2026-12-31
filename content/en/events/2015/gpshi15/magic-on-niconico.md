@@ -2,7 +2,6 @@
 id: 1kjncnw5
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/magic-on-niconico
 title: MAGIC ON NICONICO
 published: '2015-01-09'
 column_slug: null

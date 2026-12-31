@@ -2,7 +2,6 @@
 id: fh59csp3
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/04-06-curator-of-mysteries
 title: Curator of Mysteries
 published: '2017-04-06'
 column_slug: card-preview

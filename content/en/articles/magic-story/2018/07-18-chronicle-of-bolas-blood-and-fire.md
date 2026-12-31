@@ -2,7 +2,6 @@
 id: jxvexjfy
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/07-18-chronicle-of-bolas-blood-and-fire
 title: 'Chronicle of Bolas: Blood and Fire'
 published: '2018-07-18'
 column_slug: magic-story

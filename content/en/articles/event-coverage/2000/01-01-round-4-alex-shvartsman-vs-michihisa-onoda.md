@@ -2,7 +2,6 @@
 id: bsv9kefp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-alex-shvartsman-vs-michihisa-onoda
 title: 'Round 4: Alex Shvartsman vs. Michihisa Onoda'
 published: '2000-01-01'
 column_slug: event-coverage

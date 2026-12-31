@@ -2,7 +2,6 @@
 id: 7dfqhjg8
 kind: article
 lang: en
-path: /en/articles/decks/2014/10-10-artful-destruction
 title: ARTFUL DESTRUCTION
 published: '2014-10-10'
 column_slug: decks

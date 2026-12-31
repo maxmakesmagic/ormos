@@ -2,7 +2,6 @@
 id: tp5q6y9h
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-08-puzzles
 title: Puzzles
 published: '2008-12-08'
 column_slug: feature

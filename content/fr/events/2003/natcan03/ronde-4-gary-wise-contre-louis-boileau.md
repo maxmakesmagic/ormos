@@ -2,7 +2,6 @@
 id: c244qpbw
 kind: event
 lang: fr
-path: /fr/events/2003/natcan03/ronde-4-gary-wise-contre-louis-boileau
 title: 'Ronde 4 : Gary Wise contre Louis Boileau'
 published: null
 column_slug: null

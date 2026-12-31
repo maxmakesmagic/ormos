@@ -2,7 +2,6 @@
 id: 3hkf6zkh
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/12-04-mtg-arena-announcements-december-4-2023
 title: MTG Arena Announcements – December 4, 2023
 published: '2023-12-04'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: qhc69zhg
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-2-results-blue-bracket
 title: 'Round 2: Results (Blue Bracket)'
 published: null
 column_slug: null

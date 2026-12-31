@@ -2,7 +2,6 @@
 id: an8vqd08
 kind: article
 lang: en
-path: /en/articles/feature/2002/01-11-contact-information
 title: Contact Information
 published: '2002-01-11'
 column_slug: feature

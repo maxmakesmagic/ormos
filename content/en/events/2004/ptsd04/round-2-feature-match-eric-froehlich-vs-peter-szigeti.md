@@ -2,7 +2,6 @@
 id: gegyy5zm
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-2-feature-match-eric-froehlich-vs-peter-szigeti
 title: 'Round 2 Feature Match: Eric Froehlich vs. Peter Szigeti'
 published: null
 column_slug: null

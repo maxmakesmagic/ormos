@@ -2,7 +2,6 @@
 id: ac998mj6
 kind: event
 lang: jav
-path: /jav/events/2016/gpbei16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-04-16'
 column_slug: null

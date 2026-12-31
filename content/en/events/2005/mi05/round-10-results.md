@@ -2,7 +2,6 @@
 id: exjdy76r
 kind: event
 lang: en
-path: /en/events/2005/mi05/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

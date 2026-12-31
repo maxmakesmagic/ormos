@@ -2,7 +2,6 @@
 id: mcjfqksq
 kind: event
 lang: en
-path: /en/events/2014/gpla14/the-many-flavors-of-red-aggro
 title: THE MANY FLAVORS OF RED AGGRO
 published: '2014-10-19'
 column_slug: null

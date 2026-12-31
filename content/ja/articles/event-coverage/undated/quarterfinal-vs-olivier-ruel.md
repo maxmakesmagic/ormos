@@ -2,7 +2,6 @@
 id: p8bsvrgy
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/quarterfinal-vs-olivier-ruel
 title: 'Quarterfinal: 準決勝 山田屋耕平 vs. Olivier Ruel'
 published: null
 column_slug: event-coverage

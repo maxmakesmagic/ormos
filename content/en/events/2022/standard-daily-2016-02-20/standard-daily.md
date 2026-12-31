@@ -2,7 +2,6 @@
 id: 6hc7rn9j
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2016-02-20/standard-daily
 title: Standard Daily
 published: '2016-02-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 77q0mh2a
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/11-22-tutored-worldly
 title: Tutored Worldly
 published: '2011-11-22'
 column_slug: seriousfun

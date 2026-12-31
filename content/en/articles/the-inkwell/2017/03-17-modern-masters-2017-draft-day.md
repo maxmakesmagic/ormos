@@ -2,7 +2,6 @@
 id: 492bd6bb
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2017/03-17-modern-masters-2017-draft-day
 title: Modern Masters 2017 Draft Day
 published: '2017-03-17'
 column_slug: the-inkwell

@@ -2,7 +2,6 @@
 id: ww2jgyqx
 kind: article
 lang: en
-path: /en/articles/arcana/2009/07-28-premium-deck-series-slivers-2
 title: 'Premium Deck Series: Slivers'
 published: '2009-07-28'
 column_slug: arcana

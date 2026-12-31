@@ -2,7 +2,6 @@
 id: t6d9zcwg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-13-round-2-making-a-breakthrough
 title: 'Round 2: Making a Breakthrough'
 published: '2007-10-13'
 column_slug: event-coverage

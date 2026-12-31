@@ -2,7 +2,6 @@
 id: ymcrkvfm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-31-temur-aggro-at-grand-prix-la
 title: Temur Aggro at Grand Prix LA
 published: '2014-10-31'
 column_slug: daily-deck

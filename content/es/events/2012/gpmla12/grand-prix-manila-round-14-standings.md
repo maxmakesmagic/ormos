@@ -2,7 +2,6 @@
 id: h4ts5vz1
 kind: event
 lang: es
-path: /es/events/2012/gpmla12/grand-prix-manila-round-14-standings
 title: Grand Prix Manila Round 14 Standings
 published: '2012-06-17'
 column_slug: null

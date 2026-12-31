@@ -2,7 +2,6 @@
 id: 2cjh3ssy
 kind: event
 lang: sna
-path: /sna/events/2012/gpkob12/grand-prix-kobe-round-15-pairings
 title: Grand Prix Kobe Round 15 Pairings
 published: '2012-02-19'
 column_slug: null

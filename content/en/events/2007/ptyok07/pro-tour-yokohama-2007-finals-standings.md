@@ -2,7 +2,6 @@
 id: fzqv0pmz
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/pro-tour-yokohama-2007-finals-standings
 title: PRO TOUR YOKOHAMA 2007 FINALS STANDINGS
 published: '2007-04-23'
 column_slug: null

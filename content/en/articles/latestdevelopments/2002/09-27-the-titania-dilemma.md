@@ -2,7 +2,6 @@
 id: mayvrkrh
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/09-27-the-titania-dilemma
 title: The Titania Dilemma
 published: '2002-09-27'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 93mtyjch
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/la-perla-nera-2017-18-team-series
 title: La Perla Nera | 2017-18 Team Series
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vsvj56zs
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/05-28-design-language
 title: Design Language
 published: '2007-05-28'
 column_slug: makingmagic

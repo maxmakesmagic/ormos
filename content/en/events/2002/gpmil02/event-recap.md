@@ -2,7 +2,6 @@
 id: xxsmh0q0
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/event-recap
 title: Event Recap
 published: null
 column_slug: null

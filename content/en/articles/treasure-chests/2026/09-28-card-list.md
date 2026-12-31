@@ -2,7 +2,6 @@
 id: 05nww6sk
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2026/09-28-card-list
 title: 'Magic Online Treasure Chests: September 28, 2026'
 column_slug: treasure-chests
 column: Treasure Chests

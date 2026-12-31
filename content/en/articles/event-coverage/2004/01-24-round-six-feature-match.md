@@ -2,7 +2,6 @@
 id: y89xmk1p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-24-round-six-feature-match
 title: 'Round Six Feature Match:'
 published: '2004-01-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: grbfb3v2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-14-round-3-results
 title: Round 3 Results
 published: '2007-07-14'
 column_slug: event-coverage

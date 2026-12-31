@@ -2,7 +2,6 @@
 id: ntf8yq21
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-21-prerelease-survey-follow-up
 title: Prerelease Survey Follow-Up
 published: '2008-11-21'
 column_slug: feature

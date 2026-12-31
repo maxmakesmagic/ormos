@@ -2,7 +2,6 @@
 id: 4ge4sgpj
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/05-19-round-8-results-blue
 title: Round 8 Results (Blue)
 published: '2007-05-19'
 column_slug: event-coverage

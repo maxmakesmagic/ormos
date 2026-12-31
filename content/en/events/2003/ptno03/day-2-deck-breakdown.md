@@ -2,7 +2,6 @@
 id: 4rpn1pfh
 kind: event
 lang: en
-path: /en/events/2003/ptno03/day-2-deck-breakdown
 title: Day 2 - Deck Breakdown
 published: null
 column_slug: null

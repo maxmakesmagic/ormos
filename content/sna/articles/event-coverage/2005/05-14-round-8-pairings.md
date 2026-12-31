@@ -2,7 +2,6 @@
 id: txd96t33
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/05-14-round-8-pairings
 title: Round 8 Pairings
 published: '2005-05-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 45cd8a63
 kind: article
 lang: en
-path: /en/articles/duelist-the-drafting-table/1998/27-constructing-en-masse
 title: Constructing en Masse
 published: '1998'
 column_slug: duelist-the-drafting-table

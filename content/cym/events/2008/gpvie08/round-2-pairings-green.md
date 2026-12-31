@@ -2,7 +2,6 @@
 id: 2kzd1t9y
 kind: event
 lang: cym
-path: /cym/events/2008/gpvie08/round-2-pairings-green
 title: Round 2 Pairings (Green)
 published: null
 column_slug: null

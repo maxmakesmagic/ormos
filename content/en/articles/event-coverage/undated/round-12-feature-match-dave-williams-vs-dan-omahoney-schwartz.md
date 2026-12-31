@@ -2,7 +2,6 @@
 id: 3ndean27
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-feature-match-dave-williams-vs-dan-omahoney-schwartz
 title: 'Round 12 Feature Match: Dave Williams vs. Dan O''Mahoney-Schwartz'
 published: null
 column_slug: event-coverage

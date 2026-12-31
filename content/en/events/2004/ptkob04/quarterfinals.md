@@ -2,7 +2,6 @@
 id: dncpsgmj
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/quarterfinals
 title: 'Quarterfinals:'
 published: null
 column_slug: null

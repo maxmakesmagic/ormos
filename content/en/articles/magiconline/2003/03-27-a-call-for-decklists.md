@@ -2,7 +2,6 @@
 id: wt4gca08
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/03-27-a-call-for-decklists
 title: A Call For Decklists
 published: '2003-03-27'
 column_slug: magiconline

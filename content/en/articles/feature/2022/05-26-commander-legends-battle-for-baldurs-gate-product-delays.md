@@ -2,7 +2,6 @@
 id: 0qn8twdd
 kind: article
 lang: en
-path: /en/articles/feature/2022/05-26-commander-legends-battle-for-baldurs-gate-product-delays
 title: 'Commander Legends: Battle for Baldur''s Gate Product Delays'
 published: '2022-05-26'
 column_slug: feature

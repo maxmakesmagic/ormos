@@ -2,7 +2,6 @@
 id: vbcg66gz
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/06-14-community-cup-2013-announcement
 title: Community Cup 2013 Announcement
 published: '2013-06-14'
 column_slug: makingmagic

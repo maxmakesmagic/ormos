@@ -2,7 +2,6 @@
 id: r0skcdbg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-it-was-just-as-close-as-we-thought
 title: 'Quarterfinals: "It Was Just as Close as We Thought"'
 published: null
 column_slug: event-coverage

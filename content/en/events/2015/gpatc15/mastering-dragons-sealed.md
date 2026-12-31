@@ -2,7 +2,6 @@
 id: 0w7efq92
 kind: event
 lang: en
-path: /en/events/2015/gpatc15/mastering-dragons-sealed
 title: Mastering Dragons Sealed
 published: '2015-05-09'
 column_slug: null

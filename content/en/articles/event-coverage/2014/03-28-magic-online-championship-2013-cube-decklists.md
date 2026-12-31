@@ -2,7 +2,6 @@
 id: zjvvnhnf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-28-magic-online-championship-2013-cube-decklists
 title: Magic Online Championship 2013 Cube Decklists
 published: '2014-03-28'
 column_slug: event-coverage

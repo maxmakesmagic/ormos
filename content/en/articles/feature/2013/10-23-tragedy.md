@@ -2,7 +2,6 @@
 id: 0hrprwh2
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-23-tragedy
 title: Tragedy
 published: '2013-10-23'
 column_slug: feature

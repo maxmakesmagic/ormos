@@ -2,7 +2,6 @@
 id: 42jykh4k
 kind: event
 lang: en
-path: /en/events/2008/shizuoka08-trials/grand-prixshizuoka-trial-list
 title: Grand Prix–Shizuoka Trial List
 published: null
 column_slug: null

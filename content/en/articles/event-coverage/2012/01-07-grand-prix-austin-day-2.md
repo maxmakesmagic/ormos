@@ -2,7 +2,6 @@
 id: zxbcq8t9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/01-07-grand-prix-austin-day-2
 title: Grand Prix Austin Day 2
 published: '2012-01-07'
 column_slug: event-coverage

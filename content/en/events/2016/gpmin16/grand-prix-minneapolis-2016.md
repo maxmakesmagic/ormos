@@ -2,7 +2,6 @@
 id: xyg5g7ks
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/grand-prix-minneapolis-2016
 title: GRAND PRIX MINNEAPOLIS 2016
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: d1z1kthc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-08-top-8-draft-michael-turian
 title: 'Top 8 Draft: Michael Turian'
 published: '2004-02-08'
 column_slug: event-coverage

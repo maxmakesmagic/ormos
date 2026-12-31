@@ -2,7 +2,6 @@
 id: tvy3qt0t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/02-08-championship-series-winner
 title: Championship Series Winner
 published: '2012-02-08'
 column_slug: daily-deck

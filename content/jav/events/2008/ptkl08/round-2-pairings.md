@@ -2,7 +2,6 @@
 id: r0t1wq78
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

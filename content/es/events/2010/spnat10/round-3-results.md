@@ -2,7 +2,6 @@
 id: 1e1c2my6
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-3-results
 title: Round 3 Results
 published: '2010-08-07'
 column_slug: null

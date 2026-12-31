@@ -2,7 +2,6 @@
 id: 5apbjfnw
 kind: article
 lang: en
-path: /en/articles/arcana/2015/08-13-the-new-art-of-ftv-angels
 title: 'The New Art of FTV: Angels'
 published: '2015-08-13'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: t72m5kts
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/12-08-2013-magic-online-player-of-the-year-standings
 title: 2013 Magic Online Player of the Year Standings
 published: '2013-12-08'
 column_slug: magic-online-results

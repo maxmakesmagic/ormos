@@ -2,7 +2,6 @@
 id: 1ese6at7
 kind: article
 lang: en
-path: /en/articles/arcana/2003/08-21-magic-dossier-brandon-bozzi
 title: 'Magic Dossier: Brandon Bozzi'
 published: '2003-08-21'
 column_slug: arcana

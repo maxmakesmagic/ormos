@@ -2,7 +2,6 @@
 id: cpc7jcm4
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-03-wallpaper-of-the-week-mishras-factory
 title: 'Wallpaper of the Week: Mishra''s Factory'
 published: '2010-09-03'
 column_slug: feature

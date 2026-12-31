@@ -2,7 +2,6 @@
 id: 8thp9w92
 kind: event
 lang: en
-path: /en/events/2004/brisbane04/grand-prix-brisbane
 title: Grand Prix - Brisbane
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: prh4d9rw
 kind: article
 lang: fr
-path: /fr/articles/seriousfun/2007/11-06-looking-at-the-tribes-part-ii
 title: Point de vue sur les tribus, deuxième partie
 published: '2007-11-06'
 column_slug: seriousfun

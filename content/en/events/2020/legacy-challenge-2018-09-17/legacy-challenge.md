@@ -2,7 +2,6 @@
 id: zfvwt5rr
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2018-09-17/legacy-challenge
 title: Legacy Challenge
 published: '2018-09-17'
 column_slug: null

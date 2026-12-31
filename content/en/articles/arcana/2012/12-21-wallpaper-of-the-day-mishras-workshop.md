@@ -2,7 +2,6 @@
 id: 0rmddz4y
 kind: article
 lang: en
-path: /en/articles/arcana/2012/12-21-wallpaper-of-the-day-mishras-workshop
 title: 'Wallpaper of the Day: Mishra''s Workshop'
 published: '2012-12-21'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 90rhja9s
 kind: event
 lang: en
-path: /en/events/2019/2019mc4/mythic-championship-iv-modern-decks-d-g
 title: 'Mythic Championship IV Modern Decks: D-G'
 published: '2019-07-26'
 column_slug: null

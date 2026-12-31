@@ -2,7 +2,6 @@
 id: kvkbq1eh
 kind: event
 lang: it
-path: /it/events/2017/gpsan17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-05-21'
 column_slug: null

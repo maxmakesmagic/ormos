@@ -2,7 +2,6 @@
 id: 4tbbp4rr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/06-13-saving-space
 title: Saving Space
 published: '2005-06-13'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 54s298qj
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/duel-decks-divine-vs-demonic-card-set-archive-products-game-info
 title: 'DUEL DECKS: DIVINE VS. DEMONIC - CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
 column_slug: card-set-archive

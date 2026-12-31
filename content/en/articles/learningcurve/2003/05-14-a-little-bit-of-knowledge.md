@@ -2,7 +2,6 @@
 id: 52mmnmfs
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/05-14-a-little-bit-of-knowledge
 title: A Little Bit of Knowledge
 published: '2003-05-14'
 column_slug: learningcurve

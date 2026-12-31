@@ -2,7 +2,6 @@
 id: ar13vfv1
 kind: event
 lang: de
-path: /de/events/2013/gpsd13/grand-prix-san-diego-round-13-results
 title: Grand Prix San Diego Round 13 Results
 published: '2013-03-17'
 column_slug: null

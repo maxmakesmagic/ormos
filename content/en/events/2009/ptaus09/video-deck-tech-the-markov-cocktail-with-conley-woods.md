@@ -2,7 +2,6 @@
 id: zmfcw2av
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/video-deck-tech-the-markov-cocktail-with-conley-woods
 title: 'Video Deck Tech: The Markov Cocktail with Conley Woods'
 published: '2009-10-16'
 column_slug: null

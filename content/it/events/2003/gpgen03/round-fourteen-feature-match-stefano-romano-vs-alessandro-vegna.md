@@ -2,7 +2,6 @@
 id: cj004dnk
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-fourteen-feature-match-stefano-romano-vs-alessandro-vegna
 title: 'Round Fourteen Feature Match: Stefano Romano vs Alessandro Vegna'
 published: null
 column_slug: null

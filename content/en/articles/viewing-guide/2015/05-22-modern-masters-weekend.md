@@ -2,7 +2,6 @@
 id: qxkee7j3
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/05-22-modern-masters-weekend
 title: Modern Masters Weekend
 published: '2015-05-22'
 column_slug: viewing-guide

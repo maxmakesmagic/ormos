@@ -2,7 +2,6 @@
 id: gyzpjd0e
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-06-01'
 column_slug: null

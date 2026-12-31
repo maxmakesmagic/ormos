@@ -2,7 +2,6 @@
 id: wq11wyt6
 kind: event
 lang: en
-path: /en/events/2014/gpla14/round-9-bubble-match-roundup
 title: ROUND 9 BUBBLE MATCH ROUNDUP
 published: '2014-10-18'
 column_slug: null

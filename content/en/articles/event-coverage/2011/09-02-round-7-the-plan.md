@@ -2,7 +2,6 @@
 id: 41rqejw8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-02-round-7-the-plan
 title: 'Round 7: The Plan'
 published: '2011-09-02'
 column_slug: event-coverage

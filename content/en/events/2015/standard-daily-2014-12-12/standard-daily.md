@@ -2,7 +2,6 @@
 id: mryqjqqv
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2014-12-12/standard-daily
 title: Standard Daily
 published: '2014-12-12'
 column_slug: null

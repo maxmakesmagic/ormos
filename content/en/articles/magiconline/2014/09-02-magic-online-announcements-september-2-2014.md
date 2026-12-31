@@ -2,7 +2,6 @@
 id: b29vsp8e
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/09-02-magic-online-announcements-september-2-2014
 title: Magic Online Announcements September 2, 2014
 published: '2014-09-02'
 column_slug: magiconline

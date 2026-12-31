@@ -2,7 +2,6 @@
 id: 750vragd
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-1-pairings-by-table
 title: Round 1 Pairings (By Table)
 published: '2000-10-29'
 column_slug: event-coverage

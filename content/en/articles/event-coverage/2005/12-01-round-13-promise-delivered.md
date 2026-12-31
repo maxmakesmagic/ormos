@@ -2,7 +2,6 @@
 id: 5ytyecs1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-13-promise-delivered
 title: 'Round 13: Promise Delivered?'
 published: '2005-12-01'
 column_slug: event-coverage

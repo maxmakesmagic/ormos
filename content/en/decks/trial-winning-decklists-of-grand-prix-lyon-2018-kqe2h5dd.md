@@ -2,7 +2,6 @@
 id: kqe2h5dd
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-of-grand-prix-lyon-2018-kqe2h5dd
 title: Trial Winning Decklists of Grand Prix Lyon 2018
 published: 2018-02-17
 event_code: null

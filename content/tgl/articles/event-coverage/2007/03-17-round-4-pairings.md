@@ -2,7 +2,6 @@
 id: kxf0mqba
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2007/03-17-round-4-pairings
 title: Round 4 Pairings
 published: '2007-03-17'
 column_slug: event-coverage

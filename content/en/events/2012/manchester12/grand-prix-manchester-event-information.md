@@ -2,7 +2,6 @@
 id: 9bx6d2fg
 kind: event
 lang: en
-path: /en/events/2012/manchester12/grand-prix-manchester-event-information
 title: Grand Prix Manchester Event Information
 published: null
 column_slug: null

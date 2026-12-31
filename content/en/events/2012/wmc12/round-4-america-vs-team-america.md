@@ -2,7 +2,6 @@
 id: n0yzphxc
 kind: event
 lang: en
-path: /en/events/2012/wmc12/round-4-america-vs-team-america
 title: 'Round 4: America vs. Team America'
 published: '2012-08-17'
 column_slug: null

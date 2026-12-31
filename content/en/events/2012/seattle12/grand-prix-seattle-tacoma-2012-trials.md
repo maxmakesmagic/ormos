@@ -2,7 +2,6 @@
 id: dav9mj6a
 kind: event
 lang: en
-path: /en/events/2012/seattle12/grand-prix-seattle-tacoma-2012-trials
 title: Grand Prix Seattle-Tacoma 2012 Trials
 published: null
 column_slug: null

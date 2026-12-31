@@ -2,7 +2,6 @@
 id: 4emm5e78
 kind: event
 lang: fr
-path: /fr/events/2003/worlds03/judge-list
 title: Judge List
 published: null
 column_slug: null

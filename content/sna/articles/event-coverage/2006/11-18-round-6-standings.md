@@ -2,7 +2,6 @@
 id: dqvb3v53
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/11-18-round-6-standings
 title: Round 6 Standings
 published: '2006-11-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dy9wy9zr
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-10-on-the-mirrodin-site-december-4-10
 title: 'On the Mirrodin Site: December 4-10'
 published: '2010-12-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ss4yvckj
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-01-intro-packs-of-alara
 title: Intro Packs of Alara
 published: '2012-01-01'
 column_slug: arcana

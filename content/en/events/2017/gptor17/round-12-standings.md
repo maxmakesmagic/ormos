@@ -2,7 +2,6 @@
 id: 5d37z0v1
 kind: event
 lang: en
-path: /en/events/2017/gptor17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-07-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d13q9xnh
 kind: event
 lang: nob
-path: /nob/events/2014/gpmin14/grand-prix-minneapolis-2014-coverage-final-standings
 title: Grand Prix Minneapolis 2014 Coverage Final Standings
 published: '2014-05-11'
 column_slug: null

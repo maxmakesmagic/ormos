@@ -2,7 +2,6 @@
 id: daqvvj14
 kind: article
 lang: fr
-path: /fr/articles/makingmagic/2008/02-18-innover-ou-pas-telle-est-la-question
 title: Innover ou pas, telle est la question
 published: '2008-02-18'
 column_slug: makingmagic

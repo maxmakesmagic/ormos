@@ -2,7 +2,6 @@
 id: d4h840xg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-second-draft-konstantin-firsov-and-tony-dobson
 title: 'Second Draft: Konstantin Firsov and Tony Dobson'
 published: '2000-01-01'
 column_slug: event-coverage

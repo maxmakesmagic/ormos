@@ -2,7 +2,6 @@
 id: 7vsgnqt0
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/top-8-profile-svend-geertsen
 title: 'Top 8 Profile: Svend Geertsen'
 published: null
 column_slug: null

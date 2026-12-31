@@ -2,7 +2,6 @@
 id: b8cr648t
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

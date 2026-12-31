@@ -2,7 +2,6 @@
 id: 8fm5qem2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-round-13-pairings
 title: Round 13 Pairings
 published: '2002-12-01'
 column_slug: event-coverage

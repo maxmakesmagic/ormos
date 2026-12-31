@@ -2,7 +2,6 @@
 id: wqnh8pag
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/06-19-mtg-arena-release-notes-the-lord-of-the-rings-tales-of-middle-earthtm
 title: 'MTG Arena Release Notes – The Lord of the Rings: Tales of Middle-earth™'
 published: '2023-06-19'
 column_slug: mtg-arena

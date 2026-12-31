@@ -2,7 +2,6 @@
 id: 6vp4me08
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/06-30-magic-online-championship-series-2009-season-3-championship-coverage
 title: Magic Online Championship Series - 2009 Season 3 Championship Coverage
 published: '2009-06-30'
 column_slug: magic-online-results

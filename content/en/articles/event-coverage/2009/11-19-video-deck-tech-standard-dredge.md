@@ -2,7 +2,6 @@
 id: hy0gqc77
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-19-video-deck-tech-standard-dredge
 title: 'Video Deck Tech: Standard Dredge'
 published: '2009-11-19'
 column_slug: event-coverage

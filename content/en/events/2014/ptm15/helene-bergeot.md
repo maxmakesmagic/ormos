@@ -2,7 +2,6 @@
 id: 1fkveck4
 kind: event
 lang: en
-path: /en/events/2014/ptm15/helene-bergeot
 title: HELENE BERGEOT
 published: '2014-08-02'
 column_slug: null

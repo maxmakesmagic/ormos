@@ -2,7 +2,6 @@
 id: efphjsyq
 kind: event
 lang: ja
-path: /ja/events/2002/mastersosa02/vs-kai-budde
 title: '決勝: 百瀬和之vs. Kai Budde'
 published: null
 column_slug: null

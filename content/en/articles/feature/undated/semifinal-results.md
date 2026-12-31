@@ -2,7 +2,6 @@
 id: qg2g5n7v
 kind: article
 lang: en
-path: /en/articles/feature/undated/semifinal-results
 title: Semifinal Results
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: je79wjkv
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/11-10-round-11-results
 title: Round 11 Results
 published: '2007-11-10'
 column_slug: event-coverage

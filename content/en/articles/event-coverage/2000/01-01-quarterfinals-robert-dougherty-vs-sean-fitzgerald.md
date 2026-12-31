@@ -2,7 +2,6 @@
 id: vbx1mkqa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-robert-dougherty-vs-sean-fitzgerald
 title: Quarterfinals - Robert Dougherty vs. Sean Fitzgerald
 published: '2000-01-01'
 column_slug: event-coverage

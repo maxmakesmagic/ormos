@@ -2,7 +2,6 @@
 id: j02ap51v
 kind: event
 lang: en
-path: /en/events/2010/mtgoccup10/community-team-captures-the-cup
 title: Community Team Captures the Cup
 published: '2010-06-11'
 column_slug: null

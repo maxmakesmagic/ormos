@@ -2,7 +2,6 @@
 id: 914t03ep
 kind: event
 lang: jav
-path: /jav/events/2009/ptkyo09/2009-pro-tourkyoto-round-13-results
 title: '2009 Pro Tour–Kyoto: Round 13 Results'
 published: '2009-02-27'
 column_slug: null

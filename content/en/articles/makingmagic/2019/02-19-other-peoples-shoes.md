@@ -2,7 +2,6 @@
 id: 6x29smb2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/02-19-other-peoples-shoes
 title: Other People's Shoes
 published: '2019-02-19'
 column_slug: makingmagic

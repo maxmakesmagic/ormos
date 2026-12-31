@@ -2,7 +2,6 @@
 id: cg029n3n
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/08-14-junk-walkers
 title: Junk Walkers
 published: '2012-08-14'
 column_slug: daily-deck

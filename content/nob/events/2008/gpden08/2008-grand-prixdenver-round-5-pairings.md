@@ -2,7 +2,6 @@
 id: vk7kr3wb
 kind: event
 lang: nob
-path: /nob/events/2008/gpden08/2008-grand-prixdenver-round-5-pairings
 title: 2008 Grand Prix–Denver Round 5 Pairings
 published: null
 column_slug: null

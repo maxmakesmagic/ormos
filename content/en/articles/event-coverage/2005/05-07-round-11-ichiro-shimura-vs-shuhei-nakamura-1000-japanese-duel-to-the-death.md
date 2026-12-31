@@ -2,7 +2,6 @@
 id: p994q1tp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-07-round-11-ichiro-shimura-vs-shuhei-nakamura-1000-japanese-duel-to-the-death
 title: 'Round 11: Ichiro Shimura vs. Shuhei Nakamura ($1000): Japanese Duel to the
   Death'
 published: '2005-05-07'

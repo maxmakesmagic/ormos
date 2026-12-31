@@ -2,7 +2,6 @@
 id: k00x25vx
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2015/12-16-round-6-results-by-table
 title: Round 6 Results (by Table)
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wm13jekf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-gabriel-nassif-vs-helmut-summersberger
 title: 'Semifinal: Gabriel Nassif vs. Helmut Summersberger'
 published: '2000-01-01'
 column_slug: event-coverage

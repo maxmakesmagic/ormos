@@ -2,7 +2,6 @@
 id: 5w1rd08t
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/08-28-2004-grand-prix-nagoya-round-10-standings
 title: 2004 Grand Prix Nagoya Round 10 Standings
 published: '2004-08-28'
 column_slug: event-coverage

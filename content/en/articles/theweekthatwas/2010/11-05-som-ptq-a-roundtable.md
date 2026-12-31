@@ -2,7 +2,6 @@
 id: g3h60qde
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/11-05-som-ptq-a-roundtable
 title: SOM PTQ&A Roundtable
 published: '2010-11-05'
 column_slug: theweekthatwas

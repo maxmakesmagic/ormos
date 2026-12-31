@@ -2,7 +2,6 @@
 id: 560y48kc
 kind: article
 lang: en
-path: /en/articles/top-decks/2008/08-28-some-new-top-decks
 title: Some New Top Decks
 published: '2008-08-28'
 column_slug: top-decks

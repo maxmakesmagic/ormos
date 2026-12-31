@@ -2,7 +2,6 @@
 id: q8m318d0
 kind: event
 lang: en
-path: /en/events/2014/legacy-daily-2014-11-29-0/top-8-decks-of-pro-tour-theros
 title: Top 8 Decks of Pro Tour Theros
 published: '2013-10-12'
 column_slug: null

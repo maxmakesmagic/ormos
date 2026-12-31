@@ -2,7 +2,6 @@
 id: 71sz1d9k
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2012/02-08-creature-combat
 title: Creature Combat
 published: '2012-02-08'
 column_slug: savortheflavor

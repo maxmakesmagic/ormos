@@ -2,7 +2,6 @@
 id: a00mdw1t
 kind: event
 lang: nob
-path: /nob/events/2007/gpams07/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

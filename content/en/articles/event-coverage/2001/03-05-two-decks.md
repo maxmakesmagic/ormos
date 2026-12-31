@@ -2,7 +2,6 @@
 id: mndxnzs8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/03-05-two-decks
 title: Two Decks
 published: '2001-03-05'
 column_slug: event-coverage

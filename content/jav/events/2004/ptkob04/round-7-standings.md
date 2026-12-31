@@ -2,7 +2,6 @@
 id: w2yczwqz
 kind: event
 lang: jav
-path: /jav/events/2004/ptkob04/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

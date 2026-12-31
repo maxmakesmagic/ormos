@@ -2,7 +2,6 @@
 id: q3rdz9wx
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-24-product-information
 title: Product Information
 published: '2009-03-24'
 column_slug: feature

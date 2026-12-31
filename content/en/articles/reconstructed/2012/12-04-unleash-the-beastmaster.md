@@ -2,7 +2,6 @@
 id: 3wpb38e1
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/12-04-unleash-the-beastmaster
 title: Unleash the Beastmaster
 published: '2012-12-04'
 column_slug: reconstructed

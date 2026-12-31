@@ -2,7 +2,6 @@
 id: 3xnj8e3r
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-24-forebodings-of-progenitus
 title: Forebodings of Progenitus
 published: '2009-02-24'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: a1jy4ff3
 kind: event
 lang: it
-path: /it/events/2016/gpla16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-05-22'
 column_slug: null

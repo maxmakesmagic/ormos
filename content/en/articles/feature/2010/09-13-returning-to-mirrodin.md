@@ -2,7 +2,6 @@
 id: 4e6yb6ne
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-13-returning-to-mirrodin
 title: Returning to Mirrodin
 published: '2010-09-13'
 column_slug: feature

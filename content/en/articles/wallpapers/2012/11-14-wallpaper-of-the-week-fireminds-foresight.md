@@ -2,7 +2,6 @@
 id: mvq1kkcd
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/11-14-wallpaper-of-the-week-fireminds-foresight
 title: 'Wallpaper of the Week: Firemind''s Foresight'
 published: '2012-11-14'
 column_slug: wallpapers

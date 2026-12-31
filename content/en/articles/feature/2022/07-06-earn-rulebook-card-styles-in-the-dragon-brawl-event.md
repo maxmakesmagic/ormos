@@ -2,7 +2,6 @@
 id: gzvx3w7j
 kind: article
 lang: en
-path: /en/articles/feature/2022/07-06-earn-rulebook-card-styles-in-the-dragon-brawl-event
 title: Earn Rulebook Card Styles in the Dragon Brawl Event!
 published: '2022-07-06'
 column_slug: feature

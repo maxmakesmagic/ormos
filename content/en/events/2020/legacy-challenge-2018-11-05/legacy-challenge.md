@@ -2,7 +2,6 @@
 id: jspvqn3h
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2018-11-05/legacy-challenge
 title: Legacy Challenge
 published: '2018-11-05'
 column_slug: null

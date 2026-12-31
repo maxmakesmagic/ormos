@@ -2,7 +2,6 @@
 id: dnczgxv8
 kind: event
 lang: nl
-path: /nl/events/2005/gpphi05/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

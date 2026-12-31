@@ -2,7 +2,6 @@
 id: mycrrr8s
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-07-esper-control-from-hareru-ya
 title: Esper Control from Hareru-ya
 published: '2014-10-07'
 column_slug: daily-deck

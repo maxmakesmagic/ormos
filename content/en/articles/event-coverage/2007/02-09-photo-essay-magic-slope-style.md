@@ -2,7 +2,6 @@
 id: 6bfk5cze
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-09-photo-essay-magic-slope-style
 title: 'Photo Essay: Magic, Slope Style'
 published: '2007-02-09'
 column_slug: event-coverage

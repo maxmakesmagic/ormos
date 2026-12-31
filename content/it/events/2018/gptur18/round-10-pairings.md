@@ -2,7 +2,6 @@
 id: 24jxhg39
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-07-26'
 column_slug: null

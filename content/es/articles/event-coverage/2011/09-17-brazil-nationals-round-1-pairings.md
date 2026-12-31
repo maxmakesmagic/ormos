@@ -2,7 +2,6 @@
 id: r73bgrnd
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/09-17-brazil-nationals-round-1-pairings
 title: Brazil Nationals Round 1 Pairings
 published: '2011-09-17'
 column_slug: event-coverage

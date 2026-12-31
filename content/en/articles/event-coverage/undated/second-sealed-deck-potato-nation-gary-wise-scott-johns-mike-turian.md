@@ -2,7 +2,6 @@
 id: f3vjsxjh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/second-sealed-deck-potato-nation-gary-wise-scott-johns-mike-turian
 title: 'Second Sealed Deck: Potato Nation (Gary Wise, Scott Johns, Mike Turian)'
 published: null
 column_slug: event-coverage

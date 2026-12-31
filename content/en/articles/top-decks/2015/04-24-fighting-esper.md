@@ -2,7 +2,6 @@
 id: 0s0d2z85
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/04-24-fighting-esper
 title: Fighting Esper
 published: '2015-04-24'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: 6yrzczfj
 kind: article
 lang: ja
-path: /ja/articles/feature/2005/01-31-when-you-wish-upon-an-all-star
 title: オールスターに願いを
 published: '2005-01-31'
 column_slug: feature

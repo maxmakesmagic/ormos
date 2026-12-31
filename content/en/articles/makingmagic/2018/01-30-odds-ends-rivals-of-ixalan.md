@@ -2,7 +2,6 @@
 id: 5rb9mp83
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/01-30-odds-ends-rivals-of-ixalan
 title: 'Odds & Ends: Rivals of Ixalan'
 published: '2018-01-30'
 column_slug: makingmagic

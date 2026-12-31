@@ -2,7 +2,6 @@
 id: g94rkkdx
 kind: article
 lang: en
-path: /en/articles/arcana/2012/07-25-provoking-the-court
 title: Provoking the Court
 published: '2012-07-25'
 column_slug: arcana

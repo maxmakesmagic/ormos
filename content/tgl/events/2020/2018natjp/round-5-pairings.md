@@ -2,7 +2,6 @@
 id: gj431n5d
 kind: event
 lang: tgl
-path: /tgl/events/2020/2018natjp/round-5-pairings
 title: Round 5 Pairings
 published: '2018-09-07'
 column_slug: null

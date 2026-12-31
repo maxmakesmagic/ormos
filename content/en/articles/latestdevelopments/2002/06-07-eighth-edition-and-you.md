@@ -2,7 +2,6 @@
 id: dxfj22jg
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/06-07-eighth-edition-and-you
 title: Eighth Edition and You
 published: '2002-06-07'
 column_slug: latestdevelopments

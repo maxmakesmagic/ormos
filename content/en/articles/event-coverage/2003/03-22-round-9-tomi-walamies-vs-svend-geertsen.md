@@ -2,7 +2,6 @@
 id: n9j5srk1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-22-round-9-tomi-walamies-vs-svend-geertsen
 title: 'Round 9: Tomi Walamies vs. Svend Geertsen'
 published: '2003-03-22'
 column_slug: event-coverage

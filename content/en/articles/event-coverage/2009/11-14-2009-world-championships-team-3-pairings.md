@@ -2,7 +2,6 @@
 id: eb13b0t6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-14-2009-world-championships-team-3-pairings
 title: '2009 World Championships: Team 3 Pairings'
 published: '2009-11-14'
 column_slug: event-coverage

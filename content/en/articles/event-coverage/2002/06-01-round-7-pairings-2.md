@@ -2,7 +2,6 @@
 id: g5xe18c1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-7-pairings-2
 title: Round 7 Pairings
 published: '2002-06-01'
 column_slug: event-coverage

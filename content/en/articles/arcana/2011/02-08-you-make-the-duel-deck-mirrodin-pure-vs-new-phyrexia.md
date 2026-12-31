@@ -2,7 +2,6 @@
 id: 6az2ghxp
 kind: article
 lang: en
-path: /en/articles/arcana/2011/02-08-you-make-the-duel-deck-mirrodin-pure-vs-new-phyrexia
 title: 'You Make the Duel Deck: Mirrodin Pure vs. New Phyrexia'
 published: '2011-02-08'
 column_slug: arcana

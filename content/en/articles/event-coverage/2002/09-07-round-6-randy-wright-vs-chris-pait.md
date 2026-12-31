@@ -2,7 +2,6 @@
 id: sp2vweh6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-07-round-6-randy-wright-vs-chris-pait
 title: 'Round 6: Randy Wright vs. Chris Pait'
 published: '2002-09-07'
 column_slug: event-coverage

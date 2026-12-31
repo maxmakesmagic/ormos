@@ -2,7 +2,6 @@
 id: 09aeg4d7
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-13-round-5-feature-match-gines-valera-vs-david-gonzalez
 title: 'Round 5: Feature Match - Ginés Valera vs. David González'
 published: '2011-08-13'
 column_slug: event-coverage

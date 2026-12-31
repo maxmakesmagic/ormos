@@ -2,7 +2,6 @@
 id: d875rp48
 kind: event
 lang: en
-path: /en/events/2013/utrecht13/grand-prix-utrecht-2013-trials
 title: Grand Prix Utrecht 2013 Trials
 published: null
 column_slug: null

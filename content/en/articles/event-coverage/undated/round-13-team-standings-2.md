@@ -2,7 +2,6 @@
 id: tmq0ye6x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-team-standings-2
 title: Round 13 Team Standings
 published: null
 column_slug: event-coverage

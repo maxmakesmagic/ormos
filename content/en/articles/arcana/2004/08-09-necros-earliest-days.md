@@ -2,7 +2,6 @@
 id: 0shcwp55
 kind: article
 lang: en
-path: /en/articles/arcana/2004/08-09-necros-earliest-days
 title: Necro's Earliest Days
 published: '2004-08-09'
 column_slug: arcana

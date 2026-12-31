@@ -2,7 +2,6 @@
 id: yecjx232
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-24-wallpaper-of-the-week-uril-the-miststalker
 title: 'Wallpaper of the Week: Uril, the Miststalker'
 published: '2009-04-24'
 column_slug: feature

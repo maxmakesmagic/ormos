@@ -2,7 +2,6 @@
 id: befaesfp
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-08-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hd8p00ha
 kind: article
 lang: en
-path: /en/articles/announcements/2022/09-19-september-19-2022-banned-and-restricted-announcement
 title: September 19, 2022 Banned and Restricted Announcement
 published: '2022-09-19'
 column_slug: announcements

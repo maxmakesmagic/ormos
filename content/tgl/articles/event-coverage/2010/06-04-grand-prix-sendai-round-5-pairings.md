@@ -2,7 +2,6 @@
 id: dfa791w9
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2010/06-04-grand-prix-sendai-round-5-pairings
 title: Grand Prix-Sendai Round 5 Pairings
 published: '2010-06-04'
 column_slug: event-coverage

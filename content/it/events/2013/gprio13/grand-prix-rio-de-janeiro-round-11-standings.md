@@ -2,7 +2,6 @@
 id: zx9qbw9j
 kind: event
 lang: it
-path: /it/events/2013/gprio13/grand-prix-rio-de-janeiro-round-11-standings
 title: Grand Prix Rio De Janeiro Round 11 Standings
 published: '2013-03-10'
 column_slug: null

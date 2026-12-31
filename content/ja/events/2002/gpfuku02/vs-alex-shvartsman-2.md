@@ -2,7 +2,6 @@
 id: edzptwr5
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/vs-alex-shvartsman-2
 title: 決勝戦：森田雅彦 vs Alex, Shvartsman
 published: null
 column_slug: null

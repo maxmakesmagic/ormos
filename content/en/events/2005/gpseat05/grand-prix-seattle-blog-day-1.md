@@ -2,7 +2,6 @@
 id: ah2vss94
 kind: event
 lang: en
-path: /en/events/2005/gpseat05/grand-prix-seattle-blog-day-1
 title: 'Grand Prix Seattle Blog: Day 1'
 published: null
 column_slug: null

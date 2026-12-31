@@ -2,7 +2,6 @@
 id: dzz207xt
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/06-23-grand-prix-vancouverround-2-pairings
 title: Grand Prix VancouverRound 2 Pairings
 published: '2012-06-23'
 column_slug: event-coverage

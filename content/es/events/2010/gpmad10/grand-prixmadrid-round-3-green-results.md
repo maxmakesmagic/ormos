@@ -2,7 +2,6 @@
 id: dgmmgtk6
 kind: event
 lang: es
-path: /es/events/2010/gpmad10/grand-prixmadrid-round-3-green-results
 title: 'Grand Prix–Madrid: Round 3 Green Results'
 published: '2010-02-27'
 column_slug: null

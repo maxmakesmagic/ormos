@@ -2,7 +2,6 @@
 id: 06ht48dx
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-21-magic-2014-gold-bundle-coming-to-steam
 title: Magic 2014 Gold Bundle Coming to Steam
 published: '2014-04-21'
 column_slug: arcana

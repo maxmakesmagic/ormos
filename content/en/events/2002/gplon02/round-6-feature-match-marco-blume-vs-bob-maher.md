@@ -2,7 +2,6 @@
 id: cb9850t7
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-6-feature-match-marco-blume-vs-bob-maher
 title: 'Round 6 Feature Match: Marco Blume vs Bob Maher'
 published: null
 column_slug: null

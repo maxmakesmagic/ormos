@@ -2,7 +2,6 @@
 id: d30qsy9m
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-01-the-top-10-best-budget-cards-of-all-time
 title: The Top 10 Best Budget Cards of All Time
 published: '2012-02-01'
 column_slug: feature

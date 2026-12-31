@@ -2,7 +2,6 @@
 id: 3swves53
 kind: article
 lang: en
-path: /en/articles/wallpapers/2007/08-31-wallpaper-of-the-week-might-of-oaks
 title: 'Wallpaper of the Week: Might of Oaks'
 published: '2007-08-31'
 column_slug: wallpapers

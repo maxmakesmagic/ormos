@@ -2,7 +2,6 @@
 id: wcyqbjrc
 kind: event
 lang: en
-path: /en/events/2003/natjp03/top-8-profile-osamu-fujita
 title: 'Top 8 Profile: Osamu Fujita'
 published: null
 column_slug: null

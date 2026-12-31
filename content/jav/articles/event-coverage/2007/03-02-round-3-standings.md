@@ -2,7 +2,6 @@
 id: qb408y2n
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/03-02-round-3-standings
 title: Round 3 Standings
 published: '2007-03-02'
 column_slug: event-coverage

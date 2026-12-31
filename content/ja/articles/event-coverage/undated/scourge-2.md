@@ -2,7 +2,6 @@
 id: wv0kaq9s
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/scourge-2
 title: Scourgeを語る（後編）
 published: null
 column_slug: event-coverage

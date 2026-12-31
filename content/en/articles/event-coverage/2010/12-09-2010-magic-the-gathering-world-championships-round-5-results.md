@@ -2,7 +2,6 @@
 id: 1a7xpj82
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-09-2010-magic-the-gathering-world-championships-round-5-results
 title: '2010 Magic: The Gathering World Championships Round 5 Results'
 published: '2010-12-09'
 column_slug: event-coverage

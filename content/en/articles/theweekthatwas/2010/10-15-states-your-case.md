@@ -2,7 +2,6 @@
 id: fecb01k8
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/10-15-states-your-case
 title: States Your Case
 published: '2010-10-15'
 column_slug: theweekthatwas

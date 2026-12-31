@@ -2,7 +2,6 @@
 id: z3b9ga9n
 kind: event
 lang: en
-path: /en/events/2012/tpc12/photo-essay-magic-players-championship
 title: 'Photo Essay: Magic Players Championship'
 published: '2012-08-30'
 column_slug: null

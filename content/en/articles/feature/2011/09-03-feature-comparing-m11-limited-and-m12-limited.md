@@ -2,7 +2,6 @@
 id: ydv4ng9m
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-03-feature-comparing-m11-limited-and-m12-limited
 title: 'Feature: Comparing M11 Limited and M12 Limited'
 published: '2011-09-03'
 column_slug: feature

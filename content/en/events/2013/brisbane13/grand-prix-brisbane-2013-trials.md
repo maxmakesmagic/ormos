@@ -2,7 +2,6 @@
 id: mtvhwvdx
 kind: event
 lang: en
-path: /en/events/2013/brisbane13/grand-prix-brisbane-2013-trials
 title: Grand Prix Brisbane 2013 Trials
 published: null
 column_slug: null

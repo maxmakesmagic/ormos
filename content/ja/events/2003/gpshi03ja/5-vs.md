@@ -2,7 +2,6 @@
 id: 7kcppt74
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/5-vs
 title: 'ラウンド 5: 森田 雅彦 vs. 中村 聡'
 published: null
 column_slug: null

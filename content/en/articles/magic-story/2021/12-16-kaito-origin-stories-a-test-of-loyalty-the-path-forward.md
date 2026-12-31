@@ -2,7 +2,6 @@
 id: 1yfqnw5g
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/12-16-kaito-origin-stories-a-test-of-loyalty-the-path-forward
 title: 'Kaito Origin Stories: A Test of Loyalty & The Path Forward'
 published: '2021-12-16'
 column_slug: magic-story

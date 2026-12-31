@@ -2,7 +2,6 @@
 id: 0tfecxna
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-24-pro-tour-born-of-the-gods-2014-invitations
 title: Pro Tour Born of the Gods 2014 Invitations
 published: '2013-10-24'
 column_slug: feature

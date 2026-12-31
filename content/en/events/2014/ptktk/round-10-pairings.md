@@ -2,7 +2,6 @@
 id: 6xjbkbvj
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2014-10-11'
 column_slug: null

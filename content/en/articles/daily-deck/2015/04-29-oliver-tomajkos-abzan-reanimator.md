@@ -2,7 +2,6 @@
 id: 1cb81yrg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/04-29-oliver-tomajkos-abzan-reanimator
 title: Oliver Tomajko's Abzan Reanimator
 published: '2015-04-29'
 column_slug: daily-deck

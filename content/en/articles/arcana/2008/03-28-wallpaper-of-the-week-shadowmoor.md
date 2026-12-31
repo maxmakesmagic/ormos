@@ -2,7 +2,6 @@
 id: yqnfr5ny
 kind: article
 lang: en
-path: /en/articles/arcana/2008/03-28-wallpaper-of-the-week-shadowmoor
 title: 'Wallpaper of the Week: Shadowmoor'
 published: '2008-03-28'
 column_slug: arcana

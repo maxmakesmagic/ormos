@@ -2,7 +2,6 @@
 id: jrb0fv4p
 kind: article
 lang: en
-path: /en/articles/arcana/2010/09-21-alpha-setting-the-record-straight
 title: 'Alpha: Setting the Record Straight'
 published: '2010-09-21'
 column_slug: arcana

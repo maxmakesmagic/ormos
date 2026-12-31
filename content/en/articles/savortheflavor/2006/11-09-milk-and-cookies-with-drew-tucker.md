@@ -2,7 +2,6 @@
 id: 0cpxtb28
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/11-09-milk-and-cookies-with-drew-tucker
 title: Milk and Cookies with Drew Tucker
 published: '2006-11-09'
 column_slug: savortheflavor

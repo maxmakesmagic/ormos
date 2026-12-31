@@ -2,7 +2,6 @@
 id: pq2kxy9j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-9-derek-bruneau-vs-eugene-harvey
 title: 'Round 9: Derek Bruneau vs. Eugene Harvey'
 published: '2003-01-18'
 column_slug: event-coverage

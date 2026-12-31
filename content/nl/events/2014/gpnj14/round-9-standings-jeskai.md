@@ -2,7 +2,6 @@
 id: 8raqvwc4
 kind: event
 lang: nl
-path: /nl/events/2014/gpnj14/round-9-standings-jeskai
 title: ROUND 9 STANDINGS - JESKAI
 published: '2014-11-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gabvfseb
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-6-alex-shvartsman-vs-tomi-walamies
 title: 'Round 6: Alex Shvartsman vs. Tomi Walamies'
 published: null
 column_slug: null

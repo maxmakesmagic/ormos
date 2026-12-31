@@ -2,7 +2,6 @@
 id: 9ayfspy7
 kind: article
 lang: fr
-path: /fr/articles/boards/2003/08-28-new-beta-server-instructions
 title: New Beta Server Instructions
 published: '2003-08-28'
 column_slug: boards

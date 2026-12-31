@@ -2,7 +2,6 @@
 id: ahp1rf8j
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/camargo-no-1-brazillian-pod-caster
 title: Camargo No 1 Brazillian Pod Caster
 published: null
 column_slug: event-coverage

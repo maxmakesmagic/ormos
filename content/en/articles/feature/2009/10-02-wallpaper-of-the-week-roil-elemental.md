@@ -2,7 +2,6 @@
 id: 42zpdwke
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-02-wallpaper-of-the-week-roil-elemental
 title: 'Wallpaper of the Week: Roil Elemental'
 published: '2009-10-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: k8sm5j6w
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2020/06-22-card-list
 title: 'Magic Online Treasure Chests: June 22, 2020'
 column_slug: treasure-chests
 column: Treasure Chests

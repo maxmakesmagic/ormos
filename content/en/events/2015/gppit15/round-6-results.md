@@ -2,7 +2,6 @@
 id: 5mwmshw3
 kind: event
 lang: en
-path: /en/events/2015/gppit15/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-11-21'
 column_slug: null

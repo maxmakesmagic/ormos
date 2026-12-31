@@ -2,7 +2,6 @@
 id: 17aanrkq
 kind: event
 lang: en
-path: /en/events/2018/gplon18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-01-25'
 column_slug: null

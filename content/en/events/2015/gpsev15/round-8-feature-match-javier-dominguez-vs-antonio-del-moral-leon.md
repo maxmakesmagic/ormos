@@ -2,7 +2,6 @@
 id: n0wm49f8
 kind: event
 lang: en
-path: /en/events/2015/gpsev15/round-8-feature-match-javier-dominguez-vs-antonio-del-moral-leon
 title: 'Round 8 Feature Match: Javier Dominguez vs. Antonio Del Moral León'
 published: '2015-02-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6ct9ct9w
 kind: event
 lang: de
-path: /de/events/2017/gputr17/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-02-25'
 column_slug: null

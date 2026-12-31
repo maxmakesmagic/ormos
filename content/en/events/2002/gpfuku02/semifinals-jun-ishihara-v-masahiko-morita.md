@@ -2,7 +2,6 @@
 id: mf339d0g
 kind: event
 lang: en
-path: /en/events/2002/gpfuku02/semifinals-jun-ishihara-v-masahiko-morita
 title: 'Semifinals: Jun Ishihara v. Masahiko Morita'
 published: null
 column_slug: null

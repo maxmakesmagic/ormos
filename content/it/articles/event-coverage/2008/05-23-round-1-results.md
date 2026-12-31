@@ -2,7 +2,6 @@
 id: a968j9ah
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/05-23-round-1-results
 title: Round 1 Results
 published: '2008-05-23'
 column_slug: event-coverage

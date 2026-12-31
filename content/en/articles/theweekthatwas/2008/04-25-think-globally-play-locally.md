@@ -2,7 +2,6 @@
 id: rqd67qas
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/04-25-think-globally-play-locally
 title: Think Globally, Play Locally
 published: '2008-04-25'
 column_slug: theweekthatwas

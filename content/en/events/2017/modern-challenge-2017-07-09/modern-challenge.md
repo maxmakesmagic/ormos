@@ -2,7 +2,6 @@
 id: 7sjcnv3r
 kind: event
 lang: en
-path: /en/events/2017/modern-challenge-2017-07-09/modern-challenge
 title: Modern Challenge
 published: '2017-07-09'
 column_slug: null

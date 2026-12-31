@@ -2,7 +2,6 @@
 id: gd1hsq44
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/feature-hoaen-back-in-black
 title: 'Feature: Hoaen Back in Black'
 published: null
 column_slug: null

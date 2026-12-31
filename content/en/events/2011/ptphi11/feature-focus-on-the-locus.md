@@ -2,7 +2,6 @@
 id: 0tvxmdee
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/feature-focus-on-the-locus
 title: 'Feature: Focus on the Locus'
 published: '2011-09-03'
 column_slug: null

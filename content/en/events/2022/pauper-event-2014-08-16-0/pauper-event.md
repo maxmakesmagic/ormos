@@ -2,7 +2,6 @@
 id: x8mxp8pp
 kind: event
 lang: en
-path: /en/events/2022/pauper-event-2014-08-16-0/pauper-event
 title: Pauper Event
 published: '2014-08-16'
 column_slug: null

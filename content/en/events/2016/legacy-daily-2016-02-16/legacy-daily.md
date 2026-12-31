@@ -2,7 +2,6 @@
 id: jbfz6hpv
 kind: event
 lang: en
-path: /en/events/2016/legacy-daily-2016-02-16/legacy-daily
 title: Legacy Daily
 published: '2016-02-16'
 column_slug: null

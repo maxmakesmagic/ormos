@@ -2,7 +2,6 @@
 id: mf7kyn6v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-22-feature-match-round-7-raphael-levy-vs-anton-jonsson
 title: 'Feature Match Round 7: Raphael Levy vs. Anton Jonsson'
 published: '2003-11-22'
 column_slug: event-coverage

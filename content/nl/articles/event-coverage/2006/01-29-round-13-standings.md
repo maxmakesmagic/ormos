@@ -2,7 +2,6 @@
 id: xdzpy6z2
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-29-round-13-standings
 title: 'Round 13: Standings'
 published: '2006-01-29'
 column_slug: event-coverage

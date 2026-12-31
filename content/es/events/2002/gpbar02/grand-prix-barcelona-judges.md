@@ -2,7 +2,6 @@
 id: c6ytzdy8
 kind: event
 lang: es
-path: /es/events/2002/gpbar02/grand-prix-barcelona-judges
 title: Grand Prix Barcelona Judges
 published: null
 column_slug: null

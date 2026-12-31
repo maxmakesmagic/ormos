@@ -2,7 +2,6 @@
 id: fn2dfv6d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-rui-mariani-vs-morgan-karlsson
 title: 'Round 12 Feature Match: Rui Mariani vs. Morgan Karlsson'
 published: '2000-01-01'
 column_slug: event-coverage

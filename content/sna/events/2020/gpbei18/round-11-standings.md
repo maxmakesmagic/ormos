@@ -2,7 +2,6 @@
 id: nrejfv41
 kind: event
 lang: sna
-path: /sna/events/2020/gpbei18/round-11-standings
 title: Round 11 Standings
 published: '2018-05-04'
 column_slug: null

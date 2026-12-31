@@ -2,7 +2,6 @@
 id: pr0mnekn
 kind: event
 lang: en
-path: /en/events/2007/kualalumpur08ptq/pro-tourkuala-lumpur-qualifying-season-top-8-decklists-26
 title: 'Pro Tour–Kuala Lumpur Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wqy3421b
 kind: article
 lang: en
-path: /en/articles/feature/2016/06-16-risky-business
 title: Risky Business
 published: '2016-06-16'
 column_slug: feature

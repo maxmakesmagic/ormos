@@ -2,7 +2,6 @@
 id: j1hpzp18
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/the-return-of-the-red-deck-2
 title: The Return of the Red Deck
 published: '2015-04-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: x85v37nq
 kind: article
 lang: en
-path: /en/articles/feature/2008/06-20-multiverse-macabre
 title: Multiverse Macabre
 published: '2008-06-20'
 column_slug: feature

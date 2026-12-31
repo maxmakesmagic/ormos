@@ -2,7 +2,6 @@
 id: xnmgpgfm
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-14-6-vs-carlos-eduardo-romao
 title: 'ラウンド 6: 岡本尋 vs Carlos Eduardo Romao'
 published: '2002-08-14'
 column_slug: event-coverage

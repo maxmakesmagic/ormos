@@ -2,7 +2,6 @@
 id: s2px4e2c
 kind: event
 lang: en
-path: /en/events/2008/brussels08-trials/grand-prix-brussels
 title: Grand Prix – Brussels
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mjf7qq1k
 kind: event
 lang: en
-path: /en/events/2015/gpman15/round-7-feature-match-jan-penafuerte-vs-raymond-tan
 title: 'ROUND 7 FEATURE MATCH: JAN PENAFUERTE VS. RAYMOND TAN'
 published: '2015-01-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 24v17t00
 kind: article
 lang: en
-path: /en/articles/arcana/2002/02-01-alpha-oops
 title: Alpha "Oops..."
 published: '2002-02-01'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 6w2wg8m4
 kind: article
 lang: en
-path: /en/articles/feature/undated/finals-decks
 title: Finals Decks
 published: null
 column_slug: feature

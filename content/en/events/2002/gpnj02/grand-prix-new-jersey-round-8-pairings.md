@@ -2,7 +2,6 @@
 id: 1v81zhv5
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-8-pairings
 title: Grand Prix New Jersey Round 8 Pairings
 published: null
 column_slug: null

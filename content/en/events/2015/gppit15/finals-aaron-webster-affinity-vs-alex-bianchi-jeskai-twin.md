@@ -2,7 +2,6 @@
 id: bnzn4gw0
 kind: event
 lang: en
-path: /en/events/2015/gppit15/finals-aaron-webster-affinity-vs-alex-bianchi-jeskai-twin
 title: 'Finals: Aaron Webster (Affinity) vs. Alex Bianchi (Jeskai Twin)'
 published: '2015-11-23'
 column_slug: null

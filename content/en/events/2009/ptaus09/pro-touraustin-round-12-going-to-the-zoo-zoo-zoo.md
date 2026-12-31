@@ -2,7 +2,6 @@
 id: f6fvg1y7
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-round-12-going-to-the-zoo-zoo-zoo
 title: 'Pro Tour–Austin Round 12: "Going to the Zoo, Zoo, Zoo"'
 published: '2009-10-17'
 column_slug: null

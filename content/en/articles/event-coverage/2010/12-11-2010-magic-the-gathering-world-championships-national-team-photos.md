@@ -2,7 +2,6 @@
 id: drybw4sz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-11-2010-magic-the-gathering-world-championships-national-team-photos
 title: '2010 Magic: The Gathering World Championships National Team Photos'
 published: '2010-12-11'
 column_slug: event-coverage

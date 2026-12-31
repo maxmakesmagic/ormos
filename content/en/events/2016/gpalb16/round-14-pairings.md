@@ -2,7 +2,6 @@
 id: xj67xwh7
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-04-17'
 column_slug: null

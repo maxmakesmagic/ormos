@@ -2,7 +2,6 @@
 id: agq66ee3
 kind: event
 lang: en
-path: /en/events/2003/gppit03/round-9-2020-vs-the-fun-police
 title: 'Round 9: 2020 vs. The Fun Police'
 published: null
 column_slug: null

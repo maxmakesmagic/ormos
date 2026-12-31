@@ -2,7 +2,6 @@
 id: q41qy165
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/draft-1-scott-richards
 title: 'Draft 1: Scott Richards'
 published: null
 column_slug: null

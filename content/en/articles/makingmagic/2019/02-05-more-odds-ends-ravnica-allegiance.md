@@ -2,7 +2,6 @@
 id: d5x517qw
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/02-05-more-odds-ends-ravnica-allegiance
 title: 'More Odds & Ends: Ravnica Allegiance'
 published: '2019-02-05'
 column_slug: makingmagic

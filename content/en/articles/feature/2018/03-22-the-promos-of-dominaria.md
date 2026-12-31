@@ -2,7 +2,6 @@
 id: tjsn2yry
 kind: article
 lang: en
-path: /en/articles/feature/2018/03-22-the-promos-of-dominaria
 title: The Promos of Dominaria
 published: '2018-03-22'
 column_slug: feature

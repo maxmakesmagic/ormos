@@ -2,7 +2,6 @@
 id: cgqg54bw
 kind: event
 lang: nl
-path: /nl/events/2015/gppar15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-05-10'
 column_slug: null

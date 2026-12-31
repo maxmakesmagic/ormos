@@ -2,7 +2,6 @@
 id: 3ms1fzjc
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/round-8-ruud-warmenhoven-vs-arjan-van-leeuwen
 title: 'Round 8: Ruud Warmenhoven vs Arjan van Leeuwen'
 published: null
 column_slug: null

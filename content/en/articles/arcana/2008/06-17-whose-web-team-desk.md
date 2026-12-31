@@ -2,7 +2,6 @@
 id: 5pt2k2mh
 kind: article
 lang: en
-path: /en/articles/arcana/2008/06-17-whose-web-team-desk
 title: Whose (Web Team) Desk?
 published: '2008-06-17'
 column_slug: arcana

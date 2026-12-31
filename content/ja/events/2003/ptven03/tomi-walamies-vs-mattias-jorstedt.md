@@ -2,7 +2,6 @@
 id: ptv15cmk
 kind: event
 lang: ja
-path: /ja/events/2003/ptven03/tomi-walamies-vs-mattias-jorstedt
 title: '準々決勝: Tomi Walamies vs. Mattias Jorstedt'
 published: null
 column_slug: null

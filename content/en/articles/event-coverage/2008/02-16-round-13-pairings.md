@@ -2,7 +2,6 @@
 id: yv26rpkb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-16-round-13-pairings
 title: Round 13 Pairings
 published: '2008-02-16'
 column_slug: event-coverage

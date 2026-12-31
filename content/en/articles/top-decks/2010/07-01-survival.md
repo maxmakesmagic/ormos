@@ -2,7 +2,6 @@
 id: 365w03ae
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/07-01-survival
 title: Survival
 published: '2010-07-01'
 column_slug: top-decks

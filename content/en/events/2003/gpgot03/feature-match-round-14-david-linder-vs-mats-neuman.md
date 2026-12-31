@@ -2,7 +2,6 @@
 id: q06hnszw
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/feature-match-round-14-david-linder-vs-mats-neuman
 title: 'Feature Match Round 14: David Linder vs. Mats Neuman'
 published: null
 column_slug: null

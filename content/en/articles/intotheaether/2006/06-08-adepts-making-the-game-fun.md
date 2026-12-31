@@ -2,7 +2,6 @@
 id: a4p5ag0y
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/06-08-adepts-making-the-game-fun
 title: 'Adepts: Making the Game Fun!'
 published: '2006-06-08'
 column_slug: intotheaether

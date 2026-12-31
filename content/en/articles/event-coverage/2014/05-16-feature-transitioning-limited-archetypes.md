@@ -2,7 +2,6 @@
 id: s2yw69am
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-16-feature-transitioning-limited-archetypes
 title: 'Feature: Transitioning Limited Archetypes'
 published: '2014-05-16'
 column_slug: event-coverage

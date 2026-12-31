@@ -2,7 +2,6 @@
 id: 7y2089de
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/01-21-mtg-arena-state-of-the-game-january-2021
 title: 'MTG Arena: State of the Game – January 2021'
 published: '2021-01-21'
 column_slug: mtg-arena

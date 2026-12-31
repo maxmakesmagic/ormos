@@ -2,7 +2,6 @@
 id: fswbe57p
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-10-peter-szigeti-vs-dirk-baberowski
 title: 'Round 10: Peter Szigeti vs. Dirk Baberowski'
 published: null
 column_slug: null

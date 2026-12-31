@@ -2,7 +2,6 @@
 id: nafc2f1b
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/02-12-it-takes-two-to-make-a-thing-go-right
 title: It Takes Two to Make a Thing Go Right
 published: '2015-02-12'
 column_slug: command-tower

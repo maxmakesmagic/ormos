@@ -2,7 +2,6 @@
 id: a0334bva
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/07-21-dont-shoot-the-messenger
 title: Don't Shoot the Messenger
 published: '2008-07-21'
 column_slug: makingmagic

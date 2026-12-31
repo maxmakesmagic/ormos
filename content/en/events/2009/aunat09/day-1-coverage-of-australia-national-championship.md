@@ -2,7 +2,6 @@
 id: atvxnpa3
 kind: event
 lang: en
-path: /en/events/2009/aunat09/day-1-coverage-of-australia-national-championship
 title: Day 1 Coverage of Australia National Championship
 published: '2009-07-17'
 column_slug: null

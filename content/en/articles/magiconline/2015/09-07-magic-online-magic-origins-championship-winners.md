@@ -2,7 +2,6 @@
 id: cf76jw22
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/09-07-magic-online-magic-origins-championship-winners
 title: Magic Online Magic Origins Championship Winners
 published: '2015-09-07'
 column_slug: magiconline

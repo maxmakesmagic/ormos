@@ -2,7 +2,6 @@
 id: ntzd4fjz
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-4-sam-black-vs-dan-lanthier
 title: 'ROUND 4: SAM BLACK VS. DAN LANTHIER'
 published: '2014-11-23'
 column_slug: null

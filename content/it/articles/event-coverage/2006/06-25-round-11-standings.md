@@ -2,7 +2,6 @@
 id: zgh4x91f
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/06-25-round-11-standings
 title: Round 11 Standings
 published: '2006-06-25'
 column_slug: event-coverage

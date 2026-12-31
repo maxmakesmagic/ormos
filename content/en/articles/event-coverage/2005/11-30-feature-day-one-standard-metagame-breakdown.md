@@ -2,7 +2,6 @@
 id: 0rabxcrr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-30-feature-day-one-standard-metagame-breakdown
 title: 'Feature: Day One Standard Metagame Breakdown'
 published: '2005-11-30'
 column_slug: event-coverage

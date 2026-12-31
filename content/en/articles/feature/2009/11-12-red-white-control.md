@@ -2,7 +2,6 @@
 id: 62dnapvg
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-12-red-white-control
 title: Red-White Control
 published: '2009-11-12'
 column_slug: feature

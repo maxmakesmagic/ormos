@@ -2,7 +2,6 @@
 id: 3hanyjkc
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/03-22-fast-funny-fun-and-absolutely-audacious
 title: Fast, Funny, Fun... and Absolutely Audacious
 published: '2012-03-22'
 column_slug: top-decks

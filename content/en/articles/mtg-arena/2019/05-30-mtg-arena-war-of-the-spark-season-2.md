@@ -2,7 +2,6 @@
 id: tjjq34w8
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/05-30-mtg-arena-war-of-the-spark-season-2
 title: 'MTG Arena: War of the Spark Season 2'
 published: '2019-05-30'
 column_slug: mtg-arena

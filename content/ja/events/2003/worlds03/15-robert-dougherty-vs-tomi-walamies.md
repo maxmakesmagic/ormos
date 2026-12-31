@@ -2,7 +2,6 @@
 id: wvh510fp
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/15-robert-dougherty-vs-tomi-walamies
 title: 'ラウンド 15: Robert Dougherty vs. Tomi Walamies'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5r34a752
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/04-19-cheap-date
 title: Cheap Date
 published: '2011-04-19'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 1z48nmxw
 kind: article
 lang: ja
-path: /ja/articles/feature/undated/second-sealed-deck-voice-of-soul
 title: Second Sealed Deck - Voice of Soul
 published: null
 column_slug: feature

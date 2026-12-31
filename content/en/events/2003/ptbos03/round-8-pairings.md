@@ -2,7 +2,6 @@
 id: bjg8p9g2
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

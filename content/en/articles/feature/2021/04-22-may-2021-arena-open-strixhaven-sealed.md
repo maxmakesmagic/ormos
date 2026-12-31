@@ -2,7 +2,6 @@
 id: 018gs1v1
 kind: article
 lang: en
-path: /en/articles/feature/2021/04-22-may-2021-arena-open-strixhaven-sealed
 title: 'May 2021 Arena Open: Strixhaven Sealed'
 published: '2021-04-22'
 column_slug: feature

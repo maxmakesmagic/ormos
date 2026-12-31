@@ -2,7 +2,6 @@
 id: 7yr2cykv
 kind: event
 lang: es
-path: /es/events/2002/gprei02/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: fkj0b3pt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/04-17-craig-wescoes-ojutai-bant
 title: Craig Wescoe's Ojutai Bant
 published: '2015-04-17'
 column_slug: daily-deck

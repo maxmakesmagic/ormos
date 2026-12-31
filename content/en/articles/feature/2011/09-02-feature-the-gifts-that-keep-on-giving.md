@@ -2,7 +2,6 @@
 id: y9ke0315
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-02-feature-the-gifts-that-keep-on-giving
 title: 'Feature: The Gifts that Keep on Giving'
 published: '2011-09-02'
 column_slug: feature

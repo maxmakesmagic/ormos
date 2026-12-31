@@ -2,7 +2,6 @@
 id: 4wt1gxc5
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-22-standard-daily-88915410
 title: 'Standard Daily #88915410'
 published: '2010-01-22'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: ws1t5zaq
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/7-vs
 title: 'ラウンド 7: 中村 聡 vs. 鹿田 暢亮'
 published: null
 column_slug: null

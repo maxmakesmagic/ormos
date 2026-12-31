@@ -2,7 +2,6 @@
 id: wkap8s5a
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-24-extended-daily-98267410
 title: 'Extended Daily #98267410'
 published: '2010-02-24'
 column_slug: magic-online-results

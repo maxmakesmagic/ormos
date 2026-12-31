@@ -2,7 +2,6 @@
 id: jtc95cm4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-07-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2005-05-07'
 column_slug: event-coverage

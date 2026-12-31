@@ -2,7 +2,6 @@
 id: dd2dvwdv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-30-concepts-of-magic-tempo
 title: 'Concepts of Magic: Tempo'
 published: '2002-07-30'
 column_slug: event-coverage

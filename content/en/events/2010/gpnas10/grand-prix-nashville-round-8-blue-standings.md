@@ -2,7 +2,6 @@
 id: wvgbcp2q
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/grand-prix-nashville-round-8-blue-standings
 title: Grand Prix-Nashville Round 8 Blue Standings
 published: '2010-11-20'
 column_slug: null

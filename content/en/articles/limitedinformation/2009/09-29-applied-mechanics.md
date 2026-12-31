@@ -2,7 +2,6 @@
 id: f7v23zth
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/09-29-applied-mechanics
 title: Applied Mechanics
 published: '2009-09-29'
 column_slug: limitedinformation

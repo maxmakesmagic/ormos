@@ -2,7 +2,6 @@
 id: 4sketymd
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

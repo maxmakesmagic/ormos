@@ -2,7 +2,6 @@
 id: gpwfh2q5
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-30-magic-2014duels-of-the-planeswalker-expansion-2
 title: Magic 2014—Duels of the Planeswalker Expansion!
 published: '2013-08-30'
 column_slug: arcana

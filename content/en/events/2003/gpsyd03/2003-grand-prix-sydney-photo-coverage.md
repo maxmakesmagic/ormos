@@ -2,7 +2,6 @@
 id: 388cbvm5
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/2003-grand-prix-sydney-photo-coverage
 title: 2003 Grand Prix Sydney Photo Coverage
 published: null
 column_slug: null

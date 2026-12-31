@@ -2,7 +2,6 @@
 id: nsehp1gt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-24-top-64-deck-breakdown
 title: Top 64 Deck Breakdown
 published: '2002-08-24'
 column_slug: event-coverage

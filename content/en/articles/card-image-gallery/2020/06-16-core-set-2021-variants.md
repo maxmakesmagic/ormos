@@ -2,7 +2,6 @@
 id: 56rk7gtk
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2020/06-16-core-set-2021-variants
 title: Core Set 2021 Variants
 published: '2020-06-16'
 column_slug: card-image-gallery

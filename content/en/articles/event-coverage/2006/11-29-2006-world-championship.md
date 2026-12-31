@@ -2,7 +2,6 @@
 id: g129v9se
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-29-2006-world-championship
 title: 2006 WORLD CHAMPIONSHIP
 published: '2006-11-29'
 column_slug: event-coverage

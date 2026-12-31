@@ -2,7 +2,6 @@
 id: 5bpdy341
 kind: event
 lang: es
-path: /es/articles/event-coverage/2000/01-01-pro-tour-dia-1-la-tension-se-masca-en-el-ambiente
 title: 'Pro-Tour día 1: La tensión se masca en el ambiente.'
 published: '2000-01-01'
 column_slug: event-coverage

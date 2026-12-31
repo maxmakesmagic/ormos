@@ -2,7 +2,6 @@
 id: abnw7qk4
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/01-16-the-nature-of-identity
 title: The Nature of Identity
 published: '2014-01-16'
 column_slug: magic-story

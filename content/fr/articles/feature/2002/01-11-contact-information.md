@@ -2,7 +2,6 @@
 id: 11s7dve0
 kind: article
 lang: fr
-path: /fr/articles/feature/2002/01-11-contact-information
 title: Qui contacter?
 published: '2002-11-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: vxhjkg4a
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2015/12-16-round-5-results-by-player
 title: Round 5 Results by Player
 published: '2015-12-16'
 column_slug: event-coverage

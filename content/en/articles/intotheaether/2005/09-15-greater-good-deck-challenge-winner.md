@@ -2,7 +2,6 @@
 id: 84v5xect
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/09-15-greater-good-deck-challenge-winner
 title: Greater Good Deck Challenge Winner!
 published: '2005-09-15'
 column_slug: intotheaether

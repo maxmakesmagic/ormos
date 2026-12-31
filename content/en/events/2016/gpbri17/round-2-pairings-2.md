@@ -2,7 +2,6 @@
 id: shqskv71
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-2-pairings-2
 title: ROUND 2 PAIRINGS
 published: '2017-02-18'
 column_slug: null

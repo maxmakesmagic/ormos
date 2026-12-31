@@ -2,7 +2,6 @@
 id: 6bpxhqmt
 kind: event
 lang: en
-path: /en/events/2013/gpcal13/grand-prix-calgary-round-11-pairings
 title: Grand Prix Calgary Round 11 Pairings
 published: '2013-07-28'
 column_slug: null

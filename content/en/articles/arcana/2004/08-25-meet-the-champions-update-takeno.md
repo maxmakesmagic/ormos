@@ -2,7 +2,6 @@
 id: 9mpg789s
 kind: article
 lang: en
-path: /en/articles/arcana/2004/08-25-meet-the-champions-update-takeno
 title: 'Meet the Champions Update: Takeno'
 published: '2004-08-25'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: t46es9s8
 kind: event
 lang: de
-path: /de/events/2012/gpvan12/grand-prix-vancouver-round-9-pairings
 title: Grand Prix Vancouver Round 9 Pairings
 published: '2012-06-23'
 column_slug: null

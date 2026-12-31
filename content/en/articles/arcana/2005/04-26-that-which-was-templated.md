@@ -2,7 +2,6 @@
 id: szabspdc
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-26-that-which-was-templated
 title: That Which Was Templated
 published: '2005-04-26'
 column_slug: arcana

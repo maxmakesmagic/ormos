@@ -2,7 +2,6 @@
 id: hjc52ba5
 kind: article
 lang: en
-path: /en/articles/feature/2017/01-03-aethergeode-miner
 title: Aethergeode Miner
 published: '2017-01-03'
 column_slug: feature

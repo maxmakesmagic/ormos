@@ -2,7 +2,6 @@
 id: xgtwenqz
 kind: article
 lang: en
-path: /en/articles/feature/2008/06-02-june-1-2008-dci-banned-and-restricted-list-announcement-magic-the-gathering
 title: 'June 1 2008 DCI Banned and Restricted List Announcement -- Magic: The Gathering'
 published: '2008-06-02'
 column_slug: feature

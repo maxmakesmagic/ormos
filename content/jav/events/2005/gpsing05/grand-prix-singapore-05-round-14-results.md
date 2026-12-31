@@ -2,7 +2,6 @@
 id: b8qmpw61
 kind: event
 lang: jav
-path: /jav/events/2005/gpsing05/grand-prix-singapore-05-round-14-results
 title: Grand Prix Singapore 05 - Round 14 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: r1yf28ej
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-09-prague-goodie-bag
 title: Prague Goodie Bag
 published: '2006-05-09'
 column_slug: arcana

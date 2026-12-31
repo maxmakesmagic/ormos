@@ -2,7 +2,6 @@
 id: c1qcc2hh
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

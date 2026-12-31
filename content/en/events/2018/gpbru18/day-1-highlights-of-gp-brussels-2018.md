@@ -2,7 +2,6 @@
 id: 7g22kv66
 kind: event
 lang: en
-path: /en/events/2018/gpbru18/day-1-highlights-of-gp-brussels-2018
 title: Day 1 Highlights of GP Brussels 2018
 published: '2018-08-11'
 column_slug: null

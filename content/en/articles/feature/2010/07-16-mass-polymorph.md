@@ -2,7 +2,6 @@
 id: 0y6xgt8y
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-16-mass-polymorph
 title: Mass Polymorph
 published: '2010-07-16'
 column_slug: feature

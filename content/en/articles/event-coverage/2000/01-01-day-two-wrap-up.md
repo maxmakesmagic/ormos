@@ -2,7 +2,6 @@
 id: r3qf5w8z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-day-two-wrap-up
 title: Day Two Wrap-Up
 published: '2000-01-01'
 column_slug: event-coverage

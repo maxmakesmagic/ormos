@@ -2,7 +2,6 @@
 id: t2gj1srb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/08-28-heartmender-aggro
 title: Heartmender Aggro
 published: '2009-08-28'
 column_slug: daily-deck

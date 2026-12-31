@@ -2,7 +2,6 @@
 id: rheat67f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-10-grand-prix-minneapolis-2014-coverage-round-7-pairings
 title: Grand Prix Minneapolis 2014 Coverage Round 7 Pairings
 published: '2014-05-10'
 column_slug: event-coverage

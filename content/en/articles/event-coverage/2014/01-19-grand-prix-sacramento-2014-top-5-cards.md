@@ -2,7 +2,6 @@
 id: pva8negb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-19-grand-prix-sacramento-2014-top-5-cards
 title: Grand Prix Sacramento 2014 - Top 5 Cards
 published: '2014-01-19'
 column_slug: event-coverage

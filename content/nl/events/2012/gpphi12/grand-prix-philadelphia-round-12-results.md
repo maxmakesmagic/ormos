@@ -2,7 +2,6 @@
 id: my18v8sf
 kind: event
 lang: nl
-path: /nl/events/2012/gpphi12/grand-prix-philadelphia-round-12-results
 title: Grand Prix Philadelphia Round 12 Results
 published: '2012-10-28'
 column_slug: null

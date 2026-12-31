@@ -2,7 +2,6 @@
 id: ps1v8abc
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-the-pros-practice-drafting
 title: The Pros Practice Drafting
 published: '2000-01-01'
 column_slug: feature

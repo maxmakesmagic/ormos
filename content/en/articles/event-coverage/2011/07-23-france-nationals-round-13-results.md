@@ -2,7 +2,6 @@
 id: 7fpa4xhy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-23-france-nationals-round-13-results
 title: 'France Nationals: Round 13 Results'
 published: '2011-07-23'
 column_slug: event-coverage

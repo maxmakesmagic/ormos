@@ -2,7 +2,6 @@
 id: 185mkc4d
 kind: event
 lang: en
-path: /en/events/2016/standard-constructed-league-2016-04-08/standard-constructed-league
 title: Standard Constructed League
 published: '2016-04-08'
 column_slug: null

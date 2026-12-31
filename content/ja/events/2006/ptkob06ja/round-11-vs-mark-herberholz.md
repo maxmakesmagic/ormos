@@ -2,7 +2,6 @@
 id: def4ndx8
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-11-vs-mark-herberholz
 title: 'Round 11: 射場本 正巳(東京) vs. Mark Herberholz(アメリカ)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xfr8semc
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-22-round-9-round-up-the-undefeated
 title: ROUND 9 ROUND-UP - THE UNDEFEATED
 published: '2014-03-22'
 column_slug: feature

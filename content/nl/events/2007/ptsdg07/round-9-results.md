@@ -2,7 +2,6 @@
 id: 6mthsj1p
 kind: event
 lang: nl
-path: /nl/events/2007/ptsdg07/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

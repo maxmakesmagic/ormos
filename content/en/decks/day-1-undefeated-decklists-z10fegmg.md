@@ -2,7 +2,6 @@
 id: z10fegmg
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-z10fegmg
 title: Day 1 Undefeated Decklists
 published: 2016-07-30
 event_code: null

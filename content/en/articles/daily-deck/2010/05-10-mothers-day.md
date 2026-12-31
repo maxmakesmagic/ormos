@@ -2,7 +2,6 @@
 id: 1x3bqw51
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/05-10-mothers-day
 title: Mother's Day
 published: '2010-05-10'
 column_slug: daily-deck

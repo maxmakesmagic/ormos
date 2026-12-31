@@ -2,7 +2,6 @@
 id: q6ysg9sz
 kind: event
 lang: en
-path: /en/events/2021/sealed-ktk-block-ptq-2015-02-02/sealed-ktk-block-ptq
 title: Sealed KTK Block PTQ
 published: '2015-02-02'
 column_slug: null

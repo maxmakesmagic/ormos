@@ -2,7 +2,6 @@
 id: 083zwfdq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-08-super-sunday-series-championship-round-3-results
 title: Super Sunday Series Championship Round 3 Results
 published: '2014-02-08'
 column_slug: daily-deck

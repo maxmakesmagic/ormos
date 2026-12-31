@@ -2,7 +2,6 @@
 id: 9c7h99p8
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-03-12'
 column_slug: null

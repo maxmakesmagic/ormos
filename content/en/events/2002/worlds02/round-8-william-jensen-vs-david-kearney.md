@@ -2,7 +2,6 @@
 id: ggbm76rf
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-8-william-jensen-vs-david-kearney
 title: 'Round 8: William Jensen vs. David Kearney'
 published: null
 column_slug: null

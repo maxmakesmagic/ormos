@@ -2,7 +2,6 @@
 id: eb38ss95
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/12-31-skullclamp-we-hardly-knew-ye
 title: Skullclamp, We Hardly Knew Ye
 published: '2004-12-31'
 column_slug: latestdevelopments

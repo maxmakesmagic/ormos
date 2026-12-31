@@ -2,7 +2,6 @@
 id: x27gezz2
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/09-23-scarified
 title: Scarified
 published: '2010-09-23'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: hvdfat10
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/01-11-prerelease-stories
 title: Prerelease Stories
 published: '2016-01-11'
 column_slug: magic-lifestyle

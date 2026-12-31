@@ -2,7 +2,6 @@
 id: pgt8wb5a
 kind: article
 lang: en
-path: /en/articles/uncategorised/2021/07-26-jumpstart-historic-horizons-packet-lists-2
 title: 'Jumpstart: Historic Horizons Packet Lists'
 published: '2021-07-26'
 column_slug: uncategorised

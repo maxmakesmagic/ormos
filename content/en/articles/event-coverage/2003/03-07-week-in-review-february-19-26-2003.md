@@ -2,7 +2,6 @@
 id: kvm7ebf8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-07-week-in-review-february-19-26-2003
 title: 'Week in Review: February 19-26, 2003'
 published: '2003-03-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 857sm1v1
 kind: article
 lang: en
-path: /en/articles/arcana/2007/08-01-five-weavers-weaving
 title: Five Weavers Weaving
 published: '2007-08-01'
 column_slug: arcana

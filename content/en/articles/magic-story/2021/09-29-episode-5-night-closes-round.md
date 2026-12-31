@@ -2,7 +2,6 @@
 id: 0ktp4caf
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/09-29-episode-5-night-closes-round
 title: 'Episode 5: Night Closes ''Round'
 published: '2021-09-29'
 column_slug: magic-story

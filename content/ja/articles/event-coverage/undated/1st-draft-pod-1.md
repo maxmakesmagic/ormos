@@ -2,7 +2,6 @@
 id: kg7h3028
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/1st-draft-pod-1
 title: '1st Draft:Pod # 1'
 published: null
 column_slug: event-coverage

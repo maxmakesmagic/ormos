@@ -2,7 +2,6 @@
 id: hk29v5jk
 kind: event
 lang: en
-path: /en/events/2003/natjp03/round-1-jinpei-hassaku-vs-masahiko-morita
 title: 'Round 1: Jinpei Hassaku vs. Masahiko Morita'
 published: null
 column_slug: null

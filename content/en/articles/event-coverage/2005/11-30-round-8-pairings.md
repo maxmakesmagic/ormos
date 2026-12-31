@@ -2,7 +2,6 @@
 id: w8p0q7kd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-30-round-8-pairings
 title: Round 8 Pairings
 published: '2005-11-30'
 column_slug: event-coverage

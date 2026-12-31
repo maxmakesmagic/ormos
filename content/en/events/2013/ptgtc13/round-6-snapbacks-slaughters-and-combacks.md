@@ -2,7 +2,6 @@
 id: g6wrzv92
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/round-6-snapbacks-slaughters-and-combacks
 title: 'Round 6: Snapbacks, Slaughters, and Combacks'
 published: '2013-02-15'
 column_slug: null

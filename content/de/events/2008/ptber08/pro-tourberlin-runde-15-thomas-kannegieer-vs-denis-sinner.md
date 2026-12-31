@@ -2,7 +2,6 @@
 id: hcyr9q6g
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-runde-15-thomas-kannegieer-vs-denis-sinner
 title: Pro Tour–Berlin Runde 15 – Thomas Kannegießer vs. Denis Sinner
 published: null
 column_slug: null

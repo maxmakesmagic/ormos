@@ -2,7 +2,6 @@
 id: b83wjqwt
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-29-sealed-deck-color-breakdown
 title: Sealed Deck Color Breakdown
 published: '2015-12-29'
 column_slug: feature

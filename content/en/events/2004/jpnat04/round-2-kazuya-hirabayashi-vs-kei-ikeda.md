@@ -2,7 +2,6 @@
 id: 0jjkzdzs
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-2-kazuya-hirabayashi-vs-kei-ikeda
 title: 'Round 2: Kazuya Hirabayashi vs. Kei Ikeda'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zt63y78h
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/07-21-small-change
 title: Small Change
 published: '2003-07-21'
 column_slug: makingmagic

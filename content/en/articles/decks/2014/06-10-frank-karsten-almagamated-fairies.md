@@ -2,7 +2,6 @@
 id: e66rw4nd
 kind: article
 lang: en
-path: /en/articles/decks/2014/06-10-frank-karsten-almagamated-fairies
 title: Frank Karsten - Almagamated Fairies
 published: '2014-06-10'
 column_slug: decks

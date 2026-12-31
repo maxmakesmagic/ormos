@@ -2,7 +2,6 @@
 id: 1nfk4f6b
 kind: event
 lang: en
-path: /en/events/2017/ptxln/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-11-03'
 column_slug: null

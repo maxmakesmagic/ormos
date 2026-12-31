@@ -2,7 +2,6 @@
 id: r38rz0tn
 kind: event
 lang: nl
-path: /nl/events/2003/gpdet03/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

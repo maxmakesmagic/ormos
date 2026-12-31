@@ -2,7 +2,6 @@
 id: n3j50r3x
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/02-04-revisit-day
 title: Revisit Day
 published: '2009-02-04'
 column_slug: from-the-lab

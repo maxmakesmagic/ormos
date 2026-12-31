@@ -2,7 +2,6 @@
 id: 4my19esd
 kind: event
 lang: nl
-path: /nl/events/2012/gpcol12/grand-prix-columbus-round-3-results
 title: Grand Prix Columbus Round 3 Results
 published: '2012-07-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qcfd31qz
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/nice-masters-photo-coverage
 title: Nice Masters Photo Coverage
 published: null
 column_slug: null

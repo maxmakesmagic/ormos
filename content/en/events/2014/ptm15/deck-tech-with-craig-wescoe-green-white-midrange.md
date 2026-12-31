@@ -2,7 +2,6 @@
 id: dzsjb1wn
 kind: event
 lang: en
-path: /en/events/2014/ptm15/deck-tech-with-craig-wescoe-green-white-midrange
 title: DECK TECH WITH CRAIG WESCOE - "GREEN/WHITE MIDRANGE"
 published: '2014-08-02'
 column_slug: null

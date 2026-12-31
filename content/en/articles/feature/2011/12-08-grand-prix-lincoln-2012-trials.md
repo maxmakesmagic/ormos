@@ -2,7 +2,6 @@
 id: aj96a08p
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-08-grand-prix-lincoln-2012-trials
 title: Grand Prix Lincoln 2012 Trials
 published: '2011-12-08'
 column_slug: feature

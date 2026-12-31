@@ -2,7 +2,6 @@
 id: xwzjv8md
 kind: article
 lang: en
-path: /en/articles/feature/2012/07-02-magic-2013-prerelease-primer
 title: Magic 2013 Prerelease Primer
 published: '2012-07-02'
 column_slug: feature

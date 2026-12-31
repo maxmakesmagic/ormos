@@ -2,7 +2,6 @@
 id: tms9n0vh
 kind: event
 lang: nl
-path: /nl/events/2011/gppro11/grand-prix-providence-green-round-6-results
 title: Grand Prix Providence Green Round 6 Results
 published: '2011-05-28'
 column_slug: null

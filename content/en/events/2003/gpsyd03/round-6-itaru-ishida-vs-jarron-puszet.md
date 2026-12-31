@@ -2,7 +2,6 @@
 id: 8fab2dw7
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-6-itaru-ishida-vs-jarron-puszet
 title: 'Round 6: Itaru Ishida vs. Jarron Puszet'
 published: null
 column_slug: null

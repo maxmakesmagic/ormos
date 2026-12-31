@@ -2,7 +2,6 @@
 id: amdphf8b
 kind: article
 lang: en
-path: /en/articles/arcana/2005/11-14-alternate-chinese-art-in-ravnica-part-1
 title: Alternate Chinese Art in Ravnica , Part 1
 published: '2005-11-14'
 column_slug: arcana

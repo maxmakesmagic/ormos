@@ -2,7 +2,6 @@
 id: c7bmjf86
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-quarterfinals-jelger-wiegersma-vs-benjamin-lindqvist
 title: 'Quarterfinals: Jelger Wiegersma vs. Benjamin Lindqvist'
 published: '2003-11-23'
 column_slug: event-coverage

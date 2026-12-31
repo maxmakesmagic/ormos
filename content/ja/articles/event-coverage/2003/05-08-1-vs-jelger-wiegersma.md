@@ -2,7 +2,6 @@
 id: fj89tb07
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-08-1-vs-jelger-wiegersma
 title: 'ラウンド 1: 浅原 晃 vs. Jelger Wiegersma'
 published: '2003-05-08'
 column_slug: event-coverage

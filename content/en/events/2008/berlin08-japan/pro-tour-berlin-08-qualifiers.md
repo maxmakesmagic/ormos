@@ -2,7 +2,6 @@
 id: 0d5wg864
 kind: event
 lang: en
-path: /en/events/2008/berlin08-japan/pro-tour-berlin-08-qualifiers
 title: Pro Tour Berlin '08 - Qualifiers
 published: null
 column_slug: null

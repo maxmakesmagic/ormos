@@ -2,7 +2,6 @@
 id: w93b8e8d
 kind: event
 lang: nl
-path: /nl/events/2015/gppar15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-05-09'
 column_slug: null

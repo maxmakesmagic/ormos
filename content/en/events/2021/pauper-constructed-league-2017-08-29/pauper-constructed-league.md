@@ -2,7 +2,6 @@
 id: 3beeensg
 kind: event
 lang: en
-path: /en/events/2021/pauper-constructed-league-2017-08-29/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-08-29'
 column_slug: null

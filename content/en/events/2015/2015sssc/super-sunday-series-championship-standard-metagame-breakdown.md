@@ -2,7 +2,6 @@
 id: zmh2ed4z
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/super-sunday-series-championship-standard-metagame-breakdown
 title: SUPER SUNDAY SERIES CHAMPIONSHIP STANDARD METAGAME BREAKDOWN
 published: '2015-01-24'
 column_slug: null

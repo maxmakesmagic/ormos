@@ -2,7 +2,6 @@
 id: xypyab4k
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/olle-rade-magic-pro-tour-hall-of-fame
 title: 'Olle Råde : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

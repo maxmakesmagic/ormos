@@ -2,7 +2,6 @@
 id: z867n82c
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/what-we-learned-from-the-grinders
 title: What We Learned from the Grinders
 published: '2016-01-09'
 column_slug: null

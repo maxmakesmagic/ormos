@@ -2,7 +2,6 @@
 id: wtdx8b2c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-01-pro-tourberlin-round-12-the-real-tech
 title: 'Pro Tour–Berlin Round 12: The Real Tech'
 published: '2008-11-01'
 column_slug: event-coverage

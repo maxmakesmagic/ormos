@@ -2,7 +2,6 @@
 id: dwn5t8kq
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-03-08'
 column_slug: null

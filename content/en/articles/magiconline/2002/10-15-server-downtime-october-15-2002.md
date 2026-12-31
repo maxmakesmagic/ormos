@@ -2,7 +2,6 @@
 id: vpx5sv9n
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/10-15-server-downtime-october-15-2002
 title: Server Downtime - October 15, 2002
 published: '2002-10-15'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: daskx6pr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-kai-budde-vs-nicolas-olivieri
 title: '決勝: Kai Budde vs. Nicolas Olivieri'
 published: '2000-01-01'
 column_slug: event-coverage

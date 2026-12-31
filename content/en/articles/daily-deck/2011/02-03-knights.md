@@ -2,7 +2,6 @@
 id: vejywk0f
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/02-03-knights
 title: Knights
 published: '2011-02-03'
 column_slug: daily-deck

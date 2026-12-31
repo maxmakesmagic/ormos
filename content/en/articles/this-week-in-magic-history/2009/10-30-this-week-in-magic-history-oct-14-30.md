@@ -2,7 +2,6 @@
 id: 4veyntg7
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2009/10-30-this-week-in-magic-history-oct-14-30
 title: 'This Week in Magic History: Oct 14-30'
 published: '2009-10-30'
 column_slug: this-week-in-magic-history

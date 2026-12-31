@@ -2,7 +2,6 @@
 id: er5hjx40
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2022-01-09/modern-challenge-2
 title: Modern Challenge
 published: '2022-01-09'
 column_slug: null

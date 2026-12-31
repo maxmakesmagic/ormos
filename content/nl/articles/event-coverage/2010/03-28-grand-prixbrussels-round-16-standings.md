@@ -2,7 +2,6 @@
 id: t2am0s58
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/03-28-grand-prixbrussels-round-16-standings
 title: 'Grand Prix–Brussels: Round 16 Standings'
 published: '2010-03-28'
 column_slug: event-coverage

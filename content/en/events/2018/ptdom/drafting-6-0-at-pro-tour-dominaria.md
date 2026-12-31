@@ -2,7 +2,6 @@
 id: m4kym600
 kind: event
 lang: en
-path: /en/events/2018/ptdom/drafting-6-0-at-pro-tour-dominaria
 title: Drafting 6-0 at Pro Tour Dominaria
 published: '2018-06-02'
 column_slug: null

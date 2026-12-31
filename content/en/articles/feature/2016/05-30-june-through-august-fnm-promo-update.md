@@ -2,7 +2,6 @@
 id: mkd0bsx1
 kind: article
 lang: en
-path: /en/articles/feature/2016/05-30-june-through-august-fnm-promo-update
 title: June through August FNM Promo Update
 published: '2016-05-30'
 column_slug: feature

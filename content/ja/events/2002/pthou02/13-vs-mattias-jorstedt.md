@@ -2,7 +2,6 @@
 id: gsf2ea17
 kind: event
 lang: ja
-path: /ja/events/2002/pthou02/13-vs-mattias-jorstedt
 title: 'ラウンド 13: 浅原晃 vs. Mattias Jorstedt'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: fbtj54v4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-6-pairings-by-player-2
 title: Round 6 Pairings (By Player)
 published: '2015-09-02'
 column_slug: event-coverage

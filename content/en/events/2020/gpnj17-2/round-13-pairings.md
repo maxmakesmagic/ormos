@@ -2,7 +2,6 @@
 id: f5aw1hv9
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-12-17'
 column_slug: null

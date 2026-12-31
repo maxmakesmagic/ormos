@@ -2,7 +2,6 @@
 id: 13zrsdkr
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/quarterfinals-alex-shvartsman-vs-chang-chua
 title: 'Quarterfinals: Alex Shvartsman vs. Chang Chua'
 published: null
 column_slug: null

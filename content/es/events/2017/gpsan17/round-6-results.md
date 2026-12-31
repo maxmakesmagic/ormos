@@ -2,7 +2,6 @@
 id: vqrcz60w
 kind: event
 lang: es
-path: /es/events/2017/gpsan17/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-05-20'
 column_slug: null

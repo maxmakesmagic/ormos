@@ -2,7 +2,6 @@
 id: 1ah6xx71
 kind: event
 lang: sna
-path: /sna/events/2005/gpmats05/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

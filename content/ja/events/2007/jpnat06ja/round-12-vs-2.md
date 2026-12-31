@@ -2,7 +2,6 @@
 id: fzceh0ng
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-12-vs-2
 title: 'Round 12: 八十岡 翔太（神奈川） vs. 三田村 和弥（千葉）'
 published: null
 column_slug: null

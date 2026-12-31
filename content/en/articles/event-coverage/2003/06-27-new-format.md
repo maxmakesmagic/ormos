@@ -2,7 +2,6 @@
 id: 1mhxx2mq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-new-format
 title: New Format
 published: '2003-06-27'
 column_slug: event-coverage

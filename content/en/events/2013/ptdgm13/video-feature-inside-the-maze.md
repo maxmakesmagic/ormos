@@ -2,7 +2,6 @@
 id: 6b13y8h2
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/video-feature-inside-the-maze
 title: 'Video Feature: Inside the Maze'
 published: '2013-05-18'
 column_slug: null

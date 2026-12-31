@@ -2,7 +2,6 @@
 id: 0g1hacrv
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-12-results-2
 title: Round 12 Results
 published: null
 column_slug: null

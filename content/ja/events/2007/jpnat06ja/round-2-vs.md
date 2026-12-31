@@ -2,7 +2,6 @@
 id: heankq2t
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-2-vs
 title: 'Round 2: 藤田 修(京都) vs. 清水 直樹(東京'
 published: null
 column_slug: null

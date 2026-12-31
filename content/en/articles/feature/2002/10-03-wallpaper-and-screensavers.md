@@ -2,7 +2,6 @@
 id: 6gc5ar2q
 kind: article
 lang: en
-path: /en/articles/feature/2002/10-03-wallpaper-and-screensavers
 title: Wallpaper and screensavers
 published: '2002-10-03'
 column_slug: feature

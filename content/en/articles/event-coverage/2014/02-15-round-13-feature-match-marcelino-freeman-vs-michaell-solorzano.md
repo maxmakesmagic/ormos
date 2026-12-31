@@ -2,7 +2,6 @@
 id: qa6d6js5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-round-13-feature-match-marcelino-freeman-vs-michaell-solorzano
 title: Round 13 Feature Match - Marcelino Freeman vs. Michaell Solorzano
 published: '2014-02-15'
 column_slug: event-coverage

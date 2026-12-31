@@ -2,7 +2,6 @@
 id: s5kcjeka
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-magic-the-gathering-invitational-preview
 title: 'Magic: the Gathering Invitational Preview'
 published: '2000-01-01'
 column_slug: event-coverage

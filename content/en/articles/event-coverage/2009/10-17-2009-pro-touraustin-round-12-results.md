@@ -2,7 +2,6 @@
 id: nsfvrtcp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-17-2009-pro-touraustin-round-12-results
 title: '2009 Pro Tour–Austin: Round 12 Results'
 published: '2009-10-17'
 column_slug: event-coverage

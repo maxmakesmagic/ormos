@@ -2,7 +2,6 @@
 id: t366zm1g
 kind: event
 lang: es
-path: /es/events/2017/gppoa17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-03-18'
 column_slug: null

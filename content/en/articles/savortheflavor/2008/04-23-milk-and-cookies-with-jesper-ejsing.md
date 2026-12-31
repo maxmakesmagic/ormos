@@ -2,7 +2,6 @@
 id: d879jwqc
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/04-23-milk-and-cookies-with-jesper-ejsing
 title: Milk and Cookies with Jesper Ejsing
 published: '2008-04-23'
 column_slug: savortheflavor

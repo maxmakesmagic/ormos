@@ -2,7 +2,6 @@
 id: 82w66x2p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-03-feature-thanks-to-all-the-judges
 title: 'Feature: Thanks to all the Judges'
 published: '2006-12-03'
 column_slug: event-coverage

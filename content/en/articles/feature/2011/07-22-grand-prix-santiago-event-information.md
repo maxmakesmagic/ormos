@@ -2,7 +2,6 @@
 id: s6k60gcq
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-22-grand-prix-santiago-event-information
 title: Grand Prix Santiago Event Information
 published: '2011-07-22'
 column_slug: feature

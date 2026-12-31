@@ -2,7 +2,6 @@
 id: v15wzsr5
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-05-02'
 column_slug: null

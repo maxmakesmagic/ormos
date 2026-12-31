@@ -2,7 +2,6 @@
 id: z53yb08e
 kind: event
 lang: it
-path: /it/events/2013/gpque13/grand-prix-quebec-city-round-1-pairings
 title: Grand Prix Quebec City Round 1 Pairings
 published: '2013-02-23'
 column_slug: null

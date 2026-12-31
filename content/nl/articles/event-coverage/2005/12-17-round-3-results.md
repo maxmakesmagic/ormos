@@ -2,7 +2,6 @@
 id: vg65b1db
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/12-17-round-3-results
 title: Round 3 Results
 published: '2005-12-17'
 column_slug: event-coverage

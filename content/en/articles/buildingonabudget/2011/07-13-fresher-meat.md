@@ -2,7 +2,6 @@
 id: emc6s104
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/07-13-fresher-meat
 title: Fresher Meat
 published: '2011-07-13'
 column_slug: buildingonabudget

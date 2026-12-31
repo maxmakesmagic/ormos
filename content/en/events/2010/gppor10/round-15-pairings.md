@@ -2,7 +2,6 @@
 id: 7p4jd2f2
 kind: event
 lang: en
-path: /en/events/2010/gppor10/round-15-pairings
 title: Round 15 Pairings
 published: '2010-09-12'
 column_slug: null

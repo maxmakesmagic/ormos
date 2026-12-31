@@ -2,7 +2,6 @@
 id: 8j4k91w4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/08-05-world-championship-winning-decklist
 title: World Championship Winning Decklist
 published: '2013-08-05'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 3djj2n6v
 kind: event
 lang: de
-path: /de/events/2013/gpcal13/grand-prix-calgary-round-8-results
 title: Grand Prix Calgary Round 8 Results
 published: '2013-07-27'
 column_slug: null

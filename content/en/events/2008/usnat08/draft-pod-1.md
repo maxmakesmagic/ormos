@@ -2,7 +2,6 @@
 id: 7rvqsk4b
 kind: event
 lang: en
-path: /en/events/2008/usnat08/draft-pod-1
 title: Draft Pod 1
 published: null
 column_slug: null

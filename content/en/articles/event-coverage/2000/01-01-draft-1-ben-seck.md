@@ -2,7 +2,6 @@
 id: 3jykb7jt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-ben-seck
 title: 'Draft 1: Ben Seck'
 published: '2000-01-01'
 column_slug: event-coverage

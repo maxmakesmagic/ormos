@@ -2,7 +2,6 @@
 id: 6y3d6dav
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/07-22-always-look-on-the-bright-side-of-life
 title: Always Look on the Bright Side of Life
 published: '2014-07-22'
 column_slug: seriousfun

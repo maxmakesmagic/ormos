@@ -2,7 +2,6 @@
 id: bqjsyc4a
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/11-21-aggro-in-limited
 title: Aggro in Limited
 published: '2014-11-21'
 column_slug: latestdevelopments

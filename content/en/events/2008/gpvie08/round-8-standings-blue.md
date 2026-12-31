@@ -2,7 +2,6 @@
 id: a2e2gsa4
 kind: event
 lang: en
-path: /en/events/2008/gpvie08/round-8-standings-blue
 title: Round 8 Standings (Blue)
 published: null
 column_slug: null

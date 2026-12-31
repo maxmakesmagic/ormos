@@ -2,7 +2,6 @@
 id: m6hk7nfk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-round-7-standings-green-bracket
 title: Round 7 Standings (Green Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

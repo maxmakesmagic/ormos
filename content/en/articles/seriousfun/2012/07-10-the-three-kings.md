@@ -2,7 +2,6 @@
 id: d262078z
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/07-10-the-three-kings
 title: The Three Kings
 published: '2012-07-10'
 column_slug: seriousfun

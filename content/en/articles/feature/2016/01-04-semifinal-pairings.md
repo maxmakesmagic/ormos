@@ -2,7 +2,6 @@
 id: zhj02axt
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-semifinal-pairings
 title: Semifinal Pairings
 published: '2016-01-04'
 column_slug: feature

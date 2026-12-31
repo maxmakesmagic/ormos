@@ -2,7 +2,6 @@
 id: vdq42xv6
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/01-05-dark-intimations
 title: Dark Intimations
 published: '2017-01-05'
 column_slug: card-preview

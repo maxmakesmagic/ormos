@@ -2,7 +2,6 @@
 id: bsmp73zq
 kind: event
 lang: de
-path: /de/events/2003/gpbos03/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

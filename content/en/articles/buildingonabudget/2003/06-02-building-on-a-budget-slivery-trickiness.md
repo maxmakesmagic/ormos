@@ -2,7 +2,6 @@
 id: v7zcgypz
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/06-02-building-on-a-budget-slivery-trickiness
 title: Building On A Budget - Slivery Trickiness
 published: '2003-06-02'
 column_slug: buildingonabudget

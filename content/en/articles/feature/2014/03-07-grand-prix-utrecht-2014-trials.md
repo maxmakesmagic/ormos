@@ -2,7 +2,6 @@
 id: 6e5x7gs1
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-07-grand-prix-utrecht-2014-trials
 title: Grand Prix Utrecht 2014 Trials
 published: '2014-03-07'
 column_slug: feature

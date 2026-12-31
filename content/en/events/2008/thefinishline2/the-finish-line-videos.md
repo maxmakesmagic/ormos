@@ -2,7 +2,6 @@
 id: dcwt9b0j
 kind: event
 lang: en
-path: /en/events/2008/thefinishline2/the-finish-line-videos
 title: 'The Finish Line: Videos'
 published: '2006-12-22'
 column_slug: null

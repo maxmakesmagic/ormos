@@ -2,7 +2,6 @@
 id: kk55tc7p
 kind: article
 lang: de
-path: /de/articles/arcana/2003/07-23-eighth-edition-box-toppers
 title: Achte Edition Box Toppers
 published: '2003-07-23'
 column_slug: arcana

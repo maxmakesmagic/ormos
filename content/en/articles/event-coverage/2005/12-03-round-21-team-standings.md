@@ -2,7 +2,6 @@
 id: 94hyf2p5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-03-round-21-team-standings
 title: Round 21 Team Standings
 published: '2005-12-03'
 column_slug: event-coverage

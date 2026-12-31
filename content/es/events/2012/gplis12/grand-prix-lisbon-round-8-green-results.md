@@ -2,7 +2,6 @@
 id: 40ezfg5g
 kind: event
 lang: es
-path: /es/events/2012/gplis12/grand-prix-lisbon-round-8-green-results
 title: Grand Prix Lisbon Round 8 Green Results
 published: '2012-12-01'
 column_slug: null

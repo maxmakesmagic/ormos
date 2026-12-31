@@ -2,7 +2,6 @@
 id: zqrrep22
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/12-13-the-darksteel-returns
 title: The Darksteel Returns
 published: '2010-12-13'
 column_slug: makingmagic

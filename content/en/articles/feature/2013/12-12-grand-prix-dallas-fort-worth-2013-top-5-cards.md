@@ -2,7 +2,6 @@
 id: eg9y2r0f
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-12-grand-prix-dallas-fort-worth-2013-top-5-cards
 title: GRAND PRIX DALLAS-FORT WORTH 2013 - TOP 5 CARDS
 published: '2013-12-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qcb1zrmj
 kind: deck
 lang: en
-path: /en/decks/grand-prix-bolognas-9-0-decklists-qcb1zrmj
 title: Grand Prix Bologna's 9-0 Decklists
 published: 2016-03-06
 event_code: null

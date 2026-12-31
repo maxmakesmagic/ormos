@@ -2,7 +2,6 @@
 id: e4a4yk56
 kind: event
 lang: en
-path: /en/events/2019/vintage-challenge-2019-04-30/vintage-challenge
 title: Vintage Challenge
 published: '2019-04-30'
 column_slug: null

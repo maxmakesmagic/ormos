@@ -2,7 +2,6 @@
 id: 2v3vmv80
 kind: article
 lang: es
-path: /es/articles/feature/2003/06-09-summer-of-magic
 title: Summer of Magic
 published: '2003-06-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 99vsafns
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/08-21-not-vengeance-punishment
 title: Not Vengeance, Punishment
 published: '2014-08-21'
 column_slug: command-tower

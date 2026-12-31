@@ -2,7 +2,6 @@
 id: 79btjthh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-sheldon-menery-vs-olwen-wee
 title: Round 2 Feature Match - Sheldon Menery vs. Olwen Wee
 published: '2000-01-01'
 column_slug: event-coverage

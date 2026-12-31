@@ -2,7 +2,6 @@
 id: 2z3r78mt
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/08-11-episode-2-sand-in-the-hourglass
 title: 'Episode 2: Sand in the Hourglass'
 published: '2022-08-11'
 column_slug: magic-story

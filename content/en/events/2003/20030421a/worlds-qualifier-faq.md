@@ -2,7 +2,6 @@
 id: pqsxdkcp
 kind: event
 lang: en
-path: /en/events/2003/20030421a/worlds-qualifier-faq
 title: Worlds Qualifier FAQ
 published: '2003-04-21'
 column_slug: null

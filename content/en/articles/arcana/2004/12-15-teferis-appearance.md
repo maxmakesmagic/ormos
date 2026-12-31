@@ -2,7 +2,6 @@
 id: k8ytkrzd
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-15-teferis-appearance
 title: Teferi's Appearance
 published: '2004-12-15'
 column_slug: arcana

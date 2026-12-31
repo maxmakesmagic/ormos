@@ -2,7 +2,6 @@
 id: b22tz6yb
 kind: event
 lang: en
-path: /en/events/2020/gpmil18/round-9-standings
 title: Round 9 Standings
 published: '2018-11-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: skypefck
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-12-multiverse-regionalized-slider
 title: Multiverse Regionalized Slider
 published: '2009-01-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: s59a8x7b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2016-world-magic-cup-qualifiers
 title: 2016 World Magic Cup Qualifiers
 published: null
 column_slug: event-coverage

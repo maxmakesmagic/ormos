@@ -2,7 +2,6 @@
 id: wcz7y7h2
 kind: event
 lang: en
-path: /en/events/2013/gpcal13/hayne-reigns-supreme-in-calgary
 title: Hayne Reigns Supreme in Calgary
 published: '2013-07-28'
 column_slug: null

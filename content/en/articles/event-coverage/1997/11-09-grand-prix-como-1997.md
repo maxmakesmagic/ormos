@@ -2,7 +2,6 @@
 id: 6d423ax3
 kind: event
 lang: en
-path: /en/articles/event-coverage/1997/11-09-grand-prix-como-1997
 title: Grand Prix Como 1997
 published: '1997-11-09'
 column_slug: event-coverage

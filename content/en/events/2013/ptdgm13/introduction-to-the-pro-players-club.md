@@ -2,7 +2,6 @@
 id: 5hpyj34h
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/introduction-to-the-pro-players-club
 title: Introduction to the Pro Players Club
 published: '2013-05-17'
 column_slug: null

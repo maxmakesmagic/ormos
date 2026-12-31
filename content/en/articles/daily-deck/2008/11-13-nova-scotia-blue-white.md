@@ -2,7 +2,6 @@
 id: 8e97kjs9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/11-13-nova-scotia-blue-white
 title: Nova Scotia Blue-White
 published: '2008-11-13'
 column_slug: daily-deck

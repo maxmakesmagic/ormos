@@ -2,7 +2,6 @@
 id: 9jm14ynh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-gamelord-lodz-poland
 title: 'Scars of Mirrodin Game Day: Gamelord, Lodz, Poland'
 published: '2010-11-03'
 column_slug: event-coverage

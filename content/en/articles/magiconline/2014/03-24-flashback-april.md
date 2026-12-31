@@ -2,7 +2,6 @@
 id: fwrnqgk1
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/03-24-flashback-april
 title: Flashback April!
 published: '2014-03-24'
 column_slug: magiconline

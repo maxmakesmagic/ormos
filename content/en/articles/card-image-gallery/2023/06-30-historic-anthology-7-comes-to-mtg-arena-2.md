@@ -2,7 +2,6 @@
 id: vnytmehh
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2023/06-30-historic-anthology-7-comes-to-mtg-arena-2
 title: Historic Anthology 7 Comes to MTG Arena
 published: '2023-06-30'
 column_slug: card-image-gallery

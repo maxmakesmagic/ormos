@@ -2,7 +2,6 @@
 id: p7sn8hpt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-all-64-day-2-decks
 title: All 64 Day 2 Decks
 published: '2002-09-01'
 column_slug: event-coverage

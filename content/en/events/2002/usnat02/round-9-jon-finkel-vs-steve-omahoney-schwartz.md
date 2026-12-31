@@ -2,7 +2,6 @@
 id: t77176h5
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-9-jon-finkel-vs-steve-omahoney-schwartz
 title: 'Round 9: Jon Finkel vs. Steve O’Mahoney-Schwartz'
 published: null
 column_slug: null

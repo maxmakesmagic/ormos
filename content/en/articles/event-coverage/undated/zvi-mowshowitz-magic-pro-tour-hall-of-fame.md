@@ -2,7 +2,6 @@
 id: a40zrfp5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/zvi-mowshowitz-magic-pro-tour-hall-of-fame
 title: 'Zvi Mowshowitz : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

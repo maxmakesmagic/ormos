@@ -2,7 +2,6 @@
 id: qwkcxzth
 kind: event
 lang: it
-path: /it/events/2005/frnat05/round-4-pods
 title: Round 4 Pods
 published: null
 column_slug: null

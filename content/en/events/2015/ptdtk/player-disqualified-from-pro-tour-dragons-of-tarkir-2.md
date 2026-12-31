@@ -2,7 +2,6 @@
 id: xp7paryw
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/player-disqualified-from-pro-tour-dragons-of-tarkir-2
 title: Player Disqualified from Pro Tour Dragons of Tarkir
 published: '2015-04-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5spkambm
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2010/02-14-grand-prixoakland-round-14-standings
 title: 'Grand Prix–Oakland: Round 14 Standings'
 published: '2010-02-14'
 column_slug: event-coverage

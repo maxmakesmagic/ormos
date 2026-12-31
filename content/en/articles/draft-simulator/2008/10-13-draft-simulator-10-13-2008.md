@@ -2,7 +2,6 @@
 id: 27rbeqp5
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2008/10-13-draft-simulator-10-13-2008
 title: 'Draft Simulator: 10/13/2008'
 published: '2008-10-13'
 column_slug: draft-simulator

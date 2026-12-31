@@ -2,7 +2,6 @@
 id: v1xcb8kq
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-22-more-than-money-on-the-line
 title: 'Round 22: More than Money on the Line'
 published: null
 column_slug: null

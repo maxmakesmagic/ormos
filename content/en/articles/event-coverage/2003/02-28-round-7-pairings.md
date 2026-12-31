@@ -2,7 +2,6 @@
 id: ccn3gb0b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-28-round-7-pairings
 title: Round 7 Pairings
 published: '2003-02-28'
 column_slug: event-coverage

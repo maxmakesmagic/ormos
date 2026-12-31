@@ -2,7 +2,6 @@
 id: av7sgezz
 kind: article
 lang: en
-path: /en/articles/arcana/2014/07-09-magic-2015-intro-pack-decklists
 title: Magic 2015 Intro Pack Decklists
 published: '2014-07-09'
 column_slug: arcana

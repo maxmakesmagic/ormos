@@ -2,7 +2,6 @@
 id: nerrbmaf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/12-16-day-2-player-list
 title: Day 2 Player List
 published: '2007-12-16'
 column_slug: event-coverage

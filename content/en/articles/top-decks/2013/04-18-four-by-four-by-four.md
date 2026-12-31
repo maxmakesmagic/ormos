@@ -2,7 +2,6 @@
 id: wkk994qn
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/04-18-four-by-four-by-four
 title: Four by Four by Four
 published: '2013-04-18'
 column_slug: top-decks

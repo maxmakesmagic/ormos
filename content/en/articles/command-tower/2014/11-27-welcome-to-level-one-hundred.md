@@ -2,7 +2,6 @@
 id: hw9bs8qz
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/11-27-welcome-to-level-one-hundred
 title: Welcome to Level One Hundred
 published: '2014-11-27'
 column_slug: command-tower

@@ -2,7 +2,6 @@
 id: 8y26hqh4
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-5-feature-match-lombardi-canavesi-e
 title: 'Round 5: Feature Match Lombardi - Canavesi E.'
 published: null
 column_slug: null

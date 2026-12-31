@@ -2,7 +2,6 @@
 id: 7yv89jyh
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/07-26-2012-magic-online-community-cup-nominations-begin
 title: 2012 Magic Online Community Cup Nominations Begin!
 published: '2012-07-26'
 column_slug: magiconline

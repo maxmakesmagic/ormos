@@ -2,7 +2,6 @@
 id: hmwyca0z
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-09-grand-prix-melbourne-2014-round-15-results
 title: GRAND PRIX MELBOURNE 2014 ROUND 15 RESULTS
 published: '2014-04-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: vbp5p97j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-07-coverage-of-the-2009-magic-online-community-cup-challenge-round-13
 title: 'Coverage of the 2009 Magic Online Community Cup Challenge: Round 13'
 published: '2009-11-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: j3pv1nzs
 kind: event
 lang: en
-path: /en/events/2018/gplon18/top-8-players-of-grand-prix-london-2018
 title: Top 8 Players of Grand Prix London 2018
 published: '2018-01-28'
 column_slug: null

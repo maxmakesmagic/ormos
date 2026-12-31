@@ -2,7 +2,6 @@
 id: psbq0c7g
 kind: event
 lang: en
-path: /en/events/2002/mastershou02/semifinals-eric-froelich-vs-jens-thoren
 title: 'Semifinals: Eric Froelich vs. Jens Thoren'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: k6rvys17
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-27-pro-tour-journey-into-nyx-qualifier-season-top-8-standard-decklists
 title: 'Pro Tour Journey Into Nyx Qualifier Season: Top 8 Standard Decklists'
 published: '2014-03-27'
 column_slug: event-coverage

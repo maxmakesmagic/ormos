@@ -2,7 +2,6 @@
 id: q6es51b1
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/semifinals-dan-lanthier-splinter-twin-vs-florian-koch-abzan
 title: Semifinals Dan Lanthier (Splinter Twin) vs. Florian Koch (Abzan)
 published: '2015-02-22'
 column_slug: null

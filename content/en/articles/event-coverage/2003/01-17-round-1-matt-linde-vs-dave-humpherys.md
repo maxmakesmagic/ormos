@@ -2,7 +2,6 @@
 id: qkaq703h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-1-matt-linde-vs-dave-humpherys
 title: 'Round 1: Matt Linde vs. Dave Humpherys'
 published: '2003-01-17'
 column_slug: event-coverage

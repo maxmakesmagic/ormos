@@ -2,7 +2,6 @@
 id: hm03kpm5
 kind: deck
 lang: en
-path: /en/decks/tournament-results-decklists-hm03kpm5
 title: Tournament Results & Decklists
 published: null
 event_code: null

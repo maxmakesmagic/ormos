@@ -2,7 +2,6 @@
 id: 95bjmsbs
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2014-12-03'
 column_slug: null

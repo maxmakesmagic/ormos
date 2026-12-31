@@ -2,7 +2,6 @@
 id: 55s51843
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/04-19-round-11-results
 title: ROUND 11 RESULTS
 published: '2015-04-19'
 column_slug: event-coverage

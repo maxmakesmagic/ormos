@@ -2,7 +2,6 @@
 id: jak6waha
 kind: event
 lang: fr
-path: /fr/events/2007/worlds06fr/live-coverage-of-the-2006-magic-world-championships
 title: Live Coverage of the 2006 Magic World Championships
 published: null
 column_slug: null

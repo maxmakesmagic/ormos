@@ -2,7 +2,6 @@
 id: 56623pk6
 kind: article
 lang: en
-path: /en/articles/level-one/2014/02-17-the-deck
 title: The Deck
 published: '2014-02-17'
 column_slug: level-one

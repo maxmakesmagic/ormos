@@ -2,7 +2,6 @@
 id: cvdh9c20
 kind: event
 lang: pt
-path: /pt/events/2018/gpmex18/round-1-standings
 title: Round 1 Standings
 published: '2018-10-04'
 column_slug: null

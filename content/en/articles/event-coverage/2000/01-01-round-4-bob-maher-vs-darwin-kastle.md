@@ -2,7 +2,6 @@
 id: 53nk25jy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-bob-maher-vs-darwin-kastle
 title: 'Round 4: Bob Maher vs. Darwin Kastle'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rh8k4qrz
 kind: event
 lang: en
-path: /en/events/2005/gplisb05/grand-prix-lisbon-05-day-1-country-breakdown-blue
 title: Grand Prix Lisbon 05 - Day 1 Country Breakdown (Blue)
 published: null
 column_slug: null

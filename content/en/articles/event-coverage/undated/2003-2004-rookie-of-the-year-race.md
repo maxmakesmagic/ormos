@@ -2,7 +2,6 @@
 id: aq28verj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2003-2004-rookie-of-the-year-race
 title: 2003-2004 Rookie of the Year Race
 published: null
 column_slug: event-coverage

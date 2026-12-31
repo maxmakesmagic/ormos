@@ -2,7 +2,6 @@
 id: wjmjnab8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-10-grand-prix-indianapolis-round-9-results
 title: Grand Prix Indianapolis Round 9 Results
 published: '2012-03-10'
 column_slug: event-coverage

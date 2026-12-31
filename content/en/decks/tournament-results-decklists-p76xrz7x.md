@@ -2,7 +2,6 @@
 id: p76xrz7x
 kind: deck
 lang: en
-path: /en/decks/tournament-results-decklists-p76xrz7x
 title: Tournament Results & Decklists
 published: null
 event_code: null

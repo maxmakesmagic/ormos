@@ -2,7 +2,6 @@
 id: xfja1vy0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-round-10-andre-mueller-vs-bas-knapen
 title: 'Round 10: Andre Mueller vs. Bas Knapen'
 published: '2004-04-18'
 column_slug: event-coverage

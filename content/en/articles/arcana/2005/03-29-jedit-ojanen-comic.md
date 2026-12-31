@@ -2,7 +2,6 @@
 id: xm5bq9x9
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-29-jedit-ojanen-comic
 title: Jedit Ojanen Comic
 published: '2005-03-29'
 column_slug: arcana

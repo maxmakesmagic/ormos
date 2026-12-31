@@ -2,7 +2,6 @@
 id: bk517pjv
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/round-6-motion-denied
 title: 'Round 6: Motion Denied'
 published: '2012-10-19'
 column_slug: null

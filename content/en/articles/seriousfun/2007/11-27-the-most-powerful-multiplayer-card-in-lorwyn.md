@@ -2,7 +2,6 @@
 id: 8jb64mfz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/11-27-the-most-powerful-multiplayer-card-in-lorwyn
 title: The Most Powerful Multiplayer Card in Lorwyn
 published: '2007-11-27'
 column_slug: seriousfun

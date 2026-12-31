@@ -2,7 +2,6 @@
 id: fdvbd049
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/round-5-hello-kitey
 title: 'Round 5: Hello Kitey'
 published: null
 column_slug: null

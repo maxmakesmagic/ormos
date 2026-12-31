@@ -2,7 +2,6 @@
 id: 3623hbyt
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-round-2-standings-by-score
 title: Round 2 Standings (by Score)
 published: '2015-09-02'
 column_slug: event-coverage

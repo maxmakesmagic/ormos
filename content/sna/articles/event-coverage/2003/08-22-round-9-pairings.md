@@ -2,7 +2,6 @@
 id: s4vs1yzx
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/08-22-round-9-pairings
 title: Round 9 Pairings
 published: '2003-08-22'
 column_slug: event-coverage

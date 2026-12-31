@@ -2,7 +2,6 @@
 id: 1dd8vf6j
 kind: article
 lang: en
-path: /en/articles/arcana/2011/07-21-magic-celebration-is-coming
 title: Magic Celebration Is Coming!
 published: '2011-07-21'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: v3dga084
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/08-15-wilds-story-part-1
 title: Wilds Story, Part 1
 published: '2023-08-15'
 column_slug: makingmagic

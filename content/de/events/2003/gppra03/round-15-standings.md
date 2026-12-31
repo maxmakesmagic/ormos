@@ -2,7 +2,6 @@
 id: ksrc69pd
 kind: event
 lang: de
-path: /de/events/2003/gppra03/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

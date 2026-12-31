@@ -2,7 +2,6 @@
 id: ek99q62w
 kind: event
 lang: es
-path: /es/events/2017/gpman17/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-06-03'
 column_slug: null

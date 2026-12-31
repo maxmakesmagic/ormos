@@ -2,7 +2,6 @@
 id: kgg7gg4z
 kind: event
 lang: en
-path: /en/events/2002/nec02/profile-kush-patel
 title: 'Profile: Kush Patel'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 84qbvq8h
 kind: event
 lang: en
-path: /en/events/2004/ptams04/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

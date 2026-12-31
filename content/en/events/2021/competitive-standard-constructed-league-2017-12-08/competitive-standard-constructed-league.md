@@ -2,7 +2,6 @@
 id: jgae48gt
 kind: event
 lang: en
-path: /en/events/2021/competitive-standard-constructed-league-2017-12-08/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2017-12-08'
 column_slug: null

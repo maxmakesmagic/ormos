@@ -2,7 +2,6 @@
 id: k76s6045
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-2003-grand-prix-boston-photo-coverage
 title: 2003 Grand Prix Boston Photo Coverage
 published: '2003-02-22'
 column_slug: event-coverage

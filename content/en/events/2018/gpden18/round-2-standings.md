@@ -2,7 +2,6 @@
 id: f6d6d3be
 kind: event
 lang: en
-path: /en/events/2018/gpden18/round-2-standings
 title: Round 2 Standings
 published: '2018-10-11'
 column_slug: null

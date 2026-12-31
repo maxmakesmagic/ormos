@@ -2,7 +2,6 @@
 id: zkvfcvpd
 kind: article
 lang: en
-path: /en/articles/feature/2018/04-20-dominarian-cartography
 title: Dominarian Cartography
 published: '2018-04-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2q3rf3hb
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/battle-for-zendikar-story
 title: Battle For Zendikar Story
 published: null
 column_slug: uncategorised

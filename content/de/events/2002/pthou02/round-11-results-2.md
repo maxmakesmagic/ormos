@@ -2,7 +2,6 @@
 id: qazqwz9f
 kind: event
 lang: de
-path: /de/events/2002/pthou02/round-11-results-2
 title: Round 11 Results
 published: null
 column_slug: null

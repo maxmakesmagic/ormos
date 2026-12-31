@@ -2,7 +2,6 @@
 id: ra2zhzzv
 kind: event
 lang: en
-path: /en/events/2015/gphou16/finals-andrew-cuneo-dark-jeskai-vs-owen-turtenwald-4-color-rally
 title: 'Finals: Andrew Cuneo (Dark Jeskai) vs. Owen Turtenwald (4-Color Rally)'
 published: '2016-02-28'
 column_slug: null

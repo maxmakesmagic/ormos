@@ -2,7 +2,6 @@
 id: 849pgxhh
 kind: article
 lang: en
-path: /en/articles/arcana/2009/05-21-the-style-of-jund
 title: The Style of Jund
 published: '2009-05-21'
 column_slug: arcana

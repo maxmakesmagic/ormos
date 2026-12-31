@@ -2,7 +2,6 @@
 id: 8y7eca94
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-15-feature-player-of-the-year-race-heats-up
 title: 'Feature: Player of the Year Race Heats Up'
 published: '2004-05-15'
 column_slug: event-coverage

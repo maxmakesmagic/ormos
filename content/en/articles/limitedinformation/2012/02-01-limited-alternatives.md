@@ -2,7 +2,6 @@
 id: 9pk1z4v4
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/02-01-limited-alternatives
 title: Limited Alternatives
 published: '2012-02-01'
 column_slug: limitedinformation

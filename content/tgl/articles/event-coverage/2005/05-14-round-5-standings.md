@@ -2,7 +2,6 @@
 id: r9w4agzc
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/05-14-round-5-standings
 title: Round 5 Standings
 published: '2005-05-14'
 column_slug: event-coverage

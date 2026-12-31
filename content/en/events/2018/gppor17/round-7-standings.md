@@ -2,7 +2,6 @@
 id: 5aerwxbd
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-11-18'
 column_slug: null

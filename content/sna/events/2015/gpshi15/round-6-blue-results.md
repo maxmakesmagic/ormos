@@ -2,7 +2,6 @@
 id: 3vqygsz4
 kind: event
 lang: sna
-path: /sna/events/2015/gpshi15/round-6-blue-results
 title: ROUND 6 BLUE RESULTS
 published: '2015-01-10'
 column_slug: null

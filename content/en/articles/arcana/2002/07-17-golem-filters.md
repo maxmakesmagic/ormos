@@ -2,7 +2,6 @@
 id: 6vqex9zg
 kind: article
 lang: en
-path: /en/articles/arcana/2002/07-17-golem-filters
 title: Golem filters
 published: '2002-07-17'
 column_slug: arcana

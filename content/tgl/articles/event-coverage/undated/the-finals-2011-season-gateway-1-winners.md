@@ -2,7 +2,6 @@
 id: 82s7csmm
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/the-finals-2011-season-gateway-1-winners
 title: The Finals 2011 Season Gateway 1 Winners
 published: null
 column_slug: event-coverage

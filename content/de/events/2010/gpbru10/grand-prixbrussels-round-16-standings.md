@@ -2,7 +2,6 @@
 id: 0h93fy11
 kind: event
 lang: de
-path: /de/events/2010/gpbru10/grand-prixbrussels-round-16-standings
 title: 'Grand Prix–Brussels: Round 16 Standings'
 published: '2010-03-28'
 column_slug: null

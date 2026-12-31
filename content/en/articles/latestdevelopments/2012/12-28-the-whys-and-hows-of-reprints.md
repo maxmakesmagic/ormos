@@ -2,7 +2,6 @@
 id: 4fg9ze1x
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/12-28-the-whys-and-hows-of-reprints
 title: The Whys and Hows of Reprints
 published: '2012-12-28'
 column_slug: latestdevelopments

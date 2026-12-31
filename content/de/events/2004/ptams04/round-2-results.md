@@ -2,7 +2,6 @@
 id: mk9584me
 kind: event
 lang: de
-path: /de/events/2004/ptams04/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 43548bj7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-08-worldwake-game-day-gamerz-greenwood-indiana
 title: 'Worldwake Game Day: Gamerz, Greenwood, Indiana'
 published: '2010-03-08'
 column_slug: event-coverage

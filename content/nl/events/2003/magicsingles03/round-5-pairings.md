@@ -2,7 +2,6 @@
 id: gd9hfx63
 kind: event
 lang: nl
-path: /nl/events/2003/magicsingles03/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

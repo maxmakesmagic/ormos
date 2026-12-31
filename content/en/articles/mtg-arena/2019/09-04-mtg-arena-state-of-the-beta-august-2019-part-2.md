@@ -2,7 +2,6 @@
 id: 1twcp539
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/09-04-mtg-arena-state-of-the-beta-august-2019-part-2
 title: 'MTG Arena: State of the Beta – August 2019 (Part 2)'
 published: '2019-09-04'
 column_slug: mtg-arena

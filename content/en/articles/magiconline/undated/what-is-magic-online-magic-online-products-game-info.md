@@ -2,7 +2,6 @@
 id: vpmpnq0e
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/what-is-magic-online-magic-online-products-game-info
 title: WHAT IS MAGIC ONLINE? - MAGIC ONLINE - PRODUCTS - GAME INFO
 published: null
 column_slug: magiconline

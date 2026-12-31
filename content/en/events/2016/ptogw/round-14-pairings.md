@@ -2,7 +2,6 @@
 id: katk1k9w
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-02-07'
 column_slug: null

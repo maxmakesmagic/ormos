@@ -2,7 +2,6 @@
 id: rtvjatce
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/10-17-standard-premier-167202510
 title: 'Standard Premier #167202510'
 published: '2010-10-17'
 column_slug: magic-online-results

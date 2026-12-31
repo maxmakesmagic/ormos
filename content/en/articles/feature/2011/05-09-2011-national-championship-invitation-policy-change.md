@@ -2,7 +2,6 @@
 id: n6e11240
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-09-2011-national-championship-invitation-policy-change
 title: 2011 National Championship Invitation Policy Change
 published: '2011-05-09'
 column_slug: feature

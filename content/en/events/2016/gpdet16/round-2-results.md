@@ -2,7 +2,6 @@
 id: jamm2d28
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-03-06'
 column_slug: null

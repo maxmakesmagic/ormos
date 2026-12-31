@@ -2,7 +2,6 @@
 id: 6z97jt6n
 kind: event
 lang: en
-path: /en/events/2010/ptams10/feature-how-long-left-on-the-clock
 title: 'Feature: How Long Left on the Clock?'
 published: '2010-09-04'
 column_slug: null

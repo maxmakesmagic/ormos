@@ -2,7 +2,6 @@
 id: c3xp9bkd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-16-round-3-results
 title: Round 3 Results
 published: '2006-06-16'
 column_slug: event-coverage

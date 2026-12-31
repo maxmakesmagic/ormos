@@ -2,7 +2,6 @@
 id: 0qpqzfj1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/jedi-nights
 title: Jedi Nights
 published: null
 column_slug: event-coverage

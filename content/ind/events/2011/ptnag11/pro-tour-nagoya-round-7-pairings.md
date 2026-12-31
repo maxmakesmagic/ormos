@@ -2,7 +2,6 @@
 id: 1dz6gsp8
 kind: event
 lang: ind
-path: /ind/events/2011/ptnag11/pro-tour-nagoya-round-7-pairings
 title: Pro Tour Nagoya Round 7 Pairings
 published: '2011-06-10'
 column_slug: null

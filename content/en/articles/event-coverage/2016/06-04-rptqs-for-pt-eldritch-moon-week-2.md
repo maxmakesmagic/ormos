@@ -2,7 +2,6 @@
 id: hb1pa0cp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/06-04-rptqs-for-pt-eldritch-moon-week-2
 title: RPTQs for PT Eldritch Moon (Week 2)
 published: '2016-06-04'
 column_slug: event-coverage

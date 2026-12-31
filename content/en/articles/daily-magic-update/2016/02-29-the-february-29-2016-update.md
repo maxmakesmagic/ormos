@@ -2,7 +2,6 @@
 id: zv205qfs
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/02-29-the-february-29-2016-update
 title: The February 29, 2016 Update
 published: '2016-02-29'
 column_slug: daily-magic-update

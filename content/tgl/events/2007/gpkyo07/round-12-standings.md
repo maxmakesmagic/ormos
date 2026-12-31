@@ -2,7 +2,6 @@
 id: 345jj1fg
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkyo07/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

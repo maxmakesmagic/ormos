@@ -2,7 +2,6 @@
 id: bcyasy4q
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-06-25'
 column_slug: null

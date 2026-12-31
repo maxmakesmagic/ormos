@@ -2,7 +2,6 @@
 id: w7qxsvn4
 kind: event
 lang: it
-path: /it/events/2002/euro02/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

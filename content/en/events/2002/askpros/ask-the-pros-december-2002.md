@@ -2,7 +2,6 @@
 id: fxzwz4yd
 kind: event
 lang: en
-path: /en/events/2002/askpros/ask-the-pros-december-2002
 title: Ask the Pros - December, 2002
 published: null
 column_slug: null

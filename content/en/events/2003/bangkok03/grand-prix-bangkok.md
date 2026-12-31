@@ -2,7 +2,6 @@
 id: d73ry4n4
 kind: event
 lang: en
-path: /en/events/2003/bangkok03/grand-prix-bangkok
 title: Grand Prix - Bangkok
 published: null
 column_slug: null

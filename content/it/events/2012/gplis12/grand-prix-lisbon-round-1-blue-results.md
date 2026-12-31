@@ -2,7 +2,6 @@
 id: 8mn4e2tg
 kind: event
 lang: it
-path: /it/events/2012/gplis12/grand-prix-lisbon-round-1-blue-results
 title: Grand Prix Lisbon Round 1 Blue Results
 published: '2012-12-01'
 column_slug: null

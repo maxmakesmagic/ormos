@@ -2,7 +2,6 @@
 id: pbq0y151
 kind: event
 lang: de
-path: /de/articles/event-coverage/2009/02-21-grand-prix-hanover-round-2-player-list-green-bracket
 title: 'Grand-Prix Hanover: Round 2 Player List(Green Bracket)'
 published: '2009-02-21'
 column_slug: event-coverage

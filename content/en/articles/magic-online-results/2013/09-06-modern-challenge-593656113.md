@@ -2,7 +2,6 @@
 id: v40jwcwf
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/09-06-modern-challenge-593656113
 title: 'Modern Challenge #593656113'
 published: '2013-09-06'
 column_slug: magic-online-results

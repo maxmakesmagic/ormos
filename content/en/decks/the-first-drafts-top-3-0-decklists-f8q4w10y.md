@@ -2,7 +2,6 @@
 id: f8q4w10y
 kind: deck
 lang: en
-path: /en/decks/the-first-drafts-top-3-0-decklists-f8q4w10y
 title: The First Draft's Top 3-0 Decklists
 published: 2016-04-17
 event_code: null

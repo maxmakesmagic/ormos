@@ -2,7 +2,6 @@
 id: bpwdphk5
 kind: event
 lang: en
-path: /en/events/2003/worlds03standard/worlds-2003-standard-decks-2
 title: Worlds 2003 Standard Decks
 published: '2003-09-16'
 column_slug: null

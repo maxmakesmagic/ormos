@@ -2,7 +2,6 @@
 id: v6p6nw00
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-22-video-deck-tech-hexproof-aurus-with-raymond-tan
 title: 'Video Deck Tech: Hexproof Aurus with Raymond Tan'
 published: '2014-02-22'
 column_slug: daily-deck

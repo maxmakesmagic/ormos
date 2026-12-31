@@ -2,7 +2,6 @@
 id: 1j51q70v
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/03-15-round-6-pairings-blue
 title: Round 6 Pairings (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0am3n1wk
 kind: event
 lang: jav
-path: /jav/events/2004/gphk04/final-standings
 title: Final Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5njsk8bp
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/08-16-watch-that-restoration-angel
 title: Watch That Restoration Angel!
 published: '2012-08-16'
 column_slug: top-decks

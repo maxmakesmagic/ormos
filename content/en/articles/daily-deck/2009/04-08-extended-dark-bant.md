@@ -2,7 +2,6 @@
 id: 3rzx82fc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/04-08-extended-dark-bant
 title: Extended Dark Bant
 published: '2009-04-08'
 column_slug: daily-deck

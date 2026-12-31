@@ -2,7 +2,6 @@
 id: 282k5f07
 kind: event
 lang: en
-path: /en/events/2011/gppro11/grand-prix-providence-round-14-results
 title: Grand Prix Providence Round 14 Results
 published: '2011-05-29'
 column_slug: null

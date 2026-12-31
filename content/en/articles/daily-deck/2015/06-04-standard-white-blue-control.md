@@ -2,7 +2,6 @@
 id: tstm5qh0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-04-standard-white-blue-control
 title: Standard White-Blue Control
 published: '2015-06-04'
 column_slug: daily-deck

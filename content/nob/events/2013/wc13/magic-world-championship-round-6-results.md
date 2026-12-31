@@ -2,7 +2,6 @@
 id: ybh757ec
 kind: event
 lang: nob
-path: /nob/events/2013/wc13/magic-world-championship-round-6-results
 title: Magic World Championship Round 6 Results
 published: '2013-07-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wve83rnr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-olivier-ruel-vs-frederico-bastos
 title: 'Round 10: Olivier Ruel vs. Frederico Bastos'
 published: '2000-01-01'
 column_slug: event-coverage

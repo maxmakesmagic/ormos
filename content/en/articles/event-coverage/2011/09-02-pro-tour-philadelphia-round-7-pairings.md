@@ -2,7 +2,6 @@
 id: qar092z1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-02-pro-tour-philadelphia-round-7-pairings
 title: Pro Tour Philadelphia Round 7 Pairings
 published: '2011-09-02'
 column_slug: event-coverage

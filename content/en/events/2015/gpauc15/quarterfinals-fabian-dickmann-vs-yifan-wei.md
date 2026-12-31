@@ -2,7 +2,6 @@
 id: dw2cff9e
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/quarterfinals-fabian-dickmann-vs-yifan-wei
 title: 'Quarterfinals: Fabian Dickmann vs. Yifan Wei'
 published: '2015-03-15'
 column_slug: null

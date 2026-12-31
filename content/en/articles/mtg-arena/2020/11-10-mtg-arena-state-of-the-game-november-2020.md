@@ -2,7 +2,6 @@
 id: rhw4h10x
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/11-10-mtg-arena-state-of-the-game-november-2020
 title: 'MTG Arena: State of the Game – November 2020'
 published: '2020-11-10'
 column_slug: mtg-arena

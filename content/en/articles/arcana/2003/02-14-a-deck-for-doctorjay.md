@@ -2,7 +2,6 @@
 id: 0xedbpse
 kind: article
 lang: en
-path: /en/articles/arcana/2003/02-14-a-deck-for-doctorjay
 title: A Deck for doctorjay
 published: '2003-02-14'
 column_slug: arcana

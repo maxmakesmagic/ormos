@@ -2,7 +2,6 @@
 id: tkwa8crc
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpyok03/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

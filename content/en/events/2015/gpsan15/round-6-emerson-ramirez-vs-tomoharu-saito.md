@@ -2,7 +2,6 @@
 id: 8argjnyq
 kind: event
 lang: en
-path: /en/events/2015/gpsan15/round-6-emerson-ramirez-vs-tomoharu-saito
 title: 'Round 6: Emerson Ramirez vs. Tomoharu Saito'
 published: '2015-08-29'
 column_slug: null

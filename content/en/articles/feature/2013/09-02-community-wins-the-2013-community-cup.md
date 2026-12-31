@@ -2,7 +2,6 @@
 id: hz5ygms7
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-02-community-wins-the-2013-community-cup
 title: Community Wins the 2013 Community Cup!
 published: '2013-09-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4vfqzdjd
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/03-18-round-14-results
 title: Round 14 Results
 published: '2007-03-18'
 column_slug: event-coverage

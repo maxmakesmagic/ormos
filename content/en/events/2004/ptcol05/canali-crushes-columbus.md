@@ -2,7 +2,6 @@
 id: 4sx3577w
 kind: event
 lang: en
-path: /en/events/2004/ptcol05/canali-crushes-columbus
 title: Canali Crushes Columbus
 published: null
 column_slug: null

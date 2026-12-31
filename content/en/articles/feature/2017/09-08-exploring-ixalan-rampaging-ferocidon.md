@@ -2,7 +2,6 @@
 id: d3n66c30
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-08-exploring-ixalan-rampaging-ferocidon
 title: Exploring Ixalan – Rampaging Ferocidon
 published: '2017-09-08'
 column_slug: feature

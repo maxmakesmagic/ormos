@@ -2,7 +2,6 @@
 id: nzfaz8r3
 kind: article
 lang: en
-path: /en/articles/feature/2006/10-17-crimes-of-omission
 title: Crimes of Omission
 published: '2006-10-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: t7scfzey
 kind: event
 lang: de
-path: /de/events/2016/gpmon16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-07-30'
 column_slug: null

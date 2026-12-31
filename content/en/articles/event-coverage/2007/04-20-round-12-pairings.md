@@ -2,7 +2,6 @@
 id: qhmpyt2y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-20-round-12-pairings
 title: Round 12 Pairings
 published: '2007-04-20'
 column_slug: event-coverage

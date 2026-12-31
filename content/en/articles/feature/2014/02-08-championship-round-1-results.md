@@ -2,7 +2,6 @@
 id: eq2fdaqv
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-08-championship-round-1-results
 title: Championship Round 1 Results
 published: '2014-02-08'
 column_slug: feature

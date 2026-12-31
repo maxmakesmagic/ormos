@@ -2,7 +2,6 @@
 id: ffpyndm9
 kind: article
 lang: en
-path: /en/articles/level-one/2014/06-23-darksteel-citadel-and-shrapnel-blast
 title: Darksteel Citadel and Shrapnel Blast
 published: '2014-06-23'
 column_slug: level-one

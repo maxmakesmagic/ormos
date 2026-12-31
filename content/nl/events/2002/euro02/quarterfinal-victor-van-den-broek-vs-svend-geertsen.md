@@ -2,7 +2,6 @@
 id: 6gxtqmqp
 kind: event
 lang: nl
-path: /nl/events/2002/euro02/quarterfinal-victor-van-den-broek-vs-svend-geertsen
 title: 'Kwartfinale: Victor van den Broek tegen Svend Geertsen'
 published: null
 column_slug: null

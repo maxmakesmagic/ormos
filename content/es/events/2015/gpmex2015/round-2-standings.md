@@ -2,7 +2,6 @@
 id: 900d8k7f
 kind: event
 lang: es
-path: /es/events/2015/gpmex2015/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-01-31'
 column_slug: null

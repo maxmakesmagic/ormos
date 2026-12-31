@@ -2,7 +2,6 @@
 id: 7b4z2jjb
 kind: event
 lang: sna
-path: /sna/events/2007/jpnat07/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

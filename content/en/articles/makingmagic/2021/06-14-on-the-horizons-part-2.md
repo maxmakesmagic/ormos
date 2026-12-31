@@ -2,7 +2,6 @@
 id: 1hbstskv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/06-14-on-the-horizons-part-2
 title: On the Horizons, Part 2
 published: '2021-06-14'
 column_slug: makingmagic

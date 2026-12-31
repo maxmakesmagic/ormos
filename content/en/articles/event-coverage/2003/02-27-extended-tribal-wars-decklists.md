@@ -2,7 +2,6 @@
 id: 2ts8ee2w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-27-extended-tribal-wars-decklists
 title: Extended Tribal Wars Decklists
 published: '2003-02-27'
 column_slug: event-coverage

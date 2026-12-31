@@ -2,7 +2,6 @@
 id: vrgaqhak
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/04-07-hitting-the-streets-of-new-capenna-part-1
 title: Hitting the Streets of New Capenna, Part 1
 published: '2022-04-07'
 column_slug: makingmagic

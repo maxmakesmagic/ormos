@@ -2,7 +2,6 @@
 id: n98jz3nk
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-01-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gy6hah75
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/06-29-damned-if-you-do
 title: Damned if You Do...
 published: '2006-06-29'
 column_slug: swimmingwithsharks

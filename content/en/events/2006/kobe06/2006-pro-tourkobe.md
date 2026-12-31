@@ -2,7 +2,6 @@
 id: snj2spqs
 kind: event
 lang: en
-path: /en/events/2006/kobe06/2006-pro-tourkobe
 title: 2006 Pro Tour–Kobe
 published: null
 column_slug: null

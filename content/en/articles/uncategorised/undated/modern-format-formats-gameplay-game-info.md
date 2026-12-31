@@ -2,7 +2,6 @@
 id: 31eseptp
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/modern-format-formats-gameplay-game-info
 title: MODERN FORMAT - FORMATS - GAMEPLAY - GAME INFO
 published: null
 column_slug: uncategorised

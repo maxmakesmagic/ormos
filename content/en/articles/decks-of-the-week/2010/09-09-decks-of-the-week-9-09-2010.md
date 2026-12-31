@@ -2,7 +2,6 @@
 id: x9py7wzv
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2010/09-09-decks-of-the-week-9-09-2010
 title: 'Decks of the Week: 9/09/2010'
 published: '2010-09-09'
 column_slug: decks-of-the-week

@@ -2,7 +2,6 @@
 id: 45e31nw6
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/04-30-hybrid-flavor
 title: Hybrid Flavor
 published: '2008-04-30'
 column_slug: savortheflavor

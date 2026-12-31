@@ -2,7 +2,6 @@
 id: s9ph9rhh
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/12-28-magic-online-announcements-december-28-2021
 title: Magic Online Announcements, December 28, 2021
 published: '2021-12-28'
 column_slug: magiconline

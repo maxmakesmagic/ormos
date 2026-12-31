@@ -2,7 +2,6 @@
 id: rytgzrfp
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/final-draft-analysis-2
 title: Final Draft Analysis： 池田剛
 published: null
 column_slug: null

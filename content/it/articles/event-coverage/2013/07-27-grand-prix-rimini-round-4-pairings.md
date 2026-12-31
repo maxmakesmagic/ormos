@@ -2,7 +2,6 @@
 id: r8rk4f8r
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-27-grand-prix-rimini-round-4-pairings
 title: Grand Prix Rimini Round 4 Pairings
 published: '2013-07-27'
 column_slug: event-coverage

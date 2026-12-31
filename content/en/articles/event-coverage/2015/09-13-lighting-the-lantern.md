@@ -2,7 +2,6 @@
 id: m81mk7xp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-lighting-the-lantern
 title: Lighting the Lantern
 published: '2015-09-13'
 column_slug: event-coverage

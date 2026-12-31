@@ -2,7 +2,6 @@
 id: ye56t6xq
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/03-12-tale-of-the-tape
 title: Tale of the Tape
 published: '2003-03-12'
 column_slug: learningcurve

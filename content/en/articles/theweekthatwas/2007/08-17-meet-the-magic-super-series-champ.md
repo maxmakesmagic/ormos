@@ -2,7 +2,6 @@
 id: k6hwvy34
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/08-17-meet-the-magic-super-series-champ
 title: Meet the Magic Super Series Champ
 published: '2007-08-17'
 column_slug: theweekthatwas

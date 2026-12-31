@@ -2,7 +2,6 @@
 id: 4qh5anb2
 kind: event
 lang: jav
-path: /jav/events/2010/gpsyd10/grand-prix-sydney-final-standings
 title: 'Grand-Prix Sydney: Final Standings'
 published: '2010-10-10'
 column_slug: null

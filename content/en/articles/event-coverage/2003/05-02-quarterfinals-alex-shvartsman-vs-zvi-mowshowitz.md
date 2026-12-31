@@ -2,7 +2,6 @@
 id: 20hz495f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-02-quarterfinals-alex-shvartsman-vs-zvi-mowshowitz
 title: 'Quarterfinals: Alex Shvartsman vs Zvi Mowshowitz'
 published: '2003-05-02'
 column_slug: event-coverage

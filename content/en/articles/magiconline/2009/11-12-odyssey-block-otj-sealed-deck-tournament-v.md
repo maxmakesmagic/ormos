@@ -2,7 +2,6 @@
 id: 81za45tm
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/11-12-odyssey-block-otj-sealed-deck-tournament-v
 title: Odyssey Block (OTJ) Sealed Deck Tournament V
 published: '2009-11-12'
 column_slug: magiconline

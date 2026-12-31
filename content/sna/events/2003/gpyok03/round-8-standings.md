@@ -2,7 +2,6 @@
 id: pfcykjcy
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

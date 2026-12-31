@@ -2,7 +2,6 @@
 id: 02snsyaf
 kind: event
 lang: cym
-path: /cym/events/2008/gpvie08/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

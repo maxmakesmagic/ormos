@@ -2,7 +2,6 @@
 id: z7jkxjnn
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/round-9-masters-at-work
 title: 'Round 9: Masters at Work'
 published: null
 column_slug: null

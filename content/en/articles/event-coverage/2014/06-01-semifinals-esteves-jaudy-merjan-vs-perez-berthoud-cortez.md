@@ -2,7 +2,6 @@
 id: hsa2efqw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-01-semifinals-esteves-jaudy-merjan-vs-perez-berthoud-cortez
 title: Semifinals – Esteves/Jaudy/Merjan vs. Perez/Berthoud/Cortez
 published: '2014-06-01'
 column_slug: event-coverage

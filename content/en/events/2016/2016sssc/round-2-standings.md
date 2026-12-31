@@ -2,7 +2,6 @@
 id: sxfw0f78
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-01-23'
 column_slug: null

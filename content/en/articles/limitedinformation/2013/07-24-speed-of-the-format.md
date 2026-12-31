@@ -2,7 +2,6 @@
 id: bsqc2tmx
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/07-24-speed-of-the-format
 title: Speed of the Format
 published: '2013-07-24'
 column_slug: limitedinformation

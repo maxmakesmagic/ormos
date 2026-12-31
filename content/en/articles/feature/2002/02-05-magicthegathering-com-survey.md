@@ -2,7 +2,6 @@
 id: fc6fe18d
 kind: article
 lang: en
-path: /en/articles/feature/2002/02-05-magicthegathering-com-survey
 title: MagicTheGathering.Com Survey
 published: '2002-02-05'
 column_slug: feature

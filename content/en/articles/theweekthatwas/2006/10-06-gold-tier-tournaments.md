@@ -2,7 +2,6 @@
 id: badxds5y
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/10-06-gold-tier-tournaments
 title: Gold Tier Tournaments
 published: '2006-10-06'
 column_slug: theweekthatwas

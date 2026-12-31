@@ -2,7 +2,6 @@
 id: 9xbk0en3
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/02-25-take-two
 title: Take Two
 published: '2004-02-25'
 column_slug: swimmingwithsharks

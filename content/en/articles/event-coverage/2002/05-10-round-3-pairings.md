@@ -2,7 +2,6 @@
 id: szqssk5q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-10-round-3-pairings
 title: Round 3 Pairings
 published: '2002-05-10'
 column_slug: event-coverage

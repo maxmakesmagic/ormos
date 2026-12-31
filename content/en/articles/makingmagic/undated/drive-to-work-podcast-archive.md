@@ -2,7 +2,6 @@
 id: pkpdrr0s
 kind: article
 lang: en
-path: /en/articles/makingmagic/undated/drive-to-work-podcast-archive
 title: Drive To Work Podcast Archive
 published: null
 column_slug: makingmagic

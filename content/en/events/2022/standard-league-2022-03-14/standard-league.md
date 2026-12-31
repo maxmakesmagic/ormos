@@ -2,7 +2,6 @@
 id: whkgjz5f
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2022-03-14/standard-league
 title: Standard League
 published: '2022-03-14'
 column_slug: null

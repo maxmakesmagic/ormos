@@ -2,7 +2,6 @@
 id: x7kkydph
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-26-player-profile-josh-utter-leyton
 title: 'Player Profile: Josh Utter-Leyton'
 published: '2012-08-26'
 column_slug: event-coverage

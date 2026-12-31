@@ -2,7 +2,6 @@
 id: 6z23majv
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-06-grand-prix-amsterdam-2011-trials
 title: Grand Prix Amsterdam 2011 Trials
 published: '2011-07-06'
 column_slug: feature

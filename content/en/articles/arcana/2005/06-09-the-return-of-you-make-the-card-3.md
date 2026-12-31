@@ -2,7 +2,6 @@
 id: bdy4tw3j
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-09-the-return-of-you-make-the-card-3
 title: The Return of "You Make the Card 3"
 published: '2005-06-09'
 column_slug: arcana

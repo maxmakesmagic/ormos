@@ -2,7 +2,6 @@
 id: w1wtvs91
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-03-live-coverage-of-2003-france-national-championships
 title: Live Coverage of 2003 France National Championships
 published: '2003-05-03'
 column_slug: event-coverage

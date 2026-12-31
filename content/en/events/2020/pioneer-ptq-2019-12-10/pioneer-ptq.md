@@ -2,7 +2,6 @@
 id: vqryy6ss
 kind: event
 lang: en
-path: /en/events/2020/pioneer-ptq-2019-12-10/pioneer-ptq
 title: Pioneer PTQ
 published: '2019-12-10'
 column_slug: null

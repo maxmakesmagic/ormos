@@ -2,7 +2,6 @@
 id: rtvb80sb
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-10-help-localize-magic
 title: Help Localize Magic
 published: '2013-10-10'
 column_slug: arcana

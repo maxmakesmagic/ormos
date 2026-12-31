@@ -2,7 +2,6 @@
 id: 7735cqhe
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/09-12-one-ring-that-totally-rules
 title: One Ring that Totally Rules
 published: '2007-09-12'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: sdkh5cqb
 kind: article
 lang: it
-path: /it/articles/feature/2008/06-18-changes-in-the-world-of-prereleases
 title: Modifiche nel Mondo degli Eventi di Prerelease
 published: '2008-06-18'
 column_slug: feature

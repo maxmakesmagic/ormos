@@ -2,7 +2,6 @@
 id: 6kv6at0n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/cheon-conquers-all-at-u-s-nationals-2
 title: Cheon Conquers All at U.S. Nationals
 published: null
 column_slug: event-coverage

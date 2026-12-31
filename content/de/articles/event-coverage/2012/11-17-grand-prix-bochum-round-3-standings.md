@@ -2,7 +2,6 @@
 id: pcxy92te
 kind: event
 lang: de
-path: /de/articles/event-coverage/2012/11-17-grand-prix-bochum-round-3-standings
 title: Grand Prix Bochum Round 3 Standings
 published: '2012-11-17'
 column_slug: event-coverage

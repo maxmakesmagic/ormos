@@ -2,7 +2,6 @@
 id: xpq0gxyr
 kind: event
 lang: en
-path: /en/events/2007/worlds07/2007-world-championships-blog-5
 title: 2007 World Championships Blog
 published: null
 column_slug: null

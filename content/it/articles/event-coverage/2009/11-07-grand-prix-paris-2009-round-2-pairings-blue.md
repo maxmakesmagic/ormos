@@ -2,7 +2,6 @@
 id: v24n8a1j
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/11-07-grand-prix-paris-2009-round-2-pairings-blue
 title: 'Grand Prix Paris 2009: Round 2 Pairings Blue'
 published: '2009-11-07'
 column_slug: event-coverage

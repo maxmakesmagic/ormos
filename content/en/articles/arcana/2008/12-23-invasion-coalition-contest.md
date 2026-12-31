@@ -2,7 +2,6 @@
 id: 5t722r29
 kind: article
 lang: en
-path: /en/articles/arcana/2008/12-23-invasion-coalition-contest
 title: Invasion Coalition Contest
 published: '2008-12-23'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 3pk9a87e
 kind: event
 lang: it
-path: /it/events/2010/gplyon10/grand-prixlyon-round-13-standings
 title: 'Grand Prix–Lyon: Round 13 Standings'
 published: '2010-05-09'
 column_slug: null

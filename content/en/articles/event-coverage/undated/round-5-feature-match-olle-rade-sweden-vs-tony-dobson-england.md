@@ -2,7 +2,6 @@
 id: qwv22w78
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-feature-match-olle-rade-sweden-vs-tony-dobson-england
 title: 'Round 5 Feature Match: Olle Rade (Sweden) vs. Tony Dobson (England)'
 published: null
 column_slug: event-coverage

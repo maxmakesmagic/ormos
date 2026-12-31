@@ -2,7 +2,6 @@
 id: 0xsezfd3
 kind: article
 lang: en
-path: /en/articles/arcana/2008/10-21-panoramic-view
 title: Panoramic View
 published: '2008-10-21'
 column_slug: arcana

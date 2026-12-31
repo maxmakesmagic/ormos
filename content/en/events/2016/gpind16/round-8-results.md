@@ -2,7 +2,6 @@
 id: wwtxvmnr
 kind: event
 lang: en
-path: /en/events/2016/gpind16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-08-27'
 column_slug: null

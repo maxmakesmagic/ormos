@@ -2,7 +2,6 @@
 id: w2mphf28
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

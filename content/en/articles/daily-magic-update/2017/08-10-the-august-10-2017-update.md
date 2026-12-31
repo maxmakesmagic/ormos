@@ -2,7 +2,6 @@
 id: j5d6cwcj
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/08-10-the-august-10-2017-update
 title: The August 10, 2017 Update
 published: '2017-08-10'
 column_slug: daily-magic-update

@@ -2,7 +2,6 @@
 id: bb4qz93m
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/round-9-spies-in-the-skies
 title: 'Round 9: Spies in the Skies'
 published: '2013-02-16'
 column_slug: null

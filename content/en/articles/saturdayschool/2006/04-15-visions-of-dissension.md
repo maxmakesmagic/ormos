@@ -2,7 +2,6 @@
 id: yfhnt90m
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/04-15-visions-of-dissension
 title: Visions of Dissension
 published: '2006-04-15'
 column_slug: saturdayschool

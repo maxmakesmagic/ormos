@@ -2,7 +2,6 @@
 id: a246fmac
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/2002-pro-tour-boston-round-1-results
 title: 2002 Pro Tour Boston Round 1 Results
 published: null
 column_slug: null

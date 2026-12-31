@@ -2,7 +2,6 @@
 id: 08kege8z
 kind: event
 lang: en
-path: /en/events/2017/gpden17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-08-20'
 column_slug: null

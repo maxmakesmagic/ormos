@@ -2,7 +2,6 @@
 id: bb0qy5nj
 kind: event
 lang: nl
-path: /nl/events/2010/gpcol10/round-3-blue-pairings
 title: Round 3 Blue Pairings
 published: '2010-07-31'
 column_slug: null

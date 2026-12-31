@@ -2,7 +2,6 @@
 id: 3bkmqphg
 kind: event
 lang: lat
-path: /lat/events/2013/wmc13/world-magic-cup-2013-round-6-pairings
 title: World Magic Cup 2013 Round 6 Pairings
 published: '2013-08-02'
 column_slug: null

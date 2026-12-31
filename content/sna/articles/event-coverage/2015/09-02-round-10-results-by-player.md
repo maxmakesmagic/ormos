@@ -2,7 +2,6 @@
 id: b0r89rd6
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/09-02-round-10-results-by-player
 title: Round 10 Results (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

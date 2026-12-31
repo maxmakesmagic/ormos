@@ -2,7 +2,6 @@
 id: ds37czny
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/10-06-building-on-a-budget-druids
 title: Building On A Budget - Druids
 published: '2003-10-06'
 column_slug: buildingonabudget

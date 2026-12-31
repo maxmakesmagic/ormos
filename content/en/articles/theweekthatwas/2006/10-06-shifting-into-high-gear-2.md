@@ -2,7 +2,6 @@
 id: xxyvdy5s
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/10-06-shifting-into-high-gear-2
 title: Shifting into High Gear
 published: '2006-10-06'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: r4s5swgq
 kind: event
 lang: en
-path: /en/events/2015/gppit15/semifinals-robert-cucunato-affinity-vs-alex-bianchi-jeskai-twin
 title: 'Semifinals: Robert Cucunato (Affinity) vs. Alex Bianchi (Jeskai Twin)'
 published: '2015-11-22'
 column_slug: null

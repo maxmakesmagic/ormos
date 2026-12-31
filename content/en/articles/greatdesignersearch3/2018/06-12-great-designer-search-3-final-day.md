@@ -2,7 +2,6 @@
 id: p1658gas
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch3/2018/06-12-great-designer-search-3-final-day
 title: Great Designer Search 3 – Final Day
 published: '2018-06-12'
 column_slug: greatdesignersearch3

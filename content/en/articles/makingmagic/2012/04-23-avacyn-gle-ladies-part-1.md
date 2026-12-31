@@ -2,7 +2,6 @@
 id: ysfnyr21
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/04-23-avacyn-gle-ladies-part-1
 title: Avacyn-gle Ladies, Part 1
 published: '2012-04-23'
 column_slug: makingmagic

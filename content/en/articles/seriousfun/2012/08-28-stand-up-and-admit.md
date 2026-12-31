@@ -2,7 +2,6 @@
 id: qf5e565a
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/08-28-stand-up-and-admit
 title: Stand Up and Admit
 published: '2012-08-28'
 column_slug: seriousfun

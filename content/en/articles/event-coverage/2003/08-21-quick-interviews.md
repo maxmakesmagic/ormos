@@ -2,7 +2,6 @@
 id: qd9hmwct
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-21-quick-interviews
 title: Quick Interviews
 published: '2003-08-21'
 column_slug: event-coverage

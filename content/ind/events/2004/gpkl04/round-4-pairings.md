@@ -2,7 +2,6 @@
 id: 1jtpbw2g
 kind: event
 lang: ind
-path: /ind/events/2004/gpkl04/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ymn8xg4a
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-20-pro-tour-return-to-ravnica-pairings-round-13
 title: Pro Tour Return to Ravnica - Pairings Round 13
 published: '2012-10-20'
 column_slug: feature

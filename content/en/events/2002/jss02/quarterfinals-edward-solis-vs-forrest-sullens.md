@@ -2,7 +2,6 @@
 id: ps5kdm29
 kind: event
 lang: en
-path: /en/events/2002/jss02/quarterfinals-edward-solis-vs-forrest-sullens
 title: 'Quarterfinals: Edward Solis vs. Forrest Sullens'
 published: null
 column_slug: null

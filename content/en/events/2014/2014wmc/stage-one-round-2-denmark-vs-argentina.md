@@ -2,7 +2,6 @@
 id: 3j0z6gn1
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/stage-one-round-2-denmark-vs-argentina
 title: 'STAGE ONE ROUND 2: DENMARK VS. ARGENTINA'
 published: '2014-12-06'
 column_slug: null

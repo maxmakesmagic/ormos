@@ -2,7 +2,6 @@
 id: 6mmkzj0j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/02-01-worldwake-sligh
 title: Worldwake Sligh
 published: '2010-02-01'
 column_slug: daily-deck

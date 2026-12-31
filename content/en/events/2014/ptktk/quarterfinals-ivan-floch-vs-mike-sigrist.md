@@ -2,7 +2,6 @@
 id: pc2sp0cw
 kind: event
 lang: en
-path: /en/events/2014/ptktk/quarterfinals-ivan-floch-vs-mike-sigrist
 title: 'QUARTERFINALS: IVAN FLOCH VS MIKE SIGRIST'
 published: '2014-10-13'
 column_slug: null

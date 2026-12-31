@@ -2,7 +2,6 @@
 id: xjng4fkt
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-08-its-not-like-that
 title: It's Not Like That
 published: '2010-02-08'
 column_slug: feature

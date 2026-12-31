@@ -2,7 +2,6 @@
 id: gv9z2rz7
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/06-19-unlocking-mill
 title: Unlocking Mill
 published: '2012-06-19'
 column_slug: reconstructed

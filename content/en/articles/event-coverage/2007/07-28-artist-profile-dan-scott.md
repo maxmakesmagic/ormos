@@ -2,7 +2,6 @@
 id: 9vtyb0wt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-artist-profile-dan-scott
 title: 'Artist Profile: Dan Scott'
 published: '2007-07-28'
 column_slug: event-coverage

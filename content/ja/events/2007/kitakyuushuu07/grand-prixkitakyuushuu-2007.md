@@ -2,7 +2,6 @@
 id: dky94xz0
 kind: event
 lang: ja
-path: /ja/events/2007/kitakyuushuu07/grand-prixkitakyuushuu-2007
 title: グランプリ北九州２００７
 published: null
 column_slug: null

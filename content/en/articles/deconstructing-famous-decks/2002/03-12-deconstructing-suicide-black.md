@@ -2,7 +2,6 @@
 id: 2efkxekr
 kind: article
 lang: en
-path: /en/articles/deconstructing-famous-decks/2002/03-12-deconstructing-suicide-black
 title: Deconstructing Suicide Black
 published: '2002-03-12'
 column_slug: deconstructing-famous-decks

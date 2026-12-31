@@ -2,7 +2,6 @@
 id: k4wr786k
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-2-results-green-bracket
 title: Round 2 Results (Green Bracket)
 published: null
 column_slug: null

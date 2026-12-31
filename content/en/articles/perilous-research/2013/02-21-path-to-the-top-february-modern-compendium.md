@@ -2,7 +2,6 @@
 id: 1thws1b3
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/02-21-path-to-the-top-february-modern-compendium
 title: Path to the Top (February Modern Compendium)
 published: '2013-02-21'
 column_slug: perilous-research

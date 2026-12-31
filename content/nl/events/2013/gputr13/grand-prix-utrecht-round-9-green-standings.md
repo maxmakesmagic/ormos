@@ -2,7 +2,6 @@
 id: 9v3adv0a
 kind: event
 lang: nl
-path: /nl/events/2013/gputr13/grand-prix-utrecht-round-9-green-standings
 title: Grand Prix Utrecht Round 9 Green Standings
 published: '2013-03-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tmb4zwb1
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2017/06-18-round-13-results
 title: ROUND 13 RESULTS
 published: '2017-06-18'
 column_slug: event-coverage

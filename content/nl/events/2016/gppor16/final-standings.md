@@ -2,7 +2,6 @@
 id: g9x0hcdh
 kind: event
 lang: nl
-path: /nl/events/2016/gppor16/final-standings
 title: FINAL STANDINGS
 published: '2016-08-14'
 column_slug: null

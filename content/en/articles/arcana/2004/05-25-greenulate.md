@@ -2,7 +2,6 @@
 id: 28jwnbk9
 kind: article
 lang: en
-path: /en/articles/arcana/2004/05-25-greenulate
 title: Greenulate?
 published: '2004-05-25'
 column_slug: arcana

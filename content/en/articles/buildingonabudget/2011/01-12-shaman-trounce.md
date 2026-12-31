@@ -2,7 +2,6 @@
 id: fnvr40zf
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/01-12-shaman-trounce
 title: Shaman Trounce
 published: '2011-01-12'
 column_slug: buildingonabudget

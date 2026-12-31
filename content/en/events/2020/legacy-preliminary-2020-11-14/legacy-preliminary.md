@@ -2,7 +2,6 @@
 id: y46x7mfs
 kind: event
 lang: en
-path: /en/events/2020/legacy-preliminary-2020-11-14/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-11-14'
 column_slug: null

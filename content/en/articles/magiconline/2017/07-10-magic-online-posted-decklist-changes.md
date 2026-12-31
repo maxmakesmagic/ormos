@@ -2,7 +2,6 @@
 id: x3zkprd9
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/07-10-magic-online-posted-decklist-changes
 title: Magic Online Posted Decklist Changes
 published: '2017-07-10'
 column_slug: magiconline

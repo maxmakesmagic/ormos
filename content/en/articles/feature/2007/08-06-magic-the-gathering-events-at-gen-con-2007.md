@@ -2,7 +2,6 @@
 id: 7v9qtc40
 kind: article
 lang: en
-path: /en/articles/feature/2007/08-06-magic-the-gathering-events-at-gen-con-2007
 title: 'Magic: The Gathering Events at Gen Con 2007'
 published: '2007-08-06'
 column_slug: feature

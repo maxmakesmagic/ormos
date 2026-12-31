@@ -2,7 +2,6 @@
 id: sw39pqxf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-9-feature-match-eric-froehlich-vs-bin-chen
 title: 'Round 9 Feature Match: Eric Froehlich vs. Bin Chen'
 published: '2015-12-18'
 column_slug: event-coverage

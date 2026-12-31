@@ -2,7 +2,6 @@
 id: 54dncn6y
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/07-01-quest-for-the-icosahedron
 title: Quest for the Icosahedron
 published: '2021-07-01'
 column_slug: card-preview

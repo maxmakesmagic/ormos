@@ -2,7 +2,6 @@
 id: jy5rh3wy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-results
 title: Round 2 Results
 published: '2000-01-01'
 column_slug: event-coverage

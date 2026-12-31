@@ -2,7 +2,6 @@
 id: z2jhpdt1
 kind: event
 lang: nob
-path: /nob/events/2016/gptor16/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-04-30'
 column_slug: null

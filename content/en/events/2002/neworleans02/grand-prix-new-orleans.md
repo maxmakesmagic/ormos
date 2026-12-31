@@ -2,7 +2,6 @@
 id: 7j1spqms
 kind: event
 lang: en
-path: /en/events/2002/neworleans02/grand-prix-new-orleans
 title: Grand Prix - New Orleans
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: z0526yxz
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2021-06-24/standard-league
 title: Standard League
 published: '2021-06-24'
 column_slug: null

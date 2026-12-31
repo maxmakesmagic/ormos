@@ -2,7 +2,6 @@
 id: s4016xm8
 kind: event
 lang: ja
-path: /ja/events/2007/ptcha06ja/day-2-blog-archive
 title: Day 2 Blog Archive
 published: null
 column_slug: null

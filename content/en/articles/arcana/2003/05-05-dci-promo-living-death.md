@@ -2,7 +2,6 @@
 id: 1m4sswz5
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-05-dci-promo-living-death
 title: DCI Promo Living Death
 published: '2003-05-05'
 column_slug: arcana

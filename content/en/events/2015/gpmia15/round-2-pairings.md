@@ -2,7 +2,6 @@
 id: qa97xdh7
 kind: event
 lang: en
-path: /en/events/2015/gpmia15/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-03-07'
 column_slug: null

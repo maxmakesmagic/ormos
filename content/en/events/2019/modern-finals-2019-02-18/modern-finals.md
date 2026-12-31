@@ -2,7 +2,6 @@
 id: g0pgcmdz
 kind: event
 lang: en
-path: /en/events/2019/modern-finals-2019-02-18/modern-finals
 title: Modern Finals
 published: '2019-02-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: b0wysm2h
 kind: article
 lang: en
-path: /en/articles/announcements/2021/05-19-may-19-2021-banned-and-restricted-announcement
 title: May 19, 2021 Banned and Restricted Announcement
 published: '2021-05-19'
 column_slug: announcements

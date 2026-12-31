@@ -2,7 +2,6 @@
 id: s1mchqye
 kind: event
 lang: it
-path: /it/events/2004/itnat04/quarti-di-finale-dato-chiera
 title: 'Quarti di Finale: Dato - Chiera'
 published: null
 column_slug: null

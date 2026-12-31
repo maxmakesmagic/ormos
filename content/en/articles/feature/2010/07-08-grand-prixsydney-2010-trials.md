@@ -2,7 +2,6 @@
 id: bz3r8eqn
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-08-grand-prixsydney-2010-trials
 title: Grand Prix–Sydney 2010 Trials
 published: '2010-07-08'
 column_slug: feature

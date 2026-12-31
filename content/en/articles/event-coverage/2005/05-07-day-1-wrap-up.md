@@ -2,7 +2,6 @@
 id: en229y06
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-07-day-1-wrap-up
 title: Day 1 Wrap-Up
 published: '2005-05-07'
 column_slug: event-coverage

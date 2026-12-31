@@ -2,7 +2,6 @@
 id: p1jqyc9r
 kind: event
 lang: en
-path: /en/events/2020/pioneer-league-2019-12-02/pioneer-league
 title: Pioneer League
 published: '2019-12-02'
 column_slug: null

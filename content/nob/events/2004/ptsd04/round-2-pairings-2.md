@@ -2,7 +2,6 @@
 id: pk6js4aw
 kind: event
 lang: nob
-path: /nob/events/2004/ptsd04/round-2-pairings-2
 title: Round 2 Pairings
 published: null
 column_slug: null

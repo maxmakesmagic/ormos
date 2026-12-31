@@ -2,7 +2,6 @@
 id: qev2tnya
 kind: deck
 lang: en
-path: /en/decks/mol206176-qev2tnya
 title: Magic Online Premier Event Top 8 Decklists (mol206176)
 published: null
 event_code: null

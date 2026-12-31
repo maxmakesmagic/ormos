@@ -2,7 +2,6 @@
 id: myh9ra95
 kind: event
 lang: nl
-path: /nl/events/2008/nethnat08/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

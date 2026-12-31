@@ -2,7 +2,6 @@
 id: 6k4bnj1w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-4-pairings
 title: Gateway Round 4 Pairings
 published: '2000-01-01'
 column_slug: event-coverage

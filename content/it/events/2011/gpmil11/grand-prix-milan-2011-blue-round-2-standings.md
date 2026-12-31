@@ -2,7 +2,6 @@
 id: 5mes3hbr
 kind: event
 lang: it
-path: /it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-2-standings
 title: Grand Prix Milan 2011 Blue Round 2 Standings
 published: '2011-10-08'
 column_slug: null

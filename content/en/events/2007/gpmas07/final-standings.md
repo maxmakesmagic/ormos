@@ -2,7 +2,6 @@
 id: jbht2mw6
 kind: event
 lang: en
-path: /en/events/2007/gpmas07/final-standings
 title: Final Standings
 published: null
 column_slug: null

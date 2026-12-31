@@ -2,7 +2,6 @@
 id: sjebpj58
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

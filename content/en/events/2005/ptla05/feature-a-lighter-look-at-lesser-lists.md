@@ -2,7 +2,6 @@
 id: wthdw36y
 kind: event
 lang: en
-path: /en/events/2005/ptla05/feature-a-lighter-look-at-lesser-lists
 title: 'Feature: A Lighter Look at Lesser Lists'
 published: null
 column_slug: null

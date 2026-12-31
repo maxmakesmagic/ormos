@@ -2,7 +2,6 @@
 id: pef81s40
 kind: event
 lang: nl
-path: /nl/events/2007/mi07/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

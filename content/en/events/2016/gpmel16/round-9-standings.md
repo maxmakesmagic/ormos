@@ -2,7 +2,6 @@
 id: 7dsdr3hp
 kind: event
 lang: en
-path: /en/events/2016/gpmel16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-03-05'
 column_slug: null

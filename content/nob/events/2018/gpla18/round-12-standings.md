@@ -2,7 +2,6 @@
 id: n5ab1vpg
 kind: event
 lang: nob
-path: /nob/events/2018/gpla18/round-12-standings
 title: Round 12 Standings
 published: '2018-08-17'
 column_slug: null

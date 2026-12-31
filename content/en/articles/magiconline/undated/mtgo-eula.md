@@ -2,7 +2,6 @@
 id: 7r3qtpzy
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/mtgo-eula
 title: MTGO Eula
 published: null
 column_slug: magiconline

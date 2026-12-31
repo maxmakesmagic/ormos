@@ -2,7 +2,6 @@
 id: jcr1pdyn
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-11-11'
 column_slug: null

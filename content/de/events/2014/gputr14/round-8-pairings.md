@@ -2,7 +2,6 @@
 id: k8nn049g
 kind: event
 lang: de
-path: /de/events/2014/gputr14/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2014-08-09'
 column_slug: null

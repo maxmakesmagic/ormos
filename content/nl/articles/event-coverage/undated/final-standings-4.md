@@ -2,7 +2,6 @@
 id: vedfys46
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/final-standings-4
 title: Final Standings
 published: null
 column_slug: event-coverage

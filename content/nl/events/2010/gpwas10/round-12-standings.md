@@ -2,7 +2,6 @@
 id: zc6j5d4p
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-12-standings
 title: Round 12 Standings
 published: '2010-05-22'
 column_slug: null

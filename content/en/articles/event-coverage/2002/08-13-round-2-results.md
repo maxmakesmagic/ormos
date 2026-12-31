@@ -2,7 +2,6 @@
 id: rqczb57z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-round-2-results
 title: Round 2 Results
 published: '2002-08-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 943zrqwf
 kind: event
 lang: de
-path: /de/events/2003/gppra03/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

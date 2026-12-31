@@ -2,7 +2,6 @@
 id: 468x8sax
 kind: event
 lang: nl
-path: /nl/events/2007/mi07/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 69qe4x9v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-2008-world-championships-day-2-player-list
 title: '2008 World Championships: Day 2 Player List'
 published: '2008-10-18'
 column_slug: event-coverage

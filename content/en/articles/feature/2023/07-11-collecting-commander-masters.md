@@ -2,7 +2,6 @@
 id: nqe1cgeg
 kind: article
 lang: en
-path: /en/articles/feature/2023/07-11-collecting-commander-masters
 title: Collecting Commander Masters
 published: '2023-07-11'
 column_slug: feature

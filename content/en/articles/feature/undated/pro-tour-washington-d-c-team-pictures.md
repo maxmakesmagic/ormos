@@ -2,7 +2,6 @@
 id: a69ke5wf
 kind: article
 lang: en
-path: /en/articles/feature/undated/pro-tour-washington-d-c-team-pictures
 title: Pro Tour - Washington D.C.Team Pictures
 published: null
 column_slug: feature

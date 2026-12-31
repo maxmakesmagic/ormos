@@ -2,7 +2,6 @@
 id: xnyhkv42
 kind: event
 lang: en
-path: /en/events/2022/brawl-league-2018-05-13/brawl-league
 title: Brawl League
 published: '2018-05-13'
 column_slug: null

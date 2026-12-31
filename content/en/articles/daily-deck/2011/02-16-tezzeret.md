@@ -2,7 +2,6 @@
 id: tpq1r42h
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/02-16-tezzeret
 title: Tezzeret
 published: '2011-02-16'
 column_slug: daily-deck

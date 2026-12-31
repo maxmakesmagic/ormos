@@ -2,7 +2,6 @@
 id: 4r5sm6qb
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/02-02-write-in-the-middle
 title: Write in the Middle
 published: '2007-02-02'
 column_slug: theweekthatwas

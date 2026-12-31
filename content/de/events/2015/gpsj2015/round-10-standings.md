@@ -2,7 +2,6 @@
 id: h6vgs1w4
 kind: event
 lang: de
-path: /de/events/2015/gpsj2015/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-02-01'
 column_slug: null

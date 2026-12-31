@@ -2,7 +2,6 @@
 id: dq14102y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-standings-round-14
 title: Standings Round 14
 published: '2011-11-19'
 column_slug: event-coverage

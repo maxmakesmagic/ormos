@@ -2,7 +2,6 @@
 id: 22x2t0ey
 kind: event
 lang: de
-path: /de/events/2002/ausnat02/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

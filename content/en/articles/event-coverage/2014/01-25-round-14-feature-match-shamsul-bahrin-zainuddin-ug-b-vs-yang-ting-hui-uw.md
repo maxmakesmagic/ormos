@@ -2,7 +2,6 @@
 id: p7xa5d5x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-25-round-14-feature-match-shamsul-bahrin-zainuddin-ug-b-vs-yang-ting-hui-uw
 title: Round 14 Feature Match - Shamsul Bahrin Zainuddin (UG-B) vs Yang Ting Hui (UW)
 published: '2014-01-25'
 column_slug: event-coverage

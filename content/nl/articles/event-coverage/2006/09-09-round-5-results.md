@@ -2,7 +2,6 @@
 id: thjms635
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/09-09-round-5-results
 title: Round 5 Results
 published: '2006-09-09'
 column_slug: event-coverage

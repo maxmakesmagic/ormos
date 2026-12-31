@@ -2,7 +2,6 @@
 id: 9jz1fgxf
 kind: article
 lang: en
-path: /en/articles/arcana/2004/09-06-mistform-ultimus-watch-the-new-legend-rule
 title: 'Mistform Ultimus Watch: The New Legend Rule'
 published: '2004-09-06'
 column_slug: arcana

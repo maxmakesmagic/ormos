@@ -2,7 +2,6 @@
 id: zad5f1wf
 kind: event
 lang: de
-path: /de/events/2012/gplin12/round-1-pairings
 title: Round 1 Pairings
 published: '2012-02-18'
 column_slug: null

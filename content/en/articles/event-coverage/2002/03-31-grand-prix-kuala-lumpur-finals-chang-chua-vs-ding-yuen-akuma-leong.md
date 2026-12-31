@@ -2,7 +2,6 @@
 id: 08d7kgah
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-31-grand-prix-kuala-lumpur-finals-chang-chua-vs-ding-yuen-akuma-leong
 title: 'Grand Prix Kuala Lumpur Finals: Chang Chua vs. Ding Yuen Akuma Leong'
 published: '2002-03-31'
 column_slug: event-coverage

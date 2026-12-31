@@ -2,7 +2,6 @@
 id: 2svg4sqz
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/fighting-the-finals-defeating-red-aggro-and-blue-red-ensoul-artifact
 title: 'Fighting the Finals: Defeating Red Aggro and Blue-Red Ensoul Artifact'
 published: '2015-08-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1jzhgtt6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-round-8-standings
 title: Round 8 Standings
 published: '2003-06-21'
 column_slug: event-coverage

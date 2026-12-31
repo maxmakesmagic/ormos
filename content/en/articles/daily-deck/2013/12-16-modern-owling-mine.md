@@ -2,7 +2,6 @@
 id: g4t16p2d
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-16-modern-owling-mine
 title: Modern Owling Mine
 published: '2013-12-16'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: jc2935m8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-gerardo-godinez-vs-juan-aros
 title: 'Round 9: Gerardo Godinez vs. Juan Aros'
 published: '2000-01-01'
 column_slug: event-coverage

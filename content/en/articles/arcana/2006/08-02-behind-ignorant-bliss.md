@@ -2,7 +2,6 @@
 id: etqch05y
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-02-behind-ignorant-bliss
 title: Behind Ignorant Bliss
 published: '2006-08-02'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: xhzvt5z4
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2008/09-01-draft-simulator-09-01-2008
 title: 'Draft Simulator: 09/01/2008'
 published: '2008-09-01'
 column_slug: draft-simulator

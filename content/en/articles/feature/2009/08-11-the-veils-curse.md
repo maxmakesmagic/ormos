@@ -2,7 +2,6 @@
 id: k3cfaayz
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-11-the-veils-curse
 title: The Veil's Curse
 published: '2009-08-11'
 column_slug: feature

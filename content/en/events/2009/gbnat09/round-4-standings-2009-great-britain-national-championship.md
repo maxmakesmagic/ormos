@@ -2,7 +2,6 @@
 id: wm7cw68s
 kind: event
 lang: en
-path: /en/events/2009/gbnat09/round-4-standings-2009-great-britain-national-championship
 title: 'Round 4 Standings: 2009 Great Britain National Championship'
 published: '2009-08-06'
 column_slug: null

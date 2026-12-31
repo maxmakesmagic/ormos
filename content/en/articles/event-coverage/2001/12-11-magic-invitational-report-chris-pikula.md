@@ -2,7 +2,6 @@
 id: j0pyxae3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/12-11-magic-invitational-report-chris-pikula
 title: 'Magic Invitational Report: Chris Pikula'
 published: '2001-12-11'
 column_slug: event-coverage

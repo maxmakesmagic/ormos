@@ -2,7 +2,6 @@
 id: kv16xzkt
 kind: event
 lang: it
-path: /it/events/2015/gpsev15/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-02-15'
 column_slug: null

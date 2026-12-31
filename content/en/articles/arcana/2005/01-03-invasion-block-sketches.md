@@ -2,7 +2,6 @@
 id: d2yfd8g5
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-03-invasion-block-sketches
 title: Invasion Block Sketches
 published: '2005-01-03'
 column_slug: arcana

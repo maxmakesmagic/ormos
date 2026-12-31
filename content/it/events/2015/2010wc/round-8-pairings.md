@@ -2,7 +2,6 @@
 id: n47rzxtw
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-8-pairings
 title: Round 8 Pairings
 published: '2010-12-10'
 column_slug: null

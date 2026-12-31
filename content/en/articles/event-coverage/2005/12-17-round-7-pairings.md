@@ -2,7 +2,6 @@
 id: 76pc1jy2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-17-round-7-pairings
 title: Round 7 Pairings
 published: '2005-12-17'
 column_slug: event-coverage

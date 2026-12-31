@@ -2,7 +2,6 @@
 id: y4attpbt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/10-09-lessons-learned-part-6
 title: Lessons Learned, Part 6
 published: '2023-10-09'
 column_slug: makingmagic

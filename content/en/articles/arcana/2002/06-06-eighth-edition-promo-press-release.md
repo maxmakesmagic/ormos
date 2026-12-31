@@ -2,7 +2,6 @@
 id: dwxs91xp
 kind: article
 lang: en
-path: /en/articles/arcana/2002/06-06-eighth-edition-promo-press-release
 title: Eighth Edition Promo Press Release
 published: '2002-06-06'
 column_slug: arcana

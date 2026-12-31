@@ -2,7 +2,6 @@
 id: shtv4w3e
 kind: deck
 lang: en
-path: /en/decks/the-top-32-undefeated-decks-from-gp-londons-first-draft-shtv4w3e
 title: The Top 32 Undefeated Decks from GP London's First Draft
 published: 2016-10-09
 event_code: null

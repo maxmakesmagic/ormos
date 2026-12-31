@@ -2,7 +2,6 @@
 id: pejvjvf0
 kind: deck
 lang: en
-path: /en/decks/undefeated-day-1-decklists-pejvjvf0
 title: Undefeated Day 1 Decklists
 published: 2015-02-01
 event_code: null

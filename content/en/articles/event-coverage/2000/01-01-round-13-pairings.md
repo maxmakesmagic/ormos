@@ -2,7 +2,6 @@
 id: pwa3cx69
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-pairings
 title: Round 13 Pairings
 published: '2000-01-01'
 column_slug: event-coverage

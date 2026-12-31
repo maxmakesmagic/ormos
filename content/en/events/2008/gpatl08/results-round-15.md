@@ -2,7 +2,6 @@
 id: 4qb7j3y0
 kind: event
 lang: en
-path: /en/events/2008/gpatl08/results-round-15
 title: Results Round 15
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2eqzzc2a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-29-day-2-playerlist
 title: Day 2 Playerlist
 published: '2010-08-29'
 column_slug: event-coverage

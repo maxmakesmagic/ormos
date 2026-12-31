@@ -2,7 +2,6 @@
 id: nvvh3ppj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/10-14-sphinx-control
 title: Sphinx Control
 published: '2009-10-14'
 column_slug: daily-deck

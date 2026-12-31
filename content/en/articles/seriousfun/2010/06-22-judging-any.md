@@ -2,7 +2,6 @@
 id: 6qedkva2
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/06-22-judging-any
 title: Judging Any
 published: '2010-06-22'
 column_slug: seriousfun

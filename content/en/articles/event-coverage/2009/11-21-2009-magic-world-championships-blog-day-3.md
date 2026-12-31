@@ -2,7 +2,6 @@
 id: kt81kspf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-2009-magic-world-championships-blog-day-3
 title: '2009 Magic World Championships Blog: Day 3'
 published: '2009-11-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e5hqdpm2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-round-12-standings
 title: Round 12 Standings
 published: '2003-08-24'
 column_slug: event-coverage

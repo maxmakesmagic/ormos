@@ -2,7 +2,6 @@
 id: qrcvs235
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/11-18-round-7-pairings
 title: Round 7 Pairings
 published: '2006-11-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h0wpes8a
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/01-21-a-masterful-transmutation
 title: A Masterful Transmutation
 published: '2009-01-21'
 column_slug: from-the-lab

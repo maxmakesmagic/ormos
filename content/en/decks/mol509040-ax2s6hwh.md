@@ -2,7 +2,6 @@
 id: ax2s6hwh
 kind: deck
 lang: en
-path: /en/decks/mol509040-ax2s6hwh
 title: Magic Online Premier Event Top 8 Decklists (mol509040)
 published: null
 event_code: null

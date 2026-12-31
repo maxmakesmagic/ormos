@@ -2,7 +2,6 @@
 id: m03qrrrn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-fourteen-brian-lyons-vs-don-paul
 title: 'Round fourteen: Brian Lyons vs. Don Paul'
 published: '2003-06-07'
 column_slug: event-coverage

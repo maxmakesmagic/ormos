@@ -2,7 +2,6 @@
 id: 5a2km34x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-montreal-2018
 title: Grand Prix Montreal 2018
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w3qjfk1m
 kind: event
 lang: en
-path: /en/events/2011/gppar11/grand-prix-paris-round-6-green-pairings
 title: Grand Prix Paris Round 6 Green Pairings
 published: '2011-02-12'
 column_slug: null

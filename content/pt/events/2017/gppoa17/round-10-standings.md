@@ -2,7 +2,6 @@
 id: dqvemtze
 kind: event
 lang: pt
-path: /pt/events/2017/gppoa17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-03-19'
 column_slug: null

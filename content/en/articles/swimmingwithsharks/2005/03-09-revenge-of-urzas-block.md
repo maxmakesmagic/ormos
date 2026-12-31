@@ -2,7 +2,6 @@
 id: byrntm1q
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/03-09-revenge-of-urzas-block
 title: Revenge of Urza’s Block
 published: '2005-03-09'
 column_slug: swimmingwithsharks

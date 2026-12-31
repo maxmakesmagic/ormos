@@ -2,7 +2,6 @@
 id: xc0vy0kv
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2015/02-12-dragons-of-tarkir-ptq-monroeville
 title: Dragons of Tarkir PTQ Monroeville
 published: '2015-02-12'
 column_slug: ptq-top-8-decklists

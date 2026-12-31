@@ -2,7 +2,6 @@
 id: eq20dwj4
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-06-black-red-vampires
 title: Black-Red Vampires
 published: '2011-05-06'
 column_slug: feature

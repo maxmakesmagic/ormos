@@ -2,7 +2,6 @@
 id: 23kz4y9v
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-15-team-standings
 title: '2008 World Championships: Round 15 Team Standings'
 published: null
 column_slug: null

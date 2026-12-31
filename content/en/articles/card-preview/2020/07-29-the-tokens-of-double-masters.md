@@ -2,7 +2,6 @@
 id: 8g0czchc
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/07-29-the-tokens-of-double-masters
 title: The Tokens of Double Masters
 published: '2020-07-29'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: 21cnw0pq
 kind: event
 lang: de
-path: /de/events/2006/gernat06/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

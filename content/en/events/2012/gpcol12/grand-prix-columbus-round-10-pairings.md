@@ -2,7 +2,6 @@
 id: tg7kwtgp
 kind: event
 lang: en
-path: /en/events/2012/gpcol12/grand-prix-columbus-round-10-pairings
 title: Grand Prix Columbus Round 10 Pairings
 published: '2012-07-22'
 column_slug: null

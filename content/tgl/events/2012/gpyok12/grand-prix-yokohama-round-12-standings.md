@@ -2,7 +2,6 @@
 id: hjw5hc3b
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpyok12/grand-prix-yokohama-round-12-standings
 title: Grand Prix Yokohama Round 12 Standings
 published: '2012-06-24'
 column_slug: null

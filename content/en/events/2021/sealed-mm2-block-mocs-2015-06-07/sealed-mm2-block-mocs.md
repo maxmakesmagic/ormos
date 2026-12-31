@@ -2,7 +2,6 @@
 id: 11ktryy4
 kind: event
 lang: en
-path: /en/events/2021/sealed-mm2-block-mocs-2015-06-07/sealed-mm2-block-mocs
 title: Sealed MM2 Block MOCS
 published: '2015-06-07'
 column_slug: null

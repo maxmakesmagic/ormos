@@ -2,7 +2,6 @@
 id: cd9gd5dg
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-5-jon-finkel-vs-michael-pustilnik
 title: 'Round 5: Jon Finkel vs. Michael Pustilnik'
 published: null
 column_slug: null

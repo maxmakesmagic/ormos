@@ -2,7 +2,6 @@
 id: ejyzsqth
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-8-standings-by-score-2
 title: Round 8 Standings (by Score)
 published: null
 column_slug: event-coverage

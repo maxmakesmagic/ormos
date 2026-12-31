@@ -2,7 +2,6 @@
 id: q34regt6
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2014-11-15'
 column_slug: null

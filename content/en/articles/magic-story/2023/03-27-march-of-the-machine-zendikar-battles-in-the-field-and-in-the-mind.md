@@ -2,7 +2,6 @@
 id: dsgrh0r7
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/03-27-march-of-the-machine-zendikar-battles-in-the-field-and-in-the-mind
 title: 'March of the Machine | Zendikar: Battles in the Field and in the Mind'
 published: '2023-03-27'
 column_slug: magic-story

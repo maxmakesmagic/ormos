@@ -2,7 +2,6 @@
 id: y8p2qma1
 kind: article
 lang: en
-path: /en/articles/arcana/2014/09-01-announcing-fate-reforged
 title: Announcing Fate Reforged
 published: '2014-09-01'
 column_slug: arcana

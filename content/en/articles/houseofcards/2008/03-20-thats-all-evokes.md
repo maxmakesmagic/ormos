@@ -2,7 +2,6 @@
 id: 0hqdceh2
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/03-20-thats-all-evokes
 title: That's All, Evokes!
 published: '2008-03-20'
 column_slug: houseofcards

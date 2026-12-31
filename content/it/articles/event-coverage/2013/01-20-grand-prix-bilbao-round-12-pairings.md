@@ -2,7 +2,6 @@
 id: nx26cqpe
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/01-20-grand-prix-bilbao-round-12-pairings
 title: Grand Prix Bilbao Round 12 Pairings
 published: '2013-01-20'
 column_slug: event-coverage

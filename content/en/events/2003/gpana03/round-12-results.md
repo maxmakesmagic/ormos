@@ -2,7 +2,6 @@
 id: 643m4bst
 kind: event
 lang: en
-path: /en/events/2003/gpana03/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

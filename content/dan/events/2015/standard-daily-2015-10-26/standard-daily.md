@@ -2,7 +2,6 @@
 id: 07a2fgyn
 kind: event
 lang: dan
-path: /dan/events/2015/standard-daily-2015-10-26/standard-daily
 title: Standard Daily
 published: '2015-10-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n5b318gy
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/top-5-cards
 title: TOP 5 CARDS
 published: '2015-03-15'
 column_slug: null

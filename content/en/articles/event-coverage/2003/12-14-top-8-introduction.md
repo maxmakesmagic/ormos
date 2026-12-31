@@ -2,7 +2,6 @@
 id: ebq9tswb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-top-8-introduction
 title: Top 8 Introduction
 published: '2003-12-14'
 column_slug: event-coverage

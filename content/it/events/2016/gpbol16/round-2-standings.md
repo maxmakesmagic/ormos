@@ -2,7 +2,6 @@
 id: dhsyfje0
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-03-05'
 column_slug: null

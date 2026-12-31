@@ -2,7 +2,6 @@
 id: bm30yw06
 kind: event
 lang: en
-path: /en/events/2009/aunat09/round-1-pairings
 title: Round 1 Pairings
 published: '2009-07-17'
 column_slug: null

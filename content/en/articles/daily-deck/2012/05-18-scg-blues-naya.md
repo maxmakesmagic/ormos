@@ -2,7 +2,6 @@
 id: 3vqdjtta
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/05-18-scg-blues-naya
 title: SCG Blue's Naya
 published: '2012-05-18'
 column_slug: daily-deck

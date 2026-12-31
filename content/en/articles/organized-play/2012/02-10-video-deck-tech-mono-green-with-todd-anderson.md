@@ -2,7 +2,6 @@
 id: cxspqhr5
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-10-video-deck-tech-mono-green-with-todd-anderson
 title: 'Video Deck Tech: Mono-Green with Todd Anderson'
 published: '2012-02-10'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: hzapwd79
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/round-6-pairings-green
 title: Round 6 Pairings (Green)
 published: null
 column_slug: null

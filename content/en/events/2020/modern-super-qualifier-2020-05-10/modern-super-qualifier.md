@@ -2,7 +2,6 @@
 id: memr26kn
 kind: event
 lang: en
-path: /en/events/2020/modern-super-qualifier-2020-05-10/modern-super-qualifier
 title: Modern Super Qualifier
 published: '2020-05-10'
 column_slug: null

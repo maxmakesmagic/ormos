@@ -2,7 +2,6 @@
 id: h4ney10n
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-3-pairings
 title: Round 3 Pairings
 published: '2010-08-14'
 column_slug: null

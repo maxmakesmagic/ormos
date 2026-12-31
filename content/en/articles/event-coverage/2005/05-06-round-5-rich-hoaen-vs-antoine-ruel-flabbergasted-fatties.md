@@ -2,7 +2,6 @@
 id: qrfmeqvs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-06-round-5-rich-hoaen-vs-antoine-ruel-flabbergasted-fatties
 title: 'Round 5: Rich Hoaen vs. Antoine Ruel: Flabbergasted Fatties'
 published: '2005-05-06'
 column_slug: event-coverage

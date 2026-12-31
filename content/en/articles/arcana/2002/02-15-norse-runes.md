@@ -2,7 +2,6 @@
 id: 4ptrgmbh
 kind: article
 lang: en
-path: /en/articles/arcana/2002/02-15-norse-runes
 title: Norse runes
 published: '2002-02-15'
 column_slug: arcana

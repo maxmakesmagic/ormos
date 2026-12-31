@@ -2,7 +2,6 @@
 id: c7vnqtxw
 kind: article
 lang: en
-path: /en/articles/decks/2014/12-01-adorjan-korbl-seat-c
 title: Adorjan Korbl - Seat C
 published: '2014-12-01'
 column_slug: decks

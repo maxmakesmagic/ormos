@@ -2,7 +2,6 @@
 id: tzqsc7gp
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/11-18-round-8-results
 title: Round 8 Results
 published: '2006-11-18'
 column_slug: event-coverage

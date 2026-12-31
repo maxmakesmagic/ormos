@@ -2,7 +2,6 @@
 id: vv0mxzy1
 kind: article
 lang: ja
-path: /ja/articles/youmakethecard3/2005/09-22-you-make-the-card-3-step-8-flavor-text-submission
 title: 第３回「カードを作るのは君だ！」――フレイバー・テキスト募集
 published: '2005-09-22'
 column_slug: youmakethecard3

@@ -2,7 +2,6 @@
 id: v90b56j2
 kind: article
 lang: en
-path: /en/articles/feature/2023/05-16-march-of-the-machine-the-aftermath-release-notes
 title: 'March of the Machine: The Aftermath Release Notes'
 published: '2023-05-16'
 column_slug: feature

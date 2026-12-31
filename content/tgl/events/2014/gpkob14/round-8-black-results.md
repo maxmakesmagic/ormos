@@ -2,7 +2,6 @@
 id: 01g2djgj
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-8-black-results
 title: ROUND 8 BLACK RESULTS
 published: '2014-08-23'
 column_slug: null

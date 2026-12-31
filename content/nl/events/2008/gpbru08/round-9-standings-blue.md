@@ -2,7 +2,6 @@
 id: 9eta47z0
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-9-standings-blue
 title: Round 9 Standings (Blue)
 published: null
 column_slug: null

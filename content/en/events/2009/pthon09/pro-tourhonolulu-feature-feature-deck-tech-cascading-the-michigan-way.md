@@ -2,7 +2,6 @@
 id: w3wfmq4a
 kind: event
 lang: en
-path: /en/events/2009/pthon09/pro-tourhonolulu-feature-feature-deck-tech-cascading-the-michigan-way
 title: 'Pro Tour–Honolulu Feature: Feature: Deck Tech – Cascading the Michigan Way'
 published: '2009-06-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4te1b4jz
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/day-2-draft-with-bob-maher
 title: Day 2 Draft with Bob Maher
 published: '2013-05-18'
 column_slug: null

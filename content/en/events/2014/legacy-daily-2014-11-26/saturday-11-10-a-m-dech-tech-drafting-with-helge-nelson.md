@@ -2,7 +2,6 @@
 id: fkssev18
 kind: event
 lang: en
-path: /en/events/2014/legacy-daily-2014-11-26/saturday-11-10-a-m-dech-tech-drafting-with-helge-nelson
 title: 'Saturday, 11:10 a.m.: Dech Tech - Drafting with Helge Nelson'
 published: '2011-08-13'
 column_slug: null

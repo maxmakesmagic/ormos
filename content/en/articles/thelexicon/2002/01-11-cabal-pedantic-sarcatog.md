@@ -2,7 +2,6 @@
 id: 2en445rc
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/01-11-cabal-pedantic-sarcatog
 title: ca·bal, pe·dan·tic, Sarc·a·tog
 published: '2002-01-11'
 column_slug: thelexicon

@@ -2,7 +2,6 @@
 id: fb56enff
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2019-05-13/vintage-challenge
 title: Vintage Challenge
 published: '2019-05-13'
 column_slug: null

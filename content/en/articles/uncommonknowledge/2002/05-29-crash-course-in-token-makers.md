@@ -2,7 +2,6 @@
 id: arny9arp
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/05-29-crash-course-in-token-makers
 title: Crash Course in Token-Makers
 published: '2002-05-29'
 column_slug: uncommonknowledge

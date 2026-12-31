@@ -2,7 +2,6 @@
 id: 3sw5zevv
 kind: event
 lang: it
-path: /it/events/2011/gpmil11/grand-prix-milan-2011-green-round-5-pairings
 title: Grand Prix Milan 2011 Green Round 5 Pairings
 published: '2011-10-08'
 column_slug: null

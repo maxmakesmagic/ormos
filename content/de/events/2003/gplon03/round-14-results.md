@@ -2,7 +2,6 @@
 id: cc8xmhgm
 kind: event
 lang: de
-path: /de/events/2003/gplon03/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

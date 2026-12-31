@@ -2,7 +2,6 @@
 id: wy7x72n1
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-06-wallpaper-3
 title: Wallpaper 3
 published: '2010-04-06'
 column_slug: feature

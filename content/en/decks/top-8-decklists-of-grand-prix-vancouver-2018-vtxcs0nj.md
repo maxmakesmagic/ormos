@@ -2,7 +2,6 @@
 id: vtxcs0nj
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-vancouver-2018-vtxcs0nj
 title: Top 8 Decklists of Grand Prix Vancouver 2018
 published: 2018-12-31
 event_code: null

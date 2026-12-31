@@ -2,7 +2,6 @@
 id: nhn41756
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-02-round-2-tom-guevin-vs-alex-shvartsman
 title: 'Round 2: Tom Guevin vs Alex Shvartsman'
 published: '2003-05-02'
 column_slug: event-coverage

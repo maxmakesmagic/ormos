@@ -2,7 +2,6 @@
 id: 4m1t6vmh
 kind: article
 lang: en
-path: /en/articles/arcana/2009/07-14-magical-jones-soda
 title: Magical Jones Soda
 published: '2009-07-14'
 column_slug: arcana

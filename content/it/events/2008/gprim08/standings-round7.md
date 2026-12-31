@@ -2,7 +2,6 @@
 id: 5be5raay
 kind: event
 lang: it
-path: /it/events/2008/gprim08/standings-round7
 title: Standings Round7
 published: '2008-09-13'
 column_slug: null

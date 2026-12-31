@@ -2,7 +2,6 @@
 id: v8806f3r
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-8-results
 title: Round 8 Results
 published: '2018-07-18'
 column_slug: null

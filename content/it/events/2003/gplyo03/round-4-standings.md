@@ -2,7 +2,6 @@
 id: f2xv6jea
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: r0mt9z7r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-12-pairings
 title: Round 12 Pairings
 published: '2015-09-02'
 column_slug: event-coverage

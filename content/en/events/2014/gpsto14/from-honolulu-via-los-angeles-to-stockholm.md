@@ -2,7 +2,6 @@
 id: 2ebnh90h
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/from-honolulu-via-los-angeles-to-stockholm
 title: FROM HONOLULU VIA LOS ANGELES TO STOCKHOLM
 published: '2014-10-25'
 column_slug: null

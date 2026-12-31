@@ -2,7 +2,6 @@
 id: g6d6s0bt
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/01-22-magic-online-announcements-january-22-2019
 title: Magic Online Announcements, January 22, 2019
 published: '2019-01-22'
 column_slug: magiconline

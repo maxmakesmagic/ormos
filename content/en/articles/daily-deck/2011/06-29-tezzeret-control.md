@@ -2,7 +2,6 @@
 id: 7wf25gwk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/06-29-tezzeret-control
 title: Tezzeret Control
 published: '2011-06-29'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: ne9y3d30
 kind: event
 lang: en
-path: /en/events/2020/pauper-daily-2019-04-01/pauper-daily
 title: Pauper Daily
 published: '2019-04-01'
 column_slug: null

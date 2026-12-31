@@ -2,7 +2,6 @@
 id: 5159y9gz
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-5-frank-karsten-vs-pierre-malherbaud
 title: 'Feature Match Round 5: Frank Karsten vs. Pierre Malherbaud'
 published: null
 column_slug: null

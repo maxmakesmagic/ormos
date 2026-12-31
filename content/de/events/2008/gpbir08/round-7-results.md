@@ -2,7 +2,6 @@
 id: khf6r5jr
 kind: event
 lang: de
-path: /de/events/2008/gpbir08/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

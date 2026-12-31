@@ -2,7 +2,6 @@
 id: k18snn78
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/10-16-standard-challenge-167203910
 title: 'Standard Challenge #167203910'
 published: '2010-10-16'
 column_slug: magic-online-results

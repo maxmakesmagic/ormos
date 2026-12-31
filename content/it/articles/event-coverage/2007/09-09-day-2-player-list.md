@@ -2,7 +2,6 @@
 id: 20annek7
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-09-day-2-player-list
 title: Day 2 Player List
 published: '2007-09-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rwdgvxca
 kind: event
 lang: en
-path: /en/events/2011/gpbar11/grand-prix-barcelona-complete-day-1-coverage
 title: Grand Prix Barcelona - Complete Day 1 Coverage
 published: '2011-03-26'
 column_slug: null

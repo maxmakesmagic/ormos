@@ -2,7 +2,6 @@
 id: 7ywqq9qs
 kind: event
 lang: en
-path: /en/events/2003/jpfin02/day-1-top-8-decks
 title: Day 1 Top 8 Decks
 published: null
 column_slug: null

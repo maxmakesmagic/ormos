@@ -2,7 +2,6 @@
 id: cmnj6e02
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-21-quarterfinals-scrambled-circuits
 title: 'Quarterfinals: Scrambled Circuits'
 published: '2012-10-21'
 column_slug: feature

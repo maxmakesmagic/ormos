@@ -2,7 +2,6 @@
 id: r7g0x5n8
 kind: article
 lang: en
-path: /en/articles/feature/2006/07-03-an-arctic-blast-from-the-past
 title: An Arctic Blast From the Past
 published: '2006-07-03'
 column_slug: feature

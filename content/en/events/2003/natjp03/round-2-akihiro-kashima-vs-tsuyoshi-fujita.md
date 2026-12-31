@@ -2,7 +2,6 @@
 id: 34krnhxw
 kind: event
 lang: en
-path: /en/events/2003/natjp03/round-2-akihiro-kashima-vs-tsuyoshi-fujita
 title: 'Round 2: Akihiro Kashima vs. Tsuyoshi Fujita'
 published: null
 column_slug: null

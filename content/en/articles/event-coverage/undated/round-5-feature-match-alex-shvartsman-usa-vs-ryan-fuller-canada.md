@@ -2,7 +2,6 @@
 id: brbbts2e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-feature-match-alex-shvartsman-usa-vs-ryan-fuller-canada
 title: 'Round 5 Feature Match: Alex Shvartsman (USA) vs. Ryan Fuller (Canada)'
 published: null
 column_slug: event-coverage

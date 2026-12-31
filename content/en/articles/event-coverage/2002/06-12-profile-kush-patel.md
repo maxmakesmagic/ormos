@@ -2,7 +2,6 @@
 id: gyamenr1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-12-profile-kush-patel
 title: 'Profile: Kush Patel'
 published: '2002-06-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wp1j3pb7
 kind: event
 lang: nl
-path: /nl/events/2006/ptkob06/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

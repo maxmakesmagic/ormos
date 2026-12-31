@@ -2,7 +2,6 @@
 id: q3fyz020
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-17-wizards-systems-back-online
 title: Wizards Systems Back Online
 published: '2014-10-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: r706fz43
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2010-magic-world-championships-tournament-format
 title: 2010 Magic World Championships Tournament Format
 published: null
 column_slug: event-coverage

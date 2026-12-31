@@ -2,7 +2,6 @@
 id: c78bwz9f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-23-sealed-deck-chris-benafel
 title: 'Sealed Deck: Chris Benafel'
 published: '2002-02-23'
 column_slug: event-coverage

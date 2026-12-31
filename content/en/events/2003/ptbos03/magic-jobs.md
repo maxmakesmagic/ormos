@@ -2,7 +2,6 @@
 id: 0c88q57n
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/magic-jobs
 title: Magic Jobs!
 published: null
 column_slug: null

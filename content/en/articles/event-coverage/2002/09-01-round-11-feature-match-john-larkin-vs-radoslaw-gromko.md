@@ -2,7 +2,6 @@
 id: xcc5yvsf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-round-11-feature-match-john-larkin-vs-radoslaw-gromko
 title: 'Round 11 Feature Match: John Larkin vs Radoslaw Gromko'
 published: '2002-09-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jbq0f9pa
 kind: article
 lang: en
-path: /en/articles/arcana/2003/10-30-mirrodin-environments-red
 title: 'Mirrodin Environments: Red'
 published: '2003-10-30'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: qhnw52xz
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/08-13-state-of-design-2007
 title: State of Design 2007
 published: '2007-08-13'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: b576texh
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/siron-sweeps-to-victory
 title: Siron Sweeps to Victory
 published: null
 column_slug: null

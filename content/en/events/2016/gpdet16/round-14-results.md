@@ -2,7 +2,6 @@
 id: hwbkxf0a
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-03-07'
 column_slug: null

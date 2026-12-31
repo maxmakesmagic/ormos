@@ -2,7 +2,6 @@
 id: s3pvyjh5
 kind: article
 lang: en
-path: /en/articles/feature/2006/05-15-my-system-a-guide-to-tempo
 title: My System - A Guide to Tempo
 published: '2006-05-15'
 column_slug: feature

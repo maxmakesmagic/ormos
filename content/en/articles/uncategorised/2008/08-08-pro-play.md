@@ -2,7 +2,6 @@
 id: qjwk5keh
 kind: article
 lang: en
-path: /en/articles/uncategorised/2008/08-08-pro-play
 title: Pro Play
 published: '2008-08-08'
 column_slug: uncategorised

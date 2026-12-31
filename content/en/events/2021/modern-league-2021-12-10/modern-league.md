@@ -2,7 +2,6 @@
 id: zcrwgt25
 kind: event
 lang: en
-path: /en/events/2021/modern-league-2021-12-10/modern-league
 title: Modern League
 published: '2021-12-10'
 column_slug: null

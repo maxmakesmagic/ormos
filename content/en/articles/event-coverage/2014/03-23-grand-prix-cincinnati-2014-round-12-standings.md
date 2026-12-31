@@ -2,7 +2,6 @@
 id: snzr2t4r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-23-grand-prix-cincinnati-2014-round-12-standings
 title: GRAND PRIX CINCINNATI 2014 ROUND 12 STANDINGS
 published: '2014-03-23'
 column_slug: event-coverage

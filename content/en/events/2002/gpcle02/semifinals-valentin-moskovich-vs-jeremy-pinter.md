@@ -2,7 +2,6 @@
 id: xm1vfeza
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/semifinals-valentin-moskovich-vs-jeremy-pinter
 title: 'Semifinals: Valentin Moskovich vs. Jeremy Pinter'
 published: null
 column_slug: null

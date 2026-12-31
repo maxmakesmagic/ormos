@@ -2,7 +2,6 @@
 id: 1yh11tt6
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2019-06-17/legacy-challenge
 title: Legacy Challenge
 published: '2019-06-17'
 column_slug: null

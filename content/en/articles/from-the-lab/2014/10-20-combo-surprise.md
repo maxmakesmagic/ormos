@@ -2,7 +2,6 @@
 id: 9qchrdrg
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/10-20-combo-surprise
 title: Combo Surprise
 published: '2014-10-20'
 column_slug: from-the-lab

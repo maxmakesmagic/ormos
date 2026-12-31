@@ -2,7 +2,6 @@
 id: wa10pxwy
 kind: event
 lang: en
-path: /en/events/2011/worlds11/2011-world-championships-round-1-results
 title: 2011 World Championships Round 1 Results
 published: '2011-11-17'
 column_slug: null

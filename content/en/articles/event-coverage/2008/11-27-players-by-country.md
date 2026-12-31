@@ -2,7 +2,6 @@
 id: rtf4n4mz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-27-players-by-country
 title: Players By Country
 published: '2008-11-27'
 column_slug: event-coverage

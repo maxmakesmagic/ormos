@@ -2,7 +2,6 @@
 id: mhyv31qh
 kind: event
 lang: en
-path: /en/events/2020/pioneer-super-qualifier-2020-03-24/pioneer-super-qualifier
 title: Pioneer Super Qualifier
 published: '2020-03-24'
 column_slug: null

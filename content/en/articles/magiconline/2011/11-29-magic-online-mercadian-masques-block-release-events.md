@@ -2,7 +2,6 @@
 id: 92ekkyf0
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/11-29-magic-online-mercadian-masques-block-release-events
 title: Magic Online Mercadian Masques Block Release Events
 published: '2011-11-29'
 column_slug: magiconline

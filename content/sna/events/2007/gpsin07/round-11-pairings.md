@@ -2,7 +2,6 @@
 id: whe0c5k1
 kind: event
 lang: sna
-path: /sna/events/2007/gpsin07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

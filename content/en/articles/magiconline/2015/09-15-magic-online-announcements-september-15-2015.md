@@ -2,7 +2,6 @@
 id: nwrqmbbb
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/09-15-magic-online-announcements-september-15-2015
 title: Magic Online Announcements September 15, 2015
 published: '2015-09-15'
 column_slug: magiconline

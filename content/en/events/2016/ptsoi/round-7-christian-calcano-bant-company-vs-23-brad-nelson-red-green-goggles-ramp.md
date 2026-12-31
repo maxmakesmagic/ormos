@@ -2,7 +2,6 @@
 id: fv6k1avj
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-7-christian-calcano-bant-company-vs-23-brad-nelson-red-green-goggles-ramp
 title: 'Round 7: Christian Calcano (Bant Company) vs. (23) Brad Nelson (Red-Green
   Goggles Ramp)'
 published: '2016-04-22'

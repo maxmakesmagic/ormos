@@ -2,7 +2,6 @@
 id: xcybzvqb
 kind: article
 lang: en
-path: /en/articles/viewers-guide/2014/10-03-magical-places
 title: Magical Places
 published: '2014-10-03'
 column_slug: viewers-guide

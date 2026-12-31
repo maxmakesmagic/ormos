@@ -2,7 +2,6 @@
 id: bvn67s1d
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

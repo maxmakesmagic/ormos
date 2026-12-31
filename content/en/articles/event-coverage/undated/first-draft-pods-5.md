@@ -2,7 +2,6 @@
 id: sdspn71k
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/first-draft-pods-5
 title: First Draft Pods
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z2585hjw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/schmidt-did-it
 title: Schmidt Did It!
 published: null
 column_slug: event-coverage

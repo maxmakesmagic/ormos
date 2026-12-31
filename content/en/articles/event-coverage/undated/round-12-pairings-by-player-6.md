@@ -2,7 +2,6 @@
 id: cjcre102
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-pairings-by-player-6
 title: Round 12 Pairings (by Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: p105ddn7
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-1-cole-swannack-vs-darwin-kastle
 title: 'Round 1: Cole Swannack vs. Darwin Kastle'
 published: null
 column_slug: null

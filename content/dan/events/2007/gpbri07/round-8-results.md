@@ -2,7 +2,6 @@
 id: ejraycgp
 kind: event
 lang: dan
-path: /dan/events/2007/gpbri07/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 46tfcffx
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/when-white-makes-right
 title: WHEN WHITE MAKES RIGHT
 published: '2014-09-07'
 column_slug: null

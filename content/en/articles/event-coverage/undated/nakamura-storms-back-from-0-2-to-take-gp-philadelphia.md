@@ -2,7 +2,6 @@
 id: 6cpq48b2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/nakamura-storms-back-from-0-2-to-take-gp-philadelphia
 title: Nakamura storms back from 0-2 to take GP Philadelphia!
 published: null
 column_slug: event-coverage

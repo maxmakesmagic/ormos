@@ -2,7 +2,6 @@
 id: apf6t7f7
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-21-duels-of-the-planeswalkers-2014-2
 title: Duels of the Planeswalkers 2014
 published: '2013-03-21'
 column_slug: feature

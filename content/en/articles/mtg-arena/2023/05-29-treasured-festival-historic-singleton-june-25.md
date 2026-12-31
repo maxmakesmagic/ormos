@@ -2,7 +2,6 @@
 id: p3g58g3c
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/05-29-treasured-festival-historic-singleton-june-25
 title: 'Treasured Festival: Historic Singleton, June 2–5'
 published: '2023-05-29'
 column_slug: mtg-arena

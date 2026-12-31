@@ -2,7 +2,6 @@
 id: 9emhftkh
 kind: event
 lang: nl
-path: /nl/events/2002/gpant02/eerste-draft-van-frank-karsten
 title: Eerste draft van Frank Karsten
 published: null
 column_slug: null

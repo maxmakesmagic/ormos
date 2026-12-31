@@ -2,7 +2,6 @@
 id: 73fa7vd4
 kind: event
 lang: en
-path: /en/events/2005/gpmin05/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

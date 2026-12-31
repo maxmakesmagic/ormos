@@ -2,7 +2,6 @@
 id: k52qx36j
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-08-27'
 column_slug: null

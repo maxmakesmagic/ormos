@@ -2,7 +2,6 @@
 id: ncbpe3s4
 kind: deck
 lang: en
-path: /en/decks/mol206185-ncbpe3s4
 title: Magic Online Premier Event Top 8 Decklists (mol206185)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: n6hsmztj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/07-25-odds-ends-eldritch-moon-part-1
 title: 'Odds & Ends: Eldritch Moon, Part 1'
 published: '2016-07-25'
 column_slug: makingmagic

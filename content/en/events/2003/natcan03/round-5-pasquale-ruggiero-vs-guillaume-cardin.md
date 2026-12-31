@@ -2,7 +2,6 @@
 id: tbcadzjg
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-5-pasquale-ruggiero-vs-guillaume-cardin
 title: 'Round 5: Pasquale Ruggiero vs. Guillaume Cardin'
 published: null
 column_slug: null

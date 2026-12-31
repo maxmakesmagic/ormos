@@ -2,7 +2,6 @@
 id: zs4ve7w5
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-13-nicolas-labarre-vs-thomas-shaw
 title: 'Round 13: Nicolas Labarre vs. Thomas Shaw'
 published: null
 column_slug: null

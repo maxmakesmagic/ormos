@@ -2,7 +2,6 @@
 id: my628mm7
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-12-lenny-collins-vs-itaru-ishida
 title: 'Round 12: Lenny Collins vs. Itaru Ishida'
 published: null
 column_slug: null

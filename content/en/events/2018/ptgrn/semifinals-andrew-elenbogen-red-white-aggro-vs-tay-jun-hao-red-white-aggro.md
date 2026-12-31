@@ -2,7 +2,6 @@
 id: jj51pgmz
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/semifinals-andrew-elenbogen-red-white-aggro-vs-tay-jun-hao-red-white-aggro
 title: 'Semifinals: Andrew Elenbogen (Red-White Aggro) vs. Tay Jun Hao (Red-White
   Aggro)'
 published: '2018-11-11'

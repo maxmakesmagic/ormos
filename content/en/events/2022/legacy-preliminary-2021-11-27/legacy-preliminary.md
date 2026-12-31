@@ -2,7 +2,6 @@
 id: 4ckt2pzp
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2021-11-27/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-11-27'
 column_slug: null

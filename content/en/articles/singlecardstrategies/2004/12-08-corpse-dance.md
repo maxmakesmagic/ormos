@@ -2,7 +2,6 @@
 id: p8vesgcm
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/12-08-corpse-dance
 title: Corpse Dance
 published: '2004-12-08'
 column_slug: singlecardstrategies

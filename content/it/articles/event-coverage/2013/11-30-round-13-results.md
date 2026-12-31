@@ -2,7 +2,6 @@
 id: 9prabe67
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/11-30-round-13-results
 title: Round 13 Results
 published: '2013-11-30'
 column_slug: event-coverage

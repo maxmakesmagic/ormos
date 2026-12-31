@@ -2,7 +2,6 @@
 id: aa14dpfy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-22-australia-nationals-round-5-pairings
 title: 'Australia Nationals: Round 5 Pairings'
 published: '2011-07-22'
 column_slug: event-coverage

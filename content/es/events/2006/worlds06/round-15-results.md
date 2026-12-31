@@ -2,7 +2,6 @@
 id: 15psc3tk
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

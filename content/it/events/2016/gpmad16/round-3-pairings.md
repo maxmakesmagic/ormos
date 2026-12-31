@@ -2,7 +2,6 @@
 id: 7da19nrz
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-12-03'
 column_slug: null

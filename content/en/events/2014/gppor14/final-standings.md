@@ -2,7 +2,6 @@
 id: s4e3epnx
 kind: event
 lang: en
-path: /en/events/2014/gppor14/final-standings
 title: FINAL STANDINGS
 published: '2014-08-11'
 column_slug: null

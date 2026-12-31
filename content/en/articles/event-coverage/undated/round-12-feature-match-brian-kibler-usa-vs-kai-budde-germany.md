@@ -2,7 +2,6 @@
 id: ngbsa7ek
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-feature-match-brian-kibler-usa-vs-kai-budde-germany
 title: 'Round 12 Feature Match: Brian Kibler (USA) vs. Kai Budde (Germany)'
 published: null
 column_slug: event-coverage

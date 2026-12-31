@@ -2,7 +2,6 @@
 id: 9bnbne5c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/08-30-round-9-standings-2
 title: Round 9 Standings
 published: '2018-08-30'
 column_slug: event-coverage

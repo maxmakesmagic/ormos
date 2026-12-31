@@ -2,7 +2,6 @@
 id: mbhq9c5h
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-14-pairings-3
 title: Round 14 Pairings
 published: null
 column_slug: null

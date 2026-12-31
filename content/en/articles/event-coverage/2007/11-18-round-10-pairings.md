@@ -2,7 +2,6 @@
 id: nwwx4e8m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-18-round-10-pairings
 title: Round 10 Pairings
 published: '2007-11-18'
 column_slug: event-coverage

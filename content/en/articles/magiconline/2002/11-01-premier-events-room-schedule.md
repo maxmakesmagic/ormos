@@ -2,7 +2,6 @@
 id: 4zhv9baz
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/11-01-premier-events-room-schedule
 title: Premier Events Room Schedule
 published: '2002-11-01'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 85nfftwg
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/07-22-round-4-pairings
 title: Round 4 Pairings
 published: '2005-07-22'
 column_slug: event-coverage

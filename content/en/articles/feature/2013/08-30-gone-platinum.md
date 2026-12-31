@@ -2,7 +2,6 @@
 id: 5wxp2sgp
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-30-gone-platinum
 title: Gone Platinum!
 published: '2013-08-30'
 column_slug: feature

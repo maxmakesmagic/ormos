@@ -2,7 +2,6 @@
 id: gk6jbw1b
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-30-going-rogue-constructed-in-flux
 title: Going Rogue – Constructed in Flux
 published: '2009-03-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 74wt8smp
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

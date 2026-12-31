@@ -2,7 +2,6 @@
 id: 2kv5ahfw
 kind: event
 lang: it
-path: /it/events/2015/gpbue15/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-06-27'
 column_slug: null

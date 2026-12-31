@@ -2,7 +2,6 @@
 id: tm3qetwp
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-06-25'
 column_slug: null

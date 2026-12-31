@@ -2,7 +2,6 @@
 id: 6zd5r0jk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-steve-omahoney-schwartz-vs-patrick-mello
 title: 'Round 2: Steve O''Mahoney-Schwartz vs. Patrick Mello'
 published: '2000-01-01'
 column_slug: event-coverage

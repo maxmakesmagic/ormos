@@ -2,7 +2,6 @@
 id: va3n747p
 kind: event
 lang: en
-path: /en/events/2009/gpkit09/coverage-of-grand-prixkitakyushu-day-2
 title: Coverage of Grand Prix–Kitakyushu, Day 2
 published: '2009-10-31'
 column_slug: null

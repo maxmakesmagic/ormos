@@ -2,7 +2,6 @@
 id: 2qfgvea4
 kind: event
 lang: nob
-path: /nob/events/2008/gpatl08/standings-round-10
 title: Standings Round 10
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jtc46yay
 kind: article
 lang: en
-path: /en/articles/arcana/2015/09-17-all-the-expeditions
 title: All the Expeditions
 published: '2015-09-17'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: bfk5336z
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/06-23-deck-tech
 title: 'Deck Tech: 尹 壽漢のメリーラ・ポッド'
 published: '2012-06-23'
 column_slug: event-coverage

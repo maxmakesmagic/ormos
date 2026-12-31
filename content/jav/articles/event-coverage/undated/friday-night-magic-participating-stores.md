@@ -2,7 +2,6 @@
 id: yg39t9t1
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/friday-night-magic-participating-stores
 title: Friday Night Magic Participating Stores
 published: null
 column_slug: event-coverage

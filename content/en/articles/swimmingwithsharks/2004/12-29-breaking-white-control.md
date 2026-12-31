@@ -2,7 +2,6 @@
 id: fp2pmcmy
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/12-29-breaking-white-control
 title: Breaking White Control
 published: '2004-12-29'
 column_slug: swimmingwithsharks

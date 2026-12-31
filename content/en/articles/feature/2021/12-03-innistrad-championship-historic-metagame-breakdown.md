@@ -2,7 +2,6 @@
 id: 19c2h3vf
 kind: article
 lang: en
-path: /en/articles/feature/2021/12-03-innistrad-championship-historic-metagame-breakdown
 title: Innistrad Championship Historic Metagame Breakdown
 published: '2021-12-03'
 column_slug: feature

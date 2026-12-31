@@ -2,7 +2,6 @@
 id: 0659g5n7
 kind: event
 lang: en
-path: /en/events/2003/gpban03/round-7-chi-chung-hwang-vs-itaru-ishida
 title: 'Round 7: Chi-Chung Hwang vs. Itaru Ishida'
 published: null
 column_slug: null

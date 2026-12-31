@@ -2,7 +2,6 @@
 id: 60c2cba1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-magic-is-back-2
 title: The Magic is Back!
 published: null
 column_slug: event-coverage

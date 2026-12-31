@@ -2,7 +2,6 @@
 id: mc3zbjrs
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/01-20-double-time
 title: Double Time
 published: '2012-01-20'
 column_slug: theweekthatwas

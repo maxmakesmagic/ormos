@@ -2,7 +2,6 @@
 id: eds4yhqc
 kind: event
 lang: es
-path: /es/events/2012/gpmex12/grand-prix-mexico-city-round-10-results
 title: Grand Prix Mexico City Round 10 Results
 published: '2012-03-25'
 column_slug: null

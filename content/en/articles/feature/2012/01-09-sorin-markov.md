@@ -2,7 +2,6 @@
 id: 3g1wwjqs
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-09-sorin-markov
 title: Sorin Markov
 published: '2012-01-09'
 column_slug: feature

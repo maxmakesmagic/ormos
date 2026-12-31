@@ -2,7 +2,6 @@
 id: xk45s1ja
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/video-deck-tech-boat-brew-with-brian-kowal
 title: 'Video Deck Tech: Boat Brew with Brian Kowal'
 published: '2009-02-27'
 column_slug: null

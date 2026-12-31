@@ -2,7 +2,6 @@
 id: gpx63crd
 kind: event
 lang: en
-path: /en/events/2005/worlds05/2005-magic-world-championships-preview
 title: 2005 Magic World Championships Preview
 published: null
 column_slug: null

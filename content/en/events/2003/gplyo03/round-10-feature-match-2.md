@@ -2,7 +2,6 @@
 id: cvh5b8rw
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-10-feature-match-2
 title: 'Round 10 Feature Match:'
 published: null
 column_slug: null

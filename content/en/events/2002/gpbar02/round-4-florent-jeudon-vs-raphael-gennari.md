@@ -2,7 +2,6 @@
 id: 5qr4y5x9
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/round-4-florent-jeudon-vs-raphael-gennari
 title: 'Round 4: Florent Jeudon vs. Raphaël Gennari'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qwf9b8ka
 kind: article
 lang: en
-path: /en/articles/arcana/2008/09-05-wallpaper-of-the-week-fang-skulkin-2
 title: 'Wallpaper of the Week: Fang Skulkin'
 published: '2008-09-05'
 column_slug: arcana

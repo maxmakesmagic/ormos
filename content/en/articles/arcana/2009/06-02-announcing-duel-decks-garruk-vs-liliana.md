@@ -2,7 +2,6 @@
 id: 97z07dva
 kind: article
 lang: en
-path: /en/articles/arcana/2009/06-02-announcing-duel-decks-garruk-vs-liliana
 title: 'Announcing Duel Decks: Garruk vs. Liliana'
 published: '2009-06-02'
 column_slug: arcana

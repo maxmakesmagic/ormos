@@ -2,7 +2,6 @@
 id: g7jtwrwh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-21-round-13-fast-and-furious
 title: 'Round 13: Fast and Furious'
 published: '2006-10-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 657hcp9p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-15-round-6-when-playing-costs-a-card
 title: 'Round 6: When Playing Costs a Card'
 published: '2008-02-15'
 column_slug: event-coverage

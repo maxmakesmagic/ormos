@@ -2,7 +2,6 @@
 id: fq2tj4jr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-pairings-round-5
 title: Pairings Round 5
 published: '2008-10-18'
 column_slug: event-coverage

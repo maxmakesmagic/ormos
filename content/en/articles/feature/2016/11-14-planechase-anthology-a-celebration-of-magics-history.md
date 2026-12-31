@@ -2,7 +2,6 @@
 id: 05bsv1e1
 kind: article
 lang: en
-path: /en/articles/feature/2016/11-14-planechase-anthology-a-celebration-of-magics-history
 title: 'Planechase Anthology: A Celebration of Magic''s History'
 published: '2016-11-14'
 column_slug: feature

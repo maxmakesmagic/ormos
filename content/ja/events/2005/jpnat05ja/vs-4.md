@@ -2,7 +2,6 @@
 id: wqw59hqx
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/vs-4
 title: '準決勝: 彌永 淳也 vs. 志村 一郎'
 published: '2005-09-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: axp2243z
 kind: event
 lang: en
-path: /en/events/2003/gphir03/2003-grand-prix-hiroshima-photo-coverage
 title: 2003 Grand Prix Hiroshima Photo Coverage
 published: null
 column_slug: null

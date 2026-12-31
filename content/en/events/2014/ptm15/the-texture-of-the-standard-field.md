@@ -2,7 +2,6 @@
 id: q826bjb3
 kind: event
 lang: en
-path: /en/events/2014/ptm15/the-texture-of-the-standard-field
 title: THE TEXTURE OF THE STANDARD FIELD
 published: '2014-08-02'
 column_slug: null

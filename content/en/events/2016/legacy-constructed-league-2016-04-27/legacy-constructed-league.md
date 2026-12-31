@@ -2,7 +2,6 @@
 id: ndyg3718
 kind: event
 lang: en
-path: /en/events/2016/legacy-constructed-league-2016-04-27/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-04-27'
 column_slug: null

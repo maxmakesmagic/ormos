@@ -2,7 +2,6 @@
 id: ts8mffn5
 kind: event
 lang: de
-path: /de/events/2002/gpcop02/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

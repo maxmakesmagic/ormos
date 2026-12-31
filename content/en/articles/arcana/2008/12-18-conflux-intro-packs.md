@@ -2,7 +2,6 @@
 id: ragh0421
 kind: article
 lang: en
-path: /en/articles/arcana/2008/12-18-conflux-intro-packs
 title: Conflux Intro Packs
 published: '2008-12-18'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: pevscgrf
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-24-grand-prix-philadelphia
 title: Grand Prix - Philadelphia
 published: '2005-08-24'
 column_slug: feature

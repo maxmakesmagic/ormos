@@ -2,7 +2,6 @@
 id: nx7w8tzj
 kind: event
 lang: en
-path: /en/events/2005/ptla05/feature-hows-your-mana
 title: 'Feature: How''s Your Mana?'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 51s723t0
 kind: event
 lang: it
-path: /it/events/2005/honolulu06/2006-pro-tourhonolulu
 title: 2006 Pro Tour–Honolulu
 published: null
 column_slug: null

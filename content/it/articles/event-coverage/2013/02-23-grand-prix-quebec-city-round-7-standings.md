@@ -2,7 +2,6 @@
 id: bfegdeg0
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/02-23-grand-prix-quebec-city-round-7-standings
 title: Grand Prix Quebec City Round 7 Standings
 published: '2013-02-23'
 column_slug: event-coverage

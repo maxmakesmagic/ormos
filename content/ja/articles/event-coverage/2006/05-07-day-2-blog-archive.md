@@ -2,7 +2,6 @@
 id: 05vqjzx2
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2006/05-07-day-2-blog-archive
 title: Day 2 Blog Archive
 published: '2006-05-07'
 column_slug: event-coverage

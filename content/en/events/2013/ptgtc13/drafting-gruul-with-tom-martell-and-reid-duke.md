@@ -2,7 +2,6 @@
 id: nzcw5a3b
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/drafting-gruul-with-tom-martell-and-reid-duke
 title: Drafting Gruul with Tom Martell and Reid Duke
 published: '2013-02-16'
 column_slug: null

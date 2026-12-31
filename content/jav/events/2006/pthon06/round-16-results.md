@@ -2,7 +2,6 @@
 id: 8ema6dbv
 kind: event
 lang: jav
-path: /jav/events/2006/pthon06/round-16-results
 title: 'Round 16: Results'
 published: null
 column_slug: null

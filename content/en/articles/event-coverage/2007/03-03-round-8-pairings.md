@@ -2,7 +2,6 @@
 id: p3y6vcm4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-03-round-8-pairings
 title: Round 8 Pairings
 published: '2007-03-03'
 column_slug: event-coverage

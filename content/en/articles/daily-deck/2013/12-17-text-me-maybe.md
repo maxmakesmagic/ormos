@@ -2,7 +2,6 @@
 id: w5mtybze
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-17-text-me-maybe
 title: Text Me Maybe
 published: '2013-12-17'
 column_slug: daily-deck

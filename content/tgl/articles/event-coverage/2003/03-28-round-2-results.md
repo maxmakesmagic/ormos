@@ -2,7 +2,6 @@
 id: 37wy0f30
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/03-28-round-2-results
 title: Round 2 Results
 published: '2003-03-28'
 column_slug: event-coverage

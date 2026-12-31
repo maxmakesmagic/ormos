@@ -2,7 +2,6 @@
 id: 0y833599
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-5-bob-maher-vs-andrew-cuneo
 title: 'Round 5: Bob Maher vs. Andrew Cuneo'
 published: null
 column_slug: null

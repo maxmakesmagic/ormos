@@ -2,7 +2,6 @@
 id: bt9477y2
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-8-standings
 title: Round 8 Standings
 published: '2018-10-04'
 column_slug: null

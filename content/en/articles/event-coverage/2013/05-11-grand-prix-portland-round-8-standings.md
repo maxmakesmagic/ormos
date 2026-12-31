@@ -2,7 +2,6 @@
 id: 94fxv3sh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-11-grand-prix-portland-round-8-standings
 title: Grand Prix Portland Round 8 Standings
 published: '2013-05-11'
 column_slug: event-coverage

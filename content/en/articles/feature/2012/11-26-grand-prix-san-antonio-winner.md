@@ -2,7 +2,6 @@
 id: xftvec48
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-26-grand-prix-san-antonio-winner
 title: Grand Prix San Antonio Winner
 published: '2012-11-26'
 column_slug: feature

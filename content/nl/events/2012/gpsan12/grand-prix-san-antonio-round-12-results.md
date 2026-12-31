@@ -2,7 +2,6 @@
 id: 9y5g1xvc
 kind: event
 lang: nl
-path: /nl/events/2012/gpsan12/grand-prix-san-antonio-round-12-results
 title: Grand Prix San Antonio Round 12 Results
 published: '2012-11-25'
 column_slug: null

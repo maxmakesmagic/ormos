@@ -2,7 +2,6 @@
 id: pxpe53j2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-08-jobs-at-wizards
 title: Jobs at Wizards
 published: '2014-01-08'
 column_slug: daily-deck

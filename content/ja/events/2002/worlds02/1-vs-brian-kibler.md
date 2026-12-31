@@ -2,7 +2,6 @@
 id: 6w9q9xhv
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/1-vs-brian-kibler
 title: 'ラウンド 1: 森勝洋 vs. Brian Kibler'
 published: null
 column_slug: null

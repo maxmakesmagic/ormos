@@ -2,7 +2,6 @@
 id: y4r6been
 kind: article
 lang: en
-path: /en/articles/feature/2015/01-23-friday-nights-white-loxodon-exchange
 title: 'Friday Nights: White Loxodon Exchange'
 published: '2015-01-23'
 column_slug: feature

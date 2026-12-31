@@ -2,7 +2,6 @@
 id: k3fqax73
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/09-05-dutch-nationals-2007
 title: Dutch Nationals 2007
 published: '2007-09-05'
 column_slug: onlinetech

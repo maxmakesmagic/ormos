@@ -2,7 +2,6 @@
 id: 5wcy6gap
 kind: event
 lang: en
-path: /en/events/2014/gpmad14/quarterfinals-round-up
 title: QUARTERFINALS ROUND-UP
 published: '2014-11-16'
 column_slug: null

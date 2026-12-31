@@ -2,7 +2,6 @@
 id: vx55thwe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-9-feature-match-huey-ben-and-casey-vs-tenacious-d-3d
 title: Round 9 Feature Match - Huey, Ben, and Casey vs. Tenacious D 3D
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ba637hvb
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/08-21-earn-mtg-arena-xp-when-you-play-wpn-in-store-events-in-september
 title: Earn MTG Arena XP When You Play WPN In-Store Events in September!
 published: '2023-08-21'
 column_slug: mtg-arena

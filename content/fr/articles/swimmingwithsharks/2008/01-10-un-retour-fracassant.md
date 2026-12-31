@@ -2,7 +2,6 @@
 id: wm0yr5xh
 kind: article
 lang: fr
-path: /fr/articles/swimmingwithsharks/2008/01-10-un-retour-fracassant
 title: Un retour fracassant
 published: '2008-01-10'
 column_slug: swimmingwithsharks

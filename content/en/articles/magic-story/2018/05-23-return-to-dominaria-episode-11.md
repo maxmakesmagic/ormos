@@ -2,7 +2,6 @@
 id: hfcmw9e6
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/05-23-return-to-dominaria-episode-11
 title: 'Return to Dominaria: Episode 11'
 published: '2018-05-23'
 column_slug: magic-story

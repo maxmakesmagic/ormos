@@ -2,7 +2,6 @@
 id: pm04sqyy
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-11-andrew-mitchell-vs-david-price
 title: 'Round 11: Andrew Mitchell vs. David Price'
 published: null
 column_slug: null

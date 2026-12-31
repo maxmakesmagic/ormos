@@ -2,7 +2,6 @@
 id: hr84a2p7
 kind: event
 lang: swe
-path: /swe/events/2016/gpsyd16/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-07-30'
 column_slug: null

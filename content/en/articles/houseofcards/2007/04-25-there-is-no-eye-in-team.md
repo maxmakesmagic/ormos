@@ -2,7 +2,6 @@
 id: 9jwex32p
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/04-25-there-is-no-eye-in-team
 title: There is No Eye in Team
 published: '2007-04-25'
 column_slug: houseofcards

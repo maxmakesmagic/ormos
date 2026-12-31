@@ -2,7 +2,6 @@
 id: mrkkqyjq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-11-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2012-10-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xnhw69pg
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-9-pairings-blue-bracket
 title: Round 9 Pairings (Blue Bracket)
 published: null
 column_slug: null

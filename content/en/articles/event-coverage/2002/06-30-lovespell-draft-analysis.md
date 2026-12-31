@@ -2,7 +2,6 @@
 id: 32q3xxtk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-lovespell-draft-analysis
 title: Lovespell Draft Analysis
 published: '2002-06-30'
 column_slug: event-coverage

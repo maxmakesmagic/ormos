@@ -2,7 +2,6 @@
 id: x73mg6rc
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/the-christopher-rush-memorial-sealed-deck
 title: The Christopher Rush Memorial Sealed Deck
 published: '2016-04-17'
 column_slug: null

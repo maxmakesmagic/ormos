@@ -2,7 +2,6 @@
 id: b3kf1hzn
 kind: event
 lang: tgl
-path: /tgl/events/2006/gpkita05/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0xhwt825
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-12-vs
 title: 'Round 12: 堂山剛志 vs. 森田雅彦'
 published: null
 column_slug: event-coverage

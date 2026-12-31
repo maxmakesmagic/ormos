@@ -2,7 +2,6 @@
 id: a18qbah0
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/03-28-this-weeks-revelations
 title: This Week's Revelations
 published: '2014-03-28'
 column_slug: top-decks

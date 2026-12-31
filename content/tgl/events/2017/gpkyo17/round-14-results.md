@@ -2,7 +2,6 @@
 id: 3s4ybthz
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-07-23'
 column_slug: null

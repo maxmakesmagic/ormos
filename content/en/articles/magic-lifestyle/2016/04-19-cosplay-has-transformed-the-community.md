@@ -2,7 +2,6 @@
 id: kyv8jv5c
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/04-19-cosplay-has-transformed-the-community
 title: Cosplay Has Transformed the Community
 published: '2016-04-19'
 column_slug: magic-lifestyle

@@ -2,7 +2,6 @@
 id: p198zwzf
 kind: event
 lang: en
-path: /en/events/2002/gprei02/round-14-hans-joachim-hoh-vs-robert-mckeon
 title: 'Round 14: Hans-Joachim Höh vs. Robert McKeon'
 published: null
 column_slug: null

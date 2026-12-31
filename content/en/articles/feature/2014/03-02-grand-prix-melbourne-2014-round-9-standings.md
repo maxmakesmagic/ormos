@@ -2,7 +2,6 @@
 id: 6hsra1pj
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-grand-prix-melbourne-2014-round-9-standings
 title: GRAND PRIX MELBOURNE 2014 ROUND 9 STANDINGS
 published: '2014-03-02'
 column_slug: feature

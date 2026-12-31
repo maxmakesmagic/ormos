@@ -2,7 +2,6 @@
 id: 1g5rksma
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/12-14-what-to-play-in-standard
 title: What to Play in Standard
 published: '2016-12-14'
 column_slug: top-decks

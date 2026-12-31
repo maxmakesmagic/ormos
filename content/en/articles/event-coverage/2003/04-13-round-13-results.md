@@ -2,7 +2,6 @@
 id: yfr31g06
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-round-13-results
 title: Round 13 Results
 published: '2003-04-13'
 column_slug: event-coverage

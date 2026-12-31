@@ -2,7 +2,6 @@
 id: wegk6w6s
 kind: event
 lang: it
-path: /it/events/2012/gpana12/grand-prix-anaheim-round-4-standings
 title: Grand Prix Anaheim Round 4 Standings
 published: '2012-05-26'
 column_slug: null

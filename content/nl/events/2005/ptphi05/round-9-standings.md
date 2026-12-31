@@ -2,7 +2,6 @@
 id: fvsystdc
 kind: event
 lang: nl
-path: /nl/events/2005/ptphi05/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

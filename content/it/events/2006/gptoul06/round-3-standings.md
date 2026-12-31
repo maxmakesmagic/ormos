@@ -2,7 +2,6 @@
 id: 3y9nbbeq
 kind: event
 lang: it
-path: /it/events/2006/gptoul06/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

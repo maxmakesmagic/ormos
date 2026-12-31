@@ -2,7 +2,6 @@
 id: 774z9tae
 kind: event
 lang: en
-path: /en/events/2013/travel/world-magic-cup-2013-travel-information
 title: World Magic Cup 2013 Travel Information
 published: null
 column_slug: null

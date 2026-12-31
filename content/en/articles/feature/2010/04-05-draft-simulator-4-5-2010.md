@@ -2,7 +2,6 @@
 id: p4js20yb
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-05-draft-simulator-4-5-2010
 title: 'Draft Simulator: 4/5/2010'
 published: '2010-04-05'
 column_slug: feature

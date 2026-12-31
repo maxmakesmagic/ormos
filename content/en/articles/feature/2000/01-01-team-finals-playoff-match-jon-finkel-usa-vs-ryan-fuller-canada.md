@@ -2,7 +2,6 @@
 id: earhv82r
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-team-finals-playoff-match-jon-finkel-usa-vs-ryan-fuller-canada
 title: Team Finals Playoff Match, Jon Finkel (USA) vs. Ryan Fuller (Canada)
 published: '2000-01-01'
 column_slug: feature

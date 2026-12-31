@@ -2,7 +2,6 @@
 id: 10bs0djn
 kind: event
 lang: en
-path: /en/events/2019/2019mc4/mythic-championship-iv-modern-decks-a-c
 title: 'Mythic Championship IV Modern Decks: A-C'
 published: '2019-07-26'
 column_slug: null

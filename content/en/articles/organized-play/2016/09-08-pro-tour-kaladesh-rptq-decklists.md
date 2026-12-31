@@ -2,7 +2,6 @@
 id: 7786qwnf
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/09-08-pro-tour-kaladesh-rptq-decklists
 title: Pro Tour Kaladesh RPTQ Decklists
 published: '2016-09-08'
 column_slug: organized-play

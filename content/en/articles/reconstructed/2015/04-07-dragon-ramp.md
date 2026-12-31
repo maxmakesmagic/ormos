@@ -2,7 +2,6 @@
 id: 3zkc5xnb
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/04-07-dragon-ramp
 title: Dragon Ramp
 published: '2015-04-07'
 column_slug: reconstructed

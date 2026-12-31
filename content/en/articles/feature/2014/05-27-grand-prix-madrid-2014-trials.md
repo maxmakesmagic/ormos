@@ -2,7 +2,6 @@
 id: q5d5f70b
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-27-grand-prix-madrid-2014-trials
 title: Grand Prix Madrid 2014 Trials
 published: '2014-05-27'
 column_slug: feature

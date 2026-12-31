@@ -2,7 +2,6 @@
 id: kakx6fgh
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/semifinals-nicolai-herzog-vs-mike-turian
 title: 'Semifinals: Nicolai Herzog vs. Mike Turian'
 published: null
 column_slug: null

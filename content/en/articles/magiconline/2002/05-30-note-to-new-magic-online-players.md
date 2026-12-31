@@ -2,7 +2,6 @@
 id: 1897vfck
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/05-30-note-to-new-magic-online-players
 title: Note to New Magic Online Players
 published: '2002-05-30'
 column_slug: magiconline

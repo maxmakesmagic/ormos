@@ -2,7 +2,6 @@
 id: zfnv74qy
 kind: article
 lang: en
-path: /en/articles/podcasts/2006/11-29-podcasting-from-the-2006-world-championships
 title: Podcasting from the 2006 World Championships
 published: '2006-11-29'
 column_slug: podcasts

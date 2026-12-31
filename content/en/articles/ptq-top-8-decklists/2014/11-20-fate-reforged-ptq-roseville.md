@@ -2,7 +2,6 @@
 id: 85tytq3t
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2014/11-20-fate-reforged-ptq-roseville
 title: Fate Reforged PTQ Roseville
 published: '2014-11-20'
 column_slug: ptq-top-8-decklists

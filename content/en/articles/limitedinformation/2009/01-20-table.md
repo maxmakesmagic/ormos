@@ -2,7 +2,6 @@
 id: eg1paab8
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/01-20-table
 title: Table!
 published: '2009-01-20'
 column_slug: limitedinformation

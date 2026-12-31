@@ -2,7 +2,6 @@
 id: 6a0wsgf7
 kind: event
 lang: de
-path: /de/events/2015/gpcle15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-03-14'
 column_slug: null

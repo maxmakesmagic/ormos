@@ -2,7 +2,6 @@
 id: t79xym6y
 kind: article
 lang: en
-path: /en/articles/event-coverage/2014/11-21-viewing-guideottawa-and-richmond
 title: Viewing Guide—Ottawa and Richmond
 published: '2014-11-21'
 column_slug: event-coverage

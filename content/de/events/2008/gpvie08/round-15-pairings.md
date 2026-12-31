@@ -2,7 +2,6 @@
 id: 8z7rwzvq
 kind: event
 lang: de
-path: /de/events/2008/gpvie08/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: r39ntecw
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2017/06-18-round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-06-18'
 column_slug: event-coverage

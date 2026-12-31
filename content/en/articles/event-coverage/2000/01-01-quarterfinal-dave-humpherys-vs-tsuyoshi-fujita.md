@@ -2,7 +2,6 @@
 id: kaq7xbdz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-dave-humpherys-vs-tsuyoshi-fujita
 title: 'Quarterfinal: Dave Humpherys vs. Tsuyoshi Fujita'
 published: '2000-01-01'
 column_slug: event-coverage

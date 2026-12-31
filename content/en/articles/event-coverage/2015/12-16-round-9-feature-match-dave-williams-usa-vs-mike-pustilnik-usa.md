@@ -2,7 +2,6 @@
 id: 46jtwray
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-9-feature-match-dave-williams-usa-vs-mike-pustilnik-usa
 title: 'Round 9 Feature Match: Dave Williams (USA) vs. Mike Pustilnik (USA)'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fk5zzq6v
 kind: deck
 lang: en
-path: /en/decks/9-64-decklists-fk5zzq6v
 title: 9-64 DECKLISTS
 published: 2016-11-06
 event_code: null

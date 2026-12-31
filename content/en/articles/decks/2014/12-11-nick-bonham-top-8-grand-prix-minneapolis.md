@@ -2,7 +2,6 @@
 id: shx4brcq
 kind: article
 lang: en
-path: /en/articles/decks/2014/12-11-nick-bonham-top-8-grand-prix-minneapolis
 title: Nick Bonham Top 8 Grand Prix Minneapolis
 published: '2014-12-11'
 column_slug: decks

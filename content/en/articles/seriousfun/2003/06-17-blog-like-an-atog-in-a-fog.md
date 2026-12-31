@@ -2,7 +2,6 @@
 id: 09fwdadd
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/06-17-blog-like-an-atog-in-a-fog
 title: Blog like an Atog in a Fog
 published: '2003-06-17'
 column_slug: seriousfun

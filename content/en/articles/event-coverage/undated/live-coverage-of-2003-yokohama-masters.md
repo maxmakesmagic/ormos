@@ -2,7 +2,6 @@
 id: x4mvvgv2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2003-yokohama-masters
 title: Live Coverage of 2003 Yokohama Masters
 published: null
 column_slug: event-coverage

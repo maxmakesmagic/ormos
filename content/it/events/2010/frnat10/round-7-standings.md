@@ -2,7 +2,6 @@
 id: nvqge36b
 kind: event
 lang: it
-path: /it/events/2010/frnat10/round-7-standings
 title: Round 7 Standings
 published: '2010-07-23'
 column_slug: null

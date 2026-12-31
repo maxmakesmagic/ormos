@@ -2,7 +2,6 @@
 id: 00nx18v0
 kind: article
 lang: en
-path: /en/articles/announcements/2022/09-02-dominaria-united-update-bulletin
 title: Dominaria United Update Bulletin
 published: '2022-09-02'
 column_slug: announcements

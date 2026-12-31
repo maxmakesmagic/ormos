@@ -2,7 +2,6 @@
 id: 02t6w1rf
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/08-27-your-next-apprentice
 title: Your Next Apprentice
 published: '2002-08-27'
 column_slug: seriousfun

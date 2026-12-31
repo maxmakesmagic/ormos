@@ -2,7 +2,6 @@
 id: f1d7zj8e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-nice-masters-coverage
 title: Pro Tour Nice Masters Coverage
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: febfqn94
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-02-28'
 column_slug: null

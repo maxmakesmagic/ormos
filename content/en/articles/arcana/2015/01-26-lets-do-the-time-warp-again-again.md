@@ -2,7 +2,6 @@
 id: mr9w1acm
 kind: article
 lang: en
-path: /en/articles/arcana/2015/01-26-lets-do-the-time-warp-again-again
 title: Let's Do the Time Warp Again…Again!
 published: '2015-01-26'
 column_slug: arcana

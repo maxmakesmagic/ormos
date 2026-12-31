@@ -2,7 +2,6 @@
 id: h5qf0kyv
 kind: event
 lang: en
-path: /en/events/2019/pioneer-league-2019-11-07/pioneer-league
 title: Pioneer League
 published: '2019-11-07'
 column_slug: null

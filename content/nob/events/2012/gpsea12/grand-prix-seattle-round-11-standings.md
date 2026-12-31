@@ -2,7 +2,6 @@
 id: gynx52cp
 kind: event
 lang: nob
-path: /nob/events/2012/gpsea12/grand-prix-seattle-round-11-standings
 title: Grand Prix Seattle Round 11 Standings
 published: '2012-03-04'
 column_slug: null

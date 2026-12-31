@@ -2,7 +2,6 @@
 id: n0x2t4ec
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-tobey-tamber-vs-tzu-ching-kuo
 title: 'Finals: Tobey Tamber vs. Tzu Ching Kuo'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7q3chpb4
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-02-28'
 column_slug: null

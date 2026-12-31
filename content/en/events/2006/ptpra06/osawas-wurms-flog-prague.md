@@ -2,7 +2,6 @@
 id: tgws7ckg
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/osawas-wurms-flog-prague
 title: Osawa’s Wurms Flog Prague
 published: null
 column_slug: null

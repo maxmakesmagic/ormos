@@ -2,7 +2,6 @@
 id: w464z7ke
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/08-26-grand-prix-lille
 title: Grand Prix Lille
 published: '2016-08-26'
 column_slug: event-coverage

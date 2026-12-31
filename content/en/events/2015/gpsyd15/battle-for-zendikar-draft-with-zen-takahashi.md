@@ -2,7 +2,6 @@
 id: 7363a3gg
 kind: event
 lang: en
-path: /en/events/2015/gpsyd15/battle-for-zendikar-draft-with-zen-takahashi
 title: Battle for Zendikar Draft with Zen Takahashi
 published: '2015-10-11'
 column_slug: null

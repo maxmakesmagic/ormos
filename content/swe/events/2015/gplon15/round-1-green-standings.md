@@ -2,7 +2,6 @@
 id: 3pmkpn8k
 kind: event
 lang: swe
-path: /swe/events/2015/gplon15/round-1-green-standings
 title: ROUND 1 GREEN STANDINGS
 published: '2015-08-15'
 column_slug: null

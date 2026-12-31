@@ -2,7 +2,6 @@
 id: wnbvj88y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/10-02-ironroot-chef-hungry-hungry-spriggans
 title: 'Ironroot Chef: Hungry Hungry Spriggans'
 published: '2015-10-02'
 column_slug: daily-deck

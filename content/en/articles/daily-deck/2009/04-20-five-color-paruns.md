@@ -2,7 +2,6 @@
 id: 56tmpy14
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/04-20-five-color-paruns
 title: Five-Color Paruns
 published: '2009-04-20'
 column_slug: daily-deck

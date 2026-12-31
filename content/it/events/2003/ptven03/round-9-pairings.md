@@ -2,7 +2,6 @@
 id: bcrqy8nj
 kind: event
 lang: it
-path: /it/events/2003/ptven03/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

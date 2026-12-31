@@ -2,7 +2,6 @@
 id: z7wtmjwv
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-teams-round-five-results-sorted-by-team
 title: 'Teams: Round Five Results Sorted By Team'
 published: '2000-01-01'
 column_slug: feature

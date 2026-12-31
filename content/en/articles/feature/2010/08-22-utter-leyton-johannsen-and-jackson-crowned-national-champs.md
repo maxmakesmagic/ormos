@@ -2,7 +2,6 @@
 id: gv81ptnm
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-22-utter-leyton-johannsen-and-jackson-crowned-national-champs
 title: Utter-Leyton, Johannsen, and Jackson Crowned National Champs
 published: '2010-08-22'
 column_slug: feature

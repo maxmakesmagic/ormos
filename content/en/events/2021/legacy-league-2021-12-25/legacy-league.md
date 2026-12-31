@@ -2,7 +2,6 @@
 id: j3ttds03
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-12-25/legacy-league
 title: Legacy League
 published: '2021-12-25'
 column_slug: null

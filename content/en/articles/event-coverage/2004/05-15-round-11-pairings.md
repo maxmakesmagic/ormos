@@ -2,7 +2,6 @@
 id: 4hq4wpkr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-15-round-11-pairings
 title: Round 11 Pairings
 published: '2004-05-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9bvkr7cf
 kind: event
 lang: en
-path: /en/events/2004/ptams04/day-one-intro
 title: 'Day One: Intro'
 published: null
 column_slug: null

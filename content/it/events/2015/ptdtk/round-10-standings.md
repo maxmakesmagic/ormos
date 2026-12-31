@@ -2,7 +2,6 @@
 id: 0mbrvrff
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-04-11'
 column_slug: null

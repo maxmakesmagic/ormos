@@ -2,7 +2,6 @@
 id: g84v0hd4
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-11-round-4-results
 title: Round 4 Results
 published: '2004-06-11'
 column_slug: event-coverage

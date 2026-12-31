@@ -2,7 +2,6 @@
 id: wz56esmt
 kind: event
 lang: ja
-path: /ja/events/2007/gpyam06ja/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

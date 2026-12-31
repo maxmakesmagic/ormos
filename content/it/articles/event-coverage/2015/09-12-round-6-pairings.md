@@ -2,7 +2,6 @@
 id: a91edmdw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/09-12-round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-09-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: beszt9fy
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-11-time-sieve-combo
 title: Time Sieve Combo
 published: '2010-05-11'
 column_slug: feature

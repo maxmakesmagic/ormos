@@ -2,7 +2,6 @@
 id: cp1d641e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-64-deck-breakdown
 title: Top 64 Deck Breakdown
 published: '2015-12-16'
 column_slug: event-coverage

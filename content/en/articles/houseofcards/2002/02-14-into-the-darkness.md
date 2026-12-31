@@ -2,7 +2,6 @@
 id: wz5j8czs
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/02-14-into-the-darkness
 title: Into the Darkness...
 published: '2002-02-14'
 column_slug: houseofcards

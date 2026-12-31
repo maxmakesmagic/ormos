@@ -2,7 +2,6 @@
 id: hqvqgjgw
 kind: article
 lang: en
-path: /en/articles/feature/2016/07-15-friday-nights-strange-brew
 title: 'Friday Nights: Strange Brew'
 published: '2016-07-15'
 column_slug: feature

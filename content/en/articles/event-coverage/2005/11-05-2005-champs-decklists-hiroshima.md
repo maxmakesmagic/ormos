@@ -2,7 +2,6 @@
 id: b9jcn7d1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-05-2005-champs-decklists-hiroshima
 title: '2005 Champs Decklists: Hiroshima'
 published: '2005-11-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: p6wm7mp2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/wolfman-darras-breaks-the-belgian-curse
 title: Wolfman Darras Breaks the Belgian Curse!
 published: null
 column_slug: event-coverage

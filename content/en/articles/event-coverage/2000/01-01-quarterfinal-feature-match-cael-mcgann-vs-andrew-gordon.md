@@ -2,7 +2,6 @@
 id: par0n48v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-cael-mcgann-vs-andrew-gordon
 title: 'Quarterfinal Feature Match: Cael McGann vs. Andrew Gordon'
 published: '2000-01-01'
 column_slug: event-coverage

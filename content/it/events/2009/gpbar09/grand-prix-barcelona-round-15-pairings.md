@@ -2,7 +2,6 @@
 id: 97s3jkrp
 kind: event
 lang: it
-path: /it/events/2009/gpbar09/grand-prix-barcelona-round-15-pairings
 title: 'Grand-Prix Barcelona: Round 15 Pairings'
 published: '2009-05-23'
 column_slug: null

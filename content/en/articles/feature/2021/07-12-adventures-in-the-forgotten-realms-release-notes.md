@@ -2,7 +2,6 @@
 id: b7mn306v
 kind: article
 lang: en
-path: /en/articles/feature/2021/07-12-adventures-in-the-forgotten-realms-release-notes
 title: Adventures in the Forgotten Realms Release Notes
 published: '2021-07-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xdtqs0pb
 kind: event
 lang: en
-path: /en/events/2010/amsterdam10-challenge/pro-touramsterdam-champions-challenge
 title: Pro Tour–Amsterdam Champions Challenge
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: gt83yhvp
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-27-vengeant-this
 title: Vengeant THIS!
 published: '2008-10-27'
 column_slug: feature

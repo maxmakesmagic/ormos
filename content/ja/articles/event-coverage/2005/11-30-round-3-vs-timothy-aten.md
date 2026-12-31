@@ -2,7 +2,6 @@
 id: gv11qz59
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-30-round-3-vs-timothy-aten
 title: Round 3:小室 修（東京） vs. Timothy Aten（アメリカ）
 published: '2005-11-30'
 column_slug: event-coverage

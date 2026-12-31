@@ -2,7 +2,6 @@
 id: 6n4x09sx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-thirteen-dan-clegg-vs-yannick-roussel
 title: Feature Match Round Thirteen - Dan Clegg vs. Yannick Roussel
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kv85d9v9
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-9-team-standings
 title: Round 9 Team Standings
 published: null
 column_slug: null

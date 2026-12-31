@@ -2,7 +2,6 @@
 id: hb5553fn
 kind: event
 lang: lat
-path: /lat/events/2006/gphama06/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

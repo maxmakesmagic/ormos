@@ -2,7 +2,6 @@
 id: 8dpm88k1
 kind: article
 lang: en
-path: /en/articles/organized-play/2014/10-15-regionals-la-and-honolulu
 title: Regionals, LA, and Honolulu
 published: '2014-10-15'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: 1ykqcnse
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-quarterfinals-illuminati-vs-courtneys-boys
 title: 'Quarterfinals: Illuminati vs. Courtney''s Boys'
 published: '2003-03-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 63twss9x
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-11-results
 title: ROUND 11 RESULTS
 published: '2014-11-16'
 column_slug: null

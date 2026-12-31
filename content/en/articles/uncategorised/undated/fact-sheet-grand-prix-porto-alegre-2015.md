@@ -2,7 +2,6 @@
 id: pg9ayf0s
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/fact-sheet-grand-prix-porto-alegre-2015
 title: FACT SHEET GRAND PRIX PORTO ALEGRE 2015
 published: null
 column_slug: uncategorised

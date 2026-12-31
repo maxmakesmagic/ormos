@@ -2,7 +2,6 @@
 id: 13e9yevn
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/01-31-sealed-in-the-dark
 title: Sealed in the Dark
 published: '2012-01-31'
 column_slug: limitedinformation

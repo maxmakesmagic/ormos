@@ -2,7 +2,6 @@
 id: y8mt9w3f
 kind: event
 lang: nl
-path: /nl/events/2008/gpkc08/results-round-9
 title: Results Round 9
 published: '2008-10-18'
 column_slug: null

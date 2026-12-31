@@ -2,7 +2,6 @@
 id: thpwhd10
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2018-2019-mythic-championship-team-series-leaderboard
 title: 2018-2019 Mythic Championship Team Series Leaderboard
 published: null
 column_slug: event-coverage

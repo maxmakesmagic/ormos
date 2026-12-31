@@ -2,7 +2,6 @@
 id: 6h4d5tvt
 kind: event
 lang: en
-path: /en/events/2018/gpdc18/videos
 title: Videos
 published: null
 column_slug: null

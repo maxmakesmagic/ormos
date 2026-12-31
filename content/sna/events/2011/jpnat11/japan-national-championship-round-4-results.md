@@ -2,7 +2,6 @@
 id: f134e69g
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-4-results
 title: Japan National Championship Round 4 Results
 published: '2011-07-16'
 column_slug: null

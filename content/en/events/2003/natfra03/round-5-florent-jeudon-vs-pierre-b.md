@@ -2,7 +2,6 @@
 id: zycy73zw
 kind: event
 lang: en
-path: /en/events/2003/natfra03/round-5-florent-jeudon-vs-pierre-b
 title: 'Round 5: Florent Jeudon vs. Pierre B.'
 published: null
 column_slug: null

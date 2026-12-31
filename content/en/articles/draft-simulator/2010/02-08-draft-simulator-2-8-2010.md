@@ -2,7 +2,6 @@
 id: dfc2mt7q
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2010/02-08-draft-simulator-2-8-2010
 title: 'Draft Simulator: 2/8/2010'
 published: '2010-02-08'
 column_slug: draft-simulator

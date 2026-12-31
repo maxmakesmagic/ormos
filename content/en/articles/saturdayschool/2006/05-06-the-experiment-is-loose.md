@@ -2,7 +2,6 @@
 id: 85d8wc10
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/05-06-the-experiment-is-loose
 title: The Experiment is Loose
 published: '2006-05-06'
 column_slug: saturdayschool

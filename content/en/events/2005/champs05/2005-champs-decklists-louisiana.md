@@ -2,7 +2,6 @@
 id: we399vyt
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-louisiana
 title: '2005 Champs Decklists: Louisiana'
 published: null
 column_slug: null

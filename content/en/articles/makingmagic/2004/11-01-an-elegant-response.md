@@ -2,7 +2,6 @@
 id: 419d6zy6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/11-01-an-elegant-response
 title: An Elegant Response
 published: '2004-11-01'
 column_slug: makingmagic

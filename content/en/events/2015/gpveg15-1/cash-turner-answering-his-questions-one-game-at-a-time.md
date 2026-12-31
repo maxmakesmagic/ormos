@@ -2,7 +2,6 @@
 id: h4c8fp5y
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/cash-turner-answering-his-questions-one-game-at-a-time
 title: Cash Turner – Answering His Questions One Game at a Time
 published: '2015-06-01'
 column_slug: null

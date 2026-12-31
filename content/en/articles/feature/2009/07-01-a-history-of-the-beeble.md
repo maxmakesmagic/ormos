@@ -2,7 +2,6 @@
 id: khzh2fk6
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-01-a-history-of-the-beeble
 title: A History of the Beeble
 published: '2009-07-01'
 column_slug: feature

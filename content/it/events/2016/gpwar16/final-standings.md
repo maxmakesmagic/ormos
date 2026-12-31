@@ -2,7 +2,6 @@
 id: 1p2zjb13
 kind: event
 lang: it
-path: /it/events/2016/gpwar16/final-standings
 title: FINAL STANDINGS
 published: '2016-10-30'
 column_slug: null

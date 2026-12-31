@@ -2,7 +2,6 @@
 id: mey3xar1
 kind: article
 lang: en
-path: /en/articles/feature/2020/09-15-the-legends-of-zendikar-rising
 title: The Legends of Zendikar Rising
 published: '2020-09-15'
 column_slug: feature

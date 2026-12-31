@@ -2,7 +2,6 @@
 id: 0k0jhq8y
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-08-grand-prix-boston-worcester-2012-trials
 title: Grand Prix Boston-Worcester 2012 Trials
 published: '2012-06-08'
 column_slug: feature

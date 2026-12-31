@@ -2,7 +2,6 @@
 id: b0xcxj1w
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/02-14-fight-club-part-2
 title: Fight Club, Part 2
 published: '2011-02-14'
 column_slug: makingmagic

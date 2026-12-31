@@ -2,7 +2,6 @@
 id: er2wx0eh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-quarterfinals-2
 title: 'Quarterfinals:'
 published: '2003-12-14'
 column_slug: event-coverage

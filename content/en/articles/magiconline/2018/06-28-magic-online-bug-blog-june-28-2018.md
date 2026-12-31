@@ -2,7 +2,6 @@
 id: gbfmfwzp
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/06-28-magic-online-bug-blog-june-28-2018
 title: Magic Online Bug Blog June 28, 2018
 published: '2018-06-28'
 column_slug: magiconline

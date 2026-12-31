@@ -2,7 +2,6 @@
 id: jsr8kcbb
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/quarterfinals-stefano-fiore-vs-julien-nuijten
 title: 'Quarterfinals: Stefano Fiore vs. Julien Nuijten'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: v36nn7p6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/doughertys-gambit
 title: Dougherty's Gambit
 published: null
 column_slug: event-coverage

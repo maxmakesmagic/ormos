@@ -2,7 +2,6 @@
 id: pkvf0gy8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-15-grand-prix-houston-round-8-standings
 title: Grand Prix Houston Round 8 Standings
 published: '2013-06-15'
 column_slug: event-coverage

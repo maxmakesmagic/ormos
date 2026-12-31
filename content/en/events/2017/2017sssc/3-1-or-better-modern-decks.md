@@ -2,7 +2,6 @@
 id: dg2a8ma6
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/3-1-or-better-modern-decks
 title: 3-1 or Better Modern Decks
 published: '2017-01-08'
 column_slug: null

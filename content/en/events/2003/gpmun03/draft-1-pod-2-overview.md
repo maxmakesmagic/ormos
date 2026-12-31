@@ -2,7 +2,6 @@
 id: 3hp6j5sh
 kind: event
 lang: en
-path: /en/events/2003/gpmun03/draft-1-pod-2-overview
 title: Draft 1 Pod 2 Overview
 published: null
 column_slug: null

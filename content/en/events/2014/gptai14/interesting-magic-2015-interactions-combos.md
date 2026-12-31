@@ -2,7 +2,6 @@
 id: qb0567mb
 kind: event
 lang: en
-path: /en/events/2014/gptai14/interesting-magic-2015-interactions-combos
 title: Interesting Magic 2015 Interactions & Combos
 published: '2014-07-26'
 column_slug: null

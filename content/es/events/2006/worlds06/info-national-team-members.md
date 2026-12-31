@@ -2,7 +2,6 @@
 id: mg6hng0v
 kind: event
 lang: es
-path: /es/events/2006/worlds06/info-national-team-members
 title: 'Info: National Team Members'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pg7mat1e
 kind: event
 lang: en
-path: /en/events/2021/pauper-constructed-league-2016-11-21/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-11-21'
 column_slug: null

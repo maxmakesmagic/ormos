@@ -2,7 +2,6 @@
 id: 7rzbt38r
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-08-wallpaper-of-the-week-genju-of-the-falls
 title: 'Wallpaper of the Week: Genju of the Falls'
 published: '2005-04-08'
 column_slug: arcana

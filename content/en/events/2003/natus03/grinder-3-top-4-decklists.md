@@ -2,7 +2,6 @@
 id: csq9xb77
 kind: event
 lang: en
-path: /en/events/2003/natus03/grinder-3-top-4-decklists
 title: Grinder 3 Top 4 Decklists
 published: null
 column_slug: null

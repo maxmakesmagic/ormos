@@ -2,7 +2,6 @@
 id: h60s11jq
 kind: event
 lang: zh
-path: /zh/articles/event-coverage/2000/01-01-v-s-groenhof-jan-pieter-2
 title: 第十二局焦点对战 郭子敬（台湾）v.s. Groenhof, Jan Pieter（挪威）
 published: '2000-01-01'
 column_slug: event-coverage

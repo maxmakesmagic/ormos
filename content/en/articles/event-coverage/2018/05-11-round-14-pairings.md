@@ -2,7 +2,6 @@
 id: 5a2ztvf3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-11-round-14-pairings
 title: Round 14 Pairings
 published: '2018-05-11'
 column_slug: event-coverage

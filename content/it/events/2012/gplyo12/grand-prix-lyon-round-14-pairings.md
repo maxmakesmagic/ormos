@@ -2,7 +2,6 @@
 id: szs0pfa5
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-14-pairings
 title: Grand Prix Lyon Round 14 Pairings
 published: '2012-11-04'
 column_slug: null

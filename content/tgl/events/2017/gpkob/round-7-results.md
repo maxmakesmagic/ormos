@@ -2,7 +2,6 @@
 id: jfntz18g
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-05-27'
 column_slug: null

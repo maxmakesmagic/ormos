@@ -2,7 +2,6 @@
 id: 5r6qwr8a
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-03-timmy-johnny-and-spike-revisited
 title: Timmy, Johnny, and Spike Revisited
 published: '2013-12-03'
 column_slug: makingmagic

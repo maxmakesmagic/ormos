@@ -2,7 +2,6 @@
 id: g3fa28sm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-15-pairings
 title: Round 15 Pairings
 published: '2003-02-23'
 column_slug: event-coverage

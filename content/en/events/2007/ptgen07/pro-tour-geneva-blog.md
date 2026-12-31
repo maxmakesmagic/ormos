@@ -2,7 +2,6 @@
 id: at39h7hh
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/pro-tour-geneva-blog
 title: Pro Tour Geneva Blog
 published: null
 column_slug: null

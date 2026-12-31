@@ -2,7 +2,6 @@
 id: kn964x1c
 kind: event
 lang: es
-path: /es/events/2005/worlds05/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

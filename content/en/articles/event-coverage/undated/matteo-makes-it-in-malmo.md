@@ -2,7 +2,6 @@
 id: 8k65pv7d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/matteo-makes-it-in-malmo
 title: Matteo Makes It in Malmo
 published: null
 column_slug: event-coverage

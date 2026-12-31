@@ -2,7 +2,6 @@
 id: r5w70w1g
 kind: event
 lang: nl
-path: /nl/events/2002/gpcle02/round-7-pairings-2
 title: Round 7 Pairings
 published: null
 column_slug: null

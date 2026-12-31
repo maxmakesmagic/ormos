@@ -2,7 +2,6 @@
 id: j2nqabxc
 kind: story
 lang: en
-path: /story/planeswalkers/sarkhan-vol
 title: SARKHAN VOL
 published: null
 authors: []

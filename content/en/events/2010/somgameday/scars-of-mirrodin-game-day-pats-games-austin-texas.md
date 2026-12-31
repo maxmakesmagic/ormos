@@ -2,7 +2,6 @@
 id: gv60t00k
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-pats-games-austin-texas
 title: 'Scars of Mirrodin Game Day: Pat''s Games, Austin, Texas'
 published: null
 column_slug: null

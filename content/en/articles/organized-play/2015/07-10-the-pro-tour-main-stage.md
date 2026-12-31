@@ -2,7 +2,6 @@
 id: jaa0616r
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/07-10-the-pro-tour-main-stage
 title: The Pro Tour Main Stage
 published: '2015-07-10'
 column_slug: organized-play

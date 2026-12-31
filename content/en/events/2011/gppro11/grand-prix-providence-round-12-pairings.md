@@ -2,7 +2,6 @@
 id: dbf83fdm
 kind: event
 lang: en
-path: /en/events/2011/gppro11/grand-prix-providence-round-12-pairings
 title: Grand Prix Providence Round 12 Pairings
 published: '2011-05-29'
 column_slug: null

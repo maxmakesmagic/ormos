@@ -2,7 +2,6 @@
 id: v3f0za7m
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-3-white-pairings
 title: ROUND 3 WHITE PAIRINGS
 published: '2014-11-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0n2zn9y7
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-18-eighth-edition-rollout-portal-second-age
 title: Eighth Edition Rollout - Portal Second Age
 published: '2003-06-18'
 column_slug: eighthedition

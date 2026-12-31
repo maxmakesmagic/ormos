@@ -2,7 +2,6 @@
 id: sdj9sqt4
 kind: article
 lang: en
-path: /en/articles/feature/2007/04-16-future-sight-prerelease-primer
 title: Future Sight Prerelease Primer
 published: '2007-04-16'
 column_slug: feature

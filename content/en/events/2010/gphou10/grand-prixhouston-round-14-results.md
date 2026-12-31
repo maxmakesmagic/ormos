@@ -2,7 +2,6 @@
 id: gew2z4kw
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-14-results
 title: 'Grand Prix–Houston: Round 14 Results'
 published: '2010-04-03'
 column_slug: null

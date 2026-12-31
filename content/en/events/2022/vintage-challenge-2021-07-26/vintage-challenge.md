@@ -2,7 +2,6 @@
 id: 8pvm8539
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2021-07-26/vintage-challenge
 title: Vintage Challenge
 published: '2021-07-26'
 column_slug: null

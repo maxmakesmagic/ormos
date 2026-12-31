@@ -2,7 +2,6 @@
 id: 5fgradgp
 kind: event
 lang: en
-path: /en/events/2011/gpbri11/neeman-stays-on-top-in-australia
 title: Neeman Stays on Top in Australia
 published: '2011-10-16'
 column_slug: null

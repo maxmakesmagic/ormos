@@ -2,7 +2,6 @@
 id: 0yex9fjj
 kind: article
 lang: en
-path: /en/articles/feature/undated/finals-losers-bracket-feature-match-aaron-forsythe-vs-mike-turian
 title: Finals (Loser's Bracket) Feature Match - Aaron Forsythe vs. Mike Turian
 published: null
 column_slug: feature

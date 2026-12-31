@@ -2,7 +2,6 @@
 id: qzvp50ra
 kind: event
 lang: en
-path: /en/events/2007/gpstu07/shuhei-takes-early-lead
 title: Shuhei Takes Early Lead
 published: null
 column_slug: null

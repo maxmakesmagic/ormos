@@ -2,7 +2,6 @@
 id: 0m1n6fc2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-15-round-8-terry-tsang-vs-gab-tsang
 title: 'Round 8: Terry Tsang vs. Gab Tsang'
 published: '2002-06-15'
 column_slug: event-coverage

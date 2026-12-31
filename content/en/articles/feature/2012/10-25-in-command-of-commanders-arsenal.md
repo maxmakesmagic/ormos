@@ -2,7 +2,6 @@
 id: epdrtqka
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-25-in-command-of-commanders-arsenal
 title: In Command of Commander's Arsenal
 published: '2012-10-25'
 column_slug: feature

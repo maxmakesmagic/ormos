@@ -2,7 +2,6 @@
 id: m8m1kgmt
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2005/08-06-round-11-standings
 title: Round 11 Standings
 published: '2005-08-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g9958tt9
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-australian-nationals-2000-top-8-standard-decklists
 title: Australian Nationals 2000 - Top 8 Standard Decklists
 published: '2000-01-01'
 column_slug: feature

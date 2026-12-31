@@ -2,7 +2,6 @@
 id: vbpk8d62
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-03-round-1-results
 title: Round 1 Results
 published: '2003-10-03'
 column_slug: event-coverage

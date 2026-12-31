@@ -2,7 +2,6 @@
 id: 2m1fha0h
 kind: event
 lang: de
-path: /de/events/2004/ptams04/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

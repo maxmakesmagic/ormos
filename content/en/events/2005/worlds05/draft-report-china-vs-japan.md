@@ -2,7 +2,6 @@
 id: w2kvaaq3
 kind: event
 lang: en
-path: /en/events/2005/worlds05/draft-report-china-vs-japan
 title: 'Draft Report: China vs. Japan'
 published: null
 column_slug: null

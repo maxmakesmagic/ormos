@@ -2,7 +2,6 @@
 id: 5bncprah
 kind: event
 lang: en
-path: /en/events/2010/mtgoccup10/photo-essay-out-and-about-at-the-community-cup
 title: 'Photo Essay: Out and About at the Community Cup'
 published: '2010-06-11'
 column_slug: null

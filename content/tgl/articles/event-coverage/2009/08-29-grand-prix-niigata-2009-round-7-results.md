@@ -2,7 +2,6 @@
 id: fvbwn970
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2009/08-29-grand-prix-niigata-2009-round-7-results
 title: 'Grand Prix Niigata 2009: Round 7 Results'
 published: '2009-08-29'
 column_slug: event-coverage

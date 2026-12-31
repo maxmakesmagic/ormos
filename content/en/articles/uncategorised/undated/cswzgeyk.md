@@ -2,7 +2,6 @@
 id: cswzgeyk
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/cswzgeyk
 title: 贝理贝之翼
 published: null
 column_slug: uncategorised

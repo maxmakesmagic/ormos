@@ -2,7 +2,6 @@
 id: 3hg3j6mv
 kind: event
 lang: en
-path: /en/events/2008/hollywood08ptq/pro-tourhollywood-qualifying-season-top-8-decklists-8
 title: 'Pro Tour–Hollywood Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: aj0xbhh2
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-video-deck-tech-monoblue-control-with-jacob-van-lunen
 title: '2008 Worlds Video Deck Tech: Monoblue Control with Jacob Van Lunen'
 published: null
 column_slug: null

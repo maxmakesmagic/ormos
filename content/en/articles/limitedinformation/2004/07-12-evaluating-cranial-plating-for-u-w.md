@@ -2,7 +2,6 @@
 id: k1ehryxp
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/07-12-evaluating-cranial-plating-for-u-w
 title: Evaluating Cranial Plating for U/W
 published: '2004-07-12'
 column_slug: limitedinformation

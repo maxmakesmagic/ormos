@@ -2,7 +2,6 @@
 id: n5ebd9d5
 kind: event
 lang: de
-path: /de/events/2010/ptsj10/pro-toursan-juan-round-10-pairings
 title: Pro Tour–San Juan Round 10 Pairings
 published: '2010-05-28'
 column_slug: null

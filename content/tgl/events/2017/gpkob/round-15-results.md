@@ -2,7 +2,6 @@
 id: 3zzy3v4d
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-05-28'
 column_slug: null

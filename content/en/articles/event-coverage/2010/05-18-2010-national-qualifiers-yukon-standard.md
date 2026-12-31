@@ -2,7 +2,6 @@
 id: smrgbq5v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-18-2010-national-qualifiers-yukon-standard
 title: '2010 National Qualifiers: Yukon, Standard'
 published: '2010-05-18'
 column_slug: event-coverage

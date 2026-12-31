@@ -2,7 +2,6 @@
 id: ecpshyk9
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/top-8-profile-sylvain-lauriol
 title: 'Top 8 Profile: Sylvain Lauriol'
 published: null
 column_slug: null

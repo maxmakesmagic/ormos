@@ -2,7 +2,6 @@
 id: rymxjkpj
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-12-grand-prix-taipei-2014-event-information
 title: Grand Prix Taipei 2014 Event Information
 published: '2014-05-12'
 column_slug: feature

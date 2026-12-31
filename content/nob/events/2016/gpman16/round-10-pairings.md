@@ -2,7 +2,6 @@
 id: zs6am2yc
 kind: event
 lang: nob
-path: /nob/events/2016/gpman16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-05-29'
 column_slug: null

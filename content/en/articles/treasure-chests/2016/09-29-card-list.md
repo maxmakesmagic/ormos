@@ -2,7 +2,6 @@
 id: ep2rsagh
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2016/09-29-card-list
 title: 'Magic Online Treasure Chests: September 29, 2016'
 column_slug: treasure-chests
 column: Treasure Chests

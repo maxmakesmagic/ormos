@@ -2,7 +2,6 @@
 id: gf37fhcq
 kind: event
 lang: en
-path: /en/events/2008/gpphi08/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

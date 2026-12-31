@@ -2,7 +2,6 @@
 id: kc53estt
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2021-06-27/pioneer-challenge-2
 title: Pioneer Challenge
 published: '2021-06-27'
 column_slug: null

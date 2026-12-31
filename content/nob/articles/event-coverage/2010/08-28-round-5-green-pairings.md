@@ -2,7 +2,6 @@
 id: r0eybb35
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/08-28-round-5-green-pairings
 title: Round 5 Green Pairings
 published: '2010-08-28'
 column_slug: event-coverage

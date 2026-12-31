@@ -2,7 +2,6 @@
 id: bghrq9tp
 kind: article
 lang: en
-path: /en/articles/arcana/2010/09-24-wallpaper-of-the-week-sunpetal-grove
 title: 'Wallpaper of the Week: Sunpetal Grove'
 published: '2010-09-24'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 7b9aec96
 kind: article
 lang: en
-path: /en/articles/duelist-features/1999/36-a-peek-into-the-future
 title: A Peek into the Future
 published: '1999'
 column_slug: duelist-features

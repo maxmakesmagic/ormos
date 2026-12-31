@@ -2,7 +2,6 @@
 id: ffjrxrh9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-round-16-takashi-ishihara-vs-masahiko-morita
 title: 'Round 16: Takashi Ishihara vs. Masahiko Morita'
 published: '2003-08-23'
 column_slug: event-coverage

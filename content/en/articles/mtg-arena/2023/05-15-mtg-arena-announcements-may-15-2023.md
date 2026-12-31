@@ -2,7 +2,6 @@
 id: vkqw7hh1
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/05-15-mtg-arena-announcements-may-15-2023
 title: MTG Arena Announcements – May 15, 2023
 published: '2023-05-15'
 column_slug: mtg-arena

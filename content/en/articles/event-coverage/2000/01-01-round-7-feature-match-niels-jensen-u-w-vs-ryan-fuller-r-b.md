@@ -2,7 +2,6 @@
 id: 5ay7151x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-feature-match-niels-jensen-u-w-vs-ryan-fuller-r-b
 title: 'Round 7 Feature Match: Niels Jensen (U/W) vs. Ryan Fuller (R/B)'
 published: '2000-01-01'
 column_slug: event-coverage

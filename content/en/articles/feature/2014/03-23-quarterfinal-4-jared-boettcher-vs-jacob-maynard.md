@@ -2,7 +2,6 @@
 id: zjybm0qk
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-23-quarterfinal-4-jared-boettcher-vs-jacob-maynard
 title: QUARTERFINAL 4 - JARED BOETTCHER VS. JACOB MAYNARD
 published: '2014-03-23'
 column_slug: feature

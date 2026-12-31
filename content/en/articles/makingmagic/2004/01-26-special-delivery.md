@@ -2,7 +2,6 @@
 id: h17dzygh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/01-26-special-delivery
 title: Special Delivery
 published: '2004-01-26'
 column_slug: makingmagic

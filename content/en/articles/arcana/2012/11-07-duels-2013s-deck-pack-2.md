@@ -2,7 +2,6 @@
 id: ntbzts3j
 kind: article
 lang: en
-path: /en/articles/arcana/2012/11-07-duels-2013s-deck-pack-2
 title: Duels 2013's Deck Pack
 published: '2012-11-07'
 column_slug: arcana

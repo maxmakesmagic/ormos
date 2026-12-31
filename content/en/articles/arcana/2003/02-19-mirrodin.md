@@ -2,7 +2,6 @@
 id: aysmqvxs
 kind: article
 lang: en
-path: /en/articles/arcana/2003/02-19-mirrodin
 title: Mirrodin
 published: '2003-02-19'
 column_slug: arcana

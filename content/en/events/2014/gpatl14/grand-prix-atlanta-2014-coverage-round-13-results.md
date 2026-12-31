@@ -2,7 +2,6 @@
 id: apn6k5d2
 kind: event
 lang: en
-path: /en/events/2014/gpatl14/grand-prix-atlanta-2014-coverage-round-13-results
 title: Grand Prix Atlanta 2014 Coverage Round 13 Results
 published: '2014-05-25'
 column_slug: null

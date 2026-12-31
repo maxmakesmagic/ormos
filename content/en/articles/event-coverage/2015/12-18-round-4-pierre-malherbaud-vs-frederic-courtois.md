@@ -2,7 +2,6 @@
 id: 39qb461r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-4-pierre-malherbaud-vs-frederic-courtois
 title: 'Round 4: Pierre Malherbaud vs. Frédéric Courtois'
 published: '2015-12-18'
 column_slug: event-coverage

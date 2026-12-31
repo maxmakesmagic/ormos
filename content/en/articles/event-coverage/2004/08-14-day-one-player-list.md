@@ -2,7 +2,6 @@
 id: wbbgr9d2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-14-day-one-player-list
 title: 'Day One: Player List'
 published: '2004-08-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6gk13x7t
 kind: event
 lang: nl
-path: /nl/events/2002/gpla02/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

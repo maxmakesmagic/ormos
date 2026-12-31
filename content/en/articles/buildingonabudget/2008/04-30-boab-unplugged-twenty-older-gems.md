@@ -2,7 +2,6 @@
 id: 53qeddzx
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/04-30-boab-unplugged-twenty-older-gems
 title: 'BoaB Unplugged: Twenty Older Gems'
 published: '2008-04-30'
 column_slug: buildingonabudget

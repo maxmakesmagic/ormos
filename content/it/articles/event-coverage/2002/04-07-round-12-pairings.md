@@ -2,7 +2,6 @@
 id: 1w5amjzm
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/04-07-round-12-pairings
 title: Round 12 Pairings
 published: '2002-04-07'
 column_slug: event-coverage

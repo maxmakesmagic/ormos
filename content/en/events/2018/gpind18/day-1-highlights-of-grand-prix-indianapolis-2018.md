@@ -2,7 +2,6 @@
 id: we93xjzj
 kind: event
 lang: en
-path: /en/events/2018/gpind18/day-1-highlights-of-grand-prix-indianapolis-2018
 title: Day 1 Highlights of Grand Prix Indianapolis 2018
 published: '2018-01-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ghndnhws
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/11-10-grand-prix-valencia-2013-round-15-pairings
 title: Grand Prix Valencia 2013 Round 15 Pairings
 published: '2013-11-10'
 column_slug: event-coverage

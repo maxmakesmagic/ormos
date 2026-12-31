@@ -2,7 +2,6 @@
 id: zhk8xgmx
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/07-29-casual-casualties
 title: Casual Casualties
 published: '2008-07-29'
 column_slug: seriousfun

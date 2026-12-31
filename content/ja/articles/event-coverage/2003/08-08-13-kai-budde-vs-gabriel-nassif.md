@@ -2,7 +2,6 @@
 id: tery7jdy
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-08-13-kai-budde-vs-gabriel-nassif
 title: 'ラウンド 13: Kai Budde vs. Gabriel Nassif'
 published: '2003-08-08'
 column_slug: event-coverage

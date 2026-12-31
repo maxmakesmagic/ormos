@@ -2,7 +2,6 @@
 id: xtqc0vym
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-12-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ae0frbt1
 kind: article
 lang: en
-path: /en/articles/feature/2006/08-07-2006-south-african-nationals
 title: 2006 South African Nationals
 published: '2006-08-07'
 column_slug: feature

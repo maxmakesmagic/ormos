@@ -2,7 +2,6 @@
 id: qgbhdpgv
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/is-there-a-best-deck-in-standard
 title: Is There A Best Deck In Standard?
 published: '2015-02-21'
 column_slug: null

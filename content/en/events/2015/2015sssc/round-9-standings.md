@@ -2,7 +2,6 @@
 id: xn5att2v
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-01-25'
 column_slug: null

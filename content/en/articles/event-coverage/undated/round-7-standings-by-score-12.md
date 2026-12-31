@@ -2,7 +2,6 @@
 id: s68pfrfq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-standings-by-score-12
 title: Round 7 Standings (by Score)
 published: null
 column_slug: event-coverage

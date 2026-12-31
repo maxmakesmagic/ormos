@@ -2,7 +2,6 @@
 id: hy48wc6e
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/07-16-return-of-the-flyin-lion
 title: Return of the Flyin' Lion
 published: '2013-07-16'
 column_slug: seriousfun

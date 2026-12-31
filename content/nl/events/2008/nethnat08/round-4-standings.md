@@ -2,7 +2,6 @@
 id: vp233ayt
 kind: event
 lang: nl
-path: /nl/events/2008/nethnat08/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

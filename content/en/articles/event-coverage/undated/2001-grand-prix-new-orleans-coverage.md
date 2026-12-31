@@ -2,7 +2,6 @@
 id: 96parxzw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-grand-prix-new-orleans-coverage
 title: 2001 Grand Prix New Orleans Coverage
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yjdz0c64
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-25-round-13-kazuya-mikawa-vs-akira-asahara
 title: 'Round 13: Kazuya Mikawa vs. Akira Asahara'
 published: '2003-01-25'
 column_slug: event-coverage

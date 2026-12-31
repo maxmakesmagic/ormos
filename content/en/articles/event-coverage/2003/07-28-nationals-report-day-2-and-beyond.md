@@ -2,7 +2,6 @@
 id: 5e68fqfm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-28-nationals-report-day-2-and-beyond
 title: 'Nationals Report: Day 2 and Beyond'
 published: '2003-07-28'
 column_slug: event-coverage

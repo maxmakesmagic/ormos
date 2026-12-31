@@ -2,7 +2,6 @@
 id: ghcfd8vt
 kind: event
 lang: uzb
-path: /uzb/articles/event-coverage/2014/06-14-grand-prix-moscow-2014-coverage-round-3-pairings
 title: Grand Prix Moscow 2014 Coverage Round 3 Pairings
 published: '2014-06-14'
 column_slug: event-coverage

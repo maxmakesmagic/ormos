@@ -2,7 +2,6 @@
 id: h57kk9rk
 kind: event
 lang: en
-path: /en/events/2015/modern-festival-prelim-2015-07-02/modern-festival-prelim
 title: Modern Festival Prelim
 published: '2015-07-02'
 column_slug: null

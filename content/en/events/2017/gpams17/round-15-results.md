@@ -2,7 +2,6 @@
 id: 2gspck1n
 kind: event
 lang: en
-path: /en/events/2017/gpams17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-06-04'
 column_slug: null

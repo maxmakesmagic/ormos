@@ -2,7 +2,6 @@
 id: vkw73r88
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-2-pairings-blue-bracket
 title: Round 2 Pairings (Blue Bracket)
 published: null
 column_slug: null

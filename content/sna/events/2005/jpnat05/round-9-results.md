@@ -2,7 +2,6 @@
 id: 9edn8kgs
 kind: event
 lang: sna
-path: /sna/events/2005/jpnat05/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

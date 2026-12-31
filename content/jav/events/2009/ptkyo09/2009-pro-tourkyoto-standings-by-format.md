@@ -2,7 +2,6 @@
 id: w50cks8y
 kind: event
 lang: jav
-path: /jav/events/2009/ptkyo09/2009-pro-tourkyoto-standings-by-format
 title: '2009 Pro Tour–Kyoto: Standings by Format'
 published: '2009-03-01'
 column_slug: null

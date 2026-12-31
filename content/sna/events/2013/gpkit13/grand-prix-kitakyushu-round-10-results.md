@@ -2,7 +2,6 @@
 id: a0rracwb
 kind: event
 lang: sna
-path: /sna/events/2013/gpkit13/grand-prix-kitakyushu-round-10-results
 title: Grand Prix Kitakyushu Round 10 Results
 published: '2013-08-25'
 column_slug: null

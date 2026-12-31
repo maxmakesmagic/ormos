@@ -2,7 +2,6 @@
 id: v0xvvhnh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-31-grand-prix-bochum-round-15-results
 title: 'Grand-Prix Bochum: Round 15 Results'
 published: '2010-10-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 15byda32
 kind: event
 lang: it
-path: /it/events/2004/ptsd04/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

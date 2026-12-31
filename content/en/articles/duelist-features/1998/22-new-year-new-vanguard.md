@@ -2,7 +2,6 @@
 id: 22331c2c
 kind: article
 lang: en
-path: /en/articles/duelist-features/1998/22-new-year-new-vanguard
 title: New Year, New Vanguard
 published: '1998'
 column_slug: duelist-features

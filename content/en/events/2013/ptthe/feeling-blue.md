@@ -2,7 +2,6 @@
 id: 1gyj67j9
 kind: event
 lang: en
-path: /en/events/2013/ptthe/feeling-blue
 title: Feeling Blue
 published: '2013-10-11'
 column_slug: null

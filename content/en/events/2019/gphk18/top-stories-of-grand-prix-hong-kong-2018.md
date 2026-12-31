@@ -2,7 +2,6 @@
 id: 7scc6erk
 kind: event
 lang: en
-path: /en/events/2019/gphk18/top-stories-of-grand-prix-hong-kong-2018
 title: Top Stories of Grand Prix Hong Kong 2018
 published: '2018-09-16'
 column_slug: null

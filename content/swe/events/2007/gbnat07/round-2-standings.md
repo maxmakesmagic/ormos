@@ -2,7 +2,6 @@
 id: esvbsq0p
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

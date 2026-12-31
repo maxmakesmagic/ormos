@@ -2,7 +2,6 @@
 id: wgh9gnbs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-2008-worlds-blog-day-3
 title: '2008 Worlds Blog: Day 3'
 published: '2008-12-13'
 column_slug: event-coverage

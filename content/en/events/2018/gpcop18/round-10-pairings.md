@@ -2,7 +2,6 @@
 id: tm8mcyda
 kind: event
 lang: en
-path: /en/events/2018/gpcop18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-06-07'
 column_slug: null

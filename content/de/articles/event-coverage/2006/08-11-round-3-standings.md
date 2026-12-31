@@ -2,7 +2,6 @@
 id: amtee00s
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-11-round-3-standings
 title: Round 3 Standings
 published: '2006-08-11'
 column_slug: event-coverage

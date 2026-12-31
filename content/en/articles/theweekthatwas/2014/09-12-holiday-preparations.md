@@ -2,7 +2,6 @@
 id: 4m3r9evp
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/09-12-holiday-preparations
 title: Holiday Preparations
 published: '2014-09-12'
 column_slug: theweekthatwas

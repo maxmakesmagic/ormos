@@ -2,7 +2,6 @@
 id: m9jm5z3s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/09-09-round-12-standings
 title: Round 12 Standings
 published: '2007-09-09'
 column_slug: event-coverage

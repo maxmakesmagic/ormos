@@ -2,7 +2,6 @@
 id: 3t0z5d0q
 kind: event
 lang: en
-path: /en/events/2018/gpbru18/top-stories-of-gp-brussels-2018
 title: Top Stories of GP Brussels 2018
 published: '2018-08-12'
 column_slug: null

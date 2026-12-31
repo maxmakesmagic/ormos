@@ -2,7 +2,6 @@
 id: s9wgxp3q
 kind: event
 lang: en
-path: /en/events/2009/aunat09/round-6-pairings
 title: Round 6 Pairings
 published: '2009-07-17'
 column_slug: null

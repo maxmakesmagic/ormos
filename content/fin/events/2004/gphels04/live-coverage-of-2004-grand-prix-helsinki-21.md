@@ -2,7 +2,6 @@
 id: 5f5s47d5
 kind: event
 lang: fin
-path: /fin/events/2004/gphels04/live-coverage-of-2004-grand-prix-helsinki-21
 title: Live Coverage of 2004 Grand Prix Helsinki
 published: null
 column_slug: null

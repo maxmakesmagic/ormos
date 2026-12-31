@@ -2,7 +2,6 @@
 id: ysb7w1hw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-tsuyoshi-douyama-vs-masahiko-morita
 title: 'Round 12: Tsuyoshi Douyama vs. Masahiko Morita'
 published: '2000-01-01'
 column_slug: event-coverage

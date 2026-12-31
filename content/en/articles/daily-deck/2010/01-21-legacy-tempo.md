@@ -2,7 +2,6 @@
 id: 6ak46df8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/01-21-legacy-tempo
 title: Legacy Tempo
 published: '2010-01-21'
 column_slug: daily-deck

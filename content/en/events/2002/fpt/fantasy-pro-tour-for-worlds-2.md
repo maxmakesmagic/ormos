@@ -2,7 +2,6 @@
 id: tvh4ajhq
 kind: event
 lang: en
-path: /en/events/2002/fpt/fantasy-pro-tour-for-worlds-2
 title: Fantasy Pro Tour for Worlds
 published: '2002-08-08'
 column_slug: null

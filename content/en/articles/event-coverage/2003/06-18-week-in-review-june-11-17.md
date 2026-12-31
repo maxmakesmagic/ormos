@@ -2,7 +2,6 @@
 id: xf48zdw0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-18-week-in-review-june-11-17
 title: 'Week in Review: June 11-17'
 published: '2003-06-18'
 column_slug: event-coverage

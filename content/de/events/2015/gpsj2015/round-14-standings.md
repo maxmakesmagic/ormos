@@ -2,7 +2,6 @@
 id: xv7xc9za
 kind: event
 lang: de
-path: /de/events/2015/gpsj2015/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-02-01'
 column_slug: null

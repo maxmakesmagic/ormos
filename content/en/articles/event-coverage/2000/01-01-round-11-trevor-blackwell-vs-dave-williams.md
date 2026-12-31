@@ -2,7 +2,6 @@
 id: 9gb4zvzj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-trevor-blackwell-vs-dave-williams
 title: 'Round 11: Trevor Blackwell vs. Dave Williams'
 published: '2000-01-01'
 column_slug: event-coverage

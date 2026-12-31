@@ -2,7 +2,6 @@
 id: 5875dba3
 kind: article
 lang: en
-path: /en/articles/duelist-in-the-cards/1998/30-how-low-can-you-go-taking-necropotence-to-the-limit
 title: How Low Can You Go? Taking Necropotence to the Limit
 published: '1998'
 column_slug: duelist-in-the-cards

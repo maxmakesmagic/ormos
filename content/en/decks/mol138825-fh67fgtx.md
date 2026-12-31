@@ -2,7 +2,6 @@
 id: fh67fgtx
 kind: deck
 lang: en
-path: /en/decks/mol138825-fh67fgtx
 title: Magic Online Premier Event Top 8 Decklists (mol138825)
 published: null
 event_code: null

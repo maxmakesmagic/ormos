@@ -2,7 +2,6 @@
 id: dmgg1p43
 kind: event
 lang: en
-path: /en/events/2007/valencia07-artists/pro-tourvalencia-2007-artists
 title: Pro Tour–Valencia 2007 Artists
 published: null
 column_slug: null

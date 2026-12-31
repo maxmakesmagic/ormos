@@ -2,7 +2,6 @@
 id: 4eathhq4
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/05-12-m-files-amonkhet-part-2
 title: 'M-Files: Amonkhet, Part 2'
 published: '2017-05-12'
 column_slug: latestdevelopments

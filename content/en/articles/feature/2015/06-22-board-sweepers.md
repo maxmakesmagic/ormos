@@ -2,7 +2,6 @@
 id: n30stc1y
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-22-board-sweepers
 title: Board Sweepers
 published: '2015-06-22'
 column_slug: feature

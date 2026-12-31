@@ -2,7 +2,6 @@
 id: atktad4t
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-09-30'
 column_slug: null

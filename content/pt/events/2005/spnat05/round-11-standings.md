@@ -2,7 +2,6 @@
 id: xhnvfhp5
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

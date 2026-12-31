@@ -2,7 +2,6 @@
 id: 23n1yfgy
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-6-standings-green
 title: Grand Prix Lisbon 05 - Round 6 Standings (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4ab5sh6e
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/01-14-grand-prix-orlando-round-6-results
 title: Grand Prix Orlando Round 6 Results
 published: '2012-01-14'
 column_slug: event-coverage

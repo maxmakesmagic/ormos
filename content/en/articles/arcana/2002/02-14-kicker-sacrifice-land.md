@@ -2,7 +2,6 @@
 id: afmvm8a4
 kind: article
 lang: en
-path: /en/articles/arcana/2002/02-14-kicker-sacrifice-land
 title: Kicker - sacrifice land
 published: '2002-02-14'
 column_slug: arcana

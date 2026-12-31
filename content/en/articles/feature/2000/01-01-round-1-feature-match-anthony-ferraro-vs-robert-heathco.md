@@ -2,7 +2,6 @@
 id: 9vnww0th
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-1-feature-match-anthony-ferraro-vs-robert-heathco
 title: Round 1 Feature Match - Anthony Ferraro vs. Robert Heathco
 published: '2000-01-01'
 column_slug: feature

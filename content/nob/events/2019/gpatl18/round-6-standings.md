@@ -2,7 +2,6 @@
 id: 5qpky2e6
 kind: event
 lang: nob
-path: /nob/events/2019/gpatl18/round-6-standings
 title: Round 6 Standings
 published: '2018-10-31'
 column_slug: null

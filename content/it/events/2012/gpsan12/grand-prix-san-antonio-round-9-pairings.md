@@ -2,7 +2,6 @@
 id: c6dzj05r
 kind: event
 lang: it
-path: /it/events/2012/gpsan12/grand-prix-san-antonio-round-9-pairings
 title: Grand Prix San Antonio Round 9 Pairings
 published: '2012-11-24'
 column_slug: null

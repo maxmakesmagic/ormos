@@ -2,7 +2,6 @@
 id: h6f41hbc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/03-25-designing-for-orzhov
 title: Designing for Orzhov
 published: '2013-03-25'
 column_slug: makingmagic

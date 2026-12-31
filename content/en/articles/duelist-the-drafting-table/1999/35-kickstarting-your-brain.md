@@ -2,7 +2,6 @@
 id: 3f106fac
 kind: article
 lang: en
-path: /en/articles/duelist-the-drafting-table/1999/35-kickstarting-your-brain
 title: 'Kickstarting Your Brain: How to Overcome Deck Designer''s Block'
 published: '1999'
 column_slug: duelist-the-drafting-table

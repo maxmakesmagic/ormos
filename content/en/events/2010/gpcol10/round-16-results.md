@@ -2,7 +2,6 @@
 id: 11g43pat
 kind: event
 lang: en
-path: /en/events/2010/gpcol10/round-16-results
 title: Round 16 Results
 published: '2010-08-01'
 column_slug: null

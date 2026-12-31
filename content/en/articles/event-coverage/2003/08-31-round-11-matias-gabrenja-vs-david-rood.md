@@ -2,7 +2,6 @@
 id: bqa0sbsg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-round-11-matias-gabrenja-vs-david-rood
 title: 'Round 11: Matias Gabrenja vs. David Rood'
 published: '2003-08-31'
 column_slug: event-coverage

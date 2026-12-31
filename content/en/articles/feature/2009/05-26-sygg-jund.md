@@ -2,7 +2,6 @@
 id: 172773d8
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-26-sygg-jund
 title: Sygg Jund
 published: '2009-05-26'
 column_slug: feature

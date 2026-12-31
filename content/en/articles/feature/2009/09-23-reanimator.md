@@ -2,7 +2,6 @@
 id: f3y49gp2
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-23-reanimator
 title: Reanimator
 published: '2009-09-23'
 column_slug: feature

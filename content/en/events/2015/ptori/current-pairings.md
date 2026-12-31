@@ -2,7 +2,6 @@
 id: wp3pvk8h
 kind: event
 lang: en
-path: /en/events/2015/ptori/current-pairings
 title: CURRENT PAIRINGS
 published: '2015-07-31'
 column_slug: null

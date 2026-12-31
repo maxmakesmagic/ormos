@@ -2,7 +2,6 @@
 id: 8c178918
 kind: story
 lang: en
-path: /story/planeswalkers/teyo-verada
 title: Teyo Verada
 published: null
 authors: []

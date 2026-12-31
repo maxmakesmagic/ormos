@@ -2,7 +2,6 @@
 id: sxy3r1q8
 kind: event
 lang: en
-path: /en/events/2005/gpdetr05/berkowitz-destroys-detroit
 title: Berkowitz Destroys Detroit!
 published: null
 column_slug: null

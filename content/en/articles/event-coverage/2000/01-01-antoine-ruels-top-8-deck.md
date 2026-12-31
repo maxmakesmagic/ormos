@@ -2,7 +2,6 @@
 id: c2a2z2v9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-antoine-ruels-top-8-deck
 title: Antoine Ruel's Top 8 Deck
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jb5htyx4
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/11-19-meet-the-december-twelve
 title: Meet the December Twelve
 published: '2010-11-19'
 column_slug: theweekthatwas

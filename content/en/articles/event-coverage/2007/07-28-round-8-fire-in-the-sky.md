@@ -2,7 +2,6 @@
 id: 989vx7eb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-round-8-fire-in-the-sky
 title: 'Round 8: Fire in the Sky'
 published: '2007-07-28'
 column_slug: event-coverage

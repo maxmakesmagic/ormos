@@ -2,7 +2,6 @@
 id: 8z4x0s4w
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/07-15-magic-online-premier-event-top-8-decklists-9
 title: Magic Online Premier Event Top 8 Decklists
 published: '2009-07-15'
 column_slug: decks-of-the-week

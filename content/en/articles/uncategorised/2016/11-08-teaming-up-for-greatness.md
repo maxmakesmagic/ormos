@@ -2,7 +2,6 @@
 id: 4zy7dsk3
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/11-08-teaming-up-for-greatness
 title: Teaming up for Greatness
 published: '2016-11-08'
 column_slug: uncategorised

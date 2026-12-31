@@ -2,7 +2,6 @@
 id: t4p3sz3t
 kind: event
 lang: en
-path: /en/events/2015/gpsj15/top-5-cards-of-grand-prix-san-jose-2015
 title: Top 5 Cards of Grand Prix San Jose 2015
 published: '2015-02-01'
 column_slug: null

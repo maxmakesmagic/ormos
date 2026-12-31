@@ -2,7 +2,6 @@
 id: c08c6tnm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-round-8-bubble-match-roundup
 title: Round 8 Bubble-Match Roundup
 published: '2014-02-15'
 column_slug: event-coverage

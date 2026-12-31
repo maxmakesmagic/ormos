@@ -2,7 +2,6 @@
 id: 3a0fpwmq
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-12-09'
 column_slug: null

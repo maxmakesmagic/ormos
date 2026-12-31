@@ -2,7 +2,6 @@
 id: 5n3jspaz
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2021-01-24/pioneer-challenge
 title: Pioneer Challenge
 published: '2021-01-24'
 column_slug: null

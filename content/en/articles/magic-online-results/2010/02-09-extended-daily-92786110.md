@@ -2,7 +2,6 @@
 id: sethgdpp
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-09-extended-daily-92786110
 title: 'Extended Daily #92786110'
 published: '2010-02-09'
 column_slug: magic-online-results

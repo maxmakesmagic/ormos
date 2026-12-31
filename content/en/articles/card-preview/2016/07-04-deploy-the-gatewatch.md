@@ -2,7 +2,6 @@
 id: 4p6h9gje
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/07-04-deploy-the-gatewatch
 title: Deploy the Gatewatch
 published: '2016-07-04'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: ype4xwca
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-tiago-chan-vs-kai-budde
 title: 'Round 14: Tiago Chan vs. Kai Budde'
 published: '2000-01-01'
 column_slug: event-coverage

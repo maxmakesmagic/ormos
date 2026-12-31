@@ -2,7 +2,6 @@
 id: 0cfac8y1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-ben-seck-vs-james-white
 title: 'Round 10: Ben Seck vs. James White'
 published: '2000-01-01'
 column_slug: event-coverage

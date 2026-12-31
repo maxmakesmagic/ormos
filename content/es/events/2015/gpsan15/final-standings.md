@@ -2,7 +2,6 @@
 id: 4n057yxh
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/final-standings
 title: FINAL STANDINGS
 published: '2015-09-02'
 column_slug: null

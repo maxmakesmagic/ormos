@@ -2,7 +2,6 @@
 id: cat91q1e
 kind: event
 lang: es
-path: /es/events/2010/gpmad10/grand-prixmadrid-green-playerlist
 title: 'Grand Prix–Madrid: Green Playerlist'
 published: '2010-02-28'
 column_slug: null

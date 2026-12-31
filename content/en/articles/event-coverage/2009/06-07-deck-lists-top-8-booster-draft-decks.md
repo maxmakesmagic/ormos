@@ -2,7 +2,6 @@
 id: wwjydmq6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-07-deck-lists-top-8-booster-draft-decks
 title: 'Deck Lists: Top 8 Booster Draft Decks'
 published: '2009-06-07'
 column_slug: event-coverage

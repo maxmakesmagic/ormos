@@ -2,7 +2,6 @@
 id: 0z6eznfk
 kind: event
 lang: en
-path: /en/events/2018/gpmin18/round-8-results
 title: Round 8 Results
 published: '2018-07-26'
 column_slug: null

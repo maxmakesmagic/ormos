@@ -2,7 +2,6 @@
 id: bnze3fa8
 kind: event
 lang: nob
-path: /nob/events/2016/gpdc16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-03-12'
 column_slug: null

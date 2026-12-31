@@ -2,7 +2,6 @@
 id: 6v75a863
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/11-24-vintage-super-league-play-in-decklists
 title: Vintage Super League Play-In Decklists
 published: '2015-11-24'
 column_slug: magiconline

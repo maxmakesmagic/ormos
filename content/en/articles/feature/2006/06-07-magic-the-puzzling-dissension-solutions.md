@@ -2,7 +2,6 @@
 id: q79yx0z2
 kind: article
 lang: en
-path: /en/articles/feature/2006/06-07-magic-the-puzzling-dissension-solutions
 title: 'Magic: the Puzzling, Dissension Solutions'
 published: '2006-06-07'
 column_slug: feature

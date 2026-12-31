@@ -2,7 +2,6 @@
 id: 5w77wcez
 kind: event
 lang: en
-path: /en/events/2004/itnat04/round-6-results-3
 title: Round 6 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8r1vkgmj
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/11-30-top-5-grand-prix-memories-of-2012
 title: Top 5 Grand Prix Memories of 2012
 published: '2012-11-30'
 column_slug: theweekthatwas

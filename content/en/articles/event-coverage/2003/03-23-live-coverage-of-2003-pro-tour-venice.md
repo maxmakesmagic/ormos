@@ -2,7 +2,6 @@
 id: 1dhhyf56
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-23-live-coverage-of-2003-pro-tour-venice
 title: Live Coverage of 2003 Pro Tour Venice
 published: '2003-03-23'
 column_slug: event-coverage

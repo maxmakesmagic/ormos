@@ -2,7 +2,6 @@
 id: rm71m955
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-10-22'
 column_slug: null

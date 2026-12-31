@@ -2,7 +2,6 @@
 id: 86xe8e0h
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-03-guild-symbols-in-art
 title: Guild Symbols in Art
 published: '2005-10-03'
 column_slug: feature

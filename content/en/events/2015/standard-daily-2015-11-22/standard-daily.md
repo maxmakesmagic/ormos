@@ -2,7 +2,6 @@
 id: r7jjyaez
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-11-22/standard-daily
 title: Standard Daily
 published: '2015-11-22'
 column_slug: null

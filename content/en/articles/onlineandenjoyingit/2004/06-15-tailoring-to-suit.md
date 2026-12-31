@@ -2,7 +2,6 @@
 id: 0thra3jd
 kind: article
 lang: en
-path: /en/articles/onlineandenjoyingit/2004/06-15-tailoring-to-suit
 title: Tailoring to Suit
 published: '2004-06-15'
 column_slug: onlineandenjoyingit

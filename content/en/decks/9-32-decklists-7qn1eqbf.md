@@ -2,7 +2,6 @@
 id: 7qn1eqbf
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-7qn1eqbf
 title: 9-32 DECKLISTS
 published: 2016-05-23
 event_code: null

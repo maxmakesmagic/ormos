@@ -2,7 +2,6 @@
 id: eej5934m
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-15-event-deck
 title: Event Deck
 published: '2013-04-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rk87t9rm
 kind: article
 lang: en
-path: /en/articles/announcements/2022/09-22-the-brothers-war-prerelease-update
 title: The Brothers' War Prerelease Update
 published: '2022-09-22'
 column_slug: announcements

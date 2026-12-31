@@ -2,7 +2,6 @@
 id: bfgdvwzr
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/04-13-round-13-standings
 title: Round 13 Standings
 published: '2003-04-13'
 column_slug: event-coverage

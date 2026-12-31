@@ -2,7 +2,6 @@
 id: b43p5txp
 kind: event
 lang: it
-path: /it/events/2011/ptpar11/pro-tour-paris-round-7-standings
 title: Pro Tour Paris Round 7 Standings
 published: '2011-02-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0g4hbdeq
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/top-8-profile-osyp-lebedowicz
 title: 'Top 8 Profile: Osyp Lebedowicz'
 published: null
 column_slug: null

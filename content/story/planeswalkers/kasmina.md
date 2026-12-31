@@ -2,7 +2,6 @@
 id: 0c9278b4
 kind: story
 lang: en
-path: /story/planeswalkers/kasmina
 title: Kasmina
 published: null
 authors: []

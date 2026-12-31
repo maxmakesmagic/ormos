@@ -2,7 +2,6 @@
 id: vg9hapse
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/03-28-isd-block-constructed-daily-360660212
 title: 'ISD Block Constructed Daily #360660212'
 published: '2012-03-28'
 column_slug: magic-online-results

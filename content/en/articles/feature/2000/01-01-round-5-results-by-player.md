@@ -2,7 +2,6 @@
 id: 0b3fty7p
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-5-results-by-player
 title: Round 5 Results (by Player)
 published: '2000-01-01'
 column_slug: feature

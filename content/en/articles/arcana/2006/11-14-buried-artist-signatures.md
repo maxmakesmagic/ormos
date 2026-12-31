@@ -2,7 +2,6 @@
 id: zy066sty
 kind: article
 lang: en
-path: /en/articles/arcana/2006/11-14-buried-artist-signatures
 title: Buried Artist Signatures
 published: '2006-11-14'
 column_slug: arcana

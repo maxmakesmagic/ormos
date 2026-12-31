@@ -2,7 +2,6 @@
 id: hp15jnac
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-28-trial-winning-decklists
 title: TRIAL WINNING DECKLISTS
 published: '2014-06-28'
 column_slug: uncategorised

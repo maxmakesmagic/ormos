@@ -2,7 +2,6 @@
 id: n4n3xsx8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-23-sealed-deck-patrick-mello
 title: 'Sealed Deck: Patrick Mello'
 published: '2002-03-23'
 column_slug: event-coverage

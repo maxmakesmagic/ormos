@@ -2,7 +2,6 @@
 id: ckwwa8wb
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-22-grand-prix-shizuoka-2013-quick-hits-2
 title: 'GRAND PRIX SHIZUOKA 2013 - QUICK HITS #2'
 published: '2013-12-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gc4z9vbv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-draft-2-feature-alex-shvartsman-united-states
 title: 'Draft 2 Feature: Alex Shvartsman (United States)'
 published: '2015-12-16'
 column_slug: event-coverage

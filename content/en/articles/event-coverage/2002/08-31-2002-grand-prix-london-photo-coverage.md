@@ -2,7 +2,6 @@
 id: 6yj7hjr7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-31-2002-grand-prix-london-photo-coverage
 title: 2002 Grand Prix London Photo Coverage
 published: '2002-08-31'
 column_slug: event-coverage

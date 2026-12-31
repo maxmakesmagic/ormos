@@ -2,7 +2,6 @@
 id: 92mvr7nt
 kind: event
 lang: swe
-path: /swe/events/2013/gpvie13/grand-prix-vienna-2013-round-14-standings
 title: Grand Prix Vienna 2013 Round 14 Standings
 published: '2013-12-01'
 column_slug: null

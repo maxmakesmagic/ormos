@@ -2,7 +2,6 @@
 id: mf4awppy
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/04-27-round-12-results
 title: Round 12 Results
 published: '2003-04-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pyfxzsvd
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/quick-questions-3
 title: 'Quick Questions #3'
 published: '2015-04-11'
 column_slug: null

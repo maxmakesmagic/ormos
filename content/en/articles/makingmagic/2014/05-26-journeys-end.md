@@ -2,7 +2,6 @@
 id: vbb92z7m
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/05-26-journeys-end
 title: Journey's End
 published: '2014-05-26'
 column_slug: makingmagic

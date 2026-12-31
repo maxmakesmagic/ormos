@@ -2,7 +2,6 @@
 id: 5warty3q
 kind: event
 lang: swe
-path: /swe/events/2017/gpden17/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-08-19'
 column_slug: null

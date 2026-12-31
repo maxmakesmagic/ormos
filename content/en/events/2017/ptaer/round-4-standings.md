@@ -2,7 +2,6 @@
 id: 82etymw9
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-02-03'
 column_slug: null

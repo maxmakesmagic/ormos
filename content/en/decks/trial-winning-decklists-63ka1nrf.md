@@ -2,7 +2,6 @@
 id: 63ka1nrf
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-63ka1nrf
 title: Trial-Winning Decklists
 published: 2015-03-07
 event_code: null

@@ -2,7 +2,6 @@
 id: nxpvbphc
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-30-quarterfinals-wing-chun-yam-vs-william-jensen
 title: 'QUARTERFINALS: WING CHUN YAM VS. WILLIAM JENSEN'
 published: '2014-06-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4gcrpqnx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-23-magic-online-championship-round-8-results
 title: Magic Online Championship Round 8 Results
 published: '2013-02-23'
 column_slug: event-coverage

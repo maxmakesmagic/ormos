@@ -2,7 +2,6 @@
 id: nhjre3p8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-7-rickard-osterberg-vs-gert-coeckelbergh
 title: 'Round 7: Rickard Österberg vs. Gert Coeckelbergh'
 published: '2002-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yksr6vx1
 kind: article
 lang: en
-path: /en/articles/feature/2001/07-22-the-combat-phase
 title: The Combat Phase
 published: '2001-07-22'
 column_slug: feature

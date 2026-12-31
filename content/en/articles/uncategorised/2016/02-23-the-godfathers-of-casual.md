@@ -2,7 +2,6 @@
 id: gv2q3a0n
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/02-23-the-godfathers-of-casual
 title: The Godfathers of Casual
 published: '2016-02-23'
 column_slug: uncategorised

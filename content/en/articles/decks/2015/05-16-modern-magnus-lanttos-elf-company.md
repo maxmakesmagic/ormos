@@ -2,7 +2,6 @@
 id: 2m97c4qs
 kind: article
 lang: en
-path: /en/articles/decks/2015/05-16-modern-magnus-lanttos-elf-company
 title: (Modern) Magnus Lantto's Elf Company
 published: '2015-05-16'
 column_slug: decks

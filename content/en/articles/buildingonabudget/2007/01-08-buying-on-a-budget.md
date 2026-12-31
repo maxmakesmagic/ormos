@@ -2,7 +2,6 @@
 id: bp42ebyg
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/01-08-buying-on-a-budget
 title: Buying on a Budget
 published: '2007-01-08'
 column_slug: buildingonabudget

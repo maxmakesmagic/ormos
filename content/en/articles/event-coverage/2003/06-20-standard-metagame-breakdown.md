@@ -2,7 +2,6 @@
 id: bdgzw6yv
 kind: article
 lang: en
-path: /en/articles/event-coverage/2003/06-20-standard-metagame-breakdown
 title: Standard Metagame Breakdown
 published: '2003-06-20'
 column_slug: event-coverage

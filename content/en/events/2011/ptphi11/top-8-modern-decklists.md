@@ -2,7 +2,6 @@
 id: xabpwrap
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/top-8-modern-decklists
 title: 'Top 8: Modern Decklists'
 published: '2011-09-03'
 column_slug: null

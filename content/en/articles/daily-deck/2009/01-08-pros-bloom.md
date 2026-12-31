@@ -2,7 +2,6 @@
 id: 82hb2eh9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/01-08-pros-bloom
 title: Pros Bloom
 published: '2009-01-08'
 column_slug: daily-deck

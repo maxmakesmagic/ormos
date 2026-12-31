@@ -2,7 +2,6 @@
 id: j2sb77xw
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/round-8-results-by-table
 title: Round 8 Results (by Table)
 published: null
 column_slug: event-coverage

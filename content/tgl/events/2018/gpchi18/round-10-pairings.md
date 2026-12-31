@@ -2,7 +2,6 @@
 id: knavf1nf
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-07-18'
 column_slug: null

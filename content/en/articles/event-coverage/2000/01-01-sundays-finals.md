@@ -2,7 +2,6 @@
 id: h12e4e2r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-sundays-finals
 title: Sunday's Finals
 published: '2000-01-01'
 column_slug: event-coverage

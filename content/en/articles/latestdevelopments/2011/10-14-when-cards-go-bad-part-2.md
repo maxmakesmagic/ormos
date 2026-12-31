@@ -2,7 +2,6 @@
 id: 1cyb8eek
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/10-14-when-cards-go-bad-part-2
 title: When Cards Go Bad, Part 2
 published: '2011-10-14'
 column_slug: latestdevelopments

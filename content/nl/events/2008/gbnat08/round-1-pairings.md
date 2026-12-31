@@ -2,7 +2,6 @@
 id: 1h257dbh
 kind: event
 lang: nl
-path: /nl/events/2008/gbnat08/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ehq9b7dz
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/magic-duels
 title: Magic Duels
 published: null
 column_slug: uncategorised

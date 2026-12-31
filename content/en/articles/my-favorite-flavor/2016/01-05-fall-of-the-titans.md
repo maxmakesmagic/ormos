@@ -2,7 +2,6 @@
 id: bcsp7ch9
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2016/01-05-fall-of-the-titans
 title: Fall of the Titans
 published: '2016-01-05'
 column_slug: my-favorite-flavor

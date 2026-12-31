@@ -2,7 +2,6 @@
 id: jkha90r0
 kind: article
 lang: en
-path: /en/articles/feature/2020/07-31-double-masters-release-notes
 title: Double Masters Release Notes
 published: '2020-07-31'
 column_slug: feature

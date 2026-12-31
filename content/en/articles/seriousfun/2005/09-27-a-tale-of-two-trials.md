@@ -2,7 +2,6 @@
 id: jrg3pagk
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/09-27-a-tale-of-two-trials
 title: A Tale Of Two Trials
 published: '2005-09-27'
 column_slug: seriousfun

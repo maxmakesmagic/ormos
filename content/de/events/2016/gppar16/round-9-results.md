@@ -2,7 +2,6 @@
 id: jr5rganx
 kind: event
 lang: de
-path: /de/events/2016/gppar16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-03-19'
 column_slug: null

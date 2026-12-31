@@ -2,7 +2,6 @@
 id: 23sd5ess
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/07-01-the-times-they-are-a-changin
 title: The Times, They Are a Changin'
 published: '2014-07-01'
 column_slug: uncategorised

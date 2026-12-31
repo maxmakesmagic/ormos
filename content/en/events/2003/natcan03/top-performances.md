@@ -2,7 +2,6 @@
 id: e2zq40q9
 kind: event
 lang: en
-path: /en/events/2003/natcan03/top-performances
 title: Top Performances
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 47bdp18k
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-11-06'
 column_slug: null

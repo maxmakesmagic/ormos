@@ -2,7 +2,6 @@
 id: 0mag6ryt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-14-semifinals-draft-phoenix-foundation-vs-the-brockafellars
 title: 'Semifinals Draft: Phoenix Foundation vs. The Brockafellars'
 published: '2003-09-14'
 column_slug: event-coverage

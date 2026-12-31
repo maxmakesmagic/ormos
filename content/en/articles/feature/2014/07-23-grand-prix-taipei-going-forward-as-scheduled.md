@@ -2,7 +2,6 @@
 id: p0agtafy
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-23-grand-prix-taipei-going-forward-as-scheduled
 title: Grand Prix Taipei Going Forward as Scheduled
 published: '2014-07-23'
 column_slug: feature

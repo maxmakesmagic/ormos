@@ -2,7 +2,6 @@
 id: 72s18n21
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpsen10/grand-prix-sendai-round-11-pairings
 title: Grand Prix-Sendai Round 11 Pairings
 published: '2010-06-04'
 column_slug: null

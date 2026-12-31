@@ -2,7 +2,6 @@
 id: 0nqjn87e
 kind: event
 lang: it
-path: /it/events/2013/ptdgm13/pro-tour-dragons-maze-round-5-standings
 title: Pro Tour Dragon's Maze Round 5 Standings
 published: '2013-05-17'
 column_slug: null

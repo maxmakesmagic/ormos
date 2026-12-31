@@ -2,7 +2,6 @@
 id: e61251tw
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/05-12-rising-to-the-occasion
 title: Rising to the Occasion
 published: '2010-05-12'
 column_slug: savortheflavor

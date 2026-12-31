@@ -2,7 +2,6 @@
 id: et6sk7zr
 kind: event
 lang: de
-path: /de/events/2017/gpams17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-06-03'
 column_slug: null

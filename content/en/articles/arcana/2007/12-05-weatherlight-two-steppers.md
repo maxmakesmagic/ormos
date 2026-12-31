@@ -2,7 +2,6 @@
 id: rksm6byw
 kind: article
 lang: en
-path: /en/articles/arcana/2007/12-05-weatherlight-two-steppers
 title: Weatherlight Two-Steppers
 published: '2007-12-05'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: a21bcn5n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-23-finals-ps2-vs-2020
 title: 'Finals: PS2 vs. 2020'
 published: '2003-03-23'
 column_slug: event-coverage

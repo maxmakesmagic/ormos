@@ -2,7 +2,6 @@
 id: sgemjaek
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-gp-trial-decks-9am
 title: GP Trial Decks - 9AM
 published: '2003-12-13'
 column_slug: event-coverage

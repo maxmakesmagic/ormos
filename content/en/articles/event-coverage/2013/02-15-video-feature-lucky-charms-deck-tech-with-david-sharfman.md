@@ -2,7 +2,6 @@
 id: rjtystny
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-15-video-feature-lucky-charms-deck-tech-with-david-sharfman
 title: 'Video Feature: ''Lucky Charms'' Deck Tech with David Sharfman'
 published: '2013-02-15'
 column_slug: event-coverage

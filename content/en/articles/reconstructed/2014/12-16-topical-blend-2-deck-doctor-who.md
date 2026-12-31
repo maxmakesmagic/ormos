@@ -2,7 +2,6 @@
 id: 781b77w4
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/12-16-topical-blend-2-deck-doctor-who
 title: 'Topical Blend #2: Deck Doctor Who'
 published: '2014-12-16'
 column_slug: reconstructed

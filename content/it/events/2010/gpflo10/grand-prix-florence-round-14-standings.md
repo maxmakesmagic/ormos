@@ -2,7 +2,6 @@
 id: 5emcp5a7
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-14-standings
 title: Grand Prix-Florence Round 14 Standings
 published: '2010-11-28'
 column_slug: null

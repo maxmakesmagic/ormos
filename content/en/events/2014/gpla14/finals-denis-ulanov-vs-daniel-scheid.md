@@ -2,7 +2,6 @@
 id: tgm74k8h
 kind: event
 lang: en
-path: /en/events/2014/gpla14/finals-denis-ulanov-vs-daniel-scheid
 title: 'FINALS: DENIS ULANOV VS. DANIEL SCHEID'
 published: '2014-10-19'
 column_slug: null

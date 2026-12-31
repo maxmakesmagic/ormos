@@ -2,7 +2,6 @@
 id: erq0d4g5
 kind: event
 lang: de
-path: /de/events/2018/ptdom/round-16-pairings
 title: Round 16 Pairings
 published: '2018-05-30'
 column_slug: null

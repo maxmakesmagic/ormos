@@ -2,7 +2,6 @@
 id: 2ab7adc6
 kind: article
 lang: en
-path: /en/articles/duelist-the-drafting-table/1998/31-round-robbin
 title: 'Round Robbin'': Six Golden Rules to Apply to a Rochester Draft'
 published: '1998'
 column_slug: duelist-the-drafting-table

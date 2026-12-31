@@ -2,7 +2,6 @@
 id: bk29f3h3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/01-01-group-think
 title: Group Think
 published: '2012-01-01'
 column_slug: makingmagic

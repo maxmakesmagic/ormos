@@ -2,7 +2,6 @@
 id: fwx5ek5s
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-05-02'
 column_slug: null

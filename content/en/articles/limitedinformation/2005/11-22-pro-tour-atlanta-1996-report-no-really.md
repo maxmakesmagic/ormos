@@ -2,7 +2,6 @@
 id: 11q795fk
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/11-22-pro-tour-atlanta-1996-report-no-really
 title: Pro Tour Atlanta 1996 Report. No, Really.
 published: '2005-11-22'
 column_slug: limitedinformation

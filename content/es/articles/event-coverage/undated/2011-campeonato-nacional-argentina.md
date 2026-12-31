@@ -2,7 +2,6 @@
 id: rkjbv94j
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/2011-campeonato-nacional-argentina
 title: 2011 Campeonato Nacional Argentina
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ar6gtjtj
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-09-flavorful-word-clouds
 title: Flavorful Word Clouds
 published: '2009-09-09'
 column_slug: feature

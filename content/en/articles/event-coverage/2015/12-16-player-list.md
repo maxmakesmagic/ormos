@@ -2,7 +2,6 @@
 id: pxfye2ar
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-player-list
 title: Player List
 published: '2015-12-16'
 column_slug: event-coverage

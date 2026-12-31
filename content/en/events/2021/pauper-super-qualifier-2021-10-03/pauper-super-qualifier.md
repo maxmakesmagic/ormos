@@ -2,7 +2,6 @@
 id: bbkpex5x
 kind: event
 lang: en
-path: /en/events/2021/pauper-super-qualifier-2021-10-03/pauper-super-qualifier
 title: Pauper Super Qualifier
 published: '2021-10-03'
 column_slug: null

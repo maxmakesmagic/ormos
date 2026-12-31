@@ -2,7 +2,6 @@
 id: zqfsxt5m
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/round-15-a-sworded-affair
 title: 'Round 15: A Sworded Affair'
 published: '2011-02-11'
 column_slug: null

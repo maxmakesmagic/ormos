@@ -2,7 +2,6 @@
 id: m214mjsd
 kind: event
 lang: tgl
-path: /tgl/events/2002/jpnat02/round-5-pairings
 title: Round 5 Pairings
 published: '2002-05-31'
 column_slug: null

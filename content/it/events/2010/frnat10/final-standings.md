@@ -2,7 +2,6 @@
 id: mbwr30s4
 kind: event
 lang: it
-path: /it/events/2010/frnat10/final-standings
 title: Final Standings
 published: '2010-07-23'
 column_slug: null

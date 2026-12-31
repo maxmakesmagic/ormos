@@ -2,7 +2,6 @@
 id: 5gh0c8kz
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/11-25-getting-in-the-game
 title: Getting in the Game
 published: '2002-11-25'
 column_slug: makingmagic

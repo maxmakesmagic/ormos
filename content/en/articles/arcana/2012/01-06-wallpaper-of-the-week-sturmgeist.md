@@ -2,7 +2,6 @@
 id: dt0ajyxa
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-06-wallpaper-of-the-week-sturmgeist
 title: 'Wallpaper of the Week: Sturmgeist'
 published: '2012-01-06'
 column_slug: arcana

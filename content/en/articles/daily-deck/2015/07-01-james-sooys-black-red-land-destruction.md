@@ -2,7 +2,6 @@
 id: hx8p0s7j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-01-james-sooys-black-red-land-destruction
 title: James Sooy's Black-Red Land Destruction
 published: '2015-07-01'
 column_slug: daily-deck

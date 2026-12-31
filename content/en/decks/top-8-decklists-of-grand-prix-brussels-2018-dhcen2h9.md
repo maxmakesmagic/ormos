@@ -2,7 +2,6 @@
 id: dhcen2h9
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-brussels-2018-dhcen2h9
 title: Top 8 Decklists of Grand Prix Brussels 2018
 published: 2018-08-12
 event_code: null

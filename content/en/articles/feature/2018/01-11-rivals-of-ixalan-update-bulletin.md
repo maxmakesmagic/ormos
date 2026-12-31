@@ -2,7 +2,6 @@
 id: egwsfn8v
 kind: article
 lang: en
-path: /en/articles/feature/2018/01-11-rivals-of-ixalan-update-bulletin
 title: Rivals of Ixalan Update Bulletin
 published: '2018-01-11'
 column_slug: feature

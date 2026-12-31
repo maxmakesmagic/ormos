@@ -2,7 +2,6 @@
 id: pvk38pc4
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-9-results-green
 title: Grand Prix Leipzig 05 - Round 9 Results (Green)
 published: null
 column_slug: null

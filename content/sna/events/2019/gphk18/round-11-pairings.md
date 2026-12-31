@@ -2,7 +2,6 @@
 id: zs50yk3p
 kind: event
 lang: sna
-path: /sna/events/2019/gphk18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-09-11'
 column_slug: null

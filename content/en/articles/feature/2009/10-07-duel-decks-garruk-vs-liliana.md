@@ -2,7 +2,6 @@
 id: wgf6vgvg
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-07-duel-decks-garruk-vs-liliana
 title: 'Duel Decks: Garruk vs. Liliana'
 published: '2009-10-07'
 column_slug: feature

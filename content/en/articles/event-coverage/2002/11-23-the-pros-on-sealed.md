@@ -2,7 +2,6 @@
 id: 7rg68sx9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-23-the-pros-on-sealed
 title: The Pros on Sealed
 published: '2002-11-23'
 column_slug: event-coverage

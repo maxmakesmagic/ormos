@@ -2,7 +2,6 @@
 id: pr87yjfr
 kind: event
 lang: en
-path: /en/events/2022/sealed-mid-block-super-qualifier-2021-09-26/sealed-mid-block-super-qualifier
 title: Sealed MID Block Super Qualifier
 published: '2021-09-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4d5v03cg
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/10-21-left-and-right
 title: Left and Right
 published: '2008-10-21'
 column_slug: seriousfun

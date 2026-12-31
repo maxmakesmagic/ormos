@@ -2,7 +2,6 @@
 id: ns896mvd
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-05-marauding-tron
 title: Marauding Tron
 published: '2014-05-05'
 column_slug: feature

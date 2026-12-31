@@ -2,7 +2,6 @@
 id: wk4pq9j6
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2009/04-18-grand-prix-kobe-round-12-pairings
 title: 'Grand-Prix Kobe: Round 12 Pairings'
 published: '2009-04-18'
 column_slug: event-coverage

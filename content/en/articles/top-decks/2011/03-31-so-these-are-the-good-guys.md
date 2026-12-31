@@ -2,7 +2,6 @@
 id: bas1e6bp
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/03-31-so-these-are-the-good-guys
 title: So These Are the Good Guys?
 published: '2011-03-31'
 column_slug: top-decks

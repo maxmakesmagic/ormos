@@ -2,7 +2,6 @@
 id: eagr8jve
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/10-22-standard-four-color-dragons
 title: Standard Four-Color Dragons
 published: '2015-10-22'
 column_slug: daily-deck

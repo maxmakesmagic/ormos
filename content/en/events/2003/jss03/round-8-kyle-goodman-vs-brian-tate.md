@@ -2,7 +2,6 @@
 id: ah6f6kdy
 kind: event
 lang: en
-path: /en/events/2003/jss03/round-8-kyle-goodman-vs-brian-tate
 title: 'Round 8: Kyle Goodman vs. Brian Tate'
 published: null
 column_slug: null

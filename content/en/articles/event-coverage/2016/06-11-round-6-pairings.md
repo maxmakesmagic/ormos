@@ -2,7 +2,6 @@
 id: tmyrdnby
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-11-round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-06-11'
 column_slug: event-coverage

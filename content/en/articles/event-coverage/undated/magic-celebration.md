@@ -2,7 +2,6 @@
 id: jw2mnz6c
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-celebration
 title: Magic Celebration
 published: null
 column_slug: event-coverage

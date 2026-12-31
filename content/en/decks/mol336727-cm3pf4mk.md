@@ -2,7 +2,6 @@
 id: cm3pf4mk
 kind: deck
 lang: en
-path: /en/decks/mol336727-cm3pf4mk
 title: Magic Online Premier Event Top 8 Decklists (mol336727)
 published: null
 event_code: null

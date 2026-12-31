@@ -2,7 +2,6 @@
 id: qt2j9j1e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-marcio-carvalho-vs-kai-budde
 title: 'Semifinal: Marcio Carvalho vs. Kai Budde'
 published: '2000-01-01'
 column_slug: event-coverage

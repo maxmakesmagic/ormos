@@ -2,7 +2,6 @@
 id: qbvq7gv4
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-03-18'
 column_slug: null

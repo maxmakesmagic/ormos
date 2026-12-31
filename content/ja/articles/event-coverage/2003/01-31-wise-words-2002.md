@@ -2,7 +2,6 @@
 id: ng7fjdqm
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-31-wise-words-2002
 title: Wise Words - 2002年総括
 published: '2003-01-31'
 column_slug: event-coverage

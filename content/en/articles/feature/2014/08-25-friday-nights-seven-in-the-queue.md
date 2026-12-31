@@ -2,7 +2,6 @@
 id: wp2g3ffm
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-25-friday-nights-seven-in-the-queue
 title: Friday Nights—"Seven in the Queue"
 published: '2014-08-25'
 column_slug: feature

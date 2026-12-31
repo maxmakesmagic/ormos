@@ -2,7 +2,6 @@
 id: edqw0rts
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-18-2003-north-east-challenge-photo-coverage
 title: 2003 North East Challenge Photo Coverage
 published: '2003-07-18'
 column_slug: event-coverage

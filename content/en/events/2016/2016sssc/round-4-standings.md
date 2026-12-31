@@ -2,7 +2,6 @@
 id: am22k32r
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-01-23'
 column_slug: null

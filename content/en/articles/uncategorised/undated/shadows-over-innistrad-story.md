@@ -2,7 +2,6 @@
 id: reyebgy7
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/shadows-over-innistrad-story
 title: Shadows over Innistrad Story
 published: null
 column_slug: uncategorised

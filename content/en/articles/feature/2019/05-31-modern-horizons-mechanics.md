@@ -2,7 +2,6 @@
 id: bhsc2egf
 kind: article
 lang: en
-path: /en/articles/feature/2019/05-31-modern-horizons-mechanics
 title: Modern Horizons Mechanics
 published: '2019-05-31'
 column_slug: feature

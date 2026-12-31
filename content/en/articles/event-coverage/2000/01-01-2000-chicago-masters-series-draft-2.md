@@ -2,7 +2,6 @@
 id: 610f6hyf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2000-chicago-masters-series-draft-2
 title: '2000 Chicago Masters Series: Draft 2'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: p9y7r4rs
 kind: event
 lang: en
-path: /en/events/2018/gpbru18/round-14-pairings
 title: Round 14 Pairings
 published: '2018-08-10'
 column_slug: null

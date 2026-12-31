@@ -2,7 +2,6 @@
 id: strxqnn2
 kind: event
 lang: jav
-path: /jav/events/2008/pthol08/round-16-results
 title: Round 16 Results
 published: null
 column_slug: null

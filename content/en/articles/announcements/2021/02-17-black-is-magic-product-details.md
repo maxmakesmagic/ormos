@@ -2,7 +2,6 @@
 id: yh4cpmv8
 kind: article
 lang: en
-path: /en/articles/announcements/2021/02-17-black-is-magic-product-details
 title: Black Is Magic Product Details
 published: '2021-02-17'
 column_slug: announcements

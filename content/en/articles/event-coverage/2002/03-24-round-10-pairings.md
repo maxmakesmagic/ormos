@@ -2,7 +2,6 @@
 id: 58n11d5q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-round-10-pairings
 title: Round 10 Pairings
 published: '2002-03-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ncrwwfnb
 kind: event
 lang: en
-path: /en/events/2009/gpla09/grand-prix-los-angeles-round-15-results
 title: 'Grand-Prix Los Angeles: Round 15 Results'
 published: '2008-10-18'
 column_slug: null

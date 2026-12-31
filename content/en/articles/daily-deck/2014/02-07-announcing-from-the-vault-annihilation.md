@@ -2,7 +2,6 @@
 id: qem6ngsg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-07-announcing-from-the-vault-annihilation
 title: 'Announcing From the Vault: Annihilation'
 published: '2014-02-07'
 column_slug: daily-deck

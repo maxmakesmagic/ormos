@@ -2,7 +2,6 @@
 id: zc41dcy6
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2020/01-29-the-players-tour-pioneer-metagame-primer
 title: The Players Tour Pioneer Metagame Primer
 published: '2020-01-29'
 column_slug: competitive-gaming

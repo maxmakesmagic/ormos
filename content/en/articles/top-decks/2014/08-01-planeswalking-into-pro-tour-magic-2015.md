@@ -2,7 +2,6 @@
 id: 4gbjy17d
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/08-01-planeswalking-into-pro-tour-magic-2015
 title: Planeswalking into Pro Tour Magic 2015
 published: '2014-08-01'
 column_slug: top-decks

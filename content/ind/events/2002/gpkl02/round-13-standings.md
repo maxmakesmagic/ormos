@@ -2,7 +2,6 @@
 id: 15x5wc60
 kind: event
 lang: ind
-path: /ind/events/2002/gpkl02/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

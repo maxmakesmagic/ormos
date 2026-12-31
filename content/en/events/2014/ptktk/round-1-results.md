@@ -2,7 +2,6 @@
 id: qygmx15e
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-1-results
 title: ROUND 1 RESULTS
 published: '2014-10-10'
 column_slug: null

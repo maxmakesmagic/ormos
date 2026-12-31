@@ -2,7 +2,6 @@
 id: rtsqb3kv
 kind: event
 lang: en
-path: /en/events/2008/aunat08/final-standings
 title: Final Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: m6f2v2be
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/05-21-jeskai-dragons
 title: Jeskai Dragons
 published: '2015-05-21'
 column_slug: daily-deck

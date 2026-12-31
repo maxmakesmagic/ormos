@@ -2,7 +2,6 @@
 id: 28tmq2qk
 kind: event
 lang: en
-path: /en/events/2007/ptval07/two-players-disqualified-in-valencia
 title: Two Players Disqualified in Valencia
 published: null
 column_slug: null

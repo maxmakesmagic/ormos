@@ -2,7 +2,6 @@
 id: epbr99pt
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/12-10-animal-magnets-aplenty
 title: Animal Magnets Aplenty
 published: '2002-12-10'
 column_slug: seriousfun

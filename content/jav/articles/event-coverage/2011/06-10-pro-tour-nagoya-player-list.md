@@ -2,7 +2,6 @@
 id: 5xrev8k8
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2011/06-10-pro-tour-nagoya-player-list
 title: Pro Tour Nagoya Player List
 published: '2011-06-10'
 column_slug: event-coverage

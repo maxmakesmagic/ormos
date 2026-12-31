@@ -2,7 +2,6 @@
 id: 8c7zsyhg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-18-grand-prix-bochum-round-16-pairings
 title: Grand Prix Bochum Round 16 Pairings
 published: '2012-11-18'
 column_slug: event-coverage

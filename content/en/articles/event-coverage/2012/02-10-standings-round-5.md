@@ -2,7 +2,6 @@
 id: z23jpmxx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-standings-round-5
 title: Standings Round 5
 published: '2012-02-10'
 column_slug: event-coverage

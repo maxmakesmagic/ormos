@@ -2,7 +2,6 @@
 id: vepncjts
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/03-15-odric-lunarch-marshal
 title: Odric, Lunarch Marshal
 published: '2016-03-15'
 column_slug: card-preview

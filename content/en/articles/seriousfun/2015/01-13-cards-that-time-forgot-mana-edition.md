@@ -2,7 +2,6 @@
 id: f9z0t06v
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/01-13-cards-that-time-forgot-mana-edition
 title: 'Cards that Time Forgot: Mana Edition'
 published: '2015-01-13'
 column_slug: seriousfun

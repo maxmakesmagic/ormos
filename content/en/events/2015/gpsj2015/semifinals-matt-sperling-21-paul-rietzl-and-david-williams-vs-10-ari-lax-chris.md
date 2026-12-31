@@ -2,7 +2,6 @@
 id: ageq9sza
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/semifinals-matt-sperling-21-paul-rietzl-and-david-williams-vs-10-ari-lax-chris
 title: 'Semifinals: Matt Sperling, (21) Paul Rietzl, and David Williams vs. (10) Ari
   Lax, Chris Fennell, and (24) Craig Wescoe'
 published: '2015-02-01'

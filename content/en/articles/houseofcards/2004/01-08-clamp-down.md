@@ -2,7 +2,6 @@
 id: v5kmt0z4
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/01-08-clamp-down
 title: Clamp Down
 published: '2004-01-08'
 column_slug: houseofcards

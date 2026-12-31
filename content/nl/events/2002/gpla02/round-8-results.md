@@ -2,7 +2,6 @@
 id: zs1d2pg7
 kind: event
 lang: nl
-path: /nl/events/2002/gpla02/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

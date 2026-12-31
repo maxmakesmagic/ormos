@@ -2,7 +2,6 @@
 id: p1w0tp3k
 kind: event
 lang: en
-path: /en/events/2003/okayama04/grand-prix-okayama-byes
 title: Grand Prix Okayama Byes
 published: null
 column_slug: null

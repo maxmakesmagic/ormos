@@ -2,7 +2,6 @@
 id: fkky1hcb
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpkob12/grand-prix-kobe-round-4-results
 title: Grand Prix Kobe Round 4 Results
 published: '2012-02-18'
 column_slug: null

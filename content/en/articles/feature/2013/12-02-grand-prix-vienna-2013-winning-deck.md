@@ -2,7 +2,6 @@
 id: 8ykmh6g2
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-02-grand-prix-vienna-2013-winning-deck
 title: Grand Prix Vienna 2013 Winning Deck
 published: '2013-12-02'
 column_slug: feature

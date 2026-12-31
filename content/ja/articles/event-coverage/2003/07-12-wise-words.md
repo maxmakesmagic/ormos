@@ -2,7 +2,6 @@
 id: 5e1pqrcw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/07-12-wise-words
 title: 'Wise Words: なんと言えばいいのだろう？'
 published: '2003-07-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z90y1n46
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/01-15-city-talk
 title: City Talk
 published: '2019-01-15'
 column_slug: makingmagic

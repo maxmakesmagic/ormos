@@ -2,7 +2,6 @@
 id: d2sewx75
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-13-ed-fear-vs-aaron-forsythe-u-b-vs-u-w
 title: 'Round 13: Ed Fear vs. Aaron Forsythe U/B vs. U/W'
 published: '2000-01-01'
 column_slug: feature

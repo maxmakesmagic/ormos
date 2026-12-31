@@ -2,7 +2,6 @@
 id: hs7jmd3z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-30-feature-decks-by-the-numbers
 title: 'Feature: Decks by the Numbers'
 published: '2005-10-30'
 column_slug: event-coverage

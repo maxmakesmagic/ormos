@@ -2,7 +2,6 @@
 id: gy21mtqb
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpfuku02/round-1-pairings-3
 title: Round 1 Pairings
 published: null
 column_slug: null

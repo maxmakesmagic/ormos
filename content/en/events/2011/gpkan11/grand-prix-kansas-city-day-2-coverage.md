@@ -2,7 +2,6 @@
 id: 7zxwptz9
 kind: event
 lang: en
-path: /en/events/2011/gpkan11/grand-prix-kansas-city-day-2-coverage
 title: Grand Prix Kansas City Day 2 Coverage
 published: '2011-06-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mhgpnye5
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2017-11-12'
 column_slug: null

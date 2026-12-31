@@ -2,7 +2,6 @@
 id: nxzv8e69
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/03-18-the-multiverse-at-war
 title: The Multiverse at War
 published: '2011-03-18'
 column_slug: latestdevelopments

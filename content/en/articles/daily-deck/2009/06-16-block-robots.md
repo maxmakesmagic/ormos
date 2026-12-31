@@ -2,7 +2,6 @@
 id: t7ncf62d
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/06-16-block-robots
 title: Block Robots
 published: '2009-06-16'
 column_slug: daily-deck

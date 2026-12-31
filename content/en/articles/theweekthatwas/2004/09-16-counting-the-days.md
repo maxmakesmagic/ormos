@@ -2,7 +2,6 @@
 id: xvej59b0
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2004/09-16-counting-the-days
 title: Counting the Days
 published: '2004-09-16'
 column_slug: theweekthatwas

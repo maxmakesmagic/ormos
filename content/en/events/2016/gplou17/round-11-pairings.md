@@ -2,7 +2,6 @@
 id: k1mdz944
 kind: event
 lang: en
-path: /en/events/2016/gplou17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-01-08'
 column_slug: null

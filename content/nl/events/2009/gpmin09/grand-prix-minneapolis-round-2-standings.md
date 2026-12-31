@@ -2,7 +2,6 @@
 id: 4rk6m7rr
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-2-standings
 title: 'Grand Prix Minneapolis: Round 2 Standings'
 published: '2009-11-14'
 column_slug: null

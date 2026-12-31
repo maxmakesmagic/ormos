@@ -2,7 +2,6 @@
 id: 80k0c0ar
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/quarterfinals-eugene-harvey-vs-dustin-stern
 title: 'Quarterfinals: Eugene Harvey vs. Dustin Stern'
 published: null
 column_slug: null

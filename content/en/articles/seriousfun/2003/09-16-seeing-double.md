@@ -2,7 +2,6 @@
 id: jh39yycx
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/09-16-seeing-double
 title: Seeing Double
 published: '2003-09-16'
 column_slug: seriousfun

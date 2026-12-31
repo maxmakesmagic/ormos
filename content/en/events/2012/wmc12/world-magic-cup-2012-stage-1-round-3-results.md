@@ -2,7 +2,6 @@
 id: 6e4yxvhy
 kind: event
 lang: en
-path: /en/events/2012/wmc12/world-magic-cup-2012-stage-1-round-3-results
 title: World Magic Cup 2012 Stage 1 Round 3 Results
 published: '2012-08-18'
 column_slug: null

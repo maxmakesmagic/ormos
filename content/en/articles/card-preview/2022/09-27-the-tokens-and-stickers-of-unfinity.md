@@ -2,7 +2,6 @@
 id: 4qvcp8w9
 kind: article
 lang: en
-path: /en/articles/card-preview/2022/09-27-the-tokens-and-stickers-of-unfinity
 title: The Tokens and Stickers of Unfinity
 published: '2022-09-27'
 column_slug: card-preview

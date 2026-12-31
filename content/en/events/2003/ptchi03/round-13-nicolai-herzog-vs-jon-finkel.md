@@ -2,7 +2,6 @@
 id: qa2scc5y
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-13-nicolai-herzog-vs-jon-finkel
 title: 'Round 13: Nicolai Herzog vs. Jon Finkel'
 published: null
 column_slug: null

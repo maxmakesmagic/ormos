@@ -2,7 +2,6 @@
 id: 5n54gdzz
 kind: event
 lang: cat
-path: /cat/articles/event-coverage/undated/dark-ascension-booster-box-promotion-locations
 title: Dark Ascension Booster Box Promotion Locations
 published: null
 column_slug: event-coverage

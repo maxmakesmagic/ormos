@@ -2,7 +2,6 @@
 id: hp09k3fb
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/07-25-an-army-of-squirrels
 title: An Army of Squirrels
 published: '2002-07-25'
 column_slug: houseofcards

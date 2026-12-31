@@ -2,7 +2,6 @@
 id: aryxaj57
 kind: event
 lang: en
-path: /en/events/2018/gpsao18/top-stories-of-grand-prix-sao-paulo-2018
 title: Top Stories of Grand Prix São Paulo 2018
 published: '2018-07-09'
 column_slug: null

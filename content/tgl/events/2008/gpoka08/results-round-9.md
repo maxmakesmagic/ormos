@@ -2,7 +2,6 @@
 id: 3c2sjhte
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/results-round-9
 title: Results Round 9
 published: '2008-11-21'
 column_slug: null

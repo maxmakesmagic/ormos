@@ -2,7 +2,6 @@
 id: t1nezqcb
 kind: event
 lang: it
-path: /it/events/2018/ptdom/round-7-results
 title: Round 7 Results
 published: '2018-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7qkpswy0
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-01-your-first-combo-deck
 title: Your First Combo Deck
 published: '2012-01-01'
 column_slug: feature

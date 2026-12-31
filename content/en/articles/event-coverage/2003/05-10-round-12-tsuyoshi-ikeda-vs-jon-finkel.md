@@ -2,7 +2,6 @@
 id: m50gde6w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-10-round-12-tsuyoshi-ikeda-vs-jon-finkel
 title: 'Round 12: Tsuyoshi Ikeda vs. Jon Finkel'
 published: '2003-05-10'
 column_slug: event-coverage

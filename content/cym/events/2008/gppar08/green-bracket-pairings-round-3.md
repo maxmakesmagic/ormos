@@ -2,7 +2,6 @@
 id: 88pgjh2g
 kind: event
 lang: cym
-path: /cym/events/2008/gppar08/green-bracket-pairings-round-3
 title: 'Green Bracket: Pairings Round 3'
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: aqx0jdw2
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/round-7-justin-west-vs-chris-nadebaum
 title: 'Round 7: Justin West vs. Chris Nadebaum'
 published: null
 column_slug: null

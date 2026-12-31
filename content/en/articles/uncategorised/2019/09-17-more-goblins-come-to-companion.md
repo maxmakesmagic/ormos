@@ -2,7 +2,6 @@
 id: h152a75t
 kind: article
 lang: en
-path: /en/articles/uncategorised/2019/09-17-more-goblins-come-to-companion
 title: More Goblins Come to Companion!
 published: '2019-09-17'
 column_slug: uncategorised

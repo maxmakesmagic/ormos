@@ -2,7 +2,6 @@
 id: 6xr2gmdz
 kind: article
 lang: en
-path: /en/articles/arcana/2014/09-29-wedges-by-the-numbers-part-2
 title: Wedges by the Numbers, Part 2
 published: '2014-09-29'
 column_slug: arcana

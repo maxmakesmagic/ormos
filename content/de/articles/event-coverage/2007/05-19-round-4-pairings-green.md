@@ -2,7 +2,6 @@
 id: tsznxatv
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/05-19-round-4-pairings-green
 title: Round 4 Pairings (Green)
 published: '2007-05-19'
 column_slug: event-coverage

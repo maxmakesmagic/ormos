@@ -2,7 +2,6 @@
 id: 2116zwqw
 kind: event
 lang: it
-path: /it/events/2007/gpkra07/round-5-standings-blue
 title: Round 5 Standings (Blue)
 published: null
 column_slug: null

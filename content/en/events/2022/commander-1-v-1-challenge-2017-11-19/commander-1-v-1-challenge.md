@@ -2,7 +2,6 @@
 id: wknbv1pj
 kind: event
 lang: en
-path: /en/events/2022/commander-1-v-1-challenge-2017-11-19/commander-1-v-1-challenge
 title: Commander (1 v 1) Challenge
 published: '2017-11-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3nnehv1w
 kind: event
 lang: it
-path: /it/events/2003/ptven03/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

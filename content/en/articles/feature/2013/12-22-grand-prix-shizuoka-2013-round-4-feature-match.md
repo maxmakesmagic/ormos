@@ -2,7 +2,6 @@
 id: kv6dje7f
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-22-grand-prix-shizuoka-2013-round-4-feature-match
 title: GRAND PRIX SHIZUOKA 2013 - ROUND 4 FEATURE MATCH
 published: '2013-12-22'
 column_slug: feature

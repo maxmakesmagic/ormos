@@ -2,7 +2,6 @@
 id: td3c6s8j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/10-14-pro-tour-kaladesh-honolulu
 title: Pro Tour Kaladesh (Honolulu)
 published: '2016-10-14'
 column_slug: event-coverage

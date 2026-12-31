@@ -2,7 +2,6 @@
 id: w72g35wx
 kind: article
 lang: en
-path: /en/articles/feature/2023/08-05-look-into-the-future-with-our-magic-at-30-gen-con-panel
 title: Look Into the Future with our Magic at 30 Gen Con Panel
 published: '2023-08-05'
 column_slug: feature

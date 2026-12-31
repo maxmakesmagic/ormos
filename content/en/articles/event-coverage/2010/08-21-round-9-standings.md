@@ -2,7 +2,6 @@
 id: cmes0pm7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-21-round-9-standings
 title: Round 9 Standings
 published: '2010-08-21'
 column_slug: event-coverage

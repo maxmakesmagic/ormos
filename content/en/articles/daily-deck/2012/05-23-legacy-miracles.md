@@ -2,7 +2,6 @@
 id: zvtbtews
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/05-23-legacy-miracles
 title: Legacy Miracles
 published: '2012-05-23'
 column_slug: daily-deck

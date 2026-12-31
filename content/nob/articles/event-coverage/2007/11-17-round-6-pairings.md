@@ -2,7 +2,6 @@
 id: yqqft6e2
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/11-17-round-6-pairings
 title: Round 6 Pairings
 published: '2007-11-17'
 column_slug: event-coverage

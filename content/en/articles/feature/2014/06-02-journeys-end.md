@@ -2,7 +2,6 @@
 id: 9kcwg8m7
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-02-journeys-end
 title: Journey's End?
 published: '2014-06-02'
 column_slug: feature

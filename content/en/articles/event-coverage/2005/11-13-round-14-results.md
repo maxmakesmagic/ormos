@@ -2,7 +2,6 @@
 id: 1934xazc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-13-round-14-results
 title: Round 14 Results
 published: '2005-11-13'
 column_slug: event-coverage

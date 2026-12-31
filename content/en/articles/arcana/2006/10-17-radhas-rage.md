@@ -2,7 +2,6 @@
 id: yaxqw92x
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-17-radhas-rage
 title: Radha’s Rage
 published: '2006-10-17'
 column_slug: arcana

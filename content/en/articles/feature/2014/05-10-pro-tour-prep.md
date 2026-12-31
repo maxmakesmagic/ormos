@@ -2,7 +2,6 @@
 id: 499td8xn
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-10-pro-tour-prep
 title: PRO TOUR PREP
 published: '2014-05-10'
 column_slug: feature

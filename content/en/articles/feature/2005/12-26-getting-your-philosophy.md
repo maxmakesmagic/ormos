@@ -2,7 +2,6 @@
 id: hz5x1nsb
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-26-getting-your-philosophy
 title: Getting Your Philosophy
 published: '2005-12-26'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 456rpkg5
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-16-pairings
 title: ROUND 16 PAIRINGS
 published: '2017-07-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 069rhmk9
 kind: event
 lang: es
-path: /es/events/2010/gpman10/grand-prix-manila-round-1-pairings
 title: Grand Prix-Manila Round 1 Pairings
 published: '2010-06-12'
 column_slug: null

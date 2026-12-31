@@ -2,7 +2,6 @@
 id: e179ax40
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-justin-polin-vs-robert-thompson
 title: 'Quarterfinals: Justin Polin vs. Robert Thompson'
 published: null
 column_slug: event-coverage

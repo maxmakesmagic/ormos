@@ -2,7 +2,6 @@
 id: v7khw198
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-18-round-6-standings
 title: Round 6 Standings
 published: '2002-10-18'
 column_slug: event-coverage

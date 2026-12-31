@@ -2,7 +2,6 @@
 id: yckh3h0c
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-03-05'
 column_slug: null

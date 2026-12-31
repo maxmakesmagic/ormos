@@ -2,7 +2,6 @@
 id: tf4b9kt4
 kind: event
 lang: uzb
-path: /uzb/articles/event-coverage/undated/round-5-pairings-by-player
 title: Round 5 Pairings (by Player)
 published: null
 column_slug: event-coverage

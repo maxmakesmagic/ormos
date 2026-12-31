@@ -2,7 +2,6 @@
 id: 2t020r30
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-6-feature-match-paul-jackson-vs-sam-loy
 title: 'Round 6 Feature Match: Paul Jackson vs. Sam Loy'
 published: '2015-03-13'
 column_slug: null

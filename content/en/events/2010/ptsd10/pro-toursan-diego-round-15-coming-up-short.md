@@ -2,7 +2,6 @@
 id: wzw1r2cr
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-round-15-coming-up-short
 title: 'Pro Tour–San Diego Round 15: Coming Up Short'
 published: '2010-02-20'
 column_slug: null

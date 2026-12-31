@@ -2,7 +2,6 @@
 id: z903awj8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/09-02-round-3-standings
 title: Round 3 Standings
 published: '2006-09-02'
 column_slug: event-coverage

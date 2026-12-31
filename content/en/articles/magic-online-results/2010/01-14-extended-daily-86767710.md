@@ -2,7 +2,6 @@
 id: kz3abtxg
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-14-extended-daily-86767710
 title: 'Extended Daily #86767710'
 published: '2010-01-14'
 column_slug: magic-online-results

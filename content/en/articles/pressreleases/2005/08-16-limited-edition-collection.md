@@ -2,7 +2,6 @@
 id: nqzwh9k4
 kind: article
 lang: en
-path: /en/articles/pressreleases/2005/08-16-limited-edition-collection
 title: Limited Edition Collection
 published: '2005-08-16'
 column_slug: pressreleases

@@ -2,7 +2,6 @@
 id: fwkz41hx
 kind: event
 lang: de
-path: /de/events/2018/gpmin18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-07-26'
 column_slug: null

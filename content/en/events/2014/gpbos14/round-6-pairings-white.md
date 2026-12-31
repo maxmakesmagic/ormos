@@ -2,7 +2,6 @@
 id: 335wm0p3
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-6-pairings-white
 title: ROUND 6 PAIRINGS - WHITE
 published: '2014-07-26'
 column_slug: null

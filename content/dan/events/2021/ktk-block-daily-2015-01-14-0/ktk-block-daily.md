@@ -2,7 +2,6 @@
 id: nwsffgga
 kind: event
 lang: dan
-path: /dan/events/2021/ktk-block-daily-2015-01-14-0/ktk-block-daily
 title: KTK Block Daily
 published: '2015-01-14'
 column_slug: null

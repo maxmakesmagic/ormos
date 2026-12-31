@@ -2,7 +2,6 @@
 id: jgvfzg72
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/05-04-spotlight-cube-series-proliferate-cube-returns
 title: Spotlight Cube Series – Proliferate Cube Returns
 published: '2021-05-04'
 column_slug: magiconline

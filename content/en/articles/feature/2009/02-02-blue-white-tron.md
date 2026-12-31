@@ -2,7 +2,6 @@
 id: ya4fc6n6
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-02-blue-white-tron
 title: Blue-White Tron
 published: '2009-02-02'
 column_slug: feature

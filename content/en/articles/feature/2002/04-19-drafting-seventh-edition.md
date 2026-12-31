@@ -2,7 +2,6 @@
 id: 306qamg0
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-19-drafting-seventh-edition
 title: Drafting Seventh Edition
 published: '2002-04-19'
 column_slug: feature

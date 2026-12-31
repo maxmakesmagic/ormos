@@ -2,7 +2,6 @@
 id: xmgrvj0d
 kind: event
 lang: en
-path: /en/events/2020/pioneer-ptq-2019-11-29/pioneer-ptq
 title: Pioneer PTQ
 published: '2019-11-29'
 column_slug: null

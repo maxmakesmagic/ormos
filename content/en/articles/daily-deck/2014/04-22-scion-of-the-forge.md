@@ -2,7 +2,6 @@
 id: 2dr6td66
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/04-22-scion-of-the-forge
 title: Scion of the Forge
 published: '2014-04-22'
 column_slug: daily-deck

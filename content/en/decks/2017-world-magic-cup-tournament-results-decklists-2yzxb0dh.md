@@ -2,7 +2,6 @@
 id: 2yzxb0dh
 kind: deck
 lang: en
-path: /en/decks/2017-world-magic-cup-tournament-results-decklists-2yzxb0dh
 title: 2017 World Magic Cup | Tournament Results & Decklists
 published: null
 event_code: null

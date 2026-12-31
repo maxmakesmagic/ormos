@@ -2,7 +2,6 @@
 id: x43b21m4
 kind: article
 lang: en
-path: /en/articles/feature/2024/07-16-planeswalkers-guide-to-bloomburrow-part-2
 title: Planeswalker's Guide to Bloomburrow, Part 2
 published: '2024-07-16'
 column_slug: feature

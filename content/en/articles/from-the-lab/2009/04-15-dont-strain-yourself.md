@@ -2,7 +2,6 @@
 id: 5tbpack2
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/04-15-dont-strain-yourself
 title: Don't Strain Yourself
 published: '2009-04-15'
 column_slug: from-the-lab

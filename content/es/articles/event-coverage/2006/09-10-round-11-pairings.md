@@ -2,7 +2,6 @@
 id: e9danpyn
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/09-10-round-11-pairings
 title: Round 11 Pairings
 published: '2006-09-10'
 column_slug: event-coverage

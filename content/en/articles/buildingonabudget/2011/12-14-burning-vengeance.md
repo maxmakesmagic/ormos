@@ -2,7 +2,6 @@
 id: 4rj25kna
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/12-14-burning-vengeance
 title: Burning Vengeance
 published: '2011-12-14'
 column_slug: buildingonabudget

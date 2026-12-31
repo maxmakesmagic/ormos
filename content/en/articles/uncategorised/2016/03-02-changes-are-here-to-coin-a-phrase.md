@@ -2,7 +2,6 @@
 id: c2s55t11
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/03-02-changes-are-here-to-coin-a-phrase
 title: Changes Are Here, to Coin a Phrase
 published: '2016-03-02'
 column_slug: uncategorised

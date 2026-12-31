@@ -2,7 +2,6 @@
 id: 4hrt04p6
 kind: article
 lang: en
-path: /en/articles/arcana/2013/05-21-goblin-quiz
 title: Goblin Quiz
 published: '2013-05-21'
 column_slug: arcana

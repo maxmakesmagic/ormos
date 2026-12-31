@@ -2,7 +2,6 @@
 id: b1tkmh2m
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/03-09-vintage-super-league-season-4-decklists
 title: Vintage Super League Season 4 Decklists
 published: '2016-03-09'
 column_slug: magiconline

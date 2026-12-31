@@ -2,7 +2,6 @@
 id: d73ysq87
 kind: event
 lang: jav
-path: /jav/events/2011/gpsin11/grand-prix-singapore-round-8-pairings
 title: Grand Prix Singapore Round 8 Pairings
 published: '2011-06-04'
 column_slug: null

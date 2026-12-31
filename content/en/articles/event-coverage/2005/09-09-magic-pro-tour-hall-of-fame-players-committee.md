@@ -2,7 +2,6 @@
 id: 63vghgvc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/09-09-magic-pro-tour-hall-of-fame-players-committee
 title: Magic Pro Tour Hall of Fame Players Committee
 published: '2005-09-09'
 column_slug: event-coverage

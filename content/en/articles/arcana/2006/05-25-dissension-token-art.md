@@ -2,7 +2,6 @@
 id: hm92v9hc
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-25-dissension-token-art
 title: Dissension Token Art
 published: '2006-05-25'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: a10fg0bd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/03-08-thatcher
 title: Thatcher!
 published: '2013-03-08'
 column_slug: daily-deck

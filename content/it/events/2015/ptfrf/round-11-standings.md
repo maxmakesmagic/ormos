@@ -2,7 +2,6 @@
 id: 5k5x6jk9
 kind: event
 lang: it
-path: /it/events/2015/ptfrf/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-02-07'
 column_slug: null

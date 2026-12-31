@@ -2,7 +2,6 @@
 id: f0c55dnj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/03-28-deciduous
 title: Deciduous
 published: '2022-03-28'
 column_slug: makingmagic

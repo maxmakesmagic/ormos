@@ -2,7 +2,6 @@
 id: 26txx02v
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-05-free-association-7
 title: "Free Association: Scragnoth"
 published: '2004-02-05'
 column_slug: makingmagic

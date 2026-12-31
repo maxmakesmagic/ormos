@@ -2,7 +2,6 @@
 id: nd4p2dp4
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/02-28-filter-lands
 title: Filter Lands
 published: '2018-02-28'
 column_slug: card-preview

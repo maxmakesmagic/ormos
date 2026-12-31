@@ -2,7 +2,6 @@
 id: dt4q9gst
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-27-round-2-destiny-unraveled
 title: 'Round 2: Destiny Unraveled'
 published: '2009-02-27'
 column_slug: event-coverage

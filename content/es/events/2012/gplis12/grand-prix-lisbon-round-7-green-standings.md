@@ -2,7 +2,6 @@
 id: p2ajxwxc
 kind: event
 lang: es
-path: /es/events/2012/gplis12/grand-prix-lisbon-round-7-green-standings
 title: Grand Prix Lisbon Round 7 Green Standings
 published: '2012-12-01'
 column_slug: null

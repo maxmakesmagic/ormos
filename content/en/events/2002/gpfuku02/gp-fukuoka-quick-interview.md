@@ -2,7 +2,6 @@
 id: w1tca777
 kind: event
 lang: en
-path: /en/events/2002/gpfuku02/gp-fukuoka-quick-interview
 title: GP Fukuoka Quick Interview
 published: null
 column_slug: null

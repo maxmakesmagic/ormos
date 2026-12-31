@@ -2,7 +2,6 @@
 id: 1x9kakyr
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-16-the-legion-of-hill-giants
 title: The Legion of Hill Giants
 published: '2010-08-16'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 2qp6fvm5
 kind: article
 lang: en
-path: /en/articles/feature/2006/03-03-opening-doors
 title: Opening Doors
 published: '2006-03-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 0ke3rx6h
 kind: article
 lang: en
-path: /en/articles/feature/2019/03-18-challenger-decks-2019
 title: Challenger Decks 2019
 published: '2019-03-18'
 column_slug: feature

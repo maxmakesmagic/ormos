@@ -2,7 +2,6 @@
 id: 1fe603qf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/02-15-osyp-wins-north-american-ballot
 title: Osyp Wins North American Ballot
 published: '2005-02-15'
 column_slug: event-coverage

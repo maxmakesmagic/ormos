@@ -2,7 +2,6 @@
 id: vka742eg
 kind: event
 lang: en
-path: /en/events/2020/gptor18/top-moments-of-grand-prix-toronto
 title: Top Moments of Grand Prix Toronto
 published: '2018-02-12'
 column_slug: null

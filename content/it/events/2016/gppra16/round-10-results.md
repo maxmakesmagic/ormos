@@ -2,7 +2,6 @@
 id: 4w8vfqjx
 kind: event
 lang: it
-path: /it/events/2016/gppra16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-06-12'
 column_slug: null

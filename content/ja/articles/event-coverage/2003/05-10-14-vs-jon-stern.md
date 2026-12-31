@@ -2,7 +2,6 @@
 id: 1c78tq3d
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-10-14-vs-jon-stern
 title: 'ラウンド 14: 大礒正嗣 vs. Jon Stern'
 published: '2003-05-10'
 column_slug: event-coverage

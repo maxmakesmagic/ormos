@@ -2,7 +2,6 @@
 id: escrp9fc
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/quarterfinals-josh-utter-leyton-vs-ben-stark
 title: 'QUARTERFINALS: JOSH UTTER-LEYTON VS. BEN STARK'
 published: '2014-12-15'
 column_slug: null

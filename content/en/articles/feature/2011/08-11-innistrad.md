@@ -2,7 +2,6 @@
 id: njpptz1k
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-11-innistrad
 title: Innistrad
 published: '2011-08-11'
 column_slug: feature

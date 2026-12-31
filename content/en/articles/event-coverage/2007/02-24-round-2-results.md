@@ -2,7 +2,6 @@
 id: 6kpdf1ta
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-24-round-2-results
 title: Round 2 Results
 published: '2007-02-24'
 column_slug: event-coverage

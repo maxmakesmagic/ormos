@@ -2,7 +2,6 @@
 id: wxx1rcfg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/01-09-a-revolting-development-and-design-part-2
 title: A Revolting Development (and Design), Part 2
 published: '2017-01-09'
 column_slug: makingmagic

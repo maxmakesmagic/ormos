@@ -2,7 +2,6 @@
 id: s94gj87q
 kind: article
 lang: en
-path: /en/articles/feature/2021/08-05-a-first-look-at-innistrad-midnight-hunt-and-innistrad-crimson-vow
 title: 'A First Look at Innistrad: Midnight Hunt and Innistrad: Crimson Vow'
 published: '2021-08-05'
 column_slug: feature

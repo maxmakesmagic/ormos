@@ -2,7 +2,6 @@
 id: w5yha8p1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/my-pro-tour-world-99
 title: MY PRO TOUR -World 99-
 published: null
 column_slug: event-coverage

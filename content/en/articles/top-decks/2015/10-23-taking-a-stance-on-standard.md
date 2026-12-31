@@ -2,7 +2,6 @@
 id: fhfgj9jj
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/10-23-taking-a-stance-on-standard
 title: Taking a Stance on Standard
 published: '2015-10-23'
 column_slug: top-decks

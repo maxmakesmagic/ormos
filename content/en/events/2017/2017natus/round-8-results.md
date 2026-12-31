@@ -2,7 +2,6 @@
 id: 7gz1gfmd
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-10-15'
 column_slug: null

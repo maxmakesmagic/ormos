@@ -2,7 +2,6 @@
 id: bf30ky2w
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/04-23-top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-04-23'
 column_slug: event-coverage

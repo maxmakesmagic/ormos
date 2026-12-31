@@ -2,7 +2,6 @@
 id: q7rp9nmg
 kind: article
 lang: en
-path: /en/articles/decks/2014/06-11-kai-budde-rebels
 title: Kai Budde – Rebels
 published: '2014-06-11'
 column_slug: decks

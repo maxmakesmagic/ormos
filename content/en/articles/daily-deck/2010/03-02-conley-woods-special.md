@@ -2,7 +2,6 @@
 id: waq34n3g
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/03-02-conley-woods-special
 title: Conley Woods Special
 published: '2010-03-02'
 column_slug: daily-deck

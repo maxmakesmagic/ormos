@@ -2,7 +2,6 @@
 id: 3vpdtf4r
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2010/03-13-grand-prixkuala-lumpur-round-8-pairings
 title: 'Grand Prix–Kuala Lumpur: Round 8 Pairings'
 published: '2010-03-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5pd4ewee
 kind: event
 lang: nl
-path: /nl/events/2012/gpind13/grand-prix-indianapolis-final-standings
 title: Grand Prix Indianapolis Final Standings
 published: '2012-12-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f1qra6jj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-eleven-pairings-auction-of-champions
 title: Round Eleven Pairings (Auction of Champions)
 published: '2000-01-01'
 column_slug: event-coverage

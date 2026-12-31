@@ -2,7 +2,6 @@
 id: qmwp4k14
 kind: event
 lang: it
-path: /it/events/2018/gpwar18/round-3-results
 title: Round 3 Results
 published: '2018-11-21'
 column_slug: null

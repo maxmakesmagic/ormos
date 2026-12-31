@@ -2,7 +2,6 @@
 id: 3mzkc4dn
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2012/02-18-grand-prix-koba-round-2-results
 title: Grand Prix Koba Round 2 Results
 published: '2012-02-18'
 column_slug: event-coverage

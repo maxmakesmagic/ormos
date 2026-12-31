@@ -2,7 +2,6 @@
 id: 6xbsqgx2
 kind: event
 lang: fr
-path: /fr/events/2003/natcan03/ronde-cinq-guillaume-cardin-contre-pasquale-ruggiero
 title: 'Ronde Cinq : Guillaume Cardin contre Pasquale Ruggiero'
 published: null
 column_slug: null

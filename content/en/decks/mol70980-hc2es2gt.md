@@ -2,7 +2,6 @@
 id: hc2es2gt
 kind: deck
 lang: en
-path: /en/decks/mol70980-hc2es2gt
 title: Magic Online Premiere Event Top 8 Decklists (mol70980)
 published: null
 event_code: null

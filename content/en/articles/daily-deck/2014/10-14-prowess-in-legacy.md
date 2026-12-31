@@ -2,7 +2,6 @@
 id: 5g90s3ns
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-14-prowess-in-legacy
 title: Prowess in Legacy
 published: '2014-10-14'
 column_slug: daily-deck

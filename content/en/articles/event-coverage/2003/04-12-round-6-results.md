@@ -2,7 +2,6 @@
 id: kmvs61bk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-12-round-6-results
 title: Round 6 Results
 published: '2003-04-12'
 column_slug: event-coverage

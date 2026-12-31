@@ -2,7 +2,6 @@
 id: 8q2fw51f
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/10-13-runde-14-peter-laier-mod-nicolai-herzog
 title: Runde 14 Peter Laier mod Nicolai Herzog
 published: '2002-10-13'
 column_slug: event-coverage

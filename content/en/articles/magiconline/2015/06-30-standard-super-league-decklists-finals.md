@@ -2,7 +2,6 @@
 id: s9n3emjq
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-30-standard-super-league-decklists-finals
 title: 'Standard Super League Decklists: Finals'
 published: '2015-06-30'
 column_slug: magiconline

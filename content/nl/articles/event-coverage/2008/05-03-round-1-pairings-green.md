@@ -2,7 +2,6 @@
 id: fzd8natv
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-1-pairings-green
 title: Round 1 Pairings (Green)
 published: '2008-05-03'
 column_slug: event-coverage

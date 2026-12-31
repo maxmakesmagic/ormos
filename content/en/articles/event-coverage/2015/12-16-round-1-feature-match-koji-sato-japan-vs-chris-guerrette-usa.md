@@ -2,7 +2,6 @@
 id: nf7q57wy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-1-feature-match-koji-sato-japan-vs-chris-guerrette-usa
 title: Round 1 Feature Match - Koji Sato (Japan) vs. Chris Guerrette (USA)
 published: '2015-12-16'
 column_slug: event-coverage

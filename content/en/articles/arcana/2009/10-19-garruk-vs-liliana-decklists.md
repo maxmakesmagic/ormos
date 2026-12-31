@@ -2,7 +2,6 @@
 id: 7vhqpzaj
 kind: article
 lang: en
-path: /en/articles/arcana/2009/10-19-garruk-vs-liliana-decklists
 title: Garruk vs. Liliana Decklists
 published: '2009-10-19'
 column_slug: arcana

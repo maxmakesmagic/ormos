@@ -2,7 +2,6 @@
 id: 4wqmn67r
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-08-wallpaper-of-the-week-seething-song
 title: 'Wallpaper of the Week: Seething Song'
 published: '2011-04-08'
 column_slug: arcana

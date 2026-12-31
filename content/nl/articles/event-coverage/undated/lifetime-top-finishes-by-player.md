@@ -2,7 +2,6 @@
 id: x20c1ap1
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/lifetime-top-finishes-by-player
 title: Lifetime Top Finishes by Player
 published: null
 column_slug: event-coverage

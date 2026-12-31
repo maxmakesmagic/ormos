@@ -2,7 +2,6 @@
 id: 0x2khq20
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/01-26-episode-4-the-break-in
 title: 'Episode 4: The Break-In'
 published: '2022-01-26'
 column_slug: magic-story

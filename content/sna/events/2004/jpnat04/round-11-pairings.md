@@ -2,7 +2,6 @@
 id: 21y5a5zp
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

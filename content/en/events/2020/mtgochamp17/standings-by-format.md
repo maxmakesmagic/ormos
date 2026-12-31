@@ -2,7 +2,6 @@
 id: q1h4e3m3
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/standings-by-format
 title: Standings by Format
 published: '2018-03-04'
 column_slug: null

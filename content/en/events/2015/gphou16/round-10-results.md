@@ -2,7 +2,6 @@
 id: 0t1mfjdp
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-02-28'
 column_slug: null

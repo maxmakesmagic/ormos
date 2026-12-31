@@ -2,7 +2,6 @@
 id: 9wrdtej8
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-17-books
 title: Books
 published: '2013-09-17'
 column_slug: feature

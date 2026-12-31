@@ -2,7 +2,6 @@
 id: trm41zdn
 kind: event
 lang: en
-path: /en/events/2016/gppra17/top-8-profiles
 title: Top 8 Profiles
 published: '2017-01-29'
 column_slug: null

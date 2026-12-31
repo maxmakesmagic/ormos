@@ -2,7 +2,6 @@
 id: h2076jfr
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-22-decks-of-the-week-06-22-2012
 title: 'Decks of the Week: 06/22/2012'
 published: '2012-06-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: sg03y70s
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2004/03-06-round-10-standings
 title: Round 10 Standings
 published: '2004-03-06'
 column_slug: event-coverage

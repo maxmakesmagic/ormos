@@ -2,7 +2,6 @@
 id: 20djz736
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-konstantin-firsov-vs-tony-dobson
 title: 'Round 9 Feature Match: Konstantin Firsov vs. Tony Dobson'
 published: '2000-01-01'
 column_slug: event-coverage

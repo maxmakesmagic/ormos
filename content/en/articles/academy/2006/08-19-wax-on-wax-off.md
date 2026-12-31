@@ -2,7 +2,6 @@
 id: e9vd7vay
 kind: article
 lang: en
-path: /en/articles/academy/2006/08-19-wax-on-wax-off
 title: Wax On, Wax Off
 published: '2006-08-19'
 column_slug: academy

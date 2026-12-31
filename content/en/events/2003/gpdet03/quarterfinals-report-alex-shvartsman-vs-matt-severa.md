@@ -2,7 +2,6 @@
 id: 22ygrjd0
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/quarterfinals-report-alex-shvartsman-vs-matt-severa
 title: 'Quarterfinals Report: Alex Shvartsman vs. Matt Severa'
 published: null
 column_slug: null

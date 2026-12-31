@@ -2,7 +2,6 @@
 id: b4jc7x9g
 kind: article
 lang: en
-path: /en/articles/arcana/2014/08-11-destroy-destroy
 title: Destroy, Destroy!
 published: '2014-08-11'
 column_slug: arcana

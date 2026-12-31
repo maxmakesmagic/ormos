@@ -2,7 +2,6 @@
 id: 212qppbm
 kind: article
 lang: en
-path: /en/articles/player-rewards/2026/10-01-player-rewards
 title: 'Magic Online Player Rewards: October 1, 2026'
 column_slug: player-rewards
 column: Player Rewards

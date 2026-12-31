@@ -2,7 +2,6 @@
 id: ahfhkfd3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-thailand-national-championship
 title: 2011 Thailand National Championship
 published: null
 column_slug: event-coverage

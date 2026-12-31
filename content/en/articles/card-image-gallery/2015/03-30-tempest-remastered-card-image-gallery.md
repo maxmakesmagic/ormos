@@ -2,7 +2,6 @@
 id: emwekycq
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2015/03-30-tempest-remastered-card-image-gallery
 title: Tempest Remastered Card Image Gallery
 published: '2015-03-30'
 column_slug: card-image-gallery

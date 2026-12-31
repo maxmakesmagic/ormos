@@ -2,7 +2,6 @@
 id: 4gjx4pbk
 kind: article
 lang: en
-path: /en/articles/learningcurve/2004/07-07-traffic-and-weather-report
 title: Traffic and Weather Report
 published: '2004-07-07'
 column_slug: learningcurve

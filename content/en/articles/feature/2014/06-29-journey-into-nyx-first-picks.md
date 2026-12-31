@@ -2,7 +2,6 @@
 id: 08pdhb9v
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-journey-into-nyx-first-picks
 title: JOURNEY INTO NYX FIRST PICKS
 published: '2014-06-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: femn3egy
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/09-16-warhammer-40-000-commander-decks-card-image-gallery
 title: Warhammer 40,000 Commander Decks Card Image Gallery
 published: '2022-09-16'
 column_slug: card-image-gallery

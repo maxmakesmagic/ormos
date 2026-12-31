@@ -2,7 +2,6 @@
 id: 4j9s37bb
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/10-11-exploring-ravnica-part-ii
 title: Exploring Ravnica – Part II
 published: '2005-10-11'
 column_slug: limitedinformation

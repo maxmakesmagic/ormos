@@ -2,7 +2,6 @@
 id: 42zpaxks
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-5-standings
 title: Round 5 Standings
 published: '2018-02-14'
 column_slug: null

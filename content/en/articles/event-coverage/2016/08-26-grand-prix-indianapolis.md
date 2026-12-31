@@ -2,7 +2,6 @@
 id: 57qbz23v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/08-26-grand-prix-indianapolis
 title: Grand Prix Indianapolis
 published: '2016-08-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w1pf1x42
 kind: event
 lang: en
-path: /en/events/2007/gpmon07/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

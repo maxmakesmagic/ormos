@@ -2,7 +2,6 @@
 id: zfhj1ab1
 kind: article
 lang: es
-path: /es/articles/feature/2002/04-09-compendio-de-reglas
 title: Compendio de reglas
 published: '2002-04-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 40047gwf
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-27-an-outside-view
 title: An Outside View
 published: '2009-04-27'
 column_slug: feature

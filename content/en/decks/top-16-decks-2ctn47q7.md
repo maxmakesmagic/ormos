@@ -2,7 +2,6 @@
 id: 2ctn47q7
 kind: deck
 lang: en
-path: /en/decks/top-16-decks-2ctn47q7
 title: TOP 16 DECKS
 published: 2015-01-04
 event_code: null

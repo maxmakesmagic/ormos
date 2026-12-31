@@ -2,7 +2,6 @@
 id: nqprbtnm
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

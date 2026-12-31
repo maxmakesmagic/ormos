@@ -2,7 +2,6 @@
 id: tpvq5g99
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/05-13-stirring-from-slumber
 title: Stirring from Slumber
 published: '2015-05-13'
 column_slug: magic-story

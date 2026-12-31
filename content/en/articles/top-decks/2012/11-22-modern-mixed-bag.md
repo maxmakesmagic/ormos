@@ -2,7 +2,6 @@
 id: 6spjmq7s
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/11-22-modern-mixed-bag
 title: Modern Mixed Bag
 published: '2012-11-22'
 column_slug: top-decks

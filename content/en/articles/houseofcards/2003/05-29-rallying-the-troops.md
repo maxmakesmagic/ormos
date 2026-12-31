@@ -2,7 +2,6 @@
 id: mdrfa8qb
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/05-29-rallying-the-troops
 title: Rallying the Troops
 published: '2003-05-29'
 column_slug: houseofcards

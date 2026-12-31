@@ -2,7 +2,6 @@
 id: 5wnp34a4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-08-semifinals-object-of-affection-vs-ace-ten-off
 title: 'Semifinals: Object of Affection vs. Ace Ten Off'
 published: '2003-06-08'
 column_slug: event-coverage

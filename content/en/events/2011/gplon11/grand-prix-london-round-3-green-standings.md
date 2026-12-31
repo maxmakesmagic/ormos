@@ -2,7 +2,6 @@
 id: dydap5kx
 kind: event
 lang: en
-path: /en/events/2011/gplon11/grand-prix-london-round-3-green-standings
 title: Grand Prix London Round 3 Green Standings
 published: '2011-04-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 899qrchs
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-round-13-pairings
 title: Grand Prix Strasbourg Round 13 Pairings
 published: '2013-04-14'
 column_slug: null

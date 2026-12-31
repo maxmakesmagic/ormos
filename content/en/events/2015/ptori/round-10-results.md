@@ -2,7 +2,6 @@
 id: mbys5q6h
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vft9ghvn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-30-round-9-results
 title: Round 9 Results
 published: '2006-07-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ayajw8j4
 kind: event
 lang: en
-path: /en/events/2015/gppit15/top-5-cards
 title: TOP 5 CARDS
 published: '2015-11-22'
 column_slug: null

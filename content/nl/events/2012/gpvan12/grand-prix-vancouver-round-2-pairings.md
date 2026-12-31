@@ -2,7 +2,6 @@
 id: 2gmsvs8x
 kind: event
 lang: nl
-path: /nl/events/2012/gpvan12/grand-prix-vancouver-round-2-pairings
 title: Grand Prix Vancouver Round 2 Pairings
 published: '2012-06-23'
 column_slug: null

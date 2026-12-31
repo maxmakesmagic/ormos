@@ -2,7 +2,6 @@
 id: zrtyxhp3
 kind: event
 lang: en
-path: /en/events/2016/gpvan17/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-02-18'
 column_slug: null

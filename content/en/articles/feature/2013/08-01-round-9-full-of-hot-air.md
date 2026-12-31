@@ -2,7 +2,6 @@
 id: ctxjyt7k
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-round-9-full-of-hot-air
 title: 'ROUND 9: FULL OF HOT AIR'
 published: '2013-08-01'
 column_slug: feature

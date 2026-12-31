@@ -2,7 +2,6 @@
 id: jprt1nx0
 kind: event
 lang: en
-path: /en/events/2003/natcan03/semifinals-nathon-braymore-vs-guillaume-daoust
 title: 'Semifinals: Nathon Braymore vs. Guillaume Daoust'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ga3xx93k
 kind: event
 lang: ja
-path: /ja/events/2002/mastersnice02/gateway-cool-decks-2
 title: Gateway Cool Decks
 published: null
 column_slug: null

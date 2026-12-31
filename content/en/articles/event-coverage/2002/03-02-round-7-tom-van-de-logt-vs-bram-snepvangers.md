@@ -2,7 +2,6 @@
 id: fgx653m2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-02-round-7-tom-van-de-logt-vs-bram-snepvangers
 title: 'Round 7: Tom Van de Logt vs. Bram Snepvangers'
 published: '2002-03-02'
 column_slug: event-coverage

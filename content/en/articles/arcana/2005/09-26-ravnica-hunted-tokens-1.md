@@ -2,7 +2,6 @@
 id: jcfmvc8m
 kind: article
 lang: en
-path: /en/articles/arcana/2005/09-26-ravnica-hunted-tokens-1
 title: Ravnica Hunted Tokens 1
 published: '2005-09-26'
 column_slug: arcana

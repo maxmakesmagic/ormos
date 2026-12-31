@@ -2,7 +2,6 @@
 id: twwv1sve
 kind: event
 lang: en
-path: /en/events/2017/gpmon17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-05-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dvgqtw01
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/10-13-magic-online-championship-series-2009-season-6
 title: Magic Online Championship Series - 2009 Season 6
 published: '2009-10-13'
 column_slug: magic-online-results

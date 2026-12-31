@@ -2,7 +2,6 @@
 id: 43rmm61m
 kind: event
 lang: en
-path: /en/events/2019/competitive-standard-constructed-league-2019-01-28/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2019-01-28'
 column_slug: null

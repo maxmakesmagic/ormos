@@ -2,7 +2,6 @@
 id: s6ds3mpm
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/01-29-so-this-is-betrayal
 title: So This Is Betrayal
 published: '2005-01-29'
 column_slug: saturdayschool

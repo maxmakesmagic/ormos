@@ -2,7 +2,6 @@
 id: ffkyt5p8
 kind: event
 lang: en
-path: /en/events/2004/gpcol04/draft-report-3
 title: 'Draft Report:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zy308v0v
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-draft-1-feature-billy-jensen-and-mike-long
 title: Draft 1 Feature - Billy Jensen and Mike Long
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: bn04y4c4
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-4-feature-match-no-lands-man
 title: 'Round 4 Feature Match: No Lands, Man'
 published: null
 column_slug: null

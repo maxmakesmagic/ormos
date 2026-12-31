@@ -2,7 +2,6 @@
 id: 8kr8rzkz
 kind: article
 lang: en
-path: /en/articles/wmcq-top-8-decklists/2016/09-22-2016-world-magic-cup-qualifiers-england-september-2016
 title: 2016 World Magic Cup Qualifiers – England, September 2016
 published: '2016-09-22'
 column_slug: wmcq-top-8-decklists

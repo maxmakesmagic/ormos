@@ -2,7 +2,6 @@
 id: r5a9h41b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-12-results-by-table-4
 title: Round 12 Results by Table
 published: '2015-09-02'
 column_slug: event-coverage

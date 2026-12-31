@@ -2,7 +2,6 @@
 id: d48newmh
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-16-vs-aaron-brackman
 title: 'Round 16 : 大礒 正嗣（広島） vs. Aaron Brackman（ドイツ）'
 published: null
 column_slug: null

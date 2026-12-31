@@ -2,7 +2,6 @@
 id: ng9a2mkn
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2019-07-28/vintage-league
 title: Vintage League
 published: '2019-07-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vg3t14hn
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-30-u-s-nationals-2
 title: U.S. Nationals
 published: '2003-06-30'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: htr6ka10
 kind: event
 lang: en
-path: /en/events/2019/gpvan18/round-11-results
 title: Round 11 Results
 published: '2018-12-28'
 column_slug: null

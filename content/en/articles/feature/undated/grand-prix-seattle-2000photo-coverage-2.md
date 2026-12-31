@@ -2,7 +2,6 @@
 id: 46ky2k5m
 kind: article
 lang: en
-path: /en/articles/feature/undated/grand-prix-seattle-2000photo-coverage-2
 title: Grand Prix-Seattle 2000Photo Coverage
 published: null
 column_slug: feature

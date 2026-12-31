@@ -2,7 +2,6 @@
 id: 1eeyfhtn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-feature-match-michael-long-vs-david-price
 title: 'Round 7 Feature Match: Michael Long vs. David Price'
 published: '2000-01-01'
 column_slug: event-coverage

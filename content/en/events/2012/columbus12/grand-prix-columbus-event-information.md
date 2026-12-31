@@ -2,7 +2,6 @@
 id: 2ck4xc1z
 kind: event
 lang: en
-path: /en/events/2012/columbus12/grand-prix-columbus-event-information
 title: Grand Prix Columbus Event Information
 published: null
 column_slug: null

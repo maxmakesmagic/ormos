@@ -2,7 +2,6 @@
 id: xzbe9j8y
 kind: event
 lang: uzb
-path: /uzb/articles/event-coverage/2012/09-15-grand-prix-moscow-round-4-pairings
 title: Grand Prix Moscow Round 4 Pairings
 published: '2012-09-15'
 column_slug: event-coverage

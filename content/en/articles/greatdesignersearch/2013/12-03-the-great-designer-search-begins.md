@@ -2,7 +2,6 @@
 id: 0598tqpa
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2013/12-03-the-great-designer-search-begins
 title: The Great Designer Search Begins!
 published: '2013-12-03'
 column_slug: greatdesignersearch

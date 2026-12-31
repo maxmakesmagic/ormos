@@ -2,7 +2,6 @@
 id: 4zjvy1ng
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-29-video-draft-tech-drafting-green-with-brad-nelson
 title: 'Video Draft Tech: Drafting Green with Brad Nelson'
 published: '2010-05-29'
 column_slug: event-coverage

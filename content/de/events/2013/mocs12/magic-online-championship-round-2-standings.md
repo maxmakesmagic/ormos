@@ -2,7 +2,6 @@
 id: 4ca3yp2a
 kind: event
 lang: de
-path: /de/events/2013/mocs12/magic-online-championship-round-2-standings
 title: Magic Online Championship Round 2 Standings
 published: '2013-02-22'
 column_slug: null

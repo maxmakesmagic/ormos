@@ -2,7 +2,6 @@
 id: 37nskj63
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/08-13-a-motley-crew-if-ever-there-was-one
 title: A Motley Crew if Ever There Was One
 published: '2009-08-13'
 column_slug: top-decks

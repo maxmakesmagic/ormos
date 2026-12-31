@@ -2,7 +2,6 @@
 id: amxnnr5m
 kind: article
 lang: en
-path: /en/articles/feature/2021/07-14-july-2021-arena-open-standard
 title: 'July 2021 Arena Open: Standard'
 published: '2021-07-14'
 column_slug: feature

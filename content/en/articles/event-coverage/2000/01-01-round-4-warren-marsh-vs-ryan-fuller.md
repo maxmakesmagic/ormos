@@ -2,7 +2,6 @@
 id: qdzanrth
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-warren-marsh-vs-ryan-fuller
 title: 'Round 4: Warren Marsh vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

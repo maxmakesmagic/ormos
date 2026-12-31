@@ -2,7 +2,6 @@
 id: ve744ygn
 kind: article
 lang: en
-path: /en/articles/feature/2024/03-15-where-to-find-outlaws-of-thunder-junction-previews
 title: Where to Find Outlaws of Thunder Junction Previews
 published: '2024-03-15'
 column_slug: feature

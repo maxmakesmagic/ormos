@@ -2,7 +2,6 @@
 id: 7yh4vygf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-round-13-the-broken-mirror-match
 title: 'Round 13: The Broken Mirror Match'
 published: '2007-02-10'
 column_slug: event-coverage

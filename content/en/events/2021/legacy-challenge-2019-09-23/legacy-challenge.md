@@ -2,7 +2,6 @@
 id: 1px319vy
 kind: event
 lang: en
-path: /en/events/2021/legacy-challenge-2019-09-23/legacy-challenge
 title: Legacy Challenge
 published: '2019-09-23'
 column_slug: null

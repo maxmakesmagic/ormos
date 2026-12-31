@@ -2,7 +2,6 @@
 id: 64vdre13
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-3-kyle-bigos-vs-billy-jensen
 title: 'Round 3: Kyle Bigos vs. Billy Jensen'
 published: '2002-05-31'
 column_slug: event-coverage

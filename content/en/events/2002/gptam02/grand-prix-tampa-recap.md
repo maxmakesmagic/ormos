@@ -2,7 +2,6 @@
 id: dr2q7c9q
 kind: event
 lang: en
-path: /en/events/2002/gptam02/grand-prix-tampa-recap
 title: Grand Prix Tampa Recap
 published: null
 column_slug: null

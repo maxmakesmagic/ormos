@@ -2,7 +2,6 @@
 id: r3mfhkx2
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-03-04'
 column_slug: null

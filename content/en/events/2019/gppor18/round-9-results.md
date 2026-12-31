@@ -2,7 +2,6 @@
 id: tg5d37s0
 kind: event
 lang: en
-path: /en/events/2019/gppor18/round-9-results
 title: Round 9 Results
 published: '2018-12-06'
 column_slug: null

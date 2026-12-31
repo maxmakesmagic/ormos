@@ -2,7 +2,6 @@
 id: 0yx93b13
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/07-17-round-11-results
 title: Round 11 Results
 published: '2009-07-17'
 column_slug: event-coverage

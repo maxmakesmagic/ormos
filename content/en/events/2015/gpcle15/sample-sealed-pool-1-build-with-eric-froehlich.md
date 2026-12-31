@@ -2,7 +2,6 @@
 id: 0qymfap8
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/sample-sealed-pool-1-build-with-eric-froehlich
 title: 'SAMPLE SEALED POOL #1 - BUILD WITH ERIC FROEHLICH'
 published: '2015-03-14'
 column_slug: null

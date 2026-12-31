@@ -2,7 +2,6 @@
 id: pdsgyvps
 kind: event
 lang: en
-path: /en/events/2014/occ14/stipulations-draft
 title: STIPULATIONS DRAFT
 published: '2014-09-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vkvnmxzg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/05-19-naya-heroic
 title: Naya Heroic
 published: '2015-05-19'
 column_slug: daily-deck

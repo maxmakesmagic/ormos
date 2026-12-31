@@ -2,7 +2,6 @@
 id: 0961kt7z
 kind: article
 lang: en
-path: /en/articles/feature/2020/09-10-zendikar-rising-release-notes
 title: Zendikar Rising Release Notes
 published: '2020-09-10'
 column_slug: feature

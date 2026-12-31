@@ -2,7 +2,6 @@
 id: 06zcmfa3
 kind: event
 lang: en
-path: /en/events/2013/gpsd13/grand-prix-san-diego-round-2-results
 title: Grand Prix San Diego Round 2 Results
 published: '2013-03-16'
 column_slug: null

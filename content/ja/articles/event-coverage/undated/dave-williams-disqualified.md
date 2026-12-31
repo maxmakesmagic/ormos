@@ -2,7 +2,6 @@
 id: gwcdtdhy
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/dave-williams-disqualified
 title: Dave Williams Disqualified
 published: null
 column_slug: event-coverage

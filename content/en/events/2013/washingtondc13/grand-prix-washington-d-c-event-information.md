@@ -2,7 +2,6 @@
 id: 4ma7hhyq
 kind: event
 lang: en
-path: /en/events/2013/washingtondc13/grand-prix-washington-d-c-event-information
 title: Grand Prix Washington D.C.Event Information
 published: null
 column_slug: null

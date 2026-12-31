@@ -2,7 +2,6 @@
 id: ss6bd3gh
 kind: event
 lang: en
-path: /en/events/2014/gpott14/standings-by-format
 title: Standings by Format
 published: '2011-11-20'
 column_slug: null

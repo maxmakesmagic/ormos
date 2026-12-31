@@ -2,7 +2,6 @@
 id: 9rbkywvb
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/grand-prix-june-september-2004-season
 title: Grand Prix June-September 2004 Season
 published: null
 column_slug: event-coverage

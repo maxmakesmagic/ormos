@@ -2,7 +2,6 @@
 id: ew8bt6z8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-24-2005-champs-decklists-michigan
 title: '2005 Champs Decklists: Michigan'
 published: '2005-10-24'
 column_slug: event-coverage

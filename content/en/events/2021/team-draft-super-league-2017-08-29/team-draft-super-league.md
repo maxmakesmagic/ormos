@@ -2,7 +2,6 @@
 id: gfv8tzje
 kind: event
 lang: en
-path: /en/events/2021/team-draft-super-league-2017-08-29/team-draft-super-league
 title: Team Draft Super League
 published: '2017-08-29'
 column_slug: null

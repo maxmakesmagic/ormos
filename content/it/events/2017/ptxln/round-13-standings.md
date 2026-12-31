@@ -2,7 +2,6 @@
 id: fcqqdwnm
 kind: event
 lang: it
-path: /it/events/2017/ptxln/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-11-04'
 column_slug: null

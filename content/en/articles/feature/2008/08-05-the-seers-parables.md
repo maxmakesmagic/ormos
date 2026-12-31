@@ -2,7 +2,6 @@
 id: mpqtb9tb
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-05-the-seers-parables
 title: The Seer's Parables
 published: '2008-08-05'
 column_slug: feature

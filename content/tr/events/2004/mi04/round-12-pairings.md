@@ -2,7 +2,6 @@
 id: w9s5nw7p
 kind: event
 lang: tr
-path: /tr/events/2004/mi04/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

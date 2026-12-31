@@ -2,7 +2,6 @@
 id: 8bqwj9tg
 kind: event
 lang: dan
-path: /dan/events/2015/gpwis15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-10-10'
 column_slug: null

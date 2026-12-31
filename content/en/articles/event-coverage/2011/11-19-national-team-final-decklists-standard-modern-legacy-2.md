@@ -2,7 +2,6 @@
 id: zhwpvmpf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-national-team-final-decklists-standard-modern-legacy-2
 title: 'National Team Final Decklists: Standard, Modern, Legacy'
 published: '2011-11-19'
 column_slug: event-coverage

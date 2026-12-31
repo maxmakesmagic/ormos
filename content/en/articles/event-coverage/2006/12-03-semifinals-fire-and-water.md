@@ -2,7 +2,6 @@
 id: jd8w2b8v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-03-semifinals-fire-and-water
 title: 'Semifinals: Fire and Water'
 published: '2006-12-03'
 column_slug: event-coverage

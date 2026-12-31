@@ -2,7 +2,6 @@
 id: ctcaym71
 kind: event
 lang: nob
-path: /nob/events/2018/gpdc18/round-13-standings
 title: Round 13 Standings
 published: '2018-05-24'
 column_slug: null

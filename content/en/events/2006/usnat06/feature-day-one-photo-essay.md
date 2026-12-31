@@ -2,7 +2,6 @@
 id: p2tb55n5
 kind: event
 lang: en
-path: /en/events/2006/usnat06/feature-day-one-photo-essay
 title: 'Feature: Day One Photo Essay'
 published: null
 column_slug: null

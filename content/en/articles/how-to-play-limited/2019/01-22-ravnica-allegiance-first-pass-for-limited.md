@@ -2,7 +2,6 @@
 id: q30e2gk6
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2019/01-22-ravnica-allegiance-first-pass-for-limited
 title: Ravnica Allegiance First Pass for Limited
 published: '2019-01-22'
 column_slug: how-to-play-limited

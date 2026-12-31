@@ -2,7 +2,6 @@
 id: xpr3zfz6
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-05-31'
 column_slug: null

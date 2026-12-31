@@ -2,7 +2,6 @@
 id: w61gjg0g
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/05-12-teeny-tribal
 title: Teeny Tribal
 published: '2015-05-12'
 column_slug: seriousfun

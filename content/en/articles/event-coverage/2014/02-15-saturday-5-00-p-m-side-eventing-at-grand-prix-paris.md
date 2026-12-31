@@ -2,7 +2,6 @@
 id: tsaa9r09
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-saturday-5-00-p-m-side-eventing-at-grand-prix-paris
 title: Saturday, 5:00 p.m. – Side Eventing at Grand Prix Paris
 published: '2014-02-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xt41vgdc
 kind: event
 lang: en
-path: /en/events/2020/competitive-modern-constructed-league-2018-05-04/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2018-05-04'
 column_slug: null

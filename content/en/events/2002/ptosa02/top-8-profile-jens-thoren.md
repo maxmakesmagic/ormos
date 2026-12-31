@@ -2,7 +2,6 @@
 id: 4ww2qb8r
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/top-8-profile-jens-thoren
 title: 'Top 8 Profile: Jens Thoren'
 published: null
 column_slug: null

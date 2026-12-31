@@ -2,7 +2,6 @@
 id: zk4anv0x
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/10-01-our-greatest-legacy
 title: Our Greatest Legacy
 published: '2015-10-01'
 column_slug: perilous-research

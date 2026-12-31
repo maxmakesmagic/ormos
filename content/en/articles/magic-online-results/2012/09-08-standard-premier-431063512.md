@@ -2,7 +2,6 @@
 id: 1nmbadma
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/09-08-standard-premier-431063512
 title: 'Standard Premier #431063512'
 published: '2012-09-08'
 column_slug: magic-online-results

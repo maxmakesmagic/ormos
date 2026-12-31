@@ -2,7 +2,6 @@
 id: fz7hqa4f
 kind: event
 lang: it
-path: /it/events/2015/gpmia15/final-standings
 title: Final Standings
 published: '2015-03-09'
 column_slug: null

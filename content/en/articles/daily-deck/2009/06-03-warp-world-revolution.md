@@ -2,7 +2,6 @@
 id: 8xmfett1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/06-03-warp-world-revolution
 title: Warp World Revolution
 published: '2009-06-03'
 column_slug: daily-deck

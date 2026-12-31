@@ -2,7 +2,6 @@
 id: 7g42q73s
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-14-rietzl-vs-tao
 title: Round 14 Rietzl vs. Tao
 published: '2016-04-18'
 column_slug: null

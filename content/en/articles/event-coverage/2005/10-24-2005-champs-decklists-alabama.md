@@ -2,7 +2,6 @@
 id: a7grt19t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-24-2005-champs-decklists-alabama
 title: '2005 Champs Decklists: Alabama'
 published: '2005-10-24'
 column_slug: event-coverage

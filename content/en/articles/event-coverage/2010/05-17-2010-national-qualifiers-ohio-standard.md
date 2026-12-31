@@ -2,7 +2,6 @@
 id: 228jqcd5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-17-2010-national-qualifiers-ohio-standard
 title: '2010 National Qualifiers: Ohio, Standard'
 published: '2010-05-17'
 column_slug: event-coverage

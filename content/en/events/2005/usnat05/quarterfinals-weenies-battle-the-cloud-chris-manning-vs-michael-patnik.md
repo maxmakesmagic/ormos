@@ -2,7 +2,6 @@
 id: e56t47xk
 kind: event
 lang: en
-path: /en/events/2005/usnat05/quarterfinals-weenies-battle-the-cloud-chris-manning-vs-michael-patnik
 title: 'Quarterfinals: Weenies Battle the Cloud: Chris Manning vs. Michael Patnik'
 published: null
 column_slug: null

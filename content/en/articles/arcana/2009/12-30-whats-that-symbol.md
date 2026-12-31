@@ -2,7 +2,6 @@
 id: pwdrnz6w
 kind: article
 lang: en
-path: /en/articles/arcana/2009/12-30-whats-that-symbol
 title: What's That Symbol?
 published: '2009-12-30'
 column_slug: arcana

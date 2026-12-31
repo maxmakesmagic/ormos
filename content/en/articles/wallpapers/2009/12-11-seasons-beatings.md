@@ -2,7 +2,6 @@
 id: v6q9f4re
 kind: article
 lang: en
-path: /en/articles/wallpapers/2009/12-11-seasons-beatings
 title: Season's Beatings
 published: '2009-12-11'
 column_slug: wallpapers

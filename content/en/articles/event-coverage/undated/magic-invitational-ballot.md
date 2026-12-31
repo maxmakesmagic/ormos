@@ -2,7 +2,6 @@
 id: ynzfdtpf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-invitational-ballot
 title: Magic Invitational Ballot
 published: null
 column_slug: event-coverage

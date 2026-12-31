@@ -2,7 +2,6 @@
 id: 6vqc6kjx
 kind: event
 lang: sna
-path: /sna/events/2016/gpchi16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-11-27'
 column_slug: null

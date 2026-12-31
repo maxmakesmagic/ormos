@@ -2,7 +2,6 @@
 id: d54zhqvg
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03ja/vs-5
 title: '高校生選手権決勝: 関口裕司 (開成) vs. 日高雄介 (鶴崎工業)'
 published: null
 column_slug: null

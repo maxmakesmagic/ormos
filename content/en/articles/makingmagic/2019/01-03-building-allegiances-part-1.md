@@ -2,7 +2,6 @@
 id: hqnsxgv0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/01-03-building-allegiances-part-1
 title: Building Allegiances, Part 1
 published: '2019-01-03'
 column_slug: makingmagic

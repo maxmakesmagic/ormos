@@ -2,7 +2,6 @@
 id: sjztknht
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-01-decks-of-the-week-2-1-2013
 title: 'Decks of the Week: 2/1/2013'
 published: '2013-02-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: eedcgmps
 kind: event
 lang: en
-path: /en/events/2021/standard-daily-2015-09-02/standard-daily
 title: Standard Daily
 published: '2015-09-02'
 column_slug: null

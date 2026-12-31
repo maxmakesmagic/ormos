@@ -2,7 +2,6 @@
 id: cbkrz33t
 kind: article
 lang: en
-path: /en/articles/feature/2017/03-07-the-staples-of-modern
 title: The Staples of Modern
 published: '2017-03-07'
 column_slug: feature

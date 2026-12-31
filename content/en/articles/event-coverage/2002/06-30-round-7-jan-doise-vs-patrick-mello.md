@@ -2,7 +2,6 @@
 id: em7dg12h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-round-7-jan-doise-vs-patrick-mello
 title: 'Round 7: Jan Doise vs. Patrick Mello'
 published: '2002-06-30'
 column_slug: event-coverage

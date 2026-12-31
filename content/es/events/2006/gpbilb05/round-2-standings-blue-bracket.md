@@ -2,7 +2,6 @@
 id: cvq4wvmy
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-2-standings-blue-bracket
 title: Round 2 Standings (Blue Bracket)
 published: null
 column_slug: null

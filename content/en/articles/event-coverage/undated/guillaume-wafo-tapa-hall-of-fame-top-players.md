@@ -2,7 +2,6 @@
 id: 1tkk2zqx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/guillaume-wafo-tapa-hall-of-fame-top-players
 title: GUILLAUME WAFO-TAPA - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

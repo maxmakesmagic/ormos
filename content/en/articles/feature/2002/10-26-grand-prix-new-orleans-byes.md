@@ -2,7 +2,6 @@
 id: 44xgy0m1
 kind: article
 lang: en
-path: /en/articles/feature/2002/10-26-grand-prix-new-orleans-byes
 title: Grand Prix New Orleans Byes
 published: '2002-10-26'
 column_slug: feature

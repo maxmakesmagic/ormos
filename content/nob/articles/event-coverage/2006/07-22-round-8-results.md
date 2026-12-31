@@ -2,7 +2,6 @@
 id: hm2bdpr1
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2006/07-22-round-8-results
 title: Round 8 Results
 published: '2006-07-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 27v87150
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/06-24-wizards-of-the-coast-launches-magic-the-gathering-online
 title: 'Wizards of the Coast Launches Magic: The Gathering Online'
 published: '2002-06-24'
 column_slug: magiconline

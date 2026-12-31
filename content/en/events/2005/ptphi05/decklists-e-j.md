@@ -2,7 +2,6 @@
 id: vv9n6n1a
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/decklists-e-j
 title: 'Decklists: E-J'
 published: null
 column_slug: null

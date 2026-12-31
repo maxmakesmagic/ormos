@@ -2,7 +2,6 @@
 id: 18q2t5w0
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/05-05-the-best-things-in-life-are-free
 title: The Best Things in Life Are Free
 published: '2009-05-05'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 4cf4cfz4
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-10-announcing-the-pauper-format-panel
 title: Announcing the Pauper Format Panel
 published: '2022-01-10'
 column_slug: feature

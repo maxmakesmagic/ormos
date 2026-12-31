@@ -2,7 +2,6 @@
 id: a4tfxywh
 kind: event
 lang: en
-path: /en/events/2014/2014wc/the-threepeat-three-of-the-world-championship
 title: THE THREEPEAT THREE OF THE WORLD CHAMPIONSHIP
 published: '2014-12-02'
 column_slug: null

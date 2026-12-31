@@ -2,7 +2,6 @@
 id: 200tsezd
 kind: article
 lang: en
-path: /en/articles/feature/2017/01-02-aether-revolt-mechanics
 title: Aether Revolt Mechanics
 published: '2017-01-02'
 column_slug: feature

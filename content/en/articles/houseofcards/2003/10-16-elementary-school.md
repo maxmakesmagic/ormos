@@ -2,7 +2,6 @@
 id: zh7832ht
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/10-16-elementary-school
 title: Elementary School
 published: '2003-10-16'
 column_slug: houseofcards

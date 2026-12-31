@@ -2,7 +2,6 @@
 id: cy8dhyn4
 kind: event
 lang: de
-path: /de/events/2012/gpmin12/grand-prix-minneapolis-round-3-standings
 title: Grand Prix Minneapolis Round 3 Standings
 published: '2012-05-19'
 column_slug: null

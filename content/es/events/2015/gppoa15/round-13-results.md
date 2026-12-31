@@ -2,7 +2,6 @@
 id: p69emfrs
 kind: event
 lang: es
-path: /es/events/2015/gppoa15/round-13-results
 title: Round 13 Results
 published: '2015-11-02'
 column_slug: null

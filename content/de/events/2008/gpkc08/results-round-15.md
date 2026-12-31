@@ -2,7 +2,6 @@
 id: pbett4cc
 kind: event
 lang: de
-path: /de/events/2008/gpkc08/results-round-15
 title: Results Round 15
 published: '2008-10-18'
 column_slug: null

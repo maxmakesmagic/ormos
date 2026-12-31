@@ -2,7 +2,6 @@
 id: 97fszave
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2016-05-22'
 column_slug: null

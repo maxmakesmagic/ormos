@@ -2,7 +2,6 @@
 id: n0exy5qv
 kind: event
 lang: nl
-path: /nl/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-2-standings
 title: Grand Prix Atlanta 2011 White Round 2 Standings
 published: '2011-01-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hp06ykja
 kind: article
 lang: en
-path: /en/articles/feature/2022/05-04-zine-preview-savor-the-moment-with-kieran-yanner
 title: 'Zine Preview: Savor the Moment with Kieran Yanner'
 published: '2022-05-04'
 column_slug: feature

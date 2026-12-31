@@ -2,7 +2,6 @@
 id: dw75nkna
 kind: event
 lang: en
-path: /en/events/2022/modern-daily-2016-03-07/modern-daily
 title: Modern Daily
 published: '2016-03-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q20tsfmp
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/11-05-som-block-constructed-daily-173367610
 title: 'SOM Block Constructed Daily #173367610'
 published: '2010-11-05'
 column_slug: magic-online-results

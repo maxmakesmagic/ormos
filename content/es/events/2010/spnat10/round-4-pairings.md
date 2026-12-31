@@ -2,7 +2,6 @@
 id: t2wsq45t
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-4-pairings
 title: Round 4 Pairings
 published: '2010-08-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hh6928x6
 kind: event
 lang: en
-path: /en/events/2015/sealed-bfz-block-ptq-2015-11-16/sealed-bfz-block-ptq
 title: Sealed BFZ Block PTQ
 published: '2015-11-16'
 column_slug: null

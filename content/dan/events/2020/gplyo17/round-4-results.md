@@ -2,7 +2,6 @@
 id: 5xt9z7tn
 kind: event
 lang: dan
-path: /dan/events/2020/gplyo17/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-11-25'
 column_slug: null

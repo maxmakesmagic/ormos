@@ -2,7 +2,6 @@
 id: 8gfmmp5x
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/02-20-scepter-cize
 title: Scepter-cize!
 published: '2004-02-20'
 column_slug: buildingonabudget

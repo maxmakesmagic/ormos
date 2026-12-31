@@ -2,7 +2,6 @@
 id: 3gq0xd5f
 kind: event
 lang: en
-path: /en/events/2009/pthon09/pro-tourhonolulu-round-8-esper-on-two
 title: 'Pro Tour–Honolulu Round 8: Esper On Two'
 published: '2009-06-05'
 column_slug: null

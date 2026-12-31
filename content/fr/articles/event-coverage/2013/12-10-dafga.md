@@ -2,7 +2,6 @@
 id: 14mbmmka
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2013/12-10-dafga
 title: dafga
 published: '2013-12-10'
 column_slug: event-coverage

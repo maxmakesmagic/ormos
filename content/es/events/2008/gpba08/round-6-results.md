@@ -2,7 +2,6 @@
 id: as6r7eqz
 kind: event
 lang: es
-path: /es/events/2008/gpba08/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3n9vn3sw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-draft-1-zvi-mowshowitz
 title: 'Draft 1: Zvi Mowshowitz'
 published: '2015-09-02'
 column_slug: event-coverage

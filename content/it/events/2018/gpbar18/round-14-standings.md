@@ -2,7 +2,6 @@
 id: 2rt9dzd2
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-14-standings
 title: Round 14 Standings
 published: '2018-06-29'
 column_slug: null

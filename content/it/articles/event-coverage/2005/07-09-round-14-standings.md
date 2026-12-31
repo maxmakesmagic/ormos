@@ -2,7 +2,6 @@
 id: pd84mpvs
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/07-09-round-14-standings
 title: Round 14 Standings
 published: '2005-07-09'
 column_slug: event-coverage

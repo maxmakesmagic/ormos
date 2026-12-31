@@ -2,7 +2,6 @@
 id: wcvda89y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-round-10-pods
 title: Round 10 Pods
 published: '2007-02-10'
 column_slug: event-coverage

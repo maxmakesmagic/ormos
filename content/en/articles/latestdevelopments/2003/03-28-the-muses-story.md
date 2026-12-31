@@ -2,7 +2,6 @@
 id: nman6a6v
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/03-28-the-muses-story
 title: The Muses' Story
 published: '2003-03-28'
 column_slug: latestdevelopments

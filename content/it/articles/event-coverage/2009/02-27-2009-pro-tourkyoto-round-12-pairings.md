@@ -2,7 +2,6 @@
 id: t2ct959g
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/02-27-2009-pro-tourkyoto-round-12-pairings
 title: '2009 Pro Tour–Kyoto: Round 12 Pairings'
 published: '2009-02-27'
 column_slug: event-coverage

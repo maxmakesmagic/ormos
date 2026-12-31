@@ -2,7 +2,6 @@
 id: am760ztt
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-round-6-results
 title: ROUND 6 RESULTS
 published: '2013-07-31'
 column_slug: feature

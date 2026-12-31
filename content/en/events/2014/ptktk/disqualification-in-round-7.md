@@ -2,7 +2,6 @@
 id: 2n4rj6xh
 kind: event
 lang: en
-path: /en/events/2014/ptktk/disqualification-in-round-7
 title: DISQUALIFICATION IN ROUND 7
 published: '2014-10-11'
 column_slug: null

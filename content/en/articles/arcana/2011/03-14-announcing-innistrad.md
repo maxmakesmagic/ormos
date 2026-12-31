@@ -2,7 +2,6 @@
 id: 98j91rbv
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-14-announcing-innistrad
 title: Announcing Innistrad
 published: '2011-03-14'
 column_slug: arcana

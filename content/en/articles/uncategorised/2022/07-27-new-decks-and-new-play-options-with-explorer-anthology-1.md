@@ -2,7 +2,6 @@
 id: qfd7k147
 kind: article
 lang: en
-path: /en/articles/uncategorised/2022/07-27-new-decks-and-new-play-options-with-explorer-anthology-1
 title: New Decks and New Play Options with Explorer Anthology 1
 published: '2022-07-27'
 column_slug: uncategorised

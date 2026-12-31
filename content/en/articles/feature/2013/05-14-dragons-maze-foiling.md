@@ -2,7 +2,6 @@
 id: 62c8fr92
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-14-dragons-maze-foiling
 title: Dragon's Maze Foiling
 published: '2013-05-14'
 column_slug: feature

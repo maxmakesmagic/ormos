@@ -2,7 +2,6 @@
 id: 4k6kaxm5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-on-the-bench
 title: On the Bench
 published: '2002-11-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bmwp7jxa
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2005/09-14-magic-style-guide-part-1-5
 title: Magic Style Guide (Part 1.5)
 published: '2005-09-14'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: 44t7qzrc
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-30-ouphe-affection
 title: Ouphe Affection
 published: '2010-12-30'
 column_slug: arcana

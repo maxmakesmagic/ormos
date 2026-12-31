@@ -2,7 +2,6 @@
 id: 92h3c8n0
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-1-pairings
 title: Round 1 Pairings
 published: '2019-01-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0zta15gd
 kind: article
 lang: en
-path: /en/articles/arcana/2007/04-19-something-borrowed-something-blue
 title: Something Borrowed, Something Blue
 published: '2007-04-19'
 column_slug: arcana

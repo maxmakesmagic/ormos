@@ -2,7 +2,6 @@
 id: a8nb3gb4
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/01-19-for-zendikar
 title: For Zendikar!
 published: '2016-01-19'
 column_slug: uncategorised

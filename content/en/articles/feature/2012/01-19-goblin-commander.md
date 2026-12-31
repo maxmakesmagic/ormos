@@ -2,7 +2,6 @@
 id: bfd62tnd
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-19-goblin-commander
 title: Goblin Commander
 published: '2012-01-19'
 column_slug: feature

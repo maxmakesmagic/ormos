@@ -2,7 +2,6 @@
 id: vj1aagw0
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-02-28'
 column_slug: null

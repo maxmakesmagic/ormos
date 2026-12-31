@@ -2,7 +2,6 @@
 id: myhtepc9
 kind: event
 lang: nob
-path: /nob/events/2020/gpsc18/round-2-results
 title: Round 2 Results
 published: '2018-01-04'
 column_slug: null

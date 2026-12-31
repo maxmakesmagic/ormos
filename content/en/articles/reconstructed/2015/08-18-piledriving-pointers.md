@@ -2,7 +2,6 @@
 id: rr13c5t8
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/08-18-piledriving-pointers
 title: Piledriving Pointers
 published: '2015-08-18'
 column_slug: reconstructed

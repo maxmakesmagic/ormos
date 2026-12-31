@@ -2,7 +2,6 @@
 id: 8dgb5kv3
 kind: article
 lang: en
-path: /en/articles/arcana/2012/06-05-league-token
 title: League Token!
 published: '2012-06-05'
 column_slug: arcana

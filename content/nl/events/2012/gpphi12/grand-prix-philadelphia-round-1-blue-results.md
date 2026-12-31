@@ -2,7 +2,6 @@
 id: pxbv1t6b
 kind: event
 lang: nl
-path: /nl/events/2012/gpphi12/grand-prix-philadelphia-round-1-blue-results
 title: Grand Prix Philadelphia Round 1 Blue Results
 published: '2012-10-27'
 column_slug: null

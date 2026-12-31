@@ -2,7 +2,6 @@
 id: 662zk0vh
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/03-28-magic-onlines-festival-of-old-limited-sealed
 title: Magic Online's Festival Of Old Limited Sealed
 published: '2013-03-28'
 column_slug: magiconline

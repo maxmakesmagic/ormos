@@ -2,7 +2,6 @@
 id: 4p8ftnmf
 kind: event
 lang: de
-path: /de/events/2011/gppra11/grand-prix-prague-round-8-blue-pairings
 title: Grand Prix Prague Round 8 Blue Pairings
 published: '2011-05-21'
 column_slug: null

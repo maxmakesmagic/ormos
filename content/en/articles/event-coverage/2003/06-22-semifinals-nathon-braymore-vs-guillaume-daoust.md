@@ -2,7 +2,6 @@
 id: h5541n3f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-22-semifinals-nathon-braymore-vs-guillaume-daoust
 title: 'Semifinals: Nathon Braymore vs. Guillaume Daoust'
 published: '2003-06-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xmg2g7hr
 kind: event
 lang: nl
-path: /nl/events/2014/gpphx14/grand-prix-phoenix-2014-coverage-round-9-results
 title: Grand Prix Phoenix 2014 Coverage Round 9 Results
 published: '2014-04-05'
 column_slug: null

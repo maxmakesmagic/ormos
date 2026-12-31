@@ -2,7 +2,6 @@
 id: qy6nyew9
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/01-20-temur-titans
 title: Temur Titans
 published: '2015-01-20'
 column_slug: reconstructed

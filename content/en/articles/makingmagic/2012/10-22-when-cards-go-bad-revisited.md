@@ -2,7 +2,6 @@
 id: hg2qp26f
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/10-22-when-cards-go-bad-revisited
 title: When Cards Go Bad Revisited
 published: '2012-10-22'
 column_slug: makingmagic

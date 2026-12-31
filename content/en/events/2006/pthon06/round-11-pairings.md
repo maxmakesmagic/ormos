@@ -2,7 +2,6 @@
 id: vanxvw6z
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-11-pairings
 title: 'Round 11: Pairings'
 published: null
 column_slug: null

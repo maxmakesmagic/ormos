@@ -2,7 +2,6 @@
 id: 4058zcpk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-04-round-15-results
 title: Round 15 Results
 published: '2007-11-04'
 column_slug: event-coverage

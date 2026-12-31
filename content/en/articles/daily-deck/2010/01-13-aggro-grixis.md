@@ -2,7 +2,6 @@
 id: e35bgmp7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/01-13-aggro-grixis
 title: Aggro Grixis
 published: '2010-01-13'
 column_slug: daily-deck

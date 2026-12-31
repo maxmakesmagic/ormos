@@ -2,7 +2,6 @@
 id: cm3p5wyn
 kind: article
 lang: en
-path: /en/articles/feature/2006/09-18-time-spiral-prerelease-primer
 title: Time Spiral Prerelease Primer
 published: '2006-09-18'
 column_slug: feature

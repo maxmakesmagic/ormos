@@ -2,7 +2,6 @@
 id: 1ba4kaf3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/01-01-pretty-sneaky-sis
 title: Pretty Sneaky Sis
 published: '2012-01-01'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: etkrbc6c
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hall-of-fame-2010-voting-results
 title: HALL OF FAME 2010 VOTING RESULTS
 published: null
 column_slug: event-coverage

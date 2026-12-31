@@ -2,7 +2,6 @@
 id: qm8ekdng
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2015-05-03/legacy-daily
 title: Legacy Daily
 published: '2015-05-03'
 column_slug: null

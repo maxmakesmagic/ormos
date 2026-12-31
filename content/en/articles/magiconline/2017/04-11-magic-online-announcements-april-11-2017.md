@@ -2,7 +2,6 @@
 id: 9n7chrnv
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/04-11-magic-online-announcements-april-11-2017
 title: Magic Online Announcements April 11, 2017
 published: '2017-04-11'
 column_slug: magiconline

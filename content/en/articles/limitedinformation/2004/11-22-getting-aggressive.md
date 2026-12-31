@@ -2,7 +2,6 @@
 id: ev2bw4w4
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/11-22-getting-aggressive
 title: Getting Aggressive
 published: '2004-11-22'
 column_slug: limitedinformation

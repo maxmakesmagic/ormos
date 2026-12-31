@@ -2,7 +2,6 @@
 id: 2sz3xs3d
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/07-05-rugs-but-not-all-delvers
 title: RUGs (But Not All Delvers)
 published: '2012-07-05'
 column_slug: top-decks

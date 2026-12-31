@@ -2,7 +2,6 @@
 id: 7x194ez4
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-19-planeswalkers-guide-to-part-3
 title: 'Planeswalker''s Guide to : Part 3'
 published: '2012-09-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: f8nyctf1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-27-2011-national-qualifiers-standard
 title: '2011 National Qualifiers: Standard'
 published: '2011-04-27'
 column_slug: event-coverage

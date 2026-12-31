@@ -2,7 +2,6 @@
 id: gkczydbx
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/06-17-round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-06-17'
 column_slug: event-coverage

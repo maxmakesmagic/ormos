@@ -2,7 +2,6 @@
 id: 8sha9h8c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-feature-world-championships-2004-retrospective
 title: 'Feature: World Championships 2004 Retrospective'
 published: '2011-11-17'
 column_slug: event-coverage

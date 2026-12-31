@@ -2,7 +2,6 @@
 id: wnh4xq30
 kind: event
 lang: it
-path: /it/events/2014/ptbng14/pro-tour-born-of-the-gods-round-7-standings
 title: Pro Tour Born of the Gods Round 7 Standings
 published: '2014-02-21'
 column_slug: null

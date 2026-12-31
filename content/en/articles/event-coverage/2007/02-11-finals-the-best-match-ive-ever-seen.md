@@ -2,7 +2,6 @@
 id: 4gk29xay
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-11-finals-the-best-match-ive-ever-seen
 title: 'Finals: "The Best Match I''ve Ever Seen"'
 published: '2007-02-11'
 column_slug: event-coverage

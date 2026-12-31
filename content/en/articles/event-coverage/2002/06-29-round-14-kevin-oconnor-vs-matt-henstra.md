@@ -2,7 +2,6 @@
 id: s7dasjdx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-14-kevin-oconnor-vs-matt-henstra
 title: 'Round 14: Kevin O''Connor vs. Matt Henstra'
 published: '2002-06-29'
 column_slug: event-coverage

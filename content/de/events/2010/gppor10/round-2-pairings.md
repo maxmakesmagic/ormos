@@ -2,7 +2,6 @@
 id: bvet7j6w
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-2-pairings
 title: Round 2 Pairings
 published: '2010-09-11'
 column_slug: null

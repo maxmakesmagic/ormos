@@ -2,7 +2,6 @@
 id: 6n7tbx8w
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-30-colossus-of-the-sardian-range
 title: Colossus of the Sardian Range
 published: '2007-07-30'
 column_slug: arcana

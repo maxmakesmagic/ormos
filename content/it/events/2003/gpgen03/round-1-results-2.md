@@ -2,7 +2,6 @@
 id: cc1wgvzr
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-1-results-2
 title: Round 1 Results
 published: null
 column_slug: null

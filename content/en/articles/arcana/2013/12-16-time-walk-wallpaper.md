@@ -2,7 +2,6 @@
 id: r9k9mgn6
 kind: article
 lang: en
-path: /en/articles/arcana/2013/12-16-time-walk-wallpaper
 title: Time Walk Wallpaper
 published: '2013-12-16'
 column_slug: arcana

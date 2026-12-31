@@ -2,7 +2,6 @@
 id: tx697f1m
 kind: event
 lang: nob
-path: /nob/events/2015/gpcha15/round-4-dromoka-standings
 title: ROUND 4 DROMOKA STANDINGS
 published: '2015-06-13'
 column_slug: null

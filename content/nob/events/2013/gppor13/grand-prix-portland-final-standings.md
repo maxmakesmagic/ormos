@@ -2,7 +2,6 @@
 id: px4mq360
 kind: event
 lang: nob
-path: /nob/events/2013/gppor13/grand-prix-portland-final-standings
 title: Grand Prix Portland Final Standings
 published: '2013-05-12'
 column_slug: null

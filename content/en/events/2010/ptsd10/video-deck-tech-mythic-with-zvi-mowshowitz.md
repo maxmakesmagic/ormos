@@ -2,7 +2,6 @@
 id: y5akem3w
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/video-deck-tech-mythic-with-zvi-mowshowitz
 title: 'Video Deck Tech: Mythic with Zvi Mowshowitz'
 published: '2010-02-20'
 column_slug: null

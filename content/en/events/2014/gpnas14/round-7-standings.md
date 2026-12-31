@@ -2,7 +2,6 @@
 id: 32kv94sx
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2014-11-02'
 column_slug: null

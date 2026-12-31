@@ -2,7 +2,6 @@
 id: 03p2qr69
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/08-25-bosium-strip
 title: Bosium Strip
 published: '2004-08-25'
 column_slug: singlecardstrategies

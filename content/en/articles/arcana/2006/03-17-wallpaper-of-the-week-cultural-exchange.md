@@ -2,7 +2,6 @@
 id: 6q6hx3t9
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-17-wallpaper-of-the-week-cultural-exchange
 title: 'Wallpaper of the Week: Cultural Exchange'
 published: '2006-03-17'
 column_slug: arcana

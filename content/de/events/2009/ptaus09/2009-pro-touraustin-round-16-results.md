@@ -2,7 +2,6 @@
 id: wp2qmgbk
 kind: event
 lang: de
-path: /de/events/2009/ptaus09/2009-pro-touraustin-round-16-results
 title: '2009 Pro Tour–Austin: Round 16 Results'
 published: '2009-10-17'
 column_slug: null

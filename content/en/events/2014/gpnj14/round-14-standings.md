@@ -2,7 +2,6 @@
 id: 2ympwber
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2014-11-16'
 column_slug: null

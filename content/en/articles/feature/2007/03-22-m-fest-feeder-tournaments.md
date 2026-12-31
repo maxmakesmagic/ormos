@@ -2,7 +2,6 @@
 id: qf0z3n0z
 kind: article
 lang: en
-path: /en/articles/feature/2007/03-22-m-fest-feeder-tournaments
 title: M-fest Feeder Tournaments
 published: '2007-03-22'
 column_slug: feature

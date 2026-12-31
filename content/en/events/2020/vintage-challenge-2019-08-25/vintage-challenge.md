@@ -2,7 +2,6 @@
 id: m0aqc2gw
 kind: event
 lang: en
-path: /en/events/2020/vintage-challenge-2019-08-25/vintage-challenge
 title: Vintage Challenge
 published: '2019-08-25'
 column_slug: null

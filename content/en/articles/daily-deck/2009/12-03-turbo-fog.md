@@ -2,7 +2,6 @@
 id: mr51k2dq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/12-03-turbo-fog
 title: Turbo Fog
 published: '2009-12-03'
 column_slug: daily-deck

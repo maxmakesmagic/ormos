@@ -2,7 +2,6 @@
 id: 3b91xava
 kind: article
 lang: en
-path: /en/articles/arcana/2013/12-27-noah-bradleys-notebook
 title: Noah Bradley's Notebook
 published: '2013-12-27'
 column_slug: arcana

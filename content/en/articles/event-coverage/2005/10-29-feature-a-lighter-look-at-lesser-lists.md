@@ -2,7 +2,6 @@
 id: madcrdxy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-feature-a-lighter-look-at-lesser-lists
 title: 'Feature: A Lighter Look at Lesser Lists'
 published: '2005-10-29'
 column_slug: event-coverage

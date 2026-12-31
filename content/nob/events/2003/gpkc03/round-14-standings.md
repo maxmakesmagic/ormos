@@ -2,7 +2,6 @@
 id: 8qxy763d
 kind: event
 lang: nob
-path: /nob/events/2003/gpkc03/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

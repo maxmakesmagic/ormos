@@ -2,7 +2,6 @@
 id: cncy5npa
 kind: story
 lang: en
-path: /story/planeswalkers/nicol-bolas
 title: NICOL BOLAS
 published: null
 authors: []

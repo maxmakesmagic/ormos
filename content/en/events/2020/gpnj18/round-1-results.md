@@ -2,7 +2,6 @@
 id: 5vh296tm
 kind: event
 lang: en
-path: /en/events/2020/gpnj18/round-1-results
 title: Round 1 Results
 published: '2018-10-25'
 column_slug: null

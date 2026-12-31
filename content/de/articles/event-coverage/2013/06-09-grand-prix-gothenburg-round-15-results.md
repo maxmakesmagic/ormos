@@ -2,7 +2,6 @@
 id: bcsr2w9b
 kind: event
 lang: de
-path: /de/articles/event-coverage/2013/06-09-grand-prix-gothenburg-round-15-results
 title: Grand Prix Gothenburg Round 15 Results
 published: '2013-06-09'
 column_slug: event-coverage

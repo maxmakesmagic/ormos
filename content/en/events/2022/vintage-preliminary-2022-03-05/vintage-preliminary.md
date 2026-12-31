@@ -2,7 +2,6 @@
 id: jwm0e848
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2022-03-05/vintage-preliminary
 title: Vintage Preliminary
 published: '2022-03-05'
 column_slug: null

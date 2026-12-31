@@ -2,7 +2,6 @@
 id: vxm6qxnq
 kind: event
 lang: en
-path: /en/events/2006/pthon06/decklists-the-top-8-decklists
 title: 'Decklists: The Top 8 Decklists'
 published: null
 column_slug: null

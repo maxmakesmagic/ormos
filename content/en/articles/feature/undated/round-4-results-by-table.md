@@ -2,7 +2,6 @@
 id: 0vp2awnj
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-4-results-by-table
 title: Round 4 Results (by Table)
 published: null
 column_slug: feature

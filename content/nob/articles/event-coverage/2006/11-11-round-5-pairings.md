@@ -2,7 +2,6 @@
 id: dna2q2f8
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2006/11-11-round-5-pairings
 title: Round 5 Pairings
 published: '2006-11-11'
 column_slug: event-coverage

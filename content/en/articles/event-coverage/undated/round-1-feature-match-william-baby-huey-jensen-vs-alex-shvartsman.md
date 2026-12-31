@@ -2,7 +2,6 @@
 id: rrnn0xsw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-feature-match-william-baby-huey-jensen-vs-alex-shvartsman
 title: 'Round 1 Feature Match: William "Baby Huey" Jensen vs. Alex Shvartsman'
 published: null
 column_slug: event-coverage

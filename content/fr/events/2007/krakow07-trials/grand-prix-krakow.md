@@ -2,7 +2,6 @@
 id: 3rb0pdrc
 kind: event
 lang: fr
-path: /fr/events/2007/krakow07-trials/grand-prix-krakow
 title: Grand Prix – Krakow
 published: null
 column_slug: null

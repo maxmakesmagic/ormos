@@ -2,7 +2,6 @@
 id: rrzafhez
 kind: event
 lang: en
-path: /en/events/2015/gppar15/seven-ways-to-beat-deathmist-raptor-and-den-protector
 title: Seven Ways to Beat Deathmist Raptor and Den Protector
 published: '2015-05-09'
 column_slug: null

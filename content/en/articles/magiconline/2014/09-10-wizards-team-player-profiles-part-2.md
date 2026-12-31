@@ -2,7 +2,6 @@
 id: q6z4g8x7
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/09-10-wizards-team-player-profiles-part-2
 title: 'Wizards Team Player Profiles: Part 2'
 published: '2014-09-10'
 column_slug: magiconline

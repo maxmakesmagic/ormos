@@ -2,7 +2,6 @@
 id: eh8ngazd
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/11-21-2009-world-championships-round-15-results
 title: '2009 World Championships: Round 15 Results'
 published: '2009-11-21'
 column_slug: event-coverage

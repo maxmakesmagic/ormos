@@ -2,7 +2,6 @@
 id: 7q6qfck6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-12-colombia
 title: Colombia
 published: '2013-04-12'
 column_slug: daily-deck

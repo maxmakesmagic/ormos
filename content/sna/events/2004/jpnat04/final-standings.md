@@ -2,7 +2,6 @@
 id: a5vbmyt6
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/final-standings
 title: Final Standings
 published: null
 column_slug: null

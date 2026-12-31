@@ -2,7 +2,6 @@
 id: ez9dn63s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-10-john-ormerod-england-vs-carlos-barrado-spain
 title: 'Round 10: John Ormerod (England) vs. Carlos Barrado (Spain)'
 published: '2015-12-18'
 column_slug: event-coverage

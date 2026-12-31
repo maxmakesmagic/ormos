@@ -2,7 +2,6 @@
 id: aszsh6hy
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/07-28-what-would-you-sacrifice-to-win
 title: What Would You Sacrifice to Win?
 published: '2020-07-28'
 column_slug: card-preview

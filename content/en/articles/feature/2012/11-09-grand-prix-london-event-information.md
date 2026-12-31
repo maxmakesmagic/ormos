@@ -2,7 +2,6 @@
 id: qbbxk6nr
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-09-grand-prix-london-event-information
 title: Grand Prix London Event Information
 published: '2012-11-09'
 column_slug: feature

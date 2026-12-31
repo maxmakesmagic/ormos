@@ -2,7 +2,6 @@
 id: 4cx8xp5r
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/top-5-cards
 title: Top 5 Cards
 published: '2015-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kehheqww
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/08-04-what-to-expect-in-standard-at-pro-tour-eldritch-moon
 title: What to Expect in Standard at Pro Tour Eldritch Moon
 published: '2016-08-04'
 column_slug: top-decks

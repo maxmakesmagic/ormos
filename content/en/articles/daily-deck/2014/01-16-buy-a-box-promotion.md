@@ -2,7 +2,6 @@
 id: 0wh5fnpg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-16-buy-a-box-promotion
 title: Buy a Box Promotion
 published: '2014-01-16'
 column_slug: daily-deck

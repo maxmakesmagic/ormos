@@ -2,7 +2,6 @@
 id: 490rz62y
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/09-30-innistrad-roundtable-winning-thoughts
 title: 'Innistrad Roundtable: Winning Thoughts'
 published: '2011-09-30'
 column_slug: theweekthatwas

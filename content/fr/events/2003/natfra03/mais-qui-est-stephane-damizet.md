@@ -2,7 +2,6 @@
 id: 9dcr6agv
 kind: event
 lang: fr
-path: /fr/events/2003/natfra03/mais-qui-est-stephane-damizet
 title: Mais qui est Stéphane Damizet ?
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mbp0q9tz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-31-round-5-the-muppet-show-vs-juice-bottle-gnome
 title: 'Round 5: The Muppet Show vs. Juice Bottle Gnome'
 published: '2003-05-31'
 column_slug: event-coverage

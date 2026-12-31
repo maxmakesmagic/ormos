@@ -2,7 +2,6 @@
 id: 1ca604qg
 kind: event
 lang: en
-path: /en/events/2012/tpc12/player-profile-david-ochoa
 title: 'Player Profile: David Ochoa'
 published: null
 column_slug: null

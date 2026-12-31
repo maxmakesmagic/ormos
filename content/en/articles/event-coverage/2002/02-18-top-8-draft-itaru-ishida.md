@@ -2,7 +2,6 @@
 id: a8bh3pfs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-18-top-8-draft-itaru-ishida
 title: 'Top 8 Draft: Itaru Ishida'
 published: '2002-02-18'
 column_slug: event-coverage

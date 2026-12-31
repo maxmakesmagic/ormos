@@ -2,7 +2,6 @@
 id: 528qw0m9
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/01-28-save-the-dust-bunnies
 title: Save the Dust Bunnies!
 published: '2003-01-28'
 column_slug: seriousfun

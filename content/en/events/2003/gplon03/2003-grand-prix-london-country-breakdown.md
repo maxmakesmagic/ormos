@@ -2,7 +2,6 @@
 id: r09x782n
 kind: event
 lang: en
-path: /en/events/2003/gplon03/2003-grand-prix-london-country-breakdown
 title: 2003 Grand Prix London Country Breakdown
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9c1bjs47
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-02-07'
 column_slug: null

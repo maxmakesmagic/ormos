@@ -2,7 +2,6 @@
 id: 1qzx0rnv
 kind: article
 lang: en
-path: /en/articles/arcana/2004/09-20-the-unspeakable-combo
 title: The Unspeakable Combo
 published: '2004-09-20'
 column_slug: arcana

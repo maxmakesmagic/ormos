@@ -2,7 +2,6 @@
 id: hhxbh44m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-15-round-3-results
 title: ROUND 3 RESULTS
 published: '2017-06-15'
 column_slug: event-coverage

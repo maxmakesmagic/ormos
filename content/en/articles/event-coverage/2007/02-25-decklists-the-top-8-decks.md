@@ -2,7 +2,6 @@
 id: 58jd7xx7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-25-decklists-the-top-8-decks
 title: 'Decklists: The Top 8 Decks'
 published: '2007-02-25'
 column_slug: event-coverage

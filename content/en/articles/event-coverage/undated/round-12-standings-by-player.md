@@ -2,7 +2,6 @@
 id: 8ty0ageb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-standings-by-player
 title: Round 12 Standings (by Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ng6ry8bd
 kind: event
 lang: jav
-path: /jav/events/2013/gphk13/grand-prix-hong-kong-2013-round-15-pairings
 title: Grand Prix Hong Kong 2013 Round 15 Pairings
 published: '2013-10-20'
 column_slug: null

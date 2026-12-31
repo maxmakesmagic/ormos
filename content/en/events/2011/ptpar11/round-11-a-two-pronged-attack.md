@@ -2,7 +2,6 @@
 id: pf1b4zya
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/round-11-a-two-pronged-attack
 title: 'Round 11: A Two-Pronged Attack'
 published: '2011-02-11'
 column_slug: null

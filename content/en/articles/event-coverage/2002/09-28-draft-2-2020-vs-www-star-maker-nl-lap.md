@@ -2,7 +2,6 @@
 id: 43c306hb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-draft-2-2020-vs-www-star-maker-nl-lap
 title: 'Draft 2: 2020 vs. www.star-maker.nl/lap'
 published: '2002-09-28'
 column_slug: event-coverage

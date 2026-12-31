@@ -2,7 +2,6 @@
 id: 4d30phfc
 kind: event
 lang: sna
-path: /sna/events/2013/gpkit13/grand-prix-kitakyushu-round-11-pairings
 title: Grand Prix Kitakyushu Round 11 Pairings
 published: '2013-08-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9287p8ye
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-12-whos-winning-at-grand-prix-nagoya-two-rounds-to-go
 title: WHO'S WINNING AT GRAND PRIX NAGOYA TWO ROUNDS TO GO
 published: '2014-04-12'
 column_slug: feature

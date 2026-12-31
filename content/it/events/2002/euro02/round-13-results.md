@@ -2,7 +2,6 @@
 id: 3gt3b27e
 kind: event
 lang: it
-path: /it/events/2002/euro02/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

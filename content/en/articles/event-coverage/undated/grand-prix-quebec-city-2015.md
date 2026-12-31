@@ -2,7 +2,6 @@
 id: 68ddrg7e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-quebec-city-2015
 title: GRAND PRIX QUEBEC CITY 2015
 published: null
 column_slug: event-coverage

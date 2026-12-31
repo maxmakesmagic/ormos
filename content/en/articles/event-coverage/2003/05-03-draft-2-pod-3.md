@@ -2,7 +2,6 @@
 id: ektx1hvc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-03-draft-2-pod-3
 title: 'Draft 2: Pod 3'
 published: '2003-05-03'
 column_slug: event-coverage

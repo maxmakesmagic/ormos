@@ -2,7 +2,6 @@
 id: h30ryk91
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-05-scourge-preview-silver-knight
 title: 'Scourge Preview: Silver Knight'
 published: '2003-05-05'
 column_slug: event-coverage

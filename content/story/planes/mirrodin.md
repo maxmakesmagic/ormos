@@ -2,7 +2,6 @@
 id: 1w3001nk
 kind: story
 lang: en
-path: /story/planes/mirrodin
 title: MIRRODIN
 published: null
 authors: []

@@ -2,7 +2,6 @@
 id: fq51ke4k
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-round-3-value-town
 title: 'Round 3: Value Town'
 published: '2013-07-31'
 column_slug: feature

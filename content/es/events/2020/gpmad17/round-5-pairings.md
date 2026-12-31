@@ -2,7 +2,6 @@
 id: v74yejsm
 kind: event
 lang: es
-path: /es/events/2020/gpmad17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-12-09'
 column_slug: null

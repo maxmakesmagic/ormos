@@ -2,7 +2,6 @@
 id: 0cbyx7cx
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2011/01-12-gds2-episode-5-design-challenge-elimination
 title: 'GDS2, Episode 5: Design Challenge Elimination'
 published: '2011-01-12'
 column_slug: greatdesignersearch2

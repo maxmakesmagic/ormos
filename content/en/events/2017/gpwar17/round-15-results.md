@@ -2,7 +2,6 @@
 id: akevp410
 kind: event
 lang: en
-path: /en/events/2017/gpwar17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-11-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: znbrqfwh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-round-8-green-results
 title: Round 8 Green Results
 published: '2010-05-22'
 column_slug: event-coverage

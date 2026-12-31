@@ -2,7 +2,6 @@
 id: 7zt93ceb
 kind: event
 lang: es
-path: /es/events/2002/gprei02/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

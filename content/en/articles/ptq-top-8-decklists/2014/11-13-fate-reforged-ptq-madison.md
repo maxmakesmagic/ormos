@@ -2,7 +2,6 @@
 id: fvpg0hsq
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2014/11-13-fate-reforged-ptq-madison
 title: Fate Reforged PTQ Madison
 published: '2014-11-13'
 column_slug: ptq-top-8-decklists

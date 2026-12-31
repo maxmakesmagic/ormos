@@ -2,7 +2,6 @@
 id: 2v9v3315
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-feature-match-chris-kwan-vs-ben-seck
 title: 'Round 7 Feature Match: Chris Kwan vs. Ben Seck'
 published: '2000-01-01'
 column_slug: event-coverage

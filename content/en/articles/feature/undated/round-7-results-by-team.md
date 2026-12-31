@@ -2,7 +2,6 @@
 id: y5gevx51
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-7-results-by-team
 title: Round 7 Results (by Team)
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: jjhvxwxv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-12-results
 title: Round 12 Results
 published: '2002-10-27'
 column_slug: event-coverage

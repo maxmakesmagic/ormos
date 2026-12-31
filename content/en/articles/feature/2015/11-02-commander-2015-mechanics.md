@@ -2,7 +2,6 @@
 id: 8z3554ft
 kind: article
 lang: en
-path: /en/articles/feature/2015/11-02-commander-2015-mechanics
 title: Commander 2015 Mechanics
 published: '2015-11-02'
 column_slug: feature

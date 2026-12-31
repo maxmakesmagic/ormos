@@ -2,7 +2,6 @@
 id: 4k0y824p
 kind: event
 lang: en
-path: /en/events/2007/gpphx06/final-standings
 title: Final Standings
 published: null
 column_slug: null

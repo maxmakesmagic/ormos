@@ -2,7 +2,6 @@
 id: 66y35szp
 kind: event
 lang: nl
-path: /nl/events/2011/gpdal11/grand-prix-dallas-round-3-pairings
 title: Grand Prix Dallas Round 3 Pairings
 published: '2011-04-09'
 column_slug: null

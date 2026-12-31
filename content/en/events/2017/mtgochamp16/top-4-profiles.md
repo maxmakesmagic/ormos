@@ -2,7 +2,6 @@
 id: gqzqxbyd
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/top-4-profiles
 title: Top 4 Profiles
 published: '2017-03-05'
 column_slug: null

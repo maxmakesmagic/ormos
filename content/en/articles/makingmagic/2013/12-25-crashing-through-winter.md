@@ -2,7 +2,6 @@
 id: xjm5jjfm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-25-crashing-through-winter
 title: Crashing through Winter
 published: '2013-12-25'
 column_slug: makingmagic

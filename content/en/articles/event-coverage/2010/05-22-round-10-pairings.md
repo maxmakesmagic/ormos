@@ -2,7 +2,6 @@
 id: jqyxm4w6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-round-10-pairings
 title: Round 10 Pairings
 published: '2010-05-22'
 column_slug: event-coverage

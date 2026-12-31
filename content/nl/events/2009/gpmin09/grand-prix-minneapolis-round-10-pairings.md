@@ -2,7 +2,6 @@
 id: dkdwpvhx
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-10-pairings
 title: 'Grand Prix Minneapolis: Round 10 Pairings'
 published: '2009-11-15'
 column_slug: null

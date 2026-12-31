@@ -2,7 +2,6 @@
 id: 57kjtwz7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-14-round-twelve-feature-match-andre-mueller-ger-vs-stewart-shinkins-irl
 title: 'Round Twelve Feature Match: Andre Mueller (GER) vs. Stewart Shinkins (IRL)'
 published: '2003-09-14'
 column_slug: event-coverage

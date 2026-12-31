@@ -2,7 +2,6 @@
 id: k7q19c72
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-4-gabor-papp-hungary-vs-john-ormerod-england
 title: 'Round 4: Gabor Papp (Hungary) vs. John Ormerod (England)'
 published: '2015-12-18'
 column_slug: event-coverage

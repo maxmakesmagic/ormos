@@ -2,7 +2,6 @@
 id: 7ssn34ch
 kind: event
 lang: en
-path: /en/events/2015/gpind15/semifinals-scott-kirkwood-red-green-landfall-vs-brent-clawson-abzan
 title: 'Semifinals: Scott Kirkwood (Red-Green Landfall) vs. Brent Clawson (Abzan)'
 published: '2015-11-01'
 column_slug: null

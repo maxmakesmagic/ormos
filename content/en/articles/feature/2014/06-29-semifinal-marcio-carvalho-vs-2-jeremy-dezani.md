@@ -2,7 +2,6 @@
 id: kz58xdyn
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-semifinal-marcio-carvalho-vs-2-jeremy-dezani
 title: 'Semifinal: Marcio Carvalho vs. (2) Jérémy Dezani'
 published: '2014-06-29'
 column_slug: feature

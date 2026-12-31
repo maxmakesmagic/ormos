@@ -2,7 +2,6 @@
 id: ra1bverm
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/05-05-round-6-standings
 title: Round 6 Standings
 published: '2006-05-05'
 column_slug: event-coverage

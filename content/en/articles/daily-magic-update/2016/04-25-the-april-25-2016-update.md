@@ -2,7 +2,6 @@
 id: ehe5rmrn
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/04-25-the-april-25-2016-update
 title: The April 25, 2016 Update
 published: '2016-04-25'
 column_slug: daily-magic-update

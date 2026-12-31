@@ -2,7 +2,6 @@
 id: f00m5t9p
 kind: article
 lang: en
-path: /en/articles/feature/2019/03-12-introducing-the-new-wizards-play-network
 title: Introducing the New Wizards Play Network
 published: '2019-03-12'
 column_slug: feature

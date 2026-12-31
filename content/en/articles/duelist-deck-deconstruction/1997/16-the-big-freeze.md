@@ -2,7 +2,6 @@
 id: fc369b97
 kind: article
 lang: en
-path: /en/articles/duelist-deck-deconstruction/1997/16-the-big-freeze
 title: The Big Freeze
 published: '1997'
 column_slug: duelist-deck-deconstruction

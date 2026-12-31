@@ -2,7 +2,6 @@
 id: 2hrsdegz
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-7-standings-by-player
 title: Round 7 Standings By Player
 published: '2015-12-16'
 column_slug: event-coverage

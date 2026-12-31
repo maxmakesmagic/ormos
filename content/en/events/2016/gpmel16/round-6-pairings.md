@@ -2,7 +2,6 @@
 id: 1tmrg2q5
 kind: event
 lang: en
-path: /en/events/2016/gpmel16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-03-06'
 column_slug: null

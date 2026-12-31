@@ -2,7 +2,6 @@
 id: zxnhpyja
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/from-the-kitchen-table-to-the-pro-tour-events
 title: FROM THE KITCHEN TABLE TO THE PRO TOUR - EVENTS
 published: null
 column_slug: uncategorised

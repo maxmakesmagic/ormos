@@ -2,7 +2,6 @@
 id: 5thnr29z
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/01-24-widening-the-field
 title: Widening the Field
 published: '2014-01-24'
 column_slug: latestdevelopments

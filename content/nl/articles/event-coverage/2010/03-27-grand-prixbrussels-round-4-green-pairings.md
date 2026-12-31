@@ -2,7 +2,6 @@
 id: 9d22qqm2
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/03-27-grand-prixbrussels-round-4-green-pairings
 title: 'Grand Prix–Brussels: Round 4 Green Pairings'
 published: '2010-03-27'
 column_slug: event-coverage

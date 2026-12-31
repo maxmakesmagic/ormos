@@ -2,7 +2,6 @@
 id: 52acd5qr
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/agents-of-artifice-art-contest-official-rules-wizards-of-the-coast
 title: 'Agents of Artifice Art Contest Official Rules : Wizards of the Coast'
 published: null
 column_slug: uncategorised

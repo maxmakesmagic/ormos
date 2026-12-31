@@ -2,7 +2,6 @@
 id: w02xj17j
 kind: event
 lang: nl
-path: /nl/events/2013/gpokc13/grand-prix-oklahoma-city-2013-round-8-pairings
 title: Grand Prix Oklahoma City 2013 Round 8 Pairings
 published: '2013-10-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bgm2211v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/norcal-2016-17-team-series
 title: Norcal | 2016-17 Team Series
 published: null
 column_slug: event-coverage

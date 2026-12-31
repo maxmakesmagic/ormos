@@ -2,7 +2,6 @@
 id: 1bseetbv
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-05-16'
 column_slug: null

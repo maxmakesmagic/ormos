@@ -2,7 +2,6 @@
 id: 0jmnsdqd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-22-round-11-results
 title: Round 11 Results
 published: '2003-03-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vmgs3pfj
 kind: event
 lang: en
-path: /en/events/2020/competitive-modern-constructed-league-2017-12-08/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2017-12-08'
 column_slug: null

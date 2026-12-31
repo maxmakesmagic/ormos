@@ -2,7 +2,6 @@
 id: 4sk7fbm4
 kind: event
 lang: en
-path: /en/events/2015/ptbng/six-of-the-best-a-pro-tour-born-of-the-gods-preview
 title: 'Six of the Best: A Pro Tour Born of the Gods Preview'
 published: '2014-02-17'
 column_slug: null

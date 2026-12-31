@@ -2,7 +2,6 @@
 id: 4g8c2dnx
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/03-17-round-7-pairings
 title: Round 7 Pairings
 published: '2007-03-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 18vb14qq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-11-round-4-standings
 title: Round 4 Standings
 published: '2005-03-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bqg8x5sg
 kind: event
 lang: it
-path: /it/events/2006/gpbeij05/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: n0jp6aqg
 kind: article
 lang: en
-path: /en/articles/arcana/2004/09-10-wallpaper-of-the-week-eight-and-a-half-tails
 title: 'Wallpaper of the Week: Eight-and-a-Half Tails'
 published: '2004-09-10'
 column_slug: arcana

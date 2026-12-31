@@ -2,7 +2,6 @@
 id: ctx8fcfz
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/quick-questions-4
 title: 'QUICK QUESTIONS #4'
 published: '2014-10-05'
 column_slug: null

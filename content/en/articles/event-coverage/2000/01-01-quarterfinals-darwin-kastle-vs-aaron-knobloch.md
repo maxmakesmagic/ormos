@@ -2,7 +2,6 @@
 id: eds9bh4k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-darwin-kastle-vs-aaron-knobloch
 title: 'Quarterfinals: Darwin Kastle vs. Aaron Knobloch'
 published: '2000-01-01'
 column_slug: event-coverage

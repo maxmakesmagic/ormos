@@ -2,7 +2,6 @@
 id: 44h3ar55
 kind: event
 lang: it
-path: /it/events/2011/ptpar11/pro-tour-paris-round-3-pairings
 title: Pro Tour Paris Round 3 Pairings
 published: '2011-02-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: eq69rbcb
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/07-02-foundry-of-the-consuls
 title: Foundry of the Consuls
 published: '2015-07-02'
 column_slug: perilous-research

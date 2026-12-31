@@ -2,7 +2,6 @@
 id: 63411v7v
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-12-2015-community-cup
 title: 2015 Community Cup
 published: '2015-08-12'
 column_slug: feature

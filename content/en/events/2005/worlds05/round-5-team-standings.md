@@ -2,7 +2,6 @@
 id: db3ym710
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-5-team-standings
 title: Round 5 Team Standings
 published: null
 column_slug: null

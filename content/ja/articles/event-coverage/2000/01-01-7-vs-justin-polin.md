@@ -2,7 +2,6 @@
 id: tct6e537
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-7-vs-justin-polin
 title: 'ラウンド 7: 安藤玲二 vs. Justin Polin'
 published: '2000-01-01'
 column_slug: event-coverage

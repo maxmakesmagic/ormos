@@ -2,7 +2,6 @@
 id: 9ghm15ks
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-21-grand-prix-hanover-day-2-country-breakdown
 title: 'Grand-Prix Hanover: Day 2 Country Breakdown'
 published: '2009-02-21'
 column_slug: event-coverage

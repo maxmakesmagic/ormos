@@ -2,7 +2,6 @@
 id: h31mty3v
 kind: event
 lang: es
-path: /es/events/2007/releases-eu/lorwyn-releases-europe
 title: Lorwyn Releases - Europe
 published: null
 column_slug: null

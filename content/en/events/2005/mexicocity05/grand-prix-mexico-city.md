@@ -2,7 +2,6 @@
 id: yq9vs474
 kind: event
 lang: en
-path: /en/events/2005/mexicocity05/grand-prix-mexico-city
 title: Grand Prix - Mexico City
 published: null
 column_slug: null

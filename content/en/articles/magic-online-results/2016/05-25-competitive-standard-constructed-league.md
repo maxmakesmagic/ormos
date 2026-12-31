@@ -2,7 +2,6 @@
 id: hfcyeach
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2016/05-25-competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2016-05-25'
 column_slug: magic-online-results

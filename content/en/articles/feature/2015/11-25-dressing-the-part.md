@@ -2,7 +2,6 @@
 id: nd47szws
 kind: article
 lang: en
-path: /en/articles/feature/2015/11-25-dressing-the-part
 title: Dressing the Part
 published: '2015-11-25'
 column_slug: feature

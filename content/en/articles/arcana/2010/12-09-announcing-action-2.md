@@ -2,7 +2,6 @@
 id: zwza0jw7
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-09-announcing-action-2
 title: Announcing Action
 published: '2010-12-09'
 column_slug: arcana

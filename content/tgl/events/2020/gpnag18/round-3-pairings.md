@@ -2,7 +2,6 @@
 id: n8mr7cxb
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpnag18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5z1j9vcs
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/06-18-villainy-101
 title: Villainy 101
 published: '2010-06-18'
 column_slug: latestdevelopments

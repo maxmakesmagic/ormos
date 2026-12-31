@@ -2,7 +2,6 @@
 id: tc9qe0fj
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsday-1-round-6-results
 title: '1999 Magic: The Gathering World ChampionshipsDay 1 Round 6 Results'
 published: null
 column_slug: event-coverage

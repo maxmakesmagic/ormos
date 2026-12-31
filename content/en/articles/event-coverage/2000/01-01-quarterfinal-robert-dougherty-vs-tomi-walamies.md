@@ -2,7 +2,6 @@
 id: dzy6er9w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-robert-dougherty-vs-tomi-walamies
 title: 'Quarterfinal: Robert Dougherty vs. Tomi Walamies'
 published: '2000-01-01'
 column_slug: event-coverage

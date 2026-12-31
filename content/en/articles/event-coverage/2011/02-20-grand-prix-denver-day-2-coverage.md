@@ -2,7 +2,6 @@
 id: w5yg4gnk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-20-grand-prix-denver-day-2-coverage
 title: Grand Prix Denver Day 2 Coverage
 published: '2011-02-20'
 column_slug: event-coverage

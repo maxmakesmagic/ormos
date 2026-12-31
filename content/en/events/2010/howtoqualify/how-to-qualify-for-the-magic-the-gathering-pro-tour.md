@@ -2,7 +2,6 @@
 id: 0f5pxmkt
 kind: event
 lang: en
-path: /en/events/2010/howtoqualify/how-to-qualify-for-the-magic-the-gathering-pro-tour
 title: 'How to Qualify for the Magic: The Gathering Pro Tour'
 published: null
 column_slug: null

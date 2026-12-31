@@ -2,7 +2,6 @@
 id: 77j5p6rb
 kind: event
 lang: it
-path: /it/events/2010/ptams10/round-3-pairings
 title: Round 3 Pairings
 published: '2010-09-03'
 column_slug: null

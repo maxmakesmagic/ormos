@@ -2,7 +2,6 @@
 id: xvhyq340
 kind: event
 lang: ind
-path: /ind/events/2009/worlds09/2009-world-championships-round-13-standings
 title: '2009 World Championships: Round 13 Standings'
 published: '2009-11-21'
 column_slug: null

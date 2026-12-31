@@ -2,7 +2,6 @@
 id: c03c2x8m
 kind: article
 lang: en
-path: /en/articles/arcana/2009/11-09-a-traps-inspiration
 title: A Trap's Inspiration
 published: '2009-11-09'
 column_slug: arcana

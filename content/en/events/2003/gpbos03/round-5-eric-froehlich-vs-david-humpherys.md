@@ -2,7 +2,6 @@
 id: e1m0p1e7
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-5-eric-froehlich-vs-david-humpherys
 title: 'Round 5: Eric Froehlich vs. David Humpherys'
 published: null
 column_slug: null

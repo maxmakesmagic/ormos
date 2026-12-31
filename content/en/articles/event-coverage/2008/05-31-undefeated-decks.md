@@ -2,7 +2,6 @@
 id: n8qb0jkm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-31-undefeated-decks
 title: Undefeated Decks
 published: '2008-05-31'
 column_slug: event-coverage

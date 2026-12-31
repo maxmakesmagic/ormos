@@ -2,7 +2,6 @@
 id: 9t9gtjcs
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-9t9gtjcs
 title: DAY 1 UNDEFEATED DECKLISTS
 published: 2014-10-05
 event_code: null

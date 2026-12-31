@@ -2,7 +2,6 @@
 id: stz166kn
 kind: event
 lang: en
-path: /en/events/2003/magicsingles03/round-1-ken-krouner-vs-rob-dougherty
 title: 'Round 1: Ken Krouner vs Rob Dougherty'
 published: null
 column_slug: null

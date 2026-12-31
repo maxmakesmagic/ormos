@@ -2,7 +2,6 @@
 id: xyjw5mgt
 kind: article
 lang: en
-path: /en/articles/arcana/2005/12-21-sketches-sway-of-the-stars
 title: 'Sketches: Sway of the Stars'
 published: '2005-12-21'
 column_slug: arcana

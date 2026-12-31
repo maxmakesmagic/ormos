@@ -2,7 +2,6 @@
 id: tzks8g8f
 kind: article
 lang: en
-path: /en/articles/wallpapers/2007/03-30-wallpaper-of-the-week-serras-boon
 title: 'Wallpaper of the Week: Serra''s Boon'
 published: '2007-03-30'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: xqe79wt8
 kind: event
 lang: en
-path: /en/events/2017/gpind17/gp-indy-day-1-highlights
 title: GP Indy Day 1 Highlights
 published: '2017-08-26'
 column_slug: null

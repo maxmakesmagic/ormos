@@ -2,7 +2,6 @@
 id: jte060fz
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-18-team-standings
 title: Round 18 Team Standings
 published: null
 column_slug: null

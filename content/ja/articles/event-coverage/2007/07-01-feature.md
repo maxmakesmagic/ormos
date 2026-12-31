@@ -2,7 +2,6 @@
 id: bgmsaxbj
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2007/07-01-feature
 title: 'Feature: 決勝ドラフト観戦レポート'
 published: '2007-07-01'
 column_slug: event-coverage

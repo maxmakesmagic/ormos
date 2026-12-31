@@ -2,7 +2,6 @@
 id: wgwg41vf
 kind: event
 lang: en
-path: /en/events/2015/modern-daily-2015-01-14/modern-daily
 title: Modern Daily
 published: '2015-01-14'
 column_slug: null

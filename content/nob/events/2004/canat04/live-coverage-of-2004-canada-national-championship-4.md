@@ -2,7 +2,6 @@
 id: yh3ywh96
 kind: event
 lang: nob
-path: /nob/events/2004/canat04/live-coverage-of-2004-canada-national-championship-4
 title: Live Coverage of 2004 Canada National Championship
 published: null
 column_slug: null

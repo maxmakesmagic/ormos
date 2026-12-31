@@ -2,7 +2,6 @@
 id: azbsxtjz
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/antoine-ruel-psycatog-c-verde-vs-rodrigo-castro-gru
 title: Antoine Ruel(Psycatog c/ Verde) VS Rodrigo Castro(GRU)
 published: null
 column_slug: null

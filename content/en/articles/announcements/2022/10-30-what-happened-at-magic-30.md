@@ -2,7 +2,6 @@
 id: zb32n5z8
 kind: article
 lang: en
-path: /en/articles/announcements/2022/10-30-what-happened-at-magic-30
 title: What Happened at Magic 30?
 published: '2022-10-30'
 column_slug: announcements

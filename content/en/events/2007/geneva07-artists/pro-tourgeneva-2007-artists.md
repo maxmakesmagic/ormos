@@ -2,7 +2,6 @@
 id: stnx9btn
 kind: event
 lang: en
-path: /en/events/2007/geneva07-artists/pro-tourgeneva-2007-artists
 title: Pro Tour–Geneva 2007 Artists
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: a2q2rykf
 kind: event
 lang: en
-path: /en/events/2009/gprot09/grand-prix-rotterdam-day-one-country-breakdown
 title: 'Grand-Prix Rotterdam: Day One Country Breakdown'
 published: '2009-02-21'
 column_slug: null

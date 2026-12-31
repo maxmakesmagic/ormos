@@ -2,7 +2,6 @@
 id: b20wy3b5
 kind: event
 lang: en
-path: /en/events/2015/2010wc/around-the-worlds-2010-edition
 title: 'Around the Worlds: 2010 Edition'
 published: '2010-12-10'
 column_slug: null

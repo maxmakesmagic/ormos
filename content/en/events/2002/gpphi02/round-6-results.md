@@ -2,7 +2,6 @@
 id: 2hr170qy
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

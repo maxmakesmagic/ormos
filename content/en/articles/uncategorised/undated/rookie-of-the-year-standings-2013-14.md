@@ -2,7 +2,6 @@
 id: 6a3xyxsn
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/rookie-of-the-year-standings-2013-14
 title: 'ROOKIE OF THE YEAR STANDINGS: 2013-14'
 published: null
 column_slug: uncategorised

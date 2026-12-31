@@ -2,7 +2,6 @@
 id: t8hv25cb
 kind: event
 lang: en
-path: /en/events/2003/euro03/quarterfinals-gabriel-nassif-vs-sigurd-eskeland
 title: 'Quarterfinals: Gabriel Nassif vs. Sigurd Eskeland'
 published: null
 column_slug: null

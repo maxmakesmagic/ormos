@@ -2,7 +2,6 @@
 id: 3vzmfrsx
 kind: event
 lang: jav
-path: /jav/events/2007/gpsin07/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

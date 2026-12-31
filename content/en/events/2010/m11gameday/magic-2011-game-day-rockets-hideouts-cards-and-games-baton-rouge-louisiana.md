@@ -2,7 +2,6 @@
 id: 07ykg26z
 kind: event
 lang: en
-path: /en/events/2010/m11gameday/magic-2011-game-day-rockets-hideouts-cards-and-games-baton-rouge-louisiana
 title: 'Magic 2011 Game Day: Rockets Hideouts Cards and Games, Baton Rouge, Louisiana'
 published: null
 column_slug: null

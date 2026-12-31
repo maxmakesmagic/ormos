@@ -2,7 +2,6 @@
 id: gehe8rvh
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/09-22-clone
 title: Clone
 published: '2004-09-22'
 column_slug: singlecardstrategies

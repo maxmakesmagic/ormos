@@ -2,7 +2,6 @@
 id: hahad4ej
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/03-26-nayallies
 title: Nayallies
 published: '2010-03-26'
 column_slug: daily-deck

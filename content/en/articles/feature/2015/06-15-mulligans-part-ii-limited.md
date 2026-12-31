@@ -2,7 +2,6 @@
 id: tgpyqm05
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-15-mulligans-part-ii-limited
 title: 'Mulligans Part II: Limited'
 published: '2015-06-15'
 column_slug: feature

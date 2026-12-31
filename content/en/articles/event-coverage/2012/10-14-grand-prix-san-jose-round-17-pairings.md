@@ -2,7 +2,6 @@
 id: 01ptpxsz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-14-grand-prix-san-jose-round-17-pairings
 title: Grand Prix San Jose Round 17 Pairings
 published: '2012-10-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4t1q964s
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/10-19-down-to-earth
 title: Down To Earth
 published: '2004-10-19'
 column_slug: seriousfun

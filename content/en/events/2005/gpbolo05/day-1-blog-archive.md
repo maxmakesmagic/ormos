@@ -2,7 +2,6 @@
 id: n5g7qcrv
 kind: event
 lang: en
-path: /en/events/2005/gpbolo05/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

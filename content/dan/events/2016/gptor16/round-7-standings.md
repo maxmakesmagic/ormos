@@ -2,7 +2,6 @@
 id: fmqhg6b7
 kind: event
 lang: dan
-path: /dan/events/2016/gptor16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-04-30'
 column_slug: null

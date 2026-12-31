@@ -2,7 +2,6 @@
 id: 33cf38d9
 kind: event
 lang: en
-path: /en/events/2014/standard-champ-qual-2014-11-21-5/standard-champ-qual
 title: Standard Champ Qual
 published: '2014-11-21'
 column_slug: null

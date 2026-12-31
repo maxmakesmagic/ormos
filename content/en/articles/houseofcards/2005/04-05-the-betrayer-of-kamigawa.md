@@ -2,7 +2,6 @@
 id: y9k433hz
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/04-05-the-betrayer-of-kamigawa
 title: The Betrayer of Kamigawa
 published: '2005-04-05'
 column_slug: houseofcards

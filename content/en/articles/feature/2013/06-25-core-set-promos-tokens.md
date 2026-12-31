@@ -2,7 +2,6 @@
 id: my4c4r74
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-25-core-set-promos-tokens
 title: —Core Set Promos & Tokens
 published: '2013-06-25'
 column_slug: feature

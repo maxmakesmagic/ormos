@@ -2,7 +2,6 @@
 id: nanvb2jd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-14-nicolas-labarre-vs-jelger-wiegersma
 title: 'Round 14: Nicolas Labarre vs. Jelger Wiegersma'
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xct3dhq3
 kind: event
 lang: nob
-path: /nob/events/2019/gppra19/round-4-pairings
 title: Round 4 Pairings
 published: '2019-01-09'
 column_slug: null

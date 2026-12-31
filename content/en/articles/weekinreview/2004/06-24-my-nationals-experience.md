@@ -2,7 +2,6 @@
 id: kq95t6tc
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/06-24-my-nationals-experience
 title: My Nationals Experience
 published: '2004-06-24'
 column_slug: weekinreview

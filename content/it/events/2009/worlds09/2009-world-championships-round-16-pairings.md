@@ -2,7 +2,6 @@
 id: wfc6yf9z
 kind: event
 lang: it
-path: /it/events/2009/worlds09/2009-world-championships-round-16-pairings
 title: '2009 World Championships: Round 16 Pairings'
 published: '2009-11-21'
 column_slug: null

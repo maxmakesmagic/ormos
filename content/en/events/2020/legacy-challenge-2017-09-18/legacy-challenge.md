@@ -2,7 +2,6 @@
 id: 3yrdn0x2
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2017-09-18/legacy-challenge
 title: Legacy Challenge
 published: '2017-09-18'
 column_slug: null

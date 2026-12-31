@@ -2,7 +2,6 @@
 id: m8f7b8qf
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-01-24'
 column_slug: null

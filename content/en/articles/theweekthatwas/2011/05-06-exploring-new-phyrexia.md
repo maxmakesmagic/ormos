@@ -2,7 +2,6 @@
 id: e964n94b
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/05-06-exploring-new-phyrexia
 title: Exploring New Phyrexia
 published: '2011-05-06'
 column_slug: theweekthatwas

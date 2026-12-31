@@ -2,7 +2,6 @@
 id: c70xzfpz
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2022-01-02/modern-challenge
 title: Modern Challenge
 published: '2022-01-02'
 column_slug: null

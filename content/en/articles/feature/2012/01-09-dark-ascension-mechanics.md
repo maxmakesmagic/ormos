@@ -2,7 +2,6 @@
 id: kaypq3sn
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-09-dark-ascension-mechanics
 title: Dark Ascension Mechanics
 published: '2012-01-09'
 column_slug: feature

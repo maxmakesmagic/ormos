@@ -2,7 +2,6 @@
 id: xesmwvp7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-02-gp-atlanta-winning-decklist-legacy
 title: GP Atlanta Winning Decklist (Legacy)
 published: '2012-07-02'
 column_slug: daily-deck

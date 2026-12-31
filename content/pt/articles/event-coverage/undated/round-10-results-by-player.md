@@ -2,7 +2,6 @@
 id: zbp9phzs
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/undated/round-10-results-by-player
 title: Round 10 Results (by Player)
 published: null
 column_slug: event-coverage

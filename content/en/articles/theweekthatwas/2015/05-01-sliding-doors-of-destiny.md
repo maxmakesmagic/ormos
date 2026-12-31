@@ -2,7 +2,6 @@
 id: xsn48b16
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/05-01-sliding-doors-of-destiny
 title: Sliding Doors of Destiny
 published: '2015-05-01'
 column_slug: theweekthatwas

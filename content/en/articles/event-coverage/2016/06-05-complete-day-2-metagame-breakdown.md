@@ -2,7 +2,6 @@
 id: e53bnxg3
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-05-complete-day-2-metagame-breakdown
 title: Complete Day 2 Metagame Breakdown
 published: '2016-06-05'
 column_slug: event-coverage

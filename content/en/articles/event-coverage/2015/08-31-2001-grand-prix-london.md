@@ -2,7 +2,6 @@
 id: gtp95jar
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/08-31-2001-grand-prix-london
 title: 2001 Grand Prix London
 published: '2015-08-31'
 column_slug: event-coverage

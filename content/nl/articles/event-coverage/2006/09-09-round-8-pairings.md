@@ -2,7 +2,6 @@
 id: pm6xmg1v
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/09-09-round-8-pairings
 title: Round 8 Pairings
 published: '2006-09-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: p9azb3ds
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-01-25'
 column_slug: null

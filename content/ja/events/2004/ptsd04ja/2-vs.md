@@ -2,7 +2,6 @@
 id: pdw5bvas
 kind: event
 lang: ja
-path: /ja/events/2004/ptsd04ja/2-vs
 title: ラウンド 2：大澤 拓也 vs. 高桑 祥広
 published: null
 column_slug: null

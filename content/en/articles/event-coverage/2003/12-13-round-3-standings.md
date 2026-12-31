@@ -2,7 +2,6 @@
 id: mg28f0cc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-round-3-standings
 title: Round 3 Standings
 published: '2003-12-13'
 column_slug: event-coverage

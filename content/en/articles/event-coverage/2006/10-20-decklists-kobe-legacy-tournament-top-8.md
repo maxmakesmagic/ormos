@@ -2,7 +2,6 @@
 id: qa3ehf88
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-20-decklists-kobe-legacy-tournament-top-8
 title: 'Decklists: Kobe Legacy Tournament Top 8'
 published: '2006-10-20'
 column_slug: event-coverage

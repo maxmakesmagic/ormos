@@ -2,7 +2,6 @@
 id: hxygvx6g
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/vintage-round-1-results
 title: VINTAGE ROUND 1 RESULTS
 published: '2014-10-26'
 column_slug: null

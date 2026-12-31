@@ -2,7 +2,6 @@
 id: sf3jk2pn
 kind: event
 lang: en
-path: /en/events/2016/standard-champ-qual-2016-02-29-12/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-02-29'
 column_slug: null

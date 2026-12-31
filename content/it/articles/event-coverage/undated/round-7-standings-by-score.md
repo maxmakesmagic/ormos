@@ -2,7 +2,6 @@
 id: 25smvdrh
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-7-standings-by-score
 title: Round 7 Standings (by Score)
 published: null
 column_slug: event-coverage

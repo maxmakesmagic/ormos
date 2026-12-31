@@ -2,7 +2,6 @@
 id: hsyypjs9
 kind: article
 lang: en
-path: /en/articles/feature/2015/11-25-floor-judging-a-grand-prix-practical-tips
 title: Floor Judging a Grand Prix - Practical Tips
 published: '2015-11-25'
 column_slug: feature

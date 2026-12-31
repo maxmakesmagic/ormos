@@ -2,7 +2,6 @@
 id: atynheek
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-02-the-dawn-of-magics-ice-age
 title: The Dawn of Magic's Ice Age
 published: '2004-08-02'
 column_slug: feature

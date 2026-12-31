@@ -2,7 +2,6 @@
 id: 95qwj4jq
 kind: event
 lang: nob
-path: /nob/events/2003/gpatl03/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

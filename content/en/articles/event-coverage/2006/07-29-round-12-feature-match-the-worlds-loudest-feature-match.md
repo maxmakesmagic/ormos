@@ -2,7 +2,6 @@
 id: va7yz7ts
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-12-feature-match-the-worlds-loudest-feature-match
 title: 'Round 12 Feature Match: The World''s Loudest Feature Match'
 published: '2006-07-29'
 column_slug: event-coverage

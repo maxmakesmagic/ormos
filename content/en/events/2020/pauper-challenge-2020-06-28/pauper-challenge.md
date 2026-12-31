@@ -2,7 +2,6 @@
 id: xhsg1srg
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2020-06-28/pauper-challenge
 title: Pauper Challenge
 published: '2020-06-28'
 column_slug: null

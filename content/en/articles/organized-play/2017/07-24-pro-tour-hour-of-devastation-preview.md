@@ -2,7 +2,6 @@
 id: 7k0mmrbh
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/07-24-pro-tour-hour-of-devastation-preview
 title: Pro Tour Hour of Devastation Preview
 published: '2017-07-24'
 column_slug: organized-play

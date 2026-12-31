@@ -2,7 +2,6 @@
 id: h55nzmxg
 kind: article
 lang: en
-path: /en/articles/arcana/2009/01-05-agents-of-artifice-sneak-preview
 title: Agents of Artifice Sneak Preview
 published: '2009-01-05'
 column_slug: arcana

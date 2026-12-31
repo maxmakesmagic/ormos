@@ -2,7 +2,6 @@
 id: fx33cen8
 kind: article
 lang: en
-path: /en/articles/arcana/2010/01-21-word-cloud
 title: Word Cloud
 published: '2010-01-21'
 column_slug: arcana

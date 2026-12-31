@@ -2,7 +2,6 @@
 id: an78zdrx
 kind: event
 lang: en
-path: /en/events/2002/taipei02/grand-prix-taipei-byes
 title: Grand Prix Taipei Byes
 published: null
 column_slug: null

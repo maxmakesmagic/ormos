@@ -2,7 +2,6 @@
 id: 7kw3hkd9
 kind: event
 lang: sna
-path: /sna/events/2010/jpnat10/2010-japan-national-championship-round-3-standings
 title: 2010 Japan National Championship Round 3 Standings
 published: '2010-07-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z9wt8da7
 kind: event
 lang: nob
-path: /nob/events/2014/eternalweekend14/legacy-round-8-standings
 title: LEGACY ROUND 8 STANDINGS
 published: '2014-10-26'
 column_slug: null

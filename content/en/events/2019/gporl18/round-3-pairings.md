@@ -2,7 +2,6 @@
 id: js4g3z8n
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-08-10'
 column_slug: null

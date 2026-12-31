@@ -2,7 +2,6 @@
 id: 1g023be7
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-14-standings
 title: Round 14 Standings
 published: '2010-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hs81fkx6
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-11-artist-card-checklist-for-grand-prix-new-jersey
 title: Artist Card Checklist for Grand Prix New Jersey
 published: '2004-08-11'
 column_slug: feature

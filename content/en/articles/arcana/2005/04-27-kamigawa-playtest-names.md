@@ -2,7 +2,6 @@
 id: 9cbcpnme
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-27-kamigawa-playtest-names
 title: Kamigawa Playtest Names
 published: '2005-04-27'
 column_slug: arcana

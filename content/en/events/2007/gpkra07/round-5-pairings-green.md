@@ -2,7 +2,6 @@
 id: ppqysjf7
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/round-5-pairings-green
 title: Round 5 Pairings (Green)
 published: null
 column_slug: null

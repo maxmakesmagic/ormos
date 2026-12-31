@@ -2,7 +2,6 @@
 id: x5q4m031
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-round-14-standings
 title: Grand Prix Strasbourg Round 14 Standings
 published: '2013-04-14'
 column_slug: null

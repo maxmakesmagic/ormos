@@ -2,7 +2,6 @@
 id: fymy3av8
 kind: event
 lang: it
-path: /it/events/2011/gpmil11/grand-prix-milan-2011-blue-round-6-standings
 title: Grand Prix Milan 2011 Blue Round 6 Standings
 published: '2011-10-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mk457fj6
 kind: article
 lang: en
-path: /en/articles/announcements/2023/01-13-on-dominaria-remastered-and-cards-from-phyrexia-all-will-be-one
 title: 'On Dominaria Remastered and Cards from Phyrexia: All Will Be One'
 published: '2023-01-13'
 column_slug: announcements

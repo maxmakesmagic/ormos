@@ -2,7 +2,6 @@
 id: h15f5ya3
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-4-antonino-derosa-vs-david-price
 title: 'Round 4: Antonino DeRosa vs. David Price'
 published: null
 column_slug: null

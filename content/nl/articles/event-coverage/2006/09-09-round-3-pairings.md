@@ -2,7 +2,6 @@
 id: h78d1x4p
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/09-09-round-3-pairings
 title: Round 3 Pairings
 published: '2006-09-09'
 column_slug: event-coverage

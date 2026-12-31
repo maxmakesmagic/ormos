@@ -2,7 +2,6 @@
 id: txhb4sh1
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/10-23-austin-top-8-profiles
 title: Austin Top 8 Profiles
 published: '2009-10-23'
 column_slug: theweekthatwas

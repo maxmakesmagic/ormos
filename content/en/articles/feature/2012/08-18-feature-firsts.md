@@ -2,7 +2,6 @@
 id: gfkbvpac
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-18-feature-firsts
 title: 'Feature: Firsts'
 published: '2012-08-18'
 column_slug: feature

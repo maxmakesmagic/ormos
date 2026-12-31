@@ -2,7 +2,6 @@
 id: yrxbn136
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-round-13-pairings
 title: Pro Tour–Berlin Round 13 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 17ae5rh9
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/grand-prix-barcelona-top-8-decks
 title: Grand Prix Barcelona Top 8 Decks
 published: null
 column_slug: null

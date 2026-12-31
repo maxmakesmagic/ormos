@@ -2,7 +2,6 @@
 id: vb902d4m
 kind: event
 lang: ja
-path: /ja/events/2002/pthou02/robert-dougherty-vs-bob-maher
 title: '準々決勝: Robert Dougherty vs. Bob Maher'
 published: null
 column_slug: null

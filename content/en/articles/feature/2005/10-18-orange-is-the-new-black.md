@@ -2,7 +2,6 @@
 id: faxh66sv
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-18-orange-is-the-new-black
 title: Orange is the New Black
 published: '2005-10-18'
 column_slug: feature

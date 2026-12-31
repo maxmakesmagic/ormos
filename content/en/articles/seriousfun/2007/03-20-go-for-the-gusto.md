@@ -2,7 +2,6 @@
 id: w687s1ga
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/03-20-go-for-the-gusto
 title: Go for the Gusto
 published: '2007-03-20'
 column_slug: seriousfun

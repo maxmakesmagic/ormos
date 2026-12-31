@@ -2,7 +2,6 @@
 id: 4z1v4y99
 kind: event
 lang: en
-path: /en/events/2014/ptktk/quarterfinals-ari-lax-vs-yuuya-watanabe
 title: 'QUARTERFINALS: ARI LAX VS YUUYA WATANABE'
 published: '2014-10-12'
 column_slug: null

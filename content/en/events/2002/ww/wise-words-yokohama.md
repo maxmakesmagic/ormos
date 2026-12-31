@@ -2,7 +2,6 @@
 id: z6tkkjw3
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-yokohama
 title: 'Wise Words: Yokohama'
 published: null
 column_slug: null

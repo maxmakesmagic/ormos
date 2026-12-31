@@ -2,7 +2,6 @@
 id: fqr6wvvt
 kind: event
 lang: en
-path: /en/events/2014/gporl14/harry-corvese-the-deck
 title: 'HARRY CORVESE: THE DECK'
 published: '2014-10-05'
 column_slug: null

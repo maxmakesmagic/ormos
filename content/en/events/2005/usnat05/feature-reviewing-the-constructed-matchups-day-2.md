@@ -2,7 +2,6 @@
 id: 34707zvs
 kind: event
 lang: en
-path: /en/events/2005/usnat05/feature-reviewing-the-constructed-matchups-day-2
 title: 'Feature: Reviewing the Constructed Matchups, Day 2'
 published: null
 column_slug: null

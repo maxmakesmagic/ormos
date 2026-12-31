@@ -2,7 +2,6 @@
 id: 2jwjykwh
 kind: event
 lang: cat
-path: /cat/events/2005/gpphi05/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bgstrvgq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-saturday-12-23-p-m-mexico-citys-sights
 title: Saturday, 12:23 p.m. – Mexico City's Sights
 published: '2014-02-15'
 column_slug: event-coverage

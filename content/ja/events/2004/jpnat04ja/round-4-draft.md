@@ -2,7 +2,6 @@
 id: b8qwp2r4
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/round-4-draft
 title: 'Round 4 Draft: 岡本 尋'
 published: null
 column_slug: null

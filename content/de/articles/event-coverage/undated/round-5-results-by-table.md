@@ -2,7 +2,6 @@
 id: nyj86bmv
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-5-results-by-table
 title: Round 5 Results (by Table)
 published: null
 column_slug: event-coverage

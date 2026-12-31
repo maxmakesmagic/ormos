@@ -2,7 +2,6 @@
 id: n85q7vz4
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/quarterfinals-the-battle-for-black-green
 title: 'Quarterfinals: The Battle for Black-Green'
 published: null
 column_slug: null

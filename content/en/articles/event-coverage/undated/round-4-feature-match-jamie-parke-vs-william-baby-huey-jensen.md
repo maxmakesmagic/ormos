@@ -2,7 +2,6 @@
 id: efyxr1md
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-feature-match-jamie-parke-vs-william-baby-huey-jensen
 title: 'Round 4 Feature Match: Jamie Parke vs. William "Baby Huey" Jensen'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ge2qvzb0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-19-2003-pro-tour-chicago-top-8-decks
 title: 2003 Pro Tour Chicago Top 8 Decks
 published: '2003-01-19'
 column_slug: event-coverage

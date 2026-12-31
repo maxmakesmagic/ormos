@@ -2,7 +2,6 @@
 id: 41184m5f
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/05-11-all-that-twitters-is-not-gold
 title: All That Twitters Is Not Gold
 published: '2009-05-11'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 2a7cktnm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-olivier-ruel-vs-pierre-malherbaud-english
 title: Round 10 - Olivier Ruel vs. Pierre Malherbaud (English)
 published: '2000-01-01'
 column_slug: event-coverage

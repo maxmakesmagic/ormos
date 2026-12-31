@@ -2,7 +2,6 @@
 id: 6n17vjjw
 kind: event
 lang: ja
-path: /ja/events/2003/kobe04/2004-pro-tourkobe-qualifiers-japan
 title: Japan Qualifiers/日本国内の予選
 published: null
 column_slug: null

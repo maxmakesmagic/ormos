@@ -2,7 +2,6 @@
 id: 79cmpg1y
 kind: event
 lang: en
-path: /en/events/2021/pioneer-showcase-challenge-2021-07-05/pioneer-showcase-challenge
 title: Pioneer Showcase Challenge
 published: '2021-07-05'
 column_slug: null

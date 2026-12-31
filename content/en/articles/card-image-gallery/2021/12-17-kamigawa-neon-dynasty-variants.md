@@ -2,7 +2,6 @@
 id: eckhrnk1
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/12-17-kamigawa-neon-dynasty-variants
 title: 'Kamigawa: Neon Dynasty Variants'
 published: '2021-12-17'
 column_slug: card-image-gallery

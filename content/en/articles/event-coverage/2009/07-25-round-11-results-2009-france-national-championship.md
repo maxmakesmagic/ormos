@@ -2,7 +2,6 @@
 id: hycfdwvy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-25-round-11-results-2009-france-national-championship
 title: Round 11 Results 2009 France National Championship
 published: '2009-07-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m94m88ch
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/video-feature-mono-black-deck-tech-with-conley-woods
 title: 'Video Feature: ''Mono-Black'' Deck Tech with Conley Woods'
 published: '2013-02-15'
 column_slug: null

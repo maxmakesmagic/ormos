@@ -2,7 +2,6 @@
 id: r01f1wf9
 kind: event
 lang: en
-path: /en/events/2014/occ14/8-pack-sealed-deck
 title: 8-PACK SEALED DECK
 published: '2014-09-13'
 column_slug: null

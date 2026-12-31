@@ -2,7 +2,6 @@
 id: 9jqrej6a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-05-live-coverage-of-2003-grand-prix-sydney
 title: Live Coverage of 2003 Grand Prix Sydney
 published: '2003-10-05'
 column_slug: event-coverage

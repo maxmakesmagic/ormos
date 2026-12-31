@@ -2,7 +2,6 @@
 id: xt5z6ypr
 kind: event
 lang: cat
-path: /cat/events/2014/sss14/super-sunday-series-championship-round-1-pairings
 title: Super Sunday Series Championship Round 1 Pairings
 published: '2014-02-08'
 column_slug: null

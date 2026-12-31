@@ -2,7 +2,6 @@
 id: wm43ekgb
 kind: event
 lang: en
-path: /en/events/2021/legacy-daily-2015-08-24/legacy-daily
 title: Legacy Daily
 published: '2015-08-24'
 column_slug: null

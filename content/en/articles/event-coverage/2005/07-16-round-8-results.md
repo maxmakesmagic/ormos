@@ -2,7 +2,6 @@
 id: ftywqwff
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-16-round-8-results
 title: Round 8 Results
 published: '2005-07-16'
 column_slug: event-coverage

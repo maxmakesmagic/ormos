@@ -2,7 +2,6 @@
 id: djcz5ksy
 kind: article
 lang: en
-path: /en/articles/arcana/2002/06-14-judgment-playtest-cards-ii-2
 title: Judgment playtest cards II
 published: '2002-06-14'
 column_slug: arcana

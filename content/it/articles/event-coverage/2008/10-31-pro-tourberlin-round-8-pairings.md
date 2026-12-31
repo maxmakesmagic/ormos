@@ -2,7 +2,6 @@
 id: 4ctt4hzb
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-31-pro-tourberlin-round-8-pairings
 title: Pro Tour–Berlin Round 8 Pairings
 published: '2008-10-31'
 column_slug: event-coverage

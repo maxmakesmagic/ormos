@@ -2,7 +2,6 @@
 id: 9nkkqezk
 kind: event
 lang: en
-path: /en/events/2022/pauper-constructed-league-2016-12-30/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-12-30'
 column_slug: null

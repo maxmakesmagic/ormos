@@ -2,7 +2,6 @@
 id: xrpxk7eb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-05-round-8-results
 title: Round 8 Results
 published: '2005-11-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: f2b0f1cb
 kind: event
 lang: en
-path: /en/events/2003/gppit03/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pbbc3p6t
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/strength-determination-and-love-of-magic-at-grand-prix-vancouver
 title: Strength, Determination, and Love of Magic at Grand Prix Vancouver
 published: '2016-01-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9t9h80hd
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-10-2008-u-s-nationals-standard-decklists-a-g
 title: 2008 U.S. Nationals Standard Decklists (A-G)
 published: '2008-09-10'
 column_slug: feature

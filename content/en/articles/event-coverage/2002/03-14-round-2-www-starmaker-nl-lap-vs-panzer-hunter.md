@@ -2,7 +2,6 @@
 id: xfkf7kr8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-round-2-www-starmaker-nl-lap-vs-panzer-hunter
 title: 'Round 2: www.starmaker.nl/lap vs. Panzer Hunter'
 published: '2002-03-14'
 column_slug: event-coverage

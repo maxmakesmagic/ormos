@@ -2,7 +2,6 @@
 id: m0104b5p
 kind: event
 lang: it
-path: /it/events/2007/worlds07/country-breakdown
 title: Country Breakdown
 published: null
 column_slug: null

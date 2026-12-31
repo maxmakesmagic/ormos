@@ -2,7 +2,6 @@
 id: qw122vx3
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/11-09-round-2-standings
 title: Round 2 Standings
 published: '2007-11-09'
 column_slug: event-coverage

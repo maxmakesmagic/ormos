@@ -2,7 +2,6 @@
 id: 7jb623y6
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/more-features-fewer-matches
 title: More Features, Fewer Matches
 published: '2013-02-15'
 column_slug: null

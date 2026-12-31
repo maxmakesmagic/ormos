@@ -2,7 +2,6 @@
 id: 1feqca5n
 kind: event
 lang: en
-path: /en/events/2005/worlds05/semifinal-looking-for-an-epic-finish
 title: 'Semifinal: Looking for an Epic Finish'
 published: null
 column_slug: null

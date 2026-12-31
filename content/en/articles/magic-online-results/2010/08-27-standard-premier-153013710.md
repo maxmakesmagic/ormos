@@ -2,7 +2,6 @@
 id: vdgf8kbt
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/08-27-standard-premier-153013710
 title: 'Standard Premier #153013710'
 published: '2010-08-27'
 column_slug: magic-online-results

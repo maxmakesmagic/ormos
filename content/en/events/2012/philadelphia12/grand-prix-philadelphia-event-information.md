@@ -2,7 +2,6 @@
 id: mjnxrtvc
 kind: event
 lang: en
-path: /en/events/2012/philadelphia12/grand-prix-philadelphia-event-information
 title: Grand Prix Philadelphia Event Information
 published: null
 column_slug: null

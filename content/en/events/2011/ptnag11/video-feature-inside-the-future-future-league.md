@@ -2,7 +2,6 @@
 id: ykg2eew8
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/video-feature-inside-the-future-future-league
 title: 'Video Feature: Inside the Future Future League'
 published: '2011-06-11'
 column_slug: null

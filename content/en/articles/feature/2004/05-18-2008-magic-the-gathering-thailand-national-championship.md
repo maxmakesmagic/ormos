@@ -2,7 +2,6 @@
 id: 2kh01zxc
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-18-2008-magic-the-gathering-thailand-national-championship
 title: '2008 Magic: The Gathering Thailand National Championship'
 published: '2004-05-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: dkan6sy7
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

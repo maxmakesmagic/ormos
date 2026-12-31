@@ -2,7 +2,6 @@
 id: tdj12jcx
 kind: article
 lang: it
-path: /it/articles/event-coverage/2011/07-29-saturday-12-03-p-m-meglio-tardi-che-mai-meatgrinder-decklists
 title: Saturday, 12:03 p.m. – Meglio tardi che mai (Meatgrinder Decklists)
 published: '2011-07-29'
 column_slug: event-coverage

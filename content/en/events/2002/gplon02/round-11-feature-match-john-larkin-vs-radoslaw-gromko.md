@@ -2,7 +2,6 @@
 id: 698whre0
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-11-feature-match-john-larkin-vs-radoslaw-gromko
 title: 'Round 11 Feature Match: John Larkin vs Radoslaw Gromko'
 published: null
 column_slug: null

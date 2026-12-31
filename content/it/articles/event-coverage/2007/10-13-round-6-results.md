@@ -2,7 +2,6 @@
 id: zd19tzs2
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/10-13-round-6-results
 title: Round 6 Results
 published: '2007-10-13'
 column_slug: event-coverage

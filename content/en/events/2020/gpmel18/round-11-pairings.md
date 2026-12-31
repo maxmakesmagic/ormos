@@ -2,7 +2,6 @@
 id: 6k2jh7bn
 kind: event
 lang: en
-path: /en/events/2020/gpmel18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-11-15'
 column_slug: null

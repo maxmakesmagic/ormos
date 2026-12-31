@@ -2,7 +2,6 @@
 id: 1zh0zr6w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-04-team-sealed-and-choosing-teammates
 title: Team Sealed and Choosing Teammates
 published: '2003-06-04'
 column_slug: event-coverage

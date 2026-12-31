@@ -2,7 +2,6 @@
 id: 7v2ww0ac
 kind: event
 lang: nob
-path: /nob/events/2017/gpsa17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-04-01'
 column_slug: null

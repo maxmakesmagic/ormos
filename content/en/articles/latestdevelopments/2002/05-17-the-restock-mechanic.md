@@ -2,7 +2,6 @@
 id: 5386vqxn
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/05-17-the-restock-mechanic
 title: The Restock Mechanic
 published: '2002-05-17'
 column_slug: latestdevelopments

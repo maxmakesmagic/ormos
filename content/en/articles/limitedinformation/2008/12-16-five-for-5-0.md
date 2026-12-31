@@ -2,7 +2,6 @@
 id: 8t27ftgs
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/12-16-five-for-5-0
 title: Five for 5-0
 published: '2008-12-16'
 column_slug: limitedinformation

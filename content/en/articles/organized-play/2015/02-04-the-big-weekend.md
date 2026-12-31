@@ -2,7 +2,6 @@
 id: 881dg0cz
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/02-04-the-big-weekend
 title: The Big Weekend
 published: '2015-02-04'
 column_slug: organized-play

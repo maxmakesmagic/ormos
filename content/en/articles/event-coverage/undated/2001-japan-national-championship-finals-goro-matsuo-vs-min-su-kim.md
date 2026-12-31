@@ -2,7 +2,6 @@
 id: 4yp78rp2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-japan-national-championship-finals-goro-matsuo-vs-min-su-kim
 title: '2001 Japan National Championship Finals: Goro Matsuo vs. Min-Su Kim'
 published: null
 column_slug: event-coverage

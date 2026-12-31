@@ -2,7 +2,6 @@
 id: fjy27xem
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-7-standings
 title: Round 7 Standings
 published: '2015-10-31'
 column_slug: null

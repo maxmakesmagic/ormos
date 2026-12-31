@@ -2,7 +2,6 @@
 id: ykww7x7f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-short-of-luck
 title: Short of Luck
 published: '2000-01-01'
 column_slug: event-coverage

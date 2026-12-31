@@ -2,7 +2,6 @@
 id: xw9k6kh8
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-6-blue-standings
 title: ROUND 6 BLUE STANDINGS
 published: '2015-04-18'
 column_slug: null

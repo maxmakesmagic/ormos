@@ -2,7 +2,6 @@
 id: 7w25fvbr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-09-video-deck-tech-caw-go-with-brian-kibler
 title: 'Video Deck Tech: Caw-Go with Brian Kibler'
 published: '2010-12-09'
 column_slug: event-coverage

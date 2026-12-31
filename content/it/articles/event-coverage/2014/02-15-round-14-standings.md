@@ -2,7 +2,6 @@
 id: 852h8sfj
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/02-15-round-14-standings
 title: Round 14 Standings
 published: '2014-02-15'
 column_slug: event-coverage

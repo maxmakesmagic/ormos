@@ -2,7 +2,6 @@
 id: qk8m0q5t
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-03-jay-schneiders-playtest-cards
 title: Jay Schneider's Playtest Cards
 published: '2008-12-03'
 column_slug: feature

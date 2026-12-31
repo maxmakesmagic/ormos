@@ -2,7 +2,6 @@
 id: n2f5xsgg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-14-day-2-coverage
 title: Day 2 Coverage
 published: '2010-07-14'
 column_slug: event-coverage

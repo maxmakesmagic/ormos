@@ -2,7 +2,6 @@
 id: 40f79vfy
 kind: event
 lang: nob
-path: /nob/events/2016/gpatl16/final-standings
 title: Final Standings
 published: '2016-10-10'
 column_slug: null

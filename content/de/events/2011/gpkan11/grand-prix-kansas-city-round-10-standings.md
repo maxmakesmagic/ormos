@@ -2,7 +2,6 @@
 id: sdqxdwhe
 kind: event
 lang: de
-path: /de/events/2011/gpkan11/grand-prix-kansas-city-round-10-standings
 title: Grand Prix Kansas City Round 10 Standings
 published: '2011-06-19'
 column_slug: null

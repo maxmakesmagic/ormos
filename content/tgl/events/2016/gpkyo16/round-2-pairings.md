@@ -2,7 +2,6 @@
 id: cyw8sqh5
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpkyo16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-09-10'
 column_slug: null

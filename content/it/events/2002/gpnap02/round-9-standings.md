@@ -2,7 +2,6 @@
 id: 9xj6msqp
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

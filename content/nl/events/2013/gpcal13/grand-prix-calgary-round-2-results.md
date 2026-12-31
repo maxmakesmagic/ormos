@@ -2,7 +2,6 @@
 id: rbmb0xma
 kind: event
 lang: nl
-path: /nl/events/2013/gpcal13/grand-prix-calgary-round-2-results
 title: Grand Prix Calgary Round 2 Results
 published: '2013-07-27'
 column_slug: null

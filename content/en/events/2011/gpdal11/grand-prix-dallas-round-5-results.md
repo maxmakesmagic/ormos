@@ -2,7 +2,6 @@
 id: g2d9251h
 kind: event
 lang: en
-path: /en/events/2011/gpdal11/grand-prix-dallas-round-5-results
 title: Grand Prix Dallas Round 5 Results
 published: '2011-04-09'
 column_slug: null

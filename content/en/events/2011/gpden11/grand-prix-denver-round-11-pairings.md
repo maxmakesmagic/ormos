@@ -2,7 +2,6 @@
 id: h5z76fej
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-11-pairings
 title: Grand Prix Denver Round 11 Pairings
 published: '2011-02-20'
 column_slug: null

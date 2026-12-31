@@ -2,7 +2,6 @@
 id: 9fqvdq4x
 kind: event
 lang: en
-path: /en/events/2016/gptor16/gp-toronto-top-5-moments
 title: GP Toronto Top 5 Moments
 published: '2016-05-02'
 column_slug: null

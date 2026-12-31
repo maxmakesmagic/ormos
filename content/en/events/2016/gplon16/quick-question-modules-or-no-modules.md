@@ -2,7 +2,6 @@
 id: 9wz4spmk
 kind: event
 lang: en
-path: /en/events/2016/gplon16/quick-question-modules-or-no-modules
 title: 'Quick Question: Modules or No Modules?'
 published: '2016-10-08'
 column_slug: null

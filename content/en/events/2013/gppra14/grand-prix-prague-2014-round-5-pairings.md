@@ -2,7 +2,6 @@
 id: qha35thr
 kind: event
 lang: en
-path: /en/events/2013/gppra14/grand-prix-prague-2014-round-5-pairings
 title: Grand Prix Prague 2014 Round 5 Pairings
 published: '2014-01-11'
 column_slug: null

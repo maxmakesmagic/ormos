@@ -2,7 +2,6 @@
 id: wyv7m8v2
 kind: event
 lang: es
-path: /es/events/2002/gpbar02/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

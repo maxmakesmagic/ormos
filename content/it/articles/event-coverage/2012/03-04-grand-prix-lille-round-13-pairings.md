@@ -2,7 +2,6 @@
 id: pw9h186q
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/03-04-grand-prix-lille-round-13-pairings
 title: Grand Prix Lille Round 13 Pairings
 published: '2012-03-04'
 column_slug: event-coverage

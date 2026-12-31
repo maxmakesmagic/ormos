@@ -2,7 +2,6 @@
 id: 7cv6j3b6
 kind: deck
 lang: en
-path: /en/decks/2008-worlds-decklists-top-extended-decklists-7cv6j3b6
 title: '2008 WORLDS DECKLISTS: TOP EXTENDED DECKLISTS'
 published: 2008-12-14
 event_code: null

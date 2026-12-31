@@ -2,7 +2,6 @@
 id: 8eph2scs
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-gifu-ken
 title: '2004 Champs: Gifu-ken'
 published: null
 column_slug: null

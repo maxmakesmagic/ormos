@@ -2,7 +2,6 @@
 id: 43j27btm
 kind: article
 lang: en
-path: /en/articles/feature/2003/10-21-earn-some-bragging-rights
 title: Earn Some Bragging Rights
 published: '2003-10-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6hrspqea
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/04-10-building-bolas
 title: Building Bolas
 published: '2009-04-10'
 column_slug: latestdevelopments

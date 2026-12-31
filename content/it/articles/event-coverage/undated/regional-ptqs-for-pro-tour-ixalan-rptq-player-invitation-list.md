@@ -2,7 +2,6 @@
 id: 4h7btgdh
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/regional-ptqs-for-pro-tour-ixalan-rptq-player-invitation-list
 title: Regional PTQs for Pro Tour Ixalan - RPTQ Player Invitation List
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s9320ej6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/01-28-orzhov
 title: Orzhov
 published: '2013-01-28'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: ep49sy4d
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/07-17-eventidal
 title: Eventidal
 published: '2008-07-17'
 column_slug: houseofcards

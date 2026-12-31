@@ -2,7 +2,6 @@
 id: km6qmdkz
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/your-magic-toolbox
 title: Your Magic Toolbox
 published: null
 column_slug: podcasts

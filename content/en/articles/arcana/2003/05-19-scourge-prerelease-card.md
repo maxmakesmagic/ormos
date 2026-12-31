@@ -2,7 +2,6 @@
 id: 4dcbzb09
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-19-scourge-prerelease-card
 title: Scourge Prerelease card
 published: '2003-05-19'
 column_slug: arcana

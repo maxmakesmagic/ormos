@@ -2,7 +2,6 @@
 id: hj3n21ve
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/09-03-its-coming
 title: It’s Coming
 published: '2005-09-03'
 column_slug: saturdayschool

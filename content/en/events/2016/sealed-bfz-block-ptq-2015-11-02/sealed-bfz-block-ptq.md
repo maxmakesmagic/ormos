@@ -2,7 +2,6 @@
 id: ge13aw37
 kind: event
 lang: en
-path: /en/events/2016/sealed-bfz-block-ptq-2015-11-02/sealed-bfz-block-ptq
 title: Sealed BFZ Block PTQ
 published: '2015-11-02'
 column_slug: null

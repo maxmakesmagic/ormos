@@ -2,7 +2,6 @@
 id: tw0p9swz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-top-8-interview-loic-dobrigna
 title: Top 8 Interview - Loic Dobrigna
 published: '2015-12-18'
 column_slug: event-coverage

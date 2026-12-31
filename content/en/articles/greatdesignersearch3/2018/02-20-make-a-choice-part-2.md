@@ -2,7 +2,6 @@
 id: 3c0ex4vv
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch3/2018/02-20-make-a-choice-part-2
 title: Make a Choice, Part 2
 published: '2018-02-20'
 column_slug: greatdesignersearch3

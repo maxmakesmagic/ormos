@@ -2,7 +2,6 @@
 id: npaz7341
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-28-semifinals-2
 title: 'Semifinals:'
 published: '2004-02-28'
 column_slug: event-coverage

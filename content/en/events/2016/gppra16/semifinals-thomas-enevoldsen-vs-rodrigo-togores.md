@@ -2,7 +2,6 @@
 id: wbjkr64j
 kind: event
 lang: en
-path: /en/events/2016/gppra16/semifinals-thomas-enevoldsen-vs-rodrigo-togores
 title: 'Semifinals: Thomas Enevoldsen vs. Rodrigo Togores'
 published: '2016-06-12'
 column_slug: null

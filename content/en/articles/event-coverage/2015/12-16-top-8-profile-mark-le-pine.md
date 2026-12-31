@@ -2,7 +2,6 @@
 id: jse4w0q9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-profile-mark-le-pine
 title: Top 8 Profile - Mark Le Pine
 published: '2015-12-16'
 column_slug: event-coverage

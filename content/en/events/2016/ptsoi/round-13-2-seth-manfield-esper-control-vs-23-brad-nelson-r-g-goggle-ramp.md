@@ -2,7 +2,6 @@
 id: 0k95dbce
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-13-2-seth-manfield-esper-control-vs-23-brad-nelson-r-g-goggle-ramp
 title: 'Round 13: (2) Seth Manfield (Esper Control) vs. (23) Brad Nelson (R/G Goggle
   Ramp)'
 published: '2016-04-23'

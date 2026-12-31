@@ -2,7 +2,6 @@
 id: yrea05f2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-22-pro-tourhollywood-blog
 title: Pro Tour–Hollywood Blog
 published: '2008-05-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8m5pxprm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-round-14-feature-match-william-jensen-vs-anthony-justice
 title: Round 14 Feature Match - William Jensen vs. Anthony Justice
 published: '2002-05-12'
 column_slug: event-coverage

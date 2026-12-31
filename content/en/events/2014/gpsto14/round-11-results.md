@@ -2,7 +2,6 @@
 id: 7dfy7nz6
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/round-11-results
 title: ROUND 11 RESULTS
 published: '2014-10-26'
 column_slug: null

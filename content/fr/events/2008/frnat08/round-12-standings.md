@@ -2,7 +2,6 @@
 id: 2bw9p6dy
 kind: event
 lang: fr
-path: /fr/events/2008/frnat08/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

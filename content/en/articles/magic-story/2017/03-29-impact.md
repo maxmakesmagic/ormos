@@ -2,7 +2,6 @@
 id: nwmqr4tg
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/03-29-impact
 title: Impact
 published: '2017-03-29'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: 8kt5064q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-day-2-recap
 title: Day 2 Recap
 published: '2002-05-04'
 column_slug: event-coverage

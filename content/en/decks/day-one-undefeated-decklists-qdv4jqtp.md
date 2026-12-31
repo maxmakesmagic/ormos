@@ -2,7 +2,6 @@
 id: qdv4jqtp
 kind: deck
 lang: en
-path: /en/decks/day-one-undefeated-decklists-qdv4jqtp
 title: Day One Undefeated Decklists
 published: 2015-11-22
 event_code: null

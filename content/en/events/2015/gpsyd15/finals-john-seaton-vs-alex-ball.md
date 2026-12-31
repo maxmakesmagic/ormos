@@ -2,7 +2,6 @@
 id: bd771xtg
 kind: event
 lang: en
-path: /en/events/2015/gpsyd15/finals-john-seaton-vs-alex-ball
 title: 'Finals: John Seaton vs. Alex Ball'
 published: '2015-10-11'
 column_slug: null

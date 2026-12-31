@@ -2,7 +2,6 @@
 id: tmcx799h
 kind: article
 lang: en
-path: /en/articles/feature/2007/03-19-tournament-fact-sheet
 title: Tournament Fact Sheet
 published: '2007-03-19'
 column_slug: feature

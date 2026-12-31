@@ -2,7 +2,6 @@
 id: 9b92hd98
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpyok12/grand-prix-yokohama-round-5-standings
 title: Grand Prix Yokohama Round 5 Standings
 published: '2012-06-23'
 column_slug: null

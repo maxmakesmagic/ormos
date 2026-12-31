@@ -2,7 +2,6 @@
 id: s8m24fa9
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/10-23-experiencing-lorwyn-limited
 title: Experiencing Lorwyn Limited
 published: '2007-10-23'
 column_slug: limitedinformation

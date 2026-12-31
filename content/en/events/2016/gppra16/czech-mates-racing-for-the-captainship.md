@@ -2,7 +2,6 @@
 id: q6q45m37
 kind: event
 lang: en
-path: /en/events/2016/gppra16/czech-mates-racing-for-the-captainship
 title: Czech Mates Racing for the Captainship
 published: '2016-06-11'
 column_slug: null

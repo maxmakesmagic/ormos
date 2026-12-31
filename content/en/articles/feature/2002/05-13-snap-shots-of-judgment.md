@@ -2,7 +2,6 @@
 id: gmtf2emb
 kind: article
 lang: en
-path: /en/articles/feature/2002/05-13-snap-shots-of-judgment
 title: Snap (Shots of) Judgment
 published: '2002-05-13'
 column_slug: feature

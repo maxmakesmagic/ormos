@@ -2,7 +2,6 @@
 id: p3y5kx6j
 kind: event
 lang: es
-path: /es/events/2009/gpsao09/grand-prix-sao-paulo-round-10-pairings
 title: 'Grand-Prix Sao Paulo: Round 10 Pairings'
 published: '2009-06-13'
 column_slug: null

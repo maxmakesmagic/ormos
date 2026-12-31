@@ -2,7 +2,6 @@
 id: c3d1fy51
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-1-standings
 title: Round 1 Standings
 published: '2018-07-18'
 column_slug: null

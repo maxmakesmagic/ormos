@@ -2,7 +2,6 @@
 id: 0spbk5sr
 kind: event
 lang: es
-path: /es/events/2011/gpbar11/grand-prix-barcelona-round-7-green-pairings
 title: Grand Prix Barcelona Round 7 Green Pairings
 published: '2011-03-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bcwybd3v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-04-round-10-pairings
 title: Round 10 Pairings
 published: '2007-11-04'
 column_slug: event-coverage

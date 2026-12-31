@@ -2,7 +2,6 @@
 id: 1vtmgwsh
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/07-22-round-1-pairings
 title: Round 1 Pairings
 published: '2006-07-22'
 column_slug: event-coverage

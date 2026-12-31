@@ -2,7 +2,6 @@
 id: mmh1zdpq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-20-round-3-standings
 title: Round 3 Standings
 published: '2007-07-20'
 column_slug: event-coverage

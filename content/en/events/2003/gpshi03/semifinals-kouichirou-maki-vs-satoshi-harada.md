@@ -2,7 +2,6 @@
 id: hndm4qrc
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/semifinals-kouichirou-maki-vs-satoshi-harada
 title: 'Semifinals: Kouichirou Maki vs. Satoshi Harada'
 published: null
 column_slug: null

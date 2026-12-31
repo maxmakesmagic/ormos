@@ -2,7 +2,6 @@
 id: 0rnbp1pk
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-10-grand-prix-calgary-2013-trials
 title: Grand Prix Calgary 2013 Trials
 published: '2013-01-10'
 column_slug: feature

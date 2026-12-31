@@ -2,7 +2,6 @@
 id: xh3jeza2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-17-draft-2-color-breakdown
 title: Draft 2 Color Breakdown
 published: '2002-02-17'
 column_slug: event-coverage

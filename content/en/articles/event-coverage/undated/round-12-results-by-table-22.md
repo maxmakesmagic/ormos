@@ -2,7 +2,6 @@
 id: wd0r58sn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-results-by-table-22
 title: Round 12 Results (by Table)
 published: null
 column_slug: event-coverage

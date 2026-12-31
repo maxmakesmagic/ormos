@@ -2,7 +2,6 @@
 id: pedqkepe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-10-feature-extended-metagame-breakdown
 title: 'Feature: Extended Metagame Breakdown'
 published: '2010-12-10'
 column_slug: event-coverage

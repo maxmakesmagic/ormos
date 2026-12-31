@@ -2,7 +2,6 @@
 id: es5z5g3f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-17-round-9-release-the-mustache
 title: 'Round 9: Release the Mustache!'
 published: '2014-05-17'
 column_slug: event-coverage

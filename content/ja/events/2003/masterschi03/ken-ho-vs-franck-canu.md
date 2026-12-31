@@ -2,7 +2,6 @@
 id: avezfk15
 kind: event
 lang: ja
-path: /ja/events/2003/masterschi03/ken-ho-vs-franck-canu
 title: '決勝戦: Ken Ho vs. Franck Canu'
 published: null
 column_slug: null

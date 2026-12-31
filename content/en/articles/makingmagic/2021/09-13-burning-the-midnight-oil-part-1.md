@@ -2,7 +2,6 @@
 id: dj6g1bzf
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/09-13-burning-the-midnight-oil-part-1
 title: Burning the Midnight Oil, Part 1
 published: '2021-09-13'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 1s40mg8y
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/07-24-final-standings
 title: Final Standings
 published: '2005-07-24'
 column_slug: event-coverage

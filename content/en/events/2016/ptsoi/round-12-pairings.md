@@ -2,7 +2,6 @@
 id: 0tsj79b3
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-04-23'
 column_slug: null

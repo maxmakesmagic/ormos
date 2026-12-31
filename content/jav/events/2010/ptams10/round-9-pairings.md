@@ -2,7 +2,6 @@
 id: j4wh9heq
 kind: event
 lang: jav
-path: /jav/events/2010/ptams10/round-9-pairings
 title: Round 9 Pairings
 published: '2010-09-04'
 column_slug: null

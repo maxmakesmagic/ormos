@@ -2,7 +2,6 @@
 id: frcrmfv0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-31-grand-prix-salt-lake-city-round-1-results
 title: Grand Prix Salt Lake City Round 1 Results
 published: '2012-03-31'
 column_slug: event-coverage

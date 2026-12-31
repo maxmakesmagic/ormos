@@ -2,7 +2,6 @@
 id: mtfpm1g2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/jelger-wiegersma-magic-pro-tour-hall-of-fame
 title: 'Jelger Wiegersma : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

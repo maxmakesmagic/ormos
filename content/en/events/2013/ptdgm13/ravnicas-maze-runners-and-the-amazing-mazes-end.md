@@ -2,7 +2,6 @@
 id: a1ff9vb3
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/ravnicas-maze-runners-and-the-amazing-mazes-end
 title: Ravnica's Maze Runners and the Amazing Maze's End
 published: '2013-05-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qmvhey72
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-us-open-1-deck-summary
 title: US Open 1 Deck Summary
 published: '2000-01-01'
 column_slug: feature

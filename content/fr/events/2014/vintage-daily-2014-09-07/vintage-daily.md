@@ -2,7 +2,6 @@
 id: nmkyp2mm
 kind: event
 lang: fr
-path: /fr/events/2014/vintage-daily-2014-09-07/vintage-daily
 title: Vintage Daily
 published: '2014-09-07'
 column_slug: null

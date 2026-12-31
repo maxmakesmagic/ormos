@@ -2,7 +2,6 @@
 id: s0p38sr6
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-08-24'
 column_slug: null

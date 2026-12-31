@@ -2,7 +2,6 @@
 id: 1y0mdaw7
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/video-deck-tech-tezzeret-with-shouta-yasooka
 title: 'Video Deck Tech: Tezzeret with Shouta Yasooka'
 published: '2012-02-11'
 column_slug: null

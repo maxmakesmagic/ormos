@@ -2,7 +2,6 @@
 id: aww11w1b
 kind: event
 lang: en
-path: /en/events/2014/montreal14/grand-prix-montreal-event-information
 title: Grand Prix Montreal Event Information
 published: null
 column_slug: null

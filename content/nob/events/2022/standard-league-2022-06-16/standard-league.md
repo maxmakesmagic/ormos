@@ -2,7 +2,6 @@
 id: 3mzpy4cw
 kind: event
 lang: nob
-path: /nob/events/2022/standard-league-2022-06-16/standard-league
 title: Standard League
 published: '2022-06-16'
 column_slug: null

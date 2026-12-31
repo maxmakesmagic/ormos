@@ -2,7 +2,6 @@
 id: g6107h48
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/08-01-blue-bracket-results-standings
 title: Blue Bracket - Results & Standings
 published: '2010-08-01'
 column_slug: event-coverage

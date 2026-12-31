@@ -2,7 +2,6 @@
 id: xa4hn8x3
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2002/06-01-round-11-standings
 title: Round 11 Standings
 published: '2002-06-01'
 column_slug: event-coverage

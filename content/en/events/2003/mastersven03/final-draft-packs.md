@@ -2,7 +2,6 @@
 id: 6fww0j0b
 kind: event
 lang: en
-path: /en/events/2003/mastersven03/final-draft-packs
 title: Final Draft Packs
 published: null
 column_slug: null

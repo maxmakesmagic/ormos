@@ -2,7 +2,6 @@
 id: 7rxe90z9
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-10-faeries
 title: Faeries
 published: '2010-12-10'
 column_slug: feature

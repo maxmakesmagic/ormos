@@ -2,7 +2,6 @@
 id: 3d36586k
 kind: article
 lang: en
-path: /en/articles/2015-wmcq-top-8-decklists/2015/08-24-athens-greece
 title: Athens, Greece
 published: '2015-08-24'
 column_slug: 2015-wmcq-top-8-decklists

@@ -2,7 +2,6 @@
 id: rz092gns
 kind: article
 lang: en
-path: /en/articles/arcana/2006/12-06-totem-art
 title: Totem Art
 published: '2006-12-06'
 column_slug: arcana

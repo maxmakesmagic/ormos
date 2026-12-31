@@ -2,7 +2,6 @@
 id: svjc09sm
 kind: article
 lang: en
-path: /en/articles/decks/2014/06-12-darwin-kastle-your-move-games-finals
 title: Darwin Kastle - Your Move Games (Finals)
 published: '2014-06-12'
 column_slug: decks

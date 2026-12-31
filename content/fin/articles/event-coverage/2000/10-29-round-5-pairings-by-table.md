@@ -2,7 +2,6 @@
 id: f0bq8tt6
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-5-pairings-by-table
 title: Round 5 Pairings (By Table)
 published: '2000-10-29'
 column_slug: event-coverage

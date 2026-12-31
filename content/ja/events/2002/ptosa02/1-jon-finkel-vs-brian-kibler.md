@@ -2,7 +2,6 @@
 id: 9tk65cdv
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/1-jon-finkel-vs-brian-kibler
 title: 'ラウンド 1: Jon Finkel vs. Brian Kibler'
 published: null
 column_slug: null

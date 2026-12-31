@@ -2,7 +2,6 @@
 id: 742z29rk
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-09-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wccs9zb1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-alan-comer-vs-diego-ostrovich
 title: 'Round 12: Alan Comer vs. Diego Ostrovich'
 published: '2000-01-01'
 column_slug: event-coverage

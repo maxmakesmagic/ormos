@@ -2,7 +2,6 @@
 id: bn691s70
 kind: article
 lang: en
-path: /en/articles/feature/2022/10-07-the-commanders-of-warhammer-40-000
 title: The Commanders of Warhammer 40,000
 published: '2022-10-07'
 column_slug: feature

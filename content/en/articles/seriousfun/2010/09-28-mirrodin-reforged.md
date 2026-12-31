@@ -2,7 +2,6 @@
 id: 52dg2ncn
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/09-28-mirrodin-reforged
 title: Mirrodin, Reforged
 published: '2010-09-28'
 column_slug: seriousfun

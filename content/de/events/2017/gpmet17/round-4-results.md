@@ -2,7 +2,6 @@
 id: zev608xk
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-08-26'
 column_slug: null

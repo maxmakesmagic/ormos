@@ -2,7 +2,6 @@
 id: hjnnyrbh
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/video-draft-tech-aggro-with-brian-kibler
 title: 'Video Draft Tech: Aggro with Brian Kibler'
 published: '2009-10-16'
 column_slug: null

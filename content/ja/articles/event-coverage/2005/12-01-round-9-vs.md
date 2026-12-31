@@ -2,7 +2,6 @@
 id: ef0vhara
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-01-round-9-vs
 title: 'Round 9: 鍛冶 友浩(埼玉) vs. 森 勝洋(東京)'
 published: '2005-12-01'
 column_slug: event-coverage

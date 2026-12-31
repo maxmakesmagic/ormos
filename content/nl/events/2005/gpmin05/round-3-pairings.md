@@ -2,7 +2,6 @@
 id: 4gthzns8
 kind: event
 lang: nl
-path: /nl/events/2005/gpmin05/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

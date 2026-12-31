@@ -2,7 +2,6 @@
 id: 6gq69jfq
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-10-14'
 column_slug: null

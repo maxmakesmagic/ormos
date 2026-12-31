@@ -2,7 +2,6 @@
 id: atq15jve
 kind: event
 lang: en
-path: /en/events/2013/ptthe/quarterfinals-rade-warning
 title: 'Quarterfinals: Rade Warning'
 published: '2013-10-13'
 column_slug: null

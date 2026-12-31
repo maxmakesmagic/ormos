@@ -2,7 +2,6 @@
 id: xs2k39w2
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/behind-the-stripes-3
 title: Behind the Stripes
 published: null
 column_slug: null

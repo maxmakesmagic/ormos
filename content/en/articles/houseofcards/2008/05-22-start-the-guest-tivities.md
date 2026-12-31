@@ -2,7 +2,6 @@
 id: kw0zxept
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/05-22-start-the-guest-tivities
 title: Start the Guest-tivities!
 published: '2008-05-22'
 column_slug: houseofcards

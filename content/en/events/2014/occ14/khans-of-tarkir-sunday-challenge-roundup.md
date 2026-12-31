@@ -2,7 +2,6 @@
 id: 31ppwgh3
 kind: event
 lang: en
-path: /en/events/2014/occ14/khans-of-tarkir-sunday-challenge-roundup
 title: KHANS OF TARKIR SUNDAY CHALLENGE ROUNDUP
 published: '2014-09-14'
 column_slug: null

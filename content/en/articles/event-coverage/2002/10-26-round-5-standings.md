@@ -2,7 +2,6 @@
 id: 1sw5xy34
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-round-5-standings
 title: Round 5 Standings
 published: '2002-10-26'
 column_slug: event-coverage

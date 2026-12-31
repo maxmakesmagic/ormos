@@ -2,7 +2,6 @@
 id: h2tbzsns
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2020-04-09/pioneer-league
 title: Pioneer League
 published: '2020-04-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7753ag21
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/03-06-where-are-they-now
 title: Where Are They Now?
 published: '2002-03-06'
 column_slug: uncommonknowledge

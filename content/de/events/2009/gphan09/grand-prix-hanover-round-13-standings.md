@@ -2,7 +2,6 @@
 id: qq5317m8
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hanover-round-13-standings
 title: 'Grand-Prix Hanover: Round 13 Standings'
 published: '2009-02-21'
 column_slug: null

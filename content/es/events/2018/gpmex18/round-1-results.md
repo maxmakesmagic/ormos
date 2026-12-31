@@ -2,7 +2,6 @@
 id: kex76jma
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-1-results
 title: Round 1 Results
 published: '2018-10-04'
 column_slug: null

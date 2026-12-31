@@ -2,7 +2,6 @@
 id: 3cgawy0v
 kind: event
 lang: nob
-path: /nob/events/2020/gpsc18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-01-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rd2q52fh
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/08-17-team-standings-round-3
 title: Team Standings Round 3
 published: '2012-08-17'
 column_slug: event-coverage

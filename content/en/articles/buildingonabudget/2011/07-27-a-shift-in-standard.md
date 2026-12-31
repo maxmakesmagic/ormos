@@ -2,7 +2,6 @@
 id: 1md8zps5
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/07-27-a-shift-in-standard
 title: A Shift in Standard
 published: '2011-07-27'
 column_slug: buildingonabudget

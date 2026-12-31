@@ -2,7 +2,6 @@
 id: zknak9tx
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-17-magic-online-standard
 title: Magic Online Standard
 published: '2012-12-17'
 column_slug: feature

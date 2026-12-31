@@ -2,7 +2,6 @@
 id: sjt9ejvn
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2004/10-14-a-long-time-coming
 title: A Long Time Coming
 published: '2004-10-14'
 column_slug: theweekthatwas

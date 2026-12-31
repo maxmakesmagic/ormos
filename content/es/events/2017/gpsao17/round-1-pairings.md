@@ -2,7 +2,6 @@
 id: zsrj64dz
 kind: event
 lang: es
-path: /es/events/2017/gpsao17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-08-12'
 column_slug: null

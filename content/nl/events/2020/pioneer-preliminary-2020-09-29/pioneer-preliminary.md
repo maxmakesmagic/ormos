@@ -2,7 +2,6 @@
 id: zvj7yatp
 kind: event
 lang: nl
-path: /nl/events/2020/pioneer-preliminary-2020-09-29/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2020-09-29'
 column_slug: null

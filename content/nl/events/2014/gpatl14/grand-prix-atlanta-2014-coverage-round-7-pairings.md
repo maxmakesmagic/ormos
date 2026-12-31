@@ -2,7 +2,6 @@
 id: zz94d6ca
 kind: event
 lang: nl
-path: /nl/events/2014/gpatl14/grand-prix-atlanta-2014-coverage-round-7-pairings
 title: Grand Prix Atlanta 2014 Coverage Round 7 Pairings
 published: '2014-05-24'
 column_slug: null

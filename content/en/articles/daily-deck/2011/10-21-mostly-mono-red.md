@@ -2,7 +2,6 @@
 id: 42rc1756
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/10-21-mostly-mono-red
 title: Mostly Mono-Red
 published: '2011-10-21'
 column_slug: daily-deck

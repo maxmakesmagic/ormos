@@ -2,7 +2,6 @@
 id: nf1shn2m
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-07-24/legacy-league
 title: Legacy League
 published: '2021-07-24'
 column_slug: null

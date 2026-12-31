@@ -2,7 +2,6 @@
 id: qj43jv60
 kind: event
 lang: es
-path: /es/events/2012/gpkl12/grand-prix-kuala-lumpur-round-13-results
 title: Grand Prix Kuala Lumpur Round 13 Results
 published: null
 column_slug: null

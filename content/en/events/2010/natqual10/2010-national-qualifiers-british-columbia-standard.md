@@ -2,7 +2,6 @@
 id: nt2b0ekx
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-british-columbia-standard
 title: '2010 National Qualifiers: British Columbia, Standard'
 published: null
 column_slug: null

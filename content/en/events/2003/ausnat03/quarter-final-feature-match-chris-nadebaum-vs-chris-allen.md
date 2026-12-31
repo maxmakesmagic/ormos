@@ -2,7 +2,6 @@
 id: b4qexs4c
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/quarter-final-feature-match-chris-nadebaum-vs-chris-allen
 title: 'Quarter Final Feature Match: Chris Nadebaum vs Chris Allen'
 published: null
 column_slug: null

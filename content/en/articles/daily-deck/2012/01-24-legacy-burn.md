@@ -2,7 +2,6 @@
 id: xn782p24
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-24-legacy-burn
 title: Legacy Burn
 published: '2012-01-24'
 column_slug: daily-deck

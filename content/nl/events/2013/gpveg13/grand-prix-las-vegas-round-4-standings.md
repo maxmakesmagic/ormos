@@ -2,7 +2,6 @@
 id: jh7mqer1
 kind: event
 lang: nl
-path: /nl/events/2013/gpveg13/grand-prix-las-vegas-round-4-standings
 title: Grand Prix Las Vegas Round 4 Standings
 published: '2013-06-22'
 column_slug: null

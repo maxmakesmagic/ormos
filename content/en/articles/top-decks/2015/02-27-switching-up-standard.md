@@ -2,7 +2,6 @@
 id: xp0myaaa
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/02-27-switching-up-standard
 title: Switching Up Standard
 published: '2015-02-27'
 column_slug: top-decks

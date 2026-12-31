@@ -2,7 +2,6 @@
 id: 9vjxb2s4
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2021/02-02-card-list
 title: 'Magic Online Treasure Chests: February 2, 2021'
 column_slug: treasure-chests
 column: Treasure Chests

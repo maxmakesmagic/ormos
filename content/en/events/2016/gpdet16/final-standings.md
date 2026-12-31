@@ -2,7 +2,6 @@
 id: 8h80esmt
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/final-standings
 title: FINAL STANDINGS
 published: '2016-03-07'
 column_slug: null

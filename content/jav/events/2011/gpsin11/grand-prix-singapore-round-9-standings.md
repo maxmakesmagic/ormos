@@ -2,7 +2,6 @@
 id: sa5z6q51
 kind: event
 lang: jav
-path: /jav/events/2011/gpsin11/grand-prix-singapore-round-9-standings
 title: Grand Prix Singapore Round 9 Standings
 published: '2011-06-04'
 column_slug: null

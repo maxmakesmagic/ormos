@@ -2,7 +2,6 @@
 id: pjkzxkyz
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2003/07-01-card-of-the-day-july-2003
 title: Card of the Day - July, 2003
 published: '2003-07-01'
 column_slug: cardoftheday

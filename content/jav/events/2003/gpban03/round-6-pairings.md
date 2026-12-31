@@ -2,7 +2,6 @@
 id: baa8tdna
 kind: event
 lang: jav
-path: /jav/events/2003/gpban03/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

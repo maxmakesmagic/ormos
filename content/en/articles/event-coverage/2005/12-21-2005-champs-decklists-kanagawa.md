@@ -2,7 +2,6 @@
 id: c8d0q3zy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-21-2005-champs-decklists-kanagawa
 title: '2005 Champs Decklists: Kanagawa'
 published: '2005-12-21'
 column_slug: event-coverage

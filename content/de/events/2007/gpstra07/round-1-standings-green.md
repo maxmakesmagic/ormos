@@ -2,7 +2,6 @@
 id: f819bwee
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-1-standings-green
 title: Round 1 Standings (Green)
 published: null
 column_slug: null

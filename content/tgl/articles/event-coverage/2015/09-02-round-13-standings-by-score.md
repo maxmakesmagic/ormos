@@ -2,7 +2,6 @@
 id: gbq7th05
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/09-02-round-13-standings-by-score
 title: Round 13 Standings (by Score)
 published: '2015-09-02'
 column_slug: event-coverage

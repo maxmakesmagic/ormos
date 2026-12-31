@@ -2,7 +2,6 @@
 id: zwkmeb82
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/vs-frank-karsten-2
 title: '準決勝: 浅原 晃(神奈川) vs. Frank Karsten(オランダ)'
 published: null
 column_slug: null

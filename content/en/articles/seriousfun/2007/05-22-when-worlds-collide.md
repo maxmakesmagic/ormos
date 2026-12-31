@@ -2,7 +2,6 @@
 id: r0c22ban
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/05-22-when-worlds-collide
 title: When Worlds Collide
 published: '2007-05-22'
 column_slug: seriousfun

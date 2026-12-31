@@ -2,7 +2,6 @@
 id: qkdy2ave
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-draft-tech-marijn-lybaert
 title: 'Video Draft Tech: Marijn Lybaert'
 published: '2009-11-19'
 column_slug: null

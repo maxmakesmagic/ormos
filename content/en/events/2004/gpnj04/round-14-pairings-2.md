@@ -2,7 +2,6 @@
 id: 5rezk3x3
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/round-14-pairings-2
 title: Round 14 Pairings
 published: null
 column_slug: null

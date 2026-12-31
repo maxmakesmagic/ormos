@@ -2,7 +2,6 @@
 id: 6e0208q0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/07-24-talking-tech
 title: Talking Tech
 published: '2006-07-24'
 column_slug: makingmagic

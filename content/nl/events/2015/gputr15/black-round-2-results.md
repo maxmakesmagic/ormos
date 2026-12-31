@@ -2,7 +2,6 @@
 id: 30bb8and
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/black-round-2-results
 title: BLACK ROUND 2 RESULTS
 published: '2015-05-30'
 column_slug: null

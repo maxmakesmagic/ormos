@@ -2,7 +2,6 @@
 id: pg5rcm4r
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/12-02-commander-2014-edition-multiplayer-edition-part-2
 title: 'Commander (2014 Edition): Multiplayer Edition, Part 2'
 published: '2014-12-02'
 column_slug: seriousfun

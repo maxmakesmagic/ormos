@@ -2,7 +2,6 @@
 id: ekrsnz5x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-08-mirrodin-card-preview-isochron-scepter
 title: 'Mirrodin Card Preview: Isochron Scepter'
 published: '2003-09-08'
 column_slug: event-coverage

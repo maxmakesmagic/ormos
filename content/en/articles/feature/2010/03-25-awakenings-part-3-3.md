@@ -2,7 +2,6 @@
 id: wgyb3j8e
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-25-awakenings-part-3-3
 title: Awakenings, Part 3
 published: '2010-03-25'
 column_slug: feature

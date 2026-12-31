@@ -2,7 +2,6 @@
 id: 397535gn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-29-round-2-team-standings
 title: Round 2 Team Standings
 published: '2006-11-29'
 column_slug: event-coverage

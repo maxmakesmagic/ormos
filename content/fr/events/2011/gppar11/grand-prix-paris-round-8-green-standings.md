@@ -2,7 +2,6 @@
 id: 70hz190w
 kind: event
 lang: fr
-path: /fr/events/2011/gppar11/grand-prix-paris-round-8-green-standings
 title: Grand Prix Paris Round 8 Green Standings
 published: '2011-02-12'
 column_slug: null

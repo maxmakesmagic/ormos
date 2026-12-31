@@ -2,7 +2,6 @@
 id: x3fm8ete
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-round-6-louis-boileau-vs-boyd-hardie
 title: 'Round 6: Louis Boileau vs. Boyd Hardie'
 published: '2002-06-14'
 column_slug: event-coverage

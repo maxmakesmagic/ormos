@@ -2,7 +2,6 @@
 id: 4nva9rk9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-9-pairings
 title: Round 9 Pairings
 published: '2003-06-28'
 column_slug: event-coverage

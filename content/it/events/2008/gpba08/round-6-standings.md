@@ -2,7 +2,6 @@
 id: 9z9c6z5p
 kind: event
 lang: it
-path: /it/events/2008/gpba08/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

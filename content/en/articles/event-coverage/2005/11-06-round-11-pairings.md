@@ -2,7 +2,6 @@
 id: 1fk2hrcm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-06-round-11-pairings
 title: Round 11 Pairings
 published: '2005-11-06'
 column_slug: event-coverage

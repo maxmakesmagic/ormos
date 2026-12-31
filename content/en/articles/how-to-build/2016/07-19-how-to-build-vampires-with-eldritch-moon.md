@@ -2,7 +2,6 @@
 id: kpqt4ts6
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/07-19-how-to-build-vampires-with-eldritch-moon
 title: How to Build Vampires with Eldritch Moon
 published: '2016-07-19'
 column_slug: how-to-build

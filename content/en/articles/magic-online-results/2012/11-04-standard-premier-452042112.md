@@ -2,7 +2,6 @@
 id: ax8kghzp
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/11-04-standard-premier-452042112
 title: 'Standard Premier #452042112'
 published: '2012-11-04'
 column_slug: magic-online-results

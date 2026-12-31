@@ -2,7 +2,6 @@
 id: 1yevt1na
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2010/03-13-grand-prixkuala-lumpur-round-3-pairings
 title: 'Grand Prix–Kuala Lumpur: Round 3 Pairings'
 published: '2010-03-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sr2fb373
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2018/05-16-round-14-results
 title: Round 14 Results
 published: '2018-05-16'
 column_slug: event-coverage

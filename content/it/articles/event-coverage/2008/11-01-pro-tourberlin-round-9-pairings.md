@@ -2,7 +2,6 @@
 id: y5p1p9ss
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/11-01-pro-tourberlin-round-9-pairings
 title: Pro Tour–Berlin Round 9 Pairings
 published: '2008-11-01'
 column_slug: event-coverage

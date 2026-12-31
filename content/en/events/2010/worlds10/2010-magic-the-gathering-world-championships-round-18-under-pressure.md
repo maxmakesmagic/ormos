@@ -2,7 +2,6 @@
 id: rxssc7jv
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-round-18-under-pressure
 title: '2010 Magic: The Gathering World Championships Round 18: Under Pressure'
 published: '2010-12-11'
 column_slug: null

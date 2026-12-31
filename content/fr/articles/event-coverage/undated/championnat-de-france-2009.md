@@ -2,7 +2,6 @@
 id: f7d2c9aw
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/championnat-de-france-2009
 title: Championnat de France 2009
 published: null
 column_slug: event-coverage

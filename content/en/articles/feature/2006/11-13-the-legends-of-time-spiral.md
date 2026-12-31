@@ -2,7 +2,6 @@
 id: 9kf12yvh
 kind: article
 lang: en
-path: /en/articles/feature/2006/11-13-the-legends-of-time-spiral
 title: The Legends of Time Spiral
 published: '2006-11-13'
 column_slug: feature

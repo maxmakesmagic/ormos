@@ -2,7 +2,6 @@
 id: zbd0hvtd
 kind: event
 lang: de
-path: /de/events/2015/gpqc15/round-15-standings
 title: Round 15 Standings
 published: '2015-10-25'
 column_slug: null

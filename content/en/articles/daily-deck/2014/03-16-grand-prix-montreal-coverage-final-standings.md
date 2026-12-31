@@ -2,7 +2,6 @@
 id: renvwwbw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-16-grand-prix-montreal-coverage-final-standings
 title: Grand Prix Montreal Coverage Final Standings
 published: '2014-03-16'
 column_slug: daily-deck

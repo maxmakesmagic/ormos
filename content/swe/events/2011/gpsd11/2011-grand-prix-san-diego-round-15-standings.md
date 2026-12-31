@@ -2,7 +2,6 @@
 id: 6awrz2zr
 kind: event
 lang: swe
-path: /swe/events/2011/gpsd11/2011-grand-prix-san-diego-round-15-standings
 title: 2011 Grand Prix San Diego Round 15 Standings
 published: '2011-11-13'
 column_slug: null

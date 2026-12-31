@@ -2,7 +2,6 @@
 id: 5q5h2b0e
 kind: article
 lang: en
-path: /en/articles/sealed-deck-builder/2013/01-17-sealed-deck-builder-1-17-2013
 title: 'Sealed Deck Builder: 1/17/2013'
 published: '2013-01-17'
 column_slug: sealed-deck-builder

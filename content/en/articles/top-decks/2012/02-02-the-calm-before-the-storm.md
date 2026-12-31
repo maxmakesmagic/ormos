@@ -2,7 +2,6 @@
 id: 8fbr562m
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/02-02-the-calm-before-the-storm
 title: The Calm Before the Storm
 published: '2012-02-02'
 column_slug: top-decks

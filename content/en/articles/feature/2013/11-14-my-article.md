@@ -2,7 +2,6 @@
 id: 69pm2jny
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-14-my-article
 title: My Article
 published: '2013-11-14'
 column_slug: feature

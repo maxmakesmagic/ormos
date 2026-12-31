@@ -2,7 +2,6 @@
 id: 35dtmzm4
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-11-bitter-defeat
 title: 'Round 11: Bitter Defeat'
 published: null
 column_slug: null

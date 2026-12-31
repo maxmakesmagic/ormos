@@ -2,7 +2,6 @@
 id: 2fxw4222
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-31-titan-ramp
 title: Titan Ramp
 published: '2010-08-31'
 column_slug: feature

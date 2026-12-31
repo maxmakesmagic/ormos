@@ -2,7 +2,6 @@
 id: g5xfb9yv
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2019/06-04-card-list
 title: 'Magic Online Treasure Chests: June 4, 2019'
 column_slug: treasure-chests
 column: Treasure Chests

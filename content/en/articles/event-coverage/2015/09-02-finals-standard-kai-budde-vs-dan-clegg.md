@@ -2,7 +2,6 @@
 id: q3dz7vzh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-finals-standard-kai-budde-vs-dan-clegg
 title: 'Finals (Standard): Kai Budde vs. Dan Clegg'
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vjda45fh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-01-round-8-andrew-mitchel-vs-mark-wraith
 title: 'Round 8: Andrew Mitchel vs Mark Wraith'
 published: '2003-05-01'
 column_slug: event-coverage

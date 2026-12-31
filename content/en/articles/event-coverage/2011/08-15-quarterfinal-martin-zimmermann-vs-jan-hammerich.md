@@ -2,7 +2,6 @@
 id: 8pj83p5p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-15-quarterfinal-martin-zimmermann-vs-jan-hammerich
 title: 'Quarterfinal: Martin Zimmermann vs. Jan Hammerich'
 published: '2011-08-15'
 column_slug: event-coverage

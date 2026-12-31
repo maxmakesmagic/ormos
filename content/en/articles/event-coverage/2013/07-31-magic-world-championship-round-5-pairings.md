@@ -2,7 +2,6 @@
 id: 5rpm5cfj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-31-magic-world-championship-round-5-pairings
 title: Magic World Championship Round 5 Pairings
 published: '2013-07-31'
 column_slug: event-coverage

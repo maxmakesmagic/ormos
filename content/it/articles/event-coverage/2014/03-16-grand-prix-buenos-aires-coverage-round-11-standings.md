@@ -2,7 +2,6 @@
 id: q2p5rnv3
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/03-16-grand-prix-buenos-aires-coverage-round-11-standings
 title: Grand Prix Buenos Aires Coverage Round 11 Standings
 published: '2014-03-16'
 column_slug: event-coverage

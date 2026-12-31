@@ -2,7 +2,6 @@
 id: j2senz04
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mike-turian-hall-of-fame-top-players
 title: MIKE TURIAN - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

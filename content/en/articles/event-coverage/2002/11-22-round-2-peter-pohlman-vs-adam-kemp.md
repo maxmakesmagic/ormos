@@ -2,7 +2,6 @@
 id: erehte3v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-22-round-2-peter-pohlman-vs-adam-kemp
 title: 'Round 2: Peter Pohlman vs. Adam Kemp'
 published: '2002-11-22'
 column_slug: event-coverage

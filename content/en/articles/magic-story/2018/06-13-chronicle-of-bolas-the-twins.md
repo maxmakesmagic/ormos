@@ -2,7 +2,6 @@
 id: sg0dzr8n
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/06-13-chronicle-of-bolas-the-twins
 title: 'Chronicle of Bolas: The Twins'
 published: '2018-06-13'
 column_slug: magic-story

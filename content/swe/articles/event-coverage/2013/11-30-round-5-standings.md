@@ -2,7 +2,6 @@
 id: zmg6dqz8
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/11-30-round-5-standings
 title: Round 5 Standings
 published: '2013-11-30'
 column_slug: event-coverage

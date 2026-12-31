@@ -2,7 +2,6 @@
 id: g6h6vabd
 kind: event
 lang: es
-path: /es/events/2018/gpsan18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-03-08'
 column_slug: null

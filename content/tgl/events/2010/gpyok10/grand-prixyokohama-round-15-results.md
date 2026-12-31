@@ -2,7 +2,6 @@
 id: 8v4hrg6t
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpyok10/grand-prixyokohama-round-15-results
 title: 'Grand Prix–Yokohama: Round 15 Results'
 published: '2010-03-21'
 column_slug: null

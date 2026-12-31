@@ -2,7 +2,6 @@
 id: d3f2g2dy
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-5-jon-finkel-vs-farid-meraghni
 title: 'Round 5: Jon Finkel vs. Farid Meraghni'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: gmsh47x3
 kind: article
 lang: en
-path: /en/articles/feature/2004/11-19-wallpaper-of-the-week-when-fluffy-bunnies-attack
 title: 'Wallpaper of the Week: When Fluffy Bunnies Attack'
 published: '2004-11-19'
 column_slug: feature

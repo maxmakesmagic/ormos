@@ -2,7 +2,6 @@
 id: dnqmda6m
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: b3w8kfyx
 kind: event
 lang: it
-path: /it/events/2007/ptgen07/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: aa7v7whd
 kind: event
 lang: de
-path: /de/events/2003/gpgot03/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

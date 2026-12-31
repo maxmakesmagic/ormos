@@ -2,7 +2,6 @@
 id: k51r2v3b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-quarterfinals-matthijs-van-wageningen-vs-frank-van-den-hanenberg
 title: 'Quarterfinals: Matthijs van Wageningen vs Frank van den Hanenberg'
 published: '2003-04-27'
 column_slug: event-coverage

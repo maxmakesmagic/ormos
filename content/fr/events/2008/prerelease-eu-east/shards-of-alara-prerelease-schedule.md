@@ -2,7 +2,6 @@
 id: 7meagwej
 kind: event
 lang: fr
-path: /fr/events/2008/prerelease-eu-east/shards-of-alara-prerelease-schedule
 title: Shards of Alara Prerelease Schedule
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 47y2s09z
 kind: event
 lang: nob
-path: /nob/events/2008/gpcop08/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

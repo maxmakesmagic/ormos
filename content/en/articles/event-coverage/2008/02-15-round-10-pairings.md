@@ -2,7 +2,6 @@
 id: 16sc5fg4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-15-round-10-pairings
 title: Round 10 Pairings
 published: '2008-02-15'
 column_slug: event-coverage

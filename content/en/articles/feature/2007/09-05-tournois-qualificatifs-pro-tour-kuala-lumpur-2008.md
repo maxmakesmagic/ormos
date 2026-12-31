@@ -2,7 +2,6 @@
 id: 959bx0h4
 kind: article
 lang: en
-path: /en/articles/feature/2007/09-05-tournois-qualificatifs-pro-tour-kuala-lumpur-2008
 title: Tournois Qualificatifs Pro Tour Kuala Lumpur 2008
 published: '2007-09-05'
 column_slug: feature

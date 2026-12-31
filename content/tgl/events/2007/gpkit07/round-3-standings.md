@@ -2,7 +2,6 @@
 id: thtcay0z
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkit07/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

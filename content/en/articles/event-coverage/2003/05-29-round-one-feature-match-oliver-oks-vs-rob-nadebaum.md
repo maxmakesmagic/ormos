@@ -2,7 +2,6 @@
 id: stfjg4x5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-round-one-feature-match-oliver-oks-vs-rob-nadebaum
 title: 'Round One Feature Match: Oliver Oks vs Rob Nadebaum'
 published: '2003-05-29'
 column_slug: event-coverage

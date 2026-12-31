@@ -2,7 +2,6 @@
 id: xeg6xg8v
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

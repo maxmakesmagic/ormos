@@ -2,7 +2,6 @@
 id: xj0055ee
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-02-14'
 column_slug: null

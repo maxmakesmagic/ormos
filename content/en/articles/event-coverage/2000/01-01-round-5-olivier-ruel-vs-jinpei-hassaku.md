@@ -2,7 +2,6 @@
 id: qxvnrdrp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-olivier-ruel-vs-jinpei-hassaku
 title: 'Round 5: Olivier Ruel vs. Jinpei Hassaku'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rc955wc3
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-18-wallpaper-2
 title: Wallpaper 2
 published: '2012-01-18'
 column_slug: feature

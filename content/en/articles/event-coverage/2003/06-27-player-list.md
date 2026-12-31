@@ -2,7 +2,6 @@
 id: jjqthq1h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-player-list
 title: Player List
 published: '2003-06-27'
 column_slug: event-coverage

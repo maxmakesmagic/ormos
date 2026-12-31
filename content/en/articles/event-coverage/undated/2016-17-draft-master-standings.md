@@ -2,7 +2,6 @@
 id: tbs6x0wa
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2016-17-draft-master-standings
 title: 2016-17 Draft Master Standings
 published: null
 column_slug: event-coverage

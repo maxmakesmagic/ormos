@@ -2,7 +2,6 @@
 id: 93x8pm1k
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-1-standings-blue
 title: Round 1 Standings (Blue)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: gjbzewwg
 kind: article
 lang: en
-path: /en/articles/arcana/2003/04-07-april-fnm-card
 title: April FNM card
 published: '2003-04-07'
 column_slug: arcana

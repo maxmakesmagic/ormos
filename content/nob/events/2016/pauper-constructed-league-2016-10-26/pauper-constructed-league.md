@@ -2,7 +2,6 @@
 id: 3avew5pa
 kind: event
 lang: nob
-path: /nob/events/2016/pauper-constructed-league-2016-10-26/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-10-26'
 column_slug: null

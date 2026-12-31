@@ -2,7 +2,6 @@
 id: g8xr295z
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2015/02-05-dragons-of-tarkir-ptq-honolulu
 title: Dragons of Tarkir PTQ Honolulu
 published: '2015-02-05'
 column_slug: ptq-top-8-decklists

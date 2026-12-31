@@ -2,7 +2,6 @@
 id: dwd76kbt
 kind: event
 lang: en
-path: /en/events/2020/gpmel18/tournament-results
 title: Tournament Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: f31s568b
 kind: article
 lang: en
-path: /en/articles/feature/2004/12-07-judge-requirements-and-responsibilities
 title: Judge Requirements and Responsibilities
 published: '2004-12-07'
 column_slug: feature

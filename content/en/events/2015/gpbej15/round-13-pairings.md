@@ -2,7 +2,6 @@
 id: 4qq6fa2m
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/round-13-pairings
 title: Round 13 Pairings
 published: '2015-10-25'
 column_slug: null

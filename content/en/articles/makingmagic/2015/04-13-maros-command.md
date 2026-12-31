@@ -2,7 +2,6 @@
 id: mqxzc47z
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/04-13-maros-command
 title: Maro's Command
 published: '2015-04-13'
 column_slug: makingmagic

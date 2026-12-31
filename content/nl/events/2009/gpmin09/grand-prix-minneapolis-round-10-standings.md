@@ -2,7 +2,6 @@
 id: ga8ag73c
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-10-standings
 title: 'Grand Prix Minneapolis: Round 10 Standings'
 published: '2009-11-15'
 column_slug: null

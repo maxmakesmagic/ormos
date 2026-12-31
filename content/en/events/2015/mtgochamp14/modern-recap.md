@@ -2,7 +2,6 @@
 id: dn1r0c6k
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/modern-recap
 title: Modern Recap
 published: '2015-05-15'
 column_slug: null

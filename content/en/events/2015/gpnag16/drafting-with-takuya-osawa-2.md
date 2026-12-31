@@ -2,7 +2,6 @@
 id: ck43czqs
 kind: event
 lang: en
-path: /en/events/2015/gpnag16/drafting-with-takuya-osawa-2
 title: Drafting with Takuya Osawa
 published: '2016-01-30'
 column_slug: null

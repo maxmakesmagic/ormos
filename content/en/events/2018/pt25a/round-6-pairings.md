@@ -2,7 +2,6 @@
 id: 2jds4w07
 kind: event
 lang: en
-path: /en/events/2018/pt25a/round-6-pairings
 title: Round 6 Pairings
 published: '2018-08-02'
 column_slug: null

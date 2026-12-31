@@ -2,7 +2,6 @@
 id: 05qpcbba
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/round-13-it-was-inevitable
 title: 'Round 13: It Was... Inevitable'
 published: '2011-09-03'
 column_slug: null

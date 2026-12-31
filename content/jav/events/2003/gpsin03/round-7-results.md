@@ -2,7 +2,6 @@
 id: s213yp80
 kind: event
 lang: jav
-path: /jav/events/2003/gpsin03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

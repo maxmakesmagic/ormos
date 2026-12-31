@@ -2,7 +2,6 @@
 id: 90nqq0k8
 kind: event
 lang: pt
-path: /pt/events/2003/gpsev03/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

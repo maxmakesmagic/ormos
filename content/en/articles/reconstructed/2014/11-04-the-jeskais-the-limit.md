@@ -2,7 +2,6 @@
 id: yq1w9nk1
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/11-04-the-jeskais-the-limit
 title: The Jeskai's the Limit
 published: '2014-11-04'
 column_slug: reconstructed

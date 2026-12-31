@@ -2,7 +2,6 @@
 id: 08a9343s
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-08-15-vs-jeroen-remie
 title: 'ラウンド 15: 岡本尋 vs. Jeroen Remie'
 published: '2003-08-08'
 column_slug: event-coverage

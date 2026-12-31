@@ -2,7 +2,6 @@
 id: sdx37sqf
 kind: event
 lang: dan
-path: /dan/events/2020/competitive-modern-constructed-league-2019-01-29/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2019-01-29'
 column_slug: null

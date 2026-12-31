@@ -2,7 +2,6 @@
 id: y2na12de
 kind: event
 lang: en
-path: /en/events/2003/engnat03/round-10-simon-marshall-unitt-vs-chris-clapton
 title: 'Round 10: Simon Marshall-Unitt vs Chris Clapton'
 published: null
 column_slug: null

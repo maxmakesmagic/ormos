@@ -2,7 +2,6 @@
 id: 0f6c7zx8
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-23-esther-morena-morales
 title: ESTHER MORENA MORALES
 published: '2014-02-23'
 column_slug: feature

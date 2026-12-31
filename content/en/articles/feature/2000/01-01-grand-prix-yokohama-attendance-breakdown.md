@@ -2,7 +2,6 @@
 id: gsp8ejvq
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-yokohama-attendance-breakdown
 title: Grand Prix Yokohama Attendance Breakdown
 published: '2000-01-01'
 column_slug: feature

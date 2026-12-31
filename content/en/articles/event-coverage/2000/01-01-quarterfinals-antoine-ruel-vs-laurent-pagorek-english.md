@@ -2,7 +2,6 @@
 id: bahe131w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-antoine-ruel-vs-laurent-pagorek-english
 title: Quarterfinals - Antoine Ruel vs. Laurent Pagorek (English)
 published: '2000-01-01'
 column_slug: event-coverage

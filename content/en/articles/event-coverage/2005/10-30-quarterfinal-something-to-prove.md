@@ -2,7 +2,6 @@
 id: 1pbqg02q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-30-quarterfinal-something-to-prove
 title: 'Quarterfinal: Something to Prove'
 published: '2005-10-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e9q9sk4n
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-17-teams-toiling-and-troubling
 title: Teams Toiling and Troubling
 published: '2013-05-17'
 column_slug: feature

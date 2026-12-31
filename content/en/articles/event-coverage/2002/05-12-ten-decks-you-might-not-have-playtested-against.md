@@ -2,7 +2,6 @@
 id: 5cbgpfrr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-ten-decks-you-might-not-have-playtested-against
 title: Ten Decks You Might Not Have Playtested Against
 published: '2002-05-12'
 column_slug: event-coverage

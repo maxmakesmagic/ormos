@@ -2,7 +2,6 @@
 id: jp1x3q78
 kind: article
 lang: en
-path: /en/articles/arcana/2012/07-05-alpha-playtest-cards-iconics
 title: 'Alpha Playtest Cards: Iconics'
 published: '2012-07-05'
 column_slug: arcana

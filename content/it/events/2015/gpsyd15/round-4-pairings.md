@@ -2,7 +2,6 @@
 id: wsyw2xyy
 kind: event
 lang: it
-path: /it/events/2015/gpsyd15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-10-10'
 column_slug: null

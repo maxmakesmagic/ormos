@@ -2,7 +2,6 @@
 id: ask17ga2
 kind: event
 lang: en
-path: /en/events/2013/gpwas13/grand-prix-washington-d-c-2013-round-12-results
 title: Grand Prix Washington D.C. 2013 Round 12 Results
 published: '2013-11-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p2zznw9t
 kind: article
 lang: en
-path: /en/articles/feature/2006/11-29-magic-tricks
 title: Magic Tricks
 published: '2006-11-29'
 column_slug: feature

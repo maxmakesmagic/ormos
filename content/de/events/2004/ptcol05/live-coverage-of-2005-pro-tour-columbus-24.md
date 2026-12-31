@@ -2,7 +2,6 @@
 id: bqwbdxcp
 kind: event
 lang: de
-path: /de/events/2004/ptcol05/live-coverage-of-2005-pro-tour-columbus-24
 title: Live Coverage of 2005 Pro Tour Columbus
 published: null
 column_slug: null

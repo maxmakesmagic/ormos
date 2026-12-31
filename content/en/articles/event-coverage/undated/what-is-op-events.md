@@ -2,7 +2,6 @@
 id: dm1wees2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/what-is-op-events
 title: WHAT IS OP? - EVENTS
 published: null
 column_slug: event-coverage

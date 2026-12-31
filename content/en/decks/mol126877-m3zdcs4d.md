@@ -2,7 +2,6 @@
 id: m3zdcs4d
 kind: deck
 lang: en
-path: /en/decks/mol126877-m3zdcs4d
 title: Magic Online Premier Event Top 8 Decklists (mol126877)
 published: null
 event_code: null

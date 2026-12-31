@@ -2,7 +2,6 @@
 id: d5w990yb
 kind: story
 lang: en
-path: /story/planeswalkers
 title: Planeswalkers
 published: null
 authors: []

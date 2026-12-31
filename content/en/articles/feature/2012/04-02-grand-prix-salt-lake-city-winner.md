@@ -2,7 +2,6 @@
 id: ffpftjkh
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-02-grand-prix-salt-lake-city-winner
 title: Grand Prix Salt Lake City Winner
 published: '2012-04-02'
 column_slug: feature

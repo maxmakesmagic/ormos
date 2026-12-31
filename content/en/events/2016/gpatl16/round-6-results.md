@@ -2,7 +2,6 @@
 id: z00nzch3
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-10-08'
 column_slug: null

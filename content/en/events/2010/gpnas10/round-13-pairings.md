@@ -2,7 +2,6 @@
 id: ncrc6pe7
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/round-13-pairings
 title: Round 13 Pairings
 published: '2010-11-22'
 column_slug: null

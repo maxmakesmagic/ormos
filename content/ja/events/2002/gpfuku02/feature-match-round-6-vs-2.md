@@ -2,7 +2,6 @@
 id: z5438xd3
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-6-vs-2
 title: 'Feature Match Round 6: 塩津龍馬 vs. 池田剛'
 published: null
 column_slug: null
